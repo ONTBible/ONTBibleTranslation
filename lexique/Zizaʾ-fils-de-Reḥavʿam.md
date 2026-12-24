@@ -6,13 +6,13 @@
 
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Zīzāʾ* / זִיזָא) : on ne sait pas ce que ce nom veut dire.
 
 ## Arrière-petit-fils de Dāwid
 
-Zīzāʾ est le troisième enfant de [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] (*2 Chroniques* 11:20). Son père [[Reḥavʿam|Řəḥavʿām]] est le fils de Shəlomoh, et Shəlomoh est le fils de Dāwid. Quand Zīzāʾ grandit, le royaume est déjà coupé en deux. Son père ne règne plus que sur Yəhūdāh et Binyāmin. Une fois grands, les fils du roi reçoivent chacun de quoi vivre dans une ville fortifiée (*2 Chroniques* 11:23).
+Zīzāʾ est le troisième enfant de [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] (*2 Chroniques* 11:20). Son père [[Reḥavʿam|Řəḥavʿām]] est le fils de [[Shelomoh|Shəlomoh]], et [[Shelomoh|Shəlomoh]] est le fils de [[Dawid|Dāwid]]. Quand Zīzāʾ grandit, le royaume est déjà coupé en deux. Son père ne règne plus que sur [[Yehudah|Yəhūdāh]] et [[Binyamin|Binyāmin]]. Une fois grands, les fils du roi reçoivent chacun de quoi vivre dans une ville fortifiée (*2 Chroniques* 11:23).
 
 ## Voir aussi
 

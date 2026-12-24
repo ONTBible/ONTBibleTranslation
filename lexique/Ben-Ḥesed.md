@@ -9,9 +9,9 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Bèn-Ḥèsèd* / בֶּן־חֶסֶד). Le nom veut dire « fils de Ḥèsèd ». Or **ḥèsèd** est aussi un mot courant : la bonté fidèle envers ceux à qui l'on est lié.
+(*Bèn-Ḥèsèd* / בֶּן־חֶסֶד). Le nom veut dire « fils de [[Ḥesed-pere-de-Ben-Ḥesed|Ḥèsèd]] ». Or **ḥèsèd** est aussi un mot courant : la bonté fidèle envers ceux à qui l'on est lié.
 
 ## Le pays de Ḥéfèř
 

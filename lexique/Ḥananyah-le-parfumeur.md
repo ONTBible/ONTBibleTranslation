@@ -8,13 +8,13 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ».
 
 ## Un parfumeur au milieu des pierres
 
-Le livre l'appelle « *fils des parfumeurs* » : en hébreu, c'est une façon de dire qu'il est du métier (*Néhémie* 3:8). Les parfumeurs mêlaient des aromates et de l'huile. Ḥănanyāh laisse ce travail pour réparer la muraille, à côté de [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], qui est orfèvre. Leur part va jusqu'à « *la muraille large* ». Le même chantier compte un autre [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]], fils de Shèlèmyāh (*Néhémie* 3:30).
+Le livre l'appelle « *fils des parfumeurs* » : en hébreu, c'est une façon de dire qu'il est du métier (*Néhémie* 3:8). Les parfumeurs mêlaient des aromates et de l'huile. Ḥănanyāh laisse ce travail pour réparer la muraille, à côté de [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], qui est orfèvre. Leur part va jusqu'à « *la muraille large* ». Le même chantier compte un autre [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]], fils de [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh]] (*Néhémie* 3:30).
 
 ## Le même nom
 

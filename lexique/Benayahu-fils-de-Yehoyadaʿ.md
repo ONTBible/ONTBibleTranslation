@@ -8,41 +8,41 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Bənāyāhū* / בְּנָיָהוּ). Le nom veut dire « **YHWH** a bâti ». Il finit par *Yāhū*, une forme courte de **YHWH**.
 
 ## Un lion, un jour de neige
 
-Bənāyāhū, fils de [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]], vient de Qavtsəʾél, une ville du midi de Yəhūdāh. Le texte raconte trois de ses exploits.
+Bənāyāhū, fils de [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]], vient de Qavtsəʾél, une ville du midi de [[Yehudah|Yəhūdāh]]. Le texte raconte trois de ses exploits.
 
-Il a frappé les deux ʾĂřiʾél de Mōʾāv ; on ne sait pas bien ce que ce mot désigne. Un jour de neige, il est descendu dans une citerne et y a tué un lion (*2 Samuel* 23:20).
+Il a frappé les deux ʾĂřiʾél de [[Moʾav|Mōʾāv]] ; on ne sait pas bien ce que ce mot désigne. Un jour de neige, il est descendu dans une citerne et y a tué un lion (*2 Samuel* 23:20).
 
-Il a aussi affronté un homme de Mitsřayim, un géant de cinq coudées, plus de deux mètres, armé d'une énorme lance (*1 Chroniques* 11:23). Bənāyāhū n'avait qu'un bâton. ==Il lui a arraché la lance des mains et l'a tué avec.==
+Il a aussi affronté un homme de [[Mitsrayim|Mitsřayim]], un géant de cinq coudées, plus de deux mètres, armé d'une énorme lance (*1 Chroniques* 11:23). Bənāyāhū n'avait qu'un bâton. ==Il lui a arraché la lance des mains et l'a tué avec.==
 
 ## Le chef de la garde
 
-[[Dawid|Dāwid]] a autour de lui trente **gibbōřīm**, des combattants d'élite, et trois autres au-dessus de tous. Bənāyāhū est plus honoré que les trente, sans égaler les trois. Dāwid le met à la tête de sa garde (*2 Samuel* 23:23).
+[[Dawid|Dāwid]] a autour de lui trente **gibbōřīm**, des combattants d'élite, et trois autres au-dessus de tous. Bənāyāhū est plus honoré que les trente, sans égaler les trois. [[Dawid|Dāwid]] le met à la tête de sa garde (*2 Samuel* 23:23).
 
 Il commande les Kəřéthī et les Pəléthī, des soldats attachés à la personne du **mèlèkh** (*2 Samuel* 20:23). Une autre liste lui donne aussi la troupe du troisième mois : vingt-quatre mille hommes, dont son fils [[ʿAmmizavad|ʿAmmīzāvād]] s'occupe avec lui (*1 Chroniques* 27:5-6).
 
 ## « ʾĀmén »
 
-Dāwid vieillit. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] se proclame **mèlèkh** sans le prévenir. Bənāyāhū ne le suit pas (*1 Rois* 1:8).
+[[Dawid|Dāwid]] vieillit. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] se proclame **mèlèkh** sans le prévenir. Bənāyāhū ne le suit pas (*1 Rois* 1:8).
 
-Dāwid choisit [[Shelomoh|Shəlomoh]] et donne ses ordres. Bənāyāhū répond le premier : « *ʾĀmén ! Qu'ainsi parle **YHWH**, l'**ʾĔlohīm** de mon seigneur le **mèlèkh*** » (*1 Rois* 1:36). Puis il escorte Shəlomoh jusqu'à la source de Giḥōn avec ses hommes.
+[[Dawid|Dāwid]] choisit [[Shelomoh|Shəlomoh]] et donne ses ordres. Bənāyāhū répond le premier : « *ʾĀmén ! Qu'ainsi parle **YHWH**, l'**ʾĔlohīm** de mon seigneur le **mèlèkh*** » (*1 Rois* 1:36). Puis il escorte [[Shelomoh|Shəlomoh]] jusqu'à la source de Giḥōn avec ses hommes.
 
 ## L'homme qui exécute
 
-Devenu **mèlèkh**, Shəlomoh se débarrasse de ceux qu'il craint. Chaque fois, il envoie Bənāyāhū. ʾĂdoniyyāhū meurt le premier (*1 Rois* 2:25).
+Devenu **mèlèkh**, [[Shelomoh|Shəlomoh]] se débarrasse de ceux qu'il craint. Chaque fois, il envoie Bənāyāhū. [[ʾAdoniyyah|ʾĂdoniyyāhū]] meurt le premier (*1 Rois* 2:25).
 
-Vient le tour de [[Yoʾav|Yōʾāv]], le vieux chef de l'armée. Il s'est réfugié dans la tente de **YHWH** et tient l'autel. Bənāyāhū lui dit de sortir. Yōʾāv refuse : « *Non, c'est ici que je mourrai* » (*1 Rois* 2:30). Bənāyāhū ne frappe pas. Il retourne demander ce qu'il doit faire. L'ordre est confirmé, et il obéit.
+Vient le tour de [[Yoʾav|Yōʾāv]], le vieux chef de l'armée. Il s'est réfugié dans la tente de **YHWH** et tient l'autel. Bənāyāhū lui dit de sortir. [[Yoʾav|Yōʾāv]] refuse : « *Non, c'est ici que je mourrai* » (*1 Rois* 2:30). Bənāyāhū ne frappe pas. Il retourne demander ce qu'il doit faire. L'ordre est confirmé, et il obéit.
 
-Trois ans plus tard, il tue encore Shimʿī, un homme qui avait maudit Dāwid (*1 Rois* 2:46).
+Trois ans plus tard, il tue encore [[Shimʿi-fils-de-Geraʾ|Shimʿī]], un homme qui avait maudit [[Dawid|Dāwid]] (*1 Rois* 2:46).
 
 ## À la place de Yōʾāv
 
-Shəlomoh lui confie toute l'armée, le poste même de l'homme qu'il vient de tuer (*1 Rois* 2:35). Bənāyāhū est encore nommé à cette charge dans la liste des **sāřīm** de Shəlomoh, ses responsables (*1 Rois* 4:4). La Bible ne raconte pas sa mort.
+[[Shelomoh|Shəlomoh]] lui confie toute l'armée, le poste même de l'homme qu'il vient de tuer (*1 Rois* 2:35). Bənāyāhū est encore nommé à cette charge dans la liste des **sāřīm** de [[Shelomoh|Shəlomoh]], ses responsables (*1 Rois* 4:4). La Bible ne raconte pas sa mort.
 
 ## Voir aussi
 

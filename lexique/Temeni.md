@@ -6,13 +6,13 @@
 
 - *me* : un *e* très bref, presque avalé.
 
-## Le shém
+## Le **Shém**
 
 (*Témənī* / תֵּימְנִי). Le nom ressemble à *témān*, le midi. Il voulait peut-être dire « l'homme du midi ».
 
 ## Le troisième de Naʿăřāh
 
-La famille de [[ʾAshḥur|ʾAshḥūř]] vit autour de Təqōaʿ, au bord du désert. Le bourg est en Yəhūdāh, au midi de Béth Lèḥèm. Témənī est le troisième des quatre fils que [[Naʿarah|Naʿăřāh]] donne à son mari (*1 Chroniques* 4:6). Sa forme fait penser à un nom de famille ou de peuple plus qu'à un prénom. Celui qui le suit, ʾĂḥashtāřī, est dans le même cas.
+La famille de [[ʾAshḥur|ʾAshḥūř]] vit autour de [[Teqoaʿ|Təqōaʿ]], au bord du désert. Le bourg est en [[Yehudah|Yəhūdāh]], au midi de [[Beit-Leḥem|Béth Lèḥèm]]. Témənī est le troisième des quatre fils que [[Naʿarah|Naʿăřāh]] donne à son mari (*1 Chroniques* 4:6). Sa forme fait penser à un nom de famille ou de peuple plus qu'à un prénom. Celui qui le suit, [[ʾAḥashtari|ʾĂḥashtāřī]], est dans le même cas.
 
 ## Voir aussi
 

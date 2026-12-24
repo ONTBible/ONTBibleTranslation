@@ -7,15 +7,15 @@
 - *ou* : comme dans « loup ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
-(*Kūshī* / כּוּשִׁי) veut dire « homme de Kūsh », le pays qui s'étend au midi de Mitsřayim.
+(*Kūshī* / כּוּשִׁי) veut dire « homme de [[Koush|Kūsh]] », le pays qui s'étend au midi de [[Mitsrayim|Mitsřayim]].
 
 ## Trois générations dans une phrase
 
-Les hauts responsables du **mèlèkh** Yəhōyāqīm envoient un homme chercher Bāřūkh. Cet homme est [[Yehudi|Yəhūdī]], « *fils de Nəthanyāhū, fils de Shèlèmyāhū, fils de Kūshī* » (*Jérémie* 36:14). Il est rare de remonter si loin pour un simple messager.
+Les hauts responsables du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] envoient un homme chercher [[Barukh|Bāřūkh]]. Cet homme est [[Yehudi|Yəhūdī]], « *fils de [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]], fils de [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], fils de Kūshī* » (*Jérémie* 36:14). Il est rare de remonter si loin pour un simple messager.
 
-Kūshī venait-il vraiment de Kūsh, ou portait-il seulement ce nom ? On ne peut pas le savoir. Le père du **nāvīʾ** Tsəfanyāh s'appelait Kūshī lui aussi, et rien ne relie les deux hommes.
+Kūshī venait-il vraiment de [[Koush|Kūsh]], ou portait-il seulement ce nom ? On ne peut pas le savoir. Le père du **nāvīʾ** [[Tsefanyah|Tsəfanyāh]] s'appelait Kūshī lui aussi, et rien ne relie les deux hommes.
 
 ## Voir aussi
 

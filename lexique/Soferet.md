@@ -7,13 +7,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Sōfèřèth* / סוֹפֶרֶת) est la forme féminine du mot *soféř*, « scribe », celui dont le métier est d'écrire.
 
 ## Un métier devenu un nom ?
 
-Sōfèřèth est l'ancêtre d'une famille classée parmi « *les fils des serviteurs de Shəlomoh* » (*Néhémie* 7:57). Ces gens rentrent de Bāvèl au premier retour, avec ceux qui travaillent au temple.
+Sōfèřèth est l'ancêtre d'une famille classée parmi « *les fils des serviteurs de [[Shelomoh|Shəlomoh]]* » (*Néhémie* 7:57). Ces gens rentrent de [[Bavel|Bāvèl]] au premier retour, avec ceux qui travaillent au temple.
 
 Dans *Esdras* 2:55, le nom porte un article : *ha-Sofèřèth*, comme on dirait « la scribe ». Il désignait donc peut-être un métier avant d'être un nom de famille. Le texte ne le dit pas. Sur les deux listes, Sōfèřèth se trouve entre [[Sotay]] et [[Perudaʾ|Pəřūdāʾ]].
 

@@ -8,15 +8,15 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע) veut dire « **ʾÉl** a entendu ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le bout de la liste
 
-La longue descente commencée avec le serviteur Yařḥāʿ s'arrête ici. ʾĔlīshāmāʿ, fils de [[Yeqamyah-fils-de-Shallum|Yəqamyāh]], est le treizième et dernier nom (*1 Chroniques* 2:41).
+La longue descente commencée avec le serviteur [[Yarḥaʿ|Yařḥāʿ]] s'arrête ici. ʾĔlīshāmāʿ, fils de [[Yeqamyah-fils-de-Shallum|Yəqamyāh]], est le treizième et dernier nom (*1 Chroniques* 2:41).
 
-Une liste s'arrête souvent au moment où elle a été dressée. ʾĔlīshāmāʿ, ou ses enfants, avaient peut-être besoin de montrer d'où ils venaient : de Yəhūdāh, par la fille de Shéshān. C'est une supposition. Le livre passe aussitôt aux fils de Kālév.
+Une liste s'arrête souvent au moment où elle a été dressée. ʾĔlīshāmāʿ, ou ses enfants, avaient peut-être besoin de montrer d'où ils venaient : de [[Yehudah|Yəhūdāh]], par la fille de [[Sheshan|Shéshān]]. C'est une supposition. Le livre passe aussitôt aux fils de [[Kalev-fils-de-Ḥetsron|Kālév]].
 
 ## Voir aussi
 

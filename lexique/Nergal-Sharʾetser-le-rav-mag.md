@@ -9,15 +9,15 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *ts* : d'un seul geste, comme dans « tsar ».
 
-## Le shém
+## Le **Shém**
 
-(*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) est un nom de Bāvèl, formé sur celui du dieu Néřgal. Il demande sans doute à ce dieu de protéger le roi.
+(*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) est un nom de [[Bavel|Bāvèl]], formé sur celui du dieu Néřgal. Il demande sans doute à ce dieu de protéger le roi.
 
 ## Un chef qui fait sortir Yiřməyāhū
 
-Néřgal Shařʾètsèř porte le titre de *řav-māg*, une haute charge à la cour de Bāvèl. Il s'assoit avec les autres chefs à la porte du Milieu, le jour où Yəřūshālayim est prise (*Jérémie* 39:3).
+Néřgal Shařʾètsèř porte le titre de *řav-māg*, une haute charge à la cour de [[Bavel|Bāvèl]]. Il s'assoit avec les autres chefs à la porte du Milieu, le jour où [[Yerushalayim|Yəřūshālayim]] est prise (*Jérémie* 39:3).
 
-On le retrouve peu après. Le **mèlèkh** de Bāvèl a donné un ordre au sujet de [[Yirmeyahu|Yiřməyāhū]] : ne lui faites aucun mal. Néřgal Shařʾètsèř est de ceux qui l'envoient chercher dans la cour où il était gardé (*Jérémie* 39:13-14).
+On le retrouve peu après. Le **mèlèkh** de [[Bavel|Bāvèl]] a donné un ordre au sujet de [[Yirmeyahu|Yiřməyāhū]] : ne lui faites aucun mal. Néřgal Shařʾètsèř est de ceux qui l'envoient chercher dans la cour où il était gardé (*Jérémie* 39:13-14).
 
 ## Le même nom
 

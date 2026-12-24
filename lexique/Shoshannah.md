@@ -8,13 +8,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *nn* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shōshannāh* / שׁוֹשַׁנָּה | *Sousanna* / Σουσάννα). Le grec transcrit un mot hébreu, qui est un nom de fleur : le lis.
 
 ## Elle paie de ses biens
 
-Des femmes marchent avec Yéshūaʿ et les Douze. *Luc* en nomme trois, et Shōshannāh est la troisième, après [[Yoḥanah|Yōḥānāh]] (*Luc* 8:3). Il y en a « *beaucoup d'autres* », dit-il.
+Des femmes marchent avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et les Douze. *Luc* en nomme trois, et Shōshannāh est la troisième, après [[Yoḥanah|Yōḥānāh]] (*Luc* 8:3). Il y en a « *beaucoup d'autres* », dit-il.
 
 Toutes aident le groupe avec ce qu'elles possèdent. *Luc* dit que ces femmes avaient été guéries d'esprits mauvais ou de maladies. De quoi Shōshannāh a-t-elle été guérie ? Il ne le dit pas. Il ne parle plus d'elle ensuite.
 

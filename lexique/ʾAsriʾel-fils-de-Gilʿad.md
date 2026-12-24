@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAsřīʾél* / אַשְׂרִיאֵל). On ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, Dieu.
 
 ## Le troisième de la liste
 
-Quand on compte les tribus au bord du Yařdén, ʾAsřīʾél est le troisième des six fils de [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Nombres* 26:31). Il garde la même place quand on tire au sort la terre des familles de [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Josué* 17:2).
+Quand on compte les tribus au bord du [[Yarden|Yařdén]], ʾAsřīʾél est le troisième des six fils de [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Nombres* 26:31). Il garde la même place quand on tire au sort la terre des familles de [[Menashsheh|Mənashshèh]] (*Josué* 17:2).
 
-*1 Chroniques* 7:14 cite aussi un [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]], mais il le dit fils de Mənashshèh, né de sa concubine, une femme d'ʾĂřām. Est-ce un autre homme, ou le même rattaché autrement ? Le texte ne permet pas de trancher.
+*1 Chroniques* 7:14 cite aussi un [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]], mais il le dit fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]], né de sa concubine, une femme d'[[ʾAram|ʾĂřām]]. Est-ce un autre homme, ou le même rattaché autrement ? Le texte ne permet pas de trancher.
 
 ## Voir aussi
 

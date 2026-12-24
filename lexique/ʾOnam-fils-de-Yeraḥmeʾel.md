@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾŌnām* / אוֹנָם). Le nom veut dire « vigoureux ».
 
@@ -15,7 +15,7 @@
 
 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] a six fils. Pour quatre d'entre eux, on ne lit que le nom. ʾŌnām, le fils de la deuxième femme, a droit à presque toute la suite.
 
-Il a deux fils, [[Shammay-fils-d-ʾOnam|Shammay]] et [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] (*1 Chroniques* 2:28). La lignée de Shammay continue pendant des générations, jusqu'au bout de la liste (*1 Chroniques* 2:41). Celle de Yādāʿ se ferme plus tôt.
+Il a deux fils, [[Shammay-fils-d-ʾOnam|Shammay]] et [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] (*1 Chroniques* 2:28). La lignée de [[Shammay-fils-d-ʾOnam|Shammay]] continue pendant des générations, jusqu'au bout de la liste (*1 Chroniques* 2:41). Celle de [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] se ferme plus tôt.
 
 ## Voir aussi
 

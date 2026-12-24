@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Səvāʾ* / סְבָא) est le premier fils de [[Koush|Kūsh]]. C'est un peuple du midi, sans doute sur ==la rive africaine de la mer Rouge==. Le géographe grec Strabon y connaît un port appelé *Saba*. Flavius Josèphe, lui, pensait à Méroé, plus haut sur le Nil.
 
@@ -18,9 +18,9 @@ Ne le confonds pas avec [[Shevaʾ|Shəvāʾ]]. En hébreu, la première lettre c
 
 Ce verset est *Psaumes* 72:10. Il parle d'un roi juste, qui sauve le pauvre : « *les rois de* [[Shevaʾ|Shəvāʾ]] *et de Səvāʾ présenteront un don* ». Ils viennent les mains pleines.
 
-*Ésaïe* les nomme deux fois. En 43:3, **YHWH** dit à Yisřāʾél : « *j'ai donné Mitsřayim pour ta rançon, Kūsh et Səvāʾ à ta place* ». En 45:14, on les voit enfin : « *les Səvāʾīm, hommes de haute taille* ».
+*Ésaïe* les nomme deux fois. En 43:3, **YHWH** dit à [[Yisraʾel|Yisřāʾél]] : « *j'ai donné [[Mitsrayim|Mitsřayim]] pour ta rançon, [[Koush|Kūsh]] et Səvāʾ à ta place* ». En 45:14, on les voit enfin : « *les Səvāʾīm, hommes de haute taille* ».
 
-==Chez *Ésaïe*, les deux fois, Mitsřayim et [[Koush|Kūsh]] sont nommés avec lui.== C'est une bonne raison de chercher ce peuple en Afrique.
+==Chez *Ésaïe*, les deux fois, [[Mitsrayim|Mitsřayim]] et [[Koush|Kūsh]] sont nommés avec lui.== C'est une bonne raison de chercher ce peuple en Afrique.
 
 ## Voir aussi
 

@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥizqī* / חִזְקִי). Le nom vient du verbe *ḥāzaq*, « être fort ».
 
 ## Un seul Ḥizqī
 
-On trouve cette racine dans des noms plus longs, comme celui du roi Ḥizqiyyāhū. Sous cette forme courte, il n'y a qu'un homme dans toute la Bible. C'est un fils d'[[ʾElpaʿal|ʾÈlpaʿal]], le troisième de sept frères nommés ensemble (*1 Chroniques* 8:17-18). Le chapitre range ces frères parmi les chefs de famille de Binyāmin qui habitèrent à Yəřūshālayim (*1 Chroniques* 8:28).
+On trouve cette racine dans des noms plus longs, comme celui du roi [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Sous cette forme courte, il n'y a qu'un homme dans toute la Bible. C'est un fils d'[[ʾElpaʿal|ʾÈlpaʿal]], le troisième de sept frères nommés ensemble (*1 Chroniques* 8:17-18). Le chapitre range ces frères parmi les chefs de famille de [[Binyamin|Binyāmin]] qui habitèrent à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 8:28).
 
 ## Voir aussi
 

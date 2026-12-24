@@ -6,15 +6,15 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Mèřès* / מֶרֶס). C'est un nom étranger, sans doute perse. On ne sait pas ce qu'il veut dire.
 
 ## Assis au premier rang
 
-Mèřès est le cinquième des sept **sāřīm** qui « *siègent les premiers dans le royaume* » (*Esther* 1:14). Ce royaume va de l'Inde au pays de Kūsh.
+Mèřès est le cinquième des sept **sāřīm** qui « *siègent les premiers dans le royaume* » (*Esther* 1:14). Ce royaume va de l'Inde au pays de [[Koush|Kūsh]].
 
-Ces sept hommes ont une question à régler : la reine Washtī n'est pas venue quand le roi l'a appelée. Un seul des sept, [[Memukhan|Məmūkhān]], donne son avis. « *La chose plut au roi et aux **sāřīm*** » (*Esther* 1:21) : c'est tout ce que l'on sait de l'avis de Mèřès.
+Ces sept hommes ont une question à régler : la reine [[Washti|Washtī]] n'est pas venue quand le roi l'a appelée. Un seul des sept, [[Memukhan|Məmūkhān]], donne son avis. « *La chose plut au roi et aux **sāřīm*** » (*Esther* 1:21) : c'est tout ce que l'on sait de l'avis de Mèřès.
 
 ## D'où nous le savons
 

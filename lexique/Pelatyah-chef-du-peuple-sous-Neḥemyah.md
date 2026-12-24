@@ -7,7 +7,7 @@
 - *pe* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Pəlatyāh* / פְּלַטְיָה) veut dire « Yāh a fait échapper », de *pālat*, échapper. Yāh est une forme courte de **YHWH**.
 
@@ -15,7 +15,7 @@
 
 Pəlatyāh est le vingt-septième des chefs du peuple qui scellent l'engagement, devant [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Néhémie* 10:23 (10:22)).
 
-Un autre [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] descend de Dāwid : c'est un petit-fils de Zəřubbāvèl, l'homme du premier retour (*1 Chroniques* 3:19-21). Nəḥèmyāh vit deux générations environ après ce retour. L'époque peut donc convenir. Mais le document ne nomme pas le père de ce chef, et rien ne confirme que ce soit lui.
+Un autre [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] descend de [[Dawid|Dāwid]] : c'est un petit-fils de [[Zerubbavel|Zəřubbāvèl]], l'homme du premier retour (*1 Chroniques* 3:19-21). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] vit deux générations environ après ce retour. L'époque peut donc convenir. Mais le document ne nomme pas le père de ce chef, et rien ne confirme que ce soit lui.
 
 ## Le même nom
 

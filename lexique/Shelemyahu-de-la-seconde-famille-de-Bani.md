@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) contient Yāhū, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Le sens exact n'est pas sûr.
 
 ## La forme longue du nom
 
-Deux versets plus haut, un homme de la même famille s'appelle [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh]] (*Esdras* 10:39). C'est le même nom, en plus court. Celui-ci, avec la forme longue, est le vingt-troisième des hommes de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] qui ont épousé des étrangères (*Esdras* 10:41). On trouve la même forme longue avant l'exil, au temps de Yiřməyāhū (*Jérémie* 36:14 et 36:26).
+Deux versets plus haut, un homme de la même famille s'appelle [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh]] (*Esdras* 10:39). C'est le même nom, en plus court. Celui-ci, avec la forme longue, est le vingt-troisième des hommes de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] qui ont épousé des étrangères (*Esdras* 10:41). On trouve la même forme longue avant l'exil, au temps de [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 36:14 et 36:26).
 
 ## Le même nom
 

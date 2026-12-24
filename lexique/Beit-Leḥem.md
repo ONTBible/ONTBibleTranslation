@@ -8,17 +8,17 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Béth lèḥèm* / בֵּית לֶחֶם), que le français appelle Bethléem. *Béth*, ==la maison de== ; *lèḥèm* (לֶחֶם), ==le pain==, et plus largement la nourriture. ==La maison du pain.== C'est ainsi que l'hébreu l'entend.
 
 On a proposé d'y lire, plus anciennement, le nom d'une divinité, *Laḫmu*. C'est ==une hypothèse==, peu suivie, et l'ONT ne tranche pas. Le texte hébreu, lui, laisse entendre le pain. L'arabe d'aujourd'hui, *Bayt Laḥm*, dit ==la maison de la viande== : le même mot, que chaque langue a gardé pour ce qu'on mange.
 
-Un autre nom l'accompagne : ==ʾÈfřāthāh==, ou ʾÈfřāth. *Genèse* 35:19 dit les deux d'un même souffle : « *le chemin d'ʾÈfřāthāh — c'est Béth Lèḥèm* ».
+Un autre nom l'accompagne : [[ʾEfratah|ʾÈfřāthāh]], ou [[ʾEfratah|ʾÈfřāth]]. *Genèse* 35:19 dit les deux d'un même souffle : « *le chemin d'[[ʾEfratah|ʾÈfřāthāh]] — c'est Béth Lèḥèm* ».
 
 ## Ce que le corpus en fait
 
-Un bourg des collines de [[Yehudah|Yəhūdāh]], ==au midi de [[Yerushalayim|Yəřūshālayim]]==, à deux heures de marche, sur la route de [[Ḥèvřōn]]. On y moissonne l'orge, puis le blé (*Ruth* 2:23), et il y a un puits près de la porte. Il existe une autre Béth Lèḥèm, en Zəvūlun (*Josué* 19:15). Le texte dit souvent ==Béth Lèḥèm de [[Yehudah|Yəhūdāh]]==, et la précision n'est pas vaine : il y a deux maisons du pain.
+Un bourg des collines de [[Yehudah|Yəhūdāh]], ==au midi de [[Yerushalayim|Yəřūshālayim]]==, à deux heures de marche, sur la route de [[Ḥèvřōn]]. On y moissonne l'orge, puis le blé (*Ruth* 2:23), et il y a un puits près de la porte. Il existe une autre Béth Lèḥèm, en [[Zevulun|Zəvūlun]] (*Josué* 19:15). Le texte dit souvent ==Béth Lèḥèm de [[Yehudah|Yəhūdāh]]==, et la précision n'est pas vaine : il y a deux maisons du pain.
 
 Le récit y passe par des deuils et des naissances :
 
@@ -32,7 +32,7 @@ Des années plus tard, [[Dāwid]] est caché dans une grotte, et une garnison de
 
 ### La petite entre les milliers
 
-*Michée* 5:1 (5:2) s'adresse à elle : « *et toi, Béth Lèḥèm ʾÈfřāthāh, petite pour compter parmi les milliers de* [[Yehudah|Yəhūdāh]], *de toi sortira pour moi celui qui gouvernera* [[Yisřāʾél]] *— et ses origines sont d'autrefois, des jours* d'**ʿōlām**. » *Matthieu* 2 cite ce verset pour la naissance de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ; *Luc* 2:4 appelle Béth Lèḥèm « *la ville de* [[Dāwid]] ». Et quand le roi fait tuer les enfants du bourg, *Matthieu* 2:18 reprend *Jérémie* 31:15 : ==[[Řāḥél]] pleure ses enfants== — celle qui est enterrée sur ce chemin.
+*Michée* 5:1 (5:2) s'adresse à elle : « *et toi, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], petite pour compter parmi les milliers de* [[Yehudah|Yəhūdāh]], *de toi sortira pour moi celui qui gouvernera* [[Yisřāʾél]] *— et ses origines sont d'autrefois, des jours* d'**ʿōlām**. » *Matthieu* 2 cite ce verset pour la naissance de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ; *Luc* 2:4 appelle Béth Lèḥèm « *la ville de* [[Dāwid]] ». Et quand le roi fait tuer les enfants du bourg, *Matthieu* 2:18 reprend *Jérémie* 31:15 : ==[[Řāḥél]] pleure ses enfants== — celle qui est enterrée sur ce chemin.
 
 ## Voir aussi
 

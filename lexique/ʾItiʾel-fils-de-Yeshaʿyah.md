@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĪthīʾél* / אִיתִיאֵל). On n'est pas sûr de ce que ce nom veut dire. Il finit par **ʾÉl**, Dieu.
 
 ## Un nom que les Proverbes répètent
 
-ʾĪthīʾél est un ancêtre de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], un homme de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] qui vit à Yəřūshālayim après le retour de Bāvèl (*Néhémie* 11:7). Le nom ne se lit qu'à un seul autre endroit. Dans le livre des *Proverbes*, un certain ʾĀgūř adresse ses paroles « *à ʾĪthīʾél, à ʾĪthīʾél* » (*Proverbes* 30:1). Cet [[ʾItiʾel-à-qui-parle-ʾAgur|autre ʾĪthīʾél]] est tout aussi mal connu, et rien ne les relie.
+ʾĪthīʾél est un ancêtre de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], un homme de [[Binyamin|Binyāmin]] qui vit à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]] (*Néhémie* 11:7). Le nom ne se lit qu'à un seul autre endroit. Dans le livre des *Proverbes*, un certain [[ʾAgur|ʾĀgūř]] adresse ses paroles « *à ʾĪthīʾél, à ʾĪthīʾél* » (*Proverbes* 30:1). Cet [[ʾItiʾel-à-qui-parle-ʾAgur|autre ʾĪthīʾél]] est tout aussi mal connu, et rien ne les relie.
 
 ## Voir aussi
 

@@ -6,15 +6,15 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĀzāz* / עָזָז). Le nom vient d'un verbe hébreu qui veut dire « être fort ».
 
 ## Le père d'un homme bien installé
 
-ʿĀzāz est de la tribu de Řəʾūvén. Son fils [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]] habite un grand territoire, à l'orient de la mer Salée, « *à ʿĂřoʿéř, et jusqu'à Nəvō et Baʿal Məʿōn* » (*1 Chroniques* 5:8).
+ʿĀzāz est de la tribu de [[Reʾuven|Řəʾūvén]]. Son fils [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]] habite un grand territoire, à l'orient de la mer Salée, « *à ʿĂřoʿéř, et jusqu'à [[Nevo|Nəvō]] et Baʿal Məʿōn* » (*1 Chroniques* 5:8).
 
-ʿĀzāz avait-il déjà ces terres ? Le texte ne parle que de son fils. Il remonte ensuite de deux générations : ʿĀzāz est fils de Shèmaʿ, fils de [[Yoʾel-pere-de-Shemaʿ|Yōʾél]]. Il est le seul à porter ce nom dans la Bible.
+ʿĀzāz avait-il déjà ces terres ? Le texte ne parle que de son fils. Il remonte ensuite de deux générations : ʿĀzāz est fils de [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]], fils de [[Yoʾel-pere-de-Shemaʿ|Yōʾél]]. Il est le seul à porter ce nom dans la Bible.
 
 ## Voir aussi
 

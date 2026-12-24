@@ -7,7 +7,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Yoḥāʾ* / יֹחָא). On ne sait pas ce que ce nom veut dire.
 
@@ -15,7 +15,7 @@
 
 Yoḥāʾ vient en second, après son frère [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. Il est donc sans doute le plus jeune des deux. C'est à lui que le verset accroche le surnom de la famille : « *le Tītsī* » (*1 Chroniques* 11:45).
 
-Tītsī désigne un lieu ou un clan. On ne le lit qu'une fois, et on ne sait pas le placer sur une carte. Des frères qui partent ensemble rejoindre Dāwid, il y en a plusieurs dans cette liste : la guerre se faisait aussi en famille.
+Tītsī désigne un lieu ou un clan. On ne le lit qu'une fois, et on ne sait pas le placer sur une carte. Des frères qui partent ensemble rejoindre [[Dawid|Dāwid]], il y en a plusieurs dans cette liste : la guerre se faisait aussi en famille.
 
 ## Voir aussi
 

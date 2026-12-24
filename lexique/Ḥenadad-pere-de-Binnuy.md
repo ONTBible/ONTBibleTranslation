@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥénādād* / חֵנָדָד) veut dire « faveur de Hădad ». Hădad est un dieu de l'orage, que des peuples voisins servaient.
 
 ## Un homme ou deux ?
 
-[[Binnuy-fils-de-Ḥenadad|Binnūy]], fils de Ḥénādād, répare la muraille jusqu'à un coin de la ville (*Néhémie* 3:24). Un peu plus haut dans la liste, [[Bawway]] est lui aussi fils de Ḥénādād (*Néhémie* 3:18). Il peut s'agir d'un seul père avec deux fils. Il peut aussi s'agir d'une famille entière, car des Ləwiyyim portaient ce nom depuis le retour de Bāvèl (*Esdras* 3:9). Le livre laisse la question ouverte.
+[[Binnuy-fils-de-Ḥenadad|Binnūy]], fils de Ḥénādād, répare la muraille jusqu'à un coin de la ville (*Néhémie* 3:24). Un peu plus haut dans la liste, [[Bawway]] est lui aussi fils de Ḥénādād (*Néhémie* 3:18). Il peut s'agir d'un seul père avec deux fils. Il peut aussi s'agir d'une famille entière, car des [[Lewi|Ləwiyyim]] portaient ce nom depuis le retour de [[Bavel|Bāvèl]] (*Esdras* 3:9). Le livre laisse la question ouverte.
 
 ## Voir aussi
 

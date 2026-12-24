@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Yishbaḥ* / יִשְׁבַּח). Le nom veut dire « il louera », il dira du bien à voix haute.
 
 ## Le père de ʾÈshtəmoaʿ
 
-Yishbaḥ est « *père de ʾÈshtəmoaʿ* » (*1 Chroniques* 4:17). ʾÈshtəmoaʿ est une ville des montagnes de Yəhūdāh. Il en est donc le fondateur, ou l'ancêtre. Elle fut donnée plus tard aux **kohănīm**, ceux qui servent à l'autel (*Josué* 21:14). Dāwid lui envoya une part de son butin (*1 Samuel* 30:28).
+Yishbaḥ est « *père de ʾÈshtəmoaʿ* » (*1 Chroniques* 4:17). ʾÈshtəmoaʿ est une ville des montagnes de [[Yehudah|Yəhūdāh]]. Il en est donc le fondateur, ou l'ancêtre. Elle fut donnée plus tard aux **kohănīm**, ceux qui servent à l'autel (*Josué* 21:14). [[Dawid|Dāwid]] lui envoya une part de son butin (*1 Samuel* 30:28).
 
-Le verset dit « *elle conçut* » sans nommer la mère. C'est sans doute [[Bityah|Bithyāh]], la fille de Pařʿoh, que cite le verset suivant.
+Le verset dit « *elle conçut* » sans nommer la mère. C'est sans doute [[Bityah|Bithyāh]], la fille de [[Parʿoh-pere-de-Bityah|Pařʿoh]], que cite le verset suivant.
 
 ## Voir aussi
 

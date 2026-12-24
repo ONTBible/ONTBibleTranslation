@@ -10,13 +10,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu », de *zākhař*, se souvenir. Yāhū est une forme courte de **YHWH**.
 
 ## Aux côtés de Ḥilqiyyāhū
 
-[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] est le **kohén** qui vient de retrouver le livre de la *tōřāh* dans le Temple. Zəkhařyāhū dirige la maison avec lui et [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél]]. Pour la grande fête de *pèsaḥ*, les trois hommes offrent des bêtes aux **kohănīm** (*2 Chroniques* 35:8). ==On n'avait pas fait un *pèsaḥ* pareil depuis le temps de Shəmūʾél==, dit le livre (*2 Chroniques* 35:18).
+[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] est le **kohén** qui vient de retrouver le livre de la *tōřāh* dans le Temple. Zəkhařyāhū dirige la maison avec lui et [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél]]. Pour la grande fête de *pèsaḥ*, les trois hommes offrent des bêtes aux **kohănīm** (*2 Chroniques* 35:8). ==On n'avait pas fait un *pèsaḥ* pareil depuis le temps de [[Shemuʾel|Shəmūʾél]]==, dit le livre (*2 Chroniques* 35:18).
 
 ## Le même nom
 

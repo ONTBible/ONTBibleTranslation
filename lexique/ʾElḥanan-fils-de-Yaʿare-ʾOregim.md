@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlḥānān* / אֶלְחָנָן). Le nom veut dire « **ʾÉl** s'est montré favorable ». **ʾÉl** est un nom de Dieu.
 
 ## Deux récits pour un combat
 
-Un premier récit dit qu'ʾÈlḥānān, de Béth Lèḥèm, tua [[Golyat|Golyath]] de Gath, dont le bois de la lance était « *comme un rouleau de tisserands* » (*2 Samuel* 21:19). Or c'est [[Dawid|Dāwid]], lui aussi de Béth Lèḥèm, qui abat Golyath dans l'histoire la plus connue (*1 Samuel* 17:50).
+Un premier récit dit qu'ʾÈlḥānān, de [[Beit-Leḥem|Béth Lèḥèm]], tua [[Golyat|Golyath]] de [[Gat|Gath]], dont le bois de la lance était « *comme un rouleau de tisserands* » (*2 Samuel* 21:19). Or c'est [[Dawid|Dāwid]], lui aussi de [[Beit-Leḥem|Béth Lèḥèm]], qui abat Golyath dans l'histoire la plus connue (*1 Samuel* 17:50).
 
 Un second récit du même combat dit autre chose : ʾÈlḥānān tua [[Laḥmi|Laḥmī]], « *le frère de Golyath* » (*1 Chroniques* 20:5). Un copiste s'est peut-être trompé dans l'un des deux textes. On ne peut pas dire lequel avec certitude.
 

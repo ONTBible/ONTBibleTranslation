@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈřèkh* / אֶרֶךְ) est ==Uruk==, une ville du midi de la plaine de [[Shinʿāř]]. Ses ruines s'appellent aujourd'hui Warka.
 
@@ -16,7 +16,7 @@ L'archéologie la connaît bien. Vers 3200 avant notre ère, c'était la plus gr
 
 ## Ce que sa mention établit
 
-La Genèse la nomme une seule fois, dans le royaume de [[Nimřod]] : « *Le commencement de sa* **mamlākhāh** *fut Bāvèl, ʾÈřèkh, ʾAkkad et Khalnéh* » (10:10).
+La Genèse la nomme une seule fois, dans le royaume de [[Nimřod]] : « *Le commencement de sa* **mamlākhāh** *fut [[Bavel|Bāvèl]], ʾÈřèkh, [[ʾAkkad]] et Khalnéh* » (10:10).
 
 Le texte ne dit pas pourquoi il choisit ces villes. Mais il donne au premier royaume qu'il raconte ==un sol très ancien==. Une tradition de la ville attribuait d'ailleurs sa muraille au roi [[Gilgamesh]].
 

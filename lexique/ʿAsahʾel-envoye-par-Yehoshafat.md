@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂsāhʾél* / עֲשָׂהאֵל) veut dire « **ʾÉl** a fait ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le quatrième de Léwī
 
-Avec les chefs du **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] partent neuf hommes de [[Lewi-fils-de-Yaʿaqov|Léwī]]. ʿĂsāhʾél est le quatrième (*2 Chroniques* 17:8). D'habitude, ces hommes chantent, gardent les portes ou aident au sanctuaire de Yəřūshālayim. Cette fois, ils prennent la route et enseignent le peuple chez lui. Un ʿĂsāhʾél plus connu, neveu de Dāwid, courait aussi vite qu'une gazelle (*2 Samuel* 2:18). Les deux n'ont que le nom en commun.
+Avec les chefs du **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] partent neuf hommes de [[Lewi|Léwī]]. ʿĂsāhʾél est le quatrième (*2 Chroniques* 17:8). D'habitude, ces hommes chantent, gardent les portes ou aident au sanctuaire de [[Yerushalayim|Yəřūshālayim]]. Cette fois, ils prennent la route et enseignent le peuple chez lui. Un ʿĂsāhʾél plus connu, neveu de [[Dawid|Dāwid]], courait aussi vite qu'une gazelle (*2 Samuel* 2:18). Les deux n'ont que le nom en commun.
 
 ## Le même nom
 

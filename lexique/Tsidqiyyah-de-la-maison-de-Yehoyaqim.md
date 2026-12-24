@@ -9,15 +9,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Tsidqiyyāh* / צִדְקִיָּה) veut dire « **YHWH** est justice » : ce qui est droit vient de lui.
 
 ## « Son fils », mais de qui ?
 
-Le verset est très court : « *Les fils de Yəhōyāqīm : Yəkhonyāh son fils, Tsidqiyyāh son fils* » (*1 Chroniques* 3:16). Le second « son » peut renvoyer à [[Yehoyaqim|Yəhōyāqīm]], ou à Yəkhonyāh, qui est un autre nom du roi [[Yehoyakhin|Yəhōyākhīn]].
+Le verset est très court : « *Les fils de [[Yehoyaqim|Yəhōyāqīm]] : [[Yehoyakhin|Yəkhonyāh]] son fils, Tsidqiyyāh son fils* » (*1 Chroniques* 3:16). Le second « son » peut renvoyer à [[Yehoyaqim|Yəhōyāqīm]], ou à [[Yehoyakhin|Yəkhonyāh]], qui est un autre nom du roi [[Yehoyakhin|Yəhōyākhīn]].
 
-Le dernier roi de Yəhūdāh s'appelle aussi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Un livre en fait l'oncle de Yəhōyākhīn (*2 Rois* 24:17), un autre son frère (*2 Chroniques* 36:10). Si « frère » est exact, ce pourrait être lui. Sinon, c'est un prince dont on ne sait rien.
+Le dernier roi de [[Yehudah|Yəhūdāh]] s'appelle aussi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Un livre en fait l'oncle de [[Yehoyakhin|Yəhōyākhīn]] (*2 Rois* 24:17), un autre son frère (*2 Chroniques* 36:10). Si « frère » est exact, ce pourrait être lui. Sinon, c'est un prince dont on ne sait rien.
 
 ## Voir aussi
 

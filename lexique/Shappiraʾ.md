@@ -9,15 +9,15 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *pp* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shappīřāʾ* / שַׁפִּירָא | *Sapfeirē* / Σαπφείρη). Le texte grec écrit à la grecque un nom araméen qui veut dire « belle ». En grec, on y entend aussi *sapfeiros*, la pierre bleue, le saphir.
 
 ## Trois heures plus tard
 
-Shappīřāʾ et [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], son mari, vendent un terrain. Il apporte aux envoyés de Yéshūaʿ une partie du prix, comme si c'était tout. Elle le sait. Kéfāʾ lui reproche ce mensonge, et il tombe mort.
+Shappīřāʾ et [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], son mari, vendent un terrain. Il apporte aux envoyés de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] une partie du prix, comme si c'était tout. Elle le sait. [[Kefaʾ|Kéfāʾ]] lui reproche ce mensonge, et il tombe mort.
 
-Trois heures après, elle entre sans savoir ce qui s'est passé. Kéfāʾ lui demande si le terrain a bien été vendu à ce prix. « *Oui, à ce prix* », dit-elle (*Actes* 5:8). ==Elle tombe à son tour.== Les jeunes gens qui viennent d'enterrer son mari l'emportent et la mettent près de lui (*Actes* 5:10).
+Trois heures après, elle entre sans savoir ce qui s'est passé. [[Kefaʾ|Kéfāʾ]] lui demande si le terrain a bien été vendu à ce prix. « *Oui, à ce prix* », dit-elle (*Actes* 5:8). ==Elle tombe à son tour.== Les jeunes gens qui viennent d'enterrer son mari l'emportent et la mettent près de lui (*Actes* 5:10).
 
 ## Voir aussi
 

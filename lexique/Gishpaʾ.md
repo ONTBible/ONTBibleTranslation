@@ -8,13 +8,13 @@
 - *sh* : le « ch » de « chat ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Gishpāʾ* / גִּשְׁפָּא). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Sur la colline de ʿOfèl
 
-Au sanctuaire, il y a des serviteurs qu'on appelle les *nəthīnīm*, « les donnés » : Dāwid et ses **sāřīm**, ses hauts responsables, les avaient donnés aux Ləwiyyim pour les aider (*Esdras* 8:20). Au temps de Nəḥèmyāh, ils habitent ʿOfèl, un quartier de Yəřūshālayim. Deux hommes sont à leur tête, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] et Gishpāʾ (*Néhémie* 11:21).
+Au sanctuaire, il y a des serviteurs qu'on appelle les *nəthīnīm*, « les donnés » : [[Dawid|Dāwid]] et ses **sāřīm**, ses hauts responsables, les avaient donnés aux [[Lewi|Ləwiyyim]] pour les aider (*Esdras* 8:20). Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], ils habitent ʿOfèl, un quartier de [[Yerushalayim|Yəřūshālayim]]. Deux hommes sont à leur tête, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] et Gishpāʾ (*Néhémie* 11:21).
 
 ## D'où nous le savons
 

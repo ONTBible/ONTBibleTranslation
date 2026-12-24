@@ -29,7 +29,7 @@ Il reste des cas où les deux se touchent. *Kol bāsāř*, « tout **bāsāř**
 
 Le plus souvent, *kol* s'appuie sur un autre mot. Parfois, il se tient seul. Après les eaux, **ʾĔlohīm** donne à l'homme de quoi manger, et la phrase s'achève ainsi : « *comme l'herbe verte, je vous donne tout* » (Genèse 9:3).
 
-Et le livre de Qohèlèth s'ouvre sur ce mot, avec l'article : *ha-kol hāvèl*, « *le tout est buée* » (Ecclésiaste 1:2).
+Et le livre de [[Qohelet|Qohèlèth]] s'ouvre sur ce mot, avec l'article : *ha-kol hāvèl*, « *le tout est buée* » (Ecclésiaste 1:2).
 
 ## Dire « aucun »
 

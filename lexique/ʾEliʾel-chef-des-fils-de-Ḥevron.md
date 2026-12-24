@@ -6,13 +6,13 @@
 
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) veut dire « **ʾÉl** est Dieu », ou « mon Dieu est **ʾÉl** ».
 
 ## La plus petite des six troupes
 
-Quatre-vingts hommes suivent ʾĔlīʾél (*1 Chroniques* 15:9). C'est peu à côté des deux cent vingt de [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Ils descendent de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], un petit-fils de Léwī. Ce nom est aussi celui de la ville où [[Dawid|Dāwid]] a d'abord régné, mais il s'agit ici de l'ancêtre. ʾĔlīʾél est appelé comme les autres chefs, et reçoit le même ordre : se mettre à part, lui et ses frères, puis faire monter le coffre de **YHWH** (*1 Chroniques* 15:11-12).
+Quatre-vingts hommes suivent ʾĔlīʾél (*1 Chroniques* 15:9). C'est peu à côté des deux cent vingt de [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Ils descendent de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], un petit-fils de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Ce nom est aussi celui de la ville où [[Dawid|Dāwid]] a d'abord régné, mais il s'agit ici de l'ancêtre. ʾĔlīʾél est appelé comme les autres chefs, et reçoit le même ordre : se mettre à part, lui et ses frères, puis faire monter le coffre de **YHWH** (*1 Chroniques* 15:11-12).
 
 ## Le même nom
 

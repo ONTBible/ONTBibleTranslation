@@ -30,7 +30,7 @@ Tout va se mélanger, l'eau d'en haut et l'eau d'en bas. Les vivants, eux, embar
 
 ## À table, et dans les champs
 
-Les listes d'animaux permis et défendus reprennent le mot pour les oiseaux et les criquets : tel faucon « *et sa sorte* », telle sauterelle « *et sa sorte* » (Lévitique 11:14 et 11:22). Yəḥèzqéʾl s'en sert pour les poissons d'une mer Morte guérie, aussi variés que ceux de la Grande Mer (Ézéchiel 47:10).
+Les listes d'animaux permis et défendus reprennent le mot pour les oiseaux et les criquets : tel faucon « *et sa sorte* », telle sauterelle « *et sa sorte* » (Lévitique 11:14 et 11:22). [[Yeḥezqeʾl|Yəḥèzqéʾl]] s'en sert pour les poissons d'une mer Morte guérie, aussi variés que ceux de la Grande Mer (Ézéchiel 47:10).
 
 Une loi voisine demande de ne pas croiser deux espèces de bétail, ni de semer deux graines dans le même champ (Lévitique 19:19). Elle emploie un autre mot, *kilʾayim*, « deux ensemble ». Ramban, au treizième siècle, l'explique par notre refrain : chaque vivant a été fait *selon sa sorte*, et celui qui les croise change l'œuvre du commencement.
 

@@ -10,7 +10,7 @@
 
 ## Ceux qu'on laisse partir
 
-Moshèh demande à [[Parʿoh|Pařʿoh]] de laisser sortir le peuple entier : les jeunes et les vieux, les fils et les filles, les troupeaux. [[Parʿoh|Pařʿoh]] a compris. S'il garde les enfants, les autres reviendront. Il répond donc : « *Non ! Allez, vous, les* gəvāřīm, *et servez* **YHWH** » (*ləkhū nāʾ ha-gəvāřīm* / לְכוּ נָא הַגְּבָרִים), Exode 10:11.
+[[Mosheh|Moshèh]] demande à [[Parʿoh|Pařʿoh]] de laisser sortir le peuple entier : les jeunes et les vieux, les fils et les filles, les troupeaux. [[Parʿoh|Pařʿoh]] a compris. S'il garde les enfants, les autres reviendront. Il répond donc : « *Non ! Allez, vous, les* gəvāřīm, *et servez* **YHWH** » (*ləkhū nāʾ ha-gəvāřīm* / לְכוּ נָא הַגְּבָרִים), Exode 10:11.
 
 Le mot trace une ligne au milieu d'un peuple. D'un côté, ceux qui portent et qui se battent. De l'autre, ceux qu'ils ont à protéger. ==Le **gèvèř** est l'homme fait, dans sa force.==
 
@@ -52,7 +52,7 @@ Le fort et la courbure tiennent dans la même phrase. Le poème qu'ils ouvrent c
 
 ## Un nom de port qui se dit pareil
 
-Au bord du golfe d'Aqaba se trouvait *ʿÈtsyōn Gèvèř* (עֶצְיוֹן גֶּבֶר), une étape du désert (Nombres 33:35) et plus tard un port de Shəlomoh (1 Rois 9:26). Le second mot a les mêmes lettres et les mêmes voyelles que le nôtre. C'est un nom de lieu, et le texte hébreu l'écrit sept fois. Un des intendants de Shəlomoh s'appelle aussi Gèvèř (1 Rois 4:19).
+Au bord du golfe d'Aqaba se trouvait *ʿÈtsyōn Gèvèř* (עֶצְיוֹן גֶּבֶר), une étape du désert (Nombres 33:35) et plus tard un port de [[Shelomoh|Shəlomoh]] (1 Rois 9:26). Le second mot a les mêmes lettres et les mêmes voyelles que le nôtre. C'est un nom de lieu, et le texte hébreu l'écrit sept fois. Un des intendants de [[Shelomoh|Shəlomoh]] s'appelle aussi [[Gever-fils-de-ʾUri|Gèvèř]] (1 Rois 4:19).
 
 ## D'où nous le savons
 

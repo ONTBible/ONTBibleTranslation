@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÈvèd* / עֶבֶד). Le nom veut dire « serviteur » : sans doute serviteur de Dieu.
 
 ## Un petit groupe
 
-ʿÈvèd, fils de [[Yonatan-pere-de-ʿEved|Yōnāthān]], part de Bāvèl avec ʿÈzřāʾ. Il conduit cinquante hommes de la famille de [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] (*Esdras* 8:6). C'est l'un des plus petits groupes du voyage. Une seule famille en compte moins.
+ʿÈvèd, fils de [[Yonatan-pere-de-ʿEved|Yōnāthān]], part de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Il conduit cinquante hommes de la famille de [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] (*Esdras* 8:6). C'est l'un des plus petits groupes du voyage. Une seule famille en compte moins.
 
-Au premier retour, 454 hommes de ʿĀdīn étaient déjà rentrés (*Esdras* 2:15). ʿÈvèd rejoint donc des parents installés au pays avant lui.
+Au premier retour, 454 hommes de [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] étaient déjà rentrés (*Esdras* 2:15). ʿÈvèd rejoint donc des parents installés au pays avant lui.
 
 ## Voir aussi
 

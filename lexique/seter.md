@@ -9,7 +9,7 @@
 
 ## La salle qu'on vide
 
-ʾÉhūd vient de remettre le tribut à ʿÈglōn, roi de [[Moʾav|Mōʾāv]]. Il revient sur ses pas et lui dit cinq mots : « *dəvař séthèř lī ʾélèkhā ha-mèlèkh* » (דְּבַר סֵתֶר לִי אֵלֶיךָ הַמֶּלֶךְ), « *j'ai un **dāvāř** de **séthèř** pour toi, ô roi* » (Juges 3:19). Le roi répond d'un seul mot : *hās*, « silence ! » Et tous ceux qui se tenaient près de lui sortent.
+[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] vient de remettre le tribut à [[ʿEglon|ʿÈglōn]], roi de [[Moʾav|Mōʾāv]]. Il revient sur ses pas et lui dit cinq mots : « *dəvař séthèř lī ʾélèkhā ha-mèlèkh* » (דְּבַר סֵתֶר לִי אֵלֶיךָ הַמֶּלֶךְ), « *j'ai un **dāvāř** de **séthèř** pour toi, ô roi* » (Juges 3:19). Le roi répond d'un seul mot : *hās*, « silence ! » Et tous ceux qui se tenaient près de lui sortent.
 
 Regarde ce qui vient d'arriver. ==Rien n'a encore été dit.== Aucune nouvelle n'a été livrée. Ce qui a changé, c'est ==la pièce== : elle est devenue un endroit d'où l'on n'est pas vu. Et c'est là, dans la chambre haute où le roi est assis seul, que l'épée sort (3:20-21).
 
@@ -25,7 +25,7 @@ La grammaire le montre. Sur trente-cinq emplois, ==vingt-quatre== portent la pr�
 
 En français, un secret est ==une chose qu'on retient==. Il a un propriétaire. On le garde, on le vend, on l'évente. Dire « il a un secret », c'est parler de ==ce qu'il sait==.
 
-Le **séthèř** ne fonctionne pas ainsi. On s'y met, comme derrière un rocher. ʾĂvīgayil descend sur son âne « *bə-séthèř hā-hāř* » (בְּסֵתֶר הָהָר), « *à couvert de la montagne* » (1 Samuel 25:20) : aucune parole ici, rien qu'une pente qui la cache.
+Le **séthèř** ne fonctionne pas ainsi. On s'y met, comme derrière un rocher. [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] descend sur son âne « *bə-séthèř hā-hāř* » (בְּסֵתֶר הָהָר), « *à couvert de la montagne* » (1 Samuel 25:20) : aucune parole ici, rien qu'une pente qui la cache.
 
 Un secret est ==un contenu==, et il est à celui qui le sait. Un **séthèř** est ==une position==, et il est à ==quiconque s'y met==.
 

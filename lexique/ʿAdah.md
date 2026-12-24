@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 *ʿĀdāh* (*ʿĀdāh* / עָדָה) fait entendre le verbe « se parer ». C'est celui de la fiancée qui « *se pare de ses bijoux* » (*Ésaïe* 61:10). ==La parure== : voilà ce qu'on entend en hébreu.
 
@@ -33,7 +33,7 @@ Il leur chante qu'il a tué un homme pour une blessure. Le texte ne dit pas ce q
 
 ## Une autre ʿĀdāh
 
-Longtemps après, ʿÉsāw, le frère de Yaʿăqov, épouse une femme du même nom, la fille d'un homme de [[Ḥet|Ḥéth]] (*Genèse* 36:2). C'est une autre personne.
+Longtemps après, [[ʿEsaw|ʿÉsāw]], le frère de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], épouse une femme du même nom, la fille d'un homme de [[Ḥet|Ḥéth]] (*Genèse* 36:2). C'est une autre personne.
 
 ## Voir aussi
 

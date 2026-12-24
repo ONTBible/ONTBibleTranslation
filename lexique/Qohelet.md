@@ -8,7 +8,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Qohèlèth* / קֹהֶלֶת) — ==celui qui rassemble==. Le mot sort de la racine du **qāhāl**, l'assemblée qu'on convoque. Mais il a deux singularités, et il faut les voir.
 
@@ -26,7 +26,7 @@ Il rassemble des gens : « *Qohèlèth a encore enseigné la* **daʿath** *au p
 
 ## Ce qu'il dit de lui-même
 
-« *Paroles de Qohèlèth, fils de [[Dāwid]], roi à [[Yerushalayim|Yəřūshālayim]]* » (*Ecclésiaste* 1:1). Puis : « *moi, Qohèlèth, j'ai été roi sur Yisřāʾél à Yəřūshālayim, et j'ai appliqué mon* **lév** *à chercher et à explorer par la* **ḥokhmāh** » (*Ecclésiaste* 1:12-13). Le texte s'arrête là. La tradition y a reconnu [[Shelomoh|Shəlomoh]] ; ==le livre ne prononce jamais ce nom==.
+« *Paroles de Qohèlèth, fils de [[Dāwid]], roi à [[Yerushalayim|Yəřūshālayim]]* » (*Ecclésiaste* 1:1). Puis : « *moi, Qohèlèth, j'ai été roi sur [[Yisraʾel|Yisřāʾél]] à [[Yerushalayim|Yəřūshālayim]], et j'ai appliqué mon* **lév** *à chercher et à explorer par la* **ḥokhmāh** » (*Ecclésiaste* 1:12-13). Le texte s'arrête là. La tradition y a reconnu [[Shelomoh|Shəlomoh]] ; ==le livre ne prononce jamais ce nom==.
 
 ## Le mot qui encadre tout
 

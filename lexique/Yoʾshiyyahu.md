@@ -10,7 +10,7 @@
 - *ou* : comme dans « loup ».
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Yoʾshiyyāhū* / יֹאשִׁיָּהוּ) — le nom finit par *-yahu*, **YHWH**. ==Le premier élément ne se laisse pas lire avec sûreté.== Un grand dictionnaire comprend « **YHWH** *soutient* », d'après une racine rare. Le texte n'explique pas le nom, et l'ONT ne tranche pas.
 
@@ -18,15 +18,15 @@ Ce qu'il fait du nom est ailleurs : ==il l'annonce près de trois siècles avant
 
 ## Le nom crié sur un autel
 
-Sous [[Yarovʿam|Yāřovʿām]], à [[Bet-ʾEl|Béth-ʾÉl]], un homme d'**ʾĔlohīm** venu de Yəhūdāh crie contre l'autel que le roi vient d'élever : « *Autel, autel ! Voici, un fils naîtra à la maison de [[Dāwid]] — Yoʾshiyyāhū est son nom* » (*1 Rois* 13:2). Il brûlera sur toi les os des hommes.
+Sous [[Yarovʿam|Yāřovʿām]], à [[Bet-ʾEl|Béth-ʾÉl]], un homme d'**ʾĔlohīm** venu de [[Yehudah|Yəhūdāh]] crie contre l'autel que le roi vient d'élever : « *Autel, autel ! Voici, un fils naîtra à la maison de [[Dāwid]] — Yoʾshiyyāhū est son nom* » (*1 Rois* 13:2). Il brûlera sur toi les os des hommes.
 
-Le récit ne reparle plus de ce nom pendant près de trois cents ans. Puis l'enfant naît, et il ==fait ce que son nom avait annoncé== : il démolit l'autel de Béth-ʾÉl et brûle les os sur lui (*2 Rois* 23:15-16).
+Le récit ne reparle plus de ce nom pendant près de trois cents ans. Puis l'enfant naît, et il ==fait ce que son nom avait annoncé== : il démolit l'autel de [[Bet-ʾEl|Béth-ʾÉl]] et brûle les os sur lui (*2 Rois* 23:15-16).
 
 ## Le livre retrouvé
 
-Il est roi à huit ans (*2 Rois* 22:1). À vingt-six, on répare la maison de **YHWH**, et le **kohén gādōl** Ḥilqiyyāhū dit au scribe Shāfān : ==j'ai trouvé le livre de la *tōřāh* dans la maison de **YHWH**== (22:8).
+Il est roi à huit ans (*2 Rois* 22:1). À vingt-six, on répare la maison de **YHWH**, et le **kohén gādōl** [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] dit au scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] : ==j'ai trouvé le livre de la *tōřāh* dans la maison de **YHWH**== (22:8).
 
-Shāfān le lit devant le roi. ==Et le roi déchire ses vêtements== (22:11).
+[[Shafan-fils-d-ʾAtsalyahu|Shāfān]] le lit devant le roi. ==Et le roi déchire ses vêtements== (22:11).
 
 Il envoie consulter **YHWH**, et ses hommes vont chez une femme, [[Ḥuldāh]], que le texte appelle *nəvīʾāh* — le féminin de **nāvīʾ**. Elle répond que le malheur viendra sur ce lieu ; mais lui, parce que son **lévāv** s'est attendri, sera recueilli dans son tombeau ==en **shālōm**==, et ses yeux ne verront pas le **řaʿ** qui vient (22:20).
 
@@ -34,15 +34,15 @@ Il réunit tout le peuple, lit le livre de la **bəřīth**, et se tient debout 
 
 ## Ce qu'il défait
 
-Il vide la maison de **YHWH** de ce qu'on y avait fait pour [[Baʿal]] et pour [[ʾĂshéřāh]]. Il souille le [[Tofet|Tofèth]], dans la vallée de [[Hinnom|Bèn-Hinnom]], ==pour que personne n'y fasse plus passer son fils ou sa fille par le feu pour [[Molèkh]]== (23:10). Et il célèbre un Pèsaḥ comme on n'en avait pas fait depuis les jours des **shofətīm** (23:22) ; les chantres s'y tiennent à leur poste, selon l'ordre de [[Dāwid]], d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], de Hémān et de [[Yedutun|Yədūthūn]] (*2 Chroniques* 35:15).
+Il vide la maison de **YHWH** de ce qu'on y avait fait pour [[Baʿal]] et pour [[ʾĂshéřāh]]. Il souille le [[Tofet|Tofèth]], dans la vallée de [[Hinnom|Bèn-Hinnom]], ==pour que personne n'y fasse plus passer son fils ou sa fille par le feu pour [[Molèkh]]== (23:10). Et il célèbre un Pèsaḥ comme on n'en avait pas fait depuis les jours des **shofətīm** (23:22) ; les chantres s'y tiennent à leur poste, selon l'ordre de [[Dāwid]], d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], de [[Heman-le-chanteur|Hémān]] et de [[Yedutun|Yədūthūn]] (*2 Chroniques* 35:15).
 
 Le texte dit alors de lui une phrase qu'il ne dit d'aucun autre : ==il revint vers **YHWH** de tout son **lévāv**, de toute sa **nèfèsh** et de toute sa force== (*2 Rois* 23:25). Ce sont les trois mots de *Deutéronome* 6:5. Le verbe est *shāv*, celui de **təshūvāh**. Le même livre avait dit de [[Ḥizqiyyāhū]] qu'aucun roi ne lui fut semblable — pour sa confiance. Il le dit de Yoʾshiyyāhū pour son retour.
 
 ## La mort
 
-[[Pařʿoh]] Nəkhō monte vers le [[Prat|Pəřāth]]. Yoʾshiyyāhū marche à sa rencontre, et Nəkhō le tue à [[Megiddo|Məgiddō]], ==dès qu'il l'a vu== (*2 Rois* 23:29). Ses serviteurs ramènent son corps à [[Yerushalayim|Yəřūshālayim]].
+[[Pařʿoh]] [[Nekho|Nəkhō]] monte vers le [[Prat|Pəřāth]]. Yoʾshiyyāhū marche à sa rencontre, et [[Nekho|Nəkhō]] le tue à [[Megiddo|Məgiddō]], ==dès qu'il l'a vu== (*2 Rois* 23:29). Ses serviteurs ramènent son corps à [[Yerushalayim|Yəřūshālayim]].
 
-*2 Chroniques* 35:23-24 raconte la même mort autrement. Des archers l'atteignent. On le met dans un second char, on le conduit à Yəřūshālayim, et c'est là qu'il meurt.
+*2 Chroniques* 35:23-24 raconte la même mort autrement. Des archers l'atteignent. On le met dans un second char, on le conduit à [[Yerushalayim|Yəřūshālayim]], et c'est là qu'il meurt.
 
 [[Ḥuldāh]] avait dit ==en **shālōm**== ; il meurt au combat, à trente-neuf ans. Le texte met les deux phrases sous les yeux du lecteur. ==Il n'explique pas comment elles tiennent ensemble==, et l'ONT ne l'explique pas à sa place.
 
@@ -50,7 +50,7 @@ Le texte dit alors de lui une phrase qu'il ne dit d'aucun autre : ==il revint ve
 
 ## Ce qu'on garde de lui
 
-C'est sous son règne que commence [[Yirmeyahu|Yiřməyāhū]], dans sa treizième année (*Jérémie* 1:2), et [[Tsefanyah|Tsəfanyāh]] aussi (*Sophonie* 1:1). Et c'est Yiřməyāhū qui dit, à son fils [[Yehoyaqim|Yəhōyāqīm]], ce qu'avait été le père : il a fait **mishpāt** et **tsədāqāh**, ==il a jugé la cause du **ʿānī** et du pauvre — n'est-ce pas cela, la **daʿath** de moi ?== dit **YHWH** (*Jérémie* 22:15-16).
+C'est sous son règne que commence [[Yirmeyahu|Yiřməyāhū]], dans sa treizième année (*Jérémie* 1:2), et [[Tsefanyah|Tsəfanyāh]] aussi (*Sophonie* 1:1). Et c'est [[Yirmeyahu|Yiřməyāhū]] qui dit, à son fils [[Yehoyaqim|Yəhōyāqīm]], ce qu'avait été le père : il a fait **mishpāt** et **tsədāqāh**, ==il a jugé la cause du **ʿānī** et du pauvre — n'est-ce pas cela, la **daʿath** de moi ?== dit **YHWH** (*Jérémie* 22:15-16).
 
 ## Voir aussi
 

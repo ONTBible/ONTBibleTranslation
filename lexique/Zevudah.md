@@ -9,15 +9,15 @@
 - *ou* : comme dans « loup ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Zəvūdāh* / זְבוּדָה). Le nom vient sans doute du verbe *zāvad*, faire un cadeau. Léʾāh l'emploie à la naissance d'un fils : « *ʾĔlohīm m'a fait un beau cadeau* » (*Genèse* 30:20).
+(*Zəvūdāh* / זְבוּדָה). Le nom vient sans doute du verbe *zāvad*, faire un cadeau. [[Leʾah|Léʾāh]] l'emploie à la naissance d'un fils : « *ʾĔlohīm m'a fait un beau cadeau* » (*Genèse* 30:20).
 
 ## L'autre épouse de Yoʾshiyyāhū
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] a eu des fils de deux femmes au moins. Zəvūdāh est la mère de [[Yehoyaqim|Yəhōyāqīm]] (*2 Rois* 23:36). L'autre femme, Ḥămūtal, est la mère de Yəhōʾāḥāz et de Tsidqiyyāhū.
+[[Yoʾshiyyahu|Yoʾshiyyāhū]] a eu des fils de deux femmes au moins. Zəvūdāh est la mère de [[Yehoyaqim|Yəhōyāqīm]] (*2 Rois* 23:36). L'autre femme, [[Ḥamutal|Ḥămūtal]], est la mère de [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] et de [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]].
 
-À la mort du père, le peuple choisit d'abord un fils de Ḥămūtal. Le roi de Mitsřayim l'écarte et installe celui de Zəvūdāh. Le texte ne dit rien de ce que les deux mères en ont pensé.
+À la mort du père, le peuple choisit d'abord un fils de [[Ḥamutal|Ḥămūtal]]. Le roi de [[Mitsrayim|Mitsřayim]] l'écarte et installe celui de Zəvūdāh. Le texte ne dit rien de ce que les deux mères en ont pensé.
 
 ## Voir aussi
 

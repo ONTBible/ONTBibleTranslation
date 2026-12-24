@@ -8,27 +8,27 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shèvaʿ* / שֶׁבַע). En hébreu, *shèvaʿ* veut dire « sept ».
 
 ## Un coup de cor
 
-[[ʾAvshalom|ʾAvshālōm]] est mort et [[Dawid|Dāwid]] revient. Les tribus se disputent déjà autour de lui. Shèvaʿ, un homme de Binyāmin que le texte traite de vaurien, sonne du cor : « *Nous n'avons pas de part avec Dāwid* ». Et il appelle chacun à rentrer chez soi, « *à ses tentes* » (*2 Samuel* 20:1).
+[[ʾAvshalom|ʾAvshālōm]] est mort et [[Dawid|Dāwid]] revient. Les tribus se disputent déjà autour de lui. Shèvaʿ, un homme de [[Binyamin|Binyāmin]] que le texte traite de vaurien, sonne du cor : « *Nous n'avons pas de part avec [[Dawid|Dāwid]]* ». Et il appelle chacun à rentrer chez soi, « *à ses tentes* » (*2 Samuel* 20:1).
 
-Les hommes de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] le suivent. Seuls ceux de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] restent attachés à leur roi.
+Les hommes de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] le suivent. Seuls ceux de [[Yehudah|Yəhūdāh]] restent attachés à leur roi.
 
 ## La poursuite
 
-Dāwid s'inquiète. Shèvaʿ peut faire plus de mal qu'ʾAvshālōm, s'il trouve des villes fortifiées (*2 Samuel* 20:6). Il lance ses meilleurs soldats derrière lui.
+[[Dawid|Dāwid]] s'inquiète. Shèvaʿ peut faire plus de mal qu'[[ʾAvshalom|ʾAvshālōm]], s'il trouve des villes fortifiées (*2 Samuel* 20:6). Il lance ses meilleurs soldats derrière lui.
 
 Shèvaʿ traverse tout le pays vers le septentrion et s'enferme dans la ville d'ʾĀvél Béth Maʿăkhāh. [[Yoʾav|Yōʾāv]] l'assiège et fait attaquer la muraille.
 
 ## La femme sur le mur
 
-Une femme sage appelle Yōʾāv depuis la ville. Pourquoi détruire une ville entière ? Yōʾāv ne veut qu'un seul homme, celui qui « *a levé la main contre le **mèlèkh*** ». Elle répond : « *Sa tête va t'être jetée par-dessus le mur* » (*2 Samuel* 20:21).
+Une femme sage appelle [[Yoʾav|Yōʾāv]] depuis la ville. Pourquoi détruire une ville entière ? [[Yoʾav|Yōʾāv]] ne veut qu'un seul homme, celui qui « *a levé la main contre le **mèlèkh*** ». Elle répond : « *Sa tête va t'être jetée par-dessus le mur* » (*2 Samuel* 20:21).
 
-==Elle parle aux habitants, et ils coupent la tête de Shèvaʿ.== Yōʾāv sonne du cor à son tour. Chacun rentre à ses tentes (*2 Samuel* 20:22).
+==Elle parle aux habitants, et ils coupent la tête de Shèvaʿ.== [[Yoʾav|Yōʾāv]] sonne du cor à son tour. Chacun rentre à ses tentes (*2 Samuel* 20:22).
 
 ## Voir aussi
 

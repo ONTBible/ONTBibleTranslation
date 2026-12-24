@@ -7,15 +7,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Hōdiyyāh* / הוֹדִיָּה) veut dire « ma splendeur est Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Hors des Ləwiyyim
 
-Deux Ləwiyyim appelés Hōdiyyāh ont déjà scellé l'engagement quand on arrive aux chefs du peuple. Celui-ci est le quinzième de ces chefs, devant [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Néhémie* 10:19 (10:18)).
+Deux [[Lewi|Ləwiyyim]] appelés Hōdiyyāh ont déjà scellé l'engagement quand on arrive aux chefs du peuple. Celui-ci est le quinzième de ces chefs, devant [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Néhémie* 10:19 (10:18)).
 
-Ses deux voisins portent des noms de familles rentrées de Bāvèl. Lui, non : aucune famille Hōdiyyāh n'est comptée au premier retour parmi le peuple. C'est donc sans doute son propre nom.
+Ses deux voisins portent des noms de familles rentrées de [[Bavel|Bāvèl]]. Lui, non : aucune famille Hōdiyyāh n'est comptée au premier retour parmi le peuple. C'est donc sans doute son propre nom.
 
 ## Le même nom
 

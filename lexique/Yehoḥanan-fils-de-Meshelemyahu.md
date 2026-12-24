@@ -9,13 +9,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) veut dire « **YHWH** a montré sa faveur ».
 
 ## Petits et grands au même tirage
 
-Pour donner les portes aux familles, on jette les sorts « *pour le petit comme pour le grand* », maison par maison (*1 Chroniques* 26:13). La maison de [[Meshelemyahu|Məshèlèmyāhū]] compte dix-huit hommes, et Yəhōḥānān en est le sixième fils (*1 Chroniques* 26:3). Celle de ʿOvéd ʾĔdōm en a soixante-deux. Cela ne change rien au tirage. La petite maison obtient l'orient, le côté le plus gardé.
+Pour donner les portes aux familles, on jette les sorts « *pour le petit comme pour le grand* », maison par maison (*1 Chroniques* 26:13). La maison de [[Meshelemyahu|Məshèlèmyāhū]] compte dix-huit hommes, et Yəhōḥānān en est le sixième fils (*1 Chroniques* 26:3). Celle de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] en a soixante-deux. Cela ne change rien au tirage. La petite maison obtient l'orient, le côté le plus gardé.
 
 ## Voir aussi
 
@@ -25,11 +25,10 @@ Ses frères : [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-
 
 ## Le même nom
 
-Neuf autres personnes le portent.
+Huit autres personnes le portent.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařyāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la famille de Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, archer de Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, chef d'armée de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, fils d'ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, fils de Tōviyyāh]]

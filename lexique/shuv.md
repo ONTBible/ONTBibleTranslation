@@ -26,13 +26,13 @@ Le même mot porte parfois beaucoup plus lourd.
 
 Dans le premier chapitre de *Ruth*, le verbe revient ==douze fois==.
 
-Noʿŏmī a tout perdu en pays de [[Moʾav|Mōʾāv]], son mari et ses deux fils. Elle rentre. Sur la route, elle dit à ses belles-filles : « *Allez, retournez chacune chez votre mère* » (*Ruth* 1:8). L'une obéit. Řūth refuse : « *Ne me presse pas de te quitter, de m'en retourner* » (1:16).
+[[Naʿomi|Noʿŏmī]] a tout perdu en pays de [[Moʾav|Mōʾāv]], son mari et ses deux fils. Elle rentre. Sur la route, elle dit à ses belles-filles : « *Allez, retournez chacune chez votre mère* » (*Ruth* 1:8). L'une obéit. [[Rut|Řūth]] refuse : « *Ne me presse pas de te quitter, de m'en retourner* » (1:16).
 
-Et à la fin, le texte dit de Řūth qu'elle « *revint* » de [[Moʾav|Mōʾāv]] (1:22). Pourtant elle n'a jamais vécu à Béth Lèḥèm. ==Elle revient dans un pays où elle n'était pas encore allée.==
+Et à la fin, le texte dit de [[Rut|Řūth]] qu'elle « *revint* » de [[Moʾav|Mōʾāv]] (1:22). Pourtant elle n'a jamais vécu à [[Beit-Leḥem|Béth Lèḥèm]]. ==Elle revient dans un pays où elle n'était pas encore allée.==
 
 ## Revenir vers quelqu'un
 
-Les **nəvīʾīm** ont pris ce verbe de la route pour parler à un peuple entier. « *Reviens, Yisřāʾél, jusqu'à **YHWH** ton* **ʾĔlohīm** » (*Osée* 14:2 (14:1)). Dans *Amos* 4, un reproche tombe cinq fois, comme un refrain : « *Et vous n'êtes pas revenus jusqu'à moi.* »
+Les **nəvīʾīm** ont pris ce verbe de la route pour parler à un peuple entier. « *Reviens, [[Yisraʾel|Yisřāʾél]], jusqu'à **YHWH** ton* **ʾĔlohīm** » (*Osée* 14:2 (14:1)). Dans *Amos* 4, un reproche tombe cinq fois, comme un refrain : « *Et vous n'êtes pas revenus jusqu'à moi.* »
 
 Le retour va dans les deux sens : « *Revenez vers moi, et je reviendrai vers vous* » (*Malachie* 3:7).
 

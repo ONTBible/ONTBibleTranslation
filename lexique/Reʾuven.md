@@ -11,7 +11,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *n* : il s'entend : on dit *é*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Řəʾūvén* / רְאוּבֵן) — *řəʾū bén* : ==voyez, un fils !== C'est d'abord le nom du premier-né de [[Léʾāh]], celle qui disait que **YHWH** avait vu sa courbure (*Genèse* 29:32). Puis le nom passe de l'homme, [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], à ses descendants : ==une tribu, établie à l'orient du [[Yařdén]]==.
 
@@ -21,11 +21,11 @@ Au bout du désert, les fils de Řəʾūvén et les fils de Gad ont ==beaucoup d
 
 *Nombres* 32:37-38 donne la liste des villes qu'ils rebâtissent. Un roi de [[Mōʾāv]], Mésha, en nomme deux sur une pierre gravée au IXᵉ siècle avant notre ère : Baʿal-Məʿōn et Qiřyāthayim. Il dit les avoir bâties, lui. Il parle des gens de Gad, installés dans le pays depuis longtemps ; ==il ne nomme pas Řəʾūvén==.
 
-Dāthān et ʾĂvīřām, qui se dressent avec [[Qořaḥ]] contre Moshèh, sont de cette tribu (*Nombres* 16:1).
+[[Datan|Dāthān]] et [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], qui se dressent avec [[Qořaḥ]] contre [[Mosheh|Moshèh]], sont de cette tribu (*Nombres* 16:1).
 
 ## Un autel au bord du fleuve
 
-En revenant, avec Gad et la demi-tribu de [[Menashsheh|Mənashshèh]], ils bâtissent près du [[Yařdén]] ==un grand autel, fait pour être vu== (*Josué* 22:10). Les autres tribus croient à une révolte et se rassemblent pour la guerre. On envoie Pīnəḥās le **kohén** demander des comptes.
+En revenant, avec Gad et la demi-tribu de [[Menashsheh|Mənashshèh]], ils bâtissent près du [[Yařdén]] ==un grand autel, fait pour être vu== (*Josué* 22:10). Les autres tribus croient à une révolte et se rassemblent pour la guerre. On envoie [[Pinḥas|Pīnəḥās]] le **kohén** demander des comptes.
 
 La réponse est une crainte : que plus tard les fils de l'autre rive disent aux leurs « *vous n'avez pas de part en **YHWH*** », parce qu'un fleuve les sépare. L'autel n'est pas pour sacrifier ; il est là ==pour témoigner==. Et ils le nomment ainsi : « *car il est témoin entre nous que **YHWH** est l'**ʾĔlohīm*** » (*kī ʿéd hūʾ bénothénū kī YHWH hā-ʾĔlohīm* / כִּי עֵד הוּא בֵּינֹתֵינוּ כִּי יְהוָה הָאֱלֹהִים), *Josué* 22:34.
 
@@ -35,7 +35,7 @@ Le chant de [[Devorah|Dəvōřāh]] lui reproche d'avoir délibéré sans venir 
 
 Puis le chant répète le reproche, ==en changeant une seule lettre== : les *ḥiqəqé lév*, les ==résolutions== du **lév**, deviennent des *ḥiqřé lév*, des ==délibérations== du **lév**. Ce qui était décidé n'est plus que discuté.
 
-« Entre les enclos » traduit *bén ha-mishpəthayim*. Le mot est rare, et son sens n'est pas sûr. *Genèse* 49:14 l'emploie pour Yissākhāř couché.
+« Entre les enclos » traduit *bén ha-mishpəthayim*. Le mot est rare, et son sens n'est pas sûr. *Genèse* 49:14 l'emploie pour [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] couché.
 
 Et *Deutéronome* 33:6 lui dit seulement : « *que Řəʾūvén vive, et qu'il ne meure pas* ».
 

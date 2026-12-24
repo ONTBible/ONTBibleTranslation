@@ -4,17 +4,17 @@
 
 *do-DO* — on appuie sur *DO*.
 
-## Le shém
+## Le **Shém**
 
 (*Dōdō* / דּוֹדוֹ). Le nom veut dire « son bien-aimé ».
 
 ## Le père d'un des trois
 
-Trois hommes sont au-dessus de tous les autres combattants de [[Dawid|Dāwid]]. Le deuxième est [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], « *fils de Dōdō* » (*1 Chroniques* 11:12). La famille se rattache à [[ʾAḥoaḥ|ʾĂḥōaḥ]], sans doute un homme de la tribu de Binyāmin.
+Trois hommes sont au-dessus de tous les autres combattants de [[Dawid|Dāwid]]. Le deuxième est [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], « *fils de Dōdō* » (*1 Chroniques* 11:12). La famille se rattache à [[ʾAḥoaḥ|ʾĂḥōaḥ]], sans doute un homme de la tribu de [[Binyamin|Binyāmin]].
 
 ## Chef d'une troupe ?
 
-Plus loin, une liste présente les douze troupes de l'armée, une par mois de l'année. Celle du deuxième mois a pour chef « *Dōday l'ʾĂḥōḥī* », avec [[Miqlot-chef-dans-l-armee-de-Dawid|Miqlōth]] à ses côtés. Elle compte vingt-quatre mille hommes (*1 Chroniques* 27:4).
+Plus loin, une liste présente les douze troupes de l'armée, une par mois de l'année. Celle du deuxième mois a pour chef « *Dōday l'[[ʾAḥoaḥ|ʾĂḥōḥī]]* », avec [[Miqlot-chef-dans-l-armee-de-Dawid|Miqlōth]] à ses côtés. Elle compte vingt-quatre mille hommes (*1 Chroniques* 27:4).
 
 Dōday et Dōdō se ressemblent beaucoup, et le clan est le même. C'est sans doute le même homme. Dans ce cas, le père commandait encore pendant que le fils s'illustrait. Mais le nom du fils a pu aussi tomber de la liste. Le texte ne permet pas d'en être sûr.
 

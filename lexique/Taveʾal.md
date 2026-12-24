@@ -8,15 +8,15 @@
 - *ve* : un *e* très bref, presque avalé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
-(*Tāvəʾal* / טָבְאַל), écrit ainsi, semble vouloir dire « bon à rien ». Une seule voyelle le sépare de Tāvəʾél, un nom où l'on entend « **ʾÉl** est bon » (*Esdras* 4:7).
+(*Tāvəʾal* / טָבְאַל), écrit ainsi, semble vouloir dire « bon à rien ». Une seule voyelle le sépare de [[Taveʾel|Tāvəʾél]], un nom où l'on entend « **ʾÉl** est bon » (*Esdras* 4:7).
 
 ## Un roi de remplacement
 
-Le **mèlèkh** d'ʾĂřām et celui de Yisřāʾél ont un plan : monter contre Yəhūdāh, ouvrir une brèche, et y faire régner « *le fils de Tāvəʾal* » (*Ésaïe* 7:6). Il prendrait la place d'ʾĀḥāz, le **mèlèkh** de Yəřūshālayim.
+Le **mèlèkh** d'[[ʾAram|ʾĂřām]] et celui de [[Yisraʾel|Yisřāʾél]] ont un plan : monter contre [[Yehudah|Yəhūdāh]], ouvrir une brèche, et y faire régner « *le fils de Tāvəʾal* » (*Ésaïe* 7:6). Il prendrait la place d'[[ʾAḥaz|ʾĀḥāz]], le **mèlèkh** de [[Yerushalayim|Yəřūshālayim]].
 
-On ne sait pas qui est Tāvəʾal, ni même comment s'appelle son fils. C'était peut-être un homme d'ʾĂřām. La réponse de **YHWH** suit aussitôt : « *Cela ne tiendra pas, cela ne sera pas* » (*Ésaïe* 7:7).
+On ne sait pas qui est Tāvəʾal, ni même comment s'appelle son fils. C'était peut-être un homme d'[[ʾAram|ʾĂřām]]. La réponse de **YHWH** suit aussitôt : « *Cela ne tiendra pas, cela ne sera pas* » (*Ésaïe* 7:7).
 
 ## D'où nous le savons
 

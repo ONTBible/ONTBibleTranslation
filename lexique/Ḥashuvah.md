@@ -10,13 +10,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăshuvāh* / חֲשֻׁבָה). Le nom veut dire « considération », l'attention qu'on porte à quelqu'un.
 
 ## Il ouvre le second groupe
 
-[[Zerubbavel|Zəřubbāvèl]] a conduit le retour de Bāvèl. La liste de ses enfants cite d'abord [[Meshullam-fils-de-Zerubbavel|Məshullām]], Ḥănanyāh et leur sœur. Au verset suivant, elle repart avec Ḥăshuvāh et quatre autres, et elle s'arrête pour compter : « *cinq* » (*1 Chroniques* 3:20). Ḥăshuvāh est le premier de ces cinq. Il ne paraît que là. On ne sait ni s'il est né à Bāvèl ou à Yəřūshālayim, ni ce qu'il est devenu.
+[[Zerubbavel|Zəřubbāvèl]] a conduit le retour de [[Bavel|Bāvèl]]. La liste de ses enfants cite d'abord [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] et leur sœur. Au verset suivant, elle repart avec Ḥăshuvāh et quatre autres, et elle s'arrête pour compter : « *cinq* » (*1 Chroniques* 3:20). Ḥăshuvāh est le premier de ces cinq. Il ne paraît que là. On ne sait ni s'il est né à [[Bavel|Bāvèl]] ou à [[Yerushalayim|Yəřūshālayim]], ni ce qu'il est devenu.
 
 ## Voir aussi
 

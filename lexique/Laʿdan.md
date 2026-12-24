@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Laʿdān* / לַעְדָּן). On ne sait pas ce que ce nom veut dire.
 
 ## Le grand-père d'un chef du désert
 
-Laʿdān est le fils de [[Taḥan-fils-de-Telaḥ|Taḥan]] et le père de [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]], dans la tribu d'ʾÈfřayim (*1 Chroniques* 7:26).
+Laʿdān est le fils de [[Taḥan-fils-de-Telaḥ|Taḥan]] et le père de [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]], dans la tribu d'[[ʾEfrayim|ʾÈfřayim]] (*1 Chroniques* 7:26).
 
-Son petit-fils [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]] est connu par un autre livre. Quand Moshèh compte le peuple dans le désert, un homme par tribu se tient près de lui. Pour ʾÈfřayim, c'est « *ʾĔlīshāmāʿ, fils de ʿAmmīhūd* » (*Nombres* 1:10). Le petit-fils de cet ʾĔlīshāmāʿ sera Yəhōshuaʿ.
+Son petit-fils [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]] est connu par un autre livre. Quand [[Mosheh|Moshèh]] compte le peuple dans le désert, un homme par tribu se tient près de lui. Pour [[ʾEfrayim|ʾÈfřayim]], c'est « [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]*, fils de [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]* » (*Nombres* 1:10). Le petit-fils de cet [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]] sera [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
 ## Voir aussi
 

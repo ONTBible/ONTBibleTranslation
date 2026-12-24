@@ -36,7 +36,7 @@ C'est ce que raconte la suite du chapitre. **ʾĔlohīm** sépare, nomme, donne 
 
 ## Quand un pays y retourne
 
-Les deux mots reviennent ensemble chez Yiřməyāhū, et c'est terrible. « *J'ai regardé l'**ʾèřèts**, et voici :* thohū wā-vohū ; *et les **shāmayim** : leur lumière n'était plus* » (*Jérémie* 4:23).
+Les deux mots reviennent ensemble chez [[Yirmeyahu|Yiřməyāhū]], et c'est terrible. « *J'ai regardé l'**ʾèřèts**, et voici :* thohū wā-vohū ; *et les **shāmayim** : leur lumière n'était plus* » (*Jérémie* 4:23).
 
 Il continue, et c'est le premier chapitre qui se défait sous ses yeux. Plus de lumière. Plus d'**ʾādām**. Tous les oiseaux ont fui. Le verger est un désert, et « *toutes ses villes étaient abattues* » (*Jérémie* 4:25-26). ==Ce n'est plus un lieu où l'on peut vivre.==
 

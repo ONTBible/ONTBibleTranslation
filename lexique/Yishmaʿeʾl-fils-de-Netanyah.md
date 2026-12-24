@@ -8,39 +8,39 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
-(*Yishmāʿéʾl* / יִשְׁמָעֵאל) veut dire « **ʾÉl** entend ». C'est aussi le nom du premier fils d'ʾAvřāhām.
+(*Yishmāʿéʾl* / יִשְׁמָעֵאל) veut dire « **ʾÉl** entend ». C'est aussi le nom du premier fils d'[[ʾAvraham|ʾAvřāhām]].
 
 ## Il se présente avec les autres chefs
 
-Bāvèl a brûlé Yəřūshālayim et emmené une partie du peuple. Pour ceux qui restent, son **mèlèkh** a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], qui s'installe à Mitspāh.
+[[Bavel|Bāvèl]] a brûlé [[Yerushalayim|Yəřūshālayim]] et emmené une partie du peuple. Pour ceux qui restent, son **mèlèkh** a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], qui s'installe à Mitspāh.
 
-Des chefs de troupes tenaient encore la campagne avec leurs hommes. Ils viennent le voir, et Yishmāʿéʾl est le premier de la liste (*2 Rois* 25:23). Gədalyāhū leur jure qu'ils n'ont rien à craindre : qu'ils habitent le pays et servent le **mèlèkh** de Bāvèl.
+Des chefs de troupes tenaient encore la campagne avec leurs hommes. Ils viennent le voir, et Yishmāʿéʾl est le premier de la liste (*2 Rois* 25:23). [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] leur jure qu'ils n'ont rien à craindre : qu'ils habitent le pays et servent le **mèlèkh** de [[Bavel|Bāvèl]].
 
 Yishmāʿéʾl n'est pas un chef comme les autres. Il est « *de la descendance royale* », et il comptait parmi les grands du **mèlèkh** (*Jérémie* 41:1).
 
 ## On prévient le gouverneur
 
-[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]], un autre chef, vient avertir Gədalyāhū. Le **mèlèkh** des fils de ʿAmmōn, [[Baʿalis|Baʿălīs]], a envoyé Yishmāʿéʾl pour le tuer (*Jérémie* 40:14).
+[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]], un autre chef, vient avertir [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Le **mèlèkh** des fils de [[ʿAmmon|ʿAmmōn]], [[Baʿalis|Baʿălīs]], a envoyé Yishmāʿéʾl pour le tuer (*Jérémie* 40:14).
 
-Gədalyāhū n'en croit rien. Yōḥānān propose alors, en secret, d'aller tuer Yishmāʿéʾl lui-même. Le gouverneur refuse : « *C'est un mensonge, ce que tu dis de Yishmāʿéʾl* » (*Jérémie* 40:16).
+[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] n'en croit rien. [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] propose alors, en secret, d'aller tuer Yishmāʿéʾl lui-même. Le gouverneur refuse : « *C'est un mensonge, ce que tu dis de Yishmāʿéʾl* » (*Jérémie* 40:16).
 
 ## Le repas de Mitspāh
 
-Au septième mois, Yishmāʿéʾl arrive avec dix hommes. On mange le pain ensemble. ==Puis Yishmāʿéʾl et ses hommes se lèvent et tuent Gədalyāhū par l'épée.== Il tue aussi les gens de Yəhūdāh qui étaient avec lui, et les soldats de Bāvèl (*Jérémie* 41:1-3).
+Au septième mois, Yishmāʿéʾl arrive avec dix hommes. On mange le pain ensemble. ==Puis Yishmāʿéʾl et ses hommes se lèvent et tuent [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] par l'épée.== Il tue aussi les gens de [[Yehudah|Yəhūdāh]] qui étaient avec lui, et les soldats de [[Bavel|Bāvèl]] (*Jérémie* 41:1-3).
 
-Le lendemain, personne ne le sait encore. Quatre-vingts hommes arrivent de Shəkhèm, de Shilō et de Shoməřōn. Ils ont la barbe rasée et les vêtements déchirés. Ils portent des offrandes pour la maison de **YHWH**.
+Le lendemain, personne ne le sait encore. Quatre-vingts hommes arrivent de [[Shekhem|Shəkhèm]], de [[Shiloh|Shilō]] et de [[Shomron|Shoməřōn]]. Ils ont la barbe rasée et les vêtements déchirés. Ils portent des offrandes pour la maison de **YHWH**.
 
-Yishmāʿéʾl sort à leur rencontre en pleurant : « *Venez chez Gədalyāhū* » (*Jérémie* 41:6). Quand ils sont au milieu de la ville, il les égorge et jette les corps dans une citerne. Dix ont la vie sauve : ils ont des réserves cachées dans les champs, du blé, de l'orge, de l'huile et du miel.
+Yishmāʿéʾl sort à leur rencontre en pleurant : « *Venez chez [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]* » (*Jérémie* 41:6). Quand ils sont au milieu de la ville, il les égorge et jette les corps dans une citerne. Dix ont la vie sauve : ils ont des réserves cachées dans les champs, du blé, de l'orge, de l'huile et du miel.
 
 ## Près des grandes eaux
 
-Yishmāʿéʾl emmène tous ceux qui restaient à Mitspāh, dont les filles du **mèlèkh**. Il part vers le pays des fils de ʿAmmōn.
+Yishmāʿéʾl emmène tous ceux qui restaient à Mitspāh, dont les filles du **mèlèkh**. Il part vers le pays des fils de [[ʿAmmon|ʿAmmōn]].
 
-Yōḥānān et les autres chefs le rattrapent près des grandes eaux de Givʿōn. À leur vue, les captifs se réjouissent, font demi-tour et courent vers eux. Yishmāʿéʾl s'échappe avec huit hommes et passe chez les fils de ʿAmmōn (*Jérémie* 41:15). On n'apprend plus rien de lui.
+[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] et les autres chefs le rattrapent près des grandes eaux de [[Givʿon|Givʿōn]]. À leur vue, les captifs se réjouissent, font demi-tour et courent vers eux. Yishmāʿéʾl s'échappe avec huit hommes et passe chez les fils de [[ʿAmmon|ʿAmmōn]] (*Jérémie* 41:15). On n'apprend plus rien de lui.
 
-Pourquoi a-t-il fait cela ? Le texte rapporte seulement l'accusation contre Baʿălīs. Il ne dit pas ce que Yishmāʿéʾl voulait pour lui-même.
+Pourquoi a-t-il fait cela ? Le texte rapporte seulement l'accusation contre [[Baʿalis|Baʿălīs]]. Il ne dit pas ce que Yishmāʿéʾl voulait pour lui-même.
 
 ## Voir aussi
 

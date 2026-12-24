@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה). Le nom veut dire « Yāh a entendu ». *Yāh* est une forme courte de **YHWH**.
 
 ## L'un des plus portés des noms
 
-Plus de vingt hommes s'appellent Shəmaʿyāh. Pour reconnaître celui-ci, il faut sa famille : il est fils de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]], dans la maison de Dāwid (*1 Chroniques* 3:22).
+Plus de vingt hommes s'appellent Shəmaʿyāh. Pour reconnaître celui-ci, il faut sa famille : il est fils de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]], dans la maison de [[Dawid|Dāwid]] (*1 Chroniques* 3:22).
 
-Quand Nəḥèmyāh relève la muraille de Yəřūshālayim, un [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh fils de Shəkhanyāh]] y travaille aussi. Il garde la porte de l'orient (*Néhémie* 3:29). Même nom, même nom de père. Le texte ne dit pas si c'est un seul homme.
+Quand [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] relève la muraille de [[Yerushalayim|Yəřūshālayim]], un [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh fils de Shəkhanyāh]] y travaille aussi. Il garde la porte de l'orient (*Néhémie* 3:29). Même nom, même nom de père. Le texte ne dit pas si c'est un seul homme.
 
 ## Voir aussi
 

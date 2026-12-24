@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂmāléq* / עֲמָלֵק) — ==personne ne sait ce que ce nom veut dire==. Le texte ne l'explique pas, et les dictionnaires n'en donnent pas d'origine.
 
@@ -15,7 +15,7 @@ Le nom désigne d'abord ==un homme==, puis ==le peuple qui sort de lui== : le te
 
 ## L'homme
 
-Il est le petit-fils d'[[ʿÉsāw]]. Son père est [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], le fils aîné ; sa mère est Timnāʿ, une concubine (*Genèse* 36:12). Il devient l'un des chefs de clan d'[[ʾĔdōm]] (36:16). C'est tout ce que le texte dit de lui.
+Il est le petit-fils d'[[ʿÉsāw]]. Son père est [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], le fils aîné ; sa mère est [[Timnaʿ|Timnāʿ]], une concubine (*Genèse* 36:12). Il devient l'un des chefs de clan d'[[ʾĔdōm]] (36:16). C'est tout ce que le texte dit de lui.
 
 ## Le peuple, au premier pas hors de Mitsřayim
 
@@ -39,9 +39,9 @@ Et le commandement se ferme sur deux ordres qui paraissent se contredire : « *
 
 [[Bilʿām]], du haut d'une colline, voit ʿĂmāléq et dit : « *le premier des **gōyim**, c'est ʿĂmāléq ; et sa fin, jusqu'à la perte* » (*Nombres* 24:20). *Řéʾshīth* et *ʾaḥăřīth* : le commencement et la fin dans un seul verset.
 
-Le premier roi, Shāʾūl, fils de [[Qīsh]], reçoit l'ordre de vouer ʿĂmāléq à la destruction. Il épargne le roi ʾĂgāg et le meilleur du troupeau (*1 Samuel* 15:9) — et [[Shemuʾel|Shəmūʾél]] lui annonce que la royauté lui est retirée.
+Le premier roi, [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qīsh]], reçoit l'ordre de vouer ʿĂmāléq à la destruction. Il épargne le roi [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] et le meilleur du troupeau (*1 Samuel* 15:9) — et [[Shemuʾel|Shəmūʾél]] lui annonce que la royauté lui est retirée.
 
-Des siècles plus tard, à la cour de Perse, l'ennemi des fils de [[Yehudah|Yəhūdāh]] s'appelle [[Hāmān]], « *l'ʾĂgāgī* » (*Esther* 3:1) ; et celui qui lui tient tête, [[Mordekhai|Mořdŏkhay]], descend de [[Qīsh]] (*Esther* 2:5). ==Le livre ne prononce pas le nom d'ʿĂmāléq.== Il pose seulement, face à face, le nom d'ʾĂgāg et la maison de [[Qīsh]]. Les lecteurs anciens ont fait le lien : au premier siècle, Josèphe écrit que [[Hāmān]] était ==amalécite de naissance==.
+Des siècles plus tard, à la cour de Perse, l'ennemi des fils de [[Yehudah|Yəhūdāh]] s'appelle [[Hāmān]], « *l'ʾĂgāgī* » (*Esther* 3:1) ; et celui qui lui tient tête, [[Mordekhai|Mořdŏkhay]], descend de [[Qīsh]] (*Esther* 2:5). ==Le livre ne prononce pas le nom d'ʿĂmāléq.== Il pose seulement, face à face, le nom d'[[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] et la maison de [[Qīsh]]. Les lecteurs anciens ont fait le lien : au premier siècle, Josèphe écrit que [[Hāmān]] était ==amalécite de naissance==.
 
 ## Voir aussi
 

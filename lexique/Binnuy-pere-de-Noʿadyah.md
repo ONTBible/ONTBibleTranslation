@@ -7,15 +7,15 @@
 - *ou* : comme dans « loup ».
 - *nn* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Binnūy* / בִּנּוּי) veut dire « bâti », du verbe *bānāh*, bâtir.
 
 ## Le père d'un témoin
 
-ʿÈzřāʾ et les siens sont arrivés à Yəřūshālayim depuis trois jours. Le quatrième, on pèse l'argent et l'or rapportés de Bāvèl, dans la maison de Dieu. Quatre hommes surveillent la pesée. L'un d'eux est [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]], fils de Binnūy, un homme de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Esdras* 8:33).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] et les siens sont arrivés à [[Yerushalayim|Yəřūshālayim]] depuis trois jours. Le quatrième, on pèse l'argent et l'or rapportés de [[Bavel|Bāvèl]], dans la maison de Dieu. Quatre hommes surveillent la pesée. L'un d'eux est [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]], fils de Binnūy, un homme de la tribu de [[Lewi|Léwī]] (*Esdras* 8:33).
 
-Plusieurs hommes de Léwī s'appellent Binnūy à cette époque. Le texte ne dit pas si celui-ci est l'un d'eux.
+Plusieurs hommes de [[Lewi|Léwī]] s'appellent Binnūy à cette époque. Le texte ne dit pas si celui-ci est l'un d'eux.
 
 ## Voir aussi
 

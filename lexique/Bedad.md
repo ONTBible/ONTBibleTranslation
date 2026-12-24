@@ -7,13 +7,13 @@
 - *be* : un *e* très bref, presque avalé.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Bədad* / בְּדַד). Le nom ressemble au mot *bādād*, « seul », « à l'écart ». C'est peut-être son sens.
 
 ## Le père du vainqueur
 
-Bədad est le père de [[Hadad-fils-de-Bedad|Hădad]], le quatrième **mèlèkh** d'ʾĔdōm, celui qui a battu Midyān (*Genèse* 36:35). En hébreu, père et fils ont presque le même nom : *Hădad bèn Bədad*, une seule lettre change.
+Bədad est le père de [[Hadad-fils-de-Bedad|Hădad]], le quatrième **mèlèkh** d'[[ʾEdom|ʾĔdōm]], celui qui a battu [[Midyan|Midyān]] (*Genèse* 36:35). En hébreu, père et fils ont presque le même nom : [[Hadad-fils-de-Bedad|Hădad]] *bèn Bədad*, une seule lettre change.
 
 La liste ne le met pas parmi les rois. Le trône est passé à son fils à la mort de [[Ḥusham|Ḥushām]], un homme d'une autre région. *1 Chroniques* 1:46 répète le verset.
 

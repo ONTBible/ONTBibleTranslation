@@ -7,7 +7,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Řīfath* / רִיפַת) est le deuxième fils de [[Gomer|Gomèř]]. Flavius Josèphe y voyait les Paphlagons, un peuple du bord de la mer Noire, au septentrion de la Turquie d'aujourd'hui. D'autres ont pensé à une rivière du même bord de mer, ou à des montagnes lointaines. ==Rien n'est sûr.==
 

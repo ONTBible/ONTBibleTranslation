@@ -9,15 +9,15 @@
 - *sh* : le « ch » de « chat ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Məfivoshèth* / מְפִבֹשֶׁת). On ne sait pas avec certitude ce que ce nom veut dire.
 
 ## Livré avec son frère
 
-Après trois ans de faim, les gens de Givʿōn réclament sept hommes de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]], qui avait voulu les faire disparaître. [[Dawid|Dāwid]] leur livre les deux fils que [[Ritspah|Řitspāh]] avait eus de Shāʾūl : [[ʾArmoni|ʾAřmonī]] et Məfivoshèth (*2 Samuel* 21:8). On les tue sur la montagne, et leur mère garde les corps.
+Après trois ans de faim, les gens de [[Givʿon|Givʿōn]] réclament sept hommes de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]], qui avait voulu les faire disparaître. [[Dawid|Dāwid]] leur livre les deux fils que [[Ritspah|Řitspāh]] avait eus de [[Shaʾul-fils-de-Qish|Shāʾūl]] : [[ʾArmoni|ʾAřmonī]] et Məfivoshèth (*2 Samuel* 21:8). On les tue sur la montagne, et leur mère garde les corps.
 
-Au verset précédent, Dāwid a épargné [[Mefivoshet|un autre Məfivoshèth]], fils de [[Yehonatan|Yəhōnāthān]], à cause d'un serment. L'oncle et le neveu portaient le même nom. L'un meurt, l'autre est sauvé.
+Au verset précédent, [[Dawid|Dāwid]] a épargné [[Mefivoshet|un autre Məfivoshèth]], fils de [[Yehonatan|Yəhōnāthān]], à cause d'un serment. L'oncle et le neveu portaient le même nom. L'un meurt, l'autre est sauvé.
 
 ## Voir aussi
 

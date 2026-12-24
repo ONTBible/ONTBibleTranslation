@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yəshaʿyāh* / יְשַׁעְיָה) veut dire « la délivrance de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Soixante-dix hommes de ʿÉlām
 
-Yəshaʿyāh, fils d'[[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]], conduit les hommes de la famille de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] qui quittent Bāvèl avec ʿÈzřāʾ. Ils sont soixante-dix (*Esdras* 8:7). Au premier retour, bien avant eux, 1 254 hommes de cette famille étaient partis.
+Yəshaʿyāh, fils d'[[ʿAtalyah-pere-de-Yeshaʿyah|ʿĂthalyāh]], conduit les hommes de la famille de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] qui quittent [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Ils sont soixante-dix (*Esdras* 8:7). Au premier retour, bien avant eux, 1 254 hommes de cette famille étaient partis.
 
-Le **nāvīʾ** dont un livre de la Bible porte le nom s'appelle Yəshaʿyāhū : c'est le même nom, dans une forme plus longue. Un autre [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] rejoint le voyage en route.
+Le **nāvīʾ** dont un livre de la Bible porte le nom s'appelle [[Yeshaʿyahu|Yəshaʿyāhū]] : c'est le même nom, dans une forme plus longue. Un autre [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] rejoint le voyage en route.
 
 ## Voir aussi
 

@@ -6,19 +6,19 @@
 
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). C'est un nom hébreu écrit à la grecque. Il veut dire « il ajoute ».
 
 ## Un membre du conseil
 
-Yōséf est riche. Il vient de Harimathaia, une ville de Yəhūdāh, et il siège au conseil, à Yəřūshālayim. Ce conseil a livré [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au gouverneur. Lui n'était pas d'accord. *Luc* le dit bon et **tsaddīq**, un homme droit (*Luc* 23:50-51).
+Yōséf est riche. Il vient de Harimathaia, une ville de [[Yehudah|Yəhūdāh]], et il siège au conseil, à [[Yerushalayim|Yəřūshālayim]]. Ce conseil a livré [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au gouverneur. Lui n'était pas d'accord. *Luc* le dit bon et **tsaddīq**, un homme droit (*Luc* 23:50-51).
 
-*Jean* ajoute qu'il était disciple de Yéshūaʿ, « *mais en secret, par peur des Yəhūdīm* » (*Jean* 19:38).
+*Jean* ajoute qu'il était disciple de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *mais en secret, par peur des [[Yehudah|Yəhūdīm]]* » (*Jean* 19:38).
 
 ## Il ose
 
-Yéshūaʿ est mort, et le soir tombe. Le sabbat va commencer. ==Yōséf « *osa entrer chez [[Pilatos]], et demanda le corps de Yéshūaʿ* »== (*Marc* 15:43). Celui qui se cachait se montre donc devant le gouverneur. Pilatos vérifie que Yéshūaʿ est bien mort, puis lui donne le corps.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est mort, et le soir tombe. Le sabbat va commencer. ==Yōséf « *osa entrer chez [[Pilatos]], et demanda le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]* »== (*Marc* 15:43). Celui qui se cachait se montre donc devant le gouverneur. [[Pilatos]] vérifie que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est bien mort, puis lui donne le corps.
 
 ## Son propre tombeau
 

@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל) est une question : « Qui est comme **ʾÉl** ? », c'est-à-dire comme Dieu.
 
 ## L'arrière-grand-père du chanteur
 
-Onze personnes portent ce nom dans la Bible. Celui-ci est de la tribu de Léwī. Son père est [[Baʿaseyah|Baʿăséyāh]], son fils [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1 Chroniques* 6:25 (6:40)).
+Onze personnes portent ce nom dans la Bible. Celui-ci est de la tribu de [[Lewi|Léwī]]. Son père est [[Baʿaseyah|Baʿăséyāh]], son fils [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1 Chroniques* 6:25 (6:40)).
 
-Trois générations après lui naît ʾĀsāf, que Dāwid charge de chanter devant le coffre de **YHWH**. C'est à cause d'ʾĀsāf qu'on a gardé le nom de Mīkhāʾél : le livre voulait dire de qui descendait le chanteur.
+Trois générations après lui naît [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], que [[Dawid|Dāwid]] charge de chanter devant le coffre de **YHWH**. C'est à cause d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] qu'on a gardé le nom de Mīkhāʾél : le livre voulait dire de qui descendait le chanteur.
 
 ## Voir aussi
 

@@ -9,13 +9,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəřaḥməʾél* / יְרַחְמְאֵל) veut dire « que **ʾÉl** ait de la tendresse ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## La maison d'à côté n'avait que des filles
 
-Son père [[Qish-fils-de-Maḥli|Qīsh]] avait un frère, ʾÈlʿāzāř. Celui-ci est mort sans fils, avec seulement des filles. Les fils de Qīsh, leurs cousins, les ont prises pour femmes (*1 Chroniques* 23:22). Yəřaḥməʾél est le seul fils de Qīsh dont on connaisse le nom. Il est cité quand Dāwid répartit les hommes de Léwī par familles, et que l'on tire au sort leur tour de service (*1 Chroniques* 24:29-31).
+Son père [[Qish-fils-de-Maḥli|Qīsh]] avait un frère, [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]. Celui-ci est mort sans fils, avec seulement des filles. Les fils de [[Qish-fils-de-Maḥli|Qīsh]], leurs cousins, les ont prises pour femmes (*1 Chroniques* 23:22). Yəřaḥməʾél est le seul fils de [[Qish-fils-de-Maḥli|Qīsh]] dont on connaisse le nom. Il est cité quand [[Dawid|Dāwid]] répartit les hommes de [[Lewi|Léwī]] par familles, et que l'on tire au sort leur tour de service (*1 Chroniques* 24:29-31).
 
 ## Voir aussi
 

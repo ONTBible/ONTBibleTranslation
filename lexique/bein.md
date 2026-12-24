@@ -8,11 +8,11 @@
 
 ## Une ville entre deux villes
 
-Au pays d'[[ʾAssur|ʾAshshūř]], on bâtit. Il y a [[Ninweh|Nīnəwéh]], il y a [[Kèlaḥ|Kālaḥ]], et il y a Řèsèn, « *entre Nīnəwéh et entre Kālaḥ* » (*bén Nīnəwéh ū-vén Kālaḥ* / בֵּין נִינְוֵה וּבֵין כָּלַח), *Genèse* 10:12.
+Au pays d'[[ʾAssur|ʾAshshūř]], on bâtit. Il y a [[Ninweh|Nīnəwéh]], il y a [[Kèlaḥ|Kālaḥ]], et il y a [[Resen|Řèsèn]], « *entre [[Ninweh|Nīnəwéh]] et entre [[Kelaḥ|Kālaḥ]]* » (*bén Nīnəwéh ū-vén Kālaḥ* / בֵּין נִינְוֵה וּבֵין כָּלַח), *Genèse* 10:12.
 
 Regarde ce que cela suppose. Entre deux villes, il n'y a pas rien. Il y a une ville, avec des maisons et des gens. ==L'entre-deux est un endroit où l'on peut se tenir.==
 
-*Bén* (בֵּין), « entre », a d'abord été un nom : l'intervalle, l'espace qui sépare. L'hébreu s'en souvient encore quand deux armées se font face, chacune sur sa colline. Un homme sort des rangs et descend dans la vallée. On l'appelle « ==l'homme de l'entre-deux== » (*ʾīsh ha-bénayim*). C'est Golyāth (*1 Samuel* 17:4).
+*Bén* (בֵּין), « entre », a d'abord été un nom : l'intervalle, l'espace qui sépare. L'hébreu s'en souvient encore quand deux armées se font face, chacune sur sa colline. Un homme sort des rangs et descend dans la vallée. On l'appelle « ==l'homme de l'entre-deux== » (*ʾīsh ha-bénayim*). C'est [[Golyat|Golyāth]] (*1 Samuel* 17:4).
 
 ## Deux piquets plutôt qu'un
 

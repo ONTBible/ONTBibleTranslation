@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Řéʿī* / רֵעִי). Le nom rappelle le mot *řéaʿ*, « compagnon ». Son sens exact n'est pas sûr.
 
 ## Resté fidèle
 
-Dāwid est vieux et couché. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] se fait déjà traiter en roi, sans rien lui demander. Le chef de l'armée le suit. Le récit nomme alors ceux qui refusent : [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], [[Natan-le-naviʾ|Nāthān]], [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], Řéʿī et les **gibbōřīm**, les combattants d'élite de Dāwid (*1 Rois* 1:8).
+[[Dawid|Dāwid]] est vieux et couché. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] se fait déjà traiter en roi, sans rien lui demander. Le chef de l'armée le suit. Le récit nomme alors ceux qui refusent : [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], [[Natan-le-naviʾ|Nāthān]], [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], Řéʿī et les **gibbōřīm**, les combattants d'élite de [[Dawid|Dāwid]] (*1 Rois* 1:8).
 
-C'est tout ce qu'on sait de Řéʿī. Sa charge n'est pas dite. Mais son nom est rangé du côté qui l'emporta, celui de Shəlomoh.
+C'est tout ce qu'on sait de Řéʿī. Sa charge n'est pas dite. Mais son nom est rangé du côté qui l'emporta, celui de [[Shelomoh|Shəlomoh]].
 
 ## D'où nous le savons
 

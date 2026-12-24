@@ -10,15 +10,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu », de *zākhař*, se souvenir. Yāhū est une forme courte de **YHWH**.
 
 ## Tant qu'il était là
 
-ʿUzziyyāhū devient **mèlèkh** de Yəhūdāh à seize ans. Au début, il cherche **ʾĔlohīm**, « *aux jours de Zəkhařyāhū* » (*2 Chroniques* 26:5). Cet homme sait comprendre les visions qui viennent de **ʾĔlohīm**. On peut aussi traduire : il apprend aux autres à les comprendre. Le **mèlèkh** réussit alors tout ce qu'il fait.
+[[ʿUzziyyahu|ʿUzziyyāhū]] devient **mèlèkh** de [[Yehudah|Yəhūdāh]] à seize ans. Au début, il cherche **ʾĔlohīm**, « *aux jours de Zəkhařyāhū* » (*2 Chroniques* 26:5). Cet homme sait comprendre les visions qui viennent de **ʾĔlohīm**. On peut aussi traduire : il apprend aux autres à les comprendre. Le **mèlèkh** réussit alors tout ce qu'il fait.
 
-On devine que Zəkhařyāhū le conseillait, mais le livre ne raconte aucune de leurs rencontres. Plus tard, ʿUzziyyāhū se croit tout permis, et il entre au Temple brûler lui-même l'encens (*2 Chroniques* 26:16).
+On devine que Zəkhařyāhū le conseillait, mais le livre ne raconte aucune de leurs rencontres. Plus tard, [[ʿUzziyyahu|ʿUzziyyāhū]] se croit tout permis, et il entre au Temple brûler lui-même l'encens (*2 Chroniques* 26:16).
 
 ## Le même nom
 

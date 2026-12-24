@@ -7,7 +7,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maḥlāh* / מַחְלָה). On ne sait pas bien ce que ce nom veut dire. Il ressemble au verbe *ḥālāh*, être malade.
 
@@ -15,7 +15,7 @@
 
 Maḥlāh est le troisième enfant de [[ha-Molekhet|ha-Molèkhèth]] (*1 Chroniques* 7:18). Le verset donne trois noms à la suite, sans dire « fils » ni « fille ».
 
-On pense à une fille, parce que l'autre [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]] de la Bible en est une. Elle est de la même tribu, Mənashshèh. Avec ses quatre sœurs, elle réclame à Moshèh la part de terre de leur père, qui n'avait pas de fils (*Nombres* 27:1-4).
+On pense à une fille, parce que l'autre [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]] de la Bible en est une. Elle est de la même tribu, [[Menashsheh|Mənashshèh]]. Avec ses quatre sœurs, elle réclame à [[Mosheh|Moshèh]] la part de terre de leur père, qui n'avait pas de fils (*Nombres* 27:1-4).
 
 ## Voir aussi
 

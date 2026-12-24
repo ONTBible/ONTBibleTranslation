@@ -8,7 +8,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Shiloaḥ* / שִׁלֹחַ), que le français appelle Siloé. De *shālaḥ* (שָׁלַח) — ==envoyer==. C'est la racine du **shālīaḥ**, l'envoyé. Le Shiloaḥ est ==l'eau qu'on envoie== : l'eau qu'un canal conduit d'un endroit à un autre. *Jean* le dit lui-même, en traduisant le nom pour ses lecteurs : « Shiloaḥ — ==ce qui veut dire : envoyé== » (*Jean* 9:7).
 

@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Pāséaḥ* / פָּסֵחַ) veut dire « celui qui boite ».
 
 ## Un surnom devenu nom de famille
 
-L'ancêtre boitait-il ? Son nom le fait penser, mais aucun verset ne le raconte. Il l'a laissé à une famille de serviteurs du temple. Au retour de Bāvèl, elle est comptée après celle de [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Esdras* 2:49 ; *Néhémie* 7:51). Au temps de Nəḥèmyāh, le fils d'un autre [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]] répare une porte de Yəřūshālayim (*Néhémie* 3:6).
+L'ancêtre boitait-il ? Son nom le fait penser, mais aucun verset ne le raconte. Il l'a laissé à une famille de serviteurs du temple. Au retour de [[Bavel|Bāvèl]], elle est comptée après celle de [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Esdras* 2:49 ; *Néhémie* 7:51). Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le fils d'un autre [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]] répare une porte de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:6).
 
 ## Le même nom
 

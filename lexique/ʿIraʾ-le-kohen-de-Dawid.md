@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĪřāʾ* / עִירָא). On ne sait pas avec certitude ce que ce nom veut dire.
 
 ## Le dernier de la liste
 
-Le chapitre se termine par les gens en charge autour de [[Dawid|Dāwid]] : l'armée, la corvée, les écrits. Tsādōq et ʾÈvyāthāř sont **kohănīm**. Puis vient une dernière ligne : « *Et aussi ʿĪřāʾ le Yāʾiřī était **kohén** pour Dāwid* » (*2 Samuel* 20:26).
+Le chapitre se termine par les gens en charge autour de [[Dawid|Dāwid]] : l'armée, la corvée, les écrits. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et [[ʾEvyatar|ʾÈvyāthāř]] sont **kohănīm**. Puis vient une dernière ligne : « *Et aussi ʿĪřāʾ le Yāʾiřī était **kohén** pour [[Dawid|Dāwid]]* » (*2 Samuel* 20:26).
 
-Il est donc attaché à la personne du roi. Yāʾiřī semble vouloir dire « du clan de [[Yaʾir-fils-de-Seguv|Yāʾīř]] », dont les villages sont en Gilʿād (*Nombres* 32:41). Le texte n'explique pas comment un homme de là-bas servait comme **kohén**.
+Il est donc attaché à la personne du roi. Yāʾiřī semble vouloir dire « du clan de [[Yaʾir-fils-de-Seguv|Yāʾīř]] », dont les villages sont en [[Gilʿad|Gilʿād]] (*Nombres* 32:41). Le texte n'explique pas comment un homme de là-bas servait comme **kohén**.
 
 ## Le même nom
 

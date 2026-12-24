@@ -8,15 +8,15 @@
 - *sh* : le « ch » de « chat ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Māřéshāh* / מָרֵשָׁה). On ne sait pas au juste ce que ce nom veut dire. On y entend peut-être *řoʾsh*, la tête, le sommet.
 
 ## Une ville donnée comme un fils
 
-Dans la liste, Māřéshāh a pour père [[Laʿdah|Laʿdāh]], un petit-fils de Yəhūdāh (*1 Chroniques* 4:21). C'est surtout le nom d'une ville des collines basses (*Josué* 15:44). Le roi Řəḥavʿām la fortifie (*2 Chroniques* 11:8). Le **nāvīʾ** Mīkhāh lui annonce la venue d'un conquérant (*Michée* 1:15).
+Dans la liste, Māřéshāh a pour père [[Laʿdah|Laʿdāh]], un petit-fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] (*1 Chroniques* 4:21). C'est surtout le nom d'une ville des collines basses (*Josué* 15:44). Le roi [[Reḥavʿam|Řəḥavʿām]] la fortifie (*2 Chroniques* 11:8). Le **nāvīʾ** [[Mikhah|Mīkhāh]] lui annonce la venue d'un conquérant (*Michée* 1:15).
 
-Une autre liste rattache [[Mareshah-pere-de-Ḥevron|Māřéshāh]] à la maison de Kālév. Deux familles ont pu habiter la même ville.
+Une autre liste rattache [[Mareshah-pere-de-Ḥevron|Māřéshāh]] à la maison de [[Kalev-fils-de-Ḥetsron|Kālév]]. Deux familles ont pu habiter la même ville.
 
 ## Voir aussi
 

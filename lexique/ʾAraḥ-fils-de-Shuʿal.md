@@ -1,4 +1,4 @@
-# ʾĀřaḥ, fils de Shūʿāl
+# ʾĀřaḥ, fils de ʿUllāʾ
 
 ## Prononciation
 
@@ -8,19 +8,19 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĀřaḥ* / אָרַח). Le nom veut peut-être dire « voyageur ». *ʾOřaḥ* est le chemin.
 
 ## Fils de ʿUllāʾ
 
-Le verset dit « *les fils de ʿUllāʾ* », et ʾĀřaḥ est le premier (*1 Chroniques* 7:39). Ce ʿUllāʾ n'a pas été présenté avant. On pense que c'est peut-être [[Shuʿal|Shūʿāl]], un fils de Tsōfaḥ, dans la tribu d'ʾĀshéř.
+Le verset dit « *les fils de ʿUllāʾ* », et ʾĀřaḥ est le premier (*1 Chroniques* 7:39). Ce ʿUllāʾ n'a pas été présenté avant. On pense que c'est peut-être [[Shuʿal|Shūʿāl]], un fils de [[Tsofaḥ|Tsōfaḥ]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
-Une grande famille porte aussi ce nom, celle d'un [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|autre ʾĀřaḥ]]. Elle rentre de Bāvèl des siècles plus tard, avec 775 personnes (*Esdras* 2:5).
+Une grande famille porte aussi ce nom, celle d'un [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|autre ʾĀřaḥ]]. Elle rentre de [[Bavel|Bāvèl]] des siècles plus tard, avec 775 personnes (*Esdras* 2:5).
 
 ## Voir aussi
 
-Sa maison : [[Shuʿal|Shūʿāl]] son père.
+Sa maison : ʿUllāʾ son père, peut-être [[Shuʿal|Shūʿāl]].
 
 Ses frères : [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] et [[Ritsyaʾ|Řitsyāʾ]].
 

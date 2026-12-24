@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Səřāyāhū* / שְׂרָיָהוּ) veut dire « Yāhū tient bon ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Un ordre qui échoue
 
-Səřāyāhū est « *fils de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]]* ». Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] le charge, avec deux autres hommes, d'aller prendre Bāřūkh et Yiřməyāhū (*Jérémie* 36:26).
+Səřāyāhū est « *fils de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]]* ». Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] le charge, avec deux autres hommes, d'aller prendre [[Barukh|Bāřūkh]] et [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 36:26).
 
 Les deux hommes s'étaient déjà mis à l'abri : des responsables du palais leur avaient conseillé de se cacher sans dire où. Le texte ajoute que **YHWH** lui-même les cachait.
 

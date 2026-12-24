@@ -7,15 +7,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Yōḥāʾ* / יוֹחָא). On ne sait pas ce que ce nom veut dire.
 
 ## Celui qui ferme la liste
 
-Yōḥāʾ est le dernier des neuf fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Après lui, le texte donne enfin le nom du père : « *fils de Bəřīʿāh* » (*1 Chroniques* 8:16). Il faut donc arriver jusqu'à Yōḥāʾ pour savoir de qui les huit premiers sont les fils.
+Yōḥāʾ est le dernier des neuf fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Après lui, le texte donne enfin le nom du père : « *fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřīʿāh]]* » (*1 Chroniques* 8:16). Il faut donc arriver jusqu'à Yōḥāʾ pour savoir de qui les huit premiers sont les fils.
 
-Un seul autre homme porte ce nom. C'est [[Yoḥaʾ-fils-de-Shimri|un combattant de Dāwid]], nommé avec son frère Yədīʿăʾél (*1 Chroniques* 11:45).
+Un seul autre homme porte ce nom. C'est [[Yoḥaʾ-fils-de-Shimri|un combattant de Dāwid]], nommé avec son frère [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] (*1 Chroniques* 11:45).
 
 ## Voir aussi
 

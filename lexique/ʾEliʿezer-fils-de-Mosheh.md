@@ -8,21 +8,21 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר). Le nom veut dire « **ʾÉl** est secours ». Son père explique ce choix : « *L'**ʾĔlohīm** de mon père est mon secours, et il m'a délivré de l'épée de Pařʿoh* » (*Exode* 18:4).
+(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר). Le nom veut dire « **ʾÉl** est secours ». Son père explique ce choix : « *L'**ʾĔlohīm** de mon père est mon secours, et il m'a délivré de l'épée de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]* » (*Exode* 18:4).
 
 ## Le fils qu'on nomme après coup
 
-Quand [[Mosheh|Moshèh]] quitte Midyān pour Mitsřayim, il fait monter ses fils sur l'âne (*Exode* 4:20). On n'en connaît alors qu'un, Géřəshom. Le nom du second n'apparaît que bien plus tard, au désert, quand son grand-père Yithřō l'amène à Moshèh avec sa mère [[Tsipporah|Tsippořāh]].
+Quand [[Mosheh|Moshèh]] quitte [[Midyan|Midyān]] pour [[Mitsrayim|Mitsřayim]], il fait monter ses fils sur l'âne (*Exode* 4:20). On n'en connaît alors qu'un, [[Gereshom-fils-de-Mosheh|Géřəshom]]. Le nom du second n'apparaît que bien plus tard, au désert, quand son grand-père [[Yitro|Yithřō]] l'amène à [[Mosheh|Moshèh]] avec sa mère [[Tsipporah|Tsippořāh]].
 
-L'aîné porte dans son nom le souvenir de l'exil. Le second porte celui de la fuite réussie : Pařʿoh voulait tuer Moshèh, et il l'a manqué.
+L'aîné porte dans son nom le souvenir de l'exil. Le second porte celui de la fuite réussie : [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] voulait tuer [[Mosheh|Moshèh]], et il l'a manqué.
 
 ## Un seul fils, une foule de descendants
 
-ʾĔlīʿèzèř n'a qu'un fils, [[Reḥavyah|Řəḥavyāh]]. Mais « *les fils de Řəḥavyāh furent très nombreux* » (*1 Chroniques* 23:17).
+ʾĔlīʿèzèř n'a qu'un fils, [[Reḥavyah|Řəḥavyāh]]. Mais « *les fils de [[Reḥavyah|Řəḥavyāh]] furent très nombreux* » (*1 Chroniques* 23:17).
 
-Au temps de Dāwid, l'un d'eux, [[Shelomot-fils-de-Zikhri|Shəlomōth]], garde avec ses frères un trésor particulier. Ce sont les prises de guerre que Dāwid et ses chefs ont réservées pour la maison de **YHWH** (*1 Chroniques* 26:25-27).
+Au temps de [[Dawid|Dāwid]], l'un d'eux, [[Shelomot-fils-de-Zikhri|Shəlomōth]], garde avec ses frères un trésor particulier. Ce sont les prises de guerre que [[Dawid|Dāwid]] et ses chefs ont réservées pour la maison de **YHWH** (*1 Chroniques* 26:25-27).
 
 ## Voir aussi
 

@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 
-## Le shém
+## Le **Shém**
 
 On lit ʾOhyah (*ʾOhyah* / אוהיה) sur des morceaux de cuir araméens, sans voyelles. ==Comment on le prononçait, personne ne le sait.==
 

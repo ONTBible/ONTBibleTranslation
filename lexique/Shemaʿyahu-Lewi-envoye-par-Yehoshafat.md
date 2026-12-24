@@ -10,13 +10,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāhū* / שְׁמַעְיָהוּ) veut dire « Yāh a entendu », de *shāmaʿ*, entendre. Yāh est une forme courte de **YHWH**.
 
 ## Enseigner de ville en ville
 
-Yəhōshāfāt est **mèlèkh** de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] depuis trois ans. Il envoie seize hommes enseigner dans ses villes : cinq **sāřīm**, ses chefs, puis neuf Ləwiyyim et deux **kohănīm**, qui servent au sanctuaire. Shəmaʿyāhū est le premier des neuf Ləwiyyim (*2 Chroniques* 17:8).
+[[Yehoshafat|Yəhōshāfāt]] est **mèlèkh** de [[Yehudah|Yəhūdāh]] depuis trois ans. Il envoie seize hommes enseigner dans ses villes : cinq **sāřīm**, ses chefs, puis neuf [[Lewi|Ləwiyyim]] et deux **kohănīm**, qui servent au sanctuaire. Shəmaʿyāhū est le premier des neuf [[Lewi|Ləwiyyim]] (*2 Chroniques* 17:8).
 
 Ils n'arrivent pas les mains vides. Ils ont avec eux « *le livre de la tōřāh de **YHWH*** » (*2 Chroniques* 17:9), son enseignement mis par écrit. Ils font le tour de toutes les villes, et ils enseignent le peuple.
 

@@ -7,15 +7,15 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Balʾădān* / בַּלְאֲדָן). Le nom vient de la langue de Bāvèl : « il a donné un fils ». Celui qui donne serait un dieu, que le nom ne dit pas.
+(*Balʾădān* / בַּלְאֲדָן). Le nom vient de la langue de [[Bavel|Bāvèl]] : « il a donné un fils ». Celui qui donne serait un dieu, que le nom ne dit pas.
 
 ## Le père de l'homme aux cadeaux
 
-Balʾădān n'est nommé que pour présenter son fils, [[Merodakh-Balʾadan|Məřodakh Balʾădān]], **mèlèkh** de Bāvèl. Le nom du père se retrouve tout entier dans celui du fils.
+Balʾădān n'est nommé que pour présenter son fils, [[Merodakh-Balʾadan|Məřodakh Balʾădān]], **mèlèkh** de [[Bavel|Bāvèl]]. Le nom du père se retrouve tout entier dans celui du fils.
 
-Ce fils apprend que [[Ḥizqiyyahu|Ḥizqiyyāhū]] a été malade. Il lui envoie « *des lettres et un présent* » (*2 Rois* 20:12). Ḥizqiyyāhū, content, montre tous ses trésors aux visiteurs. Balʾădān a-t-il été **mèlèkh** lui aussi ? Le texte ne le dit pas.
+Ce fils apprend que [[Ḥizqiyyahu|Ḥizqiyyāhū]] a été malade. Il lui envoie « *des lettres et un présent* » (*2 Rois* 20:12). [[Ḥizqiyyahu|Ḥizqiyyāhū]], content, montre tous ses trésors aux visiteurs. Balʾădān a-t-il été **mèlèkh** lui aussi ? Le texte ne le dit pas.
 
 ## Voir aussi
 

@@ -8,19 +8,19 @@
 - *she* : un *e* très bref, presque avalé.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Shəlomōth* / שְׁלֹמוֹת) se rattache à **shālōm**, l'état de celui à qui rien ne manque.
 
 ## Une voyelle hésitante
 
-Shəlomōth ouvre la liste des trois fils de [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], des Ləwiyyim de la branche de Géřəshōn (*1 Chroniques* 23:9). Son nom s'écrit de deux manières. Les lettres du texte donnent Shəlomōth. La lecture notée en marge par les copistes donne Shəlomīth. En hébreu, il suffit d'un trait plus ou moins long pour passer de l'un à l'autre. Un [[Shelomot-fils-de-Zikhri|autre Shəlomōth]], descendant de Moshèh, garde le butin de guerre donné à **YHWH** (*1 Chroniques* 26:26).
+Shəlomōth ouvre la liste des trois fils de [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], des [[Lewi|Ləwiyyim]] de la branche de [[Gereshon|Géřəshōn]] (*1 Chroniques* 23:9). Son nom s'écrit de deux manières. Les lettres du texte donnent Shəlomōth. La lecture notée en marge par les copistes donne Shəlomīth. En hébreu, il suffit d'un trait plus ou moins long pour passer de l'un à l'autre. Un [[Shelomot-fils-de-Zikhri|autre Shəlomōth]], descendant de [[Mosheh|Moshèh]], garde le butin de guerre donné à **YHWH** (*1 Chroniques* 26:26).
 
 ## Voir aussi
 
-Sa maison : [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] son père.
+Sa maison : [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] son père, peut-être l'ancêtre d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
-Ses frères : [[Zimmah-fils-de-Shimʿi|Zimmāh]], [[Ḥaziʾel|Ḥăzīʾél]] et [[Haran-fils-de-Shimʿi|Hāřān]].
+Ses frères : [[Ḥaziʾel|Ḥăzīʾél]] et [[Haran-fils-de-Shimʿi|Hāřān]].
 
 ## Le même nom
 

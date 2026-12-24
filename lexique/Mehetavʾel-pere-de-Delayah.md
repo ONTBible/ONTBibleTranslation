@@ -9,13 +9,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Məhétavʾél* / מְהֵיטַבְאֵל) veut dire « **ʾÉl** fait du bien ». **ʾÉl** veut dire Dieu.
 
 ## Le grand-père
 
-Quand Nəḥèmyāh parle de [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], l'homme payé pour lui faire peur, il donne son père, [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]], et son grand-père, Məhétavʾél (*Néhémie* 6:10). Il le désigne ainsi avec précision, car beaucoup d'hommes s'appellent Shəmaʿyāh à cette époque. Le nom de Məhétavʾél, lui, est très rare. La seule autre personne qui le porte est [[Mehetavʾel-fille-de-Matred|une femme]], l'épouse d'un roi d'ʾĔdōm (*Genèse* 36:39).
+Quand [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] parle de [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], l'homme payé pour lui faire peur, il donne son père, [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]], et son grand-père, Məhétavʾél (*Néhémie* 6:10). Il le désigne ainsi avec précision, car beaucoup d'hommes s'appellent Shəmaʿyāh à cette époque. Le nom de Məhétavʾél, lui, est très rare. La seule autre personne qui le porte est [[Mehetavʾel-fille-de-Matred|une femme]], l'épouse d'un roi d'[[ʾEdom|ʾĔdōm]] (*Genèse* 36:39).
 
 ## Voir aussi
 

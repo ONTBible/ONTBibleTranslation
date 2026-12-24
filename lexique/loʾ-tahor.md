@@ -14,7 +14,7 @@
 
 Les rabbins l'ont remarqué il y a longtemps. Le Talmud compte les lettres : en *Genèse* 7:8, le verset en écrit huit de plus qu'il n'en fallait. Et il en tire une leçon de politesse : ==ne laisse jamais sortir de ta bouche un mot laid==, si tu peux l'éviter.
 
-Le détour est rare. On le retrouve pour un homme à qui il est arrivé quelque chose pendant la nuit (*Deutéronome* 23:11 (23:10)). Shāʾūl le dit de Dāwid, dont la place est restée vide à table : « *il lui est arrivé quelque chose, il n'est pas **tāhōř*** » (*1 Samuel* 20:26). Et dans les *Chroniques*, il désigne ceux qui sont venus à la fête sans être prêts (*2 Chroniques* 30:17).
+Le détour est rare. On le retrouve pour un homme à qui il est arrivé quelque chose pendant la nuit (*Deutéronome* 23:11 (23:10)). [[Shaʾul-fils-de-Qish|Shāʾūl]] le dit de [[Dawid|Dāwid]], dont la place est restée vide à table : « *il lui est arrivé quelque chose, il n'est pas **tāhōř*** » (*1 Samuel* 20:26). Et dans les *Chroniques*, il désigne ceux qui sont venus à la fête sans être prêts (*2 Chroniques* 30:17).
 
 ## Ni une faute, ni une saleté
 
@@ -34,7 +34,7 @@ C'est donc ==un état, et non une identité==. La vie ordinaire fait passer d'un
 
 [[Noaḥ]] doit prendre les bêtes **tāhōř** « *sept et sept* », et les autres par deux (*Genèse* 7:2). Sept bêtes, ou sept couples ? Les lecteurs en discutent, le texte ne tranche pas.
 
-Remarque surtout le moment. Moshèh n'est pas né, le *Lévitique* est loin, et personne n'a expliqué à [[Noaḥ]] comment trier. ==Le récit suppose qu'il le sait déjà.==
+Remarque surtout le moment. [[Mosheh|Moshèh]] n'est pas né, le *Lévitique* est loin, et personne n'a expliqué à [[Noaḥ]] comment trier. ==Le récit suppose qu'il le sait déjà.==
 
 Plus tard, ce sera la charge du **kohén** : séparer, « *entre le* tāméʾ *et le **tāhōř*** », et l'enseigner au peuple (*Lévitique* 10:10-11).
 

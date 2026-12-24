@@ -9,15 +9,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřoḥām* / יְרֹחָם). Le nom est un souhait : « qu'on ait pitié de lui », qu'il trouve de la tendresse.
 
 ## Celui qui voit partir ses fils
 
-Yəřoḥām est de Gədōř. Il a deux fils, [[Yoʿeʾlah|Yōʿéʾlāh]] et [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]], et les deux sont allés rejoindre Dāwid à Tsīqəlag (*1 Chroniques* 12:8 (12:7)). Ce sont les derniers noms de la troupe.
+Yəřoḥām est de [[Gedor|Gədōř]]. Il a deux fils, [[Yoʿeʾlah|Yōʿéʾlāh]] et [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]], et les deux sont allés rejoindre [[Dawid|Dāwid]] à Tsīqəlag (*1 Chroniques* 12:8 (12:7)). Ce sont les derniers noms de la troupe.
 
-Une ville de Gədōř se trouve dans les montagnes de Yəhūdāh (*Josué* 15:58). La troupe, elle, est de Binyāmin. C'est donc peut-être un autre endroit. Un père du même nom, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], est le grand-père de Shəmūʾél.
+Une ville de [[Gedor|Gədōř]] se trouve dans les montagnes de [[Yehudah|Yəhūdāh]] (*Josué* 15:58). La troupe, elle, est de [[Binyamin|Binyāmin]]. C'est donc peut-être un autre endroit. Un père du même nom, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], est le grand-père de [[Shemuʾel|Shəmūʾél]].
 
 ## Voir aussi
 

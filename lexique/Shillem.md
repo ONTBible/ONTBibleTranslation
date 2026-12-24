@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *é*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shillém* / שִׁלֵּם). En hébreu, le même mot veut dire « ce qu'on rend à quelqu'un », le paiement de ce qui lui est dû.
 
 ## Le dernier des quatre
 
-Shillém ferme la liste des fils de [[Naftali|Naftālī]] (*Genèse* 46:24). Cette liste nomme la famille qui descend à Mitsřayim avec Yaʿăqov. Les fils de Naftālī y sont rangés avec leur cousin, le fils de Dān, sous le nom de leur grand-mère [[Bilhah|Bilhāh]] : sept personnes en tout.
+Shillém ferme la liste des fils de [[Naftali|Naftālī]] (*Genèse* 46:24). Cette liste nomme la famille qui descend à [[Mitsrayim|Mitsřayim]] avec [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Les fils de [[Naftali|Naftālī]] y sont rangés avec leur cousin, le fils de [[Dan-fils-de-Yaʿaqov|Dān]], sous le nom de leur grand-mère [[Bilhah|Bilhāh]] : sept personnes en tout.
 
 ## Deux façons d'écrire son nom
 

@@ -6,13 +6,13 @@
 
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zīzāh* / זִיזָה) : on ne sait pas ce que ce nom veut dire.
 
 ## Une lettre qui change
 
-Le deuxième fils de [[Shimʿi-fils-de-Gereshon|Shimʿī]] porte deux noms, à un verset d'écart. Le premier verset l'appelle Zīnāʾ (*1 Chroniques* 23:10). Le suivant l'appelle Zīzāh, et c'est bien le même homme : il est « *le second* », juste après [[Yaḥat-fils-de-Shimʿi|Yaḥath]] (*1 Chroniques* 23:11). Un copiste a peut-être confondu deux lettres. Zīzāh a eu assez de descendants pour former une maison à lui seul, parmi les Ləwiyyim que [[Dawid|Dāwid]] fait compter.
+Le deuxième fils de [[Shimʿi-fils-de-Gereshon|Shimʿī]] porte deux noms, à un verset d'écart. Le premier verset l'appelle Zīnāʾ (*1 Chroniques* 23:10). Le suivant l'appelle Zīzāh, et c'est bien le même homme : il est « *le second* », juste après [[Yaḥat-fils-de-Shimʿi|Yaḥath]] (*1 Chroniques* 23:11). Un copiste a peut-être confondu deux lettres. Zīzāh a eu assez de descendants pour former une maison à lui seul, parmi les [[Lewi|Ləwiyyim]] que [[Dawid|Dāwid]] fait compter.
 
 ## Voir aussi
 

@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *be* : un *e* très bref, presque avalé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAdbəʾél* / אַדְבְּאֵל). On ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, un nom de Dieu, comme celui de son père.
 
 ## Le troisième des douze
 
-**ʾĔlohīm** avait promis à ʾAvřāhām, au sujet de [[Yishmaʿeʾl|Yishmāʿéʾl]] : « *Il engendrera douze chefs* » (*Genèse* 17:20). La liste de *Genèse* 25 donne leurs noms, dans l'ordre des naissances. ʾAdbəʾél est le troisième (*Genèse* 25:13).
+**ʾĔlohīm** avait promis à [[ʾAvraham|ʾAvřāhām]], au sujet de [[Yishmaʿeʾl|Yishmāʿéʾl]] : « *Il engendrera douze chefs* » (*Genèse* 17:20). La liste de *Genèse* 25 donne leurs noms, dans l'ordre des naissances. ʾAdbəʾél est le troisième (*Genèse* 25:13).
 
 Ses deux aînés, [[Nevayot|Nəvāyōth]] et [[Qedar|Qédāř]], reviennent ailleurs dans la Bible. Lui, seulement dans la copie de la liste, en *1 Chroniques* 1:29.
 

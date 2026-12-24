@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿAzřīʾél* / עַזְרִיאֵל). Le nom veut dire « mon aide est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Aidés au combat
 
-ʿAzřīʾél est un des sept chefs de la moitié de Mənashshèh qui vit à l'orient du Yařdén (*1 Chroniques* 5:24).
+ʿAzřīʾél est un des sept chefs de la moitié de [[Menashsheh|Mənashshèh]] qui vit à l'orient du [[Yarden|Yařdén]] (*1 Chroniques* 5:24).
 
-Quelques versets plus haut, cette demi-tribu fait la guerre avec Řəʾūvén et Gād. Les hommes crient vers **ʾĔlohīm** au milieu de la bataille, et ils sont « *aidés* » (*1 Chroniques* 5:20). C'est le même verbe que dans le nom de ʿAzřīʾél. Le texte ne dit pas s'il y était.
+Quelques versets plus haut, cette demi-tribu fait la guerre avec [[Reʾuven|Řəʾūvén]] et [[Gad-fils-de-Yaʿaqov|Gād]]. Les hommes crient vers **ʾĔlohīm** au milieu de la bataille, et ils sont « *aidés* » (*1 Chroniques* 5:20). C'est le même verbe que dans le nom de ʿAzřīʾél. Le texte ne dit pas s'il y était.
 
 ## Le même nom
 

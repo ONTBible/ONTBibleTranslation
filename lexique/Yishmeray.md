@@ -8,13 +8,13 @@
 - *me* : un *e* très bref, presque avalé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Yishməřay* / יִשְׁמְרַי). Le nom vient du verbe *shāmař*, « garder », veiller sur quelqu'un.
 
 ## Le cinquième de sept
 
-Yishməřay est un des fils d'[[ʾElpaʿal|ʾÈlpaʿal]], avec [[Yizliʾah|Yizlīʾāh]] et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] dans le même verset (*1 Chroniques* 8:18). Ce chapitre énumère les familles de Binyāmin, la tribu du premier roi, Shāʾūl. Celle-ci s'est installée à Yəřūshālayim. On ne lit le nom de Yishməřay nulle part ailleurs dans la Bible, et aucun geste de lui n'est raconté.
+Yishməřay est un des fils d'[[ʾElpaʿal|ʾÈlpaʿal]], avec [[Yizliʾah|Yizlīʾāh]] et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] dans le même verset (*1 Chroniques* 8:18). Ce chapitre énumère les familles de [[Binyamin|Binyāmin]], la tribu du premier roi, [[Shaʾul-fils-de-Qish|Shāʾūl]]. Celle-ci s'est installée à [[Yerushalayim|Yəřūshālayim]]. On ne lit le nom de Yishməřay nulle part ailleurs dans la Bible, et aucun geste de lui n'est raconté.
 
 ## Voir aussi
 

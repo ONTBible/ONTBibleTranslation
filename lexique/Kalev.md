@@ -6,7 +6,7 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Kālév* / כָּלֵב) — le mot est presque celui du ==chien==, *kèlèv* (כֶּלֶב). Les dictionnaires en font deux mots, mais l'oreille les rapproche. Deux lectures se tiennent, et l'ONT ne tranche pas :
 
@@ -15,13 +15,13 @@
 
 ## L'homme qui a vu Ḥèvřōn
 
-Il est fils de Yəfunnèh, de la tribu de [[Yehudah|Yəhūdāh]] (*Nombres* 13:6). Moshèh l'envoie avec onze autres explorer le pays. Ils montent par le [[Nègèv]] jusqu'à [[Ḥèvřōn]]. Là vivent ʾĂḥīman, Shéshay et Talmay, ==les enfants d'[[ʿĂnāq]]== (*Nombres* 13:22). Ils reviennent après quarante jours avec une grappe si lourde qu'il faut deux hommes et une perche pour la porter.
+Il est fils de [[Yefunneh-pere-de-Kalev|Yəfunnèh]], de la tribu de [[Yehudah|Yəhūdāh]] (*Nombres* 13:6). [[Mosheh|Moshèh]] l'envoie avec onze autres explorer le pays. Ils montent par le [[Nègèv]] jusqu'à [[Ḥèvřōn]]. Là vivent [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]], [[Sheshay|Shéshay]] et [[Talmay-fils-de-ʿAnaq|Talmay]], ==les enfants d'[[ʿĂnāq]]== (*Nombres* 13:22). Ils reviennent après quarante jours avec une grappe si lourde qu'il faut deux hommes et une perche pour la porter.
 
-Puis ils parlent. Le pays « *dévore ceux qui l'habitent* » ; « *nous y avons vu les* **nəfīlīm**, *les fils d'ʿĂnāq ; et nous étions à nos yeux comme des sauterelles, et ainsi nous étions à leurs yeux* » (13:32-33).
+Puis ils parlent. Le pays « *dévore ceux qui l'habitent* » ; « *nous y avons vu les* **nəfīlīm**, *les fils d'[[ʿAnaq|ʿĂnāq]] ; et nous étions à nos yeux comme des sauterelles, et ainsi nous étions à leurs yeux* » (13:32-33).
 
 ## Monter, nous monterons
 
-Kālév fait taire le peuple devant Moshèh :
+Kālév fait taire le peuple devant [[Mosheh|Moshèh]] :
 
 עָלֹה נַעֲלֶה וְיָרַשְׁנוּ אֹתָהּ כִּי יָכוֹל נוּכַל לָהּ
 
@@ -41,15 +41,15 @@ Et *ʿéqèv*, « parce que », est de la racine du talon, celle de [[Yaʿaqov
 
 ## Quarante-cinq ans après
 
-Yisřāʾél est entré dans le pays. Kālév vient trouver Yəhōshuaʿ : « *j'ai aujourd'hui quatre-vingt-cinq ans ; ma force est aujourd'hui ce qu'elle était le jour où Moshèh m'envoya* » (*Josué* 14:10-11). Et il demande ==la montagne même== qui avait fait peur : « *donne-moi cette montagne ; les ʿĂnāqīm y sont, et des villes grandes et fortifiées ; peut-être* **YHWH** *sera-t-il avec moi* » (14:12).
+[[Yisraʾel|Yisřāʾél]] est entré dans le pays. Kālév vient trouver [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] : « *j'ai aujourd'hui quatre-vingt-cinq ans ; ma force est aujourd'hui ce qu'elle était le jour où [[Mosheh|Moshèh]] m'envoya* » (*Josué* 14:10-11). Et il demande ==la montagne même== qui avait fait peur : « *donne-moi cette montagne ; les [[ʿAnaqim|ʿĂnāqīm]] y sont, et des villes grandes et fortifiées ; peut-être* **YHWH** *sera-t-il avec moi* » (14:12).
 
-Il reçoit Ḥèvřōn. Et il en chasse ==les trois mêmes noms== : Shéshay, ʾĂḥīman et Talmay, les enfants d'ʿĂnāq (*Josué* 15:14). Les noms que les explorateurs avaient rapportés de Ḥèvřōn, quarante-cinq ans plus tôt, sont ceux qu'il en chasse.
+Il reçoit [[Ḥevron|Ḥèvřōn]]. Et il en chasse ==les trois mêmes noms== : [[Sheshay|Shéshay]], [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] et [[Talmay-fils-de-ʿAnaq|Talmay]], les enfants d'[[ʿAnaq|ʿĂnāq]] (*Josué* 15:14). Les noms que les explorateurs avaient rapportés de [[Ḥevron|Ḥèvřōn]], quarante-cinq ans plus tôt, sont ceux qu'il en chasse.
 
 ## Un homme venu d'un peuple du pays
 
-Le texte l'appelle aussi « *le Qənizzī* » (*Nombres* 32:12 ; *Josué* 14:6, 14). Or les *Qənizzī* figurent dans la liste des peuples dont le pays est promis à [[ʾAvřām]], en *Genèse* 15:19. L'homme qui tient le plus fermement à l'entrée porte donc le nom d'un clan ==qu'on comptait parmi les peuples à déposséder==, et il est de Yəhūdāh. Le texte pose les deux faits et ne les relie pas.
+Le texte l'appelle aussi « *le Qənizzī* » (*Nombres* 32:12 ; *Josué* 14:6, 14). Or les *Qənizzī* figurent dans la liste des peuples dont le pays est promis à [[ʾAvřām]], en *Genèse* 15:19. L'homme qui tient le plus fermement à l'entrée porte donc le nom d'un clan ==qu'on comptait parmi les peuples à déposséder==, et il est de [[Yehudah|Yəhūdāh]]. Le texte pose les deux faits et ne les relie pas.
 
-Les *Chroniques* nomment aussi un Kālév fils de Ḥètsřōn, dans la généalogie de Yəhūdāh (*1 Chroniques* 2:18-19), et le donnent pour père de [[Ḥur-de-Yehudah|Ḥūř]]. Est-ce le même homme, compté autrement ? ==Le texte ne le dit pas.==
+Les *Chroniques* nomment aussi un [[Kalev-fils-de-Ḥetsron|Kālév]] fils de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], dans la généalogie de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 2:18-19), et le donnent pour père de [[Ḥur-de-Yehudah|Ḥūř]]. Est-ce le même homme, compté autrement ? ==Le texte ne le dit pas.==
 
 ## Voir aussi
 

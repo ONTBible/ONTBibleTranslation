@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) veut dire « Dieu est secours ».
 
 ## Trois ʾĔlīʿèzèř, trois groupes
 
-La liste des hommes mariés à des étrangères nomme trois ʾĔlīʿèzèř. [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|Le premier]] est un **kohén**, qui sert au sanctuaire (*Esdras* 10:18). [[ʾEliʿezer-Lewi-marie-à-une-etrangere|Le deuxième]] est un Léwī (*Esdras* 10:23). Le troisième, celui-ci, est du reste du peuple. Il ouvre la ligne de la famille de Ḥāřim, qui compte huit noms sur deux versets (*Esdras* 10:31-32). Le groupe est le seul moyen de les distinguer.
+La liste des hommes mariés à des étrangères nomme trois ʾĔlīʿèzèř. [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|Le premier]] est un **kohén**, qui sert au sanctuaire (*Esdras* 10:18). [[ʾEliʿezer-Lewi-marie-à-une-etrangere|Le deuxième]] est un [[Lewi|Léwī]] (*Esdras* 10:23). Le troisième, celui-ci, est du reste du peuple. Il ouvre la ligne de la famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]], qui compte huit noms sur deux versets (*Esdras* 10:31-32). Le groupe est le seul moyen de les distinguer.
 
 ## Le même nom
 

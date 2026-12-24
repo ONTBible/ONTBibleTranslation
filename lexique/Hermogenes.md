@@ -9,13 +9,13 @@
 - *g* : toujours dur, comme dans « gare ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Hermogenēs* / Ἑρμογένης). Le nom est grec et veut dire « né d'Hermēs », un dieu des Grecs.
 
 ## Ceux qui se sont détournés
 
-Shāʾūl est dans les chaînes, à Rōmē. Il écrit à Timotheos : « *Tu le sais : tous ceux d'Asia se sont détournés de moi* » (*2 Timothée* 1:15). L'Asia est la région d'Efesos, où il avait passé plus de deux ans.
+[[Shaʾul-de-Tarsos|Shāʾūl]] est dans les chaînes, à Rōmē. Il écrit à [[Timoteos|Timotheos]] : « *Tu le sais : tous ceux d'Asia se sont détournés de moi* » (*2 Timothée* 1:15). L'Asia est la région d'Efesos, où il avait passé plus de deux ans.
 
 Dans cette foule, il ne donne que deux noms, [[Fugellos]] et Hermogenēs. Pourquoi ces deux-là ? Il attendait peut-être davantage d'eux. Le texte ne l'explique pas, et ne dit pas non plus s'ils avaient peur ou s'ils pensaient autrement que lui.
 

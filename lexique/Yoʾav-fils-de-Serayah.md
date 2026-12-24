@@ -7,15 +7,15 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾāv* / יוֹאָב). Le nom veut dire « **YHWH** est père ».
 
 ## La vallée des Artisans
 
-Ce Yōʾāv n'est pas [[Yoʾav|le chef d'armée]] de Dāwid. Il est plus ancien. Son père est [[Serayah-fils-de-Qenaz|Səřāyāh]], de la famille de Qənaz.
+Ce Yōʾāv n'est pas [[Yoʾav|le chef d'armée]] de [[Dawid|Dāwid]]. Il est plus ancien. Son père est [[Serayah-fils-de-Qenaz|Səřāyāh]], de la famille de [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
 
-Il est appelé « *père de Gé Ḥăřāshīm* », la vallée des Artisans, et le texte explique aussitôt ce nom : « *car ils étaient artisans* » (*1 Chroniques* 4:14). Le mot désigne ceux qui travaillent le bois, la pierre ou le métal. Une vallée du même nom est encore citée après le retour de Bāvèl, près de Lod et de ʾŌnō (*Néhémie* 11:35).
+Il est appelé « *père de Gé Ḥăřāshīm* », la vallée des Artisans, et le texte explique aussitôt ce nom : « *car ils étaient artisans* » (*1 Chroniques* 4:14). Le mot désigne ceux qui travaillent le bois, la pierre ou le métal. Une vallée du même nom est encore citée après le retour de [[Bavel|Bāvèl]], près de Lod et de ʾŌnō (*Néhémie* 11:35).
 
 ## Voir aussi
 

@@ -7,13 +7,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Hémān* / הֵימָן). Le nom veut dire « fidèle ».
 
 ## Un sage connu de tous
 
-Hémān est le deuxième des quatre sages auxquels on compare [[Shelomoh|Shəlomoh]] (*1 Rois* 5:11 (4:31)). Son voisin dans la liste est [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. Un [[Heman-le-chanteur|Hémān]] est aussi chanteur au temps de Dāwid, mais son père s'appelle Yōʾél.
+Hémān est le deuxième des quatre sages auxquels on compare [[Shelomoh|Shəlomoh]] (*1 Rois* 5:11 (4:31)). Son voisin dans la liste est [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. Un [[Heman-le-chanteur|Hémān]] est aussi chanteur au temps de [[Dawid|Dāwid]], mais son père s'appelle [[Yoʾel-fils-de-Shemuʾel|Yōʾél]].
 
 ## Le psaume de la nuit
 

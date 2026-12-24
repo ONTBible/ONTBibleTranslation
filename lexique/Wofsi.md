@@ -6,7 +6,7 @@
 
 - *w* : le *w* de « week-end », lèvres arrondies.
 
-## Le shém
+## Le **Shém**
 
 (*Wofsī* / וׇפְסִי). On ne sait pas ce que ce nom veut dire.
 
@@ -14,7 +14,7 @@
 
 En hébreu, très peu de noms commencent par la lettre ו, le *w*. Elle sert surtout à écrire le petit mot « et ». Wofsī est l'un de ces noms rares, et cela n'aide pas à l'expliquer.
 
-L'homme est de la tribu de [[Naftali|Naftālī]]. Un seul verset le cite, pour dire qu'il est le père de [[Naḥbi|Naḥbī]], l'un des douze que Moshèh envoie voir le pays de Kənaʿan (*Nombres* 13:14).
+L'homme est de la tribu de [[Naftali|Naftālī]]. Un seul verset le cite, pour dire qu'il est le père de [[Naḥbi|Naḥbī]], l'un des douze que [[Mosheh|Moshèh]] envoie voir le pays de [[Kenaʿan|Kənaʿan]] (*Nombres* 13:14).
 
 ## Voir aussi
 

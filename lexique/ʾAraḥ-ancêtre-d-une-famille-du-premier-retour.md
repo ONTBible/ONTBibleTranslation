@@ -8,19 +8,19 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĀřaḥ* / אָרַח) veut peut-être dire « voyageur », d'un verbe qui veut dire faire route.
 
 ## Deux nombres pour une famille
 
-La famille de ʾĀřaḥ est la troisième de la liste du retour de Bāvèl. *Esdras* compte 775 hommes (*Esdras* 2:5). *Néhémie* recopie la même liste et n'en trouve que 652 (*Néhémie* 7:10). Il manque 123 hommes, et aucun des deux livres n'explique pourquoi. Plus tard, une fille de Shəkhanyāh, fils d'[[ʾAraḥ-pere-de-Shekhanyah|un ʾĀřaḥ]], est mariée à Tōviyyāh, l'adversaire de Nəḥèmyāh (*Néhémie* 6:18). Elle était peut-être de cette famille.
+La famille de ʾĀřaḥ est la troisième de la liste du retour de [[Bavel|Bāvèl]]. *Esdras* compte 775 hommes (*Esdras* 2:5). *Néhémie* recopie la même liste et n'en trouve que 652 (*Néhémie* 7:10). Il manque 123 hommes, et aucun des deux livres n'explique pourquoi. Plus tard, une fille de [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]], fils d'[[ʾAraḥ-pere-de-Shekhanyah|un ʾĀřaḥ]], est mariée à [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], l'adversaire de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 6:18). Elle était peut-être de cette famille.
 
 ## Le même nom
 
 Deux autres personnes le portent.
 
-- [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, fils de Shūʿāl]]
+- [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, fils de ʿUllāʾ]]
 - [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, père de Shəkhanyāh]]
 
 ## D'où nous le savons

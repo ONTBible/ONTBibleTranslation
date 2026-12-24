@@ -9,13 +9,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōzāvād* / יְהוֹזָבָד) veut dire « **YHWH** a fait un don ».
 
 ## Le coffre dans la maison
 
-Un jour, Dāwid a eu peur de garder près de lui le coffre sacré de **YHWH**. Il l'a laissé trois mois chez [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Pendant ces trois mois, **YHWH** a béni toute la maison (*2 Samuel* 6:11). Plus tard, on compte huit fils à ʿOvéd ʾĔdōm, tous portiers. Yəhōzāvād est le deuxième (*1 Chroniques* 26:4). Le texte ne dit pas s'il était déjà né quand le coffre était là.
+Un jour, [[Dawid|Dāwid]] a eu peur de garder près de lui le coffre sacré de **YHWH**. Il l'a laissé trois mois chez [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Pendant ces trois mois, **YHWH** a béni toute la maison (*2 Samuel* 6:11). Plus tard, on compte huit fils à [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], tous portiers. Yəhōzāvād est le deuxième (*1 Chroniques* 26:4). Le texte ne dit pas s'il était déjà né quand le coffre était là.
 
 ## Voir aussi
 

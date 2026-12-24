@@ -7,17 +7,17 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Yaḥath* / יַחַת). On ne sait pas ce que ce nom veut dire.
 
 ## Un père différent selon la liste
 
-Yaḥath est un Léwī de la famille de [[Gereshon|Géřəshōn]]. Le premier livre des *Chroniques* le place deux fois dans cette famille, à quelques versets d'écart.
+Yaḥath est un [[Lewi|Léwī]] de la famille de [[Gereshon|Géřəshōn]]. Le premier livre des *Chroniques* le place deux fois dans cette famille, à quelques versets d'écart.
 
-La première liste descend de père en fils : Géřəshōn, [[Livni-fils-de-Gereshon|Livnī]], Yaḥath, puis [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Chroniques* 6:5 (6:20)). Yaḥath y est le fils de Livnī.
+La première liste descend de père en fils : [[Gereshon|Géřəshōn]], [[Livni-fils-de-Gereshon|Livnī]], Yaḥath, puis [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Chroniques* 6:5 (6:20)). Yaḥath y est le fils de [[Livni-fils-de-Gereshon|Livnī]].
 
-La seconde remonte les ancêtres d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur de Dāwid. Elle nomme [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], « *fils de Yaḥath, fils de Géřəshōm, fils de Léwī* » (*1 Chroniques* 6:28 (6:43)). Ici, Yaḥath est le fils de Géřəshōm, l'autre forme du nom de Géřəshōn. Livnī n'y est pas. Le texte ne dit pas pourquoi les deux listes diffèrent.
+La seconde remonte les ancêtres d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur de [[Dawid|Dāwid]]. Elle nomme [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], « *fils de Yaḥath, fils de Géřəshōm, fils de [[Lewi-fils-de-Yaʿaqov|Léwī]]* » (*1 Chroniques* 6:28 (6:43)). Ici, Yaḥath est le fils de Géřəshōm, l'autre forme du nom de [[Gereshon|Géřəshōn]]. [[Livni-fils-de-Gereshon|Livnī]] n'y est pas. Le texte ne dit pas pourquoi les deux listes diffèrent.
 
 ## Voir aussi
 

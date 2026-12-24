@@ -8,25 +8,25 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). Le grec écrit à sa façon un nom hébreu très courant. Léʾāh l'avait expliqué en le donnant à son fils : « *Cette fois, je louerai **YHWH*** » (*Genèse* 29:35).
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). Le grec écrit à sa façon un nom hébreu très courant. [[Leʾah|Léʾāh]] l'avait expliqué en le donnant à son fils : « *Cette fois, je louerai **YHWH*** » (*Genèse* 29:35).
 
 ## L'autre Yəhūdāh
 
-Après une nuit passée à prier sur la montagne, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] choisit douze disciples. Il les appelle **shəlīḥīm**, envoyés. *Luc* finit sa liste par deux hommes du même nom : « *Yəhūdāh de Yaʿăqov* », et [[Yehudah-ʾIsh-Qeriyyot|celui]] qui le livrera (*Luc* 6:16).
+Après une nuit passée à prier sur la montagne, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] choisit douze disciples. Il les appelle **shəlīḥīm**, envoyés. *Luc* finit sa liste par deux hommes du même nom : « *Yəhūdāh de [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]]* », et [[Yehudah-ʾIsh-Qeriyyot|celui]] qui le livrera (*Luc* 6:16).
 
-Il fallait sans cesse les distinguer. Quand *Jean* le cite, il ajoute aussitôt : « *pas l'Iskariōtēs* » (*Jean* 14:22).
+Il fallait sans cesse les distinguer. Quand *Jean* le cite, il ajoute aussitôt : « *pas l'[[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]* » (*Jean* 14:22).
 
 ## Sa question, au dernier repas
 
-Yéshūaʿ vient de dire qu'il se montrera à ceux qui l'aiment. Yəhūdāh s'étonne : « *Pourquoi est-ce à nous que tu vas te montrer, et pas au monde ?* » (*Jean* 14:22). Yéshūaʿ répond que son Père et lui viendront habiter chez celui qui garde sa parole. C'est la seule fois où l'on entend parler ce disciple.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire qu'il se montrera à ceux qui l'aiment. Yəhūdāh s'étonne : « *Pourquoi est-ce à nous que tu vas te montrer, et pas au monde ?* » (*Jean* 14:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond que son Père et lui viendront habiter chez celui qui garde sa parole. C'est la seule fois où l'on entend parler ce disciple.
 
 ## Un second nom ?
 
-*Matthieu* 10:3 et *Marc* 3:18 donnent aussi la liste des Douze. Yəhūdāh de Yaʿăqov n'y est pas. Au lieu de son nom, on lit *Thaddaios*. C'est peut-être le même homme sous un autre nom. Aucun texte ne l'affirme.
+*Matthieu* 10:3 et *Marc* 3:18 donnent aussi la liste des Douze. Yəhūdāh de [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]] n'y est pas. Au lieu de son nom, on lit *Thaddaios*. C'est peut-être le même homme sous un autre nom. Aucun texte ne l'affirme.
 
-Après le départ de Yéshūaʿ, il est avec les autres dans la chambre haute, à Yəřūshālayim (*Actes* 1:13).
+Après le départ de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], il est avec les autres dans la chambre haute, à [[Yerushalayim|Yəřūshālayim]] (*Actes* 1:13).
 
 ## Voir aussi
 

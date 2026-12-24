@@ -7,13 +7,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Zéthān* / זֵיתָן). Le nom vient peut-être de *zayith*, l'olivier.
 
 ## Un arbre dans la famille
 
-Zéthān est le cinquième des sept fils de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], dans la tribu de Binyāmin (*1 Chroniques* 7:10). Son père et ses frères appartiennent à une lignée de combattants. Le verset ne donne que leurs noms, sans dire où ils habitaient ni combien d'enfants a eus chacun. Le nom de Zéthān n'est écrit qu'une fois dans la Bible.
+Zéthān est le cinquième des sept fils de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 7:10). Son père et ses frères appartiennent à une lignée de combattants. Le verset ne donne que leurs noms, sans dire où ils habitaient ni combien d'enfants a eus chacun. Le nom de Zéthān n'est écrit qu'une fois dans la Bible.
 
 ## Voir aussi
 

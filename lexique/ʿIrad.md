@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĪřād* / עִירָד). ==On ne sait pas ce que ce nom veut dire.== Les dictionnaires n'en donnent aucune étymologie.
 

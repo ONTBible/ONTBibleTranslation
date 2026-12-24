@@ -6,15 +6,15 @@
 
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Tèlèm* / טֶלֶם). On ne sait pas ce que ce nom veut dire.
 
 ## Un homme, une ville
 
-Tèlèm garde une porte du sanctuaire de Yəřūshālayim, au temps de ʿÈzřāʾ. Il a épousé une étrangère, et son nom est noté entre deux autres portiers, [[Shallum-portier-marie-à-une-etrangere|Shallum]] et [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]] (*Esdras* 10:24).
+Tèlèm garde une porte du sanctuaire de [[Yerushalayim|Yəřūshālayim]], au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Il a épousé une étrangère, et son nom est noté entre deux autres portiers, [[Shallum-portier-marie-à-une-etrangere|Shallum]] et [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]] (*Esdras* 10:24).
 
-Aucun autre homme de la Bible ne s'appelle ainsi. Mais c'est aussi le nom d'une ville, dans le midi du pays de Yəhūdāh (*Josué* 15:24). Le texte ne dit pas s'il y a un lien.
+Aucun autre homme de la Bible ne s'appelle ainsi. Mais c'est aussi le nom d'une ville, dans le midi du pays de [[Yehudah|Yəhūdāh]] (*Josué* 15:24). Le texte ne dit pas s'il y a un lien.
 
 ## D'où nous le savons
 

@@ -7,7 +7,7 @@
 - *n* : il s'entend : on dit *è*, puis *n*, sans parler du nez.
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
 (*Bèn-ʾŌnī* / בֶּן־אוֹנִי) — *bén*, le fils, et *ʾōnī*. ==Et ce second mot a deux lectures==, que les lettres ne départagent pas.
 
@@ -21,7 +21,7 @@
 
 Le nom ne vit que ==le temps d'une phrase==.
 
-[[Řāḥél]] avait nommé son premier fils Yōséf, *qu'il ajoute* : « *que **YHWH** m'ajoute un autre fils* » (*Genèse* 30:24). Des années plus tard, sur la route d'Efrat, l'autre fils vient, et l'accouchement est dur. La sage-femme lui dit : « *ne crains pas, car celui-ci aussi est pour toi un fils* » — ==celui qu'elle avait demandé==.
+[[Řāḥél]] avait nommé son premier fils [[Yosef-fils-de-Yaʿaqov|Yōséf]], *qu'il ajoute* : « *que **YHWH** m'ajoute un autre fils* » (*Genèse* 30:24). Des années plus tard, sur la route d'Efrat, l'autre fils vient, et l'accouchement est dur. La sage-femme lui dit : « *ne crains pas, car celui-ci aussi est pour toi un fils* » — ==celui qu'elle avait demandé==.
 
 Et le texte continue : « *comme sa **nèfèsh** sortait — car elle mourait — elle appela son **shém** Bèn-ʾŌnī ; et son père l'appela [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]* » (*Genèse* 35:18). C'est ==le dernier acte de [[Řāḥél]]== : nommer. Elle donne au fils un nom qui tient sa propre force, ou sa propre douleur, au moment où l'une et l'autre la quittent.
 

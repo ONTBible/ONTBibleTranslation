@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʿŌvéd* / עוֹבֵד) veut dire « celui qui sert », celui qui rend un culte à Dieu.
 
 ## Le nom du grand-père
 
-Le grand-père s'appelle [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Le petit-fils porte la première moitié de ce nom. Il est le troisième fils nommé de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chroniques* 26:7). ʿŌvéd et ses frères ne sont pas de simples gardes : le verset d'avant dit que les fils de Shəmaʿyāh dirigent la maison de leur père (*1 Chroniques* 26:6). Leur service, c'est de garder les portes de la maison de **YHWH**.
+Le grand-père s'appelle [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Le petit-fils porte la première moitié de ce nom. Il est le troisième fils nommé de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chroniques* 26:7). ʿŌvéd et ses frères ne sont pas de simples gardes : le verset d'avant dit que les fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] dirigent la maison de leur père (*1 Chroniques* 26:6). Leur service, c'est de garder les portes de la maison de **YHWH**.
 
 ## Voir aussi
 

@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
-(*Kənaʿănī* / כְּנַעֲנִי). Ce mot dit une origine : « de Kənaʿan », le pays où vivait la famille de Yaʿăqov. La Bible ne donne pas le nom de cette femme.
+(*Kənaʿănī* / כְּנַעֲנִי). Ce mot dit une origine : « de [[Kenaʿan|Kənaʿan]] », le pays où vivait la famille de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. La Bible ne donne pas le nom de cette femme.
 
 ## La mère de Shāʾūl
 
-[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] a six fils. Les cinq premiers sont nommés sans leur mère. Le dernier est « *[[Shaʾul-fils-de-Shimʿon|Shāʾūl]], fils de la Kənaʿănīth* », la femme de Kənaʿan (*Genèse* 46:10 ; *Exode* 6:15).
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] a six fils. Les cinq premiers sont nommés sans leur mère. Le dernier est « *[[Shaʾul-fils-de-Shimʿon|Shāʾūl]], fils de la [[Kenaʿani|Kənaʿănīth]]* », la femme de [[Kenaʿan|Kənaʿan]] (*Genèse* 46:10 ; *Exode* 6:15).
 
-Pourquoi le préciser ? Le texte ne le dit pas. On sait seulement que ces mariages étaient mal vus dans la famille : ʾAvřāhām n'en voulait pas pour Yitsḥāq (*Genèse* 24:3), ni Yitsḥāq pour Yaʿăqov (*Genèse* 28:1). Yəhūdāh, le frère de Shimʿōn, a lui aussi épousé une fille de Kənaʿan (*Genèse* 38:2).
+Pourquoi le préciser ? Le texte ne le dit pas. On sait seulement que ces mariages étaient mal vus dans la famille : [[ʾAvraham|ʾAvřāhām]] n'en voulait pas pour [[Yitsḥaq|Yitsḥāq]] (*Genèse* 24:3), ni [[Yitsḥaq|Yitsḥāq]] pour [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genèse* 28:1). [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], le frère de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], a lui aussi épousé une fille de [[Kenaʿan|Kənaʿan]] (*Genèse* 38:2).
 
 ## Voir aussi
 

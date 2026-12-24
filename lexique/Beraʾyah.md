@@ -9,7 +9,7 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bəřāʾyāh* / בְּרָאיָה). Le nom veut dire « Yāh a créé ». *Yāh* est une forme courte de **YHWH**.
 
@@ -17,7 +17,7 @@
 
 Dans ce nom, on entend *bāřāʾ*, le verbe du premier verset de la Bible : « *au commencement*, **ʾĔlohīm** *créa* » (*Genèse* 1:1). Des parents l'ont donné à leur enfant, peut-être pour dire de qui il venait.
 
-L'homme lui-même est presque inconnu. C'est le huitième fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]], de la tribu de Binyāmin (*1 Chroniques* 8:21). Aucun autre que lui ne porte ce nom dans la Bible.
+L'homme lui-même est presque inconnu. C'est le huitième fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]], de la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:21). Aucun autre que lui ne porte ce nom dans la Bible.
 
 ## Voir aussi
 

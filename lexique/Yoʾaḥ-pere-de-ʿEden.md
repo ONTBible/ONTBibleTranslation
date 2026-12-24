@@ -7,13 +7,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾāḥ* / יוֹאָח) veut dire « **YHWH** est frère ».
 
 ## Le même que son voisin ?
 
-Le verset donne à la suite : « *Yōʾāḥ fils de Zimmāh, et ʿÉdèn fils de Yōʾāḥ* » (*2 Chroniques* 29:12). Le père de [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]] est peut-être [[Yoʾaḥ-fils-de-Zimmah|celui qu'on vient de nommer]]. Le père et le fils seraient alors partis ensemble au travail. C'est peut-être aussi un autre homme, car le nom revient plusieurs fois chez les Ləwiyyim. Le texte ne tranche pas.
+Le verset donne à la suite : « *Yōʾāḥ fils de [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]], et [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]] fils de Yōʾāḥ* » (*2 Chroniques* 29:12). Le père de [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]] est peut-être [[Yoʾaḥ-fils-de-Zimmah|celui qu'on vient de nommer]]. Le père et le fils seraient alors partis ensemble au travail. C'est peut-être aussi un autre homme, car le nom revient plusieurs fois chez les [[Lewi|Ləwiyyim]]. Le texte ne tranche pas.
 
 ## Voir aussi
 

@@ -9,7 +9,7 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Yəḥèzqéʾl* / יְחֶזְקֵאל) — un verbe à l'inaccompli, et **ʾÉl**. Le verbe est *ḥāzaq* (חָזַק) : ==être ferme, tenir bon, durcir==. Le nom dit donc ==**ʾÉl** affermit==, ou ==que **ʾÉl** affermisse== — l'hébreu laisse les deux.
 
@@ -19,9 +19,9 @@ Le texte ne relie pas lui-même ce mot au nom de l'homme. Il emploie le même de
 
 ## Au bord du canal
 
-Il est ==**kohén**==, fils de Būzī, déporté en [[Kasdīm]] avec le roi Yəhōyākhīn. ==Un **kohén** sans maison de **YHWH**==, très loin de l'autel où il aurait dû servir. Il habite au bord du [[Kevar|Kəvāř]], un canal qu'on situe près de Nippur.
+Il est ==**kohén**==, fils de [[Buzi-pere-de-Yeḥezqeʾl|Būzī]], déporté en [[Kasdīm]] avec le roi [[Yehoyakhin|Yəhōyākhīn]]. ==Un **kohén** sans maison de **YHWH**==, très loin de l'autel où il aurait dû servir. Il habite au bord du [[Kevar|Kəvāř]], un canal qu'on situe près de Nippur.
 
-« *La trentième année* » : peut-être la sienne — l'âge où les Ləwiyyim entraient en service (*Nombres* 4:3). Le texte ne le précise pas. Ce jour-là, ==les **shāmayim** s'ouvrent== (*Ézéchiel* 1:1).
+« *La trentième année* » : peut-être la sienne — l'âge où les [[Lewi|Ləwiyyim]] entraient en service (*Nombres* 4:3). Le texte ne le précise pas. Ce jour-là, ==les **shāmayim** s'ouvrent== (*Ézéchiel* 1:1).
 
 Ce qu'il voit, il ne le nomme jamais en face. Tout est *comme*, *l'apparence de*, *la ressemblance de*. Et quand il arrive au sommet, la phrase s'empile : « *c'était l'apparence de la ressemblance de la* **kāvōd** *de* **YHWH** » (*Ézéchiel* 1:28). ==Trois écrans avant la chose.== Puis il tombe sur sa face.
 

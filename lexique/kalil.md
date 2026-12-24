@@ -16,7 +16,7 @@ Il n'y a pas de reste. Rien ne revient à celui qui a donné. La farine monte en
 
 Voilà le mot. **Kālīl** (*kālīl* / כָּלִיל) ne dit pas « beaucoup » ; il dit ==tout==.
 
-Il accompagne l'**ʿolāh**, l'offrande qui monte. Shəmūʾél prend un agneau de lait et le fait monter en **ʿolāh** **kālīl** pour **YHWH** (1 Samuel 7:9). La bénédiction de Léwī le nomme à côté de l'encens (Deutéronome 33:10), et un psaume met les deux mots côte à côte, « **ʿolāh** *et* **kālīl** » (Psaume 51:21 (51:19)).
+Il accompagne l'**ʿolāh**, l'offrande qui monte. [[Shemuʾel|Shəmūʾél]] prend un agneau de lait et le fait monter en **ʿolāh** **kālīl** pour **YHWH** (1 Samuel 7:9). La bénédiction de [[Lewi|Léwī]] le nomme à côté de l'encens (Deutéronome 33:10), et un psaume met les deux mots côte à côte, « **ʿolāh** *et* **kālīl** » (Psaume 51:21 (51:19)).
 
 Il sert aussi pour les étoffes. Le manteau du grand **kohén** est **kālīl** de bleu violet (Exode 28:31) : aucune autre couleur n'y entre. Le drap qui couvre le coffre de **YHWH** en voyage aussi (Nombres 4:6).
 
@@ -24,15 +24,15 @@ Il sert aussi pour les étoffes. Le manteau du grand **kohén** est **kālīl** 
 
 Trois textes parlent d'une beauté **kālīl**, et les trois finissent mal.
 
-- Yəřūshālayim a eu un **shém** parmi les **gōyim** pour sa beauté, « *car elle était* **kālīl** » (Ézéchiel 16:14). La suite du chapitre raconte sa chute.
-- Tsoř, le grand port, se vante d'être d'une beauté sans défaut (Ézéchiel 27:3), et l'on chante une complainte sur son roi avec le même mot (Ézéchiel 28:12).
-- Puis Yəřūshālayim est en ruine. Les passants sifflent et demandent : « *est-ce là la ville qu'on disait* **kālīl** *de beauté ?* » (Lamentations 2:15).
+- [[Yerushalayim|Yəřūshālayim]] a eu un **shém** parmi les **gōyim** pour sa beauté, « *car elle était* **kālīl** » (Ézéchiel 16:14). La suite du chapitre raconte sa chute.
+- [[Tsor|Tsoř]], le grand port, se vante d'être d'une beauté sans défaut (Ézéchiel 27:3), et l'on chante une complainte sur son roi avec le même mot (Ézéchiel 28:12).
+- Puis [[Yerushalayim|Yəřūshālayim]] est en ruine. Les passants sifflent et demandent : « *est-ce là la ville qu'on disait* **kālīl** *de beauté ?* » (Lamentations 2:15).
 
 ## La ville qui monte en fumée
 
 Le mot peut faire peur. Pour une ville passée à d'autres dieux, la loi ordonne de la brûler avec tout son butin, « **kālīl** *pour* **YHWH** » (Deutéronome 13:17 (13:16)). C'est le mot de l'offrande, appliqué à une ville.
 
-Le livre des Juges montre la chose : les hommes de Binyāmin se retournent, « *et voici, montait le* **kālīl** *de la ville vers les* **shāmayim** » (Juges 20:40). On comprend d'ordinaire : la ville entière partait en fumée.
+Le livre des Juges montre la chose : les hommes de [[Binyamin|Binyāmin]] se retournent, « *et voici, montait le* **kālīl** *de la ville vers les* **shāmayim** » (Juges 20:40). On comprend d'ordinaire : la ville entière partait en fumée.
 
 Le mot ne dit donc pas si l'on offre ou si l'on détruit. Il dit seulement qu'il ne reste rien.
 

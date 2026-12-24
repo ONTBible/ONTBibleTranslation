@@ -9,25 +9,25 @@
 - *sh* : le « ch » de « chat ».
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥushīm* / חֻשִׁים). On ne sait pas ce que ce nom veut dire. Il a la forme d'un pluriel, comme s'il nommait un groupe.
 
 ## Un seul fils
 
-La liste du départ pour Mitsřayim dit : « *Et les fils de Dān : Ḥushīm* » (*Genèse* 46:23). Elle annonce des fils, et n'en nomme qu'un. [[Dan|Dān]] est ainsi celui des frères qui a la plus petite famille, quand Binyāmin a dix fils.
+La liste du départ pour [[Mitsrayim|Mitsřayim]] dit : « *Et les fils de [[Dan-fils-de-Yaʿaqov|Dān]] : Ḥushīm* » (*Genèse* 46:23). Elle annonce des fils, et n'en nomme qu'un. [[Dan-fils-de-Yaʿaqov|Dān]] est ainsi celui des frères qui a la plus petite famille, quand [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] a dix fils.
 
 ## Une tribu immense
 
-Au bord du Yařdén, le fils de Dān s'appelle Shūḥām. Les lettres sont presque les mêmes, dans un autre ordre, et c'est sans doute le même homme. Il n'y a toujours qu'un seul clan (*Nombres* 26:42).
+Au bord du [[Yarden|Yařdén]], le fils de [[Dan-fils-de-Yaʿaqov|Dān]] s'appelle Shūḥām. Les lettres sont presque les mêmes, dans un autre ordre, et c'est sans doute le même homme. Il n'y a toujours qu'un seul clan (*Nombres* 26:42).
 
-==Ce clan unique compte soixante-quatre mille quatre cents hommes== en âge de se battre (*Nombres* 26:43). Seule la tribu de Yəhūdāh en a davantage.
+==Ce clan unique compte soixante-quatre mille quatre cents hommes== en âge de se battre (*Nombres* 26:43). Seule la tribu de [[Yehudah|Yəhūdāh]] en a davantage.
 
-*1 Chroniques* 7:12 nomme encore un Ḥushim, « *les fils d'ʾAḥéř* », au milieu des gens de Binyāmin. *ʾAḥéř* veut dire « un autre ». On s'est demandé si le mot ne cachait pas Dān, que ce chapitre oublie de nommer.
+*1 Chroniques* 7:12 nomme encore un [[Ḥushim-fils-d-ʾAḥer|Ḥushim]], « *les fils d'[[ʾAḥer|ʾAḥéř]]* », au milieu des gens de [[Binyamin|Binyāmin]]. *ʾAḥéř* veut dire « un autre ». On s'est demandé si le mot ne cachait pas [[Dan|Dān]], que ce chapitre oublie de nommer.
 
 ## Voir aussi
 
-Sa maison : [[Dan|Dān]] son père.
+Sa maison : [[Dan-fils-de-Yaʿaqov|Dān]] son père.
 
 ## Le même nom
 

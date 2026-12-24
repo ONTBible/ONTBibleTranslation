@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīḥayil* / אֲבִיחַיִל) veut dire « mon père est force ».
 
 ## Mère ou épouse ?
 
-ʾĂvīḥayil est la fille d'[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], le frère aîné de Dāwid. Le verset dit que le **mèlèkh** Řəḥavʿām épouse Maḥălath, « *fille de Yəřīmōth, fils de Dāwid, ʾĂvīḥayil, fille d'ʾĔlīʾāv* » (*2 Chroniques* 11:18). En hébreu, rien ne relie les deux femmes. On peut comprendre que Maḥălath est aussi la fille d'ʾĂvīḥayil. Le roi aurait alors une seule épouse ici. On peut aussi comprendre qu'il en prend deux. La suite parle d'une seule femme, « elle », ce qui va plutôt avec la première lecture.
+ʾĂvīḥayil est la fille d'[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], le frère aîné de [[Dawid|Dāwid]]. Le verset dit que le **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] épouse [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], « *fille de [[Yerimot-fils-de-Dawid|Yəřīmōth]], fils de [[Dawid|Dāwid]], ʾĂvīḥayil, fille d'[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]* » (*2 Chroniques* 11:18). En hébreu, rien ne relie les deux femmes. On peut comprendre que [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] est aussi la fille d'ʾĂvīḥayil. Le roi aurait alors une seule épouse ici. On peut aussi comprendre qu'il en prend deux. La suite parle d'une seule femme, « elle », ce qui va plutôt avec la première lecture.
 
 ## Voir aussi
 

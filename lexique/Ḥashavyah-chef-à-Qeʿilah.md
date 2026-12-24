@@ -9,13 +9,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte », comme on tient compte de quelqu'un. Yāh est une forme courte de **YHWH**.
 
 ## Au nom de son district
 
-Ḥăshavyāh est le **sař**, le chef, de la moitié du district de Qəʿīlāh. Il répare la muraille « *pour son district* » (*Néhémie* 3:17). Qəʿīlāh n'est pas tout près : c'est une ville du bas pays de Yəhūdāh. Des siècles plus tôt, Dāwid l'avait délivrée de pillards qui volaient le grain sur les aires (*1 Samuel* 23:1-5). L'autre moitié du district a aussi son chef sur le chantier, [[Bawway]]. Il travaille juste après.
+Ḥăshavyāh est le **sař**, le chef, de la moitié du district de Qəʿīlāh. Il répare la muraille « *pour son district* » (*Néhémie* 3:17). Qəʿīlāh n'est pas tout près : c'est une ville du bas pays de [[Yehudah|Yəhūdāh]]. Des siècles plus tôt, [[Dawid|Dāwid]] l'avait délivrée de pillards qui volaient le grain sur les aires (*1 Samuel* 23:1-5). L'autre moitié du district a aussi son chef sur le chantier, [[Bawway]]. Il travaille juste après.
 
 ## Le même nom
 

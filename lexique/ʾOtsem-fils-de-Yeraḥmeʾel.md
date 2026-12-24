@@ -8,7 +8,7 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾOtsèm* / אֹצֶם). On ne sait pas ce que ce nom veut dire.
 
@@ -16,7 +16,7 @@
 
 Deux hommes seulement s'appellent ainsi dans la Bible, et ils sont dans le même chapitre. Le premier est [[ʾOtsem-fils-de-Yishay|un frère de Dāwid]] (*1 Chroniques* 2:15). Le second est celui-ci, quatrième fils de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Chroniques* 2:25).
 
-Dans la liste, le frère de Dāwid vient d'abord. Mais celui-ci a vécu bien avant : il est le petit-fils de Ḥètsřōn, un ancêtre lointain de Dāwid.
+Dans la liste, le frère de [[Dawid|Dāwid]] vient d'abord. Mais celui-ci a vécu bien avant : il est le petit-fils de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], un ancêtre lointain de [[Dawid|Dāwid]].
 
 ## Voir aussi
 

@@ -8,15 +8,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais. Il se fait bien plus en avant que le *ḥ*.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăkhalyāh* / חֲכַלְיָה). Le sens de ce nom est discuté. Il veut peut-être dire « attends **YHWH** ». La fin du nom, Yāh, est une forme courte de **YHWH**.
 
 ## Le père de Nəḥèmyāh
 
-On lit son nom dès la première phrase d'un livre : « *Paroles de Nəḥèmyāh, fils de Ḥăkhalyāh* » (*Néhémie* 1:1). Son fils [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] sert alors à boire au **mèlèkh** de Pāřas, le roi, dans la forteresse de Shūshan. Il obtient de lui la permission d'aller rebâtir Yəřūshālayim.
+On lit son nom dès la première phrase d'un livre : « *Paroles de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], fils de Ḥăkhalyāh* » (*Néhémie* 1:1). Son fils [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] sert alors à boire au **mèlèkh** de [[Paras|Pāřas]], le roi, dans la forteresse de Shūshan. Il obtient de lui la permission d'aller rebâtir [[Yerushalayim|Yəřūshālayim]].
 
-Plus tard, Yisřāʾél s'engage par écrit à suivre la Tōřāh. La première signature est celle de Nəḥèmyāh, et le nom de Ḥăkhalyāh y est encore (*Néhémie* 10:2 (10:1)). De Ḥăkhalyāh lui-même, la Bible ne raconte rien.
+Plus tard, [[Yisraʾel|Yisřāʾél]] s'engage par écrit à suivre la Tōřāh. La première signature est celle de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], et le nom de Ḥăkhalyāh y est encore (*Néhémie* 10:2 (10:1)). De Ḥăkhalyāh lui-même, la Bible ne raconte rien.
 
 ## Voir aussi
 

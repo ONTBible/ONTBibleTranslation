@@ -8,21 +8,21 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAkhsāh* / עַכְסָה). Le nom vient du mot qui désigne un anneau porté à la cheville. Ces anneaux tintaient quand on marchait.
 
 ## « La fille de Kālév »
 
-La liste des enfants de [[Kalev-fils-de-Ḥetsron|Kālév]], fils de Ḥètsřōn, se ferme sur ces mots : « *La fille de Kālév, c'est ʿAkhsāh* » (*1 Chroniques* 2:49).
+La liste des enfants de [[Kalev-fils-de-Ḥetsron|Kālév]], fils de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], se ferme sur ces mots : « *La fille de [[Kalev-fils-de-Ḥetsron|Kālév]], c'est ʿAkhsāh* » (*1 Chroniques* 2:49).
 
-Or le livre de *Josué* raconte l'histoire d'une [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], fille de Kālév l'explorateur. Elle descend de son âne et demande à son père des sources d'eau (*Josué* 15:18-19). Même nom, même nom de père, même région. Est-ce la même femme ? Les deux Kālév n'ont pas le même père, et le texte ne les réunit pas.
+Or le livre de *Josué* raconte l'histoire d'une [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], fille de [[Kalev|Kālév]] l'explorateur. Elle descend de son âne et demande à son père des sources d'eau (*Josué* 15:18-19). Même nom, même nom de père, même région. Est-ce la même femme ? Les deux Kālév n'ont pas le même père, et le texte ne les réunit pas.
 
 ## Voir aussi
 
 Sa maison : [[Kalev-fils-de-Ḥetsron|Kālév]] son père.
 
-Ses frères : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]] et [[Yotam-fils-de-Yohday|Yōthām]], et d'autres.
+Ses frères : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]], et d'autres.
 
 ## Le même nom
 

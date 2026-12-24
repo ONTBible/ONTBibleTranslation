@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Pūʿāh* / פּוּעָה). On ne sait pas ce que ce nom veut dire.
 
 ## Une réponse à Pařʿoh
 
-Pūʿāh met au monde les enfants des ʿIvřīm, à Mitsřayim, avec [[Shifrah|Shifřāh]]. Le **mèlèkh** leur a ordonné de tuer les garçons, et les garçons vivent. Il les convoque : pourquoi ?
+Pūʿāh met au monde les enfants des ʿIvřīm, à [[Mitsrayim|Mitsřayim]], avec [[Shifrah|Shifřāh]]. Le **mèlèkh** leur a ordonné de tuer les garçons, et les garçons vivent. Il les convoque : pourquoi ?
 
-Elles répondent que les femmes des ʿIvřīm sont pleines de vie. « *Avant que l'accoucheuse n'arrive, elles ont accouché* » (*Exode* 1:19). Pařʿoh ne trouve rien à redire.
+Elles répondent que les femmes des ʿIvřīm sont pleines de vie. « *Avant que l'accoucheuse n'arrive, elles ont accouché* » (*Exode* 1:19). [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] ne trouve rien à redire.
 
 **ʾĔlohīm** fait du bien aux deux accoucheuses. Le texte dit qu'il « *leur fit des maisons* » (*Exode* 1:21), c'est-à-dire, sans doute, des familles à elles.
 

@@ -6,35 +6,35 @@
 
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Bālāq* / בָּלָק) — ==le texte ne l'explique pas==. On le rapproche d'un verbe rare, *bālaq* (בָּלַק), ==vider, dévaster== : « **YHWH** *vide la terre et la dévaste* » (*Ésaïe* 24:1). *Bālāq* serait alors ==le dévastateur==. Le rapprochement est proposé par les dictionnaires, non établi, et l'ONT ne tranche pas.
 
-Son père s'appelle Tsippōř — ==l'oiseau==.
+Son père s'appelle [[Tsippor|Tsippōř]] — ==l'oiseau==.
 
 ## Un roi qui a peur
 
-Il est **mèlèkh** de [[Mōʾāv]] « *en ce temps-là* » (*Nombres* 22:4). [[Yisřāʾél]] campe dans les plaines, en face de Yəřīḥō. Mōʾāv a vu ce qui est arrivé aux [[ʾĔmořī]], et le texte le dit avec deux verbes de la peur : Mōʾāv ==s'effraie==, Mōʾāv ==a la nausée== devant ce peuple (22:3). Et l'image vient de Mōʾāv lui-même, qui dit aux anciens de Midyān : « *maintenant ce* **qāhāl** *va brouter tout ce qui nous entoure, comme le bœuf broute l'herbe des champs* » (22:4).
+Il est **mèlèkh** de [[Mōʾāv]] « *en ce temps-là* » (*Nombres* 22:4). [[Yisřāʾél]] campe dans les plaines, en face de [[Yeriḥo|Yəřīḥō]]. [[Moʾav|Mōʾāv]] a vu ce qui est arrivé aux [[ʾĔmořī]], et le texte le dit avec deux verbes de la peur : [[Moʾav|Mōʾāv]] ==s'effraie==, [[Moʾav|Mōʾāv]] ==a la nausée== devant ce peuple (22:3). Et l'image vient de [[Moʾav|Mōʾāv]] lui-même, qui dit aux anciens de [[Midyan|Midyān]] : « *maintenant ce* **qāhāl** *va brouter tout ce qui nous entoure, comme le bœuf broute l'herbe des champs* » (22:4).
 
 Bālāq ne lève pas d'abord une armée. ==Il cherche une parole.==
 
 ## Acheter une parole
 
-Il envoie chercher [[Bilʿām]] au loin, et il compte le payer — « *il a loué contre toi Bilʿām* », dira *Deutéronome* 23:5 (23:4). Son message est court : « *viens, frappe-moi ce peuple, car il est plus fort que moi* » (22:6). Et quand Bilʿām tarde, il s'étonne : « *ne puis-je donc pas t'honorer ?* » (22:37). Le verbe est *kabbéd* — ==donner du poids==, de la racine de la **kāvōd**.
+Il envoie chercher [[Bilʿām]] au loin, et il compte le payer — « *il a loué contre toi [[Bilʿam|Bilʿām]]* », dira *Deutéronome* 23:5 (23:4). Son message est court : « *viens, frappe-moi ce peuple, car il est plus fort que moi* » (22:6). Et quand [[Bilʿam|Bilʿām]] tarde, il s'étonne : « *ne puis-je donc pas t'honorer ?* » (22:37). Le verbe est *kabbéd* — ==donner du poids==, de la racine de la **kāvōd**.
 
-Il le conduit sur trois hauteurs, d'où l'on voit le camp : Bamot-[[Baʿal]], puis le champ des guetteurs ==au sommet du Pisgah==, puis le sommet du Pəʿōř. Sur chacune, sept autels, un taureau et un bélier sur chaque autel (*Nombres* 22:41 ; 23:14, 28). *Deutéronome* 34:1 nomme le même sommet : le [[Nevo|Nəvō]], « *au sommet du Pisgah* ». ==C'est de là, d'où Bālāq voulait faire défaire Yisřāʾél, que Moshèh verra le pays donné à Yisřāʾél.==
+Il le conduit sur trois hauteurs, d'où l'on voit le camp : Bamot-[[Baʿal]], puis le champ des guetteurs ==au sommet du Pisgah==, puis le sommet du Pəʿōř. Sur chacune, sept autels, un taureau et un bélier sur chaque autel (*Nombres* 22:41 ; 23:14, 28). *Deutéronome* 34:1 nomme le même sommet : le [[Nevo|Nəvō]], « *au sommet du Pisgah* ». ==C'est de là, d'où Bālāq voulait faire défaire [[Yisraʾel|Yisřāʾél]], que [[Mosheh|Moshèh]] verra le pays donné à [[Yisraʾel|Yisřāʾél]].==
 
 ## Ce qu'il obtient
 
-Trois fois, Bilʿām dote au lieu de frapper. Bālāq s'emporte : « *que m'as-tu fait ? Je t'ai pris pour frapper mes ennemis, et voici : doter, tu les as dotés !* » (*Nombres* 23:11) — l'hébreu double le verbe. À la troisième, il frappe ses mains l'une contre l'autre et le chasse : « *fuis vers ton lieu ! J'avais dit : honorer, je t'honorerai ; et voici,* **YHWH** *t'a privé de* **kāvōd** » (24:11).
+Trois fois, [[Bilʿam|Bilʿām]] dote au lieu de frapper. Bālāq s'emporte : « *que m'as-tu fait ? Je t'ai pris pour frapper mes ennemis, et voici : doter, tu les as dotés !* » (*Nombres* 23:11) — l'hébreu double le verbe. À la troisième, il frappe ses mains l'une contre l'autre et le chasse : « *fuis vers ton lieu ! J'avais dit : honorer, je t'honorerai ; et voici,* **YHWH** *t'a privé de* **kāvōd** » (24:11).
 
 ==Il voulait payer en poids ; il renvoie l'homme sans poids.== La **kāvōd** qu'il promettait est exactement ce que le texte dit retiré.
 
 ## Comment le corpus s'en souvient
 
-*Josué* 24:9 dit qu'il « *se leva et fit la guerre à Yisřāʾél* » — par Bilʿām. *Juges* 11:25 demande au contraire, par la bouche de Yiftāḥ : « *a-t-il jamais combattu Yisřāʾél ?* » ==Les deux mémoires restent côte à côte==, et le texte ne les accorde pas.
+*Josué* 24:9 dit qu'il « *se leva et fit la guerre à [[Yisraʾel|Yisřāʾél]]* » — par [[Bilʿam|Bilʿām]]. *Juges* 11:25 demande au contraire, par la bouche de [[Yiftaḥ|Yiftāḥ]] : « *a-t-il jamais combattu [[Yisraʾel|Yisřāʾél]] ?* » ==Les deux mémoires restent côte à côte==, et le texte ne les accorde pas.
 
-*Michée* 6:5 : « *mon peuple, souviens-toi de ce qu'avait résolu Bālāq, **mèlèkh** de Mōʾāv, et de ce que lui répondit Bilʿām* ». Le verbe, *yāʿats*, est celui de l'**ʿétsāh**, le dessein arrêté. Et *Apocalypse* 2:14 se souvient de l'enseignement de Bilʿām, « *qui apprit à Bālāq à jeter une pierre d'achoppement devant les fils de Yisřāʾél* ».
+*Michée* 6:5 : « *mon peuple, souviens-toi de ce qu'avait résolu Bālāq, **mèlèkh** de [[Moʾav|Mōʾāv]], et de ce que lui répondit [[Bilʿam|Bilʿām]]* ». Le verbe, *yāʿats*, est celui de l'**ʿétsāh**, le dessein arrêté. Et *Apocalypse* 2:14 se souvient de l'enseignement de [[Bilʿam|Bilʿām]], « *qui apprit à Bālāq à jeter une pierre d'achoppement devant les fils de [[Yisraʾel|Yisřāʾél]]* ».
 
 ## Voir aussi
 

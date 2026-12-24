@@ -10,15 +10,15 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəkhanyāh* / שְׁכַנְיָה) veut dire « **YHWH** a fixé sa demeure ». Yāh, à la fin, est une forme courte de **YHWH**.
 
 ## Le beau-père de Tōviyyāh
 
-Des lettres circulent entre les notables de Yəhūdāh et [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], qui ne veut pas de la muraille. Pourquoi lui écrivent-ils ? Nəḥèmyāh l'explique : Tōviyyāh est « *le gendre de Shəkhanyāh, fils d'ʾĀřaḥ* » (*Néhémie* 6:18).
+Des lettres circulent entre les notables de [[Yehudah|Yəhūdāh]] et [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], qui ne veut pas de la muraille. Pourquoi lui écrivent-ils ? [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] l'explique : [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] est « *le gendre de Shəkhanyāh, fils d'[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]* » (*Néhémie* 6:18).
 
-Shəkhanyāh a donc donné sa fille à cet homme. Beaucoup, en Yəhūdāh, sont liés à Tōviyyāh par serment. Ils vantent ses qualités devant Nəḥèmyāh, puis lui rapportent ce que Nəḥèmyāh a répondu (*Néhémie* 6:19).
+Shəkhanyāh a donc donné sa fille à cet homme. Beaucoup, en [[Yehudah|Yəhūdāh]], sont liés à [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] par serment. Ils vantent ses qualités devant [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], puis lui rapportent ce que [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] a répondu (*Néhémie* 6:19).
 
 ## Voir aussi
 

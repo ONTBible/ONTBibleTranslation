@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## À la rencontre du roi
 
-Le **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] vient de battre une armée immense. La **řūaḥ** d'**ʾĔlohīm**, le souffle de Dieu, vient sur ʿĂzařyāhū (*2 Chroniques* 15:1). Il sort au-devant du roi et lui dit que **YHWH** est avec eux quand ils sont avec lui. Il ajoute : « *Si vous le cherchez, il se laissera trouver par vous* » (*2 Chroniques* 15:2). Il termine par un encouragement : que vos mains ne faiblissent pas. ʾĀsāʾ l'écoute et fait enlever les idoles du pays.
+Le **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] vient de battre une armée immense. La **řūaḥ** d'**ʾĔlohīm**, le souffle de Dieu, vient sur ʿĂzařyāhū (*2 Chroniques* 15:1). Il sort au-devant du roi et lui dit que **YHWH** est avec eux quand ils sont avec lui. Il ajoute : « *Si vous le cherchez, il se laissera trouver par vous* » (*2 Chroniques* 15:2). Il termine par un encouragement : que vos mains ne faiblissent pas. [[ʾAsaʾ|ʾĀsāʾ]] l'écoute et fait enlever les idoles du pays.
 
 ## Voir aussi
 

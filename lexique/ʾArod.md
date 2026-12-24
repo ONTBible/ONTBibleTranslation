@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂřōd* / אֲרוֹד). On ne sait pas ce que ce nom veut dire.
 
 ## Le sixième des sept
 
-[[Gad-fils-de-Yaʿaqov|Gād]] a sept fils quand la famille part pour Mitsřayim. Le sixième est écrit ʾĂřōdī (*Genèse* 46:16). C'est la forme qui désigne d'habitude toute la famille : « ceux d'ʾĂřōd ».
+[[Gad-fils-de-Yaʿaqov|Gād]] a sept fils quand la famille part pour [[Mitsrayim|Mitsřayim]]. Le sixième est écrit ʾĂřōdī (*Genèse* 46:16). C'est la forme qui désigne d'habitude toute la famille : « ceux d'ʾĂřōd ».
 
-L'homme lui-même est nommé une seule fois sous le nom d'ʾĂřōd. C'est dans le compte des tribus, au bord du Yařdén : « *pour ʾĂřōd, la famille des ʾĂřōdī* » (*Nombres* 26:17). Avec ses frères, elle forme une tribu de quarante mille cinq cents hommes.
+L'homme lui-même est nommé une seule fois sous le nom d'ʾĂřōd. C'est dans le compte des tribus, au bord du [[Yarden|Yařdén]] : « *pour ʾĂřōd, la famille des ʾĂřōdī* » (*Nombres* 26:17). Avec ses frères, elle forme une tribu de quarante mille cinq cents hommes.
 
 ## Voir aussi
 

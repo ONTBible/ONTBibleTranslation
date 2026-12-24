@@ -7,13 +7,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Nāthān* / נָתָן) veut dire « il a donné ».
 
 ## Un autre Nāthān autour de ʿÈzřāʾ
 
-Le plus connu est [[Natan-le-naviʾ|Nāthān]] le **nāvīʾ**, qui portait à Dāwid la parole de **YHWH**. Mais ʿÈzřāʾ aussi avait un [[Natan-envoye-vers-ʾIddo|Nāthān]] parmi les chefs qu'il a envoyés chercher des serviteurs pour le Temple (*Esdras* 8:16-17). Est-ce l'homme de cette fiche ? Rien ne l'indique. Celui-ci est de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], et il a épousé une étrangère (*Esdras* 10:39).
+Le plus connu est [[Natan-le-naviʾ|Nāthān]] le **nāvīʾ**, qui portait à [[Dawid|Dāwid]] la parole de **YHWH**. Mais [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] aussi avait un [[Natan-envoye-vers-ʾIddo|Nāthān]] parmi les chefs qu'il a envoyés chercher des serviteurs pour le Temple (*Esdras* 8:16-17). Est-ce l'homme de cette fiche ? Rien ne l'indique. Celui-ci est de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], et il a épousé une étrangère (*Esdras* 10:39).
 
 ## Le même nom
 

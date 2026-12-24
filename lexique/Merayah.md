@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Məřāyāh* / מְרָיָה). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Le premier de la nouvelle génération
 
-Vingt-deux chefs de **kohănīm** étaient rentrés de Bāvèl. Le temps passe, et [[Yoyaqim|Yōyāqīm]] devient grand **kohén**. Le livre reprend alors la liste des familles, dans le même ordre ou presque, avec le nom de celui qui les dirige maintenant. [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] était en tête la première fois. C'est donc Məřāyāh, le chef de sa famille, qui ouvre la seconde liste (*Néhémie* 12:12).
+Vingt-deux chefs de **kohănīm** étaient rentrés de [[Bavel|Bāvèl]]. Le temps passe, et [[Yoyaqim|Yōyāqīm]] devient grand **kohén**. Le livre reprend alors la liste des familles, dans le même ordre ou presque, avec le nom de celui qui les dirige maintenant. [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] était en tête la première fois. C'est donc Məřāyāh, le chef de sa famille, qui ouvre la seconde liste (*Néhémie* 12:12).
 
 ## D'où nous le savons
 

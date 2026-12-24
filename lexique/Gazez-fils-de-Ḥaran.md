@@ -4,13 +4,13 @@
 
 *ga-ZÉZ* — on appuie sur *ZÉZ*.
 
-## Le shém
+## Le **Shém**
 
 (*Gāzéz* / גָּזֵז). Le nom vient du verbe *gāzaz*, tondre la laine.
 
 ## Le neveu
 
-« *Et Ḥāřān fit naître Gāzéz* » (*1 Chroniques* 2:46). La phrase vient juste après la liste des trois fils d'ʿÉfāh, où figure déjà un [[Gazez-fils-de-Kalev|Gāzéz]].
+« *Et [[Ḥaran|Ḥāřān]] fit naître Gāzéz* » (*1 Chroniques* 2:46). La phrase vient juste après la liste des trois fils d'[[ʿEfah-concubine-de-Kalev|ʿÉfāh]], où figure déjà un [[Gazez-fils-de-Kalev|Gāzéz]].
 
 Certains lecteurs ont donc pensé à une répétition : un seul Gāzéz, donné une fois comme frère de [[Ḥaran|Ḥāřān]] et une fois comme son fils. Tel qu'il est écrit, le verset parle de deux hommes. Donner à un garçon le nom d'un parent n'avait rien d'étonnant.
 

@@ -7,17 +7,17 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥovāv* / חֹבָב). Le nom vient peut-être d'un verbe qui veut dire aimer, chérir.
 
 ## « Tu seras nos yeux »
 
-Le peuple va quitter le Sīnay. [[Mosheh|Moshèh]] se tourne vers Ḥovāv, un homme de Midyān, de la famille de sa **ʾishshāh** : « *Viens avec nous, et nous te ferons du **tōv*** », du bien (*Nombres* 10:29).
+Le peuple va quitter le [[Sinai|Sīnay]]. [[Mosheh|Moshèh]] se tourne vers Ḥovāv, un homme de [[Midyan|Midyān]], de la famille de sa **ʾishshāh** : « *Viens avec nous, et nous te ferons du **tōv*** », du bien (*Nombres* 10:29).
 
-Ḥovāv refuse. Il veut rentrer dans son pays. Moshèh insiste : Ḥovāv sait où l'on peut camper dans le désert. « *Tu seras nos yeux* », lui dit-il (*Nombres* 10:31). Le récit s'arrête là, sans donner la réponse. Mais plus tard, des descendants de Ḥovāv vivent en Kənaʿan (*Juges* 4:11).
+Ḥovāv refuse. Il veut rentrer dans son pays. [[Mosheh|Moshèh]] insiste : Ḥovāv sait où l'on peut camper dans le désert. « *Tu seras nos yeux* », lui dit-il (*Nombres* 10:31). Le récit s'arrête là, sans donner la réponse. Mais plus tard, des descendants de Ḥovāv vivent en [[Kenaʿan|Kənaʿan]] (*Juges* 4:11).
 
-Était-il le beau-père de Moshèh, ou le frère de sa **ʾishshāh** ? Le mot hébreu désigne un parent par le mariage. Le texte ne tranche pas.
+Était-il le beau-père de [[Mosheh|Moshèh]], ou le frère de sa **ʾishshāh** ? Le mot hébreu désigne un parent par le mariage. Le texte ne tranche pas.
 
 ## D'où nous le savons
 

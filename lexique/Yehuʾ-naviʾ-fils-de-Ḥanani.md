@@ -8,27 +8,27 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Yéhūʾ* / יֵהוּא). Le nom veut dire « **YHWH** est lui », c'est-à-dire : c'est lui qui est **ʾĔlohīm**.
 
 ## Une parole contre Baʿshāʾ
 
-[[Baʿshaʾ|Baʿshāʾ]] règne sur Yisřāʾél. Il a pris le trône en tuant toute la maison du **mèlèkh** d'avant. Yéhūʾ reçoit une parole de **YHWH** pour lui : tu étais dans la poussière, je t'ai relevé, et tu as suivi le même chemin que Yāřovʿām. Ta maison sera balayée comme la sienne (*1 Rois* 16:1-4).
+[[Baʿshaʾ|Baʿshāʾ]] règne sur [[Yisraʾel|Yisřāʾél]]. Il a pris le trône en tuant toute la maison du **mèlèkh** d'avant. Yéhūʾ reçoit une parole de **YHWH** pour lui : tu étais dans la poussière, je t'ai relevé, et tu as suivi le même chemin que [[Yarovʿam|Yāřovʿām]]. Ta maison sera balayée comme la sienne (*1 Rois* 16:1-4).
 
-La suite lui donne raison. Quelques années plus tard, [[Zimri-melekh-pendant-sept-jours|Zimřī]] fait mourir toute cette famille, « *selon la parole de **YHWH**, qu'il avait dite à Baʿshāʾ par Yéhūʾ le **nāvīʾ*** » (*1 Rois* 16:12).
+La suite lui donne raison. Quelques années plus tard, [[Zimri-melekh-pendant-sept-jours|Zimřī]] fait mourir toute cette famille, « *selon la parole de **YHWH**, qu'il avait dite à [[Baʿshaʾ|Baʿshāʾ]] par Yéhūʾ le **nāvīʾ*** » (*1 Rois* 16:12).
 
 ## Devant un autre mèlèkh
 
-On retrouve Yéhūʾ longtemps après, dans l'autre pays, en Yəhūdāh. [[Yehoshafat|Yəhōshāfāt]] rentre d'une guerre où il a aidé [[ʾAḥʾav|ʾAḥʾāv]]. Yéhūʾ, appelé ici « le voyant », sort à sa rencontre : « *Faut-il aider celui qui est de travers, et aimer ceux qui haïssent **YHWH** ?* » (*2 Chroniques* 19:2).
+On retrouve Yéhūʾ longtemps après, dans l'autre pays, en [[Yehudah|Yəhūdāh]]. [[Yehoshafat|Yəhōshāfāt]] rentre d'une guerre où il a aidé [[ʾAḥʾav|ʾAḥʾāv]]. Yéhūʾ, appelé ici « le voyant », sort à sa rencontre : « *Faut-il aider celui qui est de travers, et aimer ceux qui haïssent **YHWH** ?* » (*2 Chroniques* 19:2).
 
 Il ne s'arrête pas au reproche. On trouve aussi chez toi de **tōv** choses, dit-il : tu as décidé de chercher **ʾĔlohīm**.
 
-Son père [[Ḥanani|Ḥănānī]] avait fait le même métier. Pour des paroles aussi franches, le père de Yəhōshāfāt l'avait jeté en prison (*2 Chroniques* 16:10).
+Son père [[Ḥanani|Ḥănānī]] avait fait le même métier. Pour des paroles aussi franches, le père de [[Yehoshafat|Yəhōshāfāt]] l'avait jeté en prison (*2 Chroniques* 16:10).
 
 ## Des écrits perdus
 
-Yéhūʾ a aussi écrit. L'histoire de Yəhōshāfāt se lisait « *dans les paroles de Yéhūʾ, fils de Ḥănānī* » (*2 Chroniques* 20:34). Nous n'avons plus ce texte.
+Yéhūʾ a aussi écrit. L'histoire de [[Yehoshafat|Yəhōshāfāt]] se lisait « *dans les paroles de Yéhūʾ, fils de [[Ḥanani|Ḥănānī]]* » (*2 Chroniques* 20:34). Nous n'avons plus ce texte.
 
 ## Voir aussi
 

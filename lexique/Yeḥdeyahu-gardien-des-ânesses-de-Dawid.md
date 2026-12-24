@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Yèḥdəyāhū* / יֶחְדְּיָהוּ) est sans doute un souhait : « que **YHWH** donne la joie ! »
 
 ## Les ânesses du roi
 
-L'âne porte les charges, et les gens montent dessus. L'ânesse vaut cher, parce qu'elle donne des petits. Yèḥdəyāhū garde celles de Dāwid (*1 Chroniques* 27:30). On l'appelle le *Méřonothī*. Bien plus tard, un autre homme du même endroit aidera à relever la muraille de Yəřūshālayim, à côté des gens de Givʿōn (*Néhémie* 3:7). Leur village devait donc se trouver près de cette ville.
+L'âne porte les charges, et les gens montent dessus. L'ânesse vaut cher, parce qu'elle donne des petits. Yèḥdəyāhū garde celles de [[Dawid|Dāwid]] (*1 Chroniques* 27:30). On l'appelle le *Méřonothī*. Bien plus tard, un autre homme du même endroit aidera à relever la muraille de [[Yerushalayim|Yəřūshālayim]], à côté des gens de [[Givʿon|Givʿōn]] (*Néhémie* 3:7). Leur village devait donc se trouver près de cette ville.
 
 ## Le même nom
 

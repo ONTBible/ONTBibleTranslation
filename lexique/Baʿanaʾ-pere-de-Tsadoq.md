@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Baʿănāʾ* / בַּעֲנָא) veut dire « fils de la détresse ».
 
 ## Le père d'un bâtisseur
 
-Après la porte des Poissons, trois hommes réparent la muraille l'un à côté de l'autre. Le troisième est [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], fils de Baʿănāʾ (*Néhémie* 3:4). Pour les deux premiers, le livre remonte jusqu'au grand-père. Pour Tsādōq, il s'arrête au père. Cinq siècles plus tôt, deux intendants de Shəlomoh s'appelaient aussi Baʿănāʾ (*1 Rois* 4:12 et 4:16).
+Après la porte des Poissons, trois hommes réparent la muraille l'un à côté de l'autre. Le troisième est [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], fils de Baʿănāʾ (*Néhémie* 3:4). Pour les deux premiers, le livre remonte jusqu'au grand-père. Pour [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], il s'arrête au père. Cinq siècles plus tôt, deux intendants de [[Shelomoh|Shəlomoh]] s'appelaient aussi Baʿănāʾ (*1 Rois* 4:12 et 4:16).
 
 ## Voir aussi
 

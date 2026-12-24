@@ -8,15 +8,15 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Mivtsāř* / מִבְצָר). Le mot veut dire « place forte », une ville protégée par des murs.
 
 ## Un homme ou une citadelle ?
 
-« *L'ʾallūf Qənaz, l'ʾallūf Témān, l'ʾallūf Mivtsāř* » : le verset entier tient dans ces trois noms (*Genèse* 36:42 ; *1 Chroniques* 1:53). Un *ʾallūf* est un chef de clan.
+« *L'ʾallūf [[Qenaz-fils-d-ʾElifaz|Qənaz]], l'ʾallūf [[Teman|Témān]], l'ʾallūf Mivtsāř* » : le verset entier tient dans ces trois noms (*Genèse* 36:42 ; *1 Chroniques* 1:53). Un *ʾallūf* est un chef de clan.
 
-[[Qenaz-fils-d-ʾElifaz|Qənaz]] et [[Teman|Témān]] sont connus comme petits-fils de ʿÉsāw. Mivtsāř ne paraît dans aucune liste de fils. Un psaume emploie ce mot pour une ville d'ʾĔdōm : « *Qui me mènera à la ville du mivtsāř ? Qui me conduira jusqu'en ʾĔdōm ?* » (*Psaumes* 108:11 (108:10)). Le chef tenait peut-être cette place.
+[[Qenaz-fils-d-ʾElifaz|Qənaz]] et [[Teman|Témān]] sont connus comme petits-fils de [[ʿEsaw|ʿÉsāw]]. Mivtsāř ne paraît dans aucune liste de fils. Un psaume emploie ce mot pour une ville d'[[ʾEdom|ʾĔdōm]] : « *Qui me mènera à la ville du mivtsāř ? Qui me conduira jusqu'en [[ʾEdom|ʾĔdōm]] ?* » (*Psaumes* 108:11 (108:10)). Le chef tenait peut-être cette place.
 
 ## D'où nous le savons
 

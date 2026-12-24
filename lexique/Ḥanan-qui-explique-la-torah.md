@@ -7,15 +7,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥānān* / חָנָן) veut dire « bienveillant ». Il vient de *ḥānan*, se pencher vers quelqu'un avec bonté.
 
 ## Expliquer, puis s'engager
 
-Ḥānān est l'avant-dernier des treize hommes qui font comprendre la *tōřāh* au peuple, sur la place de Yəřūshālayim (*Néhémie* 8:7).
+Ḥānān est l'avant-dernier des treize hommes qui font comprendre la *tōřāh* au peuple, sur la place de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 8:7).
 
-Le même mois, le peuple met par écrit un engagement. Il promet de suivre cette *tōřāh*. Un Ḥānān est parmi les Ləwiyyim qui y mettent leur sceau (*Néhémie* 10:11 (10:10)). C'est sans doute lui : trois de ses voisins, [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]], [[Qelitaʾ|Qəlītāʾ]] et [[Pelaʾyah-qui-explique-la-torah|Pəlāʾyāh]], se retrouvent aussi sur les deux listes.
+Le même mois, le peuple met par écrit un engagement. Il promet de suivre cette *tōřāh*. Un Ḥānān est parmi les [[Lewi|Ləwiyyim]] qui y mettent leur sceau (*Néhémie* 10:11 (10:10)). C'est sans doute lui : trois de ses voisins, [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]], [[Qelitaʾ|Qəlītāʾ]] et [[Pelaʾyah-qui-explique-la-torah|Pəlāʾyāh]], se retrouvent aussi sur les deux listes.
 
 ## Le même nom
 

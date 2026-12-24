@@ -10,15 +10,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *qq* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAqqūv* / עַקּוּב). On ne sait pas au juste ce que ce nom veut dire. Il s'écrit avec les mêmes lettres que *ʿāqév*, le talon.
 
 ## Lire ne suffit pas
 
-ʿÈzřāʾ lit la *tōřāh* du haut de l'estrade. Treize hommes nommés, « *et les Ləwiyyim* », la font comprendre au peuple, qui reste sur place. ʿAqqūv est le cinquième (*Néhémie* 8:7).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lit la *tōřāh* du haut de l'estrade. Treize hommes nommés, « *et les [[Lewi|Ləwiyyim]]* », la font comprendre au peuple, qui reste sur place. ʿAqqūv est le cinquième (*Néhémie* 8:7).
 
-À la même époque, [[ʿAqquv-chef-d-une-famille-de-portiers|un autre ʿAqqūv]] garde les portes. Il est de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Néhémie* 11:19). Le portier et celui qui explique ne font peut-être qu'un. Le texte ne le dit pas.
+À la même époque, [[ʿAqquv-chef-d-une-famille-de-portiers|un autre ʿAqqūv]] garde les portes. Il est de la tribu de [[Lewi|Léwī]] (*Néhémie* 11:19). Le portier et celui qui explique ne font peut-être qu'un. Le texte ne le dit pas.
 
 ## Le même nom
 

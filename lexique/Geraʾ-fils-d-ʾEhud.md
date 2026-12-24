@@ -8,19 +8,19 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
-(*Géřāʾ* / גֵּרָא). On ne sait pas ce que ce nom veut dire. Il revient souvent dans la tribu de Binyāmin : le père du chef [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] le portait aussi (*Juges* 3:15).
+(*Géřāʾ* / גֵּרָא). On ne sait pas ce que ce nom veut dire. Il revient souvent dans la tribu de [[Binyamin|Binyāmin]] : le père du chef [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] le portait aussi (*Juges* 3:15).
 
 ## Celui qui emmène les siens
 
-Des familles de Binyāmin quittent la ville de Gèvaʿ pour Mānāḥath. Trois hommes sont nommés, puis le texte précise, au singulier : « *c'est lui qui les emmena* » (*1 Chroniques* 8:7). Géřāʾ est le dernier des trois, donc c'est sans doute de lui qu'il s'agit.
+Des familles de [[Binyamin|Binyāmin]] quittent la ville de Gèvaʿ pour [[Manaḥat|Mānāḥath]]. Trois hommes sont nommés, puis le texte précise, au singulier : « *c'est lui qui les emmena* » (*1 Chroniques* 8:7). Géřāʾ est le dernier des trois, donc c'est sans doute de lui qu'il s'agit.
 
-La phrase continue : « *et il engendra ʿUzzāʾ et ʾĂḥīḥud* ». Là encore, « il » peut être Géřāʾ, ou bien ʾÉhūd. Le texte ne tranche pas.
+La phrase continue : « *et il engendra [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]]* ». Là encore, « il » peut être Géřāʾ, ou bien [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]. Le texte ne tranche pas.
 
 ## Voir aussi
 
-Sa maison : [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] son père.
+Sa maison : [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], peut-être son père.
 
 Ses frères : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]].
 

@@ -23,9 +23,9 @@ La **tsədāqāh** marche souvent avec le **mishpāt** : un verset sur trois les
 
 ## Ce qui est compté à ʾAvřām
 
-[[ʾAvraham|ʾAvřām]] n'a pas d'enfant. **YHWH** lui montre les étoiles et lui dit : ainsi sera ta descendance. ʾAvřām s'appuie sur cette parole. « *Et il le lui compta comme* **tsədāqāh** » (Genèse 15:6).
+[[ʾAvraham|ʾAvřām]] n'a pas d'enfant. **YHWH** lui montre les étoiles et lui dit : ainsi sera ta descendance. [[ʾAvram|ʾAvřām]] s'appuie sur cette parole. « *Et il le lui compta comme* **tsədāqāh** » (Genèse 15:6).
 
-Le verbe est *ḥāshav*, compter, tenir pour. On l'emploie ailleurs pour des années qu'on calcule (Lévitique 25:27) et pour l'argent dont on demande compte (2 Rois 12:16 (12:15)). Dans la scène, ʾAvřām n'accomplit rien. ==Son **ʾĕmūnāh** est comptée comme une chose remise droite.==
+Le verbe est *ḥāshav*, compter, tenir pour. On l'emploie ailleurs pour des années qu'on calcule (Lévitique 25:27) et pour l'argent dont on demande compte (2 Rois 12:16 (12:15)). Dans la scène, [[ʾAvram|ʾAvřām]] n'accomplit rien. ==Son **ʾĕmūnāh** est comptée comme une chose remise droite.==
 
 Un psaume dit la même phrase d'un autre homme, *Pīnəḥās*, et cette fois pour un acte : « *cela lui fut compté comme* **tsədāqāh** » (Psaumes 106:31). Le texte connaît les deux.
 

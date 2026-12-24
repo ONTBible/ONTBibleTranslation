@@ -9,15 +9,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Nəʿařyāh* / נְעַרְיָה). Le nom veut dire « serviteur de Yāh ». Il réunit *naʿař*, jeune homme ou serviteur, et *Yāh*, une forme courte de **YHWH**.
 
 ## Vers la montagne de Séʿīř
 
-Nəʿařyāh et ses trois frères conduisent cinq cents hommes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Ils marchent sur Séʿīř, un massif montagneux à l'orient de leur désert, au pays d'ʾĔdōm (*1 Chroniques* 4:42).
+Nəʿařyāh et ses trois frères conduisent cinq cents hommes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Ils marchent sur [[Seʿir|Séʿīř]], un massif montagneux à l'orient de leur désert, au pays d'[[ʾEdom|ʾĔdōm]] (*1 Chroniques* 4:42).
 
-Là vivent des gens de ʿĂmāléq, échappés à des guerres plus anciennes. ʿĂmāléq était un vieil ennemi : il avait attaqué Yisřāʾél à la sortie de Mitsřayim (*Exode* 17:8). La troupe de Nəʿařyāh les frappe et prend leur place.
+Là vivent des gens de [[ʿAmaleq|ʿĂmāléq]], échappés à des guerres plus anciennes. [[ʿAmaleq|ʿĂmāléq]] était un vieil ennemi : il avait attaqué [[Yisraʾel|Yisřāʾél]] à la sortie de [[Mitsrayim|Mitsřayim]] (*Exode* 17:8). La troupe de Nəʿařyāh les frappe et prend leur place.
 
 ## Voir aussi
 

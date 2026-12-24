@@ -8,15 +8,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) veut dire « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Deux branches de musiciens
 
-Mattanyāh est un descendant d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur. On le retrouve au départ de deux branches. D'un côté, il y a [[ʿUzzi-fils-de-Bani|ʿUzzī]], qui dirige les Ləwiyyim de Yəřūshālayim (*Néhémie* 11:22). De l'autre, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], qui souffle dans une trompette le jour où l'on fête le mur réparé (*Néhémie* 12:35).
+Mattanyāh est un descendant d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur. On le retrouve au départ de deux branches. D'un côté, il y a [[ʿUzzi-fils-de-Bani|ʿUzzī]], qui dirige les [[Lewi|Ləwiyyim]] de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:22). De l'autre, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], qui souffle dans une trompette le jour où l'on fête le mur réparé (*Néhémie* 12:35).
 
-Un [[Mattanyah-qui-entonne-la-louange|Mattanyāh fils de Mīkhāʾ]] entonne la louange au temps de Nəḥèmyāh (*Néhémie* 11:17). Le père a le même nom, et l'ancêtre aussi. Un seul homme, ou deux ? Rien ne permet de l'affirmer.
+Un [[Mattanyah-qui-entonne-la-louange|Mattanyāh fils de Mīkhāʾ]] entonne la louange au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 11:17). Le père a le même nom, et l'ancêtre aussi. Un seul homme, ou deux ? Rien ne permet de l'affirmer.
 
 ## Voir aussi
 

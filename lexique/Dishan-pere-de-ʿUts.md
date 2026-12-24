@@ -7,21 +7,21 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Dīshān* / דִּישָׁן). C'est peut-être une autre forme de Dīshōn. Ce mot-là désigne aussi un animal, une sorte d'antilope (*Deutéronome* 14:5).
 
 ## Le septième fils
 
-[[Seʿir|Séʿīř]] le Ḥořī a sept fils, et Dīshān est le dernier (*Genèse* 36:21). Le cinquième porte presque le même nom, [[Dishan-pere-de-Ḥemdan|Dīshōn]]. En hébreu, une seule voyelle les sépare.
+[[Seʿir|Séʿīř]] le [[Ḥorim|Ḥořī]] a sept fils, et Dīshān est le dernier (*Genèse* 36:21). Le cinquième porte presque le même nom, [[Dishan-pere-de-Ḥemdan|Dīshōn]]. En hébreu, une seule voyelle les sépare.
 
-Chacun est *ʾallūf*, chef de clan. La liste des chefs les nomme tous les deux, à une place d'écart : « *l'ʾallūf Dīshōn, l'ʾallūf ʾÉtsèř, l'ʾallūf Dīshān* » (*Genèse* 36:30).
+Chacun est *ʾallūf*, chef de clan. La liste des chefs les nomme tous les deux, à une place d'écart : « *l'ʾallūf [[Dishan-pere-de-Ḥemdan|Dīshōn]], l'ʾallūf [[ʾEtser|ʾÉtsèř]], l'ʾallūf Dīshān* » (*Genèse* 36:30).
 
 ## Des frères faciles à confondre
 
 Dīshān a deux fils, [[ʿUts-fils-de-Dishan|ʿŪts]] et [[ʾAran|ʾĂřān]] (*Genèse* 36:28). Quand *1 Chroniques* 1:42 recopie la liste, les mêmes deux fils sont ceux de « Dīshōn ». Le nom a glissé d'un frère à l'autre.
 
-Les enfants permettent de s'y retrouver : le père de ʿŪts et d'ʾĂřān est bien le septième fils de Séʿīř.
+Les enfants permettent de s'y retrouver : le père de [[ʿUts-fils-de-Dishan|ʿŪts]] et d'[[ʾAran|ʾĂřān]] est bien le septième fils de [[Seʿir|Séʿīř]].
 
 ## Voir aussi
 

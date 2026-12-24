@@ -8,11 +8,11 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈfřayim* / אֶפְרַיִם) — de *pāřāh* (*pāřāh* / פָּרָה), ==porter du fruit==. On lit souvent dans la finale en *-ayim* un duel, *double fécondité*. Mais c'est aussi une finale de noms de lieux, qui n'y dit pas « deux ». Le texte, lui, ne parle que du fruit.
 
-C'est d'abord le nom du second fils de Yōséf, né en [[Mitsřayim]] et nommé du fruit venu ==dans le pays de la courbure== ; la scène, et celle des mains croisées, se lisent sous le nom de l'homme, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Ici, on suit ce que le nom est devenu : ==une tribu, une montagne, puis le nom de tout le septentrion==.
+C'est d'abord le nom du second fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]], né en [[Mitsřayim]] et nommé du fruit venu ==dans le pays de la courbure== ; la scène, et celle des mains croisées, se lisent sous le nom de l'homme, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Ici, on suit ce que le nom est devenu : ==une tribu, une montagne, puis le nom de tout le septentrion==.
 
 ## La tribu au cœur des collines
 
@@ -30,7 +30,7 @@ Puis [[Yarovʿam|Yāřovʿām]], un homme d'ʾÈfřayim (*1 Rois* 11:26), coupe 
 
 Les **nəvīʾīm** parlent d'ʾÈfřayim comme d'un enfant.
 
-[[Hōshéaʿ]] entend **YHWH** dire : « *comment te livrerais-je, ʾÈfřayim ? ... mon **lév** se retourne en moi* » (*Osée* 11:8). Et la suite du verset dit que ses *niḥūmīm* (נִחוּמִים), de la racine de **nāḥam**, ==se sont échauffés ensemble== — *nikhməřū* (נִכְמְרוּ), le verbe même des entrailles de Yōséf devant son frère (*Genèse* 43:30).
+[[Hōshéaʿ]] entend **YHWH** dire : « *comment te livrerais-je, ʾÈfřayim ? ... mon **lév** se retourne en moi* » (*Osée* 11:8). Et la suite du verset dit que ses *niḥūmīm* (נִחוּמִים), de la racine de **nāḥam**, ==se sont échauffés ensemble== — *nikhməřū* (נִכְמְרוּ), le verbe même des entrailles de [[Yosef-fils-de-Yaʿaqov|Yōséf]] devant son frère (*Genèse* 43:30).
 
 Et [[Yirmeyahu|Yiřməyāhū]] : « *ʾÈfřayim est-il pour moi un fils précieux, un enfant de délices ? Chaque fois que je parle contre lui, je me souviens de lui encore ; c'est pourquoi mes entrailles frémissent pour lui* » (*Jérémie* 31:20). Quelques versets plus haut, le cadet a reçu le rang qu'on ne lui avait pas donné à la naissance : « *ʾÈfřayim est mon premier-né* » (*Jérémie* 31:9).
 

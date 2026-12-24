@@ -8,15 +8,15 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿī* / שִׁמְעִי). On y reconnaît le verbe *shāmaʿ*, entendre. Le sens exact du nom n'est pas sûr.
 
 ## Au milieu d'une lignée de chefs
 
-Shimʿī est de la tribu de Řəʾūvén. Son arrière-grand-père [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]] ouvre une liste de huit hommes, chacun fils du précédent. Il y est le quatrième (*1 Chroniques* 5:4).
+Shimʿī est de la tribu de [[Reʾuven|Řəʾūvén]]. Son arrière-grand-père [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]] ouvre une liste de huit hommes, chacun fils du précédent. Il y est le quatrième (*1 Chroniques* 5:4).
 
-Son grand-père s'appelait Shəmaʿyāh, « Yāh a entendu ». Le même verbe se retrouve donc dans les deux noms, à deux générations d'écart. Une quinzaine d'autres Shimʿī paraissent dans la Bible.
+Son grand-père s'appelait [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh]], « Yāh a entendu ». Le même verbe se retrouve donc dans les deux noms, à deux générations d'écart. Une quinzaine d'autres Shimʿī paraissent dans la Bible.
 
 ## Voir aussi
 

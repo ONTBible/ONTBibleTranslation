@@ -6,13 +6,13 @@
 
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Malkām* / מַלְכָּם). En hébreu, ce mot veut dire « leur roi ». Mais les mêmes consonnes écrivent aussi *Milkom*, le nom du dieu des ʿAmmonīm.
+(*Malkām* / מַלְכָּם). En hébreu, ce mot veut dire « leur roi ». Mais les mêmes consonnes écrivent aussi *Milkom*, le nom du dieu des [[ʿAmmon|ʿAmmonīm]].
 
 ## Un nom de l'autre côté du Yařdén
 
-Malkām naît dans la campagne de Mōʾāv, quatrième fils de [[Ḥodesh|Ḥodèsh]] (*1 Chroniques* 8:9). Les ʿAmmonīm, dont le dieu s'appelle Milkom (*1 Rois* 11:5), sont les voisins de Mōʾāv. Ses parents ont-ils pensé au roi, ou à ce dieu ? Le texte ne le dit pas. Il compte simplement Malkām parmi les chefs de famille de Binyāmin.
+Malkām naît dans la campagne de [[Moʾav|Mōʾāv]], quatrième fils de [[Ḥodesh|Ḥodèsh]] (*1 Chroniques* 8:9). Les [[ʿAmmon|ʿAmmonīm]], dont le dieu s'appelle [[Milkom]] (*1 Rois* 11:5), sont les voisins de [[Moʾav|Mōʾāv]]. Ses parents ont-ils pensé au roi, ou à ce dieu ? Le texte ne le dit pas. Il compte simplement Malkām parmi les chefs de famille de [[Binyamin|Binyāmin]].
 
 ## Voir aussi
 

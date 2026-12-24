@@ -6,17 +6,17 @@
 
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Médād* / מֵידָד). On ne sait pas ce que ce nom veut dire.
 
 ## Resté dans le camp
 
-Moshèh n'en peut plus de porter seul tout le peuple. **YHWH** lui fait réunir soixante-dix anciens autour de la tente. Il prend de la **řūaḥ**, du souffle qui est sur Moshèh, et la met sur eux.
+[[Mosheh|Moshèh]] n'en peut plus de porter seul tout le peuple. **YHWH** lui fait réunir soixante-dix anciens autour de la tente. Il prend de la **řūaḥ**, du souffle qui est sur [[Mosheh|Moshèh]], et la met sur eux.
 
 Médād et [[ʾEldad|ʾÈldād]] étaient inscrits, mais ils ne sont pas venus. ==La **řūaḥ** se pose sur eux quand même, au milieu du camp==, et ils se mettent à parler comme des **nəvīʾīm** (*Nombres* 11:26).
 
-Un garçon court le dire à Moshèh. Yəhōshuaʿ voudrait qu'on les arrête. Moshèh répond qu'il aimerait voir tout le peuple de **YHWH** devenir **nəvīʾīm** (*Nombres* 11:29).
+Un garçon court le dire à [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] voudrait qu'on les arrête. [[Mosheh|Moshèh]] répond qu'il aimerait voir tout le peuple de **YHWH** devenir **nəvīʾīm** (*Nombres* 11:29).
 
 ## D'où nous le savons
 

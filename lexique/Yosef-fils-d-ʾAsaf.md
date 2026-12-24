@@ -6,7 +6,7 @@
 
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*Yōséf* / יוֹסֵף) veut dire « il ajoute ».
 

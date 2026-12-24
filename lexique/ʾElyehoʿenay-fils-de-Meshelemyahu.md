@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי) veut dire « vers **YHWH** sont mes yeux ».
 
 ## Le dernier des sept
 
-Sept fils entourent [[Meshelemyahu|Məshèlèmyāhū]], et ʾÈlyəhōʿénay est le plus jeune (*1 Chroniques* 26:3). Son nom parle des yeux. Son travail demande de les garder ouverts : la famille veille aux portes de la maison de **YHWH**. Un autre [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] vit des siècles plus tard. Il ramène deux cents hommes de Bāvèl avec ʿÈzřāʾ (*Esdras* 8:4).
+Sept fils entourent [[Meshelemyahu|Məshèlèmyāhū]], et ʾÈlyəhōʿénay est le plus jeune (*1 Chroniques* 26:3). Son nom parle des yeux. Son travail demande de les garder ouverts : la famille veille aux portes de la maison de **YHWH**. Un autre [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] vit des siècles plus tard. Il ramène deux cents hommes de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:4).
 
 ## Voir aussi
 

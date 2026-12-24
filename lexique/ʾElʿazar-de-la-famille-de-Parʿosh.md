@@ -8,7 +8,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) veut dire « **ʾÉl** a secouru ». **ʾÉl** est un nom de Dieu.
 
@@ -16,7 +16,7 @@
 
 ʾÈlʿāzāř est un homme du peuple, de la famille de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]. Il a épousé une étrangère. Sur la liste, il est le cinquième des sept hommes de sa famille. Juste après lui vient un [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh]], et deux rangs plus haut un [[Malkiyyah-premier-du-nom-chez-Parʿosh|autre]] (*Esdras* 10:25).
 
-Le premier [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] connu était un fils d'ʾAhăřon, et un **kohén**. Celui-ci ne l'est pas : sa famille est rangée sous « Yisřāʾél », le reste du peuple.
+Le premier [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] connu était un fils d'[[ʾAharon|ʾAhăřon]], et un **kohén**. Celui-ci ne l'est pas : sa famille est rangée sous « [[Yisraʾel|Yisřāʾél]] », le reste du peuple.
 
 ## Le même nom
 

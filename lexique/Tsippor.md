@@ -8,23 +8,23 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *pp* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Tsippōř* / צִפּוֹר). Le nom veut dire « oiseau », peut-être « moineau ». C'est le même mot que dans le nom de Tsippořāh, la **ʾishshāh** de Moshèh.
+(*Tsippōř* / צִפּוֹר). Le nom veut dire « oiseau », peut-être « moineau ». C'est le même mot que dans le nom de [[Tsipporah|Tsippořāh]], la **ʾishshāh** de [[Mosheh|Moshèh]].
 
 ## Le père d'un homme qui a peur
 
-Son fils [[Balaq|Bālāq]] est **mèlèkh** de Mōʾāv : il règne sur ce pays. Il voit le peuple de Yisřāʾél camper près de chez lui, et il a peur. Cette foule, dit-on à Mōʾāv, va tout brouter autour de nous, « *comme le bœuf broute l'herbe des champs* » (*Nombres* 22:4).
+Son fils [[Balaq|Bālāq]] est **mèlèkh** de [[Moʾav|Mōʾāv]] : il règne sur ce pays. Il voit le peuple de [[Yisraʾel|Yisřāʾél]] camper près de chez lui, et il a peur. Cette foule, dit-on à [[Moʾav|Mōʾāv]], va tout brouter autour de nous, « *comme le bœuf broute l'herbe des champs* » (*Nombres* 22:4).
 
-Bālāq fait alors chercher au loin [[Bilʿam|Bilʿām]], pour qu'il maudisse ce peuple. Ses messagers parlent au nom de « *Bālāq, fils de Tsippōř* » (*Nombres* 22:16).
+[[Balaq|Bālāq]] fait alors chercher au loin [[Bilʿam|Bilʿām]], pour qu'il maudisse ce peuple. Ses messagers parlent au nom de « [[Balaq|Bālāq]]*, fils de Tsippōř* » (*Nombres* 22:16).
 
 De Tsippōř lui-même, on ne sait rien. Le texte ne dit pas s'il avait régné avant son fils.
 
 ## Un nom pour s'adresser au fils
 
-Bilʿām vient, mais il ne peut que bénir. Il commence l'un de ses poèmes ainsi : « *Lève-toi, Bālāq, et écoute ; prête-moi l'oreille, fils de Tsippōř* » (*Nombres* 23:18).
+[[Bilʿam|Bilʿām]] vient, mais il ne peut que bénir. Il commence l'un de ses poèmes ainsi : « *Lève-toi, [[Balaq|Bālāq]], et écoute ; prête-moi l'oreille, fils de Tsippōř* » (*Nombres* 23:18).
 
-Le nom revient encore deux fois, longtemps après. Yəhōshuaʿ rappelle au peuple ce que Bālāq a voulu lui faire (*Josué* 24:9). Yiftāḥ demande à un **mèlèkh** ennemi s'il vaut mieux que Bālāq, fils de Tsippōř (*Juges* 11:25).
+Le nom revient encore deux fois, longtemps après. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] rappelle au peuple ce que [[Balaq|Bālāq]] a voulu lui faire (*Josué* 24:9). [[Yiftaḥ|Yiftāḥ]] demande à un **mèlèkh** ennemi s'il vaut mieux que [[Balaq|Bālāq]], fils de Tsippōř (*Juges* 11:25).
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *n* : il s'entend : on dit *ou*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥānūn* / חָנוּן) veut dire « celui à qui l'on montre de la faveur ».
 
 ## Une porte et mille coudées
 
-Ḥānūn arrive avec les habitants de Zānōaḥ, une petite ville de Yəhūdāh. Ils bâtissent la porte de la Vallée. Ils dressent ses battants, ses verrous et ses barres. Puis ils continuent la muraille sur mille coudées, jusqu'à la porte des Ordures (*Néhémie* 3:13). Cela fait près de cinq cents mètres. C'est la plus longue part dont le livre donne la mesure. C'est par cette porte de la Vallée que [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] était sorti, une nuit, pour voir les ruines (*Néhémie* 2:13).
+Ḥānūn arrive avec les habitants de Zānōaḥ, une petite ville de [[Yehudah|Yəhūdāh]]. Ils bâtissent la porte de la Vallée. Ils dressent ses battants, ses verrous et ses barres. Puis ils continuent la muraille sur mille coudées, jusqu'à la porte des Ordures (*Néhémie* 3:13). Cela fait près de cinq cents mètres. C'est la plus longue part dont le livre donne la mesure. C'est par cette porte de la Vallée que [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] était sorti, une nuit, pour voir les ruines (*Néhémie* 2:13).
 
 ## Le même nom
 

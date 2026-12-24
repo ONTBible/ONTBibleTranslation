@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīmèlèkh* / אֱלִימֶלֶךְ) — un nom composé et transparent : *ʾélī*, ==mon **ʾÉl**==, et **mèlèkh**. ==Mon **ʾÉl** est **mèlèkh**.==
 
@@ -21,7 +21,7 @@ Le temps où il vit est celui que *Juges* 21:25 résume en dernier mot : ==il n'
 
 ### Ce qui reste de lui
 
-Tout le reste du livre ==travaille pour ses morts==. Il laisse une parcelle de champ, et une maison qui risque de s'éteindre : ses deux fils, Maḥlōn et Kilyōn, sont morts sans enfant. À la porte de la ville, [[Boʿaz]] rachète « *tout ce qui était à ʾĔlīmèlèkh* », et prend [[Rut|Řūth]], veuve de Maḥlōn, pour **ʾishshāh** ==pour relever le **shém** du mort sur son héritage, et que ce **shém** ne soit pas retranché d'entre ses frères==.
+Tout le reste du livre ==travaille pour ses morts==. Il laisse une parcelle de champ, et une maison qui risque de s'éteindre : ses deux fils, [[Maḥlon|Maḥlōn]] et [[Kilyon|Kilyōn]], sont morts sans enfant. À la porte de la ville, [[Boʿaz]] rachète « *tout ce qui était à ʾĔlīmèlèkh* », et prend [[Rut|Řūth]], veuve de [[Maḥlon|Maḥlōn]], pour **ʾishshāh** ==pour relever le **shém** du mort sur son héritage, et que ce **shém** ne soit pas retranché d'entre ses frères==.
 
 Il ne prononce pas un mot dans tout le récit. ==Et c'est sa maison que le récit relève.==
 

@@ -8,7 +8,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥōthām* / חוֹתָם) veut dire « sceau », la petite pierre gravée qu'on presse dans l'argile pour signer.
 
@@ -16,7 +16,7 @@
 
 Ḥōthām est l'homme de ʿĂřoʿéř. Une ville de ce nom se tient tout au bord du ravin de l'ʾAřnōn, à l'orient de la mer Morte (*Deutéronome* 2:36). Il y en a d'autres du même nom, et le verset ne précise pas.
 
-Deux de ses fils, [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] et [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]], se battent aux côtés de Dāwid (*1 Chroniques* 11:44). Le père n'est nommé que pour eux, comme un sceau au bas de leur nom.
+Deux de ses fils, [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] et [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]], se battent aux côtés de [[Dawid|Dāwid]] (*1 Chroniques* 11:44). Le père n'est nommé que pour eux, comme un sceau au bas de leur nom.
 
 ## Voir aussi
 

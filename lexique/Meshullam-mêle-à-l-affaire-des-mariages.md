@@ -10,7 +10,7 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם) : on ne sait pas au juste ce que ce nom veut dire.
 

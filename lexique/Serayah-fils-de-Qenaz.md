@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Səřāyāh* / שְׂרָיָה). Le nom veut dire « **YHWH** tient bon ». Il finit par *Yāh*, une forme courte de **YHWH**.
 
 ## Le frère de ʿOthnīʾél
 
-[[Qenaz-pere-de-ʿOtniʾel|Qənaz]] a deux fils (*1 Chroniques* 4:13). [[ʿOtniʾel|ʿOthnīʾél]] prend une ville et délivre son peuple. Səřāyāh n'a pas de récit de guerre. Mais il est le père de Yōʾāv, l'ancêtre de la vallée des Artisans, « *car ils étaient artisans* » (*1 Chroniques* 4:14). Dans la même famille, un frère a laissé un nom de combattant, et l'autre des gens de métier.
+[[Qenaz-pere-de-ʿOtniʾel|Qənaz]] a deux fils (*1 Chroniques* 4:13). [[ʿOtniʾel|ʿOthnīʾél]] prend une ville et délivre son peuple. Səřāyāh n'a pas de récit de guerre. Mais il est le père de [[Yoʾav-fils-de-Serayah|Yōʾāv]], l'ancêtre de la vallée des Artisans, « *car ils étaient artisans* » (*1 Chroniques* 4:14). Dans la même famille, un frère a laissé un nom de combattant, et l'autre des gens de métier.
 
 ## Voir aussi
 

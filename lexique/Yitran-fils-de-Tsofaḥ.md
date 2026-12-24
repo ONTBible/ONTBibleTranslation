@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yithřān* / יִתְרָן). Le nom se rattache à un verbe qui veut dire « rester en plus », « dépasser ».
 
 ## Yithřān ou Yèthèř ?
 
-Yithřān est le dixième des onze fils de [[Tsofaḥ|Tsōfaḥ]] (*1 Chroniques* 7:37). Le verset suivant commence ainsi : « *Et les fils de Yèthèř* » (*1 Chroniques* 7:38). Yèthèř vient du même verbe, et la liste ne connaît personne d'autre de ce nom. On pense donc que c'est lui. Il aurait trois fils, dans la tribu d'ʾĀshéř.
+Yithřān est le dixième des onze fils de [[Tsofaḥ|Tsōfaḥ]] (*1 Chroniques* 7:37). Le verset suivant commence ainsi : « *Et les fils de Yèthèř* » (*1 Chroniques* 7:38). Yèthèř vient du même verbe, et la liste ne connaît personne d'autre de ce nom. On pense donc que c'est lui. Il aurait trois fils, dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
-L'[[Yitran-fils-de-Dishan|autre Yithřān]] vit chez les gens de Séʿīř, au midi (*Genèse* 36:26).
+L'[[Yitran-fils-de-Dishan|autre Yithřān]] vit chez les gens de [[Seʿir|Séʿīř]], au midi (*Genèse* 36:26).
 
 ## Voir aussi
 

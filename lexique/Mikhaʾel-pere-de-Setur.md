@@ -7,7 +7,7 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). Le nom est une question : « Qui est comme **ʾÉl** ? » Personne, bien sûr.
 
@@ -15,7 +15,7 @@
 
 Une dizaine d'hommes de la Bible s'appellent Mīkhāʾél. Dans le livre de *Daniel*, c'est aussi le nom d'un **sař** du ciel, un chef qui veille sur le peuple (*Daniel* 12:1).
 
-Celui-ci est le premier que l'on rencontre en lisant la Bible depuis le début. Il est de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], et son fils [[Setur|Səthūř]] part explorer Kənaʿan (*Nombres* 13:13). Rien d'autre n'est dit de lui.
+Celui-ci est le premier que l'on rencontre en lisant la Bible depuis le début. Il est de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], et son fils [[Setur|Səthūř]] part explorer [[Kenaʿan|Kənaʿan]] (*Nombres* 13:13). Rien d'autre n'est dit de lui.
 
 ## Voir aussi
 

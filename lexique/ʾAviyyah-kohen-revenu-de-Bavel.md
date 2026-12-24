@@ -9,19 +9,19 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה) veut dire « Yāh est mon père ». Yāh est une forme courte de **YHWH**.
 
 ## Une famille qui dure
 
-Sous Dāwid, les **kohănīm** étaient répartis en vingt-quatre groupes pour servir à tour de rôle. Le huitième portait le nom d'un [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] (*1 Chroniques* 24:10).
+Sous [[Dawid|Dāwid]], les **kohănīm** étaient répartis en vingt-quatre groupes pour servir à tour de rôle. Le huitième portait le nom d'un [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] (*1 Chroniques* 24:10).
 
-Des siècles plus tard, un ʾĂviyyāh figure parmi les chefs de **kohănīm** remontés de Bāvèl au premier retour. Il est le douzième (*Néhémie* 12:4). Le texte ne dit pas s'il descend de l'autre. Après lui, [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]] dirige la famille (*Néhémie* 12:17).
+Des siècles plus tard, un ʾĂviyyāh figure parmi les chefs de **kohănīm** remontés de [[Bavel|Bāvèl]] au premier retour. Il est le douzième (*Néhémie* 12:4). Le texte ne dit pas s'il descend de l'autre. Après lui, [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]] dirige la famille (*Néhémie* 12:17).
 
 ## Sur l'engagement du peuple
 
-Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un ʾĂviyyāh scelle le document où le peuple écrit ses promesses. Il se trouve entre [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] et [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] (*Néhémie* 10:8 (10:7)). Miyyāmin le suivait déjà sur la liste du retour. L'ordre des familles n'a donc pas beaucoup bougé, même si les hommes ont sans doute changé.
+Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un ʾĂviyyāh scelle le document où le peuple écrit ses promesses. Il se trouve entre [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] et [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] (*Néhémie* 10:8 (10:7)). [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] le suivait déjà sur la liste du retour. L'ordre des familles n'a donc pas beaucoup bougé, même si les hommes ont sans doute changé.
 
 ## Le même nom
 

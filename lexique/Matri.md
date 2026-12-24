@@ -6,15 +6,15 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Matřī* / מַטְרִי). On ne sait pas ce que ce nom veut dire. Il ressemble au mot *mātāř*, la pluie.
 
 ## Le tirage au sort
 
-Yisřāʾél veut un **mèlèkh**. Shəmūʾél rassemble le peuple à Mitspāh et tire au sort. La tribu de Binyāmin est désignée. Dans cette tribu, c'est « *la famille du Matřī* ». Puis, dans cette famille, [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de Qīsh (*1 Samuel* 10:21). On le cherche : il s'est caché parmi les bagages.
+[[Yisraʾel|Yisřāʾél]] veut un **mèlèkh**. [[Shemuʾel|Shəmūʾél]] rassemble le peuple à Mitspāh et tire au sort. La tribu de [[Binyamin|Binyāmin]] est désignée. Dans cette tribu, c'est « *la famille du Matřī* ». Puis, dans cette famille, [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qish|Qīsh]] (*1 Samuel* 10:21). On le cherche : il s'est caché parmi les bagages.
 
-Matřī est donc le nom d'une famille, sans doute celui d'un ancêtre. Il ne paraît nulle part ailleurs, pas même parmi les ancêtres de Shāʾūl donnés un peu plus haut (*1 Samuel* 9:1).
+Matřī est donc le nom d'une famille, sans doute celui d'un ancêtre. Il ne paraît nulle part ailleurs, pas même parmi les ancêtres de [[Shaʾul-fils-de-Qish|Shāʾūl]] donnés un peu plus haut (*1 Samuel* 9:1).
 
 ## D'où nous le savons
 

@@ -11,23 +11,23 @@
 
 ### D'abord, ce qui se hérisse
 
-Le mot est bâti sur *séʿāř* (שֵׂעָר), ==le poil==. Le premier fils de Řivqāh sort du ventre « *tout entier comme un manteau de poil* » (*kullō kə-ʾaddèřèth séʿāř* / כֻּלּוֹ כְּאַדֶּרֶת שֵׂעָר), et on l'appelle ʿÉsāw, *Genèse* 25:25.
+Le mot est bâti sur *séʿāř* (שֵׂעָר), ==le poil==. Le premier fils de [[Rivqah|Řivqāh]] sort du ventre « *tout entier comme un manteau de poil* » (*kullō kə-ʾaddèřèth séʿāř* / כֻּלּוֹ כְּאַדֶּרֶת שֵׂעָר), et on l'appelle [[ʿEsaw|ʿÉsāw]], *Genèse* 25:25.
 
-Des années plus tard, son frère s'inquiète devant la ruse qu'on lui propose : « *voici, ʿÉsāw mon frère est un **ʾīsh** velu, et moi je suis un **ʾīsh** lisse* » (*ʾīsh sāʿiř wə-ʾānokhī ʾīsh ḥālāq* / אִישׁ שָׂעִר וְאָנֹכִי אִישׁ חָלָק), *Genèse* 27:11. Le mot n'y nomme encore qu'une peau.
+Des années plus tard, son frère s'inquiète devant la ruse qu'on lui propose : « *voici, [[ʿEsaw|ʿÉsāw]] mon frère est un **ʾīsh** velu, et moi je suis un **ʾīsh** lisse* » (*ʾīsh sāʿiř wə-ʾānokhī ʾīsh ḥālāq* / אִישׁ שָׂעִר וְאָנֹכִי אִישׁ חָלָק), *Genèse* 27:11. Le mot n'y nomme encore qu'une peau.
 
-Et ʿÉsāw s'établit « *dans la montagne de [[Séʿīř]] — ʿÉsāw, c'est ʾĔdōm* », *Genèse* 36:8. Le nom de la montagne s'écrit ==avec les mêmes consonnes== (שֵׂעִיר), à une voyelle près. L'homme velu habite le pays du velu.
+Et [[ʿEsaw|ʿÉsāw]] s'établit « *dans la montagne de [[Séʿīř]] — [[ʿEsaw|ʿÉsāw]], c'est [[ʾEdom|ʾĔdōm]]* », *Genèse* 36:8. Le nom de la montagne s'écrit ==avec les mêmes consonnes== (שֵׂעִיר), à une voyelle près. L'homme velu habite le pays du velu.
 
 ### Le bouc
 
 Le mot nomme ensuite l'animal au poil rude : le bouc, *séʿīř ʿizzīm*, « le velu des chèvres ». C'est de loin l'emploi le plus fréquent : 53 fois dans le texte hébreu, dont 47 dans *Lévitique* et *Nombres*.
 
-Son premier emploi est une scène de *Bə-řéʾshīth*. Les frères de Yōséf « *prirent sa tunique, égorgèrent un bouc et trempèrent la tunique dans le sang* » (*wa-yishḥătū səʿīř ʿizzīm* / וַיִּשְׁחֲטוּ שְׂעִיר עִזִּים), *Genèse* 37:31. Le sang de la bête sert un mensonge.
+Son premier emploi est une scène de *Bə-řéʾshīth*. Les frères de [[Yosef-fils-de-Yaʿaqov|Yōséf]] « *prirent sa tunique, égorgèrent un bouc et trempèrent la tunique dans le sang* » (*wa-yishḥătū səʿīř ʿizzīm* / וַיִּשְׁחֲטוּ שְׂעִיר עִזִּים), *Genèse* 37:31. Le sang de la bête sert un mensonge.
 
 Dans les lois, le bouc est surtout la bête de la **ḥattāʾth**. Le chapitre 7 de *Nombres* le nomme treize fois : chaque jour, un chef de tribu apporte « *un bouc pour la **ḥattāʾth*** » (*səʿīř ʿizzīm ʾèḥād lə-ḥattāʾth* / שְׂעִיר עִזִּים אֶחָד לְחַטָּאת), *Nombres* 7:16.
 
-Et il y a le jour où l'on en prend deux. ʾAhăřon tire au sort sur eux : « *un sort pour **YHWH**, et un sort pour ʿĂzāʾzél* » (*gōřāl ʾèḥād la-YHWH wə-gōřāl ʾèḥād la-ʿĂzāʾzél* / גּוֹרָל אֶחָד לַיהוָה וְגוֹרָל אֶחָד לַעֲזָאזֵל), *Lévitique* 16:8. Le second reste vivant, et on l'envoie au désert.
+Et il y a le jour où l'on en prend deux. [[ʾAharon|ʾAhăřon]] tire au sort sur eux : « *un sort pour **YHWH**, et un sort pour [[ʿAzaʾzel|ʿĂzāʾzél]]* » (*gōřāl ʾèḥād la-YHWH wə-gōřāl ʾèḥād la-ʿĂzāʾzél* / גּוֹרָל אֶחָד לַיהוָה וְגוֹרָל אֶחָד לַעֲזָאזֵל), *Lévitique* 16:8. Le second reste vivant, et on l'envoie au désert.
 
-« *Le bouc portera sur lui toutes leurs* ʿăwonoth *vers une **ʾèřèts** retranchée* » (*wə-nāsāʾ ha-sāʿīř ʿālāw* / וְנָשָׂא הַשָּׂעִיר עָלָיו), *Lévitique* 16:22. Le texte ne dit pas qui est ʿĂzāʾzél. Il dit seulement où va le bouc : au désert, vers une terre coupée de tout.
+« *Le bouc portera sur lui toutes leurs* ʿăwonoth *vers une **ʾèřèts** retranchée* » (*wə-nāsāʾ ha-sāʿīř ʿālāw* / וְנָשָׂא הַשָּׂעִיר עָלָיו), *Lévitique* 16:22. Le texte ne dit pas qui est [[ʿAzaʾzel|ʿĂzāʾzél]]. Il dit seulement où va le bouc : au désert, vers une terre coupée de tout.
 
 ### Ceux à qui l'on sacrifiait
 
@@ -37,19 +37,19 @@ Le chapitre suivant parle de ceux qui égorgent leurs bêtes « *sur la face du
 
 Il faut voir où la phrase est placée. Le chapitre d'avant envoyait un bouc vivant au désert ; celui-ci interdit de sacrifier aux **səʿīřīm** des champs. ==Le même mot, deux chapitres côte à côte, deux réalités.== Le texte les pose l'une contre l'autre et ne commente pas, et l'on garde ici ce silence.
 
-Le mot revient au temps des rois. Yāřovʿām « *établit pour lui des **kohănīm** pour les hauts lieux, pour les **səʿīřīm** et pour les veaux qu'il avait faits* » (*wə-la-səʿīřīm wə-lā-ʿăgālīm ʾăshèř ʿāsāh* / וְלַשְּׂעִירִים וְלָעֲגָלִים אֲשֶׁר עָשָׂה), *2 Chroniques* 11:15.
+Le mot revient au temps des rois. [[Yarovʿam|Yāřovʿām]] « *établit pour lui des **kohănīm** pour les hauts lieux, pour les **səʿīřīm** et pour les veaux qu'il avait faits* » (*wə-la-səʿīřīm wə-lā-ʿăgālīm ʾăshèř ʿāsāh* / וְלַשְּׂעִירִים וְלָעֲגָלִים אֲשֶׁר עָשָׂה), *2 Chroniques* 11:15.
 
 « Qu'il avait faits » porte-t-il sur les veaux seulement, ou aussi sur les **səʿīřīm** ? La phrase permet les deux. Dans un cas, les **səʿīřīm** sont des figures fabriquées, comme les veaux ; dans l'autre, des êtres qu'on sert. ==Le texte ne tranche pas.==
 
-Plusieurs savants les retrouvent encore à Yəřūshālayim. Le roi Yoʾshiyyāhū y abat « *les hauts lieux des portes* » (*bāmōth ha-shəʿāřīm* / בָּמוֹת הַשְּׁעָרִים), *2 Rois* 23:8. Avec les mêmes consonnes et d'autres points, on lirait *ha-səʿīřīm*, « les hauts lieux des velus ». C'est une proposition : le manuscrit pointe bien « portes ».
+Plusieurs savants les retrouvent encore à [[Yerushalayim|Yəřūshālayim]]. Le roi [[Yoʾshiyyahu|Yoʾshiyyāhū]] y abat « *les hauts lieux des portes* » (*bāmōth ha-shəʿāřīm* / בָּמוֹת הַשְּׁעָרִים), *2 Rois* 23:8. Avec les mêmes consonnes et d'autres points, on lirait *ha-səʿīřīm*, « les hauts lieux des velus ». C'est une proposition : le manuscrit pointe bien « portes ».
 
 ### Dans les ruines
 
-Les deux derniers emplois sont chez Yəshaʿyāhū, et ce sont des scènes de ruines. Sur [[Bāvèl]] renversée : « *et des **səʿīřīm** y danseront* » (*ū-səʿīřīm yəřaqqədū shām* / וּשְׂעִירִים יְרַקְּדוּ שָׁם), *Ésaïe* 13:21. Ils y voisinent avec les **tsiyyīm** et avec des bêtes dont on ne sait plus bien les noms.
+Les deux derniers emplois sont chez [[Yeshaʿyahu|Yəshaʿyāhū]], et ce sont des scènes de ruines. Sur [[Bāvèl]] renversée : « *et des **səʿīřīm** y danseront* » (*ū-səʿīřīm yəřaqqədū shām* / וּשְׂעִירִים יְרַקְּדוּ שָׁם), *Ésaïe* 13:21. Ils y voisinent avec les **tsiyyīm** et avec des bêtes dont on ne sait plus bien les noms.
 
-Sur ʾĔdōm : « *et un **sāʿīř** appellera son compagnon* » (*wə-sāʿīř ʿal řéʿéhū yiqřāʾ* / וְשָׂעִיר עַל רֵעֵהוּ יִקְרָא), *Ésaïe* 34:14. Le même oracle avait commencé par un sacrifice : le sang des agneaux et des boucs à Botsřāh, en ʾĔdōm (*Ésaïe* 34:6). Ces boucs-là portent un autre mot, *ʿattudīm*.
+Sur [[ʾEdom|ʾĔdōm]] : « *et un **sāʿīř** appellera son compagnon* » (*wə-sāʿīř ʿal řéʿéhū yiqřāʾ* / וְשָׂעִיר עַל רֵעֵהוּ יִקְרָא), *Ésaïe* 34:14. Le même oracle avait commencé par un sacrifice : le sang des agneaux et des boucs à Botsřāh, en [[ʾEdom|ʾĔdōm]] (*Ésaïe* 34:6). Ces boucs-là portent un autre mot, *ʿattudīm*.
 
-Or *Genèse* 36:8 établit ʿÉsāw, qui est ʾĔdōm, dans la montagne de [[Séʿīř]]. ==Le velu crie dans le pays du velu.== Les lettres sont les mêmes ; l'oracle ne le dit pas à voix haute, et l'ONT ne le fera pas davantage.
+Or *Genèse* 36:8 établit [[ʿEsaw|ʿÉsāw]], qui est [[ʾEdom|ʾĔdōm]], dans la montagne de [[Séʿīř]]. ==Le velu crie dans le pays du velu.== Les lettres sont les mêmes ; l'oracle ne le dit pas à voix haute, et l'ONT ne le fera pas davantage.
 
 ### Pourquoi « le velu »
 

@@ -8,13 +8,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bèřèkhyāh* / בֶּרֶכְיָה). Le nom veut dire « Yāh bénit ». *Yāh* est une forme courte de **YHWH**.
 
 ## Au milieu des cinq
 
-Les enfants de [[Zerubbavel|Zəřubbāvèl]] sont donnés en deux groupes. Il y a d'abord deux fils et leur sœur. Puis viennent cinq autres noms, comptés à part : « *cinq* », dit la fin du verset (*1 Chroniques* 3:20). Bèřèkhyāh est le troisième de ces cinq. Le texte ne dit pas pourquoi on les sépare. Ils avaient peut-être une autre mère. À la même époque vit un autre [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], le père du **nāvīʾ** Zəkhařyāh (*Zacharie* 1:1).
+Les enfants de [[Zerubbavel|Zəřubbāvèl]] sont donnés en deux groupes. Il y a d'abord deux fils et leur sœur. Puis viennent cinq autres noms, comptés à part : « *cinq* », dit la fin du verset (*1 Chroniques* 3:20). Bèřèkhyāh est le troisième de ces cinq. Le texte ne dit pas pourquoi on les sépare. Ils avaient peut-être une autre mère. À la même époque vit un autre [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], le père du **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] (*Zacharie* 1:1).
 
 ## Voir aussi
 

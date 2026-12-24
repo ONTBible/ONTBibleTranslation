@@ -6,7 +6,7 @@
 
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Gōyim* / גּוֹיִם) est le mot de tous les jours pour dire ==« des peuples »==, le pluriel de **gōy**. Mais ici, c'est le nom d'un pays, ou de gens précis : [[Tidʿal|Tidʿāl]] est « *roi de Gōyim* » (*Genèse* 14:1).
 

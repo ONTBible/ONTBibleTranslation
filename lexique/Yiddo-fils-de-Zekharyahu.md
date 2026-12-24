@@ -6,13 +6,13 @@
 
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Yiddō* / יִדּוֹ) : on ne sait pas ce que ce nom veut dire.
 
 ## De l'autre côté du fleuve
 
-La tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]] vit sur les deux rives du Yařdén. Yiddō, fils de [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]], est le chef de la moitié qui habite « *en Gilʿād* », à l'orient (*1 Chroniques* 27:21). C'est un pays de troupeaux. Au temps de Moshèh, les tribus qui avaient beaucoup de bêtes avaient demandé à s'y installer (*Nombres* 32:1). Yiddō dirige leurs descendants, sous Dāwid.
+La tribu de [[Menashsheh|Mənashshèh]] vit sur les deux rives du [[Yarden|Yařdén]]. Yiddō, fils de [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]], est le chef de la moitié qui habite « *en [[Gilʿad|Gilʿād]]* », à l'orient (*1 Chroniques* 27:21). C'est un pays de troupeaux. Au temps de [[Mosheh|Moshèh]], les tribus qui avaient beaucoup de bêtes avaient demandé à s'y installer (*Nombres* 32:1). Yiddō dirige leurs descendants, sous [[Dawid|Dāwid]].
 
 ## Voir aussi
 

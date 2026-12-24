@@ -10,21 +10,21 @@
 - *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Řəḥūm* / רְחוּם). Le nom veut peut-être dire « compassion ». D'autres Řəḥūm sont des hommes de Yisřāʾél. Celui-ci sert le roi de Pāřas.
+(*Řəḥūm* / רְחוּם). Le nom veut peut-être dire « compassion ». D'autres Řəḥūm sont des hommes de [[Yisraʾel|Yisřāʾél]]. Celui-ci sert le roi de [[Paras|Pāřas]].
 
 ## Celui qui donne les ordres
 
-Řəḥūm porte un titre araméen, *bəʿél təʿém* : le maître du décret. C'est lui qui fait appliquer les ordres du **mèlèkh** à Shoməřōn. Autour de lui vivent des gens venus de partout, de Bāvèl, de Shūshan, de ʿÉlām, qu'un roi a installés là autrefois.
+Řəḥūm porte un titre araméen, *bəʿél təʿém* : le maître du décret. C'est lui qui fait appliquer les ordres du **mèlèkh** à [[Shomron|Shoməřōn]]. Autour de lui vivent des gens venus de partout, de [[Bavel|Bāvèl]], de Shūshan, de [[ʿElam|ʿÉlām]], qu'un roi a installés là autrefois.
 
-Avec [[Shimshay]], le scribe, il envoie une lettre à [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. Il y appelle Yəřūshālayim « *la ville rebelle et mauvaise* » (*Esdras* 4:12). Il prévient : si ses murs sont finis, le roi n'aura bientôt plus rien de ce côté du fleuve.
+Avec [[Shimshay]], le scribe, il envoie une lettre à [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. Il y appelle [[Yerushalayim|Yəřūshālayim]] « *la ville rebelle et mauvaise* » (*Esdras* 4:12). Il prévient : si ses murs sont finis, le roi n'aura bientôt plus rien de ce côté du fleuve.
 
 ## Ils partent en hâte
 
 La réponse arrive. Elle est adressée à Řəḥūm le premier, et elle lui donne raison : que ces hommes cessent de bâtir.
 
-On la lit devant lui. ==Alors lui et ses compagnons vont « *en hâte* » à Yəřūshālayim== et arrêtent les travaux « *par la force et la puissance* » (*Esdras* 4:23). Après cela, la Bible ne parle plus de lui.
+On la lit devant lui. ==Alors lui et ses compagnons vont « *en hâte* » à [[Yerushalayim|Yəřūshālayim]]== et arrêtent les travaux « *par la force et la puissance* » (*Esdras* 4:23). Après cela, la Bible ne parle plus de lui.
 
 ## Le même nom
 

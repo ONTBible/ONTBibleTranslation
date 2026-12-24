@@ -7,13 +7,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) veut dire « **YHWH** a donné ». *Yō* est une forme courte de **YHWH**.
 
 ## Le père du joueur de trompette
 
-Le jour où l'on fête le mur de Yəřūshālayim, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], fils de Yōnāthān, souffle dans une trompette. Pour le présenter, le texte remonte six ancêtres, jusqu'à [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le grand chanteur du temps de Dāwid (*Néhémie* 12:35). Yōnāthān est le premier.
+Le jour où l'on fête le mur de [[Yerushalayim|Yəřūshālayim]], [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], fils de Yōnāthān, souffle dans une trompette. Pour le présenter, le texte remonte six ancêtres, jusqu'à [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le grand chanteur du temps de [[Dawid|Dāwid]] (*Néhémie* 12:35). Yōnāthān est le premier.
 
 Le verset suivant nomme huit musiciens, « *ses frères* » (*Néhémie* 12:36). Si on prend le mot au sens strict, ce sont aussi des fils de Yōnāthān. Mais « frères » peut vouloir dire ici compagnons de service.
 

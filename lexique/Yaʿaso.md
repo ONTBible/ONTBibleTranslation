@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*Yaʿăsō* / יַעֲשׂוֹ). On y reconnaît le verbe *ʿāsāh*, faire. Le sens exact du nom n'est pas sûr.
 

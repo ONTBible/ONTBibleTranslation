@@ -7,15 +7,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Divlayim* / דִּבְלַיִם). On ne sait pas ce que ce nom veut dire. Il ressemble au mot *dəvélāh*, le gâteau de figues pressées, mais rien ne prouve qu'il en vienne.
 
 ## Le père de la mariée
 
-Divlayim est le père de [[Gomer-fille-de-Divlayim|Gomèř]], la femme que [[Hosheaʿ|Hōshéaʿ]] épouse. Son nom n'est écrit qu'une fois, au moment du mariage : « *Il alla et prit Gomèř, fille de Divlayim* » (*Osée* 1:3).
+Divlayim est le père de [[Gomer-fille-de-Divlayim|Gomèř]], la femme que [[Hosheaʿ|Hōshéaʿ]] épouse. Son nom n'est écrit qu'une fois, au moment du mariage : « *Il alla et prit [[Gomer-fille-de-Divlayim|Gomèř]], fille de Divlayim* » (*Osée* 1:3).
 
-Les enfants de ce mariage auront des noms chargés de sens, que **YHWH** choisit et explique. Pour Gomèř et pour son père, le texte n'explique rien.
+Les enfants de ce mariage auront des noms chargés de sens, que **YHWH** choisit et explique. Pour [[Gomer-fille-de-Divlayim|Gomèř]] et pour son père, le texte n'explique rien.
 
 ## Voir aussi
 

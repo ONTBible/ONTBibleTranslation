@@ -6,13 +6,13 @@
 
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). C'est un nom hébreu passé en grec. Il veut dire « il ajoute ».
 
 ## Trois Yōséf dans la même liste
 
-La liste de *Luc* 3 en contient trois. Le premier est [[Yosef-epoux-de-Miryam|l'époux de Miřyām]]. Celui-ci vient six noms plus haut : c'est donc un ancêtre du premier, qui portait déjà son nom (*Luc* 3:24). Le [[Yosef-fils-de-Ionan|troisième]] est bien plus loin, quelques générations après Dāwid.
+La liste de *Luc* 3 en contient trois. Le premier est [[Yosef-epoux-de-Miryam|l'époux de Miřyām]]. Celui-ci vient six noms plus haut : c'est donc un ancêtre du premier, qui portait déjà son nom (*Luc* 3:24). Le [[Yosef-fils-de-Ionan|troisième]] est bien plus loin, quelques générations après [[Dawid|Dāwid]].
 
 Dans les familles, on reprenait volontiers les noms des anciens. Celui-ci est le fils de [[Mattityah-fils-de-ʿAmos|Mattithyāh]] et le père d'[[Ianna]]. On ne sait rien de plus sur lui.
 

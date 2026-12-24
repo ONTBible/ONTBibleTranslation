@@ -10,7 +10,7 @@
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥatsətson Tāmāř* / חַצְצֹן תָּמָר). *Tāmāř*, c'est ==le palmier-dattier==. Le premier mot, on ne le comprend plus. Il fallait donc des palmiers, et de l'eau pour les nourrir.
 

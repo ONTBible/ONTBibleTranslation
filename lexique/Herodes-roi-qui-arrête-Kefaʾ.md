@@ -8,19 +8,19 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Hērōdēs* / Ἡρώδης). C'est un nom grec. On y entend *hērōs*, le héros. Plusieurs chefs de la même famille le portent, dont [[Herodes-melekh-quand-naît-Yeshuaʿ|celui]] qui règne quand Yéshūaʿ naît.
+(*Hērōdēs* / Ἡρώδης). C'est un nom grec. On y entend *hērōs*, le héros. Plusieurs chefs de la même famille le portent, dont [[Herodes-melekh-quand-naît-Yeshuaʿ|celui]] qui règne quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] naît.
 
 ## Une prison bien gardée
 
-Hērōdēs est **mèlèkh**, roi. Il s'en prend au **qāhāl** de Yəřūshālayim, l'assemblée des disciples. Il fait tuer par l'épée Yaʿăqov, le frère de Yōḥānān. Il voit que cela plaît. Il fait donc arrêter aussi [[Kefaʾ|Kéfāʾ]], pendant la fête des pains sans levain (*Actes* 12:1-3).
+Hērōdēs est **mèlèkh**, roi. Il s'en prend au **qāhāl** de [[Yerushalayim|Yəřūshālayim]], l'assemblée des disciples. Il fait tuer par l'épée [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], le frère de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. Il voit que cela plaît. Il fait donc arrêter aussi [[Kefaʾ|Kéfāʾ]], pendant la fête des pains sans levain (*Actes* 12:1-3).
 
-Seize soldats se relaient pour le garder. La nuit, Kéfāʾ dort entre deux d'entre eux, attaché par deux chaînes. Un **malʾākh** du Seigneur, un envoyé, le réveille et le fait sortir. Au matin, Hērōdēs le fait chercher partout. Il interroge les gardes et ordonne qu'on les emmène, sans doute à la mort (*Actes* 12:19).
+Seize soldats se relaient pour le garder. La nuit, [[Kefaʾ|Kéfāʾ]] dort entre deux d'entre eux, attaché par deux chaînes. Un **malʾākh** du Seigneur, un envoyé, le réveille et le fait sortir. Au matin, Hērōdēs le fait chercher partout. Il interroge les gardes et ordonne qu'on les emmène, sans doute à la mort (*Actes* 12:19).
 
 ## « La voix d'un dieu »
 
-Il descend ensuite à Kaisareia. Il est en colère contre les villes de Tsoř et de Tsīdon. Elles ont besoin de la nourriture qui vient de son pays et viennent demander la paix.
+Il descend ensuite à Kaisareia. Il est en colère contre les villes de [[Tsor|Tsoř]] et de [[Tsidon|Tsīdon]]. Elles ont besoin de la nourriture qui vient de son pays et viennent demander la paix.
 
 Au jour fixé, il met son vêtement royal, s'assied et leur parle. Le peuple crie : « *C'est la voix d'un dieu, pas d'un homme !* » (*Actes* 12:22). ==Il ne rend pas la **kāvōd**, l'honneur, à **ʾĔlohīm**.== Aussitôt, le **malʾākh** du Seigneur le frappe. Il meurt rongé par les vers (*Actes* 12:23).
 

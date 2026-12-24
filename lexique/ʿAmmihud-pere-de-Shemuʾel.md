@@ -10,15 +10,15 @@
 - *d* : il s'entend, même à la fin du mot.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAmmīhūd* / עַמִּיהוּד). Le nom veut dire « mon parent est majesté ».
 
 ## Le père d'un homme choisi
 
-Yisřāʾél va entrer en Kənaʿan. Il faut des hommes pour partager la terre, un par tribu, et **YHWH** en donne lui-même la liste à Moshèh. Pour [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], ce sera « *Shəmūʾél, fils de ʿAmmīhūd* » (*Nombres* 34:20).
+[[Yisraʾel|Yisřāʾél]] va entrer en [[Kenaʿan|Kənaʿan]]. Il faut des hommes pour partager la terre, un par tribu, et **YHWH** en donne lui-même la liste à [[Mosheh|Moshèh]]. Pour [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], ce sera « [[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]*, fils de ʿAmmīhūd* » (*Nombres* 34:20).
 
-ʿAmmīhūd n'est connu que par ce verset. Huit versets plus loin, un autre [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]] est père du chef choisi pour Naftālī. Rien ne relie les deux hommes, sauf le nom.
+ʿAmmīhūd n'est connu que par ce verset. Huit versets plus loin, un autre [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]] est père du chef choisi pour [[Naftali|Naftālī]]. Rien ne relie les deux hommes, sauf le nom.
 
 ## Voir aussi
 

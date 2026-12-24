@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yishmaʿyāh* / יִשְׁמַעְיָה) veut dire « Yāh entend ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un homme de Givʿōn
 
-Yishmaʿyāh est « *le Givʿōnī, **gibbōř** parmi les Trente et à la tête des Trente* » (*1 Chroniques* 12:4). Un **gibbōř**, c'est un homme dont la force fait le poids. Les Trente sont une troupe choisie de Dāwid.
+Yishmaʿyāh est « *le [[Givʿon|Givʿōnī]], **gibbōř** parmi les Trente et à la tête des Trente* » (*1 Chroniques* 12:4). Un **gibbōř**, c'est un homme dont la force fait le poids. Les Trente sont une troupe choisie de [[Dawid|Dāwid]].
 
-Sa ville a une longue histoire. Au temps de Yəhōshuaʿ, ses habitants avaient obtenu par ruse de rester en vie (*Josué* 9:15). Shāʾūl, plus tard, a voulu les faire disparaître (*2 Samuel* 21:2). On comprend qu'un homme de Givʿōn ait pu choisir Dāwid. Le verset, lui, ne donne pas de raison.
+Sa ville a une longue histoire. Au temps de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], ses habitants avaient obtenu par ruse de rester en vie (*Josué* 9:15). [[Shaʾul-fils-de-Qish|Shāʾūl]], plus tard, a voulu les faire disparaître (*2 Samuel* 21:2). On comprend qu'un homme de [[Givʿon|Givʿōn]] ait pu choisir [[Dawid|Dāwid]]. Le verset, lui, ne donne pas de raison.
 
 ## D'où nous le savons
 

@@ -7,15 +7,15 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Tertios* / Τέρτιος). C'est un nom latin écrit à la grecque. Il veut dire « le troisième ».
 
 ## La main qui écrit
 
-Presque toute la lettre aux *Romains* dit « je », et ce « je » est Shāʾūl. Mais une fois, à la fin, c'est un autre qui parle : « *Je vous salue, moi, Tertios, qui ai écrit la lettre, dans le Seigneur* » (*Romains* 16:22).
+Presque toute la lettre aux *Romains* dit « je », et ce « je » est [[Shaʾul-de-Tarsos|Shāʾūl]]. Mais une fois, à la fin, c'est un autre qui parle : « *Je vous salue, moi, Tertios, qui ai écrit la lettre, dans le Seigneur* » (*Romains* 16:22).
 
-==Shāʾūl dictait, et Tertios tenait la plume.== L'usage était courant : écrire une longue lettre était un métier. Celui-ci profite d'un coin de la page pour donner son nom et saluer lui-même ceux de Rōmē.
+==[[Shaʾul-de-Tarsos|Shāʾūl]] dictait, et Tertios tenait la plume.== L'usage était courant : écrire une longue lettre était un métier. Celui-ci profite d'un coin de la page pour donner son nom et saluer lui-même ceux de Rōmē.
 
 ## D'où nous le savons
 

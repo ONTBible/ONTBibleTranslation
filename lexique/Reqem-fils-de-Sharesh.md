@@ -8,13 +8,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Řèqèm* / רֶקֶם). Le nom vient sans doute d'un verbe qui veut dire « broder », mêler des fils de couleur.
 
 ## Le dernier nommé de sa branche
 
-Le verset dit : « *et ses fils : ʾŪlām et Řāqèm* » (*1 Chroniques* 7:16). « Ses fils » renvoie sans doute au nom qui précède, [[Sharesh|Shāřèsh]]. Řèqèm serait donc un arrière-petit-fils de Mənashshèh.
+Le verset dit : « *et ses fils : [[ʾUlam-fils-de-Sharesh|ʾŪlām]] et Řāqèm* » (*1 Chroniques* 7:16). « Ses fils » renvoie sans doute au nom qui précède, [[Sharesh|Shāřèsh]]. Řèqèm serait donc un arrière-petit-fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]].
 
 La liste continue avec son frère [[ʾUlam-fils-de-Sharesh|ʾŪlām]], puis s'arrête. Un [[Reqem-melekh-de-Midyan|mèlèkh de Midyān]], un roi, porte le même nom (*Nombres* 31:8).
 

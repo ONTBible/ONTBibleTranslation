@@ -8,13 +8,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōyādāʿ* / יְהוֹיָדָע) veut dire « **YHWH** sait ».
 
 ## Après ʾĂḥīthofèl
 
-Le conseiller le plus écouté de Dāwid était [[ʾAḥitofel|ʾĂḥīthofèl]]. Il l'a trahi pour suivre ʾAvshālōm, le fils révolté. Puis, voyant qu'on n'écoutait plus son conseil, il s'est pendu (*2 Samuel* 17:23). Il fallait le remplacer. « *Après ʾĂḥīthofèl, Yəhōyādāʿ, fils de Bənāyāhū, et ʾÈvyāthāř* » (*1 Chroniques* 27:34). Ils sont donc deux à reprendre sa place. ʾÈvyāthāř est un **kohén**, un homme qui sert à l'autel. De Yəhōyādāʿ, on ne sait que le nom et le père.
+Le conseiller le plus écouté de [[Dawid|Dāwid]] était [[ʾAḥitofel|ʾĂḥīthofèl]]. Il l'a trahi pour suivre [[ʾAvshalom|ʾAvshālōm]], le fils révolté. Puis, voyant qu'on n'écoutait plus son conseil, il s'est pendu (*2 Samuel* 17:23). Il fallait le remplacer. « *Après [[ʾAḥitofel|ʾĂḥīthofèl]], Yəhōyādāʿ, fils de [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], et [[ʾEvyatar|ʾÈvyāthāř]]* » (*1 Chroniques* 27:34). Ils sont donc deux à reprendre sa place. [[ʾEvyatar|ʾÈvyāthāř]] est un **kohén**, un homme qui sert à l'autel. De Yəhōyādāʿ, on ne sait que le nom et le père.
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *sh* : le « ch » de « chat ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) veut dire « Dieu rétablit », Dieu remet en place.
 
 ## Une charge de père en fils
 
-Le grand **kohén** est le premier de ceux qui servent au sanctuaire. Après le retour de Bāvèl, cette charge reste dans la famille de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. Son fils est [[Yoyaqim|Yōyāqīm]], et le fils de Yōyāqīm est ʾÈlyāshīv (*Néhémie* 12:10). Le nom d'ʾÈlyāshīv sert aussi à dater : on inscrit les chefs des Ləwiyyim « *aux jours d'ʾÈlyāshīv* » (*Néhémie* 12:22).
+Le grand **kohén** est le premier de ceux qui servent au sanctuaire. Après le retour de [[Bavel|Bāvèl]], cette charge reste dans la famille de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. Son fils est [[Yoyaqim|Yōyāqīm]], et le fils de [[Yoyaqim|Yōyāqīm]] est ʾÈlyāshīv (*Néhémie* 12:10). Le nom d'ʾÈlyāshīv sert aussi à dater : on inscrit les chefs des [[Lewi|Ləwiyyim]] « *aux jours d'ʾÈlyāshīv* » (*Néhémie* 12:22).
 
 ## Le bâtisseur de la porte
 
@@ -22,7 +22,7 @@ Au début des travaux du mur, un grand **kohén** nommé [[ʾElyashiv-qui-bâtit
 
 ## Un mariage qui fâche le gouverneur
 
-L'un de ses petits-fils épouse la fille de [[Sanvallat]], l'homme qui s'était moqué des bâtisseurs du mur. Nəḥèmyāh ne l'accepte pas : « *Je l'ai chassé loin de moi* » (*Néhémie* 13:28). Le verset ne dit pas ce qu'ʾÈlyāshīv en a pensé.
+L'un de ses petits-fils épouse la fille de [[Sanvallat]], l'homme qui s'était moqué des bâtisseurs du mur. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ne l'accepte pas : « *Je l'ai chassé loin de moi* » (*Néhémie* 13:28). Le verset ne dit pas ce qu'ʾÈlyāshīv en a pensé.
 
 ## Voir aussi
 

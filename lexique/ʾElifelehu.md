@@ -9,7 +9,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīfəléhū* / אֱלִיפְלֵהוּ) veut dire « que Dieu le distingue », qu'il le mette à part des autres. Personne d'autre ne porte ce nom dans la Bible.
 

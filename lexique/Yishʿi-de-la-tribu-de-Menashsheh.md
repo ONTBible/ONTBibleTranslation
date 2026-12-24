@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Yishʿī* / יִשְׁעִי). Le nom veut dire « salutaire » : qui porte secours. Il est de la famille du verbe hébreu qui veut dire sauver.
 
 ## Le deuxième chef
 
-Yishʿī commande une grande famille de la demi-tribu de Mənashshèh, du côté du mont Ḥèřmōn. Il est nommé après [[ʿEfer-de-la-tribu-de-Menashsheh|ʿÉfèř]] (*1 Chroniques* 5:24).
+Yishʿī commande une grande famille de la demi-tribu de [[Menashsheh|Mənashshèh]], du côté du mont [[Ḥermon|Ḥèřmōn]]. Il est nommé après [[ʿEfer-de-la-tribu-de-Menashsheh|ʿÉfèř]] (*1 Chroniques* 5:24).
 
-Avec Řəʾūvén et Gād, cette demi-tribu peut mettre en ligne 44 760 hommes. Ils portent le bouclier et l'épée, et ils tirent à l'arc (*1 Chroniques* 5:18). Trois autres Yishʿī sont connus, dans les tribus de Yəhūdāh et de Shimʿōn.
+Avec [[Reʾuven|Řəʾūvén]] et [[Gad-fils-de-Yaʿaqov|Gād]], cette demi-tribu peut mettre en ligne 44 760 hommes. Ils portent le bouclier et l'épée, et ils tirent à l'arc (*1 Chroniques* 5:18). Trois autres Yishʿī sont connus, dans les tribus de [[Yehudah|Yəhūdāh]] et de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]].
 
 ## Le même nom
 

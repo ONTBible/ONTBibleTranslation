@@ -7,21 +7,21 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shaʿaf* / שַׁעַף). On ne sait pas ce que ce nom veut dire.
 
 ## Un seul homme ou deux ?
 
-Shaʿaf est le dernier des six fils de [[Yohday]] (*1 Chroniques* 2:47). Deux versets plus loin, un [[Shaʿaf-pere-de-Madmannah|Shaʿaf]] naît de Maʿăkhāh, une concubine de Kālév (*1 Chroniques* 2:49).
+Shaʿaf est le dernier des six fils de [[Yohday]] (*1 Chroniques* 2:47). Deux versets plus loin, un [[Shaʿaf-pere-de-Madmannah|Shaʿaf]] naît de [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]], une concubine de [[Kalev-fils-de-Ḥetsron|Kālév]] (*1 Chroniques* 2:49).
 
 Les deux n'ont pas la même mère, ni la même place dans la liste. On les tient donc pour deux personnes. Comme le nom est très rare, on peut se demander si une ligne n'a pas été déplacée. Rien ne permet de le vérifier.
 
 ## Voir aussi
 
-Ses parents : [[Kalev-fils-de-Ḥetsron|Kālév]] son père et [[Yohday]] sa mère.
+Sa maison : [[Yohday]], et peut-être [[Kalev-fils-de-Ḥetsron|Kālév]].
 
-Ses frères et sœurs : [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]], [[ʿEfah-fils-de-Yohday|ʿÉfāh]], [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]] et [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], et d'autres.
+Ses frères : [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]] et [[ʿEfah-fils-de-Yohday|ʿÉfāh]].
 
 ## Le même nom
 

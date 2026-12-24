@@ -8,15 +8,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Yitsḥař* / יִצְחַר). Le nom vient peut-être d'un mot qui dit la blancheur, l'éclat.
 
 ## Un nom qui s'écrit et se lit autrement
 
-Dans ce verset, les copistes ont gardé deux formes. Les lettres écrites donnent Yitsḥař. La tradition de lecture, elle, dit « *et Tsoḥař* » (*1 Chroniques* 4:7). La différence tient à un petit trait au début du mot. Tsoḥař est un nom connu : un fils de Shimʿōn le porte (*Genèse* 46:10).
+Dans ce verset, les copistes ont gardé deux formes. Les lettres écrites donnent Yitsḥař. La tradition de lecture, elle, dit « *et Tsoḥař* » (*1 Chroniques* 4:7). La différence tient à un petit trait au début du mot. Tsoḥař est un nom connu : un fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] le porte (*Genèse* 46:10).
 
-Quel que soit son nom exact, il est le deuxième fils de [[Ḥelʾah|Ḥèlʾāh]] et de [[ʾAshḥur|ʾAshḥūř]], dans la tribu de Yəhūdāh.
+Quel que soit son nom exact, il est le deuxième fils de [[Ḥelʾah|Ḥèlʾāh]] et de [[ʾAshḥur|ʾAshḥūř]], dans la tribu de [[Yehudah|Yəhūdāh]].
 
 ## Voir aussi
 

@@ -22,8 +22,8 @@ Douze versets plus loin, le même verbe sert pour la nourriture : « *voici, je
 Avec ce verbe, on fait aussi de quelqu'un ce qu'il n'était pas.
 
 - À [[ʾAvřāhām]] : « *je t'ai ==établi== père d'une multitude de **gōyim*** » (*Genèse* 17:5).
-- À [[Mosheh|Moshèh]] : « *vois, je t'ai ==établi== **ʾĕlohīm** pour Pařʿoh* » (*Exode* 7:1).
-- À Yiřməyāhū : « *je t'ai ==établi== **nāvīʾ** pour les **gōyim*** » (*Jérémie* 1:5).
+- À [[Mosheh|Moshèh]] : « *vois, je t'ai ==établi== **ʾĕlohīm** pour [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]* » (*Exode* 7:1).
+- À [[Yirmeyahu|Yiřməyāhū]] : « *je t'ai ==établi== **nāvīʾ** pour les **gōyim*** » (*Jérémie* 1:5).
 
 L'homme est le même, et ==sa place a changé==.
 
@@ -41,7 +41,7 @@ Et la **bəřīth** elle-même se « donne ». D'ordinaire, l'hébreu dit qu'o
 
 ## Des noms qui remercient
 
-Beaucoup de noms gardent ce verbe. Nāthān, le **nāvīʾ** de Dāwid, veut dire « il a donné ». Yəhōnāthān, « **YHWH** a donné ». ==Un enfant qu'on nomme ainsi est un merci.==
+Beaucoup de noms gardent ce verbe. [[Natan-le-naviʾ|Nāthān]], le **nāvīʾ** de [[Dawid|Dāwid]], veut dire « il a donné ». Yəhōnāthān, « **YHWH** a donné ». ==Un enfant qu'on nomme ainsi est un merci.==
 
 ## D'où nous le savons
 

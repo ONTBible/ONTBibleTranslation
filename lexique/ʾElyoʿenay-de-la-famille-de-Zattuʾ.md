@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי) veut dire « vers **YHWH** sont mes yeux ».
 
 ## En tête des siens
 
-La famille de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] comptait 945 hommes au premier retour de Bāvèl (*Esdras* 2:8). Six d'entre eux sont relevés plus tard parce qu'ils ont épousé des étrangères. ʾÈlyōʿénay est nommé le premier (*Esdras* 10:27). Quelques lignes plus haut, un autre [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] est dans le même cas. Celui-là est un **kohén**, un homme qui sert au sanctuaire (*Esdras* 10:22). Rien ne relie les deux hommes, sinon leur nom et leur mariage.
+La famille de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] comptait 945 hommes au premier retour de [[Bavel|Bāvèl]] (*Esdras* 2:8). Six d'entre eux sont relevés plus tard parce qu'ils ont épousé des étrangères. ʾÈlyōʿénay est nommé le premier (*Esdras* 10:27). Quelques lignes plus haut, un autre [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] est dans le même cas. Celui-là est un **kohén**, un homme qui sert au sanctuaire (*Esdras* 10:22). Rien ne relie les deux hommes, sinon leur nom et leur mariage.
 
 ## Le même nom
 

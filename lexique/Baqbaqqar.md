@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *qq* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Baqbaqqař* / בַּקְבַּקַּר). On ne sait pas ce que ce nom veut dire. Sa forme est étrange, même en hébreu.
 
 ## Un nom sans père
 
-Baqbaqqař est un Léwī qui habite Yəřūshālayim après le retour de Bāvèl. Le verset aligne d'abord trois noms sans rien ajouter : « *Baqbaqqař, Ḥèřèsh et Gālāl* » (*1 Chroniques* 9:15). Puis vient [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], avec son père, son grand-père et son ancêtre.
+Baqbaqqař est un [[Lewi|Léwī]] qui habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Le verset aligne d'abord trois noms sans rien ajouter : « *Baqbaqqař, [[Ḥeresh|Ḥèřèsh]] et [[Galal-nomme-avec-Ḥeresh|Gālāl]]* » (*1 Chroniques* 9:15). Puis vient [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], avec son père, son grand-père et son ancêtre.
 
-La liste semblable de *Néhémie* 11 n'a pas Baqbaqqař. À côté de Mattanyāh, elle nomme [[Baqbuqyah|Baqbuqyāh]]. Les deux noms commencent de la même façon. Est-ce le même homme ? On ne peut pas le dire.
+La liste semblable de *Néhémie* 11 n'a pas Baqbaqqař. À côté de [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], elle nomme [[Baqbuqyah|Baqbuqyāh]]. Les deux noms commencent de la même façon. Est-ce le même homme ? On ne peut pas le dire.
 
 ## D'où nous le savons
 

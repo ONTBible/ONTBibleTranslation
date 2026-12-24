@@ -9,7 +9,7 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל). Le nom veut dire « Ma force est **ʾÉl** », ma force est Dieu.
 

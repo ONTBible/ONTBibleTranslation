@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Dīshōn* / דִּישׁוֹן). Le même mot désigne un animal, une sorte d'antilope (*Deutéronome* 14:5).
 
 ## Le frère d'ʾOhŏlīvāmāh
 
-[[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]], qui gardait les ânes au désert, a un fils et une fille. Le fils est Dīshōn. La fille, [[ʾOholivamah|ʾOhŏlīvāmāh]], devient l'une des femmes de ʿÉsāw (*Genèse* 36:25). Dīshōn a donc ʿÉsāw pour beau-frère.
+[[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]], qui gardait les ânes au désert, a un fils et une fille. Le fils est Dīshōn. La fille, [[ʾOholivamah|ʾOhŏlīvāmāh]], devient l'une des femmes de [[ʿEsaw|ʿÉsāw]] (*Genèse* 36:25). Dīshōn a donc [[ʿEsaw|ʿÉsāw]] pour beau-frère.
 
-Son nom est aussi celui d'un frère de son grand-père. *1 Chroniques* 1:41 écrit : « *Fils de ʿĂnāh : Dīshōn. Fils de Dīshōn : Ḥamřān…* ». On ne sait pas bien si les quatre garçons qui suivent sont les siens, ou ceux de l'autre [[Dishan-pere-de-Ḥemdan|Dīshōn]].
+Son nom est aussi celui d'un frère de son grand-père. *1 Chroniques* 1:41 écrit : « *Fils de [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]] : Dīshōn. Fils de Dīshōn : [[Ḥemdan|Ḥamřān]]…* ». On ne sait pas bien si les quatre garçons qui suivent sont les siens, ou ceux de l'autre [[Dishan-pere-de-Ḥemdan|Dīshōn]].
 
 ## Voir aussi
 

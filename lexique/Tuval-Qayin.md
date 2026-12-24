@@ -9,7 +9,7 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 Le nom a deux parties. La seconde est claire : *Qayin* (*Qayin* / קַיִן) est ==le nom de l'ancêtre==, celui qui a tué son frère. C'est aussi un mot qui, en arabe et en araméen, veut dire « forgeron ». Pour l'homme qui travaille le métal, le nom convient deux fois.
 

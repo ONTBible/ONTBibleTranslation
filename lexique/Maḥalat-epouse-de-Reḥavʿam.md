@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Maḥălath* / מַחֲלַת) : on ne sait pas ce que ce nom veut dire.
 
 ## Une petite-fille de Dāwid
 
-Maḥălath est la fille de Yəřīmōth, un fils de Dāwid. Elle devient l'**ʾishshāh**, l'épouse, du **mèlèkh** [[Reḥavʿam|Řəḥavʿām]], petit-fils de Dāwid comme elle (*2 Chroniques* 11:18). Elle lui donne trois fils. Mais le roi prend ensuite une autre épouse, [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], et il l'aime plus que toutes les autres (*2 Chroniques* 11:21). C'est un fils de Maʿăkhāh qui régnera après lui, et non un fils de Maḥălath.
+Maḥălath est la fille de [[Yerimot-fils-de-Dawid|Yəřīmōth]], un fils de [[Dawid|Dāwid]]. Elle devient l'**ʾishshāh**, l'épouse, du **mèlèkh** [[Reḥavʿam|Řəḥavʿām]], petit-fils de [[Dawid|Dāwid]] comme elle (*2 Chroniques* 11:18). Elle lui donne trois fils. Mais le roi prend ensuite une autre épouse, [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], et il l'aime plus que toutes les autres (*2 Chroniques* 11:21). C'est un fils de [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] qui régnera après lui, et non un fils de Maḥălath.
 
 ## Voir aussi
 

@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Shilḥī* / שִׁלְחִי). On ne sait pas ce que ce nom veut dire.
 
 ## Le grand-père de Yəhōshāfāt
 
-Shilḥī a une fille, [[ʿAzuvah-fille-de-Shilḥi|ʿĂzūvāh]]. Elle met au monde [[Yehoshafat|Yəhōshāfāt]], qui devient **mèlèkh** à Yəřūshālayim. Quand le règne commence, le livre présente le nouveau **mèlèkh** avec sa mère, et sa mère avec son père à elle (*1 Rois* 22:42).
+Shilḥī a une fille, [[ʿAzuvah-fille-de-Shilḥi|ʿĂzūvāh]]. Elle met au monde [[Yehoshafat|Yəhōshāfāt]], qui devient **mèlèkh** à [[Yerushalayim|Yəřūshālayim]]. Quand le règne commence, le livre présente le nouveau **mèlèkh** avec sa mère, et sa mère avec son père à elle (*1 Rois* 22:42).
 
 Shilḥī entre ainsi dans la Bible par sa fille. *2 Chroniques* 20:31 le nomme de la même manière. Aucun des deux versets ne dit d'où il venait.
 

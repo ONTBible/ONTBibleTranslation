@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ss* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAssīř* / אַסִּיר). En hébreu, le même mot veut dire « prisonnier ».
 
 ## Les fils qui ne meurent pas
 
-Son père [[Qoraḥ|Qořaḥ]] se dresse contre Moshèh au désert, et la terre l'avale. On pourrait croire toute sa maison perdue. Mais le livre des *Nombres* ajoute : « *Les fils de Qořaḥ ne moururent pas* » (*Nombres* 26:11).
+Son père [[Qoraḥ|Qořaḥ]] se dresse contre [[Mosheh|Moshèh]] au désert, et la terre l'avale. On pourrait croire toute sa maison perdue. Mais le livre des *Nombres* ajoute : « *Les fils de [[Qoraḥ|Qořaḥ]] ne moururent pas* » (*Nombres* 26:11).
 
-ʾAssīř est le premier de ces fils (*Exode* 6:24). Leurs descendants forment une grande famille, qui chantera et gardera les portes de la maison de **YHWH**. Un autre ʾAssīř naîtra parmi eux.
+ʾAssīř est le premier de ces fils (*Exode* 6:24). Leurs descendants forment une grande famille, qui chantera et gardera les portes de la maison de **YHWH**. Un autre [[ʾAssir-fils-d-ʾEvyasaf|ʾAssīř]] naîtra parmi eux.
 
 ## Voir aussi
 

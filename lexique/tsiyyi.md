@@ -25,11 +25,11 @@ Le verset suivant reprend ==le même verbe== : « *et là se coucheront des **t
 
 Puis le même verset remplit la ville : « *leurs maisons se rempliront de* ʾoḥīm, *des* bənōth yaʿănāh *y habiteront, et des **səʿīřīm** y danseront* ». Ce sont des bêtes dont on ne sait plus bien les noms, et des êtres que le texte nomme sans les décrire. ==La ville ne devient pas vide. Elle est habitée par d'autres.==
 
-Le même tableau revient sur ʾĔdōm. On tend sur le pays « *le cordeau du* tohū *et les pierres du* vohū » (*qaw thohū wə-ʾavné vohū* / קַו תֹהוּ וְאַבְנֵי בֹהוּ), *Ésaïe* 34:11. Ce sont les deux mots de *Genèse* 1:2, l'état d'avant l'ordre : le pays est ramené à ce qui n'avait ni fonction ni habitant.
+Le même tableau revient sur [[ʾEdom|ʾĔdōm]]. On tend sur le pays « *le cordeau du* tohū *et les pierres du* vohū » (*qaw thohū wə-ʾavné vohū* / קַו תֹהוּ וְאַבְנֵי בֹהוּ), *Ésaïe* 34:11. Ce sont les deux mots de *Genèse* 1:2, l'état d'avant l'ordre : le pays est ramené à ce qui n'avait ni fonction ni habitant.
 
 Et c'est là, trois versets plus loin, que les **tsiyyīm** paraissent : « *les **tsiyyīm** y rencontreront les* ʾiyyīm, *et le **sāʿīř** appellera son compagnon ; là même, Līlīth s'est posée, et s'y est trouvé un lieu de repos* » (*ū-fāgəshū tsiyyīm ʾèth ʾiyyīm* / וּפָגְשׁוּ צִיִּים אֶת אִיִּים), *Ésaïe* 34:14.
 
-Yiřməyāhū reprend la paire sur [[Bāvèl]] : « *c'est pourquoi les **tsiyyīm** habiteront avec les* ʾiyyīm » (*lā-khén yéshəvū tsiyyīm ʾèth ʾiyyīm* / לָכֵן יֵשְׁבוּ צִיִּים אֶת אִיִּים), *Jérémie* 50:39.
+[[Yirmeyahu|Yiřməyāhū]] reprend la paire sur [[Bāvèl]] : « *c'est pourquoi les **tsiyyīm** habiteront avec les* ʾiyyīm » (*lā-khén yéshəvū tsiyyīm ʾèth ʾiyyīm* / לָכֵן יֵשְׁבוּ צִיִּים אֶת אִיִּים), *Jérémie* 50:39.
 
 ### Devant le roi
 

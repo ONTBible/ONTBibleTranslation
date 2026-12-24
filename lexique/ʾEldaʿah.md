@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈldāʿāh* / אֶלְדָּעָה). Le nom veut peut-être dire « **ʾÉl** a appelé ». **ʾÉl** est un nom de Dieu.
 
 ## Le dernier nom de la liste
 
-La famille de [[Qeturah|Qətūřāh]] tient sur trois versets. ʾÈldāʿāh, cinquième fils de [[Midyan|Midyān]], y est nommé en dernier. Juste après lui, la liste se referme : « *Tous ceux-là sont les fils de Qətūřāh* » (*Genèse* 25:4).
+La famille de [[Qeturah|Qətūřāh]] tient sur trois versets. ʾÈldāʿāh, cinquième fils de [[Midyan|Midyān]], y est nommé en dernier. Juste après lui, la liste se referme : « *Tous ceux-là sont les fils de [[Qeturah|Qətūřāh]]* » (*Genèse* 25:4).
 
 Le mot « fils » compte donc ici les petits-fils avec les fils. ʾÈldāʿāh reparaît à la même place dans *1 Chroniques* 1:33.
 

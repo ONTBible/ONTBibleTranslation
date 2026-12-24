@@ -6,15 +6,15 @@
 
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Pildāsh* / פִּלְדָּשׁ). On ne sait pas ce que ce nom veut dire.
 
 ## Resté au loin
 
-[[Naḥor-fils-de-Teraḥ|Nāḥōř]] n'a pas suivi son frère [[ʾAvraham|ʾAvřāhām]] en Kənaʿan. Ses enfants grandissent loin de là, et leur oncle connaît leurs noms parce qu'on vient les lui dire.
+[[Naḥor-fils-de-Teraḥ|Nāḥōř]] n'a pas suivi son frère [[ʾAvraham|ʾAvřāhām]] en [[Kenaʿan|Kənaʿan]]. Ses enfants grandissent loin de là, et leur oncle connaît leurs noms parce qu'on vient les lui dire.
 
-Pildāsh est le sixième des huit fils de [[Milkah|Milkāh]], entre Ḥăzō et Yidlāf (*Genèse* 22:22). C'est le seul verset où il est nommé.
+Pildāsh est le sixième des huit fils de [[Milkah|Milkāh]], entre [[Ḥazo|Ḥăzō]] et [[Yidlaf|Yidlāf]] (*Genèse* 22:22). C'est le seul verset où il est nommé.
 
 ## Voir aussi
 

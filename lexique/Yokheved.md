@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yōkhèvèd* / יוֹכֶבֶד). Le nom veut dire « **YHWH** est **kāvōd** » : il a du poids, il compte. *Yō* est une forme courte de **YHWH**.
 
 ## La mère qui cache son fils
 
-Yōkhèvèd est née à Mitsřayim. Elle est la fille de [[Lewi-fils-de-Yaʿaqov|Léwī]], et la mère de Miřyām, d'ʾAhăřon et de [[Mosheh|Moshèh]] (*Nombres* 26:59).
+Yōkhèvèd est née à [[Mitsrayim|Mitsřayim]]. Elle est la fille de [[Lewi-fils-de-Yaʿaqov|Léwī]], et la mère de [[Miryam-sœur-de-Mosheh|Miřyām]], d'[[ʾAharon|ʾAhăřon]] et de [[Mosheh|Moshèh]] (*Nombres* 26:59).
 
-Pařʿoh a ordonné de jeter les garçons au fleuve. Elle cache le sien trois mois. Puis elle enduit de bitume une caisse de papyrus, y couche l'enfant et la pose dans les roseaux (*Exode* 2:3). La fille de Pařʿoh le trouve et cherche une nourrice. On lui amène Yōkhèvèd. ==Elle est payée pour nourrir son propre fils.==
+[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] a ordonné de jeter les garçons au fleuve. Elle cache le sien trois mois. Puis elle enduit de bitume une caisse de papyrus, y couche l'enfant et la pose dans les roseaux (*Exode* 2:3). La fille de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] le trouve et cherche une nourrice. On lui amène Yōkhèvèd. ==Elle est payée pour nourrir son propre fils.==
 
 Ce récit l'appelle seulement « la femme » et « la mère de l'enfant ». Son nom ne paraît que dans deux listes.
 

@@ -8,23 +8,23 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « Yāh a aidé ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le seul avec un commentaire
 
-La liste des **kohănīm** aligne les pères et les fils, presque sans un mot de plus. Arrivée à ʿĂzařyāh, elle s'arrête : « *c'est lui qui fut **kohén** dans la maison que Shəlomoh avait bâtie à Yəřūshālayim* » (*1 Chroniques* 5:36 (6:10)). ==Cette maison, c'est le premier temple.==
+La liste des **kohănīm** aligne les pères et les fils, presque sans un mot de plus. Arrivée à ʿĂzařyāh, elle s'arrête : « *c'est lui qui fut **kohén** dans la maison que [[Shelomoh|Shəlomoh]] avait bâtie à [[Yerushalayim|Yəřūshālayim]]* » (*1 Chroniques* 5:36 (6:10)). ==Cette maison, c'est le premier temple.==
 
 ## Lui, ou son grand-père ?
 
-Une difficulté demeure. Au temps de [[Shelomoh|Shəlomoh]], le **kohén** est un autre ʿĂzařyāh, descendant de Tsādōq (*1 Rois* 4:2). Celui-là est [[ʿAzaryah-fils-d-ʾAḥimaʿats|le grand-père]] de celui-ci (*1 Chroniques* 5:35-36 (6:9-10)).
+Une difficulté demeure. Au temps de [[Shelomoh|Shəlomoh]], le **kohén** est un autre [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]], descendant de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1 Rois* 4:2). Celui-là est [[ʿAzaryah-fils-d-ʾAḥimaʿats|le grand-père]] de celui-ci (*1 Chroniques* 5:35-36 (6:9-10)).
 
-La remarque parlait peut-être du grand-père, et elle aurait glissé d'une ligne. Elle peut aussi vouloir dire simplement que le petit-fils a servi dans ce temple, une fois Shəlomoh mort. Le texte ne tranche pas.
+La remarque parlait peut-être du grand-père, et elle aurait glissé d'une ligne. Elle peut aussi vouloir dire simplement que le petit-fils a servi dans ce temple, une fois [[Shelomoh|Shəlomoh]] mort. Le texte ne tranche pas.
 
 ## Dans une liste plus courte
 
-Le livre d'*Esdras* le met parmi les ancêtres de ʿÈzřāʾ. Il l'appelle « *fils de Məřāyōth* » (*Esdras* 7:3), alors que [[Merayot|Məřāyōth]] a vécu plusieurs générations plus tôt. « Fils » veut sans doute dire ici « descendant ».
+Le livre d'*Esdras* le met parmi les ancêtres de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Il l'appelle « *fils de [[Merayot|Məřāyōth]]* » (*Esdras* 7:3), alors que [[Merayot|Məřāyōth]] a vécu plusieurs générations plus tôt. « Fils » veut sans doute dire ici « descendant ».
 
 ## Voir aussi
 

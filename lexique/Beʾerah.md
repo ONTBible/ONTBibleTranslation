@@ -9,15 +9,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bəʾéřāh* / בְּאֵרָה). On ne sait pas ce que ce nom veut dire.
 
 ## Un chef emmené en exil
 
-Bəʾéřāh est le chef de la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. Elle habite à l'orient du Yařdén, du côté par où arrivent les armées d'ʾAshshūř. Le **mèlèkh** [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]] envahit le pays et l'emmène (*1 Chroniques* 5:6).
+Bəʾéřāh est le chef de la tribu de [[Reʾuven|Řəʾūvén]]. Elle habite à l'orient du [[Yarden|Yařdén]], du côté par où arrivent les armées d'[[ʾAssur|ʾAshshūř]]. Le **mèlèkh** [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]] envahit le pays et l'emmène (*1 Chroniques* 5:6).
 
-==Il ne part pas seul.== Les tribus de Řəʾūvén et de Gād, et la moitié de celle de Mənashshèh, sont déportées loin de chez elles, jusqu'au fleuve de Gōzān. Le livre ajoute qu'elles y sont encore « *jusqu'à ce jour* » (*1 Chroniques* 5:26).
+==Il ne part pas seul.== Les tribus de [[Reʾuven|Řəʾūvén]] et de [[Gad-fils-de-Yaʿaqov|Gād]], et la moitié de celle de [[Menashsheh|Mənashshèh]], sont déportées loin de chez elles, jusqu'au fleuve de Gōzān. Le livre ajoute qu'elles y sont encore « *jusqu'à ce jour* » (*1 Chroniques* 5:26).
 
 ## Voir aussi
 

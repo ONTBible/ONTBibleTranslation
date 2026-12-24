@@ -9,21 +9,21 @@
 - *sh* : le « ch » de « chat ».
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōshāfāt* / יְהוֹשָׁפָט). Le nom veut dire « **YHWH** a jugé ». *Yəhō* est une forme courte de **YHWH**, et *shāfat* veut dire juger, rendre une décision.
 
 ## Celui qui fait se souvenir
 
-Quand [[Dawid|Dāwid]] règne sur tout Yisřāʾél, le texte dresse la liste des hommes qui l'entourent. [[Yoʾav|Yōʾāv]] commande l'armée. Yəhōshāfāt, lui, est *mazkīř* (*2 Samuel* 8:16).
+Quand [[Dawid|Dāwid]] règne sur tout [[Yisraʾel|Yisřāʾél]], le texte dresse la liste des hommes qui l'entourent. [[Yoʾav|Yōʾāv]] commande l'armée. Yəhōshāfāt, lui, est *mazkīř* (*2 Samuel* 8:16).
 
 Ce mot vient du verbe « se souvenir ». Le *mazkīř* est celui qui rappelle. La Bible ne décrit pas son travail. On pense qu'il tenait le **mèlèkh** au courant des affaires, ou qu'il gardait la trace écrite de ce qui se faisait.
 
 ## D'un règne à l'autre
 
-Une seconde liste, vers la fin du règne, le montre au même poste (*2 Samuel* 20:24). Puis Dāwid meurt et son fils Shəlomoh le remplace. Plusieurs têtes tombent à la cour. Le chef de l'armée est tué, un **kohén** est renvoyé.
+Une seconde liste, vers la fin du règne, le montre au même poste (*2 Samuel* 20:24). Puis [[Dawid|Dāwid]] meurt et son fils [[Shelomoh|Shəlomoh]] le remplace. Plusieurs têtes tombent à la cour. Le chef de l'armée est tué, un **kohén** est renvoyé.
 
-Yəhōshāfāt reste. ==Il est encore *mazkīř* sous Shəlomoh== (*1 Rois* 4:3). Le texte ne rapporte de lui aucune parole et aucun acte.
+Yəhōshāfāt reste. ==Il est encore *mazkīř* sous [[Shelomoh|Shəlomoh]]== (*1 Rois* 4:3). Le texte ne rapporte de lui aucune parole et aucun acte.
 
 ## Voir aussi
 

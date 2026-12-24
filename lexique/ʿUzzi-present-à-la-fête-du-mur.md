@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzī* / עֻזִּי) se rattache à *ʿoz*, la force.
 
 ## Dans la maison de Dieu
 
-Avant la fête, les **kohănīm** et les Ləwiyyim se sont préparés. Ils ont rendu purs, au sens de prêts à approcher Dieu, le peuple, les portes et le mur (*Néhémie* 12:30). Puis tous ont marché. À l'arrivée, ʿUzzī est l'un des huit hommes nommés après les trompettes (*Néhémie* 12:42). Un [[ʿUzzi-fils-de-Bani|autre ʿUzzī]] dirigeait alors les Ləwiyyim de la ville (*Néhémie* 11:22). Il pourrait s'agir de lui.
+Avant la fête, les **kohănīm** et les [[Lewi|Ləwiyyim]] se sont préparés. Ils ont rendu purs, au sens de prêts à approcher Dieu, le peuple, les portes et le mur (*Néhémie* 12:30). Puis tous ont marché. À l'arrivée, ʿUzzī est l'un des huit hommes nommés après les trompettes (*Néhémie* 12:42). Un [[ʿUzzi-fils-de-Bani|autre ʿUzzī]] dirigeait alors les [[Lewi|Ləwiyyim]] de la ville (*Néhémie* 11:22). Il pourrait s'agir de lui.
 
 ## Le même nom
 

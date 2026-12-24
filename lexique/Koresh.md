@@ -7,7 +7,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Kōřèsh* / כּוֹרֶשׁ) — le Cyrus des traductions françaises. Ce n'est pas un nom hébreu : c'est le nom du roi dans la langue de [[Pāřas]], *Kuruš* dans les inscriptions en vieux-perse, rendu par les lettres de l'hébreu. Ce que *Kuruš* voulait dire, on ne le sait pas avec sûreté.
 
@@ -25,11 +25,11 @@ Les deux gestes sont les mêmes, et dans les deux textes : ==la main saisie, le 
 
 ## Le décret
 
-« **YHWH** *réveilla la* **řūaḥ** *de Kōřèsh, roi de* [[Pāřas]] » — et le roi fait crier dans tout son royaume : « *tous les royaumes de* l'**ʾèřèts**, **YHWH** *me les a donnés, et il m'a chargé de lui bâtir une maison à Yəřūshālayim* » (*Esdras* 1:1-2).
+« **YHWH** *réveilla la* **řūaḥ** *de Kōřèsh, roi de* [[Pāřas]] » — et le roi fait crier dans tout son royaume : « *tous les royaumes de* l'**ʾèřèts**, **YHWH** *me les a donnés, et il m'a chargé de lui bâtir une maison à [[Yerushalayim|Yəřūshālayim]]* » (*Esdras* 1:1-2).
 
-Puis il rend ce que [[Nevukhadnettsar|Nəvūkhadnètstsař]] avait pris. *Esdras* 1:7 emploie ==le même verbe pour les deux rois== : Kōřèsh *fait sortir* les **kélīm** de la maison de **YHWH**, que Nəvūkhadnètstsař avait *fait sortir* de Yəřūshālayim. Cinq mille quatre cents objets d'or et d'argent remontent avec les exilés. *Ésaïe* 45:13 l'avait dit d'avance : il renverra les exilés « *ni pour un prix, ni pour un présent* ».
+Puis il rend ce que [[Nevukhadnettsar|Nəvūkhadnètstsař]] avait pris. *Esdras* 1:7 emploie ==le même verbe pour les deux rois== : Kōřèsh *fait sortir* les **kélīm** de la maison de **YHWH**, que [[Nevukhadnettsar|Nəvūkhadnètstsař]] avait *fait sortir* de [[Yerushalayim|Yəřūshālayim]]. Cinq mille quatre cents objets d'or et d'argent remontent avec les exilés. *Ésaïe* 45:13 l'avait dit d'avance : il renverra les exilés « *ni pour un prix, ni pour un présent* ».
 
-Le décret finit sur un seul mot : *wə-yāʿal* — « *et qu'il monte* » (*2 Chroniques* 36:23). Dans l'ordre des livres que donne le Talmud de Bāvèl, et que suivent les Bibles hébraïques imprimées, c'est le dernier mot de toute la Bible hébraïque.
+Le décret finit sur un seul mot : *wə-yāʿal* — « *et qu'il monte* » (*2 Chroniques* 36:23). Dans l'ordre des livres que donne le Talmud de [[Bavel|Bāvèl]], et que suivent les Bibles hébraïques imprimées, c'est le dernier mot de toute la Bible hébraïque.
 
 ## Voir aussi
 

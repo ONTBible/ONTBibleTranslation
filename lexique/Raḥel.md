@@ -7,7 +7,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Řāḥél* / רָחֵל) — ==la brebis==. Ce n'est pas un nom savant : c'est le mot de tous les jours pour la femelle du troupeau. Le corpus l'emploie au même sens dans la bouche de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], quand il fait les comptes de vingt ans de service : « *tes brebis et tes chèvres n'ont pas avorté* » (*řəḥélèkhā wə-ʿizzèkhā loʾ shikkélū*), *Genèse* 31:38. Et *Ésaïe* 53:7 parle de celui qui se tait « *comme une brebis devant ceux qui la tondent* » (*ū-khə-řāḥél lifné gozəzèhā*) — le verbe est **gāzaz**.
 
@@ -17,25 +17,25 @@
 
 ==Les sept ans.== Elle est « *belle de forme et belle d'aspect* » (29:17). Il sert sept ans pour elle, « *et ils furent à ses yeux comme quelques jours, parce qu'il l'aimait* » (29:20). Le matin des noces, c'est [[Léʾāh]] qui est sous la tente.
 
-==La stérile.== **YHWH** ouvre le sein de [[Léʾāh]] ; Řāḥél n'a pas d'enfant. Elle dit à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] : « *donne-moi des fils ; sinon, je suis morte* » (*Genèse* 30:1). Il lui répond qu'il n'est pas à la place d'**ʾĔlohīm**. Elle donne sa **shifḥāh** ; puis **ʾĔlohīm** se souvient d'elle, et elle enfante Yōséf, « *qu'il ajoute* ».
+==La stérile.== **YHWH** ouvre le sein de [[Léʾāh]] ; Řāḥél n'a pas d'enfant. Elle dit à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] : « *donne-moi des fils ; sinon, je suis morte* » (*Genèse* 30:1). Il lui répond qu'il n'est pas à la place d'**ʾĔlohīm**. Elle donne sa **shifḥāh** ; puis **ʾĔlohīm** se souvient d'elle, et elle enfante [[Yosef-fils-de-Yaʿaqov|Yōséf]], « *qu'il ajoute* ».
 
 ==Les təřāfīm.== Pendant que [[Lāvān]] est parti tondre ses brebis, Řāḥél emporte les figures de la maison de son père (*Genèse* 31:19). Quand il fouille la tente, elle est assise dessus, dans la selle du chameau, et s'excuse de ne pas se lever : « *la voie des femmes est sur moi* » (31:35). Il ne trouve rien.
 
-==La route.== Elle meurt en enfantant le second fils, sur le chemin d'ʾÈfřāth, et le nomme [[Bèn-ʾŌnī]] avant de mourir. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dresse une stèle sur sa tombe, « *qui est la stèle du tombeau de Řāḥél jusqu'à ce jour* » (*Genèse* 35:20). Elle n'est pas ensevelie avec les autres à Makhpélāh, où repose [[Léʾāh]] (*Genèse* 49:31). Et des années plus tard, le vieil homme le dit encore à Yōséf : « *Řāḥél me mourut en chemin* » (*méthāh ʿālay Řāḥél*, 48:7).
+==La route.== Elle meurt en enfantant le second fils, sur le chemin d'[[ʾEfratah|ʾÈfřāth]], et le nomme [[Bèn-ʾŌnī]] avant de mourir. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dresse une stèle sur sa tombe, « *qui est la stèle du tombeau de Řāḥél jusqu'à ce jour* » (*Genèse* 35:20). Elle n'est pas ensevelie avec les autres à Makhpélāh, où repose [[Léʾāh]] (*Genèse* 49:31). Et des années plus tard, le vieil homme le dit encore à [[Yosef-fils-de-Yaʿaqov|Yōséf]] : « *Řāḥél me mourut en chemin* » (*méthāh ʿālay Řāḥél*, 48:7).
 
 ### Le tombeau, situé deux fois
 
-Le texte le place sur la route d'ʾÈfřāth, « *qui est [[Beit-Leḥem|Béth Lèḥèm]]* » (*Genèse* 35:19 ; 48:7). *1 Samuel* 10:2 le place « *dans le territoire de [[Binyāmīn]]* », à Tsèltsaḥ. ==Le texte donne les deux==, et chacun a son appui. Pour le midi, il y a ces deux versets de la *Genèse*, qui nomment la ville. Pour le septentrion, il y a [[Yirmeyahu|Yiřməyāhū]], qui entend Řāḥél pleurer à Řāmāh (*Jérémie* 31:15) ; or Řāmāh est une ville de Binyāmin (*Josué* 18:25).
+Le texte le place sur la route d'[[ʾEfratah|ʾÈfřāth]], « *qui est [[Beit-Leḥem|Béth Lèḥèm]]* » (*Genèse* 35:19 ; 48:7). *1 Samuel* 10:2 le place « *dans le territoire de [[Binyāmīn]]* », à Tsèltsaḥ. ==Le texte donne les deux==, et chacun a son appui. Pour le midi, il y a ces deux versets de la *Genèse*, qui nomment la ville. Pour le septentrion, il y a [[Yirmeyahu|Yiřməyāhū]], qui entend Řāḥél pleurer à Řāmāh (*Jérémie* 31:15) ; or Řāmāh est une ville de [[Binyamin|Binyāmin]] (*Josué* 18:25).
 
 ## Celle qui pleure ses fils
 
 Des siècles plus tard, quand les fils sont emmenés en exil, [[Yirmeyahu|Yiřməyāhū]] l'entend encore : « *une voix s'entend à Řāmāh ... Řāḥél pleure sur ses fils, elle refuse d'être consolée, car ils ne sont plus* » (*Jérémie* 31:15). *Matthieu* 2:18 reprend le verset à [[Beit-Leḥem|Béth Lèḥèm]].
 
-Et quand, à la porte de [[Beit-Leḥem|Béth Lèḥèm]], les anciens forment leur vœu pour la maison de [[Boʿaz]] et de [[Rut|Řūth]], ils nomment les deux sœurs ensemble : « *comme Řāḥél et comme Léʾāh, qui toutes deux ont bâti la maison de [[Yisřāʾél]]* » (*Ruth* 4:11).
+Et quand, à la porte de [[Beit-Leḥem|Béth Lèḥèm]], les anciens forment leur vœu pour la maison de [[Boʿaz]] et de [[Rut|Řūth]], ils nomment les deux sœurs ensemble : « *comme Řāḥél et comme [[Leʾah|Léʾāh]], qui toutes deux ont bâti la maison de [[Yisřāʾél]]* » (*Ruth* 4:11).
 
 ## Voir aussi
 
-Sa maison : [[Lāvān]] son père, [[Léʾāh]] sa sœur, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son **ʾīsh** ; Yōséf et [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] ses fils.
+Sa maison : [[Lāvān]] son père, [[Léʾāh]] sa sœur, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son **ʾīsh** ; [[Yosef-fils-de-Yaʿaqov|Yōséf]] et [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] ses fils.
 
 Le nom qu'elle donne en mourant : [[Bèn-ʾŌnī]].
 

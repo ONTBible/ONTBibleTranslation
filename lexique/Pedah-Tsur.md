@@ -10,13 +10,13 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Pədāh-Tsūř* / פְּדָה־צוּר). Le nom veut dire « le Rocher a racheté ». Racheter quelqu'un, c'est payer pour le rendre libre. Le Rocher est ici une façon de nommer Dieu.
 
 ## Des noms de pierre
 
-Sur la liste des douze chefs qui aident Moshèh, trois noms contiennent le mot *tsūř*, rocher : ʾĔlītsūř, de la tribu de Řəʾūvén ; Tsūřīshaddāy, de Shimʿōn ; et Pədāh-Tsūř, de [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Nombres* 1:5-10).
+Sur la liste des douze chefs qui aident [[Mosheh|Moshèh]], trois noms contiennent le mot *tsūř*, rocher : [[ʾElitsur|ʾĔlītsūř]], de la tribu de [[Reʾuven|Řəʾūvén]] ; [[Tsurishadday|Tsūřīshaddāy]], de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] ; et Pədāh-Tsūř, de [[Menashsheh|Mənashshèh]] (*Nombres* 1:5-10).
 
 Un rocher, dans le désert, donne de l'ombre et un abri. Des familles de plusieurs tribus ont choisi ce mot pour parler de leur Dieu.
 

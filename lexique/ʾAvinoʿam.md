@@ -9,7 +9,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīnoʿam* / אֲבִינֹעַם). Le nom veut dire « mon père est délice ».
 
@@ -21,7 +21,7 @@ Le nom passe dans toutes les bouches. [[Devorah|Dəvōřāh]] fait appeler le fi
 
 ## Dans le chant
 
-Après la victoire, Dəvōřāh et Bāřāq chantent. Au milieu du chant, un cri réveille d'abord la chanteuse, puis le guerrier : « *Lève-toi, Bāřāq, emmène tes captifs, fils d'ʾĂvīnoʿam !* » (*Juges* 5:12).
+Après la victoire, [[Devorah|Dəvōřāh]] et [[Baraq|Bāřāq]] chantent. Au milieu du chant, un cri réveille d'abord la chanteuse, puis le guerrier : « *Lève-toi, [[Baraq|Bāřāq]], emmène tes captifs, fils d'ʾĂvīnoʿam !* » (*Juges* 5:12).
 
 Le récit ne montre jamais le père. Vivait-il encore ce jour-là ? Le texte n'en dit rien. Son nom sert à désigner un homme et sa famille, comme on le faisait d'habitude.
 

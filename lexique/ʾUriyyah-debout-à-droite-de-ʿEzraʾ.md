@@ -10,7 +10,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾŪřiyyāh* / אוּרִיָּה) veut dire « flamme de Yāh », ou bien « ma lumière est Yāh ». Yāh est une forme courte de **YHWH**.
 
@@ -18,7 +18,7 @@
 
 ʾŪřiyyāh est à la droite de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], quatrième de six (*Néhémie* 8:4). La lecture a commencé au lever du jour.
 
-À cette époque, un autre [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]] est le père de Məřémōth, un **kohén**. Ce Məřémōth reçoit et pèse l'argent et l'or rapportés de Bāvèl (*Esdras* 8:33), puis répare deux morceaux de la muraille (*Néhémie* 3:4 et 3:21). Est-ce l'homme de l'estrade ? Le texte donne le nom seul, sans père ni métier.
+À cette époque, un autre [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]] est le père de [[Meremot-fils-d-ʾUriyyah|Məřémōth]], un **kohén**. Ce [[Meremot-fils-d-ʾUriyyah|Məřémōth]] reçoit et pèse l'argent et l'or rapportés de [[Bavel|Bāvèl]] (*Esdras* 8:33), puis répare deux morceaux de la muraille (*Néhémie* 3:4 et 3:21). Est-ce l'homme de l'estrade ? Le texte donne le nom seul, sans père ni métier.
 
 ## Le même nom
 

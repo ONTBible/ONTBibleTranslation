@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Sūaḥ* / סוּחַ). On ne sait pas bien ce que ce nom veut dire.
 
 ## En tête des onze
 
-Quand le livre énumère les fils de [[Tsofaḥ|Tsōfaḥ]], il commence par Sūaḥ (*1 Chroniques* 7:36). C'est d'habitude la place de l'aîné, mais le verset ne le précise pas. La famille appartient à la tribu d'ʾĀshéř. Après Sūaḥ viennent dix frères, et aucun ne porte un nom qui ressemble au sien.
+Quand le livre énumère les fils de [[Tsofaḥ|Tsōfaḥ]], il commence par Sūaḥ (*1 Chroniques* 7:36). C'est d'habitude la place de l'aîné, mais le verset ne le précise pas. La famille appartient à la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Après Sūaḥ viennent dix frères, et aucun ne porte un nom qui ressemble au sien.
 
 ## Voir aussi
 

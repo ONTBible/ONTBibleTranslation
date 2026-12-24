@@ -8,7 +8,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Gilʿād* / גִּלְעָד) — ==l'étymologie est débattue==. Deux explications circulent :
 
@@ -25,11 +25,11 @@ La première fois que le corpus nomme la montagne de Gilʿād (*Genèse* 31:21),
 
 ## Le baume
 
-Gilʿād est aussi ==le pays du baume==, le *tsŏřī* (*tsŏřī* / צֳרִי), une résine qui soigne. Les marchands qui achèteront Yōséf arrivent de Gilʿād, leurs chameaux chargés de *tsŏřī*, et descendent vers [[Mitsřayim]] (*Genèse* 37:25). D'où la question de [[Yirmeyahu|Yiřməyāhū]] devant la plaie de son peuple : « n'y a-t-il pas de *tsŏřī* en Gilʿād ? n'y a-t-il pas là de médecin ? » (*Jérémie* 8:22). Le verset continue : pourquoi donc ==la guérison ne monte-t-elle pas== ?
+Gilʿād est aussi ==le pays du baume==, le *tsŏřī* (*tsŏřī* / צֳרִי), une résine qui soigne. Les marchands qui achèteront [[Yosef-fils-de-Yaʿaqov|Yōséf]] arrivent de Gilʿād, leurs chameaux chargés de *tsŏřī*, et descendent vers [[Mitsřayim]] (*Genèse* 37:25). D'où la question de [[Yirmeyahu|Yiřməyāhū]] devant la plaie de son peuple : « n'y a-t-il pas de *tsŏřī* en Gilʿād ? n'y a-t-il pas là de médecin ? » (*Jérémie* 8:22). Le verset continue : pourquoi donc ==la guérison ne monte-t-elle pas== ?
 
 ## Ceux qui en viennent
 
-Trois hommes, au moins, viennent de ce pays d'au-delà du fleuve. Yiftāḥ le Gilʿādī, fils d'une *zōnāh*, chassé par ses frères et rappelé par les anciens de Gilʿād (*Juges* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] de Gilʿād, qui exerce la fonction de **shofét** (*Juges* 10:3). Et [[ʾÉliyyāhū]] le Tishbī, ==un des résidents de Gilʿād== — *toshāv*, celui qui habite un lieu sans y avoir de terre —, qui se dresse devant [[ʾAḥʾāv]] sans que le récit l'ait présenté (*1 Rois* 17:1).
+Trois hommes, au moins, viennent de ce pays d'au-delà du fleuve. [[Yiftaḥ|Yiftāḥ]] le Gilʿādī, fils d'une *zōnāh*, chassé par ses frères et rappelé par les anciens de Gilʿād (*Juges* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] de Gilʿād, qui exerce la fonction de **shofét** (*Juges* 10:3). Et [[ʾÉliyyāhū]] le Tishbī, ==un des résidents de Gilʿād== — *toshāv*, celui qui habite un lieu sans y avoir de terre —, qui se dresse devant [[ʾAḥʾāv]] sans que le récit l'ait présenté (*1 Rois* 17:1).
 
 ## Voir aussi
 

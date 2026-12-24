@@ -8,13 +8,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Nəqōdāʾ* / נְקוֹדָא) ressemble au mot *nāqod*, « tacheté », qu'on emploie pour les bêtes d'un troupeau. Ce sens n'est pas sûr.
 
 ## Une famille sans papiers
 
-Au retour de Bāvèl, il faut dire de quelle maison on descend. Les fils de Nəqōdāʾ ne le peuvent pas. Ils sont dans le même cas que ceux de [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]] et de Tōviyyāh (*Esdras* 2:59-60 ; *Néhémie* 7:62). Un autre [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]] est l'ancêtre de serviteurs du temple (*Esdras* 2:48). Le livre ne dit pas s'il y a un lien entre eux.
+Au retour de [[Bavel|Bāvèl]], il faut dire de quelle maison on descend. Les fils de Nəqōdāʾ ne le peuvent pas. Ils sont dans le même cas que ceux de [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]] et de [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] (*Esdras* 2:59-60 ; *Néhémie* 7:62). Un autre [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]] est l'ancêtre de serviteurs du temple (*Esdras* 2:48). Le livre ne dit pas s'il y a un lien entre eux.
 
 ## Le même nom
 

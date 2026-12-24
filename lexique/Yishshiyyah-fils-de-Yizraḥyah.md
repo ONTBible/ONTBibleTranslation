@@ -8,7 +8,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *shsh* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Yishshiyyāh* / יִשִּׁיָּה) veut dire « Yāh prêtera ». Yāh est une forme courte de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Yishshiyyāh est le dernier des fils de [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]. Quand on compte les fils, on en trouve quatre. Pourtant le verset conclut : « *cinq, tous des chefs* » (*1 Chroniques* 7:3).
 
-Il compte peut-être le père avec eux : Yizřaḥyāh et ses quatre fils font cinq. Le texte ne l'explique pas. La famille est de la tribu de Yissākhāř.
+Il compte peut-être le père avec eux : [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] et ses quatre fils font cinq. Le texte ne l'explique pas. La famille est de la tribu de [[Yissakhar|Yissākhāř]].
 
 ## Voir aussi
 

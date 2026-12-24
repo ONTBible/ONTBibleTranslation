@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
 
 ## Une maison de kohănīm
 
-Shəmaʿyāh est un chef de **kohănīm**, ceux qui servent au sanctuaire. Il remonte de Bāvèl au premier retour. Son nom est le seizième de la liste, devant [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Néhémie* 12:6). À la génération suivante, [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān]] dirige sa famille (*Néhémie* 12:18).
+Shəmaʿyāh est un chef de **kohănīm**, ceux qui servent au sanctuaire. Il remonte de [[Bavel|Bāvèl]] au premier retour. Son nom est le seizième de la liste, devant [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Néhémie* 12:6). À la génération suivante, [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān]] dirige sa famille (*Néhémie* 12:18).
 
 ## Le dernier sceau des kohănīm
 

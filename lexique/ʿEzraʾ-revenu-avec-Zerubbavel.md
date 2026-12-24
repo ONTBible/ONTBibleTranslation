@@ -8,21 +8,21 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÈzřāʾ* / עֶזְרָא) veut dire « aide ».
 
 ## Pas celui du livre
 
-Le livre d'*Esdras* porte le nom d'un scribe célèbre, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ fils de Səřāyāh]]. Ce n'est pas lui. Notre ʿÈzřāʾ est rentré de Bāvèl bien avant, dans le premier groupe, avec [[Zerubbavel|Zəřubbāvèl]] et [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. La liste donne vingt-deux chefs de **kohănīm**, les hommes qui servent au sanctuaire. ʿÈzřāʾ est le troisième, après [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] et [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] (*Néhémie* 12:1).
+Le livre d'*Esdras* porte le nom d'un scribe célèbre, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ fils de Səřāyāh]]. Ce n'est pas lui. Notre ʿÈzřāʾ est rentré de [[Bavel|Bāvèl]] bien avant, dans le premier groupe, avec [[Zerubbavel|Zəřubbāvèl]] et [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. La liste donne vingt-deux chefs de **kohănīm**, les hommes qui servent au sanctuaire. ʿÈzřāʾ est le troisième, après [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] et [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] (*Néhémie* 12:1).
 
 ## Son nom reste à sa famille
 
-À la génération suivante, un autre homme parle pour elle : « *pour ʿÈzřāʾ, Məshullām* » (*Néhémie* 12:13). [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām]] est le nouveau chef, mais la famille s'appelle toujours ʿÈzřāʾ.
+À la génération suivante, un autre homme parle pour elle : « *pour ʿÈzřāʾ, [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām]]* » (*Néhémie* 12:13). [[Meshullam-de-la-famille-d-ʿEzraʾ|Məshullām]] est le nouveau chef, mais la famille s'appelle toujours ʿÈzřāʾ.
 
 ## Sur le mur
 
-Bien plus tard, on fête le mur réparé. Un cortège avance en haut de la muraille. On y voit marcher un ʿÈzřāʾ, entre [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]] et un Məshullām (*Néhémie* 12:33). Près d'un siècle a passé depuis le premier retour. Il s'agit sans doute de quelqu'un de la même famille, ou d'un autre homme. ʿÈzřāʾ le scribe est là aussi, mais il est nommé à part, trois versets plus loin.
+Bien plus tard, on fête le mur réparé. Un cortège avance en haut de la muraille. On y voit marcher un ʿÈzřāʾ, entre [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]] et un Məshullām (*Néhémie* 12:33). Près d'un siècle a passé depuis le premier retour. Il s'agit sans doute de quelqu'un de la même famille, ou d'un autre homme. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] le scribe est là aussi, mais il est nommé à part, trois versets plus loin.
 
 ## Le même nom
 

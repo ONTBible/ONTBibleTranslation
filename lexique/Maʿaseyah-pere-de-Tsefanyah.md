@@ -8,19 +8,19 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) veut dire « œuvre de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le père d'un messager
 
-On ne connaît Maʿăséyāh que par son fils [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], un **kohén**. Le fils vit à Yəřūshālayim dans les dernières années de la ville. Il fait le lien entre le palais et le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]].
+On ne connaît Maʿăséyāh que par son fils [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], un **kohén**. Le fils vit à [[Yerushalayim|Yəřūshālayim]] dans les dernières années de la ville. Il fait le lien entre le palais et le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]].
 
-Deux fois, le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] l'envoie avec un autre homme. La première fois, il faut demander si **YHWH** fera partir l'armée de Bāvèl (*Jérémie* 21:1-2). La seconde, il faut lui demander de prier pour la ville (*Jérémie* 37:3).
+Deux fois, le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] l'envoie avec un autre homme. La première fois, il faut demander si **YHWH** fera partir l'armée de [[Bavel|Bāvèl]] (*Jérémie* 21:1-2). La seconde, il faut lui demander de prier pour la ville (*Jérémie* 37:3).
 
 ## Une lettre venue de Bāvèl
 
-Entre les deux, une lettre arrive de Bāvèl. Elle est adressée à « *Tsəfanyāh, fils de Maʿăséyāh, le **kohén*** » (*Jérémie* 29:25). On lui reproche de laisser Yiřməyāhū parler. Tsəfanyāh ne punit pas le **nāvīʾ** : il lui lit la lettre.
+Entre les deux, une lettre arrive de [[Bavel|Bāvèl]]. Elle est adressée à « [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]*, fils de Maʿăséyāh, le **kohén*** » (*Jérémie* 29:25). On lui reproche de laisser [[Yirmeyahu|Yiřməyāhū]] parler. [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] ne punit pas le **nāvīʾ** : il lui lit la lettre.
 
 Le père était-il **kohén** lui aussi ? Son fils l'était, et cette charge passe de père en fils. Mais aucun verset ne parle de Maʿăséyāh pour lui-même.
 

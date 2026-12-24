@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה). Le nom veut dire « serviteur de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Une maison, pas un récit
 
-Une douzaine d'hommes s'appellent ainsi dans la Bible. L'un d'eux est un **nāvīʾ**, et un petit livre porte son nom, *Abdias*. Celui-ci appartient à la maison de Dāwid, après le retour de Bāvèl. Le verset ne parle même pas de lui directement : il dit « *les fils de ʿOvadyāh* », sans les nommer (*1 Chroniques* 3:21). Il se place dans la branche de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], comme son fils ou comme un parent plus éloigné.
+Une douzaine d'hommes s'appellent ainsi dans la Bible. L'un d'eux est un **nāvīʾ**, et un petit livre porte son nom, *Abdias*. Celui-ci appartient à la maison de [[Dawid|Dāwid]], après le retour de [[Bavel|Bāvèl]]. Le verset ne parle même pas de lui directement : il dit « *les fils de ʿOvadyāh* », sans les nommer (*1 Chroniques* 3:21). Il se place dans la branche de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], comme son fils ou comme un parent plus éloigné.
 
 ## Voir aussi
 

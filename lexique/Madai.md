@@ -4,7 +4,7 @@
 
 *ma-DAÏ* — on appuie sur *DAÏ*.
 
-## Le shém
+## Le **Shém**
 
 (*Māday* / מָדַי), ce sont ==les Mèdes==. Ils vivaient à l'occident de l'Iran d'aujourd'hui, dans les monts Zagros et autour de la ville de Hamadan. Les rois assyriens parlent d'eux dès le neuvième siècle avant notre ère.
 
@@ -14,11 +14,11 @@
 
 Il est le troisième fils de [[Yafet|Yèfèth]] (*Genèse* 10:2). Ensuite, on le retrouve à deux moments graves.
 
-Le premier est un exil. Quand le roi d'[[ʾAssur|ʾAshshūř]] prend Shoməřōn, il emmène les gens de Yisřāʾél et les installe, entre autres, « *dans les villes de Māday* » (*2 Rois* 17:6). ==La table des peuples nomme donc un pays où les enfants de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] iront vivre de force.==
+Le premier est un exil. Quand le roi d'[[ʾAssur|ʾAshshūř]] prend [[Shomron|Shoməřōn]], il emmène les gens de [[Yisraʾel|Yisřāʾél]] et les installe, entre autres, « *dans les villes de Māday* » (*2 Rois* 17:6). ==La table des peuples nomme donc un pays où les enfants de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] iront vivre de force.==
 
 Le second est une chute, celle de [[Bavel|Bāvèl]]. *Ésaïe* 13:17 l'annonce : « *voici que j'excite contre eux Māday, eux qui ne comptent pas l'argent et ne prennent pas plaisir à l'or* ». On ne pourra donc pas les acheter. *Jérémie* 51:11 dit la même chose autrement : **YHWH** « *a éveillé la **řūaḥ** des rois de Māday* ».
 
-Le **mishpāt** sur [[Bavel|Bāvèl]] passe ainsi par un peuple qui n'en sait peut-être rien. Le jour venu, *Daniel* 5:28 le dit en une phrase : le royaume est « *donné à Māday et à Pāřas* ».
+Le **mishpāt** sur [[Bavel|Bāvèl]] passe ainsi par un peuple qui n'en sait peut-être rien. Le jour venu, *Daniel* 5:28 le dit en une phrase : le royaume est « *donné à Māday et à [[Paras|Pāřas]]* ».
 
 ## Voir aussi
 

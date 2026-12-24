@@ -8,19 +8,19 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèvèř* / חֶבֶר). C'est aussi un mot de l'hébreu : *ḥèvèř*, un groupe de gens liés entre eux.
 
 ## Une tente à l'écart
 
-Les Qénī descendent de la belle-famille de [[Mosheh|Moshèh]]. Ḥèvèř est l'un d'eux, mais il s'est séparé des siens. Il a planté sa tente loin d'eux, près d'un grand arbre, du côté de Qèdèsh (*Juges* 4:11).
+Les [[Qeni|Qénī]] descendent de la belle-famille de [[Mosheh|Moshèh]]. Ḥèvèř est l'un d'eux, mais il s'est séparé des siens. Il a planté sa tente loin d'eux, près d'un grand arbre, du côté de Qèdèsh (*Juges* 4:11).
 
 Le récit donne ce détail au milieu des préparatifs d'une bataille, sans l'expliquer. On le comprend six versets plus loin : le chef vaincu va passer par là.
 
 ## En paix avec l'ennemi
 
-Les deux maisons vivent en paix : « *il y avait **shālōm** entre Yāvīn, **mèlèkh** de Ḥātsōř, et la maison de Ḥèvèř le Qénī* » (*Juges* 4:17). [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], chef de l'armée de Yāvīn, se croit donc à l'abri quand il arrive à pied devant cette tente.
+Les deux maisons vivent en paix : « *il y avait **shālōm** entre [[Yavin-maître-de-Siseraʾ|Yāvīn]], **mèlèkh** de [[Ḥatsor|Ḥātsōř]], et la maison de Ḥèvèř le [[Qeni|Qénī]]* » (*Juges* 4:17). [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], chef de l'armée de [[Yavin-maître-de-Siseraʾ|Yāvīn]], se croit donc à l'abri quand il arrive à pied devant cette tente.
 
 ==Ḥèvèř n'est pas dans la scène.== C'est sa **ʾishshāh**, [[Yaʿel|Yāʿél]], qui accueille le fuyard et qui le tue. Le texte ne dit ni où il était, ni ce qu'il en a pensé. Le chant qui suit ne le nomme que pour dire de qui elle est la **ʾishshāh** (*Juges* 5:24).
 

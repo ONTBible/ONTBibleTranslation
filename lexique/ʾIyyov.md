@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾIyyōv* / אִיּוֹב) — ==le livre ne l'explique pas==, et deux lectures se proposent.
 

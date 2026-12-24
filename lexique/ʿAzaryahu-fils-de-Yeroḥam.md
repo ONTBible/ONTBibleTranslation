@@ -9,15 +9,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## Un secret à cinq
 
-Une femme, ʿĂthalyāhū, règne en Yəhūdāh après avoir fait tuer les héritiers. Un seul enfant a échappé, et le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] le cache. Pour le mettre à sa place, il lui faut des soldats sûrs.
+Une femme, [[ʿAtalyah|ʿĂthalyāhū]], règne en [[Yehudah|Yəhūdāh]] après avoir fait tuer les héritiers. Un seul enfant a échappé, et le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] le cache. Pour le mettre à sa place, il lui faut des soldats sûrs.
 
-Il choisit cinq chefs de cent hommes et conclut avec eux une **bəřīth**, un engagement. ʿĂzařyāhū, fils de [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], est le premier nommé (*2 Chroniques* 23:1). Ensuite, ils parcourent Yəhūdāh pour rassembler les Ləwiyyim et les chefs de famille à Yəřūshālayim (*2 Chroniques* 23:2).
+Il choisit cinq chefs de cent hommes et conclut avec eux une **bəřīth**, un engagement. ʿĂzařyāhū, fils de [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], est le premier nommé (*2 Chroniques* 23:1). Ensuite, ils parcourent [[Yehudah|Yəhūdāh]] pour rassembler les [[Lewi|Ləwiyyim]] et les chefs de famille à [[Yerushalayim|Yəřūshālayim]] (*2 Chroniques* 23:2).
 
 ## Voir aussi
 

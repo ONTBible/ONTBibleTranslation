@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) contient Yāh, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Le sens exact n'est pas sûr.
 
 ## Deux dans la même famille
 
-La famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] compte deux hommes de ce nom mariés à des étrangères, à deux versets l'un de l'autre. Celui-ci est le seizième de la liste (*Esdras* 10:39). [[Shelemyahu-de-la-seconde-famille-de-Bani|L'autre]] est le vingt-troisième, et son nom est écrit dans sa forme longue, Shèlèmyāhū (*Esdras* 10:41). C'est le même nom. Cette petite différence aide à ne pas les confondre.
+La famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] compte deux hommes de ce nom mariés à des étrangères, à deux versets l'un de l'autre. Celui-ci est le seizième de la liste (*Esdras* 10:39). [[Shelemyahu-de-la-seconde-famille-de-Bani|L'autre]] est le vingt-troisième, et son nom est écrit dans sa forme longue, [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]] (*Esdras* 10:41). C'est le même nom. Cette petite différence aide à ne pas les confondre.
 
 ## Le même nom
 

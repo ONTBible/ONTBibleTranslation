@@ -17,7 +17,7 @@ Quand [[Noaḥ]] lâche le corbeau, l'oiseau ne trouve pas où se poser. Il fait
 
 Le verbe a une seconde forme, *hōtsīʾ*, ==faire sortir==. La première à l'employer pour de bon, c'est la terre : « *et la terre fit sortir de la verdure* » (Genèse 1:12). Puis elle reçoit l'ordre de faire sortir les bêtes (Genèse 1:24).
 
-Dans le Jardin, « *un fleuve sort d'ʿÉdèn* » (Genèse 2:10). ==L'herbe, les bêtes et l'eau sortent de quelque part.== Rien n'est simplement posé là.
+Dans le Jardin, « *un fleuve sort d'[[ʿEden|ʿÉdèn]]* » (Genèse 2:10). ==L'herbe, les bêtes et l'eau sortent de quelque part.== Rien n'est simplement posé là.
 
 ## La nuit de Sədom
 
@@ -29,8 +29,8 @@ Le verbe revient ==neuf fois== dans le seul chapitre 19 de la Genèse. La foule 
 
 Une forme du verbe mérite qu'on s'y arrête : *hōtséʾthīkhā* (הוֹצֵאתִיךָ), « ==je t'ai fait sortir== ». Elle ne paraît que trois fois dans toute la Bible, et chaque fois **YHWH** se présente :
 
-- à [[ʾAvram|ʾAvřām]] : « *je suis **YHWH**, qui t'ai fait sortir d'ʾŪř des Kasdīm* » (Genèse 15:7) ;
-- à Yisřāʾél, au Sinaï : « *je suis **YHWH** ton **ʾĔlohīm**, qui t'ai fait sortir du pays de* [[Mitsrayim|Mitsřayim]] » (Exode 20:2) ;
+- à [[ʾAvram|ʾAvřām]] : « *je suis **YHWH**, qui t'ai fait sortir d'[[ʾUr Kasdim|ʾŪř]] des [[Kasdim|Kasdīm]]* » (Genèse 15:7) ;
+- à [[Yisraʾel|Yisřāʾél]], au Sinaï : « *je suis **YHWH** ton **ʾĔlohīm**, qui t'ai fait sortir du pays de* [[Mitsrayim|Mitsřayim]] » (Exode 20:2) ;
 - dans le rappel de [[Mosheh|Moshèh]], avec les mêmes mots (Deutéronome 5:6).
 
 ==Un homme seul, puis un peuple entier, et le même mot.== Avant de demander quoi que ce soit, **YHWH** rappelle ce qu'il a fait. Il s'est fait connaître en ouvrant une porte.

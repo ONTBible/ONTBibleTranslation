@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ts* : d'un seul geste, comme dans « tsar ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾAmtsī* / אַמְצִי) se rattache au verbe *ʾāmats*, être fort, tenir bon.
 
 ## Dans la famille d'un kohén
 
-[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] est un des **kohănīm**, ceux qui servent au sanctuaire. Il habite Yəřūshālayim, avec 242 hommes de sa famille (*Néhémie* 11:13). Le livre de *Néhémie* donne six de ses ancêtres, et ʾAmtsī est le troisième (*Néhémie* 11:12). Le livre des *Chroniques* présente le même ʿĂdāyāh en sautant plusieurs noms : il passe de Yəřoḥām à [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chroniques* 9:12). ʾAmtsī est l'un des oubliés.
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] est un des **kohănīm**, ceux qui servent au sanctuaire. Il habite [[Yerushalayim|Yəřūshālayim]], avec 242 hommes de sa famille (*Néhémie* 11:13). Le livre de *Néhémie* donne six de ses ancêtres, et ʾAmtsī est le troisième (*Néhémie* 11:12). Le livre des *Chroniques* présente le même [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] en sautant plusieurs noms : il passe de [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] à [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chroniques* 9:12). ʾAmtsī est l'un des oubliés.
 
 ## Voir aussi
 

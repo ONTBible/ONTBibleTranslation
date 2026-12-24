@@ -8,13 +8,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Bəʾéřāʾ* / בְּאֵרָא). Le nom vient de *bəʾéř*, le puits.
 
 ## Le onzième fils
 
-Bəʾéřāʾ est le dernier nommé des onze fils de [[Tsofaḥ|Tsōfaḥ]] (*1 Chroniques* 7:37). Dans un pays où l'eau manque une partie de l'année, un puits fait vivre une famille et ses bêtes. On comprend qu'un enfant ait pu en recevoir le nom. La Bible connaît aussi une ville appelée Bəʾéř, « Puits ». Lui est de la tribu d'ʾĀshéř.
+Bəʾéřāʾ est le dernier nommé des onze fils de [[Tsofaḥ|Tsōfaḥ]] (*1 Chroniques* 7:37). Dans un pays où l'eau manque une partie de l'année, un puits fait vivre une famille et ses bêtes. On comprend qu'un enfant ait pu en recevoir le nom. La Bible connaît aussi une ville appelée Bəʾéř, « Puits ». Lui est de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
 ## Voir aussi
 

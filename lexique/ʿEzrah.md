@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÈzřāh* / עֶזְרָה). Le nom veut dire « aide ».
 
@@ -16,7 +16,7 @@
 
 La ligne commence sans lien avec ce qui précède : « *et le fils de ʿÈzřāh* », puis viennent quatre noms (*1 Chroniques* 4:17). L'hébreu écrit bien « *fils* » au singulier.
 
-On ne sait ni de qui ʿÈzřāh descend, ni où il vivait. Un de ses fils, [[Mered|Mèřèd]], a épousé la fille d'un Pařʿoh. Le nom se prononce comme celui du scribe ʿÈzřāʾ, revenu de Bāvèl. Seule la dernière lettre change.
+On ne sait ni de qui ʿÈzřāh descend, ni où il vivait. Un de ses fils, [[Mered|Mèřèd]], a épousé la fille d'un [[Parʿoh-pere-de-Bityah|Pařʿoh]]. Le nom se prononce comme celui du scribe [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], revenu de [[Bavel|Bāvèl]]. Seule la dernière lettre change.
 
 ## Voir aussi
 

@@ -9,13 +9,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Tsilləthay* / צִלְּתַי) se rattache peut-être à *tsél*, l'ombre, celle où l'on s'abrite du soleil.
 
 ## Changer de camp
 
-Tsilləthay ferme la liste des sept chefs de Mənashshèh qui passent à [[Dawid|Dāwid]] (*1 Chroniques* 12:21 (12:20)). Le moment compte. Shāʾūl est encore **mèlèkh**, roi, et il va livrer bataille aux Pəlishtīm. Tsilləthay commande mille hommes, et il choisit l'autre camp. Le livre dit de ces chefs qu'ils étaient « *tous des **gibbōřīm** vaillants* », des combattants puissants (*1 Chroniques* 12:22 (12:21)). D'autres arrivent ensuite chaque jour, jusqu'à former un grand camp.
+Tsilləthay ferme la liste des sept chefs de [[Menashsheh|Mənashshèh]] qui passent à [[Dawid|Dāwid]] (*1 Chroniques* 12:21 (12:20)). Le moment compte. [[Shaʾul-fils-de-Qish|Shāʾūl]] est encore **mèlèkh**, roi, et il va livrer bataille aux [[Pelishtim|Pəlishtīm]]. Tsilləthay commande mille hommes, et il choisit l'autre camp. Le livre dit de ces chefs qu'ils étaient « *tous des **gibbōřīm** vaillants* », des combattants puissants (*1 Chroniques* 12:22 (12:21)). D'autres arrivent ensuite chaque jour, jusqu'à former un grand camp.
 
 ## Le même nom
 

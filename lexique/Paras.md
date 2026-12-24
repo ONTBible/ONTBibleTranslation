@@ -6,7 +6,7 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Pāřas* / פָּרַס) — la Perse des traductions françaises. Le nom vient du pays lui-même, *Pārsa* dans les inscriptions en vieux-perse : une région des hautes terres à l'orient d'[[ʿÉlām]], au bord du golfe, d'où sort la maison royale de [[Kōřèsh]]. Ses lettres en font entendre d'autres, et un livre s'en servira : *pəřés*, ==« divisé »==.
 
@@ -20,7 +20,7 @@ Le livre d'[[ʾÈstéř]] se passe tout entier à sa cour, et y apprend au lecte
 
 ## Le mot sur le mur
 
-Un soir, à [[Bāvèl]], le roi boit dans les **kélīm** d'or pris à la maison de [[Yerushalayim|Yəřūshālayim]]. Une main écrit sur l'enduit du mur. [[Dāniyyéʾl]] lit l'inscription et en explique le dernier mot : *pəřés* — « *ton royaume est divisé, et donné à Māday et à Pāřas* » (*Daniel* 5:28). Le mot qui juge et le nom de celui qui vient sont ==les mêmes consonnes==. La nuit même, le royaume change de mains.
+Un soir, à [[Bāvèl]], le roi boit dans les **kélīm** d'or pris à la maison de [[Yerushalayim|Yəřūshālayim]]. Une main écrit sur l'enduit du mur. [[Dāniyyéʾl]] lit l'inscription et en explique le dernier mot : *pəřés* — « *ton royaume est divisé, et donné à [[Madai|Māday]] et à Pāřas* » (*Daniel* 5:28). Le mot qui juge et le nom de celui qui vient sont ==les mêmes consonnes==. La nuit même, le royaume change de mains.
 
 ## Le *sař* de Pāřas
 
@@ -28,15 +28,15 @@ Un soir, à [[Bāvèl]], le roi boit dans les **kélīm** d'or pris à la maison
 
 **Sař** (*sař* / שַׂר) est un mot de charge : le chef d'une armée, le haut fonctionnaire d'une cour. La Bible l'emploie pour des hommes, et ici pour une figure que l'on ne voit pas, ==attachée à un royaume==. Le même verset s'achève sur « *les rois de Pāřas* », auprès desquels l'envoyé est resté ; le texte nomme les deux dans une seule phrase et ne dit pas ce qui les relie.
 
-Vingt et un jours : c'est la durée exacte du deuil que Dāniyyéʾl vient de tenir, ==trois semaines== sans pain de choix, sans viande ni vin (*Daniel* 10:2-3). Le texte pose les deux durées côte à côte, et n'en dit pas plus.
+Vingt et un jours : c'est la durée exacte du deuil que [[Daniyyeʾl|Dāniyyéʾl]] vient de tenir, ==trois semaines== sans pain de choix, sans viande ni vin (*Daniel* 10:2-3). Le texte pose les deux durées côte à côte, et n'en dit pas plus.
 
-Et la suite élargit la scène : « *je retourne combattre le **sař** de Pāřas ; et quand je sortirai, voici que viendra le **sař** de [[Yāwān]]* » (*Daniel* 10:20). La succession des empires, Pāřas puis Yāwān, est racontée aussi ==de ce côté-là==.
+Et la suite élargit la scène : « *je retourne combattre le **sař** de Pāřas ; et quand je sortirai, voici que viendra le **sař** de [[Yāwān]]* » (*Daniel* 10:20). La succession des empires, Pāřas puis [[Yawan|Yāwān]], est racontée aussi ==de ce côté-là==.
 
-Ce qu'est ce **sař**, le texte ne le dit pas. Il ne l'appelle pas **malʾākh**, ne dit ni d'où il vient ni comment se mène le combat. Un verset plus ancien touche à la question sans la régler : *Deutéronome* 32:8 dit que ʿÈlyōn fixa les limites des peuples « *selon le nombre des fils de Yisřāʾél* ». Un manuscrit de Qumrân y lit « *des fils de* **ʾĔlohīm** », et la Septante « des **malʾākhīm** de Dieu ». Les manuscrits ne s'accordent pas, et *Daniel* ne tranche pas.
+Ce qu'est ce **sař**, le texte ne le dit pas. Il ne l'appelle pas **malʾākh**, ne dit ni d'où il vient ni comment se mène le combat. Un verset plus ancien touche à la question sans la régler : *Deutéronome* 32:8 dit que ʿÈlyōn fixa les limites des peuples « *selon le nombre des fils de [[Yisraʾel|Yisřāʾél]]* ». Un manuscrit de Qumrân y lit « *des fils de* **ʾĔlohīm** », et la Septante « des **malʾākhīm** de Dieu ». Les manuscrits ne s'accordent pas, et *Daniel* ne tranche pas.
 
 ## Voir aussi
 
-Ses rois : [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Son voisin et associé : [[Madai|Māday]]. Celui qu'il remplace : [[Bāvèl]] ; celui qui le remplacera : [[Yāwān]]. Le **sař** du peuple de Dāniyyéʾl : [[Mīkhāʾél]].
+Ses rois : [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Son voisin et associé : [[Madai|Māday]]. Celui qu'il remplace : [[Bāvèl]] ; celui qui le remplacera : [[Yāwān]]. Le **sař** du peuple de [[Daniyyeʾl|Dāniyyéʾl]] : [[Mīkhāʾél]].
 
 ## D'où nous le savons
 

@@ -6,7 +6,7 @@
 
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Shélèsh* / שֵׁלֶשׁ). Le nom se rattache à *shālosh*, le nombre trois.
 
@@ -14,7 +14,7 @@
 
 Shélèsh a un nom qui rappelle le chiffre trois, et il est le troisième des quatre fils de [[Ḥotam-fils-de-Ḥever|Ḥōthām]] (*1 Chroniques* 7:35). C'est peut-être un hasard. Le livre ne fait aucune remarque là-dessus.
 
-Dans la même famille d'ʾĀshéř, un fils de son frère [[Tsofaḥ|Tsōfaḥ]] s'appelle Shilshāh. Ce nom vient du même mot (*1 Chroniques* 7:37).
+Dans la même famille d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], un fils de son frère [[Tsofaḥ|Tsōfaḥ]] s'appelle [[Shilshah|Shilshāh]]. Ce nom vient du même mot (*1 Chroniques* 7:37).
 
 ## Voir aussi
 

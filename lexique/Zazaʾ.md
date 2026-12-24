@@ -6,13 +6,13 @@
 
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Zāzāʾ* / זָזָא). On ne sait pas ce que ce nom veut dire.
 
 ## Le dernier avant la conclusion
 
-Zāzāʾ est le second fils de [[Yonatan-fils-de-Yadaʿ|Yōnāthān]]. Juste après son nom vient la phrase qui ferme la famille : « *Ceux-là furent les fils de Yəřaḥməʾél* » (*1 Chroniques* 2:33).
+Zāzāʾ est le second fils de [[Yonatan-fils-de-Yadaʿ|Yōnāthān]]. Juste après son nom vient la phrase qui ferme la famille : « *Ceux-là furent les fils de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]* » (*1 Chroniques* 2:33).
 
 Il est donc le dernier nommé de cette première liste, et il appartient à la quatrième génération après [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]. Son nom ne revient nulle part dans la Bible.
 

@@ -6,7 +6,7 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Poplios* / Πόπλιος) est le nom latin Publius, écrit à la grecque. On ne sait pas bien ce qu'il veut dire.
 

@@ -6,13 +6,13 @@
 
 - *ts* : d'un seul geste, comme dans « tsar ».
 
-## Le shém
+## Le **Shém**
 
 (*Tsālāf* / צָלָף). Dans l'hébreu parlé après la Bible, ce mot désigne le câprier, un arbuste épineux qui pousse entre les pierres. Le nom vient peut-être de là.
 
 ## Un père de six fils
 
-Son fils [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] répare la muraille de Yəřūshālayim. Le verset précise que Ḥānūn est « *le sixième* » (*Néhémie* 3:30). Tsālāf a donc eu au moins six garçons. Seul celui-là est nommé. On ne sait pas où la famille habitait. Le nom de Tsālāf ne revient dans aucun autre livre de la Bible.
+Son fils [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] répare la muraille de [[Yerushalayim|Yəřūshālayim]]. Le verset précise que [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] est « *le sixième* » (*Néhémie* 3:30). Tsālāf a donc eu au moins six garçons. Seul celui-là est nommé. On ne sait pas où la famille habitait. Le nom de Tsālāf ne revient dans aucun autre livre de la Bible.
 
 ## Voir aussi
 

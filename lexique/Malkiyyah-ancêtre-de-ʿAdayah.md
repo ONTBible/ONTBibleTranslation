@@ -7,15 +7,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) veut dire « Yāh est mon roi ». *Yāh* est une forme courte de **YHWH**.
 
 ## Là où la lignée s'arrête
 
-[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] est un **kohén** installé à Yəřūshālayim après le retour de Bāvèl. Deux listes donnent ses ancêtres, l'une courte, l'autre longue. Toutes les deux s'arrêtent à Malkiyyāh, père de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chroniques* 9:12 et *Néhémie* 11:12).
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] est un **kohén** installé à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Deux listes donnent ses ancêtres, l'une courte, l'autre longue. Toutes les deux s'arrêtent à Malkiyyāh, père de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chroniques* 9:12 et *Néhémie* 11:12).
 
-Avant l'exil, le livre de *Jérémie* connaît un « *Pashḥūř, fils de Malkiyyāh* », envoyé par le **mèlèkh**, le roi, au **nāvīʾ** Yiřməyāhū (*Jérémie* 21:1). Ce sont les deux mêmes noms, père et fils. La Bible ne dit pas si ce sont les deux mêmes hommes.
+Avant l'exil, le livre de *Jérémie* connaît un « [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*, fils de Malkiyyāh* », envoyé par le **mèlèkh**, le roi, au **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 21:1). Ce sont les deux mêmes noms, père et fils. La Bible ne dit pas si ce sont les deux mêmes hommes.
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *sh* : le « ch » de « chat ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) veut dire « **ʾÉl** rétablit ». **ʾÉl** est un nom de Dieu.
 
 ## Le seul chanteur
 
-Au sanctuaire, des chanteurs louent Dieu pendant le service. Cent vingt-huit étaient revenus de Bāvèl avec le premier groupe (*Esdras* 2:41). Quand ʿÈzřāʾ fait examiner les mariages avec des étrangères, ==un seul chanteur est nommé : ʾÈlyāshīv== (*Esdras* 10:24).
+Au sanctuaire, des chanteurs louent Dieu pendant le service. Cent vingt-huit étaient revenus de [[Bavel|Bāvèl]] avec le premier groupe (*Esdras* 2:41). Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] fait examiner les mariages avec des étrangères, ==un seul chanteur est nommé : ʾÈlyāshīv== (*Esdras* 10:24).
 
 Aussitôt après viennent trois portiers, [[Shallum-portier-marie-à-une-etrangere|Shallum]] en tête. La liste range ainsi chacun d'après son travail.
 

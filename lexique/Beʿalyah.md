@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bəʿalyāh* / בְּעַלְיָה) veut dire « Yāh est maître ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un mot dangereux
 
-« Maître » se dit *baʿal*. C'est aussi le nom d'un dieu du pays, Baʿal, celui qu'on priait pour la pluie. Au temps de Dāwid, on pouvait encore dire de **YHWH** qu'il est *baʿal*, le maître. Plus tard, le livre d'*Osée* n'en voudra plus : « *tu ne m'appelleras plus : mon baʿal* » (*Osée* 2:18 (2:16)).
+« Maître » se dit *baʿal*. C'est aussi le nom d'un dieu du pays, [[Baʿal]], celui qu'on priait pour la pluie. Au temps de [[Dawid|Dāwid]], on pouvait encore dire de **YHWH** qu'il est *baʿal*, le maître. Plus tard, le livre d'*Osée* n'en voudra plus : « *tu ne m'appelleras plus : mon baʿal* » (*Osée* 2:18 (2:16)).
 
-Bəʿalyāh est un des hommes de Binyāmin venus à Tsīqəlag (*1 Chroniques* 12:6 (12:5)). Il est cité entre [[Yerimot-archer-de-Binyamin|Yəřīmōth]] et [[Shemaryahu|Shəmařyāhū]].
+Bəʿalyāh est un des hommes de [[Binyamin|Binyāmin]] venus à Tsīqəlag (*1 Chroniques* 12:6 (12:5)). Il est cité entre [[Yerimot-archer-de-Binyamin|Yəřīmōth]] et [[Shemaryahu|Shəmařyāhū]].
 
 ## D'où nous le savons
 

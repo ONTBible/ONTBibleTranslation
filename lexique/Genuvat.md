@@ -10,15 +10,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Gənuvath* / גְּנֻבַת). Le sens n'est pas sûr. Le nom ressemble au verbe *gānav*, voler, dérober.
 
 ## Un enfant chez Pařʿoh
 
-Son père, [[Hadad-adversaire-de-Shelomoh|Hădad]], a fui ʾĔdōm quand il était petit. Sa mère est la sœur de [[Taḥpenes|Taḥpənés]], la grande dame de Mitsřayim. Gənuvath naît donc loin du pays de son père, dans un palais.
+Son père, [[Hadad-adversaire-de-Shelomoh|Hădad]], a fui [[ʾEdom|ʾĔdōm]] quand il était petit. Sa mère est la sœur de [[Taḥpenes|Taḥpənés]], la grande dame de [[Mitsrayim|Mitsřayim]]. Gənuvath naît donc loin du pays de son père, dans un palais.
 
-Sa tante le sèvre. Ensuite il vit « *au milieu des fils de Pařʿoh* » (*1 Rois* 11:20). Quand Hădad demande à rentrer chez lui, le récit ne dit pas si l'enfant est du voyage.
+Sa tante le sèvre. Ensuite il vit « *au milieu des fils de [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]* » (*1 Rois* 11:20). Quand [[Hadad-adversaire-de-Shelomoh|Hădad]] demande à rentrer chez lui, le récit ne dit pas si l'enfant est du voyage.
 
 ## Voir aussi
 

@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). Le nom est une question : « Qui est comme **ʾÉl** ? » **ʾÉl** est le nom de Dieu au singulier.
 
 ## Repris cinq générations plus tard
 
-Mīkhāʾél est de la tribu de Gād. Il a pour fils [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]], et parmi ses descendants il y a [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:14).
+Mīkhāʾél est de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Il a pour fils [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]], et parmi ses descendants il y a [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:14).
 
-Or le premier fils nommé d'ʾĂvīḥayil s'appelle aussi [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]] (*1 Chroniques* 5:13). Le nom a donc reparu dans la famille après cinq générations. Une dizaine d'hommes le portent dans la Bible.
+Or le premier fils nommé d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] s'appelle aussi [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]] (*1 Chroniques* 5:13). Le nom a donc reparu dans la famille après cinq générations. Une dizaine d'hommes le portent dans la Bible.
 
 ## Voir aussi
 

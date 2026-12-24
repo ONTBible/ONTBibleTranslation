@@ -7,7 +7,7 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ha-Siddīm* / הַשִּׂדִּים) — le nom d'une vallée. ==On ne sait pas ce qu'il voulait dire.== Le texte explique plutôt où elle est : « *la vallée des Siddīm, c'est la mer du Sel* » (*Genèse* 14:3).
 

@@ -9,15 +9,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## Les lances de Dāwid
 
-Sur les cinq chefs qui aident [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], deux s'appellent ʿĂzařyāhū. On les distingue par leur père : [[ʿAzaryahu-fils-de-Yeroḥam|le premier]] est fils de Yəřoḥām, celui-ci est fils de [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]] (*2 Chroniques* 23:1).
+Sur les cinq chefs qui aident [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], deux s'appellent ʿĂzařyāhū. On les distingue par leur père : [[ʿAzaryahu-fils-de-Yeroḥam|le premier]] est fils de [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], celui-ci est fils de [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]] (*2 Chroniques* 23:1).
 
-Le jour venu, le **kohén** Yəhōyādāʿ remet à ces chefs des armes gardées au Temple : des lances et des boucliers « *du **mèlèkh** Dāwid* » (*2 Chroniques* 23:9). C'est avec elles que l'on protège un garçon de sept ans, Yōʾāsh, pendant qu'on le fait **mèlèkh**.
+Le jour venu, le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] remet à ces chefs des armes gardées au Temple : des lances et des boucliers « *du **mèlèkh** [[Dawid|Dāwid]]* » (*2 Chroniques* 23:9). C'est avec elles que l'on protège un garçon de sept ans, [[Yoʾash|Yōʾāsh]], pendant qu'on le fait **mèlèkh**.
 
 ## Voir aussi
 

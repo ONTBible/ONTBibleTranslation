@@ -9,7 +9,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de **YHWH** ».
 

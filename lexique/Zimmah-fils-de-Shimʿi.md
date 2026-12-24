@@ -7,13 +7,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Zimmāh* / זִמָּה). Un mot hébreu écrit pareil désigne un plan qu'on a en tête, souvent mauvais. On ne sait pas si le nom vient de là.
 
 ## Un ancêtre du chanteur ʾĀsāf
 
-[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] chante devant le coffre de **YHWH** au temps de Dāwid. Le livre des *Chroniques* remonte ses ancêtres jusqu'à Léwī, et Zimmāh est du nombre : « *fils de Zimmāh, fils de Shimʿī* » (*1 Chroniques* 6:27 (6:42)).
+[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] chante devant le coffre de **YHWH** au temps de [[Dawid|Dāwid]]. Le livre des *Chroniques* remonte ses ancêtres jusqu'à [[Lewi-fils-de-Yaʿaqov|Léwī]], et Zimmāh est du nombre : « *fils de Zimmāh, fils de [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]]* » (*1 Chroniques* 6:27 (6:42)).
 
 Une autre liste, quelques versets plus haut, descend dans l'autre sens. Zimmāh y vient juste après [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]], sans [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] entre les deux (*1 Chroniques* 6:5 (6:20)). Les deux listes ne s'accordent donc pas en tout point.
 
@@ -21,7 +21,7 @@ Une autre liste, quelques versets plus haut, descend dans l'autre sens. Zimmāh 
 
 Sa maison : [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] son père.
 
-Ses frères : [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|Ḥăzīʾél]] et [[Haran-fils-de-Shimʿi|Hāřān]].
+Peut-être ses frères : [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|Ḥăzīʾél]] et [[Haran-fils-de-Shimʿi|Hāřān]].
 
 Son fils : [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]].
 

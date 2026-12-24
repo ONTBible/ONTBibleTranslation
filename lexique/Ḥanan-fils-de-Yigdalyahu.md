@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥānān* / חָנָן) veut dire « bienveillant ». Il vient de *ḥānan*, se pencher vers quelqu'un avec bonté.
 
 ## La salle de ses fils
 
-La maison de **YHWH** était entourée de salles. L'une d'elles s'appelait « *la salle des fils de Ḥānān* » (*Jérémie* 35:4). C'est là que [[Yirmeyahu|Yiřməyāhū]] fait asseoir les Řékhāvīm et leur offre du vin, qu'ils refusent.
+La maison de **YHWH** était entourée de salles. L'une d'elles s'appelait « *la salle des fils de Ḥānān* » (*Jérémie* 35:4). C'est là que [[Yirmeyahu|Yiřməyāhū]] fait asseoir les [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] et leur offre du vin, qu'ils refusent.
 
 « Fils » peut désigner ses enfants, ou des élèves réunis autour de lui. Il fallait en tout cas être respecté pour avoir une salle à cet endroit, juste à côté de celle des **sāřīm**, les hauts responsables du royaume.
 

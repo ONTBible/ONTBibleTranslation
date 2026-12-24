@@ -10,21 +10,21 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾŪřiyyāh* / אוּרִיָּה). Le nom veut dire « flamme de Yāh », ou bien « ma lumière est Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le dessin d'un autel
 
-ʾŪřiyyāh est **kohén** à Yəřūshālayim. Son **mèlèkh**, [[ʾAḥaz|ʾĀḥāz]], est parti à Dammèsèq saluer [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], le vainqueur de la ville. Là-bas, il voit un autel qui lui plaît. Il en envoie le modèle à ʾŪřiyyāh, avec toutes les mesures.
+ʾŪřiyyāh est **kohén** à [[Yerushalayim|Yəřūshālayim]]. Son **mèlèkh**, [[ʾAḥaz|ʾĀḥāz]], est parti à [[Dammeseq|Dammèsèq]] saluer [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], le vainqueur de la ville. Là-bas, il voit un autel qui lui plaît. Il en envoie le modèle à ʾŪřiyyāh, avec toutes les mesures.
 
-==Quand ʾĀḥāz rentre, l'autel est déjà construit== (*2 Rois* 16:11). Il y monte et y offre lui-même ses offrandes. L'ancien autel de bronze est poussé sur le côté, au septentrion du nouveau.
+==Quand [[ʾAḥaz|ʾĀḥāz]] rentre, l'autel est déjà construit== (*2 Rois* 16:11). Il y monte et y offre lui-même ses offrandes. L'ancien autel de bronze est poussé sur le côté, au septentrion du nouveau.
 
-ʾĀḥāz ordonne ensuite de tout brûler désormais sur le grand autel. « *Et ʾŪřiyyāh le **kohén** fit tout ce que le **mèlèkh** ʾĀḥāz avait ordonné* » (*2 Rois* 16:16). Le texte ne dit pas ce qu'il en pensait.
+[[ʾAḥaz|ʾĀḥāz]] ordonne ensuite de tout brûler désormais sur le grand autel. « *Et ʾŪřiyyāh le **kohén** fit tout ce que le **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] avait ordonné* » (*2 Rois* 16:16). Le texte ne dit pas ce qu'il en pensait.
 
 ## Un témoin sûr
 
-À la même époque, Yəshaʿyāhū, le **nāvīʾ**, doit écrire sur une grande tablette un nom étrange, *Mahéř Shālāl Ḥāsh Baz*, « vite au butin, en hâte au pillage ». Il lui faut deux témoins dignes de confiance. Il prend ʾŪřiyyāh le **kohén** et [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]] (*Ésaïe* 8:2).
+À la même époque, [[Yeshaʿyahu|Yəshaʿyāhū]], le **nāvīʾ**, doit écrire sur une grande tablette un nom étrange, *Mahéř Shālāl Ḥāsh Baz*, « vite au butin, en hâte au pillage ». Il lui faut deux témoins dignes de confiance. Il prend ʾŪřiyyāh le **kohén** et [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]] (*Ésaïe* 8:2).
 
 C'est très probablement le même homme : même nom, même charge, même règne.
 

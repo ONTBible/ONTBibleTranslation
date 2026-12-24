@@ -6,7 +6,7 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Tāmāř* / תָּמָר). C'est le mot hébreu pour « palmier ».
 
@@ -14,9 +14,9 @@
 
 [[ʾAvshalom|ʾAvshālōm]] a trois fils et une fille. Le texte ne nomme pas les fils. Il nomme la fille, Tāmāř, et ajoute qu'elle était « *belle à voir* » (*2 Samuel* 14:27).
 
-C'est aussi le nom de [[Tamar-fille-de-Dawid|Tāmāř]], la sœur d'ʾAvshālōm, violée par leur demi-frère ʾAmnōn et recueillie chez lui. Le texte ne dit pas si l'enfant a été appelée ainsi à cause d'elle.
+C'est aussi le nom de [[Tamar-fille-de-Dawid|Tāmāř]], la sœur d'[[ʾAvshalom|ʾAvshālōm]], violée par leur demi-frère [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] et recueillie chez lui. Le texte ne dit pas si l'enfant a été appelée ainsi à cause d'elle.
 
-On a parfois pensé qu'elle était la mère d'une reine, Maʿăkhāh, elle-même dite fille d'ʾAvshālōm (*1 Rois* 15:2). Rien ne l'affirme.
+On a parfois pensé qu'elle était la mère d'une reine, [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], elle-même dite fille d'[[ʾAvshalom|ʾAvshālōm]] (*1 Rois* 15:2). Rien ne l'affirme.
 
 ## Voir aussi
 

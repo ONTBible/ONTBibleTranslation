@@ -9,15 +9,15 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *bb* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shabbəthay* / שַׁבְּתַי) vient de *shabbāth*, le jour où l'on cesse de travailler.
 
 ## Celui qui s'occupe des travaux
 
-L'homme qui porte le nom du jour d'arrêt a la charge d'un travail : tout ce qui se fait à l'extérieur, pour la maison de Dieu (*Néhémie* 11:16). Il la partage avec [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād]]. Tous deux sont chefs chez les Ləwiyyim, les hommes de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]].
+L'homme qui porte le nom du jour d'arrêt a la charge d'un travail : tout ce qui se fait à l'extérieur, pour la maison de Dieu (*Néhémie* 11:16). Il la partage avec [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād]]. Tous deux sont chefs chez les [[Lewi|Ləwiyyim]], les hommes de la tribu de [[Lewi|Léwī]].
 
-Un [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]], Léwī lui aussi, était intervenu quand ʿÈzřāʾ enquêtait sur les mariages avec des étrangères (*Esdras* 10:15). C'est peut-être le même homme.
+Un [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]], [[Lewi|Léwī]] lui aussi, était intervenu quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] enquêtait sur les mariages avec des étrangères (*Esdras* 10:15). C'est peut-être le même homme.
 
 ## Le même nom
 

@@ -7,9 +7,9 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
-Le nom s'écrit comme un verbe, *ḥūl* (*ḥūl* / חוּל) — ==tourbillonner, se tordre==. C'est le verbe des filles de Shīlō qui sortent danser (*Juges* 21:21), et celui de la femme qui enfante (*Ésaïe* 13:8) : ==un mouvement qui prend tout le corps==.
+Le nom s'écrit comme un verbe, *ḥūl* (*ḥūl* / חוּל) — ==tourbillonner, se tordre==. C'est le verbe des filles de [[Shiloh|Shīlō]] qui sortent danser (*Juges* 21:21), et celui de la femme qui enfante (*Ésaïe* 13:8) : ==un mouvement qui prend tout le corps==.
 
 Est-ce de là que vient le nom ? ==On ne le sait pas.== Le texte ne fait pas le lien, et les dictionnaires non plus.
 

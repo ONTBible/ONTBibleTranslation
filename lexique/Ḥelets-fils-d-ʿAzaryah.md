@@ -7,15 +7,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ts* : d'un seul geste, comme dans « tsar ».
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèlèts* / חֶלֶץ). Le nom veut dire « vigueur ».
 
 ## Père et fils dans le même verset
 
-« *ʿĂzařyāh fit naître Ḥèlèts, et Ḥèlèts fit naître ʾÈlʿāsāh* » (*1 Chroniques* 2:39). C'est le seul verset où il paraît. Il y est à la fois le fils d'[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] et le père d'[[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
+« [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] *fit naître Ḥèlèts, et Ḥèlèts fit naître [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]* » (*1 Chroniques* 2:39). C'est le seul verset où il paraît. Il y est à la fois le fils d'[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] et le père d'[[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
 
-[[Ḥelets-le-Peloni|L'autre Ḥèlèts]] de la Bible est un combattant de Dāwid. « Vigueur » convenait bien à un soldat. De celui-ci, on ignore le métier.
+[[Ḥelets-le-Peloni|L'autre Ḥèlèts]] de la Bible est un combattant de [[Dawid|Dāwid]]. « Vigueur » convenait bien à un soldat. De celui-ci, on ignore le métier.
 
 ## Voir aussi
 

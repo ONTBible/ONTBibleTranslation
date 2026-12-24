@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Pənūʾél* / פְּנוּאֵל) — *pəné*, ==la face de==, et **ʾÉl** : ==Face d'ʾÉl==.
 
@@ -18,7 +18,7 @@ C'est d'abord le nom d'un lieu : celui où [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqo
 
 Il n'est nommé qu'une fois, et ==pour dire de qui sa fille est la fille==.
 
-La scène est au Temple de [[Yerushalayim|Yəřūshālayim]]. Un couple vient présenter son premier-né, et un vieil homme vient de prendre l'enfant dans ses bras. Alors arrive une femme très âgée : « *il y avait aussi une nəvīʾāh, Ḥannāh, fille de Pənūʾél, de la tribu d'ʾĂshèř* » (*Luc* 2:36).
+La scène est au Temple de [[Yerushalayim|Yəřūshālayim]]. Un couple vient présenter son premier-né, et un vieil homme vient de prendre l'enfant dans ses bras. Alors arrive une femme très âgée : « *il y avait aussi une nəvīʾāh, [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], fille de Pənūʾél, de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]]* » (*Luc* 2:36).
 
 [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] est une *nəvīʾāh* — le féminin de **nāvīʾ**, le titre de [[Miryam-sœur-de-Mosheh|Miřyām]], de [[Devorah|Dəvōřāh]] et de [[Ḥuldāh]]. Elle ne quitte pas le Temple ; elle sert nuit et jour par les jeûnes et les supplications. Elle s'avance à cette heure-là, rend hommage, et ==parle de l'enfant== à tous ceux qui attendent la délivrance de [[Yerushalayim|Yəřūshālayim]] (*Luc* 2:37-38).
 
@@ -26,7 +26,7 @@ La scène est au Temple de [[Yerushalayim|Yəřūshālayim]]. Un couple vient pr
 
 ==Rien, explicitement.== *Lūqās* donne le nom du père comme on donne une ascendance, et passe. Une chose reste pourtant posée dans ce seul verset : la tribu.
 
-==ʾĂshèř== est une tribu du septentrion. Après la chute de [[Shomron|Shoməřōn]], les *Chroniques* montrent encore quelques hommes d'ʾĂshèř qui « *s'abaissèrent et vinrent à* [[Yerushalayim|Yəřūshālayim]] » (*2 Chroniques* 30:11). Des siècles plus tard, une famille de cette maison sait toujours de quelle tribu elle est, et sa fille est à Yəřūshālayim.
+[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] est une tribu du septentrion. Après la chute de [[Shomron|Shoməřōn]], les *Chroniques* montrent encore quelques hommes d'[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] qui « *s'abaissèrent et vinrent à* [[Yerushalayim|Yəřūshālayim]] » (*2 Chroniques* 30:11). Des siècles plus tard, une famille de cette maison sait toujours de quelle tribu elle est, et sa fille est à [[Yerushalayim|Yəřūshālayim]].
 
 ## Voir aussi
 

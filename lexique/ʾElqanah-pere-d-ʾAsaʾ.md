@@ -8,15 +8,15 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה). Le nom veut dire « **ʾÉl** a créé », ou « **ʾÉl** a acquis » : le même verbe dit les deux.
 
 ## Dans les villages de Nətofāh
 
-La liste des Ləwiyyim finit par lui : « *Bèřèkhyāh, fils d'ʾĀsāʾ, fils d'ʾÈlqānāh, qui habite dans les villages de Nətofāthī* » (*1 Chroniques* 9:16). Qui habite là ? ʾÈlqānāh, nommé juste avant, ou son petit-fils [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]], dont parle le verset ? La phrase permet les deux.
+La liste des [[Lewi|Ləwiyyim]] finit par lui : « [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]*, fils d'[[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]], fils d'ʾÈlqānāh, qui habite dans les villages de Nətofāthī* » (*1 Chroniques* 9:16). Qui habite là ? ʾÈlqānāh, nommé juste avant, ou son petit-fils [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]], dont parle le verset ? La phrase permet les deux.
 
-Nətofāh est cité avec Béth Lèḥèm dans le compte des familles revenues de Bāvèl (*Néhémie* 7:26). Beaucoup de Ləwiyyim se sont appelés ʾÈlqānāh. Le plus connu est [[ʾElqanah-fils-de-Yeroḥam|le père de Shəmūʾél]].
+Nətofāh est cité avec [[Beit-Leḥem|Béth Lèḥèm]] dans le compte des familles revenues de [[Bavel|Bāvèl]] (*Néhémie* 7:26). Beaucoup de [[Lewi|Ləwiyyim]] se sont appelés ʾÈlqānāh. Le plus connu est [[ʾElqanah-fils-de-Yeroḥam|le père de Shəmūʾél]].
 
 ## Voir aussi
 

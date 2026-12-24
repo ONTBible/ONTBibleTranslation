@@ -10,19 +10,19 @@
 - *sh* : le « ch » de « chat ».
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Tsūřīshaddāy* / צוּרִישַׁדָּי). Le nom veut dire « mon rocher est Shadday ». Shadday est l'un des noms de Dieu.
 
 ## Un mot ou deux
 
-La Bible le nomme cinq fois, toujours de la même façon : « *Shəlumīʾél, fils de Tsūřīshaddāy* ». Ces cinq phrases parlent de son fils. De lui, on ne sait ni l'âge ni le métier, ni même s'il était encore en vie.
+La Bible le nomme cinq fois, toujours de la même façon : « [[Shelumiʾel|Shəlumīʾél]]*, fils de Tsūřīshaddāy* ». Ces cinq phrases parlent de son fils. De lui, on ne sait ni l'âge ni le métier, ni même s'il était encore en vie.
 
 Son nom a pourtant une petite histoire dans le texte hébreu. Trois fois, il est écrit en un seul mot (*Nombres* 1:6 ; 7:36 ; 7:41). Deux fois, il est coupé en deux : *Tsūřī Shaddāy* (*Nombres* 2:12 ; 10:19). On voit alors très bien de quoi il est fait : « mon rocher », puis « Shadday ».
 
 ## Le père d'un chef
 
-Son fils [[Shelumiʾel|Shəlumīʾél]] est choisi dans la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] pour aider Moshèh à compter les hommes du camp. Il est ensuite à la tête de sa tribu pendant la marche dans le désert.
+Son fils [[Shelumiʾel|Shəlumīʾél]] est choisi dans la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] pour aider [[Mosheh|Moshèh]] à compter les hommes du camp. Il est ensuite à la tête de sa tribu pendant la marche dans le désert.
 
 Aucun autre homme de la Bible ne s'appelle Tsūřīshaddāy.
 

@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřémōth* / יְרֵמוֹת) : on ne sait pas ce que ce nom veut dire.
 
@@ -16,7 +16,7 @@
 
 Yəřémōth est le sixième des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chroniques* 7:8). Il suit [[ʿOmri-fils-de-Bekher|ʿOmřī]], dont le nom sera plus tard celui d'un **mèlèkh**, un roi.
 
-Dans la tribu de Binyāmin, un autre [[Yeremot-fils-de-Beriʿah|Yəřémōth]] est cité un peu plus loin, parmi les fils de Bəřīʿāh (*1 Chroniques* 8:14). Les deux hommes ont donc la même tribu, mais pas le même père.
+Dans la tribu de [[Binyamin|Binyāmin]], un autre [[Yeremot-fils-de-Beriʿah|Yəřémōth]] est cité un peu plus loin, parmi les fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřīʿāh]] (*1 Chroniques* 8:14). Les deux hommes ont donc la même tribu, mais pas le même père.
 
 ## Voir aussi
 

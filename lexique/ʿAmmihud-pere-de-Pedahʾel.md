@@ -10,15 +10,15 @@
 - *d* : il s'entend, même à la fin du mot.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAmmīhūd* / עַמִּיהוּד). Le nom veut dire « mon parent est majesté ».
 
 ## Le dernier père de la liste
 
-La liste des hommes qui partageront Kənaʿan se termine par la tribu de [[Naftali|Naftālī]] : « *un chef : [[Pedahʾel|Pədahʾél]], fils de ʿAmmīhūd* » (*Nombres* 34:28).
+La liste des hommes qui partageront [[Kenaʿan|Kənaʿan]] se termine par la tribu de [[Naftali|Naftālī]] : « *un chef : [[Pedahʾel|Pədahʾél]], fils de ʿAmmīhūd* » (*Nombres* 34:28).
 
-Le même nom est déjà passé plus haut, pour la tribu de Shimʿōn : cet autre [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]] est le père de Shəmūʾél. Un troisième, dans ʾÈfřayim, est le grand-père de Nūn, le père de Yəhōshuaʿ. Le nom était donc courant à cette époque.
+Le même nom est déjà passé plus haut, pour la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] : cet autre [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]] est le père de [[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]. Un troisième, dans [[ʾEfrayim|ʾÈfřayim]], est le grand-père de [[Nun|Nūn]], le père de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Le nom était donc courant à cette époque.
 
 ## Voir aussi
 

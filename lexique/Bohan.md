@@ -7,15 +7,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Bohan* / בֹּהַן). C'est le même mot que « pouce ». On n'est pas sûr que le nom vienne de là.
 
 ## Une pierre sur la frontière
 
-« *La pierre de Bohan, fils de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]* » : c'est tout ce qu'on sait de lui. Elle marque la limite entre Yəhūdāh et Binyāmin, près de la montée d'ʾĂdummīm. Une première description y monte (*Josué* 15:6), l'autre y descend (*Josué* 18:17).
+« *La pierre de Bohan, fils de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]* » : c'est tout ce qu'on sait de lui. Elle marque la limite entre [[Yehudah|Yəhūdāh]] et [[Binyamin|Binyāmin]], près de la montée d'ʾĂdummīm. Une première description y monte (*Josué* 15:6), l'autre y descend (*Josué* 18:17).
 
-La terre de Řəʾūvén se trouve pourtant de l'autre côté du Yařdén. Comment un homme de cette tribu a-t-il donné son nom à une pierre ici ? Le texte ne le raconte pas.
+La terre de [[Reʾuven|Řəʾūvén]] se trouve pourtant de l'autre côté du [[Yarden|Yařdén]]. Comment un homme de cette tribu a-t-il donné son nom à une pierre ici ? Le texte ne le raconte pas.
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shallūm* / שַׁלּוּם). Le nom veut peut-être dire « rétribution », ce qu'on rend à quelqu'un.
 
@@ -17,9 +17,9 @@
 
 Le roi [[Yoʾshiyyahu|Yoʾshiyyāhū]] a quatre fils. Shallūm est le dernier de la liste (*1 Chroniques* 3:15).
 
-Yiřməyāhū parle de lui : Shallūm a régné après son père, puis on l'a emmené loin du pays. « *Pleurez celui qui s'en va, car il ne reviendra plus* » (*Jérémie* 22:10).
+[[Yirmeyahu|Yiřməyāhū]] parle de lui : Shallūm a régné après son père, puis on l'a emmené loin du pays. « *Pleurez celui qui s'en va, car il ne reviendra plus* » (*Jérémie* 22:10).
 
-Le livre des *Rois* raconte la même chose d'un fils appelé [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]. Il règne trois mois, le roi de Mitsřayim l'emmène, et il meurt là-bas (*2 Rois* 23:31-34). C'est sans doute le même homme, sous deux noms. Aucun texte ne le dit en toutes lettres.
+Le livre des *Rois* raconte la même chose d'un fils appelé [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]. Il règne trois mois, le roi de [[Mitsrayim|Mitsřayim]] l'emmène, et il meurt là-bas (*2 Rois* 23:31-34). C'est sans doute le même homme, sous deux noms. Aucun texte ne le dit en toutes lettres.
 
 ## Voir aussi
 

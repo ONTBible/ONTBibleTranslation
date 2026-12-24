@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂtsalyāhū* / אֲצַלְיָהוּ). Le nom veut dire « Yāh a mis à part, a réservé ». *Yāhū*, à la fin, est une forme de **YHWH**.
 
 ## Entre un père et un fils
 
-La dix-huitième année de son règne, [[Yoʾshiyyahu|Yoʾshiyyāhū]] envoie son scribe au temple. Le texte présente ce scribe avec deux générations : « *Shāfān, fils d'ʾĂtsalyāhū, fils de Məshullām* » (*2 Rois* 22:3).
+La dix-huitième année de son règne, [[Yoʾshiyyahu|Yoʾshiyyāhū]] envoie son scribe au temple. Le texte présente ce scribe avec deux générations : « [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, fils d'ʾĂtsalyāhū, fils de [[Meshullam-grand-pere-de-Shafan|Məshullām]]* » (*2 Rois* 22:3).
 
 ʾĂtsalyāhū est l'homme du milieu. *2 Chroniques* 34:8 le nomme aussi, mais oublie le grand-père. C'est par [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] que la famille est connue : ce jour-là, il revient avec un livre retrouvé. D'ʾĂtsalyāhū lui-même, rien n'est raconté.
 

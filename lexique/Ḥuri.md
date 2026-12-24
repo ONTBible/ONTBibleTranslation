@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥūřī* / חוּרִי). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Grand-père de sept garçons
 
-Ḥūřī est de la tribu de Gād. Il a pour fils [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], et celui-ci a sept fils (*1 Chroniques* 5:13-14).
+Ḥūřī est de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Il a pour fils [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], et celui-ci a sept fils (*1 Chroniques* 5:13-14).
 
-La famille vit en Gilʿād et en Bāshān, à l'orient du Yařdén, dans des villages entourés de pâturages (*1 Chroniques* 5:16). Le texte ne dit pas si Ḥūřī a connu ses petits-fils.
+La famille vit en [[Gilʿad|Gilʿād]] et en [[Bashan|Bāshān]], à l'orient du [[Yarden|Yařdén]], dans des villages entourés de pâturages (*1 Chroniques* 5:16). Le texte ne dit pas si Ḥūřī a connu ses petits-fils.
 
 ## Voir aussi
 

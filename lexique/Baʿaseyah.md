@@ -8,13 +8,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Baʿăséyāh* / בַּעֲשֵׂיָה). Le nom finit par Yāh, une forme courte de **YHWH**. Le début pourrait venir du verbe *ʿāsāh*, « faire ». Le sens reste incertain.
 
 ## Un nom écrit une seule fois
 
-Aucun autre homme de la Bible ne s'appelle Baʿăséyāh. On le lit dans la famille du chanteur ʾĀsāf, entre [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]], son père, et [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]], son fils (*1 Chroniques* 6:25 (6:40)). ʾĀsāf vient quatre générations après lui. Le livre ne dit pas quel métier faisait Baʿăséyāh, ni où il habitait.
+Aucun autre homme de la Bible ne s'appelle Baʿăséyāh. On le lit dans la famille du chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], entre [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]], son père, et [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]], son fils (*1 Chroniques* 6:25 (6:40)). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] vient quatre générations après lui. Le livre ne dit pas quel métier faisait Baʿăséyāh, ni où il habitait.
 
 ## Voir aussi
 

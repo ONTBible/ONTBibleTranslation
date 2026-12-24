@@ -7,15 +7,15 @@
 - *u* : le *u* de « lune ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Olumpas* / Ὀλυμπᾶς). C'est sans doute la forme courte d'un nom grec bâti sur *Olumpos*, la montagne où les Grecs plaçaient leurs dieux.
 
 ## Le dernier nommé
 
-Shāʾūl salue une à une des personnes de Rōmē, sur treize versets. ==Olumpas est la dernière à être appelée par son nom== (*Romains* 16:15). Après lui, il n'y a plus que « *tous ceux qui sont avec eux* ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] salue une à une des personnes de Rōmē, sur treize versets. ==Olumpas est la dernière à être appelée par son nom== (*Romains* 16:15). Après lui, il n'y a plus que « *tous ceux qui sont avec eux* ».
 
-Puis Shāʾūl élargit : « *Saluez-vous les uns les autres* » (*Romains* 16:16). On ne sait pas ce que faisait Olumpas, ni quel lien il avait avec [[Nereus|Nēreus]], nommé juste avant lui.
+Puis [[Shaʾul-de-Tarsos|Shāʾūl]] élargit : « *Saluez-vous les uns les autres* » (*Romains* 16:16). On ne sait pas ce que faisait Olumpas, ni quel lien il avait avec [[Nereus|Nēreus]], nommé juste avant lui.
 
 ## D'où nous le savons
 

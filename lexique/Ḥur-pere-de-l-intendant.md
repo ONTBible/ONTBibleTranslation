@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Bèn-Ḥūř* / בֶּן־חוּר). Le nom veut dire « fils de Ḥūř ». Il désigne donc d'abord le fils. Le père, lui, s'appelait Ḥūř. Le sens de ce nom plus court n'est pas connu.
 
 ## Connu par son fils
 
-[[Shelomoh|Shəlomoh]] partage Yisřāʾél entre douze intendants. Chacun doit nourrir la maison du **mèlèkh** pendant un mois de l'année (*1 Rois* 4:7).
+[[Shelomoh|Shəlomoh]] partage [[Yisraʾel|Yisřāʾél]] entre douze intendants. Chacun doit nourrir la maison du **mèlèkh** pendant un mois de l'année (*1 Rois* 4:7).
 
-Le premier de la liste s'occupe de la montagne d'ʾÈfřayim. Le verset l'appelle seulement [[Ben-Ḥur-intendant-de-la-montagne-d-ʾEfrayim|Bèn-Ḥūř]], « *fils de Ḥūř* », sans donner d'autre nom (*1 Rois* 4:8). C'est ainsi que le nom du père a été gardé. On ne sait rien de plus sur cet homme.
+Le premier de la liste s'occupe de la montagne d'[[ʾEfrayim|ʾÈfřayim]]. Le verset l'appelle seulement [[Ben-Ḥur-intendant-de-la-montagne-d-ʾEfrayim|Bèn-Ḥūř]], « *fils de Ḥūř* », sans donner d'autre nom (*1 Rois* 4:8). C'est ainsi que le nom du père a été gardé. On ne sait rien de plus sur cet homme.
 
 ## Voir aussi
 

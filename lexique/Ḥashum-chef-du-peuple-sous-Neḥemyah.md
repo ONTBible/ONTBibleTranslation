@@ -9,7 +9,7 @@
 - *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥāshum* / חָשֻׁם). On ne sait pas ce que ce nom veut dire.
 
@@ -17,7 +17,7 @@
 
 Ḥāshum est le seizième des chefs du peuple sur l'engagement écrit (*Néhémie* 10:19 (10:18)).
 
-Au premier retour de Bāvèl, une famille [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] comptait 223 hommes selon *Esdras* 2:19, et 328 selon *Néhémie* 7:22. Quelques semaines avant l'engagement, un [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] se tenait à la gauche d'ʿÈzřāʾ pendant la lecture de la *tōřāh* (*Néhémie* 8:4). Ce chef est peut-être le même homme, et de cette famille. Le texte ne fait pas le lien.
+Au premier retour de [[Bavel|Bāvèl]], une famille [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] comptait 223 hommes selon *Esdras* 2:19, et 328 selon *Néhémie* 7:22. Quelques semaines avant l'engagement, un [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] se tenait à la gauche d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] pendant la lecture de la *tōřāh* (*Néhémie* 8:4). Ce chef est peut-être le même homme, et de cette famille. Le texte ne fait pas le lien.
 
 ## Le même nom
 

@@ -8,23 +8,23 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה) veut dire « **YHWH** a aidé ». Yāh, à la fin, est une forme courte de **YHWH**.
 
 ## Un des douze noms en tête de la liste
 
-Nəḥèmyāh, le gouverneur, retrouve une vieille liste. C'est celle des familles remontées les premières de Bāvèl. Elle commence par douze hommes, avec [[Zerubbavel|Zəřubbāvèl]] au premier rang. ʿĂzařyāh est le quatrième (*Néhémie* 7:7).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur, retrouve une vieille liste. C'est celle des familles remontées les premières de [[Bavel|Bāvèl]]. Elle commence par douze hommes, avec [[Zerubbavel|Zəřubbāvèl]] au premier rang. ʿĂzařyāh est le quatrième (*Néhémie* 7:7).
 
 Le livre d'*Esdras* donne la même liste. Mais à la place de ce nom, il écrit [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] (*Esdras* 2:2). Le texte n'explique pas la différence.
 
 ## Un sceau, puis une marche sur la muraille
 
-Le nom revient deux fois au temps de Nəḥèmyāh. Un ʿĂzařyāh, **kohén**, met son sceau sur l'engagement écrit du peuple. Il est nommé entre Səřāyāh et [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] (*Néhémie* 10:3 (10:2)).
+Le nom revient deux fois au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Un ʿĂzařyāh, **kohén**, met son sceau sur l'engagement écrit du peuple. Il est nommé entre [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] et [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] (*Néhémie* 10:3 (10:2)).
 
 Un ʿĂzařyāh marche aussi dans la fête de la muraille achevée. Deux grands chœurs se partagent le tour de la ville, sur le mur même. Il est dans le premier, avec [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]] et [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] (*Néhémie* 12:33).
 
-Est-ce toujours le même homme ? C'est incertain. Entre le premier retour et Nəḥèmyāh, il s'est passé de longues années. Le nom est peut-être celui d'une famille, porté du grand-père au petit-fils.
+Est-ce toujours le même homme ? C'est incertain. Entre le premier retour et [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], il s'est passé de longues années. Le nom est peut-être celui d'une famille, porté du grand-père au petit-fils.
 
 ## Le même nom
 

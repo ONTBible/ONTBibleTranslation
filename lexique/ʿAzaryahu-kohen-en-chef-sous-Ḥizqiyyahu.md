@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## Des tas et des tas
 
-Le peuple apporte au Temple du blé, du vin, de l'huile, du miel, des bêtes. On en fait des tas, du troisième au septième mois. [[Ḥizqiyyahu|Ḥizqiyyāhū]] demande des explications. ʿĂzařyāhū répond : il est le **kohén** en chef, de la maison de Tsādōq. ==« *On a mangé, on a été rassasié, et il en est resté beaucoup* »== (*2 Chroniques* 31:10). Le roi fait alors préparer des salles pour ranger ce qui reste. ʿĂzařyāhū nomme avec lui les surveillants. Il porte là un autre titre : « *chef de la maison de **ʾĔlohīm*** », le Temple (*2 Chroniques* 31:13).
+Le peuple apporte au Temple du blé, du vin, de l'huile, du miel, des bêtes. On en fait des tas, du troisième au septième mois. [[Ḥizqiyyahu|Ḥizqiyyāhū]] demande des explications. ʿĂzařyāhū répond : il est le **kohén** en chef, de la maison de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. ==« *On a mangé, on a été rassasié, et il en est resté beaucoup* »== (*2 Chroniques* 31:10). Le roi fait alors préparer des salles pour ranger ce qui reste. ʿĂzařyāhū nomme avec lui les surveillants. Il porte là un autre titre : « *chef de la maison de **ʾĔlohīm*** », le Temple (*2 Chroniques* 31:13).
 
 ## Le même nom
 

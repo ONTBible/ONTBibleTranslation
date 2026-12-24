@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAddāř* / אַדָּר). Le nom veut peut-être dire « noble ».
 
 ## ʾAddāř ou ʾAřd ?
 
-ʾAddāř est le premier fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], l'aîné de Binyāmin (*1 Chroniques* 8:3). Dans le livre des *Nombres*, la liste des fils de Bèlaʿ commence par [[ʾArd-fils-de-Belaʿ|ʾAřd]] (*Nombres* 26:40). En hébreu, les deux noms ont les mêmes lettres ; les deux dernières ont changé de place. C'est peut-être un seul homme.
+ʾAddāř est le premier fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], l'aîné de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*1 Chroniques* 8:3). Dans le livre des *Nombres*, la liste des fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] commence par [[ʾArd-fils-de-Belaʿ|ʾAřd]] (*Nombres* 26:40). En hébreu, les deux noms ont les mêmes lettres ; les deux dernières ont changé de place. C'est peut-être un seul homme.
 
-ʾAddāř est aussi le nom d'un endroit à la frontière du midi, en Yəhūdāh (*Josué* 15:3).
+ʾAddāř est aussi le nom d'un endroit à la frontière du midi, en [[Yehudah|Yəhūdāh]] (*Josué* 15:3).
 
 ## Voir aussi
 

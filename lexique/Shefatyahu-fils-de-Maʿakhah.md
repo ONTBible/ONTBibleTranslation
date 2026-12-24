@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shəfatyāhū* / שְׁפַטְיָהוּ) veut dire « **YHWH** a jugé », au sens où il rend justice à quelqu'un.
 
 ## Le chef de Shimʿōn
 
-Shəfatyāhū dirige la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] au temps de Dāwid (*1 Chroniques* 27:16). Il vient en deuxième sur la liste, juste après ʾĔlīʿèzèř, le chef de Řəʾūvén. L'ordre est celui des naissances : Řəʾūvén et Shimʿōn sont les deux premiers fils de Yaʿăqov. La liste se termine par ces mots : « *voilà les **sāřīm** des tribus de Yisřāʾél* », c'est-à-dire leurs chefs (*1 Chroniques* 27:22).
+Shəfatyāhū dirige la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] au temps de [[Dawid|Dāwid]] (*1 Chroniques* 27:16). Il vient en deuxième sur la liste, juste après [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]], le chef de [[Reʾuven|Řəʾūvén]]. L'ordre est celui des naissances : [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] et [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] sont les deux premiers fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. La liste se termine par ces mots : « *voilà les **sāřīm** des tribus de [[Yisraʾel|Yisřāʾél]]* », c'est-à-dire leurs chefs (*1 Chroniques* 27:22).
 
 ## Voir aussi
 

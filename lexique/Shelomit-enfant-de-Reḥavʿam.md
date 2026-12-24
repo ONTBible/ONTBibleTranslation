@@ -8,7 +8,7 @@
 - *she* : un *e* très bref, presque avalé.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Shəlomīth* / שְׁלֹמִית). Le nom se rattache à **shālōm**, l'état de celui à qui rien ne manque.
 

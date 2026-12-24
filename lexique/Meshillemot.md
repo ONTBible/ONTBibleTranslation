@@ -9,13 +9,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshillémōth* / מְשִׁלֵּמוֹת) : on ne sait pas au juste ce que ce nom veut dire. Il ressemble au verbe *shillém*, rendre ce qu'on doit.
 
 ## Le père d'un chef d'ʾÈfřayim
 
-Quatre hommes se lèvent à Shoməřōn pour défendre des captifs. L'un d'eux est [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]], « *fils de Məshillémōth* » (*2 Chroniques* 28:12). C'est tout ce qu'on sait du père. L'action du fils, elle, a une suite : les prisonniers retrouvent leurs frères à Yəřīḥō, « *la ville des palmiers* » (*2 Chroniques* 28:15).
+Quatre hommes se lèvent à [[Shomron|Shoməřōn]] pour défendre des captifs. L'un d'eux est [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]], « *fils de Məshillémōth* » (*2 Chroniques* 28:12). C'est tout ce qu'on sait du père. L'action du fils, elle, a une suite : les prisonniers retrouvent leurs frères à [[Yeriḥo|Yəřīḥō]], « *la ville des palmiers* » (*2 Chroniques* 28:15).
 
 ## Voir aussi
 

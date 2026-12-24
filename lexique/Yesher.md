@@ -7,7 +7,7 @@
 - *sh* : le « ch » de « chat ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Yéshèř* / יֵשֶׁר). Le nom veut dire « droiture ». Il vient du verbe *yāshař*, être droit.
 
@@ -19,7 +19,7 @@ Yéshèř est nommé le premier des trois fils de [[Kalev-fils-de-Ḥetsron|Kāl
 
 Ses parents : [[Kalev-fils-de-Ḥetsron|Kālév]] son père et [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] sa mère.
 
-Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]] et [[Geshan|Géshān]], et d'autres.
+Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]], et d'autres.
 
 ## D'où nous le savons
 

@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥézīř* / חֵזִיר) : on ne sait pas ce que ce nom veut dire. Il a les mêmes lettres que *ḥăzīř*, le porc, mais d'autres voyelles.
 
 ## Le dix-septième tour
 
-Le porc est un animal que Yisřāʾél ne mange pas (*Lévitique* 11:7). Si le nom de Ḥézīř en vient, il est surprenant pour un **kohén**, un homme de l'autel. On ne peut pas en être sûr. Ce qui est sûr, c'est sa place : le dix-septième tour sur vingt-quatre (*1 Chroniques* 24:15). Un [[Ḥezir-chef-du-peuple-sous-Neḥemyah|autre Ḥézīř]] signe un engagement au temps de Nəḥèmyāh, parmi les chefs du peuple (*Néhémie* 10:21 (10:20)).
+Le porc est un animal que [[Yisraʾel|Yisřāʾél]] ne mange pas (*Lévitique* 11:7). Si le nom de Ḥézīř en vient, il est surprenant pour un **kohén**, un homme de l'autel. On ne peut pas en être sûr. Ce qui est sûr, c'est sa place : le dix-septième tour sur vingt-quatre (*1 Chroniques* 24:15). Un [[Ḥezir-chef-du-peuple-sous-Neḥemyah|autre Ḥézīř]] signe un engagement au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], parmi les chefs du peuple (*Néhémie* 10:21 (10:20)).
 
 ## Le même nom
 

@@ -7,25 +7,25 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Nāḥāsh* / נָחָשׁ). Le nom veut dire « serpent ».
 
 ## L'œil droit
 
-Nāḥāsh est **mèlèkh** des fils de ʿAmmōn, à l'orient du fleuve Yařdén. Il campe devant la ville de Yāvésh, au pays de Gilʿād. Les habitants sont prêts à se soumettre : conclus une **bəřīth** avec nous, un engagement, et nous te servirons.
+Nāḥāsh est **mèlèkh** des fils de [[ʿAmmon|ʿAmmōn]], à l'orient du fleuve [[Yarden|Yařdén]]. Il campe devant la ville de [[Yavesh|Yāvésh]], au pays de [[Gilʿad|Gilʿād]]. Les habitants sont prêts à se soumettre : conclus une **bəřīth** avec nous, un engagement, et nous te servirons.
 
-Il pose une condition : ==« *que je vous crève à tous l'œil droit* »==. Il veut humilier tout Yisřāʾél (*1 Samuel* 11:2). Les anciens demandent sept jours pour chercher du secours, et il les laisse faire.
+Il pose une condition : ==« *que je vous crève à tous l'œil droit* »==. Il veut humilier tout [[Yisraʾel|Yisřāʾél]] (*1 Samuel* 11:2). Les anciens demandent sept jours pour chercher du secours, et il les laisse faire.
 
 ## Battu avant midi
 
-Les messagers arrivent chez [[Shaʾul-fils-de-Qish|Shāʾūl]], qui rentre des champs derrière ses bœufs. Il rassemble le peuple. Au matin, il entre dans le camp de Nāḥāsh et frappe ʿAmmōn jusqu'à la chaleur du jour (*1 Samuel* 11:11).
+Les messagers arrivent chez [[Shaʾul-fils-de-Qish|Shāʾūl]], qui rentre des champs derrière ses bœufs. Il rassemble le peuple. Au matin, il entre dans le camp de Nāḥāsh et frappe [[ʿAmmon|ʿAmmōn]] jusqu'à la chaleur du jour (*1 Samuel* 11:11).
 
-Plus tard, Shəmūʾél dira que c'est en voyant venir Nāḥāsh que le peuple a réclamé un roi (*1 Samuel* 12:12).
+Plus tard, [[Shemuʾel|Shəmūʾél]] dira que c'est en voyant venir Nāḥāsh que le peuple a réclamé un roi (*1 Samuel* 12:12).
 
 ## Un ami de Dāwid ?
 
-Un [[Naḥash-pere-de-Ḥanun|Nāḥāsh]] de ʿAmmōn a montré du **ḥèsèd**, de la fidélité, envers Dāwid (*2 Samuel* 10:2). C'est peut-être le même homme. Le texte ne le précise pas.
+Un [[Naḥash-pere-de-Ḥanun|Nāḥāsh]] de [[ʿAmmon|ʿAmmōn]] a montré du **ḥèsèd**, de la fidélité, envers [[Dawid|Dāwid]] (*2 Samuel* 10:2). C'est peut-être le même homme. Le texte ne le précise pas.
 
 ## Le même nom
 

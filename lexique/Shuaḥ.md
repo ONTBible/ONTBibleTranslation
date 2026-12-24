@@ -9,7 +9,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Shūaḥ* / שׁוּחַ). On ne sait pas ce que ce nom veut dire.
 
@@ -17,7 +17,7 @@
 
 Shūaḥ ferme la liste des fils de [[Qeturah|Qətūřāh]] et d'[[ʾAvraham|ʾAvřāhām]] (*Genèse* 25:2). Comme ses frères, il part vers l'orient avec un cadeau de son père.
 
-Dans le livre de *Job*, trois amis viennent s'asseoir près de ʾIyyōv, qui a tout perdu. L'un d'eux est « *Bildad ha-Shūḥī* », Bildad l'homme de Shūaḥ (*Job* 2:11). Il descend peut-être de ce fils d'ʾAvřāhām. Le texte ne le dit pas.
+Dans le livre de *Job*, trois amis viennent s'asseoir près de [[ʾIyyov|ʾIyyōv]], qui a tout perdu. L'un d'eux est « [[Bildad]] *ha-Shūḥī* », [[Bildad]] l'homme de Shūaḥ (*Job* 2:11). Il descend peut-être de ce fils d'[[ʾAvraham|ʾAvřāhām]]. Le texte ne le dit pas.
 
 ## Voir aussi
 

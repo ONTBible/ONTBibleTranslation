@@ -10,7 +10,7 @@
 - *ou* : comme dans « loup ».
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥilqiyyāhū* / חִלְקִיָּהוּ) veut dire « ma part est Yāhū ». *Yāhū* est une forme courte de **YHWH**.
 

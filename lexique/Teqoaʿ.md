@@ -9,19 +9,19 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Təqōaʿ* / תְּקוֹעַ) — un village. Sa racine, *tāqaʿ* (תָּקַע), dit ==un geste bref et fort== : enfoncer un piquet (*Ésaïe* 22:23), planter une tente (*Genèse* 31:25), sonner du shōfāř. Le nom dirait donc ==le lieu où l'on plante la tente==, ou ==le lieu où l'on sonne==. Mais le lien avec ce verbe n'est pas sûr, et les lexiques le donnent pour douteux. Le texte, lui, joue sur le second sens : ==à Təqōaʿ, sonnez du shōfāř== — *ū-vī-Təqōaʿ tiqʿū shōfāř* (*Jérémie* 6:1).
 
 ## Où il se trouve
 
-Dans les montagnes de Yəhūdāh, à environ huit kilomètres au midi de [[Beit-Leḥem|Béth Lèḥèm]], à 850 mètres d'altitude. On reconnaît le village dans les ruines de Khirbet et-Tuqūʿ. À l'orient, le pays descend d'un coup vers le désert et la mer de Sel : c'est ==le désert de Təqōaʿ== (*2 Chroniques* 20:20). C'est un pays de troupeaux plus que de blé. Řəḥavʿām le fortifie avec Béth Lèḥèm (*2 Chroniques* 11:6). Au retour d'exil, ses gens réparent deux pans du mur de Yəřūshālayim, ==mais leurs notables ne mettent pas la nuque au travail== (*Néhémie* 3:5, 27).
+Dans les montagnes de [[Yehudah|Yəhūdāh]], à environ huit kilomètres au midi de [[Beit-Leḥem|Béth Lèḥèm]], à 850 mètres d'altitude. On reconnaît le village dans les ruines de Khirbet et-Tuqūʿ. À l'orient, le pays descend d'un coup vers le désert et la mer de Sel : c'est ==le désert de Təqōaʿ== (*2 Chroniques* 20:20). C'est un pays de troupeaux plus que de blé. [[Reḥavʿam|Řəḥavʿām]] le fortifie avec [[Beit-Leḥem|Béth Lèḥèm]] (*2 Chroniques* 11:6). Au retour d'exil, ses gens réparent deux pans du mur de [[Yerushalayim|Yəřūshālayim]], ==mais leurs notables ne mettent pas la nuque au travail== (*Néhémie* 3:5, 27).
 
 ## Ce que le texte en fait
 
-==C'est le village d'ʿĀmōs.== Le livre s'ouvre ainsi : *paroles d'ʿĀmōs, qui était parmi les noqədīm de Təqōaʿ* (*Amos* 1:1). Le mot *noqéd* ne paraît que deux fois dans la Bible hébraïque : ici, et pour Méshāʿ, roi de [[Mōʾāv]], qui payait au roi de Yisřāʾél cent mille agneaux (*2 Rois* 3:4). Il dit l'éleveur, peut-être le maître de troupeaux ; le texte ne précise pas. L'akkadien a le même mot, *nāqidu* : le berger qui garde le bétail d'un propriétaire, et qu'on trouve aussi, à Ougarit, dans une liste de métiers.
+==C'est le village d'[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]].== Le livre s'ouvre ainsi : *paroles d'[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], qui était parmi les noqədīm de Təqōaʿ* (*Amos* 1:1). Le mot *noqéd* ne paraît que deux fois dans la Bible hébraïque : ici, et pour [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], roi de [[Mōʾāv]], qui payait au roi de [[Yisraʾel|Yisřāʾél]] cent mille agneaux (*2 Rois* 3:4). Il dit l'éleveur, peut-être le maître de troupeaux ; le texte ne précise pas. L'akkadien a le même mot, *nāqidu* : le berger qui garde le bétail d'un propriétaire, et qu'on trouve aussi, à Ougarit, dans une liste de métiers.
 
-Quand on chasse ʿĀmōs de [[Bet-ʾEl|Béth-ʾÉl]], c'est vers ce pays-là qu'on le renvoie, et c'est de là qu'il dit avoir été pris : ==**YHWH** m'a pris de derrière le troupeau== (*Amos* 7:15).
+Quand on chasse [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] de [[Bet-ʾEl|Béth-ʾÉl]], c'est vers ce pays-là qu'on le renvoie, et c'est de là qu'il dit avoir été pris : ==**YHWH** m'a pris de derrière le troupeau== (*Amos* 7:15).
 
 ### La femme de Təqōaʿ
 
@@ -31,7 +31,7 @@ Elle vient en deuil, sans s'être parfumée d'huile, et raconte au roi une histo
 
 Le roi promet sa protection. Alors elle retourne l'histoire vers lui : ==pourquoi le roi ne fait-il pas revenir celui qu'il a banni ?== (14:13). Et elle dit une phrase sur la mort : ==mourir, nous mourrons== ; nous sommes comme l'eau répandue à terre, qu'on ne ramasse plus. Mais **ʾĔlohīm** ne retire pas une **nèfèsh** : ==il forme des pensées pour que le banni ne reste pas banni loin de lui== (14:14).
 
-Dāwid comprend : ==la main de Yōʾāv est-elle avec toi dans tout cela ?== Elle l'avoue : c'est Yōʾāv qui a mis ces paroles dans sa bouche (14:19).
+[[Dawid|Dāwid]] comprend : ==la main de [[Yoʾav|Yōʾāv]] est-elle avec toi dans tout cela ?== Elle l'avoue : c'est [[Yoʾav|Yōʾāv]] qui a mis ces paroles dans sa bouche (14:19).
 
 ### L'appui au désert
 
@@ -39,9 +39,9 @@ Une coalition monte contre [[Yehoshafat|Yəhōshāfāt]]. Au matin, l'armée sor
 
 ## Voir aussi
 
-Ceux qui en viennent : ʿĀmōs, et la femme de *2 Samuel* 14. Ceux qui y passent : [[Yōʾāv]], [[Yehoshafat|Yəhōshāfāt]].
+Ceux qui en viennent : [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], et la femme de *2 Samuel* 14. Ceux qui y passent : [[Yōʾāv]], [[Yehoshafat|Yəhōshāfāt]].
 
-Les lieux voisins : [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]] où ʿĀmōs est chassé par [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]].
+Les lieux voisins : [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]] où [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] est chassé par [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]].
 
 Le même geste, *tāqaʿ* : le piquet d'[[ʾÈlyāqīm]].
 

@@ -7,13 +7,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 De *mař* (מַר) — ==amer==. *Māřāh* : ==l'amère==. Le texte dit lui-même d'où vient le nom, ce qu'il fait rarement pour une étape du désert.
 
 ## Trois jours sans eau
 
-On vient de passer la mer. On a chanté de l'autre côté. Et Moshèh fait partir Yisřāʾél vers le désert de [[Shūř]]. « *Ils marchèrent trois jours dans le désert, et ils ne trouvèrent pas d'eau* » (*Exode* 15:22).
+On vient de passer la mer. On a chanté de l'autre côté. Et [[Mosheh|Moshèh]] fait partir [[Yisraʾel|Yisřāʾél]] vers le désert de [[Shūř]]. « *Ils marchèrent trois jours dans le désert, et ils ne trouvèrent pas d'eau* » (*Exode* 15:22).
 
 Trois jours de marche avec des enfants et des troupeaux, et les outres se vident. Et voici une source. On se penche, on boit — et on ne peut pas boire.
 
@@ -23,9 +23,9 @@ Trois jours de marche avec des enfants et des troupeaux, et les outres se vident
 
 ## Le bois montré
 
-Le peuple murmure contre Moshèh : « *que boirons-nous ?* » Moshèh crie vers **YHWH**. Et le texte dit : *Wa-yōřéhū* **YHWH** *ʿéts* — « **YHWH** *lui montra un bois* » (15:25).
+Le peuple murmure contre [[Mosheh|Moshèh]] : « *que boirons-nous ?* » [[Mosheh|Moshèh]] crie vers **YHWH**. Et le texte dit : *Wa-yōřéhū* **YHWH** *ʿéts* — « **YHWH** *lui montra un bois* » (15:25).
 
-Le verbe est *yāřāh* : ==montrer du doigt, indiquer==, la racine qui donne *Tōřāh*. Moshèh ne trouve pas le bois ; ==on le lui montre==. Il le jette dans l'eau, et l'eau devient douce.
+Le verbe est *yāřāh* : ==montrer du doigt, indiquer==, la racine qui donne *Tōřāh*. [[Mosheh|Moshèh]] ne trouve pas le bois ; ==on le lui montre==. Il le jette dans l'eau, et l'eau devient douce.
 
 Et sur-le-champ, au même endroit : « *là, il lui fixa une ordonnance et un* **mishpāt**, *et là il l'éprouva* » (15:25). Puis la parole qui nomme **YHWH** d'un nom neuf : « *car c'est moi,* **YHWH**, *qui te guéris* » (15:26).
 
@@ -35,11 +35,11 @@ Et sur-le-champ, au même endroit : « *là, il lui fixa une ordonnance et un* 
 
 Le verset suivant les mène à ʾÉlim, ==douze sources et soixante-dix palmiers== (15:27). Le corpus les pose l'une après l'autre, l'amère et l'abondante, sans commentaire.
 
-*Nombres* 33:8-9 garde Māřāh dans la liste des étapes : elle se trouvait à trois jours de marche après la mer, dans le désert qu'*Exode* appelle Shūř et *Nombres* ʾÉthām, à l'orient de [[Mitsřayim]]. Depuis le voyage d'Edward Robinson, au XIXe siècle, on propose la source d'ʿAin Hawwâra, dans l'occident du Sinaï. ==Rien ne le prouve.==
+*Nombres* 33:8-9 garde Māřāh dans la liste des étapes : elle se trouvait à trois jours de marche après la mer, dans le désert qu'*Exode* appelle [[Shur|Shūř]] et *Nombres* ʾÉthām, à l'orient de [[Mitsřayim]]. Depuis le voyage d'Edward Robinson, au XIXe siècle, on propose la source d'ʿAin Hawwâra, dans l'occident du Sinaï. ==Rien ne le prouve.==
 
 ## Un nom qu'une femme se donnera
 
-Bien plus tard, une veuve revient à [[Beit-Leḥem|Béth Lèḥèm]] et dit aux femmes : « *ne m'appelez plus Noʿŏmī ; appelez-moi Māřāʾ, car Shadday m'a rendue très amère* » (*Ruth* 1:20). C'est [[Naʿomi|Noʿŏmī]]. Le mot est le même, écrit autrement — avec un alef. ==Ce que Māřāh était pour un peuple au troisième jour, elle le dit d'elle-même au retour.==
+Bien plus tard, une veuve revient à [[Beit-Leḥem|Béth Lèḥèm]] et dit aux femmes : « *ne m'appelez plus [[Naʿomi|Noʿŏmī]] ; appelez-moi [[Naʿomi|Māřāʾ]], car Shadday m'a rendue très amère* » (*Ruth* 1:20). C'est [[Naʿomi|Noʿŏmī]]. Le mot est le même, écrit autrement — avec un alef. ==Ce que Māřāh était pour un peuple au troisième jour, elle le dit d'elle-même au retour.==
 
 ## Voir aussi
 

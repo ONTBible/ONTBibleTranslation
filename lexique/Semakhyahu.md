@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Səmakhyāhū* / סְמַכְיָהוּ) veut dire « **YHWH** a soutenu », comme on soutient quelqu'un pour qu'il ne tombe pas.
 
 ## Le dernier du verset
 
-Səmakhyāhū est nommé avec [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]], à la fin du verset. Le texte les appelle « *hommes de valeur* » (*1 Chroniques* 26:7). On le compte parmi les fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], mais l'hébreu dit « ses frères ». Le mot peut désigner des frères ou des parents plus éloignés. Il vit au temps de Dāwid et garde les portes avec le reste de la maison de ʿOvéd ʾĔdōm. Il est le seul à porter ce nom.
+Səmakhyāhū est nommé avec [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]], à la fin du verset. Le texte les appelle « *hommes de valeur* » (*1 Chroniques* 26:7). On le compte parmi les fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], mais l'hébreu dit « ses frères ». Le mot peut désigner des frères ou des parents plus éloignés. Il vit au temps de [[Dawid|Dāwid]] et garde les portes avec le reste de la maison de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Il est le seul à porter ce nom.
 
 ## Voir aussi
 

@@ -8,15 +8,15 @@
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Tsiyyōn* / צִיּוֹן), que le français appelle Sion. Le sens du nom est ==incertain==, et l'ONT ne tranche pas. On le rapproche de *tsiyyāh* (צִיָּה), la terre sèche ; ou de *tsiyyūn* (צִיּוּן), ==le repère dressé sur une route== (*Jérémie* 31:21) ; ou d'une racine qui dirait la forteresse. Aucune lecture ne s'impose.
 
 ## Ce que le texte en fait
 
-Au commencement, c'est ==une forteresse et rien de plus==. *2 Samuel* 5:7 : « [[Dāwid]] *prit la* mətsūdāh *de Tsiyyōn, c'est la ville de Dāwid* ». Un éperon de roche, au midi de la hauteur où se dressera le Bayith, tenu par les [[Yevousi|Yəvūsī]] jusqu'à ce jour-là.
+Au commencement, c'est ==une forteresse et rien de plus==. *2 Samuel* 5:7 : « [[Dāwid]] *prit la* mətsūdāh *de Tsiyyōn, c'est la ville de [[Dawid|Dāwid]]* ». Un éperon de roche, au midi de la hauteur où se dressera le Bayith, tenu par les [[Yevousi|Yəvūsī]] jusqu'à ce jour-là.
 
-Quand le Bayith est bâti, le nom ne va pas encore jusqu'à lui : on fait ==monter== le coffre de **YHWH** « *de la ville de Dāwid, c'est Tsiyyōn* » (*1 Rois* 8:1).
+Quand le Bayith est bâti, le nom ne va pas encore jusqu'à lui : on fait ==monter== le coffre de **YHWH** « *de la ville de [[Dawid|Dāwid]], c'est Tsiyyōn* » (*1 Rois* 8:1).
 
 Puis le nom ==monte et s'élargit==. Il passe de l'éperon à la colline du Bayith, puis à la ville entière, puis à ses habitants : *bath Tsiyyōn*, ==la fille de Tsiyyōn==, c'est la ville quand on lui parle comme à quelqu'un.
 

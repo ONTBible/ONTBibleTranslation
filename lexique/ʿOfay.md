@@ -6,13 +6,13 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʿŌfay* / עוֹפַי) fait penser à *ʿōf*, « oiseau ». Les scribes ont noté qu'il fallait le lire autrement : ʿÉfay.
 
 ## Le père de plusieurs chefs
 
-ʿŌfay vient de Nətofāh, un bourg proche de Béth Lèḥèm. Ses fils commandent des hommes armés restés dans la campagne après la chute de Yəřūshālayim. Ils viennent à Mitspāh voir le gouverneur [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jérémie* 40:8).
+ʿŌfay vient de Nətofāh, un bourg proche de [[Beit-Leḥem|Béth Lèḥèm]]. Ses fils commandent des hommes armés restés dans la campagne après la chute de [[Yerushalayim|Yəřūshālayim]]. Ils viennent à Mitspāh voir le gouverneur [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jérémie* 40:8).
 
 Le texte ne dit ni leurs noms, ni combien ils étaient. *2 Rois* 25:23 raconte la même visite sans parler de ʿŌfay.
 

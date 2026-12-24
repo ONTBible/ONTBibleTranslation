@@ -8,7 +8,7 @@
 - *m* : il s'entend : on dit *o*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿOmřī* / עׇמְרִי). On ne sait pas bien ce que ce nom veut dire.
 

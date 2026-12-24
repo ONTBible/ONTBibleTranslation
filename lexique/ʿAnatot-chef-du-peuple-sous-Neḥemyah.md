@@ -7,9 +7,9 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
-(*ʿĂnāthōth* / עֲנָתוֹת). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'une ville proche de Yəřūshālayim, au septentrion : celle de Yiřməyāhū (*Jérémie* 1:1).
+(*ʿĂnāthōth* / עֲנָתוֹת). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'une ville proche de [[Yerushalayim|Yəřūshālayim]], au septentrion : celle de [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 1:1).
 
 ## Un homme ou une ville ?
 

@@ -8,15 +8,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
-(*Bařakhʾél* / בַּרַכְאֵל). Le nom veut dire « ʾÉl bénit ».
+(*Bařakhʾél* / בַּרַכְאֵל). Le nom veut dire « **ʾÉl** bénit ».
 
 ## Un père bien situé
 
-Bařakhʾél est le père d'[[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], le jeune homme qui prend la parole quand les trois amis d'ʾIyyōv n'ont plus rien à dire. Pour les amis, le livre donne seulement leur pays. Pour ʾĔlīhūʾ, il donne le père, le peuple et le clan : « *fils de Bařakhʾél, le Būzī, de la famille de Řām* » (*Job* 32:2).
+Bařakhʾél est le père d'[[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], le jeune homme qui prend la parole quand les trois amis d'[[ʾIyyov|ʾIyyōv]] n'ont plus rien à dire. Pour les amis, le livre donne seulement leur pays. Pour [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], il donne le père, le peuple et le clan : « *fils de Bařakhʾél, le [[Buz-fils-de-Naḥor|Būzī]], de la famille de [[Ram-de-la-famille-d-ʾElihuʾ|Řām]]* » (*Job* 32:2).
 
-Būz est un neveu d'ʾAvřāhām (*Genèse* 22:21). La famille de Bařakhʾél se rattachait peut-être à lui. Le nom revient une fois, au moment où son fils commence à parler (*Job* 32:6).
+[[Buz-fils-de-Naḥor|Būz]] est un neveu d'[[ʾAvraham|ʾAvřāhām]] (*Genèse* 22:21). La famille de Bařakhʾél se rattachait peut-être à lui. Le nom revient une fois, au moment où son fils commence à parler (*Job* 32:6).
 
 ## Voir aussi
 

@@ -6,7 +6,7 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Yāʿél* / יָעֵל). Le nom veut dire « bouquetin », la chèvre sauvage des rochers.
 
@@ -24,7 +24,7 @@ Le récit ne dit pas pourquoi elle a fait cela, alors que sa maison était en pa
 
 ## Dans le chant
 
-Dəvōřāh la chante : « *Plus que les femmes, bénie soit Yāʿél* » (*Juges* 5:24). Le chant reprend les gestes un à un : l'eau demandée, le lait donné dans une belle coupe, la main vers le piquet. Un verset parle aussi des « *jours de Yāʿél* », quand les routes étaient désertes et que les voyageurs prenaient des chemins détournés (*Juges* 5:6).
+[[Devorah|Dəvōřāh]] la chante : « *Plus que les femmes, bénie soit Yāʿél* » (*Juges* 5:24). Le chant reprend les gestes un à un : l'eau demandée, le lait donné dans une belle coupe, la main vers le piquet. Un verset parle aussi des « *jours de Yāʿél* », quand les routes étaient désertes et que les voyageurs prenaient des chemins détournés (*Juges* 5:6).
 
 ## Voir aussi
 

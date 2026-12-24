@@ -8,21 +8,21 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAḥʾāv* / אַחְאָב) veut dire « frère du père ».
 
 ## Un porteur de fausses paroles
 
-ʾAḥʾāv vit à Bāvèl, parmi les gens de Yəhūdāh emmenés en exil. Il leur parle au nom de **YHWH**, avec un autre homme, [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]].
+ʾAḥʾāv vit à [[Bavel|Bāvèl]], parmi les gens de [[Yehudah|Yəhūdāh]] emmenés en exil. Il leur parle au nom de **YHWH**, avec un autre homme, [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]].
 
-De Yəřūshālayim, [[Yirmeyahu|Yiřməyāhū]] écrit que ces paroles sont fausses, et que **YHWH** ne les a pas envoyées. Il ajoute que les deux hommes ont couché avec les femmes de leurs voisins (*Jérémie* 29:23).
+De [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|Yiřməyāhū]] écrit que ces paroles sont fausses, et que **YHWH** ne les a pas envoyées. Il ajoute que les deux hommes ont couché avec les femmes de leurs voisins (*Jérémie* 29:23).
 
 ## Une malédiction à son nom
 
-**YHWH** les livrera au **mèlèkh** de Bāvèl, qui les fera mourir sous les yeux des exilés. Leur nom servira ensuite à maudire quelqu'un : « *Que **YHWH** te traite comme Tsidqiyyāhū et comme ʾAḥʾāv, que le **mèlèkh** de Bāvèl a rôtis au feu* » (*Jérémie* 29:22).
+**YHWH** les livrera au **mèlèkh** de [[Bavel|Bāvèl]], qui les fera mourir sous les yeux des exilés. Leur nom servira ensuite à maudire quelqu'un : « *Que **YHWH** te traite comme [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]] et comme ʾAḥʾāv, que le **mèlèkh** de [[Bavel|Bāvèl]] a rôtis au feu* » (*Jérémie* 29:22).
 
-L'hébreu joue avec les sons : *Qōlāyāh*, le père, *qəlālāh*, « malédiction », et *qālām*, « il les a rôtis ». Un **mèlèkh** de Yisřāʾél, bien plus ancien, s'appelait aussi ʾAḥʾāv.
+L'hébreu joue avec les sons : *Qōlāyāh*, le père, *qəlālāh*, « malédiction », et *qālām*, « il les a rôtis ». Un **mèlèkh** de [[Yisraʾel|Yisřāʾél]], bien plus ancien, s'appelait aussi [[ʾAḥʾav|ʾAḥʾāv]].
 
 ## Voir aussi
 

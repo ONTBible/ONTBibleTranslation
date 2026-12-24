@@ -9,13 +9,13 @@
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Yaddūaʿ* / יַדּוּעַ) vient du verbe *yādaʿ*, connaître.
 
 ## Le dernier grand kohén nommé
 
-Le livre de *Néhémie* suit la famille des grands **kohănīm** pendant six générations. Elle commence avec Yéshūaʿ, au retour de Bāvèl, et s'arrête à Yaddūaʿ (*Néhémie* 12:11). ==Aucun grand **kohén** plus récent n'est nommé dans la Bible en hébreu.==
+Le livre de *Néhémie* suit la famille des grands **kohănīm** pendant six générations. Elle commence avec [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], au retour de [[Bavel|Bāvèl]], et s'arrête à Yaddūaʿ (*Néhémie* 12:11). ==Aucun grand **kohén** plus récent n'est nommé dans la Bible en hébreu.==
 
 Les registres des familles vont eux aussi jusqu'à lui, sous le règne de [[Dareyawesh-roi-de-Perse-au-temps-de-Yadduaʿ|Dāřəyāwèsh]] le Perse (*Néhémie* 12:22). On pense qu'il a pu vivre jusqu'à l'arrivée d'Alexandre, le roi grec qui mit fin à la Perse. Le livre n'en dit rien.
 

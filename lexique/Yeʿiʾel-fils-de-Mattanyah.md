@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, Dieu.
 
 ## Une famille de chanteurs
 
-Yəʿīʾél descend d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur du temps de Dāwid. Il est l'arrière-grand-père de [[Yaḥaziʾel|Yaḥăzīʾél]], l'homme sur qui vient la **řūaḥ** de **YHWH**, son souffle, un jour de grand danger (*2 Chroniques* 20:14).
+Yəʿīʾél descend d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur du temps de [[Dawid|Dāwid]]. Il est l'arrière-grand-père de [[Yaḥaziʾel|Yaḥăzīʾél]], l'homme sur qui vient la **řūaḥ** de **YHWH**, son souffle, un jour de grand danger (*2 Chroniques* 20:14).
 
-Yaḥăzīʾél annonce que le peuple n'aura pas à combattre. Le lendemain, des chanteurs marchent devant les soldats (*2 Chroniques* 20:21). Le livre ne dit pas si des gens de la famille de Yəʿīʾél étaient parmi eux.
+[[Yaḥaziʾel|Yaḥăzīʾél]] annonce que le peuple n'aura pas à combattre. Le lendemain, des chanteurs marchent devant les soldats (*2 Chroniques* 20:21). Le livre ne dit pas si des gens de la famille de Yəʿīʾél étaient parmi eux.
 
 ## Voir aussi
 

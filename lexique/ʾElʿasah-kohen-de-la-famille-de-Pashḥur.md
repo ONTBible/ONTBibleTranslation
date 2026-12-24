@@ -9,15 +9,15 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿāsāh* / אֶלְעָשָׂה) veut dire « **ʾÉl** a fait ». **ʾÉl** est un nom de Dieu.
 
 ## Le dernier des kohănīm
 
-La liste des hommes mariés à des étrangères nomme dix-sept **kohănīm**. ʾÈlʿāsāh est le dix-septième. Il appartient à la famille de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]], et il vient après [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esdras* 10:22). Après lui, le texte passe aux Ləwiyyim.
+La liste des hommes mariés à des étrangères nomme dix-sept **kohănīm**. ʾÈlʿāsāh est le dix-septième. Il appartient à la famille de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]], et il vient après [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esdras* 10:22). Après lui, le texte passe aux [[Lewi|Ləwiyyim]].
 
-Au temps de Yiřməyāhū, un autre [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] avait porté une lettre de Yəřūshālayim aux exilés de Bāvèl (*Jérémie* 29:3).
+Au temps de [[Yirmeyahu|Yiřməyāhū]], un autre [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] avait porté une lettre de [[Yerushalayim|Yəřūshālayim]] aux exilés de [[Bavel|Bāvèl]] (*Jérémie* 29:3).
 
 ## Le même nom
 

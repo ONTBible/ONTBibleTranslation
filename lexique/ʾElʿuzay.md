@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿūzay* / אֶלְעוּזַי) veut dire « Dieu est ma force ».
 
 ## Des noms qui se répondent
 
-Cinq hommes de Binyāmin sont nommés dans ce verset, et ʾÈlʿūzay est le premier (*1 Chroniques* 12:6 (12:5)). Quatre de ces noms parlent de Dieu. Il est ma force, dit celui-ci. Il est maître, dit [[Beʿalyah|Bəʿalyāh]]. Il a gardé, dit [[Shemaryahu|Shəmařyāhū]]. Il a jugé, dit [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū]].
+Cinq hommes de [[Binyamin|Binyāmin]] sont nommés dans ce verset, et ʾÈlʿūzay est le premier (*1 Chroniques* 12:6 (12:5)). Quatre de ces noms parlent de Dieu. Il est ma force, dit celui-ci. Il est maître, dit [[Beʿalyah|Bəʿalyāh]]. Il a gardé, dit [[Shemaryahu|Shəmařyāhū]]. Il a jugé, dit [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū]].
 
-Ces hommes viennent à Tsīqəlag se battre pour Dāwid. Leurs parents les avaient nommés bien avant, sans savoir de quel côté ils iraient.
+Ces hommes viennent à Tsīqəlag se battre pour [[Dawid|Dāwid]]. Leurs parents les avaient nommés bien avant, sans savoir de quel côté ils iraient.
 
 ## D'où nous le savons
 

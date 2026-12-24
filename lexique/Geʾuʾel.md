@@ -9,15 +9,15 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Gəʾūʾél* / גְּאוּאֵל). Le nom veut dire « majesté d'**ʾÉl** ».
 
 ## Le douzième nom
 
-La liste des explorateurs finit avec Gəʾūʾél, de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*Nombres* 13:15). Juste après, le texte ajoute que Moshèh change le nom de l'un des douze : Hōshéaʿ s'appellera Yəhōshuaʿ.
+La liste des explorateurs finit avec Gəʾūʾél, de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*Nombres* 13:15). Juste après, le texte ajoute que [[Mosheh|Moshèh]] change le nom de l'un des douze : [[Yehoshuaʿ-fils-de-Nun|Hōshéaʿ]] s'appellera [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
-Gəʾūʾél va jusqu'au bout du voyage, mais il n'en profite pas. Les dix hommes qui ont fait peur au peuple meurent d'un coup, frappés devant **YHWH** (*Nombres* 14:37). Seuls Yəhōshuaʿ et Kālév restent en vie.
+Gəʾūʾél va jusqu'au bout du voyage, mais il n'en profite pas. Les dix hommes qui ont fait peur au peuple meurent d'un coup, frappés devant **YHWH** (*Nombres* 14:37). Seuls [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] et [[Kalev|Kālév]] restent en vie.
 
 ## Voir aussi
 

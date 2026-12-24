@@ -6,7 +6,7 @@
 
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Dīnāh* / דִּינָה). Le nom vient de *dīn*, le jugement, le droit. [[Leʾah|Léʾāh]] a expliqué le nom de chacun de ses six fils. Pour sa fille, elle ne dit rien (*Genèse* 30:21).
 
@@ -18,19 +18,19 @@ Puis il s'attache à elle. Il l'aime, il parle à son **lév**, et il dit à son
 
 ## La ruse des frères
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se tait jusqu'au retour de ses fils. Eux répondent par une ruse : que tous les hommes de la ville se fassent circoncire. La ville accepte. Le troisième jour, quand ils souffrent encore, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] et [[Lewi-fils-de-Yaʿaqov|Léwī]] entrent avec leurs épées et tuent tous les hommes. Ils sortent Dīnāh de la maison de Shəkhèm (*Genèse* 34:25-26).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se tait jusqu'au retour de ses fils. Eux répondent par une ruse : que tous les hommes de la ville se fassent circoncire. La ville accepte. Le troisième jour, quand ils souffrent encore, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] et [[Lewi-fils-de-Yaʿaqov|Léwī]] entrent avec leurs épées et tuent tous les hommes. Ils sortent Dīnāh de la maison de [[Shekhem-fils-de-Ḥamor|Shəkhèm]] (*Genèse* 34:25-26).
 
 Leur père leur reproche de le mettre en danger. Ils répondent par une question : « *Traitera-t-on notre sœur comme une prostituée ?* » (*Genèse* 34:31). Le chapitre s'arrête là.
 
 ## Ce qu'elle a dit
 
-On entend tout le monde dans cette histoire, sauf elle. La Bible ne rapporte pas une parole de Dīnāh. Son nom revient une dernière fois parmi ceux de la famille qui part pour Mitsřayim (*Genèse* 46:15).
+On entend tout le monde dans cette histoire, sauf elle. La Bible ne rapporte pas une parole de Dīnāh. Son nom revient une dernière fois parmi ceux de la famille qui part pour [[Mitsrayim|Mitsřayim]] (*Genèse* 46:15).
 
 ## Voir aussi
 
 Ses parents : [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] son père et [[Leʾah|Léʾāh]] sa mère.
 
-Ses frères : [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] et [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
+Ses frères : [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] et [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
 ## D'où nous le savons
 

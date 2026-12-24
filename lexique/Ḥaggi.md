@@ -8,15 +8,15 @@
 - *g* : toujours dur, comme dans « gare ».
 - *gg* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Ḥaggī* / חַגִּי). Le nom veut dire « de fête ». Il vient de *ḥag*, la fête où tout le peuple se rassemble. Un **nāvīʾ**, Ḥaggay, porte presque le même nom.
+(*Ḥaggī* / חַגִּי). Le nom veut dire « de fête ». Il vient de *ḥag*, la fête où tout le peuple se rassemble. Un **nāvīʾ**, [[Ḥaggai|Ḥaggay]], porte presque le même nom.
 
 ## Le deuxième fils de Gād
 
-Ḥaggī est le deuxième des sept fils de [[Gad-fils-de-Yaʿaqov|Gād]] dans la liste de ceux qui partent pour Mitsřayim (*Genèse* 46:16). Au bord du Yařdén, sa famille est « *le clan du Ḥaggī* » (*Nombres* 26:15).
+Ḥaggī est le deuxième des sept fils de [[Gad-fils-de-Yaʿaqov|Gād]] dans la liste de ceux qui partent pour [[Mitsrayim|Mitsřayim]] (*Genèse* 46:16). Au bord du [[Yarden|Yařdén]], sa famille est « *le clan du Ḥaggī* » (*Nombres* 26:15).
 
-Les hommes de Gād ont alors de grands troupeaux. Ils demandent à rester à l'orient du fleuve, où l'herbe est bonne (*Nombres* 32:1-5). C'est là que vivront les descendants de Ḥaggī.
+Les hommes de [[Gad-fils-de-Yaʿaqov|Gād]] ont alors de grands troupeaux. Ils demandent à rester à l'orient du fleuve, où l'herbe est bonne (*Nombres* 32:1-5). C'est là que vivront les descendants de Ḥaggī.
 
 ## Voir aussi
 

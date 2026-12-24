@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Shāfāt* / שָׁפָט). Le nom veut dire « il a jugé ».
 
 ## Des questions à rapporter
 
-Shāfāt part explorer Kənaʿan pour la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Nombres* 13:5). Moshèh donne aux douze envoyés une liste de questions précises.
+Shāfāt part explorer [[Kenaʿan|Kənaʿan]] pour la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Nombres* 13:5). [[Mosheh|Moshèh]] donne aux douze envoyés une liste de questions précises.
 
 Le peuple du pays est-il fort ou faible ? Nombreux ou non ? Ses villes sont-elles ouvertes ou entourées de murs ? La terre est-elle grasse ou maigre ? Y a-t-il des arbres ? Il leur demande aussi de rapporter des fruits (*Nombres* 13:18-20). Ils reviennent avec toutes les réponses, et avec la peur.
 

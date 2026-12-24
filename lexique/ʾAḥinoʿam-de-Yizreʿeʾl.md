@@ -9,21 +9,21 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*ʾĂḥīnoʿam* / אֲחִינֹעַם) Ce nom veut dire « mon frère est délice ». La femme de Shāʾūl le portait aussi.
+(*ʾĂḥīnoʿam* / אֲחִינֹעַם) Ce nom veut dire « mon frère est délice ». La femme de [[Shaʾul-fils-de-Qish|Shāʾūl]] le portait aussi.
 
 ## Une femme de Yizřəʿèʾl
 
-[[Dawid|Dāwid]] l'épouse quand il vit encore au désert, poursuivi par Shāʾūl. Un seul verset le raconte, juste après son mariage avec ʾĂvīgayil (*1 Samuel* 25:43). On ne connaît ni son père ni sa famille, seulement sa ville. Plusieurs lieux s'appellent Yizřəʿèʾl. L'un d'eux est dans les montagnes de Yəhūdāh, dans la même liste que Kařmèl, la ville d'ʾĂvīgayil (*Josué* 15:55-56). C'est peut-être le sien.
+[[Dawid|Dāwid]] l'épouse quand il vit encore au désert, poursuivi par [[Shaʾul-fils-de-Qish|Shāʾūl]]. Un seul verset le raconte, juste après son mariage avec [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1 Samuel* 25:43). On ne connaît ni son père ni sa famille, seulement sa ville. Plusieurs lieux s'appellent Yizřəʿèʾl. L'un d'eux est dans les montagnes de [[Yehudah|Yəhūdāh]], dans la même liste que [[Karmel|Kařmèl]], la ville d'[[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*Josué* 15:55-56). C'est peut-être le sien.
 
 ## Emmenée, puis reprise
 
-Elle suit Dāwid à Gath, chez les Pəlishtīm, puis à Tsīqəlag. Un jour, les hommes sont absents. Des pillards de ʿĂmāléq brûlent la ville et emmènent toutes les femmes, ʾĂḥīnoʿam avec elles. Dāwid et ses hommes pleurent jusqu'à n'avoir plus de force. Puis ils poursuivent les pillards. Dāwid délivre ses deux femmes (*1 Samuel* 30:18).
+Elle suit [[Dawid|Dāwid]] à [[Gat|Gath]], chez les [[Pelishtim|Pəlishtīm]], puis à Tsīqəlag. Un jour, les hommes sont absents. Des pillards de [[ʿAmaleq|ʿĂmāléq]] brûlent la ville et emmènent toutes les femmes, ʾĂḥīnoʿam avec elles. [[Dawid|Dāwid]] et ses hommes pleurent jusqu'à n'avoir plus de force. Puis ils poursuivent les pillards. [[Dawid|Dāwid]] délivre ses deux femmes (*1 Samuel* 30:18).
 
 ## La mère du premier fils
 
-Elle monte ensuite à Ḥèvřōn, où Dāwid devient **mèlèkh**, roi, sur Yəhūdāh. ==C'est elle qui lui donne son premier-né==, [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] (*2 Samuel* 3:2). La Bible ne rapporte aucune parole d'elle.
+Elle monte ensuite à [[Ḥevron|Ḥèvřōn]], où [[Dawid|Dāwid]] devient **mèlèkh**, roi, sur [[Yehudah|Yəhūdāh]]. ==C'est elle qui lui donne son premier-né==, [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] (*2 Samuel* 3:2). La Bible ne rapporte aucune parole d'elle.
 
 ## Voir aussi
 

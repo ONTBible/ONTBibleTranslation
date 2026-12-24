@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Baʿănāh* / בַּעֲנָה) : on ne sait pas ce que ce nom veut dire.
 
 ## Le dernier du groupe de tête
 
-Des gens de Yəhūdāh emmenés de force à Bāvèl peuvent enfin rentrer. *Esdras* nomme onze hommes en tête du convoi. [[Zerubbavel|Zəřubbāvèl]] est le premier, Baʿănāh le onzième (*Esdras* 2:2). Juste après son nom commence le compte du peuple, famille par famille. Bien plus tard, Nəḥèmyāh retrouve cette liste écrite et la recopie. Il y a cette fois douze noms, et Baʿănāh est toujours le dernier (*Néhémie* 7:7).
+Des gens de [[Yehudah|Yəhūdāh]] emmenés de force à [[Bavel|Bāvèl]] peuvent enfin rentrer. *Esdras* nomme onze hommes en tête du convoi. [[Zerubbavel|Zəřubbāvèl]] est le premier, Baʿănāh le onzième (*Esdras* 2:2). Juste après son nom commence le compte du peuple, famille par famille. Bien plus tard, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] retrouve cette liste écrite et la recopie. Il y a cette fois douze noms, et Baʿănāh est toujours le dernier (*Néhémie* 7:7).
 
 ## Le même nom
 

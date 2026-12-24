@@ -6,7 +6,7 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĀmāl* / עָמָל). Le même mot veut dire « peine », le travail qui fatigue.
 
@@ -14,7 +14,7 @@
 
 Drôle de nom pour un enfant. On le retrouve comme mot ordinaire dans *Ecclésiaste* : « *Quel profit pour l'homme dans toute sa peine ?* » (*Ecclésiaste* 1:3). C'est là *ʿāmāl*.
 
-L'homme est le dernier des quatre fils de [[Ḥotam-fils-de-Ḥever|Ḥōthām]], dans la tribu d'ʾĀshéř (*1 Chroniques* 7:35). Dans ce verset, son père est appelé Hélèm. Personne n'explique pourquoi l'enfant a été nommé ainsi.
+L'homme est le dernier des quatre fils de [[Ḥotam-fils-de-Ḥever|Ḥōthām]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:35). Dans ce verset, son père est appelé Hélèm. Personne n'explique pourquoi l'enfant a été nommé ainsi.
 
 ## Voir aussi
 

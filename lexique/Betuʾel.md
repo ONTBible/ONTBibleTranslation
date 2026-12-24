@@ -9,13 +9,13 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
-(*Bəthūʾél* / בְּתוּאֵל). On ne sait pas ce que ce nom veut dire. Une ville de la tribu de Shimʿōn le porte aussi (*1 Chroniques* 4:30).
+(*Bəthūʾél* / בְּתוּאֵל). On ne sait pas ce que ce nom veut dire. Une ville de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] le porte aussi (*1 Chroniques* 4:30).
 
 ## Le huitième fils
 
-Bəthūʾél est le dernier des huit fils de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et de [[Milkah|Milkāh]]. C'est un ʾĂřammī, un homme d'ʾĂřām. Dès la liste des naissances, le texte s'arrête sur lui pour ajouter : « *Bəthūʾél engendra Řivqāh* » (*Genèse* 22:23). On comprend pourquoi deux chapitres plus loin.
+Bəthūʾél est le dernier des huit fils de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et de [[Milkah|Milkāh]]. C'est un [[ʾAram|ʾĂřammī]], un homme d'[[ʾAram|ʾĂřām]]. Dès la liste des naissances, le texte s'arrête sur lui pour ajouter : « *Bəthūʾél engendra [[Rivqah|Řivqāh]]* » (*Genèse* 22:23). On comprend pourquoi deux chapitres plus loin.
 
 ## La demande en mariage
 
@@ -23,11 +23,11 @@ Le serviteur d'[[ʾAvraham|ʾAvřāhām]] cherche une **ʾishshāh** pour [[Yits
 
 À la maison, c'est surtout son frère [[Lavan|Lāvān]] qui reçoit le visiteur. ==Bəthūʾél ne parle qu'une fois, et son fils est nommé avant lui== : « *La chose vient de **YHWH**, nous ne pouvons rien te dire, ni **řaʿ** ni **tōv*** », ni en mal ni en bien (*Genèse* 24:50).
 
-Ensuite, on ne le voit plus. Les cadeaux vont au frère et à la mère (*Genèse* 24:53). Ce sont eux aussi qui voudraient garder Řivqāh quelques jours encore. Le texte n'explique pas ce silence du père.
+Ensuite, on ne le voit plus. Les cadeaux vont au frère et à la mère (*Genèse* 24:53). Ce sont eux aussi qui voudraient garder [[Rivqah|Řivqāh]] quelques jours encore. Le texte n'explique pas ce silence du père.
 
 ## Une maison où l'on revient
 
-Une génération plus tard, Yitsḥāq envoie son fils Yaʿăqov à Paddan ʾĂřām, « *à la maison de Bəthūʾél, père de ta mère* » (*Genèse* 28:2). Il doit y trouver une **ʾishshāh** parmi les filles de Lāvān.
+Une génération plus tard, [[Yitsḥaq|Yitsḥāq]] envoie son fils [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] à Paddan [[ʾAram|ʾĂřām]], « *à la maison de Bəthūʾél, père de ta mère* » (*Genèse* 28:2). Il doit y trouver une **ʾishshāh** parmi les filles de [[Lavan|Lāvān]].
 
 ## Voir aussi
 

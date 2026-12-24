@@ -4,15 +4,15 @@
 
 *ba-NI* — on appuie sur *NI*.
 
-## Le shém
+## Le **Shém**
 
 (*Bānī* / בָּנִי) vient peut-être du verbe *bānāh*, bâtir.
 
 ## Deux fois Bānī
 
-Le peuple jeûne et avoue ses fautes. Huit Ləwiyyim montent sur les marches et crient vers **YHWH**. Bānī y est écrit deux fois : [[Bani-qui-explique-la-torah|le premier]] en deuxième place, celui-ci en septième, avant [[Kenani|Kənānī]] (*Néhémie* 9:4).
+Le peuple jeûne et avoue ses fautes. Huit [[Lewi|Ləwiyyim]] montent sur les marches et crient vers **YHWH**. Bānī y est écrit deux fois : [[Bani-qui-explique-la-torah|le premier]] en deuxième place, celui-ci en septième, avant [[Kenani|Kənānī]] (*Néhémie* 9:4).
 
-Un Bānī met aussi son sceau sur l'engagement du peuple, à la fin de la liste des Ləwiyyim, devant [[Beninu|Bənīnū]] (*Néhémie* 10:14 (10:13)). C'est peut-être ce second Bānī. Le texte ne donne aucun père pour s'en assurer.
+Un Bānī met aussi son sceau sur l'engagement du peuple, à la fin de la liste des [[Lewi|Ləwiyyim]], devant [[Beninu|Bənīnū]] (*Néhémie* 10:14 (10:13)). C'est peut-être ce second Bānī. Le texte ne donne aucun père pour s'en assurer.
 
 ## Le même nom
 

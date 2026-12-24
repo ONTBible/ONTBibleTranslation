@@ -7,15 +7,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Zāvād* / זָבָד) veut dire « il a donné », ou bien « un don ».
 
 ## Un combattant de Dāwid ?
 
-Zāvād est l'arrière-petit-fils de Yařḥāʿ, le serviteur venu de Mitsřayim. Il a pour père [[Natan-fils-d-ʿAttay|Nāthān]] et pour fils [[ʾEflal|ʾÈflāl]] (*1 Chroniques* 2:36-37).
+Zāvād est l'arrière-petit-fils de [[Yarḥaʿ|Yařḥāʿ]], le serviteur venu de [[Mitsrayim|Mitsřayim]]. Il a pour père [[Natan-fils-d-ʿAttay|Nāthān]] et pour fils [[ʾEflal|ʾÈflāl]] (*1 Chroniques* 2:36-37).
 
-Parmi les combattants de Dāwid, on trouve « *[[Zavad-fils-d-ʾAḥlay|Zāvād]], fils d'ʾAḥlāy* » (*1 Chroniques* 11:41). Or ʾAḥlāy est le nom de la fille de Shéshān, l'ancêtre de celui-ci. On s'est donc demandé si c'était le même homme, appelé par le nom de son aïeule. Les textes ne le disent pas.
+Parmi les combattants de [[Dawid|Dāwid]], on trouve « *[[Zavad-fils-d-ʾAḥlay|Zāvād]], fils d'[[ʾAḥlay-parent-de-Zavad|ʾAḥlāy]]* » (*1 Chroniques* 11:41). Or [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] est le nom de la fille de [[Sheshan|Shéshān]], l'ancêtre de celui-ci. On s'est donc demandé si c'était le même homme, appelé par le nom de son aïeule. Les textes ne le disent pas.
 
 ## Voir aussi
 

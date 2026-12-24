@@ -7,13 +7,13 @@
 - *de* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Dəlāyāh* / דְּלָיָה) veut dire « Yāh a puisé », comme on remonte un seau du puits. Yāh est une forme courte de **YHWH**.
 
 ## Le père de l'homme payé
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] raconte qu'il est entré un jour chez [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], fils de Dəlāyāh. Celui-ci lui conseille de se cacher dans le Temple, parce qu'on viendrait le tuer la nuit (*Néhémie* 6:10). Nəḥèmyāh comprend que ses ennemis l'ont payé pour parler ainsi (*Néhémie* 6:12). Dəlāyāh n'est nommé que pour dire de qui Shəmaʿyāh est le fils. Rien ne montre qu'il ait connu l'affaire.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] raconte qu'il est entré un jour chez [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], fils de Dəlāyāh. Celui-ci lui conseille de se cacher dans le Temple, parce qu'on viendrait le tuer la nuit (*Néhémie* 6:10). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] comprend que ses ennemis l'ont payé pour parler ainsi (*Néhémie* 6:12). Dəlāyāh n'est nommé que pour dire de qui [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]] est le fils. Rien ne montre qu'il ait connu l'affaire.
 
 ## Voir aussi
 

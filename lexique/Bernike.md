@@ -6,7 +6,7 @@
 
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 
-## Le shém
+## Le **Shém**
 
 (*Bernikē* / Βερνίκη) est un nom grec : *ferō*, porter, et *nikē*, la victoire. « Celle qui apporte la victoire ».
 
@@ -16,7 +16,7 @@ Elle arrive à Kaisareia avec le roi [[Agrippas]], pour saluer le nouveau gouver
 
 ## Trois fois présente, jamais entendue
 
-Le lendemain, elle entre avec Agrippas dans la salle d'audience, « *en grand appareil* » (*Actes* 25:23). On amène [[Shaʾul-de-Tarsos|Shāʾūl]] enchaîné. Il parle longuement et s'adresse au roi, jamais à elle.
+Le lendemain, elle entre avec [[Agrippas]] dans la salle d'audience, « *en grand appareil* » (*Actes* 25:23). On amène [[Shaʾul-de-Tarsos|Shāʾūl]] enchaîné. Il parle longuement et s'adresse au roi, jamais à elle.
 
 Quand il a fini, le roi se lève, puis le gouverneur, puis Bernikē (*Actes* 26:30). Ils sortent et discutent entre eux : cet homme ne mérite ni la mort ni la prison. Elle est donc parmi ceux qui le disent, mais le livre ne lui prête aucune parole à elle seule.
 

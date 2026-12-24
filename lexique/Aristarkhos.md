@@ -8,7 +8,7 @@
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Aristarkhos* / Ἀρίσταρχος) est un nom grec : *aristos*, le meilleur, et *arkhō*, gouverner. « Celui qui gouverne le mieux ».
 
@@ -18,11 +18,11 @@ Aristarkhos est de Thessalonikē, en Makedonia. Il voyage avec [[Shaʾul-de-Tars
 
 ## Sur le bateau du prisonnier
 
-Il repart avec Shāʾūl vers Yəřūshālayim, parmi sept compagnons (*Actes* 20:4). Deux ans plus tard au moins, Shāʾūl, prisonnier, est embarqué pour Rōmē. ==Aristarkhos monte sur le même bateau== : « *il y avait avec nous Aristarkhos, un Macédonien de Thessalonikē* » (*Actes* 27:2). Le texte ne dit pas s'il est prisonnier lui aussi, ni s'il va jusqu'au bout.
+Il repart avec [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Yerushalayim|Yəřūshālayim]], parmi sept compagnons (*Actes* 20:4). Deux ans plus tard au moins, [[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, est embarqué pour Rōmē. ==Aristarkhos monte sur le même bateau== : « *il y avait avec nous Aristarkhos, un Macédonien de Thessalonikē* » (*Actes* 27:2). Le texte ne dit pas s'il est prisonnier lui aussi, ni s'il va jusqu'au bout.
 
 ## Nommé dans deux lettres
 
-De sa prison, Shāʾūl écrit à la ville de Kolossai. Il transmet le salut d'Aristarkhos, « *mon compagnon de captivité* » (*Colossiens* 4:10). Aristarkhos compte parmi les rares hommes de la **mīlāh**, la circoncision, qui travaillent alors avec lui et le consolent (*Colossiens* 4:11). Dans la lettre à Philémon, il envoie encore son salut. Shāʾūl le nomme parmi ses compagnons de travail, entre [[Markos]] et [[Demas|Dēmas]] (*Philémon* 1:24).
+De sa prison, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à la ville de Kolossai. Il transmet le salut d'Aristarkhos, « *mon compagnon de captivité* » (*Colossiens* 4:10). Aristarkhos compte parmi les rares hommes de la **mīlāh**, la circoncision, qui travaillent alors avec lui et le consolent (*Colossiens* 4:11). Dans la lettre à Philémon, il envoie encore son salut. [[Shaʾul-de-Tarsos|Shāʾūl]] le nomme parmi ses compagnons de travail, entre [[Markos]] et [[Demas|Dēmas]] (*Philémon* 1:24).
 
 ## D'où nous le savons
 

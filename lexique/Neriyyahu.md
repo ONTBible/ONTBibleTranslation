@@ -9,7 +9,7 @@
 - *ou* : comme dans « loup ».
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Néřiyyāhū* / נֵרִיָּהוּ) — *néř* (נֵר), ==la lampe==, et *Yāhū*. ==Ma lampe est **YHWH**==, ou ==lampe de **YHWH**==.
 
@@ -19,11 +19,11 @@ Et le chant de [[Dāwid]] dit presque le nom, en toutes lettres : *kī ʾattāh 
 
 ## Ce que le corpus en fait
 
-On ne sait de lui ==que ses fils et son père==. Il est fils de Maḥséyāh — ==**YHWH** est un refuge== (*Jérémie* 32:12). Et il est le père de deux hommes qui ont porté les écrits de [[Yirmeyahu|Yiřməyāhū]].
+On ne sait de lui ==que ses fils et son père==. Il est fils de [[Maḥseyah|Maḥséyāh]] — ==**YHWH** est un refuge== (*Jérémie* 32:12). Et il est le père de deux hommes qui ont porté les écrits de [[Yirmeyahu|Yiřməyāhū]].
 
 [[Bāřūkh]], le scribe, écrit le rouleau sous la dictée, le relit devant le peuple, le réécrit quand le roi l'a brûlé (*Jérémie* 36).
 
-Səřāyāh, lui, part pour [[Bāvèl]] avec le roi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. [[Yirmeyahu|Yiřməyāhū]] lui confie un livre où sont écrits les malheurs qui viendront sur [[Bāvèl]]. ==Quand tu l'auras lu, attache-y une pierre et jette-le au milieu du [[Prat|Pəřāth]]== : ainsi sombrera [[Bāvèl]] (*Jérémie* 51:59-64). On connaît un sceau ancien au nom de ==Səřāyāhū, fils de Néřiyyāhū==. C'est peut-être le sien.
+[[Serayah-fils-de-Neriyyah|Səřāyāh]], lui, part pour [[Bāvèl]] avec le roi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. [[Yirmeyahu|Yiřməyāhū]] lui confie un livre où sont écrits les malheurs qui viendront sur [[Bāvèl]]. ==Quand tu l'auras lu, attache-y une pierre et jette-le au milieu du [[Prat|Pəřāth]]== : ainsi sombrera [[Bāvèl]] (*Jérémie* 51:59-64). On connaît un sceau ancien au nom de ==[[Serayah-fils-de-Neriyyah|Səřāyāhū]], fils de Néřiyyāhū==. C'est peut-être le sien.
 
 Le texte ne dit pas en toutes lettres que les deux sont frères. Il leur donne ==le même père et le même grand-père==.
 
@@ -35,7 +35,7 @@ Le corpus ne dit rien d'autre de Néřiyyāhū. Il se tient ==derrière ses fils
 
 ## Voir aussi
 
-Ses fils : [[Bāřūkh]], et Səřāyāh.
+Ses fils : [[Bāřūkh]], et [[Serayah-fils-de-Neriyyah|Səřāyāh]].
 
 Celui qu'ils servent : [[Yirmeyahu|Yiřməyāhū]].
 

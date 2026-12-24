@@ -33,9 +33,9 @@ Les deux images vivent donc dans la même Bible. Un psaume les appelle même à 
 
 ## Un bâton, et un roi
 
-Le mot peut aussi désigner un serpent qu'on voit de près. Devant Pařʿoh, ʾAhăřon jette son bâton, et il devient un *tannīn*. Les hommes de Pařʿoh font la même chose. Alors le bâton d'ʾAhăřon avale les leurs (*Exode* 7:10-12).
+Le mot peut aussi désigner un serpent qu'on voit de près. Devant [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], [[ʾAharon|ʾAhăřon]] jette son bâton, et il devient un *tannīn*. Les hommes de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] font la même chose. Alors le bâton d'[[ʾAharon|ʾAhăřon]] avale les leurs (*Exode* 7:10-12).
 
-Bien plus tard, le nom retombe sur un Pařʿoh. **YHWH** lui parle : « *me voici contre toi, grand* tannīm *couché au milieu de tes fleuves* », toi qui dis « *mon fleuve est à moi* » (*Ézéchiel* 29:3). ==Un roi se prend pour le maître des eaux, et on l'appelle du nom de la bête.==
+Bien plus tard, le nom retombe sur un [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Pařʿoh]]. **YHWH** lui parle : « *me voici contre toi, grand* tannīm *couché au milieu de tes fleuves* », toi qui dis « *mon fleuve est à moi* » (*Ézéchiel* 29:3). ==Un roi se prend pour le maître des eaux, et on l'appelle du nom de la bête.==
 
 ## D'où nous le savons
 

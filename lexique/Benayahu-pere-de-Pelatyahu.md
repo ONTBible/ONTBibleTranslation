@@ -8,13 +8,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Bənāyāhū* / בְּנָיָהוּ). Le nom veut dire « Yāh a bâti ». *Yāhū* et *Yāh* sont des formes courtes de **YHWH**.
 
 ## Nommé deux fois avec son fils
 
-Bənāyāhū est le père de [[Pelatyahu|Pəlatyāhū]], un des chefs du peuple à Yəřūshālayim. Son nom ouvre et ferme la même scène. La première fois, son fils est debout à la porte du temple, avec vingt-quatre autres hommes (*Ézéchiel* 11:1). La seconde fois, son fils tombe mort (*Ézéchiel* 11:13).
+Bənāyāhū est le père de [[Pelatyahu|Pəlatyāhū]], un des chefs du peuple à [[Yerushalayim|Yəřūshālayim]]. Son nom ouvre et ferme la même scène. La première fois, son fils est debout à la porte du temple, avec vingt-quatre autres hommes (*Ézéchiel* 11:1). La seconde fois, son fils tombe mort (*Ézéchiel* 11:13).
 
 Dans ce second verset, le nom est écrit plus court : *Bənāyāh*. De Bənāyāhū lui-même, rien n'est raconté.
 

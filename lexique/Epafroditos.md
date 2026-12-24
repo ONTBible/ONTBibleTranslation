@@ -7,13 +7,13 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Epafroditos* / Ἐπαφρόδιτος). Le nom est grec. Il veut dire « voué à Afroditē », une déesse des Grecs.
 
 ## L'envoyé de Filippoi
 
-Shāʾūl est en prison. Ceux de Filippoi veulent l'aider. Ils lui envoient un des leurs, Epafroditos, avec des dons (*Philippiens* 4:18). Shāʾūl l'appelle leur **shālīaḥ**, celui qu'on envoie à sa place. Il l'appelle aussi « *mon frère, mon compagnon de travail et de combat* » (*Philippiens* 2:25).
+[[Shaʾul-de-Tarsos|Shāʾūl]] est en prison. Ceux de Filippoi veulent l'aider. Ils lui envoient un des leurs, Epafroditos, avec des dons (*Philippiens* 4:18). [[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle leur **shālīaḥ**, celui qu'on envoie à sa place. Il l'appelle aussi « *mon frère, mon compagnon de travail et de combat* » (*Philippiens* 2:25).
 
 En recevant ces dons, il pense aux offrandes du Temple : c'est, dit-il, « *un parfum de bonne odeur* » qui plaît à **ʾĔlohīm**.
 
@@ -25,7 +25,7 @@ La nouvelle arrive à Filippoi. ==Alors c'est lui qui se tourmente, parce que le
 
 ## Le retour
 
-Il guérit. Shāʾūl le renvoie chez lui plus vite que prévu, pour que ses amis se réjouissent en le revoyant. Il leur demande : « *Accueillez-le avec une joie entière* » (*Philippiens* 2:29). C'est peut-être Epafroditos qui leur a porté cette lettre. Le texte ne le dit pas.
+Il guérit. [[Shaʾul-de-Tarsos|Shāʾūl]] le renvoie chez lui plus vite que prévu, pour que ses amis se réjouissent en le revoyant. Il leur demande : « *Accueillez-le avec une joie entière* » (*Philippiens* 2:29). C'est peut-être Epafroditos qui leur a porté cette lettre. Le texte ne le dit pas.
 
 ## D'où nous le savons
 

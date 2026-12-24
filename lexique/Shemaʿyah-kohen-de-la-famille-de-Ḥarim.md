@@ -9,7 +9,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
 
@@ -17,7 +17,7 @@
 
 Shəmaʿyāh est un **kohén**, le troisième des cinq hommes de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] mariés à des étrangères (*Esdras* 10:21).
 
-Dix versets plus loin, la même liste nomme une autre famille de Ḥāřim, qui n'est pas de **kohănīm**. On y trouve encore un [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]] (*Esdras* 10:31). Même nom, même nom de famille, même affaire : ce sont pourtant deux hommes, si l'on suit l'ordre de la liste.
+Dix versets plus loin, la même liste nomme une autre famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]], qui n'est pas de **kohănīm**. On y trouve encore un [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]] (*Esdras* 10:31). Même nom, même nom de famille, même affaire : ce sont pourtant deux hommes, si l'on suit l'ordre de la liste.
 
 ## Le même nom
 

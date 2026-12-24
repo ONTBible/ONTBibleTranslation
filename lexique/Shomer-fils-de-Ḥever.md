@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shōméř* / שׁוֹמֵר) veut dire « gardien ».
 
 ## Deux façons de l'écrire
 
-Shōméř est un fils de [[Ḥever-fils-de-Beriʿah|Ḥèvèř]], dans la tribu d'ʾĀshéř (*1 Chroniques* 7:32). Deux versets plus loin, on lit les noms des « *fils de Shāmèř* » (*1 Chroniques* 7:34). C'est bien lui : la liste suit l'ordre des frères, et son tour est venu. L'orthographe a bougé, le verbe est le même, *shāmař*, garder.
+Shōméř est un fils de [[Ḥever-fils-de-Beriʿah|Ḥèvèř]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:32). Deux versets plus loin, on lit les noms des « *fils de Shāmèř* » (*1 Chroniques* 7:34). C'est bien lui : la liste suit l'ordre des frères, et son tour est venu. L'orthographe a bougé, le verbe est le même, *shāmař*, garder.
 
-Un [[Shomer-pere-de-Yehozavad|autre Shōméř]] est nommé dans l'histoire d'un complot : son fils fait partie de ceux qui tuent Yōʾāsh, **mèlèkh** de Yəhūdāh, un roi (*2 Rois* 12:22 (12:21)).
+Un [[Shomer-pere-de-Yehozavad|autre Shōméř]] est nommé dans l'histoire d'un complot : son fils fait partie de ceux qui tuent [[Yoʾash|Yōʾāsh]], **mèlèkh** de [[Yehudah|Yəhūdāh]], un roi (*2 Rois* 12:22 (12:21)).
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿIddoʾ* / עִדֹּא). On ne sait pas ce que ce nom veut dire.
 
 ## Son fils a une charge
 
-ʿIddoʾ est nommé une seule fois. [[ʾAḥinadav|ʾĂḥīnādāv]], son fils, est intendant à Maḥănāyim, à l'orient du Yařdén (*1 Rois* 4:14). Parmi les douze intendants, la plupart sont présentés de cette façon, par le nom de leur père. Cela évitait de les confondre : deux d'entre eux s'appellent Baʿănāʾ.
+ʿIddoʾ est nommé une seule fois. [[ʾAḥinadav|ʾĂḥīnādāv]], son fils, est intendant à [[Maḥanayim|Maḥănāyim]], à l'orient du [[Yarden|Yařdén]] (*1 Rois* 4:14). Parmi les douze intendants, la plupart sont présentés de cette façon, par le nom de leur père. Cela évitait de les confondre : deux d'entre eux s'appellent Baʿănāʾ.
 
 ## Voir aussi
 

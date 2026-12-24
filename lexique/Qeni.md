@@ -6,7 +6,7 @@
 
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Qénī* / קֵינִי). Le nom a les lettres de *qayin* (קַיִן), qui désigne une fois ==une lance== (*2 Samuel* 21:16). En arabe, un mot voisin veut dire « forgeron ». On en a tiré l'image d'==un peuple de forgerons==, qui portait sa forge de campement en campement.
 
@@ -18,15 +18,15 @@ Le nom touche aussi celui de [[Qayin]]. *Juges* 4:11 appelle même leur peuple *
 
 Quand **YHWH** promet le pays à [[ʾAvřām]], il nomme dix peuples qui l'habitent. ==Les Qénī viennent en tête== (*Genèse* 15:19). Ils vivent au midi, au bord du désert.
 
-Bilʿām, du haut d'une montagne, joue sur leur nom. *Qén*, c'est un nid : « *ta demeure est solide, ton nid est posé dans le roc* » (*Nombres* 24:21).
+[[Bilʿam|Bilʿām]], du haut d'une montagne, joue sur leur nom. *Qén*, c'est un nid : « *ta demeure est solide, ton nid est posé dans le roc* » (*Nombres* 24:21).
 
 ## Des voisins fidèles
 
-On les retrouve toujours tout près de Yisřāʾél, et presque jamais mêlés à lui :
+On les retrouve toujours tout près de [[Yisraʾel|Yisřāʾél]], et presque jamais mêlés à lui :
 
 - la famille du beau-père de [[Mosheh|Moshèh]] est appelée *Qénī* (*Juges* 1:16) ;
-- Yāʿél, l'**ʾishshāh** de Ḥèvèř le Qénī, reçoit sous sa tente un chef ennemi en fuite, et le tue avec un piquet (*Juges* 4:17-21) ;
-- Shāʾūl, avant d'attaquer leurs voisins, leur dit de s'éloigner : « *tu as agi avec **ḥèsèd** envers tous les fils de Yisřāʾél, quand ils montaient de [[Mitsřayim]]* » (*1 Samuel* 15:6).
+- [[Yaʿel|Yāʿél]], l'**ʾishshāh** de [[Ḥever-le-Qeni|Ḥèvèř]] le Qénī, reçoit sous sa tente un chef ennemi en fuite, et le tue avec un piquet (*Juges* 4:17-21) ;
+- [[Shaʾul-fils-de-Qish|Shāʾūl]], avant d'attaquer leurs voisins, leur dit de s'éloigner : « *tu as agi avec **ḥèsèd** envers tous les fils de [[Yisraʾel|Yisřāʾél]], quand ils montaient de [[Mitsřayim]]* » (*1 Samuel* 15:6).
 
 Un peuple de la liste, et pourtant un ami. ==On se souvient de ce qu'ils ont fait sur la route.==
 

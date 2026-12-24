@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAlmōdād* / אַלְמוֹדָד). ==Le sens est discuté.== Le nom n'a pas une allure hébraïque : il vient sans doute d'Arabie, comme ses frères.
 

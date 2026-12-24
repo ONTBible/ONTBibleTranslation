@@ -8,15 +8,15 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿī* / שִׁמְעִי). On y reconnaît le verbe *shāmaʿ*, « entendre ». Le sens exact du nom n'est pas sûr.
 
 ## Un père de neuf fils
 
-La liste de Binyāmin donne neuf fils à Shimʿī, de [[Yaqim-fils-de-Shimʿi|Yāqīm]] à [[Shimrat|Shimřāth]] (*1 Chroniques* 8:19-21). Elle ne dit pas de qui il est lui-même le fils.
+La liste de [[Binyamin|Binyāmin]] donne neuf fils à Shimʿī, de [[Yaqim-fils-de-Shimʿi|Yāqīm]] à [[Shimrat|Shimřāth]] (*1 Chroniques* 8:19-21). Elle ne dit pas de qui il est lui-même le fils.
 
-Un peu plus haut, elle nommait [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], un chef de la ville d'ʾAyyālōn (*1 Chroniques* 8:13). Les deux noms viennent du même verbe et se ressemblent beaucoup. C'est peut-être un seul homme, écrit de deux façons. Le texte ne le dit pas.
+Un peu plus haut, elle nommait [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], un chef de la ville d'[[ʾAyyalon|ʾAyyālōn]] (*1 Chroniques* 8:13). Les deux noms viennent du même verbe et se ressemblent beaucoup. C'est peut-être un seul homme, écrit de deux façons. Le texte ne le dit pas.
 
 ## Voir aussi
 

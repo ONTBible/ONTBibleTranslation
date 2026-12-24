@@ -9,13 +9,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzziyyāh* / עֻזִּיָּה) veut dire « ma force est Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Un nom de roi
 
-Un **mèlèkh** de Yəhūdāh s'était appelé ainsi, trois cents ans plus tôt. Un jour, il était entré dans le temple pour brûler l'encens, ce qui revenait aux seuls **kohănīm** (*2 Chroniques* 26:16-18).
+Un **mèlèkh** de [[Yehudah|Yəhūdāh]] s'était appelé ainsi, trois cents ans plus tôt. Un jour, il était entré dans le temple pour brûler l'encens, ce qui revenait aux seuls **kohănīm** (*2 Chroniques* 26:16-18).
 
 Ici, le nom est porté par un **kohén**. ʿUzziyyāh est le dernier des cinq hommes de la famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] qui ont épousé des étrangères, après [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] (*Esdras* 10:21).
 

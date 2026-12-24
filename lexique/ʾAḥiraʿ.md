@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥīřaʿ* / אֲחִירַע). Le nom semble dire « mon frère est **řaʿ** », c'est-à-dire mauvais. C'est un nom étonnant pour un enfant, et le texte ne l'explique pas.
 
 ## Le dernier des douze
 
-ʾĂḥīřaʿ est le chef de la tribu de [[Naftali|Naftālī]]. Sur toutes les listes de ce temps-là, il arrive en dernier : quand on nomme les chefs qui aideront Moshèh (*Nombres* 1:15), quand on range le camp (*Nombres* 2:29), quand on se met en route (*Nombres* 10:27). Il est à la tête de 53 400 hommes.
+ʾĂḥīřaʿ est le chef de la tribu de [[Naftali|Naftālī]]. Sur toutes les listes de ce temps-là, il arrive en dernier : quand on nomme les chefs qui aideront [[Mosheh|Moshèh]] (*Nombres* 1:15), quand on range le camp (*Nombres* 2:29), quand on se met en route (*Nombres* 10:27). Il est à la tête de 53 400 hommes.
 
 ## Le jour où l'on fait le total
 

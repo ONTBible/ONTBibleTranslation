@@ -9,21 +9,21 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה). Le nom veut dire « Yāh s'est souvenu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Six mois
 
-Son père [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] a régné quarante et un ans. Zəkhařyāh, lui, ne tient que six mois à Shoməřōn (*2 Rois* 15:8). Le livre dit qu'il fait ce qui est **řaʿ**, comme ses pères.
+Son père [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] a régné quarante et un ans. Zəkhařyāh, lui, ne tient que six mois à [[Shomron|Shoməřōn]] (*2 Rois* 15:8). Le livre dit qu'il fait ce qui est **řaʿ**, comme ses pères.
 
 Un homme nommé [[Shallum-fils-de-Yavesh|Shallūm]] complote contre lui. ==Il le frappe devant le peuple, le tue et prend sa place== (*2 Rois* 15:10).
 
 ## La quatrième génération
 
-Le texte s'arrête alors sur une vieille promesse. **YHWH** avait dit à l'arrière-arrière-grand-père de Zəkhařyāh, [[Yehuʾ|Yéhūʾ]] : « *Des fils de la quatrième génération seront assis pour toi sur le trône de Yisřāʾél* » (*2 Rois* 15:12).
+Le texte s'arrête alors sur une vieille promesse. **YHWH** avait dit à l'arrière-arrière-grand-père de Zəkhařyāh, [[Yehuʾ|Yéhūʾ]] : « *Des fils de la quatrième génération seront assis pour toi sur le trône de [[Yisraʾel|Yisřāʾél]]* » (*2 Rois* 15:12).
 
-Le compte est exact. Après Yéhūʾ ont régné Yəhōʾāḥāz, Yōʾāsh, Yāřovʿām et Zəkhařyāh. Aucun autre membre de la famille ne montera sur le trône.
+Le compte est exact. Après [[Yehuʾ|Yéhūʾ]] ont régné [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]], [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] et Zəkhařyāh. Aucun autre membre de la famille ne montera sur le trône.
 
 ## Voir aussi
 

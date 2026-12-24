@@ -8,7 +8,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Tsoʿař* / צֹעַר), ==la petite==. On y entend *tsāʿař*, être peu de chose, et le texte joue sur le mot. « *Elle est petite* », dit [[Lōt]] en la montrant : *mitsʿāř*, de la même racine. « *C'est pourquoi on appela la ville Tsoʿař* » (*Genèse* 19:22).
 
@@ -26,7 +26,7 @@ Et puis il n'y reste pas. « *Il eut peur d'habiter à Tsoʿař* ». Il monte 
 
 ## Une borne pour ceux qui regardent
 
-La petite ville a duré. Du haut du mont Nəvō, Moshèh regarde le pays où il n'entrera pas, et sa vue s'arrête à elle : « *jusqu'à Tsoʿař* » (*Deutéronome* 34:3). Les réfugiés de [[Moʾav|Mōʾāv]] y courent (*Ésaïe* 15:5).
+La petite ville a duré. Du haut du mont [[Nevo|Nəvō]], [[Mosheh|Moshèh]] regarde le pays où il n'entrera pas, et sa vue s'arrête à elle : « *jusqu'à Tsoʿař* » (*Deutéronome* 34:3). Les réfugiés de [[Moʾav|Mōʾāv]] y courent (*Ésaïe* 15:5).
 
 Au premier siècle, Flavius Josèphe dit qu'elle porte encore ce nom, « *car c'est ainsi que les Hébreux disent une petite chose* ». Au Moyen Âge, les géographes arabes appelaient la mer Morte ==la mer de Zugar==. On la place d'ordinaire au midi-orient de cette mer, à Ghor es-Safi, en Jordanie.
 

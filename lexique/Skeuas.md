@@ -6,15 +6,15 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Skeuas* / Σκευᾶς). On ne sait pas ce que ce nom veut dire.
 
 ## Ses sept fils s'enfuient nus
 
-Skeuas est un Yəhūdī, un homme du peuple de Yisřāʾél. Le texte lui donne le titre d'*arkhiereus*, celui des plus hauts **kohănīm**, ceux qui servent au sanctuaire. Aucun autre livre de la Bible ne parle de lui.
+Skeuas est un Yəhūdī, un homme du peuple de [[Yisraʾel|Yisřāʾél]]. Le texte lui donne le titre d'*arkhiereus*, celui des plus hauts **kohănīm**, ceux qui servent au sanctuaire. Aucun autre livre de la Bible ne parle de lui.
 
-Ses sept fils chassent des **řūaḥ** mauvaises, des souffles qui tourmentent les gens. À Efesos, ils essaient avec le nom de Yéshūaʿ. La **řūaḥ** répond : « *Yéshūaʿ, je le connais, et Shāʾūl, je sais qui c'est. Mais vous, qui êtes-vous ?* » (*Actes* 19:15). L'homme qu'elle tient leur saute dessus. Ils sortent de la maison nus et blessés.
+Ses sept fils chassent des **řūaḥ** mauvaises, des souffles qui tourmentent les gens. À Efesos, ils essaient avec le nom de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. La **řūaḥ** répond : « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*, je le connais, et [[Shaʾul-de-Tarsos|Shāʾūl]], je sais qui c'est. Mais vous, qui êtes-vous ?* » (*Actes* 19:15). L'homme qu'elle tient leur saute dessus. Ils sortent de la maison nus et blessés.
 
 ## D'où nous le savons
 

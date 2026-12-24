@@ -9,15 +9,15 @@
 - *ou* : comme dans « loup ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ). Le nom veut dire sans doute « il vient au secours ».
 
 ## Le deuxième fils
 
-Yəʿūsh a pour père ʿÉshèq, le frère d'[[ʾAtsel|ʾĀtsél]]. Il est nommé entre [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], l'aîné, et [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]] (*1 Chroniques* 8:39). La famille est de Binyāmin.
+Yəʿūsh a pour père ʿÉshèq, le frère d'[[ʾAtsel|ʾĀtsél]]. Il est nommé entre [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], l'aîné, et [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]] (*1 Chroniques* 8:39). La famille est de [[Binyamin|Binyāmin]].
 
-Le nom est ancien. [[Yeʿush-fils-de-ʿEsaw|Un fils de ʿÉsāw]] le portait, au temps de Yaʿăqov (*Genèse* 36:5). [[Yeʿush-fils-de-Bilhan|Un autre homme de Binyāmin]] s'appelle de même, un chapitre plus haut (*1 Chroniques* 7:10).
+Le nom est ancien. [[Yeʿush-fils-de-ʿEsaw|Un fils de ʿÉsāw]] le portait, au temps de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genèse* 36:5). [[Yeʿush-fils-de-Bilhan|Un autre homme de Binyāmin]] s'appelle de même, un chapitre plus haut (*1 Chroniques* 7:10).
 
 ## Voir aussi
 

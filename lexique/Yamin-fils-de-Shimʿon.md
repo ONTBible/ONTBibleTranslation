@@ -6,19 +6,19 @@
 
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Yāmīn* / יָמִין). Le nom veut dire « la droite », la main droite. On retrouve ce mot à la fin du nom de Binyāmin, son oncle.
+(*Yāmīn* / יָמִין). Le nom veut dire « la droite », la main droite. On retrouve ce mot à la fin du nom de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], son oncle.
 
 ## Toujours le deuxième
 
 Il y a quatre listes des fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. D'une liste à l'autre, des noms changent ou disparaissent. Yāmīn ne bouge pas : il est le deuxième partout, avec le même nom (*Genèse* 46:10 ; *Exode* 6:15 ; *Nombres* 26:12 ; *1 Chroniques* 4:24).
 
-La Bible ne raconte rien de sa vie. Il a fait partie du voyage vers Mitsřayim, avec son grand-père Yaʿăqov.
+La Bible ne raconte rien de sa vie. Il a fait partie du voyage vers [[Mitsrayim|Mitsřayim]], avec son grand-père [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## Une tribu qui diminue
 
-Ses descendants forment « *le clan du Yāmīnī* » (*Nombres* 26:12). Au début du désert, la tribu de Shimʿōn comptait cinquante-neuf mille trois cents hommes en âge de se battre (*Nombres* 1:23). Au second compte, près du Yařdén, il n'en reste que vingt-deux mille deux cents (*Nombres* 26:14). C'est alors la plus petite des tribus comptées pour la guerre.
+Ses descendants forment « *le clan du Yāmīnī* » (*Nombres* 26:12). Au début du désert, la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] comptait cinquante-neuf mille trois cents hommes en âge de se battre (*Nombres* 1:23). Au second compte, près du [[Yarden|Yařdén]], il n'en reste que vingt-deux mille deux cents (*Nombres* 26:14). C'est alors la plus petite des tribus comptées pour la guerre.
 
 ## Voir aussi
 

@@ -11,7 +11,7 @@
 
 L'artisan a devant lui une caisse d'acacia. On lui dicte : deux coudées et demie ==sa longueur==, une coudée et demie ==sa largeur==, une coudée et demie ==sa **qōmāh**== (*Exode* 25:10). D'abord le sol, dans les deux sens. Puis ce que la chose atteint en se dressant.
 
-La table, l'autel, la cour sont dictés ainsi. Et plus tard, la Maison que bâtit Shəlomoh, avec ses colonnes et ses bases. ==Trente-deux des quarante-cinq emplois du mot== sont une hauteur comptée en coudées.
+La table, l'autel, la cour sont dictés ainsi. Et plus tard, la Maison que bâtit [[Shelomoh|Shəlomoh]], avec ses colonnes et ses bases. ==Trente-deux des quarante-cinq emplois du mot== sont une hauteur comptée en coudées.
 
 La toute première fois, c'est une caisse qui va flotter. « *Trois cents coudées la longueur de la* tévāh, *cinquante coudées sa largeur, et trente coudées sa **qōmāh*** » (*Genèse* 6:15). [[Noaḥ]] reçoit ses mesures dans l'ordre où [[Mosheh|Moshèh]] recevra celles du coffre de **YHWH**.
 
@@ -23,19 +23,19 @@ Elle se dit donc aussi des vivants. Un homme regarde celle qu'il aime : « *ta *
 
 ## Le plus grand de la famille
 
-Shəmūʾél arrive chez Yishay. Il doit y trouver un roi. Le fils aîné entre, et Shəmūʾél pense : c'est lui. **YHWH** l'arrête.
+[[Shemuʾel|Shəmūʾél]] arrive chez [[Yishai|Yishay]]. Il doit y trouver un roi. Le fils aîné entre, et [[Shemuʾel|Shəmūʾél]] pense : c'est lui. **YHWH** l'arrête.
 
 > « *Ne regarde pas son apparence, ni la hauteur de sa **qōmāh**, car je l'ai rejeté. […] L'**ʾādām** voit ce qui paraît aux yeux, et **YHWH** voit jusqu'au **lévāv**.* »
 
 C'est *1 Samuel* 16:7. Le roi d'avant dépassait déjà tout le peuple de la tête (*1 Samuel* 10:23). On sait comment il a fini.
 
-Le livre emploie le mot une seconde fois, et c'est justement pour lui. Shāʾūl n'a rien mangé de tout le jour. Il vient d'entendre qu'il mourra demain. Il tombe à terre « *de toute la plénitude de sa **qōmāh*** » (*1 Samuel* 28:20). ==Toute cette taille, d'un coup, étendue par terre.==
+Le livre emploie le mot une seconde fois, et c'est justement pour lui. [[Shaʾul-fils-de-Qish|Shāʾūl]] n'a rien mangé de tout le jour. Il vient d'entendre qu'il mourra demain. Il tombe à terre « *de toute la plénitude de sa **qōmāh*** » (*1 Samuel* 28:20). ==Toute cette taille, d'un coup, étendue par terre.==
 
 ## **qōmāh** et **govah**
 
-L'hébreu a un autre mot pour la hauteur, **govah**. Les deux se rencontrent souvent, et servent parfois pour la même chose. Golyāth a un **govah** de six coudées et un empan (*1 Samuel* 17:4). Le verset de Shəmūʾél dit même, mot à mot, « *le haut de sa **qōmāh*** ».
+L'hébreu a un autre mot pour la hauteur, **govah**. Les deux se rencontrent souvent, et servent parfois pour la même chose. [[Golyat|Golyāth]] a un **govah** de six coudées et un empan (*1 Samuel* 17:4). Le verset de [[Shemuʾel|Shəmūʾél]] dit même, mot à mot, « *le haut de sa **qōmāh*** ».
 
-La différence se voit au-dedans. ==**Govah** peut monter jusqu'au **lév**== : « *Yəḥizqiyyāhū s'abaissa, du **govah** de son **lév*** » (*2 Chroniques* 32:26). Il dit alors l'orgueil. La **qōmāh**, elle, reste une taille. Même pour le grand cèdre qu'on va abattre, le reproche est dans l'autre verbe : « *tu t'es élevé en **qōmāh*** » (*Ézéchiel* 31:10).
+La différence se voit au-dedans. ==**Govah** peut monter jusqu'au **lév**== : « [[Ḥizqiyyahu|Yəḥizqiyyāhū]] *s'abaissa, du **govah** de son **lév*** » (*2 Chroniques* 32:26). Il dit alors l'orgueil. La **qōmāh**, elle, reste une taille. Même pour le grand cèdre qu'on va abattre, le reproche est dans l'autre verbe : « *tu t'es élevé en **qōmāh*** » (*Ézéchiel* 31:10).
 
 On peut être grand sans être hautain. ==**Qōmāh** est ce qu'on mesure ; **govah** est ce qui peut monter à la tête.==
 

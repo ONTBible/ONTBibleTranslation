@@ -7,7 +7,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥām* / חָם). ==On ne sait pas d'où vient ce nom.==
 
@@ -35,7 +35,7 @@ Pendant des siècles, on a dit que ==Ḥām== avait été maudit et que ses enfa
 
 Il a quatre fils : [[Koush|Kūsh]], [[Mitsrayim|Mitsřayim]], [[Put|Pūt]] et [[Kenaʿan|Kənaʿan]] (Genèse 10:6). Ce sont des pays autant que des personnes. Le chapitre dessine ==une carte des peuples==, il ne les classe pas par valeur.
 
-Dans les chants, son nom finit par désigner un seul de ces pays. Yaʿăqov « *séjourna au pays de Ḥām* » : c'est [[Mitsrayim|Mitsřayim]] (Psaumes 105:23).
+Dans les chants, son nom finit par désigner un seul de ces pays. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] « *séjourna au pays de Ḥām* » : c'est [[Mitsrayim|Mitsřayim]] (Psaumes 105:23).
 
 ## D'où nous le savons
 

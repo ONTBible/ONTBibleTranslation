@@ -10,7 +10,7 @@
 
 ## Soixante villes
 
-Un peuple raconte ce qu'il a pris à un roi, de l'autre côté du Yařdén. Il ne dit pas que le pays était grand. Il compte : « *soixante villes, tout le district d'ʾAřgov, la **mamlākhāh** de ʿŌg, dans le Bāshān* » (*mamlèkhèth ʿŌg ba-Bāshān* / מַמְלֶכֶת עוֹג בַּבָּשָׁן, *Deutéronome* 3:4).
+Un peuple raconte ce qu'il a pris à un roi, de l'autre côté du [[Yarden|Yařdén]]. Il ne dit pas que le pays était grand. Il compte : « *soixante villes, tout le district d'[[ʾArgov|ʾAřgov]], la **mamlākhāh** de [[ʿOg|ʿŌg]], dans le [[Bashan|Bāshān]]* » (*mamlèkhèth ʿŌg ba-Bāshān* / מַמְלֶכֶת עוֹג בַּבָּשָׁן, *Deutéronome* 3:4).
 
 Reste sur ce chiffre. ==On a compté les villes==, et le nombre donne la mesure. Un peu plus loin, le même récit parle des « *villes de la **mamlākhāh*** » (3:10), comme on dirait les pièces d'une maison.
 
@@ -24,19 +24,19 @@ C'est que les royaumes se comptent. Le texte dit souvent « *toutes les **maml�
 
 ## Elle va avec le **gōy**
 
-Vingt-deux versets mettent la **mamlākhāh** à côté du **gōy**, le peuple constitué. Yiřməyāhū est établi « *sur les **gōyim** et sur les **mamlākhāh**, pour arracher et pour démolir, pour bâtir et pour planter* » (*Jérémie* 1:10). Un chant dit : « *les **gōyim** ont grondé, les **mamlākhāh** ont chancelé* » (*Psaumes* 46:7 (46:6)).
+Vingt-deux versets mettent la **mamlākhāh** à côté du **gōy**, le peuple constitué. [[Yirmeyahu|Yiřməyāhū]] est établi « *sur les **gōyim** et sur les **mamlākhāh**, pour arracher et pour démolir, pour bâtir et pour planter* » (*Jérémie* 1:10). Un chant dit : « *les **gōyim** ont grondé, les **mamlākhāh** ont chancelé* » (*Psaumes* 46:7 (46:6)).
 
 Les deux mots regardent la même réalité par deux côtés. Le **gōy**, ce sont les gens ; la **mamlākhāh**, c'est ce que leur roi tient. ==Ensemble, ils dessinent la carte du monde==, celle où les pays se lèvent et tombent.
 
 ## Elle dit aussi le règne qu'on arrache
 
-N'en fais pourtant pas une simple surface. Le mot dit aussi la royauté elle-même, surtout dans les livres de *Samuel* et des *Rois*. Shəmūʾél annonce à Shāʾūl : « *ta **mamlākhāh** ne tiendra pas* » (*1 Samuel* 13:14). Le territoire ne bouge pas ; c'est le règne qui s'en va.
+N'en fais pourtant pas une simple surface. Le mot dit aussi la royauté elle-même, surtout dans les livres de *Samuel* et des *Rois*. [[Shemuʾel|Shəmūʾél]] annonce à [[Shaʾul-fils-de-Qish|Shāʾūl]] : « *ta **mamlākhāh** ne tiendra pas* » (*1 Samuel* 13:14). Le territoire ne bouge pas ; c'est le règne qui s'en va.
 
-Et **YHWH** dit à Shəlomoh : « *arracher, j'arracherai la **mamlākhāh** de sur toi, et je la donnerai à ton serviteur* » (*1 Rois* 11:11). ==On n'arrache pas un pays des épaules d'un homme== : on lui arrache le pouvoir. L'hébreu tient les deux dans un mot, comme le français dit « perdre son royaume ».
+Et **YHWH** dit à [[Shelomoh|Shəlomoh]] : « *arracher, j'arracherai la **mamlākhāh** de sur toi, et je la donnerai à ton serviteur* » (*1 Rois* 11:11). ==On n'arrache pas un pays des épaules d'un homme== : on lui arrache le pouvoir. L'hébreu tient les deux dans un mot, comme le français dit « perdre son royaume ».
 
 ## Ce qui atteint le roi atteint le royaume
 
-ʾĂvīmèlèkh, le roi de Gəřāř, découvre que la femme qu'il a prise est celle d'[[ʾAvřāhām]]. Il se plaint à lui : « *tu as fait venir sur moi et sur ma **mamlākhāh** une grande **ḥătāʾāh*** » (*wə-ʿal mamlakhtī ḥătāʾāh gədolāh* / וְעַל מַמְלַכְתִּי חֲטָאָה גְדֹלָה, *Genèse* 20:9).
+[[ʾAvimelekh|ʾĂvīmèlèkh]], le roi de [[Gerar|Gəřāř]], découvre que la femme qu'il a prise est celle d'[[ʾAvřāhām]]. Il se plaint à lui : « *tu as fait venir sur moi et sur ma **mamlākhāh** une grande **ḥătāʾāh*** » (*wə-ʿal mamlakhtī ḥătāʾāh gədolāh* / וְעַל מַמְלַכְתִּי חֲטָאָה גְדֹלָה, *Genèse* 20:9).
 
 Le manquement ne tombe pas sur un homme seul. Il vient ==sur lui et sur son royaume==, du même mouvement, et le roi le sait assez pour le dire en une phrase.
 
@@ -44,7 +44,7 @@ Le manquement ne tombe pas sur un homme seul. Il vient ==sur lui et sur son roya
 
 Au pied du [[Sinai|Sīnay]], une phrase prend le mot et lui fait dire ce qu'il ne dit nulle part ailleurs : « *vous serez pour moi une **mamlākhāh** de **kohănīm** et un **gōy** consacré* » (*mamlèkhèth kohănīm* / מַמְלֶכֶת כֹּהֲנִים, *Exode* 19:6).
 
-Un **kohén** tient ouvert le passage entre les hommes et **YHWH**. D'ordinaire, quelques-uns le font pour tous. Ici, l'office est dit d'un peuple entier. Le royaume de ʿŌg était fait de soixante villes ; ==celui-ci sera fait de **kohănīm**==.
+Un **kohén** tient ouvert le passage entre les hommes et **YHWH**. D'ordinaire, quelques-uns le font pour tous. Ici, l'office est dit d'un peuple entier. Le royaume de [[ʿOg|ʿŌg]] était fait de soixante villes ; ==celui-ci sera fait de **kohănīm**==.
 
 ## Voir aussi
 

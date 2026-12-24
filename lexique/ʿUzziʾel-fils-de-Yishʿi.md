@@ -9,13 +9,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל). Le nom veut dire « ma force est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le quatrième chef
 
-ʿUzzīʾél est le dernier nommé des quatre fils de [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]. Ils sont « *à la tête* » de cinq cents hommes de Shimʿōn qui partent se battre à Séʿīř (*1 Chroniques* 4:42).
+ʿUzzīʾél est le dernier nommé des quatre fils de [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]. Ils sont « *à la tête* » de cinq cents hommes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] qui partent se battre à [[Seʿir|Séʿīř]] (*1 Chroniques* 4:42).
 
 Le texte ne dit pas comment les quatre frères se partageaient le commandement. Il ne donne que l'ordre de leurs noms et le résultat : la troupe gagne, et elle habite la montagne.
 

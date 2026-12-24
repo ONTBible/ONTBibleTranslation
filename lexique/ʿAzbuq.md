@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAzbūq* / עַזְבּוּק) : on ne sait pas ce que ce nom veut dire.
 
 ## Le père de l'autre Nəḥèmyāh
 
-Le livre de Néhémie parle beaucoup de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], fils de Ḥăkhalyāh, qui dirige les travaux. Or un des chefs qui réparent la muraille porte le même nom. Pour qu'on ne les confonde pas, le verset donne son père : « *[[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]], fils de ʿAzbūq* » (*Néhémie* 3:16). ʿAzbūq n'est nommé qu'à cet endroit. On ne sait rien de sa vie.
+Le livre de Néhémie parle beaucoup de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], fils de [[Ḥakhalyah|Ḥăkhalyāh]], qui dirige les travaux. Or un des chefs qui réparent la muraille porte le même nom. Pour qu'on ne les confonde pas, le verset donne son père : « *[[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]], fils de ʿAzbūq* » (*Néhémie* 3:16). ʿAzbūq n'est nommé qu'à cet endroit. On ne sait rien de sa vie.
 
 ## Voir aussi
 

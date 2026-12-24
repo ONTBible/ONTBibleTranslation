@@ -9,21 +9,21 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל). Le nom veut dire « **ʾÉl** a donné ». Il vient du verbe *nāthan*, donner.
 
 ## Le deuxième jour
 
-Moshèh a versé l'huile sur l'autel. Pendant douze jours, un chef par jour vient y apporter une offrande. Naḥshōn, de la tribu de Yəhūdāh, ouvre la suite. Nəthanʾél vient le lendemain, au nom de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] (*Nombres* 7:18).
+[[Mosheh|Moshèh]] a versé l'huile sur l'autel. Pendant douze jours, un chef par jour vient y apporter une offrande. [[Naḥshon|Naḥshōn]], de la tribu de [[Yehudah|Yəhūdāh]], ouvre la suite. Nəthanʾél vient le lendemain, au nom de [[Yissakhar|Yissākhāř]] (*Nombres* 7:18).
 
 Il apporte un plat d'argent et une coupe d'argent, pleins de farine fine mêlée d'huile, et une petite coupe d'or remplie d'encens. Il amène aussi des bêtes. Les onze autres apportent exactement la même chose, et le texte recopie la liste chaque fois.
 
 ## Parmi les premiers à partir
 
-Nəthanʾél a d'abord aidé Moshèh à compter les hommes de sa tribu : ils sont 54 400 (*Nombres* 1:29). Dans le camp, ils dressent leurs tentes à l'orient, à côté de Yəhūdāh (*Nombres* 2:5).
+Nəthanʾél a d'abord aidé [[Mosheh|Moshèh]] à compter les hommes de sa tribu : ils sont 54 400 (*Nombres* 1:29). Dans le camp, ils dressent leurs tentes à l'orient, à côté de [[Yehudah|Yəhūdāh]] (*Nombres* 2:5).
 
-Ce côté-là part toujours le premier. Quand la nuée se lève et que le peuple quitte le désert de Sīnay, Nəthanʾél marche donc en tête, juste derrière les gens de Yəhūdāh (*Nombres* 10:15).
+Ce côté-là part toujours le premier. Quand la nuée se lève et que le peuple quitte le désert de [[Sinai|Sīnay]], Nəthanʾél marche donc en tête, juste derrière les gens de [[Yehudah|Yəhūdāh]] (*Nombres* 10:15).
 
 ## Voir aussi
 

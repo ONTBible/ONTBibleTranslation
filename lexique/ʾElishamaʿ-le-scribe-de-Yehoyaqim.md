@@ -8,7 +8,7 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע) veut dire « **ʾÉl** a entendu ».
 
@@ -16,13 +16,13 @@
 
 ʾĔlīshāmāʿ est le scribe du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] : il tient les écrits du royaume. Les **sāřīm**, les hauts responsables, se réunissent dans sa salle, au palais.
 
-C'est là qu'on vient leur dire que [[Barukh|Bāřūkh]] lit en public un rouleau de [[Yirmeyahu|Yiřməyāhū]]. On le fait venir, il lit, et tous ont peur. Ils lui conseillent de se cacher avec Yiřməyāhū, et que personne ne sache où (*Jérémie* 36:19).
+C'est là qu'on vient leur dire que [[Barukh|Bāřūkh]] lit en public un rouleau de [[Yirmeyahu|Yiřməyāhū]]. On le fait venir, il lit, et tous ont peur. Ils lui conseillent de se cacher avec [[Yirmeyahu|Yiřməyāhū]], et que personne ne sache où (*Jérémie* 36:19).
 
 ## Le rouleau mis de côté
 
 Avant d'aller parler au **mèlèkh**, ils laissent le rouleau chez ʾĔlīshāmāʿ. Ils racontent le contenu, mais ils n'apportent pas l'objet (*Jérémie* 36:20). Voulaient-ils le protéger ? Le texte ne le dit pas.
 
-Yəhōyāqīm l'envoie chercher. [[Yehudi|Yəhūdī]] le prend dans la salle d'ʾĔlīshāmāʿ et le lit devant lui. Il finit dans le brasier. Le nom d'ʾĔlīshāmāʿ ne figure pas parmi ceux qui ont supplié le **mèlèkh** d'arrêter.
+[[Yehoyaqim|Yəhōyāqīm]] l'envoie chercher. [[Yehudi|Yəhūdī]] le prend dans la salle d'ʾĔlīshāmāʿ et le lit devant lui. Il finit dans le brasier. Le nom d'ʾĔlīshāmāʿ ne figure pas parmi ceux qui ont supplié le **mèlèkh** d'arrêter.
 
 ## Le même nom
 

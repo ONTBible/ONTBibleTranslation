@@ -11,7 +11,7 @@
 
 Ouvre une Bible française. Là où l'hébreu écrit ==**ʿōlām**== (*ʿōlām* / עוֹלָם), tu liras « éternel », « à jamais », « les siècles ». Ces mots parlent d'un temps sans fin. L'hébreu parle souvent d'un temps plus proche de nous : ==un temps dont on ne voit pas le bout==.
 
-Regarde ce que le mot mesure. Un esclave refuse de partir libre ; son maître lui perce l'oreille contre la porte, et « *il le servira* lə-ʿōlām » (*Exode* 21:6). Cela dure une vie d'homme. Ḥannāh promet son petit garçon à la maison de **YHWH** : « *il restera là* ʿad ʿōlām » (*1 Samuel* 1:22). Une vie encore. Puis le regard s'élargit : « *une génération s'en va, une génération vient, et l'**ʾèřèts** tient* lə-ʿōlām » (*Ecclésiaste* 1:4).
+Regarde ce que le mot mesure. Un esclave refuse de partir libre ; son maître lui perce l'oreille contre la porte, et « *il le servira* lə-ʿōlām » (*Exode* 21:6). Cela dure une vie d'homme. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] promet son petit garçon à la maison de **YHWH** : « *il restera là* ʿad ʿōlām » (*1 Samuel* 1:22). Une vie encore. Puis le regard s'élargit : « *une génération s'en va, une génération vient, et l'**ʾèřèts** tient* lə-ʿōlām » (*Ecclésiaste* 1:4).
 
 L'esclave, l'enfant et la terre ne durent pas le même temps. Mais pour celui qui parle, ==la fin est hors de vue== dans les trois cas.
 
@@ -41,7 +41,7 @@ Les premiers versets le montraient. L'**ʿōlām** de l'esclave s'arrête avec s
 
 On comprend alors un verset difficile. « *Il a mis l'*ʿōlām *dans leur cœur, sans que l'**ʾādām** puisse trouver l'œuvre que l'**ʾĔlohīm** a faite, du commencement à la fin* » (*Ecclésiaste* 3:11). L'homme porte en lui un temps dont il ne tient aucun des deux bouts. ==Il sait qu'il y a plus loin, et il n'y voit pas.==
 
-Un récit montre cette limite qui bouge. Une ville est encerclée, et un garçon a peur. ʾĔlīshāʿ, le **nāvīʾ**, lui dit : ceux qui sont avec nous sont plus nombreux. Puis il prie : « ***YHWH**, ouvre ses yeux, et qu'il voie* ». Et le garçon voit la montagne pleine de chevaux et de chars de feu (*2 Rois* 6:16-17). Le mot **ʿōlām** n'est pas dans ce récit. Mais rien n'a changé dans le paysage : ==c'est la limite de son regard qui a reculé==.
+Un récit montre cette limite qui bouge. Une ville est encerclée, et un garçon a peur. [[ʾElishaʿ|ʾĔlīshāʿ]], le **nāvīʾ**, lui dit : ceux qui sont avec nous sont plus nombreux. Puis il prie : « ***YHWH**, ouvre ses yeux, et qu'il voie* ». Et le garçon voit la montagne pleine de chevaux et de chars de feu (*2 Rois* 6:16-17). Le mot **ʿōlām** n'est pas dans ce récit. Mais rien n'a changé dans le paysage : ==c'est la limite de son regard qui a reculé==.
 
 ## Ce que le grec en a fait
 
@@ -53,7 +53,7 @@ Plus tard, l'hébreu des rabbins a fait dire à **ʿōlām** ==« le monde »=
 
 ## Ce qui se tient devant nous sans qu'on le voie
 
-Un **malʾākh** aussi peut être là sans qu'on sache qui il est. Mānōaḥ parle avec l'un d'eux et l'invite à manger, car « *il ne savait pas que c'était le **malʾākh** de **YHWH*** » (*Juges* 13:16). Il le comprend plus tard, quand l'autre monte dans la flamme (13:20-21).
+Un **malʾākh** aussi peut être là sans qu'on sache qui il est. [[Manoaḥ|Mānōaḥ]] parle avec l'un d'eux et l'invite à manger, car « *il ne savait pas que c'était le **malʾākh** de **YHWH*** » (*Juges* 13:16). Il le comprend plus tard, quand l'autre monte dans la flamme (13:20-21).
 
 Un psaume dit : « *il fait de ses **malʾākhīm** des vents, de ses serviteurs un feu qui flambe* » (*Psaumes* 104:4). Un commentaire juif ancien en tire qu'ils changent sans cesse d'aspect : « *parfois des hommes, parfois des femmes, parfois des vents* ». Ici non plus, le mot **ʿōlām** n'est pas écrit. Mais c'est la même limite, ==celle de l'œil qui regarde==.
 
@@ -61,7 +61,7 @@ Un psaume dit : « *il fait de ses **malʾākhīm** des vents, de ses serviteur
 
 L'homme est chassé du Jardin pour qu'il n'étende pas la main vers l'arbre de la Vie, « *qu'il n'en mange et ne vive* lə-ʿōlām » (*Genèse* 3:22).
 
-Les Bibles écrivent « éternellement », et l'on croit à un cadeau qu'on lui retire. Ibn Ezra prévient pourtant, à propos de cet arbre : **lə-ʿōlām** ne veut pas dire « pour toujours », et il cite l'esclave et le petit garçon de Ḥannāh. L'homme aurait vécu très longtemps, sans qu'on en voie le bout. Ramban, lui, comprend une vie sans fin : si l'homme mangeait de l'arbre, la parole « *tu mourras* » (2:17) ne tiendrait plus. ==Le verset ne choisit pas entre les deux.==
+Les Bibles écrivent « éternellement », et l'on croit à un cadeau qu'on lui retire. Ibn Ezra prévient pourtant, à propos de cet arbre : **lə-ʿōlām** ne veut pas dire « pour toujours », et il cite l'esclave et le petit garçon de [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]. L'homme aurait vécu très longtemps, sans qu'on en voie le bout. Ramban, lui, comprend une vie sans fin : si l'homme mangeait de l'arbre, la parole « *tu mourras* » (2:17) ne tiendrait plus. ==Le verset ne choisit pas entre les deux.==
 
 ## Comment l'ONT l'écrit
 

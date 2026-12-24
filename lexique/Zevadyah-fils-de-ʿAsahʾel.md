@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה) veut dire « Yāh a fait un don ». *Yāh* est une forme courte de **YHWH**.
 
 ## À la place de son père
 
-Son père [[ʿAsahʾel|ʿĂsāhʾél]] courait vite « *comme une gazelle dans les champs* » (*2 Samuel* 2:18). Il est mort jeune. Il poursuivait ʾAvnéř, le général ennemi, qui l'a frappé d'un coup de lance (*2 Samuel* 2:23). Le nom de ʿĂsāhʾél reste pourtant sur la liste des chefs de l'armée, pour le quatrième mois. Le texte ajoute : « *et Zəvadyāh, son fils, après lui* » (*1 Chroniques* 27:7). C'est donc le fils qui commande les 24 000 hommes.
+Son père [[ʿAsahʾel|ʿĂsāhʾél]] courait vite « *comme une gazelle dans les champs* » (*2 Samuel* 2:18). Il est mort jeune. Il poursuivait [[ʾAvner|ʾAvnéř]], le général ennemi, qui l'a frappé d'un coup de lance (*2 Samuel* 2:23). Le nom de [[ʿAsahʾel|ʿĂsāhʾél]] reste pourtant sur la liste des chefs de l'armée, pour le quatrième mois. Le texte ajoute : « *et Zəvadyāh, son fils, après lui* » (*1 Chroniques* 27:7). C'est donc le fils qui commande les 24 000 hommes.
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂnammèlèkh* / עֲנַמֶּלֶךְ). Ce nom vient des langues de l'orient. On y reconnaît sans doute Anu, un grand dieu de ces pays, suivi d'un mot proche de *mèlèkh*, celui qui règne.
 
 ## Des enfants dans le feu
 
-ʿĂnammèlèkh est un dieu, honoré à côté d'[[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]. Ses fidèles viennent de Səfařwayim. ʾAshshūř les a déplacés de force dans les villes autour de Shoməřōn, dont les habitants avaient été emmenés au loin.
+ʿĂnammèlèkh est un dieu, honoré à côté d'[[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]. Ses fidèles viennent de Səfařwayim. [[ʾAssur|ʾAshshūř]] les a déplacés de force dans les villes autour de [[Shomron|Shoməřōn]], dont les habitants avaient été emmenés au loin.
 
 Ils apprennent à craindre **YHWH**, le dieu du pays, mais continuent à servir les leurs (*2 Rois* 17:33). Pour ces deux dieux, ils brûlent leurs enfants (*2 Rois* 17:31). Ce verset est le seul à nommer ʿĂnammèlèkh.
 

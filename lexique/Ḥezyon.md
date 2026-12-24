@@ -7,15 +7,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèzyōn* / חֶזְיוֹן). Le nom veut dire « vision ».
 
 ## Un nom dans une adresse
 
-Ḥèzyōn n'apparaît qu'au moment où l'on présente son petit-fils. [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de Yəhūdāh, envoie de l'argent et de l'or à [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], « *fils de Tavřimmon, fils de Ḥèzyōn, **mèlèkh** d'ʾĂřām, qui habitait à Dammèsèq* » (*1 Rois* 15:18).
+Ḥèzyōn n'apparaît qu'au moment où l'on présente son petit-fils. [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de [[Yehudah|Yəhūdāh]], envoie de l'argent et de l'or à [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], « *fils de [[Tavrimmon|Tavřimmon]], fils de Ḥèzyōn, **mèlèkh** d'[[ʾAram|ʾĂřām]], qui habitait à [[Dammeseq|Dammèsèq]]* » (*1 Rois* 15:18).
 
-Trois générations sont ainsi nommées d'un coup. Le texte ne dit pas clairement si Ḥèzyōn a régné lui aussi. ʾĂřām est le pays voisin de Yisřāʾél, au septentrion.
+Trois générations sont ainsi nommées d'un coup. Le texte ne dit pas clairement si Ḥèzyōn a régné lui aussi. [[ʾAram|ʾĂřām]] est le pays voisin de [[Yisraʾel|Yisřāʾél]], au septentrion.
 
 ## Voir aussi
 

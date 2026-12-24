@@ -9,15 +9,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Tsidqiyyāh* / צִדְקִיָּה) veut dire « **YHWH** est justice ». Le mot hébreu, *tsèdèq*, dit ce qui est droit, à sa place. Yāh, à la fin, est une forme courte de **YHWH**.
 
 ## Le deuxième sceau
 
-Le peuple de Yəřūshālayim écrit ce qu'il s'engage à faire. Plus de quatre-vingts noms sont sous le sceau. Le premier est [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur. ==Le deuxième est Tsidqiyyāh== (*Néhémie* 10:2 (10:1)).
+Le peuple de [[Yerushalayim|Yəřūshālayim]] écrit ce qu'il s'engage à faire. Plus de quatre-vingts noms sont sous le sceau. Le premier est [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur. ==Le deuxième est Tsidqiyyāh== (*Néhémie* 10:2 (10:1)).
 
-Il devait donc compter dans la ville. Pourtant le texte ne donne ni son père, ni sa fonction. La liste continue avec des **kohănīm**, ceux qui servent au sanctuaire. Peut-être en était-il un. Le dernier **mèlèkh** de Yəhūdāh avait porté le même nom.
+Il devait donc compter dans la ville. Pourtant le texte ne donne ni son père, ni sa fonction. La liste continue avec des **kohănīm**, ceux qui servent au sanctuaire. Peut-être en était-il un. Le dernier **mèlèkh** de [[Yehudah|Yəhūdāh]] avait porté le même nom.
 
 ## Le même nom
 

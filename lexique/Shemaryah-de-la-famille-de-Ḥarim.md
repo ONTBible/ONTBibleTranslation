@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmařyāh* / שְׁמַרְיָה) veut dire « **YHWH** a gardé », il a protégé.
 
 ## Le huitième et dernier
 
-Avec Shəmařyāh se termine la famille de Ḥāřim, huit hommes en tout, qui ont pris des femmes dans d'autres peuples (*Esdras* 10:31-32). Un autre [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]] est dans le même cas, neuf versets plus loin (*Esdras* 10:41). Des siècles plus tôt, [[Shemaryah-fils-de-Reḥavʿam|un fils]] du **mèlèkh** Řəḥavʿām, roi de Yəhūdāh, portait aussi ce nom (*2 Chroniques* 11:19). De celui-ci, on ne connaît que la famille et le mariage.
+Avec Shəmařyāh se termine la famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]], huit hommes en tout, qui ont pris des femmes dans d'autres peuples (*Esdras* 10:31-32). Un autre [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]] est dans le même cas, neuf versets plus loin (*Esdras* 10:41). Des siècles plus tôt, [[Shemaryah-fils-de-Reḥavʿam|un fils]] du **mèlèkh** [[Reḥavʿam|Řəḥavʿām]], roi de [[Yehudah|Yəhūdāh]], portait aussi ce nom (*2 Chroniques* 11:19). De celui-ci, on ne connaît que la famille et le mariage.
 
 ## Le même nom
 

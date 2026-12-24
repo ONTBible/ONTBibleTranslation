@@ -7,9 +7,9 @@
 - *ne* : un *e* très bref, presque avalé.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
-(*Pīnəḥās* / פִּינְחָס) — ==le texte ne l'explique pas==. On y reconnaît le plus souvent ==un nom venu de [[Mitsřayim]]== : *pꜣ-nḥsy*, « le Nubien », l'homme du pays du midi. Sa mère est ==une des filles de Pūtīʾél== (*Exode* 6:25), et la liste qui le nomme se place avant la sortie de Mitsřayim. L'explication par l'égyptien est celle des dictionnaires ; le texte, lui, n'en dit rien.
+(*Pīnəḥās* / פִּינְחָס) — ==le texte ne l'explique pas==. On y reconnaît le plus souvent ==un nom venu de [[Mitsřayim]]== : *pꜣ-nḥsy*, « le Nubien », l'homme du pays du midi. Sa mère est ==une des filles de [[Putiʾel|Pūtīʾél]]== (*Exode* 6:25), et la liste qui le nomme se place avant la sortie de [[Mitsrayim|Mitsřayim]]. L'explication par l'égyptien est celle des dictionnaires ; le texte, lui, n'en dit rien.
 
 ## Trois hommes portent ce nom
 
@@ -17,11 +17,11 @@ Les deux plus connus sont **kohănīm**, et ils font de la même charge deux usa
 
 ## Le fils d'ʾÈlʿāzāř
 
-Il est le fils d'[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] et le petit-fils d'[[ʾAhăřon]]. À Shittim, en face de Yəřīḥō, le peuple s'est lié au [[Baʿal]] de Pəʿōř. Une plaie frappe le camp. La ʿédāh pleure à l'entrée de la tente. Et sous ses yeux, un **ʾīsh** de Yisřāʾél amène une femme de Midyān vers les siens (*Nombres* 25:6).
+Il est le fils d'[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] et le petit-fils d'[[ʾAhăřon]]. À Shittim, en face de [[Yeriḥo|Yəřīḥō]], le peuple s'est lié au [[Baʿal]] de Pəʿōř. Une plaie frappe le camp. La ʿédāh pleure à l'entrée de la tente. Et sous ses yeux, un **ʾīsh** de [[Yisraʾel|Yisřāʾél]] amène une femme de [[Midyan|Midyān]] vers les siens (*Nombres* 25:6).
 
 ==Pīnəḥās voit.== Il se lève du milieu de la ʿédāh, prend une lance, entre derrière l'homme dans l'alcôve, et les transperce tous les deux. La plaie s'arrête (*Nombres* 25:7-8).
 
-**YHWH** dit ce que ce geste a fait : « *il a détourné ma brûlure de dessus les fils de Yisřāʾél* ». Et il lui donne « *ma* **bəřīth** *de* **shālōm** » (25:12) — puis une **bəřīth** de charge de **kohén** pour l'**ʿōlām**, à lui et à sa semence (25:13). Le mot est lourd. La racine de **shālōm** dit ==être entier==, et l'une de ses formes, *shillém*, dit rendre ce qui manquait. Or le verset suivant explique le don par un acte de réparation : il a « *couvert* », *wa-yəkhappéř*, les fils de Yisřāʾél (25:13). Le texte ne donne pas ce **shālōm** à un homme paisible : il le donne à celui qui vient de frapper.
+**YHWH** dit ce que ce geste a fait : « *il a détourné ma brûlure de dessus les fils de [[Yisraʾel|Yisřāʾél]]* ». Et il lui donne « *ma* **bəřīth** *de* **shālōm** » (25:12) — puis une **bəřīth** de charge de **kohén** pour l'**ʿōlām**, à lui et à sa semence (25:13). Le mot est lourd. La racine de **shālōm** dit ==être entier==, et l'une de ses formes, *shillém*, dit rendre ce qui manquait. Or le verset suivant explique le don par un acte de réparation : il a « *couvert* », *wa-yəkhappéř*, les fils de [[Yisraʾel|Yisřāʾél]] (25:13). Le texte ne donne pas ce **shālōm** à un homme paisible : il le donne à celui qui vient de frapper.
 
 ## Ce que le Psaume en garde
 
@@ -43,9 +43,9 @@ Un troisième Pīnəḥās paraît au retour d'exil, dans une liste (*Esdras* 8:
 
 ## Le fils d'ʿÉlī
 
-L'autre Pīnəḥās sert à [[Shiloh]], avec son frère Ḥofnī. Le texte les juge en une ligne : « *les fils d'ʿÉlī étaient des fils de vaurien, ils ne connaissaient pas* **YHWH** » (*1 Samuel* 2:12).
+L'autre [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] sert à [[Shiloh]], avec son frère [[Ḥofni|Ḥofnī]]. Le texte les juge en une ligne : « *les fils d'[[ʿEli-kohen-à-Shiloh|ʿÉlī]] étaient des fils de vaurien, ils ne connaissaient pas* **YHWH** » (*1 Samuel* 2:12).
 
-Ils emportent le coffre au combat contre les [[Pelishtim|Pəlishtīm]]. Le coffre est pris, et ils meurent tous les deux (*1 Samuel* 4:11). La femme de Pīnəḥās accouche à la nouvelle et nomme l'enfant *ʾĪ-Khāvōd* — « *où est la* **kāvōd** *?* », ou « *plus de* **kāvōd** » : le petit mot *ʾi* peut dire l'un ou l'autre. Car, dit-elle, ==la **kāvōd** est exilée de Yisřāʾél== (4:21).
+Ils emportent le coffre au combat contre les [[Pelishtim|Pəlishtīm]]. Le coffre est pris, et ils meurent tous les deux (*1 Samuel* 4:11). La femme de Pīnəḥās accouche à la nouvelle et nomme l'enfant *ʾĪ-Khāvōd* — « *où est la* **kāvōd** *?* », ou « *plus de* **kāvōd** » : le petit mot *ʾi* peut dire l'un ou l'autre. Car, dit-elle, ==la **kāvōd** est exilée de [[Yisraʾel|Yisřāʾél]]== (4:21).
 
 Deux hommes, un seul nom, une seule charge. ==L'un arrête la plaie ; l'autre perd le coffre.==
 

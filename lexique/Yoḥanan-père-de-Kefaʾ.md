@@ -7,21 +7,21 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yōḥānān* / יוֹחָנָן) — de *ḥānan* (חָנַן), se pencher vers quelqu'un : ==**YHWH** s'est penché==. ==C'est le même **shém**== que celui de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān qui immerge]], de [[Yoḥanan-fils-de-Zavdai|Yōḥānān fils de Zavday]], et des Yōḥānān du texte hébreu.
 
 ## Un nom, et rien d'autre
 
-Il ne paraît jamais lui-même. On ne le connaît que par son fils, et seulement au génitif : ==« de Yōḥānān »==, le nom d'un père. Le jour où Shimʿōn est amené à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], celui-ci le regarde et lui dit : « *tu es Shimʿōn, le fils de Yōḥānān ; tu seras appelé Kéfāʾ* » (*Jean* 1:42). Le nom neuf est donné au moment où l'ancien est dit en entier, avec le père.
+Il ne paraît jamais lui-même. On ne le connaît que par son fils, et seulement au génitif : ==« de Yōḥānān »==, le nom d'un père. Le jour où [[Kefaʾ|Shimʿōn]] est amené à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], celui-ci le regarde et lui dit : « *tu es [[Kefaʾ|Shimʿōn]], le fils de Yōḥānān ; tu seras appelé [[Kefaʾ|Kéfāʾ]]* » (*Jean* 1:42). Le nom neuf est donné au moment où l'ancien est dit en entier, avec le père.
 
-À la fin de la même *bəsōřāh*, au bord du lac, Yéshūaʿ revient à ce nom-là. Trois fois il demande : « *Shimʿōn, fils de Yōḥānān, m'aimes-tu ?* » (*Jean* 21:15-17) — non pas Kéfāʾ, mais le nom de naissance, avec le père. Le texte ne dit pas pourquoi trois fois ; il a raconté, trois chapitres plus tôt, trois reniements dans la cour (*Jean* 18:17, 25, 27).
+À la fin de la même *bəsōřāh*, au bord du lac, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] revient à ce nom-là. Trois fois il demande : « [[Kefaʾ|Shimʿōn]]*, fils de Yōḥānān, m'aimes-tu ?* » (*Jean* 21:15-17) — non pas [[Kefaʾ|Kéfāʾ]], mais le nom de naissance, avec le père. Le texte ne dit pas pourquoi trois fois ; il a raconté, trois chapitres plus tôt, trois reniements dans la cour (*Jean* 18:17, 25, 27).
 
 ## Yōḥānān, ou Yōnāh
 
-Les textes ne s'accordent pas sur ce nom. *Matthieu* appelle Shimʿōn *Bař-Yōnāh*, « fils de Yōnāh », en araméen (*Matthieu* 16:17). Et le texte grec dit byzantin, celui du plus grand nombre de manuscrits, porte *Yōnāh* chez *Jean* aussi, aux quatre endroits (*Jean* 1:42 ; 21:15, 16, 17). Les éditions fondées sur les plus anciens manuscrits y écrivent Ἰωάννου, « de Yōḥānān ».
+Les textes ne s'accordent pas sur ce nom. *Matthieu* appelle [[Kefaʾ|Shimʿōn]] *Bař-Yōnāh*, « fils de [[Yonah|Yōnāh]] », en araméen (*Matthieu* 16:17). Et le texte grec dit byzantin, celui du plus grand nombre de manuscrits, porte *Yōnāh* chez *Jean* aussi, aux quatre endroits (*Jean* 1:42 ; 21:15, 16, 17). Les éditions fondées sur les plus anciens manuscrits y écrivent Ἰωάννου, « de Yōḥānān ».
 
-Deux lectures : deux noms pour un même homme, ou *Yōnāh* entendu comme une forme brève de *Yōḥānān*. Les deux noms se mêlaient bien en grec : une partie des manuscrits de la Septante écrit *Iōnas* pour un Yəhōḥānān, en *1 Chroniques* 26:3. ==L'ONT ne tranche pas.== *Yōnāh*, la colombe, est le nom du **nāvīʾ** que la mer rejette.
+Deux lectures : deux noms pour un même homme, ou *Yōnāh* entendu comme une forme brève de *Yōḥānān*. Les deux noms se mêlaient bien en grec : une partie des manuscrits de la Septante écrit *Iōnas* pour un [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]], en *1 Chroniques* 26:3. ==L'ONT ne tranche pas.== *Yōnāh*, la colombe, est le nom du **nāvīʾ** que la mer rejette.
 
 ## Voir aussi
 
@@ -33,13 +33,14 @@ Le **nāvīʾ** dont *Matthieu* lui donne le nom : [[Yōnāh]].
 
 ## Le même nom
 
-Onze autres personnes le portent.
+Douze autres personnes le portent.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer de Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la famille du kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, fils de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, fils de Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, fils de Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, fils de ha-Qātān]]

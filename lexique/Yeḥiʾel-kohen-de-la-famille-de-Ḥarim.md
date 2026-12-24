@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) veut dire « que **ʾÉl** vive ». **ʾÉl** est un nom de Dieu.
 
 ## Servir au sanctuaire
 
-Yəḥīʾél est un **kohén** de la famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]. Il a épousé une étrangère. L'enquête de ʿÈzřāʾ relève son nom avec quatre autres de sa famille, entre [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]] et [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Esdras* 10:21).
+Yəḥīʾél est un **kohén** de la famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]. Il a épousé une étrangère. L'enquête de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] relève son nom avec quatre autres de sa famille, entre [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]] et [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Esdras* 10:21).
 
 Pour un **kohén**, la règle du mariage était plus stricte que pour les autres, à cause de son service (*Lévitique* 21:7). C'est peut-être pour cela que la liste commence par eux.
 

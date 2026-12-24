@@ -8,27 +8,27 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Yaʿăqov* / יַעֲקֹב | *Iakōbos* / Ἰάκωβος). C'est un nom hébreu, avec une terminaison grecque. Dans la *Genèse*, on le relie au talon : le premier Yaʿăqov naît en tenant le talon de son frère (*Genèse* 25:26).
 
 ## Le second Yaʿăqov des Douze
 
-Deux des Douze s'appellent Yaʿăqov. [[Yaʿaqov-fils-de-Zavdai|Le premier]] est fils de Zavday, et on le voit souvent près de Yéshūaʿ. Le second est « *Yaʿăqov, celui de [[Ḥalfay]]* » (*Matthieu* 10:3).
+Deux des Douze s'appellent Yaʿăqov. [[Yaʿaqov-fils-de-Zavdai|Le premier]] est fils de [[Zavday]], et on le voit souvent près de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Le second est « *Yaʿăqov, celui de [[Ḥalfay]]* » (*Matthieu* 10:3).
 
-Les listes de *Matthieu*, de *Marc*, de *Luc* et des *Actes* le nomment toutes. Mais aucune ne raconte ce qu'il a fait ou dit. Après le départ de Yéshūaʿ, il est à Yəřūshālayim avec les autres, dans la chambre haute (*Actes* 1:13).
+Les listes de *Matthieu*, de *Marc*, de *Luc* et des *Actes* le nomment toutes. Mais aucune ne raconte ce qu'il a fait ou dit. Après le départ de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], il est à [[Yerushalayim|Yəřūshālayim]] avec les autres, dans la chambre haute (*Actes* 1:13).
 
 ## Est-ce « Yaʿăqov le petit » ?
 
-Quand Yéshūaʿ meurt, des femmes regardent de loin. L'une d'elles est [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], « *mère de Yaʿăqov le petit et de Yōsé* » (*Marc* 15:40). « Le petit » peut parler de sa taille ou de son âge. La même femme ira au tombeau avec des aromates (*Marc* 16:1).
+Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] meurt, des femmes regardent de loin. L'une d'elles est [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], « *mère de Yaʿăqov le petit et de [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]]* » (*Marc* 15:40). « Le petit » peut parler de sa taille ou de son âge. La même femme ira au tombeau avec des aromates (*Marc* 16:1).
 
-On pense souvent que ce Yaʿăqov le petit est le fils de Ḥalfay. Le texte ne le dit nulle part. Yaʿăqov était un nom très courant, et il peut s'agir d'un autre homme.
+On pense souvent que ce Yaʿăqov le petit est le fils de [[Ḥalfay]]. Le texte ne le dit nulle part. Yaʿăqov était un nom très courant, et il peut s'agir d'un autre homme.
 
 ## Voir aussi
 
-Ses parents : [[Ḥalfay]] son père et [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]] sa mère.
+Sa maison : [[Ḥalfay]] son père ; [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], peut-être sa mère.
 
-Ses frères : [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] et [[Mattityahu|Mattithyāhū]].
+Peut-être ses frères : [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] et [[Mattityahu|Mattithyāhū]].
 
 ## Le même nom
 

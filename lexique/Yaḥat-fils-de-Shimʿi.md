@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Yaḥath* / יַחַת) : on ne sait pas ce que ce nom veut dire.
 
 ## Le premier des quatre
 
-[[Shimʿi-fils-de-Gereshon|Shimʿī]], petit-fils de Léwī, a quatre fils. Yaḥath est « *le chef* » (*1 Chroniques* 23:11). Il a donc sa propre maison, comptée à part quand [[Dawid|Dāwid]] organise le service des Ləwiyyim. [[Zizah|Zīzāh]] vient en second. Les deux plus jeunes doivent se partager une seule place, faute de descendants. Le nom Yaḥath revient plusieurs fois chez les Ləwiyyim.
+[[Shimʿi-fils-de-Gereshon|Shimʿī]], petit-fils de [[Lewi-fils-de-Yaʿaqov|Léwī]], a quatre fils. Yaḥath est « *le chef* » (*1 Chroniques* 23:11). Il a donc sa propre maison, comptée à part quand [[Dawid|Dāwid]] organise le service des [[Lewi|Ləwiyyim]]. [[Zizah|Zīzāh]] vient en second. Les deux plus jeunes doivent se partager une seule place, faute de descendants. Le nom Yaḥath revient plusieurs fois chez les [[Lewi|Ləwiyyim]].
 
 ## Voir aussi
 

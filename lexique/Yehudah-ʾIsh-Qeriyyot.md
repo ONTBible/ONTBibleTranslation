@@ -15,7 +15,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 C'est ==le même **shém**== que celui du fils de [[Léʾāh]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] : de *yādāh*, ==rendre hommage== (Genèse 29:35). C'est aussi le nom de la tribu et du pays, [[Yehudah|Yəhūdāh]]. Le français l'a mis à part sous la forme « Judas ». Le grec ne le met pas à part : c'est *Ioudas* pour tous.
 
@@ -23,7 +23,7 @@ C'est ==le même **shém**== que celui du fils de [[Léʾāh]], [[Yehudah-fils-d
 
 Marc l'appelle Ἰσκαριώθ, *Iskariōth* (Marc 3:19), Jean Ἰσκαριώτης, *Iskariōtēs*. On le lit le plus souvent *ʾīsh Qəřiyyōth*, ==l'homme de Qəřiyyōth==, une ville du midi de [[Yehudah|Yəhūdāh]] (Josué 15:25). D'autres lectures existent ; aucune n'est sûre, et les *Bəsōřōth* ne commentent pas son nom.
 
-Jean le dit aussi ==fils de Shimʿōn==, et le surnom se dit parfois du père : en Jean 6:71, les éditions ne s'accordent pas sur celui qui le porte, les unes l'accordant au père, les autres au fils. Ce surnom est ce qui le sépare de l'autre Yəhūdāh des Douze : « *Yəhūdāh, non pas l'Iskariōtēs* », écrit Jean 14:22.
+Jean le dit aussi ==fils de [[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn]]==, et le surnom se dit parfois du père : en Jean 6:71, les éditions ne s'accordent pas sur celui qui le porte, les unes l'accordant au père, les autres au fils. Ce surnom est ce qui le sépare de l'autre [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]] des Douze : « [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]*, non pas l'Iskariōtēs* », écrit Jean 14:22.
 
 ## Celui qui tient la bourse
 
@@ -39,7 +39,7 @@ C'est le prix que nomme [[Zekharyah-le-naviʾ|Zəkhařyāh]] : « *ils pesèren
 
 ## La bouchée, et la nuit
 
-Au dernier repas, Yéshūaʿ trempe une bouchée et la lui donne. « *Ce que tu fais, fais-le vite.* » Il prend la bouchée et sort aussitôt. Le verset s'arrête sur trois mots : « *et c'était la nuit* » (*ēn de nux*), Jean 13:26-30.
+Au dernier repas, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] trempe une bouchée et la lui donne. « *Ce que tu fais, fais-le vite.* » Il prend la bouchée et sort aussitôt. Le verset s'arrête sur trois mots : « *et c'était la nuit* » (*ēn de nux*), Jean 13:26-30.
 
 Matthieu lui prête une question, à la table : « *est-ce moi, rabbi ?* » — et la réponse : « *tu l'as dit* » (Matthieu 26:25).
 
@@ -51,7 +51,7 @@ Luc le présente d'un verbe : il ==devint== traître (*hos egeneto prodotēs*, L
 
 ## Deux fins
 
-Matthieu en raconte une. Voyant Yéshūaʿ condamné, il est pris de regret, rapporte les trente pièces et dit : « *j'ai* **ḥātāʾ** *en livrant un sang innocent* » — le grec dit *hēmarton*, le verbe par lequel la Septante rend **ḥātāʾ** dans la grande majorité des cas. On lui répond : « *que nous importe ? À toi de voir.* »
+Matthieu en raconte une. Voyant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] condamné, il est pris de regret, rapporte les trente pièces et dit : « *j'ai* **ḥātāʾ** *en livrant un sang innocent* » — le grec dit *hēmarton*, le verbe par lequel la Septante rend **ḥātāʾ** dans la grande majorité des cas. On lui répond : « *que nous importe ? À toi de voir.* »
 
 Il jette l'argent dans le sanctuaire, s'en va et se pend. Les grands **kohănīm** ne peuvent pas le verser au trésor — le grec dit *korbanas*, de l'hébreu *qořbān* — puisque c'est ==le prix d'un sang== ; ils en achètent le champ du potier, pour y enterrer les étrangers, et on l'appelle ==le champ du sang== (Matthieu 27:3-8). Matthieu rapporte la parole à [[Yirmeyahu|Yiřməyāhū]] ; les mots qu'il cite sont, pour l'essentiel, ceux de Zacharie 11:12-13.
 
@@ -61,7 +61,7 @@ Les deux récits ne disent pas la même chose, et l'ONT ne les accorde pas. Ils 
 
 ## Voir aussi
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, fils de Yaʿăqov]], le fils de Léʾāh dont il porte le **shém** ; [[Yehudah|Yəhūdāh]], la tribu et le pays ; [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh, frère de Yéshūaʿ]], à ne pas confondre avec lui.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, fils de Yaʿăqov]], le fils de [[Leʾah|Léʾāh]] dont il porte le **shém** ; [[Yehudah|Yəhūdāh]], la tribu et le pays ; [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh, frère de Yéshūaʿ]], à ne pas confondre avec lui.
 
 Ceux qui l'entourent : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qu'il livre ; [[Miryam-de-Beit-Anyah|Miřyām]], dont il juge le parfum perdu. Les lieux : [[Beit-Anyah|Béth-ʿAnyāh]], [[Gat-Shemanim|Gath-Shəmānīm]], [[Yerushalayim|Yəřūshālayim]].
 

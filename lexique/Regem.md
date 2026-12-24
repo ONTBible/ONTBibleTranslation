@@ -8,7 +8,7 @@
 - *g* : toujours dur, comme dans « gare ».
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Řègèm* / רֶגֶם). On ne sait pas avec certitude ce que ce nom veut dire.
 
@@ -16,13 +16,13 @@
 
 Řègèm est nommé le premier des six fils de [[Yohday]], donc sans doute l'aîné (*1 Chroniques* 2:47). La liste se trouve au milieu des enfants de [[Kalev-fils-de-Ḥetsron|Kālév]], sans que le lien soit expliqué.
 
-Le même mot forme la première partie d'un autre nom, Řègèm Mèlèkh. C'est celui d'un homme envoyé à Yəřūshālayim, au retour de Bāvèl, pour poser une question sur les jours de jeûne (*Zacharie* 7:2). Seul, il ne sert qu'ici.
+Le même mot forme la première partie d'un autre nom, [[Regem-Melekh|Řègèm Mèlèkh]]. C'est celui d'un homme envoyé à [[Yerushalayim|Yəřūshālayim]], au retour de [[Bavel|Bāvèl]], pour poser une question sur les jours de jeûne (*Zacharie* 7:2). Seul, il ne sert qu'ici.
 
 ## Voir aussi
 
-Ses parents : [[Kalev-fils-de-Ḥetsron|Kālév]] son père et [[Yohday]] sa mère.
+Sa maison : [[Yohday]], et peut-être [[Kalev-fils-de-Ḥetsron|Kālév]].
 
-Ses frères et sœurs : [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]], [[ʿEfah-fils-de-Yohday|ʿÉfāh]], [[Shaʿaf-fils-de-Yohday|Shaʿaf]], [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]] et [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], et d'autres.
+Ses frères : [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]], [[ʿEfah-fils-de-Yohday|ʿÉfāh]] et [[Shaʿaf-fils-de-Yohday|Shaʿaf]].
 
 ## D'où nous le savons
 

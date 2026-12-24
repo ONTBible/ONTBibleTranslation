@@ -7,7 +7,7 @@
 - *g* : toujours dur, comme dans « gare ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Gaios* / Γάϊος). C'est un nom latin très courant, écrit à la grecque. On ne sait pas ce qu'il veut dire.
 

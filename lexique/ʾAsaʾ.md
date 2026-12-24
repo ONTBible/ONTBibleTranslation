@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĀsāʾ* / אָסָא) — ==un nom dont le sens n'est pas sûr==. On l'a rapproché de l'araméen *ʾāsāʾ*, ==guérir==, d'où *ʾasyaʾ*, le médecin : le nom dirait *guérisseur*. C'est la lecture la plus souvent proposée ; elle n'est qu'une proposition, et le texte n'explique pas le nom.
 
@@ -15,15 +15,15 @@
 
 Il règne quarante et un ans à [[Yerushalayim|Yəřūshālayim]] (*1 Rois* 15:10). Il chasse du pays les *qədéshīm*, que l'on comprend d'ordinaire comme des gens attachés aux sanctuaires, et ôte les idoles que ses pères avaient faites (15:12).
 
-Et il fait une chose que le texte ne raconte d'aucun autre roi : il démet sa propre mère. Maʿăkhāh — le texte la dit sa mère, et la donne aussi pour mère de son père (15:2, 10) — tenait la charge de *gəvīřāh*, ==la mère du roi==, une fonction de cour. Elle avait fait ==une horreur== pour [[ʾĂshéřāh]]. ʾĀsāʾ la lui retire, abat l'objet, et le brûle au torrent du Qidřōn (15:13).
+Et il fait une chose que le texte ne raconte d'aucun autre roi : il démet sa propre mère. [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] — le texte la dit sa mère, et la donne aussi pour mère de son père (15:2, 10) — tenait la charge de *gəvīřāh*, ==la mère du roi==, une fonction de cour. Elle avait fait ==une horreur== pour [[ʾĂshéřāh]]. ʾĀsāʾ la lui retire, abat l'objet, et le brûle au torrent du Qidřōn (15:13).
 
 ### Sur quoi il s'appuie
 
 *2 Chroniques* raconte son règne autour d'==un seul verbe==, *shāʿan* : s'appuyer.
 
-Zèřaḥ, un homme de [[Koush|Kūsh]], monte contre lui avec une armée immense. ʾĀsāʾ crie : ==il n'y a que toi pour aider, entre le fort et celui qui n'a pas de force ; aide-nous, **YHWH**, car c'est sur toi que nous nous appuyons== (*2 Chroniques* 14:10 (14:11)). L'armée est mise en déroute.
+[[Zeraḥ-de-Kush|Zèřaḥ]], un homme de [[Koush|Kūsh]], monte contre lui avec une armée immense. ʾĀsāʾ crie : ==il n'y a que toi pour aider, entre le fort et celui qui n'a pas de force ; aide-nous, **YHWH**, car c'est sur toi que nous nous appuyons== (*2 Chroniques* 14:10 (14:11)). L'armée est mise en déroute.
 
-Des années plus tard, menacé par le roi de [[Yisřāʾél]], il prend ==l'argent et l'or de la maison de **YHWH**==, et ceux de sa propre maison (16:2), et les envoie au roi d'[[ʾĂřām]] pour acheter son alliance. [[Ḥănānī]] le **řoʾèh** vient le trouver : ==parce que tu t'es appuyé sur le roi d'ʾĂřām, et non sur **YHWH**==… (16:7). Et il ajoute : ==les yeux de **YHWH** parcourent toute l'**ʾèřèts**, pour soutenir ceux dont le **lévāv** est entier envers lui== (16:9). ʾĀsāʾ se met en colère et fait mettre le **řoʾèh** aux ceps (16:10).
+Des années plus tard, menacé par le roi de [[Yisřāʾél]], il prend ==l'argent et l'or de la maison de **YHWH**==, et ceux de sa propre maison (16:2), et les envoie au roi d'[[ʾĂřām]] pour acheter son alliance. [[Ḥănānī]] le **řoʾèh** vient le trouver : ==parce que tu t'es appuyé sur le roi d'[[ʾAram|ʾĂřām]], et non sur **YHWH**==… (16:7). Et il ajoute : ==les yeux de **YHWH** parcourent toute l'**ʾèřèts**, pour soutenir ceux dont le **lévāv** est entier envers lui== (16:9). ʾĀsāʾ se met en colère et fait mettre le **řoʾèh** aux ceps (16:10).
 
 ### Les pieds
 

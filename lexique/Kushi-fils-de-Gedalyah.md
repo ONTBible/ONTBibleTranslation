@@ -7,15 +7,15 @@
 - *ou* : comme dans « loup ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
-(*Kūshī* / כּוּשִׁי). Le nom veut dire « celui de Kūsh ». Kūsh est le pays au midi de Mitsřayim, le long du Nil.
+(*Kūshī* / כּוּשִׁי). Le nom veut dire « celui de [[Koush|Kūsh]] ». [[Koush|Kūsh]] est le pays au midi de [[Mitsrayim|Mitsřayim]], le long du Nil.
 
 ## Le père de Tsəfanyāh
 
 Kūshī est le père de [[Tsefanyah|Tsəfanyāh]], qui porte la parole de **YHWH** au temps du **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*Sophonie* 1:1).
 
-Son nom peut faire croire à une origine étrangère. Pourtant son père et son grand-père portent des noms bien hébreux, qui finissent par *Yāh*. Venait-il de Kūsh par sa mère, ou n'est-ce qu'un nom qu'on aimait donner ? Le verset n'en dit rien. Plus loin, le même livre parle des gens de Kūsh (*Sophonie* 2:12).
+Son nom peut faire croire à une origine étrangère. Pourtant son père et son grand-père portent des noms bien hébreux, qui finissent par *Yāh*. Venait-il de [[Koush|Kūsh]] par sa mère, ou n'est-ce qu'un nom qu'on aimait donner ? Le verset n'en dit rien. Plus loin, le même livre parle des gens de [[Koush|Kūsh]] (*Sophonie* 2:12).
 
 ## Voir aussi
 

@@ -9,15 +9,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה). Le nom veut dire « Yāh est mon père ». *Yāh* est une forme courte de **YHWH**. Des hommes et des femmes l'ont porté.
 
 ## Un enfant après la mort du père
 
-ʾĂviyyāh est la **ʾishshāh** de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Le verset commence par la mort de son mari, à Kālév ʾÈfřāthāh. Ce lieu n'est nommé nulle part ailleurs.
+ʾĂviyyāh est la **ʾishshāh** de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Le verset commence par la mort de son mari, à Kālév [[ʾEfratah|ʾÈfřāthāh]]. Ce lieu n'est nommé nulle part ailleurs.
 
-Puis il ajoute : « *elle lui enfanta ʾAshḥūř, père de Təqōaʿ* » (*1 Chroniques* 2:24). L'enfant semble donc naître quand Ḥètsřōn n'est plus là. On le compte quand même comme son fils. La phrase hébraïque est heurtée, et des traducteurs l'ont comprise autrement.
+Puis il ajoute : « *elle lui enfanta [[ʾAshḥur|ʾAshḥūř]], père de [[Teqoaʿ|Təqōaʿ]]* » (*1 Chroniques* 2:24). L'enfant semble donc naître quand [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] n'est plus là. On le compte quand même comme son fils. La phrase hébraïque est heurtée, et des traducteurs l'ont comprise autrement.
 
 ## Voir aussi
 

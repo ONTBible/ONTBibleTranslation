@@ -7,15 +7,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattattāh* / מַתַּתָּה | *Mattatha* / Ματταθά). Le grec rend un nom hébreu, sans doute une forme courte de Mattithyāh, « don de Yāh ». Yāh est elle-même une forme courte de **YHWH**.
 
 ## Le petit-fils de Dāwid
 
-Parmi les fils de Dāwid nés à Yəřūshālayim, il y a Shəlomoh, qui devient **mèlèkh**, et [[Natan-fils-de-Dawid|Nāthān]], son frère. *Matthieu* fait passer sa liste par Shəlomoh. *Luc* choisit Nāthān, et donc Mattattāh, son fils (*Luc* 3:31).
+Parmi les fils de [[Dawid|Dāwid]] nés à [[Yerushalayim|Yəřūshālayim]], il y a [[Shelomoh|Shəlomoh]], qui devient **mèlèkh**, et [[Natan-fils-de-Dawid|Nāthān]], son frère. *Matthieu* fait passer sa liste par [[Shelomoh|Shəlomoh]]. *Luc* choisit [[Natan-fils-de-Dawid|Nāthān]], et donc Mattattāh, son fils (*Luc* 3:31).
 
-==C'est ici que les deux listes se séparent.== Les livres hébreux ne suivent pas la descendance de Nāthān. *Luc* est le seul à parler de ce Mattattāh.
+==C'est ici que les deux listes se séparent.== Les livres hébreux ne suivent pas la descendance de [[Natan-fils-de-Dawid|Nāthān]]. *Luc* est le seul à parler de ce Mattattāh.
 
 ## Voir aussi
 

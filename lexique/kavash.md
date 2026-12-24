@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-*Kāvash* (*kāvash* / כָּבַשׁ) dit d'abord ==mettre le pied dessus==. De la même racine vient *kèvèsh*, le marchepied d'or du trône de Shəlomoh (2 Chroniques 9:18). En akkadien, *kabāsu* veut dire marcher sur quelque chose, l'écraser, et de là vaincre un ennemi.
+*Kāvash* (*kāvash* / כָּבַשׁ) dit d'abord ==mettre le pied dessus==. De la même racine vient *kèvèsh*, le marchepied d'or du trône de [[Shelomoh|Shəlomoh]] (2 Chroniques 9:18). En akkadien, *kabāsu* veut dire marcher sur quelque chose, l'écraser, et de là vaincre un ennemi.
 
 ==C'est un mot fort, et il ne faut pas l'adoucir.== Il paraît quatorze fois. On *kāvash* un pays qu'on prend, et des peuples qu'on a battus (2 Samuel 8:11).
 
-On *kāvash* aussi des gens dont on fait des esclaves, et les **nəvīʾīm** le reprochent durement (Jérémie 34:16). Le roi de Perse emploie ce verbe pour accuser Hāmān de forcer la reine (Esther 7:8).
+On *kāvash* aussi des gens dont on fait des esclaves, et les **nəvīʾīm** le reprochent durement (Jérémie 34:16). Le roi de Perse emploie ce verbe pour accuser [[Haman|Hāmān]] de forcer la reine (Esther 7:8).
 
 ## Dans la phrase de Genèse 1:28
 
@@ -29,7 +29,7 @@ L'homme vient d'être fait *tsèlèm* d'**ʾĔlohīm**, son image dressée sur l
 
 Et la phrase suivante parle de nourriture : les plantes et les fruits pour l'homme, l'herbe pour les bêtes (Genèse 1:29-30). Chacun a sa part sur cette terre, et aucune n'est prise à l'autre.
 
-Le second récit dit la charge avec deux autres verbes. L'homme est placé dans le Jardin pour le ==servir== et le ==garder==, *ʿāvad* et *shāmař* (Genèse 2:15). Ce sont les deux verbes du service des lévites autour du sanctuaire (Nombres 3:7-8). ==La main posée sur la terre est celle qui la garde.==
+Le second récit dit la charge avec deux autres verbes. L'homme est placé dans le Jardin pour le ==servir== et le ==garder==, *ʿāvad* et *shāmař* (Genèse 2:15). Ce sont les deux verbes du service des [[Lewi|Ləwiyyim]] autour du sanctuaire (Nombres 3:7-8). ==La main posée sur la terre est celle qui la garde.==
 
 ## D'où nous le savons
 

@@ -9,19 +9,19 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Shimřōn* / שִׁמְרוֹן). On ne sait pas ce que ce nom veut dire. Une ville de Kənaʿan le porte aussi. Son **mèlèkh** s'est battu contre Yəhōshuaʿ (*Josué* 11:1).
+(*Shimřōn* / שִׁמְרוֹן). On ne sait pas ce que ce nom veut dire. Une ville de [[Kenaʿan|Kənaʿan]] le porte aussi. Son **mèlèkh** s'est battu contre [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 11:1).
 
 ## Le quatrième fils
 
-[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] a quatre fils, et Shimřōn vient toujours en dernier (*Genèse* 46:13 ; *1 Chroniques* 7:1). La Bible ne rapporte de lui ni une parole ni un geste. Il est de ceux qui quittent Kənaʿan pour Mitsřayim avec leur grand-père Yaʿăqov.
+[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] a quatre fils, et Shimřōn vient toujours en dernier (*Genèse* 46:13 ; *1 Chroniques* 7:1). La Bible ne rapporte de lui ni une parole ni un geste. Il est de ceux qui quittent [[Kenaʿan|Kənaʿan]] pour [[Mitsrayim|Mitsřayim]] avec leur grand-père [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## Son clan, au bord du Yařdén
 
-Ses descendants forment « *le clan du Shimřonī* » (*Nombres* 26:24). On les compte pour deux raisons : savoir qui peut se battre, et partager bientôt le pays selon la taille des familles. La tribu de Yissākhāř a soixante-quatre mille trois cents hommes (*Nombres* 26:25).
+Ses descendants forment « *le clan du Shimřonī* » (*Nombres* 26:24). On les compte pour deux raisons : savoir qui peut se battre, et partager bientôt le pays selon la taille des familles. La tribu de [[Yissakhar|Yissākhāř]] a soixante-quatre mille trois cents hommes (*Nombres* 26:25).
 
-La ville de Shimřōn, elle, revient à la tribu voisine, Zəvūlun (*Josué* 19:15). Rien n'indique qu'elle tienne son nom de cet homme.
+La ville de Shimřōn, elle, revient à la tribu voisine, [[Zevulun|Zəvūlun]] (*Josué* 19:15). Rien n'indique qu'elle tienne son nom de cet homme.
 
 ## Voir aussi
 

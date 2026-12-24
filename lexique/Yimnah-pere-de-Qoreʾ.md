@@ -7,13 +7,13 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yimnāh* / יִמְנָה). Le nom ressemble au mot *yāmīn*, la main droite. On n'est pas sûr de son sens.
 
 ## Le père d'un portier
 
-Yimnāh est un Léwī, un homme attaché au service du Temple. Son fils [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] garde la porte de l'orient et distribue les dons faits à **YHWH** (*2 Chroniques* 31:14). Un [[Yimnah-fils-d-ʾAsher|autre Yimnāh]] avait vécu bien avant lui : c'était un fils d'ʾĀshéř, l'un des douze fils de Yaʿăqov (*Genèse* 46:17). Le père de Qōřéʾ n'est nommé que dans ce verset.
+Yimnāh est un [[Lewi|Léwī]], un homme attaché au service du Temple. Son fils [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] garde la porte de l'orient et distribue les dons faits à **YHWH** (*2 Chroniques* 31:14). Un [[Yimnah-fils-d-ʾAsher|autre Yimnāh]] avait vécu bien avant lui : c'était un fils d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], l'un des douze fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genèse* 46:17). Le père de [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] n'est nommé que dans ce verset.
 
 ## Voir aussi
 

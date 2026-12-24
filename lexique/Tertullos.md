@@ -8,7 +8,7 @@
 - *u* : le *u* de « lune ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Tertullos* / Τέρτυλλος) est un nom latin écrit à la grecque. On ne sait pas bien ce qu'il veut dire.
 
@@ -16,7 +16,7 @@
 
 Le **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] et des anciens descendent à Kaisareia accuser [[Shaʾul-de-Tarsos|Shāʾūl]]. Ils amènent un homme dont parler est le métier : Tertullos.
 
-Il commence par flatter le gouverneur, à qui le pays doit « *une grande paix* » (*Actes* 24:2). Il promet d'être bref. Puis il accuse : cet homme est « *une peste* », il soulève les Yəhūdīm partout, il a tenté de souiller le Temple (*Actes* 24:5-6). Shāʾūl répond que personne ne peut le prouver. Le gouverneur ne tranche pas.
+Il commence par flatter le gouverneur, à qui le pays doit « *une grande paix* » (*Actes* 24:2). Il promet d'être bref. Puis il accuse : cet homme est « *une peste* », il soulève les [[Yehudah|Yəhūdīm]] partout, il a tenté de souiller le Temple (*Actes* 24:5-6). [[Shaʾul-de-Tarsos|Shāʾūl]] répond que personne ne peut le prouver. Le gouverneur ne tranche pas.
 
 ## D'où nous le savons
 

@@ -7,7 +7,7 @@
 - *sh* : le « ch » de « chat ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 *Shéth* (*Shéth* / שֵׁת) fait entendre le verbe *shīth* (*shīth* / שִׁית), ==poser==. On pose une pierre dans un mur, à l'endroit où il en manque une. C'est ainsi que sa mère explique son nom :
 

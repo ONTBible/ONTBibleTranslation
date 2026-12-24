@@ -8,21 +8,21 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
-(*ʾAřyōkh* / אַרְיוֹךְ). C'est un nom étranger. On ne sait pas ce qu'il veut dire. Un roi du temps d'ʾAvřāhām le portait déjà (*Genèse* 14:1).
+(*ʾAřyōkh* / אַרְיוֹךְ). C'est un nom étranger. On ne sait pas ce qu'il veut dire. Un roi du temps d'[[ʾAvraham|ʾAvřāhām]] le portait déjà (*Genèse* 14:1).
 
 ## L'ordre de tuer
 
-Le roi de Bāvèl a fait un rêve, et aucun savant n'a su lui dire lequel. Il les condamne tous. ʾAřyōkh, le chef de ses gardes, sort pour exécuter l'ordre (*Daniel* 2:14).
+Le roi de [[Bavel|Bāvèl]] a fait un rêve, et aucun savant n'a su lui dire lequel. Il les condamne tous. ʾAřyōkh, le chef de ses gardes, sort pour exécuter l'ordre (*Daniel* 2:14).
 
-[[Daniyyeʾl|Dāniyyéʾl]] est sur la liste. Il lui parle avec prudence et demande pourquoi une décision si dure. ʾAřyōkh pourrait frapper sans un mot. Il lui explique l'affaire (*Daniel* 2:15). Dāniyyéʾl gagne ainsi du temps.
+[[Daniyyeʾl|Dāniyyéʾl]] est sur la liste. Il lui parle avec prudence et demande pourquoi une décision si dure. ʾAřyōkh pourrait frapper sans un mot. Il lui explique l'affaire (*Daniel* 2:15). [[Daniyyeʾl|Dāniyyéʾl]] gagne ainsi du temps.
 
 ## « J'ai trouvé un homme »
 
-Dans la nuit, Dāniyyéʾl reçoit la réponse. Il revient voir ʾAřyōkh : ne tue pas les savants, fais-moi entrer chez le roi, je lui donnerai le sens de son rêve (*Daniel* 2:24).
+Dans la nuit, [[Daniyyeʾl|Dāniyyéʾl]] reçoit la réponse. Il revient voir ʾAřyōkh : ne tue pas les savants, fais-moi entrer chez le roi, je lui donnerai le sens de son rêve (*Daniel* 2:24).
 
-ʾAřyōkh l'y conduit en toute hâte. Il annonce au roi : « *J'ai trouvé un homme parmi les exilés de Yəhūdāh* » (*Daniel* 2:25). Il ne l'avait pas cherché : c'est Dāniyyéʾl qui était venu à lui. Après cela, le livre ne parle plus d'ʾAřyōkh.
+ʾAřyōkh l'y conduit en toute hâte. Il annonce au roi : « *J'ai trouvé un homme parmi les exilés de [[Yehudah|Yəhūdāh]]* » (*Daniel* 2:25). Il ne l'avait pas cherché : c'est [[Daniyyeʾl|Dāniyyéʾl]] qui était venu à lui. Après cela, le livre ne parle plus d'ʾAřyōkh.
 
 ## Le même nom
 

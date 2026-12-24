@@ -7,15 +7,15 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Alexandros* / Ἀλέξανδρος). Le nom est grec : *alexein*, défendre, et *anēr*, l'homme. Il veut dire « celui qui défend les hommes ».
 
 ## Celui dont il faut se garder
 
-« *Alexandros, le forgeron, m'a fait beaucoup de mal* », écrit Shāʾūl à Timotheos. Il ne dit pas comment. Il prévient seulement : « *Garde-toi de lui, toi aussi* », car il s'est opposé à leurs paroles (*2 Timothée* 4:14-15). Le mot grec désigne un homme qui travaille le cuivre et le bronze.
+« *Alexandros, le forgeron, m'a fait beaucoup de mal* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] à [[Timoteos|Timotheos]]. Il ne dit pas comment. Il prévient seulement : « *Garde-toi de lui, toi aussi* », car il s'est opposé à leurs paroles (*2 Timothée* 4:14-15). Le mot grec désigne un homme qui travaille le cuivre et le bronze.
 
-Dans une autre lettre au même Timotheos, un Alexandros est mis dehors avec [[Humenaios]], parce qu'il blasphémait (*1 Timothée* 1:20). Est-ce le forgeron ? C'est probable, mais le nom était très répandu. [[Alexandros-que-la-foule-d-Efesos-fait-taire|Un autre]] est poussé devant la foule à Efesos.
+Dans une autre lettre au même [[Timoteos|Timotheos]], un Alexandros est mis dehors avec [[Humenaios]], parce qu'il blasphémait (*1 Timothée* 1:20). Est-ce le forgeron ? C'est probable, mais le nom était très répandu. [[Alexandros-que-la-foule-d-Efesos-fait-taire|Un autre]] est poussé devant la foule à Efesos.
 
 ## Le même nom
 

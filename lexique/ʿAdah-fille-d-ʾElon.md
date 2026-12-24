@@ -7,21 +7,21 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĀdāh* / עָדָה). Le sens n'est pas sûr. Le nom ressemble au mot hébreu pour une parure, un bijou.
 
 ## Une fille de Ḥéth
 
-ʿĀdāh est la fille d'[[ʾElon-le-Ḥitti|ʾÉlon]], un homme du peuple de Ḥéth. [[ʾEdom|ʿÉsāw]] la prend pour **ʾishshāh** parmi les filles de Kənaʿan (*Genèse* 36:2).
+ʿĀdāh est la fille d'[[ʾElon-le-Ḥitti|ʾÉlon]], un homme du peuple de [[Ḥet|Ḥéth]]. [[ʾEdom|ʿÉsāw]] la prend pour **ʾishshāh** parmi les filles de [[Kenaʿan|Kənaʿan]] (*Genèse* 36:2).
 
-Un autre passage raconte ce mariage : ʿÉsāw a quarante ans, et ses femmes sont une amertume pour ses parents (*Genèse* 26:34-35). Mais là, la fille d'ʾÉlon s'appelle Bāsəmath. A-t-elle eu deux noms, ou étaient-elles deux sœurs ? Le texte ne le dit pas.
+Un autre passage raconte ce mariage : [[ʿEsaw|ʿÉsāw]] a quarante ans, et ses femmes sont une amertume pour ses parents (*Genèse* 26:34-35). Mais là, la fille d'[[ʾElon-le-Ḥitti|ʾÉlon]] s'appelle Bāsəmath. A-t-elle eu deux noms, ou étaient-elles deux sœurs ? Le texte ne le dit pas.
 
 ## La mère de l'aîné
 
-Elle donne à ʿÉsāw son premier fils, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:4). Par lui, sa famille devient la plus nombreuse. Quand la liste arrive aux chefs du pays d'ʾĔdōm, elle en compte sept de ce côté, et termine par ces mots : « *ce sont les fils de ʿĀdāh* » (*Genèse* 36:16).
+Elle donne à [[ʿEsaw|ʿÉsāw]] son premier fils, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:4). Par lui, sa famille devient la plus nombreuse. Quand la liste arrive aux chefs du pays d'[[ʾEdom|ʾĔdōm]], elle en compte sept de ce côté, et termine par ces mots : « *ce sont les fils de ʿĀdāh* » (*Genèse* 36:16).
 
-Parmi ses petits-fils, il y a [[ʿAmaleq|ʿĂmāléq]]. Son nom sera celui d'un peuple qui attaquera Yisřāʾél au désert (*Exode* 17:8).
+Parmi ses petits-fils, il y a [[ʿAmaleq|ʿĂmāléq]]. Son nom sera celui d'un peuple qui attaquera [[Yisraʾel|Yisřāʾél]] au désert (*Exode* 17:8).
 
 ## Voir aussi
 

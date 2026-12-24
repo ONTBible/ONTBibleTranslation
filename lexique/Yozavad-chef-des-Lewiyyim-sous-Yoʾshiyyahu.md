@@ -7,13 +7,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) veut dire « **YHWH** a donné ». *Yō* est une forme courte de **YHWH**.
 
 ## Le sixième donateur
 
-Yōzāvād ferme la liste des chefs qui donnent des bêtes aux Ləwiyyim pour *pèsaḥ*, la dix-huitième année de Yoʾshiyyāhū (*2 Chroniques* 35:9). Un [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] et un [[Konanyahu|Kōnanyāhū]] se trouvaient déjà ensemble dans une liste du Temple, environ cent ans plus tôt (*2 Chroniques* 31:13). Ce sont donc d'autres hommes. Les mêmes noms servaient de nouveau chez les Ləwiyyim.
+Yōzāvād ferme la liste des chefs qui donnent des bêtes aux [[Lewi|Ləwiyyim]] pour *pèsaḥ*, la dix-huitième année de [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Chroniques* 35:9). Un [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] et un [[Konanyahu|Kōnanyāhū]] se trouvaient déjà ensemble dans une liste du Temple, environ cent ans plus tôt (*2 Chroniques* 31:13). Ce sont donc d'autres hommes. Les mêmes noms servaient de nouveau chez les [[Lewi|Ləwiyyim]].
 
 ## Le même nom
 

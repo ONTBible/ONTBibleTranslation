@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
-(*ʾÈlyādāʿ* / אֶלְיָדָע). Le nom veut dire « **ʾÉl** sait ». Un fils de Dāwid le porte aussi.
+(*ʾÈlyādāʿ* / אֶלְיָדָע). Le nom veut dire « **ʾÉl** sait ». Un fils de [[Dawid|Dāwid]] le porte aussi.
 
 ## Père d'un ennemi
 
-ʾÈlyādāʿ n'est connu que par son fils, [[Rezon|Řəzōn]]. Celui-ci servait [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** de Tsōvāh, au pays d'ʾĂřām. Il s'est enfui, il est devenu chef de bande, puis l'adversaire de [[Shelomoh|Shəlomoh]] (*1 Rois* 11:23). Le verset ne dit pas de quel peuple était le père.
+ʾÈlyādāʿ n'est connu que par son fils, [[Rezon|Řəzōn]]. Celui-ci servait [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** de Tsōvāh, au pays d'[[ʾAram|ʾĂřām]]. Il s'est enfui, il est devenu chef de bande, puis l'adversaire de [[Shelomoh|Shəlomoh]] (*1 Rois* 11:23). Le verset ne dit pas de quel peuple était le père.
 
 ## Voir aussi
 

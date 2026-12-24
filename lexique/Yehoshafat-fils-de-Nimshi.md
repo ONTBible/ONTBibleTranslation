@@ -9,15 +9,15 @@
 - *sh* : le « ch » de « chat ».
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Yəhōshāfāt* / יְהוֹשָׁפָט). Le nom veut dire « **YHWH** a jugé ». Un **mèlèkh** de Yəhūdāh le porte aussi, à la même époque.
+(*Yəhōshāfāt* / יְהוֹשָׁפָט). Le nom veut dire « **YHWH** a jugé ». Un **mèlèkh** de [[Yehudah|Yəhūdāh]] le porte aussi, à la même époque.
 
 ## Pour ne pas se tromper d'homme
 
-Un jeune **nāvīʾ** part en secret pour Řāmoth Gilʿād, une fiole d'huile à la main. Il doit la verser sur la tête d'un chef de l'armée et le faire **mèlèkh** de Yisřāʾél. ʾĔlīshāʿ lui dit exactement qui chercher : « *[[Yehuʾ|Yéhūʾ]], fils de Yəhōshāfāt, fils de Nimshī* » (*2 Rois* 9:2).
+Un jeune **nāvīʾ** part en secret pour Řāmoth [[Gilʿad|Gilʿād]], une fiole d'huile à la main. Il doit la verser sur la tête d'un chef de l'armée et le faire **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. [[ʾElishaʿ|ʾĔlīshāʿ]] lui dit exactement qui chercher : « *[[Yehuʾ|Yéhūʾ]], fils de Yəhōshāfāt, fils de [[Nimshi|Nimshī]]* » (*2 Rois* 9:2).
 
-Le nom du père revient quand Yéhūʾ prend les armes contre son **mèlèkh**, [[Yoram-fils-de-ʾAḥʾav|Yōřām]] (*2 Rois* 9:14). Ailleurs, le livre saute une génération et dit seulement « Yéhūʾ, fils de Nimshī », comme en *2 Rois* 9:20. Yəhōshāfāt n'apparaît que dans ces deux versets.
+Le nom du père revient quand [[Yehuʾ|Yéhūʾ]] prend les armes contre son **mèlèkh**, [[Yoram-fils-de-ʾAḥʾav|Yōřām]] (*2 Rois* 9:14). Ailleurs, le livre saute une génération et dit seulement « [[Yehuʾ|Yéhūʾ]], fils de [[Nimshi|Nimshī]] », comme en *2 Rois* 9:20. Yəhōshāfāt n'apparaît que dans ces deux versets.
 
 ## Voir aussi
 

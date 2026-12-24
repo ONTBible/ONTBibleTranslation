@@ -8,15 +8,15 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*Bèn-Dèqèř* / בֶּן־דֶּקֶר). Le nom veut dire « fils de Dèqèř ». Était-ce son vrai nom, ou une façon de l'appeler par son père ? Le texte ne le dit pas.
+(*Bèn-Dèqèř* / בֶּן־דֶּקֶר). Le nom veut dire « fils de [[Deqer|Dèqèř]] ». Était-ce son vrai nom, ou une façon de l'appeler par son père ? Le texte ne le dit pas.
 
 ## Quatre villes à l'occident
 
 Bèn-Dèqèř est le deuxième des douze intendants de [[Shelomoh|Shəlomoh]]. On lui confie quatre villes : Māqats, Shaʿalvīm, Béth Shèmèsh et ʾÉlōn Béth Ḥānān (*1 Rois* 4:9).
 
-Un mois par an, il fait porter à Yəřūshālayim de quoi nourrir la table du **mèlèkh**. Pour un seul jour, il faut entre autres trente bœufs et cent moutons (*1 Rois* 5:3 (4:23)).
+Un mois par an, il fait porter à [[Yerushalayim|Yəřūshālayim]] de quoi nourrir la table du **mèlèkh**. Pour un seul jour, il faut entre autres trente bœufs et cent moutons (*1 Rois* 5:3 (4:23)).
 
 ## Voir aussi
 

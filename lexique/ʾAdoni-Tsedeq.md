@@ -8,19 +8,19 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
-(*ʾĂdonī-Tsèdèq* / אֲדֹנִי־צֶדֶק). Le nom veut dire « mon seigneur est **tsèdèq** », l'ordre juste. Bien avant lui, un autre **mèlèkh** du pays, au temps d'ʾAvřāhām, avait un nom bâti de la même façon : Malkī-Tsèdèq.
+(*ʾĂdonī-Tsèdèq* / אֲדֹנִי־צֶדֶק). Le nom veut dire « mon seigneur est **tsèdèq** », l'ordre juste. Bien avant lui, un autre **mèlèkh** du pays, au temps d'[[ʾAvraham|ʾAvřāhām]], avait un nom bâti de la même façon : [[Malki-tsedeq|Malkī-Tsèdèq]].
 
 ## La peur à Yəřūshālayim
 
-ʾĂdonī-Tsèdèq est le **mèlèkh**, le roi, de Yəřūshālayim. Il apprend que Yəřīḥō et ʿAy sont tombées. Pire : Givʿōn, une grande ville de guerriers, vient de faire la paix avec Yisřāʾél (*Josué* 10:1-2).
+ʾĂdonī-Tsèdèq est le **mèlèkh**, le roi, de [[Yerushalayim|Yəřūshālayim]]. Il apprend que [[Yeriḥo|Yəřīḥō]] et [[ʿAi|ʿAy]] sont tombées. Pire : [[Givʿon|Givʿōn]], une grande ville de guerriers, vient de faire la paix avec [[Yisraʾel|Yisřāʾél]] (*Josué* 10:1-2).
 
-Il appelle quatre autres rois : « *Montez vers moi et aidez-moi, frappons Givʿōn* » (*Josué* 10:4).
+Il appelle quatre autres rois : « *Montez vers moi et aidez-moi, frappons [[Givʿon|Givʿōn]]* » (*Josué* 10:4).
 
 ## La grotte
 
-Givʿōn appelle au secours. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] marche toute la nuit et surprend les cinq armées au matin. Elles s'enfuient, et des pierres tombent du ciel sur elles.
+[[Givʿon|Givʿōn]] appelle au secours. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] marche toute la nuit et surprend les cinq armées au matin. Elles s'enfuient, et des pierres tombent du ciel sur elles.
 
 Les cinq rois se cachent dans une grotte, à Maqqédāh. On roule de grosses pierres devant l'entrée. Le combat fini, on les fait sortir et on les tue (*Josué* 10:26-27).
 

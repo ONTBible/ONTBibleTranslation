@@ -8,7 +8,7 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shāwéh* / שָׁוֵה) — sans doute ==la plaine, le terrain égal==. Le mot vient d'une racine qui dit ce qui est plat, ce qui est au même niveau.
 
@@ -28,7 +28,7 @@ Les rabbins ont écouté le nom du lieu. *Shāwéh*, ce qui est égal : dans cet
 
 ## Où était-elle ?
 
-Près de la ville que l'on appelle aujourd'hui Jérusalem, sans doute. ʾAvshālōm, le fils de Dāwid, dressera un jour une pierre à son nom « *dans la vallée du roi* » (*2 Samuel* 18:18). Et Josèphe, un historien juif du premier siècle, place cette vallée à deux stades de la ville : moins d'un demi-kilomètre.
+Près de la ville que l'on appelle aujourd'hui Jérusalem, sans doute. [[ʾAvshalom|ʾAvshālōm]], le fils de [[Dawid|Dāwid]], dressera un jour une pierre à son nom « *dans la vallée du roi* » (*2 Samuel* 18:18). Et Josèphe, un historien juif du premier siècle, place cette vallée à deux stades de la ville : moins d'un demi-kilomètre.
 
 Ne la confonds pas avec [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], un autre lieu, que le même chapitre nomme plus haut (14:5).
 

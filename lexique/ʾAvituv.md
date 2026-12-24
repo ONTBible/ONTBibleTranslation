@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvītūv* / אֲבִיטוּב). Le nom veut dire « mon père est bonté ».
 

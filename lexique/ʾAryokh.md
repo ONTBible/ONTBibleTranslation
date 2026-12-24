@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAřyōkh* / אַרְיוֹךְ), roi d'ʾÈllāsāř. Le texte ne l'explique pas, et ce n'est pas un nom hébreu.
 
@@ -20,7 +20,7 @@ On connaît un nom très proche, *Arriwuk*, porté dans les villes de Mari et de
 
 Alors pourquoi le nommer ? Regarde le chapitre entier : ==neuf rois, dont huit avec leur nom==, six peuples frappés en chemin, une ville après l'autre. Le récit ressemble tout à coup à une chronique. On croirait lire la tablette d'un scribe, qui note qui était là.
 
-Le même nom revient bien plus tard, porté par un autre homme : le chef de la garde du roi de [[Bāvèl]], en *Daniel* 2:14. C'est lui qui doit mettre à mort les sages, et Dāniyyéʾl l'arrête d'une question.
+Le même nom revient bien plus tard, porté par un autre homme : le chef de la garde du roi de [[Bāvèl]], en *Daniel* 2:14. C'est lui qui doit mettre à mort les sages, et [[Daniyyeʾl|Dāniyyéʾl]] l'arrête d'une question.
 
 ## Voir aussi
 

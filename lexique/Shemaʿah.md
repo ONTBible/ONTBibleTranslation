@@ -9,7 +9,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmāʿāh* / שְׁמָעָה) ressemble au verbe *shāmaʿ*, « entendre ». On ne sait pas exactement ce que le nom veut dire.
 
@@ -17,7 +17,7 @@
 
 L'hébreu écrit une chose rare : « *les fils de ha-Shəmāʿāh* », avec l'article, comme si l'on disait « le Shəmāʿāh » (*1 Chroniques* 12:3). En hébreu, un nom de personne n'a presque jamais d'article. C'était peut-être un surnom.
 
-L'homme est de Givʿāh, la ville de Shāʾūl. Ses deux fils sont passés chez Dāwid. [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]] commande les archers de Binyāmin, et [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] est à ses côtés.
+L'homme est de Givʿāh, la ville de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Ses deux fils sont passés chez [[Dawid|Dāwid]]. [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]] commande les archers de [[Binyamin|Binyāmin]], et [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] est à ses côtés.
 
 ## Voir aussi
 

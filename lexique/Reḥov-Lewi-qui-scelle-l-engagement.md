@@ -9,15 +9,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
-(*Řəḥōv* / רְחוֹב) est un mot hébreu courant : la place, l'endroit large d'une ville. C'est sur une *řəḥōv* de Yəřūshālayim que ʿÈzřāʾ lit la *tōřāh* à tout le peuple (*Néhémie* 8:1).
+(*Řəḥōv* / רְחוֹב) est un mot hébreu courant : la place, l'endroit large d'une ville. C'est sur une *řəḥōv* de [[Yerushalayim|Yəřūshālayim]] que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lit la *tōřāh* à tout le peuple (*Néhémie* 8:1).
 
 ## Un nom, un sceau
 
-Řəḥōv n'est connu que par son sceau. Il est le dixième des Ləwiyyim engagés par écrit, entre [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] et [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] (*Néhémie* 10:12 (10:11)).
+Řəḥōv n'est connu que par son sceau. Il est le dixième des [[Lewi|Ləwiyyim]] engagés par écrit, entre [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] et [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] (*Néhémie* 10:12 (10:11)).
 
-Longtemps avant, un autre [[Reḥov-pere-de-Hadadʿezer|Řəḥōv]] avait pour fils Hădadʿèzèř, un **mèlèkh** que Dāwid a battu (*2 Samuel* 8:3). Le Léwī et cet homme du pays d'ʾĂřām n'ont que le nom en commun.
+Longtemps avant, un autre [[Reḥov-pere-de-Hadadʿezer|Řəḥōv]] avait pour fils [[Hadadʿezer|Hădadʿèzèř]], un **mèlèkh** que [[Dawid|Dāwid]] a battu (*2 Samuel* 8:3). Le Léwī et cet homme du pays d'[[ʾAram|ʾĂřām]] n'ont que le nom en commun.
 
 ## Le même nom
 

@@ -7,13 +7,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Hōd* / הוֹד). Le nom veut dire « splendeur ».
 
 ## Trois lettres
 
-Hōd est le septième des onze fils de [[Tsofaḥ|Tsōfaḥ]], dans la tribu d'ʾĀshéř (*1 Chroniques* 7:37). Son nom s'écrit avec trois lettres. C'est le mot qu'emploie un psaume pour dire comment **YHWH** est vêtu : « *De splendeur et d'éclat tu t'es habillé* » (*Psaumes* 104:1). On le retrouve à l'intérieur d'autres noms, comme ʿAmmīhūd ou ʾĪshəhōd. Seul, il ne sert de nom qu'à cet homme.
+Hōd est le septième des onze fils de [[Tsofaḥ|Tsōfaḥ]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:37). Son nom s'écrit avec trois lettres. C'est le mot qu'emploie un psaume pour dire comment **YHWH** est vêtu : « *De splendeur et d'éclat tu t'es habillé* » (*Psaumes* 104:1). On le retrouve à l'intérieur d'autres noms, comme ʿAmmīhūd ou [[ʾIshehod|ʾĪshəhōd]]. Seul, il ne sert de nom qu'à cet homme.
 
 ## Voir aussi
 

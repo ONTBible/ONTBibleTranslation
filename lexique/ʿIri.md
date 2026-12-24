@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĪřī* / עִירִי). Le nom ressemble au mot *ʿīř*, la ville. On n'est pas sûr qu'il en vienne.
 
 ## Le cinquième chef
 
-Le livre donne cinq fils à [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], et ʿĪřī ferme la marche (*1 Chroniques* 7:7). Ils dirigent les familles de Bèlaʿ, dans la tribu de Binyāmin.
+Le livre donne cinq fils à [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], et ʿĪřī ferme la marche (*1 Chroniques* 7:7). Ils dirigent les familles de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], dans la tribu de [[Binyamin|Binyāmin]].
 
-Cinq versets plus loin, on lit le nom d'un certain ʿĪř, père de deux fils (*1 Chroniques* 7:12). C'est presque le même nom, à une lettre près. S'agit-il de ʿĪřī ? On peut le penser, mais le texte ne donne pas de quoi en être sûr.
+Cinq versets plus loin, on lit le nom d'un certain [[ʿIr-pere-de-Shuppim|ʿĪř]], père de deux fils (*1 Chroniques* 7:12). C'est presque le même nom, à une lettre près. S'agit-il de ʿĪřī ? On peut le penser, mais le texte ne donne pas de quoi en être sûr.
 
 ## Voir aussi
 

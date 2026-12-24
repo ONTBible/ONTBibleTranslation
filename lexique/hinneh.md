@@ -41,9 +41,9 @@ Au bord d'une source du désert, le **malʾākh** montre à [[Hagar|Hāgāř]] c
 *Hinnénī* (הִנֵּנִי), « me voici », est la réponse de celui qu'on appelle par son nom. Il ne donne pas sa position. Il dit : je t'écoute.
 
 - [[ʾAvraham|ʾAvřāhām]] le dit trois fois le jour de la ligature : à **ʾĔlohīm**, à son fils, puis au **malʾākh** (Genèse 22:1, 22:7 et 22:11).
-- Moshèh le dit devant le buisson qui brûle (Exode 3:4).
-- Le petit Shəmūʾél le dit dans la nuit, et court vers la mauvaise personne (1 Samuel 3:4-5).
-- Yəshaʿyāhū le dit quand on cherche un envoyé : « *Me voici, envoie-moi* » (Ésaïe 6:8).
+- [[Mosheh|Moshèh]] le dit devant le buisson qui brûle (Exode 3:4).
+- Le petit [[Shemuʾel|Shəmūʾél]] le dit dans la nuit, et court vers la mauvaise personne (1 Samuel 3:4-5).
+- [[Yeshaʿyahu|Yəshaʿyāhū]] le dit quand on cherche un envoyé : « *Me voici, envoie-moi* » (Ésaïe 6:8).
 
 Et un jour, la réponse vient de l'autre côté. « *Tu appelleras, et* **YHWH** *répondra. Tu crieras, et il dira : me voici* » (Ésaïe 58:9). ==Le mot de l'homme qui écoute devient celui de **YHWH**.==
 

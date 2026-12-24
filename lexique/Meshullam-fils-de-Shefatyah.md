@@ -10,15 +10,15 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). On ne sait pas au juste ce que ce nom veut dire.
 
 ## Une famille qui compte ses ancêtres
 
-Ce Məshullām habite Yəřūshālayim. C'est un des chefs de famille de Binyāmin, et de tout le verset, c'est lui qui a la plus longue suite d'ancêtres : [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], [[Yivniyyah|Yivniyyāh]] (*1 Chroniques* 9:8).
+Ce Məshullām habite [[Yerushalayim|Yəřūshālayim]]. C'est un des chefs de famille de [[Binyamin|Binyāmin]], et de tout le verset, c'est lui qui a la plus longue suite d'ancêtres : [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], [[Yivniyyah|Yivniyyāh]] (*1 Chroniques* 9:8).
 
-Le verset d'avant nommait [[Meshullam-fils-de-Hodawyah|un autre Məshullām]], le père de Sallūʾ. Deux familles voisines, dans la même tribu, avaient donc chacune le leur.
+Le verset d'avant nommait [[Meshullam-fils-de-Hodawyah|un autre Məshullām]], le père de [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]. Deux familles voisines, dans la même tribu, avaient donc chacune le leur.
 
 ## Voir aussi
 

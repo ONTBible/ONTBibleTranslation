@@ -7,7 +7,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Tèřèsh* / תֶּרֶשׁ). C'est un nom étranger, sans doute de Perse. On ne sait pas ce qu'il veut dire.
 

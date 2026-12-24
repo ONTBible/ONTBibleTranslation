@@ -9,23 +9,23 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). On ne sait pas ce que ce nom veut dire.
 
 ## 1 247 hommes sur la route
 
-Quand le peuple rentre de Bāvèl, on compte les familles. Les **kohănīm**, qui servent au sanctuaire, en forment quatre. ==« *Les fils de Pashḥūř* » sont 1 247 : c'est la plus nombreuse des quatre== (*Esdras* 2:38). *Néhémie* 7:41 recopie le même nombre.
+Quand le peuple rentre de [[Bavel|Bāvèl]], on compte les familles. Les **kohănīm**, qui servent au sanctuaire, en forment quatre. ==« *Les fils de Pashḥūř* » sont 1 247 : c'est la plus nombreuse des quatre== (*Esdras* 2:38). *Néhémie* 7:41 recopie le même nombre.
 
 ## Ceux qui restent dans la ville
 
-Un homme de cette famille, [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]], s'installe à Yəřūshālayim. Les deux listes d'habitants font remonter sa lignée à Pashḥūř, fils de [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]] (*1 Chroniques* 9:12 et *Néhémie* 11:12).
+Un homme de cette famille, [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]], s'installe à [[Yerushalayim|Yəřūshālayim]]. Les deux listes d'habitants font remonter sa lignée à Pashḥūř, fils de [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]] (*1 Chroniques* 9:12 et *Néhémie* 11:12).
 
 ## Six mariages
 
-Au temps de ʿÈzřāʾ, on cherche les hommes qui ont épousé des femmes d'autres peuples. Six **kohănīm** de la maison de Pashḥūř sont sur la liste. Le premier est [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] (*Esdras* 10:22).
+Au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], on cherche les hommes qui ont épousé des femmes d'autres peuples. Six **kohănīm** de la maison de Pashḥūř sont sur la liste. Le premier est [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] (*Esdras* 10:22).
 
-Pashḥūř lui-même a vécu plus tôt. Le livre de *Jérémie* parle d'un [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], fils de Malkiyyāh lui aussi, avant la prise de la ville (*Jérémie* 21:1). La famille descend peut-être de lui. Aucun verset ne l'affirme.
+Pashḥūř lui-même a vécu plus tôt. Le livre de *Jérémie* parle d'un [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], fils de [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]] lui aussi, avant la prise de la ville (*Jérémie* 21:1). La famille descend peut-être de lui. Aucun verset ne l'affirme.
 
 ## Voir aussi
 

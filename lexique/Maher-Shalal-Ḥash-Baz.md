@@ -9,7 +9,7 @@
 - *sh* : le « ch » de « chat ».
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Mahéř Shālāl Ḥāsh Baz* / מַהֵר שָׁלָל חָשׁ בַּז) est fait de quatre mots : « rapide est le butin, prompt est le pillage ». C'est le cri d'une armée qui se sert dans une ville prise.
 
@@ -17,7 +17,7 @@
 
 **YHWH** demande à [[Yeshaʿyahu|Yəshaʿyāhū]] de prendre un grand panneau et d'y écrire ces quatre mots, en lettres ordinaires, que chacun peut lire. Deux hommes sûrs servent de témoins.
 
-Ensuite seulement, un fils est conçu et naît. **YHWH** dit : appelle-le ainsi. Avant que l'enfant sache dire « *mon père* » et « *ma mère* », les richesses de Dammèsèq et le butin de Shoməřōn seront portés devant le **mèlèkh** d'ʾAshshūř (*Ésaïe* 8:4). Ce sont les deux villes qui menaçaient alors Yəřūshālayim. ==Il suffit de regarder l'enfant grandir pour savoir combien de temps il leur reste.==
+Ensuite seulement, un fils est conçu et naît. **YHWH** dit : appelle-le ainsi. Avant que l'enfant sache dire « *mon père* » et « *ma mère* », les richesses de [[Dammeseq|Dammèsèq]] et le butin de [[Shomron|Shoməřōn]] seront portés devant le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] (*Ésaïe* 8:4). Ce sont les deux villes qui menaçaient alors [[Yerushalayim|Yəřūshālayim]]. ==Il suffit de regarder l'enfant grandir pour savoir combien de temps il leur reste.==
 
 ## D'où nous le savons
 

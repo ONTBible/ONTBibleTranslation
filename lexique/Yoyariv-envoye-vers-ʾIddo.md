@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Yōyāřīv* / יוֹיָרִיב) veut dire « **YHWH** plaide » : il défend la cause de quelqu'un. *Yō* est une forme courte de **YHWH**.
 
 ## Celui qui fait comprendre
 
-Neuf des onze envoyés de ʿÈzřāʾ sont appelés chefs. Yōyāřīv, le dixième, reçoit un autre titre, avec [[ʾElnatan-envoye-pour-son-discernement|ʾÈlnāthān]] : *mévīn*, celui qui comprend et qui fait comprendre (*Esdras* 8:16).
+Neuf des onze envoyés de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sont appelés chefs. Yōyāřīv, le dixième, reçoit un autre titre, avec [[ʾElnatan-envoye-pour-son-discernement|ʾÈlnāthān]] : *mévīn*, celui qui comprend et qui fait comprendre (*Esdras* 8:16).
 
-La mission demandait de savoir parler. Il fallait obtenir de ʾIddō, chef d'un lieu nommé Kāsifyāʾ, qu'il laisse partir des hommes pour servir la maison de Dieu, à des mois de marche.
+La mission demandait de savoir parler. Il fallait obtenir de [[ʾIddo|ʾIddō]], chef d'un lieu nommé Kāsifyāʾ, qu'il laisse partir des hommes pour servir la maison de Dieu, à des mois de marche.
 
 ## Le même nom
 

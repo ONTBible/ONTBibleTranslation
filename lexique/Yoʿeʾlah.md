@@ -8,15 +8,15 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yōʿéʾlāh* / יוֹעֵאלָה) veut peut-être dire « qu'il soit utile ! ». Ce serait un souhait de parents. Personne d'autre ne porte ce nom.
 
 ## Le premier des deux frères
 
-Yōʿéʾlāh et [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]] ferment la liste des premiers hommes venus à Tsīqəlag (*1 Chroniques* 12:8 (12:7)). Ils sont de Gədōř, et leur père s'appelle [[Yeroḥam-de-Gedor|Yəřoḥām]].
+Yōʿéʾlāh et [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]] ferment la liste des premiers hommes venus à Tsīqəlag (*1 Chroniques* 12:8 (12:7)). Ils sont de [[Gedor|Gədōř]], et leur père s'appelle [[Yeroḥam-de-Gedor|Yəřoḥām]].
 
-Dāwid n'est encore qu'un fugitif. Il n'a ni palais ni royaume à offrir. Des frères arrivent quand même, par deux, et se mettent à son service. Si le nom de Yōʿéʾlāh est bien un souhait, le voilà exaucé.
+[[Dawid|Dāwid]] n'est encore qu'un fugitif. Il n'a ni palais ni royaume à offrir. Des frères arrivent quand même, par deux, et se mettent à son service. Si le nom de Yōʿéʾlāh est bien un souhait, le voilà exaucé.
 
 ## Voir aussi
 

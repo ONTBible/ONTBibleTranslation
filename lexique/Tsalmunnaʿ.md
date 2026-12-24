@@ -9,25 +9,25 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *nn* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Tsalmunnāʿ* / צַלְמֻנָּע). Une oreille hébraïque peut y entendre « ombre refusée ». Mais cet homme est de Midyān, et on ne sait pas si c'est le vrai sens de son nom.
+(*Tsalmunnāʿ* / צַלְמֻנָּע). Une oreille hébraïque peut y entendre « ombre refusée ». Mais cet homme est de [[Midyan|Midyān]], et on ne sait pas si c'est le vrai sens de son nom.
 
 ## Celui qu'on ne croit pas battu
 
-Tsalmunnāʿ et [[Zevaḥ|Zèvaḥ]] sont les **məlākhīm**, les rois, de Midyān. Leur armée est en déroute. [[Gidʿon|Gidʿōn]] a passé le fleuve Yařdén pour les prendre, avec trois cents hommes épuisés.
+Tsalmunnāʿ et [[Zevaḥ|Zèvaḥ]] sont les **məlākhīm**, les rois, de [[Midyan|Midyān]]. Leur armée est en déroute. [[Gidʿon|Gidʿōn]] a passé le fleuve [[Yarden|Yařdén]] pour les prendre, avec trois cents hommes épuisés.
 
-À Sukkōth, il demande du pain. Les **sāřīm** de la ville se moquent : « *La main de Zèvaḥ et de Tsalmunnāʿ est-elle déjà dans la tienne, pour que nous donnions du pain à ton armée ?* » (*Juges* 8:6). Ils ont peur de miser sur le mauvais camp. Gidʿōn promet de revenir les punir.
+À Sukkōth, il demande du pain. Les **sāřīm** de la ville se moquent : « *La main de [[Zevaḥ|Zèvaḥ]] et de Tsalmunnāʿ est-elle déjà dans la tienne, pour que nous donnions du pain à ton armée ?* » (*Juges* 8:6). Ils ont peur de miser sur le mauvais camp. [[Gidʿon|Gidʿōn]] promet de revenir les punir.
 
 ## La capture
 
-Il leur reste quinze mille hommes, à Qařqoř. Le camp se croit en sécurité quand Gidʿōn attaque. Les deux **məlākhīm** s'enfuient. Il les poursuit et les prend vivants (*Juges* 8:12). Puis il repasse à Sukkōth et les montre à ceux qui avaient ri.
+Il leur reste quinze mille hommes, à Qařqoř. Le camp se croit en sécurité quand [[Gidʿon|Gidʿōn]] attaque. Les deux **məlākhīm** s'enfuient. Il les poursuit et les prend vivants (*Juges* 8:12). Puis il repasse à Sukkōth et les montre à ceux qui avaient ri.
 
 ## Des lunes au cou des chameaux
 
-Gidʿōn les interroge sur des hommes qu'ils ont tués à Tāvōř. C'étaient ses frères. Il aurait épargné les deux prisonniers, dit-il, s'ils les avaient laissés vivre.
+[[Gidʿon|Gidʿōn]] les interroge sur des hommes qu'ils ont tués à Tāvōř. C'étaient ses frères. Il aurait épargné les deux prisonniers, dit-il, s'ils les avaient laissés vivre.
 
-Son fils n'ose pas frapper. Les prisonniers disent alors à Gidʿōn : « *Lève-toi, toi, et frappe-nous, car tel est l'homme, telle est sa force* » (*Juges* 8:21). ==Il les tue, et prend les ornements en forme de lune pendus au cou de leurs chameaux.==
+Son fils n'ose pas frapper. Les prisonniers disent alors à [[Gidʿon|Gidʿōn]] : « *Lève-toi, toi, et frappe-nous, car tel est l'homme, telle est sa force* » (*Juges* 8:21). ==Il les tue, et prend les ornements en forme de lune pendus au cou de leurs chameaux.==
 
 ## D'où nous le savons
 

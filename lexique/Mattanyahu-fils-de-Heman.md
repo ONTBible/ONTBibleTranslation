@@ -9,13 +9,13 @@
 - *ou* : comme dans « loup ».
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattanyāhū* / מַתַּנְיָהוּ) veut dire « don de Yāhū ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Deuxième fils, neuvième tour
 
-[[Heman-le-chanteur|Hémān]] a quatorze fils, et le texte dit que c'est Dieu qui les lui a donnés (*1 Chroniques* 25:5). L'un d'eux s'appelle justement « don ». C'est le deuxième, Mattanyāhū. Son groupe de douze chanteurs a le neuvième tour (*1 Chroniques* 25:16). Bien plus tard, un autre [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], de la famille d'ʾĀsāf, aide à remettre en état la maison de **YHWH** (*2 Chroniques* 29:13).
+[[Heman-le-chanteur|Hémān]] a quatorze fils, et le texte dit que c'est Dieu qui les lui a donnés (*1 Chroniques* 25:5). L'un d'eux s'appelle justement « don ». C'est le deuxième, Mattanyāhū. Son groupe de douze chanteurs a le neuvième tour (*1 Chroniques* 25:16). Bien plus tard, un autre [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], de la famille d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], aide à remettre en état la maison de **YHWH** (*2 Chroniques* 29:13).
 
 ## Voir aussi
 

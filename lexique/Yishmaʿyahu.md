@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Yishmaʿyāhū* / יִשְׁמַעְיָהוּ) veut dire « **YHWH** entend ».
 
 ## Le chef de Zəvūlun
 
-Sur la liste des tribus, [[Zevulun|Zəvūlun]] vient après Yissākhāř. Les deux sont frères, fils de Léʾāh. Le chef de Zəvūlun est Yishmaʿyāhū, fils de [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]] (*1 Chroniques* 27:19). Le nom du père veut dire « serviteur de Yāhū », et celui du fils « **YHWH** entend ». Dans cette famille, on nomme donc **YHWH** à chaque génération. Un homme de Givʿōn, au nom très proche, est un des combattants de Dāwid (*1 Chroniques* 12:4).
+Sur la liste des tribus, [[Zevulun|Zəvūlun]] vient après [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Les deux sont frères, fils de [[Leʾah|Léʾāh]]. Le chef de [[Zevulun|Zəvūlun]] est Yishmaʿyāhū, fils de [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]] (*1 Chroniques* 27:19). Le nom du père veut dire « serviteur de Yāhū », et celui du fils « **YHWH** entend ». Dans cette famille, on nomme donc **YHWH** à chaque génération. Un homme de [[Givʿon|Givʿōn]], au nom très proche, est un des combattants de [[Dawid|Dāwid]] (*1 Chroniques* 12:4).
 
 ## Voir aussi
 

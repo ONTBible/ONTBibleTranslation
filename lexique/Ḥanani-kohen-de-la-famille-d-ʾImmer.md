@@ -6,15 +6,15 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănānī* / חֲנָנִי). Le nom se rattache au verbe *ḥānan*, montrer sa faveur.
 
 ## Deux hommes sur une grande famille
 
-La famille d'[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] est une famille de **kohănīm**. Au premier retour de Bāvèl, elle comptait 1 052 hommes (*Esdras* 2:37). Quand ʿÈzřāʾ enquête sur les mariages avec des étrangères, on n'y trouve que deux noms : Ḥănānī et [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]] (*Esdras* 10:20).
+La famille d'[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] est une famille de **kohănīm**. Au premier retour de [[Bavel|Bāvèl]], elle comptait 1 052 hommes (*Esdras* 2:37). Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] enquête sur les mariages avec des étrangères, on n'y trouve que deux noms : Ḥănānī et [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]] (*Esdras* 10:20).
 
-Quelques années plus tard, un autre [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], frère de Nəḥèmyāh, lui apporte de mauvaises nouvelles de Yəřūshālayim.
+Quelques années plus tard, un autre [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], frère de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], lui apporte de mauvaises nouvelles de [[Yerushalayim|Yəřūshālayim]].
 
 ## Le même nom
 

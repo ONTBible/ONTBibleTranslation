@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉvèř* / עֵבֶר). C'est un mot de l'hébreu : l'autre côté, la rive d'en face.
 
 ## Le premier de trois frères
 
-La liste des familles de Binyāmin donne trois fils à [[ʾElpaʿal|ʾÈlpaʿal]] dans un même verset : ʿÉvèř, [[Mishʿam|Mishʿām]] et [[Shamed|Shāmèd]] (*1 Chroniques* 8:12). Le troisième bâtit des villes. Du premier, on ne lit que le nom.
+La liste des familles de [[Binyamin|Binyāmin]] donne trois fils à [[ʾElpaʿal|ʾÈlpaʿal]] dans un même verset : ʿÉvèř, [[Mishʿam|Mishʿām]] et [[Shamed|Shāmèd]] (*1 Chroniques* 8:12). Le troisième bâtit des villes. Du premier, on ne lit que le nom.
 
-Ce nom, un homme bien plus ancien le portait : [[ʿEver|ʿÉvèř]], un descendant de Shém, fils de Noaḥ (*Genèse* 10:21). Dix versets plus bas, [[ʿEver-fils-de-Shashaq|un autre]] encore paraît chez les fils de Shāshāq.
+Ce nom, un homme bien plus ancien le portait : [[ʿEver|ʿÉvèř]], un descendant de [[Shem-fils-de-Noaḥ|Shém]], fils de [[Noaḥ]] (*Genèse* 10:21). Dix versets plus bas, [[ʿEver-fils-de-Shashaq|un autre]] encore paraît chez les fils de [[Shashaq|Shāshāq]].
 
 ## Voir aussi
 

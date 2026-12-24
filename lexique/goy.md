@@ -8,7 +8,7 @@ Au pluriel : *go-YIM*.
 
 ## Un peuple, avec sa langue et son sol
 
-Un **gōy** (*gōy* / גּוֹי) est ==un peuple== : celui-ci, avec ses familles, sa langue, sa terre. Le chapitre dix de la Genèse les range un par un : les fils de [[Yafet|Yèfèth]], ceux de [[Ḥām]], ceux de Shém. Et il répète le même refrain, « *selon leurs familles, selon leurs langues, dans leurs terres, dans leurs* **gōyim** » (Genèse 10:20).
+Un **gōy** (*gōy* / גּוֹי) est ==un peuple== : celui-ci, avec ses familles, sa langue, sa terre. Le chapitre dix de la Genèse les range un par un : les fils de [[Yafet|Yèfèth]], ceux de [[Ḥām]], ceux de [[Shem-fils-de-Noaḥ|Shém]]. Et il répète le même refrain, « *selon leurs familles, selon leurs langues, dans leurs terres, dans leurs* **gōyim** » (Genèse 10:20).
 
 Le texte ne donne pas de total. La tradition juive en compte soixante-dix, et la Mishna parle de même de « soixante-dix langues ».
 
@@ -22,11 +22,11 @@ La promesse dit à [[ʾAvřām]] : « *je ferai de toi un grand* **gōy** » (
 
 ## Mais le mot vise surtout les autres
 
-Il ne faut pas en conclure que le mot serait neutre partout. ==Le plus souvent, les **gōyim** sont les peuples d'autour.== Yisřāʾél se dit plutôt *ʿam*, le peuple de **YHWH**.
+Il ne faut pas en conclure que le mot serait neutre partout. ==Le plus souvent, les **gōyim** sont les peuples d'autour.== [[Yisraʾel|Yisřāʾél]] se dit plutôt *ʿam*, le peuple de **YHWH**.
 
 Ces peuples sont parfois des ennemis, et parfois ceux dont il ne faut pas suivre les usages : « *ne vous souillez par rien de tout cela, car c'est par tout cela que se sont souillés les* **gōyim** » (Lévitique 18:24). La frontière qu'on y trace est celle de ce qu'on fait et de qui l'on sert.
 
-Le mot peut même se retourner. Quand Yisřāʾél s'égare, *Yəshaʿyāhū* l'appelle « *malheur,* **gōy** *qui manque sa cible* » (Ésaïe 1:4).
+Le mot peut même se retourner. Quand [[Yisraʾel|Yisřāʾél]] s'égare, *Yəshaʿyāhū* l'appelle « *malheur,* **gōy** *qui manque sa cible* » (Ésaïe 1:4).
 
 ## Pourquoi l'ONT garde le mot
 

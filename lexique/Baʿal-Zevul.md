@@ -9,11 +9,11 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 Le nom ne nous parvient qu'en grec, dans les *Bəsōřōth* : *Beelzeboul* (Βεελζεβούλ). Sous le grec, on lit *Baʿal*, le maître, et un second mot que le grec ne permet pas de fixer.
 
-La lecture la plus suivie est *zəvul* (זְבֻל), ==la demeure élevée==. C'est le mot de [[Shelomoh|Shəlomoh]] à la dédicace du Temple : *bānoh vānīthī béth zəvul lākh*, « *j'ai bâti, oui, bâti pour toi une maison de demeure* » (*1 Rois* 8:13). Et les tablettes d'Ougarit donnent au Baʿal le titre *zbl*, « prince ». ==Le maître de la demeure==, ou ==le Baʿal prince==.
+La lecture la plus suivie est *zəvul* (זְבֻל), ==la demeure élevée==. C'est le mot de [[Shelomoh|Shəlomoh]] à la dédicace du Temple : *bānoh vānīthī béth zəvul lākh*, « *j'ai bâti, oui, bâti pour toi une maison de demeure* » (*1 Rois* 8:13). Et les tablettes d'Ougarit donnent au [[Baʿal]] le titre *zbl*, « prince ». ==Le maître de la demeure==, ou ==le [[Baʿal]] prince==.
 
 D'autres y entendent un mot de l'hébreu plus tardif, *zevel*, le fumier : une injure plutôt qu'un titre. Les dictionnaires tiennent cette lecture pour populaire. L'ONT ne tranche pas.
 

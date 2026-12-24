@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥīʿèzèř* / אֲחִיעֶזֶר) veut dire « mon frère est secours ».
 
 ## Le chef des archers
 
-Shāʾūl veut la mort de Dāwid. Dāwid s'est réfugié à Tsīqəlag, une ville que lui a donnée un roi des Pəlishtīm. Et voici que des hommes de Binyāmin, la tribu même de Shāʾūl, viennent se ranger de son côté (*1 Chroniques* 12:1-2). Ils tirent à l'arc et lancent des pierres, de la main droite comme de la gauche.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] veut la mort de [[Dawid|Dāwid]]. [[Dawid|Dāwid]] s'est réfugié à Tsīqəlag, une ville que lui a donnée un roi des [[Pelishtim|Pəlishtīm]]. Et voici que des hommes de [[Binyamin|Binyāmin]], la tribu même de [[Shaʾul-fils-de-Qish|Shāʾūl]], viennent se ranger de son côté (*1 Chroniques* 12:1-2). Ils tirent à l'arc et lancent des pierres, de la main droite comme de la gauche.
 
-ʾĂḥīʿèzèř est « *le chef* » (*1 Chroniques* 12:3). Son frère [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] le suit. Leur famille est de Givʿāh, comme Shāʾūl.
+ʾĂḥīʿèzèř est « *le chef* » (*1 Chroniques* 12:3). Son frère [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] le suit. Leur famille est de Givʿāh, comme [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
 ## Voir aussi
 

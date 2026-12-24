@@ -2,7 +2,7 @@
 
 ## Il descend de son trône
 
-Nīnəwéh est une très grande ville, au pays d'ʾAshshūř. [[Yonah|Yōnāh]] y est entré en criant : « *Encore quarante jours, et Nīnəwéh sera retournée* » (*Jonas* 3:4). Les habitants le croient. La nouvelle arrive jusqu'au **mèlèkh**, le roi. Le livre ne dit pas son nom, et ne raconte aucune rencontre entre lui et Yōnāh.
+[[Ninweh|Nīnəwéh]] est une très grande ville, au pays d'[[ʾAssur|ʾAshshūř]]. [[Yonah|Yōnāh]] y est entré en criant : « *Encore quarante jours, et [[Ninweh|Nīnəwéh]] sera retournée* » (*Jonas* 3:4). Les habitants le croient. La nouvelle arrive jusqu'au **mèlèkh**, le roi. Le livre ne dit pas son nom, et ne raconte aucune rencontre entre lui et [[Yonah|Yōnāh]].
 
 « *Il se leva de son trône, ôta son manteau, se couvrit d'un sac et s'assit sur la cendre* » (*Jonas* 3:6). Le sac est une toile rude, qu'on porte pour un deuil.
 
@@ -12,7 +12,7 @@ Il publie un ordre avec ses grands. Que personne ne mange et ne boive, ni les ge
 
 ## « Qui sait ? »
 
-Yōnāh n'avait promis aucune issue. Le roi n'en est pas sûr non plus. Il dit seulement : « *Qui sait ? **ʾĔlohīm** se retournera et regrettera, il reviendra de l'ardeur de sa colère, et nous ne périrons pas* » (*Jonas* 3:9). [[Le-capitaine-du-bateau-de-Yonah|Le capitaine du bateau]], étranger lui aussi, avait dit presque la même chose dans la tempête.
+[[Yonah|Yōnāh]] n'avait promis aucune issue. Le roi n'en est pas sûr non plus. Il dit seulement : « *Qui sait ? **ʾĔlohīm** se retournera et regrettera, il reviendra de l'ardeur de sa colère, et nous ne périrons pas* » (*Jonas* 3:9). [[Le-capitaine-du-bateau-de-Yonah|Le capitaine du bateau]], étranger lui aussi, avait dit presque la même chose dans la tempête.
 
 **ʾĔlohīm** voit ce qu'ils font, et ne détruit pas la ville (*Jonas* 3:10).
 

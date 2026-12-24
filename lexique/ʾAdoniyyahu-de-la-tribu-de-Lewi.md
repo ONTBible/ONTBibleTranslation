@@ -9,13 +9,13 @@
 - *ou* : comme dans « loup ».
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂdoniyyāhū* / אֲדֹנִיָּהוּ) veut dire « **YHWH** est mon maître ».
 
 ## Trois noms qui se ressemblent
 
-ʾĂdoniyyāhū est un des neuf hommes de [[Lewi-fils-de-Yaʿaqov|Léwī]] envoyés enseigner dans les villes de Yəhūdāh. Juste après lui viennent [[Toviyyahu|Tōviyyāhū]], puis [[Tov-ʾAdoniyyah|Tōv ʾĂdoniyyāh]] (*2 Chroniques* 17:8). Le troisième nom semble fait avec les deux premiers. Certains se demandent donc s'il ne vient pas d'une erreur de copie. ʾĂdoniyyāhū, lui, porte le nom d'un fils de Dāwid qui avait voulu prendre la place de Shəlomoh (*1 Rois* 1:5).
+ʾĂdoniyyāhū est un des neuf hommes de [[Lewi|Léwī]] envoyés enseigner dans les villes de [[Yehudah|Yəhūdāh]]. Juste après lui viennent [[Toviyyahu|Tōviyyāhū]], puis [[Tov-ʾAdoniyyah|Tōv ʾĂdoniyyāh]] (*2 Chroniques* 17:8). Le troisième nom semble fait avec les deux premiers. Certains se demandent donc s'il ne vient pas d'une erreur de copie. ʾĂdoniyyāhū, lui, porte le nom d'un fils de [[Dawid|Dāwid]] qui avait voulu prendre la place de [[Shelomoh|Shəlomoh]] (*1 Rois* 1:5).
 
 ## Le même nom
 

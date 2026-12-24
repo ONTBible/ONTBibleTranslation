@@ -38,7 +38,7 @@ Le verbe a une forme qui veut dire ==être vu, se montrer==. C'est elle qui dit 
 
 ## Ce que voit l'homme
 
-Shəmūʾél cherche un roi. Il voit un garçon grand et beau, et il croit l'avoir trouvé. « *Ce n'est pas ce que voit l'**ʾādām**. L'**ʾādām** voit ce qui est devant les yeux, et **YHWH** voit le* **lévāv** » (*1 Samuel* 16:7).
+[[Shemuʾel|Shəmūʾél]] cherche un roi. Il voit un garçon grand et beau, et il croit l'avoir trouvé. « *Ce n'est pas ce que voit l'**ʾādām**. L'**ʾādām** voit ce qui est devant les yeux, et **YHWH** voit le* **lévāv** » (*1 Samuel* 16:7).
 
 ## Voir aussi
 

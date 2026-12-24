@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīmāʾél* / אֲבִימָאֵל). C'est une petite phrase, et on peut l'ouvrir. *ʾĂvī*, le père. **ʾÉl**, tout au bout. Au milieu, une syllabe, *mā*, comme on en trouve dans les noms du midi de l'Arabie. ==« **ʾÉl** est un père. »==
 

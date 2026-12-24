@@ -7,7 +7,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maḥlāh* / מַחְלָה). On ne sait pas bien ce que ce nom veut dire. Il ressemble au verbe *ḥālāh*, être malade.
 
@@ -19,13 +19,13 @@ Leur père est mort au désert, sans fils. Le pays va être partagé entre les f
 
 ## « Pourquoi son shém disparaîtrait-il ? »
 
-Les cinq sœurs se tiennent devant Moshèh, devant le **kohén** ʾÈlʿāzāř, devant les chefs et toute l'assemblée. Elles disent ensemble : « *Pourquoi le **shém** de notre père serait-il retranché du milieu de sa famille, parce qu'il n'a pas de fils ?* » (*Nombres* 27:4). Elles veulent une terre.
+Les cinq sœurs se tiennent devant [[Mosheh|Moshèh]], devant le **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], devant les chefs et toute l'assemblée. Elles disent ensemble : « *Pourquoi le **shém** de notre père serait-il retranché du milieu de sa famille, parce qu'il n'a pas de fils ?* » (*Nombres* 27:4). Elles veulent une terre.
 
-Moshèh ne répond pas lui-même. Il porte leur cause devant **YHWH**, qui répond : « *Les filles de Tsəlofḥād parlent juste* » (*Nombres* 27:7).
+[[Mosheh|Moshèh]] ne répond pas lui-même. Il porte leur cause devant **YHWH**, qui répond : « *Les filles de [[Tselofḥad|Tsəlofḥād]] parlent juste* » (*Nombres* 27:7).
 
 ## Mariée dans la famille
 
-Plus tard, on leur demande de se marier dans leur tribu, pour que la terre n'en sorte pas. Maḥlāh et ses sœurs épousent des fils de leurs oncles (*Nombres* 36:11). En Kənaʿan, elles reçoivent leur part (*Josué* 17:4).
+Plus tard, on leur demande de se marier dans leur tribu, pour que la terre n'en sorte pas. Maḥlāh et ses sœurs épousent des fils de leurs oncles (*Nombres* 36:11). En [[Kenaʿan|Kənaʿan]], elles reçoivent leur part (*Josué* 17:4).
 
 ## Voir aussi
 

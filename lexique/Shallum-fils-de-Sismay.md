@@ -9,7 +9,7 @@
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shallūm* / שַׁלּוּם). Le nom veut peut-être dire « rétribution », ce qu'on rend à quelqu'un pour ce qu'il a fait.
 
@@ -17,7 +17,7 @@
 
 Treize hommes au moins s'appellent Shallūm dans la Bible : des rois, des portiers, des **kohănīm**. Pour savoir duquel on parle, il faut le nom du père.
 
-Celui-ci est fils de [[Sismay]] et père de [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] (*1 Chroniques* 2:40-41). Il est l'avant-avant-dernier de la longue lignée qui part de Shéshān et de son serviteur. Le livre ne dit pas à quelle époque il a vécu.
+Celui-ci est fils de [[Sismay]] et père de [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] (*1 Chroniques* 2:40-41). Il est l'avant-avant-dernier de la longue lignée qui part de [[Sheshan|Shéshān]] et de son serviteur. Le livre ne dit pas à quelle époque il a vécu.
 
 ## Voir aussi
 

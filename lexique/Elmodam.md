@@ -4,13 +4,13 @@
 
 *él-mo-DAM* — on appuie sur *DAM*.
 
-## Le shém
+## Le **Shém**
 
 (*Elmōdam* / Ἐλμωδάμ). On ne sait pas ce que ce nom veut dire. Les copies grecques ne l'écrivent pas toutes de la même façon : on trouve aussi *Elmadam*.
 
 ## Un nom qui a peut-être changé en route
 
-On a pensé à *ʾAlmōdād*, un descendant de Shém nommé dans la *Genèse* (*Genèse* 10:26). Un nom hébreu recopié en grec, siècle après siècle, peut finir par être méconnaissable. Ce n'est qu'une supposition.
+On a pensé à *ʾAlmōdād*, un descendant de [[Shem-fils-de-Noaḥ|Shém]] nommé dans la *Genèse* (*Genèse* 10:26). Un nom hébreu recopié en grec, siècle après siècle, peut finir par être méconnaissable. Ce n'est qu'une supposition.
 
 Dans la liste, Elmōdam est le fils de [[ʿEr-fils-de-Yeshuaʿ|ʿÉř]] et le père de [[Kosam|Kōsam]] (*Luc* 3:28).
 

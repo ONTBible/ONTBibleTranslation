@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Kəřān* / כְּרָן). On ne sait pas ce que ce nom veut dire.
 
 ## Le plus jeune, sans doute
 
-Kəřān vient en quatrième et dernier dans les deux listes qui le nomment (*Genèse* 36:26 et *1 Chroniques* 1:41). Son père [[Dishan-pere-de-Ḥemdan|Dīshān]] est un chef des Ḥořī, le peuple qui tenait la montagne de Séʿīř avant ʿÉsāw.
+Kəřān vient en quatrième et dernier dans les deux listes qui le nomment (*Genèse* 36:26 et *1 Chroniques* 1:41). Son père [[Dishan-pere-de-Ḥemdan|Dīshān]] est un chef des [[Ḥorim|Ḥořī]], le peuple qui tenait la montagne de [[Seʿir|Séʿīř]] avant [[ʿEsaw|ʿÉsāw]].
 
-Les petits-fils de Séʿīř ne sont plus appelés chefs de clan. Le chapitre donne leurs noms, puis il revient aux pères. Kəřān n'est donc connu que comme fils et comme frère.
+Les petits-fils de [[Seʿir|Séʿīř]] ne sont plus appelés chefs de clan. Le chapitre donne leurs noms, puis il revient aux pères. Kəřān n'est donc connu que comme fils et comme frère.
 
 ## Voir aussi
 

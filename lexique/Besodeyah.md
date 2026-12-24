@@ -8,13 +8,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bəsōdəyāh* / בְּסוֹדְיָה) veut peut-être dire « dans le secret de Yāh », dans le petit cercle de ceux à qui il se confie. Yāh est une forme courte de **YHWH**.
 
 ## Son fils à la vieille porte
 
-Une porte de Yəřūshālayim s'appelait la porte de la Yəshānāh, « la vieille ». Deux hommes la réparent ensemble : [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] et [[Meshullam-fils-de-Besodeyah|Məshullām]], fils de Bəsōdəyāh (*Néhémie* 3:6). Le nom de Bəsōdəyāh n'est écrit que dans ce verset. Personne d'autre ne le porte dans la Bible.
+Une porte de [[Yerushalayim|Yəřūshālayim]] s'appelait la porte de la Yəshānāh, « la vieille ». Deux hommes la réparent ensemble : [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] et [[Meshullam-fils-de-Besodeyah|Məshullām]], fils de Bəsōdəyāh (*Néhémie* 3:6). Le nom de Bəsōdəyāh n'est écrit que dans ce verset. Personne d'autre ne le porte dans la Bible.
 
 ## Voir aussi
 

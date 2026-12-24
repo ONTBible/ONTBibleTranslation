@@ -6,25 +6,25 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Maḥlī* / מַחְלִי). On ne sait pas ce que ce nom veut dire.
 
 ## Il porte le nom de son oncle
 
-[[Merari|Məřāřī]], fils de Léwī, a deux fils : Maḥlī et [[Mushi|Mūshī]] (*Exode* 6:19). Mūshī a trois fils à son tour, et le premier nommé s'appelle Maḥlī, comme le [[Maḥli-fils-de-Merari|frère de son père]] (*1 Chroniques* 23:23). C'est de lui qu'on parle ici.
+[[Merari|Məřāřī]], fils de [[Lewi-fils-de-Yaʿaqov|Léwī]], a deux fils : [[Maḥli-fils-de-Merari|Maḥlī]] et [[Mushi|Mūshī]] (*Exode* 6:19). [[Mushi|Mūshī]] a trois fils à son tour, et le premier nommé s'appelle Maḥlī, comme le [[Maḥli-fils-de-Merari|frère de son père]] (*1 Chroniques* 23:23). C'est de lui qu'on parle ici.
 
-Il faut donc regarder qui est le père : fils de Məřāřī, c'est l'oncle ; fils de Mūshī, c'est le neveu.
+Il faut donc regarder qui est le père : fils de [[Merari|Məřāřī]], c'est l'oncle ; fils de [[Mushi|Mūshī]], c'est le neveu.
 
 ## Le tirage au sort
 
-Des siècles plus tard, Dāwid organise le travail des Ləwiyyim, les hommes de Léwī, pour la maison de **YHWH**. Les familles sont comptées. Celle de Maḥlī fils de Mūshī y est, avec celles de ses deux frères (*1 Chroniques* 24:30).
+Des siècles plus tard, [[Dawid|Dāwid]] organise le travail des [[Lewi|Ləwiyyim]], les hommes de [[Lewi|Léwī]], pour la maison de **YHWH**. Les familles sont comptées. Celle de Maḥlī fils de [[Mushi|Mūshī]] y est, avec celles de ses deux frères (*1 Chroniques* 24:30).
 
-Puis on tire au sort, devant Dāwid, devant Tsādōq et ʾĂḥīmèlèkh. La maison du premier de la famille passe par le sort comme celle du plus petit de ses frères (*1 Chroniques* 24:31).
+Puis on tire au sort, devant [[Dawid|Dāwid]], devant [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]]. La maison du premier de la famille passe par le sort comme celle du plus petit de ses frères (*1 Chroniques* 24:31).
 
 ## L'ancêtre d'un chanteur
 
-De ce Maḥlī descend aussi ʾÉthān, qui chante devant le coffre de **YHWH** au temps de Dāwid. Quand on remonte sa famille depuis lui jusqu'à Léwī, Maḥlī est le dixième nom (*1 Chroniques* 6:32 (6:47)).
+De ce Maḥlī descend aussi [[ʾEtan-fils-de-Qishi|ʾÉthān]], qui chante devant le coffre de **YHWH** au temps de [[Dawid|Dāwid]]. Quand on remonte sa famille depuis lui jusqu'à [[Lewi-fils-de-Yaʿaqov|Léwī]], Maḥlī est le dixième nom (*1 Chroniques* 6:32 (6:47)).
 
 ## Voir aussi
 

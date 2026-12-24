@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le même verbe, sans Yāh
 
-Shəmaʿyāh est nommé pour présenter son fils [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]], un Léwī de Yəřūshālayim après le retour de Bāvèl (*1 Chroniques* 9:16). *Néhémie* 11:17 l'appelle Shammūaʿ. Les deux noms viennent du verbe *shāmaʿ*, entendre. L'un dit qui a entendu, l'autre non.
+Shəmaʿyāh est nommé pour présenter son fils [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]], un [[Lewi|Léwī]] de [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]] (*1 Chroniques* 9:16). *Néhémie* 11:17 l'appelle Shammūaʿ. Les deux noms viennent du verbe *shāmaʿ*, entendre. L'un dit qui a entendu, l'autre non.
 
-La même différence se voit chez son fils : ʿOvadyāh dans une liste, ʿAvdāʾ dans l'autre. Le père et le fils ont donc tous les deux un nom long et un nom court.
+La même différence se voit chez son fils : [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]] dans une liste, [[ʿOvadyah-fils-de-Shemaʿyah|ʿAvdāʾ]] dans l'autre. Le père et le fils ont donc tous les deux un nom long et un nom court.
 
 ## Voir aussi
 

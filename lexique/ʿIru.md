@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĪřū* / עִירוּ). On ne sait pas au juste ce que ce nom veut dire.
 
 ## Le premier fils de Kālév
 
-[[Kalev|Kālév]], fils de Yəfunnèh, a reçu Ḥèvřōn pour lui et ses descendants, parce qu'il avait suivi **YHWH** jusqu'au bout (*Josué* 14:14). *1 Chroniques* 4:15 nomme trois de ses fils, et ʿĪřū vient en tête. Il est donc de ceux qui ont hérité de cette montagne. Sa sœur ʿAkhsāh a tout un récit. Lui n'a que cette ligne.
+[[Kalev|Kālév]], fils de [[Yefunneh-pere-de-Kalev|Yəfunnèh]], a reçu [[Ḥevron|Ḥèvřōn]] pour lui et ses descendants, parce qu'il avait suivi **YHWH** jusqu'au bout (*Josué* 14:14). *1 Chroniques* 4:15 nomme trois de ses fils, et ʿĪřū vient en tête. Il est donc de ceux qui ont hérité de cette montagne. Sa sœur [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] a tout un récit. Lui n'a que cette ligne.
 
 ## Voir aussi
 

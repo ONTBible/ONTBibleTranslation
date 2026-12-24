@@ -7,7 +7,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Bāřèd* / בָּרֶד). On ne sait pas ce que le nom veut dire. Ses trois lettres font aussi le mot « grêle », *bāřād*, mais avec d'autres voyelles, et rien ne dit que le lieu en vienne.
 
@@ -19,7 +19,7 @@ Il fallait donc que le lecteur connaisse les deux. ==Nous connaissons encore le 
 
 Au quatrième siècle, on montrait pourtant le puits aux voyageurs. ==Le repère s'était effacé, l'eau était restée.==
 
-Un homme s'appelle presque pareil, *Bèřèd*, dans une liste de la tribu d'ʾÈfřayim (*1 Chroniques* 7:20). Rien ne le relie au lieu.
+Un homme s'appelle presque pareil, *Bèřèd*, dans une liste de la tribu d'[[ʾEfrayim|ʾÈfřayim]] (*1 Chroniques* 7:20). Rien ne le relie au lieu.
 
 ## Voir aussi
 

@@ -8,15 +8,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾOhŏlīʾāv* / אׇהֳלִיאָב). Le nom veut dire « tente du père ». Et c'est une tente qu'il va fabriquer.
 
 ## Deux hommes pour un chantier
 
-Le peuple est au désert. **YHWH** veut une tente où demeurer au milieu de lui. Il choisit d'abord [[Betsalʾel|Bətsalʾél]], de la tribu de Yəhūdāh, puis il ajoute : « *Voici, j'ai mis avec lui ʾOhŏlīʾāv, fils d'ʾĂḥīsāmākh* » (*Exode* 31:6).
+Le peuple est au désert. **YHWH** veut une tente où demeurer au milieu de lui. Il choisit d'abord [[Betsalʾel|Bətsalʾél]], de la tribu de [[Yehudah|Yəhūdāh]], puis il ajoute : « *Voici, j'ai mis avec lui ʾOhŏlīʾāv, fils d'[[ʾAḥisamakh|ʾĂḥīsāmākh]]* » (*Exode* 31:6).
 
-ʾOhŏlīʾāv est de la tribu de Dān. Il sait graver, tisser des dessins et broder, avec des fils violets, pourpres et rouges et du lin fin (*Exode* 38:23).
+ʾOhŏlīʾāv est de la tribu de [[Dan|Dān]]. Il sait graver, tisser des dessins et broder, avec des fils violets, pourpres et rouges et du lin fin (*Exode* 38:23).
 
 ## Apprendre aux autres
 
@@ -24,7 +24,7 @@ Les deux hommes ne travaillent pas seuls. **YHWH** a aussi mis dans le **lév** 
 
 ## Trop de cadeaux
 
-Moshèh leur remet ce que le peuple a donné pour l'ouvrage. Chaque matin, on en apporte encore. Les artisans finissent par laisser leur travail pour aller le lui dire : « *Le peuple apporte trop* » (*Exode* 36:5). ==Moshèh doit faire crier dans le camp qu'on arrête de donner.==
+[[Mosheh|Moshèh]] leur remet ce que le peuple a donné pour l'ouvrage. Chaque matin, on en apporte encore. Les artisans finissent par laisser leur travail pour aller le lui dire : « *Le peuple apporte trop* » (*Exode* 36:5). ==[[Mosheh|Moshèh]] doit faire crier dans le camp qu'on arrête de donner.==
 
 ## Voir aussi
 

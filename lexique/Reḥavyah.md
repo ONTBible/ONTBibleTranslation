@@ -10,19 +10,19 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Řəḥavyāh* / רְחַבְיָה) veut dire « Yāh a mis au large », il a donné de l'espace. Yāh est une forme courte de **YHWH**.
 
 ## Fils unique
 
-[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], le second fils de Moshèh, n'a qu'un fils : Řəḥavyāh. Le livre insiste : « *ʾĔlīʿèzèř n'eut pas d'autres fils, mais les fils de Řəḥavyāh furent très nombreux* » (*1 Chroniques* 23:17). ==Toute une branche de la famille de Moshèh passe par un seul enfant.==
+[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], le second fils de [[Mosheh|Moshèh]], n'a qu'un fils : Řəḥavyāh. Le livre insiste : « [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]] *n'eut pas d'autres fils, mais les fils de Řəḥavyāh furent très nombreux* » (*1 Chroniques* 23:17). ==Toute une branche de la famille de [[Mosheh|Moshèh]] passe par un seul enfant.==
 
 ## Ceux qui viennent après lui
 
-Quand on répartit le service entre les Ləwiyyim, le chef des fils de Řəḥavyāh s'appelle Yishshiyyāh (*1 Chroniques* 24:21).
+Quand on répartit le service entre les [[Lewi|Ləwiyyim]], le chef des fils de Řəḥavyāh s'appelle [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] (*1 Chroniques* 24:21).
 
-Une autre liste suit sa descendance jusqu'au temps de [[Dawid|Dāwid]] : Yəshaʿyāhū, [[Yoram-fils-de-Yeshaʿyahu|Yořām]], [[Zikhri-fils-de-Yoram|Zikhřī]], puis [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Chroniques* 26:25). Ce dernier garde les objets de valeur pris à la guerre et donnés à **YHWH** par Dāwid et ses chefs (*1 Chroniques* 26:26-27).
+Une autre liste suit sa descendance jusqu'au temps de [[Dawid|Dāwid]] : Yəshaʿyāhū, [[Yoram-fils-de-Yeshaʿyahu|Yořām]], [[Zikhri-fils-de-Yoram|Zikhřī]], puis [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Chroniques* 26:25). Ce dernier garde les objets de valeur pris à la guerre et donnés à **YHWH** par [[Dawid|Dāwid]] et ses chefs (*1 Chroniques* 26:26-27).
 
 ## Voir aussi
 

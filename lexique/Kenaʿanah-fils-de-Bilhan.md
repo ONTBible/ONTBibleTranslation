@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Kənaʿănāh* / כְּנַעֲנָה). C'est la forme féminine de Kənaʿan, le nom du pays. Ici, un homme la porte. On ne sait pas pourquoi.
+(*Kənaʿănāh* / כְּנַעֲנָה). C'est la forme féminine de [[Kenaʿan|Kənaʿan]], le nom du pays. Ici, un homme la porte. On ne sait pas pourquoi.
 
 ## Un nom porté par deux hommes
 
-Kənaʿănāh est le quatrième des sept fils de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], dans la tribu de Binyāmin (*1 Chroniques* 7:10).
+Kənaʿănāh est le quatrième des sept fils de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 7:10).
 
-L'[[Kenaʿanah-pere-de-Tsidqiyyahu|autre Kənaʿănāh]] n'est connu que par son fils, Tsidqiyyāh. Celui-ci se fabrique un jour des cornes de fer, pour annoncer au **mèlèkh** de Yisřāʾél, le roi, qu'il va gagner la guerre (*1 Rois* 22:11).
+L'[[Kenaʿanah-pere-de-Tsidqiyyahu|autre Kənaʿănāh]] n'est connu que par son fils, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]]. Celui-ci se fabrique un jour des cornes de fer, pour annoncer au **mèlèkh** de [[Yisraʾel|Yisřāʾél]], le roi, qu'il va gagner la guerre (*1 Rois* 22:11).
 
 ## Voir aussi
 

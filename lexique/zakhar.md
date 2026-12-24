@@ -29,7 +29,7 @@ La frontière entre les mots n'est pourtant pas étanche. Dans l'histoire du **m
 
 ## « Un mâle enfante-t-il ? »
 
-Yiřməyāhū en fait une question absurde, pour dire la panique d'un jour terrible : « *Demandez donc, et voyez : un* zākhāř *enfante-t-il ?* » (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jérémie 30:6. Il voit pourtant tous les hommes les mains sur les reins, pâles comme au moment d'un accouchement.
+[[Yirmeyahu|Yiřməyāhū]] en fait une question absurde, pour dire la panique d'un jour terrible : « *Demandez donc, et voyez : un* zākhāř *enfante-t-il ?* » (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jérémie 30:6. Il voit pourtant tous les hommes les mains sur les reins, pâles comme au moment d'un accouchement.
 
 ## Un air de famille avec la mémoire
 

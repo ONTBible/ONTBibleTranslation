@@ -8,7 +8,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Béth-Ḥèsdāʾ*), que le français appelle Béthesda. *Jean* 5:2 dit que le lieu s'appelle ainsi ==« en hébreu »==, sans dire ce que le nom signifie. On y lit le plus souvent *béth ḥèsdāʾ*, en araméen — ==la maison du **ḥèsèd**==, la fidélité qu'on doit à qui l'on est lié.
 

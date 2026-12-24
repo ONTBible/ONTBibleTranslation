@@ -6,7 +6,7 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Tidʿāl* / תִּדְעָל), roi de [[Goyyim|Gōyim]]. L'hébreu ne l'explique pas. Mais le nom ressemble beaucoup à *Tudhaliya*, que quatre rois hittites ont porté entre 1400 et 1200 environ avant notre ère. Leur pays était l'Anatolie, la Turquie d'aujourd'hui. ==C'est une parenté de nom== : elle ne dit pas lequel de ces rois serait le nôtre, ni même si c'est l'un d'eux.
 

@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) veut dire « Dieu est secours ».
 
 ## Un petit-fils de Binyāmin
 
-ʾĔlīʿèzèř est le troisième fils de [[Bekher-fils-de-Binyamin|Bèkhèř]], donc un petit-fils de Binyāmin (*1 Chroniques* 7:8).
+ʾĔlīʿèzèř est le troisième fils de [[Bekher-fils-de-Binyamin|Bèkhèř]], donc un petit-fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*1 Chroniques* 7:8).
 
-Son nom a une longue histoire. Avant lui, le [[ʾEliʿezer|serviteur d'ʾAvřām]] le portait déjà (*Genèse* 15:2). Après lui, Moshèh le donnera à l'un de ses [[ʾEliʿezer-fils-de-Mosheh|fils]] (*Exode* 18:4). De celui-ci, on sait seulement qu'il est à la tête d'une maison dans sa tribu.
+Son nom a une longue histoire. Avant lui, le [[ʾEliʿezer|serviteur d'ʾAvřām]] le portait déjà (*Genèse* 15:2). Après lui, [[Mosheh|Moshèh]] le donnera à l'un de ses [[ʾEliʿezer-fils-de-Mosheh|fils]] (*Exode* 18:4). De celui-ci, on sait seulement qu'il est à la tête d'une maison dans sa tribu.
 
 ## Voir aussi
 

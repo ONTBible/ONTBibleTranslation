@@ -6,15 +6,15 @@
 
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Pīnon* / פִּינֹן). On ne sait pas ce que ce nom veut dire. C'est peut-être le même que Pūnon, un lieu du désert.
 
 ## Une étape sur la route
 
-Pīnon est *ʾallūf*, chef de clan en ʾĔdōm, le sixième d'une liste de onze (*Genèse* 36:41 ; *1 Chroniques* 1:52).
+Pīnon est *ʾallūf*, chef de clan en [[ʾEdom|ʾĔdōm]], le sixième d'une liste de onze (*Genèse* 36:41 ; *1 Chroniques* 1:52).
 
-Bien après, Yisřāʾél sort de Mitsřayim et contourne le pays d'ʾĔdōm. L'une de ses étapes s'appelle Pūnon (*Nombres* 33:42). En hébreu, les deux noms diffèrent d'une lettre. Le clan de Pīnon a peut-être laissé son nom à cet endroit, ou reçu le sien de lui.
+Bien après, [[Yisraʾel|Yisřāʾél]] sort de [[Mitsrayim|Mitsřayim]] et contourne le pays d'[[ʾEdom|ʾĔdōm]]. L'une de ses étapes s'appelle Pūnon (*Nombres* 33:42). En hébreu, les deux noms diffèrent d'une lettre. Le clan de Pīnon a peut-être laissé son nom à cet endroit, ou reçu le sien de lui.
 
 ## D'où nous le savons
 

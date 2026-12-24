@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèřèsh* / חֶרֶשׁ) s'écrit comme un mot hébreu qui veut dire « en secret », « sans bruit ». On ne sait pas si c'est le sens du nom.
 
 ## Un voisin de Baqbaqqař
 
-Quand Yəhōshuaʿ envoie deux hommes espionner Yəřīḥō, il les envoie *ḥèřèsh*, en secret (*Josué* 2:1). Comme nom de personne, le mot ne sert qu'une fois. Ḥèřèsh est un Léwī, un homme de la tribu qui sert au sanctuaire. Il habite Yəřūshālayim après le retour de Bāvèl. Il est cité juste après [[Baqbaqqar|Baqbaqqař]] (*1 Chroniques* 9:15). Le verset ne dit ni son père, ni son travail.
+Quand [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] envoie deux hommes espionner [[Yeriḥo|Yəřīḥō]], il les envoie *ḥèřèsh*, en secret (*Josué* 2:1). Comme nom de personne, le mot ne sert qu'une fois. Ḥèřèsh est un [[Lewi|Léwī]], un homme de la tribu qui sert au sanctuaire. Il habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Il est cité juste après [[Baqbaqqar|Baqbaqqař]] (*1 Chroniques* 9:15). Le verset ne dit ni son père, ni son travail.
 
 ## D'où nous le savons
 

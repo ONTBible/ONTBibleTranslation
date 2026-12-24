@@ -7,19 +7,19 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zimřī* / זִמְרִי). Le nom semble venir de *zāmař*, jouer d'un instrument, chanter.
 
 ## Il tue son maître
 
-Zimřī est un **sař**, un chef : il commande la moitié des chars de Yisřāʾél. Un jour, [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], son **mèlèkh**, s'enivre chez [[ʾArtsaʾ|ʾAřtsāʾ]], à Tiřtsāh. Zimřī entre et le tue (*1 Rois* 16:10).
+Zimřī est un **sař**, un chef : il commande la moitié des chars de [[Yisraʾel|Yisřāʾél]]. Un jour, [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], son **mèlèkh**, s'enivre chez [[ʾArtsaʾ|ʾAřtsāʾ]], à [[Tirtsah|Tiřtsāh]]. Zimřī entre et le tue (*1 Rois* 16:10).
 
-À peine assis sur le trône, il fait mourir toute la maison de [[Baʿshaʾ|Baʿshāʾ]], le père d'ʾÉlāh, sans épargner les parents ni les amis.
+À peine assis sur le trône, il fait mourir toute la maison de [[Baʿshaʾ|Baʿshāʾ]], le père d'[[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], sans épargner les parents ni les amis.
 
 ## Sept jours
 
-L'armée est au camp, devant Gibbəthōn. La nouvelle y arrive : « *Zimřī a comploté, il a même frappé le **mèlèkh*** » (*1 Rois* 16:16). Les soldats ne veulent pas de lui. Le jour même, ils proclament leur général, [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], et marchent sur Tiřtsāh.
+L'armée est au camp, devant Gibbəthōn. La nouvelle y arrive : « *Zimřī a comploté, il a même frappé le **mèlèkh*** » (*1 Rois* 16:16). Les soldats ne veulent pas de lui. Le jour même, ils proclament leur général, [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], et marchent sur [[Tirtsah|Tiřtsāh]].
 
 Zimřī voit que la ville est prise. Il se retire dans la partie fortifiée du palais, y met le feu, et meurt dans l'incendie (*1 Rois* 16:18). Il a régné sept jours.
 

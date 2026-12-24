@@ -8,15 +8,15 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlītsāfān* / אֱלִיצָפָן). Le nom veut dire « **ʾÉl** a protégé ». On le trouve aussi sous une forme plus courte, *ʾÈltsāfān*.
 
 ## Deux morts à porter
 
-Deux fils d'ʾAhăřon, Nādāv et ʾĂvīhūʾ, viennent de mourir. Ils avaient présenté devant **YHWH** un feu qu'il n'avait pas demandé, et un feu les a brûlés.
+Deux fils d'[[ʾAharon|ʾAhăřon]], [[Nadav|Nādāv]] et [[ʾAvihuʾ|ʾĂvīhūʾ]], viennent de mourir. Ils avaient présenté devant **YHWH** un feu qu'il n'avait pas demandé, et un feu les a brûlés.
 
-Moshèh appelle deux de leurs parents, ʾĔlītsāfān et son frère [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]] : « *Approchez, emportez vos frères de devant le sanctuaire* » (*Lévitique* 10:4). Ils les prennent dans leurs tuniques et les emmènent hors du camp. ʾAhăřon, lui, garde le silence.
+[[Mosheh|Moshèh]] appelle deux de leurs parents, ʾĔlītsāfān et son frère [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]] : « *Approchez, emportez vos frères de devant le sanctuaire* » (*Lévitique* 10:4). Ils les prennent dans leurs tuniques et les emmènent hors du camp. [[ʾAharon|ʾAhăřon]], lui, garde le silence.
 
 ## Les objets les plus précieux
 
@@ -24,7 +24,7 @@ Moshèh appelle deux de leurs parents, ʾĔlītsāfān et son frère [[Mishaʾel
 
 ## Sa famille, des siècles après
 
-Ses descendants servent toujours. Quand Dāwid fait monter le coffre à Yəřūshālayim, ils sont deux cents, conduits par [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh]] (*1 Chroniques* 15:8). Plus tard encore, au temps du **mèlèkh** Yəḥizqiyyāhū, deux d'entre eux aident à nettoyer le Temple (*2 Chroniques* 29:13).
+Ses descendants servent toujours. Quand [[Dawid|Dāwid]] fait monter le coffre à [[Yerushalayim|Yəřūshālayim]], ils sont deux cents, conduits par [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh]] (*1 Chroniques* 15:8). Plus tard encore, au temps du **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]], deux d'entre eux aident à nettoyer le Temple (*2 Chroniques* 29:13).
 
 ## Voir aussi
 

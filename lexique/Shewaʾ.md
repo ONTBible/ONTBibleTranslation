@@ -9,21 +9,21 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Shəwāʾ* / שְׁוָא). On ne sait pas ce que ce nom veut dire.
 
 ## Père de deux lieux
 
-Shəwāʾ est le dernier fils de [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]] et de [[Kalev-fils-de-Ḥetsron|Kālév]]. Il est « *père de [[Makhbenah|Makhbénāh]] et père de [[Givʿaʾ|Givʿāʾ]]* » (*1 Chroniques* 2:49). Ce sont probablement deux villages du pays de Yəhūdāh.
+Shəwāʾ est le dernier fils de [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]] et de [[Kalev-fils-de-Ḥetsron|Kālév]]. Il est « *père de [[Makhbenah|Makhbénāh]] et père de [[Givʿaʾ|Givʿāʾ]]* » (*1 Chroniques* 2:49). Ce sont probablement deux villages du pays de [[Yehudah|Yəhūdāh]].
 
-Un scribe du roi Dāwid porte un nom très semblable (*2 Samuel* 20:25). Il a vécu bien plus tard, et rien ne le relie à cette famille.
+Un scribe du roi [[Dawid|Dāwid]] porte un nom très semblable (*2 Samuel* 20:25). Il a vécu bien plus tard, et rien ne le relie à cette famille.
 
 ## Voir aussi
 
 Ses parents : [[Kalev-fils-de-Ḥetsron|Kālév]] son père et [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]] sa mère.
 
-Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]] et [[Yotam-fils-de-Yohday|Yōthām]], et d'autres.
+Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]], et d'autres.
 
 Le texte le dit « père » de [[Makhbenah|Makhbénāh]] et de [[Givʿaʾ|Givʿāʾ]], deux noms qui sont peut-être ceux de villages.
 

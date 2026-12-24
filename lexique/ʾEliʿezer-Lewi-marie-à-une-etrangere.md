@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) veut dire « **ʾÉl** est secours ». **ʾÉl** est un nom de Dieu.
 
 ## Le sixième Léwī
 
-Après les **kohănīm**, l'enquête sur les mariages avec des étrangères passe aux Ləwiyyim, les hommes de [[Lewi-fils-de-Yaʿaqov|Léwī]] qui les aident au sanctuaire. Elle en trouve six. ʾĔlīʿèzèř est le dernier, après [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Esdras* 10:23).
+Après les **kohănīm**, l'enquête sur les mariages avec des étrangères passe aux [[Lewi|Ləwiyyim]], les hommes de [[Lewi|Léwī]] qui les aident au sanctuaire. Elle en trouve six. ʾĔlīʿèzèř est le dernier, après [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Esdras* 10:23).
 
-Trois hommes de ce nom sont pris dans cette affaire : un [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|kohén]], ce Léwī, et un [[ʾEliʿezer-de-la-famille-de-Ḥarim|homme]] de la famille de Ḥāřim.
+Trois hommes de ce nom sont pris dans cette affaire : un [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|kohén]], ce [[Lewi|Léwī]], et un [[ʾEliʿezer-de-la-famille-de-Ḥarim|homme]] de la famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]].
 
 ## Le même nom
 

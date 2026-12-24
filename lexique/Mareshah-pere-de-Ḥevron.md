@@ -8,15 +8,15 @@
 - *sh* : le « ch » de « chat ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Māřéshāh* / מָרֵשָׁה). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'une ville de Yəhūdāh, dans les collines basses.
+(*Māřéshāh* / מָרֵשָׁה). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'une ville de [[Yehudah|Yəhūdāh]], dans les collines basses.
 
 ## Une phrase qui saute un pas
 
-Le verset nomme Méshāʿ, premier-né de [[Kalev-fils-de-Ḥetsron|Kālév]] et père de Zīf. Puis il continue : « *et les fils de Māřéshāh, père de Ḥèvřōn* » (*1 Chroniques* 2:42). Il ne dit pas de qui Māřéshāh est le fils. On le rattache d'ordinaire à [[Meshaʿ-fils-de-Kalev|Méshāʿ]].
+Le verset nomme [[Meshaʿ-fils-de-Kalev|Méshāʿ]], premier-né de [[Kalev-fils-de-Ḥetsron|Kālév]] et père de [[Zif|Zīf]]. Puis il continue : « *et les fils de Māřéshāh, père de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]* » (*1 Chroniques* 2:42). Il ne dit pas de qui Māřéshāh est le fils. On le rattache d'ordinaire à [[Meshaʿ-fils-de-Kalev|Méshāʿ]].
 
-La ville du même nom avait des murailles, construites par le roi Řəḥavʿām (*2 Chroniques* 11:8). Le livre nomme ailleurs un autre père de [[Mareshah-fils-de-Laʿdah|Māřéshāh]] : Laʿdāh (*1 Chroniques* 4:21).
+La ville du même nom avait des murailles, construites par le roi [[Reḥavʿam|Řəḥavʿām]] (*2 Chroniques* 11:8). Le livre nomme ailleurs un autre père de [[Mareshah-fils-de-Laʿdah|Māřéshāh]] : [[Laʿdah|Laʿdāh]] (*1 Chroniques* 4:21).
 
 ## Voir aussi
 

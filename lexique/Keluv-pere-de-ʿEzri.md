@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Kəlūv* / כְּלוּב) s'écrit comme le mot qui désigne une corbeille, ou une cage à oiseaux. On ne sait pas si le nom vient de là.
 
 ## Le père d'un chef de cultures
 
-Son fils [[ʿEzri|ʿÈzřī]] dirige les hommes qui travaillent la terre du **mèlèkh** Dāwid (*1 Chroniques* 27:26). Kəlūv n'est nommé qu'à cette occasion. Le mot « corbeille », lui, se lit chez le **nāvīʾ** ʿĀmōs, qui voit « *une corbeille de fruits d'été* » (*Amos* 8:1). [[Keluv-pere-de-Meḥir|Un autre Kəlūv]] vit dans la tribu de Yəhūdāh (*1 Chroniques* 4:11).
+Son fils [[ʿEzri|ʿÈzřī]] dirige les hommes qui travaillent la terre du **mèlèkh** [[Dawid|Dāwid]] (*1 Chroniques* 27:26). Kəlūv n'est nommé qu'à cette occasion. Le mot « corbeille », lui, se lit chez le **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], qui voit « *une corbeille de fruits d'été* » (*Amos* 8:1). [[Keluv-pere-de-Meḥir|Un autre Kəlūv]] vit dans la tribu de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 4:11).
 
 ## Voir aussi
 

@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) veut dire « **YHWH** est salut », **YHWH** sauve. C'est une forme courte de Yəhōshuaʿ.
 
 ## Groupe contre groupe, pour chanter
 
-Yéshūaʿ est l'un des chefs des Ləwiyyim, avec [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] et [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. Leurs frères se tiennent en face d'eux, « *garde devant garde* », pour louer et remercier Dieu (*Néhémie* 12:24). C'est [[Dawid|Dāwid]] qui l'avait ordonné ainsi, des siècles plus tôt.
+Yéshūaʿ est l'un des chefs des [[Lewi|Ləwiyyim]], avec [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] et [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. Leurs frères se tiennent en face d'eux, « *garde devant garde* », pour louer et remercier Dieu (*Néhémie* 12:24). C'est [[Dawid|Dāwid]] qui l'avait ordonné ainsi, des siècles plus tôt.
 
 Dans d'autres listes, un [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] et un [[Qadmiʾel|Qadmīʾél]] sont côte à côte, sans être père et fils (*Esdras* 2:40). Le mot « fils » vient peut-être d'une erreur de copie.
 

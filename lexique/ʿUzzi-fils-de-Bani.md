@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzī* / עֻזִּי) se rattache à *ʿoz*, la force.
 
 ## Le chanteur qui dirige les Ləwiyyim
 
-Deux cent quatre-vingt-quatre Ləwiyyim vivent à Yəřūshālayim (*Néhémie* 11:18). ʿUzzī en est le responsable. Il vient d'une famille de musiciens, « *d'entre les fils d'ʾĀsāf, les chanteurs* » (*Néhémie* 11:22).
+Deux cent quatre-vingt-quatre [[Lewi|Ləwiyyim]] vivent à [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:18). ʿUzzī en est le responsable. Il vient d'une famille de musiciens, « *d'entre les fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], les chanteurs* » (*Néhémie* 11:22).
 
 Ces chanteurs ont une place particulière : un ordre du **mèlèkh**, le roi, leur assure chaque jour ce qu'il leur faut (*Néhémie* 11:23). Le pays dépend alors du roi de Perse. C'est sans doute lui. ʿUzzī dirige donc des hommes qui peuvent chanter sans avoir à chercher leur pain.
 

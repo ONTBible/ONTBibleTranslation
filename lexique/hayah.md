@@ -34,7 +34,7 @@ Chaque fois, quelque chose n'était pas là, et le voici.
 
 ## Au buisson
 
-Moshèh demande quel nom donner à celui qui l'envoie. La réponse est faite de ce verbe, à la première personne : « *ʾÈhyèh ʾăshèř ʾèhyèh* » (אֶהְיֶה אֲשֶׁר אֶהְיֶה), Exode 3:14. On peut traduire « je suis qui je suis », ou « je serai qui je serai ». L'hébreu permet les deux.
+[[Mosheh|Moshèh]] demande quel nom donner à celui qui l'envoie. La réponse est faite de ce verbe, à la première personne : « *ʾÈhyèh ʾăshèř ʾèhyèh* » (אֶהְיֶה אֲשֶׁר אֶהְיֶה), Exode 3:14. On peut traduire « je suis qui je suis », ou « je serai qui je serai ». L'hébreu permet les deux.
 
 Au verset suivant vient le Nom, **YHWH**, dont le son rappelle le verbe. ==Le texte lui-même rapproche les deux.== Sur l'origine du Nom, les savants discutent encore.
 

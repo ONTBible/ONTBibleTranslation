@@ -9,15 +9,15 @@
 - *ou* : comme dans « loup ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
-(*Yəhūdīth* / יְהוּדִית). Plus tard, ce mot voudra dire « de Yəhūdāh », au féminin. Mais Yəhūdāh n'est pas encore né, et cette femme n'est pas de sa famille. On ne sait pas ce que son nom veut dire ici.
+(*Yəhūdīth* / יְהוּדִית). Plus tard, ce mot voudra dire « de [[Yehudah|Yəhūdāh]] », au féminin. Mais [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] n'est pas encore né, et cette femme n'est pas de sa famille. On ne sait pas ce que son nom veut dire ici.
 
 ## Une peine pour Yitsḥāq et Řivqāh
 
-Yəhūdīth est la fille de [[Beʾeri-le-Ḥitti|Bəʾéřī]], un Ḥittī de Kənaʿan. [[ʾEdom|ʿÉsāw]] la prend pour **ʾishshāh** à quarante ans, en même temps qu'une autre fille du pays (*Genèse* 26:34).
+Yəhūdīth est la fille de [[Beʾeri-le-Ḥitti|Bəʾéřī]], un [[Ḥitti|Ḥittī]] de [[Kenaʿan|Kənaʿan]]. [[ʾEdom|ʿÉsāw]] la prend pour **ʾishshāh** à quarante ans, en même temps qu'une autre fille du pays (*Genèse* 26:34).
 
-Le verset suivant dit l'effet sur les parents d'ʿÉsāw : elles furent « *une amertume de **řūaḥ** pour Yitsḥāq et pour Řivqāh* » (*Genèse* 26:35). Quand la liste des femmes d'ʿÉsāw revient plus loin, Yəhūdīth n'y est plus (*Genèse* 36:2-3).
+Le verset suivant dit l'effet sur les parents d'[[ʿEsaw|ʿÉsāw]] : elles furent « *une amertume de **řūaḥ** pour [[Yitsḥaq|Yitsḥāq]] et pour [[Rivqah|Řivqāh]]* » (*Genèse* 26:35). Quand la liste des femmes d'[[ʿEsaw|ʿÉsāw]] revient plus loin, Yəhūdīth n'y est plus (*Genèse* 36:2-3).
 
 ## Voir aussi
 

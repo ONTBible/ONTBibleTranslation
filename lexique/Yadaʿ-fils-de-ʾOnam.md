@@ -6,7 +6,7 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Yādāʿ* / יָדָע). Le nom veut dire « celui qui sait ». Il vient du verbe *yādaʿ*, connaître.
 
@@ -14,7 +14,7 @@
 
 Yādāʿ est le frère de [[Shammay-fils-d-ʾOnam|Shammay]]. Il a deux garçons. L'aîné, [[Yeter-fils-de-Yadaʿ|Yèthèř]], meurt sans avoir de fils. L'autre, [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], en a deux (*1 Chroniques* 2:32-33).
 
-Chez Shammay, il arrive la même chose à la génération d'après : un petit-fils meurt sans fils, et son frère prolonge la famille. Le texte note ces deux morts avec les mêmes mots.
+Chez [[Shammay-fils-d-ʾOnam|Shammay]], il arrive la même chose à la génération d'après : un petit-fils meurt sans fils, et son frère prolonge la famille. Le texte note ces deux morts avec les mêmes mots.
 
 ## Voir aussi
 

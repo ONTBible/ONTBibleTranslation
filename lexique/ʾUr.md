@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*ʾŪř* / אוּר) veut dire « flamme ». C'est aussi le nom d'une ville très ancienne, d'où venait la famille d'ʾAvřāhām (*Genèse* 11:31).
+(*ʾŪř* / אוּר) veut dire « flamme ». C'est aussi le nom d'une ville très ancienne, d'où venait la famille d'[[ʾAvraham|ʾAvřāhām]] (*Genèse* 11:31).
 
 ## Une flamme dans une liste
 
-ʾŪř est un nom de ville bien connu. Comme nom d'homme, il ne sert qu'une fois : pour le père d'[[ʾElifal|ʾĔlīfal]], un des hommes forts de Dāwid (*1 Chroniques* 11:35).
+ʾŪř est un nom de ville bien connu. Comme nom d'homme, il ne sert qu'une fois : pour le père d'[[ʾElifal|ʾĔlīfal]], un des hommes forts de [[Dawid|Dāwid]] (*1 Chroniques* 11:35).
 
-L'autre copie de la liste ne connaît pas ʾŪř. Elle donne au fils un père nommé ʾĂḥasbay (*2 Samuel* 23:34). Si le texte a été abîmé à cet endroit, ʾŪř n'est peut-être que le reste d'un nom plus long. On ne peut pas trancher.
+L'autre copie de la liste ne connaît pas ʾŪř. Elle donne au fils un père nommé [[ʾAḥasbay|ʾĂḥasbay]] (*2 Samuel* 23:34). Si le texte a été abîmé à cet endroit, ʾŪř n'est peut-être que le reste d'un nom plus long. On ne peut pas trancher.
 
 ## Voir aussi
 

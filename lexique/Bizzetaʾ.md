@@ -9,7 +9,7 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Bizzəthāʾ* / בִּזְּתָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
 
@@ -17,7 +17,7 @@
 
 Bizzəthāʾ vient juste après [[Mehuman|Məhūmān]] dans la liste des sept hommes « *qui servent devant le roi* » (*Esther* 1:10). Leur travail est d'être là, à portée de voix.
 
-Le roi ʾĂḥashwéřōsh leur commande d'aller chercher la reine Washtī. Il aurait pu envoyer un seul messager. Il en envoie sept, tous nommés, pour une femme qui se trouve dans le même palais. Elle ne les suit pas.
+Le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] leur commande d'aller chercher la reine [[Washti|Washtī]]. Il aurait pu envoyer un seul messager. Il en envoie sept, tous nommés, pour une femme qui se trouve dans le même palais. Elle ne les suit pas.
 
 ## D'où nous le savons
 

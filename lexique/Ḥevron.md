@@ -9,11 +9,11 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèvřōn* / חֶבְרוֹן). On y entend *ḥāvéř* (חָבֵר), le compagnon, celui avec qui l'on est lié. ==Le lieu où l'on se lie.==
 
-L'ancien nom était *Qiřyath ʾAřbaʿ*, et le texte le rappelle plusieurs fois (*Genèse* 23:2). On peut l'entendre « la ville des quatre ». Mais *Josué* 14:15 l'explique par un homme, ʾAřbaʿ, le plus grand des ʿĂnāqīm.
+L'ancien nom était *Qiřyath ʾAřbaʿ*, et le texte le rappelle plusieurs fois (*Genèse* 23:2). On peut l'entendre « la ville des quatre ». Mais *Josué* 14:15 l'explique par un homme, [[ʾArbaʿ|ʾAřbaʿ]], le plus grand des [[ʿAnaqim|ʿĂnāqīm]].
 
 ## La tente, puis la tombe
 
@@ -21,13 +21,13 @@ L'ancien nom était *Qiřyath ʾAřbaʿ*, et le texte le rappelle plusieurs fois
 
 C'est là qu'il se lie avec ses voisins, là qu'on vient lui dire que [[Lōt]] est prisonnier. ==Le nom de la ville va bien avec ce qui s'y passe==, même si le texte ne fait pas le rapprochement.
 
-Bien plus tard, il y achète un champ et une grotte, à Makhpélāh, pour enterrer [[Sāřāh]] (23:19). Il y sera couché à son tour (25:9), puis [[Yitsḥāq]], Řivqāh, Léʾāh et Yaʿăqov. ==L'homme à qui tout le pays était promis y possède d'abord une tombe.==
+Bien plus tard, il y achète un champ et une grotte, à Makhpélāh, pour enterrer [[Sāřāh]] (23:19). Il y sera couché à son tour (25:9), puis [[Yitsḥāq]], [[Rivqah|Řivqāh]], [[Leʾah|Léʾāh]] et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. ==L'homme à qui tout le pays était promis y possède d'abord une tombe.==
 
 ## La ville de Dāwid
 
 *Nombres* 13:22 la dit bâtie sept ans avant Tsoʿan, en [[Mitsřayim]]. C'était une façon de dire : elle est très vieille. Les fouilles sont d'accord. Sur la colline de Tell er-Rumeida, on a trouvé une ville fortifiée dès l'âge du Bronze.
 
-C'est à Ḥèvřōn que Dāwid règne d'abord, sept ans et six mois (*2 Samuel* 2:11). Et c'est là que tout Yisřāʾél vient à lui. « *Le roi Dāwid coupa pour eux une **bəřīth** à Ḥèvřōn* » (5:3). ==Encore une fois, on s'y lie.==
+C'est à Ḥèvřōn que [[Dawid|Dāwid]] règne d'abord, sept ans et six mois (*2 Samuel* 2:11). Et c'est là que tout [[Yisraʾel|Yisřāʾél]] vient à lui. « *Le roi [[Dawid|Dāwid]] coupa pour eux une **bəřīth** à Ḥèvřōn* » (5:3). ==Encore une fois, on s'y lie.==
 
 ## Voir aussi
 

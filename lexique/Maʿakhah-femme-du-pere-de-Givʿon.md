@@ -8,19 +8,19 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). On ne sait pas ce que ce nom veut dire. Des hommes et des femmes le portent dans la Bible.
 
 ## Une mère nommée à Givʿōn
 
-« *À Givʿōn habitait le père de Givʿōn, et le nom de sa* **ʾishshāh** *était Maʿăkhāh* » (*1 Chroniques* 8:29). « Père » d'une ville veut dire ici celui qui l'a fondée, ou qui la dirige. Le premier passage ne donne pas son nom. Le second l'appelle Yəʿīʾél (*1 Chroniques* 9:35).
+« *À [[Givʿon|Givʿōn]] habitait le père de [[Givʿon|Givʿōn]], et le nom de sa* **ʾishshāh** *était Maʿăkhāh* » (*1 Chroniques* 8:29). « Père » d'une ville veut dire ici celui qui l'a fondée, ou qui la dirige. Le premier passage ne donne pas son nom. Le second l'appelle Yəʿīʾél (*1 Chroniques* 9:35).
 
-Leur aîné est [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]. Parmi les autres fils, il y a un Qīsh et un Néř : ce sont des noms de la famille du roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. Maʿăkhāh est donc peut-être une de ses aïeules, mais le texte ne relie pas clairement les deux familles.
+Leur aîné est [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]. Parmi les autres fils, il y a un Qīsh et un [[Ner-fils-de-ʾAviʾel|Néř]] : ce sont des noms de la famille du roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. Maʿăkhāh est donc peut-être une de ses aïeules, mais le texte ne relie pas clairement les deux familles.
 
 ## Voir aussi
 
-Son **ʾīsh** : [[ʾAviʾel|ʾĂvīʾél]].
+Peut-être son **ʾīsh** : [[ʾAviʾel|ʾĂvīʾél]].
 
 Ses enfants : [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] et [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

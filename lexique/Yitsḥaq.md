@@ -8,7 +8,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Yitsḥāq* / יִצְחָק), du verbe *tsāḥaq* (צָחַק), ==rire==. ==Il rit.==
 
@@ -22,7 +22,7 @@ Son nom est choisi avant sa naissance (*Genèse* 17:19), et on rit autour de lui
 
 Doute, étonnement, joie : le texte ne trie pas. ==Il met tous ces rires dans un seul nom==, et chaque fois qu'on appelle l'enfant, on les entend.
 
-Plus tard, le mot joue encore. Un roi regarde par la fenêtre et voit [[Yitsḥāq]] *mətsaḥéq*, en train de rire et de jouer avec Řivqāh. Il comprend aussitôt qu'elle n'est pas sa sœur (26:8).
+Plus tard, le mot joue encore. Un roi regarde par la fenêtre et voit [[Yitsḥāq]] *mətsaḥéq*, en train de rire et de jouer avec [[Rivqah|Řivqāh]]. Il comprend aussitôt qu'elle n'est pas sa sœur (26:8).
 
 ## Un homme de puits
 

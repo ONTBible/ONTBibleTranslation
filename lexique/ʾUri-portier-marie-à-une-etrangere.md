@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾŪřī* / אוּרִי) veut dire « de feu ». Ou bien c'est une forme courte d'ʾŪřiyyāh, « flamme de Yāh ».
 
 ## Le troisième portier
 
-Le nom d'ʾŪřī est ancien. Au désert, le père de Bətsalʾél, l'artisan du sanctuaire de toile, s'appelait déjà [[ʾUri-fils-de-Ḥur|ʾŪřī]] (*Exode* 31:2).
+Le nom d'ʾŪřī est ancien. Au désert, le père de [[Betsalʾel|Bətsalʾél]], l'artisan du sanctuaire de toile, s'appelait déjà [[ʾUri-fils-de-Ḥur|ʾŪřī]] (*Exode* 31:2).
 
-Celui-ci garde les portes du sanctuaire de Yəřūshālayim. L'enquête sur les mariages avec des étrangères le nomme après [[Telem|Tèlèm]] (*Esdras* 10:24). Avec lui s'achève la liste des gens du sanctuaire. Le verset suivant passe au reste du peuple.
+Celui-ci garde les portes du sanctuaire de [[Yerushalayim|Yəřūshālayim]]. L'enquête sur les mariages avec des étrangères le nomme après [[Telem|Tèlèm]] (*Esdras* 10:24). Avec lui s'achève la liste des gens du sanctuaire. Le verset suivant passe au reste du peuple.
 
 ## Le même nom
 

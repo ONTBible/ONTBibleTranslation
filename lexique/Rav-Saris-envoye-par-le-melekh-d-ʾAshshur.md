@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Řav-Sāřīs* / רַב־סָרִיס). C'est un titre plutôt qu'un nom. *Řav* veut dire « chef », et un *sāřīs* est un homme au service du palais, souvent un eunuque.
 
 ## Le deuxième des trois
 
-[[Sanḥeriv|Sanḥéřīv]], **mèlèkh** d'ʾAshshūř, assiège Lākhīsh. De là, il envoie trois hommes à Yəřūshālayim avec une grosse armée : Tařtān, Řav-Sāřīs et Řavshāqéh (*2 Rois* 18:17).
+[[Sanḥeriv|Sanḥéřīv]], **mèlèkh** d'[[ʾAssur|ʾAshshūř]], assiège Lākhīsh. De là, il envoie trois hommes à [[Yerushalayim|Yəřūshālayim]] avec une grosse armée : [[Tartan|Tařtān]], Řav-Sāřīs et [[Ravshaqeh|Řavshāqéh]] (*2 Rois* 18:17).
 
-Ils s'arrêtent près du canal du réservoir d'en haut, sur la route du champ où l'on foule les étoffes. Seul [[Ravshaqeh|Řavshāqéh]] prend la parole. On n'entend pas Řav-Sāřīs. *Ésaïe* 36:2, qui raconte la même journée, ne cite même que Řavshāqéh.
+Ils s'arrêtent près du canal du réservoir d'en haut, sur la route du champ où l'on foule les étoffes. Seul [[Ravshaqeh|Řavshāqéh]] prend la parole. On n'entend pas Řav-Sāřīs. *Ésaïe* 36:2, qui raconte la même journée, ne cite même que [[Ravshaqeh|Řavshāqéh]].
 
 ## D'où nous le savons
 

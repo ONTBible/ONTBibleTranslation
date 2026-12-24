@@ -7,13 +7,13 @@
 - *g* : toujours dur, comme dans « gare ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Filologos* / Φιλόλογος). Le nom est grec : *filos*, celui qui aime, et *logos*, la parole. Il veut dire « celui qui aime les paroles », et se disait d'un homme instruit.
 
 ## Le premier de son groupe
 
-Filologos est nommé en tête d'un groupe de Rōmē, avec [[Ioulia]] (*Romains* 16:15). Étaient-ils mari et femme ? Beaucoup l'ont pensé. Shāʾūl les salue ensemble, sans expliquer leur lien.
+Filologos est nommé en tête d'un groupe de Rōmē, avec [[Ioulia]] (*Romains* 16:15). Étaient-ils mari et femme ? Beaucoup l'ont pensé. [[Shaʾul-de-Tarsos|Shāʾūl]] les salue ensemble, sans expliquer leur lien.
 
 D'autres personnes sont avec eux. Le verset ne dit pas s'ils se réunissaient chez lui. Son métier non plus n'est pas donné : le nom seul fait penser aux livres.
 

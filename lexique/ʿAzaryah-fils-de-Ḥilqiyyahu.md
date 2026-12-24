@@ -8,21 +8,21 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « Yāh a aidé ». *Yāh* est une forme courte de **YHWH**.
 
 ## Entre une trouvaille et un désastre
 
-Son père est [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], le grand **kohén** qui trouve le livre oublié dans le temple (*2 Rois* 22:8). Son fils est [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], **kohén** au moment où les armées de Bāvèl brûlent ce temple (*2 Rois* 25:18). Lui se tient entre les deux (*1 Chroniques* 5:39-40 (6:13-14)).
+Son père est [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], le grand **kohén** qui trouve le livre oublié dans le temple (*2 Rois* 22:8). Son fils est [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], **kohén** au moment où les armées de [[Bavel|Bāvèl]] brûlent ce temple (*2 Rois* 25:18). Lui se tient entre les deux (*1 Chroniques* 5:39-40 (6:13-14)).
 
 ==Le texte raconte le père, il raconte le fils, et il ne dit de ʿĂzařyāh que son nom.== Une trentaine d'années, à peu près, séparent les deux événements.
 
 ## Un nom à la place d'un autre
 
-Deux registres donnent les **kohănīm** de Yəřūshālayim. Ils se ressemblent presque mot pour mot. L'un commence par « *ʿĂzařyāh, fils de Ḥilqiyyāh* » (*1 Chroniques* 9:11). L'autre écrit « *Səřāyāh, fils de Ḥilqiyyāh* » (*Néhémie* 11:11). Est-ce le père dans l'un et le fils dans l'autre ? Ou un nom mal recopié ? On ne sait pas.
+Deux registres donnent les **kohănīm** de [[Yerushalayim|Yəřūshālayim]]. Ils se ressemblent presque mot pour mot. L'un commence par « *ʿĂzařyāh, fils de [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]* » (*1 Chroniques* 9:11). L'autre écrit « *Səřāyāh, fils de [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]* » (*Néhémie* 11:11). Est-ce le père dans l'un et le fils dans l'autre ? Ou un nom mal recopié ? On ne sait pas.
 
-Enfin, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] descend de cette famille : « *fils de Səřāyāh, fils de ʿĂzařyāh, fils de Ḥilqiyyāh* » (*Esdras* 7:1).
+Enfin, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] descend de cette famille : « *fils de [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], fils de ʿĂzařyāh, fils de [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]* » (*Esdras* 7:1).
 
 ## Voir aussi
 

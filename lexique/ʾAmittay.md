@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂmittay* / אֲמִתַּי). Le nom veut dire « vrai ». Il vient d'*ʾèmèth*, la vérité, ce qui est sûr.
 
 ## Le père de Yōnāh
 
-On ne connaît ʾĂmittay que par son fils, [[Yonah|Yōnāh]], celui que le grand poisson avale. Le livre de *Jonas* s'ouvre ainsi : « *Le **dāvāř** de **YHWH** vint à Yōnāh, fils d'ʾĂmittay* » (*Jonas* 1:1). Le **dāvāř**, c'est la parole.
+On ne connaît ʾĂmittay que par son fils, [[Yonah|Yōnāh]], celui que le grand poisson avale. Le livre de *Jonas* s'ouvre ainsi : « *Le **dāvāř** de **YHWH** vint à [[Yonah|Yōnāh]], fils d'ʾĂmittay* » (*Jonas* 1:1). Le **dāvāř**, c'est la parole.
 
-*2 Rois* 14:25 nomme aussi le père et le fils. Yōnāh y annonce que Yisřāʾél va retrouver ses frontières, et le verset dit d'où il vient : Gath Ḥéfèř, un village du septentrion. C'est donc là, sans doute, que la famille vivait. ʾĂmittay lui-même ne paraît dans aucune scène.
+*2 Rois* 14:25 nomme aussi le père et le fils. [[Yonah|Yōnāh]] y annonce que [[Yisraʾel|Yisřāʾél]] va retrouver ses frontières, et le verset dit d'où il vient : [[Gat|Gath]] Ḥéfèř, un village du septentrion. C'est donc là, sans doute, que la famille vivait. ʾĂmittay lui-même ne paraît dans aucune scène.
 
 ## Voir aussi
 

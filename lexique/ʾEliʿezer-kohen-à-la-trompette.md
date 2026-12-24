@@ -8,9 +8,9 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) veut dire « Dieu est secours ». Un fils de Moshèh porte aussi ce nom, et son père l'explique : « *le Dieu de mon père est venu à mon secours* » (*Exode* 18:4).
+(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) veut dire « Dieu est secours ». Un fils de [[Mosheh|Moshèh]] porte aussi ce nom, et son père l'explique : « *le Dieu de mon père est venu à mon secours* » (*Exode* 18:4).
 
 ## La dernière trompette
 

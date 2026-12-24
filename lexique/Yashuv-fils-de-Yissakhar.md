@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Yāshūv* / יָשׁוּב). Le nom veut dire « il revient », ou « il reviendra », du verbe *shūv*, revenir.
 
@@ -16,11 +16,11 @@
 
 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] a quatre fils. Le troisième, dans la *Genèse*, s'appelle Yōv (*Genèse* 46:13). Le nom est plus court : il lui manque une lettre, le *shīn*.
 
-Quand Moshèh fait compter les tribus avant l'entrée en Kənaʿan, la même place est tenue par Yāshūv, et sa famille s'appelle les Yāshūvī (*Nombres* 26:24). *1 Chroniques* 7:1 donne aussi ce nom, toujours en troisième, avec une petite différence d'écriture. La Bible ne dit pas si l'homme a changé de nom ou si l'une des listes l'a mal copié.
+Quand [[Mosheh|Moshèh]] fait compter les tribus avant l'entrée en [[Kenaʿan|Kənaʿan]], la même place est tenue par Yāshūv, et sa famille s'appelle les Yāshūvī (*Nombres* 26:24). *1 Chroniques* 7:1 donne aussi ce nom, toujours en troisième, avec une petite différence d'écriture. La Bible ne dit pas si l'homme a changé de nom ou si l'une des listes l'a mal copié.
 
 ## Une tribu nombreuse
 
-Les quatre familles de Yissākhāř donnent ensemble soixante-quatre mille trois cents hommes de vingt ans et plus (*Nombres* 26:25). De Yāshūv lui-même, aucun geste n'est raconté. On sait qu'il était fils de Yissākhāř et que des gens se disaient de lui.
+Les quatre familles de [[Yissakhar|Yissākhāř]] donnent ensemble soixante-quatre mille trois cents hommes de vingt ans et plus (*Nombres* 26:25). De Yāshūv lui-même, aucun geste n'est raconté. On sait qu'il était fils de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] et que des gens se disaient de lui.
 
 ## Voir aussi
 

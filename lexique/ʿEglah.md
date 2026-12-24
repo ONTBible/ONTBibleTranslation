@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÈglāh* / עֶגְלָה). Le nom veut dire « génisse », une jeune vache.
 
 ## La seule qu'on appelle ainsi
 
-ʿÈglāh est la dernière des six femmes nommées dans la liste de Ḥèvřōn. Son fils est [[Yitreʿam|Yithřəʿām]], le sixième de Dāwid.
+ʿÈglāh est la dernière des six femmes nommées dans la liste de [[Ḥevron|Ḥèvřōn]]. Son fils est [[Yitreʿam|Yithřəʿām]], le sixième de [[Dawid|Dāwid]].
 
-Le verset ajoute à son nom deux mots que les autres n'ont pas : « *ʿÈglāh, **ʾishshāh** de Dāwid* » (*2 Samuel* 3:5). *1 Chroniques* 3:3 fait de même. Pourtant, les autres aussi étaient ses femmes. Ces mots ferment peut-être simplement la liste. Le texte ne donne pas de raison.
+Le verset ajoute à son nom deux mots que les autres n'ont pas : « *ʿÈglāh, **ʾishshāh** de [[Dawid|Dāwid]]* » (*2 Samuel* 3:5). *1 Chroniques* 3:3 fait de même. Pourtant, les autres aussi étaient ses femmes. Ces mots ferment peut-être simplement la liste. Le texte ne donne pas de raison.
 
 ## Voir aussi
 

@@ -9,13 +9,13 @@
 
 ## Se retourner au-dedans
 
-Yitsḥāq a perdu sa mère. On lui amène Řivqāh, il la prend, il l'aime, « *et Yitsḥāq se **nāḥam**a après sa mère* » (*Genèse* 24:67). Le deuil ne s'efface pas. Mais quelque chose bouge en lui, et la vie repart.
+[[Yitsḥaq|Yitsḥāq]] a perdu sa mère. On lui amène [[Rivqah|Řivqāh]], il la prend, il l'aime, « *et [[Yitsḥaq|Yitsḥāq]] se **nāḥam**a après sa mère* » (*Genèse* 24:67). Le deuil ne s'efface pas. Mais quelque chose bouge en lui, et la vie repart.
 
 *Nāḥam* (נָחַם) dit ce mouvement : ==au-dedans de quelqu'un, quelque chose change de côté==. De la peine vers l'apaisement, et l'on traduit « consoler ». D'un projet vers un autre, et l'on traduit « regretter » ou « revenir sur ». Le français a besoin de plusieurs verbes. L'hébreu n'en a qu'un.
 
 ## Consoler quelqu'un
 
-Quand on le fait à un autre, le verbe veut toujours dire consoler. Les frères de Yōséf tremblent devant lui après la mort de leur père. Il leur promet de les nourrir, « *et il les **nāḥam**a, et il parla sur leur cœur* » (*Genèse* 50:21).
+Quand on le fait à un autre, le verbe veut toujours dire consoler. Les frères de [[Yosef-fils-de-Yaʿaqov|Yōséf]] tremblent devant lui après la mort de leur père. Il leur promet de les nourrir, « *et il les **nāḥam**a, et il parla sur leur cœur* » (*Genèse* 50:21).
 
 Mais on ne console pas quelqu'un de force. Devant la tunique tachée de sang, tous les fils et toutes les filles de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se lèvent pour le **nāḥam**er, « *et il refusa de se laisser **nāḥam**er* » (37:35). ==Le mouvement ne se fait pas.==
 
@@ -37,9 +37,9 @@ Un homme attendait d'être relevé de sa peine. ==La peine est maintenant chez *
 
 Les traductions écrivent ici « se repentit », et le lecteur s'étonne. Le mot français parle de faute. L'hébreu parle d'==un mouvement==, et le texte le dit de **YHWH** sans l'adoucir.
 
-Un seul chapitre pose la question en face. **YHWH** dit : « *je me **nāḥam**e d'avoir fait régner Shāʾūl* » (*1 Samuel* 15:11). Shəmūʾél déclare alors au roi : la Gloire de Yisřāʾél « *ne se **nāḥam**e pas, car il n'est pas un **ʾādām** pour se **nāḥam**er* » (15:29). Et le chapitre finit : « *et **YHWH** se **nāḥam**a d'avoir fait régner Shāʾūl* » (15:35). ==Le texte pose les deux, et ne tranche pas.==
+Un seul chapitre pose la question en face. **YHWH** dit : « *je me **nāḥam**e d'avoir fait régner [[Shaʾul-fils-de-Qish|Shāʾūl]]* » (*1 Samuel* 15:11). [[Shemuʾel|Shəmūʾél]] déclare alors au roi : la Gloire de [[Yisraʾel|Yisřāʾél]] « *ne se **nāḥam**e pas, car il n'est pas un **ʾādām** pour se **nāḥam**er* » (15:29). Et le chapitre finit : « *et **YHWH** se **nāḥam**a d'avoir fait régner [[Shaʾul-fils-de-Qish|Shāʾūl]]* » (15:35). ==Le texte pose les deux, et ne tranche pas.==
 
-D'autres récits montrent à quoi le mot sert. À Nīnəwéh, les gens reviennent de leur mauvaise voie, « *et l'**ʾĔlohīm** se **nāḥam**a du **řaʿ** qu'il avait dit qu'il leur ferait, et il ne le fit pas* » (*Jonas* 3:10). ==Quand ils se tournent, il se tourne.==
+D'autres récits montrent à quoi le mot sert. À [[Ninweh|Nīnəwéh]], les gens reviennent de leur mauvaise voie, « *et l'**ʾĔlohīm** se **nāḥam**a du **řaʿ** qu'il avait dit qu'il leur ferait, et il ne le fit pas* » (*Jonas* 3:10). ==Quand ils se tournent, il se tourne.==
 
 ## Naḥămū, naḥămū
 

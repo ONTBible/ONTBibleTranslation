@@ -8,27 +8,27 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) veut dire « que **ʾÉl** vive ». **ʾÉl** est un nom de Dieu.
 
 ## À la tête d'une maison
 
-[[Dawid|Dāwid]] est vieux. Il range les Ləwiyyim par familles, pour le service de la maison de **YHWH** que son fils bâtira. La première famille est celle de [[Gereshon|Géřəshōn]]. Yəḥīʾél y est « *le chef* » des fils de Laʿdān, devant Zéthām et Yōʾél (*1 Chroniques* 23:8).
+[[Dawid|Dāwid]] est vieux. Il range les [[Lewi|Ləwiyyim]] par familles, pour le service de la maison de **YHWH** que son fils bâtira. La première famille est celle de [[Gereshon|Géřəshōn]]. Yəḥīʾél y est « *le chef* » des fils de [[Livni-fils-de-Gereshon|Laʿdān]], devant [[Zetam|Zéthām]] et [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]] (*1 Chroniques* 23:8).
 
-Plus loin, un nom presque pareil, Yəḥīʾélī, est celui d'une maison entière. Zéthām et Yōʾél y sont dits ses fils, et non ses frères (*1 Chroniques* 26:21-22). Le texte garde les deux présentations.
+Plus loin, un nom presque pareil, Yəḥīʾélī, est celui d'une maison entière. [[Zetam|Zéthām]] et [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]] y sont dits ses fils, et non ses frères (*1 Chroniques* 26:21-22). Le texte garde les deux présentations.
 
 ## Des pierres précieuses
 
-Dāwid demande au peuple de donner pour la maison de **YHWH**. Les chefs apportent de l'or, de l'argent, du bronze et du fer. « *Ceux chez qui l'on trouva des pierres* » les donnent au trésor, entre les mains de Yəḥīʾél (*1 Chroniques* 29:8). C'est lui qui reçoit ce qu'il y a de plus rare. Le peuple est en joie, et Dāwid aussi (*1 Chroniques* 29:9).
+[[Dawid|Dāwid]] demande au peuple de donner pour la maison de **YHWH**. Les chefs apportent de l'or, de l'argent, du bronze et du fer. « *Ceux chez qui l'on trouva des pierres* » les donnent au trésor, entre les mains de Yəḥīʾél (*1 Chroniques* 29:8). C'est lui qui reçoit ce qu'il y a de plus rare. Le peuple est en joie, et [[Dawid|Dāwid]] aussi (*1 Chroniques* 29:9).
 
 ## Un ancêtre à la même place
 
-Une autre liste des fils de Géřəshōn donne d'autres noms : [[Livni-fils-de-Gereshon|Livnī]], puis [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]] (*1 Chroniques* 6:5 (6:20)). Ce Yaḥath tient la même place que Yəḥīʾél. Il s'agit peut-être du même homme. Mais les noms sont différents, et rien ne le confirme.
+Une autre liste des fils de [[Gereshon|Géřəshōn]] donne d'autres noms : [[Livni-fils-de-Gereshon|Livnī]], puis [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]] (*1 Chroniques* 6:5 (6:20)). Ce [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]] tient la même place que Yəḥīʾél. Il s'agit peut-être du même homme. Mais les noms sont différents, et rien ne le confirme.
 
 ## Voir aussi
 
-Sa maison : Laʿdān son père. Laʿdān est peut-être un autre nom de [[Livni-fils-de-Gereshon|Livnī]].
+Sa maison : [[Livni-fils-de-Gereshon|Laʿdān]] son père. Laʿdān est peut-être un autre nom de [[Livni-fils-de-Gereshon|Livnī]].
 
 Ses frères : [[Zetam|Zéthām]] et [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]].
 

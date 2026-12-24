@@ -8,13 +8,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) veut dire « don de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Le troisième de Zattūʾ
 
-À un verset de distance, deux familles ont chacune un Mattanyāh. Celle de ʿÉlām cite [[Mattanyah-de-la-famille-de-ʿElam|le sien]] en premier. Celle de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] cite celui-ci en troisième, après [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] et [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]] (*Esdras* 10:26-27). Lui aussi a épousé une étrangère. Des chefs de famille, choisis par leur nom, siègent avec ʿÈzřāʾ à partir du premier jour du dixième mois pour examiner ces mariages (*Esdras* 10:16).
+À un verset de distance, deux familles ont chacune un Mattanyāh. Celle de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] cite [[Mattanyah-de-la-famille-de-ʿElam|le sien]] en premier. Celle de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] cite celui-ci en troisième, après [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] et [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]] (*Esdras* 10:26-27). Lui aussi a épousé une étrangère. Des chefs de famille, choisis par leur nom, siègent avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] à partir du premier jour du dixième mois pour examiner ces mariages (*Esdras* 10:16).
 
 ## Le même nom
 

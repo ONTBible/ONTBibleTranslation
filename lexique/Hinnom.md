@@ -8,7 +8,7 @@
 - *m* : il s'entend : on dit *o*, puis *m*, sans parler du nez.
 - *nn* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Hinnom* / הִנֹּם). Le texte dit le plus souvent *géʾ vèn-Hinnom* — ==la vallée du fils de Hinnom== —, trois fois *géʾ Hinnom* tout court, et une fois, en *2 Rois* 23:10, il écrit *bəné*, « des fils », là où la lecture à voix haute dit *vèn*, « du fils ». Hinnom est donc ==le nom d'un homme==, ou d'une famille, à qui la vallée appartenait. Le texte ne dit ni qui il était, ni ce que son nom signifiait. ==Ce sens est perdu.==
 
@@ -22,15 +22,15 @@ C'est d'abord ==une frontière==. Celle de [[Yehudah|Yəhūdāh]] et de [[Binyā
 
 ### La vallée où l'on brûle
 
-Puis la vallée devient ==le lieu du [[Tofet|Tofèth]]== — le foyer où l'on faisait passer des enfants par le feu. Le roi [[ʾĀḥāz]] y brûle ses fils (*2 Chroniques* 28:3), et le roi Mənashshèh après lui (*2 Chroniques* 33:6). [[Yoʾshiyyāhū]] rend le lieu impropre, pour que personne n'y fasse plus passer son fils ou sa fille par le feu pour [[Molèkh]] (*2 Rois* 23:10).
+Puis la vallée devient ==le lieu du [[Tofet|Tofèth]]== — le foyer où l'on faisait passer des enfants par le feu. Le roi [[ʾĀḥāz]] y brûle ses fils (*2 Chroniques* 28:3), et le roi [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] après lui (*2 Chroniques* 33:6). [[Yoʾshiyyāhū]] rend le lieu impropre, pour que personne n'y fasse plus passer son fils ou sa fille par le feu pour [[Molèkh]] (*2 Rois* 23:10).
 
-[[Yirmeyahu|Yiřməyāhū]] y descend, par la porte des tessons, une cruche de potier à la main. Il la brise devant les anciens : « *ainsi je briserai ce peuple et cette ville* » (*Jérémie* 19:1-11). Et il annonce que la vallée changera de nom : on ne dira plus Tofèth ni vallée de Bèn-Hinnom, mais ==vallée de la tuerie==, et l'on enterrera au Tofèth faute de place (*Jérémie* 7:31-32).
+[[Yirmeyahu|Yiřməyāhū]] y descend, par la porte des tessons, une cruche de potier à la main. Il la brise devant les anciens : « *ainsi je briserai ce peuple et cette ville* » (*Jérémie* 19:1-11). Et il annonce que la vallée changera de nom : on ne dira plus [[Tofet|Tofèth]] ni vallée de Bèn-Hinnom, mais ==vallée de la tuerie==, et l'on enterrera au [[Tofet|Tofèth]] faute de place (*Jérémie* 7:31-32).
 
 ### Le nom qui passe dans les Bəsōřōth
 
 À la fin de son livre, [[Yeshaʿyahu|Yəshaʿyāhū]] montre ceux qui sortent de la ville et regardent ==les cadavres== des hommes qui se sont rebellés : « *leur ver ne mourra pas, leur feu ne s'éteindra pas* » (*Ésaïe* 66:24). Le verset ne nomme pas la vallée ; il est hors des murs, et ==on y regarde des morts==.
 
-Dans les Bəsōřōth, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend ce verset, et il lui donne le nom de la vallée : « *la* geenna, *où leur ver ne meurt pas et où le feu ne s'éteint pas* » (*Marc* 9:47-48). Le nom revient douze fois, onze dans sa bouche ; la douzième est dans la lettre de Yaʿăqov (*Jacques* 3:6).
+Dans les Bəsōřōth, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend ce verset, et il lui donne le nom de la vallée : « *la* geenna, *où leur ver ne meurt pas et où le feu ne s'éteint pas* » (*Marc* 9:47-48). Le nom revient douze fois, onze dans sa bouche ; la douzième est dans la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Jacques* 3:6).
 
 Entre les deux, *1 Hénoch* montre lui aussi ==une vallée maudite== au pied d'une montagne de **qodèsh**, réservée à ceux qui sont maudits (*1 Hénoch* 26-27).
 

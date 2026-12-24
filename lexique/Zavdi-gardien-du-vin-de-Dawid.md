@@ -6,7 +6,7 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Zavdī* / זַבְדִּי). Le nom vient d'un mot qui veut dire « cadeau ».
 

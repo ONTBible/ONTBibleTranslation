@@ -10,13 +10,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəḥařyāh* / שְׁחַרְיָה). Le nom finit par *Yāh*, la forme courte de **YHWH**. Le début vient d'un verbe, *shāḥař*, chercher dès le matin. Le sens serait : « Yāh a cherché ».
 
 ## Chercher à l'aube
 
-Ce verbe vient du mot « aurore ». Il dit l'ardeur de celui qui se lève tôt pour trouver. Shəḥařyāh est le deuxième fils de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], dans la tribu de Binyāmin (*1 Chroniques* 8:26). Un homme de la même liste, [[Shaḥarayim|Shaḥăřayim]], a lui aussi un nom proche de l'aurore. On ne lit rien d'autre sur ce fils.
+Ce verbe vient du mot « aurore ». Il dit l'ardeur de celui qui se lève tôt pour trouver. Shəḥařyāh est le deuxième fils de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:26). Un homme de la même liste, [[Shaḥarayim|Shaḥăřayim]], a lui aussi un nom proche de l'aurore. On ne lit rien d'autre sur ce fils.
 
 ## Voir aussi
 

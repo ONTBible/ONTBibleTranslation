@@ -10,13 +10,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu », de *zākhař*, se souvenir. *Yāhū* est une forme courte de **YHWH**.
 
 ## Deux portiers du même nom
 
-Le même chapitre nomme deux Zəkhařyāhū. [[Zekharyahu-fils-de-Meshelemyahu|Le premier]] est l'aîné de Məshèlèmyāhū. Le sort lui donne la porte du septentrion (*1 Chroniques* 26:14). Celui-ci est le quatrième et dernier fils de [[Ḥosah|Ḥosāh]], dont la maison garde l'occident (*1 Chroniques* 26:11). Les deux hommes ont donc servi à la même époque, chacun à sa porte. Le nom du père permet de ne pas les confondre.
+Le même chapitre nomme deux Zəkhařyāhū. [[Zekharyahu-fils-de-Meshelemyahu|Le premier]] est l'aîné de [[Meshelemyahu|Məshèlèmyāhū]]. Le sort lui donne la porte du septentrion (*1 Chroniques* 26:14). Celui-ci est le quatrième et dernier fils de [[Ḥosah|Ḥosāh]], dont la maison garde l'occident (*1 Chroniques* 26:11). Les deux hommes ont donc servi à la même époque, chacun à sa porte. Le nom du père permet de ne pas les confondre.
 
 ## Voir aussi
 

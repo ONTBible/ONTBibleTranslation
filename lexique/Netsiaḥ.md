@@ -9,13 +9,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Nətsīaḥ* / נְצִיחַ) : le sens n'est pas sûr. On y retrouve les lettres d'un verbe qui veut dire briller, ou diriger un travail.
 
 ## L'avant-dernier
 
-Le verset de Nətsīaḥ est très court : « *les fils de Nətsīaḥ, les fils de [[Ḥatifaʾ|Ḥătīfāʾ]]* » (*Esdras* 2:54). *Néhémie* 7:56 le répète sans rien changer. Ces deux familles ferment la liste des serviteurs du temple qui reviennent de Bāvèl. De la vie de Nətsīaḥ, rien n'est resté par écrit.
+Le verset de Nətsīaḥ est très court : « *les fils de Nətsīaḥ, les fils de [[Ḥatifaʾ|Ḥătīfāʾ]]* » (*Esdras* 2:54). *Néhémie* 7:56 le répète sans rien changer. Ces deux familles ferment la liste des serviteurs du temple qui reviennent de [[Bavel|Bāvèl]]. De la vie de Nətsīaḥ, rien n'est resté par écrit.
 
 ## D'où nous le savons
 

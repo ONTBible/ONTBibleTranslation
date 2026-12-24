@@ -8,17 +8,17 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAvdōn* / עַבְדּוֹן). Le nom vient sans doute du verbe *ʿāvad*, servir.
 
 ## Soixante-dix ânes
 
-ʿAvdōn juge Yisřāʾél huit ans, après ʾÉlōn. Il est de Piřʿāthōn, au pays d'ʾÈfřayim (*Juges* 12:13).
+ʿAvdōn juge [[Yisraʾel|Yisřāʾél]] huit ans, après [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]. Il est de Piřʿāthōn, au pays d'[[ʾEfrayim|ʾÈfřayim]] (*Juges* 12:13).
 
 ==Ses quarante fils et ses trente petits-fils ont chacun leur monture : soixante-dix ânons== (*Juges* 12:14). Dans un pays où l'on va à pied, c'est un signe de richesse et de rang.
 
-Il est enterré chez lui, dans « *la montagne du ʿĂmāléqī* » (*Juges* 12:15). ʿĂmāléq est un peuple ennemi de Yisřāʾél, et le texte n'explique pas ce nom de lieu.
+Il est enterré chez lui, dans « *la montagne du [[ʿAmaleq|ʿĂmāléqī]]* » (*Juges* 12:15). [[ʿAmaleq|ʿĂmāléq]] est un peuple ennemi de [[Yisraʾel|Yisřāʾél]], et le texte n'explique pas ce nom de lieu.
 
 ## Voir aussi
 

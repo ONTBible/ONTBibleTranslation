@@ -7,19 +7,19 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīnādāv* / אֲבִינָדָב). Le nom veut dire « mon père est noble ».
 
 ## Absent de la première liste
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] est le premier **mèlèkh** de Yisřāʾél. Quand le récit énumère ses fils, il écrit : Yōnāthān, Yishwī et Malkī-Shūaʿ (*1 Samuel* 14:49). ʾĂvīnādāv n'y est pas. Certains pensent que Yishwī est un autre nom pour lui. Le texte ne le dit pas.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] est le premier **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Quand le récit énumère ses fils, il écrit : [[Yehonatan|Yōnāthān]], [[Yishwi-fils-de-Shaʾul|Yishwī]] et [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1 Samuel* 14:49). ʾĂvīnādāv n'y est pas. Certains pensent que [[Yishwi-fils-de-Shaʾul|Yishwī]] est un autre nom pour lui. Le texte ne le dit pas.
 
 Les deux listes des *Chroniques* donnent quatre fils, et cette fois ʾĂvīnādāv est le troisième (*1 Chroniques* 8:33 ; 9:39).
 
 ## Mort avec son père
 
-On ne le voit qu'une fois hors des listes, et c'est pour mourir. Les Pəlishtīm écrasent l'armée de Yisřāʾél à la montagne de Gilboaʿ. Ils rattrapent Shāʾūl et tuent trois de ses fils : [[Yehonatan|Yəhōnāthān]], ʾĂvīnādāv et Malkī-Shūaʿ (*1 Samuel* 31:2).
+On ne le voit qu'une fois hors des listes, et c'est pour mourir. Les [[Pelishtim|Pəlishtīm]] écrasent l'armée de [[Yisraʾel|Yisřāʾél]] à la montagne de Gilboaʿ. Ils rattrapent [[Shaʾul-fils-de-Qish|Shāʾūl]] et tuent trois de ses fils : [[Yehonatan|Yəhōnāthān]], ʾĂvīnādāv et [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1 Samuel* 31:2).
 
 Un quatrième, [[ʾIsh-Boshet|ʾĪsh-Boshèth]], est encore en vie. C'est lui qui régnera après leur père.
 

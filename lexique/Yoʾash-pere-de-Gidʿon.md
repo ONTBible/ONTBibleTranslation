@@ -7,25 +7,25 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾāsh* / יוֹאָשׁ). Le nom veut dire « **YHWH** est fort ». *Yō* est une forme courte de **YHWH**.
 
 ## Un autel pour Baʿal
 
-Yōʾāsh habite ʿOfřāh. Il est du clan d'ʾĂvīʿèzèř. Un grand arbre lui appartient, et c'est là que le **malʾākh** de **YHWH**, son envoyé, vient s'asseoir pour parler à son fils [[Gidʿon|Gidʿōn]] (*Juges* 6:11).
+Yōʾāsh habite ʿOfřāh. Il est du clan d'[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]. Un grand arbre lui appartient, et c'est là que le **malʾākh** de **YHWH**, son envoyé, vient s'asseoir pour parler à son fils [[Gidʿon|Gidʿōn]] (*Juges* 6:11).
 
-Yōʾāsh a aussi chez lui un autel du dieu Baʿal, et à côté un poteau de bois dressé pour la déesse ʾĂshéřāh. La nuit, sur l'ordre de **YHWH**, Gidʿōn renverse l'autel de son père et coupe le poteau.
+Yōʾāsh a aussi chez lui un autel du dieu [[Baʿal]], et à côté un poteau de bois dressé pour la déesse [[ʾAsherah|ʾĂshéřāh]]. La nuit, sur l'ordre de **YHWH**, [[Gidʿon|Gidʿōn]] renverse l'autel de son père et coupe le poteau.
 
 ## « S'il est un dieu, qu'il se défende »
 
 Au matin, les gens de la ville cherchent le coupable. Ils viennent trouver Yōʾāsh : « *Fais sortir ton fils, et qu'il meure* » (*Juges* 6:30).
 
-L'autel était à lui, et pourtant il prend le parti de son fils. Est-ce à vous de défendre Baʿal, leur demande-t-il ? ==« *S'il est un **ʾĕlohīm**, qu'il se défende lui-même, puisqu'on a renversé son autel* »== (*Juges* 6:31). C'est de là que Gidʿōn reçoit son autre nom, Yəřubbaʿal : « que Baʿal lui fasse un procès ».
+L'autel était à lui, et pourtant il prend le parti de son fils. Est-ce à vous de défendre [[Baʿal]], leur demande-t-il ? ==« *S'il est un **ʾĕlohīm**, qu'il se défende lui-même, puisqu'on a renversé son autel* »== (*Juges* 6:31). C'est de là que [[Gidʿon|Gidʿōn]] reçoit son autre nom, [[Gidʿon|Yəřubbaʿal]] : « que [[Baʿal]] lui fasse un procès ».
 
 ## La tombe du père
 
-On ne revoit plus Yōʾāsh, mais on continue d'appeler Gidʿōn par son nom. Même un soldat ennemi, qui explique un rêve à son camarade, parle de « *l'épée de Gidʿōn, fils de Yōʾāsh* » (*Juges* 7:14). À la fin de sa vie, Gidʿōn est enterré à ʿOfřāh, dans la tombe de son père (*Juges* 8:32).
+On ne revoit plus Yōʾāsh, mais on continue d'appeler [[Gidʿon|Gidʿōn]] par son nom. Même un soldat ennemi, qui explique un rêve à son camarade, parle de « *l'épée de [[Gidʿon|Gidʿōn]], fils de Yōʾāsh* » (*Juges* 7:14). À la fin de sa vie, [[Gidʿon|Gidʿōn]] est enterré à ʿOfřāh, dans la tombe de son père (*Juges* 8:32).
 
 ## Voir aussi
 

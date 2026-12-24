@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## Quatrième à se lever
 
-Le **mèlèkh** ʾĀḥāz avait fermé les portes du Temple. Son fils [[Ḥizqiyyahu|Ḥizqiyyāhū]] les rouvre dès le premier mois de son règne. Il réunit les **kohănīm** et les Ləwiyyim sur la place de l'orient et leur dit : « *Mes fils, ne soyez plus négligents* » (*2 Chroniques* 29:11). ʿĂzařyāhū est de la branche de Məřāřī. Il est le quatrième des quatorze Ləwiyyim qui se mettent debout pour répondre (*2 Chroniques* 29:12).
+Le **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] avait fermé les portes du Temple. Son fils [[Ḥizqiyyahu|Ḥizqiyyāhū]] les rouvre dès le premier mois de son règne. Il réunit les **kohănīm** et les [[Lewi|Ləwiyyim]] sur la place de l'orient et leur dit : « *Mes fils, ne soyez plus négligents* » (*2 Chroniques* 29:11). ʿĂzařyāhū est de la branche de [[Merari|Məřāřī]]. Il est le quatrième des quatorze [[Lewi|Ləwiyyim]] qui se mettent debout pour répondre (*2 Chroniques* 29:12).
 
 ## Voir aussi
 

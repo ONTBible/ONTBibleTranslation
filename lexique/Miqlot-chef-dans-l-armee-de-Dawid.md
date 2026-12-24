@@ -7,13 +7,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Miqlōth* / מִקְלוֹת) : on ne sait pas ce que ce nom veut dire.
 
 ## Deux noms pour un mois
 
-La troupe du deuxième mois appartient à Dōday, un homme de la famille de [[ʾAḥoaḥ|ʾĂḥōaḥ]]. Mais le verset ajoute aussitôt : « *et Miqlōth, le chef* » (*1 Chroniques* 27:4). La phrase est courte, et l'on ne sait pas comment les deux hommes se partagent la tâche. Miqlōth commande peut-être sur le terrain, sous les ordres de Dōday. Leur troupe compte 24 000 hommes, comme les onze autres.
+La troupe du deuxième mois appartient à [[Dodo-pere-d-ʾElʿazar|Dōday]], un homme de la famille de [[ʾAḥoaḥ|ʾĂḥōaḥ]]. Mais le verset ajoute aussitôt : « *et Miqlōth, le chef* » (*1 Chroniques* 27:4). La phrase est courte, et l'on ne sait pas comment les deux hommes se partagent la tâche. Miqlōth commande peut-être sur le terrain, sous les ordres de [[Dodo-pere-d-ʾElʿazar|Dōday]]. Leur troupe compte 24 000 hommes, comme les onze autres.
 
 ## Le même nom
 

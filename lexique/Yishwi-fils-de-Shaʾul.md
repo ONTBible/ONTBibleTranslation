@@ -7,7 +7,7 @@
 - *sh* : le « ch » de « chat ».
 - *w* : le *w* de « week-end », lèvres arrondies.
 
-## Le shém
+## Le **Shém**
 
 (*Yishwī* / יִשְׁוִי). Le nom vient peut-être d'un verbe qui veut dire « être égal ».
 
@@ -17,9 +17,9 @@ Quand [[Shaʾul-fils-de-Qish|Shāʾūl]] devient **mèlèkh**, le récit présen
 
 ## Un nom qui disparaît
 
-Trois fils de Shāʾūl meurent avec lui à la bataille : Yōnāthān, [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] et Malkī-Shūaʿ (*1 Samuel* 31:2). La place de Yishwī est prise par ʾĂvīnādāv. La grande liste de la famille ne connaît pas non plus de Yishwī (*1 Chroniques* 8:33).
+Trois fils de [[Shaʾul-fils-de-Qish|Shāʾūl]] meurent avec lui à la bataille : [[Yehonatan|Yōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] et [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1 Samuel* 31:2). La place de Yishwī est prise par [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]. La grande liste de la famille ne connaît pas non plus de Yishwī (*1 Chroniques* 8:33).
 
-Certains pensent que c'est un autre nom d'ʾĂvīnādāv, d'autres celui d'un quatrième fils. ==Aucun passage ne le dit.==
+Certains pensent que c'est un autre nom d'[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]], d'autres celui d'un quatrième fils. ==Aucun passage ne le dit.==
 
 ## Voir aussi
 

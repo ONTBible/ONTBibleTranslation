@@ -10,7 +10,7 @@
 
 Deux femmes sont devant le roi. Elles habitent la même maison. Elles ont accouché à trois jours l'une de l'autre, et un des enfants est mort dans la nuit. Chacune dit : le vivant est le mien. « *Aucun étranger n'était avec nous dans la maison* » (*1 Rois* 3:18). Pas de témoin. Deux paroles, exactement contraires.
 
-Peu avant, en songe, Shəlomoh avait pu demander ce qu'il voulait. Il n'avait voulu ni de longs jours, ni la richesse, ni la mort de ses ennemis. Il avait demandé « *un **lév** qui écoute […] pour discerner entre le **tōv** et le **řaʿ*** » (*lə-hāvīn bén tōv lə-řāʿ* / לְהָבִין בֵּין טוֹב לְרָע), *1 Rois* 3:9.
+Peu avant, en songe, [[Shelomoh|Shəlomoh]] avait pu demander ce qu'il voulait. Il n'avait voulu ni de longs jours, ni la richesse, ni la mort de ses ennemis. Il avait demandé « *un **lév** qui écoute […] pour discerner entre le **tōv** et le **řaʿ*** » (*lə-hāvīn bén tōv lə-řāʿ* / לְהָבִין בֵּין טוֹב לְרָע), *1 Rois* 3:9.
 
 Discerner *entre*. En hébreu les deux mots se touchent : *hāvīn*, discerner, et *bén*, entre. Ils sont de la même racine, et c'est d'elle que vient la **bīnāh** (*bīnāh* / בִּינָה).
 
@@ -26,9 +26,9 @@ C'est *1 Rois* 3:21, et le verbe est encore de la même racine (*wā-ʾèthbōn�
 
 ## Plus que l'intelligence
 
-On traduit souvent par « intelligence ». Ce n'est pas faux. On a besoin de **bīnāh** pour comprendre des paroles (*Proverbes* 1:2) ; un peuple dont on n'entend pas la langue est « sans **bīnāh** » pour celui qui l'écoute (*Ésaïe* 33:19) ; Dāniyyéʾl la cherche devant une vision qu'il ne comprend pas (*Daniel* 8:15).
+On traduit souvent par « intelligence ». Ce n'est pas faux. On a besoin de **bīnāh** pour comprendre des paroles (*Proverbes* 1:2) ; un peuple dont on n'entend pas la langue est « sans **bīnāh** » pour celui qui l'écoute (*Ésaïe* 33:19) ; [[Daniyyeʾl|Dāniyyéʾl]] la cherche devant une vision qu'il ne comprend pas (*Daniel* 8:15).
 
-Mais elle n'est pas réservée aux savants. Elle est donnée à un artisan qui travaille l'or et le bronze (*2 Chroniques* 2:12-13 (2:13-14)). Elle est donnée aux fils de Yissāshkhāř, qui savent reconnaître les moments, « *pour savoir ce que Yisřāʾél doit faire* » (*1 Chroniques* 12:33 (12:32)). Et le faucon qui déploie ses ailes vers le midi, est-ce par ta **bīnāh** à toi qu'il vole (*Job* 39:26) ?
+Mais elle n'est pas réservée aux savants. Elle est donnée à un artisan qui travaille l'or et le bronze (*2 Chroniques* 2:12-13 (2:13-14)). Elle est donnée aux fils de [[Yissakhar|Yissāshkhāř]], qui savent reconnaître les moments, « *pour savoir ce que [[Yisraʾel|Yisřāʾél]] doit faire* » (*1 Chroniques* 12:33 (12:32)). Et le faucon qui déploie ses ailes vers le midi, est-ce par ta **bīnāh** à toi qu'il vole (*Job* 39:26) ?
 
 Les Grecs, pour traduire ce mot, ont pris le plus souvent *sunesis*. Chez Homère, ce mot dit la rencontre de deux fleuves : comprendre, en grec, c'est ==mettre ensemble==. L'hébreu part de l'autre bord : ==il comprend en séparant==.
 

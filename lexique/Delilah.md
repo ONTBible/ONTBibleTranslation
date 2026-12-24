@@ -7,13 +7,13 @@
 - *de* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Dəlīlāh* / דְּלִילָה) — ==personne ne sait d'où vient ce nom==. Le récit ne l'explique pas, et trois lectures ont été proposées :
 
 - *dālal* (*dālal* / דָּלַל), ==être bas, s'amenuiser, faiblir==. C'est ce que les rabbins entendaient : elle affaiblit sa force ;
 - un verbe arabe de même son, qui veut dire ==séduire== ;
-- un nom de Bāvèl raccourci, *Dalīl-Ishtar*, « ==louange d'Ishtar== », une déesse.
+- un nom de [[Bavel|Bāvèl]] raccourci, *Dalīl-Ishtar*, « ==louange d'Ishtar== », une déesse.
 
 L'hébreu a aussi *dallāh* (*dallāh* / דַּלָּה), ==la chevelure qui pend== : c'est le mot du *Cantique* 7:6 (7:5) pour les cheveux d'une femme. Dans un récit qui se joue sur des cheveux, le rapprochement tente. Rien ne le démontre.
 

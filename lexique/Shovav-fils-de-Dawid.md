@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Shōvāv* / שׁוֹבָב). Le même mot veut dire « rebelle », celui qui se détourne. *Jérémie* 3:14 l'emploie ainsi. On ne sait pas pourquoi un enfant aurait reçu ce nom.
 
 ## Né à Yəřūshālayim
 
-Les listes des fils de [[Dawid|Dāwid]] nés à Yəřūshālayim placent toujours Shōvāv au deuxième rang, entre Shammūaʿ et Nāthān (*2 Samuel* 5:14). D'après *1 Chroniques* 3:5, sa mère est [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Il est donc un frère de Shəlomoh, de père et de mère.
+Les listes des fils de [[Dawid|Dāwid]] nés à [[Yerushalayim|Yəřūshālayim]] placent toujours Shōvāv au deuxième rang, entre [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]] et [[Natan-fils-de-Dawid|Nāthān]] (*2 Samuel* 5:14). D'après *1 Chroniques* 3:5, sa mère est [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Il est donc un frère de [[Shelomoh|Shəlomoh]], de père et de mère.
 
 Les livres n'ont gardé aucun souvenir de sa vie.
 

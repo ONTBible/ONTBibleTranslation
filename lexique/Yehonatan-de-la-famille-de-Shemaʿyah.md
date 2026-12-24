@@ -9,13 +9,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן) veut dire « **YHWH** a donné ». *Yəhō* est une forme courte de **YHWH**.
 
 ## Le nom long et le nom court
 
-Quatre versets plus haut, la même liste cite un [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] (*Néhémie* 12:14). C'est le même nom, un peu raccourci. La forme longue permet de voir qu'il s'agit d'un autre homme. Yəhōnāthān est chef de la famille de [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], qui sert au sanctuaire depuis le retour de Bāvèl (*Néhémie* 12:18). Il est nommé entre [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]] et Mattənay.
+Quatre versets plus haut, la même liste cite un [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] (*Néhémie* 12:14). C'est le même nom, un peu raccourci. La forme longue permet de voir qu'il s'agit d'un autre homme. Yəhōnāthān est chef de la famille de [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], qui sert au sanctuaire depuis le retour de [[Bavel|Bāvèl]] (*Néhémie* 12:18). Il est nommé entre [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]] et [[Mattenay-de-la-famille-de-Yoyariv|Mattənay]].
 
 ## Le même nom
 

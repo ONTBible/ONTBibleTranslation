@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥīnoʿam* / אֲחִינֹעַם). Le nom veut dire « mon frère est douceur », au sens de ce qui est agréable.
 
 ## La première femme de mèlèkh
 
-ʾĂḥīnoʿam est la **ʾishshāh** de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** de Yisřāʾél (*1 Samuel* 14:50). Le verset qui précède cite trois fils et deux filles de Shāʾūl. Elle est nommée aussitôt après eux. On la tient donc pour leur mère, même si le texte ne l'écrit pas en toutes lettres.
+ʾĂḥīnoʿam est la **ʾishshāh** de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*1 Samuel* 14:50). Le verset qui précède cite trois fils et deux filles de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Elle est nommée aussitôt après eux. On la tient donc pour leur mère, même si le texte ne l'écrit pas en toutes lettres.
 
-On ne la voit jamais agir. Une autre ʾĂḥīnoʿam, venue de Yizřəʿèʾl, sera la **ʾishshāh** de Dāwid.
+On ne la voit jamais agir. Une autre [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], venue de Yizřəʿèʾl, sera la **ʾishshāh** de [[Dawid|Dāwid]].
 
 ## Voir aussi
 

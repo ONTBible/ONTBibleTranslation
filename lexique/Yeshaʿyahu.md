@@ -10,7 +10,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəshaʿyāhū* / יְשַׁעְיָהוּ) — *yèshaʿ* et *Yāhū*. *Yèshaʿ*, c'est ==la délivrance== : un homme est acculé, serré de tous côtés, et quelqu'un le tire de là. Le nom dit donc : ==la délivrance est de **YHWH**==.
 
@@ -20,7 +20,7 @@ C'est la racine de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], de [[Hōshéaʿ]] et
 
 ## Le nāvīʾ de quatre rois
 
-Il est ==un **nāvīʾ** de [[Yerushalayim|Yəřūshālayim]]==, au temps de quatre rois de [[Yehudah|Yəhūdāh]] : [[ʿUzziyyāhū]], Yōthām, [[ʾĀḥāz]] et [[Ḥizqiyyāhū]] (*Ésaïe* 1:1). C'est le VIIIᵉ siècle avant notre ère, l'heure où [[ʾAssur|ʾAshshūř]] avale les petits royaumes un à un.
+Il est ==un **nāvīʾ** de [[Yerushalayim|Yəřūshālayim]]==, au temps de quatre rois de [[Yehudah|Yəhūdāh]] : [[ʿUzziyyāhū]], [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], [[ʾĀḥāz]] et [[Ḥizqiyyāhū]] (*Ésaïe* 1:1). C'est le VIIIᵉ siècle avant notre ère, l'heure où [[ʾAssur|ʾAshshūř]] avale les petits royaumes un à un.
 
 ### L'année où le roi meurt
 
@@ -42,7 +42,7 @@ Quand l'armée d'[[ʾAssur|ʾAshshūř]] encercle la ville, le roi [[Ḥizqiyyā
 
 *Yəshaʿyāhū*, que l'ONT range dans les **Nəvīʾīm** — après [[Yirmeyahu|Yiřməyāhū]] et [[Yeḥezqeʾl|Yəḥèzqéʾl]], pour finir sur la consolation. C'est là que se lisent les six capacités de la **řūaḥ** de **YHWH**, qui reposent sur le roi promis : **ḥokhmāh** et **bīnāh**, **ʿétsāh** et **gəvūřāh**, **daʿath** et **yiřʾāh** (*Ésaïe* 11:2-3).
 
-Et c'est son rouleau qu'on tend à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans l'assemblée de [[Natsrat|Nātsəřath]]. Il le déroule et lit : *la* **řūaḥ** *est sur moi… pour annoncer* (*lə-vasséř* / לְבַשֵּׂר) *aux* **ʿănāwīm** — le verbe du **məvasséř** (*Luc* 4:17-21 ; *Ésaïe* 61:1). ==Un homme nommé d'après la délivrance lit le rouleau d'un homme nommé d'après la délivrance.== Lūqās ne le relève pas.
+Et c'est son rouleau qu'on tend à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans l'assemblée de [[Natsrat|Nātsəřath]]. Il le déroule et lit : *la* **řūaḥ** *est sur moi… pour annoncer* (*lə-vasséř* / לְבַשֵּׂר) *aux* **ʿănāwīm** — le verbe du **məvasséř** (*Luc* 4:17-21 ; *Ésaïe* 61:1). ==Un homme nommé d'après la délivrance lit le rouleau d'un homme nommé d'après la délivrance.== [[Loukas|Lūqās]] ne le relève pas.
 
 Ce livre, nous l'avons dans une copie plus vieille que notre ère. Le grand rouleau trouvé en 1947 dans une grotte de Qumrân a été copié vers l'an 125 avant notre ère : cinquante-quatre colonnes, les soixante-six chapitres, à peu près sans manque.
 
@@ -50,7 +50,7 @@ Ce livre, nous l'avons dans une copie plus vieille que notre ère. Le grand roul
 
 Ben Sira, qui écrit en hébreu au IIᵉ siècle avant notre ère, dit qu'il ==vit la fin== et consola ceux qui pleuraient en [[Tsiyyōn]] (*Siracide* 48:24).
 
-Une tradition ancienne veut qu'il soit mort scié, sous le roi Mənashshèh. L'*ʾIggèřèth hā-ʿIvřīm* compte parmi les fidèles des hommes « *sciés* », sans les nommer (*Hébreux* 11:37). ==La Bible hébraïque ne raconte pas sa mort.==
+Une tradition ancienne veut qu'il soit mort scié, sous le roi [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]. L'*ʾIggèřèth hā-ʿIvřīm* compte parmi les fidèles des hommes « *sciés* », sans les nommer (*Hébreux* 11:37). ==La Bible hébraïque ne raconte pas sa mort.==
 
 ## Voir aussi
 

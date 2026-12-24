@@ -7,15 +7,15 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Tsādōq* / צָדוֹק). Le nom veut dire « juste », celui qui est droit.
 
 ## Le beau-père d'un roi
 
-Tsādōq a une fille, [[Yerushaʾ|Yəřūshāʾ]]. Elle épouse le **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], et leur fils [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] règne seize ans à Yəřūshālayim (*2 Rois* 15:33 ; *2 Chroniques* 27:1).
+Tsādōq a une fille, [[Yerushaʾ|Yəřūshāʾ]]. Elle épouse le **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], et leur fils [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] règne seize ans à [[Yerushalayim|Yəřūshālayim]] (*2 Rois* 15:33 ; *2 Chroniques* 27:1).
 
-Un **kohén** célèbre, au temps de Dāwid, s'appelait aussi Tsādōq, et ce nom est resté dans sa famille. Le père de Yəřūshāʾ en venait peut-être. Le texte ne le dit pas : il donne son nom, sans métier et sans ancêtre.
+Un **kohén** célèbre, au temps de [[Dawid|Dāwid]], s'appelait aussi [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], et ce nom est resté dans sa famille. Le père de [[Yerushaʾ|Yəřūshāʾ]] en venait peut-être. Le texte ne le dit pas : il donne son nom, sans métier et sans ancêtre.
 
 ## Voir aussi
 

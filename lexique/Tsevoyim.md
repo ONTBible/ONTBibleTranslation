@@ -9,7 +9,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Tsəvoyīm* / צְבֹיִים), c'est l'une des cinq villes de la plaine. Son roi s'appelle [[Shèmʾévèř]] (*Genèse* 14:2). Personne n'a retrouvé la ville, et le texte n'explique pas son nom.
 
@@ -23,7 +23,7 @@ Il existe aussi une vallée de Tsəvoʿīm, qui regarde vers le désert (*1 Samu
 
 ## Une guerre, puis une ruine
 
-La ville paraît d'abord sur une frontière. *Genèse* 10:19 dit jusqu'où vont les Kənaʿănīm, et elle sert de repère.
+La ville paraît d'abord sur une frontière. *Genèse* 10:19 dit jusqu'où vont les [[Kenaʿani|Kənaʿănīm]], et elle sert de repère.
 
 Puis elle entre en guerre. Les cinq rois de la plaine ont servi [[Kedorlaʿomer|Kədořlāʿomèř]] douze ans, et la treizième année ils se révoltent (*Genèse* 14:4). Ils perdent la bataille.
 

@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) veut dire « serviteur de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## À la tête de deux cent dix-huit hommes
 
-ʿOvadyāh, fils de [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél]], est l'un des chefs de famille que ʿÈzřāʾ rassemble à Bāvèl pour remonter à Yəřūshālayim. Il conduit la famille de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]] : deux cent dix-huit hommes (*Esdras* 8:9).
+ʿOvadyāh, fils de [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél]], est l'un des chefs de famille que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] rassemble à [[Bavel|Bāvèl]] pour remonter à [[Yerushalayim|Yəřūshālayim]]. Il conduit la famille de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]] : deux cent dix-huit hommes (*Esdras* 8:9).
 
-Un seul groupe est plus grand que le sien, celui de Shəkhanyāh, qui en compte trois cents. À eux deux, ils font plus du tiers des hommes de la liste.
+Un seul groupe est plus grand que le sien, celui de [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], qui en compte trois cents. À eux deux, ils font plus du tiers des hommes de la liste.
 
 ## Voir aussi
 

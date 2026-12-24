@@ -7,7 +7,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais. Il se fait bien plus en avant que le *ḥ*.
 
-## Le shém
+## Le **Shém**
 
 Une maison est finie. Les murs tiennent, le toit est posé, et pourtant on n'y habite pas encore. Il manque le jour où l'on y entre. Ce jour-là s'appelle *ḥānakh* (*ḥānakh* / חָנַךְ).
 

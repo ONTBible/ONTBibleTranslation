@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Səřāyāh* / שְׂרָיָה). Le nom veut dire « Yāh tient bon ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le grand-père de Yéhūʾ
 
-Ce Səřāyāh est de la tribu de Shimʿōn. Son nom sert à présenter son petit-fils : « *Yéhūʾ, fils de Yōshivyāh, fils de Səřāyāh, fils de ʿĂsīʾél* » (*1 Chroniques* 4:35). [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] est un des chefs de la tribu au temps du **mèlèkh** Ḥizqiyyāhū.
+Ce Səřāyāh est de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Son nom sert à présenter son petit-fils : « [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]]*, fils de [[Yoshivyah|Yōshivyāh]], fils de Səřāyāh, fils de [[ʿAsiʾel|ʿĂsīʾél]]* » (*1 Chroniques* 4:35). [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] est un des chefs de la tribu au temps du **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
-Səřāyāh a donc vécu deux générations plus tôt, dans le midi du pays, où sont les villes de Shimʿōn. Le texte ne dit pas laquelle il habitait.
+Səřāyāh a donc vécu deux générations plus tôt, dans le midi du pays, où sont les villes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Le texte ne dit pas laquelle il habitait.
 
 ## Voir aussi
 

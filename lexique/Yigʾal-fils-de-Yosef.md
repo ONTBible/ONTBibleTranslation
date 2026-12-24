@@ -6,13 +6,13 @@
 
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yigʾāl* / יִגְאָל). Le nom veut dire « il rachète » : il reprend ce qui était perdu, comme un proche rachète la terre de sa famille.
 
 ## Quarante jours de marche
 
-Yigʾāl est l'homme de la tribu de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] parmi les douze qui vont voir Kənaʿan (*Nombres* 13:7).
+Yigʾāl est l'homme de la tribu de [[Yissakhar|Yissākhāř]] parmi les douze qui vont voir [[Kenaʿan|Kənaʿan]] (*Nombres* 13:7).
 
 Ils partent du midi, montent par le désert de Tsin et vont jusqu'à Řəḥov, tout au septentrion (*Nombres* 13:21). Le voyage dure quarante jours. Il coûtera cher : pour chaque jour passé à explorer le pays, le peuple devra rester un an au désert, parce qu'il a refusé d'y entrer (*Nombres* 14:34).
 

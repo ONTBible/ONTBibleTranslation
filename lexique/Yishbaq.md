@@ -7,7 +7,7 @@
 - *sh* : le « ch » de « chat ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Yishbāq* / יִשְׁבָּק). On ne sait pas ce que ce nom veut dire.
 

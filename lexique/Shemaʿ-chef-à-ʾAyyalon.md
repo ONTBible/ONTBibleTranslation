@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shèmaʿ* / שֶׁמַע). C'est un mot de l'hébreu : ce qu'on entend, une nouvelle, une rumeur. Il vient de *shāmaʿ*, entendre.
 
 ## La vallée où la lune s'est arrêtée
 
-ʾAyyālōn est une ville au-dessus d'une vallée. Yəhōshuaʿ y avait demandé à la lune de rester immobile (*Josué* 10:12). Shèmaʿ en est un des chefs, avec [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Ensemble, ils chassent les gens de Gath, une ville des Pəlishtīm (*1 Chroniques* 8:13).
+[[ʾAyyalon|ʾAyyālōn]] est une ville au-dessus d'une vallée. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] y avait demandé à la lune de rester immobile (*Josué* 10:12). Shèmaʿ en est un des chefs, avec [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Ensemble, ils chassent les gens de [[Gat|Gath]], une ville des [[Pelishtim|Pəlishtīm]] (*1 Chroniques* 8:13).
 
-Les fils de Bəřiʿāh sont nommés aussitôt après. Ceux de Shèmaʿ ne le sont pas. Plus loin, la liste donne pourtant neuf fils à un certain Shimʿī (*1 Chroniques* 8:19-21) : le nom est très proche, et c'est peut-être le même homme.
+Les fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] sont nommés aussitôt après. Ceux de Shèmaʿ ne le sont pas. Plus loin, la liste donne pourtant neuf fils à un certain [[Shimʿi-pere-de-Yaqim|Shimʿī]] (*1 Chroniques* 8:19-21) : le nom est très proche, et c'est peut-être le même homme.
 
 ## Voir aussi
 

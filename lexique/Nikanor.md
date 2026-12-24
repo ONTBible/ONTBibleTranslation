@@ -6,13 +6,13 @@
 
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 
-## Le shém
+## Le **Shém**
 
 (*Nikanōr* / Νικάνωρ). C'est un nom grec. On y reconnaît *nikaō*, vaincre : « le vainqueur ».
 
 ## Pour servir aux tables
 
-À Yəřūshālayim, les disciples partagent chaque jour la nourriture avec ceux qui n'ont rien. Le groupe grandit, et la distribution se fait mal. Les Douze ne veulent pas délaisser la parole pour s'en charger. Ils demandent qu'on choisisse sept hommes « *pleins de **řūaḥ** et de sagesse* » (*Actes* 6:3).
+À [[Yerushalayim|Yəřūshālayim]], les disciples partagent chaque jour la nourriture avec ceux qui n'ont rien. Le groupe grandit, et la distribution se fait mal. Les Douze ne veulent pas délaisser la parole pour s'en charger. Ils demandent qu'on choisisse sept hommes « *pleins de **řūaḥ** et de sagesse* » (*Actes* 6:3).
 
 Nikanōr est le quatrième, entre [[Prokhoros]] et [[Timon|Timōn]] (*Actes* 6:5). La Bible ne parle plus de lui après ce choix.
 

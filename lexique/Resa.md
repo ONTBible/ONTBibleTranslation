@@ -7,13 +7,13 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Rēsa* / Ῥησά). On ne sait pas ce que ce nom veut dire. Il ressemble à un mot araméen pour « la tête », « le chef », mais ce n'est qu'une ressemblance.
 
 ## Absent de la liste des Chroniques
 
-*1 Chroniques* 3:19-20 énumère les enfants de Zəřubbāvèl : sept fils et une fille, Shəlomīth. Aucun ne s'appelle Rēsa.
+*1 Chroniques* 3:19-20 énumère les enfants de [[Zerubbavel|Zəřubbāvèl]] : sept fils et une fille, [[Shelomit-fille-de-Zerubbavel|Shəlomīth]]. Aucun ne s'appelle Rēsa.
 
 *Luc* le donne pourtant comme fils de [[Zerubbavel|Zəřubbāvèl]] et père de [[Yoḥanan-fils-de-Resa|Yōḥānān]] (*Luc* 3:27). *Matthieu*, de son côté, nomme un autre fils, [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], lui aussi absent des *Chroniques*. On ne sait pas d'où viennent ces deux noms.
 

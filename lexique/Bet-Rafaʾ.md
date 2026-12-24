@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
-(*Béth Řāfāʾ* / בֵּית רָפָא). Le nom est fait de deux mots : « maison de Řāfāʾ ». *Béth*, la maison, ouvre beaucoup de noms de villages, comme Béth Lèḥèm.
+(*Béth Řāfāʾ* / בֵּית רָפָא). Le nom est fait de deux mots : « maison de Řāfāʾ ». *Béth*, la maison, ouvre beaucoup de noms de villages, comme [[Beit-Leḥem|Béth Lèḥèm]].
 
 ## Un homme ou un village
 
-[[ʾEshton|ʾÈshtōn]] « *engendra Béth Řāfāʾ* », avec deux autres fils, [[Paseaḥ-fils-de-ʾEshton|Pāséaḥ]] et Təḥinnāh (*1 Chroniques* 4:12). Pris à la lettre, c'est un fils. Mais on n'appelle guère un enfant « maison de ». Il s'agit plutôt d'une famille ou d'un village de Yəhūdāh né de ʾÈshtōn. On ne sait pas qui était Řāfāʾ.
+[[ʾEshton|ʾÈshtōn]] « *engendra Béth Řāfāʾ* », avec deux autres fils, [[Paseaḥ-fils-de-ʾEshton|Pāséaḥ]] et [[Teḥinnah|Təḥinnāh]] (*1 Chroniques* 4:12). Pris à la lettre, c'est un fils. Mais on n'appelle guère un enfant « maison de ». Il s'agit plutôt d'une famille ou d'un village de [[Yehudah|Yəhūdāh]] né de [[ʾEshton|ʾÈshtōn]]. On ne sait pas qui était Řāfāʾ.
 
 ## Voir aussi
 

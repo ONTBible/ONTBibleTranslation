@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Mishmāʿ* / מִשְׁמָע). Le nom vient du verbe *shāmaʿ*, entendre. Il veut dire « ce qu'on entend ».
 
 ## Un point de départ
 
-La liste de Shimʿōn descend de fils en fils, un seul par génération : [[Shallum-fils-de-Shaʾul|Shallum]], [[Mivsam-fils-de-Shallum|Mivsām]], Mishmāʿ. Là, elle marque un arrêt et repart de lui : « *et les fils de Mishmāʿ* » (*1 Chroniques* 4:25-26). Suivent [[Ḥammuʾel|Ḥammūʾél]], Zakkūř et Shimʿī.
+La liste de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] descend de fils en fils, un seul par génération : [[Shallum-fils-de-Shaʾul|Shallum]], [[Mivsam-fils-de-Shallum|Mivsām]], Mishmāʿ. Là, elle marque un arrêt et repart de lui : « *et les fils de Mishmāʿ* » (*1 Chroniques* 4:25-26). Suivent [[Ḥammuʾel|Ḥammūʾél]], [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] et [[Shimʿi-fils-de-Zakkur|Shimʿī]].
 
-Mishmāʿ devait donc être l'ancêtre dont une branche de la tribu se réclamait. Un fils de Yishmāʿéʾl porte le même nom (*Genèse* 25:14).
+Mishmāʿ devait donc être l'ancêtre dont une branche de la tribu se réclamait. Un fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] porte le même nom (*Genèse* 25:14).
 
 ## Voir aussi
 

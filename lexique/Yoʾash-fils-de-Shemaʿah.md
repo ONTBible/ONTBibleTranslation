@@ -7,15 +7,15 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾāsh* / יוֹאָשׁ) veut dire « **YHWH** est fort ». *Yō* est une forme courte de **YHWH**.
 
 ## Quitter la ville de Shāʾūl
 
-Yōʾāsh est de Givʿāh. C'est là que Shāʾūl a sa maison (*1 Samuel* 10:26). Il connaît donc le roi, au moins de vue. Et le roi cherche Dāwid pour le tuer.
+Yōʾāsh est de Givʿāh. C'est là que [[Shaʾul-fils-de-Qish|Shāʾūl]] a sa maison (*1 Samuel* 10:26). Il connaît donc le roi, au moins de vue. Et le roi cherche [[Dawid|Dāwid]] pour le tuer.
 
-Avec son frère aîné [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], Yōʾāsh part quand même pour Tsīqəlag, où Dāwid s'abrite (*1 Chroniques* 12:3). Le texte les appelle « *frères de Shāʾūl* », gens de sa tribu (*1 Chroniques* 12:2). Il ne dit pas ce que leur départ leur a coûté.
+Avec son frère aîné [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], Yōʾāsh part quand même pour Tsīqəlag, où [[Dawid|Dāwid]] s'abrite (*1 Chroniques* 12:3). Le texte les appelle « *frères de [[Shaʾul-fils-de-Qish|Shāʾūl]]* », gens de sa tribu (*1 Chroniques* 12:2). Il ne dit pas ce que leur départ leur a coûté.
 
 ## Voir aussi
 

@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĀlèmèth* / עָלֶמֶת). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'une ville.
 
 ## L'homme et la ville
 
-ʿĀlèmèth est le dernier des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]], dans la tribu de Binyāmin (*1 Chroniques* 7:8). Or une ville de Binyāmin porte le même nom. Elle fait partie de celles qu'on a données aux **kohănīm**, ceux qui servent au sanctuaire. La liste la nomme juste avant ʿĂnāthōth (*1 Chroniques* 6:45 (6:60)).
+ʿĀlèmèth est le dernier des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 7:8). Or une ville de [[Binyamin|Binyāmin]] porte le même nom. Elle fait partie de celles qu'on a données aux **kohănīm**, ceux qui servent au sanctuaire. La liste la nomme juste avant [[ʿAnatot|ʿĂnāthōth]] (*1 Chroniques* 6:45 (6:60)).
 
 Et ʿĂnāthōth est justement le nom de son [[ʿAnatot-fils-de-Bekher|frère]]. Les deux villes et les deux frères vont donc ensemble.
 

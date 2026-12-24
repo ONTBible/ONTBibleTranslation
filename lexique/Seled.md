@@ -6,7 +6,7 @@
 
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Sèlèd* / סֶלֶד). On ne sait pas avec certitude ce que ce nom veut dire.
 
@@ -14,7 +14,7 @@
 
 On sait deux choses de Sèlèd. Il est le fils aîné de [[Nadav-fils-de-Shammay|Nādāv]]. Et « *Sèlèd mourut sans fils* » (*1 Chroniques* 2:30).
 
-Dans une liste de ce genre, un tel détail compte. Sans fils, il n'y a personne pour recevoir la terre du père et garder son nom. On continue donc avec son frère, ʾAppāyim. Deux versets plus loin, un cousin de son père, Yèthèř, meurt de la même façon.
+Dans une liste de ce genre, un tel détail compte. Sans fils, il n'y a personne pour recevoir la terre du père et garder son nom. On continue donc avec son frère, ʾAppāyim. Deux versets plus loin, un cousin de son père, [[Yeter-fils-de-Yadaʿ|Yèthèř]], meurt de la même façon.
 
 ## Voir aussi
 

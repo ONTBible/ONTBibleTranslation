@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shitřay* / שִׁטְרַי) : on ne sait pas bien ce que ce nom veut dire. Il ressemble à *shotéř*, un homme chargé de faire appliquer les ordres.
 
 ## L'homme du Shāřōn
 
-Le Shāřōn est une longue plaine au bord de la mer, avec de bons pâturages. Shitřay y est né, ou y habite : on l'appelle « *le Shāřōnī* » (*1 Chroniques* 27:29). Dāwid lui confie les bœufs qui paissent là. Il connaît donc le terrain. Le texte hébreu porte deux façons d'écrire son nom, celle-ci et *Shiřtay*. Deux lettres ont changé de place.
+Le Shāřōn est une longue plaine au bord de la mer, avec de bons pâturages. Shitřay y est né, ou y habite : on l'appelle « *le Shāřōnī* » (*1 Chroniques* 27:29). [[Dawid|Dāwid]] lui confie les bœufs qui paissent là. Il connaît donc le terrain. Le texte hébreu porte deux façons d'écrire son nom, celle-ci et *Shiřtay*. Deux lettres ont changé de place.
 
 ## D'où nous le savons
 

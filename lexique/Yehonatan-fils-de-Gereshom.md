@@ -9,15 +9,15 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן). Le nom veut dire « **YHWH** a donné ». *Yəhō* est une forme courte de **YHWH**.
 
 ## Le kohén de la statue
 
-La tribu de Dān a volé une statue et l'a dressée dans sa nouvelle ville. Yəhōnāthān et ses fils y servent comme **kohănīm**, jusqu'au jour où le pays est emmené en exil (*Juges* 18:30). C'est sans doute le jeune Léwī que Dān a pris à Mīkhāh, mais le récit ne donne son nom qu'ici.
+La tribu de [[Dan|Dān]] a volé une statue et l'a dressée dans sa nouvelle ville. Yəhōnāthān et ses fils y servent comme **kohănīm**, jusqu'au jour où le pays est emmené en exil (*Juges* 18:30). C'est sans doute le jeune [[Lewi|Léwī]] que [[Dan|Dān]] a pris à [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]], mais le récit ne donne son nom qu'ici.
 
-Il est fils de [[Gereshom-fils-de-Mosheh|Géřəshom]], « *fils de Mənashshèh* ». Or le Géřəshom qu'on connaît est fils de [[Mosheh|Moshèh]] (*Exode* 2:22). En hébreu, une seule lettre sépare les deux noms, un *nūn*, et des manuscrits hébreux l'écrivent un peu au-dessus de la ligne. On pense qu'elle a été ajoutée pour épargner le nom de Moshèh.
+Il est fils de [[Gereshom-fils-de-Mosheh|Géřəshom]], « *fils de Mənashshèh* ». Or le [[Gereshom-fils-de-Mosheh|Géřəshom]] qu'on connaît est fils de [[Mosheh|Moshèh]] (*Exode* 2:22). En hébreu, une seule lettre sépare les deux noms, un *nūn*, et des manuscrits hébreux l'écrivent un peu au-dessus de la ligne. On pense qu'elle a été ajoutée pour épargner le nom de [[Mosheh|Moshèh]].
 
 ## Voir aussi
 

@@ -9,20 +9,19 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) veut dire « **YHWH** a montré sa faveur ». *Yəhō* est une forme courte de **YHWH**.
 
 ## Chef d'une maison de kohănīm
 
-[[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]] était rentré de Bāvèl avec Zəřubbāvèl. Quand son temps est passé, Yəhōḥānān prend la tête de la famille (*Néhémie* 12:13). Il est un **kohén** : il sert au sanctuaire, quand vient le tour des siens. Le texte ne dit pas s'il était le fils d'ʾĂmařyāh ou un parent plus lointain. Un [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān]] est aussi présent à la fête du mur réparé (*Néhémie* 12:42), sans qu'on sache si c'est lui.
+[[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]] était rentré de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]]. Quand son temps est passé, Yəhōḥānān prend la tête de la famille (*Néhémie* 12:13). Il est un **kohén** : il sert au sanctuaire, quand vient le tour des siens. Le texte ne dit pas s'il était le fils d'[[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]] ou un parent plus lointain. Un [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān]] est aussi présent à la fête du mur réparé (*Néhémie* 12:42), sans qu'on sache si c'est lui.
 
 ## Le même nom
 
-Neuf autres personnes le portent.
+Huit autres personnes le portent.
 
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la famille de Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, archer de Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, chef d'armée de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, fils d'ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, fils de Məshèlèmyāhū]]

@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Naḥūm* / נַחוּם | *Naoum* / Ναούμ). C'est un nom hébreu, « réconfort ». Le grec n'a pas de lettre pour le son du milieu, le *ḥ*, et il le laisse tomber.
 
@@ -16,7 +16,7 @@
 
 Naḥūm est le fils d'[[Esli]]. Il appelle son fils [[ʿAmos-fils-de-Naḥum|ʿĀmōs]] (*Luc* 3:25). Père et fils ont donc chacun le nom d'un **nāvīʾ**, un homme qui porte la parole de **YHWH**.
 
-Le [[Naḥum-le-naviʾ|Naḥūm]] dont la Bible garde le livre est un autre homme. Il venait d'une ville nommée ʾÈlqosh, et il parlait contre Nīnəwéh.
+Le [[Naḥum-le-naviʾ|Naḥūm]] dont la Bible garde le livre est un autre homme. Il venait d'une ville nommée ʾÈlqosh, et il parlait contre [[Ninweh|Nīnəwéh]].
 
 ## Voir aussi
 

@@ -11,7 +11,7 @@
 - *ou* : comme dans « loup ».
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Yəḥizqiyyāhū* / יְחִזְקִיָּהוּ) veut dire « **YHWH** rend fort ».
 

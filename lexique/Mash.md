@@ -6,7 +6,7 @@
 
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Mash* / מַשׁ) — ==on ne sait pas== quel peuple ou quel lieu ce nom désigne. On l'a rapproché du mont Masius, une chaîne au septentrion de la Mésopotamie, dans la Turquie d'aujourd'hui. Le lien ne tient qu'à la ressemblance des noms, et les textes assyriens appellent cette montagne autrement. Josèphe pensait à un tout autre pays, au bord du golfe Persique.
 
@@ -14,7 +14,7 @@
 
 Il paraît une fois, le dernier des quatre fils d'[[ʾĂřām]] (*Genèse* 10:23), et c'est tout.
 
-Encore n'est-on pas sûr du nom. *1 Chroniques* 1:17 recopie la liste et écrit ==Mèshèkh==. La Septante lit de même dans *Genèse* : *Mosokh*. Or [[Mèshèkh]] est aussi le nom d'un fils de [[Yafet|Yèfèth]] (*Genèse* 10:2). Un copiste a pu ajouter une lettre pour retrouver un nom connu, ou en perdre une ; le texte ne permet pas de le dire. On garde ici ce que l'hébreu de *Genèse* écrit.
+Encore n'est-on pas sûr du nom. *1 Chroniques* 1:17 recopie la liste et écrit [[Meshekh|Mèshèkh]]. La Septante lit de même dans *Genèse* : *Mosokh*. Or [[Mèshèkh]] est aussi le nom d'un fils de [[Yafet|Yèfèth]] (*Genèse* 10:2). Un copiste a pu ajouter une lettre pour retrouver un nom connu, ou en perdre une ; le texte ne permet pas de le dire. On garde ici ce que l'hébreu de *Genèse* écrit.
 
 La même chose est arrivée à [[Rifat|Řīfath]], que *1 Chroniques* 1:6 écrit *Dīfath* : ==les listes généalogiques varient d'un livre à l'autre, et cette variation est un fait du corpus==, non une erreur à corriger.
 

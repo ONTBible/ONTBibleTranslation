@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
 
 ## Une famille montée en rang
 
-Shəmaʿyāh conduit deux cents hommes, les fils d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*1 Chroniques* 15:8). Au désert, cet ʾĔlītsāfān était à la tête de toutes les familles de Qəhāth, celles qui gardaient le coffre de **YHWH** (*Nombres* 3:30-31). Bien plus tard, ses descendants forment un groupe à part, avec leur propre **sař**, leur chef. [[Dawid|Dāwid]] demande à Shəmaʿyāh et aux siens de se préparer, puis de faire monter le coffre à Yəřūshālayim (*1 Chroniques* 15:11-12).
+Shəmaʿyāh conduit deux cents hommes, les fils d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*1 Chroniques* 15:8). Au désert, cet [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] était à la tête de toutes les familles de [[Qehat|Qəhāth]], celles qui gardaient le coffre de **YHWH** (*Nombres* 3:30-31). Bien plus tard, ses descendants forment un groupe à part, avec leur propre **sař**, leur chef. [[Dawid|Dāwid]] demande à Shəmaʿyāh et aux siens de se préparer, puis de faire monter le coffre à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 15:11-12).
 
 ## Le même nom
 

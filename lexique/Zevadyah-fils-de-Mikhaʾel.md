@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה) veut dire « Yāh a fait un cadeau ». Yāh est une forme courte de **YHWH**.
 
 ## Quatre-vingts hommes sur la route
 
-Zəvadyāh, fils de [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], mène quatre-vingts hommes de la famille de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], de Bāvèl à Yəřūshālayim (*Esdras* 8:8). La liste ne compte que les hommes. Mais des enfants font aussi le voyage, avec tous les biens des familles (*Esdras* 8:21).
+Zəvadyāh, fils de [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], mène quatre-vingts hommes de la famille de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], de [[Bavel|Bāvèl]] à [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:8). La liste ne compte que les hommes. Mais des enfants font aussi le voyage, avec tous les biens des familles (*Esdras* 8:21).
 
 Avant de partir, ils ont campé trois jours au bord d'une rivière. Puis ils ont jeûné pour demander une route sûre.
 

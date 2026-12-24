@@ -10,15 +10,15 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shədéʾūř* / שְׁדֵיאוּר). On ne sait pas avec certitude ce que ce nom veut dire. La fin ressemble au mot *ʾūř*, la flamme.
 
 ## Cinq fois derrière son fils
 
-Shədéʾūř est de la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. Son fils [[ʾElitsur|ʾĔlītsūř]] en est le chef au désert.
+Shədéʾūř est de la tribu de [[Reʾuven|Řəʾūvén]]. Son fils [[ʾElitsur|ʾĔlītsūř]] en est le chef au désert.
 
-Au recensement, **YHWH** dicte à Moshèh les noms de ceux qui l'aideront. Il les donne avec celui de leur père : « *Pour Řəʾūvén, ʾĔlītsūř, fils de Shədéʾūř* » (*Nombres* 1:5). La formule revient quand on place les tentes, le jour où ʾĔlītsūř apporte ses présents, et encore au moment du départ (*Nombres* 2:10 ; 7:30 ; 7:35 ; 10:18).
+Au recensement, **YHWH** dicte à [[Mosheh|Moshèh]] les noms de ceux qui l'aideront. Il les donne avec celui de leur père : « *Pour [[Reʾuven|Řəʾūvén]], [[ʾElitsur|ʾĔlītsūř]], fils de Shədéʾūř* » (*Nombres* 1:5). La formule revient quand on place les tentes, le jour où [[ʾElitsur|ʾĔlītsūř]] apporte ses présents, et encore au moment du départ (*Nombres* 2:10 ; 7:30 ; 7:35 ; 10:18).
 
 On ne sait rien de plus sur Shədéʾūř. Le texte ne dit pas s'il était encore en vie à ce moment-là.
 

@@ -7,9 +7,9 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Qénān* / קֵינָן | *Kainan* / Καϊνάν). Le grec transcrit un nom hébreu dont on ne connaît pas le sens. Un ancêtre plus vieux, [[Qenan|Qénān]] fils d'ʾĔnōsh, le portait avant les eaux du temps de Noaḥ.
+(*Qénān* / קֵינָן | *Kainan* / Καϊνάν). Le grec transcrit un nom hébreu dont on ne connaît pas le sens. Un ancêtre plus vieux, [[Qenan|Qénān]] fils d'[[ʾEnosh|ʾĔnōsh]], le portait avant les eaux du temps de [[Noaḥ]].
 
 ## Un homme que l'hébreu ne connaît pas
 

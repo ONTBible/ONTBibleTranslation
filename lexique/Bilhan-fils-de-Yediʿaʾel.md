@@ -7,15 +7,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Bilhān* / בִּלְהָן). On ne sait pas ce que ce nom veut dire.
 
 ## Un fils unique, sept petits-fils
 
-Bilhān est le seul fils nommé de [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]], dans la tribu de Binyāmin. Lui en a sept (*1 Chroniques* 7:10). C'est donc par lui que passe toute la famille : 17 200 hommes capables de sortir à la guerre (*1 Chroniques* 7:11).
+Bilhān est le seul fils nommé de [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]], dans la tribu de [[Binyamin|Binyāmin]]. Lui en a sept (*1 Chroniques* 7:10). C'est donc par lui que passe toute la famille : 17 200 hommes capables de sortir à la guerre (*1 Chroniques* 7:11).
 
-Un [[Bilhan-fils-de-ʾEtser|autre Bilhān]] est fils d'ʾÉtsèř, dans les montagnes de Séʿīř (*Genèse* 36:27).
+Un [[Bilhan-fils-de-ʾEtser|autre Bilhān]] est fils d'[[ʾEtser|ʾÉtsèř]], dans les montagnes de [[Seʿir|Séʿīř]] (*Genèse* 36:27).
 
 ## Voir aussi
 

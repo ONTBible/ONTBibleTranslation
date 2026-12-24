@@ -7,9 +7,9 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*Nāḥōř* / נָחוֹר). ==Le sens du nom est obscur.== On y entend une racine rare qui dit ==le souffle bruyant des chevaux== : *Jérémie* 8:16 parle du « *naḥřath* de ses chevaux », leur ébrouement, qu'on entend depuis Dān. Le lien avec cet homme n'est pas établi, et le texte n'explique rien.
+(*Nāḥōř* / נָחוֹר). ==Le sens du nom est obscur.== On y entend une racine rare qui dit ==le souffle bruyant des chevaux== : *Jérémie* 8:16 parle du « *naḥřath* de ses chevaux », leur ébrouement, qu'on entend depuis [[Dan|Dān]]. Le lien avec cet homme n'est pas établi, et le texte n'explique rien.
 
 ## Le grand-père
 

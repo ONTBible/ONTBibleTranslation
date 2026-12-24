@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Zamzummīm* / זַמְזֻמִּים) — ==l'étymologie n'est pas connue==, et l'ONT ne tranche pas.
 
@@ -25,11 +25,11 @@ Un seul verset les nomme, et il ==ne parle pas d'eux d'abord, mais de qui les no
 
 Le verset fait partie d'un passage qui ==répète trois fois le même geste==, pour trois peuples voisins d'[[Yisřāʾél]] :
 
-- [[Mōʾāv]] a pris le pays des [[ʾÉmīm]], que les Mōʾāvīm nommaient ainsi ;
+- [[Mōʾāv]] a pris le pays des [[ʾÉmīm]], que les [[Moʾav|Mōʾāvīm]] nommaient ainsi ;
 - les fils d'[[ʿAmmōn]] ont pris celui des Zamzummīm ;
 - les fils d'[[ʿÉsāw]] ont pris [[Séʿīř]] sur les [[Ḥořīm]].
 
-Un quatrième cas s'y ajoute, en une phrase : les Kaftořīm, sortis de Kaftōř, ont détruit les ʿAwwīm près de ʿAzzāh, et habité à leur place (2:23).
+Un quatrième cas s'y ajoute, en une phrase : les [[Kaftorim|Kaftořīm]], sortis de [[Kaftorim|Kaftōř]], ont détruit les ʿAwwīm près de [[ʿAzzah|ʿAzzāh]], et habité à leur place (2:23).
 
 Pour les deux premiers, le texte nomme le peuple ancien ==dans la langue de celui qui l'a remplacé==. Et pour les trois voisins, **YHWH** dit avoir ==donné== le pays : *ʿĀř* aux fils de [[Lōt]], [[Séʿīř]] à [[ʿÉsāw]]. Juste avant, *Deutéronome* 2:19 a donné l'ordre : ne touche pas aux fils d'[[ʿAmmōn]], *car c'est aux fils de [[Lōt]] que j'ai donné ce pays*.
 

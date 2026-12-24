@@ -9,21 +9,21 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Sous la forme grecque, il y a un nom hébreu fait avec *shāmaʿ*, entendre. Léʾāh le donne à son deuxième fils parce que **YHWH** l'a entendue (*Genèse* 29:33).
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Sous la forme grecque, il y a un nom hébreu fait avec *shāmaʿ*, entendre. [[Leʾah|Léʾāh]] le donne à son deuxième fils parce que **YHWH** l'a entendue (*Genèse* 29:33).
 
 ## Le père de celui qui a livré Yéshūaʿ
 
-Shimʿōn ne paraît jamais lui-même. *Jean* le cite pour dire de quel Yəhūdāh il parle : « *Yəhūdāh, fils de Shimʿōn Iskariōtēs* » (*Jean* 6:71). C'est le disciple qui va livrer Yéshūaʿ, et *Jean* l'annonce dès ce verset.
+Shimʿōn ne paraît jamais lui-même. *Jean* le cite pour dire de quel [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] il parle : « [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]*, fils de Shimʿōn [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]* » (*Jean* 6:71). C'est le disciple qui va livrer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et *Jean* l'annonce dès ce verset.
 
-Son nom revient au dernier repas. Yéshūaʿ trempe un morceau de pain et le tend à « *Yəhūdāh, fils de Shimʿōn Iskariōtēs* » (*Jean* 13:26). Yəhūdāh le prend et sort dans la nuit. Les autres livres ne nomment pas ce père.
+Son nom revient au dernier repas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] trempe un morceau de pain et le tend à « [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]*, fils de Shimʿōn [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]* » (*Jean* 13:26). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] le prend et sort dans la nuit. Les autres livres ne nomment pas ce père.
 
 ## À qui est le surnom ?
 
-On a l'habitude d'appeler le fils « l'Iskariōtēs », et *Jean* le fait aussi (*Jean* 12:4). Mais en grec, dans *Jean* 6:71 et 13:26, le surnom se rapporte au père. Il était donc à toute la famille.
+On a l'habitude d'appeler le fils « l'[[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]] », et *Jean* le fait aussi (*Jean* 12:4). Mais en grec, dans *Jean* 6:71 et 13:26, le surnom se rapporte au père. Il était donc à toute la famille.
 
-On y voit souvent l'hébreu *ʾīsh Qəřiyyōth*, « homme de Qəřiyyōth », une ville du midi de Yəhūdāh. Le père et le fils viendraient de là. Ce sens est discuté, et le texte ne l'explique pas.
+On y voit souvent l'hébreu *ʾīsh Qəřiyyōth*, « homme de Qəřiyyōth », une ville du midi de [[Yehudah|Yəhūdāh]]. Le père et le fils viendraient de là. Ce sens est discuté, et le texte ne l'explique pas.
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת) : on ne sait pas ce que ce nom veut dire.
 
 ## Une longue suite de frères
 
-Yəřīmōth est le cinquième fils de [[Heman-le-chanteur|Hémān]] (*1 Chroniques* 25:4). Il reçoit le quinzième tour de chant, et son nom y est écrit Yəřémōth (*1 Chroniques* 25:22). À partir de lui, tous les tours vont à sa famille. Les deux autres familles ont déjà fait sortir tous leurs noms. Du quinzième au vingt-quatrième tour, on ne lit donc plus que des fils de Hémān, dix de suite.
+Yəřīmōth est le cinquième fils de [[Heman-le-chanteur|Hémān]] (*1 Chroniques* 25:4). Il reçoit le quinzième tour de chant, et son nom y est écrit Yəřémōth (*1 Chroniques* 25:22). À partir de lui, tous les tours vont à sa famille. Les deux autres familles ont déjà fait sortir tous leurs noms. Du quinzième au vingt-quatrième tour, on ne lit donc plus que des fils de [[Heman-le-chanteur|Hémān]], dix de suite.
 
 ## Voir aussi
 

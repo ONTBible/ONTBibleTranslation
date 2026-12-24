@@ -8,7 +8,7 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shammāʾ* / שַׁמָּא). On ne sait pas avec certitude ce que ce nom veut dire.
 
@@ -16,7 +16,7 @@
 
 Shammāʾ est le troisième des trois combattants placés au-dessus de tous les autres. Son père est [[ʾAgeʾ|ʾĀgéʾ]], un Hăřāřī.
 
-Les Pəlishtīm approchent. Il y a là une pièce de terre pleine de lentilles, et le peuple s'enfuit. Shammāʾ « *se tint au milieu du terrain et le sauva* » (*2 Samuel* 23:12). ==Il défendait de quoi manger.== Le récit ajoute que **YHWH** donna ce jour-là une grande victoire.
+Les [[Pelishtim|Pəlishtīm]] approchent. Il y a là une pièce de terre pleine de lentilles, et le peuple s'enfuit. Shammāʾ « *se tint au milieu du terrain et le sauva* » (*2 Samuel* 23:12). ==Il défendait de quoi manger.== Le récit ajoute que **YHWH** donna ce jour-là une grande victoire.
 
 ## Voir aussi
 

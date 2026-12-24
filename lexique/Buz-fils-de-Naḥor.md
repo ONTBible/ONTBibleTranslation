@@ -6,15 +6,15 @@
 
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Būz* / בּוּז). On ne sait pas ce que ce nom veut dire.
 
 ## Le frère de l'aîné
 
-Būz est le deuxième fils de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et de [[Milkah|Milkāh]]. Le verset le présente par son grand frère : « *ʿŪts, son premier-né, et Būz, son frère* » (*Genèse* 22:21).
+Būz est le deuxième fils de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et de [[Milkah|Milkāh]]. Le verset le présente par son grand frère : « [[ʿUts-fils-de-Naḥor|ʿŪts]]*, son premier-né, et Būz, son frère* » (*Genèse* 22:21).
 
-Le nom reparaît dans le livre de *Job*. Le jeune homme qui se met en colère contre ʾIyyōv s'appelle ʾĔlīhūʾ, fils de Bařakhʾél, « *le Būzī* », l'homme de Būz (*Job* 32:2). Descend-il de ce Būz-ci ? Le texte ne le précise pas.
+Le nom reparaît dans le livre de *Job*. Le jeune homme qui se met en colère contre [[ʾIyyov|ʾIyyōv]] s'appelle [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], fils de [[Barakhʾel|Bařakhʾél]], « *le Būzī* », l'homme de Būz (*Job* 32:2). Descend-il de ce Būz-ci ? Le texte ne le précise pas.
 
 ## Voir aussi
 

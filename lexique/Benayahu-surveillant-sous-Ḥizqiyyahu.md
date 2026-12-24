@@ -8,13 +8,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Bənāyāhū* / בְּנָיָהוּ) veut dire « Yāhū a bâti ». Yāhū est une forme courte de **YHWH**.
 
 ## Le dernier des dix
 
-Bənāyāhū ferme la liste des surveillants du Temple. Juste après son nom, le verset explique leur charge : ils sont placés sous l'autorité de [[Konanyahu|Kōnanyāhū]] et de [[Shimʿi-frere-de-Konanyahu|Shimʿī]], par ordre du **mèlèkh** (*2 Chroniques* 31:13). Le [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] le plus connu commandait la garde de Dāwid. Celui-ci garde des provisions.
+Bənāyāhū ferme la liste des surveillants du Temple. Juste après son nom, le verset explique leur charge : ils sont placés sous l'autorité de [[Konanyahu|Kōnanyāhū]] et de [[Shimʿi-frere-de-Konanyahu|Shimʿī]], par ordre du **mèlèkh** (*2 Chroniques* 31:13). Le [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] le plus connu commandait la garde de [[Dawid|Dāwid]]. Celui-ci garde des provisions.
 
 ## Le même nom
 

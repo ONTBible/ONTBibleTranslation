@@ -8,13 +8,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shammāh* / שַׁמָּה). On ne sait pas avec certitude ce que ce nom veut dire.
 
 ## Père ou combattant ?
 
-Une première liste des combattants de Dāwid nomme « *Shammāh le Hăřāřī* », juste après [[Yonatan-le-Harari|Yōnāthān]] (*2 Samuel* 23:33). On croit lire deux hommes. L'autre liste écrit : « *Yōnāthān, fils de Shāgéh le Hăřāřī* » (*1 Chroniques* 11:34). Shammāh serait donc le père de Yōnāthān, et un petit mot, « fils de », aurait disparu.
+Une première liste des combattants de [[Dawid|Dāwid]] nomme « *Shammāh le Hăřāřī* », juste après [[Yonatan-le-Harari|Yōnāthān]] (*2 Samuel* 23:33). On croit lire deux hommes. L'autre liste écrit : « [[Yonatan-le-Harari|Yōnāthān]]*, fils de Shāgéh le Hăřāřī* » (*1 Chroniques* 11:34). Shammāh serait donc le père de [[Yonatan-le-Harari|Yōnāthān]], et un petit mot, « fils de », aurait disparu.
 
 Un peu plus haut, un Hăřāřī du nom de [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]] défend seul un champ de lentilles. Est-ce le même homme ? C'est possible, mais aucun verset ne le dit.
 

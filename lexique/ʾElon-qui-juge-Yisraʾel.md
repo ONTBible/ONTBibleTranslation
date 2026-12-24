@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉlōn* / אֵלוֹן). C'est aussi un mot de l'hébreu : un grand arbre, comme le chêne.
 
 ## Dix ans sans histoire
 
-ʾÉlōn est de la tribu de Zəvūlun. Il vient après ʾIvtsān et juge Yisřāʾél dix ans (*Juges* 12:11). Le livre ne raconte rien de ces années : ni guerre, ni famille, ni parole.
+ʾÉlōn est de la tribu de [[Zevulun|Zəvūlun]]. Il vient après [[ʾIvtsan|ʾIvtsān]] et juge [[Yisraʾel|Yisřāʾél]] dix ans (*Juges* 12:11). Le livre ne raconte rien de ces années : ni guerre, ni famille, ni parole.
 
-On l'enterre à ʾAyyālōn, au pays de [[Zevulun|Zəvūlun]] (*Juges* 12:12). En hébreu, son nom et celui de ce lieu peuvent s'écrire avec les mêmes lettres. L'ancêtre Zəvūlun avait déjà un fils appelé ʾÉlōn (*Genèse* 46:14) : le nom est resté dans la tribu.
+On l'enterre à [[ʾAyyalon|ʾAyyālōn]], au pays de [[Zevulun|Zəvūlun]] (*Juges* 12:12). En hébreu, son nom et celui de ce lieu peuvent s'écrire avec les mêmes lettres. L'ancêtre [[Zevulun|Zəvūlun]] avait déjà un fils appelé ʾÉlōn (*Genèse* 46:14) : le nom est resté dans la tribu.
 
 ## Le même nom
 

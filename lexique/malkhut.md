@@ -10,7 +10,7 @@
 
 ## Une charge se compte en années
 
-Ouvre le livre de Daniel et regarde ses deux premières dates. « *En l'an trois de la **malkhūth** de Yəhōyāqīm.* » « *En l'an deux de la **malkhūth** de Nəvūkhadnètstsař* » (*Daniel* 1:1 et 2:1). C'est ainsi qu'on date un siège, une lettre, une déportation : ==on compte depuis le jour où un homme a pris sa charge==.
+Ouvre le livre de Daniel et regarde ses deux premières dates. « *En l'an trois de la **malkhūth** de [[Yehoyaqim|Yəhōyāqīm]].* » « *En l'an deux de la **malkhūth** de [[Nevukhadnettsar|Nəvūkhadnètstsař]]* » (*Daniel* 1:1 et 2:1). C'est ainsi qu'on date un siège, une lettre, une déportation : ==on compte depuis le jour où un homme a pris sa charge==.
 
 Voilà ce que le mot nomme d'abord. Non pas un pays, mais ==le règne== : ce qu'un homme tient, et le temps pendant lequel il le tient. Sur les quatre-vingt-onze emplois du mot, douze sont des dates de cette sorte, et un seul est au pluriel.
 
@@ -24,15 +24,15 @@ Le siège le dit aussi. Le roi de Perse est assis « *sur le trône de sa **mal
 
 ## Un diadème, et la moitié d'un royaume
 
-Le livre d'*Esther* montre ce qu'on peut faire d'une charge. On veut amener la reine Washtī devant l'assemblée « *avec le diadème de la **malkhūth*** » (*kèthèř malkhūth* / כֶּתֶר מַלְכוּת, 1:11), pour montrer aux peuples qu'elle est belle. Elle refuse de venir. Plus tard, le roi pose le même diadème sur la tête d'ʾÈstéř (2:17). C'est un signe qu'on met et qu'on ôte, et la charge avec lui.
+Le livre d'*Esther* montre ce qu'on peut faire d'une charge. On veut amener la reine [[Washti|Washtī]] devant l'assemblée « *avec le diadème de la **malkhūth*** » (*kèthèř malkhūth* / כֶּתֶר מַלְכוּת, 1:11), pour montrer aux peuples qu'elle est belle. Elle refuse de venir. Plus tard, le roi pose le même diadème sur la tête d'[[ʾEster|ʾÈstéř]] (2:17). C'est un signe qu'on met et qu'on ôte, et la charge avec lui.
 
-Puis le roi dit trois fois à ʾÈstéř : « *jusqu'à la moitié de la **malkhūth*** », et cela te sera donné (5:3, 5:6, 7:2). La formule veut dire « demande grand ». ==Elle ne demande pas la moitié de quoi que ce soit== : elle demande sa vie, et celle de son peuple (7:3).
+Puis le roi dit trois fois à [[ʾEster|ʾÈstéř]] : « *jusqu'à la moitié de la **malkhūth*** », et cela te sera donné (5:3, 5:6, 7:2). La formule veut dire « demande grand ». ==Elle ne demande pas la moitié de quoi que ce soit== : elle demande sa vie, et celle de son peuple (7:3).
 
 ## Une charge peut ne pas tenir
 
-L'emploi le plus dur est celui d'un père qui parle à son fils. Shāʾūl dit à Yəhōnāthān que tant que Dāwid sera vivant sur l'**ʾădāmāh**, « *tu ne tiendras pas, ni toi ni ta **malkhūth*** » (*loʾ thikkōn ʾattāh ū-malkhūthèkhā* / לֹא תִכּוֹן אַתָּה וּמַלְכוּתֶךָ, *1 Samuel* 20:31).
+L'emploi le plus dur est celui d'un père qui parle à son fils. [[Shaʾul-fils-de-Qish|Shāʾūl]] dit à [[Yehonatan|Yəhōnāthān]] que tant que [[Dawid|Dāwid]] sera vivant sur l'**ʾădāmāh**, « *tu ne tiendras pas, ni toi ni ta **malkhūth*** » (*loʾ thikkōn ʾattāh ū-malkhūthèkhā* / לֹא תִכּוֹן אַתָּה וּמַלְכוּתֶךָ, *1 Samuel* 20:31).
 
-==Une charge est donc une chose qui tient debout, ou qui ne tient pas.== Être le fils ne suffit pas à l'avoir : le père le sait, et c'est pourquoi il a peur. Le fils, lui, ne la défendra pas. Trois chapitres plus loin, il dit à Dāwid : « *c'est toi qui régneras, et moi, je serai ton second* » (23:17).
+==Une charge est donc une chose qui tient debout, ou qui ne tient pas.== Être le fils ne suffit pas à l'avoir : le père le sait, et c'est pourquoi il a peur. Le fils, lui, ne la défendra pas. Trois chapitres plus loin, il dit à [[Dawid|Dāwid]] : « *c'est toi qui régneras, et moi, je serai ton second* » (23:17).
 
 ## La **malkhūth** de **YHWH**
 
@@ -44,7 +44,7 @@ Un autre chant prend le mot par son point faible. La **malkhūth** d'un homme a 
 
 L'hébreu a trois mots de la même racine là où le français dit « royauté » ou « royaume ». La **malkhūth** est surtout la charge tenue. La **mamlākhāh** est souvent le royaume, avec ses villes. La **məlūkhāh** est la royauté qui passe d'une main à l'autre.
 
-Mais il y a aussi une affaire d'époque. ==Près de neuf emplois de **malkhūth** sur dix viennent de livres tardifs== : les *Chroniques*, *Esdras*, *Néhémie*, *Esther*, *Daniel*, l'*Ecclésiaste*. Et l'on voit le mot en remplacer un autre. **YHWH** promet à Dāwid d'affermir le règne de son fils : le livre de *Samuel* écrit *mamlakhtō* (*2 Samuel* 7:12), et les *Chroniques*, qui racontent la même promesse, écrivent *malkhūthō* (*1 Chroniques* 17:11). La chose n'a pas changé ; ==la langue, elle, a vieilli==.
+Mais il y a aussi une affaire d'époque. ==Près de neuf emplois de **malkhūth** sur dix viennent de livres tardifs== : les *Chroniques*, *Esdras*, *Néhémie*, *Esther*, *Daniel*, l'*Ecclésiaste*. Et l'on voit le mot en remplacer un autre. **YHWH** promet à [[Dawid|Dāwid]] d'affermir le règne de son fils : le livre de *Samuel* écrit *mamlakhtō* (*2 Samuel* 7:12), et les *Chroniques*, qui racontent la même promesse, écrivent *malkhūthō* (*1 Chroniques* 17:11). La chose n'a pas changé ; ==la langue, elle, a vieilli==.
 
 ## Voir aussi
 

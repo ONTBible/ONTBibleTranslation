@@ -8,15 +8,15 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Řèqèm* / רֶקֶם). Le nom vient sans doute d'un verbe qui veut dire « broder », mêler des fils de couleur.
 
 ## Tué avec quatre autres
 
-Řèqèm est nommé le deuxième des cinq **məlākhīm**, les rois, que Yisřāʾél tue en Midyān (*Nombres* 31:8). L'armée n'était pas partie seule. Pīnəḥās, le fils du **kohén**, marchait avec elle et portait les trompettes (*Nombres* 31:6).
+Řèqèm est nommé le deuxième des cinq **məlākhīm**, les rois, que [[Yisraʾel|Yisřāʾél]] tue en [[Midyan|Midyān]] (*Nombres* 31:8). L'armée n'était pas partie seule. [[Pinḥas|Pīnəḥās]], le fils du **kohén**, marchait avec elle et portait les trompettes (*Nombres* 31:6).
 
-Après leur mort, on brûle leurs villes et leurs camps. Le pays où vivaient ces chefs passe à la tribu de Řəʾūvén (*Josué* 13:21).
+Après leur mort, on brûle leurs villes et leurs camps. Le pays où vivaient ces chefs passe à la tribu de [[Reʾuven|Řəʾūvén]] (*Josué* 13:21).
 
 ## Le même nom
 

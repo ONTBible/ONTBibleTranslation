@@ -10,13 +10,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Loʾ Řuḥāmāh* / לֹא רֻחָמָה). Le nom veut dire « celle qu'on ne prend pas en pitié ». *Loʾ* est le mot « non ».
 
 ## La petite fille au nom de refus
 
-Elle est le deuxième enfant de [[Gomer-fille-de-Divlayim|Gomèř]] et la seule fille. **YHWH** donne la raison de son nom : « *Je n'aurai plus pitié de la maison de Yisřāʾél* » (*Osée* 1:6). La suite nous apprend qu'elle a été allaitée jusqu'au bout, avant la naissance de son petit frère (*Osée* 1:8).
+Elle est le deuxième enfant de [[Gomer-fille-de-Divlayim|Gomèř]] et la seule fille. **YHWH** donne la raison de son nom : « *Je n'aurai plus pitié de la maison de [[Yisraʾel|Yisřāʾél]]* » (*Osée* 1:6). La suite nous apprend qu'elle a été allaitée jusqu'au bout, avant la naissance de son petit frère (*Osée* 1:8).
 
 Le nom ne reste pas tel quel. Au chapitre suivant, il faut dire aux sœurs : « *Řuḥāmāh* », prise en pitié (*Osée* 2:3, soit 2:1 dans les Bibles françaises). ==Le « non » est tombé.==
 

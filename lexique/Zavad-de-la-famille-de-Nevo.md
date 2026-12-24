@@ -7,13 +7,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Zāvād* / זָבָד) veut dire « il a donné », ou bien « un don ».
 
 ## Mattithyāh, puis Zāvād
 
-Chez les hommes de Nəvō, deux noms qui parlent de don se suivent : [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]], « don de Yāh », puis Zāvād (*Esdras* 10:43). Zāvād est le troisième des sept hommes de Nəvō qui ont pris des femmes dans d'autres peuples. Les deux autres Zāvād de la liste viennent de familles plus nombreuses, [[Zavad-de-la-famille-de-Zattuʾ|Zattūʾ]] et [[Zavad-de-la-famille-de-Ḥashum|Ḥāshum]]. Celui-ci vient d'un petit groupe : 52 hommes au premier retour de Bāvèl (*Esdras* 2:29).
+Chez les hommes de [[Nevo|Nəvō]], deux noms qui parlent de don se suivent : [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]], « don de Yāh », puis Zāvād (*Esdras* 10:43). Zāvād est le troisième des sept hommes de [[Nevo|Nəvō]] qui ont pris des femmes dans d'autres peuples. Les deux autres Zāvād de la liste viennent de familles plus nombreuses, [[Zavad-de-la-famille-de-Zattuʾ|Zattūʾ]] et [[Zavad-de-la-famille-de-Ḥashum|Ḥāshum]]. Celui-ci vient d'un petit groupe : 52 hommes au premier retour de [[Bavel|Bāvèl]] (*Esdras* 2:29).
 
 ## Le même nom
 

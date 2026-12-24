@@ -7,7 +7,7 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 *Pīshōn* (*Pīshōn* / פִּישׁוֹן) est ==le premier des quatre fleuves== qui sortent d'[[ʿÉdèn]]. On rattache d'ordinaire son nom au verbe *pūsh* (*pūsh* / פּוּשׁ), mais sans certitude.
 
@@ -19,7 +19,7 @@ Ce verbe est rare, et on ne s'accorde pas sur son sens. Certains lisent « gran
 
 C'est le fleuve le mieux décrit des quatre, et c'est celui qu'on ne sait pas retrouver. Le texte s'arrête sur ce qu'on trouve au bord : de l'or, une résine parfumée, une pierre précieuse.
 
-Ces matières reviennent plus loin. La pierre de shoham est sertie sur les épaules du grand **kohén** (*Exode* 28:9). Dāwid en prépare aussi, avec l'or, pour la Maison d'**ʾĔlohīm** (*1 Chroniques* 29:2). Et le bdellium ne revient qu'une fois, pour dire l'aspect de la manne (*Nombres* 11:7).
+Ces matières reviennent plus loin. La pierre de shoham est sertie sur les épaules du grand **kohén** (*Exode* 28:9). [[Dawid|Dāwid]] en prépare aussi, avec l'or, pour la Maison d'**ʾĔlohīm** (*1 Chroniques* 29:2). Et le bdellium ne revient qu'une fois, pour dire l'aspect de la manne (*Nombres* 11:7).
 
 Le texte ne fait pas le lien lui-même. Un sage du troisième siècle, Résh Lāqīsh, le faisait : pourquoi l'or a-t-il été créé ? Pour la Maison du sanctuaire, répond-il, et il cite notre verset. ==Ce qui ornera le sanctuaire est déjà nommé à côté du jardin.==
 
@@ -27,7 +27,7 @@ Le texte ne fait pas le lien lui-même. Un sage du troisième siècle, Résh Lā
 
 Personne ne le sait. Le Pīshōn n'est nommé qu'==une seule fois== dans la Bible hébraïque, ici. Au premier siècle, Josèphe pensait au Gange, le grand fleuve de l'Inde. C'était une supposition, et d'autres ont été faites depuis. Aucune n'a pu être prouvée.
 
-Un sage de Yəřūshālayim en a gardé l'image. Pour dire l'abondance, il écrit que la **ḥokhmāh** déborde « *comme le Pīshōn* » (*Siracide* 24:25).
+Un sage de [[Yerushalayim|Yəřūshālayim]] en a gardé l'image. Pour dire l'abondance, il écrit que la **ḥokhmāh** déborde « *comme le Pīshōn* » (*Siracide* 24:25).
 
 ## Voir aussi
 

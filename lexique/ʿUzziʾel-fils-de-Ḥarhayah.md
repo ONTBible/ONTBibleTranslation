@@ -9,13 +9,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל) veut dire « ma force est **ʾÉl** ». **ʾÉl** veut dire Dieu.
 
 ## L'orfèvre
 
-ʿUzzīʾél fond et travaille les métaux précieux. Sur le chantier de la muraille, il répare un morceau entre les hommes de Givʿōn et [[Ḥananyah-le-parfumeur|Ḥănanyāh]] le parfumeur (*Néhémie* 3:8). Il n'est pas le seul de son métier à venir : d'autres orfèvres ferment le tour de la ville, avec les marchands, près de la porte des Brebis (*Néhémie* 3:32). Le livre ne dit rien d'autre de lui.
+ʿUzzīʾél fond et travaille les métaux précieux. Sur le chantier de la muraille, il répare un morceau entre les hommes de [[Givʿon|Givʿōn]] et [[Ḥananyah-le-parfumeur|Ḥănanyāh]] le parfumeur (*Néhémie* 3:8). Il n'est pas le seul de son métier à venir : d'autres orfèvres ferment le tour de la ville, avec les marchands, près de la porte des Brebis (*Néhémie* 3:32). Le livre ne dit rien d'autre de lui.
 
 ## Voir aussi
 

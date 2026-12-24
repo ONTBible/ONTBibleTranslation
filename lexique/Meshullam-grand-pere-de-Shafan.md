@@ -10,13 +10,13 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). On ne sait pas au juste ce que ce nom veut dire. Une vingtaine d'hommes le portent dans la Bible.
 
 ## Le premier nom d'une famille de scribes
 
-Məshullām est cité une seule fois, au bout de la présentation de son petit-fils : « *Shāfān, fils d'ʾĂtsalyāhū, fils de Məshullām, le scribe* » (*2 Rois* 22:3). C'est [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] le scribe, l'homme qui écrit et lit pour le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Məshullām est cité une seule fois, au bout de la présentation de son petit-fils : « [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, fils d'[[ʾAtsalyahu|ʾĂtsalyāhū]], fils de Məshullām, le scribe* » (*2 Rois* 22:3). C'est [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] le scribe, l'homme qui écrit et lit pour le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
 
 Dire le père et le grand-père, c'est montrer d'où vient un homme. Le texte ne précise pas si Məshullām était déjà scribe.
 

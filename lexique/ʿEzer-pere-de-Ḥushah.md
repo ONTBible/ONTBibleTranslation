@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉzèř* / עֵזֶר). Le nom est un mot courant : « aide ».
 
 ## Le fondateur d'un village
 
-« *Et ʿÉzèř, père de Ḥūshāh* » : le verset n'en dit pas plus (*1 Chroniques* 4:4). [[Ḥushah|Ḥūshāh]] est un lieu de Yəhūdāh. « Père » veut donc sans doute dire ici celui qui a fondé le village, ou l'ancêtre de ceux qui y vivent.
+« *Et ʿÉzèř, père de [[Ḥushah|Ḥūshāh]]* » : le verset n'en dit pas plus (*1 Chroniques* 4:4). [[Ḥushah|Ḥūshāh]] est un lieu de [[Yehudah|Yəhūdāh]]. « Père » veut donc sans doute dire ici celui qui a fondé le village, ou l'ancêtre de ceux qui y vivent.
 
-ʿÉzèř est rangé parmi les fils de [[Ḥur-de-Yehudah|Ḥūř]], qui se rattachent tous à la région de Béth Lèḥèm. Son frère [[Penuʾel-pere-de-Gedor|Pənūʾél]] est présenté de la même façon, comme père de Gədoř.
+ʿÉzèř est rangé parmi les fils de [[Ḥur-de-Yehudah|Ḥūř]], qui se rattachent tous à la région de [[Beit-Leḥem|Béth Lèḥèm]]. Son frère [[Penuʾel-pere-de-Gedor|Pənūʾél]] est présenté de la même façon, comme père de [[Gedor|Gədoř]].
 
 ## Voir aussi
 

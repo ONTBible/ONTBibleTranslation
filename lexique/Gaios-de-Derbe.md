@@ -7,13 +7,13 @@
 - *g* : toujours dur, comme dans « gare ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Gaios* / Γάϊος) est un nom latin, Gaius, écrit à la grecque. On ne sait pas ce qu'il veut dire.
 
 ## Le voyageur de Derbē
 
-Derbē est une petite ville de Lukaonia, dans les terres. Shāʾūl y a enseigné et y a fait beaucoup de disciples (*Actes* 14:21). Gaios vient de là. Il est l'un des sept hommes qui accompagnent Shāʾūl vers Yəřūshālayim (*Actes* 20:4). Le texte le nomme juste avant [[Timoteos|Timotheos]], qui est de la même région.
+Derbē est une petite ville de Lukaonia, dans les terres. [[Shaʾul-de-Tarsos|Shāʾūl]] y a enseigné et y a fait beaucoup de disciples (*Actes* 14:21). Gaios vient de là. Il est l'un des sept hommes qui accompagnent [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Yerushalayim|Yəřūshālayim]] (*Actes* 20:4). Le texte le nomme juste avant [[Timoteos|Timotheos]], qui est de la même région.
 
 Les sept partent devant et attendent à Trōas, un port de la côte (*Actes* 20:5). Après cela, on ne lit plus rien de ce Gaios. [[Gaios-de-Makedonia|Celui]] que la foule a saisi à Efesos venait de Makedonia.
 

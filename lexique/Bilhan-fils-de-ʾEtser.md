@@ -7,15 +7,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Bilhān* / בִּלְהָן). On ne sait pas ce que ce nom veut dire.
 
 ## Le premier fils de ʾÉtsèř
 
-Bilhān ouvre la liste des trois fils de [[ʾEtser|ʾÉtsèř]] (*Genèse* 36:27). Sa famille est du peuple des Ḥořī. *1 Chroniques* 1:42 le nomme aussi en premier.
+Bilhān ouvre la liste des trois fils de [[ʾEtser|ʾÉtsèř]] (*Genèse* 36:27). Sa famille est du peuple des [[Ḥorim|Ḥořī]]. *1 Chroniques* 1:42 le nomme aussi en premier.
 
-Son nom ressemble à celui de Bilhāh, la servante de Řāḥél, dans la maison de Yaʿăqov. En Yisřāʾél, un petit-fils de Binyāmin s'appellera [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Chroniques* 7:10). Rien ne relie ces personnes entre elles.
+Son nom ressemble à celui de [[Bilhah|Bilhāh]], la servante de [[Raḥel|Řāḥél]], dans la maison de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. En [[Yisraʾel|Yisřāʾél]], un petit-fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] s'appellera [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Chroniques* 7:10). Rien ne relie ces personnes entre elles.
 
 ## Voir aussi
 

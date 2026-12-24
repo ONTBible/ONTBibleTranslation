@@ -9,7 +9,7 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). On ne sait pas ce que ce nom veut dire.
 
@@ -17,7 +17,7 @@
 
 Pashḥūř est le quatrième des **kohănīm** qui scellent l'engagement du peuple (*Néhémie* 10:4 (10:3)). Un sceau vaut une signature.
 
-Au premier retour de Bāvèl, quatre familles de **kohănīm** étaient rentrées. L'une d'elles, « *les fils de Pashḥūř* », comptait 1 247 hommes (*Néhémie* 7:41). L'homme du document la représente sans doute, qu'il porte lui-même ce nom ou qu'il signe pour elle. Avant l'exil, un autre [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], **kohén** lui aussi, avait fait frapper et enfermer Yiřməyāhū (*Jérémie* 20:2).
+Au premier retour de [[Bavel|Bāvèl]], quatre familles de **kohănīm** étaient rentrées. L'une d'elles, « *les fils de Pashḥūř* », comptait 1 247 hommes (*Néhémie* 7:41). L'homme du document la représente sans doute, qu'il porte lui-même ce nom ou qu'il signe pour elle. Avant l'exil, un autre [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], **kohén** lui aussi, avait fait frapper et enfermer [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 20:2).
 
 ## Le même nom
 

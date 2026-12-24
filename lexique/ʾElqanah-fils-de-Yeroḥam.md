@@ -8,31 +8,31 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה). Le nom veut dire « **ʾÉl** a créé », ou « **ʾÉl** a acquis » : le même verbe dit les deux.
 
 ## Deux femmes dans une maison
 
-ʾÈlqānāh habite Řāmāh, dans la montagne d'ʾÈfřayim. Il a deux femmes. [[Peninnah|Pəninnāh]] a des enfants, [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] n'en a pas.
+ʾÈlqānāh habite Řāmāh, dans la montagne d'[[ʾEfrayim|ʾÈfřayim]]. Il a deux femmes. [[Peninnah|Pəninnāh]] a des enfants, [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] n'en a pas.
 
-Chaque année, il monte avec les siens à Shiloh offrir un sacrifice à **YHWH**. Au repas, il distribue les parts de viande. Pəninnāh en reçoit pour elle et pour tous ses enfants. À Ḥannāh il donne une part spéciale, « *car il aimait Ḥannāh* » (*1 Samuel* 1:5). Le mot hébreu qui décrit cette part est difficile, et on ne sait pas si elle était double.
+Chaque année, il monte avec les siens à [[Shiloh]] offrir un sacrifice à **YHWH**. Au repas, il distribue les parts de viande. [[Peninnah|Pəninnāh]] en reçoit pour elle et pour tous ses enfants. À [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] il donne une part spéciale, « *car il aimait [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]* » (*1 Samuel* 1:5). Le mot hébreu qui décrit cette part est difficile, et on ne sait pas si elle était double.
 
 ## « Ne suis-je pas mieux que dix fils ? »
 
-Pəninnāh humilie Ḥannāh, et cela recommence chaque année. Ḥannāh pleure et ne mange plus. ʾÈlqānāh essaie de la consoler : « *Pourquoi pleures-tu, pourquoi ne manges-tu pas, pourquoi ton **lév** est-il triste ? Ne suis-je pas pour toi plus **tōv** que dix fils ?* » (*1 Samuel* 1:8).
+[[Peninnah|Pəninnāh]] humilie [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], et cela recommence chaque année. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] pleure et ne mange plus. ʾÈlqānāh essaie de la consoler : « *Pourquoi pleures-tu, pourquoi ne manges-tu pas, pourquoi ton **lév** est-il triste ? Ne suis-je pas pour toi plus **tōv** que dix fils ?* » (*1 Samuel* 1:8).
 
-Le texte ne rapporte pas de réponse. Ḥannāh se lève et va prier seule. Au retour, elle devient enceinte, et [[Shemuʾel|Shəmūʾél]] naît.
+Le texte ne rapporte pas de réponse. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] se lève et va prier seule. Au retour, elle devient enceinte, et [[Shemuʾel|Shəmūʾél]] naît.
 
 ## Un père qui laisse partir son fils
 
-Ḥannāh a promis l'enfant à **YHWH**. Elle veut attendre qu'il soit sevré avant de monter à Shiloh. ʾÈlqānāh la laisse décider : « *Fais ce qui est **tōv** à tes yeux* » (*1 Samuel* 1:23).
+[[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] a promis l'enfant à **YHWH**. Elle veut attendre qu'il soit sevré avant de monter à [[Shiloh]]. ʾÈlqānāh la laisse décider : « *Fais ce qui est **tōv** à tes yeux* » (*1 Samuel* 1:23).
 
-==Quand l'enfant est remis au **kohén** [[ʿEli-kohen-à-Shiloh|ʿÉlī]], ʾÈlqānāh rentre chez lui, à Řāmāh, sans lui== (*1 Samuel* 2:11). Chaque année, le couple revient. ʿÉlī bénit ʾÈlqānāh et sa **ʾishshāh**, et Ḥannāh met encore au monde trois fils et deux filles (*1 Samuel* 2:21).
+==Quand l'enfant est remis au **kohén** [[ʿEli-kohen-à-Shiloh|ʿÉlī]], ʾÈlqānāh rentre chez lui, à Řāmāh, sans lui== (*1 Samuel* 2:11). Chaque année, le couple revient. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] bénit ʾÈlqānāh et sa **ʾishshāh**, et [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] met encore au monde trois fils et deux filles (*1 Samuel* 2:21).
 
 ## ʾÈfřayim ou Léwī ?
 
-*1 Samuel* 1:1 rattache la famille au pays d'ʾÈfřayim. Les listes des *Chroniques* placent ʾÈlqānāh parmi les fils de Léwī, la tribu qui sert au sanctuaire (*1 Chroniques* 6:12 (6:27) et 6:19 (6:34)). Les gens de Léwī n'avaient pas de pays à eux et vivaient chez les autres tribus. Il pouvait donc être de Léwī et habiter en [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], mais aucun texte ne le dit clairement.
+*1 Samuel* 1:1 rattache la famille au pays d'[[ʾEfrayim|ʾÈfřayim]]. Les listes des *Chroniques* placent ʾÈlqānāh parmi les fils de [[Lewi|Léwī]], la tribu qui sert au sanctuaire (*1 Chroniques* 6:12 (6:27) et 6:19 (6:34)). Les gens de [[Lewi|Léwī]] n'avaient pas de pays à eux et vivaient chez les autres tribus. Il pouvait donc être de [[Lewi|Léwī]] et habiter en [[ʾEfrayim|ʾÈfřayim]], mais aucun texte ne le dit clairement.
 
 ## Voir aussi
 

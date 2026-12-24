@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de Yāhū ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Sa salle est au rez-de-chaussée
 
-Pour situer la pièce où il emmène les Řékhāvīm, Yiřməyāhū donne ses voisines : à côté, la salle des **sāřīm**, les hauts responsables ; au-dessous, celle de Maʿăséyāhū, « *fils de Shallum, gardien du seuil* » (*Jérémie* 35:4).
+Pour situer la pièce où il emmène les [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], [[Yirmeyahu|Yiřməyāhū]] donne ses voisines : à côté, la salle des **sāřīm**, les hauts responsables ; au-dessous, celle de Maʿăséyāhū, « *fils de [[Shallum-pere-de-Maʿaseyahu|Shallum]], gardien du seuil* » (*Jérémie* 35:4).
 
 Garder le seuil était une charge importante. Trois hommes la tenaient, et ils recevaient l'argent que le peuple apportait à la maison de **YHWH** (*2 Rois* 22:4 ; 25:18). La phrase ne dit pas clairement si le gardien est Maʿăséyāhū ou son père [[Shallum-pere-de-Maʿaseyahu|Shallum]].
 

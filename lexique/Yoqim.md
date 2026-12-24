@@ -7,13 +7,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yōqīm* / יוֹקִים). Le nom veut dire « **YHWH** relève », il met debout.
 
 ## Dans une maison de gens de métier
 
-Yōqīm est rangé parmi les fils de [[Shelah|Shélāh]]. Il ouvre un verset où se suivent des hommes, un village, Kozévāʾ, et un souvenir de Mōʾāv (*1 Chroniques* 4:22). Autour de lui, la famille travaille de ses mains. Les uns tissent le lin fin. D'autres « *sont les potiers* », et ils habitent près du **mèlèkh**, le roi, pour son ouvrage (*1 Chroniques* 4:21-23). Le métier de Yōqīm, lui, n'est pas indiqué.
+Yōqīm est rangé parmi les fils de [[Shelah|Shélāh]]. Il ouvre un verset où se suivent des hommes, un village, Kozévāʾ, et un souvenir de [[Moʾav|Mōʾāv]] (*1 Chroniques* 4:22). Autour de lui, la famille travaille de ses mains. Les uns tissent le lin fin. D'autres « *sont les potiers* », et ils habitent près du **mèlèkh**, le roi, pour son ouvrage (*1 Chroniques* 4:21-23). Le métier de Yōqīm, lui, n'est pas indiqué.
 
 ## Voir aussi
 

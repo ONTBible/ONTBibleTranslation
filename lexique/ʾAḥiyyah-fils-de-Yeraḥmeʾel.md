@@ -9,15 +9,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה). Le nom veut dire « frère de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un petit mot qui manque
 
-Le verset énumère les fils de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] : Řām, « *et Būnāh, et ʾOřèn, et ʾOtsèm, ʾĂḥiyyāh* » (*1 Chroniques* 2:25). Devant le dernier nom, il n'y a pas de « et ».
+Le verset énumère les fils de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] : [[Ram-fils-de-Yeraḥmeʾel|Řām]], « *et [[Bunah|Būnāh]], et [[ʾOren|ʾOřèn]], et [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], ʾĂḥiyyāh* » (*1 Chroniques* 2:25). Devant le dernier nom, il n'y a pas de « et ».
 
-Au verset suivant, on lit que Yəřaḥməʾél avait une « *autre* » **ʾishshāh**, une autre femme. Une autre que laquelle ? Certains pensent qu'ʾĂḥiyyāh était le nom de la première, la mère des garçons. Le plus souvent, on y voit simplement le cinquième fils. L'hébreu, tel qu'il est écrit, laisse la question ouverte.
+Au verset suivant, on lit que [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] avait une « *autre* » **ʾishshāh**, une autre femme. Une autre que laquelle ? Certains pensent qu'ʾĂḥiyyāh était le nom de la première, la mère des garçons. Le plus souvent, on y voit simplement le cinquième fils. L'hébreu, tel qu'il est écrit, laisse la question ouverte.
 
 ## Voir aussi
 

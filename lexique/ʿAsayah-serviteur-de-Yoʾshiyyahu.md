@@ -8,7 +8,7 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂsāyāh* / עֲשָׂיָה). Le nom veut dire « Yāh a fait ». *Yāh* est une forme courte de **YHWH**.
 
@@ -20,7 +20,7 @@ Il est le dernier des cinq hommes que [[Yoʾshiyyahu|Yoʾshiyyāhū]] envoie apr
 
 ## Dans le second quartier
 
-Les cinq vont trouver [[Ḥuldah|Ḥuldāh]] chez elle, dans le second quartier de Yəřūshālayim, et lui parlent (*2 Rois* 22:14). Elle leur donne la réponse de **YHWH**, et ils la portent au **mèlèkh**.
+Les cinq vont trouver [[Ḥuldah|Ḥuldāh]] chez elle, dans le second quartier de [[Yerushalayim|Yəřūshālayim]], et lui parlent (*2 Rois* 22:14). Elle leur donne la réponse de **YHWH**, et ils la portent au **mèlèkh**.
 
 *2 Chroniques* 34:20 donne la même liste, avec ʿĂsāyāh à la même place. Il n'est pas nommé après ce jour.
 

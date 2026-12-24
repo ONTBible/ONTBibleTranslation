@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉlāh* / אֵלָה). Le nom veut dire « térébinthe », un grand arbre dont l'ombre servait de repère.
 
 ## Un chef de famille à Yəřūshālayim
 
-Dans la ville où l'on se réinstalle, quatre chefs de famille de Binyāmin sont nommés. ʾÉlāh est le troisième, avec son père [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] et son grand-père [[Mikhri|Mikhřī]] (*1 Chroniques* 9:8).
+Dans la ville où l'on se réinstalle, quatre chefs de famille de [[Binyamin|Binyāmin]] sont nommés. ʾÉlāh est le troisième, avec son père [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] et son grand-père [[Mikhri|Mikhřī]] (*1 Chroniques* 9:8).
 
 [[ʾElah-fils-de-Baʿshaʾ|Un roi de Yisřāʾél]] portait ce nom longtemps avant lui. Il a régné deux ans, et l'un de ses officiers l'a tué pendant qu'il buvait (*1 Rois* 16:8-10).
 

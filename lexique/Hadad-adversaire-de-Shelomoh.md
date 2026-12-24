@@ -7,25 +7,25 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Hădad* / הֲדַד). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'un dieu adoré en ʾĂřām, et de deux anciens **məlākhīm** d'ʾĔdōm.
+(*Hădad* / הֲדַד). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'un dieu adoré en [[ʾAram|ʾĂřām]], et de deux anciens **məlākhīm** d'[[ʾEdom|ʾĔdōm]].
 
 ## L'enfant qui s'échappe
 
-Hădad est de la famille royale d'ʾĔdōm. Il est encore un petit garçon quand l'armée de [[Dawid|Dāwid]] envahit son pays. [[Yoʾav|Yōʾāv]], le chef de l'armée, y reste six mois et fait tuer les hommes (*1 Rois* 11:16).
+Hădad est de la famille royale d'[[ʾEdom|ʾĔdōm]]. Il est encore un petit garçon quand l'armée de [[Dawid|Dāwid]] envahit son pays. [[Yoʾav|Yōʾāv]], le chef de l'armée, y reste six mois et fait tuer les hommes (*1 Rois* 11:16).
 
-Quelques serviteurs de son père l'emmènent. Ils passent par Midyān, puis par Pāʾřān, et arrivent à Mitsřayim. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] donne à l'enfant une maison, du pain et une terre.
+Quelques serviteurs de son père l'emmènent. Ils passent par [[Midyan|Midyān]], puis par [[Paʾran|Pāʾřān]], et arrivent à [[Mitsrayim|Mitsřayim]]. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] donne à l'enfant une maison, du pain et une terre.
 
 ## « Laisse-moi partir »
 
-Hădad grandit là. Pařʿoh l'aime beaucoup et lui donne pour **ʾishshāh** la sœur de sa propre femme, [[Taḥpenes|Taḥpənés]] (*1 Rois* 11:19).
+Hădad grandit là. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] l'aime beaucoup et lui donne pour **ʾishshāh** la sœur de sa propre femme, [[Taḥpenes|Taḥpənés]] (*1 Rois* 11:19).
 
-Un jour, il apprend que Dāwid est mort, et Yōʾāv aussi. Il demande à rentrer. Pařʿoh s'étonne : « *Que te manque-t-il auprès de moi ?* » « *Non, mais laisse-moi partir* » (*1 Rois* 11:22).
+Un jour, il apprend que [[Dawid|Dāwid]] est mort, et [[Yoʾav|Yōʾāv]] aussi. Il demande à rentrer. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] s'étonne : « *Que te manque-t-il auprès de moi ?* » « *Non, mais laisse-moi partir* » (*1 Rois* 11:22).
 
 ## Contre Shəlomoh
 
-C'est **YHWH** qui « *fit lever un adversaire* » contre [[Shelomoh|Shəlomoh]], dit le récit : Hădad l'ʾĂdomī (*1 Rois* 11:14). En hébreu, adversaire se dit *sātān*. Le texte parle du mal qu'il a fait, sans donner de détails (*1 Rois* 11:25).
+C'est **YHWH** qui « *fit lever un adversaire* » contre [[Shelomoh|Shəlomoh]], dit le récit : Hădad l'[[ʾEdom|ʾĂdomī]] (*1 Rois* 11:14). En hébreu, adversaire se dit *sātān*. Le texte parle du mal qu'il a fait, sans donner de détails (*1 Rois* 11:25).
 
 ## Voir aussi
 

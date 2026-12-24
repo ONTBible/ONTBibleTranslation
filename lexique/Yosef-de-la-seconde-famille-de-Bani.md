@@ -6,13 +6,13 @@
 
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
-(*Yōséf* / יוֹסֵף) veut dire « il ajoute ». Řāḥél donne ce nom à son premier fils, en demandant que **YHWH** lui en ajoute un autre (*Genèse* 30:24).
+(*Yōséf* / יוֹסֵף) veut dire « il ajoute ». [[Raḥel|Řāḥél]] donne ce nom à son premier fils, en demandant que **YHWH** lui en ajoute un autre (*Genèse* 30:24).
 
 ## Le dernier des vingt-sept
 
-Avec Yōséf finit la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). Comme les vingt-six autres, il a une femme étrangère. Le [[Yosef-fils-de-Yaʿaqov|premier Yōséf]], le fils de Řāḥél, avait lui aussi épousé une femme d'un autre peuple : ʾĀsənath, de Mitsřayim (*Genèse* 41:45). Personne alors ne lui en fait reproche. Au temps de ʿÈzřāʾ, ces mariages sont comptés comme une faute.
+Avec Yōséf finit la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). Comme les vingt-six autres, il a une femme étrangère. Le [[Yosef-fils-de-Yaʿaqov|premier Yōséf]], le fils de [[Raḥel|Řāḥél]], avait lui aussi épousé une femme d'un autre peuple : [[ʾAsenat|ʾĀsənath]], de [[Mitsrayim|Mitsřayim]] (*Genèse* 41:45). Personne alors ne lui en fait reproche. Au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], ces mariages sont comptés comme une faute.
 
 ## Le même nom
 

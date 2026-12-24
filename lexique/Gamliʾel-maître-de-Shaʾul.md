@@ -7,19 +7,19 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Gamlīʾél* / גַּמְלִיאֵל | *Gamaliēl* / Γαμαλιήλ). Le texte grec écrit ce nom hébreu à la grecque. Il veut dire « récompense d'**ʾÉl** ». Un [[Gamliʾel-fils-de-Pedah-Tsur|autre Gamlīʾél]] vit au temps du désert.
 
 ## « Laissez-les »
 
-Les envoyés de Yéshūaʿ passent devant le grand conseil de Yəřūshālayim. Les juges sont furieux et veulent les tuer. Gamlīʾél se lève. C'est un pharisien, un maître de la *tōřāh*, respecté de tout le peuple. Il fait sortir les accusés un moment (*Actes* 5:34).
+Les envoyés de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passent devant le grand conseil de [[Yerushalayim|Yəřūshālayim]]. Les juges sont furieux et veulent les tuer. Gamlīʾél se lève. C'est un pharisien, un maître de la *tōřāh*, respecté de tout le peuple. Il fait sortir les accusés un moment (*Actes* 5:34).
 
 Il rappelle deux hommes qui avaient entraîné des foules, puis qui sont morts, et leurs gens se sont dispersés. Si cette affaire vient des hommes, dit-il, elle tombera d'elle-même. « *Si elle vient d'**ʾĔlohīm**, vous ne pourrez pas les abattre* » (*Actes* 5:39). Le conseil l'écoute : il les fait battre, puis il les relâche.
 
 ## À ses pieds
 
-Plus tard, Shāʾūl dit avoir été élevé à Yəřūshālayim et instruit « *aux pieds de Gamlīʾél* » (*Actes* 22:3). L'élève était assis par terre, devant le maître.
+Plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] dit avoir été élevé à [[Yerushalayim|Yəřūshālayim]] et instruit « *aux pieds de Gamlīʾél* » (*Actes* 22:3). L'élève était assis par terre, devant le maître.
 
 ## Le même nom
 

@@ -8,7 +8,7 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה) veut dire « Dieu a créé », ou « Dieu a acquis » : le même verbe hébreu dit les deux.
 

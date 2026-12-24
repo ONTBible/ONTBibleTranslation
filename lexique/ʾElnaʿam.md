@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlnāʿam* / אֶלְנָעַם) veut dire « Dieu est douceur ». *Noʿam*, en hébreu, c'est ce qui est agréable, ce qui fait du bien.
 
 ## La même racine que Noʿŏmī
 
-Une femme de Béth Lèḥèm a un nom tiré du même mot : [[Naʿomi|Noʿŏmī]], la belle-mère de Řūth. Revenue au pays sans mari et sans fils, elle ne veut plus qu'on l'appelle ainsi (*Ruth* 1:20).
+Une femme de [[Beit-Leḥem|Béth Lèḥèm]] a un nom tiré du même mot : [[Naʿomi|Noʿŏmī]], la belle-mère de [[Rut|Řūth]]. Revenue au pays sans mari et sans fils, elle ne veut plus qu'on l'appelle ainsi (*Ruth* 1:20).
 
-ʾÈlnāʿam, lui, a deux fils, [[Yerivay|Yəřīvay]] et [[Yoshawyah|Yōshawyāh]]. Ils sont parmi les hommes forts de Dāwid (*1 Chroniques* 11:46). C'est par eux que le nom du père est arrivé jusqu'à nous.
+ʾÈlnāʿam, lui, a deux fils, [[Yerivay|Yəřīvay]] et [[Yoshawyah|Yōshawyāh]]. Ils sont parmi les hommes forts de [[Dawid|Dāwid]] (*1 Chroniques* 11:46). C'est par eux que le nom du père est arrivé jusqu'à nous.
 
 ## Voir aussi
 

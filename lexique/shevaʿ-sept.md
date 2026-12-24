@@ -22,7 +22,7 @@ La Bible aime ce nombre, et souvent il ferme quelque chose.
 
 - Le septième jour, **ʾĔlohīm** a fini son ouvrage (*Genèse* 2:2).
 - La septième année, la terre se repose, on ne sème pas (*Lévitique* 25:4).
-- Autour de Yəřīḥō, sept **kohănīm** portent sept cors, et le septième jour on fait sept fois le tour (*Josué* 6:4).
+- Autour de [[Yeriḥo|Yəřīḥō]], sept **kohănīm** portent sept cors, et le septième jour on fait sept fois le tour (*Josué* 6:4).
 - Un général malade doit se plonger sept fois dans le [[Yarden|Yařdén]]. Au bout de la septième, il est guéri (*2 Rois* 5:10-14).
 
 Aucun texte ne dit : « sept veut dire plénitude ». C'est l'usage qui le montre. ==On va jusqu'à sept, et la chose est faite.==

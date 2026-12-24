@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAvdōn* / עַבְדּוֹן). Le nom vient sans doute du verbe *ʿāvad*, « servir ».
 
 ## Deux ʿAvdōn dans un chapitre
 
-ʿAvdōn est le quatrième fils de [[Shashaq|Shāshāq]] (*1 Chroniques* 8:23). Sept versets plus loin, [[ʿAvdon-fils-aîne-de-Maʿakhah|un autre ʿAvdōn]] est l'aîné d'une famille de Givʿōn, elle aussi de la tribu de Binyāmin (*1 Chroniques* 8:30).
+ʿAvdōn est le quatrième fils de [[Shashaq|Shāshāq]] (*1 Chroniques* 8:23). Sept versets plus loin, [[ʿAvdon-fils-aîne-de-Maʿakhah|un autre ʿAvdōn]] est l'aîné d'une famille de [[Givʿon|Givʿōn]], elle aussi de la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:30).
 
-[[ʿAvdon-fils-de-Hillel|Le plus connu]] a dirigé Yisřāʾél pendant huit ans. On racontait de lui que ses quarante fils et ses trente petits-fils montaient soixante-dix ânes (*Juges* 12:14).
+[[ʿAvdon-fils-de-Hillel|Le plus connu]] a dirigé [[Yisraʾel|Yisřāʾél]] pendant huit ans. On racontait de lui que ses quarante fils et ses trente petits-fils montaient soixante-dix ânes (*Juges* 12:14).
 
 ## Voir aussi
 

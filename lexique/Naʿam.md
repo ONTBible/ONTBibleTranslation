@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Nāʿam* / נָעַם). Le nom vient d'un verbe qui veut dire « être doux », « être agréable ».
 
 ## Le troisième fils de Kālév
 
-On retrouve cette douceur dans un nom plus connu, celui de Noʿŏmī, la belle-mère de Řūth. Dans le malheur, elle ne voudra plus qu'on l'appelle ainsi (*Ruth* 1:20).
+On retrouve cette douceur dans un nom plus connu, celui de [[Naʿomi|Noʿŏmī]], la belle-mère de [[Rut|Řūth]]. Dans le malheur, elle ne voudra plus qu'on l'appelle ainsi (*Ruth* 1:20).
 
-Nāʿam est le dernier des trois fils de [[Kalev|Kālév]] dans cette liste, après [[ʿIru|ʿĪřū]] et [[ʾElah-fils-de-Kalev|ʾÉlāh]] (*1 Chroniques* 4:15). Le verset donne une suite à ʾÉlāh, et aucune à Nāʿam.
+Nāʿam est le dernier des trois fils de [[Kalev|Kālév]] dans cette liste, après [[ʿIru|ʿĪřū]] et [[ʾElah-fils-de-Kalev|ʾÉlāh]] (*1 Chroniques* 4:15). Le verset donne une suite à [[ʾElah-fils-de-Kalev|ʾÉlāh]], et aucune à Nāʿam.
 
 ## Voir aussi
 

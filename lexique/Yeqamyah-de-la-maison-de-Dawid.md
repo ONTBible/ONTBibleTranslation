@@ -9,13 +9,13 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yəqamyāh* / יְקַמְיָה). Le nom veut dire « Yāh se lèvera ». Il vient de *qūm*, se lever, se tenir debout. *Yāh* est une forme courte de **YHWH**.
 
 ## Fils ou petit-fils du roi captif
 
-Yəqamyāh est cité entre [[Shenʾatstsar|Shènʾatstsař]] et [[Yehoshamaʿ|Yəhōshāmāʿ]] (*1 Chroniques* 3:18). La liste n'écrit pas « fils de » devant lui. On peut donc le lire comme un fils de Yəkhonyāh, le dernier jeune roi emmené à Bāvèl, ou comme un fils de [[Sheʾaltiʾel|Shəʾaltīʾél]]. Un autre [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] paraît au chapitre précédent, dans une autre branche de Yəhūdāh (*1 Chroniques* 2:41).
+Yəqamyāh est cité entre [[Shenʾatstsar|Shènʾatstsař]] et [[Yehoshamaʿ|Yəhōshāmāʿ]] (*1 Chroniques* 3:18). La liste n'écrit pas « fils de » devant lui. On peut donc le lire comme un fils de [[Yehoyakhin|Yəkhonyāh]], le dernier jeune roi emmené à [[Bavel|Bāvèl]], ou comme un fils de [[Sheʾaltiʾel|Shəʾaltīʾél]]. Un autre [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] paraît au chapitre précédent, dans une autre branche de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 2:41).
 
 ## Voir aussi
 

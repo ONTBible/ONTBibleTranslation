@@ -7,9 +7,9 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *m* : il s'entend : on dit *o*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*ʾĔdōm* / אֱדוֹם) — ==le roux, le rouge==. C'est la couleur de l'enfant à sa naissance, *ʾadmōnī* (*Genèse* 25:25), et celle du plat pour lequel il vend son droit d'aînesse : « *fais-moi avaler de ce rouge, de ce rouge-là* » — « *c'est pourquoi on l'appela ʾĔdōm* » (25:30). Le nom passe ensuite de l'homme à son peuple et à sa terre : « *ʿÉsāw, c'est ʾĔdōm* » (*Genèse* 36:1).
+(*ʾĔdōm* / אֱדוֹם) — ==le roux, le rouge==. C'est la couleur de l'enfant à sa naissance, *ʾadmōnī* (*Genèse* 25:25), et celle du plat pour lequel il vend son droit d'aînesse : « *fais-moi avaler de ce rouge, de ce rouge-là* » — « *c'est pourquoi on l'appela ʾĔdōm* » (25:30). Le nom passe ensuite de l'homme à son peuple et à sa terre : « [[ʿEsaw|ʿÉsāw]]*, c'est ʾĔdōm* » (*Genèse* 36:1).
 
 Ce sont aussi ==les consonnes d'**ʾădāmāh**== et d'**ʾĀdām** (אדם). Le rapport entre le rouge et la glaise est débattu ; les lettres, elles, sont les mêmes.
 
@@ -17,7 +17,7 @@ Ce sont aussi ==les consonnes d'**ʾădāmāh**== et d'**ʾĀdām** (אדם). Le
 
 Il se tient ==au midi-orient de la mer du Sel==, sur la montagne de [[Séʿīř]] et au-delà : un massif coupé de gorges profondes, que longe la route des caravanes, de la mer Rouge à [[Dammeseq|Dammèsèq]]. Autour de Pétra, les falaises sont roses. Le texte ne parle pas de la couleur des pierres ; le pays la montre.
 
-Le nom est ancien. Un papyrus de Mitsřayim, à la fin du XIIIe siècle avant notre ère, parle déjà des *Shasou* d'ʾĔdōm, des nomades qu'on laisse passer la frontière.
+Le nom est ancien. Un papyrus de [[Mitsrayim|Mitsřayim]], à la fin du XIIIe siècle avant notre ère, parle déjà des *Shasou* d'ʾĔdōm, des nomades qu'on laisse passer la frontière.
 
 ## Ce que le corpus en fait
 
@@ -31,7 +31,7 @@ Le nom est ancien. Un papyrus de Mitsřayim, à la fin du XIIIe siècle avant no
 
 ==Le rouge, encore.== *Ésaïe* 63:1-2 voit venir quelqu'un d'ʾĔdōm, « *les vêtements rougis* », et demande pourquoi son habit est rouge — *ʾādom*. Le nom du pays et la couleur du vêtement sont le même mot.
 
-==Au temps du Second Temple==, le nom s'est déplacé. Poussés vers l'occident, des gens d'ʾĔdōm se sont établis au midi de Yəhūdāh, jusque vers [[Ḥevron|Ḥèvřōn]], et c'est cette contrée que le grec appelle l'Idumée. Parmi les foules qui viennent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Gālīl]], *Marc* 3:8 compte des gens venus d'Idumée.
+==Au temps du Second Temple==, le nom s'est déplacé. Poussés vers l'occident, des gens d'ʾĔdōm se sont établis au midi de [[Yehudah|Yəhūdāh]], jusque vers [[Ḥevron|Ḥèvřōn]], et c'est cette contrée que le grec appelle l'Idumée. Parmi les foules qui viennent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Gālīl]], *Marc* 3:8 compte des gens venus d'Idumée.
 
 ## Voir aussi
 

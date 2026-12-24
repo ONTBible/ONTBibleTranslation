@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾŪřīʾél* / אוּרִיאֵל). Le nom veut dire « ma lumière est **ʾÉl** », ou « flamme d'**ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Dans la famille de Qəhāth
 
-ʾŪřīʾél est de la tribu de Léwī, fils de [[Taḥat-fils-d-ʾAssir|Taḥath]] (*1 Chroniques* 6:9 (6:24)). Sa famille, celle de Qəhāth, portait sur l'épaule les objets du sanctuaire pendant la marche au désert.
+ʾŪřīʾél est de la tribu de [[Lewi|Léwī]], fils de [[Taḥat-fils-d-ʾAssir|Taḥath]] (*1 Chroniques* 6:9 (6:24)). Sa famille, celle de [[Qehat|Qəhāth]], portait sur l'épaule les objets du sanctuaire pendant la marche au désert.
 
-Au temps de Dāwid, le chef de cette même famille s'appelle aussi [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél]]. Il fait monter le coffre de **YHWH** à Yəřūshālayim (*1 Chroniques* 15:5). Dans la seconde liste, le fils de Taḥath s'appelle Tsəfanyāh (*1 Chroniques* 6:21 (6:36)).
+Au temps de [[Dawid|Dāwid]], le chef de cette même famille s'appelle aussi [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél]]. Il fait monter le coffre de **YHWH** à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 15:5). Dans la seconde liste, le fils de [[Taḥat-fils-d-ʾAssir|Taḥath]] s'appelle Tsəfanyāh (*1 Chroniques* 6:21 (6:36)).
 
 ## Voir aussi
 

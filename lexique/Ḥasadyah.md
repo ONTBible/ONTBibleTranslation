@@ -8,13 +8,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăsadyāh* / חֲסַדְיָה). Le nom veut dire « Yāh est bon et fidèle ». On y entend le mot **ḥèsèd**, la bonté qui tient parole. *Yāh* est une forme courte de **YHWH**.
 
 ## Deux frères, le même mot
 
-Ḥăsadyāh est un fils de [[Zerubbavel|Zəřubbāvèl]], le chef qui a ramené des captifs de Bāvèl. Il est le quatrième des cinq fils nommés ensemble (*1 Chroniques* 3:20). Le cinquième, juste après lui, s'appelle [[Yushav-Ḥesed|Yūshav Ḥèsèd]]. Le père a donc mis le mot **ḥèsèd** dans le nom de deux garçons. Personne d'autre dans la Bible ne s'appelle Ḥăsadyāh.
+Ḥăsadyāh est un fils de [[Zerubbavel|Zəřubbāvèl]], le chef qui a ramené des captifs de [[Bavel|Bāvèl]]. Il est le quatrième des cinq fils nommés ensemble (*1 Chroniques* 3:20). Le cinquième, juste après lui, s'appelle [[Yushav-Ḥesed|Yūshav Ḥèsèd]]. Le père a donc mis le mot **ḥèsèd** dans le nom de deux garçons. Personne d'autre dans la Bible ne s'appelle Ḥăsadyāh.
 
 ## Voir aussi
 

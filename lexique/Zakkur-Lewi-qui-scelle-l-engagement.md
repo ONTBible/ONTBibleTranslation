@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *kk* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Zakkūř* / זַכּוּר) vient du verbe *zākhař*, se souvenir.
 
@@ -16,7 +16,7 @@
 
 Zakkūř met son sceau sur l'engagement du peuple, devant [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]] (*Néhémie* 10:13 (10:12)).
 
-Un autre [[Zakkur-fils-de-Mattanyah|Zakkūř]] est le père de Ḥānān, un homme de confiance que Nəḥèmyāh charge de partager le grain, le vin et l'huile entre les Ləwiyyim (*Néhémie* 13:13). Les deux Zakkūř ont vécu à peu près à la même époque. Le texte ne les rapproche pas, et le nom était répandu : un troisième a rebâti un morceau de la muraille (*Néhémie* 3:2).
+Un autre [[Zakkur-fils-de-Mattanyah|Zakkūř]] est le père de [[Ḥanan-fils-de-Zakkur|Ḥānān]], un homme de confiance que [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] charge de partager le grain, le vin et l'huile entre les [[Lewi|Ləwiyyim]] (*Néhémie* 13:13). Les deux Zakkūř ont vécu à peu près à la même époque. Le texte ne les rapproche pas, et le nom était répandu : un troisième a rebâti un morceau de la muraille (*Néhémie* 3:2).
 
 ## Le même nom
 

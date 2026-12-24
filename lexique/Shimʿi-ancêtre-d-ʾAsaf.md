@@ -8,21 +8,23 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿī* / שִׁמְעִי). On y reconnaît le verbe *shāmaʿ*, entendre. Le sens exact du nom n'est pas sûr.
 
 ## Onze générations avant le chanteur
 
-En remontant la famille d'ʾĀsāf, le chanteur de Dāwid, on arrive à Shimʿī, père de [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Chroniques* 6:27 (6:42)). Son père est [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]], et l'on touche déjà à Géřəshom, l'un des fils de Léwī (*1 Chroniques* 6:28 (6:43)).
+En remontant la famille d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur de [[Dawid|Dāwid]], on arrive à Shimʿī, père de [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Chroniques* 6:27 (6:42)). Son père est [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]], et l'on touche déjà à [[Gereshon|Géřəshom]], l'un des fils de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*1 Chroniques* 6:28 (6:43)).
 
-Un Shimʿī paraît aussi quand Dāwid répartit le travail des Ləwiyyim, les hommes de Léwī. Il a trois fils, comptés parmi les chefs de la maison de Laʿdān (*1 Chroniques* 23:9). Le texte ne dit pas si c'est le même homme. Au verset suivant, un Shimʿī a d'autres fils encore : le nom était fréquent dans cette famille.
+Un Shimʿī paraît aussi quand [[Dawid|Dāwid]] répartit le travail des [[Lewi|Ləwiyyim]], les hommes de [[Lewi|Léwī]]. Il a trois fils, comptés parmi les chefs de la maison de [[Livni-fils-de-Gereshon|Laʿdān]] (*1 Chroniques* 23:9). Le texte ne dit pas si c'est le même homme. Au verset suivant, un Shimʿī a d'autres fils encore : le nom était fréquent dans cette famille.
 
 ## Voir aussi
 
 Sa maison : [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]] son père.
 
-Ses enfants : [[Zimmah-fils-de-Shimʿi|Zimmāh]], [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|Ḥăzīʾél]] et [[Haran-fils-de-Shimʿi|Hāřān]].
+Son fils : [[Zimmah-fils-de-Shimʿi|Zimmāh]].
+
+Peut-être ses enfants : [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|Ḥăzīʾél]] et [[Haran-fils-de-Shimʿi|Hāřān]].
 
 ## Le même nom
 

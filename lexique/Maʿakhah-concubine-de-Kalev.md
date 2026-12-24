@@ -8,15 +8,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). On ne sait pas ce que ce nom veut dire.
 
 ## Mère de villages
 
-Maʿăkhāh est unie à [[Kalev-fils-de-Ḥetsron|Kālév]] avec un rang plus bas que l'épouse. Elle lui donne [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]]. Puis le texte ajoute : « *elle enfanta aussi [[Shaʿaf-pere-de-Madmannah|Shaʿaf]], père de Madmannāh* », et [[Shewaʾ|Shəwāʾ]], père de deux autres lieux (*1 Chroniques* 2:48-49).
+Maʿăkhāh est unie à [[Kalev-fils-de-Ḥetsron|Kālév]] avec un rang plus bas que l'épouse. Elle lui donne [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]]. Puis le texte ajoute : « *elle enfanta aussi [[Shaʿaf-pere-de-Madmannah|Shaʿaf]], père de [[Madmannah|Madmannāh]]* », et [[Shewaʾ|Shəwāʾ]], père de deux autres lieux (*1 Chroniques* 2:48-49).
 
-Madmannāh est une ville du midi de Yəhūdāh. Plusieurs villages de cette région se disaient donc issus de ses fils. D'autres femmes portent ce nom, dont la mère d'ʾAvshālōm.
+[[Madmannah|Madmannāh]] est une ville du midi de [[Yehudah|Yəhūdāh]]. Plusieurs villages de cette région se disaient donc issus de ses fils. D'autres femmes portent ce nom, dont la mère d'[[ʾAvshalom|ʾAvshālōm]].
 
 ## Voir aussi
 

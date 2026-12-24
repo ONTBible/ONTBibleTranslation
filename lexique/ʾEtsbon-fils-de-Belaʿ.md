@@ -8,15 +8,15 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈtsbōn* / אֶצְבּוֹן). On ne sait pas ce que ce nom veut dire.
 
 ## Cinq noms qu'on ne retrouve pas ailleurs
 
-ʾÈtsbōn est le premier des cinq fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], l'aîné de Binyāmin (*1 Chroniques* 7:7). Au chapitre suivant, le même livre donne une autre liste des fils de Bèlaʿ (*1 Chroniques* 8:3-5). Aucun des cinq premiers n'y est. Le mot « fils » peut désigner aussi un descendant plus lointain. Ces deux listes viennent peut-être de deux époques.
+ʾÈtsbōn est le premier des cinq fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], l'aîné de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*1 Chroniques* 7:7). Au chapitre suivant, le même livre donne une autre liste des fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chroniques* 8:3-5). Aucun des cinq premiers n'y est. Le mot « fils » peut désigner aussi un descendant plus lointain. Ces deux listes viennent peut-être de deux époques.
 
-Un [[ʾEtsbon-fils-de-Gad|autre ʾÈtsbōn]] est fils de Gād (*Genèse* 46:16).
+Un [[ʾEtsbon-fils-de-Gad|autre ʾÈtsbōn]] est fils de [[Gad-fils-de-Yaʿaqov|Gād]] (*Genèse* 46:16).
 
 ## Voir aussi
 

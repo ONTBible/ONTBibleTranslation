@@ -7,13 +7,13 @@
 - *be* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bənāyāh* / בְּנָיָה) veut dire « Yāh a bâti ». Yāh est une forme courte de **YHWH**.
 
 ## Le tout dernier nom
 
-==La liste des hommes mariés à des étrangères compte plus de cent noms, et elle s'arrête sur celui de Bənāyāh== (*Esdras* 10:43). Il est le septième des hommes de Nəvō, après [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]]. La phrase qui suit termine aussi le livre d'*Esdras* : tous ces hommes avaient pris des femmes étrangères, et certaines avaient eu des enfants (*Esdras* 10:44). Le livre se ferme là, sans dire ce qu'elles sont devenues.
+==La liste des hommes mariés à des étrangères compte plus de cent noms, et elle s'arrête sur celui de Bənāyāh== (*Esdras* 10:43). Il est le septième des hommes de [[Nevo|Nəvō]], après [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]]. La phrase qui suit termine aussi le livre d'*Esdras* : tous ces hommes avaient pris des femmes étrangères, et certaines avaient eu des enfants (*Esdras* 10:44). Le livre se ferme là, sans dire ce qu'elles sont devenues.
 
 ## Le même nom
 

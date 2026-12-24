@@ -33,7 +33,7 @@ Après les eaux, **YHWH** se tourne vers elle : « *Je ne recommencerai plus à
 
 L'autre mot pour la terre est **ʾèřèts**, le pays, la terre sous le ciel. Les deux ne disent pas la même chose, mais ==ils se touchent souvent==.
 
-Dans les *Nombres*, Moshèh annonce que l'**ʾădāmāh** ouvrira sa bouche (16:30). Deux versets plus loin, c'est l'**ʾèřèts** qui l'ouvre (16:32). « *Toutes les familles de* l'**ʾădāmāh** » (Genèse 12:3) deviennent « *tous les* **gōyim** *de* l'**ʾèřèts** » (18:18). Et Yəḥèzqéʾl dit dix-sept fois *ʾadmath Yisřāʾél*, pour le pays entier.
+Dans les *Nombres*, [[Mosheh|Moshèh]] annonce que l'**ʾădāmāh** ouvrira sa bouche (16:30). Deux versets plus loin, c'est l'**ʾèřèts** qui l'ouvre (16:32). « *Toutes les familles de* l'**ʾădāmāh** » (Genèse 12:3) deviennent « *tous les* **gōyim** *de* l'**ʾèřèts** » (18:18). Et [[Yeḥezqeʾl|Yəḥèzqéʾl]] dit dix-sept fois *ʾadmath [[Yisraʾel|Yisřāʾél]]*, pour le pays entier.
 
 Les traducteurs grecs, eux, ont presque toujours écrit le même mot pour les deux : *gē*, la terre. L'ONT garde les deux mots hébreux, pour que tu voies lequel le texte a choisi.
 

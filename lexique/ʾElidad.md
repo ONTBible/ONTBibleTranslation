@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*ʾĔlīdād* / אֱלִידָד). Le nom commence par **ʾÉl**, Dieu. La suite vient peut-être d'un mot qui dit l'amour. Un homme au nom presque pareil, ʾÈldād, s'était mis à parler en **nāvīʾ** au milieu du camp (*Nombres* 11:26).
+(*ʾĔlīdād* / אֱלִידָד). Le nom commence par **ʾÉl**, Dieu. La suite vient peut-être d'un mot qui dit l'amour. Un homme au nom presque pareil, [[ʾEldad|ʾÈldād]], s'était mis à parler en **nāvīʾ** au milieu du camp (*Nombres* 11:26).
 
 ## Partager une terre qu'on n'a pas encore
 
-ʾĔlīdād est choisi pour [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] parmi les dix hommes qui répartiront Kənaʿan (*Nombres* 34:21). Au moment où on le nomme, le peuple campe encore de l'autre côté du Yařdén.
+ʾĔlīdād est choisi pour [[Binyamin|Binyāmin]] parmi les dix hommes qui répartiront [[Kenaʿan|Kənaʿan]] (*Nombres* 34:21). Au moment où on le nomme, le peuple campe encore de l'autre côté du [[Yarden|Yařdén]].
 
-Le jour venu, le lot de Binyāmin tombe entre Yəhūdāh et les fils de Yōséf (*Josué* 18:11). ʾĔlīdād n'est pas nommé ce jour-là.
+Le jour venu, le lot de [[Binyamin|Binyāmin]] tombe entre [[Yehudah|Yəhūdāh]] et les fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Josué* 18:11). ʾĔlīdād n'est pas nommé ce jour-là.
 
 ## Voir aussi
 

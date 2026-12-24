@@ -9,13 +9,13 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăsūfāʾ* / חֲשׂוּפָא) ressemble à un verbe hébreu qui veut dire mettre à nu. On n'en sait pas plus sur le sens de ce nom.
 
 ## Les « donnés »
 
-Après les portiers, la liste du retour de Bāvèl compte les *nəthīnīm*. Le mot veut dire « donnés ». Dāwid et les **sāřīm**, ses chefs, les avaient donnés aux Ləwiyyim pour les aider au temple (*Esdras* 8:20). La famille de Ḥăsūfāʾ est la deuxième, entre celles de [[Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour|Tsīḥāʾ]] et de [[Tabbaʿot|Tabbāʿōth]] (*Esdras* 2:43 ; *Néhémie* 7:46). Le livre ne dit pas combien d'hommes elle comptait.
+Après les portiers, la liste du retour de [[Bavel|Bāvèl]] compte les *nəthīnīm*. Le mot veut dire « donnés ». [[Dawid|Dāwid]] et les **sāřīm**, ses chefs, les avaient donnés aux [[Lewi|Ləwiyyim]] pour les aider au temple (*Esdras* 8:20). La famille de Ḥăsūfāʾ est la deuxième, entre celles de [[Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour|Tsīḥāʾ]] et de [[Tabbaʿot|Tabbāʿōth]] (*Esdras* 2:43 ; *Néhémie* 7:46). Le livre ne dit pas combien d'hommes elle comptait.
 
 ## D'où nous le savons
 

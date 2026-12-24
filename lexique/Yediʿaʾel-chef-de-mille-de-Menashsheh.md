@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yədīʿăʾél* / יְדִיעֲאֵל). On y reconnaît le verbe *yādaʿ*, « connaître », et **ʾÉl**, « Dieu ». Le nom veut sans doute dire « connu de Dieu ».
 
 ## Chaque jour, des hommes de plus
 
-Yədīʿăʾél est chef de mille hommes dans la tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. Il passe du côté de Dāwid avec [[ʿAdnaḥ]] et cinq autres (*1 Chroniques* 12:21 (12:20)). Peu après, Shāʾūl meurt au combat.
+Yədīʿăʾél est chef de mille hommes dans la tribu de [[Menashsheh|Mənashshèh]]. Il passe du côté de [[Dawid|Dāwid]] avec [[ʿAdnaḥ]] et cinq autres (*1 Chroniques* 12:21 (12:20)). Peu après, [[Shaʾul-fils-de-Qish|Shāʾūl]] meurt au combat.
 
-Le récit montre la troupe qui grossit : « *jour après jour, on venait à Dāwid pour l'aider* », jusqu'à former un camp immense (*1 Chroniques* 12:23 (12:22)). Un des hommes forts de Dāwid s'appelle aussi [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. C'est peut-être lui.
+Le récit montre la troupe qui grossit : « *jour après jour, on venait à [[Dawid|Dāwid]] pour l'aider* », jusqu'à former un camp immense (*1 Chroniques* 12:23 (12:22)). Un des hommes forts de [[Dawid|Dāwid]] s'appelle aussi [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. C'est peut-être lui.
 
 ## Le même nom
 

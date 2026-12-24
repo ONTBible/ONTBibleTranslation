@@ -8,13 +8,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה) : on ne sait pas ce que ce nom veut dire. Des hommes et des femmes le portent.
 
 ## Un père, ou une mère ?
 
-Le chef de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] s'appelle [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]], « *fils de Maʿăkhāh* » (*1 Chroniques* 27:16). Dans cette liste, chaque chef est nommé avec son père. On pense donc que Maʿăkhāh est un homme. Mais plusieurs femmes s'appellent ainsi, dont une épouse de Dāwid, mère d'ʾAvshālōm (*2 Samuel* 3:3). Le verset ne donne aucun autre détail.
+Le chef de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] s'appelle [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]], « *fils de Maʿăkhāh* » (*1 Chroniques* 27:16). Dans cette liste, chaque chef est nommé avec son père. On pense donc que Maʿăkhāh est un homme. Mais plusieurs femmes s'appellent ainsi, dont une épouse de [[Dawid|Dāwid]], mère d'[[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 3:3). Le verset ne donne aucun autre détail.
 
 ## Voir aussi
 

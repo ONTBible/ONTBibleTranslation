@@ -8,35 +8,35 @@
 - *ou* : comme dans « loup ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
-(*Ḥūshay* / חוּשַׁי). On ne sait pas avec certitude ce que ce nom veut dire. Ḥūshay est un ʾAřkī, d'un clan dont le territoire touche celui de Béth-ʾÉl (*Josué* 16:2).
+(*Ḥūshay* / חוּשַׁי). On ne sait pas avec certitude ce que ce nom veut dire. Ḥūshay est un ʾAřkī, d'un clan dont le territoire touche celui de [[Bet-ʾEl|Béth-ʾÉl]] (*Josué* 16:2).
 
 ## La tunique déchirée
 
 [[Dawid|Dāwid]] fuit devant son fils [[ʾAvshalom|ʾAvshālōm]]. Il monte en pleurant la pente des oliviers, la tête couverte et les pieds nus. Au sommet, un homme vient à sa rencontre. C'est Ḥūshay, son ami, « *la tunique déchirée et de la terre sur la tête* » (*2 Samuel* 15:32).
 
-Dāwid ne le prend pas avec lui : en route, il serait une charge. Il a mieux à lui demander. Le plus fin conseiller du pays, [[ʾAḥitofel|ʾĂḥīthofèl]], est passé du côté d'ʾAvshālōm. Que Ḥūshay retourne en ville, qu'il se dise serviteur du nouveau maître, et qu'il fasse échouer ses conseils (*2 Samuel* 15:34).
+[[Dawid|Dāwid]] ne le prend pas avec lui : en route, il serait une charge. Il a mieux à lui demander. Le plus fin conseiller du pays, [[ʾAḥitofel|ʾĂḥīthofèl]], est passé du côté d'[[ʾAvshalom|ʾAvshālōm]]. Que Ḥūshay retourne en ville, qu'il se dise serviteur du nouveau maître, et qu'il fasse échouer ses conseils (*2 Samuel* 15:34).
 
 ## « Vive le mèlèkh »
 
-Ḥūshay entre à Yəřūshālayim au moment où ʾAvshālōm y arrive. Il le salue : « *Vive le **mèlèkh** ! Vive le **mèlèkh** !* » (*2 Samuel* 16:16). Il ne dit pas lequel des deux rois il salue.
+Ḥūshay entre à [[Yerushalayim|Yəřūshālayim]] au moment où [[ʾAvshalom|ʾAvshālōm]] y arrive. Il le salue : « *Vive le **mèlèkh** ! Vive le **mèlèkh** !* » (*2 Samuel* 16:16). Il ne dit pas lequel des deux rois il salue.
 
-ʾAvshālōm s'étonne : « *C'est là ton **ḥèsèd** envers ton ami ?* », ta fidélité (*2 Samuel* 16:17). Ḥūshay répond qu'il sera avec celui que **YHWH** et le peuple ont choisi. Il a servi le père, il servira le fils. ʾAvshālōm le garde près de lui.
+[[ʾAvshalom|ʾAvshālōm]] s'étonne : « *C'est là ton **ḥèsèd** envers ton ami ?* », ta fidélité (*2 Samuel* 16:17). Ḥūshay répond qu'il sera avec celui que **YHWH** et le peuple ont choisi. Il a servi le père, il servira le fils. [[ʾAvshalom|ʾAvshālōm]] le garde près de lui.
 
 ## Un conseil pour gagner du temps
 
-ʾĂḥīthofèl propose de partir la nuit même, avec douze mille hommes, et de frapper Dāwid pendant qu'il est épuisé. Le plan plaît. ʾAvshālōm veut tout de même entendre Ḥūshay.
+[[ʾAḥitofel|ʾĂḥīthofèl]] propose de partir la nuit même, avec douze mille hommes, et de frapper [[Dawid|Dāwid]] pendant qu'il est épuisé. Le plan plaît. [[ʾAvshalom|ʾAvshālōm]] veut tout de même entendre Ḥūshay.
 
-« *Le conseil qu'ʾĂḥīthofèl a donné n'est pas **tōv**, cette fois* », dit-il (*2 Samuel* 17:7). Dāwid et ses hommes sont des **gibbōřīm**, des combattants redoutables, furieux « *comme une ourse privée de ses petits* ». Il faut d'abord rassembler tout [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], nombreux comme le sable de la mer. Alors on tombera sur lui comme la rosée tombe sur le sol.
+« *Le conseil qu'[[ʾAḥitofel|ʾĂḥīthofèl]] a donné n'est pas **tōv**, cette fois* », dit-il (*2 Samuel* 17:7). [[Dawid|Dāwid]] et ses hommes sont des **gibbōřīm**, des combattants redoutables, furieux « *comme une ourse privée de ses petits* ». Il faut d'abord rassembler tout [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], nombreux comme le sable de la mer. Alors on tombera sur lui comme la rosée tombe sur le sol.
 
-==ʾAvshālōm et les siens préfèrent ce conseil.== Le récit dit pourquoi : **YHWH** avait décidé de faire échouer celui d'ʾĂḥīthofèl, qui était le bon (*2 Samuel* 17:14).
+==[[ʾAvshalom|ʾAvshālōm]] et les siens préfèrent ce conseil.== Le récit dit pourquoi : **YHWH** avait décidé de faire échouer celui d'[[ʾAḥitofel|ʾĂḥīthofèl]], qui était le bon (*2 Samuel* 17:14).
 
 ## Le message
 
-Ḥūshay prévient aussitôt les **kohănīm** [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et [[ʾEvyatar|ʾÈvyāthāř]]. Que Dāwid ne passe pas la nuit dans les plaines du désert, qu'il traverse. Leurs fils portent l'avis, et Dāwid franchit le Yařdén avant le jour.
+Ḥūshay prévient aussitôt les **kohănīm** [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et [[ʾEvyatar|ʾÈvyāthāř]]. Que [[Dawid|Dāwid]] ne passe pas la nuit dans les plaines du désert, qu'il traverse. Leurs fils portent l'avis, et [[Dawid|Dāwid]] franchit le [[Yarden|Yařdén]] avant le jour.
 
-Une liste des gens de la cour nomme encore Ḥūshay, juste après ʾĂḥīthofèl le conseiller : il est « *l'ami du **mèlèkh*** » (*1 Chroniques* 27:33). C'était peut-être un titre.
+Une liste des gens de la cour nomme encore Ḥūshay, juste après [[ʾAḥitofel|ʾĂḥīthofèl]] le conseiller : il est « *l'ami du **mèlèkh*** » (*1 Chroniques* 27:33). C'était peut-être un titre.
 
 Sous [[Shelomoh|Shəlomoh]], un certain [[Baʿanaʾ-fils-de-Ḥushay|Baʿănāʾ]], « *fils de Ḥūshay* », est chargé d'une région (*1 Rois* 4:16). Le texte ne précise pas s'il s'agit du même Ḥūshay.
 

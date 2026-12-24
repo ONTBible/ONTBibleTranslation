@@ -8,15 +8,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
-(*Yəhūdī* / יְהוּדִי) veut dire « homme de Yəhūdāh ».
+(*Yəhūdī* / יְהוּדִי) veut dire « homme de [[Yehudah|Yəhūdāh]] ».
 
 ## Va chercher le rouleau
 
 Au palais, les hauts responsables apprennent que [[Barukh|Bāřūkh]] vient de lire au peuple un rouleau de [[Yirmeyahu|Yiřməyāhū]]. Ils envoient Yəhūdī lui dire de venir avec le rouleau (*Jérémie* 36:14).
 
-Bāřūkh vient et lit. Puis les responsables parlent au **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Celui-ci envoie à son tour Yəhūdī, cette fois dans la salle du scribe ʾĔlīshāmāʿ, où l'on a laissé le rouleau.
+[[Barukh|Bāřūkh]] vient et lit. Puis les responsables parlent au **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Celui-ci envoie à son tour Yəhūdī, cette fois dans la salle du scribe [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ]], où l'on a laissé le rouleau.
 
 ## La lecture au coin du feu
 

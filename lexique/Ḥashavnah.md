@@ -9,7 +9,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăshavnāh* / חֲשַׁבְנָה) vient sans doute de *ḥāshav*, penser, calculer. Le sens exact n'est pas sûr.
 

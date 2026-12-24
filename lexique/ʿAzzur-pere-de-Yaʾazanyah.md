@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAzzuř* / עַזֻּר). Le nom vient de *ʿāzař*, aider. Il veut dire quelque chose comme « aidé » ou « celui qui aide ».
 
 ## À la porte de l'orient
 
-On ne connaît ʿAzzuř que par son fils. Yəḥèzqéʾl, porté en vision à Yəřūshālayim, voit vingt-cinq hommes réunis à la porte orientale du temple. Il en reconnaît deux et les nomme avec leur père : [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]] fils de ʿAzzuř, et [[Pelatyahu|Pəlatyāhū]] fils de Bənāyāhū (*Ézéchiel* 11:1).
+On ne connaît ʿAzzuř que par son fils. [[Yeḥezqeʾl|Yəḥèzqéʾl]], porté en vision à [[Yerushalayim|Yəřūshālayim]], voit vingt-cinq hommes réunis à la porte orientale du temple. Il en reconnaît deux et les nomme avec leur père : [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]] fils de ʿAzzuř, et [[Pelatyahu|Pəlatyāhū]] fils de [[Benayahu-pere-de-Pelatyahu|Bənāyāhū]] (*Ézéchiel* 11:1).
 
 Ces hommes dirigent le peuple, et ils le conseillent mal. Le texte ne dit pas ce que ʿAzzuř faisait lui-même.
 

@@ -8,15 +8,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) veut dire « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un nom qui fait bien dans la liste
 
-Mattanyāh est le grand-père de [[Ḥanan-fils-de-Zakkur|Ḥānān]], l'homme choisi pour aider à partager les réserves entre les Ləwiyyim (*Néhémie* 13:13). Son nom parle d'un don, et son petit-fils passe ses journées à distribuer.
+Mattanyāh est le grand-père de [[Ḥanan-fils-de-Zakkur|Ḥānān]], l'homme choisi pour aider à partager les réserves entre les [[Lewi|Ləwiyyim]] (*Néhémie* 13:13). Son nom parle d'un don, et son petit-fils passe ses journées à distribuer.
 
-On pourrait penser à [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], qui dirigeait la louange au temps de Nəḥèmyāh. Mais le texte n'établit aucun lien entre eux. Du père de Ḥānān, [[Zakkur-fils-de-Mattanyah|Zakkūř]], il ne donne que le nom.
+On pourrait penser à [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], qui dirigeait la louange au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Mais le texte n'établit aucun lien entre eux. Du père de [[Ḥanan-fils-de-Zakkur|Ḥānān]], [[Zakkur-fils-de-Mattanyah|Zakkūř]], il ne donne que le nom.
 
 ## Voir aussi
 

@@ -9,13 +9,13 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *pp* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shuppīm* / שֻׁפִּים) : on ne sait pas ce que ce nom veut dire.
 
 ## Du côté du chemin qui monte
 
-Le sort désigne « *Shuppīm et Ḥosāh pour l'occident, avec la porte Shallèkhèth, sur la route qui monte, une garde en face de l'autre* » (*1 Chroniques* 26:16). Les deux hommes se partagent donc le côté du soleil couchant. [[Ḥosah|Ḥosāh]] a été présenté plus haut, avec ses fils. Shuppīm, lui, arrive sans père, sans fils et sans famille. Aucune autre liste de portiers ne parle de lui.
+Le sort désigne « *Shuppīm et [[Ḥosah|Ḥosāh]] pour l'occident, avec la porte Shallèkhèth, sur la route qui monte, une garde en face de l'autre* » (*1 Chroniques* 26:16). Les deux hommes se partagent donc le côté du soleil couchant. [[Ḥosah|Ḥosāh]] a été présenté plus haut, avec ses fils. Shuppīm, lui, arrive sans père, sans fils et sans famille. Aucune autre liste de portiers ne parle de lui.
 
 ## Le même nom
 

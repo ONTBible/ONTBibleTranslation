@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Maḥath* / מַחַת) : on ne sait pas ce que ce nom veut dire.
 
 ## Peut-être déjà vu
 
-Au début du règne, un [[Maḥat-fils-de-ʿAmasay|Maḥath]], fils de ʿĂmāsay, s'est levé le premier pour nettoyer le Temple (*2 Chroniques* 29:12). Quand les dons arrivent, un Maḥath est nommé parmi les dix surveillants des réserves. Il est l'avant-dernier (*2 Chroniques* 31:13). Le roi et le lieu sont les mêmes, le nom est rare : c'est peut-être le même homme. Mais ce second verset ne donne pas son père.
+Au début du règne, un [[Maḥat-fils-de-ʿAmasay|Maḥath]], fils de [[ʿAmasay-pere-de-Maḥat|ʿĂmāsay]], s'est levé le premier pour nettoyer le Temple (*2 Chroniques* 29:12). Quand les dons arrivent, un Maḥath est nommé parmi les dix surveillants des réserves. Il est l'avant-dernier (*2 Chroniques* 31:13). Le roi et le lieu sont les mêmes, le nom est rare : c'est peut-être le même homme. Mais ce second verset ne donne pas son père.
 
 ## Le même nom
 

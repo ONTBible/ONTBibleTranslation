@@ -9,13 +9,13 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōshāmāʿ* / יְהוֹשָׁמָע). Le nom veut dire « **YHWH** a entendu ». Le seul verset qui le porte l'écrit plus court, *Hōshāmāʿ*.
 
 ## Un nom donné loin du pays
 
-La liste de *1 Chroniques* 3 suit la maison de Dāwid, de père en fils, jusqu'après la chute de Yəřūshālayim. Yəhōshāmāʿ y est l'avant-dernier de six noms, placés après celui de [[Sheʾaltiʾel|Shəʾaltīʾél]] (*1 Chroniques* 3:18). Son père, ou son grand-père, est le roi emmené captif à Bāvèl : la phrase permet les deux. Dans cette famille qui a tout perdu, on appelle un garçon « **YHWH** a entendu ». Le verset ne dit rien d'autre de lui.
+La liste de *1 Chroniques* 3 suit la maison de [[Dawid|Dāwid]], de père en fils, jusqu'après la chute de [[Yerushalayim|Yəřūshālayim]]. Yəhōshāmāʿ y est l'avant-dernier de six noms, placés après celui de [[Sheʾaltiʾel|Shəʾaltīʾél]] (*1 Chroniques* 3:18). Son père, ou son grand-père, est le roi emmené captif à [[Bavel|Bāvèl]] : la phrase permet les deux. Dans cette famille qui a tout perdu, on appelle un garçon « **YHWH** a entendu ». Le verset ne dit rien d'autre de lui.
 
 ## Voir aussi
 

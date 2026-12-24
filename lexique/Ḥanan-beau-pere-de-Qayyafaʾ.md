@@ -7,21 +7,21 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥānān* / חָנָן | *Annas* / Ἄννας). Le grec transcrit un nom hébreu. Il veut dire « bienveillant » et vient de *ḥānan*, se pencher vers quelqu'un avec bonté.
 
 ## Un titre pour deux hommes
 
-Il n'y a qu'un **kohén gādōl** à la fois, le premier de ceux qui servent au Temple. Pourtant *Luc* date son récit « *sous le **kohén gādōl** Ḥānān et Qayyāfāʾ* » (*Luc* 3:2). Il nomme deux hommes. *Actes* 4:6 donne le titre à Ḥānān seul. Et *Jean* dit que [[Qayafa|Qayyāfāʾ]] tenait la charge « *cette année-là* » (*Jean* 18:13). Ḥānān l'avait eue avant lui, et on l'appelait encore ainsi.
+Il n'y a qu'un **kohén gādōl** à la fois, le premier de ceux qui servent au Temple. Pourtant *Luc* date son récit « *sous le **kohén gādōl** Ḥānān et [[Qayafa|Qayyāfāʾ]]* » (*Luc* 3:2). Il nomme deux hommes. *Actes* 4:6 donne le titre à Ḥānān seul. Et *Jean* dit que [[Qayafa|Qayyāfāʾ]] tenait la charge « *cette année-là* » (*Jean* 18:13). Ḥānān l'avait eue avant lui, et on l'appelait encore ainsi.
 
 ## La première maison, la nuit
 
-On arrête Yéshūaʿ dans un jardin. On l'attache et on le mène « *d'abord chez Ḥānān, car il était le beau-père de Qayyāfāʾ* » (*Jean* 18:13). Le **kohén gādōl** l'interroge sur ses disciples et sur ce qu'il enseigne. D'après la suite du récit, c'est sans doute Ḥānān. Il l'envoie ensuite, toujours lié, à Qayyāfāʾ (*Jean* 18:24).
+On arrête [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans un jardin. On l'attache et on le mène « *d'abord chez Ḥānān, car il était le beau-père de [[Qayafa|Qayyāfāʾ]]* » (*Jean* 18:13). Le **kohén gādōl** l'interroge sur ses disciples et sur ce qu'il enseigne. D'après la suite du récit, c'est sans doute Ḥānān. Il l'envoie ensuite, toujours lié, à [[Qayafa|Qayyāfāʾ]] (*Jean* 18:24).
 
 ## Face à Kéfāʾ et à Yōḥānān
 
-Plus tard, deux disciples de Yéshūaʿ sont arrêtés à leur tour. Ḥānān siège en tête, avec sa famille. On leur demande au nom de qui ils ont guéri un homme (*Actes* 4:6-7).
+Plus tard, deux disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sont arrêtés à leur tour. Ḥānān siège en tête, avec sa famille. On leur demande au nom de qui ils ont guéri un homme (*Actes* 4:6-7).
 
 ## Le même nom
 

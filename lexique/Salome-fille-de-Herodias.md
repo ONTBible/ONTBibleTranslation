@@ -6,15 +6,15 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Salōmē* / Σαλώμη). On rapproche souvent ce nom de **shālōm**, mais son sens exact n'est pas sûr. Les récits de *Matthieu* et de *Marc* disent seulement « la fille de Hērōdias ». Son nom vient de Josèphe, un historien du premier siècle.
+(*Salōmē* / Σαλώμη). On rapproche souvent ce nom de **shālōm**, mais son sens exact n'est pas sûr. Les récits de *Matthieu* et de *Marc* disent seulement « la fille de [[Herodias|Hērōdias]] ». Son nom vient de Josèphe, un historien du premier siècle.
 
 ## Une danse et un serment
 
 [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] fête son anniversaire. Elle danse au milieu des invités et lui plaît (*Matthieu* 14:6). Il jure de lui donner ce qu'elle voudra.
 
-Elle ne choisit pas elle-même : elle va demander à [[Herodias|Hērōdias]], sa mère. Puis elle revient réclamer la tête de Yōḥānān, celui qui immerge. *Marc* l'appelle « *korasion* », un mot qui désigne une jeune fille. On lui remet la tête sur un plat, et elle la porte à sa mère (*Marc* 6:28).
+Elle ne choisit pas elle-même : elle va demander à [[Herodias|Hērōdias]], sa mère. Puis elle revient réclamer la tête de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui immerge. *Marc* l'appelle « *korasion* », un mot qui désigne une jeune fille. On lui remet la tête sur un plat, et elle la porte à sa mère (*Marc* 6:28).
 
 ## Voir aussi
 

@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
 
 ## Le gardien répare
 
-Shəmaʿyāh garde la porte de l'Orient, celle qui regarde le soleil levant (*Néhémie* 3:29). C'est sans doute une porte du Temple. Un gardien ouvre le matin, ferme le soir et surveille qui passe. Pendant les travaux, il répare en plus un morceau de la muraille, à la suite de [[Tsadoq-fils-de-ʾImmer|Tsādōq]]. Son père s'appelle [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]]. Un autre [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], à la même époque, se fait payer pour effrayer Nəḥèmyāh (*Néhémie* 6:10-12).
+Shəmaʿyāh garde la porte de l'Orient, celle qui regarde le soleil levant (*Néhémie* 3:29). C'est sans doute une porte du Temple. Un gardien ouvre le matin, ferme le soir et surveille qui passe. Pendant les travaux, il répare en plus un morceau de la muraille, à la suite de [[Tsadoq-fils-de-ʾImmer|Tsādōq]]. Son père s'appelle [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]]. Un autre [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], à la même époque, se fait payer pour effrayer [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 6:10-12).
 
 ## Voir aussi
 

@@ -9,9 +9,9 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-*ʾŪř* (*ʾŪř* / אוּר) est une ville, et les [[Kasdīm]] (*Kasdīm* / כַּשְׂדִּים) sont un peuple. Ensemble : ==l'ʾŪř des Kasdīm==. Le français dit « les Chaldéens », d'après le grec.
+*ʾŪř* (*ʾŪř* / אוּר) est une ville, et les [[Kasdīm]] (*Kasdīm* / כַּשְׂדִּים) sont un peuple. Ensemble : ==l'ʾŪř des [[Kasdim|Kasdīm]]==. Le français dit « les Chaldéens », d'après le grec.
 
 La plupart des savants la placent à *Tell el-Muqayyar*, dans le midi de l'Irak. On y a lu le nom de la ville, *Uri*, sur plusieurs bâtiments. Il y avait là des maisons serrées, des marchands, un port sur un canal, des tablettes en grand nombre. Au-dessus des toits montait ==une tour à étages, la maison du dieu-lune==.
 
@@ -25,9 +25,9 @@ C'est une belle histoire. ==La *Tōřāh* ne la raconte pas== ; elle ne parle qu
 
 ## Un nom plus jeune que l'histoire
 
-Les [[Kasdīm]] paraissent dans les textes assyriens au neuvième siècle avant notre ère. Leur grand moment vient plus tard encore, avec Nəvūkhadnètstsař. C'est bien après le temps où le récit place [[Tèřaḥ]].
+Les [[Kasdīm]] paraissent dans les textes assyriens au neuvième siècle avant notre ère. Leur grand moment vient plus tard encore, avec [[Nevukhadnettsar|Nəvūkhadnètstsař]]. C'est bien après le temps où le récit place [[Tèřaḥ]].
 
-Celui qui raconte nomme donc la ville ==comme ses auditeurs la nommaient==, pour qu'on sache de quelle ʾŪř il parle. La *Genèse* le fait ailleurs : elle parle du pays des [[ʿĂmāléqīm]] (*Genèse* 14:7) alors que ʿĂmāléq n'est pas encore né.
+Celui qui raconte nomme donc la ville ==comme ses auditeurs la nommaient==, pour qu'on sache de quelle ʾŪř il parle. La *Genèse* le fait ailleurs : elle parle du pays des [[ʿĂmāléqīm]] (*Genèse* 14:7) alors que [[ʿAmaleq|ʿĂmāléq]] n'est pas encore né.
 
 ## Une maison en deuil
 
@@ -39,9 +39,9 @@ Alors [[Tèřaḥ]] rassemble ce qui reste : son fils [[ʾAvřām]], sa belle-fi
 
 Des années après, [[ʾAvřām]] demande une assurance. **YHWH** lui répond : « *je suis **YHWH**, qui t'ai fait sortir d'ʾŪř Kasdīm pour te donner cette terre* » (*Genèse* 15:7).
 
-Tu connais cette phrase. Elle reviendra au Sīnay, presque mot pour mot : « *je suis **YHWH** ton **ʾĔlohīm**, qui t'ai fait sortir du pays de [[Mitsřayim]]* » (*Exode* 20:2). Même verbe, même manière de se présenter. ==Avant la sortie de [[Mitsřayim]], il y a eu celle-ci.==
+Tu connais cette phrase. Elle reviendra au [[Sinai|Sīnay]], presque mot pour mot : « *je suis **YHWH** ton **ʾĔlohīm**, qui t'ai fait sortir du pays de [[Mitsřayim]]* » (*Exode* 20:2). Même verbe, même manière de se présenter. ==Avant la sortie de [[Mitsřayim]], il y a eu celle-ci.==
 
-Et de quoi sortait-on ? Ni du fouet, ni des briques. Yəhōshuaʿ le dira au peuple : au-delà du Fleuve, vos pères, et [[Tèřaḥ]] lui-même, « *servaient d'autres* **ʾĕlohīm** » (*Josué* 24:2).
+Et de quoi sortait-on ? Ni du fouet, ni des briques. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] le dira au peuple : au-delà du Fleuve, vos pères, et [[Tèřaḥ]] lui-même, « *servaient d'autres* **ʾĕlohīm** » (*Josué* 24:2).
 
 ## Voir aussi
 

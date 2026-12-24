@@ -9,7 +9,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōzāvād* / יְהוֹזָבָד). Le nom veut dire « **YHWH** a donné ».
 
@@ -17,9 +17,9 @@
 
 Yəhōzāvād est un serviteur du **mèlèkh** [[Yoʾash|Yōʾāsh]]. Avec [[Yozavad-fils-de-Shimʿat|Yōzāvād]], un autre serviteur, il le frappe à mort (*2 Rois* 12:22 (12:21)).
 
-*2 Chroniques* 24:25-26 donne la raison. Le **mèlèkh** avait fait tuer le fils du **kohén** Yəhōyādāʿ, l'homme qui l'avait sauvé enfant. Blessé à la guerre, il est couché. Ses deux serviteurs vengent ce sang et le tuent sur son lit.
+*2 Chroniques* 24:25-26 donne la raison. Le **mèlèkh** avait fait tuer le fils du **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], l'homme qui l'avait sauvé enfant. Blessé à la guerre, il est couché. Ses deux serviteurs vengent ce sang et le tuent sur son lit.
 
-Le fils du **mèlèkh**, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], attend d'avoir le pouvoir bien en main. Puis il fait mourir les meurtriers, mais il laisse vivre leurs enfants (*2 Rois* 14:5-6). *2 Chroniques* appelle Yəhōzāvād « *fils de Shimřīth, la Mōʾāvīth* », une femme de Mōʾāv.
+Le fils du **mèlèkh**, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], attend d'avoir le pouvoir bien en main. Puis il fait mourir les meurtriers, mais il laisse vivre leurs enfants (*2 Rois* 14:5-6). *2 Chroniques* appelle Yəhōzāvād « *fils de Shimřīth, la [[Moʾav|Mōʾāvīth]]* », une femme de [[Moʾav|Mōʾāv]].
 
 ## Voir aussi
 

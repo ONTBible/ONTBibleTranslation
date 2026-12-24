@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Yōʿāsh* / יוֹעָשׁ). Le nom veut dire « **YHWH** est venu en aide ».
 
 ## Une lettre de différence
 
-Yōʿāsh est le deuxième des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]], dans la tribu de Binyāmin (*1 Chroniques* 7:8).
+Yōʿāsh est le deuxième des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 7:8).
 
-Son nom ressemble à celui de deux rois, Yōʾāsh de Yəhūdāh et Yōʾāsh de Yisřāʾél. En hébreu, une lettre du milieu change. Avec cette orthographe-ci, un seul autre homme porte le nom : [[Yoʿash-gardien-de-l-huile-de-Dawid|un Yōʿāsh]] qui garde les réserves d'huile de Dāwid (*1 Chroniques* 27:28).
+Son nom ressemble à celui de deux rois, [[Yoʾash|Yōʾāsh]] de [[Yehudah|Yəhūdāh]] et [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] de [[Yisraʾel|Yisřāʾél]]. En hébreu, une lettre du milieu change. Avec cette orthographe-ci, un seul autre homme porte le nom : [[Yoʿash-gardien-de-l-huile-de-Dawid|un Yōʿāsh]] qui garde les réserves d'huile de [[Dawid|Dāwid]] (*1 Chroniques* 27:28).
 
 ## Voir aussi
 

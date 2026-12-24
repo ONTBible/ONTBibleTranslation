@@ -9,13 +9,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן) veut dire « **YHWH** a donné ».
 
 ## Les réserves hors de la capitale
 
-Le **mèlèkh** Dāwid possède des réserves un peu partout. [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] garde les trésors du roi. Yəhōnāthān, fils de [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]], s'occupe des autres : celles qui sont « *dans la campagne, dans les villes, dans les villages et dans les tours* » (*1 Chroniques* 27:25). On range là, sans doute, le grain, le vin et l'huile. Les tours servent à surveiller les champs et les troupeaux. Pour bien faire ce travail, il faut circuler dans tout le pays.
+Le **mèlèkh** [[Dawid|Dāwid]] possède des réserves un peu partout. [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] garde les trésors du roi. Yəhōnāthān, fils de [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]], s'occupe des autres : celles qui sont « *dans la campagne, dans les villes, dans les villages et dans les tours* » (*1 Chroniques* 27:25). On range là, sans doute, le grain, le vin et l'huile. Les tours servent à surveiller les champs et les troupeaux. Pour bien faire ce travail, il faut circuler dans tout le pays.
 
 ## Voir aussi
 

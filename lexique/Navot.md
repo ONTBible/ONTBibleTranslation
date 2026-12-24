@@ -7,7 +7,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Nāvōth* / נָבוֹת) — son sens n'est pas assuré. On le rattache parfois à *nūv* (נוּב), ==pousser, porter du fruit== : le nom dirait ==les pousses==. Rien ne le démontre.
 
@@ -19,13 +19,13 @@ L'expression n'a qu'un autre emploi dans tout le texte hébreu : *Deutéronome* 
 
 Nāvōth répond par un serment : « Que **YHWH** me garde ==de te donner l'héritage de mes pères== ! »
 
-Ce n'est pas de l'entêtement. La *Tōřāh* dit la même chose que lui. La terre n'est pas à vendre pour toujours, dit **YHWH**, ==car la terre est à moi== (*Lévitique* 25:23). Et chaque fils de Yisřāʾél ==reste attaché== à l'héritage de la tribu de ses pères — le verbe est **dāvaq**, l'adhérence qu'on ne défait pas (*Nombres* 36:7). Une vigne de famille n'est pas un bien qu'on échange : c'est ==la part qu'une maison a reçue==.
+Ce n'est pas de l'entêtement. La *Tōřāh* dit la même chose que lui. La terre n'est pas à vendre pour toujours, dit **YHWH**, ==car la terre est à moi== (*Lévitique* 25:23). Et chaque fils de [[Yisraʾel|Yisřāʾél]] ==reste attaché== à l'héritage de la tribu de ses pères — le verbe est **dāvaq**, l'adhérence qu'on ne défait pas (*Nombres* 36:7). Une vigne de famille n'est pas un bien qu'on échange : c'est ==la part qu'une maison a reçue==.
 
 Alors [[ʾĪzèvèl]] écrit des lettres au nom du roi. On proclame un jeûne, on fait asseoir Nāvōth ==à la tête du peuple==, et deux hommes de rien témoignent contre lui. On l'emmène hors de la ville, et on le lapide. Trois versets plus tard, le roi descend à la vigne ==pour en prendre possession== (*1 Rois* 21:13-16).
 
 Le récit de la vigne se tait sur ses fils. C'est [[Yéhūʾ]] qui les nomme, des années après : **YHWH** a vu ==le sang de Nāvōth et le sang de ses fils== (*2 Rois* 9:26). Avec eux mouraient ceux qui auraient pu réclamer la vigne. Le texte ne le dit pas ; il nomme seulement leur sang.
 
-Le champ garde pourtant son nom. Il s'appelle encore ==la part de Nāvōth== quand Yéhūʾ y rencontre [[Yoram-fils-de-ʾAḥʾav|Yōřām]], fils d'ʾAḥʾāv, et y jette son corps — « *et je te le rendrai sur cette part* », avait dit **YHWH**. Le verbe est *shillém*, celui de la restitution, ==la racine du **shālōm**==.
+Le champ garde pourtant son nom. Il s'appelle encore ==la part de Nāvōth== quand [[Yehuʾ|Yéhūʾ]] y rencontre [[Yoram-fils-de-ʾAḥʾav|Yōřām]], fils d'[[ʾAḥʾav|ʾAḥʾāv]], et y jette son corps — « *et je te le rendrai sur cette part* », avait dit **YHWH**. Le verbe est *shillém*, celui de la restitution, ==la racine du **shālōm**==.
 
 ## Voir aussi
 

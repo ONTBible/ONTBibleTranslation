@@ -6,15 +6,15 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Klēmēs* / Κλήμης). C'est un nom latin, Clemens, écrit à la grecque. Il veut dire « doux, indulgent ».
 
 ## Un nom dans le livre de la vie
 
-À Filippoi, deux femmes se sont fâchées. Shāʾūl rappelle qu'elles ont lutté à ses côtés pour faire connaître l'annonce de Yéshūaʿ, « *avec Klēmēs aussi, et les autres qui travaillent avec moi* » (*Philippiens* 4:3).
+À Filippoi, deux femmes se sont fâchées. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle qu'elles ont lutté à ses côtés pour faire connaître l'annonce de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *avec Klēmēs aussi, et les autres qui travaillent avec moi* » (*Philippiens* 4:3).
 
-Klēmēs est le seul de ces compagnons à être nommé. Des autres, Shāʾūl dit seulement que leurs noms « *sont dans le livre de la vie* ». Il n'a pas besoin de les écrire : ils le sont déjà ailleurs.
+Klēmēs est le seul de ces compagnons à être nommé. Des autres, [[Shaʾul-de-Tarsos|Shāʾūl]] dit seulement que leurs noms « *sont dans le livre de la vie* ». Il n'a pas besoin de les écrire : ils le sont déjà ailleurs.
 
 ## D'où nous le savons
 

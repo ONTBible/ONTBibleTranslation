@@ -6,7 +6,7 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*baʿal* / בַּעַל) est d'abord ==un mot de tous les jours== : le maître, celui à qui une chose appartient. Le *baʿal ha-bayith* (בַּעַל הַבַּיִת) est le maître de maison ; le *baʿal* d'un bœuf est son propriétaire ; le *baʿal* d'une femme est son mari.
 

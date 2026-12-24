@@ -8,9 +8,9 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
-(*Ləmūʾél* / לְמוּאֵל). Le nom veut dire « à ʾÉl », celui qui appartient à Dieu.
+(*Ləmūʾél* / לְמוּאֵל). Le nom veut dire « à **ʾÉl** », celui qui appartient à Dieu.
 
 ## Ce que sa mère lui apprend
 

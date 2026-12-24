@@ -6,7 +6,7 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Bévay* / בֵּבַי) : on ne sait pas ce que ce nom veut dire. Il n'a pas l'air hébreu.
 

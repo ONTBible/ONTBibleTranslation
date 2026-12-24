@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřémōth* / יְרֵמוֹת) : on ne sait pas ce que ce nom veut dire.
 
 ## Entre ʿAvdī et ʾÉliyyāh
 
-Yəřémōth est l'avant-dernier des six hommes de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] qui ont pris des femmes étrangères (*Esdras* 10:26). On ne connaît ni son père, ni sa ville, ni le peuple de sa femme. Au verset suivant, un autre [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth]] est cité dans une autre famille, celle de Zattūʾ. Un [[Yeremot-de-la-famille-de-Bani|troisième]] suit chez Bānī. Ce sont trois hommes différents, relevés par la même enquête, après le retour de Bāvèl.
+Yəřémōth est l'avant-dernier des six hommes de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] qui ont pris des femmes étrangères (*Esdras* 10:26). On ne connaît ni son père, ni sa ville, ni le peuple de sa femme. Au verset suivant, un autre [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth]] est cité dans une autre famille, celle de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]. Un [[Yeremot-de-la-famille-de-Bani|troisième]] suit chez [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]. Ce sont trois hommes différents, relevés par la même enquête, après le retour de [[Bavel|Bāvèl]].
 
 ## Le même nom
 

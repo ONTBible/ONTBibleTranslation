@@ -8,31 +8,31 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥazyāh* / אֲחַזְיָה) — *ʾāḥaz* (אָחַז), ==saisir, tenir ferme==, et *Yāh*, la forme brève de **YHWH** : ==**YHWH** a saisi==, ou ==**YHWH** tient==. C'est le nom d'[[ʾĀḥāz]], roi de [[Yehudah|Yəhūdāh]], ==avec le Nom en plus==. Le texte hébreu nomme ce roi-ci trente fois : vingt-cinq sous la forme longue, *ʾĂḥazyāhū*, et cinq sous la brève. Le Chroniste lui donne encore deux autres formes : Yəhōʾāḥāz (*2 Chroniques* 21:17) — ==les deux mêmes éléments, dans l'ordre inverse== — et, une fois, ʿĂzařyāhū (22:6).
 
-Le même nom avait été porté, une génération plus tôt, par un fils d'[[ʾAḥʾāv]], roi de Yisřāʾél : [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]]. ==Deux rois, une même maison== : celui-ci en descend par sa mère.
+Le même nom avait été porté, une génération plus tôt, par un fils d'[[ʾAḥʾāv]], roi de [[Yisraʾel|Yisřāʾél]] : [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]]. ==Deux rois, une même maison== : celui-ci en descend par sa mère.
 
 ## Un an à Yəřūshālayim
 
-Il est le plus jeune fils de [[Yoram-fils-de-Yehoshafat|Yōřām]] de Yəhūdāh. Une bande venue avec les Arabes a tué tous ses aînés, et ==les habitants de [[Yerushalayim|Yəřūshālayim]] le font roi à leur place== (*2 Chroniques* 22:1). Il règne un an.
+Il est le plus jeune fils de [[Yoram-fils-de-Yehoshafat|Yōřām]] de [[Yehudah|Yəhūdāh]]. Une bande venue avec les Arabes a tué tous ses aînés, et ==les habitants de [[Yerushalayim|Yəřūshālayim]] le font roi à leur place== (*2 Chroniques* 22:1). Il règne un an.
 
-Il marche dans les voies de la maison d'ʾAḥʾāv, ==car sa mère était sa conseillère pour faire le mal== — *lə-hařshīaʿ*, le verbe du **řāshāʿ** (*2 Chroniques* 22:3). Sa mère est [[ʿAtalyah|ʿĂthalyāh]], une fille de cette maison ; et *2 Rois* 8:27 dit de lui qu'il était ==gendre de la maison d'ʾAḥʾāv==.
+Il marche dans les voies de la maison d'[[ʾAḥʾav|ʾAḥʾāv]], ==car sa mère était sa conseillère pour faire le mal== — *lə-hařshīaʿ*, le verbe du **řāshāʿ** (*2 Chroniques* 22:3). Sa mère est [[ʿAtalyah|ʿĂthalyāh]], une fille de cette maison ; et *2 Rois* 8:27 dit de lui qu'il était ==gendre de la maison d'[[ʾAḥʾav|ʾAḥʾāv]]==.
 
-Il descend à Yizřəʿèʾl visiter son parent [[Yoram-fils-de-ʾAḥʾav|Yōřām]] de Yisřāʾél, blessé — et il s'y trouve le jour où [[Yéhūʾ]] arrive. Les deux rois sortent ensemble, chacun sur son char, et rencontrent Yéhūʾ ==dans le champ de [[Navot|Nāvōth]]==. Quand Yōřām comprend, il tourne bride et crie : « *trahison, ʾĂḥazyāh !* » (*miřmāh ʾĂḥazyāh* / מִרְמָה אֲחַזְיָה), *2 Rois* 9:23.
+Il descend à Yizřəʿèʾl visiter son parent [[Yoram-fils-de-ʾAḥʾav|Yōřām]] de [[Yisraʾel|Yisřāʾél]], blessé — et il s'y trouve le jour où [[Yéhūʾ]] arrive. Les deux rois sortent ensemble, chacun sur son char, et rencontrent [[Yehuʾ|Yéhūʾ]] ==dans le champ de [[Navot|Nāvōth]]==. Quand [[Yoram-fils-de-ʾAḥʾav|Yōřām]] comprend, il tourne bride et crie : « *trahison, ʾĂḥazyāh !* » (*miřmāh ʾĂḥazyāh* / מִרְמָה אֲחַזְיָה), *2 Rois* 9:23.
 
 ## Deux récits d'une mort
 
-Les deux récits de sa mort ne coïncident pas. Dans *2 Rois* 9:27, il fuit, il est frappé dans son char et meurt à [[Megiddo|Məgiddō]]. Dans *2 Chroniques* 22:9, on le trouve caché à [[Shomron|Shoməřōn]] et on l'amène à Yéhūʾ. ==Le corpus garde les deux.== Il dit aussi son âge de deux façons, vingt-deux ans ou quarante-deux (*2 Rois* 8:26 ; *2 Chroniques* 22:2). Le Chroniste ajoute que sa chute ==venait d'**ʾĔlohīm**== (*2 Chroniques* 22:7).
+Les deux récits de sa mort ne coïncident pas. Dans *2 Rois* 9:27, il fuit, il est frappé dans son char et meurt à [[Megiddo|Məgiddō]]. Dans *2 Chroniques* 22:9, on le trouve caché à [[Shomron|Shoməřōn]] et on l'amène à [[Yehuʾ|Yéhūʾ]]. ==Le corpus garde les deux.== Il dit aussi son âge de deux façons, vingt-deux ans ou quarante-deux (*2 Rois* 8:26 ; *2 Chroniques* 22:2). Le Chroniste ajoute que sa chute ==venait d'**ʾĔlohīm**== (*2 Chroniques* 22:7).
 
-On l'enterre ==pour l'amour de son grand-père== : « c'est le fils de Yəhōshāfāt, qui a cherché **YHWH** de tout son **lév** » (22:9). Et sa mort ouvre la place à sa mère : ʿĂthalyāh se lève, et fait périr toute la semence royale.
+On l'enterre ==pour l'amour de son grand-père== : « c'est le fils de [[Yehoshafat|Yəhōshāfāt]], qui a cherché **YHWH** de tout son **lév** » (22:9). Et sa mort ouvre la place à sa mère : [[ʿAtalyah|ʿĂthalyāh]] se lève, et fait périr toute la semence royale.
 
 ## Voir aussi
 
-Sa maison : [[Yoram-fils-de-Yehoshafat|Yōřām]] son père, [[ʿAtalyah|ʿĂthalyāh]] sa mère, [[Yehoshafat|Yəhōshāfāt]] son grand-père. Celui qu'il va visiter : [[Yoram-fils-de-ʾAḥʾav|Yōřām]] de Yisřāʾél. Celui qui le frappe : [[Yéhūʾ]].
+Sa maison : [[Yoram-fils-de-Yehoshafat|Yōřām]] son père, [[ʿAtalyah|ʿĂthalyāh]] sa mère, [[Yehoshafat|Yəhōshāfāt]] son grand-père. Celui qu'il va visiter : [[Yoram-fils-de-ʾAḥʾav|Yōřām]] de [[Yisraʾel|Yisřāʾél]]. Celui qui le frappe : [[Yéhūʾ]].
 
-Le même **shém**, porté par un autre : [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], roi de Yisřāʾél. Le nom sans le Nom : [[ʾĀḥāz]].
+Le même **shém**, porté par un autre : [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], roi de [[Yisraʾel|Yisřāʾél]]. Le nom sans le Nom : [[ʾĀḥāz]].
 
 ## Le même nom
 

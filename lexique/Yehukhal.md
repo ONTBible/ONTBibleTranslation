@@ -9,15 +9,15 @@
 - *ou* : comme dans « loup ».
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhūkhal* / יְהוּכַל) veut probablement dire « **YHWH** peut ». *Jérémie* 38:1 l'écrit plus court : Yūkhal.
 
 ## Prie pour nous
 
-Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] n'écoute pas Yiřməyāhū, mais il a besoin de lui. Il lui envoie Yəhūkhal et le **kohén** Tsəfanyāh avec cette demande : « *Prie donc pour nous **YHWH** notre **ʾĔlohīm*** » (*Jérémie* 37:3). L'armée de Mitsřayim approche, et celle de Bāvèl vient de lever le siège. On espère que le danger est passé.
+Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] n'écoute pas [[Yirmeyahu|Yiřməyāhū]], mais il a besoin de lui. Il lui envoie Yəhūkhal et le **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] avec cette demande : « *Prie donc pour nous **YHWH** notre **ʾĔlohīm*** » (*Jérémie* 37:3). L'armée de [[Mitsrayim|Mitsřayim]] approche, et celle de [[Bavel|Bāvèl]] vient de lever le siège. On espère que le danger est passé.
 
-La réponse déçoit : les gens de Bāvèl reviendront et brûleront la ville.
+La réponse déçoit : les gens de [[Bavel|Bāvèl]] reviendront et brûleront la ville.
 
 ## Qu'il meure
 

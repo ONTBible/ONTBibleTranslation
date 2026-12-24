@@ -15,7 +15,7 @@ C'est cela, *yādaʿ*, le verbe d'où vient la **daʿath** (*daʿath* / דַּע
 
 ## Un savoir qui touche
 
-La **daʿath** n'est pas toujours si intime. On peut tuer quelqu'un « *sans* **daʿath** », sans l'avoir voulu, et la loi ouvre alors une ville où s'enfuir (Deutéronome 4:42). Elle est aussi ==un savoir des mains==. Bətsalʾél en est rempli pour travailler l'or, le bois et la pierre du sanctuaire (Exode 31:3).
+La **daʿath** n'est pas toujours si intime. On peut tuer quelqu'un « *sans* **daʿath** », sans l'avoir voulu, et la loi ouvre alors une ville où s'enfuir (Deutéronome 4:42). Elle est aussi ==un savoir des mains==. [[Betsalʾel|Bətsalʾél]] en est rempli pour travailler l'or, le bois et la pierre du sanctuaire (Exode 31:3).
 
 Mais elle change toujours celui qui l'a. Le mot dit rarement une information qu'on garde pour soi. Il dit ==ce qu'on a rencontré, éprouvé, appris à faire==.
 
@@ -25,9 +25,9 @@ C'est le livre des Proverbes qui l'emploie le plus, quarante fois sur quatre-vin
 
 L'arbre défendu est celui de la **daʿath** du **tōv** et du **řaʿ** (Genèse 2:9). Le texte ne dit pas ce que c'est au juste, et il faut le reconnaître.
 
-La Bible donne deux repères. Ailleurs, « *connaître* **tōv** *et* **řaʿ** », c'est ce que les petits enfants ne savent pas encore (Deutéronome 1:39). Et quand le roi Shəlomoh demande de quoi bien juger, c'est de « *distinguer* **tōv** *de* **řaʿ** » (1 Rois 3:9). Dans le Jardin même, le serpent promet : « *vous serez comme* **ʾĔlohīm**, *connaissant* **tōv** *et* **řaʿ** » (Genèse 3:5). **YHWH** **ʾĔlohīm** le confirme : l'homme est devenu « *comme l'un de nous* » (Genèse 3:22).
+La Bible donne deux repères. Ailleurs, « *connaître* **tōv** *et* **řaʿ** », c'est ce que les petits enfants ne savent pas encore (Deutéronome 1:39). Et quand le roi [[Shelomoh|Shəlomoh]] demande de quoi bien juger, c'est de « *distinguer* **tōv** *de* **řaʿ** » (1 Rois 3:9). Dans le Jardin même, le serpent promet : « *vous serez comme* **ʾĔlohīm**, *connaissant* **tōv** *et* **řaʿ** » (Genèse 3:5). **YHWH** **ʾĔlohīm** le confirme : l'homme est devenu « *comme l'un de nous* » (Genèse 3:22).
 
-Regarde maintenant le geste. Sur toute la première page, c'est **ʾĔlohīm** qui regarde, et il « *vit que c'était* **tōv** ». Devant l'arbre, le récit reprend ces mots pour quelqu'un d'autre : « *la* **ʾishshāh** *vit que l'arbre était* **tōv** », et elle prend (Genèse 3:6). ==Elle est à la place du juge.== C'est la place que Shəlomoh, lui, demande.
+Regarde maintenant le geste. Sur toute la première page, c'est **ʾĔlohīm** qui regarde, et il « *vit que c'était* **tōv** ». Devant l'arbre, le récit reprend ces mots pour quelqu'un d'autre : « *la* **ʾishshāh** *vit que l'arbre était* **tōv** », et elle prend (Genèse 3:6). ==Elle est à la place du juge.== C'est la place que [[Shelomoh|Shəlomoh]], lui, demande.
 
 D'autres ont lu autrement. Pour Ibn Ezra, cette **daʿath** est l'éveil du désir entre l'homme et la femme. Pour Ramban, c'est la volonté de choisir une chose ou son contraire.
 

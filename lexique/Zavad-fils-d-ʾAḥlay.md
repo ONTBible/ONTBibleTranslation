@@ -7,15 +7,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Zāvād* / זָבָד) veut dire « il a donné », ou bien « un don ».
 
 ## Après le dernier nom
 
-La liste des hommes forts de Dāwid existe en deux copies. Celle de *2 Samuel* 23 s'arrête sur [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] le Ḥittī, l'homme que Dāwid fera tuer pour prendre sa femme. Celle de *1 Chroniques* continue, et le premier nom ajouté est « *Zāvād, fils d'ʾAḥlāy* » (*1 Chroniques* 11:41).
+La liste des hommes forts de [[Dawid|Dāwid]] existe en deux copies. Celle de *2 Samuel* 23 s'arrête sur [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] le [[Ḥitti|Ḥittī]], l'homme que [[Dawid|Dāwid]] fera tuer pour prendre sa femme. Celle de *1 Chroniques* continue, et le premier nom ajouté est « *Zāvād, fils d'[[ʾAḥlay-parent-de-Zavad|ʾAḥlāy]]* » (*1 Chroniques* 11:41).
 
-Seize hommes sont nommés ainsi, de Zāvād à la fin du chapitre. Sans *1 Chroniques*, nous n'aurions jamais lu leurs noms à côté de celui de Dāwid.
+Seize hommes sont nommés ainsi, de Zāvād à la fin du chapitre. Sans *1 Chroniques*, nous n'aurions jamais lu leurs noms à côté de celui de [[Dawid|Dāwid]].
 
 ## Voir aussi
 

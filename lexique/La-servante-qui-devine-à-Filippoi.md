@@ -8,11 +8,11 @@
 
 Elle se met à suivre [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons dans la rue. Elle crie : « *Ces hommes sont des serviteurs du **ʾĔlohīm** très-haut ! Ils vous annoncent un chemin pour être sauvés !* » (*Actes* 16:17). Ce qu'elle dit est vrai. Elle recommence pendant des jours.
 
-Shāʾūl n'en peut plus. Il se retourne et parle au souffle, non à elle : « *Je te l'ordonne au nom de Yéshūaʿ l'Oint : sors d'elle* » (*Actes* 16:18). Il sort à l'instant.
+[[Shaʾul-de-Tarsos|Shāʾūl]] n'en peut plus. Il se retourne et parle au souffle, non à elle : « *Je te l'ordonne au nom de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'Oint : sors d'elle* » (*Actes* 16:18). Il sort à l'instant.
 
 ## Ses maîtres
 
-Eux voient seulement que leur gain est parti. Ils saisissent Shāʾūl et [[Silas]] et les traînent sur la place, devant les autorités (*Actes* 16:19). Les deux hommes seront battus et mis en prison.
+Eux voient seulement que leur gain est parti. Ils saisissent [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]] et les traînent sur la place, devant les autorités (*Actes* 16:19). Les deux hommes seront battus et mis en prison.
 
 D'elle, on ne dit plus rien. Elle ne peut plus deviner, et elle appartient toujours à ces hommes. Le texte ne raconte pas ce qu'ils ont fait d'elle.
 

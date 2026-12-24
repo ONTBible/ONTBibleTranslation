@@ -6,25 +6,25 @@
 
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zilpāh* / זִלְפָּה). On ne sait pas ce que ce nom veut dire.
 
 ## Donnée le soir du mariage
 
-Zilpāh entre dans le récit comme un cadeau. [[Lavan|Lāvān]] marie sa fille [[Leʾah|Léʾāh]] et lui donne Zilpāh pour servante (*Genèse* 29:24). C'est la nuit où Yaʿăqov croit épouser Řāḥél. Au matin, « *voici, c'était Léʾāh* » (*Genèse* 29:25).
+Zilpāh entre dans le récit comme un cadeau. [[Lavan|Lāvān]] marie sa fille [[Leʾah|Léʾāh]] et lui donne Zilpāh pour servante (*Genèse* 29:24). C'est la nuit où [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] croit épouser [[Raḥel|Řāḥél]]. Au matin, « *voici, c'était [[Leʾah|Léʾāh]]* » (*Genèse* 29:25).
 
 ## Deux fils, nommés par une autre
 
-Quelques années plus tard, Léʾāh voit qu'elle n'a plus d'enfant. Elle prend Zilpāh et la donne à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] « *pour **ʾishshāh*** » (*Genèse* 30:9). Sa sœur vient de faire la même chose avec [[Bilhah|Bilhāh]]. Personne ne demande à Zilpāh ce qu'elle en pense.
+Quelques années plus tard, [[Leʾah|Léʾāh]] voit qu'elle n'a plus d'enfant. Elle prend Zilpāh et la donne à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] « *pour **ʾishshāh*** » (*Genèse* 30:9). Sa sœur vient de faire la même chose avec [[Bilhah|Bilhāh]]. Personne ne demande à Zilpāh ce qu'elle en pense.
 
-Elle met au monde [[Gad-fils-de-Yaʿaqov|Gād]], puis [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Les deux fois, c'est Léʾāh qui choisit le nom et qui se réjouit (*Genèse* 30:11-13).
+Elle met au monde [[Gad-fils-de-Yaʿaqov|Gād]], puis [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Les deux fois, c'est [[Leʾah|Léʾāh]] qui choisit le nom et qui se réjouit (*Genèse* 30:11-13).
 
 ## Au premier rang du danger
 
-Yaʿăqov revient au pays. Son frère ʿÉsāw arrive en face avec quatre cents hommes. Yaʿăqov a peur, et il range les siens : les deux servantes et leurs enfants devant, puis Léʾāh, puis Řāḥél tout au fond (*Genèse* 33:1-2). Zilpāh s'avance donc parmi les premières et se prosterne (*Genèse* 33:6). ʿÉsāw ne fait de mal à personne.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] revient au pays. Son frère [[ʿEsaw|ʿÉsāw]] arrive en face avec quatre cents hommes. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a peur, et il range les siens : les deux servantes et leurs enfants devant, puis [[Leʾah|Léʾāh]], puis [[Raḥel|Řāḥél]] tout au fond (*Genèse* 33:1-2). Zilpāh s'avance donc parmi les premières et se prosterne (*Genèse* 33:6). [[ʿEsaw|ʿÉsāw]] ne fait de mal à personne.
 
-Quand la famille part pour Mitsřayim, on compte seize personnes nées d'elle (*Genèse* 46:18).
+Quand la famille part pour [[Mitsrayim|Mitsřayim]], on compte seize personnes nées d'elle (*Genèse* 46:18).
 
 ## Voir aussi
 

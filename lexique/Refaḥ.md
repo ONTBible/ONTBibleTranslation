@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Řèfaḥ* / רֶפַח). On ne sait pas ce que ce nom veut dire.
 
 ## Vers Yəhōshuaʿ
 
-Après avoir parlé de Shèʾĕřāh, la femme qui bâtit des villes, la liste d'ʾÈfřayim reprend : « *et Řèfaḥ son fils* » (*1 Chroniques* 7:25). Son père est sans doute [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]].
+Après avoir parlé de [[Sheʾerah|Shèʾĕřāh]], la femme qui bâtit des villes, la liste d'[[ʾEfrayim|ʾÈfřayim]] reprend : « *et Řèfaḥ son fils* » (*1 Chroniques* 7:25). Son père est sans doute [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]].
 
-Cette suite de noms mène quelque part. Elle finit deux versets plus loin par Yəhōshuaʿ, fils de Nūn, celui qui fera entrer le peuple dans le pays (*1 Chroniques* 7:27).
+Cette suite de noms mène quelque part. Elle finit deux versets plus loin par [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], fils de [[Nun|Nūn]], celui qui fera entrer le peuple dans le pays (*1 Chroniques* 7:27).
 
 ## Voir aussi
 

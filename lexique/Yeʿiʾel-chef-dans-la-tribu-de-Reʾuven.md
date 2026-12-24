@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל). Le nom finit par **ʾÉl**, Dieu. On ne sait pas ce que veut dire le début.
 
 ## « Le chef »
 
-Après [[Beʾerah|Bəʾéřāh]], emmené en exil, le texte passe à « *ses frères, selon leurs clans* » : les autres familles de la tribu de Řəʾūvén. On les a inscrites dans un registre. Le premier nom est celui de Yəʿīʾél, avec son titre : « *le chef* » (*1 Chroniques* 5:7).
+Après [[Beʾerah|Bəʾéřāh]], emmené en exil, le texte passe à « *ses frères, selon leurs clans* » : les autres familles de la tribu de [[Reʾuven|Řəʾūvén]]. On les a inscrites dans un registre. Le premier nom est celui de Yəʿīʾél, avec son titre : « *le chef* » (*1 Chroniques* 5:7).
 
-« Frères » veut dire ici parents, gens de la même tribu. Le texte ne dit pas si Yəʿīʾél a commandé avant ou après le départ de Bəʾéřāh.
+« Frères » veut dire ici parents, gens de la même tribu. Le texte ne dit pas si Yəʿīʾél a commandé avant ou après le départ de [[Beʾerah|Bəʾéřāh]].
 
 ## Le même nom
 

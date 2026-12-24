@@ -31,9 +31,9 @@ Et les deux ont un service à faire. Ceux du ciel séparent le jour de la nuit, 
 
 Chez les voisins, le soleil et la lune étaient des dieux. En Babylonie, Shamash, le soleil, avait ses temples à Sippar et à Larsa ; Sîn, la lune, avait les siens surtout à [[ʾUr Kasdim|ʾŪř]] et à [[Ḥaran|Ḥāřān]], les deux villes d'où vient la famille d'[[ʾAvram|ʾAvřām]].
 
-Yisřāʾél connaissait la tentation. La loi prévient : « *de peur que tu lèves les yeux vers les* **shāmayim**, *que tu voies le soleil, la lune et les étoiles, […] et que tu te prosternes devant eux* » (Deutéronome 4:19). Et sous les derniers rois de Yəhūdāh, on brûlait bel et bien des parfums pour eux (2 Rois 23:5).
+[[Yisraʾel|Yisřāʾél]] connaissait la tentation. La loi prévient : « *de peur que tu lèves les yeux vers les* **shāmayim**, *que tu voies le soleil, la lune et les étoiles, […] et que tu te prosternes devant eux* » (Deutéronome 4:19). Et sous les derniers rois de [[Yehudah|Yəhūdāh]], on brûlait bel et bien des parfums pour eux (2 Rois 23:5).
 
-Beaucoup de lecteurs pensent donc que le silence de Genèse 1 est voulu : pas de noms qui soient aussi des noms de dieux, seulement une tâche. Le texte, lui, ne l'explique pas. Et il ne faut pas forcer cette lecture : « lampe » n'est pas une moquerie. En Mitsřayim, on appelait le dieu-soleil « la lampe vivante », et un chant de Dāwid dit à **YHWH** : « *c'est toi ma lampe* » (2 Samuel 22:29).
+Beaucoup de lecteurs pensent donc que le silence de Genèse 1 est voulu : pas de noms qui soient aussi des noms de dieux, seulement une tâche. Le texte, lui, ne l'explique pas. Et il ne faut pas forcer cette lecture : « lampe » n'est pas une moquerie. En [[Mitsrayim|Mitsřayim]], on appelait le dieu-soleil « la lampe vivante », et un chant de [[Dawid|Dāwid]] dit à **YHWH** : « *c'est toi ma lampe* » (2 Samuel 22:29).
 
 ## La lumière était là avant
 

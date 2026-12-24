@@ -7,7 +7,7 @@
 - *be* : un *e* très bref, presque avalé.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Bədān* / בְּדָן). On ne sait pas ce que ce nom veut dire.
 

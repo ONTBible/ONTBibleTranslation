@@ -7,23 +7,23 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʾāv* / אֱלִיאָב). Le nom veut dire « **ʾÉl** est père ».
 
 ## Une famille de l'aîné
 
-ʾĔlīʾāv est de la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], l'aîné des fils de Yaʿăqov. Son père est [[Palluʾ|Pallūʾ]], et il est le seul fils que la liste lui donne (*Nombres* 26:8).
+ʾĔlīʾāv est de la tribu de [[Reʾuven|Řəʾūvén]], l'aîné des fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Son père est [[Palluʾ|Pallūʾ]], et il est le seul fils que la liste lui donne (*Nombres* 26:8).
 
-Lui-même a trois fils : Nəmūʾél, Dāthān et ʾĂvīřām (*Nombres* 26:9).
+Lui-même a trois fils : [[Nemuʾel|Nəmūʾél]], [[Datan|Dāthān]] et [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] (*Nombres* 26:9).
 
 ## Le nom que portent les révoltés
 
-Deux de ses fils, [[Datan|Dāthān]] et [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], refusent d'obéir à Moshèh. Chaque fois qu'on raconte leur histoire dans la Tōřāh, on rappelle de qui ils sont nés : « *les fils de ʾĔlīʾāv* » (*Nombres* 16:12 ; *Deutéronome* 11:6).
+Deux de ses fils, [[Datan|Dāthān]] et [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], refusent d'obéir à [[Mosheh|Moshèh]]. Chaque fois qu'on raconte leur histoire dans la Tōřāh, on rappelle de qui ils sont nés : « *les fils de ʾĔlīʾāv* » (*Nombres* 16:12 ; *Deutéronome* 11:6).
 
 La terre engloutit ces deux fils avec leurs maisons. Le texte ne dit pas si leur père vivait encore ce jour-là. Il ne lui reproche rien.
 
-Au même moment, un autre [[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]], fils de Ḥélon, est le chef de la tribu de Zəvūlun.
+Au même moment, un autre [[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]], fils de [[Ḥelon|Ḥélon]], est le chef de la tribu de [[Zevulun|Zəvūlun]].
 
 ## Voir aussi
 

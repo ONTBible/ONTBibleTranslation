@@ -8,13 +8,13 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע) veut dire « Dieu a entendu ».
 
 ## Un des deux kohănīm
 
-Dans le groupe envoyé par le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], il n'y a que deux **kohănīm**, des hommes qui servent à l'autel : ʾĔlīshāmāʿ et [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (*2 Chroniques* 17:8). Ils ferment la liste. Offrir les sacrifices n'est pas leur seule tâche. Un **kohén** doit aussi enseigner au peuple ce que **YHWH** demande (*Lévitique* 10:11). C'est ce qu'ʾĔlīshāmāʿ va faire, loin de l'autel, dans les villes de Yəhūdāh.
+Dans le groupe envoyé par le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], il n'y a que deux **kohănīm**, des hommes qui servent à l'autel : ʾĔlīshāmāʿ et [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (*2 Chroniques* 17:8). Ils ferment la liste. Offrir les sacrifices n'est pas leur seule tâche. Un **kohén** doit aussi enseigner au peuple ce que **YHWH** demande (*Lévitique* 10:11). C'est ce qu'ʾĔlīshāmāʿ va faire, loin de l'autel, dans les villes de [[Yehudah|Yəhūdāh]].
 
 ## Le même nom
 

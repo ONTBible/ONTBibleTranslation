@@ -6,23 +6,23 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Salōmē* / Σαλώμη). Le nom vient sans doute de l'hébreu. On y entend **shālōm**, l'état de ce à quoi rien ne manque. Mais ce lien n'est pas certain.
 
 ## De loin, près de la croix
 
-Yéshūaʿ vient de mourir. Des femmes regardent « *de loin* ». *Marc* en nomme trois : [[Miryam-de-Migdal|Miřyām de Magdala]], une autre Miřyām, et Salōmē (*Marc* 15:40). Elles le suivaient déjà dans le Gālīl, et elles le servaient.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de mourir. Des femmes regardent « *de loin* ». *Marc* en nomme trois : [[Miryam-de-Migdal|Miřyām de Magdala]], une autre [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], et Salōmē (*Marc* 15:40). Elles le suivaient déjà dans le [[Galil|Gālīl]], et elles le servaient.
 
 ## Qui roulera la pierre ?
 
 Le shabbat fini, les trois femmes achètent des aromates pour en enduire le corps (*Marc* 16:1). Elles partent très tôt, au lever du soleil. En chemin, elles se demandent qui roulera la pierre de l'entrée, qui est très grande.
 
-La pierre est déjà roulée. Un jeune homme en robe blanche leur dit que Yéshūaʿ n'est plus là. ==Elles s'enfuient en tremblant, et ne disent rien à personne== (*Marc* 16:8).
+La pierre est déjà roulée. Un jeune homme en robe blanche leur dit que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] n'est plus là. ==Elles s'enfuient en tremblant, et ne disent rien à personne== (*Marc* 16:8).
 
 ## La mère des fils de Zavday ?
 
-À la même place, *Matthieu* cite une troisième femme sans donner son nom : la mère des fils de [[Zavday]] (*Matthieu* 27:56). C'est elle qui avait demandé pour ses deux fils les places à droite et à gauche de Yéshūaʿ (*Matthieu* 20:20-21). Beaucoup pensent que c'est Salōmē. Aucun verset ne le dit.
+À la même place, *Matthieu* cite une troisième femme sans donner son nom : la mère des fils de [[Zavday]] (*Matthieu* 27:56). C'est elle qui avait demandé pour ses deux fils les places à droite et à gauche de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 20:20-21). Beaucoup pensent que c'est Salōmē. Aucun verset ne le dit.
 
 ## Voir aussi
 

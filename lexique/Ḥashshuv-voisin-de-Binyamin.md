@@ -10,13 +10,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *shsh* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥashshūv* / חַשּׁוּב) veut dire « attentionné », celui qui pense aux autres.
 
 ## Devant leur maison
 
-Le quartier est celui des **kohănīm**, tout près de la maison du **kohén gādōl**, leur chef. Ḥashshūv y habite avec [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]], et tous deux relèvent le mur juste devant chez eux (*Néhémie* 3:23). Était-il lui-même un **kohén** ? Le verset n'en dit rien. Un autre [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], fils de Paḥath Mōʾāv, travaille à la tour des Fours (*Néhémie* 3:11). Comme celui-ci n'a pas de père nommé, on ne peut pas exclure que ce soit le même homme.
+Le quartier est celui des **kohănīm**, tout près de la maison du **kohén gādōl**, leur chef. Ḥashshūv y habite avec [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]], et tous deux relèvent le mur juste devant chez eux (*Néhémie* 3:23). Était-il lui-même un **kohén** ? Le verset n'en dit rien. Un autre [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], fils de [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]], travaille à la tour des Fours (*Néhémie* 3:11). Comme celui-ci n'a pas de père nommé, on ne peut pas exclure que ce soit le même homme.
 
 ## Le même nom
 

@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥūř* / חוּר) — ==le texte ne l'explique pas==, et son origine reste incertaine. Deux rapprochements ont été proposés :
 
@@ -21,29 +21,29 @@ Le texte nomme Ḥūř dans deux sortes de textes. ==Un récit==, où il monte s
 
 ### Celui qui tient les mains
 
-Au désert, [[ʿĂmāléq]] attaque. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] descend combattre dans la plaine. Moshèh, ʾAhăřon et Ḥūř montent au sommet de la colline (*Exode* 17:10). Tant que Moshèh tient les mains levées, Yisřāʾél l'emporte ; quand il les baisse, ʿĂmāléq l'emporte. Et ses mains deviennent ==lourdes== — *kəvédīm*, de la racine de la **kāvōd**.
+Au désert, [[ʿĂmāléq]] attaque. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] descend combattre dans la plaine. [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] et Ḥūř montent au sommet de la colline (*Exode* 17:10). Tant que [[Mosheh|Moshèh]] tient les mains levées, [[Yisraʾel|Yisřāʾél]] l'emporte ; quand il les baisse, [[ʿAmaleq|ʿĂmāléq]] l'emporte. Et ses mains deviennent ==lourdes== — *kəvédīm*, de la racine de la **kāvōd**.
 
-On prend une pierre, on la met sous lui, il s'assoit. « *Et ʾAhăřon et Ḥūř soutenaient ses mains, l'un d'un côté, l'autre de l'autre ; et ses mains furent* **ʾĕmūnāh** *jusqu'au coucher du soleil* » (*wa-yəhī yādāw ʾĕmūnāh ʿad boʾ ha-shāmèsh* / וַיְהִי יָדָיו אֱמוּנָה עַד בֹּא הַשָּׁמֶשׁ), *Exode* 17:12.
+On prend une pierre, on la met sous lui, il s'assoit. « *Et [[ʾAharon|ʾAhăřon]] et Ḥūř soutenaient ses mains, l'un d'un côté, l'autre de l'autre ; et ses mains furent* **ʾĕmūnāh** *jusqu'au coucher du soleil* » (*wa-yəhī yādāw ʾĕmūnāh ʿad boʾ ha-shāmèsh* / וַיְהִי יָדָיו אֱמוּנָה עַד בֹּא הַשָּׁמֶשׁ), *Exode* 17:12.
 
 ==C'est le premier emploi du nom **ʾĕmūnāh** dans la *Tōřāh*.== Il ne dit pas une croyance : il dit des mains ==qui tiennent==, sur lesquelles on peut compter jusqu'au soir. Et elles tiennent parce que ==deux autres les portent==.
 
 ### Celui qu'on laisse en charge
 
-Quand Moshèh monte sur la montagne avec Yəhōshuaʿ, il dit aux anciens : « *restez ici jusqu'à notre retour ; voici, ʾAhăřon et Ḥūř sont avec vous : qui a une affaire, qu'il aille vers eux* » (*Exode* 24:14).
+Quand [[Mosheh|Moshèh]] monte sur la montagne avec [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], il dit aux anciens : « *restez ici jusqu'à notre retour ; voici, [[ʾAharon|ʾAhăřon]] et Ḥūř sont avec vous : qui a une affaire, qu'il aille vers eux* » (*Exode* 24:14).
 
-Ḥūř est donc ==celui qu'on nomme à côté d'ʾAhăřon== quand il faut quelqu'un pour tenir. Puis il disparaît du récit. Quand le peuple vient trouver ʾAhăřon pour faire le veau, ==Ḥūř n'est pas nommé== (*Exode* 32:1). Le texte ne dit pas pourquoi. Des maîtres plus tardifs ont rempli ce silence : Ḥūř se serait dressé contre le peuple, et on l'aurait tué (*Shəmōth Řabbāh* 41:7 ; Talmud de Babylone, *Sanhédřīn* 7a).
+Ḥūř est donc ==celui qu'on nomme à côté d'[[ʾAharon|ʾAhăřon]]== quand il faut quelqu'un pour tenir. Puis il disparaît du récit. Quand le peuple vient trouver [[ʾAharon|ʾAhăřon]] pour faire le veau, ==Ḥūř n'est pas nommé== (*Exode* 32:1). Le texte ne dit pas pourquoi. Des maîtres plus tardifs ont rempli ce silence : Ḥūř se serait dressé contre le peuple, et on l'aurait tué (*Shəmōth Řabbāh* 41:7 ; Talmud de Babylone, *Sanhédřīn* 7a).
 
 ### Le grand-père du bâtisseur
 
-Quand **YHWH** désigne le bâtisseur du *Mishkān*, il l'appelle par son **shém**, et remonte jusqu'à son grand-père : « *vois, j'ai appelé par le* **shém** *Bətsalʾél, fils d'ʾŪřī, fils de Ḥūř, de la tribu de Yəhūdāh* » (*Exode* 31:2). La formule revient deux fois encore (35:30 ; 38:22), et *2 Chroniques* 1:5 la reprend pour l'autel de bronze. Son fils est [[ʾUri-fils-de-Ḥur|ʾŪřī]].
+Quand **YHWH** désigne le bâtisseur du *Mishkān*, il l'appelle par son **shém**, et remonte jusqu'à son grand-père : « *vois, j'ai appelé par le* **shém** [[Betsalʾel|Bətsalʾél]]*, fils d'[[ʾUri-fils-de-Ḥur|ʾŪřī]], fils de Ḥūř, de la tribu de [[Yehudah|Yəhūdāh]]* » (*Exode* 31:2). La formule revient deux fois encore (35:30 ; 38:22), et *2 Chroniques* 1:5 la reprend pour l'autel de bronze. Son fils est [[ʾUri-fils-de-Ḥur|ʾŪřī]].
 
-Les *Chroniques* lui donnent une ascendance. *1 Chroniques* 2:19-20 le fait naître d'un Kālév, fils de Ḥètsřōn, et d'ʾÈfřāth — on ne sait pas si ce [[Kālév]] est aussi le fils de Yəfunnèh, l'un des douze envoyés. *1 Chroniques* 4:1 le compte parmi les fils de Yəhūdāh. Et les fils de ce Ḥūř, ==premier-né d'ʾÈfřāthāh==, sont les pères de Qiřyath Yəʿāřīm et de [[Beit-Leḥem|Béth Lèḥèm]] (*1 Chroniques* 2:50-51 ; 4:4).
+Les *Chroniques* lui donnent une ascendance. *1 Chroniques* 2:19-20 le fait naître d'un [[Kalev-fils-de-Ḥetsron|Kālév]], fils de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], et d'[[ʾEfratah|ʾÈfřāth]] — on ne sait pas si ce [[Kālév]] est aussi le fils de [[Yefunneh-pere-de-Kalev|Yəfunnèh]], l'un des douze envoyés. *1 Chroniques* 4:1 le compte parmi les fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Et les fils de ce Ḥūř, ==premier-né d'[[ʾEfratah|ʾÈfřāthāh]]==, sont les pères de Qiřyath Yəʿāřīm et de [[Beit-Leḥem|Béth Lèḥèm]] (*1 Chroniques* 2:50-51 ; 4:4).
 
 ### La question qui reste ouverte
 
-Est-ce le même homme que celui de la colline ? ==Le texte ne le dit pas.== Il ne donne au Ḥūř d'*Exode* 17 et 24 ni père ni tribu, et il ne fait faire aucun geste au grand-père de Bətsalʾél.
+Est-ce le même homme que celui de la colline ? ==Le texte ne le dit pas.== Il ne donne au Ḥūř d'*Exode* 17 et 24 ni père ni tribu, et il ne fait faire aucun geste au grand-père de [[Betsalʾel|Bətsalʾél]].
 
-Flavius Josèphe, à la fin du premier siècle, fait de Ḥūř le mari de [[Miryam-sœur-de-Mosheh|Miřyām]]. Le Midrash et Rachi en font son fils : ils disent qu'ʾÈfřāth, la femme de Kālév, est un autre nom de Miřyām. ==Ce sont des traditions, et le texte n'en porte aucune.==
+Flavius Josèphe, à la fin du premier siècle, fait de Ḥūř le mari de [[Miryam-sœur-de-Mosheh|Miřyām]]. Le Midrash et Rachi en font son fils : ils disent qu'[[ʾEfratah|ʾÈfřāth]], la femme de [[Kalev-fils-de-Ḥetsron|Kālév]], est un autre nom de [[Miryam-sœur-de-Mosheh|Miřyām]]. ==Ce sont des traditions, et le texte n'en porte aucune.==
 
 ## Voir aussi
 
@@ -51,7 +51,7 @@ Ceux de la colline : [[Moshèh]], [[ʾAhăřon]], et [[Yehoshuaʿ-fils-de-Nun|Y�
 
 Sa lignée, selon *Exode* 31:2 : [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Betsalʾel|Bətsalʾél]]. Selon les *Chroniques* : [[Kālév]].
 
-Le même **shém** : [[Ḥur-melekh-de-Midyan|Ḥūř]], l'un des cinq **məlākhīm** de Midyān. Un autre Ḥūř encore est le père de Řəfāyāh, chef d'un demi-district de Yəřūshālayim au retour d'exil (*Néhémie* 3:9).
+Le même **shém** : [[Ḥur-melekh-de-Midyan|Ḥūř]], l'un des cinq **məlākhīm** de [[Midyan|Midyān]]. Un autre [[Ḥur-pere-de-Refayah|Ḥūř]] encore est le père de [[Refayah-fils-de-Ḥur|Řəfāyāh]], chef d'un demi-district de [[Yerushalayim|Yəřūshālayim]] au retour d'exil (*Néhémie* 3:9).
 
 **ʾĕmūnāh**, pour les mains qui tiennent. **kāvōd**, pour leur poids.
 

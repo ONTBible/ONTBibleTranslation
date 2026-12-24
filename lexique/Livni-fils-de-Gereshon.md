@@ -6,7 +6,7 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Livnī* / לִבְנִי). Le nom se rattache au mot *lāvān*, blanc.
 
@@ -18,7 +18,7 @@ Au désert, ces deux familles comptent ensemble 7 500 garçons et hommes. Elles 
 
 ## Livnī ou Laʿdān ?
 
-Au temps de Dāwid, on répartit à nouveau le travail. À la place où l'on attend « Livnī et Shimʿī », le texte écrit « *Laʿdān et Shimʿī* » (*1 Chroniques* 23:7).
+Au temps de [[Dawid|Dāwid]], on répartit à nouveau le travail. À la place où l'on attend « Livnī et [[Shimʿi-fils-de-Gereshon|Shimʿī]] », le texte écrit « *Laʿdān et [[Shimʿi-fils-de-Gereshon|Shimʿī]]* » (*1 Chroniques* 23:7).
 
 Laʿdān est peut-être un autre nom de Livnī, ou bien un de ses descendants devenu chef de la famille. Le texte ne l'explique pas. Les gens de Laʿdān, en tout cas, gardent les trésors de la maison de **YHWH** (*1 Chroniques* 26:21-22).
 

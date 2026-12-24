@@ -8,15 +8,15 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAzmāwèth* / עַזְמָוֶת). On ne sait pas avec certitude ce que ce nom veut dire. On y reconnaît *māwèth*, « la mort », et peut-être *ʿaz*, « fort ».
 
 ## Un nom de la région
 
-ʿAzmāwèth est le deuxième des trois fils de [[Yehoʿaddah|Yəhōʿaddāh]], un descendant du roi Shāʾūl (*1 Chroniques* 8:36 et 9:42).
+ʿAzmāwèth est le deuxième des trois fils de [[Yehoʿaddah|Yəhōʿaddāh]], un descendant du roi [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chroniques* 8:36 et 9:42).
 
-Un village près de Yəřūshālayim s'appelle comme lui. Après le retour de Bāvèl, quarante-deux hommes en sont originaires (*Esdras* 2:24), et des chanteurs du sanctuaire y habitent (*Néhémie* 12:29). [[ʿAzmawet-de-Baḥurim|Un des combattants de Dāwid]] portait aussi ce nom (*2 Samuel* 23:31).
+Un village près de [[Yerushalayim|Yəřūshālayim]] s'appelle comme lui. Après le retour de [[Bavel|Bāvèl]], quarante-deux hommes en sont originaires (*Esdras* 2:24), et des chanteurs du sanctuaire y habitent (*Néhémie* 12:29). [[ʿAzmawet-de-Baḥurim|Un des combattants de Dāwid]] portait aussi ce nom (*2 Samuel* 23:31).
 
 ## Voir aussi
 

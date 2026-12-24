@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## Deux ʿĂzařyāhū à quelques mots l'un de l'autre
 
-Celui-ci est le père de [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]], un Léwī de la branche de Qəhāth. [[ʿAzaryahu-fils-de-Yehallelʾel|L'autre]] est de la branche de Məřāřī, et il participe lui-même au travail (*2 Chroniques* 29:12). Du premier, le verset dit seulement qu'il est le père. Son fils, lui, entre au Temple avec treize autres hommes pour en sortir tout ce qui n'y a pas sa place.
+Celui-ci est le père de [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]], un [[Lewi|Léwī]] de la branche de [[Qehat|Qəhāth]]. [[ʿAzaryahu-fils-de-Yehallelʾel|L'autre]] est de la branche de [[Merari|Məřāřī]], et il participe lui-même au travail (*2 Chroniques* 29:12). Du premier, le verset dit seulement qu'il est le père. Son fils, lui, entre au Temple avec treize autres hommes pour en sortir tout ce qui n'y a pas sa place.
 
 ## Voir aussi
 

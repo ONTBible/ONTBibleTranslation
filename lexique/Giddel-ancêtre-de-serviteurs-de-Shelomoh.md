@@ -7,13 +7,13 @@
 - *g* : toujours dur, comme dans « gare ».
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Giddél* / גִּדֵּל) veut dire « très grand ».
 
 ## Le second Giddél de la liste
 
-La liste du retour de Bāvèl nomme deux familles de Giddél. [[Giddel-ancêtre-de-serviteurs-du-temple|La première]] appartient aux serviteurs du temple (*Esdras* 2:47). Celle-ci appartient à un autre groupe, « *les fils des serviteurs de Shəlomoh* ». Elle y suit la famille de [[Darqon|Dařqōn]] (*Esdras* 2:56 ; *Néhémie* 7:58). Les deux groupes sont comptés séparément, puis additionnés à la fin : 392 personnes (*Esdras* 2:58).
+La liste du retour de [[Bavel|Bāvèl]] nomme deux familles de Giddél. [[Giddel-ancêtre-de-serviteurs-du-temple|La première]] appartient aux serviteurs du temple (*Esdras* 2:47). Celle-ci appartient à un autre groupe, « *les fils des serviteurs de [[Shelomoh|Shəlomoh]]* ». Elle y suit la famille de [[Darqon|Dařqōn]] (*Esdras* 2:56 ; *Néhémie* 7:58). Les deux groupes sont comptés séparément, puis additionnés à la fin : 392 personnes (*Esdras* 2:58).
 
 ## Le même nom
 

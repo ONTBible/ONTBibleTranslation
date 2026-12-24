@@ -10,7 +10,7 @@
 - *ou* : comme dans « loup ».
 - *qq* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăvaqqūq* / חֲבַקּוּק) — ==l'étymologie est débattue==, et l'ONT ne tranche pas. On y lit *ḥāvaq* (חָבַק), ==étreindre, serrer dans ses bras==, avec la dernière consonne redoublée : ==l'étreinte==, ou celui qui étreint. D'autres y entendent le nom akkadien d'une plante, *ḫabbaqūqu*, qu'on cultivait dans les jardins des rois et qu'on servait à leur table. Les deux lectures ne disent pas la même chose, et le texte ne s'en sert pas.
 

@@ -8,13 +8,13 @@
 - *me* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yiřməyāh* / יִרְמְיָה) veut peut-être dire « Yāh délie ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le fleuve en crue
 
-Yiřməyāh est « *le cinquième* » des onze chefs de Gād (*1 Chroniques* 12:11 (12:10)). Pour venir, sa troupe a passé le Yařdén au premier mois de l'année. C'est le printemps : la neige fond, et le fleuve « *remplit toutes ses rives* » (*1 Chroniques* 12:16 (12:15)). À cette saison, traverser est dangereux. Eux sont passés.
+Yiřməyāh est « *le cinquième* » des onze chefs de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chroniques* 12:11 (12:10)). Pour venir, sa troupe a passé le [[Yarden|Yařdén]] au premier mois de l'année. C'est le printemps : la neige fond, et le fleuve « *remplit toutes ses rives* » (*1 Chroniques* 12:16 (12:15)). À cette saison, traverser est dangereux. Eux sont passés.
 
 Le dixième chef a presque le même nom, avec une syllabe de plus : [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū]]. C'est le numéro qui les distingue.
 

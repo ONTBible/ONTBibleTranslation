@@ -8,13 +8,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) veut dire « œuvre de **YHWH** ».
 
 ## Sans trompette
 
-Dans la maison de Dieu, sept **kohănīm** ont une trompette. Huit autres hommes sont cités ensuite, et Maʿăséyāh est le premier (*Néhémie* 12:42). Le texte ne leur met rien dans les mains. Étaient-ils des **kohănīm**, des chanteurs, des Ləwiyyim ? On ne le sait pas vraiment. Il y a un [[Maʿaseyah-joueur-de-trompette-à-la-fête|autre Maʿăséyāh]] parmi les sept, au verset d'avant (*Néhémie* 12:41). Le nom était très répandu dans ces familles.
+Dans la maison de Dieu, sept **kohănīm** ont une trompette. Huit autres hommes sont cités ensuite, et Maʿăséyāh est le premier (*Néhémie* 12:42). Le texte ne leur met rien dans les mains. Étaient-ils des **kohănīm**, des chanteurs, des [[Lewi|Ləwiyyim]] ? On ne le sait pas vraiment. Il y a un [[Maʿaseyah-joueur-de-trompette-à-la-fête|autre Maʿăséyāh]] parmi les sept, au verset d'avant (*Néhémie* 12:41). Le nom était très répandu dans ces familles.
 
 ## Le même nom
 

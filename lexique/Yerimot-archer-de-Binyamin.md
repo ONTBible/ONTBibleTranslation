@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת). On ne sait pas ce que ce nom veut dire.
 
 ## Arrivé à Tsīqəlag
 
-Tsīqəlag est loin de Binyāmin, au midi, du côté des Pəlishtīm. Pour y aller, il faut traverser le pays de Yəhūdāh avec son arc sur le dos, alors que Shāʾūl règne encore. Yəřīmōth a fait ce chemin (*1 Chroniques* 12:6 (12:5)).
+Tsīqəlag est loin de [[Binyamin|Binyāmin]], au midi, du côté des [[Pelishtim|Pəlishtīm]]. Pour y aller, il faut traverser le pays de [[Yehudah|Yəhūdāh]] avec son arc sur le dos, alors que [[Shaʾul-fils-de-Qish|Shāʾūl]] règne encore. Yəřīmōth a fait ce chemin (*1 Chroniques* 12:6 (12:5)).
 
-Il est le deuxième des cinq hommes du verset, après [[ʾElʿuzay|ʾÈlʿūzay]]. La Bible connaît d'autres Yəřīmōth, dont un fils de Dāwid (*2 Chroniques* 11:18). L'archer n'a laissé que cette ligne.
+Il est le deuxième des cinq hommes du verset, après [[ʾElʿuzay|ʾÈlʿūzay]]. La Bible connaît d'autres Yəřīmōth, dont un fils de [[Dawid|Dāwid]] (*2 Chroniques* 11:18). L'archer n'a laissé que cette ligne.
 
 ## Le même nom
 

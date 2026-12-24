@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Dans ce verset, les lettres du texte se lisent plutôt *Yəʿūʾél*.
 
 ## Les fils d'ʾĔlītsāfān
 
-Yəʿīʾél descend d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], un chef des Ləwiyyim de Qəhāth au temps du désert. Sa famille devait alors garder le grand coffre du sanctuaire, la table et le porte-lampes (*Nombres* 3:30-31). Des siècles après, elle envoie encore deux hommes pour nettoyer le Temple : [[Shimri-descendant-d-ʾElitsafan|Shimřī]] et Yəʿīʾél (*2 Chroniques* 29:13).
+Yəʿīʾél descend d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], un chef des [[Lewi|Ləwiyyim]] de [[Qehat|Qəhāth]] au temps du désert. Sa famille devait alors garder le grand coffre du sanctuaire, la table et le porte-lampes (*Nombres* 3:30-31). Des siècles après, elle envoie encore deux hommes pour nettoyer le Temple : [[Shimri-descendant-d-ʾElitsafan|Shimřī]] et Yəʿīʾél (*2 Chroniques* 29:13).
 
 ## Le même nom
 

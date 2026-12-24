@@ -8,7 +8,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzazyāhū* / עֲזַזְיָהוּ) veut dire « **YHWH** est fort ». Il finit par Yāhū, une forme courte de **YHWH**.
 

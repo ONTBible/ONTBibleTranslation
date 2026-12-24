@@ -9,15 +9,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥizqiyyāh* / חִזְקִיָּה). Le nom veut dire « Yāh a fortifié ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le roi, ou un autre ?
 
-Ḥizqiyyāh est le plus ancien des quatre pères que nomme le livre de [[Tsefanyah|Tsəfanyāh]] (*Sophonie* 1:1). Remonter si loin n'est pas habituel. On en a tiré une idée : ce Ḥizqiyyāh serait le **mèlèkh** de Yəhūdāh, celui qui a tenu tête à ʾAshshūř, et Tsəfanyāh serait de sang royal.
+Ḥizqiyyāh est le plus ancien des quatre pères que nomme le livre de [[Tsefanyah|Tsəfanyāh]] (*Sophonie* 1:1). Remonter si loin n'est pas habituel. On en a tiré une idée : ce Ḥizqiyyāh serait le **mèlèkh** de [[Yehudah|Yəhūdāh]], celui qui a tenu tête à [[ʾAssur|ʾAshshūř]], et [[Tsefanyah|Tsəfanyāh]] serait de sang royal.
 
-Le temps écoulé le permet. Mais le verset ne l'appelle pas **mèlèkh**, alors qu'il donne ce titre à Yoʾshiyyāhū juste après. La question reste ouverte.
+Le temps écoulé le permet. Mais le verset ne l'appelle pas **mèlèkh**, alors qu'il donne ce titre à [[Yoʾshiyyahu|Yoʾshiyyāhū]] juste après. La question reste ouverte.
 
 ## Voir aussi
 

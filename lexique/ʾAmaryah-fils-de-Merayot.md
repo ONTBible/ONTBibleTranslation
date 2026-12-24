@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה). Le nom veut dire « Yāh a promis », du verbe *ʾāmař*, dire. *Yāh* est une forme courte de **YHWH**.
 
 ## Le grand-père du kohén de Dāwid
 
-ʾĂmařyāh est fils de [[Merayot|Məřāyōth]], dans la famille des **kohănīm**. Il a pour fils [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], et pour petit-fils Tsādōq, qui servira au sanctuaire sous Dāwid (*1 Chroniques* 5:33-34 (6:7-8)).
+ʾĂmařyāh est fils de [[Merayot|Məřāyōth]], dans la famille des **kohănīm**. Il a pour fils [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], et pour petit-fils [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], qui servira au sanctuaire sous [[Dawid|Dāwid]] (*1 Chroniques* 5:33-34 (6:7-8)).
 
-Sept générations plus loin, la même liste a un second [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], lui aussi père d'un ʾĂḥītūv et grand-père d'un Tsādōq (*1 Chroniques* 5:37-38 (6:11-12)).
+Sept générations plus loin, la même liste a un second [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], lui aussi père d'un [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]] et grand-père d'un [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Chroniques* 5:37-38 (6:11-12)).
 
 ## Voir aussi
 

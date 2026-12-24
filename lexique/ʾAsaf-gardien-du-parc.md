@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
-(*ʾĀsāf* / אָסָף) — de *ʾāsāf*, ==rassembler, recueillir== : le nom dit ==il a rassemblé==, ou ==celui qui rassemble==. C'est aussi celui du chantre de Dāwid, [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, fils de Bèřèkhyāhū]].
+(*ʾĀsāf* / אָסָף) — de *ʾāsāf*, ==rassembler, recueillir== : le nom dit ==il a rassemblé==, ou ==celui qui rassemble==. C'est aussi celui du chantre de [[Dawid|Dāwid]], [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, fils de Bèřèkhyāhū]].
 
 ## Le bois des portes
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] est échanson du roi de [[Pāřas]], à Shūshan. Le roi lui demande ce qu'il veut, et il demande des lettres : pour les gouverneurs d'au-delà du fleuve, qu'ils le laissent passer jusqu'en Yəhūdāh ; ==et une lettre pour ʾĀsāf, le gardien du *pařdés* du roi==, « *pour qu'il me donne du bois, pour faire la charpente des portes de la citadelle de la maison, pour le mur de la ville, et pour la maison où j'entrerai* ». « *Et le roi me les donna, selon la main* **tōv** *de mon* **ʾĔlohīm** *sur moi* » (*Néhémie* 2:7-8).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] est échanson du roi de [[Pāřas]], à Shūshan. Le roi lui demande ce qu'il veut, et il demande des lettres : pour les gouverneurs d'au-delà du fleuve, qu'ils le laissent passer jusqu'en [[Yehudah|Yəhūdāh]] ; ==et une lettre pour ʾĀsāf, le gardien du *pařdés* du roi==, « *pour qu'il me donne du bois, pour faire la charpente des portes de la citadelle de la maison, pour le mur de la ville, et pour la maison où j'entrerai* ». « *Et le roi me les donna, selon la main* **tōv** *de mon* **ʾĔlohīm** *sur moi* » (*Néhémie* 2:7-8).
 
 C'est tout. ʾĀsāf ne paraît pas ailleurs. Le chapitre suivant pose les charpentes des portes, une à une (*Néhémie* 3:3, 6) ; il ne dit pas d'où vient le bois.
 
@@ -25,11 +25,11 @@ Le titre d'ʾĀsāf dit sa charge : *shoméř*, ==celui qui garde==. C'est le ve
 
 ## Un homme de qui ?
 
-Le texte ne dit pas d'où il vient. Il garde les arbres d'un roi de Pāřas, et il porte ==le nom du chantre de Dāwid==. Rien de plus n'est écrit.
+Le texte ne dit pas d'où il vient. Il garde les arbres d'un roi de [[Paras|Pāřas]], et il porte ==le nom du chantre de [[Dawid|Dāwid]]==. Rien de plus n'est écrit.
 
 ## Voir aussi
 
-Le même **shém** : [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, fils de Bèřèkhyāhū]], le chantre ; [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, père de Yōʾāḥ]], au temps de Ḥizqiyyāhū.
+Le même **shém** : [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, fils de Bèřèkhyāhū]], le chantre ; [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, père de Yōʾāḥ]], au temps de [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
 Celui qui lui écrit : [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Le roi qu'il sert : [[Pāřas]].
 

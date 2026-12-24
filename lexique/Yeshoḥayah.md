@@ -9,13 +9,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yəshōḥāyāh* / יְשׁוֹחָיָה). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Un chef parmi treize
 
-Yəshōḥāyāh est le troisième d'une ligne de sept noms (*1 Chroniques* 4:36). Avec les versets voisins, cela fait treize chefs de la tribu de Shimʿōn.
+Yəshōḥāyāh est le troisième d'une ligne de sept noms (*1 Chroniques* 4:36). Avec les versets voisins, cela fait treize chefs de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]].
 
 Leur territoire est au midi, autour de Bəʾéř Shèvaʿ, au bord du désert. L'herbe y est rare. Quand leurs clans deviennent trop nombreux, ils vont en chercher ailleurs et gagnent une vallée où elle est abondante (*1 Chroniques* 4:39-40).
 

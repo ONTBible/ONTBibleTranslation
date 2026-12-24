@@ -6,7 +6,7 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Kōsam* / Κωσάμ). On ne sait pas ce que ce nom veut dire. On l'a rapproché d'un mot hébreu qui désigne la divination, *qèsèm*, sans pouvoir le prouver.
 

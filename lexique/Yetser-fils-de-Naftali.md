@@ -7,19 +7,19 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Yétsèř* / יֵצֶר). En hébreu, le même mot veut dire « forme » : c'est l'objet qui sort des mains du potier.
 
 ## Soixante-dix à descendre
 
-La famine pousse la famille de Yaʿăqov à s'installer à Mitsřayim. La *Genèse* en donne la liste : soixante-dix personnes. Yétsèř y est le troisième des quatre fils de [[Naftali|Naftālī]] (*Genèse* 46:24). [[Bilhah|Bilhāh]], la servante de Řāḥél, est sa grand-mère.
+La famine pousse la famille de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] à s'installer à [[Mitsrayim|Mitsřayim]]. La *Genèse* en donne la liste : soixante-dix personnes. Yétsèř y est le troisième des quatre fils de [[Naftali|Naftālī]] (*Genèse* 46:24). [[Bilhah|Bilhāh]], la servante de [[Raḥel|Řāḥél]], est sa grand-mère.
 
 ## Une famille à son nom
 
-Des siècles plus tard, avant d'entrer au pays de Kənaʿan, on compte les hommes de chaque tribu. Les descendants de Yétsèř forment une famille à part, « *la famille du Yitsřī* » (*Nombres* 26:49). Avec les trois autres, la tribu de Naftālī compte 45 400 hommes.
+Des siècles plus tard, avant d'entrer au pays de [[Kenaʿan|Kənaʿan]], on compte les hommes de chaque tribu. Les descendants de Yétsèř forment une famille à part, « *la famille du [[Tseri|Yitsřī]]* » (*Nombres* 26:49). Avec les trois autres, la tribu de [[Naftali|Naftālī]] compte 45 400 hommes.
 
-Le premier livre des *Chroniques* consacre des chapitres entiers aux tribus. Pour Naftālī, il n'a qu'un verset : les noms de ces quatre fils (*1 Chroniques* 7:13).
+Le premier livre des *Chroniques* consacre des chapitres entiers aux tribus. Pour [[Naftali|Naftālī]], il n'a qu'un verset : les noms de ces quatre fils (*1 Chroniques* 7:13).
 
 ## Voir aussi
 

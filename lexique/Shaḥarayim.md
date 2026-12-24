@@ -9,15 +9,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shaḥăřayim* / שַׁחֲרַיִם). Le nom vient sans doute de *shaḥař*, « l'aurore », avec une fin qui marque une paire : « deux aurores ».
 
 ## Trois femmes et neuf fils
 
-Shaḥăřayim est de la tribu de Binyāmin, mais il a des enfants « *dans la campagne de Mōʾāv* », un pays voisin, à l'orient de la mer Salée. Il a d'abord renvoyé deux femmes, [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] et [[Baʿaraʾ|Baʿăřāʾ]] (*1 Chroniques* 8:8). Puis [[Ḥodesh|Ḥodèsh]], sa **ʾishshāh**, lui donne sept fils. Tous deviennent chefs de famille (*1 Chroniques* 8:9-10). Ḥūshīm lui en avait donné deux.
+Shaḥăřayim est de la tribu de [[Binyamin|Binyāmin]], mais il a des enfants « *dans la campagne de [[Moʾav|Mōʾāv]]* », un pays voisin, à l'orient de la mer Salée. Il a d'abord renvoyé deux femmes, [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] et [[Baʿaraʾ|Baʿăřāʾ]] (*1 Chroniques* 8:8). Puis [[Ḥodesh|Ḥodèsh]], sa **ʾishshāh**, lui donne sept fils. Tous deviennent chefs de famille (*1 Chroniques* 8:9-10). [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] lui en avait donné deux.
 
-Rien n'explique pourquoi il vit en Mōʾāv. D'autres y sont allés à cause de la faim, comme la famille de Noʿŏmī (*Ruth* 1:1).
+Rien n'explique pourquoi il vit en [[Moʾav|Mōʾāv]]. D'autres y sont allés à cause de la faim, comme la famille de [[Naʿomi|Noʿŏmī]] (*Ruth* 1:1).
 
 ## Voir aussi
 

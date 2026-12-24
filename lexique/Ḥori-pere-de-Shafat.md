@@ -7,15 +7,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥōřī* / חוֹרִי). Le nom veut probablement dire « celui qui habite une grotte ».
 
 ## Le nom d'un vieux peuple
 
-Avant la famille de ʿÉsāw, un peuple appelé les Ḥořī habitait la montagne de Séʿīř, au pays d'ʾĔdōm (*Genèse* 36:20). Un petit-fils de Séʿīř s'appelait lui aussi [[Ḥorim|Ḥořī]].
+Avant la famille de [[ʿEsaw|ʿÉsāw]], un peuple appelé les [[Ḥorim|Ḥořī]] habitait la montagne de [[Seʿir|Séʿīř]], au pays d'[[ʾEdom|ʾĔdōm]] (*Genèse* 36:20). Un petit-fils de [[Seʿir|Séʿīř]] s'appelait lui aussi [[Ḥorim|Ḥořī]].
 
-Et voici le même nom dans la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], au temps de Moshèh. La Bible n'explique pas comment il est arrivé là. Elle cite cet homme une seule fois, comme père de [[Shafat-fils-de-Ḥori|Shāfāt]], l'un des douze envoyés en Kənaʿan (*Nombres* 13:5).
+Et voici le même nom dans la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], au temps de [[Mosheh|Moshèh]]. La Bible n'explique pas comment il est arrivé là. Elle cite cet homme une seule fois, comme père de [[Shafat-fils-de-Ḥori|Shāfāt]], l'un des douze envoyés en [[Kenaʿan|Kənaʿan]] (*Nombres* 13:5).
 
 ## Voir aussi
 

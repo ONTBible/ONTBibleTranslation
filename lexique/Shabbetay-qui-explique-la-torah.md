@@ -9,7 +9,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *bb* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shabbəthay* / שַׁבְּתַי) vient du mot *shabbāth*, le septième jour, celui où l'on cesse de travailler.
 
@@ -17,7 +17,7 @@
 
 Shabbəthay est le sixième des treize hommes qui font comprendre la *tōřāh* au peuple, entre [[ʿAqquv-qui-explique-la-torah|ʿAqqūv]] et [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Néhémie* 8:7).
 
-Un [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]], « *le Léwī* », était déjà mêlé à l'affaire des mariages avec des étrangères (*Esdras* 10:15). [[Shabbetay-charge-des-travaux-du-dehors|Un autre]], chef de Ləwiyyim, dirige les travaux extérieurs du temple (*Néhémie* 11:16). Le nom est rare, et les trois vivent à la même époque. Il peut s'agir d'un seul homme, mais le texte ne le dit pas.
+Un [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]], « *le [[Lewi|Léwī]]* », était déjà mêlé à l'affaire des mariages avec des étrangères (*Esdras* 10:15). [[Shabbetay-charge-des-travaux-du-dehors|Un autre]], chef de [[Lewi|Ləwiyyim]], dirige les travaux extérieurs du temple (*Néhémie* 11:16). Le nom est rare, et les trois vivent à la même époque. Il peut s'agir d'un seul homme, mais le texte ne le dit pas.
 
 ## Le même nom
 

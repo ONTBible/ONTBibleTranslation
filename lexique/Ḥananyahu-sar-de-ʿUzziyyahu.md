@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāhū* / חֲנַנְיָהוּ) veut dire « **YHWH** a montré sa faveur ».
 
 ## Au-dessus du scribe et de l'officier
 
-L'armée de [[ʿUzziyyahu|ʿUzziyyāhū]], **mèlèkh** de Yəhūdāh, est bien organisée. [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél]] compte les hommes, [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū]] est leur officier. Tous deux travaillent sous la direction de Ḥănanyāhū, « *un des **sāřīm** du **mèlèkh*** », un de ses hauts chefs (*2 Chroniques* 26:11).
+L'armée de [[ʿUzziyyahu|ʿUzziyyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], est bien organisée. [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél]] compte les hommes, [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū]] est leur officier. Tous deux travaillent sous la direction de Ḥănanyāhū, « *un des **sāřīm** du **mèlèkh*** », un de ses hauts chefs (*2 Chroniques* 26:11).
 
 L'armée compte 307 500 hommes. Le **mèlèkh** leur fournit des boucliers, des lances, des casques, des cuirasses, des arcs et des pierres de fronde (*2 Chroniques* 26:13-14).
 

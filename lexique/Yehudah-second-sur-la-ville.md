@@ -8,15 +8,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
-(*Yəhūdāh* / יְהוּדָה). Quand Léʾāh donne ce nom à son fils, elle le rattache au verbe louer : « *Cette fois, je louerai **YHWH*** » (*Genèse* 29:35).
+(*Yəhūdāh* / יְהוּדָה). Quand [[Leʾah|Léʾāh]] donne ce nom à son fils, elle le rattache au verbe louer : « *Cette fois, je louerai **YHWH*** » (*Genèse* 29:35).
 
 ## Un Yəhūdāh de la tribu de Binyāmin
 
-Le nom est celui d'une tribu, et cet homme est d'une autre : il est rangé avec les gens de Binyāmin. Le texte l'appelle « *fils de ha-Sənūʾāh* ». C'est sans doute un nom de famille ([[Senaʾah|Sənāʾāh]]).
+Le nom est celui d'une tribu, et cet homme est d'une autre : il est rangé avec les gens de [[Binyamin|Binyāmin]]. Le texte l'appelle « *fils de ha-Sənūʾāh* ». C'est sans doute un nom de famille ([[Senaʾah|Sənāʾāh]]).
 
-Il a une charge à Yəřūshālayim : « *sur la ville, en second* » (*Néhémie* 11:9). On peut comprendre aussi « *sur la seconde ville* », car un quartier portait ce nom (*2 Rois* 22:14).
+Il a une charge à [[Yerushalayim|Yəřūshālayim]] : « *sur la ville, en second* » (*Néhémie* 11:9). On peut comprendre aussi « *sur la seconde ville* », car un quartier portait ce nom (*2 Rois* 22:14).
 
 ## Voir aussi
 

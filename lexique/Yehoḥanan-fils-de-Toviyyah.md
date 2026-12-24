@@ -9,15 +9,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) veut dire « **YHWH** a montré sa faveur ».
 
 ## Un mariage bien placé
 
-Son père [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] est appelé « *le ʿAmmonī* », du peuple de ʿAmmōn (*Néhémie* 2:10). Il combat les travaux de la muraille. Son fils, pourtant, porte un nom qui parle de **YHWH**.
+Son père [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] est appelé « *le [[ʿAmmon|ʿAmmonī]]* », du peuple de [[ʿAmmon|ʿAmmōn]] (*Néhémie* 2:10). Il combat les travaux de la muraille. Son fils, pourtant, porte un nom qui parle de **YHWH**.
 
-Yəhōḥānān a épousé la fille de [[Meshullam-fils-de-Berekhyah|Məshullām]], un homme qui a réparé deux morceaux de cette même muraille (*Néhémie* 3:4 et 3:30). ==La famille de l'ennemi et celle d'un bâtisseur n'en font plus qu'une.== Par de tels mariages, beaucoup de gens de Yəhūdāh sont liés à Tōviyyāh par serment (*Néhémie* 6:18).
+Yəhōḥānān a épousé la fille de [[Meshullam-fils-de-Berekhyah|Məshullām]], un homme qui a réparé deux morceaux de cette même muraille (*Néhémie* 3:4 et 3:30). ==La famille de l'ennemi et celle d'un bâtisseur n'en font plus qu'une.== Par de tels mariages, beaucoup de gens de [[Yehudah|Yəhūdāh]] sont liés à [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] par serment (*Néhémie* 6:18).
 
 ## Voir aussi
 
@@ -25,11 +25,10 @@ Sa maison : [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] son père.
 
 ## Le même nom
 
-Neuf autres personnes le portent.
+Huit autres personnes le portent.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařyāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la famille de Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, archer de Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, chef d'armée de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, fils d'ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, fils de Məshèlèmyāhū]]

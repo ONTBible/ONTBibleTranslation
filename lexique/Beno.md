@@ -6,13 +6,13 @@
 
 - *be* : un *e* très bref, presque avalé.
 
-## Le shém
+## Le **Shém**
 
 (*Bənō* / בְּנוֹ) veut dire « son fils ». C'est un mot très courant.
 
 ## Un nom ou deux mots ?
 
-La famille de [[Merari|Məřāřī]] a une branche peu connue, celle de [[Yaʿaziyyahu|Yaʿăziyyāhū]]. Le texte écrit : « *les fils de Yaʿăziyyāhū : Bənō* » (*1 Chroniques* 24:26). On peut lire Bənō comme un nom d'homme. On peut aussi traduire « Yaʿăziyyāhū, son fils », c'est-à-dire le fils de Məřāřī. Le verset suivant reprend le même mot, suivi de trois noms (*1 Chroniques* 24:27). ==Bənō n'est peut-être pas une personne.== Le texte ne permet pas de décider.
+La famille de [[Merari|Məřāřī]] a une branche peu connue, celle de [[Yaʿaziyyahu|Yaʿăziyyāhū]]. Le texte écrit : « *les fils de [[Yaʿaziyyahu|Yaʿăziyyāhū]] : Bənō* » (*1 Chroniques* 24:26). On peut lire Bənō comme un nom d'homme. On peut aussi traduire « [[Yaʿaziyyahu|Yaʿăziyyāhū]], son fils », c'est-à-dire le fils de [[Merari|Məřāřī]]. Le verset suivant reprend le même mot, suivi de trois noms (*1 Chroniques* 24:27). ==Bənō n'est peut-être pas une personne.== Le texte ne permet pas de décider.
 
 ## Voir aussi
 

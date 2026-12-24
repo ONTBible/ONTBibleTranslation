@@ -9,15 +9,15 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). On ne sait pas ce que ce nom veut dire.
 
 ## Deux Pashḥūř dans un seul verset
 
-*Jérémie* 38:1 nomme « *Gədalyāhū fils de Pashḥūř* », et, un peu plus loin, « *Pashḥūř fils de Malkiyyāh* ». Le premier est le père de [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]] ; le second fait partie du groupe qui veut la mort de Yiřməyāhū.
+*Jérémie* 38:1 nomme « [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]] *fils de Pashḥūř* », et, un peu plus loin, « [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]] *fils de [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]* ». Le premier est le père de [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]] ; le second fait partie du groupe qui veut la mort de [[Yirmeyahu|Yiřməyāhū]].
 
-Le père de Gədalyāhū est-il Pashḥūř fils d'ʾImméř, le **kohén** qui avait mis Yiřməyāhū aux entraves ? Le fils aurait alors poursuivi la querelle du père. C'est possible, mais le texte ne le dit pas.
+Le père de [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]] est-il [[Pashḥur-fils-d-ʾImmer|Pashḥūř]] fils d'[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]], le **kohén** qui avait mis [[Yirmeyahu|Yiřməyāhū]] aux entraves ? Le fils aurait alors poursuivi la querelle du père. C'est possible, mais le texte ne le dit pas.
 
 ## Voir aussi
 

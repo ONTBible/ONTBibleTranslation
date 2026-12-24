@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Méshaʿ* / מֵישַׁע). Le nom veut dire « délivrance ».
 
 ## Cent mille agneaux
 
-Méshaʿ est **mèlèkh** de Mōʾāv, à l'orient de la mer Morte, et il élève des moutons. Il dépend du **mèlèkh** de Yisřāʾél. Il doit donc lui livrer cent mille agneaux et la laine de cent mille béliers (*2 Rois* 3:4).
+Méshaʿ est **mèlèkh** de [[Moʾav|Mōʾāv]], à l'orient de la mer Morte, et il élève des moutons. Il dépend du **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Il doit donc lui livrer cent mille agneaux et la laine de cent mille béliers (*2 Rois* 3:4).
 
-À la mort d'ʾAḥʾāv, il se révolte. Trois rois marchent contre lui, détruisent ses villes et bouchent ses sources. Enfermé dans sa dernière ville, il tente une sortie avec sept cents hommes, et il échoue. Alors il prend son fils aîné, celui qui devait régner après lui, et l'offre en **ʿolāh**, brûlé sur la muraille. Les assiégeants s'en vont (*2 Rois* 3:27).
+À la mort d'[[ʾAḥʾav|ʾAḥʾāv]], il se révolte. Trois rois marchent contre lui, détruisent ses villes et bouchent ses sources. Enfermé dans sa dernière ville, il tente une sortie avec sept cents hommes, et il échoue. Alors il prend son fils aîné, celui qui devait régner après lui, et l'offre en **ʿolāh**, brûlé sur la muraille. Les assiégeants s'en vont (*2 Rois* 3:27).
 
 ## Le même nom
 

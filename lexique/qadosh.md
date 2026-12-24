@@ -9,7 +9,7 @@
 
 ## Une chambre sur le toit
 
-Une femme de Shūném a remarqué un homme qui passe souvent devant chez elle. C'est ʾĔlīshāʿ, et elle dit à son mari : « *Je sais que c'est un homme d'**ʾĔlohīm**,* qādōsh » (*2 Rois* 4:9).
+Une femme de Shūném a remarqué un homme qui passe souvent devant chez elle. C'est [[ʾElishaʿ|ʾĔlīshāʿ]], et elle dit à son mari : « *Je sais que c'est un homme d'**ʾĔlohīm**,* qādōsh » (*2 Rois* 4:9).
 
 Que fait-elle de cette découverte ? Elle ne lui fait pas de compliments. Elle fait bâtir une petite chambre sur le toit, avec un lit, une table, un siège et une lampe (4:10). ==Pour un homme qui n'est pas comme les autres, il faut un lieu à part.==
 
@@ -23,11 +23,11 @@ L'eau n'a pas de vertu. ==Elle est réservée.== Notre mot « saint » fait pe
 
 ## Qādōsh, trois fois
 
-Mais le mot va plus haut, et c'est là qu'il est le plus fréquent. Dans le temple, Yəshaʿyāhū entend des *səřāfīm* crier l'un à l'autre : « Qādōsh, qādōsh, qādōsh, **YHWH** *des armées* » (*Ésaïe* 6:3).
+Mais le mot va plus haut, et c'est là qu'il est le plus fréquent. Dans le temple, [[Yeshaʿyahu|Yəshaʿyāhū]] entend des *səřāfīm* crier l'un à l'autre : « Qādōsh, qādōsh, qādōsh, **YHWH** *des armées* » (*Ésaïe* 6:3).
 
-Lui, personne ne l'a mis à part. ==Il est autre, de lui-même.== Un verset d'*Osée* le dit en peu de mots : « *Je suis Dieu et non un homme, au milieu de toi je suis* qādōsh » (*Osée* 11:9). Le livre d'Ésaïe en a fait un nom, « *le* qādōsh *de Yisřāʾél* », qu'il répète vingt-cinq fois.
+Lui, personne ne l'a mis à part. ==Il est autre, de lui-même.== Un verset d'*Osée* le dit en peu de mots : « *Je suis Dieu et non un homme, au milieu de toi je suis* qādōsh » (*Osée* 11:9). Le livre d'Ésaïe en a fait un nom, « *le* qādōsh *de [[Yisraʾel|Yisřāʾél]]* », qu'il répète vingt-cinq fois.
 
-Que ressent Yəshaʿyāhū devant lui ? « *Malheur à moi ! Je suis un homme aux lèvres impures* » (*Ésaïe* 6:5).
+Que ressent [[Yeshaʿyahu|Yəshaʿyāhū]] devant lui ? « *Malheur à moi ! Je suis un homme aux lèvres impures* » (*Ésaïe* 6:5).
 
 ## « Soyez qədoshīm »
 

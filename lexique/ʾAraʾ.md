@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂřāʾ* / אֲרָא). Le sens n'est pas sûr. Le nom ressemble à *ʾăřī*, le lion.
 
 ## Le bout d'une branche
 
-ʾĂřāʾ est le troisième fils de [[Yitran-fils-de-Tsofaḥ|Yithřān]], que ce verset appelle Yèthèř (*1 Chroniques* 7:38). Si c'est bien le même père, on peut remonter toute la branche : Tsōfaḥ, Ḥōthām, Ḥèvèř, Bəřīʿāh, ʾĀshéř. Avec ʾĂřāʾ, elle s'arrête. Il faut le distinguer d'ʾĀřaḥ, nommé au verset suivant, dont la dernière lettre est différente.
+ʾĂřāʾ est le troisième fils de [[Yitran-fils-de-Tsofaḥ|Yithřān]], que ce verset appelle Yèthèř (*1 Chroniques* 7:38). Si c'est bien le même père, on peut remonter toute la branche : [[Tsofaḥ|Tsōfaḥ]], [[Ḥotam-fils-de-Ḥever|Ḥōthām]], [[Ḥever-fils-de-Beriʿah|Ḥèvèř]], [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Avec ʾĂřāʾ, elle s'arrête. Il faut le distinguer d'[[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], nommé au verset suivant, dont la dernière lettre est différente.
 
 ## Voir aussi
 

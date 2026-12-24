@@ -6,15 +6,15 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿsay* / מַעְשַׂי) vient d'un mot hébreu qui veut dire « œuvre », « ouvrage ». C'est peut-être la forme courte d'un nom plus long : « œuvre de **YHWH** ».
 
 ## Cinq ancêtres derrière lui
 
-Maʿsay est un **kohén** de Yəřūshālayim, après le retour de Bāvèl. Sa lignée remonte de cinq degrés, de [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] jusqu'à ʾImméř (*1 Chroniques* 9:12).
+Maʿsay est un **kohén** de [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]]. Sa lignée remonte de cinq degrés, de [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] jusqu'à [[ʾImmer-pere-de-Meshillemit|ʾImméř]] (*1 Chroniques* 9:12).
 
-Au même endroit de la liste, *Néhémie* 11:13 nomme un homme au nom proche, ʿĂmashsay, dont la lignée finit elle aussi par ʾImméř. C'est probablement lui. Ses frères sont 128, des **gibbōřīm**, des hommes de force (*Néhémie* 11:14). Il en faut : le service de la maison de Dieu demande des bras.
+Au même endroit de la liste, *Néhémie* 11:13 nomme un homme au nom proche, ʿĂmashsay, dont la lignée finit elle aussi par [[ʾImmer-pere-de-Meshillemit|ʾImméř]]. C'est probablement lui. Ses frères sont 128, des **gibbōřīm**, des hommes de force (*Néhémie* 11:14). Il en faut : le service de la maison de Dieu demande des bras.
 
 ## Voir aussi
 

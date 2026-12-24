@@ -52,11 +52,11 @@ C'est *Genèse* 8:1. ==Il s'est souvenu des bêtes aussi.== Et quand la **Bəř�
 
 Un sage regarde mourir les hommes et mourir les bêtes. Il écrit : « *comme meurt celui-ci, ainsi meurt celle-là, et une même **řūaḥ** est à tous* » (*Ecclésiaste* 3:19). Puis il demande qui sait si l'une monte et si l'autre descend (3:21). Il ne répond pas.
 
-Il y a une bête que personne ne mène. *Job* 40:15 l'appelle *bəhémōth*, notre mot au pluriel, comme si une seule en valait plusieurs. « *Il mange de l'herbe comme le bœuf* », et nul ne le prendra au piège. On y reconnaît souvent l'hippopotame. Certains ont pensé à un nom venu de Mitsřayim ; l'hébreu suffit à l'expliquer.
+Il y a une bête que personne ne mène. *Job* 40:15 l'appelle *bəhémōth*, notre mot au pluriel, comme si une seule en valait plusieurs. « *Il mange de l'herbe comme le bœuf* », et nul ne le prendra au piège. On y reconnaît souvent l'hippopotame. Certains ont pensé à un nom venu de [[Mitsrayim|Mitsřayim]] ; l'hébreu suffit à l'expliquer.
 
 ## La dernière ligne de Jonas
 
-À [[Ninweh|Nīnəwéh]], quand le roi a peur, il fait jeûner tout le monde, « *l'**ʾādām** et la* bəhémāh », et on leur met à tous le vêtement de deuil (*Jonas* 3:7-8). La ville est épargnée. Yōnāh, dehors, est en colère.
+À [[Ninweh|Nīnəwéh]], quand le roi a peur, il fait jeûner tout le monde, « *l'**ʾādām** et la* bəhémāh », et on leur met à tous le vêtement de deuil (*Jonas* 3:7-8). La ville est épargnée. [[Yonah|Yōnāh]], dehors, est en colère.
 
 Alors **YHWH** lui pose une question, et le livre finit dessus.
 

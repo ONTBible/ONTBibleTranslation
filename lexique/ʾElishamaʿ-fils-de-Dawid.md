@@ -8,13 +8,13 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע). Le nom veut dire « **ʾÉl** a entendu ». On y reconnaît **ʾÉl**, un nom de Dieu, et le verbe *shāmaʿ*, entendre, écouter.
 
 ## Un fils né dans la nouvelle ville
 
-[[Dawid|Dāwid]] vient de prendre Yəřūshālayim et d'en faire sa ville. Des fils et des filles lui naissent là. ʾĔlīshāmāʿ ouvre le dernier groupe de la liste, avec [[ʾElyadaʿ-fils-de-Dawid|ʾÈlyādāʿ]] et [[ʾElifalet|ʾĔlīfālèt]] (*2 Samuel* 5:16). Les noms de ces trois frères commencent tous par *ʾÉl* dans cette liste.
+[[Dawid|Dāwid]] vient de prendre [[Yerushalayim|Yəřūshālayim]] et d'en faire sa ville. Des fils et des filles lui naissent là. ʾĔlīshāmāʿ ouvre le dernier groupe de la liste, avec [[ʾElyadaʿ-fils-de-Dawid|ʾÈlyādāʿ]] et [[ʾElifalet|ʾĔlīfālèt]] (*2 Samuel* 5:16). Les noms de ces trois frères commencent tous par *ʾÉl* dans cette liste.
 
 La Bible ne raconte rien de lui. On ne sait pas le nom de sa mère, ni s'il a eu des enfants.
 

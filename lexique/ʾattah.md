@@ -12,7 +12,7 @@
 
 Un roi écoute une histoire. Un riche a pris la seule brebis d'un pauvre. Le roi s'enflamme : cet homme mérite la mort !
 
-Nāthān répond : *ʾattāh hā-ʾīsh*.
+[[Natan-le-naviʾ|Nāthān]] répond : *ʾattāh hā-ʾīsh*.
 
 > « *Toi, tu es cet homme.* »
 

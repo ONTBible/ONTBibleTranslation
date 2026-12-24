@@ -9,7 +9,7 @@
 - *she* : un *e* très bref, presque avalé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shamshəřay* / שַׁמְשְׁרַי). On ne sait pas bien ce que ce nom veut dire. Il commence comme *shèmèsh*, « le soleil ».
 

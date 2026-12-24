@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿāʾ* / שִׁמְעָא). On ne sait pas ce que ce nom veut dire.
 
 ## Le grand-père d'ʾĀsāf
 
-Shimʿāʾ est le père de [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]] et le grand-père d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], l'un des trois grands chanteurs du temps de Dāwid (*1 Chroniques* 6:24 (6:39)).
+Shimʿāʾ est le père de [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]] et le grand-père d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], l'un des trois grands chanteurs du temps de [[Dawid|Dāwid]] (*1 Chroniques* 6:24 (6:39)).
 
-Quand le livre présente ʾĀsāf, il écrit son père et son grand-père dans la même phrase que lui. Les autres ancêtres viennent aux versets suivants. Rien d'autre n'est raconté de Shimʿāʾ.
+Quand le livre présente [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], il écrit son père et son grand-père dans la même phrase que lui. Les autres ancêtres viennent aux versets suivants. Rien d'autre n'est raconté de Shimʿāʾ.
 
 ## Voir aussi
 

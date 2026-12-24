@@ -9,15 +9,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Tsəlofḥād* / צְלׇפְחָד). On ne sait pas ce que ce nom veut dire.
 
 ## Un homme connu par ses filles
 
-Tsəlofḥād est de la tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. La Bible ne raconte rien de sa vie. Elle répète une seule chose : il « *n'avait pas de fils, mais des filles* » (*Nombres* 26:33). Elles sont cinq.
+Tsəlofḥād est de la tribu de [[Menashsheh|Mənashshèh]]. La Bible ne raconte rien de sa vie. Elle répète une seule chose : il « *n'avait pas de fils, mais des filles* » (*Nombres* 26:33). Elles sont cinq.
 
-Ce qu'on sait d'autre, ce sont elles qui le disent. Il est mort au désert. Il n'était pas avec les gens de Qořaḥ, qui s'étaient dressés contre **YHWH** ; il est mort de sa propre faute (*Nombres* 27:3). Laquelle ? Elles ne le précisent pas.
+Ce qu'on sait d'autre, ce sont elles qui le disent. Il est mort au désert. Il n'était pas avec les gens de [[Qoraḥ|Qořaḥ]], qui s'étaient dressés contre **YHWH** ; il est mort de sa propre faute (*Nombres* 27:3). Laquelle ? Elles ne le précisent pas.
 
 ## Sa terre passe à elles
 

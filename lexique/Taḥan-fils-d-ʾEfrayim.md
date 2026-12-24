@@ -7,7 +7,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Taḥan* / תַּחַן). On ne sait pas ce que ce nom veut dire.
 
@@ -15,7 +15,7 @@
 
 Taḥan ferme la courte liste des fils d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] : trois hommes, trois familles, comptées avant le partage du pays. La sienne s'appelle les Taḥănī (*Nombres* 26:35).
 
-La même tribu a eu un autre [[Taḥan-fils-de-Telaḥ|Taḥan]], plusieurs générations plus bas dans la liste de *1 Chroniques*. C'est l'un des ancêtres de Yəhōshuaʿ, celui qui conduit le peuple en Kənaʿan (*1 Chroniques* 7:25-27).
+La même tribu a eu un autre [[Taḥan-fils-de-Telaḥ|Taḥan]], plusieurs générations plus bas dans la liste de *1 Chroniques*. C'est l'un des ancêtres de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], celui qui conduit le peuple en [[Kenaʿan|Kənaʿan]] (*1 Chroniques* 7:25-27).
 
 ## Voir aussi
 

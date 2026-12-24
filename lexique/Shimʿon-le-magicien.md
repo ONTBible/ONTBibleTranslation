@@ -9,7 +9,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 Le grec l'appelle Σίμων, la forme qu'il donne à [[Kéfāʾ]] et à la plupart des Shimʿōn de la *Bəřīth Ḥădāshāh*. C'est ==le même **shém**== que celui du fils de [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), de *shāmaʿ*, entendre : ==**YHWH** a entendu==. La scène où il est donné pour la première fois est celle de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn fils de Yaʿăqov]].
 
@@ -23,7 +23,7 @@ Avant que *Filippos* (Philippe) vienne annoncer dans la ville de [[Shomron|Shom�
 
 Puis [[Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] descendent de [[Yerushalayim|Yəřūshālayim]]. Ils posent les mains sur ceux qui ont été immergés, et la **Řūaḥ ha-Qodèsh** leur est donnée. Il le voit, et il leur offre de l'argent : « *donnez-moi aussi ce pouvoir* » (8:14-19).
 
-Kéfāʾ lui répond : « *que ton argent périsse avec toi* » — car ==le don d'**ʾĔlohīm** ne s'acquiert pas avec de l'argent== (8:20). Son **lév**, lui dit-il, n'est pas droit devant **ʾĔlohīm**, et il l'appelle à la **təshūvāh** (8:21-22).
+[[Kefaʾ|Kéfāʾ]] lui répond : « *que ton argent périsse avec toi* » — car ==le don d'**ʾĔlohīm** ne s'acquiert pas avec de l'argent== (8:20). Son **lév**, lui dit-il, n'est pas droit devant **ʾĔlohīm**, et il l'appelle à la **təshūvāh** (8:21-22).
 
 Il ne se défend pas. Il demande seulement : « *priez vous-mêmes pour moi* », afin que rien de ce qu'on vient de dire ne lui arrive (8:24). ==Et le texte s'arrête là.== Il ne dit pas ce qu'il devient.
 
@@ -35,9 +35,9 @@ Un siècle plus tard, Justin, né lui aussi dans la région de [[Shomron|Shomə�
 
 Le même **shém**, porté par d'autres : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]], le premier ; [[Kéfāʾ]], qui lui répond ; [[Shimʿon-appelé-Niger]] ; [[Shimʿon-le-tsaddiq|Shimʿōn, le tsaddīq]].
 
-[[Shomron|Shoməřōn]], où il pratique la magie. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], qui descend avec Kéfāʾ.
+[[Shomron|Shoməřōn]], où il pratique la magie. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], qui descend avec [[Kefaʾ|Kéfāʾ]].
 
-**Řūaḥ ha-Qodèsh**, ce qu'il voulait acheter le pouvoir de donner. **lév** et **təshūvāh**, pour ce que Kéfāʾ lui dit.
+**Řūaḥ ha-Qodèsh**, ce qu'il voulait acheter le pouvoir de donner. **lév** et **təshūvāh**, pour ce que [[Kefaʾ|Kéfāʾ]] lui dit.
 
 ## Le même nom
 

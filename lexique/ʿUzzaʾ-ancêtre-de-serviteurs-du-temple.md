@@ -9,7 +9,7 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzāʾ* / עֻזָּא) vient de *ʿoz*, « la force ».
 

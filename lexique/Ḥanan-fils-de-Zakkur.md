@@ -7,15 +7,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥānān* / חָנָן) veut dire « bienveillant ». Il vient de *ḥānan*, se pencher vers quelqu'un avec bonté.
 
 ## Un homme à qui l'on se fie
 
-Les Ləwiyyim ne recevaient plus leur part. Pour manger, ils avaient quitté le sanctuaire et repris le travail des champs (*Néhémie* 13:10). Nəḥèmyāh les fait revenir, et le peuple apporte de nouveau le grain, le vin nouveau et l'huile.
+Les [[Lewi|Ləwiyyim]] ne recevaient plus leur part. Pour manger, ils avaient quitté le sanctuaire et repris le travail des champs (*Néhémie* 13:10). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] les fait revenir, et le peuple apporte de nouveau le grain, le vin nouveau et l'huile.
 
-Il faut alors des hommes sûrs pour partager. Nəḥèmyāh en choisit trois, un **kohén**, un scribe et un Léwī. Il leur donne Ḥānān pour les aider, « *car ils étaient tenus pour sûrs* » (*Néhémie* 13:13).
+Il faut alors des hommes sûrs pour partager. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] en choisit trois, un **kohén**, un scribe et un [[Lewi|Léwī]]. Il leur donne Ḥānān pour les aider, « *car ils étaient tenus pour sûrs* » (*Néhémie* 13:13).
 
 ## Voir aussi
 

@@ -11,19 +11,19 @@
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*ʾÉsař-Ḥaddōn* / אֵסַר־חַדּוֹן). On ne sait pas ce que ce nom veut dire. Il vient de la langue d'ʾAshshūř.
+(*ʾÉsař-Ḥaddōn* / אֵסַר־חַדּוֹן). On ne sait pas ce que ce nom veut dire. Il vient de la langue d'[[ʾAssur|ʾAshshūř]].
 
 ## Mèlèkh après un meurtre
 
-[[Sanḥeriv|Sanḥéřīv]], **mèlèkh** d'ʾAshshūř, est tué par deux de ses fils dans le temple de son dieu. Les meurtriers s'enfuient. Alors « *ʾÉsař-Ḥaddōn, son fils, régna à sa place* » (*2 Rois* 19:37). Le texte ne dit pas s'il a pris part à l'affaire. *Ésaïe* 37:38 répète la phrase.
+[[Sanḥeriv|Sanḥéřīv]], **mèlèkh** d'[[ʾAssur|ʾAshshūř]], est tué par deux de ses fils dans le temple de son dieu. Les meurtriers s'enfuient. Alors « *ʾÉsař-Ḥaddōn, son fils, régna à sa place* » (*2 Rois* 19:37). Le texte ne dit pas s'il a pris part à l'affaire. *Ésaïe* 37:38 répète la phrase.
 
 ## On parle encore de lui bien plus tard
 
-Des années ont passé. Les gens de Yəhūdāh sont revenus de Bāvèl et rebâtissent le temple. Des voisins viennent trouver [[Zerubbavel|Zəřubbāvèl]] et proposent leur aide.
+Des années ont passé. Les gens de [[Yehudah|Yəhūdāh]] sont revenus de [[Bavel|Bāvèl]] et rebâtissent le temple. Des voisins viennent trouver [[Zerubbavel|Zəřubbāvèl]] et proposent leur aide.
 
-Ils disent chercher le même **ʾĔlohīm** et lui offrir des sacrifices « *depuis les jours d'ʾÉsař-Ḥaddōn, **mèlèkh** d'ʾAshshūř, qui nous a fait monter ici* » (*Esdras* 4:2). On apprend ainsi une chose que le livre des *Rois* ne disait pas : ==ʾÉsař-Ḥaddōn a déplacé des gens d'un pays à l'autre et les a installés là.==
+Ils disent chercher le même **ʾĔlohīm** et lui offrir des sacrifices « *depuis les jours d'ʾÉsař-Ḥaddōn, **mèlèkh** d'[[ʾAssur|ʾAshshūř]], qui nous a fait monter ici* » (*Esdras* 4:2). On apprend ainsi une chose que le livre des *Rois* ne disait pas : ==ʾÉsař-Ḥaddōn a déplacé des gens d'un pays à l'autre et les a installés là.==
 
 Leur offre est refusée (*Esdras* 4:3).
 

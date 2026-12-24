@@ -4,15 +4,15 @@
 
 *ba-NI* — on appuie sur *NI*.
 
-## Le shém
+## Le **Shém**
 
 (*Bānī* / בָּנִי) vient peut-être du verbe *bānāh*, bâtir.
 
 ## Le cinquième chef
 
-Après les **kohănīm** et les Ləwiyyim, quarante-quatre chefs du peuple scellent l'engagement. Bānī est le cinquième (*Néhémie* 10:15 (10:14)).
+Après les **kohănīm** et les [[Lewi|Ləwiyyim]], quarante-quatre chefs du peuple scellent l'engagement. Bānī est le cinquième (*Néhémie* 10:15 (10:14)).
 
-Une famille [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] était rentrée de Bāvèl au premier retour : 642 hommes (*Esdras* 2:10). Les quatre chefs nommés avant lui portent aussi des noms de familles du retour. Il est donc possible que chacun signe pour la sienne. Mais le texte dit seulement « *les chefs du peuple* ».
+Une famille [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] était rentrée de [[Bavel|Bāvèl]] au premier retour : 642 hommes (*Esdras* 2:10). Les quatre chefs nommés avant lui portent aussi des noms de familles du retour. Il est donc possible que chacun signe pour la sienne. Mais le texte dit seulement « *les chefs du peuple* ».
 
 ## Le même nom
 

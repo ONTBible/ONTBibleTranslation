@@ -9,13 +9,13 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Yəqamʿām* / יְקַמְעָם) : le sens n'est pas sûr. On y reconnaît *qūm*, se lever, et *ʿam*, le peuple : peut-être « le peuple se lèvera ».
 
 ## Quatrième sur quatre
 
-Yəqamʿām ferme deux fois la même liste, celle des fils de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chroniques* 23:19 et 24:23). [[Yeriyyahu|Yəřiyyāhū]] l'ouvre. Ce sont des Ləwiyyim que [[Dawid|Dāwid]] inscrit, à la fin de sa vie, pour le service de la maison de **YHWH**. Être le quatrième compte peu : au tirage au sort, « *le chef est à égalité avec son plus jeune frère* » (*1 Chroniques* 24:31). Personne d'autre ne porte son nom dans la Bible.
+Yəqamʿām ferme deux fois la même liste, celle des fils de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chroniques* 23:19 et 24:23). [[Yeriyyahu|Yəřiyyāhū]] l'ouvre. Ce sont des [[Lewi|Ləwiyyim]] que [[Dawid|Dāwid]] inscrit, à la fin de sa vie, pour le service de la maison de **YHWH**. Être le quatrième compte peu : au tirage au sort, « *le chef est à égalité avec son plus jeune frère* » (*1 Chroniques* 24:31). Personne d'autre ne porte son nom dans la Bible.
 
 ## Voir aussi
 

@@ -8,19 +8,19 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Pallūʾ* / פַּלּוּא). On ne sait pas ce que ce nom veut dire.
 
 ## Le second fils de l'aîné
 
-Pallūʾ est le deuxième des quatre fils de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. Il descend à Mitsřayim avec son grand-père Yaʿăqov (*Genèse* 46:9). Sa famille devient un clan (*Nombres* 26:5). C'est le seul des quatre frères dont ce passage suit la descendance, et ce qu'il raconte est terrible.
+Pallūʾ est le deuxième des quatre fils de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. Il descend à [[Mitsrayim|Mitsřayim]] avec son grand-père [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genèse* 46:9). Sa famille devient un clan (*Nombres* 26:5). C'est le seul des quatre frères dont ce passage suit la descendance, et ce qu'il raconte est terrible.
 
 ## La terre qui s'ouvre
 
-« *Les fils de Pallūʾ : ʾĔlīʾāv* » (*Nombres* 26:8). [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] a trois fils : Nəmūʾél, Dāthān et ʾĂvīřām. Au désert, les deux derniers se dressent contre Moshèh et ʾAhăřon, avec le groupe de Qořaḥ.
+« *Les fils de Pallūʾ : [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]* » (*Nombres* 26:8). [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] a trois fils : [[Nemuʾel|Nəmūʾél]], [[Datan|Dāthān]] et [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]. Au désert, les deux derniers se dressent contre [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]], avec le groupe de [[Qoraḥ|Qořaḥ]].
 
-==« *La terre ouvrit sa bouche et les avala* »== (*Nombres* 26:10). Le livre venait déjà de raconter la scène plus haut, au chapitre 16. Là, il disait seulement que ces hommes étaient fils d'ʾĔlīʾāv, de la tribu de Řəʾūvén. C'est la liste des clans qui permet de remonter jusqu'à Pallūʾ.
+==« *La terre ouvrit sa bouche et les avala* »== (*Nombres* 26:10). Le livre venait déjà de raconter la scène plus haut, au chapitre 16. Là, il disait seulement que ces hommes étaient fils d'[[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], de la tribu de [[Reʾuven|Řəʾūvén]]. C'est la liste des clans qui permet de remonter jusqu'à Pallūʾ.
 
 ## Voir aussi
 

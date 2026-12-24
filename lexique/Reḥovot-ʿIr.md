@@ -11,7 +11,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Řəḥovoth ʿĪř* / רְחֹבֹת עִיר) veut dire, mot à mot, ==« les places de la ville »==. Une *řəḥōv* est un grand espace ouvert, souvent près de la porte. On s'y réunit, on y discute, les enfants y jouent (*Zacharie* 8:5).
 

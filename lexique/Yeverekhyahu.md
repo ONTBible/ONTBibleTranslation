@@ -11,13 +11,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəvèřèkhyāhū* / יְבֶרֶכְיָהוּ) veut dire « Yāhū bénit », ou plus exactement : il donne de quoi vivre et porter du fruit. *Yāhū* est une forme courte de **YHWH**.
 
 ## Le nom entier d'un père
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] doit écrire un message sur un grand panneau, et il lui faut deux témoins de confiance. L'un est [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]], le **kohén**. L'autre est Zəkhařyāhū, « *fils de Yəvèřèkhyāhū* » (*Ésaïe* 8:2).
+[[Yeshaʿyahu|Yəshaʿyāhū]] doit écrire un message sur un grand panneau, et il lui faut deux témoins de confiance. L'un est [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]], le **kohén**. L'autre est [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]], « *fils de Yəvèřèkhyāhū* » (*Ésaïe* 8:2).
 
 C'est tout ce qu'on sait de Yəvèřèkhyāhū. Ailleurs, ce nom s'écrit presque toujours sans sa première syllabe : Bèřèkhyāh.
 

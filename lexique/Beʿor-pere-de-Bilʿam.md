@@ -8,25 +8,25 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Bəʿōř* / בְּעוֹר). Le nom vient d'un verbe qui veut dire brûler. On peut l'entendre « ce qui brûle ».
 
 ## Loin, près du fleuve
 
-Bəʿōř est le père de [[Bilʿam|Bilʿām]], l'homme que [[Balaq|Bālāq]] fait venir pour maudire Yisřāʾél. La famille habite Pəthōř, au bord du grand fleuve, en ʾĂřam Nahăřayim (*Nombres* 22:5 ; *Deutéronome* 23:5 (23:4)). C'est un long voyage jusqu'à Mōʾāv.
+Bəʿōř est le père de [[Bilʿam|Bilʿām]], l'homme que [[Balaq|Bālāq]] fait venir pour maudire [[Yisraʾel|Yisřāʾél]]. La famille habite Pəthōř, au bord du grand fleuve, en ʾĂřam Nahăřayim (*Nombres* 22:5 ; *Deutéronome* 23:5 (23:4)). C'est un long voyage jusqu'à [[Moʾav|Mōʾāv]].
 
 Le père n'agit jamais dans le récit. On ne sait pas s'il faisait le même métier que son fils.
 
 ## Au début des poèmes
 
-Bilʿām prononce deux de ses poèmes en se présentant lui-même. Il commence par son nom et celui de son père : « *Parole de Bilʿām, fils de Bəʿōř* » (*Nombres* 24:3 ; 24:15). C'est dans la bouche de son fils que Bəʿōř est nommé avec le plus d'honneur.
+[[Bilʿam|Bilʿām]] prononce deux de ses poèmes en se présentant lui-même. Il commence par son nom et celui de son père : « *Parole de [[Bilʿam|Bilʿām]], fils de Bəʿōř* » (*Nombres* 24:3 ; 24:15). C'est dans la bouche de son fils que Bəʿōř est nommé avec le plus d'honneur.
 
 ## Un nom qui reste attaché au fils
 
-Bilʿām meurt par l'épée, avec cinq **məlākhīm** de Midyān, des hommes qui y régnaient (*Nombres* 31:8). Le livre de *Josué* l'appelle « *Bilʿām, fils de Bəʿōř, le devin* » (*Josué* 13:22).
+[[Bilʿam|Bilʿām]] meurt par l'épée, avec cinq **məlākhīm** de [[Midyan|Midyān]], des hommes qui y régnaient (*Nombres* 31:8). Le livre de *Josué* l'appelle « [[Bilʿam|Bilʿām]]*, fils de Bəʿōř, le devin* » (*Josué* 13:22).
 
-Bien plus tard, le livre de *Michée* demande au peuple de se souvenir de ce qu'il avait répondu à Bālāq (*Michée* 6:5). Dans la *2 Pierre*, on le cite comme un homme qui a aimé l'argent mal gagné (*2 Pierre* 2:15).
+Bien plus tard, le livre de *Michée* demande au peuple de se souvenir de ce qu'il avait répondu à [[Balaq|Bālāq]] (*Michée* 6:5). Dans la *2 Pierre*, on le cite comme un homme qui a aimé l'argent mal gagné (*2 Pierre* 2:15).
 
 ## Voir aussi
 

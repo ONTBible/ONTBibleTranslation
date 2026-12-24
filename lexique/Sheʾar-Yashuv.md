@@ -11,17 +11,17 @@
 - *ou* : comme dans « loup ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Shəʾāř Yāshūv* / שְׁאָר יָשׁוּב) est une petite phrase : « un reste reviendra ».
 
 ## L'enfant au bord du canal
 
-Deux rois marchent contre Yəřūshālayim. Le **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] et son peuple tremblent « *comme les arbres de la forêt devant le vent* » (*Ésaïe* 7:2).
+Deux rois marchent contre [[Yerushalayim|Yəřūshālayim]]. Le **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] et son peuple tremblent « *comme les arbres de la forêt devant le vent* » (*Ésaïe* 7:2).
 
 **YHWH** envoie [[Yeshaʿyahu|Yəshaʿyāhū]] à sa rencontre, au bout du canal du réservoir d'en haut, sur la route du champ où l'on lave les étoffes. Il précise : « *toi, et Shəʾāř Yāshūv ton fils* ». L'enfant ne dit rien, et le texte n'explique pas pourquoi il doit venir.
 
-Son nom revient plus loin comme une annonce : « *Un reste reviendra, un reste de Yaʿăqov* » (*Ésaïe* 10:21).
+Son nom revient plus loin comme une annonce : « *Un reste reviendra, un reste de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » (*Ésaïe* 10:21).
 
 ## Voir aussi
 

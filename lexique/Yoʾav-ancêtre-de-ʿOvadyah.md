@@ -7,15 +7,15 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾāv* / יוֹאָב) veut dire « **YHWH** est père ». *Yō* est une forme courte de **YHWH**.
 
 ## Une famille comptée à part
 
-Yōʾāv est l'ancêtre qui donne son nom à une famille. Deux cent dix-huit de ses hommes reviennent de Bāvèl avec ʿÈzřāʾ, sous la conduite de [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] (*Esdras* 8:9). C'est le deuxième groupe du voyage par le nombre.
+Yōʾāv est l'ancêtre qui donne son nom à une famille. Deux cent dix-huit de ses hommes reviennent de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], sous la conduite de [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] (*Esdras* 8:9). C'est le deuxième groupe du voyage par le nombre.
 
-Au premier retour, une famille [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]] était comptée avec une plus grande, celle de Paḥath Mōʾāv (*Esdras* 2:6). C'est sans doute la même. Cette fois, elle a sa propre ligne.
+Au premier retour, une famille [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]] était comptée avec une plus grande, celle de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Esdras* 2:6). C'est sans doute la même. Cette fois, elle a sa propre ligne.
 
 ## Le même nom
 

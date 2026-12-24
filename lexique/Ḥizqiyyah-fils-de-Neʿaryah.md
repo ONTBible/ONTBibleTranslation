@@ -9,13 +9,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥizqiyyāh* / חִזְקִיָּה). Le nom veut dire « **YHWH** a rendu fort ».
 
 ## Le nom d'un aïeul roi
 
-Dix versets plus haut, la même liste cite Ḥizqiyyāhū, **mèlèkh** de Yəhūdāh, l'un des rois les plus estimés (*1 Chroniques* 3:13). Ḥizqiyyāh, fils de [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], descend de lui et porte le même nom, en plus court. Il est le deuxième de trois frères (*1 Chroniques* 3:23). Entre l'aïeul et lui, il y a eu la prise de Yəřūshālayim, la captivité à Bāvèl et le retour. Lui n'est pas roi.
+Dix versets plus haut, la même liste cite [[Ḥizqiyyahu|Ḥizqiyyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], l'un des rois les plus estimés (*1 Chroniques* 3:13). Ḥizqiyyāh, fils de [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], descend de lui et porte le même nom, en plus court. Il est le deuxième de trois frères (*1 Chroniques* 3:23). Entre l'aïeul et lui, il y a eu la prise de [[Yerushalayim|Yəřūshālayim]], la captivité à [[Bavel|Bāvèl]] et le retour. Lui n'est pas roi.
 
 ## Voir aussi
 

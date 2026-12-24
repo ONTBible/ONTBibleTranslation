@@ -8,13 +8,13 @@
 - *she* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəfatyāh* / שְׁפַטְיָה) veut dire « **YHWH** a jugé » : il a rendu justice à quelqu'un.
 
 ## Le seul nom clair de sa ligne
 
-Une grande famille de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], 372 hommes, est comptée au début de la liste du retour (*Esdras* 2:4). Celle-ci est différente. Elle descend des serviteurs du roi Shəlomoh, et elle vient bien plus bas, avant celle de [[Ḥattil|Ḥattīl]] (*Esdras* 2:57 ; *Néhémie* 7:59). Autour d'elle, les noms sont rares ou étrangers. Le sien porte celui de **YHWH**.
+Une grande famille de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], 372 hommes, est comptée au début de la liste du retour (*Esdras* 2:4). Celle-ci est différente. Elle descend des serviteurs du roi [[Shelomoh|Shəlomoh]], et elle vient bien plus bas, avant celle de [[Ḥattil|Ḥattīl]] (*Esdras* 2:57 ; *Néhémie* 7:59). Autour d'elle, les noms sont rares ou étrangers. Le sien porte celui de **YHWH**.
 
 ## Le même nom
 

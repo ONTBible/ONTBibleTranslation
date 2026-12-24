@@ -7,13 +7,13 @@
 - *de* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Dəlāyāh* / דְּלָיָה). Le nom veut dire « **YHWH** a puisé », comme on tire un seau hors du puits. On y voit d'habitude l'image de quelqu'un qu'on tire du danger.
 
 ## Un nom porté chez les derniers rois
 
-Avant la prise de Yəřūshālayim, un chef nommé Dəlāyāhū avait supplié le roi de ne pas brûler le rouleau de Yiřməyāhū. Le roi ne l'écouta pas (*Jérémie* 36:25). Le Dəlāyāh de cette fiche porte le même nom, en plus court. Il vit bien après. Il descend des rois de Yəhūdāh, et il est le sixième des sept fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chroniques* 3:24).
+Avant la prise de [[Yerushalayim|Yəřūshālayim]], un chef nommé [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]] avait supplié le roi de ne pas brûler le rouleau de [[Yirmeyahu|Yiřməyāhū]]. Le roi ne l'écouta pas (*Jérémie* 36:25). Le Dəlāyāh de cette fiche porte le même nom, en plus court. Il vit bien après. Il descend des rois de [[Yehudah|Yəhūdāh]], et il est le sixième des sept fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chroniques* 3:24).
 
 ## Voir aussi
 

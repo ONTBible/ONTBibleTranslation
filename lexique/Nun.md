@@ -7,7 +7,7 @@
 - *ou* : comme dans « loup ».
 - *n* : il s'entend : on dit *ou*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Nūn* / נוּן) — ==le texte ne l'explique pas==, et deux lectures se présentent. L'ONT ne tranche pas :
 
@@ -18,21 +18,21 @@
 
 Il ne fait rien, ne dit rien, ne paraît dans aucune scène. ==On ne le connaît que comme père== : celui de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
-Et le texte le dit d'une façon à part. Sur trente emplois, ==vingt-neuf== s'écrivent *bin Nūn* — *Yəhōshuaʿ bin Nūn*, ou *Hōshéaʿ bin Nūn* avant le changement de nom, et une fois *Yéshūaʿ bin Nūn* (*Néhémie* 8:17) —, avec *bin* au lieu de l'ordinaire *bén*, « fils de ». Hors de ce nom, cette forme ne paraît que quatre fois dans tout le texte hébreu, dont une seule devant un nom d'homme : *ʾĀgūř bin Yāqèh* (*Proverbes* 30:1). ==La formule entière est devenue un nom.==
+Et le texte le dit d'une façon à part. Sur trente emplois, ==vingt-neuf== s'écrivent *bin Nūn* — [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] *bin Nūn*, ou [[Yehoshuaʿ-fils-de-Nun|Hōshéaʿ]] *bin Nūn* avant le changement de nom, et une fois *Yéshūaʿ bin Nūn* (*Néhémie* 8:17) —, avec *bin* au lieu de l'ordinaire *bén*, « fils de ». Hors de ce nom, cette forme ne paraît que quatre fois dans tout le texte hébreu, dont une seule devant un nom d'homme : [[ʾAgur|ʾĀgūř]] *bin [[Yaqeh|Yāqèh]]* (*Proverbes* 30:1). ==La formule entière est devenue un nom.==
 
-Le trentième emploi est le seul où il a une place à lui. Une généalogie de la tribu d'[[ʾÈfřayim]] descend de père en fils et s'arrête sur deux noms : « *Non, son fils ; Yəhōshuaʿ, son fils* » (*1 Chroniques* 7:27). Le nom y est écrit *Non*, avec un *o*.
+Le trentième emploi est le seul où il a une place à lui. Une généalogie de la tribu d'[[ʾÈfřayim]] descend de père en fils et s'arrête sur deux noms : « *Non, son fils ; [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], son fils* » (*1 Chroniques* 7:27). Le nom y est écrit *Non*, avec un *o*.
 
 ## Ce que le nom accompagne
 
-Il est là quand Moshèh change le nom de son fils : « *Moshèh appela Hōshéaʿ, fils de Nūn, Yəhōshuaʿ* » (*Nombres* 13:16). Le fils reçoit un **shém** neuf ; ==le père garde le sien==, et c'est par lui qu'on reconnaît que c'est le même homme.
+Il est là quand [[Mosheh|Moshèh]] change le nom de son fils : « [[Mosheh|Moshèh]] *appela [[Yehoshuaʿ-fils-de-Nun|Hōshéaʿ]], fils de Nūn, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]* » (*Nombres* 13:16). Le fils reçoit un **shém** neuf ; ==le père garde le sien==, et c'est par lui qu'on reconnaît que c'est le même homme.
 
-Il est là quand le jeune homme ne quitte pas la tente : « *son serviteur, Yəhōshuaʿ fils de Nūn, un jeune homme, ne s'éloignait pas du milieu de la tente* » (*Exode* 33:11).
+Il est là quand le jeune homme ne quitte pas la tente : « *son serviteur, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] fils de Nūn, un jeune homme, ne s'éloignait pas du milieu de la tente* » (*Exode* 33:11).
 
-Et il est là dans les derniers versets de la *Tōřāh*, quand la charge passe : « *Yəhōshuaʿ fils de Nūn était rempli de* **řūaḥ** *de* **ḥokhmāh** » (*Deutéronome* 34:9).
+Et il est là dans les derniers versets de la *Tōřāh*, quand la charge passe : « [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] *fils de Nūn était rempli de* **řūaḥ** *de* **ḥokhmāh** » (*Deutéronome* 34:9).
 
 ## Ce qu'en a fait le grec
 
-La Septante l'écrit Ναυη, *Nauē*. L'explication la plus simple est ==une faute de copie==. En capitales, le nom s'écrivait ΝΑΥΝ ; un copiste a lu ΝΑΥΗ, et la dernière lettre a changé. L'erreur a traversé les siècles, et le père de Yəhōshuaʿ est « Navé » dans les Bibles grecques. ==Une seule barre mal lue, et un nom devient méconnaissable.==
+La Septante l'écrit Ναυη, *Nauē*. L'explication la plus simple est ==une faute de copie==. En capitales, le nom s'écrivait ΝΑΥΝ ; un copiste a lu ΝΑΥΗ, et la dernière lettre a changé. L'erreur a traversé les siècles, et le père de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] est « Navé » dans les Bibles grecques. ==Une seule barre mal lue, et un nom devient méconnaissable.==
 
 ## Voir aussi
 

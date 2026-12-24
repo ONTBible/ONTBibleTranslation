@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīmèlèkh* / אֲבִימֶלֶךְ) — un nom composé : *ʾăvī*, ==mon père==, et **mèlèkh**. On entend d'abord ==mon père est **mèlèkh**==. D'autres y lisent le nom d'un dieu : ==Mèlèkh est mon père==. L'hébreu laisse les deux lectures, et l'ONT ne tranche pas. Le texte donne ce nom ==à plusieurs hommes==.
 
@@ -34,11 +34,11 @@ Alors [[ʾAvřāhām]] prie, et **ʾĔlohīm** ==guérit== ʾĂvīmèlèkh, sa *
 
 ## Ce qui suit
 
-Plus tard, ʾĂvīmèlèkh revient avec Pīkhol, le chef de son armée, et conclut avec [[ʾAvřāhām]] une **bəřīth** au puits de Bəʾéř-Shèvaʿ. Un ʾĂvīmèlèkh de [[Gerar|Gəřāř]] traitera de même avec [[Yitsḥāq]], pour les mêmes puits ; ==le texte ne dit pas si c'est le même homme==.
+Plus tard, ʾĂvīmèlèkh revient avec [[Pikhol|Pīkhol]], le chef de son armée, et conclut avec [[ʾAvřāhām]] une **bəřīth** au puits de Bəʾéř-Shèvaʿ. Un ʾĂvīmèlèkh de [[Gerar|Gəřāř]] traitera de même avec [[Yitsḥāq]], pour les mêmes puits ; ==le texte ne dit pas si c'est le même homme==.
 
 ## L'autre ʾĂvīmèlèkh
 
-Le **shém** revient dans le livre des Juges, porté par ==un fils de [[Gidʿōn]]==. Son père, qui avait refusé de régner sur Yisřāʾél (Juges 8:23), lui a pourtant donné ce nom : « mon père est **mèlèkh** » (Juges 8:31). Il tue ses soixante-dix frères sur une seule pierre et se fait roi à [[Shekhem|Shəkhèm]]. Il meurt après qu'une **ʾishshāh** lui a jeté une meule du haut d'une tour (Juges 9). Ce n'est pas le même homme.
+Le **shém** revient dans le livre des Juges, porté par ==un fils de [[Gidʿōn]]==. Son père, qui avait refusé de régner sur [[Yisraʾel|Yisřāʾél]] (Juges 8:23), lui a pourtant donné ce nom : « mon père est **mèlèkh** » (Juges 8:31). Il tue ses soixante-dix frères sur une seule pierre et se fait roi à [[Shekhem|Shəkhèm]]. Il meurt après qu'une **ʾishshāh** lui a jeté une meule du haut d'une tour (Juges 9). Ce n'est pas le même homme.
 
 ## Voir aussi
 

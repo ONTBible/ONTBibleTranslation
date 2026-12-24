@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvagthāʾ* / אֲבַגְתָא). C'est un nom de Perse, et on ne sait pas ce qu'il veut dire. Il ressemble beaucoup à celui qui le précède dans la liste, [[Bigtaʾ|Bigthāʾ]].
 

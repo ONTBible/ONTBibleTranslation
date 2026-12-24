@@ -7,17 +7,17 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂmāsay* / עֲמָשַׂי). Le sens n'est pas sûr. On y reconnaît peut-être le verbe *ʿāmas*, « porter une charge ».
 
 ## La réponse à la porte du refuge
 
-Des hommes de Binyāmin et de Yəhūdāh approchent du refuge de Dāwid. Il sort à leur rencontre. Il a déjà été trahi, et il demande : « *Est-ce en **shālōm** que vous venez à moi ?* » (*1 Chroniques* 12:18 (12:17)). Le **shālōm**, c'est quand rien ne manque entre deux personnes.
+Des hommes de [[Binyamin|Binyāmin]] et de [[Yehudah|Yəhūdāh]] approchent du refuge de [[Dawid|Dāwid]]. Il sort à leur rencontre. Il a déjà été trahi, et il demande : « *Est-ce en **shālōm** que vous venez à moi ?* » (*1 Chroniques* 12:18 (12:17)). Le **shālōm**, c'est quand rien ne manque entre deux personnes.
 
-Alors une **řūaḥ**, un souffle, « *revêtit ʿĂmāsay* », comme on enfile un vêtement. Et il dit : « *À toi, [[Dawid|Dāwid]] ! Et avec toi, fils de Yishay : **shālōm**, **shālōm** à toi, et **shālōm** à qui t'aide, car ton Dieu t'aide* » (*1 Chroniques* 12:19 (12:18)). ==Dāwid les reçoit, et il en fait des chefs de sa troupe.==
+Alors une **řūaḥ**, un souffle, « *revêtit ʿĂmāsay* », comme on enfile un vêtement. Et il dit : « *À toi, [[Dawid|Dāwid]] ! Et avec toi, fils de [[Yishai|Yishay]] : **shālōm**, **shālōm** à toi, et **shālōm** à qui t'aide, car ton Dieu t'aide* » (*1 Chroniques* 12:19 (12:18)). ==[[Dawid|Dāwid]] les reçoit, et il en fait des chefs de sa troupe.==
 
-ʿĂmāsay est appelé « *chef des Trente* », la troupe choisie de Dāwid. Certains pensent que c'est [[ʿAmasaʾ|ʿĂmāsāʾ]], un parent de Dāwid. Le texte ne le dit pas.
+ʿĂmāsay est appelé « *chef des Trente* », la troupe choisie de [[Dawid|Dāwid]]. Certains pensent que c'est [[ʿAmasaʾ|ʿĂmāsāʾ]], un parent de [[Dawid|Dāwid]]. Le texte ne le dit pas.
 
 ## Le même nom
 

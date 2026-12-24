@@ -6,13 +6,13 @@
 
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Binyāmin* / בִּנְיָמִן) veut dire « fils de la main droite ».
 
 ## Une maison pour deux
 
-Binyāmin et [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] réparent la muraille « *en face de leur maison* » (*Néhémie* 3:23). Le mot est au singulier : ils habitaient sans doute ensemble, ou dans deux logements d'un même bâtiment. Le verset ne nomme pas leurs pères et ne dit pas s'ils sont parents. Binyāmin porte le nom du dernier fils de Yaʿăqov, qui est aussi celui d'[[Binyamin-fils-de-Yaʿaqov|une tribu]]. Quand la muraille est finie, un [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin]] marche dans le cortège de la fête (*Néhémie* 12:34).
+Binyāmin et [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] réparent la muraille « *en face de leur maison* » (*Néhémie* 3:23). Le mot est au singulier : ils habitaient sans doute ensemble, ou dans deux logements d'un même bâtiment. Le verset ne nomme pas leurs pères et ne dit pas s'ils sont parents. Binyāmin porte le nom du dernier fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], qui est aussi celui d'[[Binyamin|une tribu]]. Quand la muraille est finie, un [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin]] marche dans le cortège de la fête (*Néhémie* 12:34).
 
 ## Le même nom
 

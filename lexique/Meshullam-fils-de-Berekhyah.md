@@ -10,7 +10,7 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). On ne sait pas au juste ce que ce nom veut dire. Une vingtaine d'hommes le portent dans la Bible.
 
@@ -20,9 +20,9 @@ Məshullām prend d'abord sa place près de la porte des Poissons, entre [[Merem
 
 ## Sa fille chez Tōviyyāh
 
-[[Toviyyah-l-ʿAmmoni|Tōviyyāh]], l'ʿAmmonī, fait tout pour que la muraille ne soit pas achevée. ==Or son fils [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] a épousé la fille de Məshullām== (*Néhémie* 6:18).
+[[Toviyyah-l-ʿAmmoni|Tōviyyāh]], l'[[ʿAmmon|ʿAmmonī]], fait tout pour que la muraille ne soit pas achevée. ==Or son fils [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] a épousé la fille de Məshullām== (*Néhémie* 6:18).
 
-Le livre cite ce mariage pour expliquer pourquoi tant de gens de Yəhūdāh restent liés à Tōviyyāh, lui écrivent et parlent en sa faveur. Il ne dit pas ce que Məshullām en pensait. On sait seulement qu'il a bâti sa part, deux fois.
+Le livre cite ce mariage pour expliquer pourquoi tant de gens de [[Yehudah|Yəhūdāh]] restent liés à [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], lui écrivent et parlent en sa faveur. Il ne dit pas ce que Məshullām en pensait. On sait seulement qu'il a bâti sa part, deux fois.
 
 ## Voir aussi
 

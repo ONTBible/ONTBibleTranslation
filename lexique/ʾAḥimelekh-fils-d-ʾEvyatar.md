@@ -8,19 +8,19 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais. Il se fait bien plus en avant que le *ḥ*.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥīmèlèkh* / אֲחִימֶלֶךְ). Le nom veut dire « frère de Mèlèkh ». Mèlèkh serait le nom d'un dieu ; le même mot veut dire « roi » en hébreu.
 
 ## Deux kohănīm pour Dāwid
 
-[[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et ʾĂḥīmèlèkh sont les **kohănīm** de [[Dawid|Dāwid]], ceux qui servent au sanctuaire (*2 Samuel* 8:17). Tous deux descendent d'ʾAhăřon, mais par deux fils différents : Tsādōq par ʾÈlʿāzāř, ʾĂḥīmèlèkh par ʾĪthāmāř (*1 Chroniques* 24:3).
+[[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et ʾĂḥīmèlèkh sont les **kohănīm** de [[Dawid|Dāwid]], ceux qui servent au sanctuaire (*2 Samuel* 8:17). Tous deux descendent d'[[ʾAharon|ʾAhăřon]], mais par deux fils différents : [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] par [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], ʾĂḥīmèlèkh par [[ʾItamar|ʾĪthāmāř]] (*1 Chroniques* 24:3).
 
-Ensemble, ils aident Dāwid à répartir le service entre les familles. Le sort décide, pour les uns comme pour les autres. Un secrétaire, [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]], écrit les noms devant eux (*1 Chroniques* 24:6).
+Ensemble, ils aident [[Dawid|Dāwid]] à répartir le service entre les familles. Le sort décide, pour les uns comme pour les autres. Un secrétaire, [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]], écrit les noms devant eux (*1 Chroniques* 24:6).
 
 ## Le père et le fils
 
-Ce verset pose une question. ʾĂḥīmèlèkh y est « *fils d'ʾÈvyāthāř* ». Or le récit de la fuite de Dāwid dit l'inverse : [[ʾEvyatar|ʾÈvyāthāř]] y est le fils d'un ʾĂḥīmèlèkh, et c'est lui qui rejoint Dāwid (*1 Samuel* 22:20).
+Ce verset pose une question. ʾĂḥīmèlèkh y est « *fils d'[[ʾEvyatar|ʾÈvyāthāř]]* ». Or le récit de la fuite de [[Dawid|Dāwid]] dit l'inverse : [[ʾEvyatar|ʾÈvyāthāř]] y est le fils d'un ʾĂḥīmèlèkh, et c'est lui qui rejoint [[Dawid|Dāwid]] (*1 Samuel* 22:20).
 
 Peut-être le petit-fils portait-il le nom de son grand-père. Peut-être les deux noms ont-ils été échangés dans la liste. Le texte ne permet pas de choisir. *1 Chroniques* 18:16 écrit même ʾĂvīmèlèkh au lieu d'ʾĂḥīmèlèkh.
 

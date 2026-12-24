@@ -7,7 +7,7 @@
 - *be* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bənāyāh* / בְּנָיָה) veut dire « Yāh a bâti ». Yāh est une forme courte de **YHWH**.
 

@@ -11,15 +11,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăvatstsinyāh* / חֲבַצִּנְיָה). On ne sait pas ce que ce nom veut dire.
 
 ## Une famille qui vit sous la tente
 
-Ḥăvatstsinyāh appartient au clan des Řékhāvīm. Ils descendent de [[Rekhav-pere-de-Yehonadav|Řékhāv]], et leur ancêtre Yōnādāv leur a laissé une règle : pas de vin, pas de maisons, pas de champs ni de vignes. Ils habitent des tentes.
+Ḥăvatstsinyāh appartient au clan des [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]. Ils descendent de [[Rekhav-pere-de-Yehonadav|Řékhāv]], et leur ancêtre [[Yehonadav|Yōnādāv]] leur a laissé une règle : pas de vin, pas de maisons, pas de champs ni de vignes. Ils habitent des tentes.
 
-L'armée de Bāvèl les a poussés à se réfugier à Yəřūshālayim. Son petit-fils [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]] est alors l'homme que Yiřməyāhū va chercher, avec toute la famille (*Jérémie* 35:3).
+L'armée de [[Bavel|Bāvèl]] les a poussés à se réfugier à [[Yerushalayim|Yəřūshālayim]]. Son petit-fils [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]] est alors l'homme que [[Yirmeyahu|Yiřməyāhū]] va chercher, avec toute la famille (*Jérémie* 35:3).
 
 ## Voir aussi
 

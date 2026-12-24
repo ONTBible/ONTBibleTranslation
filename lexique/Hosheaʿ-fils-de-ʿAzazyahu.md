@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Hōshéaʿ* / הוֹשֵׁעַ) veut dire « délivrance ».
 
 ## Un nom de sa tribu
 
-Hōshéaʿ dirige la tribu d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] au temps de Dāwid (*1 Chroniques* 27:20). Dans cette tribu, un homme célèbre avait déjà porté ce nom. C'est [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], celui qui a fait entrer le peuple dans le pays. Il s'appelait d'abord Hōshéaʿ, et Moshèh a changé son nom (*Nombres* 13:16). Le chef choisi sous Dāwid porte donc l'ancien nom du héros de sa tribu. Le texte ne dit pas si c'était voulu.
+Hōshéaʿ dirige la tribu d'[[ʾEfrayim|ʾÈfřayim]] au temps de [[Dawid|Dāwid]] (*1 Chroniques* 27:20). Dans cette tribu, un homme célèbre avait déjà porté ce nom. C'est [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], celui qui a fait entrer le peuple dans le pays. Il s'appelait d'abord Hōshéaʿ, et [[Mosheh|Moshèh]] a changé son nom (*Nombres* 13:16). Le chef choisi sous [[Dawid|Dāwid]] porte donc l'ancien nom du héros de sa tribu. Le texte ne dit pas si c'était voulu.
 
 ## Voir aussi
 

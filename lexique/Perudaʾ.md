@@ -9,7 +9,7 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Pəřūdāʾ* / פְּרוּדָא) vient peut-être de *pāřad*, séparer.
 

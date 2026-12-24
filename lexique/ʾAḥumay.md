@@ -8,15 +8,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥūmay* / אֲחוּמַי). On ne sait pas ce que ce nom veut dire. Il ne se lit qu'une fois dans la Bible.
 
 ## Une famille de Tsořʿāh
 
-ʾĂḥūmay et son frère [[Lahad|Lāhad]] sont fils de [[Yaḥat-fils-de-Reʾayah|Yaḥath]], dans la tribu de Yəhūdāh. Le verset conclut : « *ce sont les familles du Tsāřəʿāthī* », c'est-à-dire des gens de Tsořʿāh (*1 Chroniques* 4:2).
+ʾĂḥūmay et son frère [[Lahad|Lāhad]] sont fils de [[Yaḥat-fils-de-Reʾayah|Yaḥath]], dans la tribu de [[Yehudah|Yəhūdāh]]. Le verset conclut : « *ce sont les familles du Tsāřəʿāthī* », c'est-à-dire des gens de Tsořʿāh (*1 Chroniques* 4:2).
 
-Tsořʿāh est un village des collines basses, à l'occident. C'est de là que venait Mānōaḥ, le père de Shimshōn, l'homme à la force immense (*Juges* 13:2). La liste rattache donc un village à une famille.
+Tsořʿāh est un village des collines basses, à l'occident. C'est de là que venait [[Manoaḥ|Mānōaḥ]], le père de [[Shimshon|Shimshōn]], l'homme à la force immense (*Juges* 13:2). La liste rattache donc un village à une famille.
 
 ## Voir aussi
 

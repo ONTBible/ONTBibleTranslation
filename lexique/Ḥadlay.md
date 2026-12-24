@@ -6,13 +6,13 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥadlāy* / חַדְלָי) : on ne sait pas ce que ce nom veut dire. Aucun autre homme ne le porte dans la Bible.
 
 ## Le père du quatrième chef
 
-Ḥadlāy est connu par son fils [[ʿAmasaʾ-fils-de-Ḥadlay|ʿĂmāsāʾ]], un chef d'ʾÈfřayim. Ce fils s'oppose à des soldats qui ramènent des captifs de Yəhūdāh (*2 Chroniques* 28:12). Le livre cite quatre chefs ce jour-là, chacun avec le nom de son père. Celui de Ḥadlāy termine la ligne. Lui-même ne parle pas et ne fait rien dans le récit.
+Ḥadlāy est connu par son fils [[ʿAmasaʾ-fils-de-Ḥadlay|ʿĂmāsāʾ]], un chef d'[[ʾEfrayim|ʾÈfřayim]]. Ce fils s'oppose à des soldats qui ramènent des captifs de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 28:12). Le livre cite quatre chefs ce jour-là, chacun avec le nom de son père. Celui de Ḥadlāy termine la ligne. Lui-même ne parle pas et ne fait rien dans le récit.
 
 ## Voir aussi
 

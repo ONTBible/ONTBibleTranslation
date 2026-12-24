@@ -41,7 +41,7 @@ Ce qui les borne, c'est tout ce qui les entoure. La statue tient sa place d'un a
 
 Le mot revient après les grandes eaux, et il protège : « *Qui verse le sang de l'**ʾādām**, par l'**ʾādām** son sang sera versé, car au* tsèlèm *d'**ʾĔlohīm** il a fait l'* **ʾādām** » (*Genèse* 9:6).
 
-Ailleurs, le même mot nomme les idoles, que l'on brise dans le temple de Baʿal (*2 Rois* 11:18). ==La Bible fait détruire les images de métal, et défend de toucher à l'image vivante.== Elle ne le dit pas en une phrase.
+Ailleurs, le même mot nomme les idoles, que l'on brise dans le temple de [[Baʿal]] (*2 Rois* 11:18). ==La Bible fait détruire les images de métal, et défend de toucher à l'image vivante.== Elle ne le dit pas en une phrase.
 
 Un commentaire juif ancien de l'*Exode*, la *Mekhilta*, l'a raconté. Un roi entre dans un pays, et on lui dresse des statues. Plus tard, on les renverse et on les brise : c'est lui qu'on a diminué. De même, dit-elle, verser le sang, c'est « *diminuer la ressemblance* », et elle cite notre verset.
 

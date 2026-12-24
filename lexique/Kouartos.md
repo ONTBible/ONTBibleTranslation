@@ -8,15 +8,15 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Kouartos* / Κούαρτος). C'est un nom latin écrit à la grecque. Il veut dire « le quatrième ».
 
 ## « Le frère »
 
-Autour de Shāʾūl, au moment où il finit sa lettre à ceux de Rōmē, plusieurs personnes veulent ajouter leur salut. [[Gaios-hôte-de-Shaʾul|Gaios]] est celui qui le loge. [[Erastos]] est l'intendant de la ville. Le dernier est seulement « *Kouartos, le frère* » (*Romains* 16:23).
+Autour de [[Shaʾul-de-Tarsos|Shāʾūl]], au moment où il finit sa lettre à ceux de Rōmē, plusieurs personnes veulent ajouter leur salut. [[Gaios-hôte-de-Shaʾul|Gaios]] est celui qui le loge. [[Erastos]] est l'intendant de la ville. Le dernier est seulement « *Kouartos, le frère* » (*Romains* 16:23).
 
-Frère de qui ? Entre eux, ceux qui s'attachent à Yéshūaʿ s'appelaient « frères ». C'est sans doute ce que le mot veut dire ici. On ne sait rien de plus de lui.
+Frère de qui ? Entre eux, ceux qui s'attachent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'appelaient « frères ». C'est sans doute ce que le mot veut dire ici. On ne sait rien de plus de lui.
 
 ## D'où nous le savons
 

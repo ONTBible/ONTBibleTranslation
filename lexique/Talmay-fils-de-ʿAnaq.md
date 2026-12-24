@@ -4,7 +4,7 @@
 
 *tal-MAÏ* — on appuie sur *MAÏ*.
 
-## Le shém
+## Le **Shém**
 
 (*Talmay* / תַּלְמַי). On ne sait pas avec certitude ce que ce nom veut dire. Il ressemble à *tèlèm*, le sillon que trace la charrue.
 
@@ -12,13 +12,13 @@
 
 La Bible nomme trois fois les fils de [[ʿAnaq|ʿĂnāq]]. L'ordre des deux premiers change. Talmay, lui, vient chaque fois à la fin.
 
-On le voit d'abord à Ḥèvřōn, quand les explorateurs de Moshèh passent par la ville (*Nombres* 13:22). Ils reviennent en parlant de villes fermées par des murs et d'hommes immenses.
+On le voit d'abord à [[Ḥevron|Ḥèvřōn]], quand les explorateurs de [[Mosheh|Moshèh]] passent par la ville (*Nombres* 13:22). Ils reviennent en parlant de villes fermées par des murs et d'hommes immenses.
 
 ## Une ville perdue
 
-Des années plus tard, le peuple entre dans le pays. Yəhōshuaʿ a donné Ḥèvřōn à [[Kalev|Kālév]], qui la prend et en chasse Talmay et ses deux frères (*Josué* 15:14). Le livre des *Juges* rapporte aussi cette défaite (*Juges* 1:10).
+Des années plus tard, le peuple entre dans le pays. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a donné [[Ḥevron|Ḥèvřōn]] à [[Kalev|Kālév]], qui la prend et en chasse Talmay et ses deux frères (*Josué* 15:14). Le livre des *Juges* rapporte aussi cette défaite (*Juges* 1:10).
 
-Un autre [[Talmay-roi-de-Geshur|Talmay]] sera **mèlèkh** à Gəshūř, au temps de Dāwid. Sa fille sera la mère d'ʾAvshālōm (*2 Samuel* 3:3).
+Un autre [[Talmay-roi-de-Geshur|Talmay]] sera **mèlèkh** à Gəshūř, au temps de [[Dawid|Dāwid]]. Sa fille sera la mère d'[[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 3:3).
 
 ## Voir aussi
 

@@ -8,15 +8,15 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
-(*Shāʾūl* / שָׁאוּל). Le nom veut dire « demandé » : un enfant qu'on a demandé. C'est aussi celui du premier **mèlèkh** de Yisřāʾél.
+(*Shāʾūl* / שָׁאוּל). Le nom veut dire « demandé » : un enfant qu'on a demandé. C'est aussi celui du premier **mèlèkh** de [[Yisraʾel|Yisřāʾél]].
 
 ## Shāʾūl ou Yōʾél ?
 
-Ce Shāʾūl est de la tribu de Léwī, dans la famille de Qəhāth. Son père est [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]] (*1 Chroniques* 6:9 (6:24)).
+Ce Shāʾūl est de la tribu de [[Lewi|Léwī]], dans la famille de [[Qehat|Qəhāth]]. Son père est [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]] (*1 Chroniques* 6:9 (6:24)).
 
-La même famille est donnée une seconde fois, en remontant depuis le chanteur Hémān. À la place de Shāʾūl, on y lit Yōʾél, fils de ʿĂzařyāh (*1 Chroniques* 6:21 (6:36)). Est-ce un seul homme avec deux noms, ou une erreur de copie ? Le texte ne permet pas de choisir.
+La même famille est donnée une seconde fois, en remontant depuis le chanteur [[Heman-le-chanteur|Hémān]]. À la place de Shāʾūl, on y lit [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]], fils de ʿĂzařyāh (*1 Chroniques* 6:21 (6:36)). Est-ce un seul homme avec deux noms, ou une erreur de copie ? Le texte ne permet pas de choisir.
 
 ## Voir aussi
 

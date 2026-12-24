@@ -24,7 +24,7 @@ L'hébreu peut plier ce verbe d'une autre façon : *hithhallékh* (הִתְהַ�
 
 Deux hommes seulement sont dits *hithhallékh* avec **ʾĔlohīm** : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (Genèse 5:22 et 5:24) et [[Noaḥ]] (Genèse 6:9).
 
-La phrase ne dit pas qu'ils sont allés le trouver. Elle dit qu'ils ont vécu à ses côtés, un jour après l'autre, comme on marche avec un ami. Pour Ḥănōkh, le texte compte trois cents ans.
+La phrase ne dit pas qu'ils sont allés le trouver. Elle dit qu'ils ont vécu à ses côtés, un jour après l'autre, comme on marche avec un ami. Pour [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], le texte compte trois cents ans.
 
 Sa vie se termine autrement que celle des autres. Dans cette liste, chaque notice finit par le même mot, *wa-yāmoth*, « et il mourut ». Pour lui on lit : « *et il ne fut plus là, car* **ʾĔlohīm** *l'avait pris* » (*wə-ʾénènnū kī lāqaḥ ʾothō ʾĔlohīm* / וְאֵינֶנּוּ כִּי לָקַח אֹתוֹ אֱלֹהִים), Genèse 5:24. ==Le texte n'explique pas ce qui s'est passé.==
 

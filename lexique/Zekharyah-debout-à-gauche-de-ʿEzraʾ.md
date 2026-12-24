@@ -9,7 +9,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. Yāh est une forme courte de **YHWH**.
 
@@ -17,7 +17,7 @@
 
 Zəkhařyāh est l'avant-dernier des sept hommes à la gauche de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Néhémie* 8:4).
 
-Le lendemain de cette lecture, les chefs de famille reviennent étudier le livre. Ils y trouvent qu'il faut habiter sous des cabanes de branches, ce mois-là. Tout le monde sort couper de l'olivier, du myrte et du palmier (*Néhémie* 8:15). On n'avait plus fait ainsi depuis le temps de Yéshūaʿ, fils de Nūn, dit le texte (*Néhémie* 8:17).
+Le lendemain de cette lecture, les chefs de famille reviennent étudier le livre. Ils y trouvent qu'il faut habiter sous des cabanes de branches, ce mois-là. Tout le monde sort couper de l'olivier, du myrte et du palmier (*Néhémie* 8:15). On n'avait plus fait ainsi depuis le temps de [[Yehoshuaʿ-fils-de-Nun|Yéshūaʿ]], fils de [[Nun|Nūn]], dit le texte (*Néhémie* 8:17).
 
 ## Le même nom
 

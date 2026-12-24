@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂnāh* / עֲנָה). On ne sait pas ce que ce nom veut dire. Il ressemble au verbe « répondre », mais le lien n'est pas sûr.
 
@@ -21,17 +21,17 @@ En tout cas, la découverte était assez connue pour servir à le reconnaître :
 
 ## Un ʿĂnāh ou deux ?
 
-Il vit au pays de [[Seʿir|Séʿīř]], dans la montagne, avant que la famille de ʿÉsāw en devienne maîtresse. Ses gens s'appellent les Ḥořī.
+Il vit au pays de [[Seʿir|Séʿīř]], dans la montagne, avant que la famille de [[ʿEsaw|ʿÉsāw]] en devienne maîtresse. Ses gens s'appellent les [[Ḥorim|Ḥořī]].
 
-La liste nomme d'abord un ʿĂnāh parmi les fils de Séʿīř, à côté de Tsivʿōn (*Genèse* 36:20). Quatre versets plus loin, ʿĂnāh est le fils de ce même Tsivʿōn. Il y a peut-être un oncle et un neveu du même nom. Ou bien c'est un seul homme, compté une fois comme chef et une fois comme fils. Le livre des *Chroniques* recopie les deux lignes sans rien expliquer (*1 Chroniques* 1:38-40).
+La liste nomme d'abord un ʿĂnāh parmi les fils de [[Seʿir|Séʿīř]], à côté de [[Tsivʿon|Tsivʿōn]] (*Genèse* 36:20). Quatre versets plus loin, ʿĂnāh est le fils de ce même [[Tsivʿon|Tsivʿōn]]. Il y a peut-être un oncle et un neveu du même nom. Ou bien c'est un seul homme, compté une fois comme chef et une fois comme fils. Le livre des *Chroniques* recopie les deux lignes sans rien expliquer (*1 Chroniques* 1:38-40).
 
-Un ʿĂnāh figure aussi parmi les chefs des Ḥořī, chacun à la tête de son groupe (*Genèse* 36:29).
+Un ʿĂnāh figure aussi parmi les chefs des [[Ḥorim|Ḥořī]], chacun à la tête de son groupe (*Genèse* 36:29).
 
 ## Le père d'une épouse de ʿÉsāw
 
-ʿĂnāh a un fils, [[Dishon|Dīshōn]], et une fille, [[ʾOholivamah|ʾOhŏlīvāmāh]] (*Genèse* 36:25). [[ʾEdom|ʿÉsāw]] épouse cette fille. Voilà pourquoi une famille de Séʿīř entre dans celle de Yitsḥāq.
+ʿĂnāh a un fils, [[Dishon|Dīshōn]], et une fille, [[ʾOholivamah|ʾOhŏlīvāmāh]] (*Genèse* 36:25). [[ʾEdom|ʿÉsāw]] épouse cette fille. Voilà pourquoi une famille de [[Seʿir|Séʿīř]] entre dans celle de [[Yitsḥaq|Yitsḥāq]].
 
-Trois petits-fils de ʿĂnāh deviennent des chefs à leur tour. La liste les rattache encore à lui : « *ce sont les chefs d'ʾOhŏlīvāmāh, fille de ʿĂnāh* » (*Genèse* 36:18).
+Trois petits-fils de ʿĂnāh deviennent des chefs à leur tour. La liste les rattache encore à lui : « *ce sont les chefs d'[[ʾOholivamah|ʾOhŏlīvāmāh]], fille de ʿĂnāh* » (*Genèse* 36:18).
 
 ## Voir aussi
 

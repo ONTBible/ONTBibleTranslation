@@ -6,25 +6,25 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Filippos* / Φίλιππος). C'est un nom grec, fait de *filos*, l'ami, et de *hippos*, le cheval : « celui qui aime les chevaux ». L'un des [[Filippos-l-un-des-Douze|Douze]] s'appelle aussi Filippos.
 
 ## Choisi pour la distribution
 
-À Yəřūshālayim, sept hommes sont choisis pour que les veuves reçoivent leur part de nourriture. Filippos est nommé le deuxième, après [[Stefanos]] (*Actes* 6:5).
+À [[Yerushalayim|Yəřūshālayim]], sept hommes sont choisis pour que les veuves reçoivent leur part de nourriture. Filippos est nommé le deuxième, après [[Stefanos]] (*Actes* 6:5).
 
-Stefanos est tué à coups de pierres. Le même jour, on se met à pourchasser les disciples, et ils se dispersent hors de la ville.
+[[Stefanos]] est tué à coups de pierres. Le même jour, on se met à pourchasser les disciples, et ils se dispersent hors de la ville.
 
 ## À Shoməřōn
 
-Filippos descend à Shoməřōn. Les gens de cette région et ceux de Yəřūshālayim ne s'aiment pas. Il leur annonce pourtant l'Oint, celui que tout Yisřāʾél attend. Les foules l'écoutent. Des hommes paralysés et des boiteux sont guéris, et « *il y eut une grande joie dans cette ville* » (*Actes* 8:8).
+Filippos descend à [[Shomron|Shoməřōn]]. Les gens de cette région et ceux de [[Yerushalayim|Yəřūshālayim]] ne s'aiment pas. Il leur annonce pourtant l'Oint, celui que tout [[Yisraʾel|Yisřāʾél]] attend. Les foules l'écoutent. Des hommes paralysés et des boiteux sont guéris, et « *il y eut une grande joie dans cette ville* » (*Actes* 8:8).
 
 Hommes et femmes se font immerger. Même [[Shimʿon-le-magicien|Shimʿōn]], un magicien connu de tous, reçoit la **təvīlāh**, l'immersion, et ne quitte plus Filippos.
 
 ## Un char sur une route déserte
 
-Un **malʾākh** du Seigneur, un envoyé, dit à Filippos de prendre la route qui descend de Yəřūshālayim à ʿAzzāh. Elle est déserte. Un char y roule. À l'intérieur est assis un homme de Kūsh, un eunuque, qui garde le trésor de la reine de son pays. Il lit à voix haute le livre de [[Yeshaʿyahu|Yəshaʿyāhū]].
+Un **malʾākh** du Seigneur, un envoyé, dit à Filippos de prendre la route qui descend de [[Yerushalayim|Yəřūshālayim]] à [[ʿAzzah|ʿAzzāh]]. Elle est déserte. Un char y roule. À l'intérieur est assis un homme de [[Koush|Kūsh]], un eunuque, qui garde le trésor de la reine de son pays. Il lit à voix haute le livre de [[Yeshaʿyahu|Yəshaʿyāhū]].
 
 Filippos court jusqu'au char et demande : « *Comprends-tu ce que tu lis ?* » L'homme répond : « *Comment le pourrais-je, si personne ne me guide ?* » (*Actes* 8:30-31). Il l'invite à monter s'asseoir à côté de lui.
 
@@ -34,7 +34,7 @@ Le passage parle d'un homme mené à la mort comme une brebis, sans ouvrir la bo
 
 ## Une maison à Kaisareia
 
-Filippos se retrouve à ʾAshdōd, puis va de ville en ville jusqu'à Kaisareia, au bord de la mer.
+Filippos se retrouve à [[ʾAshdod|ʾAshdōd]], puis va de ville en ville jusqu'à Kaisareia, au bord de la mer.
 
 Bien des années après, [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons logent chez lui. Il est appelé « *celui qui porte l'annonce, l'un des Sept* » (*Actes* 21:8). Il a quatre filles, non mariées, qui parlent comme des **nəvīʾīm** : elles portent la parole d'**ʾĔlohīm** (*Actes* 21:9).
 

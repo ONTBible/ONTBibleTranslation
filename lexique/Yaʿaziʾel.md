@@ -7,19 +7,19 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yaʿăzīʾél* / יַעֲזִיאֵל) : on ne sait pas ce que ce nom veut dire. Il se termine par **ʾÉl**, un nom de Dieu.
 
 ## Trois versets, trois orthographes
 
-Ce Léwī est un musicien de [[Dawid|Dāwid]]. On le suit de verset en verset grâce à ses voisins, car son nom change à chaque fois.
+Ce [[Lewi|Léwī]] est un musicien de [[Dawid|Dāwid]]. On le suit de verset en verset grâce à ses voisins, car son nom change à chaque fois.
 
-Quand on choisit les musiciens, il s'appelle Yaʿăzīʾél (*1 Chroniques* 15:18). Deux versets plus loin, il est ʿĂzīʾél, entre les deux mêmes hommes, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] et [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chroniques* 15:20). Au chapitre suivant, on lit à cette place Yəʿīʾél (*1 Chroniques* 16:5). Un copiste a pu se tromper. Le vrai nom était peut-être ʿUzzīʾél, qui est courant chez les Ləwiyyim.
+Quand on choisit les musiciens, il s'appelle Yaʿăzīʾél (*1 Chroniques* 15:18). Deux versets plus loin, il est ʿĂzīʾél, entre les deux mêmes hommes, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] et [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chroniques* 15:20). Au chapitre suivant, on lit à cette place Yəʿīʾél (*1 Chroniques* 16:5). Un copiste a pu se tromper. Le vrai nom était peut-être ʿUzzīʾél, qui est courant chez les [[Lewi|Ləwiyyim]].
 
 ## Son travail
 
-Il joue de la harpe pendant que le coffre de **YHWH** monte à Yəřūshālayim. Ensuite, Dāwid le garde parmi les musiciens qui servent devant le coffre, dans sa tente. S'il est bien le Yəʿīʾél du verset 5, il y tient la troisième place, après [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] et Zəkhařyāhū.
+Il joue de la harpe pendant que le coffre de **YHWH** monte à [[Yerushalayim|Yəřūshālayim]]. Ensuite, [[Dawid|Dāwid]] le garde parmi les musiciens qui servent devant le coffre, dans sa tente. S'il est bien le Yəʿīʾél du verset 5, il y tient la troisième place, après [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] et [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]].
 
 ## D'où nous le savons
 

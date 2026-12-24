@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) veut dire « **YHWH** est salut », **YHWH** sauve. C'est une forme courte de Yəhōshuaʿ.
 
 ## Une branche dans une grande famille
 
-Les fils de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] sont si nombreux que la liste du retour précise leurs branches : ce sont « *les fils de Yéshūaʿ, Yōʾāv* », 2 812 hommes (*Esdras* 2:6). Entre les deux noms, *Esdras* n'écrit pas « et ». *Néhémie* l'ajoute, et compte 2 818 hommes (*Néhémie* 7:11). Yéshūaʿ est donc sans doute l'ancêtre d'une des deux branches. Il ne faut pas le confondre avec [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] le **kohén**, qui conduit le retour avec Zəřubbāvèl (*Esdras* 2:2).
+Les fils de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] sont si nombreux que la liste du retour précise leurs branches : ce sont « *les fils de Yéshūaʿ, [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]* », 2 812 hommes (*Esdras* 2:6). Entre les deux noms, *Esdras* n'écrit pas « et ». *Néhémie* l'ajoute, et compte 2 818 hommes (*Néhémie* 7:11). Yéshūaʿ est donc sans doute l'ancêtre d'une des deux branches. Il ne faut pas le confondre avec [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] le **kohén**, qui conduit le retour avec [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2).
 
 ## Voir aussi
 

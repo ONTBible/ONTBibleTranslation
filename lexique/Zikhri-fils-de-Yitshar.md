@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zikhřī* / זִכְרִי). Le nom se rattache au verbe *zākhař*, se souvenir.
 
 ## Le premier d'une série
 
-Douze hommes s'appellent Zikhřī dans la Bible. Celui-ci est le plus ancien. Il est le troisième fils de [[Yitshar|Yitshāř]], et le cousin de Moshèh et d'ʾAhăřon (*Exode* 6:21).
+Douze hommes s'appellent Zikhřī dans la Bible. Celui-ci est le plus ancien. Il est le troisième fils de [[Yitshar|Yitshāř]], et le cousin de [[Mosheh|Moshèh]] et d'[[ʾAharon|ʾAhăřon]] (*Exode* 6:21).
 
-Quand les livres des *Chroniques* reprennent la famille de Yitshāř, ils nomment un seul chef, [[Shelomit-fils-de-Yitshar|Shəlomīth]] (*1 Chroniques* 23:18). Zikhřī n'y paraît plus. Le texte ne dit pas s'il a eu des enfants.
+Quand les livres des *Chroniques* reprennent la famille de [[Yitshar|Yitshāř]], ils nomment un seul chef, [[Shelomit-fils-de-Yitshar|Shəlomīth]] (*1 Chroniques* 23:18). Zikhřī n'y paraît plus. Le texte ne dit pas s'il a eu des enfants.
 
 ## Voir aussi
 

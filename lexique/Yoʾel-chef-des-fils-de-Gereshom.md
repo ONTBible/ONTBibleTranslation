@@ -6,13 +6,13 @@
 
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾél* / יוֹאֵל) veut dire « **YHWH** est Dieu ».
 
 ## « La première fois, vous n'étiez pas là »
 
-Yōʾél est le **sař**, le chef, de cent trente hommes de la famille de [[Gereshon|Géřəshōm]] (*1 Chroniques* 15:7). [[Dawid|Dāwid]] le convoque avec cinq autres chefs. Il leur explique l'échec du premier voyage du coffre : « *La première fois, ce n'était pas vous* » (*1 Chroniques* 15:13). C'est aux Ləwiyyim de le porter. Un [[Yoʾel-gardien-des-tresors-avec-Zetam|autre Yōʾél]] de la même famille garde plus tard les trésors de la maison de **YHWH** (*1 Chroniques* 26:22). C'est peut-être le même homme.
+Yōʾél est le **sař**, le chef, de cent trente hommes de la famille de [[Gereshon|Géřəshōm]] (*1 Chroniques* 15:7). [[Dawid|Dāwid]] le convoque avec cinq autres chefs. Il leur explique l'échec du premier voyage du coffre : « *La première fois, ce n'était pas vous* » (*1 Chroniques* 15:13). C'est aux [[Lewi|Ləwiyyim]] de le porter. Un [[Yoʾel-gardien-des-tresors-avec-Zetam|autre Yōʾél]] de la même famille garde plus tard les trésors de la maison de **YHWH** (*1 Chroniques* 26:22). C'est peut-être le même homme.
 
 ## Le même nom
 

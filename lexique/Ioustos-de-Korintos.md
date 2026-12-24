@@ -7,13 +7,13 @@
 - *ou* : comme dans « loup ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Ioustos* / Ἰοῦστος). C'est un nom latin, *Justus*, « le juste », écrit à la grecque. L'homme s'appelle en entier Titios Ioustos.
 
 ## Le voisin de la synagogue
 
-À Korinthos, Shāʾūl parle à la synagogue chaque shabbath. Il y dit que Yéshūaʿ est l'Oint. On s'oppose à lui et on l'insulte. Il secoue ses vêtements et s'en va : désormais, il ira vers les **gōyim**, les autres peuples (*Actes* 18:6).
+À Korinthos, [[Shaʾul-de-Tarsos|Shāʾūl]] parle à la synagogue chaque shabbath. Il y dit que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est l'Oint. On s'oppose à lui et on l'insulte. Il secoue ses vêtements et s'en va : désormais, il ira vers les **gōyim**, les autres peuples (*Actes* 18:6).
 
 Il ne va pas loin. Il entre chez Ioustos, « *un homme qui honore **ʾĔlohīm*** ». Le livre parle ainsi de gens des autres peuples qui viennent écouter à la synagogue. ==Sa maison touche la synagogue== (*Actes* 18:7).
 

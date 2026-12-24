@@ -7,19 +7,19 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīnādāv* / אֲבִינָדָב). Le nom veut dire « mon père est noble », généreux.
 
 ## Le coffre chez lui
 
-Le coffre de **YHWH** revient de chez les Pəlishtīm, qui l'avaient pris au combat. À Béth Shèmèsh, des gens meurent pour l'avoir regardé, et la ville n'en veut plus. Les hommes de Qiřyath Yəʿāřīm viennent le chercher. Ils le déposent dans la maison d'ʾĂvīnādāv, sur la colline. Son fils [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]] est mis à part pour le garder (*1 Samuel* 7:1).
+Le coffre de **YHWH** revient de chez les [[Pelishtim|Pəlishtīm]], qui l'avaient pris au combat. À Béth Shèmèsh, des gens meurent pour l'avoir regardé, et la ville n'en veut plus. Les hommes de Qiřyath Yəʿāřīm viennent le chercher. Ils le déposent dans la maison d'ʾĂvīnādāv, sur la colline. Son fils [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]] est mis à part pour le garder (*1 Samuel* 7:1).
 
-Vingt ans passent, et tout Yisřāʾél soupire après **YHWH** (*1 Samuel* 7:2).
+Vingt ans passent, et tout [[Yisraʾel|Yisřāʾél]] soupire après **YHWH** (*1 Samuel* 7:2).
 
 ## Le départ
 
-Devenu **mèlèkh**, Dāwid veut le coffre à Yəřūshālayim. On le sort de chez ʾĂvīnādāv sur un chariot neuf, conduit par ses fils [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] et [[ʾAḥyo-fils-d-ʾAvinadav|ʾAḥyō]] (*2 Samuel* 6:3 ; *1 Chroniques* 13:7). En chemin, les bœufs font un écart. ʿUzzāʾ tend la main vers le coffre et le saisit. Il meurt sur place (*2 Samuel* 6:6-7).
+Devenu **mèlèkh**, [[Dawid|Dāwid]] veut le coffre à [[Yerushalayim|Yəřūshālayim]]. On le sort de chez ʾĂvīnādāv sur un chariot neuf, conduit par ses fils [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] et [[ʾAḥyo-fils-d-ʾAvinadav|ʾAḥyō]] (*2 Samuel* 6:3 ; *1 Chroniques* 13:7). En chemin, les bœufs font un écart. [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] tend la main vers le coffre et le saisit. Il meurt sur place (*2 Samuel* 6:6-7).
 
 Le texte ne dit pas si ʾĂvīnādāv vivait encore ce jour-là.
 

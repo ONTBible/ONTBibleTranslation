@@ -8,15 +8,15 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAlwān* / עַלְוָן). On ne sait pas ce que ce nom veut dire.
 
 ## Le premier de cinq frères
 
-[[Shoval-fils-de-Seʿir|Shōvāl]], chef chez les Ḥořī, a cinq fils. ʿAlwān est nommé en tête (*Genèse* 36:23). C'est sans doute l'aîné, mais le verset ne dit pas « premier-né ».
+[[Shoval-fils-de-Seʿir|Shōvāl]], chef chez les [[Ḥorim|Ḥořī]], a cinq fils. ʿAlwān est nommé en tête (*Genèse* 36:23). C'est sans doute l'aîné, mais le verset ne dit pas « premier-né ».
 
-Dans *1 Chroniques* 1:40, il s'appelle ʿAlyān. Un chef d'ʾĔdōm porte un nom très voisin, [[ʿAlwah|ʿAlwāh]] (*Genèse* 36:40). Celui-là figure dans la liste des chefs de ʿÉsāw, et non chez les anciens habitants du pays.
+Dans *1 Chroniques* 1:40, il s'appelle ʿAlyān. Un chef d'[[ʾEdom|ʾĔdōm]] porte un nom très voisin, [[ʿAlwah|ʿAlwāh]] (*Genèse* 36:40). Celui-là figure dans la liste des chefs de [[ʿEsaw|ʿÉsāw]], et non chez les anciens habitants du pays.
 
 ## Voir aussi
 

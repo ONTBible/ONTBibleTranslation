@@ -7,13 +7,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 Une nuit, au gué du Yabboq. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a fait passer de l'autre côté sa maison, ses troupeaux, tout ce qu'il a. Lui reste en arrière, ==seul== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). Et un **ʾīsh** lutte avec lui jusqu'à ce que monte l'aube.
 
 Le verbe de la lutte est *wa-yéʾāvéq* (וַיֵּאָבֵק) — de *ʾāvāq*, la poussière : on s'empoigne au ras du sol, on roule. Et le texte fait sonner trois mots ensemble : *Yabboq* le gué, *yéʾāvéq* il lutte, *Yaʿăqov* l'homme.
 
-L'**ʾīsh** ne l'emporte pas. Il touche le creux de la hanche, et la hanche se démet. Il demande à partir, parce que l'aube monte ; Yaʿăqov refuse : « *je ne te laisserai pas aller que tu ne m'aies doté* ».
+L'**ʾīsh** ne l'emporte pas. Il touche le creux de la hanche, et la hanche se démet. Il demande à partir, parce que l'aube monte ; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] refuse : « *je ne te laisserai pas aller que tu ne m'aies doté* ».
 
 Alors vient la question : « *quel est ton **shém** ?* » Et l'homme doit répondre « *Yaʿăqov* » — c'est-à-dire ==le talon, celui qui supplante==. Il doit dire son nom avant d'en recevoir un autre.
 
@@ -21,7 +21,7 @@ Alors vient la question : « *quel est ton **shém** ?* » Et l'homme doit ré
 
 *kī sāřīthā ʿim ʾĔlohīm wə-ʿim ʾănāshīm wa-tūkhāl*
 
-« *Ce n'est plus Yaʿăqov que ton **shém** se dira, mais Yisřāʾél : car tu as lutté avec **ʾĔlohīm** et avec les hommes, et tu l'as pu.* » (*Genèse* 32:29 (32:28)).
+« *Ce n'est plus [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] que ton **shém** se dira, mais Yisřāʾél : car tu as lutté avec **ʾĔlohīm** et avec les hommes, et tu l'as pu.* » (*Genèse* 32:29 (32:28)).
 
 ## Ce que le nom veut dire — les lectures
 
@@ -39,17 +39,17 @@ D'autres lectures ont été proposées :
 
 ## Qui est l'ʾīsh de la nuit
 
-Le texte dit ==un **ʾīsh**==. Au matin, Yaʿăqov nomme le lieu [[Peniʾel|Pənīʾél]] : « *car j'ai vu **ʾĔlohīm** face à face, et ma **nèfèsh** a été délivrée* ». Et *Osée* 12:4-5 (12:3-4) reprend la scène avec un troisième mot : « *il lutta avec un **malʾākh**, et il l'emporta ; il pleura, et il le supplia* ».
+Le texte dit ==un **ʾīsh**==. Au matin, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] nomme le lieu [[Peniʾel|Pənīʾél]] : « *car j'ai vu **ʾĔlohīm** face à face, et ma **nèfèsh** a été délivrée* ». Et *Osée* 12:4-5 (12:3-4) reprend la scène avec un troisième mot : « *il lutta avec un **malʾākh**, et il l'emporta ; il pleura, et il le supplia* ».
 
 ==Trois noms pour un seul adversaire==, et aucun verset ne les réduit à un seul. L'ONT les garde tous les trois.
 
-Un détail tient la scène. Yaʿăqov demande à son tour : « *dis-moi ton* **shém** ». L'autre répond : « *pourquoi demandes-tu mon **shém** ?* » — et il le dote, et c'est tout. ==Celui qui vient de donner un nom n'en donne pas.==
+Un détail tient la scène. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] demande à son tour : « *dis-moi ton* **shém** ». L'autre répond : « *pourquoi demandes-tu mon **shém** ?* » — et il le dote, et c'est tout. ==Celui qui vient de donner un nom n'en donne pas.==
 
 C'est le même geste qu'en *Juges* 13:18, où un **malʾākh** refuse son nom à [[Mānōaḥ]]. Le texte ne dit pas que ce soit le même cas ; il fait le même geste, et il laisse le lecteur devant. Ce qui est sûr est l'autre moitié : ==ici, un **shém** change parce qu'un porteur a changé==.
 
 ## Un nom donné deux fois, et qui ne remplace pas
 
-Il est redonné à [[Bet-ʾEl|Béth-ʾÉl]] (*Genèse* 35:10), par **ʾĔlohīm** lui-même cette fois, et ==sans explication==. Et il ne chasse pas l'ancien. Quand [[ʾAvřām]] devient [[ʾAvřāhām]], le récit ne dit plus *ʾAvřām*. Ici, les deux noms ==alternent jusqu'à la fin== : en *Genèse* 46:2, **ʾĔlohīm** parle « *à Yisřāʾél* » dans une vision de la nuit, et c'est « *Yaʿăqov, Yaʿăqov* » qu'il appelle.
+Il est redonné à [[Bet-ʾEl|Béth-ʾÉl]] (*Genèse* 35:10), par **ʾĔlohīm** lui-même cette fois, et ==sans explication==. Et il ne chasse pas l'ancien. Quand [[ʾAvřām]] devient [[ʾAvřāhām]], le récit ne dit plus *ʾAvřām*. Ici, les deux noms ==alternent jusqu'à la fin== : en *Genèse* 46:2, **ʾĔlohīm** parle « *à Yisřāʾél* » dans une vision de la nuit, et c'est « [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » qu'il appelle.
 
 Le talon et la lutte ==restent ensemble dans le même homme==. Le récit ne fait pas oublier d'où il vient.
 
@@ -57,13 +57,13 @@ Le talon et la lutte ==restent ensemble dans le même homme==. Le récit ne fait
 
 La bascule se fait ==dès le verset qui suit la nuit==. *Genèse* 32:33 (32:32) : « *c'est pourquoi les fils de Yisřāʾél ne mangent pas le nerf de la cuisse, jusqu'à ce jour* ». La première chose que le texte dit des fils de Yisřāʾél est ==un interdit qui garde la mémoire d'une blessure==.
 
-Puis Yaʿăqov dresse un autel à [[Shekhem|Shəkhèm]] et l'appelle « **ʾÉl**, **ʾĔlohīm** de Yisřāʾél » (*Genèse* 33:20). Il porte son nom neuf sur ce qu'il bâtit.
+Puis [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dresse un autel à [[Shekhem|Shəkhèm]] et l'appelle « **ʾÉl**, **ʾĔlohīm** de Yisřāʾél » (*Genèse* 33:20). Il porte son nom neuf sur ce qu'il bâtit.
 
 *Shəmōth* s'ouvre par là : « *et voici les **shémōth** des fils de Yisřāʾél* » (*Exode* 1:1). Le livre des noms commence par ce nom. Et devant [[Pařʿoh]], **YHWH** le dit de tout le peuple : « *mon fils, mon premier-né, Yisřāʾél* » (*Exode* 4:22).
 
 Les douze noms des fils sont gravés sur deux pierres d'épaule et sur le pectoral du **mishpāt**. [[ʾAhăřon]] les porte ==sur son **lév**== quand il entre dans le **qodèsh** (*Exode* 28:12, 29). Et la parole des **kohănīm** pose sur eux un autre **Shém**, celui de **YHWH** : « *ils mettront mon* **Shém** *sur les fils de Yisřāʾél, et moi je les doterai* » (*Nombres* 6:27).
 
-Même [[Bilʿām]], payé pour le défaire, dit les deux noms d'un seul souffle : « *qu'elles sont **tōv**, tes tentes, Yaʿăqov, tes demeures, Yisřāʾél* » (*Nombres* 24:5).
+Même [[Bilʿām]], payé pour le défaire, dit les deux noms d'un seul souffle : « *qu'elles sont **tōv**, tes tentes, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], tes demeures, Yisřāʾél* » (*Nombres* 24:5).
 
 ## Une terre, puis un royaume
 
@@ -75,11 +75,11 @@ Après [[Shelomoh|Shəlomoh]], le royaume se fend (*1 Rois* 12). Yisřāʾél d�
 
 Le nom reste, et il garde son étendue. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est envoyé « *aux brebis perdues de la maison de Yisřāʾél* » (*Matthieu* 15:24), et les douze siégeront pour juger les douze tribus (*Matthieu* 19:28 ; *Luc* 22:30).
 
-*Jean* 1:47-51 met la nuit de Yaʿăqov en filigrane. Devant Nəthanʾél, Yéshūaʿ dit : « *voici vraiment un homme de Yisřāʾél, en qui il n'y a pas de ruse* ». Puis il promet de voir ==les **malʾākhīm** monter et descendre== — l'échelle de [[Bet-ʾEl|Béth-ʾÉl]]. La ruse est le mot du vol de la dotation (*miřmāh*, *Genèse* 27:35). Beaucoup lisent le verset comme un rappel de Yaʿăqov ; ==le texte ne le dit pas==.
+*Jean* 1:47-51 met la nuit de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] en filigrane. Devant [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *voici vraiment un homme de Yisřāʾél, en qui il n'y a pas de ruse* ». Puis il promet de voir ==les **malʾākhīm** monter et descendre== — l'échelle de [[Bet-ʾEl|Béth-ʾÉl]]. La ruse est le mot du vol de la dotation (*miřmāh*, *Genèse* 27:35). Beaucoup lisent le verset comme un rappel de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ; ==le texte ne le dit pas==.
 
 ## Hors de la Bible
 
-Le nom paraît sur une stèle de [[Mitsřayim]], celle du [[Pařʿoh]] Merneptah, vers 1208 avant notre ère. Il y est écrit avec le signe qui marque ==un peuple, et non un pays==. Au IXᵉ siècle avant notre ère, la stèle de Méshaʿ, **mèlèkh** de [[Mōʾāv]], nomme ʿOmřī, **mèlèkh** de Yisřāʾél.
+Le nom paraît sur une stèle de [[Mitsřayim]], celle du [[Pařʿoh]] Merneptah, vers 1208 avant notre ère. Il y est écrit avec le signe qui marque ==un peuple, et non un pays==. Au IXᵉ siècle avant notre ère, la stèle de [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** de [[Mōʾāv]], nomme [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** de Yisřāʾél.
 
 ## Voir aussi
 

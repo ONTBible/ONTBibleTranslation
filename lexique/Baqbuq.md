@@ -7,13 +7,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Baqbūq* / בַּקְבּוּק) veut dire « cruche ». Le mot imite le bruit de l'eau qui sort du goulot.
 
 ## Une cruche célèbre
 
-**YHWH** envoie un jour Yiřməyāhū acheter une *baqbuq* de terre cuite chez le potier. Il doit la briser devant les anciens (*Jérémie* 19:1 et 19:10). Baqbūq, lui, est un homme. Sa famille sert au temple, et elle revient de Bāvèl avant celle de [[Ḥaqufaʾ|Ḥăqūfāʾ]] (*Esdras* 2:51 ; *Néhémie* 7:53). Pourquoi l'a-t-on appelé « cruche » ? Le texte ne le dit pas.
+**YHWH** envoie un jour [[Yirmeyahu|Yiřməyāhū]] acheter une *baqbuq* de terre cuite chez le potier. Il doit la briser devant les anciens (*Jérémie* 19:1 et 19:10). Baqbūq, lui, est un homme. Sa famille sert au temple, et elle revient de [[Bavel|Bāvèl]] avant celle de [[Ḥaqufaʾ|Ḥăqūfāʾ]] (*Esdras* 2:51 ; *Néhémie* 7:53). Pourquoi l'a-t-on appelé « cruche » ? Le texte ne le dit pas.
 
 ## D'où nous le savons
 

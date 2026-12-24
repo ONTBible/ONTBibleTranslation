@@ -11,7 +11,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Tsəřūʿāh* / צְרוּעָה). Le mot désigne une femme atteinte d'une maladie de la peau. Le texte ne dit pas si elle était malade, ni pourquoi on l'appelait ainsi.
 
@@ -19,7 +19,7 @@
 
 Tsəřūʿāh est veuve de [[Nevat|Nəvāt]]. Son fils [[Yarovʿam|Yāřovʿām]] est au service de [[Shelomoh|Shəlomoh]], puis il « *leva la main contre le **mèlèkh*** » (*1 Rois* 11:26).
 
-Le livre des *Rois* donne souvent le nom de la mère quand il s'agit des **məlākhīm** de Yəhūdāh. Pour ceux des autres tribus, c'est très rare. Tsəřūʿāh est donc une exception.
+Le livre des *Rois* donne souvent le nom de la mère quand il s'agit des **məlākhīm** de [[Yehudah|Yəhūdāh]]. Pour ceux des autres tribus, c'est très rare. Tsəřūʿāh est donc une exception.
 
 ## Voir aussi
 

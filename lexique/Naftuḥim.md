@@ -8,9 +8,9 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Naftuḥīm* / נַפְתֻּחִים) sont peut-être ==les gens du delta du Nil==, au septentrion de Mitsřayim. Le nom viendrait alors de l'égyptien, d'une expression qui veut dire « le pays du septentrion ».
+(*Naftuḥīm* / נַפְתֻּחִים) sont peut-être ==les gens du delta du Nil==, au septentrion de [[Mitsrayim|Mitsřayim]]. Le nom viendrait alors de l'égyptien, d'une expression qui veut dire « le pays du septentrion ».
 
 Mais pour arriver à ce sens, il faut supposer qu'une lettre a changé. D'autres savants ont pensé aux gens de Memphis, la ville du dieu Ptaḥ. ==On compte au moins cinq explications, et aucune n'est sûre.==
 
@@ -18,7 +18,7 @@ Mais pour arriver à ce sens, il faut supposer qu'une lettre a changé. D'autres
 
 Si c'est bien le delta, la liste devient très parlante. Un peu plus loin viennent en effet les [[Patrusim|Pathřusīm]], les gens du midi du même pays. Et son nom hébreu, [[Mitsrayim|Mitsřayim]], a la forme des mots qui vont par deux, comme « les deux mains ».
 
-Mitsřayim se voyait lui-même ainsi : le delta d'un côté, la longue vallée de l'autre. ==La table des peuples aurait donc donné au père un nom double, et deux de ses fils aux deux moitiés.== C'est une belle lecture. Elle tient tant que tient le premier sens.
+[[Mitsrayim|Mitsřayim]] se voyait lui-même ainsi : le delta d'un côté, la longue vallée de l'autre. ==La table des peuples aurait donc donné au père un nom double, et deux de ses fils aux deux moitiés.== C'est une belle lecture. Elle tient tant que tient le premier sens.
 
 ## Voir aussi
 

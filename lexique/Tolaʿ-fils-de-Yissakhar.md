@@ -6,21 +6,21 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Tōlāʿ* / תּוֹלָע). Le nom veut dire « ver ». Le même mot désigne une couleur, le rouge vif, parce qu'on tirait cette teinture d'un tout petit insecte. Il est employé ainsi chez *Ésaïe* 1:18.
 
 ## Le premier des quatre
 
-Tōlāʿ est l'aîné des fils de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Il part pour Mitsřayim avec ses trois frères (*Genèse* 46:13). Au bord du Yařdén, le peuple est compté, et sa famille forme « *le clan du Tōlāʿī* » (*Nombres* 26:23).
+Tōlāʿ est l'aîné des fils de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Il part pour [[Mitsrayim|Mitsřayim]] avec ses trois frères (*Genèse* 46:13). Au bord du [[Yarden|Yařdén]], le peuple est compté, et sa famille forme « *le clan du Tōlāʿī* » (*Nombres* 26:23).
 
 ## Six chefs de famille
 
 *1 Chroniques* 7:2 lui donne six fils, dont [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] est le premier. Tous sont chefs de maison. Le verset les appelle des **gibbōřīm**, des hommes solides au combat.
 
-==Au temps de [[Dawid|Dāwid]], on compte vingt-deux mille six cents hommes issus de Tōlāʿ.== Des siècles le séparent de Dāwid : ses « fils » sont ici tous ceux qui se réclament de lui.
+==Au temps de [[Dawid|Dāwid]], on compte vingt-deux mille six cents hommes issus de Tōlāʿ.== Des siècles le séparent de [[Dawid|Dāwid]] : ses « fils » sont ici tous ceux qui se réclament de lui.
 
-Un autre [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], de la même tribu, a dirigé Yisřāʾél pendant vingt-trois ans (*Juges* 10:1-2).
+Un autre [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], de la même tribu, a dirigé [[Yisraʾel|Yisřāʾél]] pendant vingt-trois ans (*Juges* 10:1-2).
 
 ## Voir aussi
 

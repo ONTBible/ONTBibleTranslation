@@ -8,35 +8,35 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿī* / שִׁמְעִי). On y reconnaît le verbe *shāmaʿ*, entendre. Le sens exact du nom n'est pas sûr.
 
 ## Des pierres et de la poussière
 
-[[Dawid|Dāwid]] fuit Yəřūshālayim, chassé par son propre fils. À Baḥūřīm, un homme sort du village. C'est Shimʿī, du clan de [[Shaʾul-fils-de-Qish|Shāʾūl]], le roi d'avant. Il maudit Dāwid et lui jette des pierres, alors que des soldats marchent à sa droite et à sa gauche.
+[[Dawid|Dāwid]] fuit [[Yerushalayim|Yəřūshālayim]], chassé par son propre fils. À Baḥūřīm, un homme sort du village. C'est Shimʿī, du clan de [[Shaʾul-fils-de-Qish|Shāʾūl]], le roi d'avant. Il maudit [[Dawid|Dāwid]] et lui jette des pierres, alors que des soldats marchent à sa droite et à sa gauche.
 
-« *Va-t'en, va-t'en, homme de sang, vaurien !* » (*2 Samuel* 16:7). Pour lui, **YHWH** fait payer à Dāwid le sang de la maison de Shāʾūl.
+« *Va-t'en, va-t'en, homme de sang, vaurien !* » (*2 Samuel* 16:7). Pour lui, **YHWH** fait payer à [[Dawid|Dāwid]] le sang de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-[[ʾAvishay|ʾĂvīshay]] veut lui couper la tête. Dāwid l'arrête. Son propre fils cherche à le tuer ; que cet homme maudisse donc, si **YHWH** le lui a dit. Et la troupe avance, avec Shimʿī qui la suit à flanc de montagne, en jetant des pierres et de la terre (*2 Samuel* 16:13).
+[[ʾAvishay|ʾĂvīshay]] veut lui couper la tête. [[Dawid|Dāwid]] l'arrête. Son propre fils cherche à le tuer ; que cet homme maudisse donc, si **YHWH** le lui a dit. Et la troupe avance, avec Shimʿī qui la suit à flanc de montagne, en jetant des pierres et de la terre (*2 Samuel* 16:13).
 
 ## Le premier à descendre
 
-Dāwid a gagné et revient. Shimʿī se dépêche d'aller à sa rencontre au Yařdén, avec mille hommes de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Il tombe devant lui. Il reconnaît sa faute : « *Ton serviteur sait que j'ai manqué* » (*2 Samuel* 19:21 (19:20)). Il fait remarquer qu'il est venu le premier.
+[[Dawid|Dāwid]] a gagné et revient. Shimʿī se dépêche d'aller à sa rencontre au [[Yarden|Yařdén]], avec mille hommes de [[Binyamin|Binyāmin]]. Il tombe devant lui. Il reconnaît sa faute : « *Ton serviteur sait que j'ai manqué* » (*2 Samuel* 19:21 (19:20)). Il fait remarquer qu'il est venu le premier.
 
-ʾĂvīshay demande encore sa mort : il a maudit celui que **YHWH** a fait oindre. Dāwid ne veut tuer personne ce jour-là. « *Tu ne mourras pas* », dit-il, et il en fait le serment (*2 Samuel* 19:24 (19:23)).
+[[ʾAvishay|ʾĂvīshay]] demande encore sa mort : il a maudit celui que **YHWH** a fait oindre. [[Dawid|Dāwid]] ne veut tuer personne ce jour-là. « *Tu ne mourras pas* », dit-il, et il en fait le serment (*2 Samuel* 19:24 (19:23)).
 
 ## Ce que Dāwid n'a pas oublié
 
-Avant de mourir, Dāwid parle à son fils [[Shelomoh|Shəlomoh]] de cette malédiction. Lui a juré de ne pas tuer Shimʿī. Mais il ajoute : « *Ne le laisse pas impuni* » (*1 Rois* 2:9).
+Avant de mourir, [[Dawid|Dāwid]] parle à son fils [[Shelomoh|Shəlomoh]] de cette malédiction. Lui a juré de ne pas tuer Shimʿī. Mais il ajoute : « *Ne le laisse pas impuni* » (*1 Rois* 2:9).
 
-Shəlomoh fait bâtir à Shimʿī une maison à Yəřūshālayim, avec interdiction d'en sortir. Le jour où il passera le ravin du Qidřōn, il mourra. « *La chose est **tōv*** », c'est bien, répond Shimʿī (*1 Rois* 2:38). Il y vit longtemps.
+[[Shelomoh|Shəlomoh]] fait bâtir à Shimʿī une maison à [[Yerushalayim|Yəřūshālayim]], avec interdiction d'en sortir. Le jour où il passera le ravin du Qidřōn, il mourra. « *La chose est **tōv*** », c'est bien, répond Shimʿī (*1 Rois* 2:38). Il y vit longtemps.
 
 ## Deux esclaves en fuite
 
-Au bout de trois ans, deux de ses esclaves se sauvent à Gath, chez [[ʾAkhish|ʾĀkhīsh]], le roi de la ville. On lui dit où ils sont. Shimʿī selle son âne, va les chercher et les ramène (*1 Rois* 2:40).
+Au bout de trois ans, deux de ses esclaves se sauvent à [[Gat|Gath]], chez [[ʾAkhish|ʾĀkhīsh]], le roi de la ville. On lui dit où ils sont. Shimʿī selle son âne, va les chercher et les ramène (*1 Rois* 2:40).
 
-Shəlomoh l'apprend. Il le fait venir et lui rappelle le serment prêté par **YHWH**, puis tout le **řaʿ**, le mal, qu'il a fait à son père. ==Il donne l'ordre, et Shimʿī est frappé à mort.== Le récit conclut que la royauté est alors solide dans la main de Shəlomoh (*1 Rois* 2:46).
+[[Shelomoh|Shəlomoh]] l'apprend. Il le fait venir et lui rappelle le serment prêté par **YHWH**, puis tout le **řaʿ**, le mal, qu'il a fait à son père. ==Il donne l'ordre, et Shimʿī est frappé à mort.== Le récit conclut que la royauté est alors solide dans la main de [[Shelomoh|Shəlomoh]] (*1 Rois* 2:46).
 
 ## Voir aussi
 

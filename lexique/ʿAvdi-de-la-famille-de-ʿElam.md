@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAvdī* / עַבְדִּי) veut dire « serviteur de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Six hommes de ʿÉlām
 
-ʿAvdī est le quatrième des six hommes de la famille de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] qui ont épousé des femmes d'autres peuples (*Esdras* 10:26). ʿÉlām est ici le nom d'une famille de Yisřāʾél : 1 254 hommes au premier retour de Bāvèl (*Esdras* 2:7). Les deux autres ʿAvdī de la Bible sont plus anciens. Ce sont des Ləwiyyim, chargés du service au sanctuaire. [[ʿAvdi-fils-de-Mallukh|L'un]] est l'ancêtre d'un chanteur (*1 Chroniques* 6:29 (6:44)), [[ʿAvdi-pere-de-Qish|l'autre]] est le père de Qīsh (*2 Chroniques* 29:12).
+ʿAvdī est le quatrième des six hommes de la famille de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] qui ont épousé des femmes d'autres peuples (*Esdras* 10:26). [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] est ici le nom d'une famille de [[Yisraʾel|Yisřāʾél]] : 1 254 hommes au premier retour de [[Bavel|Bāvèl]] (*Esdras* 2:7). Les deux autres ʿAvdī de la Bible sont plus anciens. Ce sont des [[Lewi|Ləwiyyim]], chargés du service au sanctuaire. [[ʿAvdi-fils-de-Mallukh|L'un]] est l'ancêtre d'un chanteur (*1 Chroniques* 6:29 (6:44)), [[ʿAvdi-pere-de-Qish|l'autre]] est le père de [[Qish-fils-de-ʿAvdi|Qīsh]] (*2 Chroniques* 29:12).
 
 ## Le même nom
 

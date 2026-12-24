@@ -8,15 +8,15 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *qq* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Buqqī* / בֻּקִּי). On n'est pas sûr du sens de ce nom.
 
 ## Le chef de Dān
 
-Dix hommes sont désignés pour partager Kənaʿan entre les tribus. Les trois premiers sont cités avec leur nom et celui de leur père, sans titre. Buqqī vient en quatrième, pour la tribu de Dān, et c'est avec lui que le mot « chef » apparaît dans la liste (*Nombres* 34:22).
+Dix hommes sont désignés pour partager [[Kenaʿan|Kənaʿan]] entre les tribus. Les trois premiers sont cités avec leur nom et celui de leur père, sans titre. Buqqī vient en quatrième, pour la tribu de [[Dan|Dān]], et c'est avec lui que le mot « chef » apparaît dans la liste (*Nombres* 34:22).
 
-Dān tirera le dernier lot de tous (*Josué* 19:40). Ses gens n'arriveront pas à le garder et monteront prendre une ville au septentrion (*Josué* 19:47).
+[[Dan|Dān]] tirera le dernier lot de tous (*Josué* 19:40). Ses gens n'arriveront pas à le garder et monteront prendre une ville au septentrion (*Josué* 19:47).
 
 ## Voir aussi
 

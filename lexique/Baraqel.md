@@ -7,7 +7,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 Dans ce nom, on entend deux mots. *Bāřāq* (*bāřāq* / בָּרָק), c'est ==l'éclair== ; l'arabe et l'akkadien le disent presque pareil. Et *ʾèl*, c'est **ʾÉl**. ==Éclair d'**ʾÉl**.==
 
@@ -17,7 +17,7 @@ Dans ce nom, on entend deux mots. *Bāřāq* (*bāřāq* / בָּרָק), c'est 
 
 Bařaqel est donc l'un des **ʿīřīn**, les éveillés, ceux qui sont descendus et qui ont eu des enfants avec des femmes. ==Son fils est à moitié du ciel, à moitié de la terre.==
 
-Des siècles plus tard, les disciples de Mani racontaient encore cette histoire en langue perse. Ils donnaient au père de Mahaway un nom de leur langue, *Wirōgdād*.
+Des siècles plus tard, les disciples de Mani racontaient encore cette histoire en langue perse. Ils donnaient au père de [[Mahaway]] un nom de leur langue, *Wirōgdād*.
 
 ## Ce qu'il a enseigné
 

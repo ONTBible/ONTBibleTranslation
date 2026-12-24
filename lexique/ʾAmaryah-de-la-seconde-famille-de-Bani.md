@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה) veut dire « Yāh a promis », du verbe *ʾāmař*, dire. Yāh est une forme courte de **YHWH**.
 
 ## L'avant-dernier de Bānī
 
-La longue ligne de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] s'achève sur trois noms : [[Shallum-de-la-seconde-famille-de-Bani|Shallūm]], ʾĂmařyāh, [[Yosef-de-la-seconde-famille-de-Bani|Yōséf]] (*Esdras* 10:42). ʾĂmařyāh est le vingt-sixième. Plusieurs **kohănīm** ont porté ce nom, et c'est aussi celui d'un aïeul du **nāvīʾ** Tsəfanyāh (*Sophonie* 1:1). Lui est du reste du peuple. On ne connaît que sa famille et son mariage avec une étrangère.
+La longue ligne de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] s'achève sur trois noms : [[Shallum-de-la-seconde-famille-de-Bani|Shallūm]], ʾĂmařyāh, [[Yosef-de-la-seconde-famille-de-Bani|Yōséf]] (*Esdras* 10:42). ʾĂmařyāh est le vingt-sixième. Plusieurs **kohănīm** ont porté ce nom, et c'est aussi celui d'un aïeul du **nāvīʾ** [[Tsefanyah|Tsəfanyāh]] (*Sophonie* 1:1). Lui est du reste du peuple. On ne connaît que sa famille et son mariage avec une étrangère.
 
 ## Le même nom
 

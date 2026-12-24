@@ -6,9 +6,9 @@
 
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
-(*Gāmūl* / גָּמוּל) veut dire « sevré ». C'est l'enfant qui ne tète plus. ʾAvřāhām donne un grand repas le jour où Yitsḥāq est sevré (*Genèse* 21:8).
+(*Gāmūl* / גָּמוּל) veut dire « sevré ». C'est l'enfant qui ne tète plus. [[ʾAvraham|ʾAvřāhām]] donne un grand repas le jour où [[Yitsḥaq|Yitsḥāq]] est sevré (*Genèse* 21:8).
 
 ## Le vingt-deuxième tour
 

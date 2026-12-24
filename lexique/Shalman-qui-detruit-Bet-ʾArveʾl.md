@@ -7,17 +7,17 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shalman* / שַׁלְמָן). On ne sait pas ce que ce nom veut dire.
 
 ## Un souvenir de guerre
 
-[[Hosheaʿ|Hōshéaʿ]] annonce la ruine à Yisřāʾél. Pour qu'on comprenne, il rappelle une horreur que ses auditeurs connaissent : toutes les forteresses tomberont, « *comme Shalman a détruit Béth ʾAřvéʾl, au jour de la guerre, quand la mère fut écrasée sur ses enfants* » (*Osée* 10:14).
+[[Hosheaʿ|Hōshéaʿ]] annonce la ruine à [[Yisraʾel|Yisřāʾél]]. Pour qu'on comprenne, il rappelle une horreur que ses auditeurs connaissent : toutes les forteresses tomberont, « *comme Shalman a détruit Béth ʾAřvéʾl, au jour de la guerre, quand la mère fut écrasée sur ses enfants* » (*Osée* 10:14).
 
 ## Qui était-ce ?
 
-Il suffisait alors de dire son nom. Aujourd'hui, plus personne ne sait. On a pensé à [[Shalmanʾeser|Shalmanʾèsèř]], un **mèlèkh** d'ʾAshshūř, sous un nom raccourci. On a pensé aussi à un **mèlèkh** de Mōʾāv appelé Salamanu. On ne sait pas non plus où était la ville. ==Il ne reste que la peur que ce nom faisait.==
+Il suffisait alors de dire son nom. Aujourd'hui, plus personne ne sait. On a pensé à [[Shalmanʾeser|Shalmanʾèsèř]], un **mèlèkh** d'[[ʾAssur|ʾAshshūř]], sous un nom raccourci. On a pensé aussi à un **mèlèkh** de [[Moʾav|Mōʾāv]] appelé Salamanu. On ne sait pas non plus où était la ville. ==Il ne reste que la peur que ce nom faisait.==
 
 ## D'où nous le savons
 

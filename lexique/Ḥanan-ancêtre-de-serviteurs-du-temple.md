@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥānān* / חָנָן) veut dire « bienveillant ». Il vient de *ḥānan*, se pencher vers quelqu'un avec bonté.
 
 ## Un nom courant, une famille discrète
 
-Neuf hommes au moins s'appellent Ḥānān dans la Bible. [[Ḥanan-enfant-de-Maʿakhah|L'un]] est un combattant de Dāwid (*1 Chroniques* 11:43). Celui-ci a donné son nom à une famille de serviteurs du temple. Elle rentre de Bāvèl avec le premier convoi, et la liste la nomme juste avant celle de [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] (*Esdras* 2:46-47 ; *Néhémie* 7:49). Ni son métier exact, ni son nombre ne sont donnés.
+Neuf hommes au moins s'appellent Ḥānān dans la Bible. [[Ḥanan-enfant-de-Maʿakhah|L'un]] est un combattant de [[Dawid|Dāwid]] (*1 Chroniques* 11:43). Celui-ci a donné son nom à une famille de serviteurs du temple. Elle rentre de [[Bavel|Bāvèl]] avec le premier convoi, et la liste la nomme juste avant celle de [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] (*Esdras* 2:46-47 ; *Néhémie* 7:49). Ni son métier exact, ni son nombre ne sont donnés.
 
 ## Le même nom
 

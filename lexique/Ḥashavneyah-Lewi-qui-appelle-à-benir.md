@@ -10,13 +10,13 @@
 - *ne* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăshavnəyāh* / חֲשַׁבְנְיָה) veut peut-être dire « pensée de Yāh », de *ḥāshav*, penser, compter. Yāh est une forme courte de **YHWH**.
 
 ## Une longue prière
 
-Ḥăshavnəyāh est le quatrième des huit Ləwiyyim qui disent au peuple : « *Levez-vous, bénissez **YHWH** votre Dieu* » (*Néhémie* 9:5). La prière qui suit remplit tout le reste du chapitre. Elle part du ciel et de la terre, passe par ʾAvřāhām et la sortie de Mitsřayim, et finit au présent : « *nous voici aujourd'hui des serviteurs* » (*Néhémie* 9:36).
+Ḥăshavnəyāh est le quatrième des huit [[Lewi|Ləwiyyim]] qui disent au peuple : « *Levez-vous, bénissez **YHWH** votre Dieu* » (*Néhémie* 9:5). La prière qui suit remplit tout le reste du chapitre. Elle part du ciel et de la terre, passe par [[ʾAvraham|ʾAvřāhām]] et la sortie de [[Mitsrayim|Mitsřayim]], et finit au présent : « *nous voici aujourd'hui des serviteurs* » (*Néhémie* 9:36).
 
 On ne sait pas lequel des huit la prononce, ni s'ils la disent ensemble. L'autre [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] est le père d'un homme qui a réparé la muraille.
 

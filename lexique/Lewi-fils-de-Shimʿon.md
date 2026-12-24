@@ -6,15 +6,15 @@
 
 - *w* : le *w* de « week-end », lèvres arrondies.
 
-## Le shém
+## Le **Shém**
 
-(*Léwī* / לֵוִי | *Leui* / Λευΐ). Nom hébreu, transcrit en grec. Il fait penser au verbe « s'attacher ». C'est ainsi que Léʾāh l'explique en le donnant à son fils (*Genèse* 29:34).
+(*Léwī* / לֵוִי | *Leui* / Λευΐ). Nom hébreu, transcrit en grec. Il fait penser au verbe « s'attacher ». C'est ainsi que [[Leʾah|Léʾāh]] l'explique en le donnant à son fils (*Genèse* 29:34).
 
 ## Quatre frères devenus père et fils
 
-Dans la *Genèse*, Shimʿōn, Léwī, Yəhūdāh et Yōséf sont quatre fils de Yaʿăqov, donc quatre frères. Ici, les mêmes noms se suivent, mais de père en fils : Yōséf, Yəhūdāh, [[Shimʿon-fils-de-Yehudah|Shimʿōn]], puis Léwī (*Luc* 3:29-30).
+Dans la *Genèse*, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], Léwī, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] et [[Yosef-fils-de-Yaʿaqov|Yōséf]] sont quatre fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], donc quatre frères. Ici, les mêmes noms se suivent, mais de père en fils : [[Yosef-fils-de-Ionan|Yōséf]], [[Yehudah-fils-de-Yosef|Yəhūdāh]], [[Shimʿon-fils-de-Yehudah|Shimʿōn]], puis Léwī (*Luc* 3:29-30).
 
-Cette branche de la famille de Dāwid reprenait donc, l'un après l'autre, les noms des ancêtres des tribus. Léwī, le dernier des quatre, appelle son fils [[Mattat-pere-de-Ioreim|Mattāth]].
+Cette branche de la famille de [[Dawid|Dāwid]] reprenait donc, l'un après l'autre, les noms des ancêtres des tribus. Léwī, le dernier des quatre, appelle son fils [[Mattat-pere-de-Ioreim|Mattāth]].
 
 ## Voir aussi
 

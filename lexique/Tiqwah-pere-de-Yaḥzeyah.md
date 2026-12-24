@@ -8,15 +8,15 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Tiqwāh* / תִּקְוָה) veut dire « espoir ». En hébreu, le même mot désigne aussi un cordon.
 
 ## Le mot de l'heure
 
-Quelques versets plus haut, un homme dit à ʿÈzřāʾ qu'il reste un espoir pour Yisřāʾél. Il emploie un mot très proche, *miqwèh*, tiré du même verbe : attendre (*Esdras* 10:2).
+Quelques versets plus haut, un homme dit à [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] qu'il reste un espoir pour [[Yisraʾel|Yisřāʾél]]. Il emploie un mot très proche, *miqwèh*, tiré du même verbe : attendre (*Esdras* 10:2).
 
-Tiqwāh, lui, est un simple nom de père. Son fils [[Yaḥzeyah|Yaḥzəyāh]] prend position dans l'affaire des mariages avec des étrangères (*Esdras* 10:15). Avant l'exil, un autre [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]] était le beau-père de Ḥuldāh, qui parlait au nom de Dieu à Yəřūshālayim.
+Tiqwāh, lui, est un simple nom de père. Son fils [[Yaḥzeyah|Yaḥzəyāh]] prend position dans l'affaire des mariages avec des étrangères (*Esdras* 10:15). Avant l'exil, un autre [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]] était le beau-père de [[Ḥuldah|Ḥuldāh]], qui parlait au nom de Dieu à [[Yerushalayim|Yəřūshālayim]].
 
 ## Voir aussi
 

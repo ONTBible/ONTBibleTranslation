@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Baʿănāh* / בַּעֲנָה). On ne sait pas avec certitude ce que ce nom veut dire.
 
 ## Le tout dernier sceau
 
-La liste de ceux qui signent commence par Nəḥèmyāh, le gouverneur. Puis viennent les **kohănīm**, les Ləwiyyim et quarante-quatre chefs du peuple. Baʿănāh ferme la liste (*Néhémie* 10:28 (10:27)). Après lui, le texte ne donne plus de noms : le reste du peuple, avec les femmes, les fils et les filles, s'engage à son tour. Un [[Baʿanah-revenu-avec-Zerubbavel|Baʿănāh]] était aussi le dernier des chefs revenus de Bāvèl avec Zəřubbāvèl (*Néhémie* 7:7). Rien ne dit que les deux soient liés.
+La liste de ceux qui signent commence par [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur. Puis viennent les **kohănīm**, les [[Lewi|Ləwiyyim]] et quarante-quatre chefs du peuple. Baʿănāh ferme la liste (*Néhémie* 10:28 (10:27)). Après lui, le texte ne donne plus de noms : le reste du peuple, avec les femmes, les fils et les filles, s'engage à son tour. Un [[Baʿanah-revenu-avec-Zerubbavel|Baʿănāh]] était aussi le dernier des chefs revenus de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]] (*Néhémie* 7:7). Rien ne dit que les deux soient liés.
 
 ## Le même nom
 

@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
 
 ## Celui qui tient la plume
 
-Les **kohănīm**, ceux qui servent à l'autel, sont devenus trop nombreux pour travailler tous ensemble. On les répartit en vingt-quatre groupes, et le sort décide de leur ordre. Shəmaʿyāh, fils de [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél]], écrit les noms au fur et à mesure (*1 Chroniques* 24:6). Il est scribe, et Léwī.
+Les **kohănīm**, ceux qui servent à l'autel, sont devenus trop nombreux pour travailler tous ensemble. On les répartit en vingt-quatre groupes, et le sort décide de leur ordre. Shəmaʿyāh, fils de [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél]], écrit les noms au fur et à mesure (*1 Chroniques* 24:6). Il est scribe, et [[Lewi|Léwī]].
 
 Il ne travaille pas seul dans un coin. Le **mèlèkh** (le roi) [[Dawid|Dāwid]] est là, avec les chefs, avec [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]]. Tous voient ce qu'il écrit.
 

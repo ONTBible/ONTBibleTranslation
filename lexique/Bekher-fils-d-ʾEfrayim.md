@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Bèkhèř* / בֶּכֶר). Le nom veut dire « jeune chameau ».
 
 ## Présent dans une liste, absent de l'autre
 
-Bèkhèř est le deuxième des trois fils d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] comptés au bord du Yařdén, avant l'entrée en Kənaʿan. Sa famille s'appelle les Bakhřī (*Nombres* 26:35).
+Bèkhèř est le deuxième des trois fils d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] comptés au bord du [[Yarden|Yařdén]], avant l'entrée en [[Kenaʿan|Kənaʿan]]. Sa famille s'appelle les Bakhřī (*Nombres* 26:35).
 
-*1 Chroniques* 7:20 donne une autre liste des descendants d'ʾÈfřayim. Bèkhèř n'y est pas. Un fils de Binyāmin, [[Bekher-fils-de-Binyamin|Bèkhèř]], porte le même nom. Lui, au contraire, manque dans le compte du livre des *Nombres*. La Bible n'explique pas ces absences.
+*1 Chroniques* 7:20 donne une autre liste des descendants d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Bèkhèř n'y est pas. Un fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], [[Bekher-fils-de-Binyamin|Bèkhèř]], porte le même nom. Lui, au contraire, manque dans le compte du livre des *Nombres*. La Bible n'explique pas ces absences.
 
 ## Voir aussi
 

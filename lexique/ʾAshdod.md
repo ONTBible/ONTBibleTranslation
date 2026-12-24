@@ -8,7 +8,7 @@
 - *sh* : le « ch » de « chat ».
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAshdōd* / אַשְׁדּוֹד) — Asdod dans nos Bibles. Le nom ==n'a pas d'étymologie établie==. On l'a rapproché d'un verbe hébreu, *shādad*, dévaster ; rien ne le prouve. Les rois d'[[ʾAssur|ʾAshshūř]] l'écrivaient *Asdudu*, et le grec l'appelle *Azōtos* (Ἄζωτος).
 
@@ -16,7 +16,7 @@ La ville est ==plus ancienne que les [[Pelishtim|Pəlishtīm]]== : des tablettes
 
 ## Ce que le corpus en fait
 
-Elle est l'une des cinq villes des [[Pelishtim|Pəlishtīm]], dans la plaine, près de la mer (*Josué* 13:3). C'est là que commence l'histoire du coffre de **YHWH** captif. Les Pəlishtīm l'ont pris dans la bataille, et ils le font entrer dans la maison de Dāgōn, leur dieu, à côté de lui (*1 Samuel* 5:1-2).
+Elle est l'une des cinq villes des [[Pelishtim|Pəlishtīm]], dans la plaine, près de la mer (*Josué* 13:3). C'est là que commence l'histoire du coffre de **YHWH** captif. Les [[Pelishtim|Pəlishtīm]] l'ont pris dans la bataille, et ils le font entrer dans la maison de Dāgōn, leur dieu, à côté de lui (*1 Samuel* 5:1-2).
 
 Au matin, Dāgōn est ==tombé sur sa face, contre terre, devant le coffre de **YHWH**==. On le relève, on le remet à sa place. Le lendemain, il est tombé de nouveau — et sa tête et ses deux mains sont tranchées, posées sur le seuil. Il ne reste de lui que le tronc (*1 Samuel* 5:3-4).
 
@@ -24,11 +24,11 @@ Le texte ajoute une remarque d'apparence anodine : « *C'est pourquoi les **koh�
 
 Puis « *la main de **YHWH** fut lourde* » sur la ville (*1 Samuel* 5:6), et le coffre part pour [[Gat|Gath]].
 
-La ville reste dans la parole des **nəvīʾīm**. Quand le général de Sařgōn, **mèlèkh** d'[[ʾAssur|ʾAshshūř]], vient la prendre, [[Yeshaʿyahu|Yəshaʿyāhū]] marche trois ans nu et pieds nus, comme un captif, ==signe vivant== de ce qui attend [[Mitsřayim]] et [[Koush|Kūsh]], en qui l'on mettait sa confiance (*Ésaïe* 20:1-6). Les inscriptions de Sařgōn racontent la même campagne. Azuru, le roi de la ville, avait cessé de payer le tribut. Sařgōn assiégea ʾAshdōd, la prit, et ==y mit un gouverneur==. C'était vers 712 avant notre ère. Plus tôt, [[ʿUzziyyāhū]] avait abattu sa muraille (*2 Chroniques* 26:6). [[Tsefanyah|Tsəfanyāh]] annonce qu'on la chassera en plein midi (*Sophonie* 2:4).
+La ville reste dans la parole des **nəvīʾīm**. Quand le général de [[Sargon-melekh-d-ʾAshshur|Sařgōn]], **mèlèkh** d'[[ʾAssur|ʾAshshūř]], vient la prendre, [[Yeshaʿyahu|Yəshaʿyāhū]] marche trois ans nu et pieds nus, comme un captif, ==signe vivant== de ce qui attend [[Mitsřayim]] et [[Koush|Kūsh]], en qui l'on mettait sa confiance (*Ésaïe* 20:1-6). Les inscriptions de [[Sargon-melekh-d-ʾAshshur|Sařgōn]] racontent la même campagne. Azuru, le roi de la ville, avait cessé de payer le tribut. [[Sargon-melekh-d-ʾAshshur|Sařgōn]] assiégea ʾAshdōd, la prit, et ==y mit un gouverneur==. C'était vers 712 avant notre ère. Plus tôt, [[ʿUzziyyāhū]] avait abattu sa muraille (*2 Chroniques* 26:6). [[Tsefanyah|Tsəfanyāh]] annonce qu'on la chassera en plein midi (*Sophonie* 2:4).
 
-Au retour de l'exil, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] trouve des hommes de Yəhūdāh mariés à des femmes d'ʾAshdōd. « *La moitié de leurs fils parlait l'ʾashdōdīth, et ils ne savaient pas parler le yəhūdīth* » (*Néhémie* 13:23-24). Le verbe rendu par « savoir » est **nākhař**, celui par lequel ==on range une chose du dedans ou du dehors==. La ville est entrée dans les maisons par la bouche des enfants.
+Au retour de l'exil, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] trouve des hommes de [[Yehudah|Yəhūdāh]] mariés à des femmes d'ʾAshdōd. « *La moitié de leurs fils parlait l'ʾashdōdīth, et ils ne savaient pas parler le yəhūdīth* » (*Néhémie* 13:23-24). Le verbe rendu par « savoir » est **nākhař**, celui par lequel ==on range une chose du dedans ou du dehors==. La ville est entrée dans les maisons par la bouche des enfants.
 
-Dans la *Bəřīth Ḥădāshāh*, Filippos, après avoir quitté l'eunuque sur la route de [[ʿAzzāh]], « *se trouva à Azōtos* », et il annonça la bonne nouvelle de ville en ville le long de la côte (*Actes des apôtres* 8:40).
+Dans la *Bəřīth Ḥădāshāh*, [[Filippos-un-des-Sept|Filippos]], après avoir quitté l'eunuque sur la route de [[ʿAzzāh]], « *se trouva à Azōtos* », et il annonça la bonne nouvelle de ville en ville le long de la côte (*Actes des apôtres* 8:40).
 
 ## Voir aussi
 

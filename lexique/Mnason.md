@@ -7,15 +7,15 @@
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Mnasōn* / Μνάσων). On ne sait pas ce que ce nom veut dire.
 
 ## Un lit pour la fin du voyage
 
-Shāʾūl et ses compagnons montent à Yəřūshālayim. On l'a prévenu que la prison l'y attend. Des disciples de Kaisareia font la route avec eux et les mènent chez l'homme qui va les loger : « *un certain Mnasōn, de Kupros, un ancien disciple* » (*Actes* 21:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons montent à [[Yerushalayim|Yəřūshālayim]]. On l'a prévenu que la prison l'y attend. Des disciples de Kaisareia font la route avec eux et les mènent chez l'homme qui va les loger : « *un certain Mnasōn, de Kupros, un ancien disciple* » (*Actes* 21:16).
 
-Kupros est la grande île en face de la Syrie. « Ancien » veut dire ici qu'il est disciple depuis les débuts. Le texte ne précise pas si sa maison est à Yəřūshālayim même ou dans un village, à l'étape.
+Kupros est la grande île en face de la Syrie. « Ancien » veut dire ici qu'il est disciple depuis les débuts. Le texte ne précise pas si sa maison est à [[Yerushalayim|Yəřūshālayim]] même ou dans un village, à l'étape.
 
 ## D'où nous le savons
 

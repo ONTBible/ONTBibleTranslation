@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת) : on ne sait pas ce que ce nom veut dire.
 
 ## Chef de Naftālī
 
-Quand Dāwid règne sur tout Yisřāʾél, chaque tribu garde un chef à elle. Pour [[Naftali|Naftālī]], c'est Yəřīmōth, fils de [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]] (*1 Chroniques* 27:19). Le même livre nomme quatre autres Yəřīmōth, dont [[Yerimot-fils-de-Heman|un fils de Hémān]] qui chante au sanctuaire à la même époque (*1 Chroniques* 25:4). L'un est chanteur, l'autre dirige une tribu du septentrion.
+Quand [[Dawid|Dāwid]] règne sur tout [[Yisraʾel|Yisřāʾél]], chaque tribu garde un chef à elle. Pour [[Naftali|Naftālī]], c'est Yəřīmōth, fils de [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]] (*1 Chroniques* 27:19). Le même livre nomme quatre autres Yəřīmōth, dont [[Yerimot-fils-de-Heman|un fils de Hémān]] qui chante au sanctuaire à la même époque (*1 Chroniques* 25:4). L'un est chanteur, l'autre dirige une tribu du septentrion.
 
 ## Voir aussi
 

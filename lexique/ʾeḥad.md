@@ -18,7 +18,7 @@ Le mot peut donc dire « un seul ». Mais il a aussi un emploi plus étonnant,
 
 Au désert, on tisse dix tentures. On les attache avec cinquante crochets d'or. « *Et la Demeure sera* **ʾèḥād** » (Exode 26:6). ==Aucune tenture n'a disparu. Et il n'y a plus qu'une tente.==
 
-Yəḥèzqéʾl prend deux bois, un pour Yəhūdāh, un pour Yōséf, et il les rapproche. **YHWH** dit : « *Ils seront* **ʾèḥād** *dans ma main* » (Ézéchiel 37:16-19).
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] prend deux bois, un pour [[Yehudah|Yəhūdāh]], un pour [[Yosef-fils-de-Yaʿaqov|Yōséf]], et il les rapproche. **YHWH** dit : « *Ils seront* **ʾèḥād** *dans ma main* » (Ézéchiel 37:16-19).
 
 Un homme et une femme deviennent « *un* **bāsāř ʾèḥād** » (Genèse 2:24). Ils restent deux. Pourtant, ils sont désormais de la même chair, de la même maison. Et au commencement, un soir et un matin font *yōm ʾèḥād* (1:5) : « jour un ».
 
@@ -32,11 +32,11 @@ La Bible ne dit jamais *yāḥīd* de **YHWH**. Elle dit **ʾèḥād**.
 
 ## Écoute, Yisřāʾél
 
-« *Écoute, Yisřāʾél :* **YHWH** *notre* **ʾĔlohīm**, **YHWH** **ʾèḥād** » (Deutéronome 6:4).
+« *Écoute, [[Yisraʾel|Yisřāʾél]] :* **YHWH** *notre* **ʾĔlohīm**, **YHWH** **ʾèḥād** » (Deutéronome 6:4).
 
 La phrase n'a pas de verbe. On peut lire « **YHWH** est un », ou « **YHWH** seul ». Les deux tiennent. La phrase suivante dit ce qu'on en fait : aimer **YHWH** de tout son **lév**, de toute sa **nèfèsh**.
 
-Le choix du mot ne prouve rien à lui seul, puisque **ʾèḥād** est le « un » ordinaire. Le verset dit qu'il n'y en a pas un autre. Il n'explique pas ==comment== il est un. Et Zəkhařyāh voit un jour où toute la terre le dira : « *Ce jour-là,* **YHWH** *sera* **ʾèḥād**, *et son* **shém** **ʾèḥād** » (14:9).
+Le choix du mot ne prouve rien à lui seul, puisque **ʾèḥād** est le « un » ordinaire. Le verset dit qu'il n'y en a pas un autre. Il n'explique pas ==comment== il est un. Et [[Zekharyah-le-naviʾ|Zəkhařyāh]] voit un jour où toute la terre le dira : « *Ce jour-là,* **YHWH** *sera* **ʾèḥād**, *et son* **shém** **ʾèḥād** » (14:9).
 
 ## Voir aussi
 

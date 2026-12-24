@@ -6,15 +6,15 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Bèlaʿ* / בֶּלַע). Le même mot veut dire « ce qu'on avale ». On ne sait pas si c'est le sens du nom.
 
 ## Trop de troupeaux
 
-Bèlaʿ, de la tribu de Řəʾūvén, habite à l'orient de la mer Salée, de ʿĂřoʿéř jusqu'à Nəvō (*1 Chroniques* 5:8). Nəvō est aussi le nom de la montagne d'où Moshèh a regardé le pays avant de mourir.
+Bèlaʿ, de la tribu de [[Reʾuven|Řəʾūvén]], habite à l'orient de la mer Salée, de ʿĂřoʿéř jusqu'à [[Nevo|Nəvō]] (*1 Chroniques* 5:8). [[Nevo|Nəvō]] est aussi le nom de la montagne d'où [[Mosheh|Moshèh]] a regardé le pays avant de mourir.
 
-Vers l'orient, il va jusqu'à l'entrée du désert, celui qui s'étend depuis le fleuve Pəřāth. Le texte en donne la raison : « *leurs troupeaux s'étaient multipliés au pays de Gilʿād* » (*1 Chroniques* 5:9). Le verset parle de lui, puis de tous les siens.
+Vers l'orient, il va jusqu'à l'entrée du désert, celui qui s'étend depuis le fleuve [[Prat|Pəřāth]]. Le texte en donne la raison : « *leurs troupeaux s'étaient multipliés au pays de [[Gilʿad|Gilʿād]]* » (*1 Chroniques* 5:9). Le verset parle de lui, puis de tous les siens.
 
 ## Voir aussi
 

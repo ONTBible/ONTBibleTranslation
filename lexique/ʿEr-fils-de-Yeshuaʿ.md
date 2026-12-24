@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉř* / עֵר | *Ēr* / Ἤρ). Deux lettres en grec, deux en hébreu. Le nom veut peut-être dire « éveillé », celui qui ne dort pas.
 
 ## Le nom d'un fils mort jeune
 
-Le premier [[ʿEr-fils-de-Yehudah|ʿÉř]] était l'aîné de Yəhūdāh. Il mourut sans enfant, et Dāwid descend d'un autre fils de Yəhūdāh, Pèřèts (*Genèse* 38:7 et 38:29).
+Le premier [[ʿEr-fils-de-Yehudah|ʿÉř]] était l'aîné de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Il mourut sans enfant, et [[Dawid|Dāwid]] descend d'un autre fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Perets-fils-de-Yehudah|Pèřèts]] (*Genèse* 38:7 et 38:29).
 
-Des siècles plus tard, un descendant de Dāwid porte ce nom à son tour. Son père est un [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], son fils s'appelle [[Elmodam|Elmōdam]] (*Luc* 3:28-29).
+Des siècles plus tard, un descendant de [[Dawid|Dāwid]] porte ce nom à son tour. Son père est un [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], son fils s'appelle [[Elmodam|Elmōdam]] (*Luc* 3:28-29).
 
 ## Voir aussi
 

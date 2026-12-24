@@ -9,15 +9,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřoḥām* / יְרֹחָם). Le nom est un souhait : « qu'on ait pitié de lui », qu'il trouve de la tendresse.
 
 ## Son père dépend de la page
 
-Dans *1 Chroniques* 9:12, Yəřoḥām est « *fils de Pashḥūř* ». Dans *Néhémie* 11:12, il est « *fils de Pəlalyāh* », et [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] n'arrive que trois noms plus haut. La première liste a sans doute raccourci : elle a sauté du père à un ancêtre connu.
+Dans *1 Chroniques* 9:12, Yəřoḥām est « *fils de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]* ». Dans *Néhémie* 11:12, il est « *fils de [[Pelalyah|Pəlalyāh]]* », et [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] n'arrive que trois noms plus haut. La première liste a sans doute raccourci : elle a sauté du père à un ancêtre connu.
 
-Son fils [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] est un **kohén** qui s'installe à Yəřūshālayim, après le retour de Bāvèl. De Yəřoḥām lui-même, la Bible ne raconte rien.
+Son fils [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] est un **kohén** qui s'installe à [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]]. De Yəřoḥām lui-même, la Bible ne raconte rien.
 
 ## Voir aussi
 

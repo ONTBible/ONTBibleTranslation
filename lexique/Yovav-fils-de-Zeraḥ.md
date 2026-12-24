@@ -6,23 +6,23 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Yōvāv* / יוֹבָב). On ne sait pas ce que ce nom veut dire.
 
 ## De Botsřāh
 
-Yōvāv est le deuxième **mèlèkh**, le deuxième roi d'ʾĔdōm. Il prend la place de [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], qui vient de mourir (*Genèse* 36:33).
+Yōvāv est le deuxième **mèlèkh**, le deuxième roi d'[[ʾEdom|ʾĔdōm]]. Il prend la place de [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], qui vient de mourir (*Genèse* 36:33).
 
-Il est « *fils de Zèřaḥ, de Botsřāh* ». Cette ville restera l'une des grandes places du pays. Quand ʿĀmōs annonce le feu sur ʾĔdōm, c'est elle qu'il nomme : le feu mangera « *les palais de Botsřāh* » (*Amos* 1:12).
+Il est « *fils de [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], de Botsřāh* ». Cette ville restera l'une des grandes places du pays. Quand [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] annonce le feu sur [[ʾEdom|ʾĔdōm]], c'est elle qu'il nomme : le feu mangera « *les palais de Botsřāh* » (*Amos* 1:12).
 
 ## Un petit-fils de Řəʿūʾél ?
 
-Un peu plus haut dans le même chapitre, un [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] est fils de Řəʿūʾél et petit-fils de ʿÉsāw. Il est chef de clan. Si c'est lui le père de Yōvāv, ce roi est de la famille directe de ʿÉsāw. Le texte ne fait pas le lien, et le nom est assez courant.
+Un peu plus haut dans le même chapitre, un [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] est fils de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] et petit-fils de [[ʿEsaw|ʿÉsāw]]. Il est chef de clan. Si c'est lui le père de Yōvāv, ce roi est de la famille directe de [[ʿEsaw|ʿÉsāw]]. Le texte ne fait pas le lien, et le nom est assez courant.
 
 ## Après lui
 
-Yōvāv meurt à son tour. [[Ḥusham|Ḥushām]], venu du pays de Témān, règne à sa place (*Genèse* 36:34). Le récit ne garde aucune guerre, aucune construction de Yōvāv. *1 Chroniques* 1:44-45 n'en sait pas plus.
+Yōvāv meurt à son tour. [[Ḥusham|Ḥushām]], venu du pays de [[Teman|Témān]], règne à sa place (*Genèse* 36:34). Le récit ne garde aucune guerre, aucune construction de Yōvāv. *1 Chroniques* 1:44-45 n'en sait pas plus.
 
 ## Voir aussi
 

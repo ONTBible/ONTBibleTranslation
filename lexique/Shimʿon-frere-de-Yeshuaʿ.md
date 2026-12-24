@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Le grec transcrit un nom hébreu, tiré du verbe *shāmaʿ*, entendre.
 
 ## Cité par des voisins étonnés
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] revient dans la ville où il a grandi et parle à la synagogue. Les gens n'en reviennent pas. D'où lui vient cette sagesse ? Ils connaissent sa famille : sa mère [[Miryam-mère-de-Yeshuaʿ|Miřyām]], « *et ses frères, Yaʿăqov, Yōséf, Shimʿōn et Yəhūdāh* » (*Matthieu* 13:55).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] revient dans la ville où il a grandi et parle à la synagogue. Les gens n'en reviennent pas. D'où lui vient cette sagesse ? Ils connaissent sa famille : sa mère [[Miryam-mère-de-Yeshuaʿ|Miřyām]], « *et ses frères, [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Yose-frere-de-Yeshuaʿ|Yōséf]], Shimʿōn et [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]]* » (*Matthieu* 13:55).
 
 *Marc* donne les quatre mêmes frères, et met Shimʿōn en dernier (*Marc* 6:3). Des sœurs sont mentionnées aussi, sans leurs noms. C'est tout ce qu'on sait de ce Shimʿōn. Aucun autre passage ne parle de lui par son nom.
 

@@ -6,15 +6,15 @@
 
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yigʾāl* / יִגְאָל). Le nom veut dire « il rachète », comme on rachète un parent tombé en esclavage.
 
 ## De Tsovāh
 
-Yigʾāl, fils de [[Natan-de-Tsovah|Nāthān]], est l'un des Trente de Dāwid. Il vient « *de Tsovāh* » (*2 Samuel* 23:36). Tsovāh était un royaume des ʾĂřammīm, au septentrion, et Dāwid lui avait fait la guerre (*2 Samuel* 8:3). Yigʾāl venait donc peut-être d'un pays vaincu.
+Yigʾāl, fils de [[Natan-de-Tsovah|Nāthān]], est l'un des Trente de [[Dawid|Dāwid]]. Il vient « *de Tsovāh* » (*2 Samuel* 23:36). Tsovāh était un royaume des [[ʾAram|ʾĂřammīm]], au septentrion, et [[Dawid|Dāwid]] lui avait fait la guerre (*2 Samuel* 8:3). Yigʾāl venait donc peut-être d'un pays vaincu.
 
-L'autre liste donne à peu près au même endroit « *Yōʾél, frère de Nāthān* » (*1 Chroniques* 11:38). En hébreu, Yigʾāl et Yōʾél s'écrivent presque pareil. On ne sait pas quel nom est le bon.
+L'autre liste donne à peu près au même endroit « [[Yoʾel-frere-de-Natan|Yōʾél]]*, frère de [[Natan-de-Tsovah|Nāthān]]* » (*1 Chroniques* 11:38). En hébreu, Yigʾāl et Yōʾél s'écrivent presque pareil. On ne sait pas quel nom est le bon.
 
 ## Voir aussi
 

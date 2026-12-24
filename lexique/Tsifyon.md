@@ -7,15 +7,15 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Tsifyōn* / צִפְיוֹן). Le nom veut peut-être dire « regard », celui du guetteur qui observe au loin.
 
 ## L'aîné de Gād
 
-Tsifyōn est nommé le premier des sept fils de [[Gad-fils-de-Yaʿaqov|Gād]], dans la liste de la famille qui descend à Mitsřayim (*Genèse* 46:16).
+Tsifyōn est nommé le premier des sept fils de [[Gad-fils-de-Yaʿaqov|Gād]], dans la liste de la famille qui descend à [[Mitsrayim|Mitsřayim]] (*Genèse* 46:16).
 
-Au bord du Yařdén, le premier clan de Gād s'appelle « *le clan du Tsəfōnī* », et son ancêtre Tsəfōn (*Nombres* 26:15). C'est sans doute le même homme. En hébreu, une seule petite lettre sépare Tsifyōn de Tsəfōn.
+Au bord du [[Yarden|Yařdén]], le premier clan de [[Gad-fils-de-Yaʿaqov|Gād]] s'appelle « *le clan du Tsəfōnī* », et son ancêtre Tsəfōn (*Nombres* 26:15). C'est sans doute le même homme. En hébreu, une seule petite lettre sépare Tsifyōn de Tsəfōn.
 
 ## Voir aussi
 

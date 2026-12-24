@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) veut dire « Dieu est secours ».
 
 ## Les bateaux brisés
 
-Yəhōshāfāt, **mèlèkh** de Yəhūdāh, s'associe avec [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de Yisřāʾél. Ils font construire des bateaux au port de ʿÈtsyōn Gāvèř, pour aller jusqu'à Tařshīsh, très loin par la mer.
+[[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]], s'associe avec [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Ils font construire des bateaux au port de ʿÈtsyōn Gāvèř, pour aller jusqu'à [[Tarshish|Tařshīsh]], très loin par la mer.
 
-ʾĔlīʿèzèř vient de la ville de Māřéshāh. Il porte à Yəhōshāfāt une parole de reproche : « *Parce que tu t'es lié avec ʾĂḥazyāhū, **YHWH** a brisé ce que tu as fait* » (*2 Chroniques* 20:37). ==Les bateaux se cassent, et aucun ne part pour Tařshīsh.== Le livre ne parle plus ensuite d'ʾĔlīʿèzèř.
+ʾĔlīʿèzèř vient de la ville de [[Mareshah-fils-de-Laʿdah|Māřéshāh]]. Il porte à [[Yehoshafat|Yəhōshāfāt]] une parole de reproche : « *Parce que tu t'es lié avec ʾĂḥazyāhū, **YHWH** a brisé ce que tu as fait* » (*2 Chroniques* 20:37). ==Les bateaux se cassent, et aucun ne part pour [[Tarshish|Tařshīsh]].== Le livre ne parle plus ensuite d'ʾĔlīʿèzèř.
 
 ## Voir aussi
 

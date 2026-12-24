@@ -7,13 +7,13 @@
 - *de* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yifdəyāh* / יִפְדְּיָה). Le nom veut dire « Yāh libère ». *Yāh* est une forme courte de **YHWH**.
 
 ## Payer pour rendre libre
 
-Le verbe de ce nom, *pādāh*, se dit souvent quand on paie pour qu'un être soit libre. La Bible l'emploie aussi pour la sortie de Mitsřayim, où Yisřāʾél était esclave (*Deutéronome* 7:8).
+Le verbe de ce nom, *pādāh*, se dit souvent quand on paie pour qu'un être soit libre. La Bible l'emploie aussi pour la sortie de [[Mitsrayim|Mitsřayim]], où [[Yisraʾel|Yisřāʾél]] était esclave (*Deutéronome* 7:8).
 
 Yifdəyāh est l'avant-dernier des onze fils de [[Shashaq|Shāshāq]], juste avant [[Penuʾel-fils-de-Shashaq|Pənūʾél]] (*1 Chroniques* 8:25). Personne d'autre ne s'appelle ainsi dans la Bible.
 

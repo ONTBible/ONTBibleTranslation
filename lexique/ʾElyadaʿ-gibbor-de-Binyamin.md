@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyādāʿ* / אֶלְיָדָע) veut dire « Dieu connaît ».
 
 ## Des arcs et des boucliers
 
-Trois des cinq chefs de l'armée de Yəhōshāfāt sont de Yəhūdāh. Les deux derniers sont de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], la tribu voisine, au septentrion de Yəřūshālayim. ʾÈlyādāʿ est le premier des deux.
+Trois des cinq chefs de l'armée de [[Yehoshafat|Yəhōshāfāt]] sont de [[Yehudah|Yəhūdāh]]. Les deux derniers sont de [[Binyamin|Binyāmin]], la tribu voisine, au septentrion de [[Yerushalayim|Yəřūshālayim]]. ʾÈlyādāʿ est le premier des deux.
 
 Il est appelé « ***gibbōř** de valeur* », un combattant puissant. Ses deux cent mille hommes sont « *armés de l'arc et du bouclier* » (*2 Chroniques* 17:17). C'est la seule troupe de la liste dont on connaît les armes.
 

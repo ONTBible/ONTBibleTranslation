@@ -6,13 +6,13 @@
 
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*Yōséf* / יוֹסֵף) veut dire « il ajoute ».
 
 ## Un Yōséf parmi les kohănīm
 
-Le plus connu des Yōséf est le [[Yosef-fils-de-Yaʿaqov|fils de Yaʿăqov]], vendu par ses frères et devenu puissant à Mitsřayim. Celui-ci vit plus de mille ans après. Il sert au sanctuaire de Yəřūshālayim, et il est le chef de sa famille, celle de [[Shevanyah-kohen-chef-de-famille|Shəvanyāh]] (*Néhémie* 12:14). La liste des chefs rentrés de Bāvèl écrit plutôt Shəkhanyāh à cet endroit (*Néhémie* 12:3). En hébreu, une seule lettre change, et les deux se ressemblent beaucoup.
+Le plus connu des Yōséf est le [[Yosef-fils-de-Yaʿaqov|fils de Yaʿăqov]], vendu par ses frères et devenu puissant à [[Mitsrayim|Mitsřayim]]. Celui-ci vit plus de mille ans après. Il sert au sanctuaire de [[Yerushalayim|Yəřūshālayim]], et il est le chef de sa famille, celle de [[Shevanyah-kohen-chef-de-famille|Shəvanyāh]] (*Néhémie* 12:14). La liste des chefs rentrés de [[Bavel|Bāvèl]] écrit plutôt Shəkhanyāh à cet endroit (*Néhémie* 12:3). En hébreu, une seule lettre change, et les deux se ressemblent beaucoup.
 
 ## Le même nom
 

@@ -8,15 +8,15 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Yaʿăqov* / יַעֲקֹב | *Iakōb* / Ἰακώβ). C'est un nom hébreu écrit à la grecque. Dans la *Genèse*, on le relie au talon : le premier Yaʿăqov naît en tenant le talon de son frère (*Genèse* 25:26).
 
 ## Deux pères pour Yōséf
 
-*Matthieu* écrit : « *Yaʿăqov engendra Yōséf, l'époux de Miřyām* » (*Matthieu* 1:16). Luc, lui, appelle [[Yosef-epoux-de-Miryam|Yōséf]] fils de [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Luc* 3:23). Les deux listes donnent donc un père différent au même homme, et aucune n'explique l'autre.
+*Matthieu* écrit : « *Yaʿăqov engendra [[Yosef-epoux-de-Miryam|Yōséf]], l'époux de [[Miryam-mère-de-Yeshuaʿ|Miřyām]]* » (*Matthieu* 1:16). Luc, lui, appelle [[Yosef-epoux-de-Miryam|Yōséf]] fils de [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Luc* 3:23). Les deux listes donnent donc un père différent au même homme, et aucune n'explique l'autre.
 
-Yaʿăqov et son fils portent ensemble les noms d'un père et d'un fils bien plus anciens : Yaʿăqov, qui reçut le nom de Yisřāʾél, et Yōséf, vendu par ses frères en Mitsřayim. Le texte ne fait pas de remarque là-dessus.
+Yaʿăqov et son fils portent ensemble les noms d'un père et d'un fils bien plus anciens : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], qui reçut le nom de [[Yisraʾel|Yisřāʾél]], et [[Yosef-fils-de-Yaʿaqov|Yōséf]], vendu par ses frères en [[Mitsrayim|Mitsřayim]]. Le texte ne fait pas de remarque là-dessus.
 
 ## Voir aussi
 

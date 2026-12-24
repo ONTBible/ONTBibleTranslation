@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿī* / שִׁמְעִי). On y reconnaît le verbe *shāmaʿ*, entendre. Le sens exact du nom n'est pas sûr.
 
 ## Le frère de Zəřubbāvèl
 
-Deux frères sont nés de [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], dans la maison de Dāwid. [[Zerubbavel|Zəřubbāvèl]] ramène un groupe de captifs à Yəřūshālayim, et quatre livres au moins parlent de lui. Shimʿī n'a qu'un mot dans un verset (*1 Chroniques* 3:19). Est-il parti avec son frère, ou resté à Bāvèl ? Personne ne le dit. La liste donne ensuite les enfants de Zəřubbāvèl, et aucun pour lui.
+Deux frères sont nés de [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], dans la maison de [[Dawid|Dāwid]]. [[Zerubbavel|Zəřubbāvèl]] ramène un groupe de captifs à [[Yerushalayim|Yəřūshālayim]], et quatre livres au moins parlent de lui. Shimʿī n'a qu'un mot dans un verset (*1 Chroniques* 3:19). Est-il parti avec son frère, ou resté à [[Bavel|Bāvèl]] ? Personne ne le dit. La liste donne ensuite les enfants de [[Zerubbavel|Zəřubbāvèl]], et aucun pour lui.
 
 ## Voir aussi
 

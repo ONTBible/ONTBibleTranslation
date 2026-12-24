@@ -10,7 +10,7 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). On ne sait pas au juste ce que ce nom veut dire. Une vingtaine d'hommes le portent dans la Bible.
 
@@ -18,7 +18,7 @@
 
 Məshullām est le vingt-deuxième des chefs du peuple sur l'engagement écrit (*Néhémie* 10:21 (10:20)). Plus haut, [[Meshullam-kohen-qui-scelle-l-engagement|un Məshullām]] a déjà scellé, parmi les **kohănīm**.
 
-Deux hommes de ce nom ont travaillé à la muraille : [[Meshullam-fils-de-Berekhyah|le fils de Bèřèkhyāh]] et [[Meshullam-fils-de-Besodeyah|le fils de Bəsōdəyāh]] (*Néhémie* 3:4 et 3:6). Un autre se tenait à côté d'ʿÈzřāʾ pour la grande lecture (*Néhémie* 8:4). Le chef peut être l'un des trois, ou un quatrième. Le document ne donne que son nom.
+Deux hommes de ce nom ont travaillé à la muraille : [[Meshullam-fils-de-Berekhyah|le fils de Bèřèkhyāh]] et [[Meshullam-fils-de-Besodeyah|le fils de Bəsōdəyāh]] (*Néhémie* 3:4 et 3:6). Un autre se tenait à côté d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] pour la grande lecture (*Néhémie* 8:4). Le chef peut être l'un des trois, ou un quatrième. Le document ne donne que son nom.
 
 ## Le même nom
 

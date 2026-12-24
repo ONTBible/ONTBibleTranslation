@@ -21,15 +21,15 @@ Le texte ne le souligne pas. Mais les rabbins du Talmud l'écoutaient de cette o
 
 Une bataille dans le désert. [[Moshèh]] est sur la colline, le bâton à la main.
 
-> « *Quand [[Moshèh]] levait sa main, Yisřāʾél l'emportait ; et quand il reposait sa main, ʿĂmāléq l'emportait.* »
+> « *Quand [[Moshèh]] levait sa main, [[Yisraʾel|Yisřāʾél]] l'emportait ; et quand il reposait sa main, [[ʿAmaleq|ʿĂmāléq]] l'emportait.* »
 
-C'est *Exode* 17:11, et le verbe est le même pour les deux camps (*wə-gāvař Yisřāʾél … wə-gāvař ʿĂmāléq*). ==Il dit qui a le dessus à cet instant==, comme on regarde un plateau descendre et l'autre monter.
+C'est *Exode* 17:11, et le verbe est le même pour les deux camps (*wə-gāvař [[Yisraʾel|Yisřāʾél]] … wə-gāvař [[ʿAmaleq|ʿĂmāléq]]*). ==Il dit qui a le dessus à cet instant==, comme on regarde un plateau descendre et l'autre monter.
 
 Alors les mains de [[Moshèh]] deviennent lourdes. On glisse une pierre sous lui, deux hommes lui soutiennent les bras, un de chaque côté, jusqu'au coucher du soleil. Ce jour-là, l'emporter a tenu à des bras fatigués que d'autres ont portés.
 
 ## Pas par la vigueur
 
-Ḥannāh a reçu l'enfant qu'on ne lui croyait plus possible, et elle chante : « *ce n'est pas par la vigueur qu'un **ʾīsh** l'emporte* » (*kī loʾ və-khoaḥ yigbař ʾīsh* / כִּי לֹא בְכֹחַ יִגְבַּר אִישׁ), *1 Samuel* 2:9.
+[[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] a reçu l'enfant qu'on ne lui croyait plus possible, et elle chante : « *ce n'est pas par la vigueur qu'un **ʾīsh** l'emporte* » (*kī loʾ və-khoaḥ yigbař ʾīsh* / כִּי לֹא בְכֹחַ יִגְבַּר אִישׁ), *1 Samuel* 2:9.
 
 Elle sait de quoi elle parle : elle n'avait pas de vigueur à opposer à personne. ==On peut être fort et perdre, être faible et l'emporter.== Son chant l'a déjà montré plus haut : l'arc des **gibbořīm** est brisé, et ceux qui trébuchaient ont une ceinture de force (2:4).
 

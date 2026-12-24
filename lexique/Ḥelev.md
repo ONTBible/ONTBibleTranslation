@@ -7,19 +7,19 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥélèv* / חֵלֶב). En hébreu, *ḥélèv* désigne la graisse, et par image le meilleur morceau d'une chose. On ne sait pas si le nom a ce sens.
 
 ## Trois façons de l'écrire
 
-Ḥélèv, fils de [[Baʿanah-pere-de-Ḥelev|Baʿănāh]], est un des Trente, la troupe d'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:29). Il vient de Nətofāh, près de Béth Lèḥèm.
+Ḥélèv, fils de [[Baʿanah-pere-de-Ḥelev|Baʿănāh]], est un des Trente, la troupe d'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:29). Il vient de Nətofāh, près de [[Beit-Leḥem|Béth Lèḥèm]].
 
 L'autre liste l'appelle *Ḥélèd*, avec le même père et le même village (*1 Chroniques* 11:30). En hébreu, une seule lettre change. Une troisième liste cite *Ḥèlday*, de Nətofāh lui aussi. C'est très probablement le même homme.
 
 ## Le dernier mois de l'année
 
-Ce Ḥèlday commande la douzième troupe de l'armée, celle du douzième mois : vingt-quatre mille hommes. Il descend d'[[ʿOtniʾel|ʿOthnīʾél]] (*1 Chroniques* 27:15). ʿOthnīʾél avait pris une ville au temps de Yəhōshuaʿ, puis délivré Yisřāʾél. La famille avait donc déjà donné un homme de guerre.
+Ce Ḥèlday commande la douzième troupe de l'armée, celle du douzième mois : vingt-quatre mille hommes. Il descend d'[[ʿOtniʾel|ʿOthnīʾél]] (*1 Chroniques* 27:15). [[ʿOtniʾel|ʿOthnīʾél]] avait pris une ville au temps de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], puis délivré [[Yisraʾel|Yisřāʾél]]. La famille avait donc déjà donné un homme de guerre.
 
 ## Voir aussi
 

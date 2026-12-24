@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Naʿămān* / נַעֲמָן). Le nom veut dire « agréable ». Un général d'ʾĂřām, guéri de sa maladie de peau dans le Yařdén, le porte aussi (*2 Rois* 5:1-14).
+(*Naʿămān* / נַעֲמָן). Le nom veut dire « agréable ». Un général d'[[ʾAram|ʾĂřām]], guéri de sa maladie de peau dans le [[Yarden|Yařdén]], le porte aussi (*2 Rois* 5:1-14).
 
 ## Fils ou petit-fils ?
 
-Naʿămān est le cinquième des dix fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] dans la liste du départ pour Mitsřayim (*Genèse* 46:21).
+Naʿămān est le cinquième des dix fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] dans la liste du départ pour [[Mitsrayim|Mitsřayim]] (*Genèse* 46:21).
 
-Ailleurs, un [[Naʿaman-fils-de-Belaʿ|Naʿămān]] est fils de Bèlaʿ, donc petit-fils de Binyāmin, et il a son clan (*Nombres* 26:40). Est-ce le même ? Dans *1 Chroniques* 8:2, aucun des cinq fils de Binyāmin ne s'appelle Naʿămān. On a proposé de le reconnaître dans le quatrième, Nōḥāh, mais les deux noms se ressemblent peu.
+Ailleurs, un [[Naʿaman-fils-de-Belaʿ|Naʿămān]] est fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], donc petit-fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], et il a son clan (*Nombres* 26:40). Est-ce le même ? Dans *1 Chroniques* 8:2, aucun des cinq fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] ne s'appelle Naʿămān. On a proposé de le reconnaître dans le quatrième, [[Noḥah-fils-de-Binyamin|Nōḥāh]], mais les deux noms se ressemblent peu.
 
 ## Voir aussi
 

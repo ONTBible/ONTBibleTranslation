@@ -7,7 +7,7 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Diotrefēs* / Διοτρεφής). Le nom est grec et veut dire « nourri par Zeus », le plus grand dieu des Grecs.
 

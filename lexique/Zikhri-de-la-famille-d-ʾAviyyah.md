@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zikhřī* / זִכְרִי) se rattache au verbe *zākhař*, se souvenir.
 
 ## Une famille qui dure
 
-Zikhřī est à la tête de la famille d'[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], au temps du grand **kohén** Yōyāqīm (*Néhémie* 12:17). Un groupe de **kohănīm** portait ce nom depuis Dāwid : il avait reçu le huitième tour de service (*1 Chroniques* 24:10).
+Zikhřī est à la tête de la famille d'[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]] (*Néhémie* 12:17). Un groupe de **kohănīm** portait ce nom depuis [[Dawid|Dāwid]] : il avait reçu le huitième tour de service (*1 Chroniques* 24:10).
 
-Le groupe d'ʾĂviyyāh sert encore des siècles plus tard. Le père de Yōḥānān, celui qui plongera les gens dans l'eau du Yařdén, en fait partie (*Luc* 1:5).
+Le groupe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] sert encore des siècles plus tard. Le père de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui plongera les gens dans l'eau du [[Yarden|Yařdén]], en fait partie (*Luc* 1:5).
 
 ## Le même nom
 

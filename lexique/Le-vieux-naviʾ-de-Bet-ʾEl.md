@@ -2,9 +2,9 @@
 
 ## Un vieil homme apprend la nouvelle
 
-Il est **nāvīʾ** : son rôle est de porter la parole de **YHWH**. Il est vieux et vit à Béth-ʾÉl, là où le roi a dressé un autel que **YHWH** refuse. Le texte ne donne pas son nom.
+Il est **nāvīʾ** : son rôle est de porter la parole de **YHWH**. Il est vieux et vit à [[Bet-ʾEl|Béth-ʾÉl]], là où le roi a dressé un autel que **YHWH** refuse. Le texte ne donne pas son nom.
 
-Ses fils lui racontent la journée. [[L-homme-d-ʾElohim-venu-de-Yehudah|Un homme]] est venu de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] et a crié contre l'autel. Il demande aussitôt : « *Par quel chemin est-il parti ?* » (*1 Rois* 13:12). Il fait préparer son âne.
+Ses fils lui racontent la journée. [[L-homme-d-ʾElohim-venu-de-Yehudah|Un homme]] est venu de [[Yehudah|Yəhūdāh]] et a crié contre l'autel. Il demande aussitôt : « *Par quel chemin est-il parti ?* » (*1 Rois* 13:12). Il fait préparer son âne.
 
 ## Le mensonge
 
@@ -24,7 +24,7 @@ Il va pourtant chercher le corps lui-même, à côté du lion et de l'âne. Il l
 
 Il demande ensuite à ses fils : « *Quand je mourrai, enterrez-moi dans la tombe où l'homme d'**ʾĔlohīm** est enterré. Mettez mes os à côté de ses os* » (*1 Rois* 13:31). Il est sûr que ce que l'homme a crié contre l'autel arrivera.
 
-Des siècles plus tard, un roi ouvre les tombes de Béth-ʾÉl pour brûler les os sur l'autel. Il épargne celle-là. Les os du vieil homme restent en paix, avec ceux de l'autre (*2 Rois* 23:18).
+Des siècles plus tard, un roi ouvre les tombes de [[Bet-ʾEl|Béth-ʾÉl]] pour brûler les os sur l'autel. Il épargne celle-là. Les os du vieil homme restent en paix, avec ceux de l'autre (*2 Rois* 23:18).
 
 ## D'où nous le savons
 

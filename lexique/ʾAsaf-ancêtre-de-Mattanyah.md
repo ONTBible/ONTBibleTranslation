@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĀsāf* / אָסָף) veut dire « celui qui rassemble ».
 
 ## Le chanteur de Dāwid ?
 
-Mattanyāh, un Léwī de Yəřūshālayim, entonne la louange après le retour de Bāvèl. Sa lignée remonte à ʾĀsāf (*1 Chroniques* 9:15 et *Néhémie* 11:17).
+[[Mattanyah-qui-entonne-la-louange|Mattanyāh]], un [[Lewi|Léwī]] de [[Yerushalayim|Yəřūshālayim]], entonne la louange après le retour de [[Bavel|Bāvèl]]. Sa lignée remonte à ʾĀsāf (*1 Chroniques* 9:15 et *Néhémie* 11:17).
 
-Or le plus célèbre des chanteurs de Dāwid s'appelait [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], et ses descendants chantaient encore : 128 sont rentrés de Bāvèl (*Esdras* 2:41). Tout porte à croire qu'il s'agit de lui, avec des générations sautées dans la lignée. Mais ces deux versets donnent le nom seul, sans dire quel ʾĀsāf.
+Or le plus célèbre des chanteurs de [[Dawid|Dāwid]] s'appelait [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], et ses descendants chantaient encore : 128 sont rentrés de [[Bavel|Bāvèl]] (*Esdras* 2:41). Tout porte à croire qu'il s'agit de lui, avec des générations sautées dans la lignée. Mais ces deux versets donnent le nom seul, sans dire quel ʾĀsāf.
 
 ## Voir aussi
 

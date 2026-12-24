@@ -9,15 +9,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Zəvadyāhū* / זְבַדְיָהוּ) veut dire « **YHWH** a donné ».
 
 ## Pour les affaires du mèlèkh
 
-Zəvadyāhū est le chef de la maison de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Quand Yəhōshāfāt ouvre un tribunal à Yəřūshālayim, il partage le travail entre deux hommes. Ce qui concerne **YHWH** revient à [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]], le **kohén** en chef. À Zəvadyāhū revient « *tout **dāvāř** du **mèlèkh*** » (*2 Chroniques* 19:11), c'est-à-dire les affaires du royaume.
+Zəvadyāhū est le chef de la maison de [[Yehudah|Yəhūdāh]]. Quand [[Yehoshafat|Yəhōshāfāt]] ouvre un tribunal à [[Yerushalayim|Yəřūshālayim]], il partage le travail entre deux hommes. Ce qui concerne **YHWH** revient à [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]], le **kohén** en chef. À Zəvadyāhū revient « *tout **dāvāř** du **mèlèkh*** » (*2 Chroniques* 19:11), c'est-à-dire les affaires du royaume.
 
-Des Ləwiyyim les aident comme officiers. Le **mèlèkh** a prévenu tous ses juges : **YHWH** n'accepte ni injustice, ni préférence, ni cadeau pour acheter une décision (*2 Chroniques* 19:7).
+Des [[Lewi|Ləwiyyim]] les aident comme officiers. Le **mèlèkh** a prévenu tous ses juges : **YHWH** n'accepte ni injustice, ni préférence, ni cadeau pour acheter une décision (*2 Chroniques* 19:7).
 
 ## Voir aussi
 

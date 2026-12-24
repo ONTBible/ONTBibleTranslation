@@ -7,7 +7,7 @@
 - *sh* : le « ch » de « chat ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yōshāh* / יוֹשָׁה). On ne sait pas au juste ce que ce nom veut dire.
 
@@ -15,7 +15,7 @@
 
 Yōshāh, fils de [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]], est de ceux que le texte appelle « *ceux qui sont venus par leurs noms, des chefs dans leurs familles* » (*1 Chroniques* 4:34 et 4:38). Il y avait donc un registre, et Yōshāh y était écrit.
 
-Ces chefs de Shimʿōn cherchaient de l'herbe pour leurs troupeaux. Ils ont pris de force une vallée près de Gədoř et s'y sont installés, « *car il y avait là un pâturage pour leur troupeau* » (*1 Chroniques* 4:41).
+Ces chefs de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] cherchaient de l'herbe pour leurs troupeaux. Ils ont pris de force une vallée près de [[Gedor|Gədoř]] et s'y sont installés, « *car il y avait là un pâturage pour leur troupeau* » (*1 Chroniques* 4:41).
 
 ## Voir aussi
 

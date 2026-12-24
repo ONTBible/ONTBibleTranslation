@@ -9,23 +9,23 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה). Le nom veut dire « frère de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le père d'un homme qui prend le trône
 
-ʾĂḥiyyāh est de la maison d'[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], une tribu du septentrion. La Bible ne raconte rien de sa vie. Elle le nomme parce que son fils [[Baʿshaʾ|Baʿshāʾ]] tue le **mèlèkh** de Yisřāʾél et règne à sa place (*1 Rois* 15:27).
+ʾĂḥiyyāh est de la maison de [[Yissakhar|Yissākhāř]], une tribu du septentrion. La Bible ne raconte rien de sa vie. Elle le nomme parce que son fils [[Baʿshaʾ|Baʿshāʾ]] tue le **mèlèkh** de [[Yisraʾel|Yisřāʾél]] et règne à sa place (*1 Rois* 15:27).
 
-Aucun titre n'accompagne son nom. Une parole dite à Baʿshāʾ fait penser à une famille modeste : **YHWH** l'a relevé « *de la poussière* » (*1 Rois* 16:2).
+Aucun titre n'accompagne son nom. Une parole dite à [[Baʿshaʾ|Baʿshāʾ]] fait penser à une famille modeste : **YHWH** l'a relevé « *de la poussière* » (*1 Rois* 16:2).
 
 ## Deux hommes du même nom
 
-Le hasard met deux ʾĂḥiyyāh dans la même histoire. L'autre, [[ʾAḥiyyah|ʾĂḥiyyāh]] de Shiloh, est un **nāvīʾ**. Il avait annoncé que la maison de Yāřovʿām serait balayée. C'est le fils du premier ʾĂḥiyyāh qui le fait, « *selon la parole de **YHWH*** » dite par le second (*1 Rois* 15:29).
+Le hasard met deux ʾĂḥiyyāh dans la même histoire. L'autre, [[ʾAḥiyyah|ʾĂḥiyyāh]] de [[Shiloh]], est un **nāvīʾ**. Il avait annoncé que la maison de [[Yarovʿam|Yāřovʿām]] serait balayée. C'est le fils du premier ʾĂḥiyyāh qui le fait, « *selon la parole de **YHWH*** » dite par le second (*1 Rois* 15:29).
 
 ## Une maison citée en exemple
 
-La famille de Baʿshāʾ est détruite à son tour. On s'en sert ensuite pour avertir celle d'[[ʾAḥʾav|ʾAḥʾāv]] : elle finira « *comme la maison de Baʿshāʾ, fils d'ʾĂḥiyyāh* » (*1 Rois* 21:22). *2 Rois* 9:9 reprend la même phrase.
+La famille de [[Baʿshaʾ|Baʿshāʾ]] est détruite à son tour. On s'en sert ensuite pour avertir celle d'[[ʾAḥʾav|ʾAḥʾāv]] : elle finira « *comme la maison de [[Baʿshaʾ|Baʿshāʾ]], fils d'ʾĂḥiyyāh* » (*1 Rois* 21:22). *2 Rois* 9:9 reprend la même phrase.
 
 ## Voir aussi
 

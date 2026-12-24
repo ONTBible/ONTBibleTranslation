@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). Le nom est une question : « Qui est comme Dieu ? »
 
 ## Le nom d'un chef du ciel
 
-Mīkhāʾél est le septième fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], dans la tribu de Binyāmin (*1 Chroniques* 8:16). Dix autres portent ce nom dans la Bible.
+Mīkhāʾél est le septième fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:16). Dix autres portent ce nom dans la Bible.
 
-[[Mikhaʾel|Le plus connu]] n'est pas un homme. Dans le livre de Dāniyyéʾl, c'est un **sař**, un chef parmi ceux qui se tiennent devant Dieu, et il vient au secours de celui qui parle à Dāniyyéʾl (*Daniel* 10:13). Notre Mīkhāʾél, lui, est un homme de famille. On ne connaît que son père et ses frères.
+[[Mikhaʾel|Le plus connu]] n'est pas un homme. Dans le livre de [[Daniyyeʾl|Dāniyyéʾl]], c'est un **sař**, un chef parmi ceux qui se tiennent devant Dieu, et il vient au secours de celui qui parle à [[Daniyyeʾl|Dāniyyéʾl]] (*Daniel* 10:13). Notre Mīkhāʾél, lui, est un homme de famille. On ne connaît que son père et ses frères.
 
 ## Voir aussi
 

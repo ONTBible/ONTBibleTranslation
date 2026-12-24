@@ -7,13 +7,13 @@
 - *pe* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Pəlāyāh* / פְּלָיָה). Le nom veut peut-être dire « Yāh a mis à part », il a fait une chose hors du commun. *Yāh* est une forme courte de **YHWH**.
 
 ## Le troisième des sept
 
-Pəlāyāh est un fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], de la maison de Dāwid. Il vient après [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]] et avant [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]] (*1 Chroniques* 3:24). Au temps de ʿÈzřāʾ, un homme au nom presque semblable, Pəlāʾyāh, aide le peuple à comprendre la loi qu'on lit à voix haute (*Néhémie* 8:7). Il s'écrit avec une lettre de plus, et rien ne relie les deux hommes.
+Pəlāyāh est un fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], de la maison de [[Dawid|Dāwid]]. Il vient après [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]] et avant [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]] (*1 Chroniques* 3:24). Au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un homme au nom presque semblable, [[Pelaʾyah-qui-explique-la-torah|Pəlāʾyāh]], aide le peuple à comprendre la loi qu'on lit à voix haute (*Néhémie* 8:7). Il s'écrit avec une lettre de plus, et rien ne relie les deux hommes.
 
 ## Voir aussi
 

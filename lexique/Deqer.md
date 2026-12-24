@@ -7,7 +7,7 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Dèqèř* / דֶּקֶר). Le nom veut peut-être dire « ce qui perce », comme une arme pointue.
 

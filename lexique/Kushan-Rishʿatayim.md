@@ -12,19 +12,19 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Kūshan Řishʿāthayim* / כּוּשַׁן רִשְׁעָתַיִם). La seconde partie veut dire « double méchanceté ». C'est sans doute un surnom donné par ses ennemis, et non le nom qu'il se donnait.
 
 ## Un roi venu de très loin
 
-Kūshan est le **mèlèkh**, le roi, d'ʾĂřam Nahăřāyim, « ʾĂřām des deux fleuves ». C'est le pays entre les grands fleuves, bien au septentrion de Kənaʿan.
+Kūshan est le **mèlèkh**, le roi, d'ʾĂřam Nahăřāyim, « [[ʾAram|ʾĂřām]] des deux fleuves ». C'est le pays entre les grands fleuves, bien au septentrion de [[Kenaʿan|Kənaʿan]].
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] s'est mis à servir d'autres dieux. **YHWH** le livre à ce roi, et le peuple le sert huit ans (*Juges* 3:8).
 
 ## Huit ans, puis un homme se lève
 
-Le peuple crie vers **YHWH**. Un homme de Yəhūdāh, [[ʿOtniʾel|ʿOthnīʾél]], sort au combat, et Kūshan Řishʿāthayim est livré entre ses mains (*Juges* 3:10).
+Le peuple crie vers **YHWH**. Un homme de [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾél]], sort au combat, et Kūshan Řishʿāthayim est livré entre ses mains (*Juges* 3:10).
 
 Le récit est très court. Il ne dit pas où l'on s'est battu, ni ce que le roi est devenu. Mais il répète son nom entier quatre fois en trois versets, avec la « double méchanceté ».
 

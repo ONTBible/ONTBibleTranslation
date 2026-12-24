@@ -8,13 +8,13 @@
 - *sh* : le « ch » de « chat ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) veut dire « Dieu rétablit », Dieu remet en place.
 
 ## Le premier au travail
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] a décidé les habitants de Yəřūshālayim à relever la muraille. Le livre fait alors le tour du chantier, porte après porte, et nomme ceux qui bâtissent. Le premier est ʾÈlyāshīv, le **kohén gādōl**, chef de tous les **kohănīm**.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] a décidé les habitants de [[Yerushalayim|Yəřūshālayim]] à relever la muraille. Le livre fait alors le tour du chantier, porte après porte, et nomme ceux qui bâtissent. Le premier est ʾÈlyāshīv, le **kohén gādōl**, chef de tous les **kohănīm**.
 
 Il se lève avec les siens, et ils bâtissent la porte des Brebis. Ils la consacrent, puis ils posent ses battants (*Néhémie* 3:1). Ils continuent jusqu'à deux tours, celle de Méʾāh et celle de Ḥănanʾél.
 

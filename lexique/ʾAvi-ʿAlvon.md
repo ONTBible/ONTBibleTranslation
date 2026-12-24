@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvī-ʿAlvōn* / אֲבִי־עַלְבוֹן). Le nom commence par *ʾăvī*, « mon père ». On ne sait pas ce que veut dire la suite.
 
 ## L'ʿAřvāthī
 
-ʾĂvī-ʿAlvōn est un des Trente, la troupe d'élite de Dāwid. On l'appelle « *l'ʿAřvāthī* » (*2 Samuel* 23:31). Ce surnom vient peut-être d'un lieu nommé d'après la *ʿăřāvāh*, la plaine sèche du bas Yařdén.
+ʾĂvī-ʿAlvōn est un des Trente, la troupe d'élite de [[Dawid|Dāwid]]. On l'appelle « *l'ʿAřvāthī* » (*2 Samuel* 23:31). Ce surnom vient peut-être d'un lieu nommé d'après la *ʿăřāvāh*, la plaine sèche du bas [[Yarden|Yařdén]].
 
 L'autre liste donne, à la même place, « *ʾĂvīʾél l'ʿAřvāthī* » (*1 Chroniques* 11:32). C'est sans doute le même homme. On ne sait pas laquelle des deux formes est la première.
 

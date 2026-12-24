@@ -7,15 +7,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais. Il se fait bien plus en avant que le *ḥ*.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănokh* / חֲנֹךְ). On ne sait pas ce que ce nom veut dire. Celui qui marche avec **ʾĔlohīm**, avant les grandes eaux, le porte aussi (*Genèse* 5:22).
 
 ## Au milieu des cinq
 
-Ḥănokh est le troisième des cinq fils de [[Midyan|Midyān]] (*Genèse* 25:4). Il est donc un petit-fils d'ʾAvřāhām.
+Ḥănokh est le troisième des cinq fils de [[Midyan|Midyān]] (*Genèse* 25:4). Il est donc un petit-fils d'[[ʾAvraham|ʾAvřāhām]].
 
-Quatre hommes s'appellent ainsi dans la Bible. Les deux premiers vivent au tout début du monde. Celui-ci est le troisième. Le quatrième, [[Ḥanokh-fils-de-Reʾuven|Ḥănōkh]], est le fils aîné de Řəʾūvén et il est petit-fils de Yaʿăqov. Du fils de Midyān, on n'a que le nom, recopié dans *1 Chroniques* 1:33.
+Quatre hommes s'appellent ainsi dans la Bible. Les deux premiers vivent au tout début du monde. Celui-ci est le troisième. Le quatrième, [[Ḥanokh-fils-de-Reʾuven|Ḥănōkh]], est le fils aîné de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] et il est petit-fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Du fils de [[Midyan|Midyān]], on n'a que le nom, recopié dans *1 Chroniques* 1:33.
 
 ## Voir aussi
 

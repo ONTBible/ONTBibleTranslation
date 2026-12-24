@@ -12,7 +12,7 @@
 
 ## Ce que le mot dit
 
-Un jeune homme, Shāʾūl, cherche depuis trois jours les ânesses de son père, et ne les trouve pas. Il veut rentrer. Son serviteur le retient : il y a dans cette ville un **ʾīsh** d'**ʾĔlohīm**, et ce qu'il dit arrive. ==Allons chez le **řoʾèh**.==
+Un jeune homme, [[Shaʾul-fils-de-Qish|Shāʾūl]], cherche depuis trois jours les ânesses de son père, et ne les trouve pas. Il veut rentrer. Son serviteur le retient : il y a dans cette ville un **ʾīsh** d'**ʾĔlohīm**, et ce qu'il dit arrive. ==Allons chez le **řoʾèh**.==
 
 En montant vers la ville, ils croisent des jeunes filles qui sortent puiser l'eau, et ils leur demandent : « *le **řoʾèh** est-il ici ?* » Puis, au milieu de la porte, le jeune homme aborde un inconnu : « *dis-moi où est la maison du **řoʾèh*** ». L'inconnu répond : « *==c'est moi, le **řoʾèh**==* » (*ʾānokhī hā-řoʾèh* / אָנֹכִי הָרֹאֶה), *1 Samuel* 9:19.
 
@@ -26,7 +26,7 @@ Et ce qu'il voit n'est pas de la voyance. La veille, **YHWH** lui a dit à l'ore
 
 Au milieu de la scène, le narrateur s'interrompt :
 
-> « *Autrefois en Yisřāʾél, quand on allait consulter **ʾĔlohīm**, on disait : allons chez le **řoʾèh**. Car celui qu'on appelle aujourd'hui **nāvīʾ**, on l'appelait autrefois **řoʾèh**.* » (*1 Samuel* 9:9)
+> « *Autrefois en [[Yisraʾel|Yisřāʾél]], quand on allait consulter **ʾĔlohīm**, on disait : allons chez le **řoʾèh**. Car celui qu'on appelle aujourd'hui **nāvīʾ**, on l'appelait autrefois **řoʾèh**.* » (*1 Samuel* 9:9)
 
 Il écrit pour des lecteurs à qui le mot ne dit plus grand-chose. ==Le titre est sorti de l'usage==, et le **nāvīʾ** a pris sa place. Ce n'est pas dire que les deux sont un : c'est dire que ==l'usage a bougé==. Le **nāvīʾ** nomme celui sur qui la main s'est posée ; le **řoʾèh** nommait ce qu'il fait — il voit.
 
@@ -36,11 +36,11 @@ Un participe, c'est un verbe en train de se faire : « voyant », de voir. L'h
 
 ## Le voisin du dedans : le ḥozèh
 
-Un verset aligne trois hommes et trois titres : « *Shəmūʾél le **řoʾèh**, Nāthān le **nāvīʾ**, Gād le **ḥozèh*** » (*1 Chroniques* 29:29). La langue tenait donc les trois mots à part.
+Un verset aligne trois hommes et trois titres : « [[Shemuʾel|Shəmūʾél]] *le **řoʾèh**, [[Natan-le-naviʾ|Nāthān]] le **nāvīʾ**, [[Gad-le-naviʾ|Gād]] le **ḥozèh*** » (*1 Chroniques* 29:29). La langue tenait donc les trois mots à part.
 
 Elle ne dit nulle part ce qui les sépare, et un vers les met face à face : on dit « *aux* řoʾīm *: ne voyez pas ! et aux* ḥozīm *: ne contemplez pas !* » (*Ésaïe* 30:10).
 
-Alors on en discute. Pour beaucoup, les deux titres se valent. Malbim, un commentateur du dix-neuvième siècle, les sépare par leurs verbes. *Řāʾāh* est le mot ordinaire pour voir : le **řoʾèh** regarde les affaires des gens, et Shəmūʾél, qui était leur juge, portait ce titre. *Ḥāzāh* se dit de ce qu'on voit au-dedans : le **ḥozèh** ==contemple ce qui vient de **YHWH**==.
+Alors on en discute. Pour beaucoup, les deux titres se valent. Malbim, un commentateur du dix-neuvième siècle, les sépare par leurs verbes. *Řāʾāh* est le mot ordinaire pour voir : le **řoʾèh** regarde les affaires des gens, et [[Shemuʾel|Shəmūʾél]], qui était leur juge, portait ce titre. *Ḥāzāh* se dit de ce qu'on voit au-dedans : le **ḥozèh** ==contemple ce qui vient de **YHWH**==.
 
 ## Le voisin du dehors : le řoʿèh
 
@@ -55,7 +55,7 @@ Deux lettres, deux racines. Il arrive pourtant que les textes rapprochent les de
 
 Quand la Septante traduit *1 Samuel* 9, elle n'écrit pas *profētēs* : elle écrit ==*blepōn*, « celui qui voit »==. Elle a gardé le regard.
 
-Dans les *Chroniques*, elle hésite. Shəmūʾél y reste *blepōn* en 29:29 du premier livre ; mais Ḥănānī, que l'hébreu nomme **řoʾèh**, y devient *profētēs* (*2 Chroniques* 16:7). La fonte des titres avait commencé.
+Dans les *Chroniques*, elle hésite. [[Shemuʾel|Shəmūʾél]] y reste *blepōn* en 29:29 du premier livre ; mais [[Ḥanani|Ḥănānī]], que l'hébreu nomme **řoʾèh**, y devient *profētēs* (*2 Chroniques* 16:7). La fonte des titres avait commencé.
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 - *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Kəfař-Naḥūm*), que le français appelle Capharnaüm. *Kəfař* (כְּפַר), c'est ==le village==, le hameau sans muraille. Le mot est rare dans la Bible — *kāfāř* n'y paraît que deux fois (*1 Chroniques* 27:25 ; *Cantique* 7:12 (7:11)) —, et courant dans l'hébreu plus tardif. Le nom dit donc : ==le village de Naḥūm==.
 
@@ -28,7 +28,7 @@ Puis la foule est telle qu'on ne peut plus entrer : quatre hommes ouvrent le toi
 
 ### Élevée jusqu'aux shāmayim ?
 
-Et c'est à ce village, le plus favorisé, que la parole la plus dure est adressée : « et toi, Kəfař-Naḥūm, seras-tu élevée jusqu'aux **shāmayim** ? ==Tu descendras jusqu'au *Hadēs*.== » Et le verset continue : si les actes de puissance faits chez elle l'avaient été à [[Sedom|Sədom]], ==Sədom serait encore debout== (*Matthieu* 11:23).
+Et c'est à ce village, le plus favorisé, que la parole la plus dure est adressée : « et toi, Kəfař-Naḥūm, seras-tu élevée jusqu'aux **shāmayim** ? ==Tu descendras jusqu'au *Hadēs*.== » Et le verset continue : si les actes de puissance faits chez elle l'avaient été à [[Sedom|Sədom]], ==[[Sedom|Sədom]] serait encore debout== (*Matthieu* 11:23).
 
 La phrase n'est pas neuve. C'est celle qu'[[Yeshaʿyahu|Yəshaʿyāhū]] adresse au roi de [[Bāvèl]] qui disait « je monterai aux **shāmayim** » : « ==c'est au **Shəʾōl** que tu descends== » (*Ésaïe* 14:13-15). Le grec des Bəsōřōth écrit *Hadēs*, le mot par lequel la Septante rend **Shəʾōl**. Les Bəsōřōth ne nomment pas le roi : ==elles reprennent seulement son verdict==.
 

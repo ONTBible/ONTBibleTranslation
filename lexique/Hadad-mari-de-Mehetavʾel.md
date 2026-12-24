@@ -7,17 +7,17 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Hădad* / הֲדַד). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'un dieu adoré en ʾĂřām. *Genèse* 36:39 écrit *Hădař*, avec une autre lettre à la fin.
+(*Hădad* / הֲדַד). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'un dieu adoré en [[ʾAram|ʾĂřām]]. *Genèse* 36:39 écrit *Hădař*, avec une autre lettre à la fin.
 
 ## Le dernier de huit rois
 
-*Genèse* 36 donne la liste des rois d'ʾĔdōm, « *avant qu'un **mèlèkh** règne sur les fils de Yisřāʾél* » (*Genèse* 36:31). Ils sont huit. Aucun n'est le fils du précédent. Hădad vient en dernier, après [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
+*Genèse* 36 donne la liste des rois d'[[ʾEdom|ʾĔdōm]], « *avant qu'un **mèlèkh** règne sur les fils de [[Yisraʾel|Yisřāʾél]]* » (*Genèse* 36:31). Ils sont huit. Aucun n'est le fils du précédent. Hădad vient en dernier, après [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 ## Une reine qui a un nom
 
-Sa ville s'appelle Pāʿū, ou Pāʿī selon le livre. ==Il est le seul des huit dont on nomme la **ʾishshāh**== : Məhétavʾél, fille de [[Matred|Matřéd]] (*Genèse* 36:39). Le texte n'explique pas pourquoi.
+Sa ville s'appelle Pāʿū, ou Pāʿī selon le livre. ==Il est le seul des huit dont on nomme la **ʾishshāh**== : [[Mehetavʾel-fille-de-Matred|Məhétavʾél]], fille de [[Matred|Matřéd]] (*Genèse* 36:39). Le texte n'explique pas pourquoi.
 
 La *Genèse* raconte la mort des sept autres, et se tait sur la sienne. *1 Chroniques* 1:51 l'ajoute : « *Et Hădad mourut* ». Après lui, la liste ne donne plus de rois, seulement des chefs de familles.
 

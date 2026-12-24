@@ -6,7 +6,7 @@ C'est la nuit où l'on arrête [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Tous les disc
 
 ## Le drap reste
 
-« *Mais lui, laissant le drap, s'enfuit nu* » (*Marc* 14:52). C'est tout. *Marc* est le seul à raconter cette scène, et il ne l'explique pas. Il ne dit pas qui est ce jeune homme, d'où il sort à cette heure, ni pourquoi il est si peu vêtu. Certains lecteurs ont pensé que c'était Markos lui-même, l'auteur du récit. Rien dans le texte ne permet de le savoir.
+« *Mais lui, laissant le drap, s'enfuit nu* » (*Marc* 14:52). C'est tout. *Marc* est le seul à raconter cette scène, et il ne l'explique pas. Il ne dit pas qui est ce jeune homme, d'où il sort à cette heure, ni pourquoi il est si peu vêtu. Certains lecteurs ont pensé que c'était [[Markos]] lui-même, l'auteur du récit. Rien dans le texte ne permet de le savoir.
 
 ## D'où nous le savons
 

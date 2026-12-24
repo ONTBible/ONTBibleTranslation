@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂřīsay* / אֲרִיסַי). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
 
@@ -16,7 +16,7 @@
 
 ʾĂřīsay est le huitième fils nommé de [[Haman|Hāmān]] (*Esther* 9:9). Il a connu la maison d'un homme très riche : son père pouvait promettre au roi dix mille talents d'argent, une somme énorme (*Esther* 3:9).
 
-En moins d'un an, tout s'écroule. Le père est pendu, la maison passe à ʾÈstéř, et les dix fils meurent à Shūshan le treize de ʾĂdāř.
+En moins d'un an, tout s'écroule. Le père est pendu, la maison passe à [[ʾEster|ʾÈstéř]], et les dix fils meurent à Shūshan le treize de ʾĂdāř.
 
 ## Voir aussi
 

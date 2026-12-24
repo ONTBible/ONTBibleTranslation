@@ -9,13 +9,13 @@
 - *sh* : le « ch » de « chat ».
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥattūsh* / חַטּוּשׁ). On ne sait pas ce que ce nom veut dire.
 
 ## Présent, puis absent
 
-Ḥattūsh est un chef de **kohănīm** remonté de Bāvèl au premier retour, le sixième de la liste (*Néhémie* 12:2). Un Ḥattūsh met aussi son sceau sur l'engagement du peuple, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 10:5 (10:4)). Deux générations séparent les deux listes : c'est peut-être un descendant.
+Ḥattūsh est un chef de **kohănīm** remonté de [[Bavel|Bāvèl]] au premier retour, le sixième de la liste (*Néhémie* 12:2). Un Ḥattūsh met aussi son sceau sur l'engagement du peuple, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 10:5 (10:4)). Deux générations séparent les deux listes : c'est peut-être un descendant.
 
 Une troisième liste donne, famille par famille, les chefs de la génération suivante (*Néhémie* 12:12-21). [[Mallukh-kohen-chef-de-famille|Mallūkh]], son voisin, y est. Ḥattūsh n'y est pas. Le texte ne dit pas pourquoi.
 

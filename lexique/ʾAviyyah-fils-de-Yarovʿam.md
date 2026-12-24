@@ -9,15 +9,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה). Le nom veut dire « Yāh est mon père ». *Yāh* est une forme courte de **YHWH**.
 
 ## L'enfant malade
 
-ʾĂviyyāh, encore jeune, tombe malade (*1 Rois* 14:1). Son père [[Yarovʿam|Yāřovʿām]] envoie sa mère, déguisée, interroger le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] à Shiloh. Le vieil homme est aveugle, mais il la reconnaît au bruit de ses pas.
+ʾĂviyyāh, encore jeune, tombe malade (*1 Rois* 14:1). Son père [[Yarovʿam|Yāřovʿām]] envoie sa mère, déguisée, interroger le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] à [[Shiloh]]. Le vieil homme est aveugle, mais il la reconnaît au bruit de ses pas.
 
-L'enfant mourra au moment où elle rentrera en ville. Il sera le seul de la famille à recevoir une tombe, parce qu'« *il s'est trouvé en lui quelque chose de **tōv** envers **YHWH*** » (*1 Rois* 14:13). Elle passe le seuil de la maison, et le garçon meurt. Tout Yisřāʾél le pleure.
+L'enfant mourra au moment où elle rentrera en ville. Il sera le seul de la famille à recevoir une tombe, parce qu'« *il s'est trouvé en lui quelque chose de **tōv** envers **YHWH*** » (*1 Rois* 14:13). Elle passe le seuil de la maison, et le garçon meurt. Tout [[Yisraʾel|Yisřāʾél]] le pleure.
 
 ## Voir aussi
 

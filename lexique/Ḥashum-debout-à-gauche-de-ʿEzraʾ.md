@@ -9,15 +9,15 @@
 - *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥāshum* / חָשֻׁם). On ne sait pas ce que ce nom veut dire.
 
 ## Quand le livre s'ouvre
 
-Ḥāshum est le quatrième des sept hommes debout à la gauche de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Néhémie* 8:4). ʿÈzřāʾ ouvre le livre, plus haut que la foule, « *et quand il l'ouvrit, tout le peuple se tint debout* » (*Néhémie* 8:5).
+Ḥāshum est le quatrième des sept hommes debout à la gauche de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Néhémie* 8:4). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ouvre le livre, plus haut que la foule, « *et quand il l'ouvrit, tout le peuple se tint debout* » (*Néhémie* 8:5).
 
-Une famille de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] était rentrée de Bāvèl au premier retour, et un chef nommé [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] scelle l'engagement du peuple. Le texte ne dit pas s'ils sont parents.
+Une famille de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] était rentrée de [[Bavel|Bāvèl]] au premier retour, et un chef nommé [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] scelle l'engagement du peuple. Le texte ne dit pas s'ils sont parents.
 
 ## Le même nom
 

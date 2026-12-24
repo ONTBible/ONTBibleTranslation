@@ -9,7 +9,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה) veut dire « frère de Yāh ». Yāh est une forme courte de **YHWH**.
 

@@ -8,13 +8,13 @@
 - *u* : le *u* de « lune ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Trufōsa* / Τρυφῶσα). Le nom est grec : « celle qui vit dans la douceur ».
 
 ## La seconde des deux
 
-Quand Shāʾūl salue ceux de Rōmē, il nomme souvent les gens deux par deux. Trufōsa vient avec [[Trufaina]]. Elles sont « *celles qui peinent dans le Seigneur* » (*Romains* 16:12) : elles travaillent dur, encore au moment où il écrit, pour ceux qui s'attachent à Yéshūaʿ.
+Quand [[Shaʾul-de-Tarsos|Shāʾūl]] salue ceux de Rōmē, il nomme souvent les gens deux par deux. Trufōsa vient avec [[Trufaina]]. Elles sont « *celles qui peinent dans le Seigneur* » (*Romains* 16:12) : elles travaillent dur, encore au moment où il écrit, pour ceux qui s'attachent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 La même phrase continue avec [[Persis]], une troisième femme, saluée pour la même raison. On ne sait rien de plus de Trufōsa.
 

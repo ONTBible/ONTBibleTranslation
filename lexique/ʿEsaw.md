@@ -8,7 +8,7 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *w* : le *w* de « week-end », lèvres arrondies.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉsāw* / עֵשָׂו) — ==le texte ne l'explique pas==, alors qu'il laisse voir, au verset suivant, d'où vient le nom de son jumeau.
 

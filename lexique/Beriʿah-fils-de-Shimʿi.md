@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Bəřīʿāh* / בְּרִיעָה) : on ne sait pas ce que ce nom veut dire. Un autre Bəřīʿāh reçoit le sien parce que le malheur, *řāʿāh*, est entré dans la maison de son père (*1 Chroniques* 7:23).
+(*Bəřīʿāh* / בְּרִיעָה) : on ne sait pas ce que ce nom veut dire. Un autre [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]] reçoit le sien parce que le malheur, *řāʿāh*, est entré dans la maison de son père (*1 Chroniques* 7:23).
 
 ## Trop peu de fils
 
-Bəřīʿāh est le quatrième et dernier fils de [[Shimʿi-fils-de-Gereshon|Shimʿī]] (*1 Chroniques* 23:10). Chez les Ləwiyyim, chaque famille forme une maison et prend sa part du service. Mais Bəřīʿāh et son frère [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] « *n'eurent pas beaucoup de fils* ». On les compte donc ensemble, comme une seule maison (*1 Chroniques* 23:11). Leurs deux aînés n'ont pas ce problème.
+Bəřīʿāh est le quatrième et dernier fils de [[Shimʿi-fils-de-Gereshon|Shimʿī]] (*1 Chroniques* 23:10). Chez les [[Lewi|Ləwiyyim]], chaque famille forme une maison et prend sa part du service. Mais Bəřīʿāh et son frère [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] « *n'eurent pas beaucoup de fils* ». On les compte donc ensemble, comme une seule maison (*1 Chroniques* 23:11). Leurs deux aînés n'ont pas ce problème.
 
 ## Voir aussi
 

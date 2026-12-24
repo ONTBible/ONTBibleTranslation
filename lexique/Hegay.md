@@ -6,7 +6,7 @@
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 
-## Le shém
+## Le **Shém**
 
 (*Hégay* / הֵגַי). C'est sans doute un nom de Perse. On ne sait pas ce qu'il veut dire. Il est aussi écrit *Hégèʾ* (*Esther* 2:3).
 
@@ -20,7 +20,7 @@ Parmi elles arrive [[ʾEster|ʾÈstéř]]. Elle lui plaît, et elle gagne sa bie
 
 ## Un conseil suivi
 
-Quand vient son tour d'aller chez le roi, chaque jeune fille peut emporter ce qu'elle veut. ʾÈstéř ne demande rien, « *sauf ce que dirait Hégay* » (*Esther* 2:15). Il connaît le roi mieux qu'elle. Le livre ne dit pas ce qu'il lui a conseillé. ==Elle devient **malkāh**.==
+Quand vient son tour d'aller chez le roi, chaque jeune fille peut emporter ce qu'elle veut. [[ʾEster|ʾÈstéř]] ne demande rien, « *sauf ce que dirait Hégay* » (*Esther* 2:15). Il connaît le roi mieux qu'elle. Le livre ne dit pas ce qu'il lui a conseillé. ==Elle devient **malkāh**.==
 
 ## D'où nous le savons
 

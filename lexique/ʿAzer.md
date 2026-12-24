@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĀzèř* / עָזֶר) se rattache à *ʿézèř*, l'aide.
 
@@ -15,7 +15,7 @@
 
 Le livre énumère ceux qui se tiennent dans la maison de Dieu, à la fin de la fête du mur. ʿĀzèř est le tout dernier (*Néhémie* 12:42). Juste après son nom, le récit repart : « *et les chanteurs se firent entendre* ».
 
-Un homme au nom très proche, ʿÉzèř fils de Yéshūaʿ, avait réparé un morceau du même mur (*Néhémie* 3:19). On ne peut pas savoir si l'ouvrier et l'homme de la fête sont une seule personne.
+Un homme au nom très proche, [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]] fils de [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ]], avait réparé un morceau du même mur (*Néhémie* 3:19). On ne peut pas savoir si l'ouvrier et l'homme de la fête sont une seule personne.
 
 ## D'où nous le savons
 

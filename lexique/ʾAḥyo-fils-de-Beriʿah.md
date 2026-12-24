@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAḥyō* / אַחְיוֹ). Le nom vient du mot *ʾāḥ*, « frère ». Il veut dire « fraternel ».
 
 ## Le premier de neuf frères
 
-[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] a mis en fuite les gens de Gath. La liste nomme ensuite ses neuf fils, trois par verset, et ʾAḥyō ouvre la série (*1 Chroniques* 8:14).
+[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] a mis en fuite les gens de [[Gat|Gath]]. La liste nomme ensuite ses neuf fils, trois par verset, et ʾAḥyō ouvre la série (*1 Chroniques* 8:14).
 
-Deux autres hommes s'appellent comme lui. [[ʾAḥyo-fils-d-ʾAvinadav|L'un]] marchait près du chariot qui portait le coffre de **ʾĔlohīm** (*2 Samuel* 6:3). [[ʾAḥyo-fils-de-Maʿakhah|L'autre]] est à la fin de ce même chapitre, dans la famille du roi Shāʾūl (*1 Chroniques* 8:31).
+Deux autres hommes s'appellent comme lui. [[ʾAḥyo-fils-d-ʾAvinadav|L'un]] marchait près du chariot qui portait le coffre de **ʾĔlohīm** (*2 Samuel* 6:3). [[ʾAḥyo-fils-de-Maʿakhah|L'autre]] est à la fin de ce même chapitre, dans la famille du roi [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chroniques* 8:31).
 
 ## Voir aussi
 

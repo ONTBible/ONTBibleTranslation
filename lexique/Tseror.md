@@ -8,15 +8,15 @@
 - *tse* : un *e* très bref, presque avalé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Tsəřōř* / צְרוֹר). C'est aussi un mot de l'hébreu : une bourse nouée, un petit paquet. Le même mot peut désigner un caillou.
 
 ## Trois générations avant Shāʾūl
 
-Tsəřōř est le père d'[[ʾAviʾel|ʾĂvīʾél]], qui est le grand-père de Shāʾūl. Il est de la tribu de Binyāmin.
+Tsəřōř est le père d'[[ʾAviʾel|ʾĂvīʾél]], qui est le grand-père de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Il est de la tribu de [[Binyamin|Binyāmin]].
 
-Le verset qui le nomme présente Qīsh, le père de Shāʾūl. Il se termine par deux mots, *gibbōř ḥāyil* : un homme fort, ou un homme qui a du bien et du poids chez lui (*1 Samuel* 9:1). L'éloge vise sans doute Qīsh. Le verset suivant peut commencer : des ânesses se sont perdues.
+Le verset qui le nomme présente [[Qish|Qīsh]], le père de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Il se termine par deux mots, *gibbōř ḥāyil* : un homme fort, ou un homme qui a du bien et du poids chez lui (*1 Samuel* 9:1). L'éloge vise sans doute [[Qish|Qīsh]]. Le verset suivant peut commencer : des ânesses se sont perdues.
 
 ## Voir aussi
 

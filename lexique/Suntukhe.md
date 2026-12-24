@@ -8,13 +8,13 @@
 - *u* : le *u* de « lune ».
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Suntukhē* / Συντύχη). Le nom est grec. Il vient d'un verbe qui veut dire « rencontrer » : c'est ce qui arrive, le hasard d'une rencontre.
 
 ## Elle a combattu avec Shāʾūl
 
-Suntukhē ne s'entend plus avec [[Euodia]] (*Philippiens* 4:2). Shāʾūl demande à quelqu'un, qu'il appelle « *vrai compagnon* » sans donner son nom, de les aider toutes les deux.
+Suntukhē ne s'entend plus avec [[Euodia]] (*Philippiens* 4:2). [[Shaʾul-de-Tarsos|Shāʾūl]] demande à quelqu'un, qu'il appelle « *vrai compagnon* » sans donner son nom, de les aider toutes les deux.
 
 Il dit aussi pourquoi elles comptent : « *Elles ont combattu avec moi pour l'annonce* » (*Philippiens* 4:3). Le verbe grec est celui des athlètes qui luttent côte à côte. Il ajoute que les noms de ceux qui travaillent avec lui « *sont dans le livre de la vie* ».
 

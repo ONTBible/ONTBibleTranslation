@@ -9,7 +9,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן) veut dire « **YHWH** a donné ».
 
@@ -21,7 +21,7 @@ On le met dans un trou creusé sous la maison, dans des caves voûtées. Il y re
 
 ## Ne me renvoie pas là-bas
 
-Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] le fait venir en secret pour l'interroger. Yiřməyāhū en profite : « *Ne me renvoie pas dans la maison de Yəhōnāthān le scribe, que je n'y meure pas* » (*Jérémie* 37:20). Il obtient d'être gardé dans une cour, avec un pain par jour.
+Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] le fait venir en secret pour l'interroger. [[Yirmeyahu|Yiřməyāhū]] en profite : « *Ne me renvoie pas dans la maison de Yəhōnāthān le scribe, que je n'y meure pas* » (*Jérémie* 37:20). Il obtient d'être gardé dans une cour, avec un pain par jour.
 
 Plus tard, le **mèlèkh** lui parle encore en cachette. Si l'on te questionne, lui dit-il, réponds que tu me suppliais de ne pas te renvoyer chez Yəhōnāthān (*Jérémie* 38:26). Tout le monde le croit. Ce qu'a fait le scribe lui-même, le texte ne le raconte pas.
 

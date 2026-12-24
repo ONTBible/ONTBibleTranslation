@@ -9,27 +9,27 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈfřāthāh* / אֶפְרָתָה). Le nom est rattaché au verbe *pāřāh*, porter du fruit. Il s'écrit aussi plus court : *ʾÈfřāth*.
 
 ## La seconde femme de Kālév
 
-Quand [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] meurt, [[Kalev-fils-de-Ḥetsron|Kālév]] épouse ʾÈfřāth. Elle lui donne [[Ḥur-de-Yehudah|Ḥūř]] (*1 Chroniques* 2:19). C'est son premier-né, et le livre le rappelle deux fois : « *Ḥūř, premier-né d'ʾÈfřāthāh* » (*1 Chroniques* 2:50 ; 4:4).
+Quand [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] meurt, [[Kalev-fils-de-Ḥetsron|Kālév]] épouse ʾÈfřāth. Elle lui donne [[Ḥur-de-Yehudah|Ḥūř]] (*1 Chroniques* 2:19). C'est son premier-né, et le livre le rappelle deux fois : « [[Ḥur-de-Yehudah|Ḥūř]]*, premier-né d'ʾÈfřāthāh* » (*1 Chroniques* 2:50 ; 4:4).
 
-Un verset étrange associe aussi son nom à la mort de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], le père de Kālév : il meurt « *à Kālév ʾÈfřāthāh* » (*1 Chroniques* 2:24). Est-ce un lieu qui porte les deux noms ? Ou la phrase a-t-elle été abîmée ? On ne sait pas.
+Un verset étrange associe aussi son nom à la mort de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], le père de [[Kalev-fils-de-Ḥetsron|Kālév]] : il meurt « *à Kālév ʾÈfřāthāh* » (*1 Chroniques* 2:24). Est-ce un lieu qui porte les deux noms ? Ou la phrase a-t-elle été abîmée ? On ne sait pas.
 
 ## Une femme, une ville
 
-ʾÈfřāth est aussi l'autre nom de Béth Lèḥèm. C'est sur cette route que meurt Řāḥél, la femme de Yaʿăqov (*Genèse* 35:19).
+ʾÈfřāth est aussi l'autre nom de [[Beit-Leḥem|Béth Lèḥèm]]. C'est sur cette route que meurt [[Raḥel|Řāḥél]], la femme de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genèse* 35:19).
 
-Les deux se rejoignent dans la liste : Ḥūř, le fils d'ʾÈfřāthāh, est appelé « *père de Béth Lèḥèm* » (*1 Chroniques* 4:4). Les gens de la ville portaient le nom d'ʾÈfřāthī. ==Ainsi [[ʾElimelekh|ʾĔlīmèlèkh]], dans le livre de *Ruth*, et Yishay, le père de Dāwid, sont dits ʾÈfřāthī== (*Ruth* 1:2 ; *1 Samuel* 17:12).
+Les deux se rejoignent dans la liste : [[Ḥur-de-Yehudah|Ḥūř]], le fils d'ʾÈfřāthāh, est appelé « *père de [[Beit-Leḥem|Béth Lèḥèm]]* » (*1 Chroniques* 4:4). Les gens de la ville portaient le nom d'ʾÈfřāthī. ==Ainsi [[ʾElimelekh|ʾĔlīmèlèkh]], dans le livre de *Ruth*, et [[Yishai|Yishay]], le père de [[Dawid|Dāwid]], sont dits ʾÈfřāthī== (*Ruth* 1:2 ; *1 Samuel* 17:12).
 
 La ville a-t-elle reçu le nom de la femme, ou la femme celui de la ville ? Le texte ne raconte pas comment c'est arrivé.
 
 ## Voir aussi
 
-Ses maris : [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] et [[Kalev-fils-de-Ḥetsron|Kālév]].
+Son **ʾīsh** : [[Kalev-fils-de-Ḥetsron|Kālév]].
 
 Son fils : [[Ḥur-de-Yehudah|Ḥūř]].
 

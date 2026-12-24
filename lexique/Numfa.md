@@ -6,13 +6,13 @@
 
 - *u* : le *u* de « lune ».
 
-## Le shém
+## Le **Shém**
 
 (*Numfa* / Νύμφα). Le nom est grec. Il se rattache à *numfē*, la jeune mariée ; les Grecs appelaient aussi de ce nom des déesses des sources et des bois.
 
 ## L'assemblée dans sa maison
 
-Shāʾūl salue ceux de Laodikeia, une ville voisine de Kolossai, « *et Numfa, et le* **qāhāl** *qui est dans sa maison* » (*Colossiens* 4:15). Il n'y avait pas encore de bâtiment pour se réunir. On venait chez quelqu'un qui avait assez de place.
+[[Shaʾul-de-Tarsos|Shāʾūl]] salue ceux de Laodikeia, une ville voisine de Kolossai, « *et Numfa, et le* **qāhāl** *qui est dans sa maison* » (*Colossiens* 4:15). Il n'y avait pas encore de bâtiment pour se réunir. On venait chez quelqu'un qui avait assez de place.
 
 Est-ce une femme ou un homme ? Les copies anciennes ne sont pas d'accord : les unes écrivent « sa maison à elle », d'autres « sa maison à lui ». La lecture suivie ici est la première : c'est une femme.
 

@@ -6,15 +6,15 @@
 
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīfaz* / אֱלִיפַז) — *ʾélī*, ==mon **ʾÉl**==, et un second mot que le texte n'explique pas. Les uns y voient *pāz* (פָּז), ==l'or fin==, celui que les psaumes mettent en balance avec les paroles de **YHWH** : *mon **ʾÉl** est or fin*. D'autres le rapprochent d'un verbe arabe, ==vaincre== : *mon **ʾÉl** est vainqueur*. Aucune des deux lectures n'est sûre, et l'ONT ne tranche pas.
 
-Le texte ne le nomme jamais autrement que par son pays : *ʾĔlīfaz ha-Témānī* (*ʾĔlīfaz ha-Témānī* / אֱלִיפַז הַתֵּימָנִי), ==l'homme de Témān==, six fois sur six.
+Le texte ne le nomme jamais autrement que par son pays : *ʾĔlīfaz ha-[[Teman|Témānī]]* (*ʾĔlīfaz ha-Témānī* / אֱלִיפַז הַתֵּימָנִי), ==l'homme de [[Teman|Témān]]==, six fois sur six.
 
 ## L'homme de Témān
 
-Témān est, dans *Genèse* 36, le nom du fils aîné de l'autre ʾĔlīfaz, le fils d'ʿÉsāw (*Genèse* 36:11), et celui d'une contrée d'[[ʾĔdōm]] dont [[Yirmeyahu|Yiřməyāhū]] demande : « *N'y a-t-il plus de **ḥokhmāh** en Témān ?* » (*Jérémie* 49:7). Le livre d'*ʾIyyōv* ne fait pas de généalogie. Il donne un nom et un pays, et ==le lecteur de *Genèse* 36 reconnaît les deux==. Il ne dit pas que c'est le même homme.
+[[Teman|Témān]] est, dans *Genèse* 36, le nom du fils aîné de l'autre [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], le fils d'[[ʿEsaw|ʿÉsāw]] (*Genèse* 36:11), et celui d'une contrée d'[[ʾĔdōm]] dont [[Yirmeyahu|Yiřməyāhū]] demande : « *N'y a-t-il plus de **ḥokhmāh** en [[Teman|Témān]] ?* » (*Jérémie* 49:7). Le livre d'*ʾIyyōv* ne fait pas de généalogie. Il donne un nom et un pays, et ==le lecteur de *Genèse* 36 reconnaît les deux==. Il ne dit pas que c'est le même homme.
 
 ## Sept jours sans un mot
 
@@ -24,7 +24,7 @@ Il est le premier des trois amis qui apprennent le malheur d'[[ʾIyyōv]] et vie
 
 C'est lui qui parle le premier, et il raconte une nuit : « *Une parole s'est glissée jusqu'à moi ... quand la* **tařdémāh** *tombe sur les* **ʾănāshīm** *... une* **řūaḥ** *passa sur ma face, le poil de mon* **bāsāř** *se hérissa ... il se tenait là, je ne reconnaissais pas son aspect ; un silence, et j'entendis une voix* » (*Job* 4:12-16).
 
-La **tařdémāh** est ==la torpeur qui tombe==, celle de l'**ʾĀdām** pendant que l'**ʾishshāh** est édifiée, celle d'[[ʾAvřām]] entre les morceaux. Et *je ne reconnaissais pas* — *loʾ ʾakkīř* — est ==le même verbe qu'au premier jour== : les amis n'avaient pas reconnu ʾIyyōv, ʾĔlīfaz ne reconnaît pas celui qui se tient devant lui.
+La **tařdémāh** est ==la torpeur qui tombe==, celle de l'**ʾĀdām** pendant que l'**ʾishshāh** est édifiée, celle d'[[ʾAvřām]] entre les morceaux. Et *je ne reconnaissais pas* — *loʾ ʾakkīř* — est ==le même verbe qu'au premier jour== : les amis n'avaient pas reconnu [[ʾIyyov|ʾIyyōv]], ʾĔlīfaz ne reconnaît pas celui qui se tient devant lui.
 
 Ce que la voix lui dit tient en une question : un humain peut-il être ajusté devant *ʾĔlōah* ? (4:17). Et elle ajoute : ==même en ses serviteurs il ne se fie pas== — *yaʾămīn*, le verbe de l'**ʾĕmūnāh** —, et à ses **malʾākhīm** il impute de l'égarement (4:18).
 
@@ -32,15 +32,15 @@ Il a posé juste avant la question qui reviendra dans tous ses discours : « *Q
 
 ## Ce que YHWH lui dit à la fin
 
-Quand **YHWH** a parlé à [[ʾIyyōv]] du milieu de la tempête, il se tourne vers ʾĔlīfaz, et c'est à lui qu'il parle : « *Ma colère brûle contre toi et contre tes deux compagnons, car vous n'avez pas parlé de moi avec justesse, comme mon serviteur ʾIyyōv* » (*Job* 42:7). Le mot *ʾélay* peut se lire ==*de moi* ou *à moi*== : vous n'avez pas parlé juste à mon sujet, ou vous ne m'avez pas parlé juste. Le texte laisse les deux.
+Quand **YHWH** a parlé à [[ʾIyyōv]] du milieu de la tempête, il se tourne vers ʾĔlīfaz, et c'est à lui qu'il parle : « *Ma colère brûle contre toi et contre tes deux compagnons, car vous n'avez pas parlé de moi avec justesse, comme mon serviteur [[ʾIyyov|ʾIyyōv]]* » (*Job* 42:7). Le mot *ʾélay* peut se lire ==*de moi* ou *à moi*== : vous n'avez pas parlé juste à mon sujet, ou vous ne m'avez pas parlé juste. Le texte laisse les deux.
 
 Il ne dit pas non plus que la vision de la nuit était fausse. Il dit que ==celui qui avait protesté a parlé juste==, et non ceux qui croyaient parler en sa faveur. ʾĔlīfaz et ses compagnons apportent sept taureaux et sept béliers en **ʿolāh**, et c'est [[ʾIyyōv]] qui prie pour eux (42:8-9).
 
 ## Voir aussi
 
-Le même **shém**, porté par un autre : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] — le premier-né d'ʿÉsāw, père de Témān et d'[[ʿĂmāléq]]. Le corpus rattache les deux au même pays, ==sans dire qu'ils sont le même==.
+Le même **shém**, porté par un autre : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] — le premier-né d'[[ʿEsaw|ʿÉsāw]], père de [[Teman|Témān]] et d'[[ʿĂmāléq]]. Le corpus rattache les deux au même pays, ==sans dire qu'ils sont le même==.
 
-Celui à qui il parle le premier : [[ʾIyyōv]]. Ses deux compagnons : Bildad le Shūḥī et Tsofar le Naʿămāthī (*Job* 2:11). Son pays : [[ʾĔdōm]].
+Celui à qui il parle le premier : [[ʾIyyōv]]. Ses deux compagnons : [[Bildad]] le [[Shuaḥ|Shūḥī]] et Tsofar le Naʿămāthī (*Job* 2:11). Son pays : [[ʾĔdōm]].
 
 Ce que son pays est réputé porter : la **ḥokhmāh**. Ce qui tombe sur lui la nuit : la **tařdémāh**.
 

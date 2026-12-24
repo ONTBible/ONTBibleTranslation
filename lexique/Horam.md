@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Hořām* / הֹרָם). On n'est pas sûr du sens de ce nom.
 
@@ -16,7 +16,7 @@
 
 Hořām est le **mèlèkh**, le roi, de Gèzèř. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] assiège Lākhīsh, dont le roi est déjà mort. Hořām monte aider la ville. Il est battu avec tout son peuple, « *jusqu'à ne pas lui laisser un survivant* » (*Josué* 10:33).
 
-Le texte ne dit pas que Gèzèř elle-même ait été prise ce jour-là. Des gens de Kənaʿan y habitent encore plus tard, au milieu d'ʾÈfřayim (*Josué* 16:10).
+Le texte ne dit pas que Gèzèř elle-même ait été prise ce jour-là. Des gens de [[Kenaʿan|Kənaʿan]] y habitent encore plus tard, au milieu d'[[ʾEfrayim|ʾÈfřayim]] (*Josué* 16:10).
 
 ## D'où nous le savons
 

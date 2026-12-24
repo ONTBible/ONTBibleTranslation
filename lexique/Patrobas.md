@@ -7,13 +7,13 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Patrobas* / Πατροβᾶς). C'est peut-être la forme courte d'un nom grec plus long, fait de *patēr*, le père, et de *bios*, la vie. Ce n'est pas sûr.
 
 ## Un nom raccourci
 
-Patrobas est le quatrième de cinq hommes que Shāʾūl salue ensemble à Rōmē (*Romains* 16:14). Son voisin [[Hermas]] porte lui aussi un nom en « -as ». En grec, c'est souvent ainsi qu'on raccourcissait un nom, comme on dit « Alex » pour Alexandre.
+Patrobas est le quatrième de cinq hommes que [[Shaʾul-de-Tarsos|Shāʾūl]] salue ensemble à Rōmē (*Romains* 16:14). Son voisin [[Hermas]] porte lui aussi un nom en « -as ». En grec, c'est souvent ainsi qu'on raccourcissait un nom, comme on dit « Alex » pour Alexandre.
 
 Ils étaient avec d'autres frères, que la lettre salue sans les nommer. On ne sait rien d'autre de Patrobas.
 

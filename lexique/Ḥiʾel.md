@@ -7,15 +7,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Ḥīʾél* / חִיאֵל). Le nom veut dire « **ʾÉl** vit ». **ʾÉl** est un nom de Dieu.
 
 ## Celui qui rebâtit Yəřīḥoh
 
-Ḥīʾél est de Béth ʾÉl. Au temps d'[[ʾAḥʾav|ʾAḥʾāv]], il rebâtit Yəřīḥoh. Des siècles plus tôt, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] avait pris et brûlé cette ville. Il avait alors averti celui qui la rebâtirait : « *Au prix de son premier-né il en posera les fondations, au prix de son plus jeune il en dressera les portes* » (*Josué* 6:26).
+Ḥīʾél est de [[Bet-ʾEl|Béth ʾÉl]]. Au temps d'[[ʾAḥʾav|ʾAḥʾāv]], il rebâtit [[Yeriḥo|Yəřīḥoh]]. Des siècles plus tôt, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] avait pris et brûlé cette ville. Il avait alors averti celui qui la rebâtirait : « *Au prix de son premier-né il en posera les fondations, au prix de son plus jeune il en dressera les portes* » (*Josué* 6:26).
 
-C'est ce qui arrive. Ḥīʾél perd [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] au début des travaux, et [[Seguv-fils-de-Ḥiʾel|Səgūv]] à la fin (*1 Rois* 16:34). Le texte ne dit pas s'il connaissait la parole de Yəhōshuaʿ.
+C'est ce qui arrive. Ḥīʾél perd [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] au début des travaux, et [[Seguv-fils-de-Ḥiʾel|Səgūv]] à la fin (*1 Rois* 16:34). Le texte ne dit pas s'il connaissait la parole de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
 ## Voir aussi
 

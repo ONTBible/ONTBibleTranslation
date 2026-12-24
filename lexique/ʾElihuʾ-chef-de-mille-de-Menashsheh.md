@@ -8,13 +8,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīhūʾ* / אֱלִיהוּא) veut dire « il est mon Dieu ».
 
 ## Contre la bande
 
-ʾĔlīhūʾ est le sixième des sept chefs de [[Menashsheh-fils-de-Yosef|Mənashshèh]] qui rejoignent Dāwid sur la route de Tsīqəlag (*1 Chroniques* 12:21 (12:20)). Le texte dit à quoi ils ont servi : « *ils aidèrent Dāwid contre la bande* » (*1 Chroniques* 12:22 (12:21)). Il s'agit sans doute des pillards qui venaient de brûler la ville.
+ʾĔlīhūʾ est le sixième des sept chefs de [[Menashsheh|Mənashshèh]] qui rejoignent [[Dawid|Dāwid]] sur la route de Tsīqəlag (*1 Chroniques* 12:21 (12:20)). Le texte dit à quoi ils ont servi : « *ils aidèrent [[Dawid|Dāwid]] contre la bande* » (*1 Chroniques* 12:22 (12:21)). Il s'agit sans doute des pillards qui venaient de brûler la ville.
 
 Ensuite, ces hommes deviennent des **sāřīm** dans l'armée : on leur confie une charge et des soldats. Le plus connu des ʾĔlīhūʾ est un autre, [[ʾElihuʾ-fils-de-Barakhʾel|le jeune homme en colère]] du livre de *Job*.
 

@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Hāřān* / הָרָן) veut peut-être dire « montagnard », de *hař*, la montagne.
 
@@ -18,9 +18,9 @@ Le [[Haran|Hāřān]] le plus connu est le frère d'ʾAvřām, mort dans son pay
 
 ## Voir aussi
 
-Sa maison : [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] son père.
+Sa maison : [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] son père, peut-être l'ancêtre d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
-Ses frères : [[Zimmah-fils-de-Shimʿi|Zimmāh]], [[Shelomot-fils-de-Shimʿi|Shəlomōth]] et [[Ḥaziʾel|Ḥăzīʾél]].
+Ses frères : [[Shelomot-fils-de-Shimʿi|Shəlomōth]] et [[Ḥaziʾel|Ḥăzīʾél]].
 
 ## Le même nom
 

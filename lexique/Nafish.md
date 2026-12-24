@@ -6,7 +6,7 @@
 
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Nāfīsh* / נָפִישׁ). On ne sait pas ce que ce nom veut dire. Il a les mêmes consonnes que **nèfèsh**, le souffle de vie d'un être.
 
@@ -16,7 +16,7 @@ Nāfīsh est l'avant-dernier des douze fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] (
 
 ## Quand les tribus prient au combat
 
-Les gens de Nāfīsh vivent sous la tente, à l'orient du Gilʿād, avec des chameaux et des moutons par milliers. Des tribus de Yisřāʾél leur font la guerre, à eux et à leurs alliés (*1 Chroniques* 5:19).
+Les gens de Nāfīsh vivent sous la tente, à l'orient du [[Gilʿad|Gilʿād]], avec des chameaux et des moutons par milliers. Des tribus de [[Yisraʾel|Yisřāʾél]] leur font la guerre, à eux et à leurs alliés (*1 Chroniques* 5:19).
 
 En pleine bataille, les attaquants crient vers **ʾĔlohīm**, et il les écoute (*1 Chroniques* 5:20). Nāfīsh perd ses bêtes et sa terre. Les vainqueurs y habitent « *jusqu'à l'exil* » (*1 Chroniques* 5:22).
 

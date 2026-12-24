@@ -8,7 +8,7 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע) veut dire « **ʾÉl** a entendu ».
 
@@ -16,7 +16,7 @@
 
 On ne le nomme que pour présenter son petit-fils, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], l'homme qui tue le gouverneur [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] à Mitspāh. D'ordinaire, le nom du père suffit. Ici, le texte ajoute celui d'ʾĔlīshāmāʿ, puis : « *de la descendance royale* » (*2 Rois* 25:25).
 
-Le meurtrier était donc du sang des rois de Yəhūdāh. Un fils de Dāwid s'appelait aussi ʾĔlīshāmāʿ, et un scribe du roi Yəhōyāqīm portait ce nom. Le texte ne relie celui-ci ni à l'un ni à l'autre.
+Le meurtrier était donc du sang des rois de [[Yehudah|Yəhūdāh]]. Un fils de [[Dawid|Dāwid]] s'appelait aussi [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ]], et un scribe du roi [[Yehoyaqim|Yəhōyāqīm]] portait ce nom. Le texte ne relie celui-ci ni à l'un ni à l'autre.
 
 ## Voir aussi
 

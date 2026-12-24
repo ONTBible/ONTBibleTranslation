@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīḥayil* / אֲבִיחַיִל). Le nom veut dire « mon père est force ». Des hommes et des femmes le portent.
 
 ## Nommée avec ses deux fils
 
-Dans ces listes, les mères restent souvent sans nom. Celle-ci en a un. ʾĂvīḥayil est l'**ʾishshāh** d'[[ʾAvishur|ʾĂvīshūř]], de la tribu de Yəhūdāh. Elle met au monde [[ʾAḥban|ʾAḥbān]] et [[Molid|Mōlīd]] (*1 Chroniques* 2:29).
+Dans ces listes, les mères restent souvent sans nom. Celle-ci en a un. ʾĂvīḥayil est l'**ʾishshāh** d'[[ʾAvishur|ʾĂvīshūř]], de la tribu de [[Yehudah|Yəhūdāh]]. Elle met au monde [[ʾAḥban|ʾAḥbān]] et [[Molid|Mōlīd]] (*1 Chroniques* 2:29).
 
-Le texte ne dit pas de quelle famille elle vient. Une autre [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]], nièce de Dāwid, est liée plus tard à la maison du roi Řəḥavʿām.
+Le texte ne dit pas de quelle famille elle vient. Une autre [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]], nièce de [[Dawid|Dāwid]], est liée plus tard à la maison du roi [[Reḥavʿam|Řəḥavʿām]].
 
 ## Voir aussi
 

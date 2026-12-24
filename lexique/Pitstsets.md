@@ -7,9 +7,9 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Pitstséts* / פִּצֵּץ) : on ne sait pas ce que ce nom veut dire. Le verset l'écrit avec l'article : ha-Pitstséts, « le Pitstséts ». Seul ha-Qōts, dans la même liste, est dans ce cas.
+(*Pitstséts* / פִּצֵּץ) : on ne sait pas ce que ce nom veut dire. Le verset l'écrit avec l'article : ha-Pitstséts, « le Pitstséts ». Seul [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]], dans la même liste, est dans ce cas.
 
 ## Le dix-huitième tour
 

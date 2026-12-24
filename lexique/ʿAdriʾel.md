@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿAdřīʾél* / עַדְרִיאֵל). La fin du nom est **ʾÉl**. Le début ressemble au mot *ʿédèř*, « troupeau » : le nom voudrait dire « troupeau d'**ʾÉl** ». Ce n'est pas certain.
 
 ## Le mari de la fille promise
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] avait promis sa fille aînée, [[Merav|Méřav]], à Dāwid. Au moment de la lui donner, il la donne à ʿAdřīʾél (*1 Samuel* 18:19). Le texte n'explique pas ce changement. Il dit seulement que l'homme est de Məḥolāh.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] avait promis sa fille aînée, [[Merav|Méřav]], à [[Dawid|Dāwid]]. Au moment de la lui donner, il la donne à ʿAdřīʾél (*1 Samuel* 18:19). Le texte n'explique pas ce changement. Il dit seulement que l'homme est de Məḥolāh.
 
-Bien plus tard, ʿAdřīʾél perd ses cinq fils le même jour. Dāwid les livre aux gens de Givʿōn, qui réclamaient justice contre la maison de Shāʾūl (*2 Samuel* 21:8). On ne sait pas s'il vivait encore.
+Bien plus tard, ʿAdřīʾél perd ses cinq fils le même jour. [[Dawid|Dāwid]] les livre aux gens de [[Givʿon|Givʿōn]], qui réclamaient justice contre la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*2 Samuel* 21:8). On ne sait pas s'il vivait encore.
 
 ## Voir aussi
 

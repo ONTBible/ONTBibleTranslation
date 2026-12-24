@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Tsivyāʾ* / צִבְיָא). Le nom ressemble à *tsəviyyāh*, « la gazelle ».
 
 ## Un nom de gazelle pour un homme
 
-Une femme de Bəʾéř Shèvaʿ porte presque le même nom, Tsivyāh. Elle est la mère du roi Yəhōʾāsh (*2 Rois* 12:2 (12:1)). Ici, c'est un homme. Il est le deuxième fils de [[Ḥodesh|Ḥodèsh]], après [[Yovav-fils-de-Shaḥarayim|Yōvāv]], et il naît dans la campagne de Mōʾāv (*1 Chroniques* 8:9). Avec ses frères, il est compté parmi les chefs de famille de la tribu de Binyāmin. C'est tout ce qu'on sait de lui.
+Une femme de Bəʾéř Shèvaʿ porte presque le même nom, [[Tsivyah|Tsivyāh]]. Elle est la mère du roi Yəhōʾāsh (*2 Rois* 12:2 (12:1)). Ici, c'est un homme. Il est le deuxième fils de [[Ḥodesh|Ḥodèsh]], après [[Yovav-fils-de-Shaḥarayim|Yōvāv]], et il naît dans la campagne de [[Moʾav|Mōʾāv]] (*1 Chroniques* 8:9). Avec ses frères, il est compté parmi les chefs de famille de la tribu de [[Binyamin|Binyāmin]]. C'est tout ce qu'on sait de lui.
 
 ## Voir aussi
 

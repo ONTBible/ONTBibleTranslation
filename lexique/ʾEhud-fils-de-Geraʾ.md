@@ -9,7 +9,7 @@
 - *ou* : comme dans « loup ».
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉhūd* / אֵהוּד). On n'est pas sûr du sens de ce nom.
 
@@ -17,7 +17,7 @@
 
 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] veut dire « fils de la main droite ». ʾÉhūd est de cette tribu, et sa main droite est liée, dit le texte : il se sert de la gauche (*Juges* 3:15).
 
-Yisřāʾél paie un tribut à [[ʿEglon|ʿÈglōn]], le roi de Mōʾāv, depuis dix-huit ans. C'est ʾÉhūd qu'on charge de le porter. Il se fabrique une épée courte, à deux tranchants, et la cache sous son vêtement, sur la cuisse droite. Un droitier porte la sienne de l'autre côté.
+[[Yisraʾel|Yisřāʾél]] paie un tribut à [[ʿEglon|ʿÈglōn]], le roi de [[Moʾav|Mōʾāv]], depuis dix-huit ans. C'est ʾÉhūd qu'on charge de le porter. Il se fabrique une épée courte, à deux tranchants, et la cache sous son vêtement, sur la cuisse droite. Un droitier porte la sienne de l'autre côté.
 
 ## « J'ai une parole secrète »
 
@@ -25,15 +25,15 @@ Le tribut remis, il renvoie les porteurs, puis fait demi-tour. Seul avec le roi,
 
 ## Les gués du Yařdén
 
-Dans la montagne d'ʾÈfřayim, il sonne du shofar. Les hommes descendent derrière lui et tiennent les passages du fleuve. Personne de Mōʾāv ne traverse. Le pays est tranquille quatre-vingts ans (*Juges* 3:30).
+Dans la montagne d'[[ʾEfrayim|ʾÈfřayim]], il sonne du shofar. Les hommes descendent derrière lui et tiennent les passages du fleuve. Personne de [[Moʾav|Mōʾāv]] ne traverse. Le pays est tranquille quatre-vingts ans (*Juges* 3:30).
 
-*1 Chroniques* 8:6 nomme un chef de famille de Binyāmin dont le nom s'écrit presque pareil, ʾÉḥūd. C'est peut-être lui, mais rien ne le prouve.
+*1 Chroniques* 8:6 nomme un chef de famille de [[Binyamin|Binyāmin]] dont le nom s'écrit presque pareil, ʾÉḥūd. C'est peut-être lui, mais rien ne le prouve.
 
 ## Voir aussi
 
-Sa maison : [[Geraʾ-fils-de-Binyamin|Géřāʾ]] son père.
+Sa maison : [[Geraʾ-fils-de-Binyamin|Géřāʾ]], son père ou son ancêtre.
 
-Ses enfants : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]].
+Peut-être ses enfants : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## Le même nom
 

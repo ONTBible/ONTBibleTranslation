@@ -8,17 +8,17 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Zattūʾ* / זַתּוּא) : on ne sait pas ce que ce nom veut dire.
 
 ## Cent hommes d'écart
 
-Les fils de Zattūʾ rentrent de Bāvèl avec le premier convoi. *Esdras* en compte 945 (*Esdras* 2:8), *Néhémie* en compte 845 (*Néhémie* 7:13). La différence est de cent tout juste. Une copie a dû écrire « neuf cents » là où l'autre écrit « huit cents ». Plus tard, six hommes de la famille sont relevés parce qu'ils ont épousé des étrangères. [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] est le premier (*Esdras* 10:27).
+Les fils de Zattūʾ rentrent de [[Bavel|Bāvèl]] avec le premier convoi. *Esdras* en compte 945 (*Esdras* 2:8), *Néhémie* en compte 845 (*Néhémie* 7:13). La différence est de cent tout juste. Une copie a dû écrire « neuf cents » là où l'autre écrit « huit cents ». Plus tard, six hommes de la famille sont relevés parce qu'ils ont épousé des étrangères. [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] est le premier (*Esdras* 10:27).
 
 ## Un nom peut-être tombé
 
-La liste des compagnons de ʿÈzřāʾ suit un modèle régulier : le nom de la famille, puis celui de l'homme qui la conduit, puis celui de son père. Une ligne n'a que deux noms sur trois : « *des fils de [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], fils de Yaḥăzīʾél* », avec trois cents hommes (*Esdras* 8:5). Il manque un nom. Certains pensent que c'était Zattūʾ. L'hébreu, lui, ne le porte pas.
+La liste des compagnons de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] suit un modèle régulier : le nom de la famille, puis celui de l'homme qui la conduit, puis celui de son père. Une ligne n'a que deux noms sur trois : « *des fils de [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], fils de [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]* », avec trois cents hommes (*Esdras* 8:5). Il manque un nom. Certains pensent que c'était Zattūʾ. L'hébreu, lui, ne le porte pas.
 
 ## Le même nom
 

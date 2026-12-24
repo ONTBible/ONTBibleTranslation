@@ -9,15 +9,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*Bèn-Gèvèř* / בֶּן־גֶּבֶר). Le nom veut dire « fils de Gèvèř ». *Gèvèř* est aussi un mot courant : l'homme, dans sa force.
+(*Bèn-Gèvèř* / בֶּן־גֶּבֶר). Le nom veut dire « fils de [[Gever-fils-de-ʾUri|Gèvèř]] ». *Gèvèř* est aussi un mot courant : l'homme, dans sa force.
 
 ## Soixante villes fortifiées
 
-Bèn-Gèvèř est le sixième intendant de [[Shelomoh|Shəlomoh]]. Il se tient à Řāmoth Gilʿād, de l'autre côté du Yařdén. Il a les villages de [[Yaʾir-fils-de-Seguv|Yāʾīř]] et la région d'ʾAřgov, au pays de Bāshān : « *soixante grandes villes, avec muraille et verrou de bronze* » (*1 Rois* 4:13).
+Bèn-Gèvèř est le sixième intendant de [[Shelomoh|Shəlomoh]]. Il se tient à Řāmoth [[Gilʿad|Gilʿād]], de l'autre côté du [[Yarden|Yařdén]]. Il a les villages de [[Yaʾir-fils-de-Seguv|Yāʾīř]] et la région d'[[ʾArgov|ʾAřgov]], au pays de [[Bashan|Bāshān]] : « *soixante grandes villes, avec muraille et verrou de bronze* » (*1 Rois* 4:13).
 
-À la fin de la liste, un certain [[Gever-fils-de-ʾUri|Gèvèř]] a lui aussi une charge au pays de Gilʿād. Est-ce son père ? Le texte ne le dit pas.
+À la fin de la liste, un certain [[Gever-fils-de-ʾUri|Gèvèř]] a lui aussi une charge au pays de [[Gilʿad|Gilʿād]]. Est-ce son père ? Le texte ne le dit pas.
 
 ## D'où nous le savons
 

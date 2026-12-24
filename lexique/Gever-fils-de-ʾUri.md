@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Gèvèř* / גֶּבֶר). Le nom veut dire « homme », l'homme dans sa force.
 
 ## Le dernier des douze
 
-Gèvèř, fils d'[[ʾUri-père-de-Gever|ʾUřī]], ferme la liste des intendants. Il a le pays de Gilʿād, à l'orient du Yařdén. C'était autrefois la terre de deux **məlākhīm** vaincus au temps de Moshèh : [[Siḥon|Sīḥōn]] et [[ʿOg|ʿŌg]] (*1 Rois* 4:19).
+Gèvèř, fils d'[[ʾUri-père-de-Gever|ʾUřī]], ferme la liste des intendants. Il a le pays de [[Gilʿad|Gilʿād]], à l'orient du [[Yarden|Yařdén]]. C'était autrefois la terre de deux **məlākhīm** vaincus au temps de [[Mosheh|Moshèh]] : [[Siḥon|Sīḥōn]] et [[ʿOg|ʿŌg]] (*1 Rois* 4:19).
 
 Le verset finit par « *et un seul intendant qui était dans le pays* ». Est-ce encore Gèvèř ? Ou un homme de plus, qu'on ne nomme pas ? La phrase reste obscure.
 

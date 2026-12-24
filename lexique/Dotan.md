@@ -7,7 +7,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Dothān* / דֹּתָן) — ==le texte ne l'explique pas==. Le même verset l'écrit une seconde fois autrement : *Dothāynāh* (דֹּתָיְנָה), ==vers Dothāyin== — avec le he qui dit la direction. On a pris longtemps cette fin en *-ayin* pour un duel, la forme qui dit « deux ». D'autres noms de villes ont la même double forme, *-ān* et *-ayin* : c'est sans doute ==une vieille terminaison de noms de lieux==. La Septante écrit *Dōthaeim*.
 
@@ -19,7 +19,7 @@ Une ville du septentrion, à une vingtaine de kilomètres au-delà de [[Shekhem|
 
 ## Ce que le texte en fait
 
-==Le frère qu'on voit venir.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] envoie Yōséf de [[Ḥèvřōn]] voir le **shālōm** de ses frères et du troupeau. Il ne les trouve pas à [[Shekhem|Shəkhèm]]. Un homme le trouve errant dans les champs : « *ils sont partis d'ici ; je les ai entendus dire : allons à Dothān* » (*Genèse* 37:17).
+==Le frère qu'on voit venir.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] envoie [[Yosef-fils-de-Yaʿaqov|Yōséf]] de [[Ḥèvřōn]] voir le **shālōm** de ses frères et du troupeau. Il ne les trouve pas à [[Shekhem|Shəkhèm]]. Un homme le trouve errant dans les champs : « *ils sont partis d'ici ; je les ai entendus dire : allons à Dothān* » (*Genèse* 37:17).
 
 Ils le voient de loin, et avant qu'il arrive, ils complotent de le tuer. [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] obtient qu'on le jette seulement dans une citerne, vide, sans eau. Puis ils s'assoient pour manger le pain. Ils lèvent les yeux, et voient ==une caravane qui vient du [[Gilʿād]]==, chameaux chargés de résine et d'aromates, qui descend vers [[Mitsřayim]]. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] propose de le vendre. Vingt pièces d'argent (*Genèse* 37:18-28).
 

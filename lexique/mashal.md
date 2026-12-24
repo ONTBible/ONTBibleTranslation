@@ -16,9 +16,9 @@ Et il leur donne un travail : éclairer, séparer, marquer les *mōʿădīm*, le
 
 ## Le serviteur, le vice-roi
 
-Le verbe sert ensuite aux hommes. Le vieux serviteur d'[[ʾAvřāhām]] est « *celui qui gouverne sur tout ce qui est à lui* » (*Genèse* 24:2). Il ne possède rien, et tout passe par lui. Yōséf dit à ses frères qu'**ʾĔlohīm** l'a fait « *gouverneur de tout le pays de [[Mitsřayim]]* » (45:8), alors que Pařʿoh est toujours sur son trône.
+Le verbe sert ensuite aux hommes. Le vieux serviteur d'[[ʾAvřāhām]] est « *celui qui gouverne sur tout ce qui est à lui* » (*Genèse* 24:2). Il ne possède rien, et tout passe par lui. [[Yosef-fils-de-Yaʿaqov|Yōséf]] dit à ses frères qu'**ʾĔlohīm** l'a fait « *gouverneur de tout le pays de [[Mitsřayim]]* » (45:8), alors que [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] est toujours sur son trône.
 
-Quand on offre à Gidʿōn de fonder une dynastie, il refuse avec ce verbe, trois fois dans une seule phrase : « *moi, je ne gouvernerai pas sur vous, et mon fils ne gouvernera pas sur vous : **YHWH** gouvernera sur vous* » (*Juges* 8:23).
+Quand on offre à [[Gidʿon|Gidʿōn]] de fonder une dynastie, il refuse avec ce verbe, trois fois dans une seule phrase : « *moi, je ne gouvernerai pas sur vous, et mon fils ne gouvernera pas sur vous : **YHWH** gouvernera sur vous* » (*Juges* 8:23).
 
 ## Ce qui est couché à la porte
 

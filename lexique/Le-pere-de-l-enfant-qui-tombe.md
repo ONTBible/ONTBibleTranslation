@@ -8,19 +8,19 @@ Il a demandé de l'aide aux disciples. Ils n'ont rien pu faire. Des scribes sont
 
 ## « Depuis l'enfance »
 
-On amène l'enfant à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il tombe aussitôt et se roule par terre. Yéshūaʿ demande au père depuis combien de temps cela dure. « *Depuis l'enfance*, répond-il. *Souvent elle l'a jeté dans le feu et dans l'eau pour le faire mourir* » (*Marc* 9:21-22). Le feu de la maison, l'eau d'un bord de lac : tout est un danger pour lui.
+On amène l'enfant à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il tombe aussitôt et se roule par terre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande au père depuis combien de temps cela dure. « *Depuis l'enfance*, répond-il. *Souvent elle l'a jeté dans le feu et dans l'eau pour le faire mourir* » (*Marc* 9:21-22). Le feu de la maison, l'eau d'un bord de lac : tout est un danger pour lui.
 
 Puis il ajoute : « *Mais si tu peux quelque chose, viens à notre secours, prends pitié de nous* » (*Marc* 9:22). Il dit « nous » : lui aussi en a besoin.
 
 ## « Viens au secours de mon manque »
 
-Yéshūaʿ reprend ses mots : « *Si tu peux !… Tout est possible à celui qui s'appuie* » (*Marc* 9:23). S'appuyer, tenir ferme sur quelqu'un, c'est l'**ʾĕmūnāh**.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend ses mots : « *Si tu peux !… Tout est possible à celui qui s'appuie* » (*Marc* 9:23). S'appuyer, tenir ferme sur quelqu'un, c'est l'**ʾĕmūnāh**.
 
 ==Le père crie aussitôt : « *Je m'appuie ! Viens au secours de mon manque d'**ʾĕmūnāh** !* »== (*Marc* 9:24). Il dit les deux dans le même souffle. Il s'appuie, et il sait que cela ne tient pas bien. Il demande de l'aide pour cela aussi.
 
 ## La main
 
-Yéshūaʿ ordonne au souffle de sortir et de ne plus revenir. L'enfant est secoué, puis ne bouge plus. Beaucoup disent : « *Il est mort* » (*Marc* 9:26). Yéshūaʿ lui prend la main et le met debout.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ordonne au souffle de sortir et de ne plus revenir. L'enfant est secoué, puis ne bouge plus. Beaucoup disent : « *Il est mort* » (*Marc* 9:26). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui prend la main et le met debout.
 
 *Luc* 9:42 termine l'histoire par un geste vers le père : il lui rend son enfant.
 

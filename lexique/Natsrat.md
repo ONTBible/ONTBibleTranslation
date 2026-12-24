@@ -9,7 +9,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Nātsəřath*), que le français appelle Nazareth. Le sens du nom est ==débattu==, et l'ONT ne tranche pas. Deux racines se proposent, que les consonnes portent toutes deux :
 
@@ -24,19 +24,19 @@ Un ==village sans passé==. Aucun livre de la Bible hébraïque ne le nomme. Jos
 
 Le village tient une hauteur du bas [[Gālīl]], au-dessus de la plaine de Yizřəʿèʾl qui s'étend à son midi.
 
-C'est là que [[Gavřīʾél]] est envoyé, « dans une ville du [[Gālīl]] nommée Nātsəřath » (*Luc* 1:26). C'est de là que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] descend vers le [[Yařdén]] (*Marc* 1:9), et c'est son nom qui reste attaché au sien : *Yéshūaʿ de Nātsəřath*.
+C'est là que [[Gavřīʾél]] est envoyé, « dans une ville du [[Gālīl]] nommée Nātsəřath » (*Luc* 1:26). C'est de là que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] descend vers le [[Yařdén]] (*Marc* 1:9), et c'est son nom qui reste attaché au sien : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de Nātsəřath*.
 
 ### Le village qui le connaît trop
 
 Un jour de Shabbat, dans la maison de réunion de son village, on lui tend le rouleau de [[Yeshaʿyahu|Yəshaʿyāhū]], et il lit *Ésaïe* 61. Puis il dit que l'écrit s'accomplit ==aujourd'hui==, devant eux.
 
-L'assemblée l'admire, puis se souvient d'où il vient : ==« n'est-ce pas le fils de Yōséf ? »== Il répond qu'aucun **nāvīʾ** n'est reçu dans sa patrie. Alors on le pousse hors de la ville, ==jusqu'au bord de la hauteur où elle est bâtie==, pour le jeter en bas. Il passe au milieu d'eux et s'en va (*Luc* 4:16-30).
+L'assemblée l'admire, puis se souvient d'où il vient : ==« n'est-ce pas le fils de [[Yosef-epoux-de-Miryam|Yōséf]] ? »== Il répond qu'aucun **nāvīʾ** n'est reçu dans sa patrie. Alors on le pousse hors de la ville, ==jusqu'au bord de la hauteur où elle est bâtie==, pour le jeter en bas. Il passe au milieu d'eux et s'en va (*Luc* 4:16-30).
 
-Le mépris vient aussi d'à côté. Nəthanʾél, de [[Qanah-de-Galil|Qānāh]], dans la même région (*Jean* 21:2) : « de Nātsəřath, peut-il sortir quelque chose de bon ? » (*Jean* 1:46).
+Le mépris vient aussi d'à côté. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]], de [[Qanah-de-Galil|Qānāh]], dans la même région (*Jean* 21:2) : « de Nātsəřath, peut-il sortir quelque chose de bon ? » (*Jean* 1:46).
 
 ## Un nom qui devient un titre
 
-L'écriteau posé sur la croix porte, en hébreu, en latin et en grec : ==« Yéshūaʿ le *Nazōraios*, le **mèlèkh** des Yəhūdīm »== (*Jean* 19:19-20). C'est le mot de *Matthieu* 2:23, que les Bibles rendent d'ordinaire par « de Nazareth ».
+L'écriteau posé sur la croix porte, en hébreu, en latin et en grec : ==« [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le *Nazōraios*, le **mèlèkh** des [[Yehudah|Yəhūdīm]] »== (*Jean* 19:19-20). C'est le mot de *Matthieu* 2:23, que les Bibles rendent d'ordinaire par « de Nazareth ».
 
 Et ceux qui le suivent reçoivent le même nom : « la secte des *Nazōraioi* » (*Actes des apôtres* 24:5).
 

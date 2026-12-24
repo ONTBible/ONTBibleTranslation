@@ -9,15 +9,15 @@
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shallum* / שַׁלֻּם) se rapproche d'un mot qui veut dire « ce qu'on rend à quelqu'un ». Le sens n'est pas certain.
 
 ## À l'entrée de la maison
 
-Son fils [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū]] a une salle dans la maison de **YHWH**, juste sous celle où l'on propose du vin aux Řékhāvīm. Les mots « *gardien du seuil* » suivent le nom de Shallum (*Jérémie* 35:4). Ils peuvent parler de lui, ou de son fils.
+Son fils [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū]] a une salle dans la maison de **YHWH**, juste sous celle où l'on propose du vin aux [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]. Les mots « *gardien du seuil* » suivent le nom de Shallum (*Jérémie* 35:4). Ils peuvent parler de lui, ou de son fils.
 
-Une famille de gardiens de l'entrée portait justement ce nom : *1 Chroniques* 9:19 cite un Shallum qui garde les seuils de la tente. Le texte ne relie pas les deux hommes.
+Une famille de gardiens de l'entrée portait justement ce nom : *1 Chroniques* 9:19 cite un [[Shallum-fils-de-Qoreʾ|Shallum]] qui garde les seuils de la tente. Le texte ne relie pas les deux hommes.
 
 ## Voir aussi
 

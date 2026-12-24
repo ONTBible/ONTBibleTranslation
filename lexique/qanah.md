@@ -9,7 +9,7 @@
 
 ## Dix-sept pièces d'argent
 
-Yəřūshālayim est assiégée. Le roi a fait enfermer Yiřməyāhū. Un cousin vient le voir, et il lui propose d'acheter un champ. Yiřməyāhū l'achète : il pèse l'argent, dix-sept pièces, il signe, il fait venir des témoins (*Jérémie* 32:9-10).
+[[Yerushalayim|Yəřūshālayim]] est assiégée. Le roi a fait enfermer [[Yirmeyahu|Yiřməyāhū]]. Un cousin vient le voir, et il lui propose d'acheter un champ. [[Yirmeyahu|Yiřməyāhū]] l'achète : il pèse l'argent, dix-sept pièces, il signe, il fait venir des témoins (*Jérémie* 32:9-10).
 
 Le verbe est *qānāh* (קָנָה) : ==acquérir, acheter==. C'est un mot de marché. On *qānāh* un champ, un bœuf, un pot de terre. Et même la sagesse : « *Acquiers la* **ḥokhmāh** » (*Proverbes* 4:7).
 
@@ -35,7 +35,7 @@ L'ONT garde les deux sens. ==Celui qui a fait une chose, et à qui elle est.==
 
 ## Le bœuf connaît le sien
 
-Le livre d'Ésaïe s'ouvre presque sur ce mot : « *Le bœuf connaît son* qonéh, *et l'âne la mangeoire de son maître. Yisřāʾél ne connaît pas* » (*Ésaïe* 1:3).
+Le livre d'Ésaïe s'ouvre presque sur ce mot : « *Le bœuf connaît son* qonéh, *et l'âne la mangeoire de son maître. [[Yisraʾel|Yisřāʾél]] ne connaît pas* » (*Ésaïe* 1:3).
 
 Le bœuf n'a pas lu les savants. ==Il sait à qui il est, et qui le nourrit.==
 

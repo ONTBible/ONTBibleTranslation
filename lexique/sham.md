@@ -33,7 +33,7 @@ Le « là » n'est pas une lourdeur. Le mot *ʾăshèř*, « que », ne chan
 
 Le français fait tout avec un seul mot, « où ». ==Ce sont deux machines différentes, pas une langue riche et une pauvre.==
 
-Le plus beau de ces « là » est au [[Sinai|Sīnay]]. Le peuple reste loin, et Moshèh s'approche de la nuée sombre « *où est l'**ʾĔlohīm*** » : en hébreu, *ʾăshèř shām hā-ʾĔlohīm* (*Exode* 20:21).
+Le plus beau de ces « là » est au [[Sinai|Sīnay]]. Le peuple reste loin, et [[Mosheh|Moshèh]] s'approche de la nuée sombre « *où est l'**ʾĔlohīm*** » : en hébreu, *ʾăshèř shām hā-ʾĔlohīm* (*Exode* 20:21).
 
 ## Et quand on va vers là
 

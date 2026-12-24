@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʿŌvéd* / עוֹבֵד). Le nom veut dire « celui qui sert », au sens de servir Dieu.
 

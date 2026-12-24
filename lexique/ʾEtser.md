@@ -8,21 +8,21 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉtsèř* / אֵצֶר). Le nom veut dire « trésor », ce qu'on met de côté. D'autres y entendent « engagement ».
 
 ## Un chef dans la montagne
 
-La montagne de Séʿīř est au pays d'ʾĔdōm. Avant l'arrivée de ʿÉsāw, elle appartient aux Ḥořī, « *les habitants du pays* » (*Genèse* 36:20). ʾÉtsèř est l'un des sept fils de [[Seʿir|Séʿīř]], dont ce peuple est issu.
+La montagne de [[Seʿir|Séʿīř]] est au pays d'[[ʾEdom|ʾĔdōm]]. Avant l'arrivée de [[ʿEsaw|ʿÉsāw]], elle appartient aux [[Ḥorim|Ḥořī]], « *les habitants du pays* » (*Genèse* 36:20). ʾÉtsèř est l'un des sept fils de [[Seʿir|Séʿīř]], dont ce peuple est issu.
 
 La liste le place en sixième, entre deux frères aux noms presque pareils, [[Dishan-pere-de-Ḥemdan|Dīshōn]] et [[Dishan-pere-de-ʿUts|Dīshān]] (*Genèse* 36:21). Il est *ʾallūf*, chef de clan (*Genèse* 36:30).
 
 ## Trois fils, et un lieu au désert
 
-Ses fils sont [[Bilhan-fils-de-ʾEtser|Bilhān]], [[Zaʿawan|Zaʿăwān]] et un troisième dont le nom change d'un livre à l'autre : ʿĂqān dans *Genèse* 36:27, [[Yaʿaqan|Yaʿăqān]] dans *1 Chroniques* 1:42.
+Ses fils sont [[Bilhan-fils-de-ʾEtser|Bilhān]], [[Zaʿawan|Zaʿăwān]] et un troisième dont le nom change d'un livre à l'autre : [[Yaʿaqan|ʿĂqān]] dans *Genèse* 36:27, [[Yaʿaqan|Yaʿăqān]] dans *1 Chroniques* 1:42.
 
-Ce dernier nom se retrouve sur la route du désert. Après la sortie de Mitsřayim, Yisřāʾél campe à Bəné Yaʿăqān, « les fils de Yaʿăqān » (*Nombres* 33:31). Il y avait là des puits (*Deutéronome* 10:6). C'était peut-être le territoire de cette famille ; le texte ne le précise pas.
+Ce dernier nom se retrouve sur la route du désert. Après la sortie de [[Mitsrayim|Mitsřayim]], [[Yisraʾel|Yisřāʾél]] campe à Bəné [[Yaʿaqan|Yaʿăqān]], « les fils de [[Yaʿaqan|Yaʿăqān]] » (*Nombres* 33:31). Il y avait là des puits (*Deutéronome* 10:6). C'était peut-être le territoire de cette famille ; le texte ne le précise pas.
 
 ## Voir aussi
 

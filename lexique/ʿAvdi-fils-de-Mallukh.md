@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAvdī* / עַבְדִּי) veut dire « serviteur de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Du côté gauche
 
-Au temps de Dāwid, trois familles de Léwī chantent devant le coffre de **YHWH**. Celle de [[Merari|Məřāřī]] est rangée « *à gauche* » (*1 Chroniques* 6:29 (6:44)). Son chanteur est [[Yedutun|ʾÉthān]], et ʿAvdī est son grand-père.
+Au temps de [[Dawid|Dāwid]], trois familles de [[Lewi|Léwī]] chantent devant le coffre de **YHWH**. Celle de [[Merari|Məřāřī]] est rangée « *à gauche* » (*1 Chroniques* 6:29 (6:44)). Son chanteur est [[Yedutun|ʾÉthān]], et ʿAvdī est son grand-père.
 
-Un autre [[ʿAvdi-pere-de-Qish|ʿAvdī]], lui aussi de la famille de Məřāřī, vit bien plus tard (*2 Chroniques* 29:12). On redonnait volontiers les mêmes noms d'un siècle à l'autre.
+Un autre [[ʿAvdi-pere-de-Qish|ʿAvdī]], lui aussi de la famille de [[Merari|Məřāřī]], vit bien plus tard (*2 Chroniques* 29:12). On redonnait volontiers les mêmes noms d'un siècle à l'autre.
 
 ## Voir aussi
 

@@ -8,7 +8,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר | *Eliezer* / Ἐλιέζερ). Le grec garde presque intact ce nom hébreu : « Dieu est secours ».
 
@@ -16,7 +16,7 @@
 
 ʾĔlīʿèzèř, « Dieu est secours », appelle son fils [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], « **YHWH** est salut ». Le père et le fils portent presque le même sens dans deux noms différents.
 
-Son propre père est [[Ioreim|Iōreim]] (*Luc* 3:29). Le nom d'ʾĔlīʿèzèř est ancien : ʾAvřāhām avait déjà dans sa maison un [[ʾEliʿezer|ʾĔlīʿèzèř]], qu'il pensait avoir pour héritier (*Genèse* 15:2).
+Son propre père est [[Ioreim|Iōreim]] (*Luc* 3:29). Le nom d'ʾĔlīʿèzèř est ancien : [[ʾAvraham|ʾAvřāhām]] avait déjà dans sa maison un [[ʾEliʿezer|ʾĔlīʿèzèř]], qu'il pensait avoir pour héritier (*Genèse* 15:2).
 
 ## Voir aussi
 

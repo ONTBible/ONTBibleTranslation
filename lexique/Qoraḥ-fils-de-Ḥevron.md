@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Qořaḥ* / קֹרַח). Le nom veut dire peut-être « calvitie », une tête sans cheveux.
 
 ## Pas celui du désert
 
-Le Qořaḥ que tout le monde connaît est [[Qoraḥ|un Léwī]]. Dans le désert, il se dresse contre Moshèh, et la terre s'ouvre sous lui et les siens (*Nombres* 16:32).
+Le Qořaḥ que tout le monde connaît est [[Qoraḥ|un Léwī]]. Dans le désert, il se dresse contre [[Mosheh|Moshèh]], et la terre s'ouvre sous lui et les siens (*Nombres* 16:32).
 
-Celui-ci n'a rien à voir avec cette histoire. Il est de la tribu de Yəhūdāh. La liste le donne comme premier fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], un nom qui est aussi celui d'une ville (*1 Chroniques* 2:43). Qořaḥ peut donc désigner une famille installée là-bas.
+Celui-ci n'a rien à voir avec cette histoire. Il est de la tribu de [[Yehudah|Yəhūdāh]]. La liste le donne comme premier fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], un nom qui est aussi celui d'une ville (*1 Chroniques* 2:43). Qořaḥ peut donc désigner une famille installée là-bas.
 
 ## Voir aussi
 

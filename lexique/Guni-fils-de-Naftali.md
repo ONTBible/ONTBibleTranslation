@@ -6,19 +6,19 @@
 
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Gūnī* / גּוּנִי). On ne sait pas ce que ce nom veut dire.
 
 ## Petit-fils de Bilhāh
 
-Gūnī est le deuxième des quatre fils de [[Naftali|Naftālī]] (*Genèse* 46:24). Sa grand-mère est [[Bilhah|Bilhāh]], la servante que Lāvān avait donnée à sa fille Řāḥél. La liste range la famille selon les mères, et compte sept personnes issues de Bilhāh (*Genèse* 46:25).
+Gūnī est le deuxième des quatre fils de [[Naftali|Naftālī]] (*Genèse* 46:24). Sa grand-mère est [[Bilhah|Bilhāh]], la servante que [[Lavan|Lāvān]] avait donnée à sa fille [[Raḥel|Řāḥél]]. La liste range la famille selon les mères, et compte sept personnes issues de [[Bilhah|Bilhāh]] (*Genèse* 46:25).
 
-*1 Chroniques* 7:13 s'en souvient aussi. Il nomme les quatre frères, puis ajoute seulement : « *fils de Bilhāh* ». Pour la tribu de Naftālī, il ne donne rien d'autre.
+*1 Chroniques* 7:13 s'en souvient aussi. Il nomme les quatre frères, puis ajoute seulement : « *fils de [[Bilhah|Bilhāh]]* ». Pour la tribu de [[Naftali|Naftālī]], il ne donne rien d'autre.
 
 ## Le clan
 
-Au bord du Yařdén, les descendants de Gūnī forment « *le clan du Gūnī* » (*Nombres* 26:48). Un autre [[Guni-pere-de-ʿAvdiʾel|Gūnī]], de la tribu de Gād, a vécu à l'orient du fleuve (*1 Chroniques* 5:15).
+Au bord du [[Yarden|Yařdén]], les descendants de Gūnī forment « *le clan du Gūnī* » (*Nombres* 26:48). Un autre [[Guni-pere-de-ʿAvdiʾel|Gūnī]], de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], a vécu à l'orient du fleuve (*1 Chroniques* 5:15).
 
 ## Voir aussi
 

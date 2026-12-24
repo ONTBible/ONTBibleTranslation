@@ -7,21 +7,21 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAḥyō* / אַחְיוֹ). Le nom vient du mot *ʾāḥ*, « frère ». Il veut dire « fraternel ».
 
 ## Un chariot tout neuf
 
-Le grand coffre de la **bəřīth**, l'engagement entre **YHWH** et son peuple, est gardé depuis des années sur une colline, dans la maison d'[[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]]. [[Dawid|Dāwid]] vient le chercher pour l'installer à Yəřūshālayim.
+Le grand coffre de la **bəřīth**, l'engagement entre **YHWH** et son peuple, est gardé depuis des années sur une colline, dans la maison d'[[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]]. [[Dawid|Dāwid]] vient le chercher pour l'installer à [[Yerushalayim|Yəřūshālayim]].
 
 On la pose sur un chariot neuf, tiré par des bœufs. ʾAḥyō et [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]], deux fils de la maison, le conduisent (*2 Samuel* 6:3).
 
 ## Celui qui marche devant
 
-Le texte précise la place d'ʾAḥyō : il « *marchait devant le coffre* » (*2 Samuel* 6:4). Derrière, Dāwid et tout le peuple jouent de la lyre, de la harpe et du tambourin.
+Le texte précise la place d'ʾAḥyō : il « *marchait devant le coffre* » (*2 Samuel* 6:4). Derrière, [[Dawid|Dāwid]] et tout le peuple jouent de la lyre, de la harpe et du tambourin.
 
-En chemin, les bœufs trébuchent. ʿUzzāʾ tend la main pour retenir le coffre, et il meurt sur place. Le récit ne dit plus rien d'ʾAḥyō après cela. On ne sait pas ce qu'il a vu, ni ce qu'il a fait quand son frère est tombé.
+En chemin, les bœufs trébuchent. [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] tend la main pour retenir le coffre, et il meurt sur place. Le récit ne dit plus rien d'ʾAḥyō après cela. On ne sait pas ce qu'il a vu, ni ce qu'il a fait quand son frère est tombé.
 
 ## Voir aussi
 

@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Drousilla* / Δρούσιλλα) est un nom romain, le diminutif féminin de Drusus. On ne sait pas ce qu'il veut dire.
 
 ## Assise à côté du gouverneur
 
-Drousilla est l'**ʾishshāh** du gouverneur [[Felix|Fēlix]]. Lui est romain. Elle est Yəhūdīth, du peuple de Yisřāʾél, et de la famille des Hērōdēs. Elle vient avec lui écouter [[Shaʾul-de-Tarsos|Shāʾūl]], le prisonnier, parler de l'**ʾĕmūnāh** en l'Oint, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : comment on s'appuie sur lui (*Actes* 24:24).
+Drousilla est l'**ʾishshāh** du gouverneur [[Felix|Fēlix]]. Lui est romain. Elle est Yəhūdīth, du peuple de [[Yisraʾel|Yisřāʾél]], et de la famille des Hērōdēs. Elle vient avec lui écouter [[Shaʾul-de-Tarsos|Shāʾūl]], le prisonnier, parler de l'**ʾĕmūnāh** en l'Oint, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : comment on s'appuie sur lui (*Actes* 24:24).
 
-Fēlix prend peur et coupe court. De Drousilla, le texte ne dit rien : ni un mot, ni un geste. Il ne la nomme qu'ici.
+[[Felix|Fēlix]] prend peur et coupe court. De Drousilla, le texte ne dit rien : ni un mot, ni un geste. Il ne la nomme qu'ici.
 
 ## Voir aussi
 

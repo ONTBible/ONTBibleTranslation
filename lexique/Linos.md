@@ -6,13 +6,13 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Linos* / Λίνος). Le nom ressemble au mot grec *linon*, le lin. On ne sait pas si c'est son sens.
 
 ## Un salut, et rien d'autre
 
-Linos est le troisième des quatre amis qui saluent Timotheos à la fin d'une lettre de Shāʾūl, après [[Poudes|Poudēs]] et avant [[Klaudia]] (*2 Timothée* 4:21). Shāʾūl est alors prisonnier à Rōmē, où Linos habite sans doute.
+Linos est le troisième des quatre amis qui saluent [[Timoteos|Timotheos]] à la fin d'une lettre de [[Shaʾul-de-Tarsos|Shāʾūl]], après [[Poudes|Poudēs]] et avant [[Klaudia]] (*2 Timothée* 4:21). [[Shaʾul-de-Tarsos|Shāʾūl]] est alors prisonnier à Rōmē, où Linos habite sans doute.
 
 La Bible ne donne de lui que ce salut. Elle ne dit ni son métier, ni sa place parmi les frères, ni ce qu'il est devenu.
 

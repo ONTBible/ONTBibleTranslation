@@ -8,11 +8,11 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈdřèʿī* / אֶדְרֶעִי) — ==l'étymologie n'est pas connue==, et l'ONT ne lui en prête pas une. Le nom a traversé les siècles : la ville de Derʿa, au midi de la Syrie, le porte encore, et c'est elle qu'on identifie à ʾÈdřèʿī.
 
-Une autre ville porte le même nom, chez les fils de Naftālī (*Josué* 19:37). Ce n'est pas celle-ci.
+Une autre ville porte le même nom, chez les fils de [[Naftali|Naftālī]] (*Josué* 19:37). Ce n'est pas celle-ci.
 
 ## Le lieu
 
@@ -26,7 +26,7 @@ Le texte dit pourquoi ce roi pesait : « *seul* [[ʿŌg]]*, roi du* [[Bāshān]
 
 ## Une tablette d'Ougarit
 
-À Ougarit, sur la côte, au septentrion du pays, une tablette nomme un dieu, Rapiʾu, dont le nom vient de la même racine que les **řəfāʾīm**. Elle l'associe à deux noms, *ʿṯtrt* et *hdrʿy*. Beaucoup y lisent ʿAshtāřōth et ʾÈdřèʿī ; d'autres en doutent. Si la lecture tient, les voisins attachaient déjà ces deux villes aux **řəfāʾīm**, comme la *Tōřāh* y attache [[ʿŌg]]. L'ONT le signale, et n'en tire rien de plus.
+À Ougarit, sur la côte, au septentrion du pays, une tablette nomme un dieu, Rapiʾu, dont le nom vient de la même racine que les **řəfāʾīm**. Elle l'associe à deux noms, *ʿṯtrt* et *hdrʿy*. Beaucoup y lisent [[ʿAshtarot|ʿAshtāřōth]] et ʾÈdřèʿī ; d'autres en doutent. Si la lecture tient, les voisins attachaient déjà ces deux villes aux **řəfāʾīm**, comme la *Tōřāh* y attache [[ʿŌg]]. L'ONT le signale, et n'en tire rien de plus.
 
 ## Voir aussi
 

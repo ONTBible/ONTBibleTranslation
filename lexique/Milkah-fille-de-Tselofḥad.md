@@ -6,7 +6,7 @@
 
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Milkāh* / מִלְכָּה). Le nom veut dire « reine ». C'est une forme du mot **malkāh**.
 
@@ -14,7 +14,7 @@
 
 Milkāh est la quatrième des cinq filles de [[Tselofḥad|Tsəlofḥād]]. Leur père est mort au désert, sans laisser de fils. Elles viennent demander à recevoir une terre à sa place.
 
-Le cas est nouveau. Moshèh ne décide rien : il porte leur **mishpāt**, leur cause à juger, devant **YHWH** (*Nombres* 27:5).
+Le cas est nouveau. [[Mosheh|Moshèh]] ne décide rien : il porte leur **mishpāt**, leur cause à juger, devant **YHWH** (*Nombres* 27:5).
 
 ## Une règle pour toutes les autres
 

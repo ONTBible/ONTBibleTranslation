@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾŪzāl* / אוּזָל). Le texte n'explique pas ce nom. La tradition arabe, elle, dit que la ville de ==Sanaa==, au Yémen, s'appelait autrefois *Azāl*. On a donc reconnu l'une dans l'autre.
 
@@ -19,7 +19,7 @@ Tout le monde n'est pas d'accord. Le savant Eduard Glaser plaçait ʾŪzāl beau
 
 ## Le fer et les parfums
 
-On retrouve peut-être ʾŪzāl au marché de Tsoř. *Ézéchiel* 27:19 fait la liste des marchandises : du fer travaillé, de la casse et du roseau odorant. Le mot qui dit d'où elles viennent, *mə-ʾŪzzāl*, peut se lire « ==de ʾŪzāl== ».
+On retrouve peut-être ʾŪzāl au marché de [[Tsor|Tsoř]]. *Ézéchiel* 27:19 fait la liste des marchandises : du fer travaillé, de la casse et du roseau odorant. Le mot qui dit d'où elles viennent, *mə-ʾŪzzāl*, peut se lire « ==de ʾŪzāl== ».
 
 Le verset est difficile. Certains y voient un autre pays, *Izalla*, près du haut Tigre, connu pour son vin.
 

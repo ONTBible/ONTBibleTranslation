@@ -8,19 +8,19 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÈvèd* / עֶבֶד). Le nom veut dire « serviteur » : sans doute serviteur de Dieu.
 
 ## Un nom toujours accolé à celui du fils
 
-ʿÈvèd ne fait rien dans le récit. On le connaît par son fils [[Gaʿal]], un homme qui arrive à Shəkhèm avec ses frères et pousse la ville à la révolte. Le texte ne dit ni d'où vient cette famille, ni si ʿÈvèd vit encore.
+ʿÈvèd ne fait rien dans le récit. On le connaît par son fils [[Gaʿal]], un homme qui arrive à [[Shekhem|Shəkhèm]] avec ses frères et pousse la ville à la révolte. Le texte ne dit ni d'où vient cette famille, ni si ʿÈvèd vit encore.
 
-Cinq fois, l'homme est appelé « *Gaʿal, fils de ʿÈvèd* ». Même Zəvul, le gouverneur de la ville, le désigne ainsi quand il avertit son maître (*Juges* 9:31).
+Cinq fois, l'homme est appelé « [[Gaʿal]]*, fils de ʿÈvèd* ». Même [[Zevul|Zəvul]], le gouverneur de la ville, le désigne ainsi quand il avertit son maître (*Juges* 9:31).
 
 ## Le fils du serviteur ne veut pas servir
 
-Dans la bouche de Gaʿal, un verbe revient : servir, *ʿāvad*. C'est la racine même du nom de son père. « *Qui est ʾĂvīmèlèkh, et qui est Shəkhèm, pour que nous le servions ?* » demande-t-il. Puis encore : « *Pourquoi le servirions-nous, nous ?* » (*Juges* 9:28).
+Dans la bouche de [[Gaʿal]], un verbe revient : servir, *ʿāvad*. C'est la racine même du nom de son père. « *Qui est [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], et qui est Shəkhèm, pour que nous le servions ?* » demande-t-il. Puis encore : « *Pourquoi le servirions-nous, nous ?* » (*Juges* 9:28).
 
 ==Celui qui refuse de servir s'appelle donc « fils de Serviteur ».== Le texte ne souligne pas la rencontre des deux mots, mais elle s'entend en hébreu.
 

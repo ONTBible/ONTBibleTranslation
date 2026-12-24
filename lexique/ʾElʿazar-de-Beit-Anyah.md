@@ -8,11 +8,11 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-==Le même **shém**== que celui du fils d'ʾAhăřon, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] : **ʾÉl**, et *ʿāzař* (*ʿāzař* / עָזַר) — ==secourir, venir en aide==. ==**ʾÉl** a secouru.==
+==Le même **shém**== que celui du fils d'[[ʾAharon|ʾAhăřon]], [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] : **ʾÉl**, et *ʿāzař* (*ʿāzař* / עָזַר) — ==secourir, venir en aide==. ==**ʾÉl** a secouru.==
 
-Le grec l'écrit Λάζαρος, *Lazaros*. Il vient d'une ==forme raccourcie== du nom, *Laʿzāř* : le début, *ʾÈ-*, est tombé. Josèphe connaît lui aussi un « *fils de Lazare* » à Yəřūshālayim, pendant le siège. Le français a ensuite séparé « Éléazar » et « Lazare », comme s'il y avait deux noms. ==Il n'y en a qu'un== : l'homme de Béth-ʿAnyāh porte le nom du **kohén** qui a succédé à ʾAhăřon.
+Le grec l'écrit Λάζαρος, *Lazaros*. Il vient d'une ==forme raccourcie== du nom, *Laʿzāř* : le début, *ʾÈ-*, est tombé. Josèphe connaît lui aussi un « *fils de Lazare* » à [[Yerushalayim|Yəřūshālayim]], pendant le siège. Le français a ensuite séparé « Éléazar » et « Lazare », comme s'il y avait deux noms. ==Il n'y en a qu'un== : l'homme de [[Beit-Anyah|Béth-ʿAnyāh]] porte le nom du **kohén** qui a succédé à [[ʾAharon|ʾAhăřon]].
 
 ## La maison de Béth-ʿAnyāh
 
@@ -22,7 +22,7 @@ Trois personnes y ont une maison : Marta, sa sœur [[Miryam-de-Beit-Anyah|Miřy�
 
 ʾÈlʿāzāř tombe malade, et ses sœurs envoient dire à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *celui que tu aimes est malade* » (11:3). Il reste encore deux jours là où il est (11:6).
 
-Quand il arrive, ==le mort est au tombeau depuis quatre jours== (11:17). Yéshūaʿ pleure (11:35). Il fait ôter la pierre, et Marta prévient : « *il sent déjà* » (11:39).
+Quand il arrive, ==le mort est au tombeau depuis quatre jours== (11:17). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pleure (11:35). Il fait ôter la pierre, et Marta prévient : « *il sent déjà* » (11:39).
 
 Puis il crie d'une voix forte : « *ʾÈlʿāzāř, viens dehors !* » (11:43). Le mort sort, ==les pieds et les mains liés de bandelettes==, le visage enveloppé d'un linge. « *Déliez-le, et laissez-le aller* » (11:44).
 
@@ -30,7 +30,7 @@ Le récit ne relève pas ce que dit son nom.
 
 ## Après
 
-Six jours avant le Pèsaḥ, on donne un repas à Béth-ʿAnyāh. Marta sert, et ʾÈlʿāzāř est ==parmi ceux qui sont à table== avec Yéshūaʿ (12:1-2). Une foule vient, ==non pour Yéshūaʿ seulement, mais pour voir ʾÈlʿāzāř== (12:9). Et les chefs des **kohănīm** décident de le faire mourir lui aussi, parce qu'à cause de lui beaucoup s'en allaient et accordaient leur confiance à Yéshūaʿ (12:10-11).
+Six jours avant le Pèsaḥ, on donne un repas à [[Beit-Anyah|Béth-ʿAnyāh]]. Marta sert, et ʾÈlʿāzāř est ==parmi ceux qui sont à table== avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (12:1-2). Une foule vient, ==non pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] seulement, mais pour voir ʾÈlʿāzāř== (12:9). Et les chefs des **kohănīm** décident de le faire mourir lui aussi, parce qu'à cause de lui beaucoup s'en allaient et accordaient leur confiance à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (12:10-11).
 
 Le texte ne dit pas ce qu'il est devenu.
 
@@ -38,7 +38,7 @@ Le texte ne dit pas ce qu'il est devenu.
 
 Le même **shém** : [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, fils de ʾAhăřon]], le **kohén** dont il porte le nom ; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]], le personnage d'une parabole — un autre que lui ; [[ʾElʿazar-l-exorciste]].
 
-Ceux de Béth-ʿAnyāh : Marta, [[Miryam-de-Beit-Anyah|Miřyām]], et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Le village : [[Beit-Anyah|Béth-ʿAnyāh]].
+Ceux de [[Beit-Anyah|Béth-ʿAnyāh]] : Marta, [[Miryam-de-Beit-Anyah|Miřyām]], et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Le village : [[Beit-Anyah|Béth-ʿAnyāh]].
 
 ## Le même nom
 

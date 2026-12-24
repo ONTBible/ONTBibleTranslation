@@ -7,15 +7,15 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Bigthāʾ* / בִּגְתָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
 
 ## Un message à porter
 
-Bigthāʾ est le quatrième des sept serviteurs qui se tiennent devant le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] (*Esther* 1:10). Un jour de fête, ils sont chargés de faire venir la reine Washtī avec sa couronne. Elle dit non, et c'est à eux de rapporter ce non à un roi qui a bu.
+Bigthāʾ est le quatrième des sept serviteurs qui se tiennent devant le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] (*Esther* 1:10). Un jour de fête, ils sont chargés de faire venir la reine [[Washti|Washtī]] avec sa couronne. Elle dit non, et c'est à eux de rapporter ce non à un roi qui a bu.
 
-Un autre serviteur du même palais s'appelle Bigthān. Il gardera la porte et voudra tuer le roi (*Esther* 2:21). Les noms se ressemblent. Le texte ne dit pas que ce soit le même homme.
+Un autre serviteur du même palais s'appelle [[Bigtan|Bigthān]]. Il gardera la porte et voudra tuer le roi (*Esther* 2:21). Les noms se ressemblent. Le texte ne dit pas que ce soit le même homme.
 
 ## D'où nous le savons
 

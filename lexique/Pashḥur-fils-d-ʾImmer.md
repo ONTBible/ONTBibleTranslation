@@ -9,7 +9,7 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). On ne sait pas ce que ce nom veut dire. Un autre nom va lui être donné, et celui-là est très clair.
 
@@ -17,15 +17,15 @@
 
 Pashḥūř est **kohén**. Il a une charge importante : il est le premier surveillant dans la maison de **YHWH**. Il y entend [[Yirmeyahu|Yiřməyāhū]] annoncer le malheur de la ville.
 
-Il frappe le **nāvīʾ**. Puis il le met aux entraves, à la porte haute de Binyāmin, dans la maison même de **YHWH** (*Jérémie* 20:2). Ces entraves étaient des bois qui tenaient le corps bloqué. Yiřməyāhū y reste jusqu'au lendemain.
+Il frappe le **nāvīʾ**. Puis il le met aux entraves, à la porte haute de [[Binyamin|Binyāmin]], dans la maison même de **YHWH** (*Jérémie* 20:2). Ces entraves étaient des bois qui tenaient le corps bloqué. [[Yirmeyahu|Yiřməyāhū]] y reste jusqu'au lendemain.
 
 ## Terreur de tous côtés
 
-Au matin, Pashḥūř le détache. Yiřməyāhū lui dit : « *Ce n'est pas Pashḥūř que **YHWH** t'a appelé, mais Māgōř mi-Sāvīv* » (*Jérémie* 20:3). Ces mots veulent dire « terreur de tous côtés ».
+Au matin, Pashḥūř le détache. [[Yirmeyahu|Yiřməyāhū]] lui dit : « *Ce n'est pas Pashḥūř que **YHWH** t'a appelé, mais Māgōř mi-Sāvīv* » (*Jérémie* 20:3). Ces mots veulent dire « terreur de tous côtés ».
 
-Il explique ce nom. Pashḥūř deviendra une terreur pour lui-même et pour ses amis. Il les verra tomber par l'épée. Tout Yəhūdāh sera livré au **mèlèkh** de Bāvèl.
+Il explique ce nom. Pashḥūř deviendra une terreur pour lui-même et pour ses amis. Il les verra tomber par l'épée. Tout [[Yehudah|Yəhūdāh]] sera livré au **mèlèkh** de [[Bavel|Bāvèl]].
 
-==Pashḥūř ira en captivité à Bāvèl avec toute sa maison. Il y mourra et y sera enterré.== Ses amis aussi, « *à qui tu as annoncé des mensonges* » (*Jérémie* 20:6). Pashḥūř se donnait donc, lui aussi, pour un homme qui parle au nom de **YHWH**. Le texte ne rapporte pas sa réponse.
+==Pashḥūř ira en captivité à [[Bavel|Bāvèl]] avec toute sa maison. Il y mourra et y sera enterré.== Ses amis aussi, « *à qui tu as annoncé des mensonges* » (*Jérémie* 20:6). Pashḥūř se donnait donc, lui aussi, pour un homme qui parle au nom de **YHWH**. Le texte ne rapporte pas sa réponse.
 
 ## Le même nom
 

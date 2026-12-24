@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Gāřév* / גָּרֵב). Le nom ressemble à un mot hébreu qui désigne une maladie de la peau. Le lien n'est pas sûr.
 
 ## Deux hommes du même clan
 
-Gāřév est l'un des Trente, l'élite des combattants de Dāwid. Il est Yithřī, comme [[ʿIraʾ-le-Yitri|ʿĪřāʾ]], nommé juste avant lui (*2 Samuel* 23:38). Les Yithřī sont une des familles de Qiřyath Yəʿāřīm (*1 Chroniques* 2:53). C'est la ville où le coffre de **YHWH** était resté avant que Dāwid aille le chercher.
+Gāřév est l'un des Trente, l'élite des combattants de [[Dawid|Dāwid]]. Il est Yithřī, comme [[ʿIraʾ-le-Yitri|ʿĪřāʾ]], nommé juste avant lui (*2 Samuel* 23:38). Les Yithřī sont une des familles de Qiřyath Yəʿāřīm (*1 Chroniques* 2:53). C'est la ville où le coffre de **YHWH** était resté avant que [[Dawid|Dāwid]] aille le chercher.
 
-Une colline proche de Yəřūshālayim s'appelle aussi Gāřév (*Jérémie* 31:39). Aucun verset ne la relie à cet homme.
+Une colline proche de [[Yerushalayim|Yəřūshālayim]] s'appelle aussi Gāřév (*Jérémie* 31:39). Aucun verset ne la relie à cet homme.
 
 ## D'où nous le savons
 

@@ -9,15 +9,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAzzūř* / עַזּוּר) vient sans doute de *ʿāzař*, « aider » : celui qui est aidé, ou celui qui aide.
 
 ## Un homme de Givʿōn
 
-ʿAzzūř est le père de [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], de la ville de Givʿōn (*Jérémie* 28:1). Ce fils annonce, au nom de **YHWH**, que le joug de Bāvèl est brisé et que les exilés reviendront dans deux ans.
+ʿAzzūř est le père de [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], de la ville de [[Givʿon|Givʿōn]] (*Jérémie* 28:1). Ce fils annonce, au nom de **YHWH**, que le joug de [[Bavel|Bāvèl]] est brisé et que les exilés reviendront dans deux ans.
 
-[[Yirmeyahu|Yiřməyāhū]] portait un joug de bois sur le cou. Ḥănanyāh le lui arrache et le casse devant tout le monde. Yiřməyāhū lui répond que **YHWH** ne l'a pas envoyé, et Ḥănanyāh meurt la même année. Du père, on ne sait que le nom.
+[[Yirmeyahu|Yiřməyāhū]] portait un joug de bois sur le cou. [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] le lui arrache et le casse devant tout le monde. [[Yirmeyahu|Yiřməyāhū]] lui répond que **YHWH** ne l'a pas envoyé, et [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] meurt la même année. Du père, on ne sait que le nom.
 
 ## Voir aussi
 

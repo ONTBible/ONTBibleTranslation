@@ -11,23 +11,23 @@
 
 Un homme se tient à la porte d'une ville et annonce ce qui va arriver. C'est l'image que nous avons du prophète, et elle est incomplète.
 
-Regarde ce que font les **nəvīʾīm**, page après page. Ils regardent ==ce qui est==. ʿĀmōs voit les marchands qui faussent leurs balances (Amos 8:5). Yiřməyāhū voit un roi bâtir son palais avec un travail qu'il ne paie pas (Jérémie 22:13). Yəshaʿyāhū voit la veuve dépouillée, pendant que le culte suit son cours sans une faute (Ésaïe 1:13-17 et 10:2).
+Regarde ce que font les **nəvīʾīm**, page après page. Ils regardent ==ce qui est==. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] voit les marchands qui faussent leurs balances (Amos 8:5). [[Yirmeyahu|Yiřməyāhū]] voit un roi bâtir son palais avec un travail qu'il ne paie pas (Jérémie 22:13). [[Yeshaʿyahu|Yəshaʿyāhū]] voit la veuve dépouillée, pendant que le culte suit son cours sans une faute (Ésaïe 1:13-17 et 10:2).
 
 Puis ils prononcent le **mishpāt** sur ce qu'ils voient : ils disent où la **bəřīth** est tenue, et où elle est trahie.
 
 ## Et l'avenir ?
 
-Ils l'annoncent aussi, et souvent. Mais il vient ==comme une conséquence==. **YHWH** le dit à Yiřməyāhū : s'il a parlé de détruire un **gōy** et que ce **gōy** revient de son mal, alors il revient, lui aussi, sur ce qu'il avait dit (Jérémie 18:7-8). C'est ce qui arrive à Nīnəwéh (Jonas 3:10).
+Ils l'annoncent aussi, et souvent. Mais il vient ==comme une conséquence==. **YHWH** le dit à [[Yirmeyahu|Yiřməyāhū]] : s'il a parlé de détruire un **gōy** et que ce **gōy** revient de son mal, alors il revient, lui aussi, sur ce qu'il avait dit (Jérémie 18:7-8). C'est ce qui arrive à [[Ninweh|Nīnəwéh]] (Jonas 3:10).
 
 Le ==nāvīʾ== (*nāvīʾ* / נָבִיא) dit donc où mène le chemin sur lequel on marche. Il le dit ==pour qu'on en change==.
 
 ## Il porte la parole d'un autre
 
-Une scène montre l'office mieux qu'une définition. [[Mosheh|Moshèh]] doit parler à [[Parʿoh|Pařʿoh]], et il dit que ses lèvres ne savent pas s'ouvrir (Exode 6:30). **YHWH** lui répond : « *je t'ai établi* **ʾĕlohīm** *pour Pařʿoh, et ʾAhăřon ton frère sera ton* **nāvīʾ** » (Exode 7:1). L'un reçoit et ne parle pas. L'autre parle, et rien n'est de lui.
+Une scène montre l'office mieux qu'une définition. [[Mosheh|Moshèh]] doit parler à [[Parʿoh|Pařʿoh]], et il dit que ses lèvres ne savent pas s'ouvrir (Exode 6:30). **YHWH** lui répond : « *je t'ai établi* **ʾĕlohīm** *pour [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], et [[ʾAharon|ʾAhăřon]] ton frère sera ton* **nāvīʾ** » (Exode 7:1). L'un reçoit et ne parle pas. L'autre parle, et rien n'est de lui.
 
-C'est la place du ==nāvīʾ== devant **YHWH** : « *je mettrai mes paroles dans sa bouche* » (Deutéronome 18:18). Il n'est pas l'auteur de ce qu'il dit. Et il ne s'est pas choisi. ʿĀmōs gardait ses bêtes : « **YHWH** *m'a pris de derrière le troupeau* » (Amos 7:15).
+C'est la place du ==nāvīʾ== devant **YHWH** : « *je mettrai mes paroles dans sa bouche* » (Deutéronome 18:18). Il n'est pas l'auteur de ce qu'il dit. Et il ne s'est pas choisi. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] gardait ses bêtes : « **YHWH** *m'a pris de derrière le troupeau* » (Amos 7:15).
 
-Des femmes tiennent aussi cet office : Miřyām (Exode 15:20), Dəvōřāh (Juges 4:4), Ḥuldāh (2 Rois 22:14). On dit alors *nəvīʾāh*.
+Des femmes tiennent aussi cet office : [[Miryam-sœur-de-Mosheh|Miřyām]] (Exode 15:20), [[Devorah|Dəvōřāh]] (Juges 4:4), [[Ḥuldah|Ḥuldāh]] (2 Rois 22:14). On dit alors *nəvīʾāh*.
 
 ## D'où vient le mot
 
@@ -37,11 +37,11 @@ Mais les savants ne s'accordent pas sur le sens du mot. Est-ce ==celui qu'on app
 
 ## Tous ne sont pas vrais
 
-Le titre ne garantit rien. Baʿal a ses **nəvīʾīm**, quatre cent cinquante contre un seul (1 Rois 18:22). Et Mīkhāh en connaît qui parlent pour de l'argent (Michée 3:11). Le mot nomme ==l'office== ; c'est la parole qui montre si l'homme le tient.
+Le titre ne garantit rien. [[Baʿal]] a ses **nəvīʾīm**, quatre cent cinquante contre un seul (1 Rois 18:22). Et [[Mikhah|Mīkhāh]] en connaît qui parlent pour de l'argent (Michée 3:11). Le mot nomme ==l'office== ; c'est la parole qui montre si l'homme le tient.
 
 ## Un seul office
 
-Qu'est-ce qui fait un **nāvīʾ** ? Il est ==envoyé==. « *Va, je t'envoie vers Pařʿoh* » (Exode 3:10). « *Partout où je t'enverrai, tu iras* » (Jérémie 1:7). Et voici le reproche fait aux faux : « *je n'ai pas envoyé les* **nəvīʾīm**, *et eux, ils ont couru* » (Jérémie 23:21).
+Qu'est-ce qui fait un **nāvīʾ** ? Il est ==envoyé==. « *Va, je t'envoie vers [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]* » (Exode 3:10). « *Partout où je t'enverrai, tu iras* » (Jérémie 1:7). Et voici le reproche fait aux faux : « *je n'ai pas envoyé les* **nəvīʾīm**, *et eux, ils ont couru* » (Jérémie 23:21).
 
 C'est pourquoi l'ONT tient le **nāvīʾ** pour la même réalité que le **shālīaḥ**, l'envoyé : le mot vient de ce verbe. Rashi disait déjà que les **nəvīʾīm** sont appelés **malʾākhīm**, un autre mot pour les envoyés.
 

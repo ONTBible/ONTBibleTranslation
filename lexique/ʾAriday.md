@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂřiday* / אֲרִדַי). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
 
 ## L'avant-dernier
 
-ʾĂřiday est le neuvième des dix fils de [[Haman|Hāmān]] (*Esther* 9:9). Il vient entre [[ʾArisay|ʾĂřīsay]], dont le nom ne diffère que par une lettre ou deux, et Wayzāthāʾ.
+ʾĂřiday est le neuvième des dix fils de [[Haman|Hāmān]] (*Esther* 9:9). Il vient entre [[ʾArisay|ʾĂřīsay]], dont le nom ne diffère que par une lettre ou deux, et [[Wayzataʾ|Wayzāthāʾ]].
 
 Tous sont tués le même jour à Shūshan. Le livre ne leur donne ni âge, ni charge, ni parole. On sait seulement de qui ils étaient les fils.
 

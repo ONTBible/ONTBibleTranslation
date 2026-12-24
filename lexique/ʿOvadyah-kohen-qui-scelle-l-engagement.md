@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) veut dire « serviteur de Yāh ». Yāh est une forme courte de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 ʿOvadyāh est le douzième des vingt et un **kohănīm** qui mettent leur sceau sur l'engagement du peuple. Il vient après [[Meremot-fils-d-ʾUriyyah|Məřémōth]] (*Néhémie* 10:6 (10:5)).
 
-Une des promesses regarde de près les **kohănīm**. Il faut du bois, toute l'année, pour le feu de l'autel. On tire donc au sort, entre les **kohănīm**, les Ləwiyyim et le peuple, qui en apportera et quand (*Néhémie* 10:35 (10:34)). La Bible ne dit rien d'autre sur cet ʿOvadyāh.
+Une des promesses regarde de près les **kohănīm**. Il faut du bois, toute l'année, pour le feu de l'autel. On tire donc au sort, entre les **kohănīm**, les [[Lewi|Ləwiyyim]] et le peuple, qui en apportera et quand (*Néhémie* 10:35 (10:34)). La Bible ne dit rien d'autre sur cet ʿOvadyāh.
 
 ## Le même nom
 

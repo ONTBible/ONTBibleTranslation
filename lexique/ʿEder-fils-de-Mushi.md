@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*ʿÉdèř* / עֵדֶר) veut dire « troupeau ». C'est le mot employé pour les moutons que garde Dāwid quand il est jeune (*1 Samuel* 17:34).
+(*ʿÉdèř* / עֵדֶר) veut dire « troupeau ». C'est le mot employé pour les moutons que garde [[Dawid|Dāwid]] quand il est jeune (*1 Samuel* 17:34).
 
 ## Le deuxième de trois
 
-ʿÉdèř est un Léwī de la famille de Məřāřī. Son père, [[Mushi|Mūshī]], a trois fils, et ʿÉdèř est au milieu, entre [[Maḥli-fils-de-Mushi|Maḥlī]] et [[Yerimot-fils-de-Mushi|Yəřīmōth]] (*1 Chroniques* 23:23). Au temps du désert, les fils de Məřāřī portaient les planches et les colonnes de la tente de **YHWH** (*Nombres* 4:31). Sous [[Dawid|Dāwid]], ce travail est fini. On tire au sort leur place dans le nouveau service, et ʿÉdèř est encore inscrit (*1 Chroniques* 24:30).
+ʿÉdèř est un [[Lewi|Léwī]] de la famille de [[Merari|Məřāřī]]. Son père, [[Mushi|Mūshī]], a trois fils, et ʿÉdèř est au milieu, entre [[Maḥli-fils-de-Mushi|Maḥlī]] et [[Yerimot-fils-de-Mushi|Yəřīmōth]] (*1 Chroniques* 23:23). Au temps du désert, les fils de [[Merari|Məřāřī]] portaient les planches et les colonnes de la tente de **YHWH** (*Nombres* 4:31). Sous [[Dawid|Dāwid]], ce travail est fini. On tire au sort leur place dans le nouveau service, et ʿÉdèř est encore inscrit (*1 Chroniques* 24:30).
 
 ## Voir aussi
 

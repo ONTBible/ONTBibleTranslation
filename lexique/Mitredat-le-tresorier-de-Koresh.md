@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ře* : un *e* très bref, presque avalé.
 
-## Le shém
+## Le **Shém**
 
-(*Mithřədāth* / מִתְרְדָת) est un nom de Pāřas, la Perse. On ne sait pas, par le texte, ce qu'il veut dire.
+(*Mithřədāth* / מִתְרְדָת) est un nom de [[Paras|Pāřas]], la Perse. On ne sait pas, par le texte, ce qu'il veut dire.
 
 ## Cinq mille quatre cents objets
 
-Le roi de Bāvèl avait vidé la maison de **YHWH**, à Yəřūshālayim, et mis ses objets dans la maison de ses dieux. [[Koresh|Kōřèsh]], **mèlèkh** de Pāřas, décide de les rendre. Il les confie à Mithřədāth, son trésorier. Mithřədāth les compte un par un devant Shéshbatstsař, le chef de Yəhūdāh (*Esdras* 1:7-8). Le livre garde le compte : trente bassins d'or, mille bassins d'argent, des coupes. En tout, 5 400 objets d'or et d'argent repartent pour Yəřūshālayim (*Esdras* 1:9-11).
+Le roi de [[Bavel|Bāvèl]] avait vidé la maison de **YHWH**, à [[Yerushalayim|Yəřūshālayim]], et mis ses objets dans la maison de ses dieux. [[Koresh|Kōřèsh]], **mèlèkh** de [[Paras|Pāřas]], décide de les rendre. Il les confie à Mithřədāth, son trésorier. Mithřədāth les compte un par un devant [[Sheshbatstsar-chef-de-Yehudah|Shéshbatstsař]], le chef de [[Yehudah|Yəhūdāh]] (*Esdras* 1:7-8). Le livre garde le compte : trente bassins d'or, mille bassins d'argent, des coupes. En tout, 5 400 objets d'or et d'argent repartent pour [[Yerushalayim|Yəřūshālayim]] (*Esdras* 1:9-11).
 
 ## Le même nom
 

@@ -6,7 +6,7 @@
 
 - *n* : il s'entend : on dit *é*, puis *n*, sans parler du nez.
 
-## Une jarre, et ceux qui en mangent
+## Une tente, et ceux qui y vivent
 
 Vous entrez sous une tente. Il y a là un vieil homme, deux femmes, des enfants, un intendant qui tient les comptes, des bergers qui rentrent avec les bêtes, des serviteurs nés ici et qui n'en sont jamais sortis. Demandez à l'un d'eux qui il est. Il ne vous répondra pas par un métier ni par un âge.
 
@@ -26,7 +26,7 @@ Le corpus le démontre sans jamais l'expliquer, et il faut aligner les emplois p
 - *bəné hā-ʾĕlohīm*, « fils d'ʾĔlohīm » : les êtres du Conseil Divin.
 - *bin-laylāh*, « fils d'une nuit » : une plante poussée en une nuit.
 
-Regardez ce que chaque mot désigne. ==Un veau n'est pas le fils d'un troupeau.== Un centenaire n'est pas le fils de ses années. La plante qui donne de l'ombre à Yōnāh n'a pas de père : « *fils d'une nuit elle fut, fils d'une nuit elle périt* » (*Jonas* 4:10).
+Regardez ce que chaque mot désigne. ==Un veau n'est pas le fils d'un troupeau.== Un centenaire n'est pas le fils de ses années. La plante qui donne de l'ombre à [[Yonah|Yōnāh]] n'a pas de père : « *fils d'une nuit elle fut, fils d'une nuit elle périt* » (*Jonas* 4:10).
 
 La construction dit chaque fois la même chose : ==celui-ci relève de cet ensemble-là==. *Bén* pose une appartenance, et le contexte dit laquelle — une maison, une espèce, une classe d'âge, un ordre céleste. La filiation est ==le cas le plus fréquent==, pas le sens du mot.
 
@@ -46,7 +46,7 @@ Ouvrez une généalogie. Elle ne compte pas des enfants, elle compte ==des bən�
 
 Entrer dans une lignée n'est pas un fait de naissance — c'est ==être dit le *bén* de quelqu'un==. On y est inscrit, et l'inscription est un acte. C'est pourquoi le corpus peut nommer *bəné* d'un ancêtre des peuples entiers qui ne descendent de personne en particulier : la table des nations est une carte politique écrite avec ce mot-là.
 
-Et c'est aussi pourquoi la formule fonctionne dans l'autre sens. Quand deux filles de [[Lōt]] enfantent, l'un des nouveau-nés reçoit pour nom [[Bèn-ʿAmmī]] — ==fils de mon parent== —, et le texte ajoute qu'il est l'ancêtre des *bəné ʿAmmōn*. ==Un peuple entier tient dans le mot qui a servi à nommer un nourrisson.==
+Et c'est aussi pourquoi la formule fonctionne dans l'autre sens. Quand deux filles de [[Lōt]] enfantent, l'un des nouveau-nés reçoit pour nom [[Bèn-ʿAmmī]] — ==fils de mon parent== —, et le texte ajoute qu'il est l'ancêtre des *bəné [[ʿAmmon|ʿAmmōn]]*. ==Un peuple entier tient dans le mot qui a servi à nommer un nourrisson.==
 
 ## Il n'est pas l'enfanté
 

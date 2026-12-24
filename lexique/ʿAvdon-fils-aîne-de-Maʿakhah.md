@@ -8,19 +8,19 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAvdōn* / עַבְדּוֹן). Le nom vient sans doute du verbe *ʿāvad*, « servir ».
 
 ## L'aîné de Givʿōn
 
-Givʿōn est une grande ville de la terre de Binyāmin. ʿAvdōn est le fils aîné de celui que le texte appelle « le père de Givʿōn » et de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Chroniques* 8:30 et 9:36).
+[[Givʿon|Givʿōn]] est une grande ville de la terre de [[Binyamin|Binyāmin]]. ʿAvdōn est le fils aîné de celui que le texte appelle « le père de [[Givʿon|Givʿōn]] » et de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Chroniques* 8:30 et 9:36).
 
-L'aîné recevait d'habitude une part double, et la conduite de la famille après son père. Pourtant la liste ne suit pas sa descendance. Elle quitte ʿAvdōn et va vers celle de Néř, d'où sortira [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier roi (*1 Chroniques* 8:33).
+L'aîné recevait d'habitude une part double, et la conduite de la famille après son père. Pourtant la liste ne suit pas sa descendance. Elle quitte ʿAvdōn et va vers celle de [[Ner-fils-de-ʾAviʾel|Néř]], d'où sortira [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier roi (*1 Chroniques* 8:33).
 
 ## Voir aussi
 
-Ses parents : [[ʾAviʾel|ʾĂvīʾél]] son père et [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère.
+Sa maison : [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère ; [[ʾAviʾel|ʾĂvīʾél]], peut-être son père.
 
 Ses frères : [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] et [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

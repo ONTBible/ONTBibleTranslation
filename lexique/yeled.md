@@ -18,7 +18,7 @@ Prends les deux mots par leur racine : c'est là que l'écart se voit.
 
 *Yèlèd* ne le regarde pas de là. Il ne dit rien de ce qu'il sait faire. Il dit ==d'où il sort== : quelqu'un l'a enfanté, il vient de quelque part.
 
-Il ne dit même pas vraiment son âge. Le roi Řəḥavʿām, qui a quarante et un ans, écoute les *yəlādīm* ==qui ont grandi avec lui== plutôt que les anciens (*1 Rois* 12:8 et 14:21). Ce ne sont plus des petits. En face des anciens, le mot les range encore du côté de ceux qu'on vient de mettre au monde.
+Il ne dit même pas vraiment son âge. Le roi [[Reḥavʿam|Řəḥavʿām]], qui a quarante et un ans, écoute les *yəlādīm* ==qui ont grandi avec lui== plutôt que les anciens (*1 Rois* 12:8 et 14:21). Ce ne sont plus des petits. En face des anciens, le mot les range encore du côté de ceux qu'on vient de mettre au monde.
 
 Deux façons de désigner le même petit corps. L'une le tient debout devant l'adulte qu'il n'est pas encore ; l'autre le rattache à celle dont il est venu.
 
@@ -30,7 +30,7 @@ L'hébreu a trois mots que nos traductions mêlent souvent sous « l'enfant »
 - *yèlèd* (יֶלֶד), l'enfanté : il dit ==qu'il est venu au monde==.
 - *naʿař* (נַעַר), le garçon : il dit ==qu'il a de quoi grandir==.
 
-Voici ce qui se passe. Sous la tente, une querelle éclate pour savoir de qui il est. Six fois en cinq versets revient le mot *bén* : le fils de Hāgāř la Mitsřīth, le fils de la servante, son fils, et une fois « mon fils », que Sāřāh garde pour Yitsḥāq. ==Le mot dit chaque fois de qui l'on est==, et c'est exactement ce qui se dispute.
+Voici ce qui se passe. Sous la tente, une querelle éclate pour savoir de qui il est. Six fois en cinq versets revient le mot *bén* : le fils de [[Hagar|Hāgāř]] la [[Mitsrayim|Mitsřīth]], le fils de la servante, son fils, et une fois « mon fils », que [[Sarah|Sāřāh]] garde pour [[Yitsḥaq|Yitsḥāq]]. ==Le mot dit chaque fois de qui l'on est==, et c'est exactement ce qui se dispute.
 
 Une seule voix emploie un autre mot au milieu de cette querelle, et c'est celle d'**ʾĔlohīm** : il dit *ha-naʿař*. Le texte ne s'en explique pas.
 
@@ -55,7 +55,7 @@ Le corpus prononce ce mot pour la première fois dans la bouche d'un homme qui s
 
 La seconde ligne doit renchérir, et le mot par lequel elle renchérit est celui-ci. La seconde atteinte paraît ==moindre== — une meurtrissure, non une blessure —, et celui qu'il a tué pour elle est ==plus jeune==. ==La disproportion est dans le vocabulaire avant d'être dans le récit==, et c'est lui qui l'y met.
 
-Les deux mots reviendront ensemble dans la *Tōřāh*, et cette fois pour arrêter la vengeance : « *blessure pour blessure, meurtrissure pour meurtrissure* » (*Exode* 21:25). Lèmèkh, lui, a rendu une mort pour chacune.
+Les deux mots reviendront ensemble dans la *Tōřāh*, et cette fois pour arrêter la vengeance : « *blessure pour blessure, meurtrissure pour meurtrissure* » (*Exode* 21:25). [[Lamekh-fils-de-Metoushael|Lèmèkh]], lui, a rendu une mort pour chacune.
 
 ## Et l'autre bout du même mot
 

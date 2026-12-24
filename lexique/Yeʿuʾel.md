@@ -9,15 +9,15 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿūʾél* / יְעוּאֵל). On ne sait pas au juste ce que ce nom veut dire. Il finit par **ʾÉl**, un nom de Dieu.
 
 ## Six cent quatre-vingt-dix personnes
 
-Yəʿūʾél est un chef de famille de la tribu de Yəhūdāh. Il descend de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], un des deux jumeaux que Tāmāř avait donnés à Yəhūdāh. L'autre jumeau est Pèřèts, et ses descendants sont nommés deux versets plus haut.
+Yəʿūʾél est un chef de famille de la tribu de [[Yehudah|Yəhūdāh]]. Il descend de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], un des deux jumeaux que [[Tamar-belle-fille-de-Yehudah|Tāmāř]] avait donnés à [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. L'autre jumeau est [[Perets-fils-de-Yehudah|Pèřèts]], et ses descendants sont nommés deux versets plus haut.
 
-Revenus de Bāvèl, Yəʿūʾél et les siens s'installent à Yəřūshālayim : « *et leurs frères, six cent quatre-vingt-dix* » (*1 Chroniques* 9:6). Un seul nom suffit au texte pour tout ce groupe.
+Revenus de [[Bavel|Bāvèl]], Yəʿūʾél et les siens s'installent à [[Yerushalayim|Yəřūshālayim]] : « *et leurs frères, six cent quatre-vingt-dix* » (*1 Chroniques* 9:6). Un seul nom suffit au texte pour tout ce groupe.
 
 ## D'où nous le savons
 

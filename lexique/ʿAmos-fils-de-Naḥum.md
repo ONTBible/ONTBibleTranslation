@@ -6,15 +6,15 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĀmōs* / עָמוֹס | *Amōs* / Ἀμώς). Le grec transcrit un nom hébreu dont le sens n'est pas sûr. Il ressemble au verbe *ʿāmas*, porter une charge.
 
 ## Le fils de Naḥūm
 
-Deux petits livres de la Bible portent les noms de deux **nəvīʾīm**, des hommes qui portaient la parole de **YHWH** : [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], l'éleveur de Təqōaʿ, et [[Naḥum-le-naviʾ|Naḥūm]], qui annonça la chute de Nīnəwéh.
+Deux petits livres de la Bible portent les noms de deux **nəvīʾīm**, des hommes qui portaient la parole de **YHWH** : [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], l'éleveur de [[Teqoaʿ|Təqōaʿ]], et [[Naḥum-le-naviʾ|Naḥūm]], qui annonça la chute de [[Ninweh|Nīnəwéh]].
 
-Ici, les deux noms se suivent encore : ʿĀmōs, fils de [[Naḥum-fils-d-Esli|Naḥūm]] (*Luc* 3:25). Mais ce sont d'autres hommes, un père et un fils, qui ont vécu longtemps après le retour de Bāvèl. Leur famille a peut-être choisi ces noms en pensant aux livres. Le texte n'en dit rien.
+Ici, les deux noms se suivent encore : ʿĀmōs, fils de [[Naḥum-fils-d-Esli|Naḥūm]] (*Luc* 3:25). Mais ce sont d'autres hommes, un père et un fils, qui ont vécu longtemps après le retour de [[Bavel|Bāvèl]]. Leur famille a peut-être choisi ces noms en pensant aux livres. Le texte n'en dit rien.
 
 ## Voir aussi
 

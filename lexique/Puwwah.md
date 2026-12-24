@@ -9,19 +9,19 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *ww* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Puwwāh* / פֻּוָּה). On ne sait pas ce que ce nom veut dire. *1 Chroniques* 7:1 l'écrit un peu autrement, Pūʾāh.
 
 ## Quatre frères au voyage
 
-Puwwāh est le deuxième des quatre fils de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Avec eux, il descend à Mitsřayim quand la faim chasse la famille de Kənaʿan (*Genèse* 46:13). Au bord du Yařdén, ses descendants sont comptés à part : c'est « *le clan du Pūnī* » (*Nombres* 26:23).
+Puwwāh est le deuxième des quatre fils de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Avec eux, il descend à [[Mitsrayim|Mitsřayim]] quand la faim chasse la famille de [[Kenaʿan|Kənaʿan]] (*Genèse* 46:13). Au bord du [[Yarden|Yařdén]], ses descendants sont comptés à part : c'est « *le clan du Pūnī* » (*Nombres* 26:23).
 
 ## Deux noms qui reviennent ensemble
 
-Dans toutes les listes, Puwwāh vient juste après son frère [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Or, bien plus tard, un homme de la même tribu délivre Yisřāʾél et le dirige pendant vingt-trois ans. Il s'appelle « *Tōlāʿ, fils de Pūʾāh* » (*Juges* 10:1-2).
+Dans toutes les listes, Puwwāh vient juste après son frère [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Or, bien plus tard, un homme de la même tribu délivre [[Yisraʾel|Yisřāʾél]] et le dirige pendant vingt-trois ans. Il s'appelle « [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*, fils de [[Puʾah-fils-de-Dodo|Pūʾāh]]* » (*Juges* 10:1-2).
 
-Des deux noms de frères, on a fait un père et un fils. La tribu de Yissākhāř a donc continué à donner ces noms à ses enfants. Le livre des *Juges* ne dit pas si cette famille descendait de notre Puwwāh.
+Des deux noms de frères, on a fait un père et un fils. La tribu de [[Yissakhar|Yissākhāř]] a donc continué à donner ces noms à ses enfants. Le livre des *Juges* ne dit pas si cette famille descendait de notre Puwwāh.
 
 ## Voir aussi
 

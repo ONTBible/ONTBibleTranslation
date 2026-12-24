@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉlōn* / אֵלוֹן). Le nom veut peut-être dire « chêne » : le même mot désigne un grand arbre.
 
 ## Un nom resté dans la tribu
 
-ʾÉlōn est le deuxième des trois fils de [[Zevulun|Zəvūlun]]. Il fait le voyage de Mitsřayim avec la famille de Yaʿăqov (*Genèse* 46:14). Quand le peuple campe près du Yařdén, ses descendants sont un clan, « *le clan de l'ʾÉlonī* » (*Nombres* 26:26).
+ʾÉlōn est le deuxième des trois fils de [[Zevulun|Zəvūlun]]. Il fait le voyage de [[Mitsrayim|Mitsřayim]] avec la famille de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genèse* 46:14). Quand le peuple campe près du [[Yarden|Yařdén]], ses descendants sont un clan, « *le clan de l'ʾÉlonī* » (*Nombres* 26:26).
 
-Longtemps après, un autre [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], de la même tribu, dirige Yisřāʾél pendant dix ans (*Juges* 12:11). Le livre ne dit pas s'il était de ce clan.
+Longtemps après, un autre [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]], de la même tribu, dirige [[Yisraʾel|Yisřāʾél]] pendant dix ans (*Juges* 12:11). Le livre ne dit pas s'il était de ce clan.
 
 ## Voir aussi
 

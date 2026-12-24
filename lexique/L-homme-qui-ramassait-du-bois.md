@@ -8,7 +8,7 @@ Ceux qui l'ont vu l'amènent à [[Mosheh|Moshèh]], à [[ʾAharon|ʾAhăřon]] e
 
 ## La réponse
 
-Un ordre plus ancien disait déjà que celui qui travaille ce jour-là doit mourir (*Exode* 31:15). Il ne disait pas comment. **YHWH** répond à Moshèh : « *Mourir, cet homme mourra* ». Toute l'assemblée lui jettera des pierres, hors du camp (*Nombres* 15:35).
+Un ordre plus ancien disait déjà que celui qui travaille ce jour-là doit mourir (*Exode* 31:15). Il ne disait pas comment. **YHWH** répond à [[Mosheh|Moshèh]] : « *Mourir, cet homme mourra* ». Toute l'assemblée lui jettera des pierres, hors du camp (*Nombres* 15:35).
 
 C'est ce qui arrive : « *Ils lui jetèrent des pierres, et il mourut* » (*Nombres* 15:36). Le récit ne rapporte aucune parole de lui, ni excuse, ni défi. On ne sait pas s'il savait ce qu'il risquait.
 

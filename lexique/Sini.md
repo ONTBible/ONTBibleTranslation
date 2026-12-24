@@ -4,7 +4,7 @@
 
 *si-NI* — on appuie sur *NI*.
 
-## Le shém
+## Le **Shém**
 
 (*Sīnī* / הַסִּינִי) désigne un peuple du septentrion de [[Kenaʿan|Kənaʿan]]. La Bible ne le nomme que ==dans deux listes==, qui sont la même : Genèse 10:17 et 1 Chroniques 1:15. Elle n'en raconte rien.
 
@@ -18,7 +18,7 @@ D'autres ont pensé à Sin, une ville en ruine que Jérôme connaissait près d'
 
 ## Un nom, et c'est tout
 
-Au neuvième siècle, un roi de *Siannu* s'est battu contre l'Assyrie à côté d'ʾAḥʾāv de Yisřāʾél. Si c'est bien lui, ce petit peuple a compté un jour parmi « douze rois ». La Genèse garde son nom, ==à sa place, entre ses voisins==.
+Au neuvième siècle, un roi de *Siannu* s'est battu contre l'Assyrie à côté d'[[ʾAḥʾav|ʾAḥʾāv]] de [[Yisraʾel|Yisřāʾél]]. Si c'est bien lui, ce petit peuple a compté un jour parmi « douze rois ». La Genèse garde son nom, ==à sa place, entre ses voisins==.
 
 ## Voir aussi
 

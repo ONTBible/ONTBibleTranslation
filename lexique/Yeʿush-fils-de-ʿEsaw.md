@@ -9,19 +9,19 @@
 - *ou* : comme dans « loup ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ). Le nom veut dire sans doute « il vient au secours ».
 
 ## Né en Kənaʿan
 
-[[ʾEdom|ʿÉsāw]] a trois femmes. [[ʾOholivamah|ʾOhŏlīvāmāh]] lui donne trois fils, et Yəʿūsh est le premier (*Genèse* 36:5). Ils naissent en Kənaʿan, au temps où ʿÉsāw y vit encore.
+[[ʾEdom|ʿÉsāw]] a trois femmes. [[ʾOholivamah|ʾOhŏlīvāmāh]] lui donne trois fils, et Yəʿūsh est le premier (*Genèse* 36:5). Ils naissent en [[Kenaʿan|Kənaʿan]], au temps où [[ʿEsaw|ʿÉsāw]] y vit encore.
 
-Puis la famille s'en va. ʿÉsāw et son frère Yaʿăqov ont tous deux trop de bêtes : « *la terre où ils séjournaient ne pouvait pas les porter* » (*Genèse* 36:7). ʿÉsāw emmène tout le monde dans la montagne de Séʿīř. Yəʿūsh fait donc partie du départ, à un âge que le texte ne donne pas.
+Puis la famille s'en va. [[ʿEsaw|ʿÉsāw]] et son frère [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ont tous deux trop de bêtes : « *la terre où ils séjournaient ne pouvait pas les porter* » (*Genèse* 36:7). [[ʿEsaw|ʿÉsāw]] emmène tout le monde dans la montagne de [[Seʿir|Séʿīř]]. Yəʿūsh fait donc partie du départ, à un âge que le texte ne donne pas.
 
 ## Chef, sans attendre ses fils
 
-Chez ses demi-frères ʾĔlīfaz et Řəʿūʾél, le titre d'*ʾallūf*, chef de clan, revient aux enfants. Chez les fils d'ʾOhŏlīvāmāh, ce sont eux-mêmes qui le portent : « *l'ʾallūf Yəʿūsh, l'ʾallūf Yaʿlām, l'ʾallūf Qořaḥ* » (*Genèse* 36:18).
+Chez ses demi-frères [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] et [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], le titre d'*ʾallūf*, chef de clan, revient aux enfants. Chez les fils d'[[ʾOholivamah|ʾOhŏlīvāmāh]], ce sont eux-mêmes qui le portent : « *l'ʾallūf Yəʿūsh, l'ʾallūf [[Yaʿlam|Yaʿlām]], l'ʾallūf [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]* » (*Genèse* 36:18).
 
 ## Un nom écrit de deux façons
 

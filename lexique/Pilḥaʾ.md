@@ -7,7 +7,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Pilḥāʾ* / פִּלְחָא) ressemble à *pèlaḥ*, un morceau, une tranche. C'est le mot employé pour un morceau de gâteau de figues (*1 Samuel* 30:12).
 

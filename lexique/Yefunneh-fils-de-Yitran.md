@@ -9,15 +9,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *nn* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Yəfunnèh* / יְפֻנֶּה). Le nom ressemble au verbe *pānāh*, « se tourner ». Son sens exact n'est pas sûr.
 
 ## Un nom connu par un autre
 
-Yəfunnèh est le premier fils de [[Yitran-fils-de-Tsofaḥ|Yithřān]], dans la tribu d'ʾĀshéř (*1 Chroniques* 7:38).
+Yəfunnèh est le premier fils de [[Yitran-fils-de-Tsofaḥ|Yithřān]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:38).
 
-Le lecteur de la Bible connaît surtout l'[[Yefunneh-pere-de-Kalev|autre Yəfunnèh]]. Il est le père de Kālév, l'un des douze hommes envoyés pour explorer le pays (*Nombres* 13:6). Kālév est de la tribu de Yəhūdāh. Les deux Yəfunnèh n'ont donc pas de lien de famille connu.
+Le lecteur de la Bible connaît surtout l'[[Yefunneh-pere-de-Kalev|autre Yəfunnèh]]. Il est le père de [[Kalev|Kālév]], l'un des douze hommes envoyés pour explorer le pays (*Nombres* 13:6). [[Kalev|Kālév]] est de la tribu de [[Yehudah|Yəhūdāh]]. Les deux Yəfunnèh n'ont donc pas de lien de famille connu.
 
 ## Voir aussi
 

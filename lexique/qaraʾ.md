@@ -12,7 +12,7 @@
 
 Deux hommes sont aux deux bouts d'un champ, et l'un ==appelle== l'autre. Voilà le geste de départ : ==qāřāʾ== (*qāřāʾ* / קָרָא), c'est faire porter sa voix jusqu'à quelqu'un.
 
-De là viennent des sens que le français sépare. On crie, on appelle, on convoque. On proclame devant une ville. On nomme. Et ==on lit==, parce que lire, dans ce monde, se fait à voix haute : Moshèh prend le livre de la **bəřīth** et il *qāřāʾ* « *aux oreilles du peuple* » (Exode 24:7).
+De là viennent des sens que le français sépare. On crie, on appelle, on convoque. On proclame devant une ville. On nomme. Et ==on lit==, parce que lire, dans ce monde, se fait à voix haute : [[Mosheh|Moshèh]] prend le livre de la **bəřīth** et il *qāřāʾ* « *aux oreilles du peuple* » (Exode 24:7).
 
 ## Nommer, c'est installer
 
@@ -24,13 +24,13 @@ C'est aussi un acte d'autorité. Avant même qu'il ait une compagne, l'**ʾĀdā
 
 ## Le nom reçu, le nom qu'on se fait
 
-C'est ce qui donne leur poids aux changements de nom. « *On ne* qāřāʾ *plus ton* **shém** *ʾAvřām* », dit **YHWH**, « *ton* **shém** *sera ʾAvřāhām, car je te fais père d'une multitude de* **gōyim** » (Genèse 17:5). La charge change, et le nom avec elle.
+C'est ce qui donne leur poids aux changements de nom. « *On ne* qāřāʾ *plus ton* **shém** *ʾAvřām* », dit **YHWH**, « *ton* **shém** *sera [[ʾAvraham|ʾAvřāhām]], car je te fais père d'une multitude de* **gōyim** » (Genèse 17:5). La charge change, et le nom avec elle.
 
-Les bâtisseurs de la tour, eux, veulent *se faire* un **shém** (11:4). Personne ne les a appelés. Et le récit se referme sur le verbe : « *c'est pourquoi on* qāřāʾ *son* **shém** Bāvèl » (11:9). ==La ville reçoit un nom, mais ce n'est pas celui qu'ils voulaient.==
+Les bâtisseurs de la tour, eux, veulent *se faire* un **shém** (11:4). Personne ne les a appelés. Et le récit se referme sur le verbe : « *c'est pourquoi on* qāřāʾ *son* **shém** [[Bavel|Bāvèl]] » (11:9). ==La ville reçoit un nom, mais ce n'est pas celui qu'ils voulaient.==
 
 ## Appeler YHWH
 
-Quand un homme se tourne vers **YHWH**, l'hébreu emploie encore ce verbe : *qāřāʾ bə-shém YHWH*, appeler par le **Shém** de **YHWH**. On le lit dès Genèse 4:26, puis chez ʾAvřām devant l'autel de Béth-ʾÉl (12:8).
+Quand un homme se tourne vers **YHWH**, l'hébreu emploie encore ce verbe : *qāřāʾ bə-shém YHWH*, appeler par le **Shém** de **YHWH**. On le lit dès Genèse 4:26, puis chez [[ʾAvram|ʾAvřām]] devant l'autel de [[Bet-ʾEl|Béth-ʾÉl]] (12:8).
 
 ## D'où nous le savons
 

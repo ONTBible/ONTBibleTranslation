@@ -9,17 +9,17 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Shéshbatstsař* / שֵׁשְׁבַּצַּר). C'est un nom de Bāvèl. Il contient sans doute celui d'un dieu de là-bas, *Shamash*, le soleil.
+(*Shéshbatstsař* / שֵׁשְׁבַּצַּר). C'est un nom de [[Bavel|Bāvèl]]. Il contient sans doute celui d'un dieu de là-bas, *Shamash*, le soleil.
 
 ## Celui à qui on rend tout
 
-Une cinquantaine d'années plus tôt, l'armée de Bāvèl a vidé la maison de **YHWH**. [[Koresh|Kōřèsh]], le nouveau maître, fait ressortir les objets. Son trésorier [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]] les compte un par un devant Shéshbatstsař, « *le chef de Yəhūdāh* » (*Esdras* 1:8). Il y en a cinq mille quatre cents, en or et en argent. Il les remonte à Yəřūshālayim avec les captifs qui rentrent (*Esdras* 1:11).
+Une cinquantaine d'années plus tôt, l'armée de [[Bavel|Bāvèl]] a vidé la maison de **YHWH**. [[Koresh|Kōřèsh]], le nouveau maître, fait ressortir les objets. Son trésorier [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]] les compte un par un devant Shéshbatstsař, « *le chef de [[Yehudah|Yəhūdāh]]* » (*Esdras* 1:8). Il y en a cinq mille quatre cents, en or et en argent. Il les remonte à [[Yerushalayim|Yəřūshālayim]] avec les captifs qui rentrent (*Esdras* 1:11).
 
 ## Les fondations
 
-Des années après, on demande aux bâtisseurs qui leur a permis de construire. Ils racontent : Kōřèsh avait nommé Shéshbatstsař gouverneur, « *alors ce Shéshbatstsař est venu, il a posé les fondations de la maison de Dieu* » (*Esdras* 5:14-16).
+Des années après, on demande aux bâtisseurs qui leur a permis de construire. Ils racontent : [[Koresh|Kōřèsh]] avait nommé Shéshbatstsař gouverneur, « *alors ce Shéshbatstsař est venu, il a posé les fondations de la maison de Dieu* » (*Esdras* 5:14-16).
 
 ## Est-ce Zəřubbāvèl ?
 

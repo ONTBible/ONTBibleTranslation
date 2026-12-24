@@ -9,7 +9,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *bb* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥubbāh* / חֻבָּה). On ne sait pas bien ce que ce nom veut dire.
 
@@ -17,7 +17,7 @@
 
 Dans le texte copié, le nom commence par un *y* : quelque chose comme Yəḥubbāh. La tradition fait lire Ḥubbāh. Les deux lettres qui commencent ces formes, le *y* et le *w* de « et », se ressemblent beaucoup en hébreu. Un copiste a pu prendre l'une pour l'autre.
 
-L'homme est le troisième fils de [[Shomer-fils-de-Ḥever|Shōméř]], dans la tribu d'ʾĀshéř (*1 Chroniques* 7:34).
+L'homme est le troisième fils de [[Shomer-fils-de-Ḥever|Shōméř]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:34).
 
 ## Voir aussi
 

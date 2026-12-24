@@ -8,13 +8,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Maʿazyāhū* / מַעַזְיָהוּ) : on ne sait pas bien ce que ce nom veut dire. La fin, Yāhū, est une forme courte de **YHWH**.
 
 ## Le dernier sort
 
-Quelqu'un devait être le vingt-quatrième. C'est Maʿazyāhū (*1 Chroniques* 24:18). Le tirage s'arrête avec lui, et la liste des **kohănīm** est complète. Après son groupe, on recommence par le premier, celui de [[Yehoyariv|Yəhōyāřīv]]. Au temps de Nəḥèmyāh, des **kohănīm** mettent leur sceau sur un engagement écrit. L'un d'eux s'appelle [[Maʿazyah|Maʿazyāh]] (*Néhémie* 10:9 (10:8)). Il est peut-être de cette famille.
+Quelqu'un devait être le vingt-quatrième. C'est Maʿazyāhū (*1 Chroniques* 24:18). Le tirage s'arrête avec lui, et la liste des **kohănīm** est complète. Après son groupe, on recommence par le premier, celui de [[Yehoyariv|Yəhōyāřīv]]. Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], des **kohănīm** mettent leur sceau sur un engagement écrit. L'un d'eux s'appelle [[Maʿazyah|Maʿazyāh]] (*Néhémie* 10:9 (10:8)). Il est peut-être de cette famille.
 
 ## D'où nous le savons
 

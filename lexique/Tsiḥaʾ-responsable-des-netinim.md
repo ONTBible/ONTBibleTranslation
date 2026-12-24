@@ -8,15 +8,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Tsīḥāʾ* / צִיחָא). On ne sait pas ce que ce nom veut dire.
 
 ## À la tête des serviteurs du sanctuaire
 
-Les *nəthīnīm*, « les donnés », aident les Ləwiyyim dans la maison de Dieu. Au temps de Nəḥèmyāh, ils habitent ʿOfèl, tout près de la porte de l'Eau (*Néhémie* 3:26). Tsīḥāʾ et [[Gishpaʾ|Gishpāʾ]] les dirigent (*Néhémie* 11:21).
+Les *nəthīnīm*, « les donnés », aident les [[Lewi|Ləwiyyim]] dans la maison de Dieu. Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], ils habitent ʿOfèl, tout près de la porte de l'Eau (*Néhémie* 3:26). Tsīḥāʾ et [[Gishpaʾ|Gishpāʾ]] les dirigent (*Néhémie* 11:21).
 
-Dans la liste des *nəthīnīm* revenus de Bāvèl, la première famille est celle des [[Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour|fils de Tsīḥāʾ]] (*Esdras* 2:43). Il en est peut-être le chef, désigné par le nom de sa famille. Le texte ne le précise pas.
+Dans la liste des *nəthīnīm* revenus de [[Bavel|Bāvèl]], la première famille est celle des [[Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour|fils de Tsīḥāʾ]] (*Esdras* 2:43). Il en est peut-être le chef, désigné par le nom de sa famille. Le texte ne le précise pas.
 
 ## Le même nom
 

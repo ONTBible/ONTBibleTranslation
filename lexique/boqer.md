@@ -9,7 +9,7 @@
 
 ## Quand on reconnaît un visage
 
-Řūth a dormi sur l'aire, aux pieds de Boʿaz, « *jusqu'au matin* » (*ʿad ha-boqèř*). Puis elle se lève, « *avant qu'un homme puisse reconnaître son compagnon* » (*Ruth* 3:14).
+[[Rut|Řūth]] a dormi sur l'aire, aux pieds de [[Boʿaz]], « *jusqu'au matin* » (*ʿad ha-boqèř*). Puis elle se lève, « *avant qu'un homme puisse reconnaître son compagnon* » (*Ruth* 3:14).
 
 Tout est là. ==Le *boqèř* (בֹּקֶר), c'est l'heure où les visages se distinguent.== Il commence dans le noir, tout au bout de la nuit, et il va jusqu'au plein soleil. « *Le matin, lumière* », dit la *Genèse* en deux mots (*ha-boqèř ʾōř*, 44:3), et les ânes sont déjà en route.
 
@@ -27,7 +27,7 @@ C'est aussi l'ordre de la page entière : le *ḥoshèkh* au deuxième verset, l
 
 Dans la Bible, le matin est souvent l'heure des réponses.
 
-- La mer revient à sa place « *au tournant du matin* », et l'armée de Mitsřayim ne passe pas (*Exode* 14:27).
+- La mer revient à sa place « *au tournant du matin* », et l'armée de [[Mitsrayim|Mitsřayim]] ne passe pas (*Exode* 14:27).
 - La nourriture du désert se ramasse au matin, et « *au matin vous verrez la **kāvōd** de **YHWH*** » (*Exode* 16:7).
 - Une mère regarde un enfant mort « *au matin* », et voit que ce n'est pas le sien (*1 Rois* 3:21).
 

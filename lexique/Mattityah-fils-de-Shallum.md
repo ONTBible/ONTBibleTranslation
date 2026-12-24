@@ -8,13 +8,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattithyāh* / מַתִּתְיָה) veut dire « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## L'homme des galettes
 
-Son père, [[Shallum-fils-de-Qoreʾ|Shallūm]], est le chef des portiers de Yəřūshālayim. Mattithyāh est l'aîné, mais son travail n'est pas à la porte : on lui confie « *l'ouvrage des galettes cuites à la plaque* » (*1 Chroniques* 9:31). Il y a donc près du sanctuaire un endroit chaud, qui sent la farine et l'huile.
+Son père, [[Shallum-fils-de-Qoreʾ|Shallūm]], est le chef des portiers de [[Yerushalayim|Yəřūshālayim]]. Mattithyāh est l'aîné, mais son travail n'est pas à la porte : on lui confie « *l'ouvrage des galettes cuites à la plaque* » (*1 Chroniques* 9:31). Il y a donc près du sanctuaire un endroit chaud, qui sent la farine et l'huile.
 
 Le verset emploie pour lui le mot *ʾĕmūnāh*, ce qui est ferme, ce sur quoi on peut s'appuyer. On lui a donné cette charge parce qu'on pouvait compter sur lui.
 

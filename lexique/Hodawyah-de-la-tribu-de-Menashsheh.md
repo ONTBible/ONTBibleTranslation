@@ -7,15 +7,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *w* : le *w* de « week-end », lèvres arrondies.
 
-## Le shém
+## Le **Shém**
 
 (*Hōdawyāh* / הוֹדַוְיָה). Le nom réunit sans doute *hōd*, « majesté », et *Yāh*, une forme courte de **YHWH**.
 
 ## Des chefs, puis l'exil
 
-Hōdawyāh est le sixième des sept chefs de la demi-tribu de Mənashshèh. On les appelle **gibbōřīm**, des combattants puissants (*1 Chroniques* 5:24).
+Hōdawyāh est le sixième des sept chefs de la demi-tribu de [[Menashsheh|Mənashshèh]]. On les appelle **gibbōřīm**, des combattants puissants (*1 Chroniques* 5:24).
 
-Le verset suivant change de ton. Ces tribus abandonnent le Dieu de leurs pères pour suivre « *les **ʾĕlohīm** des peuples du pays* » (*1 Chroniques* 5:25). Le **mèlèkh** d'ʾAshshūř les emmène alors loin de chez elles. Le texte ne dit pas quels chefs vivaient encore ce jour-là.
+Le verset suivant change de ton. Ces tribus abandonnent le Dieu de leurs pères pour suivre « *les **ʾĕlohīm** des peuples du pays* » (*1 Chroniques* 5:25). Le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] les emmène alors loin de chez elles. Le texte ne dit pas quels chefs vivaient encore ce jour-là.
 
 ## Le même nom
 

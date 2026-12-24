@@ -9,13 +9,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *ts* : d'un seul geste, comme dans « tsar ».
 
-## Le shém
+## Le **Shém**
 
-(*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) est un nom de Bāvèl. Il commence par celui de Néřgal, le dieu de la guerre et de la mort. Le reste demande sans doute à ce dieu de protéger le roi.
+(*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) est un nom de [[Bavel|Bāvèl]]. Il commence par celui de Néřgal, le dieu de la guerre et de la mort. Le reste demande sans doute à ce dieu de protéger le roi.
 
 ## Le premier de la liste
 
-Quand Yəřūshālayim tombe, les chefs de Bāvèl prennent place à la porte du Milieu. Néřgal Shařʾètsèř est nommé en tête (*Jérémie* 39:3).
+Quand [[Yerushalayim|Yəřūshālayim]] tombe, les chefs de [[Bavel|Bāvèl]] prennent place à la porte du Milieu. Néřgal Shařʾètsèř est nommé en tête (*Jérémie* 39:3).
 
 Le même nom revient à la fin de la liste, avec un titre : řav-māg. Y avait-il deux hommes du même nom, ou un seul, écrit deux fois ? Le verset peut se lire des deux façons.
 

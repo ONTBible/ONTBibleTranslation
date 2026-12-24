@@ -8,15 +8,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bèřèkhyāh* / בֶּרֶכְיָה). Le nom veut dire « Yāh bénit ». *Yāh* est une forme courte de **YHWH**.
 
 ## Tantôt nommé, tantôt sauté
 
-Bèřèkhyāh est le père de [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Le livre de son fils le nomme deux fois, la deuxième année du règne de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], quand les exilés sont revenus de Bāvèl (*Zacharie* 1:1 et 1:7).
+Bèřèkhyāh est le père de [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Le livre de son fils le nomme deux fois, la deuxième année du règne de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], quand les exilés sont revenus de [[Bavel|Bāvèl]] (*Zacharie* 1:1 et 1:7).
 
-*Esdras* 5:1 présente le même Zəkhařyāh autrement : « *fils de ʿIddōʾ* ». Bèřèkhyāh n'y est pas. En hébreu, « fils » peut vouloir dire petit-fils, et ʿIddōʾ est le grand-père. Le texte n'explique pas pourquoi le père manque.
+*Esdras* 5:1 présente le même [[Zekharyah-le-naviʾ|Zəkhařyāh]] autrement : « *fils de [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]* ». Bèřèkhyāh n'y est pas. En hébreu, « fils » peut vouloir dire petit-fils, et [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] est le grand-père. Le texte n'explique pas pourquoi le père manque.
 
 ## Voir aussi
 

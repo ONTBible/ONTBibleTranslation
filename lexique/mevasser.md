@@ -11,7 +11,7 @@
 
 ## Un homme court
 
-Dāwid est assis entre les deux portes de la ville. La bataille se livre loin, dans une forêt, et son fils est de l'autre côté. Sur le toit de la porte, le guetteur lève les yeux : « *voici un homme qui court, seul* » (*2 Samuel* 18:24).
+[[Dawid|Dāwid]] est assis entre les deux portes de la ville. La bataille se livre loin, dans une forêt, et son fils est de l'autre côté. Sur le toit de la porte, le guetteur lève les yeux : « *voici un homme qui court, seul* » (*2 Samuel* 18:24).
 
 Un homme seul. S'il y avait une déroute, ils seraient beaucoup. Le roi dit : « *une nouvelle est dans sa bouche* ».
 
@@ -21,23 +21,23 @@ Voilà le **məvasséř** (*məvasséř* / מְבַשֵּׂר) : ==celui qui app
 
 ## Ce que le roi voulait savoir
 
-Le premier crie : **shālōm** ! Le second annonce la victoire. Le roi leur pose à tous les deux la même question, et ce n'est pas celle qu'ils attendaient : « *est-ce **shālōm** pour le garçon, pour ʾAvshālōm ?* » (18:29, 32).
+Le premier crie : **shālōm** ! Le second annonce la victoire. Le roi leur pose à tous les deux la même question, et ce n'est pas celle qu'ils attendaient : « *est-ce **shālōm** pour le garçon, pour [[ʾAvshalom|ʾAvshālōm]] ?* » (18:29, 32).
 
 Le garçon est mort. ==La même course portait la victoire et le deuil.== Un chef avait prévenu le coureur : ce jour-ci, tu n'es pas un homme de bonne nouvelle, « *car le fils du roi est mort* » (18:20).
 
-Le verbe, *bissař*, veut presque toujours dire ==annoncer du bon==. Presque. Un jour, le **məvasséř** arrive au sanctuaire de Shiloh, et il dit : Yisřāʾél a fui, tes deux fils sont morts, et le coffre de **ʾĔlohīm** est pris (*1 Samuel* 4:17). C'est bien le même mot.
+Le verbe, *bissař*, veut presque toujours dire ==annoncer du bon==. Presque. Un jour, le **məvasséř** arrive au sanctuaire de [[Shiloh]], et il dit : [[Yisraʾel|Yisřāʾél]] a fui, tes deux fils sont morts, et le coffre de **ʾĔlohīm** est pris (*1 Samuel* 4:17). C'est bien le même mot.
 
 ## Des pieds sur les montagnes
 
 Une ville en ruine attend. Elle n'attend plus grand-chose. Et voici ce qu'un **nāvīʾ** voit venir.
 
-> « *Qu'ils sont beaux, sur les montagnes, les pieds du **məvasséř**, qui fait entendre **shālōm**, **məvasséř** de **tōv**, qui fait entendre le salut, qui dit à Tsiyyōn : ton **ʾĔlohīm** règne !* »
+> « *Qu'ils sont beaux, sur les montagnes, les pieds du **məvasséř**, qui fait entendre **shālōm**, **məvasséř** de **tōv**, qui fait entendre le salut, qui dit à [[Tsiyyon|Tsiyyōn]] : ton **ʾĔlohīm** règne !* »
 
 C'est *Ésaïe* 52:7. Des pieds, ce n'est pas beau. Ils sont pleins de poussière. Mais ce sont eux qu'on aperçoit de loin, et ==ils viennent dans notre direction==.
 
 Les guetteurs, au verset suivant, crient de joie ensemble. Ils ont vu, « *les yeux dans les yeux* », **YHWH** revenir.
 
-Ailleurs, c'est la ville elle-même qui doit porter la nouvelle, et le mot se met au féminin, *məvassèřèth* : « *sur une haute montagne, monte* […] *dis aux villes de Yəhūdāh : voici votre **ʾĔlohīm*** » (*Ésaïe* 40:9). Et un psaume voit une foule de femmes l'annoncer : « *les* məvassəřōth *sont une grande armée* » (*Psaumes* 68:12 (68:11)).
+Ailleurs, c'est la ville elle-même qui doit porter la nouvelle, et le mot se met au féminin, *məvassèřèth* : « *sur une haute montagne, monte* […] *dis aux villes de [[Yehudah|Yəhūdāh]] : voici votre **ʾĔlohīm*** » (*Ésaïe* 40:9). Et un psaume voit une foule de femmes l'annoncer : « *les* məvassəřōth *sont une grande armée* » (*Psaumes* 68:12 (68:11)).
 
 ## Aux courbés
 

@@ -8,15 +8,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥīman* / אֲחִימַן) veut peut-être dire « mon frère est un don ».
 
 ## Le quatrième portier
 
-Après le retour de Bāvèl, des Ləwiyyim gardent les portes, à Yəřūshālayim. Le verset en nomme quatre : Shallūm, ʿAqqūv, Talmōn et ʾĂḥīman (*1 Chroniques* 9:17). [[Shallum-fils-de-Qoreʾ|Shallūm]] est le chef.
+Après le retour de [[Bavel|Bāvèl]], des [[Lewi|Ləwiyyim]] gardent les portes, à [[Yerushalayim|Yəřūshālayim]]. Le verset en nomme quatre : [[Shallum-fils-de-Qoreʾ|Shallūm]], [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]], [[Talmon|Talmōn]] et ʾĂḥīman (*1 Chroniques* 9:17). [[Shallum-fils-de-Qoreʾ|Shallūm]] est le chef.
 
-Les trois premiers noms reviennent dans d'autres listes de portiers, comme *Esdras* 2:42. Pas celui d'ʾĂḥīman : on ne le lit qu'ici. Bien plus tôt, un autre [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] vivait à Ḥèvřōn. C'était un fils de ʿĂnāq, de ces gens très grands qui ont effrayé les hommes de Moshèh.
+Les trois premiers noms reviennent dans d'autres listes de portiers, comme *Esdras* 2:42. Pas celui d'ʾĂḥīman : on ne le lit qu'ici. Bien plus tôt, un autre [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] vivait à [[Ḥevron|Ḥèvřōn]]. C'était un fils de [[ʿAnaq|ʿĂnāq]], de ces gens très grands qui ont effrayé les hommes de [[Mosheh|Moshèh]].
 
 ## Le même nom
 

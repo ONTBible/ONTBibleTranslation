@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Yōʿāsh* / יוֹעָשׁ) veut dire « **YHWH** est venu en aide ».
 
 ## L'huile
 
-L'huile d'olive sert à tout : manger, s'éclairer, se soigner la peau. Yōʿāsh a la charge des réserves d'huile du **mèlèkh** Dāwid (*1 Chroniques* 27:28). Le verset nomme d'abord celui qui s'occupe des arbres, [[Baʿal-Ḥanan-gardien-des-oliviers-de-Dawid|Baʿal Ḥānān]], puis celui qui garde l'huile. Yōʿāsh est nommé tout seul, sans son père ni sa ville. Dans cette liste, tous les autres ont l'un ou l'autre.
+L'huile d'olive sert à tout : manger, s'éclairer, se soigner la peau. Yōʿāsh a la charge des réserves d'huile du **mèlèkh** [[Dawid|Dāwid]] (*1 Chroniques* 27:28). Le verset nomme d'abord celui qui s'occupe des arbres, [[Baʿal-Ḥanan-gardien-des-oliviers-de-Dawid|Baʿal Ḥānān]], puis celui qui garde l'huile. Yōʿāsh est nommé tout seul, sans son père ni sa ville. Dans cette liste, tous les autres ont l'un ou l'autre.
 
 ## Le même nom
 

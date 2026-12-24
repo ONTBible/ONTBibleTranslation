@@ -26,7 +26,7 @@ Et une troisième fois : « *la suite de la **ʿănāwāh**, de la **yiřʾath 
 
 ## Cherchez-la
 
-Le quatrième et dernier emploi est un appel. Avant le jour de la colère, Tsəfanyāh parle à ceux qui sont déjà courbés : « *cherchez **YHWH**, vous tous, les **ʿănāwīm** de la terre… cherchez le **tsèdèq**, cherchez la **ʿănāwāh** ; peut-être serez-vous cachés* » (*Sophonie* 2:3).
+Le quatrième et dernier emploi est un appel. Avant le jour de la colère, [[Tsefanyah|Tsəfanyāh]] parle à ceux qui sont déjà courbés : « *cherchez **YHWH**, vous tous, les **ʿănāwīm** de la terre… cherchez le **tsèdèq**, cherchez la **ʿănāwāh** ; peut-être serez-vous cachés* » (*Sophonie* 2:3).
 
 ==Même les courbés doivent chercher à l'être.== La **ʿănāwāh** n'est donc pas un sort qu'on subit. C'est une place où l'on choisit de se tenir.
 
@@ -36,7 +36,7 @@ Quatre emplois, et pas un dans la *Tōřāh*. Le verbe **ʿānāh** y est pourta
 
 ## Quand le mot est dit à **YHWH**
 
-Un chant de Dāwid remercie : « *tu m'as donné le bouclier de ton salut, ta droite me soutient, et ta ʿanwāh me fait grandir* » (*Psaumes* 18:36 (18:35)). *ʿAnwāh* est une forme sœur, un peu différente. Si elle veut dire la même chose, alors ==**YHWH** aussi se penche==, et c'est ce qui relève quelqu'un.
+Un chant de [[Dawid|Dāwid]] remercie : « *tu m'as donné le bouclier de ton salut, ta droite me soutient, et ta ʿanwāh me fait grandir* » (*Psaumes* 18:36 (18:35)). *ʿAnwāh* est une forme sœur, un peu différente. Si elle veut dire la même chose, alors ==**YHWH** aussi se penche==, et c'est ce qui relève quelqu'un.
 
 Le « si » est nécessaire. Le même chant est copié dans le livre de *Samuel*, et le mot y est écrit autrement : *ʿănothəkhā*, qu'on peut comprendre « ta réponse » (*2 Samuel* 22:36). ==Les savants ne sont pas sûrs du mot d'origine.==
 

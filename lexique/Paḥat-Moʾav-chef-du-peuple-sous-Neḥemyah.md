@@ -9,13 +9,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
-(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). Les deux mots se lisent « fosse de Mōʾāv ». Mōʾāv est un pays voisin, de l'autre côté de la mer Morte. Le texte n'explique pas ce nom.
+(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). Les deux mots se lisent « fosse de [[Moʾav|Mōʾāv]] ». [[Moʾav|Mōʾāv]] est un pays voisin, de l'autre côté de la mer Morte. Le texte n'explique pas ce nom.
 
 ## Une très grande famille
 
-Au premier retour de Bāvèl, [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] est la famille la plus nombreuse du début de la liste : 2 812 hommes (*Esdras* 2:6). Avec ʿÈzřāʾ, deux cents autres arrivent plus tard (*Esdras* 8:4).
+Au premier retour de [[Bavel|Bāvèl]], [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] est la famille la plus nombreuse du début de la liste : 2 812 hommes (*Esdras* 2:6). Avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], deux cents autres arrivent plus tard (*Esdras* 8:4).
 
 Quand le peuple scelle son engagement, ce nom est le deuxième parmi les chefs, après [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh]] (*Néhémie* 10:15 (10:14)). Un nom pareil semble plutôt celui d'une famille que d'un homme. Celui qui a posé le sceau l'a sans doute fait pour tous les siens.
 

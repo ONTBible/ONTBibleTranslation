@@ -12,15 +12,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *pp* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Qèřèn Happūkh* / קֶרֶן הַפּוּךְ). Le nom veut dire « corne de fard ». Le *pūkh* est la poudre noire dont les femmes soulignaient leurs yeux. On pouvait la garder dans une corne creuse.
 
 ## La troisième fille
 
-Ailleurs dans la Bible, c'est la reine ʾĪzèvèl qui met du *pūkh* à ses yeux, juste avant de mourir (*2 Rois* 9:30). Ici, le mot nomme une petite fille. [[ʾIyyov|ʾIyyōv]] l'appelle ainsi quand la vie est revenue chez lui (*Job* 42:14).
+Ailleurs dans la Bible, c'est la reine [[ʾIzevel|ʾĪzèvèl]] qui met du *pūkh* à ses yeux, juste avant de mourir (*2 Rois* 9:30). Ici, le mot nomme une petite fille. [[ʾIyyov|ʾIyyōv]] l'appelle ainsi quand la vie est revenue chez lui (*Job* 42:14).
 
-« *On ne trouva pas de femmes aussi belles que les filles d'ʾIyyōv dans tout le pays* » (*Job* 42:15). Le nom de la plus jeune parle déjà de beauté.
+« *On ne trouva pas de femmes aussi belles que les filles d'[[ʾIyyov|ʾIyyōv]] dans tout le pays* » (*Job* 42:15). Le nom de la plus jeune parle déjà de beauté.
 
 ## Voir aussi
 

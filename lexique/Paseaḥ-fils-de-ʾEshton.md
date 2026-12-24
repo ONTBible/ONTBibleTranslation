@@ -8,15 +8,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Pāséaḥ* / פָּסֵחַ). Le nom veut dire « le boiteux ».
 
 ## Un nom tiré du corps
 
-Boitait-il vraiment ? Le texte ne le dit pas. Le nom pouvait aussi venir d'un ancêtre. Pāséaḥ est le deuxième des trois fils de [[ʾEshton|ʾÈshtōn]], dans la tribu de Yəhūdāh (*1 Chroniques* 4:12).
+Boitait-il vraiment ? Le texte ne le dit pas. Le nom pouvait aussi venir d'un ancêtre. Pāséaḥ est le deuxième des trois fils de [[ʾEshton|ʾÈshtōn]], dans la tribu de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 4:12).
 
-Le même nom revient des siècles plus tard. [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Une famille]] qui sert au temple le porte au retour de Bāvèl (*Esdras* 2:49). Le fils d'[[Paseaḥ-pere-de-Yoyadaʿ|un autre Pāséaḥ]] répare une porte de Yəřūshālayim (*Néhémie* 3:6).
+Le même nom revient des siècles plus tard. [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Une famille]] qui sert au temple le porte au retour de [[Bavel|Bāvèl]] (*Esdras* 2:49). Le fils d'[[Paseaḥ-pere-de-Yoyadaʿ|un autre Pāséaḥ]] répare une porte de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:6).
 
 ## Voir aussi
 

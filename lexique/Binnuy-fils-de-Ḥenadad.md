@@ -7,7 +7,7 @@
 - *ou* : comme dans « loup ».
 - *nn* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Binnūy* / בִּנּוּי) veut dire « bâti ».
 
@@ -15,7 +15,7 @@
 
 Binnūy répare un second morceau de la muraille. Il part de la maison de [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] et va jusqu'au coin, là où le mur tourne (*Néhémie* 3:24).
 
-Un second morceau en suppose un premier, mais la liste n'en donne pas à ce nom. Elle cite seulement [[Bawway]], qui est aussi fils de Ḥénādād (*Néhémie* 3:18). Les deux noms désignent peut-être un seul homme. Plus tard, un Binnūy « *des fils de Ḥénādād* » signe parmi les Ləwiyyim (*Néhémie* 10:10 (10:9)). C'est très probablement lui.
+Un second morceau en suppose un premier, mais la liste n'en donne pas à ce nom. Elle cite seulement [[Bawway]], qui est aussi fils de [[Ḥenadad-pere-de-Bawway|Ḥénādād]] (*Néhémie* 3:18). Les deux noms désignent peut-être un seul homme. Plus tard, un Binnūy « *des fils de [[Ḥenadad-dont-les-fils-dirigent-le-chantier|Ḥénādād]]* » signe parmi les [[Lewi|Ləwiyyim]] (*Néhémie* 10:10 (10:9)). C'est très probablement lui.
 
 ## Voir aussi
 

@@ -8,15 +8,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉliyyāh* / אֵלִיָּה) veut dire « Yāh est Dieu ». Yāh est une forme courte de **YHWH**.
 
 ## Le nom d'un nāvīʾ
 
-Quatre cents ans plus tôt, ʾÉliyyāhū, un **nāvīʾ**, avait tenu tête à un **mèlèkh** marié à une étrangère (*1 Rois* 16:31). Le **kohén** qui porte ici son nom, dans une forme plus courte, a lui aussi épousé une étrangère. Il est de la famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*Esdras* 10:21).
+Quatre cents ans plus tôt, [[ʾEliyyahu|ʾÉliyyāhū]], un **nāvīʾ**, avait tenu tête à un **mèlèkh** marié à une étrangère (*1 Rois* 16:31). Le **kohén** qui porte ici son nom, dans une forme plus courte, a lui aussi épousé une étrangère. Il est de la famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*Esdras* 10:21).
 
-L'enquête menée par ʿÈzřāʾ y trouve cinq hommes. ʾÉliyyāh est le deuxième, après [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]].
+L'enquête menée par [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] y trouve cinq hommes. ʾÉliyyāh est le deuxième, après [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]].
 
 ## Le même nom
 

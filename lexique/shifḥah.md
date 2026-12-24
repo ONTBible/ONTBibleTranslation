@@ -12,21 +12,21 @@
 
 Une maison de tentes, quelque part entre [[Kenaʿan|Kənaʿan]] et le désert. Il y a la maîtresse, il y a son **ʾīsh**, il y a les bêtes, et il y a une femme dont tout le monde sait à qui elle tient. Cette femme est une **shifḥāh** (*shifḥāh* / שִׁפְחָה).
 
-Elle n'a pas pris un emploi. On ne lui demande pas ce qu'elle veut faire, ni si elle veut rester. ==On la compte parmi ce qui appartient à la maison.== Quand Pařʿoh comble [[ʾAvřām]], la liste dit : du petit et du gros bétail, des ânes, des serviteurs, des **shəfāḥōth**, des ânesses et des chameaux, *Genèse* 12:16.
+Elle n'a pas pris un emploi. On ne lui demande pas ce qu'elle veut faire, ni si elle veut rester. ==On la compte parmi ce qui appartient à la maison.== Quand [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh]] comble [[ʾAvřām]], la liste dit : du petit et du gros bétail, des ânes, des serviteurs, des **shəfāḥōth**, des ânesses et des chameaux, *Genèse* 12:16.
 
 « Servante » est le mot français le plus proche. Il laisse croire qu'on peut donner son congé.
 
 ### L'autre mot, *ʾāmāh*
 
-L'hébreu a un second mot pour la même femme : *ʾāmāh* (אָמָה). On a cherché ce qui les sépare, et ==le texte passe de l'un à l'autre sans prévenir==. Řāḥél dit à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] : « *voici mon* ʾāmāh, *Bilhāh* ». Au verset suivant, elle lui donne « *Bilhāh, sa **shifḥāh*** », *Genèse* 30:3-4. [[Hāgāř]] elle-même est **shifḥāh** au chapitre 16, et *ʾāmāh* au chapitre 21.
+L'hébreu a un second mot pour la même femme : *ʾāmāh* (אָמָה). On a cherché ce qui les sépare, et ==le texte passe de l'un à l'autre sans prévenir==. [[Raḥel|Řāḥél]] dit à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] : « *voici mon* ʾāmāh, *Bilhāh* ». Au verset suivant, elle lui donne « [[Bilhah|Bilhāh]]*, sa **shifḥāh*** », *Genèse* 30:3-4. [[Hāgāř]] elle-même est **shifḥāh** au chapitre 16, et *ʾāmāh* au chapitre 21.
 
-Un verset laisse pourtant sentir une nuance. ʾĂvīgayil se jette à terre devant les hommes de Dāwid : « *voici ton* ʾāmāh *comme **shifḥāh**, pour laver les pieds des serviteurs de mon seigneur* », *1 Samuel* 25:41. Là, **shifḥāh** paraît ==plus bas==. Et souvent, mais pas toujours, la **shifḥāh** est celle d'une femme de la maison.
+Un verset laisse pourtant sentir une nuance. [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] se jette à terre devant les hommes de [[Dawid|Dāwid]] : « *voici ton* ʾāmāh *comme **shifḥāh**, pour laver les pieds des serviteurs de mon seigneur* », *1 Samuel* 25:41. Là, **shifḥāh** paraît ==plus bas==. Et souvent, mais pas toujours, la **shifḥāh** est celle d'une femme de la maison.
 
 ### Celle qu'on peut donner
 
-Parce qu'elle appartient, elle peut être ==donnée==. Lāvān donne la sienne à sa fille le jour où il la marie, *Genèse* 29:24. Et une maîtresse sans enfant peut donner la sienne à son **ʾīsh**, pour avoir un enfant par elle.
+Parce qu'elle appartient, elle peut être ==donnée==. [[Lavan|Lāvān]] donne la sienne à sa fille le jour où il la marie, *Genèse* 29:24. Et une maîtresse sans enfant peut donner la sienne à son **ʾīsh**, pour avoir un enfant par elle.
 
-C'est ce que fait [[Sarai|Sāřay]] : elle donne [[Hāgāř]] à [[ʾAvřām]] « *pour **ʾishshāh*** », *Genèse* 16:3. Řāḥél et Léʾāh feront de même. Le geste n'était pas une invention de ces femmes. Une tablette de Nuzi, au septentrion de la Mésopotamie, le met dans un contrat de mariage. Les lois de Hammourabi, à [[Bāvèl]], en parlent comme d'une chose courante.
+C'est ce que fait [[Sarai|Sāřay]] : elle donne [[Hāgāř]] à [[ʾAvřām]] « *pour **ʾishshāh*** », *Genèse* 16:3. [[Raḥel|Řāḥél]] et [[Leʾah|Léʾāh]] feront de même. Le geste n'était pas une invention de ces femmes. Une tablette de Nuzi, au septentrion de la Mésopotamie, le met dans un contrat de mariage. Les lois de Hammourabi, à [[Bāvèl]], en parlent comme d'une chose courante.
 
 Ces lois disent aussi le revers. Si la servante a enfanté et se met au rang de sa maîtresse, on ne peut plus la vendre, mais on peut la remettre au nombre des servantes.
 

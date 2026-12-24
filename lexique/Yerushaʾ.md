@@ -10,7 +10,7 @@
 - *sh* : le « ch » de « chat ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřūshāʾ* / יְרוּשָׁא). Le nom veut dire « prise en possession », et peut-être « mariée ». *2 Chroniques* 27:1 l'écrit avec un *hé* à la fin.
 

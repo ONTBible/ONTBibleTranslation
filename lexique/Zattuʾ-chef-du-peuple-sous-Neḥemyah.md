@@ -8,15 +8,15 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Zattūʾ* / זַתּוּא). On ne sait pas ce que ce nom veut dire.
 
 ## Un serment
 
-Zattūʾ est le quatrième des chefs du peuple sur l'engagement écrit, entre [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām]] et [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī]] (*Néhémie* 10:15 (10:14)). Une famille [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] était rentrée de Bāvèl au premier retour. Il en est peut-être le chef.
+Zattūʾ est le quatrième des chefs du peuple sur l'engagement écrit, entre [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām]] et [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī]] (*Néhémie* 10:15 (10:14)). Une famille [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] était rentrée de [[Bavel|Bāvèl]] au premier retour. Il en est peut-être le chef.
 
-Sceller n'est pas un geste léger. Ceux qui s'engagent acceptent un serment, et une malédiction s'ils ne tiennent pas parole. Ils jurent de marcher dans la *tōřāh* donnée par la main de Moshèh (*Néhémie* 10:30 (10:29)).
+Sceller n'est pas un geste léger. Ceux qui s'engagent acceptent un serment, et une malédiction s'ils ne tiennent pas parole. Ils jurent de marcher dans la *tōřāh* donnée par la main de [[Mosheh|Moshèh]] (*Néhémie* 10:30 (10:29)).
 
 ## Le même nom
 

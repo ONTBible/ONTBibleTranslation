@@ -10,7 +10,7 @@
 
 ## Comment dire « le plus »
 
-Shəmūʾél cherche un roi parmi huit frères. Il en manque un : « *il reste* ha-qātān », dit le père, « *le petit* » (1 Samuel 16:11). Nous dirions : le plus jeune.
+[[Shemuʾel|Shəmūʾél]] cherche un roi parmi huit frères. Il en manque un : « *il reste* ha-qātān », dit le père, « *le petit* » (1 Samuel 16:11). Nous dirions : le plus jeune.
 
 L'hébreu biblique n'a pas de forme spéciale pour « plus » ni pour « le plus ». Il s'en sort autrement :
 
@@ -24,7 +24,7 @@ Et il a *məʾod* (מְאֹד), qu'on pose après une chose pour dire qu'elle es
 
 *Məʾod* se traduit presque toujours par « très ». Mais deux versets montrent ce qu'il était au départ.
 
-Le *Shəmaʿ* demande d'aimer **YHWH** de tout son **lévāv**, de toute sa **nèfèsh**, et *bə-khol məʾodèkhā*, « *de tout ton* məʾod » (Deutéronome 6:5). Et l'on dira d'un seul roi, Yoʾshiyyāhū, qu'il l'a fait, avec les mêmes trois mots (2 Rois 23:25).
+Le *Shəmaʿ* demande d'aimer **YHWH** de tout son **lévāv**, de toute sa **nèfèsh**, et *bə-khol məʾodèkhā*, « *de tout ton* məʾod » (Deutéronome 6:5). Et l'on dira d'un seul roi, [[Yoʾshiyyahu|Yoʾshiyyāhū]], qu'il l'a fait, avec les mêmes trois mots (2 Rois 23:25).
 
 On ne peut pas dire « de tout ton très ». Ici, *məʾod* est un nom : ==l'abondance, la force==, ce dont quelqu'un dispose. Les langues voisines ont gardé ce sens : en akkadien, *maʾādu* veut dire « être nombreux ».
 
@@ -40,13 +40,13 @@ Quand *məʾod* ne suffit pas, on le dit deux fois. Cela arrive douze fois dans 
 
 - Les eaux du **mabbūl** montent *məʾod məʾod*, et les hautes montagnes disparaissent (Genèse 7:19).
 - **ʾÉl Shadday** promet à [[ʾAvram|ʾAvřām]] de le multiplier *bi-mʾod məʾod* (Genèse 17:2).
-- En Mitsřayim, les fils de Yisřāʾél deviennent si nombreux que le pays en est rempli (Exode 1:7).
+- En [[Mitsrayim|Mitsřayim]], les fils de [[Yisraʾel|Yisřāʾél]] deviennent si nombreux que le pays en est rempli (Exode 1:7).
 
 Le mot n'est donc ni bon ni mauvais. Il mesure.
 
 ## Quand cela pèse
 
-*Məʾod* va souvent avec *kāvéd*, « lourd ». ʾAvřām remonte de [[Mitsrayim|Mitsřayim]] « kāvéd məʾod, *en troupeaux, en argent et en or* » (Genèse 13:2). Il est riche ; l'hébreu dit qu'il est lourd.
+*Məʾod* va souvent avec *kāvéd*, « lourd ». [[ʾAvram|ʾAvřām]] remonte de [[Mitsrayim|Mitsřayim]] « kāvéd məʾod, *en troupeaux, en argent et en or* » (Genèse 13:2). Il est riche ; l'hébreu dit qu'il est lourd.
 
 Quelques chapitres plus loin, le même couple parle de [[Sedom|Sədom]] : leur **ḥattāʾth** est « *lourd,* məʾod » (Genèse 18:20). Les biens d'un homme et le tort d'une ville se pèsent avec les mêmes mots.
 

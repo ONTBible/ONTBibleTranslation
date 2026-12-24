@@ -6,13 +6,13 @@
 
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) veut dire « **ʾÉl** est Dieu », ou « mon Dieu est **ʾÉl** ».
 
 ## Ce qu'il faut surveiller
 
-Les dons ont été mis à l'abri dans les salles du Temple. Ils doivent nourrir les **kohănīm** et les Ləwiyyim, qui n'ont pas reçu de territoire comme les autres tribus. Il faut donc des hommes sûrs pour les garder. ʾĔlīʾél est le septième des dix que l'on choisit (*2 Chroniques* 31:13). Son chef direct est [[Konanyahu|Kōnanyāhū]]. On ne connaît ni son père ni sa famille.
+Les dons ont été mis à l'abri dans les salles du Temple. Ils doivent nourrir les **kohănīm** et les [[Lewi|Ləwiyyim]], qui n'ont pas reçu de territoire comme les autres tribus. Il faut donc des hommes sûrs pour les garder. ʾĔlīʾél est le septième des dix que l'on choisit (*2 Chroniques* 31:13). Son chef direct est [[Konanyahu|Kōnanyāhū]]. On ne connaît ni son père ni sa famille.
 
 ## Le même nom
 

@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Yaḥath* / יַחַת). On ne sait pas ce que ce nom veut dire.
 
 ## Un ancêtre des gens de Tsořʿāh
 
-Les premiers chapitres de *1 Chroniques* rangent chaque tribu en familles, et souvent chaque famille en villages. Yaḥath est de la tribu de Yəhūdāh. Son père [[ha-Roʾeh|Řəʾāyāh]] est fils de Shōvāl. Il a lui-même deux fils, [[ʾAḥumay|ʾĂḥūmay]] et [[Lahad|Lāhad]]. D'eux sortent « *les familles du Tsāřəʿāthī* », les gens de Tsořʿāh (*1 Chroniques* 4:2). Les autres Yaḥath de la Bible sont de la tribu de Léwī.
+Les premiers chapitres de *1 Chroniques* rangent chaque tribu en familles, et souvent chaque famille en villages. Yaḥath est de la tribu de [[Yehudah|Yəhūdāh]]. Son père [[ha-Roʾeh|Řəʾāyāh]] est fils de [[Shoval-fils-de-Ḥur|Shōvāl]]. Il a lui-même deux fils, [[ʾAḥumay|ʾĂḥūmay]] et [[Lahad|Lāhad]]. D'eux sortent « *les familles du Tsāřəʿāthī* », les gens de Tsořʿāh (*1 Chroniques* 4:2). Les autres Yaḥath de la Bible sont de la tribu de [[Lewi|Léwī]].
 
 ## Voir aussi
 

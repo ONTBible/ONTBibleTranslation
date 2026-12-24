@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *o*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿOmřī* / עׇמְרִי) : on ne sait pas ce que ce nom veut dire.
 
 ## Avant le mèlèkh du même nom
 
-Quelques générations après Dāwid, un général nommé [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] prendra le pouvoir et deviendra **mèlèkh** de Yisřāʾél (*1 Rois* 16:16). Le ʿOmřī de cette fiche est plus ancien et bien moins connu. Il est le chef de la tribu de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], au temps de Dāwid, et le fils de Mīkhāʾél (*1 Chroniques* 27:18). Le livre donne son nom et sa tribu, sans rien raconter de lui.
+Quelques générations après [[Dawid|Dāwid]], un général nommé [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] prendra le pouvoir et deviendra **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*1 Rois* 16:16). Le ʿOmřī de cette fiche est plus ancien et bien moins connu. Il est le chef de la tribu de [[Yissakhar|Yissākhāř]], au temps de [[Dawid|Dāwid]], et le fils de [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél]] (*1 Chroniques* 27:18). Le livre donne son nom et sa tribu, sans rien raconter de lui.
 
 ## Voir aussi
 

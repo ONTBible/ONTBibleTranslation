@@ -8,19 +8,19 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Tsūř* / צוּר). Le nom veut dire « rocher ».
 
 ## Le deuxième fils
 
-Tsūř vient juste après l'aîné, [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], chez les enfants de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Chroniques* 8:30 et 9:36). Leur père est appelé « le père de Givʿōn », une ville bâtie sur une hauteur.
+Tsūř vient juste après l'aîné, [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], chez les enfants de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Chroniques* 8:30 et 9:36). Leur père est appelé « le père de [[Givʿon|Givʿōn]] », une ville bâtie sur une hauteur.
 
-[[Tsur-pere-de-Kozbi|Un autre Tsūř]] vivait au temps de Moshèh. C'était un chef du peuple de Midyān. Sa fille Kozbī fut tuée avec un homme de Yisřāʾél (*Nombres* 25:15).
+[[Tsur-pere-de-Kozbi|Un autre Tsūř]] vivait au temps de [[Mosheh|Moshèh]]. C'était un chef du peuple de [[Midyan|Midyān]]. Sa fille [[Kozbi|Kozbī]] fut tuée avec un homme de [[Yisraʾel|Yisřāʾél]] (*Nombres* 25:15).
 
 ## Voir aussi
 
-Ses parents : [[ʾAviʾel|ʾĂvīʾél]] son père et [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère.
+Sa maison : [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère ; [[ʾAviʾel|ʾĂvīʾél]], peut-être son père.
 
 Ses frères : [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] et [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

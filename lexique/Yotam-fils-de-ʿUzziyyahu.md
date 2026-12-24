@@ -7,9 +7,9 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Yōthām* / יוֹתָם). Le nom veut dire « **YHWH** est parfait », entier, sans défaut. Un fils de Gidʿōn le portait déjà, bien avant lui (*Juges* 9:5).
+(*Yōthām* / יוֹתָם). Le nom veut dire « **YHWH** est parfait », entier, sans défaut. Un fils de [[Gidʿon|Gidʿōn]] le portait déjà, bien avant lui (*Juges* 9:5).
 
 ## Le fils qui remplace son père
 
@@ -19,11 +19,11 @@ Il doit vivre à l'écart, dans une maison séparée, jusqu'à sa mort. ==Yōth�
 
 ## Un bâtisseur
 
-À la mort de ʿUzziyyāhū, il a vingt-cinq ans. Il règne seize ans à Yəřūshālayim. Sa mère s'appelle [[Yerushaʾ|Yəřūshāʾ]].
+À la mort de [[ʿUzziyyahu|ʿUzziyyāhū]], il a vingt-cinq ans. Il règne seize ans à [[Yerushalayim|Yəřūshālayim]]. Sa mère s'appelle [[Yerushaʾ|Yəřūshāʾ]].
 
-Yōthām construit beaucoup. Il refait la porte haute de la maison de **YHWH**. Il travaille à la muraille de l'ʿOfèl, une hauteur de Yəřūshālayim. Il bâtit des villes dans la montagne de Yəhūdāh, et dans les bois des forteresses et des tours (*2 Chroniques* 27:3-4).
+Yōthām construit beaucoup. Il refait la porte haute de la maison de **YHWH**. Il travaille à la muraille de l'ʿOfèl, une hauteur de [[Yerushalayim|Yəřūshālayim]]. Il bâtit des villes dans la montagne de [[Yehudah|Yəhūdāh]], et dans les bois des forteresses et des tours (*2 Chroniques* 27:3-4).
 
-Il gagne aussi une guerre contre les gens de ʿAmmōn. Pendant trois ans, ils lui versent chaque année cent talents d'argent, dix mille mesures de blé et autant d'orge.
+Il gagne aussi une guerre contre les gens de [[ʿAmmon|ʿAmmōn]]. Pendant trois ans, ils lui versent chaque année cent talents d'argent, dix mille mesures de blé et autant d'orge.
 
 ## Ce que le livre dit de lui
 
@@ -33,11 +33,11 @@ Le peuple, lui, ne change pas. Il continue d'offrir et de brûler de l'encens su
 
 ## La menace arrive
 
-Sous son règne, deux voisins commencent à attaquer Yəhūdāh : [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** d'ʾĂřām, et [[Peqaḥ|Pèqaḥ]], **mèlèkh** de Yisřāʾél (*2 Rois* 15:37). C'est son fils [[ʾAḥaz|ʾĀḥāz]] qui devra leur faire face.
+Sous son règne, deux voisins commencent à attaquer [[Yehudah|Yəhūdāh]] : [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** d'[[ʾAram|ʾĂřām]], et [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*2 Rois* 15:37). C'est son fils [[ʾAḥaz|ʾĀḥāz]] qui devra leur faire face.
 
-Yōthām est enterré dans la ville de Dāwid. *2 Rois* 15:30 parle d'une vingtième année de Yōthām, alors que son règne en compte seize. On a peut-être ajouté les années où il remplaçait son père.
+Yōthām est enterré dans la ville de [[Dawid|Dāwid]]. *2 Rois* 15:30 parle d'une vingtième année de Yōthām, alors que son règne en compte seize. On a peut-être ajouté les années où il remplaçait son père.
 
-Trois **nəvīʾīm** parlent de son vivant : Yəshaʿyāhū, Hōshéaʿ et Mīkhāh. Et son nom figure dans la liste des ancêtres de Yéshūaʿ (*Matthieu* 1:9).
+Trois **nəvīʾīm** parlent de son vivant : [[Yeshaʿyahu|Yəshaʿyāhū]], [[Hosheaʿ|Hōshéaʿ]] et [[Mikhah|Mīkhāh]]. Et son nom figure dans la liste des ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 1:9).
 
 ## Voir aussi
 

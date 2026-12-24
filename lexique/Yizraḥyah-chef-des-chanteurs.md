@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yizřaḥyāh* / יִזְרַחְיָה) veut dire « Yāh brillera ». Le verbe *zāřaḥ* se dit du soleil qui se lève. *Yāh* est une forme courte de **YHWH**.
 
 ## Celui qui dirige les voix
 
-Les trompettes sont en place. Alors « *les chanteurs se firent entendre, et Yizřaḥyāh, le responsable* » (*Néhémie* 12:42). Ces chanteurs venaient de villages bâtis autour de Yəřūshālayim (*Néhémie* 12:29). Il fallait quelqu'un pour les conduire, et c'est lui.
+Les trompettes sont en place. Alors « *les chanteurs se firent entendre, et Yizřaḥyāh, le responsable* » (*Néhémie* 12:42). Ces chanteurs venaient de villages bâtis autour de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 12:29). Il fallait quelqu'un pour les conduire, et c'est lui.
 
 Ce qu'il dirige s'entend au-delà des murs qu'on vient de fêter : la joie de la ville porte très loin (*Néhémie* 12:43). Yizřaḥyāh n'est nommé que ce jour-là.
 

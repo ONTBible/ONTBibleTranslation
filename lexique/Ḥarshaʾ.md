@@ -9,13 +9,13 @@
 - *sh* : le « ch » de « chat ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥařshāʾ* / חַרְשָׁא) : on ne sait pas ce que ce nom veut dire.
 
 ## Une famille et un lieu
 
-Les fils de Ḥařshāʾ sont des serviteurs du temple. Ils rentrent de Bāvèl après les fils de [[Meḥidaʾ|Məḥīdāʾ]] (*Esdras* 2:52 ; *Néhémie* 7:54). Quelques lignes plus loin, le même livre nomme un endroit du pays de Bāvèl d'où partent d'autres voyageurs : Tél Ḥařshāʾ, « la butte de Ḥařshāʾ » (*Esdras* 2:59). Le nom est le même. Le texte ne dit pas si la famille venait de là.
+Les fils de Ḥařshāʾ sont des serviteurs du temple. Ils rentrent de [[Bavel|Bāvèl]] après les fils de [[Meḥidaʾ|Məḥīdāʾ]] (*Esdras* 2:52 ; *Néhémie* 7:54). Quelques lignes plus loin, le même livre nomme un endroit du pays de [[Bavel|Bāvèl]] d'où partent d'autres voyageurs : Tél Ḥařshāʾ, « la butte de Ḥařshāʾ » (*Esdras* 2:59). Le nom est le même. Le texte ne dit pas si la famille venait de là.
 
 ## D'où nous le savons
 

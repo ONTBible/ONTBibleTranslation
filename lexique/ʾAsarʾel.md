@@ -8,13 +8,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂsařʾél* / אֲשַׂרְאֵל). Le nom finit par **ʾÉl**, Dieu. Le sens du début n'est pas sûr.
 
 ## Le dernier de quatre frères
 
-ʾĂsařʾél est fils de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], et il ferme la ligne après Zīf, Zīfāh et [[Tireyaʾ|Tīřəyāʾ]] (*1 Chroniques* 4:16). Le premier de ces frères porte le nom d'une ville de Yəhūdāh, près de Ḥèvřōn. La famille vivait donc sans doute de ce côté. Le père et ce fils ont tous deux le mot **ʾÉl** dans leur nom. Les trois autres ne l'ont pas.
+ʾĂsařʾél est fils de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], et il ferme la ligne après [[Zif|Zīf]], [[Zifah|Zīfāh]] et [[Tireyaʾ|Tīřəyāʾ]] (*1 Chroniques* 4:16). Le premier de ces frères porte le nom d'une ville de [[Yehudah|Yəhūdāh]], près de [[Ḥevron|Ḥèvřōn]]. La famille vivait donc sans doute de ce côté. Le père et ce fils ont tous deux le mot **ʾÉl** dans leur nom. Les trois autres ne l'ont pas.
 
 ## Voir aussi
 

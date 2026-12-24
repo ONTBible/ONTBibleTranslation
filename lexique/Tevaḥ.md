@@ -7,13 +7,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Tèvaḥ* / טֶבַח). On ne sait pas ce que ce nom veut dire.
 
 ## L'aîné de sa mère
 
-Tèvaḥ est le premier des quatre enfants que [[Reʾumah|Řəʾūmāh]] donne à [[Naḥor-fils-de-Teraḥ|Nāḥōř]] (*Genèse* 22:24). Il est nommé en tête, mais seulement dans le groupe de sa mère : le texte a déjà cité les huit fils de [[Milkah|Milkāh]], et c'est ʿŪts qu'il appelle le premier-né. De Tèvaḥ, on ne connaît que cette naissance.
+Tèvaḥ est le premier des quatre enfants que [[Reʾumah|Řəʾūmāh]] donne à [[Naḥor-fils-de-Teraḥ|Nāḥōř]] (*Genèse* 22:24). Il est nommé en tête, mais seulement dans le groupe de sa mère : le texte a déjà cité les huit fils de [[Milkah|Milkāh]], et c'est [[ʿUts-fils-de-Naḥor|ʿŪts]] qu'il appelle le premier-né. De Tèvaḥ, on ne connaît que cette naissance.
 
 ## Voir aussi
 

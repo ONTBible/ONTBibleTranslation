@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAřnān* / אַרְנָן). On ne sait pas ce que ce nom veut dire.
 
 ## Un verset difficile à lire
 
-*1 Chroniques* 3:21 commence simplement : le fils de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], c'est Pəlatyāh, et Yəshaʿyāh. Puis la phrase change : « *les fils de Řəfāyāh, les fils de ʾAřnān, les fils de ʿOvadyāh, les fils de Shəkhanyāh* ». On peut comprendre que ce sont quatre autres maisons sorties de Ḥănanyāh. On peut aussi y voir des familles de la maison de Dāwid, sans lien précis. ʾAřnān est donc un descendant de Dāwid, chef d'une famille dont aucun membre n'est nommé.
+*1 Chroniques* 3:21 commence simplement : le fils de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], c'est [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], et [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]. Puis la phrase change : « *les fils de [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], les fils de ʾAřnān, les fils de [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]], les fils de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]* ». On peut comprendre que ce sont quatre autres maisons sorties de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]. On peut aussi y voir des familles de la maison de [[Dawid|Dāwid]], sans lien précis. ʾAřnān est donc un descendant de [[Dawid|Dāwid]], chef d'une famille dont aucun membre n'est nommé.
 
 ## Voir aussi
 

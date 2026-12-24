@@ -6,15 +6,15 @@
 
 - *g* : toujours dur, comme dans « gare ».
 
-## Le shém
+## Le **Shém**
 
-(*Nangai* / Ναγγαί). On ne sait pas ce que ce nom veut dire. Certains le rapprochent de *Nogah*, « la clarté ». Un fils de Dāwid s'appelait ainsi (*1 Chroniques* 3:7). Mais ce n'est pas prouvé.
+(*Nangai* / Ναγγαί). On ne sait pas ce que ce nom veut dire. Certains le rapprochent de *Nogah*, « la clarté ». Un fils de [[Dawid|Dāwid]] s'appelait ainsi (*1 Chroniques* 3:7). Mais ce n'est pas prouvé.
 
 ## Au bout du verset
 
 Le texte place Nangai en dernier dans *Luc* 3:25, après [[Esli]], son fils. Son père [[Maat|Maath]] ouvre le verset suivant.
 
-Le découpage en versets est récent : il date du XVIe siècle. Dans le texte de *Luc*, les noms se suivent sans aucune coupure, et Nangai passe directement à Maath.
+Le découpage en versets est récent : il date du XVIe siècle. Dans le texte de *Luc*, les noms se suivent sans aucune coupure, et Nangai passe directement à [[Maat|Maath]].
 
 ## Voir aussi
 

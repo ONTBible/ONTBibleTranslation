@@ -7,7 +7,7 @@
 - *ou* : comme dans « loup ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Loukios* / Λούκιος). C'est un prénom romain. Il vient peut-être du mot latin *lux*, la lumière.
 
@@ -15,9 +15,9 @@
 
 Loukios est de Kurēnē, une ville grecque de la côte d'Afrique. On le trouve à Antiokheia, en Syrie, où des gens de Kurēnē étaient venus porter l'annonce (*Actes* 11:20).
 
-Le **qāhāl**, l'assemblée des disciples, y a des **nəvīʾīm**, qui portent la parole d'**ʾĔlohīm**, et des hommes qui enseignent. Loukios est le troisième des cinq noms, avec [[Barnabas]] et Shāʾūl (*Actes* 13:1).
+Le **qāhāl**, l'assemblée des disciples, y a des **nəvīʾīm**, qui portent la parole d'**ʾĔlohīm**, et des hommes qui enseignent. Loukios est le troisième des cinq noms, avec [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 13:1).
 
-Dans une lettre, Shāʾūl transmet le salut d'un Loukios, de sa parenté (*Romains* 16:21). Le nom est très répandu. Rien ne prouve que ce soit le même homme.
+Dans une lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] transmet le salut d'un Loukios, de sa parenté (*Romains* 16:21). Le nom est très répandu. Rien ne prouve que ce soit le même homme.
 
 ## D'où nous le savons
 

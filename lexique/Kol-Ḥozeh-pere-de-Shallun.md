@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Kol-Ḥozèh* / כׇּל־חֹזֶה) est fait de deux mots : *kol*, « tout », et *ḥozèh*, celui qui voit ce que les autres ne voient pas. On peut comprendre « tout voyant ».
 
 ## Le père du bâtisseur de la Source
 
-[[Shallun|Shallūn]], fils de Kol-Ḥozèh, rebâtit la porte de la Source, au bas de la ville (*Néhémie* 3:15). Un [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]] est aussi l'ancêtre d'un homme de Yəhūdāh venu habiter Yəřūshālayim (*Néhémie* 11:5). Le nom est si rare qu'il s'agit peut-être du même homme. Le livre ne dit pas s'il avait des visions, comme son nom le laisse penser.
+[[Shallun|Shallūn]], fils de Kol-Ḥozèh, rebâtit la porte de la Source, au bas de la ville (*Néhémie* 3:15). Un [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]] est aussi l'ancêtre d'un homme de [[Yehudah|Yəhūdāh]] venu habiter [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:5). Le nom est si rare qu'il s'agit peut-être du même homme. Le livre ne dit pas s'il avait des visions, comme son nom le laisse penser.
 
 ## Voir aussi
 

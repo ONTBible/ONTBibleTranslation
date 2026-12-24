@@ -7,7 +7,7 @@
 - *sh* : le « ch » de « chat ».
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Shèlaḥ* / שֶׁלַח). On y entend *shālaḥ* (שָׁלַח), ==envoyer==. C'est le verbe de **shālīaḥ**, celui qu'on envoie avec une charge.
 
@@ -21,7 +21,7 @@ Il est fils d'[[ʾAřpakhshad]], et père d'[[ʿÉvèř]] (*Genèse* 10:24). Le 
 
 C'est par lui que la ligne passe pour arriver à [[ʾAvřām]]. L'ancienne traduction grecque ajoute même un homme avant lui, nommé Kaïnan. Le texte hébreu ne le connaît pas.
 
-L'ONT aime entendre *envoyer* dans son nom. Le verbe reviendra partout ensuite : **YHWH** enverra Moshèh, puis les **nəvīʾīm**. C'est une lecture, et elle ne prouve rien sur l'origine du nom.
+L'ONT aime entendre *envoyer* dans son nom. Le verbe reviendra partout ensuite : **YHWH** enverra [[Mosheh|Moshèh]], puis les **nəvīʾīm**. C'est une lecture, et elle ne prouve rien sur l'origine du nom.
 
 ## Voir aussi
 

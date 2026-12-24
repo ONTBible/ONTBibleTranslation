@@ -7,15 +7,15 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Yèthèř* / יֶתֶר). Le nom veut dire « abondance », ce qu'il y a en plus.
 
 ## L'épée reste au fourreau
 
-Yèthèř est le fils aîné de [[Gidʿon|Gidʿōn]]. Deux **məlākhīm** de Midyān sont prisonniers devant son père. Ils ont tué ses oncles.
+Yèthèř est le fils aîné de [[Gidʿon|Gidʿōn]]. Deux **məlākhīm** de [[Midyan|Midyān]] sont prisonniers devant son père. Ils ont tué ses oncles.
 
-Gidʿōn lui dit : « *Lève-toi, tue-les !* » ==Yèthèř ne tire pas son épée, « *car il avait peur, car il était encore un jeune garçon* »== (*Juges* 8:20). Les prisonniers demandent alors à Gidʿōn de frapper lui-même. Yèthèř n'est plus nommé après cela.
+[[Gidʿon|Gidʿōn]] lui dit : « *Lève-toi, tue-les !* » ==Yèthèř ne tire pas son épée, « *car il avait peur, car il était encore un jeune garçon* »== (*Juges* 8:20). Les prisonniers demandent alors à [[Gidʿon|Gidʿōn]] de frapper lui-même. Yèthèř n'est plus nommé après cela.
 
 ## Voir aussi
 

@@ -8,15 +8,15 @@
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) associe *Yāh*, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. On n'est pas sûr du sens exact.
 
 ## Son fils auprès de Yiřməyāhū
 
-Shèlèmyāh a un fils au service du **mèlèkh** Tsidqiyyāhū : [[Yehukhal|Yəhūkhal]]. On envoie d'abord ce fils demander à [[Yirmeyahu|Yiřməyāhū]] de prier pour la ville (*Jérémie* 37:3). Il reparaît ensuite parmi ceux qui veulent le faire mourir (*Jérémie* 38:1).
+Shèlèmyāh a un fils au service du **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] : [[Yehukhal|Yəhūkhal]]. On envoie d'abord ce fils demander à [[Yirmeyahu|Yiřməyāhū]] de prier pour la ville (*Jérémie* 37:3). Il reparaît ensuite parmi ceux qui veulent le faire mourir (*Jérémie* 38:1).
 
-Dans le même chapitre, l'officier qui arrête Yiřməyāhū est lui aussi fils d'un Shèlèmyāh. Ce Shèlèmyāh-là est présenté comme fils de Ḥănanyāh, et le texte ne dit pas que ce soit le même homme.
+Dans le même chapitre, l'officier qui arrête [[Yirmeyahu|Yiřməyāhū]] est lui aussi fils d'un [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]. Ce Shèlèmyāh-là est présenté comme fils de [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], et le texte ne dit pas que ce soit le même homme.
 
 ## Voir aussi
 

@@ -9,11 +9,11 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 [[Léʾāh]] vient d'accoucher de son deuxième fils, dans une maison où elle sait qu'elle n'est pas aimée. Elle dit : « *parce que* **YHWH** *a entendu que j'étais haïe, il m'a donné celui-ci aussi* » — et elle l'appelle *Shimʿōn* (*Genèse* 29:33). (*Shimʿōn* / שִׁמְעוֹן) vient de *shāmaʿ* (שָׁמַע), ==entendre==. Le nom garde la phrase de sa mère : ==**YHWH** a entendu==. C'est l'explication du texte lui-même ; les savants, eux, hésitent sur l'origine du nom.
 
-La Septante le transcrit au plus près : Συμεών. Des siècles plus tard, au temps du Second Temple, ce sera ==le nom d'homme le plus porté== du pays, et les textes devront dire lequel — par un surnom, un métier, une ville, un père, comme pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Les *Bəsōřōth* et les *Gəvūřōth ha-Nəvīʾīm* en nomment beaucoup sans les faire paraître ailleurs : un frère de Yéshūaʿ (*Marc* 6:3), un homme de [[Yerushalayim|Yəřūshālayim]] qui prend l'enfant dans ses bras au Temple (*Luc* 2:25-28), un homme de *Kurēnē* (Cyrène) qu'on force à porter la croix (*Marc* 15:21), un des Douze qu'on appelle le zélote (*Luc* 6:15), un lépreux de [[Beit-Anyah|Béth-ʿAnyāh]] (*Marc* 14:3), un tanneur de [[Yāfō]] (*Actes des apôtres* 9:43). Tous portent ==le **shém** du fils de Léʾāh==.
+La Septante le transcrit au plus près : Συμεών. Des siècles plus tard, au temps du Second Temple, ce sera ==le nom d'homme le plus porté== du pays, et les textes devront dire lequel — par un surnom, un métier, une ville, un père, comme pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Les *Bəsōřōth* et les *Gəvūřōth ha-Nəvīʾīm* en nomment beaucoup sans les faire paraître ailleurs : un frère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 6:3), un homme de [[Yerushalayim|Yəřūshālayim]] qui prend l'enfant dans ses bras au Temple (*Luc* 2:25-28), un homme de *Kurēnē* (Cyrène) qu'on force à porter la croix (*Marc* 15:21), un des Douze qu'on appelle le zélote (*Luc* 6:15), un lépreux de [[Beit-Anyah|Béth-ʿAnyāh]] (*Marc* 14:3), un tanneur de [[Yāfō]] (*Actes des apôtres* 9:43). Tous portent ==le **shém** du fils de [[Leʾah|Léʾāh]]==.
 
 ## Les deux gestes durs
 
@@ -23,21 +23,21 @@ Avec son frère [[Lewi-fils-de-Yaʿaqov|Léwī]], il venge leur sœur Dinah. Le 
 
 ## Celui qu'on lie
 
-Des années plus tard, en [[Mitsřayim]], les frères se tiennent devant un homme qu'ils ne reconnaissent pas, et se parlent entre eux : « *nous sommes coupables envers notre frère : nous avons vu sa détresse quand il nous suppliait, et nous n'avons pas entendu* » (*Genèse* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] répond : « *ne vous l'avais-je pas dit ? … et vous n'avez pas entendu* » (42:22). Et le texte ajoute qu'ils ne savaient pas que Yōséf ==entendait==, car il y avait un interprète entre eux (42:23).
+Des années plus tard, en [[Mitsřayim]], les frères se tiennent devant un homme qu'ils ne reconnaissent pas, et se parlent entre eux : « *nous sommes coupables envers notre frère : nous avons vu sa détresse quand il nous suppliait, et nous n'avons pas entendu* » (*Genèse* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] répond : « *ne vous l'avais-je pas dit ? … et vous n'avez pas entendu* » (42:22). Et le texte ajoute qu'ils ne savaient pas que [[Yosef-fils-de-Yaʿaqov|Yōséf]] ==entendait==, car il y avait un interprète entre eux (42:23).
 
-Alors Yōséf prend Shimʿōn, et le fait lier sous leurs yeux (42:24).
+Alors [[Yosef-fils-de-Yaʿaqov|Yōséf]] prend Shimʿōn, et le fait lier sous leurs yeux (42:24).
 
 Trois fois en trois versets, le verbe du nom — *shāmaʿ* — vient de passer : ==nous n'avons pas entendu, vous n'avez pas entendu, il entendait==. Puis c'est celui qui s'appelle « il a entendu » qu'on lie. Le texte ne relie pas les deux. L'oreille peut les entendre ensemble.
 
-Rentré en [[Kenaʿan|Kənaʿan]], le père le compte parmi ses pertes, avec les mots mêmes qui disaient la disparition de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] : « *Yōséf n'est plus là, et Shimʿōn n'est plus là* » — *ʾénènnū*, il n'est pas là (42:36). On ne le fait sortir que lorsque ses frères reviennent avec [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (43:23).
+Rentré en [[Kenaʿan|Kənaʿan]], le père le compte parmi ses pertes, avec les mots mêmes qui disaient la disparition de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] : « [[Yosef-fils-de-Yaʿaqov|Yōséf]] *n'est plus là, et Shimʿōn n'est plus là* » — *ʾénènnū*, il n'est pas là (42:36). On ne le fait sortir que lorsque ses frères reviennent avec [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (43:23).
 
 ## La parole du père
 
-À la fin, Yaʿăqov les met ensemble, lui et Léwī : « *Shimʿōn et Léwī, des frères* » — et ce qu'ils tiennent en main, il l'appelle des **kélīm** de violence (*Genèse* 49:5). Il refuse que sa **kāvōd** se joigne à leur **qāhāl**, et il conclut : « *je les partagerai en Yaʿăqov, je les disperserai en Yisřāʾél* » (49:6-7).
+À la fin, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] les met ensemble, lui et [[Lewi-fils-de-Yaʿaqov|Léwī]] : « *Shimʿōn et [[Lewi-fils-de-Yaʿaqov|Léwī]], des frères* » — et ce qu'ils tiennent en main, il l'appelle des **kélīm** de violence (*Genèse* 49:5). Il refuse que sa **kāvōd** se joigne à leur **qāhāl**, et il conclut : « *je les partagerai en [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], je les disperserai en [[Yisraʾel|Yisřāʾél]]* » (49:6-7).
 
 ## La tribu dispersée
 
-Regarde ce que devient la tribu qui sort de lui. Elle reçoit sa part ==à l'intérieur de celle de [[Yehudah|Yəhūdāh]]==, parce que le lot de Yəhūdāh était trop grand pour lui (*Josué* 19:1, 9) ; et quand Yəhūdāh monte combattre, il dit à Shimʿōn ==son frère== : « *monte avec moi dans mon lot* » (*Juges* 1:3).
+Regarde ce que devient la tribu qui sort de lui. Elle reçoit sa part ==à l'intérieur de celle de [[Yehudah|Yəhūdāh]]==, parce que le lot de [[Yehudah|Yəhūdāh]] était trop grand pour lui (*Josué* 19:1, 9) ; et quand [[Yehudah|Yəhūdāh]] monte combattre, il dit à Shimʿōn ==son frère== : « *monte avec moi dans mon lot* » (*Juges* 1:3).
 
 Les nombres vont dans le même sens. Au premier dénombrement du désert, la tribu compte cinquante-neuf mille trois cents hommes (*Nombres* 1:23) ; au second, vingt-deux mille deux cents (26:14). Entre les deux il y a Pəʿōř, et l'homme qui fait entrer une Midyanite dans le camp est un chef de maison de Shimʿōn (25:14). Le texte ne relie pas ce chiffre à cet homme.
 
@@ -45,7 +45,7 @@ Quand [[Moshèh]] dote les tribus avant de mourir, ==il ne nomme pas Shimʿōn==
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[Kéfāʾ]], qui s'appelait Shimʿōn ; [[Shimʿon-le-magicien|Shimʿōn, le magicien]] ; [[Shimʿon-appelé-Niger]] ; [[Shimʿon-le-tsaddiq|Shimʿōn, le tsaddīq]].
+Le même **shém**, porté par d'autres : [[Kéfāʾ]], qui s'appelait [[Kefaʾ|Shimʿōn]] ; [[Shimʿon-le-magicien|Shimʿōn, le magicien]] ; [[Shimʿon-appelé-Niger]] ; [[Shimʿon-le-tsaddiq|Shimʿōn, le tsaddīq]].
 
 [[Léʾāh]], qui donne le nom ; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le père ; [[Lewi-fils-de-Yaʿaqov|Léwī]], le frère d'armes ; [[Shekhem|Shəkhèm]] ; [[Yehudah|Yəhūdāh]], dont le lot enveloppe le sien.
 

@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Pařʿosh* / פַּרְעֹשׁ) veut dire « puce », le petit insecte qui saute.
 
 ## Une petite bête, une grande famille
 
-[[Pedayah-fils-de-Parʿosh|Pədāyāh]], un des bâtisseurs de la muraille, est « *fils de Pařʿosh* » (*Néhémie* 3:25). C'est peut-être son père. C'est peut-être aussi l'ancêtre de sa famille : [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|les fils de Pařʿosh]] sont les premiers sur la liste des gens revenus de Bāvèl, et ils sont deux mille cent soixante-douze (*Esdras* 2:3). Le nom du plus petit des insectes était donc porté par une des plus grandes familles.
+[[Pedayah-fils-de-Parʿosh|Pədāyāh]], un des bâtisseurs de la muraille, est « *fils de Pařʿosh* » (*Néhémie* 3:25). C'est peut-être son père. C'est peut-être aussi l'ancêtre de sa famille : [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|les fils de Pařʿosh]] sont les premiers sur la liste des gens revenus de [[Bavel|Bāvèl]], et ils sont deux mille cent soixante-douze (*Esdras* 2:3). Le nom du plus petit des insectes était donc porté par une des plus grandes familles.
 
 ## Voir aussi
 

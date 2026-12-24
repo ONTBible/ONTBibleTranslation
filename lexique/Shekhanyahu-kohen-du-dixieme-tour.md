@@ -11,13 +11,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shəkhanyāhū* / שְׁכַנְיָהוּ) veut dire « **YHWH** a établi sa demeure ». Le nom finit par Yāhū, une forme courte de **YHWH**.
 
 ## Le dixième tour
 
-Les vingt-quatre familles de **kohănīm** sont tirées au sort. [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]] a le neuvième tour et Shəkhanyāhū le dixième (*1 Chroniques* 24:11). Son nom convient au moment. [[Dawid|Dāwid]] prépare la maison où **YHWH** fera sa demeure, et ces familles y serviront à tour de rôle. Un Shəkhanyāh est cité plus tard parmi les chefs des **kohănīm** revenus de Bāvèl (*Néhémie* 12:3). Il vient peut-être de la même famille.
+Les vingt-quatre familles de **kohănīm** sont tirées au sort. [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]] a le neuvième tour et Shəkhanyāhū le dixième (*1 Chroniques* 24:11). Son nom convient au moment. [[Dawid|Dāwid]] prépare la maison où **YHWH** fera sa demeure, et ces familles y serviront à tour de rôle. Un Shəkhanyāh est cité plus tard parmi les chefs des **kohănīm** revenus de [[Bavel|Bāvèl]] (*Néhémie* 12:3). Il vient peut-être de la même famille.
 
 ## Le même nom
 

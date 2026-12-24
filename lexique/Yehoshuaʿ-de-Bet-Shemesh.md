@@ -11,13 +11,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōshuaʿ* / יְהוֹשֻׁעַ). Le nom veut dire « **YHWH** sauve ». *Yəhō* est une forme courte de **YHWH**.
 
 ## Un chariot dans son champ
 
-C'est la moisson du blé, dans la vallée de Béth Shèmèsh. Les gens lèvent les yeux et voient venir un chariot tiré par deux vaches, sans conducteur. Il porte le coffre de **YHWH**, qui marque sa présence. Les Pəlishtīm, le peuple de la côte, l'avaient pris au combat, et ils le renvoient.
+C'est la moisson du blé, dans la vallée de Béth Shèmèsh. Les gens lèvent les yeux et voient venir un chariot tiré par deux vaches, sans conducteur. Il porte le coffre de **YHWH**, qui marque sa présence. Les [[Pelishtim|Pəlishtīm]], le peuple de la côte, l'avaient pris au combat, et ils le renvoient.
 
 ==Le chariot entre dans le champ de Yəhōshuaʿ et s'arrête, près d'une grande pierre.== On fend le bois du chariot et on offre les vaches en **ʿolāh**, brûlées entièrement pour **YHWH** (*1 Samuel* 6:14). La pierre est restée dans ce champ, dit le récit, « *jusqu'à ce jour* » (*1 Samuel* 6:18). De Yəhōshuaʿ lui-même, on ne sait rien de plus.
 

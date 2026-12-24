@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Səgūv* / שְׂגוּב). Le nom veut dire « élevé », placé haut, hors d'atteinte.
 
 ## L'enfant d'un homme de soixante ans
 
-[[Ḥetsron-fils-de-Perets|Ḥètsřōn]] a déjà de grands fils quand il se remarie. Il épouse une fille de [[Makhir-fils-de-Menashsheh|Mākhīř]], d'une autre tribu, celle de Mənashshèh. Le texte donne son âge : soixante ans. Səgūv naît de cette union (*1 Chroniques* 2:21).
+[[Ḥetsron-fils-de-Perets|Ḥètsřōn]] a déjà de grands fils quand il se remarie. Il épouse une fille de [[Makhir-fils-de-Menashsheh|Mākhīř]], d'une autre tribu, celle de [[Menashsheh|Mənashshèh]]. Le texte donne son âge : soixante ans. Səgūv naît de cette union (*1 Chroniques* 2:21).
 
-Par sa mère, il est lié au Gilʿād, à l'orient du Yařdén. C'est là que son fils [[Yaʾir-fils-de-Seguv|Yāʾīř]] possédera vingt-trois villes (*1 Chroniques* 2:22). Une branche de Yəhūdāh prend ainsi racine loin des siens.
+Par sa mère, il est lié au [[Gilʿad|Gilʿād]], à l'orient du [[Yarden|Yařdén]]. C'est là que son fils [[Yaʾir-fils-de-Seguv|Yāʾīř]] possédera vingt-trois villes (*1 Chroniques* 2:22). Une branche de [[Yehudah|Yəhūdāh]] prend ainsi racine loin des siens.
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה). Le nom veut dire « Yāh a fait un cadeau ». *Yāh* est une forme courte de **YHWH**.
 
 ## Deux cousins ou un oncle ?
 
-Zəvadyāh est le quatrième fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] (*1 Chroniques* 8:15). Deux versets plus loin, on relit le même nom, chez les fils d'ʾÈlpaʿal (*1 Chroniques* 8:17). Les deux hommes sont de la même tribu, Binyāmin. Et si Bəřiʿāh est lui aussi un fils d'ʾÈlpaʿal, comme la liste le laisse penser, [[Zevadyah-fils-d-ʾElpaʿal|l'autre Zəvadyāh]] est l'oncle de celui-ci.
+Zəvadyāh est le quatrième fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] (*1 Chroniques* 8:15). Deux versets plus loin, on relit le même nom, chez les fils d'[[ʾElpaʿal|ʾÈlpaʿal]] (*1 Chroniques* 8:17). Les deux hommes sont de la même tribu, [[Binyamin|Binyāmin]]. Et si [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] est lui aussi un fils d'[[ʾElpaʿal|ʾÈlpaʿal]], comme la liste le laisse penser, [[Zevadyah-fils-d-ʾElpaʿal|l'autre Zəvadyāh]] est l'oncle de celui-ci.
 
 ## Voir aussi
 

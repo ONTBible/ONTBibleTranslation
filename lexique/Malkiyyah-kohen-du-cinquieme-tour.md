@@ -7,13 +7,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) veut dire « Yāh est mon roi ». Yāh est une forme courte de **YHWH**.
 
 ## Le cinquième tour
 
-Un nom comme celui-là se dit dans un pays qui a un roi. Le jour du tirage, ce roi est présent : [[Dawid|Dāwid]] assiste à la répartition des **kohănīm**, ceux qui servent à l'autel. Malkiyyāh obtient le cinquième des vingt-quatre tours (*1 Chroniques* 24:9). [[Miyyamin-kohen-du-sixieme-tour|Miyyāmin]] vient aussitôt après, dans le même verset. Bien plus tard, à Yəřūshālayim, un **kohén** fait remonter sa famille à un Malkiyyāh (*1 Chroniques* 9:12). C'est peut-être celui-ci.
+Un nom comme celui-là se dit dans un pays qui a un roi. Le jour du tirage, ce roi est présent : [[Dawid|Dāwid]] assiste à la répartition des **kohănīm**, ceux qui servent à l'autel. Malkiyyāh obtient le cinquième des vingt-quatre tours (*1 Chroniques* 24:9). [[Miyyamin-kohen-du-sixieme-tour|Miyyāmin]] vient aussitôt après, dans le même verset. Bien plus tard, à [[Yerushalayim|Yəřūshālayim]], un **kohén** fait remonter sa famille à un Malkiyyāh (*1 Chroniques* 9:12). C'est peut-être celui-ci.
 
 ## Le même nom
 

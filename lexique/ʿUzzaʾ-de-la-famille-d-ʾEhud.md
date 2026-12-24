@@ -9,19 +9,19 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzāʾ* / עֻזָּא). Le nom vient de *ʿoz*, « la force ».
 
 ## Né après le départ ?
 
-La famille de [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] vient d'être emmenée de Gèvaʿ à Mānāḥath. Aussitôt après, on lit : « *et il engendra ʿUzzāʾ et ʾĂḥīḥud* » (*1 Chroniques* 8:7). L'ordre des mots laisse penser que les deux garçons sont nés dans la nouvelle ville. Le texte ne le dit pas clairement. Il ne dit pas non plus si leur père est Géřāʾ ou [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]].
+La famille de [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] vient d'être emmenée de Gèvaʿ à [[Manaḥat|Mānāḥath]]. Aussitôt après, on lit : « *et il engendra ʿUzzāʾ et [[ʾAḥiḥud|ʾĂḥīḥud]]* » (*1 Chroniques* 8:7). L'ordre des mots laisse penser que les deux garçons sont nés dans la nouvelle ville. Le texte ne le dit pas clairement. Il ne dit pas non plus si leur père est [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] ou [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]].
 
-Un autre [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] conduisait le chariot qui portait le coffre de **ʾĔlohīm**, du temps de Dāwid (*2 Samuel* 6:3).
+Un autre [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] conduisait le chariot qui portait le coffre de **ʾĔlohīm**, du temps de [[Dawid|Dāwid]] (*2 Samuel* 6:3).
 
 ## Voir aussi
 
-Sa maison : [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] son père.
+Sa maison : [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], peut-être son père.
 
 Ses frères : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]].
 

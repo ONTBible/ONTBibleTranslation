@@ -7,17 +7,17 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Ḥittī* / הַחִתִּי) — ==celui de [[Ḥet|Ḥéth]]==. Le **shém** du peuple est celui de son père : la table des nations fait de [[Ḥet|Ḥéth]] le second fils de [[Kenaʿan|Kənaʿan]], et le corpus dit *bəné Ḥéth*, ==les fils de Ḥéth==, là où il dira ailleurs « le Ḥittī ». Un seul mot au singulier gentilice pour toute une maison.
+(*Ḥittī* / הַחִתִּי) — ==celui de [[Ḥet|Ḥéth]]==. Le **shém** du peuple est celui de son père : la table des nations fait de [[Ḥet|Ḥéth]] le second fils de [[Kenaʿan|Kənaʿan]], et le corpus dit *bəné [[Ḥet|Ḥéth]]*, ==les fils de [[Ḥet|Ḥéth]]==, là où il dira ailleurs « le Ḥittī ». Un seul mot au singulier gentilice pour toute une maison.
 
 Le nom semble recouvrir deux choses, et il vaut mieux le savoir.
 
 Il y a les ==Hittites d'Anatolie==, dans la Turquie d'aujourd'hui, une des grandes puissances de leur temps. Ils ont combattu [[Mitsřayim]] à Qadesh. Seize ans plus tard, au treizième siècle avant notre ère, leur roi Hattusili III et Ramsès II ont conclu ==un des plus anciens traités de paix qu'on ait gardés==. On en a retrouvé la copie d'argile à Hattusa, leur capitale, et une autre est gravée à Karnak.
 
-Et il y a les ==fils de Ḥéth== de [[Kenaʿan|Kənaʿan]] — un groupe installé dans la montagne, autour de [[Ḥèvřōn]], que le récit patriarcal fréquente de près.
+Et il y a les ==fils de [[Ḥet|Ḥéth]]== de [[Kenaʿan|Kənaʿan]] — un groupe installé dans la montagne, autour de [[Ḥèvřōn]], que le récit patriarcal fréquente de près.
 
-Le texte laisse voir les deux. Au pluriel, *ha-ḥittīm* désigne des rois et un pays du septentrion : les « *rois des ḥittīm* » vont avec ceux d'[[ʾĂřām]] (*1 Rois* 10:29) et avec ceux de [[Mitsřayim]] (*2 Rois* 7:6). Autour de [[Ḥèvřōn]], on lit plutôt *bəné Ḥéth*.
+Le texte laisse voir les deux. Au pluriel, *ha-ḥittīm* désigne des rois et un pays du septentrion : les « *rois des ḥittīm* » vont avec ceux d'[[ʾĂřām]] (*1 Rois* 10:29) et avec ceux de [[Mitsřayim]] (*2 Rois* 7:6). Autour de [[Ḥèvřōn]], on lit plutôt *bəné [[Ḥet|Ḥéth]]*.
 
 Ce qui relie les uns aux autres, ==on ne le sait pas==. Peut-être des gens venus du septentrion ; peut-être un nom devenu large, donné à d'autres habitants du pays. Le texte emploie la même désignation et ne s'explique pas.
 
@@ -27,11 +27,11 @@ Ils sont le quatrième nom de la liste des dix peuples que **YHWH** énumère à
 
 ## Le tombeau acheté
 
-Au chapitre 23 de *Genèse*, les *bəné Ḥéth* reçoivent la première demande d'achat de terre que le corpus raconte. [[Sāřāh]] meurt à [[Ḥèvřōn]], et [[ʾAvřāhām]] — à qui la terre entière vient d'être promise — se tient devant eux : « *je suis un étranger et un résident parmi vous* » (*géř wə-thōshāv* / גֵּר וְתוֹשָׁב), *Genèse* 23:4. Il lui faut un endroit où enterrer sa morte. Il achète la grotte de Makhpélāh à ʿÈfřōn le Ḥittī : quatre cents sheqel d'argent, pesés devant témoins, à la porte de la ville (*Genèse* 23:10-18).
+Au chapitre 23 de *Genèse*, les *bəné [[Ḥet|Ḥéth]]* reçoivent la première demande d'achat de terre que le corpus raconte. [[Sāřāh]] meurt à [[Ḥèvřōn]], et [[ʾAvřāhām]] — à qui la terre entière vient d'être promise — se tient devant eux : « *je suis un étranger et un résident parmi vous* » (*géř wə-thōshāv* / גֵּר וְתוֹשָׁב), *Genèse* 23:4. Il lui faut un endroit où enterrer sa morte. Il achète la grotte de Makhpélāh à [[ʿEfron|ʿÈfřōn]] le Ḥittī : quatre cents sheqel d'argent, pesés devant témoins, à la porte de la ville (*Genèse* 23:10-18).
 
 Regarde ce que le récit vient de faire : ==le seul morceau de la terre promise que le patriarche possède réellement est un tombeau, et il l'a payé==. La promesse porte sur tout le pays ; ce qu'il en tient de son vivant tient dans un caveau acheté à ce peuple-là.
 
-On les croise encore plus loin. ʿÉsāw prend deux femmes chez eux (*Genèse* 26:34). Et l'homme que Dāwid envoie mourir pour lui prendre la sienne est l'un d'eux : ʾŪřiyyāh ha-ḥittī (*2 Samuel* 11:3).
+On les croise encore plus loin. [[ʿEsaw|ʿÉsāw]] prend deux femmes chez eux (*Genèse* 26:34). Et l'homme que [[Dawid|Dāwid]] envoie mourir pour lui prendre la sienne est l'un d'eux : [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] ha-ḥittī (*2 Samuel* 11:3).
 
 ## Voir aussi
 

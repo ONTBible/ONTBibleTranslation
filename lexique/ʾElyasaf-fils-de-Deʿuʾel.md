@@ -7,21 +7,21 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyāsāf* / אֶלְיָסָף). Le nom veut dire « **ʾÉl** a ajouté ». On peut le donner à un enfant qui vient agrandir la famille.
 
 ## Un compte à cinquante près
 
-ʾÈlyāsāf est le chef de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*Nombres* 1:14). Avec Moshèh, il compte les hommes en âge de se battre. Les nombres des autres tribus s'arrêtent tous à la centaine. Le sien descend jusqu'à la cinquantaine : 45 650 (*Nombres* 1:25).
+ʾÈlyāsāf est le chef de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*Nombres* 1:14). Avec [[Mosheh|Moshèh]], il compte les hommes en âge de se battre. Les nombres des autres tribus s'arrêtent tous à la centaine. Le sien descend jusqu'à la cinquantaine : 45 650 (*Nombres* 1:25).
 
 ## Au midi, avec Řəʾūvén
 
-Gād campe au midi de la tente de **YHWH**, avec les tribus de Řəʾūvén et de Shimʿōn (*Nombres* 2:14). Le sixième jour, ʾÈlyāsāf apporte son offrande pour l'autel (*Nombres* 7:42).
+[[Gad-fils-de-Yaʿaqov|Gād]] campe au midi de la tente de **YHWH**, avec les tribus de [[Reʾuven|Řəʾūvén]] et de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Nombres* 2:14). Le sixième jour, ʾÈlyāsāf apporte son offrande pour l'autel (*Nombres* 7:42).
 
-Au départ du Sīnay, il conduit sa tribu. Elle marche entre deux charges précieuses. Devant son groupe avancent les chariots qui portent la tente démontée. Derrière lui viennent les gens de Qəhāth, avec les objets du sanctuaire sur l'épaule (*Nombres* 10:17-21).
+Au départ du [[Sinai|Sīnay]], il conduit sa tribu. Elle marche entre deux charges précieuses. Devant son groupe avancent les chariots qui portent la tente démontée. Derrière lui viennent les gens de [[Qehat|Qəhāth]], avec les objets du sanctuaire sur l'épaule (*Nombres* 10:17-21).
 
-Un autre [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]], fils de Lāʾél, est justement l'un des chefs de ceux qui s'occupent de la tente.
+Un autre [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]], fils de [[Laʾel|Lāʾél]], est justement l'un des chefs de ceux qui s'occupent de la tente.
 
 ## Voir aussi
 

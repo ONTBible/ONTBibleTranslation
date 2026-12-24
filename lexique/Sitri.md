@@ -7,15 +7,15 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Sithřī* / סִתְרִי). Le nom se rattache au mot *séthèř*, l'abri, l'endroit où l'on est à couvert.
 
 ## Le troisième frère
 
-Sithřī est nommé une seule fois, avec ses frères : « *Les fils de ʿUzzīʾél : Mīshāʾél, ʾÈltsāfān et Sithřī* » (*Exode* 6:22). Son père est l'oncle de Moshèh.
+Sithřī est nommé une seule fois, avec ses frères : « *Les fils de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] : [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] et Sithřī* » (*Exode* 6:22). Son père est l'oncle de [[Mosheh|Moshèh]].
 
-Les deux aînés reparaissent au désert : ils emportent les corps des fils d'ʾAhăřon. Le récit ne parle pas de Sithřī. Plus tard, quand les *Chroniques* donnent les fils de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], elles citent deux autres noms, et pas le sien (*1 Chroniques* 23:20).
+Les deux aînés reparaissent au désert : ils emportent les corps des fils d'[[ʾAharon|ʾAhăřon]]. Le récit ne parle pas de Sithřī. Plus tard, quand les *Chroniques* donnent les fils de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], elles citent deux autres noms, et pas le sien (*1 Chroniques* 23:20).
 
 ## Voir aussi
 

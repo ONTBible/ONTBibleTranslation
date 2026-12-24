@@ -12,7 +12,7 @@
 
 On l'entend arriver avant de le voir. Les voix baissent, quelqu'un calcule déjà ce qu'il faudra donner pour qu'il passe son chemin. Il ne prendra peut-être rien. Mais il ==pèse==, et le village s'organise autour de ce poids.
 
-Voilà le **gibbōř** (*gibbōř* / גִּבּוֹר). La racine est *gāvař* : ==l'emporter==. Le mot paraît cent cinquante-neuf fois, souvent à la guerre. C'est le nom des combattants d'élite, ceux de Dāwid par exemple (2 Samuel 23:8).
+Voilà le **gibbōř** (*gibbōř* / גִּבּוֹר). La racine est *gāvař* : ==l'emporter==. Le mot paraît cent cinquante-neuf fois, souvent à la guerre. C'est le nom des combattants d'élite, ceux de [[Dawid|Dāwid]] par exemple (2 Samuel 23:8).
 
 « Héros » promet un homme admirable, et « vaillant » un homme de vertu. Le **gibbōř** est d'abord ==celui qui a le dessus==. Le mot dit la force. Il ne dit pas ce qu'on en fait.
 
@@ -24,7 +24,7 @@ Après les eaux, [[Nimřod]] « *commença à être un* **gibbōř** *sur la te
 
 ## Mais aussi le roi promis, et YHWH lui-même
 
-Il ne faut pas en conclure que le mot est mauvais. Boʿaz, l'homme droit qui relèvera Ruth, est un « *ʾīsh **gibbōř** ḥayil* », un homme de poids dans sa ville (Ruth 2:1).
+Il ne faut pas en conclure que le mot est mauvais. [[Boʿaz]], l'homme droit qui relèvera Ruth, est un « *ʾīsh **gibbōř** ḥayil* », un homme de poids dans sa ville (Ruth 2:1).
 
 L'enfant promis d'Ésaïe reçoit parmi ses noms ==*ʾÉl gibbōř*==, « **ʾÉl** puissant » (Ésaïe 9:5 (9:6)). Et **YHWH** est appelé « *le grand, le* **gibbōř** *et le redoutable, qui ne fait pas de faveur et ne prend pas de cadeau* » (Deutéronome 10:17). ==Sa force à lui sert à juger droit.== Le verset suivant nomme l'orphelin, la veuve et l'étranger.
 

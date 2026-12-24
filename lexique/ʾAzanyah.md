@@ -8,15 +8,15 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂzanyāh* / אֲזַנְיָה) veut dire « **YHWH** a entendu ». Il vient du même mot que *ʾozèn*, l'oreille : c'est tendre l'oreille vers quelqu'un. Yāh, à la fin, est une forme courte de **YHWH**.
 
 ## Le père de Yéshūaʿ
 
-Après les **kohănīm**, ce sont les Ləwiyyim qui mettent leur sceau sur l'engagement du peuple. Le premier est « *[[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]], fils d'ʾĂzanyāh* » (*Néhémie* 10:10 (10:9)).
+Après les **kohănīm**, ce sont les [[Lewi|Ləwiyyim]] qui mettent leur sceau sur l'engagement du peuple. Le premier est « *[[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]], fils d'ʾĂzanyāh* » (*Néhémie* 10:10 (10:9)).
 
-Ce Yéshūaʿ est partout dans le livre : il explique la *tōřāh* à la foule, il crie vers **YHWH** sur les marches (*Néhémie* 8:7 et 9:4). Son père n'est nommé qu'ici, sur ce document officiel.
+Ce [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] est partout dans le livre : il explique la *tōřāh* à la foule, il crie vers **YHWH** sur les marches (*Néhémie* 8:7 et 9:4). Son père n'est nommé qu'ici, sur ce document officiel.
 
 ## Voir aussi
 

@@ -7,7 +7,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yathnīʾél* / יַתְנִיאֵל) veut dire « **ʾÉl** prend à son service », comme on engage un ouvrier. **ʾÉl** est le nom de Dieu au singulier.
 

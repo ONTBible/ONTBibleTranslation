@@ -8,19 +8,19 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Bèn-Hădad* / בֶּן־הֲדַד). Le nom veut dire « fils de Hădad ». Hădad est un dieu. Avant lui, d'autres rois d'ʾĂřām ont porté ce nom, et son père a pris la place de l'un d'eux.
+(*Bèn-Hădad* / בֶּן־הֲדַד). Le nom veut dire « fils de Hădad ». Hădad est un dieu. Avant lui, d'autres rois d'[[ʾAram|ʾĂřām]] ont porté ce nom, et son père a pris la place de l'un d'eux.
 
 ## Trois défaites
 
-Pendant des années, [[Ḥazaʾel|Ḥăzāʾél]] puis son fils Bèn-Hădad tiennent Yisřāʾél sous leur main (*2 Rois* 13:3). Des villes changent de maître, et l'armée de Yisřāʾél n'est presque plus rien.
+Pendant des années, [[Ḥazaʾel|Ḥăzāʾél]] puis son fils Bèn-Hădad tiennent [[Yisraʾel|Yisřāʾél]] sous leur main (*2 Rois* 13:3). Des villes changent de maître, et l'armée de [[Yisraʾel|Yisřāʾél]] n'est presque plus rien.
 
-À la mort de son père, Bèn-Hădad devient **mèlèkh** à Dammèsèq. Le vent tourne. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** de Yisřāʾél, le bat trois fois et reprend les villes que Ḥăzāʾél avait enlevées à son père (*2 Rois* 13:24-25).
+À la mort de son père, Bèn-Hădad devient **mèlèkh** à [[Dammeseq|Dammèsèq]]. Le vent tourne. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], le bat trois fois et reprend les villes que [[Ḥazaʾel|Ḥăzāʾél]] avait enlevées à son père (*2 Rois* 13:24-25).
 
 ## Des palais en feu
 
-Le **nāvīʾ** ʿĀmōs annonce un feu contre Dammèsèq. **YHWH** y dit : « *J'enverrai un feu dans la maison de Ḥăzāʾél, et il dévorera les palais de Bèn-Hădad* » (*Amos* 1:4). Il lui reproche d'avoir écrasé le pays de Gilʿād avec des herses de fer. Le verset peut viser ce **mèlèkh**-ci. Il peut aussi parler de tous ceux qui ont porté ce nom.
+Le **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] annonce un feu contre [[Dammeseq|Dammèsèq]]. **YHWH** y dit : « *J'enverrai un feu dans la maison de [[Ḥazaʾel|Ḥăzāʾél]], et il dévorera les palais de Bèn-Hădad* » (*Amos* 1:4). Il lui reproche d'avoir écrasé le pays de [[Gilʿad|Gilʿād]] avec des herses de fer. Le verset peut viser ce **mèlèkh**-ci. Il peut aussi parler de tous ceux qui ont porté ce nom.
 
 ## Voir aussi
 

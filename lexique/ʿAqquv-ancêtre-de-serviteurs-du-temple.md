@@ -10,13 +10,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *qq* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*ʿAqqūv* / עַקּוּב) vient peut-être de *ʿāqav*, attraper par le talon, le verbe qu'on entend aussi dans le nom de Yaʿăqov.
+(*ʿAqqūv* / עַקּוּב) vient peut-être de *ʿāqav*, attraper par le talon, le verbe qu'on entend aussi dans le nom de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## Présent ici, absent là
 
-Les fils de ʿAqqūv sont des serviteurs du temple, comptés au retour de Bāvèl après ceux de [[Levanah|Ləvānāh]] et de [[Ḥagavah|Ḥăgāvāh]] (*Esdras* 2:45). Quand *Néhémie* recopie la liste, ils n'y sont plus (*Néhémie* 7:48). L'œil du copiste a peut-être sauté une ligne. Trois versets plus haut, des portiers descendent d'un autre [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]] (*Esdras* 2:42). Le livre les compte à part.
+Les fils de ʿAqqūv sont des serviteurs du temple, comptés au retour de [[Bavel|Bāvèl]] après ceux de [[Levanah|Ləvānāh]] et de [[Ḥagavah|Ḥăgāvāh]] (*Esdras* 2:45). Quand *Néhémie* recopie la liste, ils n'y sont plus (*Néhémie* 7:48). L'œil du copiste a peut-être sauté une ligne. Trois versets plus haut, des portiers descendent d'un autre [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]] (*Esdras* 2:42). Le livre les compte à part.
 
 ## Le même nom
 

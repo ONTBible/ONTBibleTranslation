@@ -7,7 +7,7 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 *Qénān* (*Qénān* / קֵינָן) ressemble beaucoup à [[Qayin]] : ==c'est presque le même nom, un peu allongé==. S'ils ont la même origine, il voudrait peut-être dire lui aussi « forgeron ». On n'en est pas sûr. En Arabie méridionale, le même nom est celui d'une divinité.
 

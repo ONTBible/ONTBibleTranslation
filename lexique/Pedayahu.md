@@ -8,13 +8,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Pədāyāhū* / פְּדָיָהוּ) veut dire « **YHWH** a racheté », comme on paie pour rendre quelqu'un libre.
 
 ## Père de Yōʾél
 
-Pədāyāhū est de la tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. Son fils [[Yoʾel-fils-de-Pedayahu|Yōʾél]] dirige la moitié de cette tribu qui vit à l'occident du Yařdén, au temps de Dāwid (*1 Chroniques* 27:20). D'autres hommes ont presque le même nom, dans sa forme courte, Pədāyāh. L'un d'eux est le grand-père d'un **mèlèkh** de Yəhūdāh, Yəhōyāqīm (*2 Rois* 23:36). Celui-ci est le seul dont le nom finisse par *-yāhū*.
+Pədāyāhū est de la tribu de [[Menashsheh|Mənashshèh]]. Son fils [[Yoʾel-fils-de-Pedayahu|Yōʾél]] dirige la moitié de cette tribu qui vit à l'occident du [[Yarden|Yařdén]], au temps de [[Dawid|Dāwid]] (*1 Chroniques* 27:20). D'autres hommes ont presque le même nom, dans sa forme courte, [[Pedayah-pere-de-Zevudah|Pədāyāh]]. L'un d'eux est le grand-père d'un **mèlèkh** de [[Yehudah|Yəhūdāh]], [[Yehoyaqim|Yəhōyāqīm]] (*2 Rois* 23:36). Celui-ci est le seul dont le nom finisse par *-yāhū*.
 
 ## Voir aussi
 

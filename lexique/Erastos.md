@@ -7,7 +7,7 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Erastos* / Ἔραστος) est un nom grec. Il vient du verbe aimer : « aimé ».
 
@@ -19,9 +19,9 @@
 
 À la fin de la lettre envoyée à Rōmē, plusieurs personnes saluent les lecteurs. L'une d'elles est « *Erastos, l'intendant de la ville* » (*Romains* 16:23). Un intendant gère les biens et l'argent d'un autre, ici ceux d'une cité entière. La lettre ne nomme pas cette ville.
 
-Dans une autre lettre, Shāʾūl donne des nouvelles des siens : « *Erastos est resté à Korinthos* » (*2 Timothée* 4:20). La ville de l'intendant était donc peut-être Korinthos.
+Dans une autre lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] donne des nouvelles des siens : « *Erastos est resté à Korinthos* » (*2 Timothée* 4:20). La ville de l'intendant était donc peut-être Korinthos.
 
-Est-ce un seul homme dans ces trois passages ? Celui d'*Actes* voyage avec Shāʾūl, celui de *Romains* a une charge qui le retient sur place. Le nom est le même, et le texte n'en dit pas plus.
+Est-ce un seul homme dans ces trois passages ? Celui d'*Actes* voyage avec [[Shaʾul-de-Tarsos|Shāʾūl]], celui de *Romains* a une charge qui le retient sur place. Le nom est le même, et le texte n'en dit pas plus.
 
 ## D'où nous le savons
 

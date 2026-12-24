@@ -9,13 +9,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן) veut dire « **YHWH** a donné ».
 
 ## Le livre dans les bagages
 
-Yəhōnāthān est un homme de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Il part avec huit autres de sa tribu, sur l'ordre du **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2 Chroniques* 17:8). Le verset suivant décrit leur travail : « *ils enseignèrent en Yəhūdāh, et ils avaient avec eux le livre de la tōřāh de **YHWH*** » (*2 Chroniques* 17:9). La *tōřāh* est l'enseignement donné par Dieu. À cette époque, un livre est un rouleau écrit à la main. Peu de gens en possèdent un.
+Yəhōnāthān est un homme de [[Lewi|Léwī]]. Il part avec huit autres de sa tribu, sur l'ordre du **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2 Chroniques* 17:8). Le verset suivant décrit leur travail : « *ils enseignèrent en [[Yehudah|Yəhūdāh]], et ils avaient avec eux le livre de la tōřāh de **YHWH*** » (*2 Chroniques* 17:9). La *tōřāh* est l'enseignement donné par Dieu. À cette époque, un livre est un rouleau écrit à la main. Peu de gens en possèdent un.
 
 ## Le même nom
 

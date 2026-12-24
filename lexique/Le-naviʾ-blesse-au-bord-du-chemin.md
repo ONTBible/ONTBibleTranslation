@@ -8,7 +8,7 @@ Il demande la même chose à un deuxième homme. Celui-là frappe, et le blesse.
 
 ## Une histoire inventée
 
-Il se poste sur la route du **mèlèkh** de Yisřāʾél, [[ʾAḥʾav|ʾAḥʾāv]], avec un bandeau sur les yeux pour ne pas être reconnu. Le roi revient de la guerre. Il a battu Bèn-Hădad, le roi d'ʾĂřām, et l'a laissé repartir libre.
+Il se poste sur la route du **mèlèkh** de [[Yisraʾel|Yisřāʾél]], [[ʾAḥʾav|ʾAḥʾāv]], avec un bandeau sur les yeux pour ne pas être reconnu. Le roi revient de la guerre. Il a battu [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], le roi d'[[ʾAram|ʾĂřām]], et l'a laissé repartir libre.
 
 Le blessé crie vers lui. On lui avait confié un prisonnier, raconte-t-il, et il devait payer de sa vie, ou d'un grand poids d'argent, si l'homme disparaissait. « *Ton serviteur était occupé ici et là, et il n'était plus là* » (*1 Rois* 20:40). Le roi répond sans hésiter : « *C'est ton **mishpāt**. C'est toi qui l'as décidé* ». Le **mishpāt**, c'est la décision du juge.
 

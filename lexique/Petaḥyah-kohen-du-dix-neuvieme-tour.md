@@ -9,13 +9,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Pəthaḥyāh* / פְּתַחְיָה) veut dire « Yāh a ouvert ». Yāh est une forme courte de **YHWH**.
 
 ## Le dix-neuvième tour
 
-Le tirage au sort des **kohănīm** touche à sa fin. Le nom de Pəthaḥyāh sort en dix-neuvième (*1 Chroniques* 24:16). Être loin dans la liste ne change rien au travail : chaque groupe entre dans la maison de **YHWH** quand vient son tour, et suit la même règle, reçue d'ʾAhăřon (*1 Chroniques* 24:19). Après l'exil, un [[Petaḥyah-Lewi-marie-à-une-etrangere|Léwī]] porte aussi ce nom (*Esdras* 10:23). Il n'est pas **kohén**.
+Le tirage au sort des **kohănīm** touche à sa fin. Le nom de Pəthaḥyāh sort en dix-neuvième (*1 Chroniques* 24:16). Être loin dans la liste ne change rien au travail : chaque groupe entre dans la maison de **YHWH** quand vient son tour, et suit la même règle, reçue d'[[ʾAharon|ʾAhăřon]] (*1 Chroniques* 24:19). Après l'exil, un [[Petaḥyah-Lewi-marie-à-une-etrangere|Léwī]] porte aussi ce nom (*Esdras* 10:23). Il n'est pas **kohén**.
 
 ## Le même nom
 

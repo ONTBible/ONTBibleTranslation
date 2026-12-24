@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) veut dire « que **ʾÉl** vive ». **ʾÉl** est un nom de Dieu.
 
 ## En tête des surveillants
 
-Yəḥīʾél est le premier nommé des dix hommes qui surveillent les réserves du Temple (*2 Chroniques* 31:13). Un [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]] descendant de Hémān a aidé à purifier la maison, au début du même règne (*2 Chroniques* 29:14). C'est peut-être lui, mais le nom est fréquent et le verset ne donne aucun père. Son travail dépend de [[Konanyahu|Kōnanyāhū]], le chef des réserves.
+Yəḥīʾél est le premier nommé des dix hommes qui surveillent les réserves du Temple (*2 Chroniques* 31:13). Un [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]] descendant de [[Heman-le-chanteur|Hémān]] a aidé à purifier la maison, au début du même règne (*2 Chroniques* 29:14). C'est peut-être lui, mais le nom est fréquent et le verset ne donne aucun père. Son travail dépend de [[Konanyahu|Kōnanyāhū]], le chef des réserves.
 
 ## Le même nom
 

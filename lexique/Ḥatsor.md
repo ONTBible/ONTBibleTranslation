@@ -8,11 +8,11 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥātsōř* / חָצוֹר) — de *ḥātséř* (*ḥātséř* / חָצֵר), ==l'enclos==, l'espace entouré d'une clôture : la cour d'une maison, le parvis de la tente, ou le hameau qui n'a pas de rempart. *Ḥātsōř* : ==le lieu enclos==.
 
-Le nom est commun, et le texte le donne à ==plusieurs lieux== : des villages de [[Yehudah|Yəhūdāh]] et de [[Binyāmīn]], et, chez [[Yirmeyahu|Yiřməyāhū]], des « royaumes de Ḥātsōř » au fond du désert, chez les fils de Qédāř. La plus connue est ==la grande ville du septentrion==, et c'est elle qu'on suit ici.
+Le nom est commun, et le texte le donne à ==plusieurs lieux== : des villages de [[Yehudah|Yəhūdāh]] et de [[Binyāmīn]], et, chez [[Yirmeyahu|Yiřməyāhū]], des « royaumes de Ḥātsōř » au fond du désert, chez les fils de [[Qedar|Qédāř]]. La plus connue est ==la grande ville du septentrion==, et c'est elle qu'on suit ici.
 
 ## Le lieu
 
@@ -20,11 +20,11 @@ Une ville immense pour son temps, au septentrion du pays, au-dessus de la vallé
 
 ## Ce que le corpus en fait
 
-Son **mèlèkh**, Yāvīn, rassemble contre [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] tous les rois du septentrion. Ils sont battus. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] revient, prend la ville, frappe son roi par l'épée — et ==il la brûle==. Le texte insiste sur ce détail, et il est unique : toutes les autres villes qui se tenaient sur leurs buttes, [[Yisřāʾél]] ne les brûla pas — ==Ḥātsōř seule, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] la brûla== (11:13).
+Son **mèlèkh**, [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], rassemble contre [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] tous les rois du septentrion. Ils sont battus. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] revient, prend la ville, frappe son roi par l'épée — et ==il la brûle==. Le texte insiste sur ce détail, et il est unique : toutes les autres villes qui se tenaient sur leurs buttes, [[Yisřāʾél]] ne les brûla pas — ==Ḥātsōř seule, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] la brûla== (11:13).
 
 ### Le second Yāvīn
 
-Puis, plus tard, le livre des *Shofətīm* fait reparaître ==un Yāvīn, roi de [[Kenaʿan|Kənaʿan]], qui règne à Ḥātsōř==. Son chef d'armée s'appelle Sīsəřāʾ ; ses neuf cents chars de fer oppriment [[Yisřāʾél]] vingt ans. C'est contre lui que [[Devorah|Dəvōřāh]] se lève. Le même **shém** de roi, la même ville, après qu'elle a été brûlée. ==Le texte ne l'explique pas== : un nom de dynastie, une ville rebâtie, deux récits d'un même souvenir — les lectures existent, et l'ONT ne tranche pas.
+Puis, plus tard, le livre des *Shofətīm* fait reparaître ==un [[Yavin-maître-de-Siseraʾ|Yāvīn]], roi de [[Kenaʿan|Kənaʿan]], qui règne à Ḥātsōř==. Son chef d'armée s'appelle [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] ; ses neuf cents chars de fer oppriment [[Yisřāʾél]] vingt ans. C'est contre lui que [[Devorah|Dəvōřāh]] se lève. Le même **shém** de roi, la même ville, après qu'elle a été brûlée. ==Le texte ne l'explique pas== : un nom de dynastie, une ville rebâtie, deux récits d'un même souvenir — les lectures existent, et l'ONT ne tranche pas.
 
 ### Ce qui suit
 
@@ -32,9 +32,9 @@ Puis, plus tard, le livre des *Shofətīm* fait reparaître ==un Yāvīn, roi de
 
 ### Ce que la terre a gardé
 
-Les ==archives de Mari, sur le [[Prat|Pəřāth]]==, la nomment déjà, des siècles avant [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Plus tard, son roi écrit au pharaon pour l'assurer de sa fidélité, et des lettres de cette correspondance ont été retrouvées en Mitsřayim, à Amarna.
+Les ==archives de Mari, sur le [[Prat|Pəřāth]]==, la nomment déjà, des siècles avant [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Plus tard, son roi écrit au pharaon pour l'assurer de sa fidélité, et des lettres de cette correspondance ont été retrouvées en [[Mitsrayim|Mitsřayim]], à Amarna.
 
-La butte s'appelle aujourd'hui Tell al-Qidāḥ. Avec sa ville basse, elle couvre plus de quatre-vingts hectares : au quatorzième siècle avant notre ère, c'était la plus grande ville du pays de Kənaʿan. Sa dernière ville kənaʿanéenne est détruite ==avant la fin du treizième siècle==. Qui l'a détruite, la terre ne le dit pas.
+La butte s'appelle aujourd'hui Tell al-Qidāḥ. Avec sa ville basse, elle couvre plus de quatre-vingts hectares : au quatorzième siècle avant notre ère, c'était la plus grande ville du pays de [[Kenaʿan|Kənaʿan]]. Sa dernière ville kənaʿanéenne est détruite ==avant la fin du treizième siècle==. Qui l'a détruite, la terre ne le dit pas.
 
 ## Voir aussi
 

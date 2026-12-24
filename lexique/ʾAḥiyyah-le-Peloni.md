@@ -9,13 +9,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה) veut dire « frère de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le Pəlonī
 
-ʾĂḥiyyāh se bat pour Dāwid. Il figure dans la liste des hommes forts qui l'ont aidé à devenir roi. Un seul mot l'accompagne : « *le Pəlonī* » (*1 Chroniques* 11:36). C'est le nom d'un lieu ou d'une famille, et on ne sait plus lequel.
+ʾĂḥiyyāh se bat pour [[Dawid|Dāwid]]. Il figure dans la liste des hommes forts qui l'ont aidé à devenir roi. Un seul mot l'accompagne : « *le Pəlonī* » (*1 Chroniques* 11:36). C'est le nom d'un lieu ou d'une famille, et on ne sait plus lequel.
 
 Un autre homme de la liste, [[Ḥelets-le-Peloni|Ḥèlèts]], porte le même surnom (*1 Chroniques* 11:27). Les deux venaient peut-être du même endroit. En hébreu, un mot tout proche veut dire « untel », celui dont on ne dit pas le nom.
 

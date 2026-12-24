@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾŪlām* / אוּלָם). On ne sait pas ce que ce nom veut dire. Il s'écrit comme le mot qui désigne le porche, à l'entrée de la maison de **YHWH** (*1 Rois* 6:3).
 
@@ -16,7 +16,7 @@
 
 ʾŪlām est le fils aîné de ʿÉshèq, le frère d'[[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:39). Ses fils sont « *des hommes vaillants à la guerre, des tireurs à l'arc* ». Avec leurs propres enfants, ils sont cent cinquante (*1 Chroniques* 8:40).
 
-La tribu de Binyāmin était connue pour ses archers. Plusieurs savaient tirer de la main droite et de la main gauche (*1 Chroniques* 12:2). Le long chapitre sur cette tribu se termine avec la famille d'ʾŪlām.
+La tribu de [[Binyamin|Binyāmin]] était connue pour ses archers. Plusieurs savaient tirer de la main droite et de la main gauche (*1 Chroniques* 12:2). Le long chapitre sur cette tribu se termine avec la famille d'ʾŪlām.
 
 ## Voir aussi
 

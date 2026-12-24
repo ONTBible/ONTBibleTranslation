@@ -7,7 +7,7 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shāfān* / שָׁפָן). Le nom est celui d'un animal, le daman : une bête de la taille d'un lapin, qui vit en groupe dans les rochers.
 
@@ -15,7 +15,7 @@
 
 Shāfān ne paraît ici que pour dire de qui [[Yaʾazanyahu|Yaʾăzanyāhū]] est le fils. Ce fils brûle de l'encens devant des images gravées, dans une pièce obscure du temple (*Ézéchiel* 8:11).
 
-Un [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] bien connu avait vécu une génération plus tôt : le secrétaire du **mèlèkh** Yoʾshiyyāhū, celui qui lui avait lu le livre de la *tōřāh* retrouvé dans le temple (*2 Rois* 22:8-10). Yaʾăzanyāhū est peut-être son fils. Le texte ne le précise pas.
+Un [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] bien connu avait vécu une génération plus tôt : le secrétaire du **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]], celui qui lui avait lu le livre de la *tōřāh* retrouvé dans le temple (*2 Rois* 22:8-10). [[Yaʾazanyahu|Yaʾăzanyāhū]] est peut-être son fils. Le texte ne le précise pas.
 
 ## Voir aussi
 

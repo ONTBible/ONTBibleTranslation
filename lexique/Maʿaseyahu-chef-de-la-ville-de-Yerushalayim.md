@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de Yāhū ». Yāhū est une forme courte de **YHWH**.
 
 ## Envoyé avec l'argent
 
-Maʿăséyāhū est « *le **sař** de la ville* », le chef de Yəřūshālayim. La dix-huitième année de son règne, Yoʾshiyyāhū veut réparer le Temple. Il envoie trois hommes de confiance : le scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], le chef de la ville, et [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], l'homme des archives (*2 Chroniques* 34:8). Ils vont trouver le **kohén** Ḥilqiyyāhū. L'argent donné par le peuple passe alors aux ouvriers, qui achètent des pierres de taille et du bois (*2 Chroniques* 34:9-11).
+Maʿăséyāhū est « *le **sař** de la ville* », le chef de [[Yerushalayim|Yəřūshālayim]]. La dix-huitième année de son règne, [[Yoʾshiyyahu|Yoʾshiyyāhū]] veut réparer le Temple. Il envoie trois hommes de confiance : le scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], le chef de la ville, et [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], l'homme des archives (*2 Chroniques* 34:8). Ils vont trouver le **kohén** [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]. L'argent donné par le peuple passe alors aux ouvriers, qui achètent des pierres de taille et du bois (*2 Chroniques* 34:9-11).
 
 ## Le même nom
 

@@ -7,21 +7,21 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *qe* : un *e* très bref, presque avalé.
 
-## Le shém
+## Le **Shém**
 
 (*Qənaz* / קְנַז). On ne sait pas ce que ce nom veut dire.
 
 ## Un nom qui reste dans la famille
 
-Kālév est appelé « *le Qənizzī* », l'homme du clan de Qənaz (*Josué* 14:6). Son parent [[Qenaz-pere-de-ʿOtniʾel|Qənaz]] est le père de ʿOthnīʾél. Et voici un petit-fils de Kālév, par [[ʾElah-fils-de-Kalev|ʾÉlāh]], qui porte encore ce nom.
+[[Kalev|Kālév]] est appelé « *le Qənizzī* », l'homme du clan de Qənaz (*Josué* 14:6). Son parent [[Qenaz-pere-de-ʿOtniʾel|Qənaz]] est le père de [[ʿOtniʾel|ʿOthnīʾél]]. Et voici un petit-fils de [[Kalev|Kālév]], par [[ʾElah-fils-de-Kalev|ʾÉlāh]], qui porte encore ce nom.
 
-La phrase est bizarre. Elle dit : « *et les fils de ʾÉlāh, et Qənaz* » (*1 Chroniques* 4:15). Un nom est peut-être tombé avant « *et* ».
+La phrase est bizarre. Elle dit : « *et les fils de [[ʾElah-fils-de-Kalev|ʾÉlāh]], et Qənaz* » (*1 Chroniques* 4:15). Un nom est peut-être tombé avant « *et* ».
 
 ## Voir aussi
 
 Sa maison : [[ʾElah-fils-de-Kalev|ʾÉlāh]] son père.
 
-Son frère : [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]].
+Peut-être son frère : [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]].
 
 ## Le même nom
 

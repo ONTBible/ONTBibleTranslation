@@ -7,13 +7,13 @@
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Miyyāmin* / מִיָּמִן) : on ne sait pas ce que ce nom veut dire.
 
 ## Un nom porté surtout par des kohănīm
 
-Les autres Miyyāmin de la Bible sont des **kohănīm**, ceux qui servent au sanctuaire. [[Miyyamin-kohen-du-sixieme-tour|L'un]] vit du temps de Dāwid (*1 Chroniques* 24:9), [[Miyyamin-kohen-revenu-de-Bavel|l'autre]] après le retour de Bāvèl (*Néhémie* 10:8 (10:7)). Celui-ci n'en est pas un. Il est compté avec le reste du peuple, dans la famille de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]. Son nom est écrit parce qu'il a pris pour femme une étrangère, après le retour de Bāvèl (*Esdras* 10:25). Il est le quatrième de sa famille sur cette liste.
+Les autres Miyyāmin de la Bible sont des **kohănīm**, ceux qui servent au sanctuaire. [[Miyyamin-kohen-du-sixieme-tour|L'un]] vit du temps de [[Dawid|Dāwid]] (*1 Chroniques* 24:9), [[Miyyamin-kohen-revenu-de-Bavel|l'autre]] après le retour de [[Bavel|Bāvèl]] (*Néhémie* 10:8 (10:7)). Celui-ci n'en est pas un. Il est compté avec le reste du peuple, dans la famille de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]. Son nom est écrit parce qu'il a pris pour femme une étrangère, après le retour de [[Bavel|Bāvèl]] (*Esdras* 10:25). Il est le quatrième de sa famille sur cette liste.
 
 ## Le même nom
 

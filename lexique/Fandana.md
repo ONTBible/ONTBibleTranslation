@@ -16,15 +16,15 @@ Un chameau crie. L'âne prend peur, il s'emballe, et les dieux tombent. ==Trois 
 
 ## Sans doute Paddan-ʾĂřām
 
-Aucun autre livre ne connaît un pays nommé Fandana. Les traducteurs du livre pensent à *Paddan-ʾĂřām*, dont le nom aurait été abîmé en passant d'une langue à l'autre. ==C'est probable, ce n'est pas prouvé.==
+Aucun autre livre ne connaît un pays nommé Fandana. Les traducteurs du livre pensent à *Paddan-[[ʾAram|ʾĂřām]]*, dont le nom aurait été abîmé en passant d'une langue à l'autre. ==C'est probable, ce n'est pas prouvé.==
 
-*Paddan-ʾĂřām* est dans la *Genèse*, et la famille d'[[ʾAvřāhām]] y tient de près. C'est de là que vient Rivqāh, la femme de [[Yitsḥāq]] (*Genèse* 25:20). C'est là que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ira chercher une épouse, et il y servira vingt ans (*Genèse* 28:2 et 31:41).
+*Paddan-[[ʾAram|ʾĂřām]]* est dans la *Genèse*, et la famille d'[[ʾAvřāhām]] y tient de près. C'est de là que vient [[Rivqah|Řivqāh]], la femme de [[Yitsḥāq]] (*Genèse* 25:20). C'est là que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ira chercher une épouse, et il y servira vingt ans (*Genèse* 28:2 et 31:41).
 
 L'ONT garde pourtant *Fandana*, parce que c'est ce que les manuscrits écrivent.
 
 ## Une route que la *Genèse* connaît
 
-Des chameaux chargés qui descendent en [[Mitsřayim]] : la *Genèse* en montre aussi. Ce sont des Yishməʿéʾlīm qui viennent de Gilʿād, avec des gommes et des baumes, et c'est à eux que des frères vendront leur frère (*Genèse* 37:25-28).
+Des chameaux chargés qui descendent en [[Mitsřayim]] : la *Genèse* en montre aussi. Ce sont des [[Yishmaʿeʾl|Yishməʿéʾlīm]] qui viennent de [[Gilʿad|Gilʿād]], avec des gommes et des baumes, et c'est à eux que des frères vendront leur frère (*Genèse* 37:25-28).
 
 Le livre place donc son histoire ==sur une route ordinaire, au milieu des affaires==. Et ce qui fait tomber les dieux, ce n'est ni un combat ni un miracle. C'est un chameau qui crie.
 

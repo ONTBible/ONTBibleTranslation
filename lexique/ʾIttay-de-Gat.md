@@ -7,27 +7,27 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾIttay* / אִתַּי). On ne sait pas ce que ce nom veut dire.
 
 ## Arrivé de la veille
 
-[[ʾAvshalom|ʾAvshālōm]] s'est soulevé contre son père. [[Dawid|Dāwid]] quitte Yəřūshālayim et regarde passer ceux qui le suivent. Parmi eux marchent six cents hommes venus de Gath, une ville des Pəlishtīm. ʾIttay est avec eux.
+[[ʾAvshalom|ʾAvshālōm]] s'est soulevé contre son père. [[Dawid|Dāwid]] quitte [[Yerushalayim|Yəřūshālayim]] et regarde passer ceux qui le suivent. Parmi eux marchent six cents hommes venus de [[Gat|Gath]], une ville des [[Pelishtim|Pəlishtīm]]. ʾIttay est avec eux.
 
-Dāwid lui conseille de faire demi-tour. ʾIttay est un étranger, exilé de son pays, et cette querelle n'est pas la sienne. « *Tu es arrivé hier* », lui dit-il, et moi, je vais sans savoir où (*2 Samuel* 15:20). Il lui souhaite **ḥèsèd**, une bonté fidèle, et vérité.
+[[Dawid|Dāwid]] lui conseille de faire demi-tour. ʾIttay est un étranger, exilé de son pays, et cette querelle n'est pas la sienne. « *Tu es arrivé hier* », lui dit-il, et moi, je vais sans savoir où (*2 Samuel* 15:20). Il lui souhaite **ḥèsèd**, une bonté fidèle, et vérité.
 
 ## « Pour la mort ou pour la vie »
 
-ʾIttay répond par un serment : « *Par la vie de **YHWH** et par la vie de mon seigneur le **mèlèkh**, là où sera mon seigneur le **mèlèkh**, pour la mort ou pour la vie, là sera ton serviteur* » (*2 Samuel* 15:21). ==Un homme de Gath jure par **YHWH** de rester, quand le propre fils de Dāwid l'a trahi.==
+ʾIttay répond par un serment : « *Par la vie de **YHWH** et par la vie de mon seigneur le **mèlèkh**, là où sera mon seigneur le **mèlèkh**, pour la mort ou pour la vie, là sera ton serviteur* » (*2 Samuel* 15:21). ==Un homme de [[Gat|Gath]] jure par **YHWH** de rester, quand le propre fils de [[Dawid|Dāwid]] l'a trahi.==
 
-Dāwid n'insiste pas. « *Va, passe* », dit-il. ʾIttay passe avec tous ses hommes et tous les petits enfants qui l'accompagnent.
+[[Dawid|Dāwid]] n'insiste pas. « *Va, passe* », dit-il. ʾIttay passe avec tous ses hommes et tous les petits enfants qui l'accompagnent.
 
 ## Un tiers de l'armée
 
-Avant la bataille, Dāwid partage ses troupes en trois. Il en confie un tiers à [[Yoʾav|Yōʾāv]], un tiers à [[ʾAvishay|ʾĂvīshay]], et un tiers à ʾIttay (*2 Samuel* 18:2). L'étranger commande donc à égalité avec les deux neveux du **mèlèkh**.
+Avant la bataille, [[Dawid|Dāwid]] partage ses troupes en trois. Il en confie un tiers à [[Yoʾav|Yōʾāv]], un tiers à [[ʾAvishay|ʾĂvīshay]], et un tiers à ʾIttay (*2 Samuel* 18:2). L'étranger commande donc à égalité avec les deux neveux du **mèlèkh**.
 
-Tous les trois reçoivent le même ordre : traiter ʾAvshālōm avec douceur (*2 Samuel* 18:5). Yōʾāv ne le respectera pas. Après la victoire, le texte ne parle plus d'ʾIttay.
+Tous les trois reçoivent le même ordre : traiter [[ʾAvshalom|ʾAvshālōm]] avec douceur (*2 Samuel* 18:5). [[Yoʾav|Yōʾāv]] ne le respectera pas. Après la victoire, le texte ne parle plus d'ʾIttay.
 
 ## Le même nom
 

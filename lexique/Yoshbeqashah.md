@@ -9,13 +9,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yoshbəqāshāh* / יׇשְׁבְּקָשָׁה) : on ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte.
 
 ## Le dix-septième tour
 
-Yoshbəqāshāh est le onzième des quatorze fils de [[Heman-le-chanteur|Hémān]], un chef de chant au temps de Dāwid (*1 Chroniques* 25:4). Comme ses frères, il est formé pour chanter à **YHWH**. En tout, 288 hommes connaissent ce métier (*1 Chroniques* 25:7). On les partage en vingt-quatre groupes de douze. Le sien passe en dix-septième (*1 Chroniques* 25:24).
+Yoshbəqāshāh est le onzième des quatorze fils de [[Heman-le-chanteur|Hémān]], un chef de chant au temps de [[Dawid|Dāwid]] (*1 Chroniques* 25:4). Comme ses frères, il est formé pour chanter à **YHWH**. En tout, 288 hommes connaissent ce métier (*1 Chroniques* 25:7). On les partage en vingt-quatre groupes de douze. Le sien passe en dix-septième (*1 Chroniques* 25:24).
 
 ## Voir aussi
 

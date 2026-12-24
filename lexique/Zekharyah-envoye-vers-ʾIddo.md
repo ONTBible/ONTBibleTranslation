@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. Yāh est une forme courte de **YHWH**.
 
 ## Lequel des deux ?
 
-Deux chefs de famille appelés Zəkhařyāh quittent Bāvèl avec ʿÈzřāʾ : [[Zekharyah-de-la-famille-de-Parʿosh|l'un]] conduit cent cinquante hommes, [[Zekharyah-fils-de-Bevay|l'autre]] vingt-huit. Peu après, ʿÈzřāʾ envoie onze hommes chercher des Ləwiyyim, et le huitième s'appelle Zəkhařyāh (*Esdras* 8:16).
+Deux chefs de famille appelés Zəkhařyāh quittent [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] : [[Zekharyah-de-la-famille-de-Parʿosh|l'un]] conduit cent cinquante hommes, [[Zekharyah-fils-de-Bevay|l'autre]] vingt-huit. Peu après, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envoie onze hommes chercher des [[Lewi|Ləwiyyim]], et le huitième s'appelle Zəkhařyāh (*Esdras* 8:16).
 
 C'est un chef, dit le verset. Il peut s'agir de l'un des deux, ou d'un troisième. Le texte n'ajoute aucun détail.
 

@@ -7,13 +7,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Mořdŏkhay* / מׇרְדֳּכַי) est un nom d'origine étrangère. On ne sait pas avec certitude ce qu'il veut dire.
 
 ## Le même que chez ʾÈstéř ?
 
-Un Mořdŏkhay rentre de Bāvèl à Yəřūshālayim, parmi les hommes qui conduisent le convoi avec [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2 ; *Néhémie* 7:7). Un autre [[Mordekhai|Mořdŏkhay]] est bien plus célèbre. Il élève sa cousine ʾÈstéř, qui devient reine. Celui-là vit à Shūshan, la ville du roi de Pāřas, et le livre d'*Esther* ne parle pas d'un retour. Rien dans le texte ne dit que les deux hommes n'en font qu'un.
+Un Mořdŏkhay rentre de [[Bavel|Bāvèl]] à [[Yerushalayim|Yəřūshālayim]], parmi les hommes qui conduisent le convoi avec [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2 ; *Néhémie* 7:7). Un autre [[Mordekhai|Mořdŏkhay]] est bien plus célèbre. Il élève sa cousine [[ʾEster|ʾÈstéř]], qui devient reine. Celui-là vit à Shūshan, la ville du roi de [[Paras|Pāřas]], et le livre d'*Esther* ne parle pas d'un retour. Rien dans le texte ne dit que les deux hommes n'en font qu'un.
 
 ## Le même nom
 

@@ -7,15 +7,15 @@
 - *g* : toujours dur, comme dans « gare ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Agabos* / Ἄγαβος). On ne sait pas ce que ce nom veut dire.
 
 ## La ceinture
 
-Agabos est un **nāvīʾ**, un homme qui porte la parole reçue d'**ʾĔlohīm**. Il vient de Yəřūshālayim. À Antiokheia, il annonce une grande famine sur toute la terre habitée. Elle arrive sous l'empereur [[Klaudios]], et les disciples envoient de l'aide en Yəhūdāh (*Actes* 11:28-29).
+Agabos est un **nāvīʾ**, un homme qui porte la parole reçue d'**ʾĔlohīm**. Il vient de [[Yerushalayim|Yəřūshālayim]]. À Antiokheia, il annonce une grande famine sur toute la terre habitée. Elle arrive sous l'empereur [[Klaudios]], et les disciples envoient de l'aide en [[Yehudah|Yəhūdāh]] (*Actes* 11:28-29).
 
-Des années plus tard, à Kaisareia, il prend la ceinture de Shāʾūl. ==Il s'en attache les pieds et les mains.== L'homme à qui elle appartient, dit-il, sera lié ainsi à Yəřūshālayim (*Actes* 21:11). Tous supplient Shāʾūl de ne pas y monter. Il y va quand même, et on l'arrête.
+Des années plus tard, à Kaisareia, il prend la ceinture de [[Shaʾul-de-Tarsos|Shāʾūl]]. ==Il s'en attache les pieds et les mains.== L'homme à qui elle appartient, dit-il, sera lié ainsi à [[Yerushalayim|Yəřūshālayim]] (*Actes* 21:11). Tous supplient [[Shaʾul-de-Tarsos|Shāʾūl]] de ne pas y monter. Il y va quand même, et on l'arrête.
 
 ## D'où nous le savons
 

@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה). Le nom veut dire « Yāh s'est paré », comme on met un bijou. *Yāh* est une forme courte de **YHWH**.
 
 ## L'homme de Botsqath
 
-ʿĂdāyāh habite Botsqath. C'est une ville de Yəhūdāh, citée ailleurs entre Lākhīsh et ʿÈglōn (*Josué* 15:39). Sa fille [[Yedidah|Yədīdāh]] a épousé le **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
+ʿĂdāyāh habite Botsqath. C'est une ville de [[Yehudah|Yəhūdāh]], citée ailleurs entre Lākhīsh et ʿÈglōn (*Josué* 15:39). Sa fille [[Yedidah|Yədīdāh]] a épousé le **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
 
 Leur fils [[Yoʾshiyyahu|Yoʾshiyyāhū]] devient **mèlèkh** à huit ans. ʿĂdāyāh est donc le grand-père d'un roi enfant. On ne le connaît que par cette phrase (*2 Rois* 22:1).
 

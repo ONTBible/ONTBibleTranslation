@@ -8,31 +8,31 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 C'est ==le même **shém**== que celui du fils de [[Léʾāh]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] : de *yādāh*, ==rendre hommage== — « *cette fois, c'est à* **YHWH** *que je rendrai hommage* », dit sa mère en le nommant (*Genèse* 29:35). Sa fiche porte la racine en entier.
 
-C'est aussi le nom de la tribu et du pays, [[Yehudah|Yəhūdāh]]. Un homme de [[Natsrat|Nātsəřath]] qui s'appelle ainsi porte le nom du quatrième fils de Yaʿăqov, et rien dans le nom ne l'en distingue. ==Le même **shém** revient.==
+C'est aussi le nom de la tribu et du pays, [[Yehudah|Yəhūdāh]]. Un homme de [[Natsrat|Nātsəřath]] qui s'appelle ainsi porte le nom du quatrième fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], et rien dans le nom ne l'en distingue. ==Le même **shém** revient.==
 
 ## Le porteur
 
-Il est l'un des frères de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Les gens du village les énumèrent quand ils s'étonnent de lui : « *n'est-il pas le charpentier, le fils de* [[Miryam-mère-de-Yeshuaʿ|Miřyām]], *le frère de Yaʿăqov, de Yose, de Yəhūdāh et de Shimʿōn ?* » (*Marc* 6:3). *Matthieu* donne la même liste, avec Yōséf pour Yose (*Matthieu* 13:55).
+Il est l'un des frères de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Les gens du village les énumèrent quand ils s'étonnent de lui : « *n'est-il pas le charpentier, le fils de* [[Miryam-mère-de-Yeshuaʿ|Miřyām]], *le frère de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], de Yose, de Yəhūdāh et de [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn]] ?* » (*Marc* 6:3). *Matthieu* donne la même liste, avec [[Yose-frere-de-Yeshuaʿ|Yōséf]] pour Yose (*Matthieu* 13:55).
 
-Le grec dit *adelfos*, frère. Les traditions ne s'accordent pas sur ce que ce mot recouvre ici — frère, demi-frère du côté de Yōséf, ou cousin. L'ONT ne tranche pas.
+Le grec dit *adelfos*, frère. Les traditions ne s'accordent pas sur ce que ce mot recouvre ici — frère, demi-frère du côté de [[Yosef-epoux-de-Miryam|Yōséf]], ou cousin. L'ONT ne tranche pas.
 
 *Jean* dit des frères qu'ils ==ne lui accordaient pas leur confiance== (*Jean* 7:5). Et après sa mort, on les retrouve à [[Yerushalayim|Yəřūshālayim]], dans la chambre haute, avec sa mère, persévérant dans la prière (*Actes des apôtres* 1:14). Entre les deux, rien n'est raconté.
 
 ## La lettre qui porte son nom
 
-Une des *ʾIggəřōth*, l'*ʾIggèřèth Yəhūdāh*, s'ouvre ainsi : « *Yəhūdāh, serviteur de Yéshūaʿ …, frère de* [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] » (*Jude* 1). Il ne se dit pas frère de Yéshūaʿ, mais ==son *doulos*==, son serviteur ; et il se situe par l'autre frère, celui qui tient Yəřūshālayim. Il ne se dit pas **shālīaḥ** non plus. Il renvoie ses lecteurs aux paroles « *dites d'avance par les* **shəlīḥīm** *de notre maître* » (*Jude* 17), comme à d'autres que lui.
+Une des *ʾIggəřōth*, l'*ʾIggèřèth Yəhūdāh*, s'ouvre ainsi : « *Yəhūdāh, serviteur de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] …, frère de* [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] » (*Jude* 1). Il ne se dit pas frère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], mais ==son *doulos*==, son serviteur ; et il se situe par l'autre frère, celui qui tient [[Yerushalayim|Yəřūshālayim]]. Il ne se dit pas **shālīaḥ** non plus. Il renvoie ses lecteurs aux paroles « *dites d'avance par les* **shəlīḥīm** *de notre maître* » (*Jude* 17), comme à d'autres que lui.
 
 La lettre est courte, vingt-cinq versets, et elle puise dans ce que le regard ordinaire ne traverse pas. Elle parle des **malʾākhīm** « *qui n'ont pas gardé leur domaine, mais ont quitté leur propre demeure* » (*Jude* 6). Elle montre [[Mīkhāʾél]] disputant à l'accusateur — le grec dit *diabolos* — le corps de [[Mosheh|Moshèh]], et n'osant pas prononcer lui-même le jugement : « *que le maître te reprenne* » (*Jude* 9). Ce sont les mots de *Zacharie* 3:2, où **ha-sātān** se tient devant le **malʾākh** de **YHWH** pour accuser : *yigʿař YHWH bəkhā*, « *que* **YHWH** *te reprenne* ». Et elle ==cite nommément== [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], qu'elle compte comme le fait *Bə-řéʾshīth* 5 : « *le septième depuis* **ʾĀdām** » (*Jude* 14). Le passage cité se lit dans le livre de *Ḥănōkh* (*1 Hénoch* 1:9).
 
 ## Un seul homme, ou deux ?
 
-La lettre se dit « *frère de Yaʿăqov* » ; *Marc* 6:3 nomme un Yəhūdāh parmi les frères de Yéshūaʿ, à côté d'un Yaʿăqov. La tradition les tient pour un seul homme, et c'est sous ce nom que l'ONT range l'auteur. ==La lettre elle-même ne fait pas le rapprochement.==
+La lettre se dit « *frère de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]* » ; *Marc* 6:3 nomme un Yəhūdāh parmi les frères de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], à côté d'un [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]. La tradition les tient pour un seul homme, et c'est sous ce nom que l'ONT range l'auteur. ==La lettre elle-même ne fait pas le rapprochement.==
 
-Les Douze comptent un autre Yəhūdāh, « *de Yaʿăqov* » (*Luc* 6:16), que *Jean* 14:22 sépare lui-même de l'ʾĪsh-Qəřiyyōth. L'auteur de la lettre, lui, ne se compte pas parmi les **shəlīḥīm**.
+Les Douze comptent un autre [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]], « *de [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]]* » (*Luc* 6:16), que *Jean* 14:22 sépare lui-même de l'[[Yehudah-ʾIsh-Qeriyyot|ʾĪsh-Qəřiyyōth]]. L'auteur de la lettre, lui, ne se compte pas parmi les **shəlīḥīm**.
 
 ## Ses petits-fils devant l'empereur
 
@@ -42,7 +42,7 @@ Sous l'empereur *Domitianus* (Domitien), on dénonce les petits-fils de Yəhūd�
 
 ## Voir aussi
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, fils de Yaʿăqov]], le fils de Léʾāh dont il porte le **shém** ; [[Yehudah|Yəhūdāh]], la tribu et le pays qui le portent aussi. [[Yehudah-ʾIsh-Qeriyyot]], l'autre Yəhūdāh des *Bəsōřōth*, à ne pas confondre avec lui.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, fils de Yaʿăqov]], le fils de [[Leʾah|Léʾāh]] dont il porte le **shém** ; [[Yehudah|Yəhūdāh]], la tribu et le pays qui le portent aussi. [[Yehudah-ʾIsh-Qeriyyot]], l'autre [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] des *Bəsōřōth*, à ne pas confondre avec lui.
 
 Sa maison : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], son frère ; [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], le frère par qui il se nomme ; [[Miryam-mère-de-Yeshuaʿ|Miřyām]] ; [[Natsrat|Nātsəřath]], le village.
 

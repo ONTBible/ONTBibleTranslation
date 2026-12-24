@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Maḥath* / מַחַת) : on ne sait pas ce que ce nom veut dire.
 
 ## Le premier debout
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] vient de parler. Il a rappelé les portes fermées, les lampes éteintes, l'encens qu'on ne brûle plus (*2 Chroniques* 29:7). « *Et les Ləwiyyim se levèrent* » : Maḥath est le premier des quatorze noms qui suivent (*2 Chroniques* 29:12). Quelques mois après, un [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] surveille les réserves de ce même Temple (*2 Chroniques* 31:13). C'est peut-être lui.
+[[Ḥizqiyyahu|Ḥizqiyyāhū]] vient de parler. Il a rappelé les portes fermées, les lampes éteintes, l'encens qu'on ne brûle plus (*2 Chroniques* 29:7). « *Et les [[Lewi|Ləwiyyim]] se levèrent* » : Maḥath est le premier des quatorze noms qui suivent (*2 Chroniques* 29:12). Quelques mois après, un [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] surveille les réserves de ce même Temple (*2 Chroniques* 31:13). C'est peut-être lui.
 
 ## Voir aussi
 

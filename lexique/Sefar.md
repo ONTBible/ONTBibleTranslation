@@ -7,7 +7,7 @@
 - *se* : un *e* très bref, presque avalé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Səfāř* / סְפָר) — un lieu d'Arabie méridionale. ==On ne sait pas ce que son nom voulait dire==, et l'on ne sait pas non plus où il était exactement.
 
@@ -15,9 +15,9 @@
 
 Il n'est nommé qu'une seule fois, et c'est pour dire jusqu'où va une famille.
 
-[[Yoqtān]] a treize fils, et le texte donne la limite de leur pays : « *leur habitation allait de Méshāʾ, en allant vers Səfāř, la montagne de l'orient* » (*Genèse* 10:30). ==D'un nom à l'autre, tout ce qui est entre les deux est à eux.==
+[[Yoqtān]] a treize fils, et le texte donne la limite de leur pays : « *leur habitation allait de [[Meshaʾ|Méshāʾ]], en allant vers Səfāř, la montagne de l'orient* » (*Genèse* 10:30). ==D'un nom à l'autre, tout ce qui est entre les deux est à eux.==
 
-Quelques lignes plus haut, le même chapitre a fait pareil pour [[Kenaʿan|Kənaʿan]]. Son pays va de Tsīdon jusqu'à ʿAzzāh, et de [[Sedom|Sədom]] jusqu'à [[Leshaʿ|Lāshaʿ]] (*Genèse* 10:19). C'est ainsi qu'on dessinait un pays sans carte : ==on nommait ses bouts==.
+Quelques lignes plus haut, le même chapitre a fait pareil pour [[Kenaʿan|Kənaʿan]]. Son pays va de [[Tsidon|Tsīdon]] jusqu'à [[ʿAzzah|ʿAzzāh]], et de [[Sedom|Sədom]] jusqu'à [[Leshaʿ|Lāshaʿ]] (*Genèse* 10:19). C'est ainsi qu'on dessinait un pays sans carte : ==on nommait ses bouts==.
 
 ## Où le chercher
 

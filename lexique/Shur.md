@@ -8,9 +8,9 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*Shūř* / שׁוּר). Un nom commun *shūř* veut dire ==le mur==. On a donc pensé à une ligne de forts qui fermait Mitsřayim du côté du désert.
+(*Shūř* / שׁוּר). Un nom commun *shūř* veut dire ==le mur==. On a donc pensé à une ligne de forts qui fermait [[Mitsrayim|Mitsřayim]] du côté du désert.
 
 Une telle ligne a existé. Dans un vieux conte égyptien, Sinouhé s'enfuit et arrive aux « *Murs du Prince* », bâtis pour arrêter les gens du désert. Il se cache dans un buisson, de peur que le garde ne le voie. ==Était-ce Shūř ?== Peut-être. Rien ne le prouve.
 

@@ -7,7 +7,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Mivsām* / מִבְשָׂם). Le nom vient sans doute de *bosèm*, le parfum, l'aromate.
 
@@ -15,7 +15,7 @@
 
 Mivsām est le quatrième fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:13). Le cinquième, au verset suivant, est [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]].
 
-Bien plus tard, dans la tribu de Shimʿōn, un homme s'appelle aussi [[Mivsam-fils-de-Shallum|Mivsām]], et son fils s'appelle Mishmāʿ (*1 Chroniques* 4:25). Les deux mêmes noms, côte à côte, dans deux peuples différents. Le texte ne dit pas s'il y a un lien entre les deux familles.
+Bien plus tard, dans la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], un homme s'appelle aussi [[Mivsam-fils-de-Shallum|Mivsām]], et son fils s'appelle [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chroniques* 4:25). Les deux mêmes noms, côte à côte, dans deux peuples différents. Le texte ne dit pas s'il y a un lien entre les deux familles.
 
 ## Voir aussi
 

@@ -9,13 +9,13 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל) veut dire « **ʾÉl** a donné ». **ʾÉl** est un nom de Dieu.
 
 ## Devant les chefs de famille
 
-L'enquête sur les mariages avec des étrangères a commencé le premier jour du dixième mois, en hiver. ʿÈzřāʾ siège avec des chefs de famille. Les hommes concernés viennent à date fixée, avec les anciens et les juges de leur ville (*Esdras* 10:14-16).
+L'enquête sur les mariages avec des étrangères a commencé le premier jour du dixième mois, en hiver. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] siège avec des chefs de famille. Les hommes concernés viennent à date fixée, avec les anciens et les juges de leur ville (*Esdras* 10:14-16).
 
 Nəthanʾél a dû passer devant eux. C'est un **kohén**, de la famille de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. Son nom est noté entre [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl]] et [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esdras* 10:22).
 

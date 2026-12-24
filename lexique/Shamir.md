@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shāmīř* / שָׁמִיר) est aussi un nom commun : la ronce, qui envahit les vignes abandonnées (*Ésaïe* 5:6). On ne sait pas si le nom de l'homme vient de là.
 
 ## Une lettre à corriger
 
-Les lettres écrites dans le verset donnent Shāmūř. Mais les copistes ont noté dans la marge qu'il fallait lire Shāmīř (*1 Chroniques* 24:24). Les deux lettres en cause se ressemblent : l'une est à peine plus longue que l'autre. Shāmīř est un Léwī, de la maison de [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]. Il est nommé quand les familles tirent au sort leur place dans le service de **YHWH**. Une ville de la montagne d'ʾÈfřayim porte le même nom (*Juges* 10:1).
+Les lettres écrites dans le verset donnent Shāmūř. Mais les copistes ont noté dans la marge qu'il fallait lire Shāmīř (*1 Chroniques* 24:24). Les deux lettres en cause se ressemblent : l'une est à peine plus longue que l'autre. Shāmīř est un [[Lewi|Léwī]], de la maison de [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]. Il est nommé quand les familles tirent au sort leur place dans le service de **YHWH**. Une ville de la montagne d'[[ʾEfrayim|ʾÈfřayim]] porte le même nom (*Juges* 10:1).
 
 ## Voir aussi
 

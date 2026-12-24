@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה) veut dire « Yāh s'est paré », comme on met un bijou. *Yāh* est une forme courte de **YHWH**.
 
 ## Une lignée courte et une lignée longue
 
-ʿĂdāyāh est un **kohén**. Il s'installe à Yəřūshālayim après le retour de Bāvèl. Deux listes donnent ses ancêtres. La première en nomme trois : [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]], Pashḥūř et Malkiyyāh (*1 Chroniques* 9:12). La seconde glisse trois noms de plus entre Yəřoḥām et Pashḥūř (*Néhémie* 11:12). En hébreu, « fils de » peut aussi vouloir dire « descendant de ». ʿĂdāyāh n'est pas venu seul : ses frères, chefs de familles, sont 242 (*Néhémie* 11:13).
+ʿĂdāyāh est un **kohén**. Il s'installe à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Deux listes donnent ses ancêtres. La première en nomme trois : [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]], [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] et [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]] (*1 Chroniques* 9:12). La seconde glisse trois noms de plus entre [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] et [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*Néhémie* 11:12). En hébreu, « fils de » peut aussi vouloir dire « descendant de ». ʿĂdāyāh n'est pas venu seul : ses frères, chefs de familles, sont 242 (*Néhémie* 11:13).
 
 ## Voir aussi
 

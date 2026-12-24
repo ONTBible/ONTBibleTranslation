@@ -9,15 +9,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) contient *Yāhū*, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Le sens exact n'est pas sûr.
 
 ## Entre Kūshī et Yəhūdī
 
-Shèlèmyāhū est le grand-père de [[Yehudi|Yəhūdī]], un messager du palais au temps du **mèlèkh** Yəhōyāqīm (*Jérémie* 36:14).
+Shèlèmyāhū est le grand-père de [[Yehudi|Yəhūdī]], un messager du palais au temps du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] (*Jérémie* 36:14).
 
-Son père s'appelle « homme de Kūsh », son petit-fils « homme de Yəhūdāh ». Certains lecteurs y voient l'histoire d'une famille venue de loin, installée peu à peu dans le pays. Le texte, lui, donne seulement les noms.
+Son père s'appelle « homme de [[Koush|Kūsh]] », son petit-fils « homme de [[Yehudah|Yəhūdāh]] ». Certains lecteurs y voient l'histoire d'une famille venue de loin, installée peu à peu dans le pays. Le texte, lui, donne seulement les noms.
 
 ## Voir aussi
 

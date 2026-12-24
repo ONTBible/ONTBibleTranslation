@@ -8,7 +8,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉthān* / אֵיתָן). Le nom veut dire « durable », ce qui ne tarit pas.
 
@@ -18,7 +18,7 @@ Quand le texte veut mesurer la sagesse de [[Shelomoh|Shəlomoh]], il nomme quatr
 
 ## Le psaume 89
 
-Un psaume porte son nom : « *poème d'ʾÉthān l'ʾÈzřāḥī* » (*Psaumes* 89:1). Il commence par chanter le **ḥèsèd** de **YHWH**, sa bonté fidèle, et la promesse faite à Dāwid. Puis tout se retourne : « *Et toi, tu as rejeté* » (*Psaumes* 89:39 (89:38)). La couronne est par terre, les murs sont ouverts. Le psaume demande où est passée la promesse.
+Un psaume porte son nom : « *poème d'ʾÉthān l'ʾÈzřāḥī* » (*Psaumes* 89:1). Il commence par chanter le **ḥèsèd** de **YHWH**, sa bonté fidèle, et la promesse faite à [[Dawid|Dāwid]]. Puis tout se retourne : « *Et toi, tu as rejeté* » (*Psaumes* 89:39 (89:38)). La couronne est par terre, les murs sont ouverts. Le psaume demande où est passée la promesse.
 
 ## Voir aussi
 

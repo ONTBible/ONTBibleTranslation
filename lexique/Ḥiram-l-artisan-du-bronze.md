@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Ḥīřām* / חִירָם). C'est sans doute une forme abrégée du nom ʾĂḥīřām. Aucun sens n'est sûr. Le **mèlèkh** de Tsoř, à la même époque, s'appelle aussi [[Ḥiram-roi-de-Tsor|Ḥīřām]].
+(*Ḥīřām* / חִירָם). C'est sans doute une forme abrégée du nom ʾĂḥīřām. Aucun sens n'est sûr. Le **mèlèkh** de [[Tsor|Tsoř]], à la même époque, s'appelle aussi [[Ḥiram-roi-de-Tsor|Ḥīřām]].
 
 ## Le fils d'une veuve
 
-[[Shelomoh|Shəlomoh]] construit la maison de **YHWH**. Il fait venir Ḥīřām de Tsoř, une ville étrangère au bord de la mer. Son père, un homme de Tsoř, travaillait déjà le bronze. Sa mère est une veuve de la tribu de Naftālī (*1 Rois* 7:14). *2 Chroniques* 2:13 (2:14) la rattache à la tribu de Dān ; les deux livres ne s'accordent pas.
+[[Shelomoh|Shəlomoh]] construit la maison de **YHWH**. Il fait venir Ḥīřām de [[Tsor|Tsoř]], une ville étrangère au bord de la mer. Son père, un homme de [[Tsor|Tsoř]], travaillait déjà le bronze. Sa mère est une veuve de la tribu de [[Naftali|Naftālī]] (*1 Rois* 7:14). *2 Chroniques* 2:13 (2:14) la rattache à la tribu de [[Dan|Dān]] ; les deux livres ne s'accordent pas.
 
 Il est « *rempli de sagesse, d'intelligence et de connaissance* », et tout ce savoir est dans ses mains : il sait faire n'importe quel ouvrage de bronze.
 

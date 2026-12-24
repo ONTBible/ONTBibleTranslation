@@ -8,13 +8,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) veut dire « œuvre de Yāh », ce que Yāh a fait. Yāh est une forme courte de **YHWH**.
 
 ## Entre un père et un fils
 
-Maʿăséyāh est nommé une fois, au milieu de sa famille : « *ʿĂzařyāh, fils de Maʿăséyāh, fils de ʿĂnanyāh* » (*Néhémie* 3:23). C'est le fils, [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]], qui répare la muraille près de sa maison. Le nom est très courant à cette époque. Un [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]] se tient à la droite de ʿÈzřāʾ le jour où il lit la Tōřāh au peuple (*Néhémie* 8:4). Personne ne peut dire si c'est lui.
+Maʿăséyāh est nommé une fois, au milieu de sa famille : « [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]]*, fils de Maʿăséyāh, fils de [[ʿAnanyah|ʿĂnanyāh]]* » (*Néhémie* 3:23). C'est le fils, [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]], qui répare la muraille près de sa maison. Le nom est très courant à cette époque. Un [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]] se tient à la droite de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] le jour où il lit la Tōřāh au peuple (*Néhémie* 8:4). Personne ne peut dire si c'est lui.
 
 ## Voir aussi
 

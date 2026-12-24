@@ -8,7 +8,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 De *shāmaʿ* (*shāmaʿ* / שָׁמַע) — ==entendre== — et d'**ʾÉl**. ==**ʾÉl** entend==. C'est un **shém** théophore, c'est-à-dire un nom qui porte celui de Dieu. On l'a retrouvé aussi dans des inscriptions d'Arabie méridionale. Et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
 
@@ -24,7 +24,7 @@ Le **malʾākh** annonce aussi ce qu'il sera : ==un onagre d'homme==, sa main co
 
 [[ʾAvřāhām]] le circoncit à treize ans, le jour même où il l'est aussi (*Genèse* 17:25-26). Et c'est avec [[Yitsḥāq]] qu'il enterrera son père, dans la grotte de Makhpélāh (*Genèse* 25:9). Les deux frères sont là, côte à côte.
 
-D'autres hommes porteront ce **shém**. L'un d'eux tue Gədalyāhū, le gouverneur laissé par [[Bāvèl]] (*Jérémie* 41:2).
+D'autres hommes porteront ce **shém**. L'un d'eux tue [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], le gouverneur laissé par [[Bāvèl]] (*Jérémie* 41:2).
 
 ## Voir aussi
 

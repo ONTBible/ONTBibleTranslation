@@ -9,31 +9,31 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Hōshéaʿ* / הוֹשֵׁעַ) — de *yāshaʿ* (יָשַׁע), la racine de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] : ==délivrer==. On y a souvent lu un sens concret, donner de l'espace : ==faire de la place à qui n'en avait plus==. L'origine est discutée, mais les psaumes parlent ainsi. La détresse, *tsāřāh*, y vient du mot de l'étroit, et c'est d'elle qu'on est délivré (*Psaumes* 34:7 (34:6)) ; et celui que **YHWH** sauve dit : « *il m'a fait sortir au large* » (*Psaumes* 18:20 (18:19)). Le nom dit ==le dégagement==, ou ==il a dégagé== — l'hébreu laisse les deux. Il lui manque une chose : ==il ne dit pas qui dégage==. Aucun **ʾÉl**, aucun *Yāh* dans ce nom.
 
 ## Le nom qu'on a complété
 
-C'était d'abord le nom du fils de [[Nūn]] — *Hōshéaʿ bin Nūn*, de la tribu d'[[ʾÈfřayim]] (*Nombres* 13:8). Puis [[Moshèh]] l'appelle autrement : *Yəhōshuaʿ* (*Nombres* 13:16). Il ne change pas la racine. ==Il ajoute le sujet== : *Yəhō-*, **YHWH**.
+C'était d'abord le nom du fils de [[Nūn]] — *Hōshéaʿ bin [[Nun|Nūn]]*, de la tribu d'[[ʾÈfřayim]] (*Nombres* 13:8). Puis [[Moshèh]] l'appelle autrement : *Yəhōshuaʿ* (*Nombres* 13:16). Il ne change pas la racine. ==Il ajoute le sujet== : *Yəhō-*, **YHWH**.
 
 Le dégagement reçoit un auteur. Et le texte, une fois encore, l'appellera de l'ancien nom (*Deutéronome* 32:44).
 
 ## Ceux qui l'ont porté après lui
 
-==Le dernier roi de [[Yisřāʾél]]== s'appelle ainsi : Hōshéaʿ fils d'ʾĔlāh, qui prend le trône par un meurtre et sous qui [[Shomron|Shoməřōn]] tombe devant [[ʾAssur|ʾAshshūř]] (*2 Rois* 15:30 ; 17:1-6). Le royaume du septentrion finit sous un roi nommé « dégagement ». Le texte ne le relève pas.
+==Le dernier roi de [[Yisřāʾél]]== s'appelle ainsi : [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] fils d'ʾĔlāh, qui prend le trône par un meurtre et sous qui [[Shomron|Shoməřōn]] tombe devant [[ʾAssur|ʾAshshūř]] (*2 Rois* 15:30 ; 17:1-6). Le royaume du septentrion finit sous un roi nommé « dégagement ». Le texte ne le relève pas.
 
-Et ==le **nāvīʾ**==, fils de Bəʾéřī, qui parle à ce même royaume dans ses dernières décennies, au temps de Yāřovʿām fils de Yōʾāsh, roi de [[Yisřāʾél]] (*Osée* 1:1). C'est lui qu'on suit ici.
+Et ==le **nāvīʾ**==, fils de [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], qui parle à ce même royaume dans ses dernières décennies, au temps de [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] fils de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], roi de [[Yisřāʾél]] (*Osée* 1:1). C'est lui qu'on suit ici.
 
 Deux autres hommes portent ce nom sans qu'on raconte rien d'eux : un chef d'[[ʾÈfřayim]] au temps de [[Dāwid]] (*1 Chroniques* 27:20), et un signataire de l'engagement au temps de Néhémie (*Néhémie* 10:24 (10:23)).
 
 ## Une maison qui est un oracle
 
-La première parole qu'il reçoit ne lui demande pas de parler. Elle lui demande ==de prendre une **ʾishshāh**== — une femme de prostitutions, Gomèř fille de Divlāyim (*Osée* 1:2-3). Ce n'est pas [[Gomèř]] fils de [[Yafet|Yèfèth]] : un autre **shém**, une autre personne.
+La première parole qu'il reçoit ne lui demande pas de parler. Elle lui demande ==de prendre une **ʾishshāh**== — une femme de prostitutions, [[Gomer-fille-de-Divlayim|Gomèř]] fille de [[Divlayim]] (*Osée* 1:2-3). Ce n'est pas [[Gomèř]] fils de [[Yafet|Yèfèth]] : un autre **shém**, une autre personne.
 
-Trois enfants naissent, et **YHWH** les nomme. *Yizřəʿèʾl* — ==**ʾÉl** sème==, le nom d'une vallée où le sang a coulé. *Loʾ-Řuḥāmāh* — ==celle dont on ne se prend pas aux entrailles==. *Loʾ-ʿAmmī* — ==pas mon peuple== (*Osée* 1:4-9).
+Trois enfants naissent, et **YHWH** les nomme. *Yizřəʿèʾl* — ==**ʾÉl** sème==, le nom d'une vallée où le sang a coulé. *Loʾ-Řuḥāmāh* — ==celle dont on ne se prend pas aux entrailles==. *Loʾ ʿAmmī* — ==pas mon peuple== (*Osée* 1:4-9).
 
-Puis les noms se retournent. « *Je dirai à Loʾ-ʿAmmī : tu es mon peuple. Et lui dira : mon* **ʾĔlohīm** » (*Osée* 2:25 (2:23)). L'enfant ne change pas. ==C'est la parole sur lui qui change.==
+Puis les noms se retournent. « *Je dirai à [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] : tu es mon peuple. Et lui dira : mon* **ʾĔlohīm** » (*Osée* 2:25 (2:23)). L'enfant ne change pas. ==C'est la parole sur lui qui change.==
 
 ## Les mots de la bəřīth
 

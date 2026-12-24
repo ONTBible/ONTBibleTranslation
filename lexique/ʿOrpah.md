@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*ʿOřpāh* / עׇרְפָּה). On ne sait pas ce que ce nom veut dire. Il ressemble au mot hébreu *ʿořèf*, la nuque, mais ʿOřpāh est de Mōʾāv.
+(*ʿOřpāh* / עׇרְפָּה). On ne sait pas ce que ce nom veut dire. Il ressemble au mot hébreu *ʿořèf*, la nuque, mais ʿOřpāh est de [[Moʾav|Mōʾāv]].
 
 ## Un baiser, et le retour
 
-Son mari [[Kilyon|Kilyōn]] est mort. Noʿŏmī, sa belle-mère, repart vers Béth Lèḥèm. ʿOřpāh et [[Rut|Řūth]] prennent la route avec elle, et toutes deux disent : « *C'est avec toi que nous retournerons, vers ton peuple* » (*Ruth* 1:10).
+Son mari [[Kilyon|Kilyōn]] est mort. [[Naʿomi|Noʿŏmī]], sa belle-mère, repart vers [[Beit-Leḥem|Béth Lèḥèm]]. ʿOřpāh et [[Rut|Řūth]] prennent la route avec elle, et toutes deux disent : « *C'est avec toi que nous retournerons, vers ton peuple* » (*Ruth* 1:10).
 
-Noʿŏmī insiste : elle n'a plus de fils à leur donner. Elles pleurent. ==ʿOřpāh embrasse sa belle-mère ; Řūth s'attache à elle== (*Ruth* 1:14). ʿOřpāh rentre chez les siens. Le livre ne le lui reproche pas : Noʿŏmī elle-même l'avait demandé.
+[[Naʿomi|Noʿŏmī]] insiste : elle n'a plus de fils à leur donner. Elles pleurent. ==ʿOřpāh embrasse sa belle-mère ; [[Rut|Řūth]] s'attache à elle== (*Ruth* 1:14). ʿOřpāh rentre chez les siens. Le livre ne le lui reproche pas : [[Naʿomi|Noʿŏmī]] elle-même l'avait demandé.
 
 ## Voir aussi
 

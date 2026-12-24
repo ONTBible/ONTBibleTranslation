@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂmořāh* / עֲמֹרָה), on la connaît en français par sa forme grecque : Gomorrhe. Pourquoi un *g* ? L'hébreu ancien avait deux sons pour une seule lettre, ע. L'un des deux, plus rauque, sonnait aux oreilles grecques comme un *g*. C'est la même chose pour [[ʿAzzah|ʿAzzāh]], devenue Gaza.
 
@@ -20,9 +20,9 @@ Le texte la nomme dix-neuf fois. ==Dix-neuf fois, [[Sedom|Sədom]] est dans le m
 
 ## Un nom pour se regarder
 
-Alors elle devient un mot, celui de la catastrophe complète. *Ésaïe* 13:19 l'emploie pour [[Bavel|Bāvèl]], *Jérémie* 49:18 pour ʾĔdōm.
+Alors elle devient un mot, celui de la catastrophe complète. *Ésaïe* 13:19 l'emploie pour [[Bavel|Bāvèl]], *Jérémie* 49:18 pour [[ʾEdom|ʾĔdōm]].
 
-Mais le plus dur n'est pas dit aux étrangers. *Ésaïe* parle à Yəřūshālayim, et lui donne ces noms-là : « *écoutez la parole de **YHWH**, chefs de* [[Sedom|Sədom]] *; prêtez l'oreille, peuple de ʿĂmořāh* » (1:10). *Jérémie* 23:14 fait de même.
+Mais le plus dur n'est pas dit aux étrangers. *Ésaïe* parle à [[Yerushalayim|Yəřūshālayim]], et lui donne ces noms-là : « *écoutez la parole de **YHWH**, chefs de* [[Sedom|Sədom]] *; prêtez l'oreille, peuple de ʿĂmořāh* » (1:10). *Jérémie* 23:14 fait de même.
 
 Le verset d'avant avait pourtant laissé une ouverture. Si **YHWH** ne nous avait gardé un petit reste, « *nous aurions été comme* [[Sedom|Sədom]] » (1:9). ==Ce qui sépare les deux villes, ce n'est pas qu'on soit meilleur. C'est qu'un reste a été gardé.==
 

@@ -6,7 +6,7 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 *Sāřay* (שָׂרַי) vient de *sař* (שַׂר), ==celui qui tient une charge, le chef==. C'est un nom de rang. Mais que dit sa fin, *-ay* ? Il y a deux réponses, et le texte n'en donne aucune.
 

@@ -7,20 +7,20 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 Deux parties : **ʾÉl**, et *dad*, de la famille de *dōd* (דּוֹד). L'ONT ne tranche pas entre les lectures :
 
 - *dōd* au sens de ==l'aimé== : « **ʾÉl** a aimé », « aimé d'**ʾÉl** » — la famille de mots où l'on cherche aussi le nom de [[Dāwid]] ;
 - *dōd* au sens de ==l'oncle, le proche parent== : « **ʾÉl** est mon parent ».
 
-Son compagnon s'appelle Médād (מֵידָד), un nom de la même famille. Les deux noms ==se font écho==, comme les deux hommes vont ensemble.
+Son compagnon s'appelle [[Medad|Médād]] (מֵידָד), un nom de la même famille. Les deux noms ==se font écho==, comme les deux hommes vont ensemble.
 
 ## Le fardeau trop lourd
 
-Au désert, le peuple réclame de la viande. Moshèh n'en peut plus : « *je ne peux pas porter seul tout ce peuple, c'est trop lourd pour moi* » (*Nombres* 11:14).
+Au désert, le peuple réclame de la viande. [[Mosheh|Moshèh]] n'en peut plus : « *je ne peux pas porter seul tout ce peuple, c'est trop lourd pour moi* » (*Nombres* 11:14).
 
-**YHWH** répond par un partage. Moshèh rassemble soixante-dix anciens autour de la tente. **YHWH** descend dans la nuée, ==prend de la **řūaḥ** qui est sur Moshèh== et la pose sur les soixante-dix. Quand la **řūaḥ** se pose sur eux, ils se mettent à parler en **nəvīʾīm** — *wa-yithnabbəʾū* (11:25).
+**YHWH** répond par un partage. [[Mosheh|Moshèh]] rassemble soixante-dix anciens autour de la tente. **YHWH** descend dans la nuée, ==prend de la **řūaḥ** qui est sur [[Mosheh|Moshèh]]== et la pose sur les soixante-dix. Quand la **řūaḥ** se pose sur eux, ils se mettent à parler en **nəvīʾīm** — *wa-yithnabbəʾū* (11:25).
 
 Puis le verset finit sur deux mots que l'hébreu laisse ouverts : *wə-loʾ yāsāfū*. ==Ou bien « ils ne recommencèrent pas », ou bien « ils ne cessèrent pas ».== Les anciennes traductions se partagent. La Septante dit qu'ils n'ajoutèrent plus rien. Onqelos, en araméen, et la Vulgate, en latin, disent qu'ils ne cessèrent pas. L'ONT ne tranche pas.
 
@@ -28,15 +28,15 @@ Puis le verset finit sur deux mots que l'hébreu laisse ouverts : *wə-loʾ yās
 
 וַיִּשָּׁאֲרוּ שְׁנֵי אֲנָשִׁים בַּמַּחֲנֶה שֵׁם הָאֶחָד אֶלְדָּד וְשֵׁם הַשֵּׁנִי מֵידָד
 
-« *Deux hommes étaient restés au camp ; le* **shém** *de l'un était ʾÈldād, et le* **shém** *du second Médād* » (*Nombres* 11:26). Ils étaient ==sur la liste== — *ba-kəthuvīm*, parmi les inscrits —, mais ils n'étaient pas sortis vers la tente. ==Et la **řūaḥ** se pose sur eux quand même==, là où ils sont, et ils parlent en **nəvīʾīm** au milieu du camp.
+« *Deux hommes étaient restés au camp ; le* **shém** *de l'un était ʾÈldād, et le* **shém** *du second [[Medad|Médād]]* » (*Nombres* 11:26). Ils étaient ==sur la liste== — *ba-kəthuvīm*, parmi les inscrits —, mais ils n'étaient pas sortis vers la tente. ==Et la **řūaḥ** se pose sur eux quand même==, là où ils sont, et ils parlent en **nəvīʾīm** au milieu du camp.
 
-Un jeune homme court le dire à Moshèh. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], fils de [[Nūn]], qui sert Moshèh depuis sa jeunesse, s'alarme : « *mon seigneur Moshèh, retiens-les !* » (11:28).
+Un jeune homme court le dire à [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], fils de [[Nūn]], qui sert [[Mosheh|Moshèh]] depuis sa jeunesse, s'alarme : « *mon seigneur [[Mosheh|Moshèh]], retiens-les !* » (11:28).
 
 ## La réponse de Moshèh
 
 הַמְקַנֵּא אַתָּה לִי וּמִי יִתֵּן כָּל עַם יְהוָה נְבִיאִים
 
-« *Es-tu jaloux pour moi ? Qui donnera que tous, dans le peuple de* **YHWH**, *soient des* **nəvīʾīm**, *que* **YHWH** *mette sa* **řūaḥ** *sur eux !* » (11:29). ==Moshèh ne défend pas sa place.== Il souhaite qu'elle cesse d'être rare. Ce qu'ʾÈldād et Médād ont reçu hors du lieu prévu, il le voudrait pour tous.
+« *Es-tu jaloux pour moi ? Qui donnera que tous, dans le peuple de* **YHWH**, *soient des* **nəvīʾīm**, *que* **YHWH** *mette sa* **řūaḥ** *sur eux !* » (11:29). ==[[Mosheh|Moshèh]] ne défend pas sa place.== Il souhaite qu'elle cesse d'être rare. Ce qu'ʾÈldād et [[Medad|Médād]] ont reçu hors du lieu prévu, il le voudrait pour tous.
 
 Le vœu ne reste pas sans écho. *Joël* 3:1 (2:28) l'annonce comme une chose à venir : « *je répandrai ma* **řūaḥ** *sur tout* **bāsāř**, *et vos fils et vos filles parleront en* **nəvīʾīm** ». Et *Actes des apôtres* 2:17 le cite au jour de Shāvuʿoth.
 

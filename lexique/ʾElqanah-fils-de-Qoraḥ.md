@@ -8,15 +8,15 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה). Le nom veut dire « **ʾÉl** a créé », ou « **ʾÉl** a acquis ». Le verbe hébreu a les deux sens.
 
 ## Frère ou fils ?
 
-L'*Exode* donne trois fils à [[Qoraḥ|Qořaḥ]] : ʾAssīř, ʾÈlqānāh et ʾĂvīʾāsāf (*Exode* 6:24). Les *Chroniques* alignent les mêmes noms autrement, comme s'ils se suivaient de père en fils : « *ʾÈlqānāh son fils, et ʾÈvyāsāf son fils* » (*1 Chroniques* 6:8 (6:23)). Le texte n'explique pas la différence.
+L'*Exode* donne trois fils à [[Qoraḥ|Qořaḥ]] : [[ʾAssir-fils-de-Qoraḥ|ʾAssīř]], ʾÈlqānāh et [[ʾEvyasaf|ʾĂvīʾāsāf]] (*Exode* 6:24). Les *Chroniques* alignent les mêmes noms autrement, comme s'ils se suivaient de père en fils : « *ʾÈlqānāh son fils, et [[ʾEvyasaf|ʾÈvyāsāf]] son fils* » (*1 Chroniques* 6:8 (6:23)). Le texte n'explique pas la différence.
 
-Le nom reste dans la famille. Bien plus tard, un autre [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], descendant de Qořaḥ, sera le père de Shəmūʾél.
+Le nom reste dans la famille. Bien plus tard, un autre [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], descendant de [[Qoraḥ|Qořaḥ]], sera le père de [[Shemuʾel|Shəmūʾél]].
 
 ## Voir aussi
 

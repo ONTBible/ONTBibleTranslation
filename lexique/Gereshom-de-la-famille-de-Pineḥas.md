@@ -10,13 +10,13 @@
 - *sh* : le « ch » de « chat ».
 - *m* : il s'entend : on dit *o*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Géřəshom* / גֵּרְשֹׁם). Un fils de Moshèh s'appelait [[Gereshom-fils-de-Mosheh|Géřəshom]]. Pour lui, le texte rapproche le nom de *géř*, l'étranger qui vit chez les autres (*Exode* 2:22).
+(*Géřəshom* / גֵּרְשֹׁם). Un fils de [[Mosheh|Moshèh]] s'appelait [[Gereshom-fils-de-Mosheh|Géřəshom]]. Pour lui, le texte rapproche le nom de *géř*, l'étranger qui vit chez les autres (*Exode* 2:22).
 
 ## Le premier de la liste
 
-Quand ʿÈzřāʾ remonte de Bāvèl, il écrit les noms des chefs qui l'accompagnent. Géřəshom vient en tête. Il descend de [[Pinḥas|Pīnəḥās]], le petit-fils d'ʾAhăřon (*Esdras* 8:2). ʿÈzřāʾ descend lui aussi de Pīnəḥās : ils sont de la même branche de **kohănīm**, ceux qui servent au sanctuaire.
+Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] remonte de [[Bavel|Bāvèl]], il écrit les noms des chefs qui l'accompagnent. Géřəshom vient en tête. Il descend de [[Pinḥas|Pīnəḥās]], le petit-fils d'[[ʾAharon|ʾAhăřon]] (*Esdras* 8:2). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] descend lui aussi de [[Pinḥas|Pīnəḥās]] : ils sont de la même branche de **kohănīm**, ceux qui servent au sanctuaire.
 
 Pour les familles qui suivent, la liste compte les hommes. Pour celle de Géřəshom, elle ne donne pas de nombre.
 

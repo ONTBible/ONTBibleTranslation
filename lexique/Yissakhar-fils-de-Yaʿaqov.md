@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ss* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Yissākhāř* / יִשָּׂשכָר) — de *sākhař* (*sākhāř* / שָׂכָר), ==le salaire== : ce qu'on paie à un ouvrier pour son travail. On a lu le nom *yésh sākhař*, ==il y a un salaire==, ou *ʾīsh sākhař*, ==l'homme du salaire==. Le sens premier reste incertain ; le texte ne choisit pas, et l'ONT non plus.
 
@@ -24,7 +24,7 @@ Un enfant né d'un marché entre deux sœurs, et nommé du mot de la paie.
 
 Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le dit « *âne osseux, couché entre les enclos* ». Le dernier mot, *mishpəthayim*, est rare et discuté : les enclos des brebis, ou les foyers du camp. Il voit que le repos est **tōv** et que la terre est agréable — « *et il tendit l'épaule pour porter, et devint un corvéable* » (*Genèse* 49:14-15). Le fils du salaire finit ==à la corvée==. Le texte ne commente pas.
 
-La parole est adressée au fils ; elle regarde déjà vers la tribu qui sortira de lui. Il descend en [[Mitsřayim]] avec quatre fils, Tōlāʿ, Puwwāh, Yov et Shimron (*Genèse* 46:13), et leurs noms reviendront dans cette tribu.
+La parole est adressée au fils ; elle regarde déjà vers la tribu qui sortira de lui. Il descend en [[Mitsřayim]] avec quatre fils, [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], [[Puwwah|Puwwāh]], Yov et Shimron (*Genèse* 46:13), et leurs noms reviendront dans cette tribu.
 
 ## Voir aussi
 
@@ -32,7 +32,7 @@ Sa maison : [[Léʾāh]] sa mère, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son 
 
 Ce que son nom deviendra : [[Yissākhāř]], la tribu.
 
-Le même **shém**, porté par un autre : un portier, septième fils d'ʿOvéd ʾĔdōm (*1 Chroniques* 26:5).
+Le même **shém**, porté par un autre : un portier, septième fils d'[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] (*1 Chroniques* 26:5).
 
 ## Le même nom
 

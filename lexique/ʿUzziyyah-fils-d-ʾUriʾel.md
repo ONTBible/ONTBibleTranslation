@@ -9,15 +9,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzziyyāh* / עֻזִּיָּה). Le nom veut dire « ma force est Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Deux noms, comme le mèlèkh
 
-ʿUzziyyāh est de la tribu de Léwī, fils d'[[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]] et père de [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1 Chroniques* 6:9 (6:24)). Dans la liste qui remonte depuis Hémān, l'homme placé là s'appelle ʿĂzařyāh (*1 Chroniques* 6:21 (6:36)).
+ʿUzziyyāh est de la tribu de [[Lewi|Léwī]], fils d'[[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]] et père de [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1 Chroniques* 6:9 (6:24)). Dans la liste qui remonte depuis [[Heman-le-chanteur|Hémān]], l'homme placé là s'appelle ʿĂzařyāh (*1 Chroniques* 6:21 (6:36)).
 
-Il y a un cas semblable, et il est sûr. Un **mèlèkh** de Yəhūdāh est nommé tantôt [[ʿUzziyyahu|ʿUzziyyāh]], tantôt ʿĂzařyāh. Les deux noms se ressemblent et ont pu servir pour une seule personne.
+Il y a un cas semblable, et il est sûr. Un **mèlèkh** de [[Yehudah|Yəhūdāh]] est nommé tantôt [[ʿUzziyyahu|ʿUzziyyāh]], tantôt [[ʿUzziyyahu|ʿĂzařyāh]]. Les deux noms se ressemblent et ont pu servir pour une seule personne.
 
 ## Voir aussi
 

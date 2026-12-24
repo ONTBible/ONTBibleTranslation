@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAzgād* / עַזְגָּד). On croit y entendre deux mots hébreux, *ʿaz*, fort, et *gad*, la chance. Le sens de l'ensemble n'est pas sûr.
 
 ## Onze cents hommes d'écart
 
-ʿAzgād est le septième des chefs du peuple qui scellent l'engagement (*Néhémie* 10:16 (10:15)). Une famille [[ʿAzgad-ancêtre-d-une-famille-du-premier-retour|ʿAzgād]] était rentrée de Bāvèl au premier retour.
+ʿAzgād est le septième des chefs du peuple qui scellent l'engagement (*Néhémie* 10:16 (10:15)). Une famille [[ʿAzgad-ancêtre-d-une-famille-du-premier-retour|ʿAzgād]] était rentrée de [[Bavel|Bāvèl]] au premier retour.
 
 Les deux copies de la liste ne s'accordent pas sur elle. L'une compte 1 222 hommes (*Esdras* 2:12), l'autre 2 322 (*Néhémie* 7:17). Le chef qui pose son sceau représente peut-être cette famille. On ne sait rien d'autre de lui.
 

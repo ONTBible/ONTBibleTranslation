@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Bāřūkh* / בָּרוּךְ) veut dire « béni ».
 

@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Shimřāth* / שִׁמְרָת). Le nom vient du verbe *shāmař*, « garder ».
 
 ## Le dernier fils
 
-Shimřāth termine la liste des neuf fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]]. Le nom du père est écrit juste après le sien (*1 Chroniques* 8:21). Trois versets plus haut, un fils d'ʾÈlpaʿal, [[Yishmeray|Yishməřay]], tirait son nom du même verbe. Les deux familles sont de la tribu de Binyāmin et vivent à Yəřūshālayim. De Shimřāth, on ne connaît aucun acte.
+Shimřāth termine la liste des neuf fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]]. Le nom du père est écrit juste après le sien (*1 Chroniques* 8:21). Trois versets plus haut, un fils d'[[ʾElpaʿal|ʾÈlpaʿal]], [[Yishmeray|Yishməřay]], tirait son nom du même verbe. Les deux familles sont de la tribu de [[Binyamin|Binyāmin]] et vivent à [[Yerushalayim|Yəřūshālayim]]. De Shimřāth, on ne connaît aucun acte.
 
 ## Voir aussi
 

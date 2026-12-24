@@ -7,13 +7,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Mikhřī* / מִכְרִי). Le nom ressemble au verbe *mākhař*, « vendre ». Le sens reste incertain.
 
 ## Un grand-père de Binyāmin
 
-Mikhřī est le père de [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] et le grand-père d'[[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], qui vit à Yəřūshālayim après le retour de Bāvèl (*1 Chroniques* 9:8). Aucun autre homme de la Bible ne s'appelle ainsi. On ignore où il a vécu lui-même. Deux générations avant le petit-fils, il était peut-être encore parmi les déportés.
+Mikhřī est le père de [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] et le grand-père d'[[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], qui vit à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]] (*1 Chroniques* 9:8). Aucun autre homme de la Bible ne s'appelle ainsi. On ignore où il a vécu lui-même. Deux générations avant le petit-fils, il était peut-être encore parmi les déportés.
 
 ## Voir aussi
 

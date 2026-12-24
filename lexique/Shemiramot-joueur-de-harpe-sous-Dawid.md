@@ -9,21 +9,21 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmīřāmōth* / שְׁמִירָמוֹת) : on ne sait pas ce que ce nom veut dire.
 
 ## Troisième harpe
 
-Shəmīřāmōth est l'un des Ləwiyyim que [[Dawid|Dāwid]] fait choisir pour le grand jour. Le coffre de **YHWH** va entrer à Yəřūshālayim. Les trois maîtres frappent des cymbales de bronze. Derrière eux, Shəmīřāmōth joue de la harpe, le troisième des huit (*1 Chroniques* 15:20).
+Shəmīřāmōth est l'un des [[Lewi|Ləwiyyim]] que [[Dawid|Dāwid]] fait choisir pour le grand jour. Le coffre de **YHWH** va entrer à [[Yerushalayim|Yəřūshālayim]]. Les trois maîtres frappent des cymbales de bronze. Derrière eux, Shəmīřāmōth joue de la harpe, le troisième des huit (*1 Chroniques* 15:20).
 
-Dāwid danse devant tout le monde. À une fenêtre, sa **ʾishshāh** Mīkhal le regarde et le méprise (*1 Chroniques* 15:29).
+[[Dawid|Dāwid]] danse devant tout le monde. À une fenêtre, sa **ʾishshāh** [[Mikhal|Mīkhal]] le regarde et le méprise (*1 Chroniques* 15:29).
 
 ## Il reste
 
 Après la fête, tous les musiciens ne sont pas gardés. Shəmīřāmōth l'est. Il joue désormais devant la tente du coffre, dans l'équipe d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5). Dans les trois listes, il est suivi du même homme, [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]].
 
-Plus d'un siècle après, un [[Shemiramot-Lewi-envoye-par-Yehoshafat|autre Léwī]] du même nom parcourt les villes de Yəhūdāh pour enseigner le peuple (*2 Chroniques* 17:8).
+Plus d'un siècle après, un [[Shemiramot-Lewi-envoye-par-Yehoshafat|autre Léwī]] du même nom parcourt les villes de [[Yehudah|Yəhūdāh]] pour enseigner le peuple (*2 Chroniques* 17:8).
 
 ## Le même nom
 

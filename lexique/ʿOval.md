@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʿŌvāl* / עוֹבָל). Le texte n'explique pas ce nom, et ==les copistes eux-mêmes hésitaient== sur sa forme. *Genèse* 10:28 écrit ʿŌvāl ; *1 Chroniques* 1:22 écrit ʿÉvāl. Une seule lettre change, un *wāw* devient un *yōd*, et les deux lettres se ressemblent beaucoup à l'œil.
 
@@ -19,7 +19,7 @@ Lequel des deux comptes est le premier ? Certains pensent que la liste avait dou
 
 On a rapproché ʿŌvāl d'un nom de lieu courant au Yémen, *ʿAbīl*. C'est une supposition.
 
-Il y a, dans le même livre, un autre ʿÉvāl : un petit-fils de Séʿīř (*Genèse* 36:23). Et une montagne porte aussi ce nom, en face de Gərizzīm (*Deutéronome* 11:29). Rien ne les relie à lui.
+Il y a, dans le même livre, un autre [[ʿEval|ʿÉvāl]] : un petit-fils de [[Seʿir|Séʿīř]] (*Genèse* 36:23). Et une montagne porte aussi ce nom, en face de Gərizzīm (*Deutéronome* 11:29). Rien ne les relie à lui.
 
 ## Voir aussi
 

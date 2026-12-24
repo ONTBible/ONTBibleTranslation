@@ -10,19 +10,19 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Pathřusīm* / פַּתְרֻסִים) nomme ==les gens de Pathřōs==. Le nom est égyptien : il veut dire ==« le pays du midi »==. C'est la Haute [[Mitsřayim]], en amont du fleuve.
 
-Les voisins l'appelaient de même. Le roi d'Assyrie Asarhaddon, qui conquit Mitsřayim au septième siècle avant notre ère, se dit « *roi des rois de* Muṣur, *de* Paturisi *et de* Kūsi » : la Basse-Égypte, la Haute-Égypte et [[Koush|Kūsh]].
+Les voisins l'appelaient de même. Le roi d'Assyrie Asarhaddon, qui conquit [[Mitsrayim|Mitsřayim]] au septième siècle avant notre ère, se dit « *roi des rois de* Muṣur, *de* Paturisi *et de* [[Koush|Kūsi]] » : la Basse-Égypte, la Haute-Égypte et [[Koush|Kūsh]].
 
 ## D'où l'on revient
 
 La table des nations range Pathřusīm parmi les fils de [[Mitsřayim]] (Genèse 10:14). Puis les **nəvīʾīm** reprennent le nom.
 
-Ézéchiel appelle Pathřōs ==le pays d'origine== des Mitsřīm (Ézéchiel 29:14). Jérémie, lui, y trouve les siens. Après la ruine de Yəřūshālayim, des Judéens sont allés vivre là, et il leur parle en « *pays de* Pathřōs » (Jérémie 44:1 et 44:15).
+Ézéchiel appelle Pathřōs ==le pays d'origine== des [[Mitsrayim|Mitsřīm]] (Ézéchiel 29:14). Jérémie, lui, y trouve les siens. Après la ruine de [[Yerushalayim|Yəřūshālayim]], des Judéens sont allés vivre là, et il leur parle en « *pays de* Pathřōs » (Jérémie 44:1 et 44:15).
 
-Ésaïe voit plus loin. Un jour, **YHWH** étendra la main une seconde fois pour racheter le reste de son peuple, « *d'*[[ʾAssur|ʾAshshūř]] *et de* Mitsřayim, *de* Pathřōs *et de* Kūsh » (Ésaïe 11:11). Ce sont ==les trois mêmes noms, dans le même ordre==, que dans le titre du roi d'Assyrie. Ce que l'empire énumère pour dire ce qu'il possède, le **nāvīʾ** l'énumère pour dire ==d'où l'on reviendra==.
+Ésaïe voit plus loin. Un jour, **YHWH** étendra la main une seconde fois pour racheter le reste de son peuple, « *d'*[[ʾAssur|ʾAshshūř]] *et de* [[Mitsrayim|Mitsřayim]], *de* Pathřōs *et de* [[Koush|Kūsh]] » (Ésaïe 11:11). Ce sont ==les trois mêmes noms, dans le même ordre==, que dans le titre du roi d'Assyrie. Ce que l'empire énumère pour dire ce qu'il possède, le **nāvīʾ** l'énumère pour dire ==d'où l'on reviendra==.
 
 ## Voir aussi
 

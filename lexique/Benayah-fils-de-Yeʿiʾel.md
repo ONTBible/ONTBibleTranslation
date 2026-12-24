@@ -7,15 +7,15 @@
 - *be* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bənāyāh* / בְּנָיָה) veut dire « Yāh a bâti ». Yāh est une forme courte de **YHWH**.
 
 ## Le grand-père de celui qui parle
 
-Une grande armée marche contre Yəhūdāh. Tout le peuple est debout devant le Temple, avec les femmes et les petits enfants, et il attend une réponse de **YHWH**.
+Une grande armée marche contre [[Yehudah|Yəhūdāh]]. Tout le peuple est debout devant le Temple, avec les femmes et les petits enfants, et il attend une réponse de **YHWH**.
 
-C'est un Léwī qui la donne : [[Yaḥaziʾel|Yaḥăzīʾél]], le petit-fils de Bənāyāh. Avant de rapporter ses mots, le livre remonte sa famille sur quatre générations (*2 Chroniques* 20:14). Bənāyāh y est au milieu, entre son fils [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]] et son père [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél]]. On ne sait rien de plus sur lui.
+C'est un [[Lewi|Léwī]] qui la donne : [[Yaḥaziʾel|Yaḥăzīʾél]], le petit-fils de Bənāyāh. Avant de rapporter ses mots, le livre remonte sa famille sur quatre générations (*2 Chroniques* 20:14). Bənāyāh y est au milieu, entre son fils [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]] et son père [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél]]. On ne sait rien de plus sur lui.
 
 ## Voir aussi
 

@@ -10,15 +10,15 @@
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shammūaʿ* / שַׁמּוּעַ). On ne sait pas ce que ce nom veut dire.
 
 ## En tête de la seconde liste
 
-[[Dawid|Dāwid]] quitte Ḥèvřōn et fait de Yəřūshālayim sa ville. D'autres fils lui naissent là. Le premier nommé est Shammūaʿ (*2 Samuel* 5:14).
+[[Dawid|Dāwid]] quitte [[Ḥevron|Ḥèvřōn]] et fait de [[Yerushalayim|Yəřūshālayim]] sa ville. D'autres fils lui naissent là. Le premier nommé est Shammūaʿ (*2 Samuel* 5:14).
 
-Une autre liste met à cette place Shimʿāʾ, et lui donne pour mère [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*1 Chroniques* 3:5). C'est sans doute le même fils, au nom un peu différent. Il est cité avant Shəlomoh, mais c'est Shəlomoh qui régnera. Aucun récit ne parle de Shammūaʿ.
+Une autre liste met à cette place Shimʿāʾ, et lui donne pour mère [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*1 Chroniques* 3:5). C'est sans doute le même fils, au nom un peu différent. Il est cité avant [[Shelomoh|Shəlomoh]], mais c'est [[Shelomoh|Shəlomoh]] qui régnera. Aucun récit ne parle de Shammūaʿ.
 
 ## Voir aussi
 

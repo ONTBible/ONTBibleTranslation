@@ -7,15 +7,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Hōdiyyāh* / הוֹדִיָּה). Le nom veut dire « Yāh est ma splendeur ». *Yāh* est une forme courte de **YHWH**.
 
 ## Une phrase qu'on lit de deux façons
 
-Le verset dit : « *et les fils de la **ʾishshāh** de Hōdiyyāh, sœur de Naḥam* » (*1 Chroniques* 4:19). On peut comprendre que Hōdiyyāh est un homme, et que sa femme, sans nom, est la sœur de [[Naḥam-fils-de-Hodiyyah|Naḥam]]. On peut aussi comprendre que Hōdiyyāh est la femme elle-même. Partout ailleurs, ce nom est porté par des hommes.
+Le verset dit : « *et les fils de la **ʾishshāh** de Hōdiyyāh, sœur de [[Naḥam-fils-de-Hodiyyah|Naḥam]]* » (*1 Chroniques* 4:19). On peut comprendre que Hōdiyyāh est un homme, et que sa femme, sans nom, est la sœur de [[Naḥam-fils-de-Hodiyyah|Naḥam]]. On peut aussi comprendre que Hōdiyyāh est la femme elle-même. Partout ailleurs, ce nom est porté par des hommes.
 
-Deux villes de Yəhūdāh se rattachent à ses enfants : Qəʿīlāh et ʾÈshtəmoaʿ.
+Deux villes de [[Yehudah|Yəhūdāh]] se rattachent à ses enfants : Qəʿīlāh et ʾÈshtəmoaʿ.
 
 ## Voir aussi
 

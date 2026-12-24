@@ -8,15 +8,15 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) veut dire « œuvre de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Nommé dans une lettre
 
-Une lettre part de Yəřūshālayim pour les exilés de Bāvèl. Elle vise deux hommes qui parlent faussement au nom de **YHWH**, et elle les désigne par le nom de leur père, pour que personne ne se trompe. L'un d'eux est [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]], « *fils de Maʿăséyāh* » (*Jérémie* 29:21).
+Une lettre part de [[Yerushalayim|Yəřūshālayim]] pour les exilés de [[Bavel|Bāvèl]]. Elle vise deux hommes qui parlent faussement au nom de **YHWH**, et elle les désigne par le nom de leur père, pour que personne ne se trompe. L'un d'eux est [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]], « *fils de Maʿăséyāh* » (*Jérémie* 29:21).
 
-Il fallait être précis : le **mèlèkh** de Yəhūdāh s'appelait lui aussi Tsidqiyyāhū. On ne sait rien d'autre de Maʿăséyāh.
+Il fallait être précis : le **mèlèkh** de [[Yehudah|Yəhūdāh]] s'appelait lui aussi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. On ne sait rien d'autre de Maʿăséyāh.
 
 ## Voir aussi
 

@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥīřāh* / חִירָה). On ne sait pas ce que ce nom veut dire.
 
@@ -16,7 +16,7 @@
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] quitte ses frères et s'installe près d'un homme de ʿĂdullām : c'est Ḥīřāh (*Genèse* 38:1). Des années plus tard, ils montent encore ensemble à la tonte des moutons (*Genèse* 38:12).
 
-Yəhūdāh lui confie alors une commission gênante. Il doit porter un chevreau à une femme rencontrée au bord de la route, et reprendre ce que Yəhūdāh lui a laissé en gage. Ḥīřāh interroge les gens du lieu, ne trouve personne et revient avec le chevreau (*Genèse* 38:20-22). Il ne sait pas que cette femme était [[Tamar-belle-fille-de-Yehudah|Tāmāř]], la belle-fille de son ami.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] lui confie alors une commission gênante. Il doit porter un chevreau à une femme rencontrée au bord de la route, et reprendre ce que [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] lui a laissé en gage. Ḥīřāh interroge les gens du lieu, ne trouve personne et revient avec le chevreau (*Genèse* 38:20-22). Il ne sait pas que cette femme était [[Tamar-belle-fille-de-Yehudah|Tāmāř]], la belle-fille de son ami.
 
 ## D'où nous le savons
 

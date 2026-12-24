@@ -7,15 +7,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Mivsām* / מִבְשָׂם). Le nom vient de *bosèm*, le parfum, le baume.
 
 ## Deux noms venus du désert ?
 
-[[Mivsam-fils-de-Yishmaʿeʾl|Un fils]] de Yishmāʿéʾl s'appelle Mivsām, et le suivant s'appelle Mishmāʿ (*Genèse* 25:13-14). Or, dans la tribu de Shimʿōn, on retrouve ces deux noms ensemble : Mivsām, fils de [[Shallum-fils-de-Shaʾul|Shallum]], puis son fils [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chroniques* 4:25).
+[[Mivsam-fils-de-Yishmaʿeʾl|Un fils]] de [[Yishmaʿeʾl|Yishmāʿéʾl]] s'appelle Mivsām, et le suivant s'appelle [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]] (*Genèse* 25:13-14). Or, dans la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], on retrouve ces deux noms ensemble : Mivsām, fils de [[Shallum-fils-de-Shaʾul|Shallum]], puis son fils [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chroniques* 4:25).
 
-Shimʿōn vivait au midi, au bord du désert où passaient les gens de Yishmāʿéʾl. Des familles se sont peut-être mêlées. Le texte ne le dit pas.
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] vivait au midi, au bord du désert où passaient les gens de [[Yishmaʿeʾl|Yishmāʿéʾl]]. Des familles se sont peut-être mêlées. Le texte ne le dit pas.
 
 ## Voir aussi
 

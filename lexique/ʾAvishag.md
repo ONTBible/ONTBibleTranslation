@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīshag* / אֲבִישַׁג). Le nom commence par *ʾăvī*, « mon père ». La suite veut peut-être dire « errant ».
 
@@ -20,9 +20,9 @@ Elle prend soin du roi et le sert. Le récit ajoute : « *et le **mèlèkh** ne
 
 ## Demandée en mariage
 
-Dāwid est mort, et Shəlomoh est roi. Son grand frère [[ʾAdoniyyah|ʾĂdoniyyāhū]], qui voulait le trône, fait demander ʾĂvīshag comme **ʾishshāh**, comme épouse. Bath-Shèvaʿ porte la demande. Elle parle d'une toute petite chose.
+[[Dawid|Dāwid]] est mort, et [[Shelomoh|Shəlomoh]] est roi. Son grand frère [[ʾAdoniyyah|ʾĂdoniyyāhū]], qui voulait le trône, fait demander ʾĂvīshag comme **ʾishshāh**, comme épouse. [[Bat-Shevaʿ|Bath-Shèvaʿ]] porte la demande. Elle parle d'une toute petite chose.
 
-Shəlomoh répond : « *Demande pour lui la royauté !* » (*1 Rois* 2:22). Pour lui, prendre la femme qui dormait près du vieux roi, c'est viser sa place. ==Il fait tuer son frère le jour même.== ʾĂvīshag n'a pas dit un mot dans toute l'histoire. Le texte ne raconte pas ce qu'elle devint.
+[[Shelomoh|Shəlomoh]] répond : « *Demande pour lui la royauté !* » (*1 Rois* 2:22). Pour lui, prendre la femme qui dormait près du vieux roi, c'est viser sa place. ==Il fait tuer son frère le jour même.== ʾĂvīshag n'a pas dit un mot dans toute l'histoire. Le texte ne raconte pas ce qu'elle devint.
 
 ## D'où nous le savons
 

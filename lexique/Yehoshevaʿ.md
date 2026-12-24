@@ -10,13 +10,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōshèvaʿ* / יְהוֹשֶׁבַע). Le nom veut dire « **YHWH** est serment ». *2 Chroniques* 22:11 lui donne une forme un peu plus longue, *Yəhōshavʿath*.
 
 ## L'enfant volé
 
-[[ʿAtalyah|ʿĂthalyāhū]] apprend la mort de son fils, le **mèlèkh** de Yəhūdāh. Elle fait tuer toute la famille royale et prend le pouvoir.
+[[ʿAtalyah|ʿĂthalyāhū]] apprend la mort de son fils, le **mèlèkh** de [[Yehudah|Yəhūdāh]]. Elle fait tuer toute la famille royale et prend le pouvoir.
 
 Yəhōshèvaʿ est la sœur du **mèlèkh** mort. Au milieu du massacre, elle prend un petit garçon, [[Yoʾash|Yōʾāsh]], et le cache avec sa nourrice dans la chambre des lits (*2 Rois* 11:2). ==L'enfant reste caché six ans dans la maison de **YHWH**.==
 

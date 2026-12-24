@@ -10,13 +10,13 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAshḥūř* / אַשְׁחוּר). On n'est pas sûr du sens. Le nom vient peut-être d'un verbe qui veut dire « être noir ».
 
 ## Le père de Təqōaʿ
 
-ʾAshḥūř est le dernier fils de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], né, semble-t-il, après la mort de son père (*1 Chroniques* 2:24). On l'appelle « *père de Təqōaʿ* ». Təqōaʿ est un village du pays de Yəhūdāh : ʾAshḥūř en est l'ancêtre ou le fondateur. Bien plus tard, ʿĀmōs, l'éleveur devenu porte-parole de **YHWH**, viendra de là (*Amos* 1:1).
+ʾAshḥūř est le dernier fils de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], né, semble-t-il, après la mort de son père (*1 Chroniques* 2:24). On l'appelle « *père de [[Teqoaʿ|Təqōaʿ]]* ». [[Teqoaʿ|Təqōaʿ]] est un village du pays de [[Yehudah|Yəhūdāh]] : ʾAshḥūř en est l'ancêtre ou le fondateur. Bien plus tard, [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], l'éleveur devenu porte-parole de **YHWH**, viendra de là (*Amos* 1:1).
 
 Il a deux femmes, [[Ḥelʾah|Ḥèlʾāh]] et [[Naʿarah|Naʿăřāh]] (*1 Chroniques* 4:5). La liste range leurs fils séparément, mère par mère.
 

@@ -7,24 +7,25 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yōḥānān* / יוֹחָנָן | *Iōannēs* / Ἰωάννης). C'est un nom hébreu écrit à la grecque : « **YHWH** a montré sa faveur ». *Yō* est une forme courte de **YHWH**.
 
 ## Deux Yōḥānān face à face
 
-Ce matin-là, il y a deux Yōḥānān dans la salle. [[Yoḥanan-fils-de-Zavdai|L'un]], disciple de Yéshūaʿ, est debout au milieu, avec Kéfāʾ : on l'interroge. L'autre siège parmi ceux qui interrogent, entre [[Qayafa|Qayyāfāʾ]] et [[Alexandros-de-la-famille-du-kohen-gadol|Alexandros]] (*Actes* 4:6).
+Ce matin-là, il y a deux Yōḥānān dans la salle. [[Yoḥanan-fils-de-Zavdai|L'un]], disciple de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], est debout au milieu, avec [[Kefaʾ|Kéfāʾ]] : on l'interroge. L'autre siège parmi ceux qui interrogent, entre [[Qayafa|Qayyāfāʾ]] et [[Alexandros-de-la-famille-du-kohen-gadol|Alexandros]] (*Actes* 4:6).
 
 Les juges constatent que l'homme guéri est là, et ils ne trouvent rien à répondre. Ils menacent les deux disciples, puis les relâchent (*Actes* 4:14-21). De ce Yōḥānān, on sait seulement qu'il était de la famille du **kohén gādōl**, ou proche d'elle.
 
 ## Le même nom
 
-Onze autres personnes le portent.
+Douze autres personnes le portent.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer de Binyāmin]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, fils de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, fils de Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, fils de Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, fils de ha-Qātān]]

@@ -4,13 +4,13 @@
 
 *ba-NI* — on appuie sur *NI*.
 
-## Le shém
+## Le **Shém**
 
 (*Bānī* / בָּנִי) vient peut-être du verbe *bānāh*, bâtir.
 
 ## Un fils parmi les Ləwiyyim
 
-Les Ləwiyyim, les hommes de la tribu de Léwī, aident les **kohănīm** au Temple. Eux aussi viennent réparer la muraille de Yəřūshālayim. Le premier nommé est [[Reḥum-fils-de-Bani|Řəḥūm]], fils de Bānī (*Néhémie* 3:17). Beaucoup d'hommes s'appellent Bānī dans ces années-là. [[Bani-qui-explique-la-torah|L'un d'eux]] explique la Tōřāh au peuple (*Néhémie* 8:7). C'est peut-être le même, mais rien ne le prouve.
+Les [[Lewi|Ləwiyyim]], les hommes de la tribu de [[Lewi|Léwī]], aident les **kohănīm** au Temple. Eux aussi viennent réparer la muraille de [[Yerushalayim|Yəřūshālayim]]. Le premier nommé est [[Reḥum-fils-de-Bani|Řəḥūm]], fils de Bānī (*Néhémie* 3:17). Beaucoup d'hommes s'appellent Bānī dans ces années-là. [[Bani-qui-explique-la-torah|L'un d'eux]] explique la Tōřāh au peuple (*Néhémie* 8:7). C'est peut-être le même, mais rien ne le prouve.
 
 ## Voir aussi
 

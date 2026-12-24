@@ -6,7 +6,7 @@
 
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — c'est déjà un fait. Les racines proposées — quelque chose comme *le vigoureux* — restent des conjectures, les dictionnaires le disent, et le texte ne l'explique pas. Dans un chapitre où presque tous les **shém** s'ouvrent — l'acquisition, la buée, l'inauguration, la parure, l'ombre —, ==celui-là reste fermé==. On ne sait pas ce qu'il veut dire. On lira donc l'homme par ses actes.
 

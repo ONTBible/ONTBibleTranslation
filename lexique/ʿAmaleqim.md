@@ -8,7 +8,7 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 On ne sait pas ce que veut dire (*ʿĂmāléq* / עֲמָלֵק). Le mot n'a pas de racine hébraïque assurée, et la Bible n'explique pas ce nom.
 
@@ -16,23 +16,23 @@ Philon d'Alexandrie, au premier siècle, l'entendait comme « le peuple qui lè
 
 ## Le peuple du sec
 
-Ce qu'on sait tient au pays. Les éclaireurs envoyés par [[Mosheh]] le disent en Nombres 13:29 : « *ʿĂmāléq habite au pays du midi* ». C'est ==le Négev et le désert qui le suit==, entre [[Kenaʿan|Kənaʿan]] et [[Mitsřayim]].
+Ce qu'on sait tient au pays. Les éclaireurs envoyés par [[Mosheh]] le disent en Nombres 13:29 : « [[ʿAmaleq|ʿĂmāléq]] *habite au pays du midi* ». C'est ==le Négev et le désert qui le suit==, entre [[Kenaʿan|Kənaʿan]] et [[Mitsřayim]].
 
-Ce sont surtout des gens de troupeaux et de coups de main. Ils montent avec leurs chameaux et leurs tentes quand les récoltes de Yisřāʾél sont mûres, et ne laissent rien derrière eux (Juges 6:3-5). Mais ils ont aussi une ville, que le roi Shāʾūl vient attaquer (1 Samuel 15:5).
+Ce sont surtout des gens de troupeaux et de coups de main. Ils montent avec leurs chameaux et leurs tentes quand les récoltes de [[Yisraʾel|Yisřāʾél]] sont mûres, et ne laissent rien derrière eux (Juges 6:3-5). Mais ils ont aussi une ville, que le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] vient attaquer (1 Samuel 15:5).
 
 ## Un nom qui vient trop tôt
 
 En Genèse 14:7, [[Kedorlaʿomer|Kədořlāʿomèř]] frappe « *tout le champ des ʿĂmāléqīm* ». Or ==à l'heure du récit, ce peuple n'existe pas encore==.
 
-ʿĂmāléq est le petit-fils de ʿÉsāw (Genèse 36:12), qui est lui-même le petit-fils d'[[ʾAvřām]]. Et ce jour-là, [[ʾAvřām]] n'a pas de fils.
+[[ʿAmaleq|ʿĂmāléq]] est le petit-fils de [[ʿEsaw|ʿÉsāw]] (Genèse 36:12), qui est lui-même le petit-fils d'[[ʾAvřām]]. Et ce jour-là, [[ʾAvřām]] n'a pas de fils.
 
-Les anciens lecteurs l'avaient vu. Rashi, au onzième siècle, l'écrit en une ligne : ʿĂmāléq n'était pas encore né, ==on le nomme d'après ce qui viendra==. Le narrateur parle à ses lecteurs avec les noms qu'ils connaissent, comme on dirait d'un voyageur romain qu'il « traversa la Bourgogne ».
+Les anciens lecteurs l'avaient vu. Rashi, au onzième siècle, l'écrit en une ligne : [[ʿAmaleq|ʿĂmāléq]] n'était pas encore né, ==on le nomme d'après ce qui viendra==. Le narrateur parle à ses lecteurs avec les noms qu'ils connaissent, comme on dirait d'un voyageur romain qu'il « traversa la Bourgogne ».
 
 ## Ce qu'ils deviendront
 
-Dans la Genèse, ils ne sont qu'une étape. Mais ils habitent ==sur la route par où l'on sortira de Mitsřayim==.
+Dans la Genèse, ils ne sont qu'une étape. Mais ils habitent ==sur la route par où l'on sortira de [[Mitsrayim|Mitsřayim]]==.
 
-Quand Yisřāʾél vient de traverser la mer, ils sont les premiers à l'attaquer, à Řəfīdīm (Exode 17:8). Le Deutéronome dit comment : ils ont coupé ==la queue de la colonne==, les traînards, « *alors que tu étais épuisé et à bout* » (Deutéronome 25:18). Le verbe est tiré du mot « queue ».
+Quand [[Yisraʾel|Yisřāʾél]] vient de traverser la mer, ils sont les premiers à l'attaquer, à Řəfīdīm (Exode 17:8). Le Deutéronome dit comment : ils ont coupé ==la queue de la colonne==, les traînards, « *alors que tu étais épuisé et à bout* » (Deutéronome 25:18). Le verbe est tiré du mot « queue ».
 
 ## Voir aussi
 

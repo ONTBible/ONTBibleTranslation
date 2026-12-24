@@ -9,15 +9,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. *Yāh* est une forme courte de **YHWH**.
 
 ## Une trompette sur la muraille
 
-Le premier cortège marche en haut du mur. Des fils de **kohănīm** le suivent « *avec des trompettes* », et Zəkhařyāh est leur premier nom (*Néhémie* 12:35). Avec lui vont huit musiciens avec les instruments de Dāwid.
+Le premier cortège marche en haut du mur. Des fils de **kohănīm** le suivent « *avec des trompettes* », et Zəkhařyāh est leur premier nom (*Néhémie* 12:35). Avec lui vont huit musiciens avec les instruments de [[Dawid|Dāwid]].
 
-Ses ancêtres sont donnés sur six générations, jusqu'à [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. C'est étonnant, car les fils d'ʾĀsāf sont des chanteurs et non des **kohănīm**. Il faut peut-être comprendre qu'il marchait à la suite des trompettes, en tête des musiciens. Dans la maison de Dieu, un [[Zekharyah-joueur-de-trompette-à-la-fête|second Zəkhařyāh]] sonnera à son tour (*Néhémie* 12:41).
+Ses ancêtres sont donnés sur six générations, jusqu'à [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. C'est étonnant, car les fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] sont des chanteurs et non des **kohănīm**. Il faut peut-être comprendre qu'il marchait à la suite des trompettes, en tête des musiciens. Dans la maison de Dieu, un [[Zekharyah-joueur-de-trompette-à-la-fête|second Zəkhařyāh]] sonnera à son tour (*Néhémie* 12:41).
 
 ## Voir aussi
 

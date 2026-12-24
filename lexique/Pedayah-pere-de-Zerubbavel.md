@@ -7,15 +7,15 @@
 - *pe* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Pədāyāh* / פְּדָיָה). Le nom veut dire « Yāh a racheté », comme on paie pour rendre quelqu'un libre. *Yāh* est une forme courte de **YHWH**.
 
 ## Le père que les autres livres ne nomment pas
 
-Pədāyāh est de la maison de Dāwid, au temps où elle est captive à Bāvèl. Il a deux fils : [[Zerubbavel|Zəřubbāvèl]] et [[Shimʿi-fils-de-Pedayah|Shimʿī]] (*1 Chroniques* 3:19).
+Pədāyāh est de la maison de [[Dawid|Dāwid]], au temps où elle est captive à [[Bavel|Bāvèl]]. Il a deux fils : [[Zerubbavel|Zəřubbāvèl]] et [[Shimʿi-fils-de-Pedayah|Shimʿī]] (*1 Chroniques* 3:19).
 
-Le premier deviendra le chef du retour à Yəřūshālayim. Or partout ailleurs, on l'appelle « *fils de [[Sheʾaltiʾel|Shəʾaltīʾél]]* » (*Esdras* 3:2). ==Un seul verset de la Bible lui donne Pədāyāh pour père.== Pədāyāh a peut-être eu cet enfant au nom de Shəʾaltīʾél, mort sans fils, comme la coutume le permettait. Le texte ne le dit pas.
+Le premier deviendra le chef du retour à [[Yerushalayim|Yəřūshālayim]]. Or partout ailleurs, on l'appelle « *fils de [[Sheʾaltiʾel|Shəʾaltīʾél]]* » (*Esdras* 3:2). ==Un seul verset de la Bible lui donne Pədāyāh pour père.== Pədāyāh a peut-être eu cet enfant au nom de [[Sheʾaltiʾel|Shəʾaltīʾél]], mort sans fils, comme la coutume le permettait. Le texte ne le dit pas.
 
 ## Voir aussi
 

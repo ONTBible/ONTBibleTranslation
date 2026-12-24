@@ -9,19 +9,19 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAshtořèth* / עַשְׁתֹּרֶת) — Astarté, que tout le Levant a servie : *ʿAshtart* à [[Tsīdon]] et à [[Tsoř]], *ʿAṯtart* à Ougarit, *Ishtar* en Mésopotamie. On lui demandait l'amour et la fécondité ; à Ougarit, elle était aussi guerrière et chasseresse.
 
-À Tsīdon, au temps des rois perses, une reine se dit encore ==prêtresse de ʿAshtart, notre dame==, sur le sarcophage de son fils ʾÈshmūnʿāzāř ; et tous deux disent lui avoir bâti une maison.
+À [[Tsidon|Tsīdon]], au temps des rois perses, une reine se dit encore ==prêtresse de ʿAshtart, notre dame==, sur le sarcophage de son fils ʾÈshmūnʿāzāř ; et tous deux disent lui avoir bâti une maison.
 
 Les voyelles hébraïques sont ==discutées==. Le nom se disait *ʿAshtart* chez les voisins, et l'on pense souvent que les vocalisateurs lui ont donné les voyelles de *boshèth* (בֹּשֶׁת), la honte — le même geste que pour [[Molèkh]]. L'ONT ne tranche pas.
 
 ## Ce que le corpus en fait
 
-==L'hébreu du texte n'a pas de mot pour « déesse ».== Quand le texte nomme ʿAshtořèth, il l'appelle *ʾĕlohé Tsīdonīm*, l'**ʾĕlohīm** des Tsīdonīm (*1 Rois* 11:5, 33) — le même mot, au masculin, que pour n'importe quel dieu. Le féminin que les voisins avaient pour elle ne se lit nulle part dans le texte hébreu.
+==L'hébreu du texte n'a pas de mot pour « déesse ».== Quand le texte nomme ʿAshtořèth, il l'appelle *ʾĕlohé [[Tsidon|Tsīdonīm]]*, l'**ʾĕlohīm** des [[Tsidon|Tsīdonīm]] (*1 Rois* 11:5, 33) — le même mot, au masculin, que pour n'importe quel dieu. Le féminin que les voisins avaient pour elle ne se lit nulle part dans le texte hébreu.
 
-Le singulier ne paraît que trois fois, et toujours avec [[Shelomoh|Shəlomoh]] : le roi vieillissant va après elle (11:5), et [[Yoʾshiyyāhū]] souille le haut lieu qu'il lui avait bâti, « *l'horreur des Tsīdonīm* » (*2 Rois* 23:13). Au pluriel, les *ʿAshtāřōth* vont avec les *Bəʿālīm* : ils abandonnèrent **YHWH** et servirent le Baʿal et les ʿAshtāřōth (*Juges* 2:13). [[Shemuʾel|Shəmūʾél]] demande d'écarter les ʿAshtāřōth du milieu du peuple (*1 Samuel* 7:3). Et quand [[Shaʾul-fils-de-Qish|Shāʾūl]] tombe sur le Gilboaʿ, les [[Pelishtim|Pəlishtīm]] déposent ses armes ==dans la maison des ʿAshtāřōth== (*1 Samuel* 31:10).
+Le singulier ne paraît que trois fois, et toujours avec [[Shelomoh|Shəlomoh]] : le roi vieillissant va après elle (11:5), et [[Yoʾshiyyāhū]] souille le haut lieu qu'il lui avait bâti, « *l'horreur des [[Tsidon|Tsīdonīm]]* » (*2 Rois* 23:13). Au pluriel, les *ʿAshtāřōth* vont avec les *Bəʿālīm* : ils abandonnèrent **YHWH** et servirent le [[Baʿal]] et les [[ʿAshtarot|ʿAshtāřōth]] (*Juges* 2:13). [[Shemuʾel|Shəmūʾél]] demande d'écarter les [[ʿAshtarot|ʿAshtāřōth]] du milieu du peuple (*1 Samuel* 7:3). Et quand [[Shaʾul-fils-de-Qish|Shāʾūl]] tombe sur le Gilboaʿ, les [[Pelishtim|Pəlishtīm]] déposent ses armes ==dans la maison des [[ʿAshtarot|ʿAshtāřōth]]== (*1 Samuel* 31:10).
 
 ### Le nom devenu un mot d'éleveur
 

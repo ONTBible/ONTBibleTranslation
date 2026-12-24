@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿī* / שִׁמְעִי). On y reconnaît le verbe *shāmaʿ*, entendre. Le sens exact du nom n'est pas sûr.
 
 ## Un nom porté par seize hommes
 
-On trouve des Shimʿī à toutes les époques de la Bible. [[Shimʿi-fils-de-Geraʾ|L'un d'eux]] sort insulter Dāwid quand celui-ci fuit Yəřūshālayim (*2 Samuel* 16:5). Le Shimʿī de cette fiche est venu bien après, au temps de ʿÈzřāʾ. Il est de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], quinzième sur vingt-sept. Il est cité parce que sa femme était d'un autre peuple (*Esdras* 10:38).
+On trouve des Shimʿī à toutes les époques de la Bible. [[Shimʿi-fils-de-Geraʾ|L'un d'eux]] sort insulter [[Dawid|Dāwid]] quand celui-ci fuit [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 16:5). Le Shimʿī de cette fiche est venu bien après, au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Il est de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], quinzième sur vingt-sept. Il est cité parce que sa femme était d'un autre peuple (*Esdras* 10:38).
 
 ## Le même nom
 

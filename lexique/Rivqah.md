@@ -9,7 +9,7 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Řivqāh* / רִבְקָה) — ==le texte ne l'explique pas==. On le rapproche de *mařbéq* (מַרְבֵּק), ==l'étable où l'on tient le veau à l'attache== (*1 Samuel* 28:24) : le nom dirait alors *le lien*, *ce qui attache*. C'est une proposition, et rien ne la confirme.
 
@@ -29,11 +29,11 @@ La réponse est une parole sur deux **gōyim**, qui finit par trois mots : *wə-
 
 ### Celle qui aime
 
-Le texte met les deux parents côte à côte, et la grammaire les sépare : « [[Yitsḥāq]] *aima ʿÉsāw, car le gibier était dans sa bouche ; et Řivqāh aime Yaʿăqov* » (25:28). Lui ==au passé, et avec une raison== ; elle ==au participe, et sans raison==.
+Le texte met les deux parents côte à côte, et la grammaire les sépare : « [[Yitsḥāq]] *aima [[ʿEsaw|ʿÉsāw]], car le gibier était dans sa bouche ; et Řivqāh aime [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » (25:28). Lui ==au passé, et avec une raison== ; elle ==au participe, et sans raison==.
 
 Quand vient l'heure de la dotation, c'est elle qui entend, qui prépare le plat, qui revêt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] des habits de son frère. Il a peur d'être découvert ; elle répond : « *sur moi ce qui te retirerait ton poids, mon fils* » — *ʿālay qiləlāthəkhā bənī* (*Genèse* 27:13). C'est la *qəlālāh*, l'inverse de la dotation. Puis elle l'envoie chez son frère [[Lāvān]] : « *pourquoi serais-je privée de vous deux en un seul jour ?* » (27:45).
 
-==Après ce départ, elle disparaît du récit.== Sa mort n'est pas racontée. Le texte dit seulement la mort de sa nourrice, Dəvōřāh, sous un chêne près de [[Bet-ʾEl|Béth-ʾÉl]] (*Genèse* 35:8), et, par la bouche de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] mourant, qu'elle repose à Makhpélāh avec [[Yitsḥāq]] (49:31).
+==Après ce départ, elle disparaît du récit.== Sa mort n'est pas racontée. Le texte dit seulement la mort de sa nourrice, [[Devorah-nourrice-de-Rivqah|Dəvōřāh]], sous un chêne près de [[Bet-ʾEl|Béth-ʾÉl]] (*Genèse* 35:8), et, par la bouche de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] mourant, qu'elle repose à Makhpélāh avec [[Yitsḥāq]] (49:31).
 
 ## Voir aussi
 

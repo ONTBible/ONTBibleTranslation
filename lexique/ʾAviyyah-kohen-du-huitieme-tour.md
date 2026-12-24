@@ -9,7 +9,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה) veut dire « Yāh est mon père ». Yāh est une forme courte de **YHWH**.
 
@@ -17,7 +17,7 @@
 
 Au temps de [[Dawid|Dāwid]], le sort donne à ʾĂviyyāh le huitième tour de service des **kohănīm** (*1 Chroniques* 24:10). Il n'a l'air que d'un nom parmi vingt-quatre.
 
-Environ mille ans après, au temps d'Hérode, les tours existent toujours. *Luc* 1:5 présente ainsi un **kohén** nommé Zəkhařyāh : il est « *du tour d'ʾĂviyyāh* ». Il sera le père de Yōḥānān, celui qui plonge les gens dans le Yařdén. C'est pendant le service de son groupe qu'il entre dans la maison de **YHWH** pour brûler l'encens (*Luc* 1:8-9).
+Environ mille ans après, au temps d'Hérode, les tours existent toujours. *Luc* 1:5 présente ainsi un **kohén** nommé [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] : il est « *du tour d'ʾĂviyyāh* ». Il sera le père de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui plonge les gens dans le [[Yarden|Yařdén]]. C'est pendant le service de son groupe qu'il entre dans la maison de **YHWH** pour brûler l'encens (*Luc* 1:8-9).
 
 ## Le même nom
 

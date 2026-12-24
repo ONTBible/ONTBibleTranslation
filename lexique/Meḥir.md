@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Məḥīř* / מְחִיר). Le nom est un mot courant : « prix », ce qu'on paie pour acheter.
 
 ## Entre le père et le fils
 
-Məḥīř est fils de [[Keluv-pere-de-Meḥir|Kəlūv]], dans la tribu de Yəhūdāh. Le verset ajoute : « *c'est lui le père de [[ʾEshton|ʾÈshtōn]]* » (*1 Chroniques* 4:11). Le mot de son nom revient quand Dāwid veut acheter une aire de battage. On la lui offre pour rien, et il refuse : « *je l'achèterai de toi à prix d'argent* », dit-il au propriétaire (*2 Samuel* 24:24). Aucun récit ne parle de Məḥīř lui-même.
+Məḥīř est fils de [[Keluv-pere-de-Meḥir|Kəlūv]], dans la tribu de [[Yehudah|Yəhūdāh]]. Le verset ajoute : « *c'est lui le père de [[ʾEshton|ʾÈshtōn]]* » (*1 Chroniques* 4:11). Le mot de son nom revient quand [[Dawid|Dāwid]] veut acheter une aire de battage. On la lui offre pour rien, et il refuse : « *je l'achèterai de toi à prix d'argent* », dit-il au propriétaire (*2 Samuel* 24:24). Aucun récit ne parle de Məḥīř lui-même.
 
 ## Voir aussi
 

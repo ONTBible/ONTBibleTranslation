@@ -9,13 +9,13 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Řətsīn* / רְצִין) : on ne sait pas ce que ce nom veut dire.
 
 ## Le nom d'un roi ennemi
 
-[[Retsin-roi-d-ʾAram|Un autre Řətsīn]] était **mèlèkh** d'ʾĂřām, au septentrion de Yisřāʾél. Il est monté faire la guerre à Yəřūshālayim, au temps du roi ʾĀḥāz, sans pouvoir la prendre (*Ésaïe* 7:1). Et voici ce nom porté par une famille qui sert dans le temple de cette ville. Elle revient de Bāvèl avec les autres (*Esdras* 2:48 ; *Néhémie* 7:50). Rien ne dit qu'elle ait un lien avec le roi.
+[[Retsin-roi-d-ʾAram|Un autre Řətsīn]] était **mèlèkh** d'[[ʾAram|ʾĂřām]], au septentrion de [[Yisraʾel|Yisřāʾél]]. Il est monté faire la guerre à [[Yerushalayim|Yəřūshālayim]], au temps du roi [[ʾAḥaz|ʾĀḥāz]], sans pouvoir la prendre (*Ésaïe* 7:1). Et voici ce nom porté par une famille qui sert dans le temple de cette ville. Elle revient de [[Bavel|Bāvèl]] avec les autres (*Esdras* 2:48 ; *Néhémie* 7:50). Rien ne dit qu'elle ait un lien avec le roi.
 
 ## Le même nom
 

@@ -6,13 +6,13 @@
 
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yālōn* / יָלוֹן). On ne sait pas au juste ce que ce nom veut dire. Il fait penser au verbe *lūn*, passer la nuit quelque part.
 
 ## Le dernier fils de ʿÈzřāh
 
-Yālōn ferme la liste des quatre fils de [[ʿEzrah|ʿÈzřāh]], après Yèthèř, Mèřèd et [[ʿEfer-fils-de-ʿEzrah|ʿÉfèř]] (*1 Chroniques* 4:17). La phrase tourne aussitôt : « *et elle conçut* ». Qui, elle ? Le texte a l'air d'avoir perdu quelques mots à cet endroit, juste après le nom de Yālōn. S'il avait une suite, elle n'est pas arrivée jusqu'à nous.
+Yālōn ferme la liste des quatre fils de [[ʿEzrah|ʿÈzřāh]], après [[Yeter-fils-de-ʿEzrah|Yèthèř]], [[Mered|Mèřèd]] et [[ʿEfer-fils-de-ʿEzrah|ʿÉfèř]] (*1 Chroniques* 4:17). La phrase tourne aussitôt : « *et elle conçut* ». Qui, elle ? Le texte a l'air d'avoir perdu quelques mots à cet endroit, juste après le nom de Yālōn. S'il avait une suite, elle n'est pas arrivée jusqu'à nous.
 
 ## Voir aussi
 

@@ -8,7 +8,7 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ». Yāh, à la fin, est une forme courte de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Ḥănanyāh est le trente et unième des chefs du peuple, après [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ]] (*Néhémie* 10:24 (10:23)). Le document ne donne que son nom, et ce nom est courant.
 
-On connaît [[Ḥananyah-sar-de-la-forteresse|un Ḥănanyāh]] qui commande la forteresse de Yəřūshālayim (*Néhémie* 7:2). Un [[Ḥananyah-le-parfumeur|deuxième]], du métier des parfumeurs, et un [[Ḥananyah-fils-de-Shelemyah|troisième]], fils de Shèlèmyāh, ont réparé la muraille (*Néhémie* 3:8 et 3:30). Le chef qui scelle peut être l'un d'eux.
+On connaît [[Ḥananyah-sar-de-la-forteresse|un Ḥănanyāh]] qui commande la forteresse de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 7:2). Un [[Ḥananyah-le-parfumeur|deuxième]], du métier des parfumeurs, et un [[Ḥananyah-fils-de-Shelemyah|troisième]], fils de [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh]], ont réparé la muraille (*Néhémie* 3:8 et 3:30). Le chef qui scelle peut être l'un d'eux.
 
 ## Le même nom
 

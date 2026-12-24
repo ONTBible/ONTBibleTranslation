@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿī* / שִׁמְעִי). On y reconnaît le verbe *shāmaʿ*, entendre. Le sens exact du nom n'est pas sûr.
 
 ## Des porteurs de planches
 
-Shimʿī est de la tribu de Léwī, dans la famille de [[Merari|Məřāřī]] (*1 Chroniques* 6:14 (6:29)). Au désert, cette famille avait le travail le plus lourd. Elle transportait les planches du sanctuaire, ses barres, ses colonnes et leurs socles (*Nombres* 3:36).
+Shimʿī est de la tribu de [[Lewi|Léwī]], dans la famille de [[Merari|Məřāřī]] (*1 Chroniques* 6:14 (6:29)). Au désert, cette famille avait le travail le plus lourd. Elle transportait les planches du sanctuaire, ses barres, ses colonnes et leurs socles (*Nombres* 3:36).
 
 On ne sait pas à quelle époque Shimʿī a vécu. La liste ne donne que son père et son fils, [[ʿUzzah|ʿUzzāh]].
 

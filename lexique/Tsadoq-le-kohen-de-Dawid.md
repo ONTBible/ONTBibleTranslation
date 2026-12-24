@@ -7,41 +7,41 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Tsādōq* / צָדוֹק). Le nom veut dire « juste ». Il est de la même famille que **tsədāqāh**, ce qui est droit, ce qui est conforme à l'ordre.
 
 ## Deux kohănīm pour un mèlèkh
 
-Tsādōq, fils d'[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], sert au sanctuaire sous [[Dawid|Dāwid]]. Il partage cette charge avec [[ʾEvyatar|ʾÈvyāthāř]]. Quand le grand coffre de la **bəřīth** monte à Yəřūshālayim, Dāwid les appelle tous les deux (*1 Chroniques* 15:11). Tsādōq est ensuite placé à Givʿōn, devant la demeure de **YHWH** (*1 Chroniques* 16:39).
+Tsādōq, fils d'[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], sert au sanctuaire sous [[Dawid|Dāwid]]. Il partage cette charge avec [[ʾEvyatar|ʾÈvyāthāř]]. Quand le grand coffre de la **bəřīth** monte à [[Yerushalayim|Yəřūshālayim]], [[Dawid|Dāwid]] les appelle tous les deux (*1 Chroniques* 15:11). Tsādōq est ensuite placé à [[Givʿon|Givʿōn]], devant la demeure de **YHWH** (*1 Chroniques* 16:39).
 
-Était-il déjà là plus tôt ? Parmi les combattants qui rejoignent Dāwid à Ḥèvřōn se trouve un « *Tsādōq, jeune homme, **gibbōř** vaillant* », avec vingt-deux chefs de sa famille (*1 Chroniques* 12:29 (12:28)). C'est peut-être lui. Le texte ne le précise pas.
+Était-il déjà là plus tôt ? Parmi les combattants qui rejoignent [[Dawid|Dāwid]] à [[Ḥevron|Ḥèvřōn]] se trouve un « *Tsādōq, jeune homme, **gibbōř** vaillant* », avec vingt-deux chefs de sa famille (*1 Chroniques* 12:29 (12:28)). C'est peut-être lui. Le texte ne le précise pas.
 
 ## Le coffre fait demi-tour
 
-[[ʾAvshalom|ʾAvshālōm]], un fils de Dāwid, se soulève contre son père. Dāwid quitte Yəřūshālayim à pied. Tsādōq le suit avec les fils de Léwī, qui portent le coffre.
+[[ʾAvshalom|ʾAvshālōm]], un fils de [[Dawid|Dāwid]], se soulève contre son père. [[Dawid|Dāwid]] quitte [[Yerushalayim|Yəřūshālayim]] à pied. Tsādōq le suit avec les fils de [[Lewi|Léwī]], qui portent le coffre.
 
-Dāwid refuse de l'emmener : « *Ramène le coffre d'**ʾĔlohīm** dans la ville* » (*2 Samuel* 15:25). Si **YHWH** le veut, il reviendra le voir. Sinon, que **YHWH** fasse ce qui lui semble **tōv**. Tsādōq obéit et rentre avec ʾÈvyāthāř.
+[[Dawid|Dāwid]] refuse de l'emmener : « *Ramène le coffre d'**ʾĔlohīm** dans la ville* » (*2 Samuel* 15:25). Si **YHWH** le veut, il reviendra le voir. Sinon, que **YHWH** fasse ce qui lui semble **tōv**. Tsādōq obéit et rentre avec [[ʾEvyatar|ʾÈvyāthāř]].
 
 ## Des oreilles dans la ville
 
-Ce retour sert aussi Dāwid. [[Ḥushay|Ḥūshay]], son ami, fait semblant de se rallier à ʾAvshālōm. Tout ce qu'il entend au palais, il le répète à Tsādōq et à ʾÈvyāthāř. Leurs deux fils, [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] et [[Yonatan|Yəhōnāthān]], courent porter les nouvelles (*2 Samuel* 15:35-36).
+Ce retour sert aussi [[Dawid|Dāwid]]. [[Ḥushay|Ḥūshay]], son ami, fait semblant de se rallier à [[ʾAvshalom|ʾAvshālōm]]. Tout ce qu'il entend au palais, il le répète à Tsādōq et à [[ʾEvyatar|ʾÈvyāthāř]]. Leurs deux fils, [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] et [[Yonatan|Yəhōnāthān]], courent porter les nouvelles (*2 Samuel* 15:35-36).
 
-Une nuit, le message est urgent : Dāwid doit passer le Yařdén tout de suite (*2 Samuel* 17:16). Il le reçoit à temps. Au lever du jour, tout son monde est sur l'autre rive.
+Une nuit, le message est urgent : [[Dawid|Dāwid]] doit passer le [[Yarden|Yařdén]] tout de suite (*2 Samuel* 17:16). Il le reçoit à temps. Au lever du jour, tout son monde est sur l'autre rive.
 
 ## La corne d'huile
 
-Dāwid est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] se voit déjà **mèlèkh** et donne un grand repas. ʾÈvyāthāř est de son côté. Tsādōq, non, et il n'est pas invité (*1 Rois* 1:8 ; *1 Rois* 1:26).
+[[Dawid|Dāwid]] est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] se voit déjà **mèlèkh** et donne un grand repas. [[ʾEvyatar|ʾÈvyāthāř]] est de son côté. Tsādōq, non, et il n'est pas invité (*1 Rois* 1:8 ; *1 Rois* 1:26).
 
-Dāwid lui donne alors un ordre. Avec Nāthān, le **nāvīʾ**, et [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], il fait monter Shəlomoh sur la mule de son père. Ils descendent à la source de Giḥōn. ==Tsādōq prend la corne d'huile dans la tente et la verse sur Shəlomoh== (*1 Rois* 1:39). On sonne du cor, le peuple crie si fort que la terre semble se fendre.
+[[Dawid|Dāwid]] lui donne alors un ordre. Avec [[Natan-le-naviʾ|Nāthān]], le **nāvīʾ**, et [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], il fait monter [[Shelomoh|Shəlomoh]] sur la mule de son père. Ils descendent à la source de Giḥōn. ==Tsādōq prend la corne d'huile dans la tente et la verse sur [[Shelomoh|Shəlomoh]]== (*1 Rois* 1:39). On sonne du cor, le peuple crie si fort que la terre semble se fendre.
 
-Une fois sur le trône, Shəlomoh renvoie ʾÈvyāthāř et met Tsādōq à sa place (*1 Rois* 2:35).
+Une fois sur le trône, [[Shelomoh|Shəlomoh]] renvoie [[ʾEvyatar|ʾÈvyāthāř]] et met Tsādōq à sa place (*1 Rois* 2:35).
 
 ## « Les fils de Tsādōq »
 
-Son nom devient celui d'une famille entière. Sous Ḥizqiyyāhū, le premier des **kohănīm** est encore « *de la maison de Tsādōq* » (*2 Chroniques* 31:10).
+Son nom devient celui d'une famille entière. Sous [[Ḥizqiyyahu|Ḥizqiyyāhū]], le premier des **kohănīm** est encore « *de la maison de Tsādōq* » (*2 Chroniques* 31:10).
 
-Dans le livre d'*Ézéchiel*, une nouvelle maison pour **YHWH** est décrite. Seuls « *les fils de Tsādōq* » pourront s'approcher de lui pour le servir. Ils avaient gardé leur poste quand les fils de Yisřāʾél s'étaient égarés (*Ézéchiel* 44:15).
+Dans le livre d'*Ézéchiel*, une nouvelle maison pour **YHWH** est décrite. Seuls « *les fils de Tsādōq* » pourront s'approcher de lui pour le servir. Ils avaient gardé leur poste quand les fils de [[Yisraʾel|Yisřāʾél]] s'étaient égarés (*Ézéchiel* 44:15).
 
 ## Voir aussi
 

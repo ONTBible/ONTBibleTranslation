@@ -9,15 +9,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) veut dire « **YHWH** a montré sa faveur ».
 
 ## Un nom dans la liste des officiers
 
-Yəhōḥānān est le père de [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]], un des cinq chefs de cent hommes qui aident le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] à rendre le royaume au jeune Yōʾāsh (*2 Chroniques* 23:1).
+Yəhōḥānān est le père de [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]], un des cinq chefs de cent hommes qui aident le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] à rendre le royaume au jeune [[Yoʾash|Yōʾāsh]] (*2 Chroniques* 23:1).
 
-Un [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān]] commandait déjà une grande troupe sous le **mèlèkh** Yəhōshāfāt, une génération plus tôt environ (*2 Chroniques* 17:15). Un fils d'officier devenu officier, ce serait possible. Le texte ne dit pas s'il s'agit du même homme.
+Un [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān]] commandait déjà une grande troupe sous le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], une génération plus tôt environ (*2 Chroniques* 17:15). Un fils d'officier devenu officier, ce serait possible. Le texte ne dit pas s'il s'agit du même homme.
 
 ## Voir aussi
 
@@ -25,11 +25,10 @@ Son fils : [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]].
 
 ## Le même nom
 
-Neuf autres personnes le portent.
+Huit autres personnes le portent.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařyāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la famille de Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, archer de Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, chef d'armée de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, fils d'ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, fils de Məshèlèmyāhū]]

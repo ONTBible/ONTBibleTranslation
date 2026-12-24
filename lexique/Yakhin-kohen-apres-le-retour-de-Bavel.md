@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yākhīn* / יָכִין). Le nom veut dire « il établira ». L'une des deux grandes colonnes dressées à l'entrée de la maison de **YHWH** s'appelait aussi Yākhīn (*1 Rois* 7:21).
 
 ## Un kohén de Yəřūshālayim
 
-Un **kohén** sert au sanctuaire, entre le peuple et Dieu. Parmi les premiers **kohănīm** installés à Yəřūshālayim, trois noms ouvrent la liste : [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]], [[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]] et Yākhīn (*1 Chroniques* 9:10 et *Néhémie* 11:10).
+Un **kohén** sert au sanctuaire, entre le peuple et Dieu. Parmi les premiers **kohănīm** installés à [[Yerushalayim|Yəřūshālayim]], trois noms ouvrent la liste : [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]], [[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]] et Yākhīn (*1 Chroniques* 9:10 et *Néhémie* 11:10).
 
-Au temps de Dāwid, [[Yakhin-kohen-du-vingt-et-unieme-tour|un groupe de **kohănīm**]] portait déjà ce nom (*1 Chroniques* 24:17). Yākhīn est donc peut-être ici un homme, peut-être toute une famille appelée comme son ancêtre.
+Au temps de [[Dawid|Dāwid]], [[Yakhin-kohen-du-vingt-et-unieme-tour|un groupe de **kohănīm**]] portait déjà ce nom (*1 Chroniques* 24:17). Yākhīn est donc peut-être ici un homme, peut-être toute une famille appelée comme son ancêtre.
 
 ## Le même nom
 

@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèvřōn* / חֶבְרוֹן). Le nom veut dire « association », « ligue » : des gens liés ensemble.
 
 ## Un homme ou une ville ?
 
-Ḥèvřōn est une grande ville du pays de Yəhūdāh. Sāřāh y meurt, et ʾAvřāhām vient l'y pleurer (*Genèse* 23:2). Plus tard, les gens de Yəhūdāh y font de Dāwid leur **mèlèkh**, leur roi (*2 Samuel* 2:4).
+Ḥèvřōn est une grande ville du pays de [[Yehudah|Yəhūdāh]]. [[Sarah|Sāřāh]] y meurt, et [[ʾAvraham|ʾAvřāhām]] vient l'y pleurer (*Genèse* 23:2). Plus tard, les gens de [[Yehudah|Yəhūdāh]] y font de [[Dawid|Dāwid]] leur **mèlèkh**, leur roi (*2 Samuel* 2:4).
 
 La liste de la famille de [[Kalev-fils-de-Ḥetsron|Kālév]] dit que [[Mareshah-pere-de-Ḥevron|Māřéshāh]] est « *père de Ḥèvřōn* » (*1 Chroniques* 2:42). Puis elle donne quatre fils à Ḥèvřōn. S'agit-il d'un homme du même nom, ou des familles qui habitaient la ville ? Le texte parle comme si c'était un homme. Mais plusieurs noms voisins sont aussi ceux de villages.
 

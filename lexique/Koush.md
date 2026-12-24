@@ -7,19 +7,19 @@
 - *ou* : comme dans « loup ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 Remonte le Nil au-delà de [[Mitsřayim]], passe Səwénéh, la dernière ville : là commence Kūsh (*Kūsh* / כּוּשׁ). C'est ==la Nubie==, aujourd'hui le septentrion du Soudan. Les Grecs l'appelaient Éthiopie ; ce n'est pas le pays qui porte ce nom maintenant.
 
-Le corpus n'explique pas le nom. Il était en usage chez les voisins aussi : les Mitsřīm et les Assyriens disaient Kush.
+Le corpus n'explique pas le nom. Il était en usage chez les voisins aussi : les [[Mitsrayim|Mitsřīm]] et les Assyriens disaient Kush.
 
 ## Un pays que l'on envie
 
-C'est ==un bout du monde== : l'empire de Perse va « *de l'Inde jusqu'à Kūsh* » (*Esther* 1:1). On en rapporte une pierre précieuse si belle que ʾIyyōv s'en sert pour dire ce que vaut la sagesse (*Job* 28:19). Yəshaʿyāhū parle de ses barques de papyrus, et de gens élancés, à la peau lisse, « *un peuple redouté au près et au loin* » (*Ésaïe* 18:2).
+C'est ==un bout du monde== : l'empire de Perse va « *de l'Inde jusqu'à Kūsh* » (*Esther* 1:1). On en rapporte une pierre précieuse si belle que [[ʾIyyov|ʾIyyōv]] s'en sert pour dire ce que vaut la sagesse (*Job* 28:19). [[Yeshaʿyahu|Yəshaʿyāhū]] parle de ses barques de papyrus, et de gens élancés, à la peau lisse, « *un peuple redouté au près et au loin* » (*Ésaïe* 18:2).
 
-Et ce n'est pas seulement un pays lointain. Au septième siècle avant notre ère, un roi de Kūsh règne aussi sur [[Mitsřayim]]. Le corpus le nomme : quand les Assyriens assiègent le royaume de Yəhūdāh, le bruit court que « *Tiřhāqāh, roi de Kūsh, est sorti pour te combattre* » (*2 Rois* 19:9). C'est le pharaon Taharqa. ==On a retrouvé sa pyramide.==
+Et ce n'est pas seulement un pays lointain. Au septième siècle avant notre ère, un roi de Kūsh règne aussi sur [[Mitsřayim]]. Le corpus le nomme : quand les Assyriens assiègent le royaume de [[Yehudah|Yəhūdāh]], le bruit court que « [[Tirhaqah|Tiřhāqāh]]*, roi de Kūsh, est sorti pour te combattre* » (*2 Rois* 19:9). C'est le pharaon Taharqa. ==On a retrouvé sa pyramide.==
 
-La femme de [[Moshèh]] est dite *kūshīth* (*Nombres* 12:1). Miřyām en parle mal, et c'est elle que **YHWH** reprend.
+La femme de [[Moshèh]] est dite *kūshīth* (*Nombres* 12:1). [[Miryam-sœur-de-Mosheh|Miřyām]] en parle mal, et c'est elle que **YHWH** reprend.
 
 ## Dans la table des nations
 
@@ -31,7 +31,7 @@ Des savants pensent qu'il y a là ==deux Kūsh== : celui du Nil, et les Kassites
 
 ## Ce que les **nəvīʾīm** en disent
 
-Le corpus ne parle pas de Kūsh comme d'un ennemi perdu. « *Kūsh tendra vite ses mains vers* **ʾĔlohīm** » (*Psaumes* 68:32 (68:31)). Et *Amos* rabat l'orgueil des siens avec lui : « *n'êtes-vous pas pour moi comme les fils des Kūshiyyīm, fils de Yisřāʾél ?* » (*Amos* 9:7).
+Le corpus ne parle pas de Kūsh comme d'un ennemi perdu. « *Kūsh tendra vite ses mains vers* **ʾĔlohīm** » (*Psaumes* 68:32 (68:31)). Et *Amos* rabat l'orgueil des siens avec lui : « *n'êtes-vous pas pour moi comme les fils des Kūshiyyīm, fils de [[Yisraʾel|Yisřāʾél]] ?* » (*Amos* 9:7).
 
 ## Voir aussi
 

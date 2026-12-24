@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) veut dire « serviteur de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le second
 
-Dans la liste des chefs de Gād, ʿOvadyāh est « *le deuxième* », juste après [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]] (*1 Chroniques* 12:10 (12:9)). Le texte dit ce que valent ces hommes : « *un pour cent, le petit, et le grand pour mille* » (*1 Chroniques* 12:15 (12:14)). Le plus faible tient tête à cent ennemis, ou bien il en commande cent. L'hébreu permet les deux.
+Dans la liste des chefs de [[Gad-fils-de-Yaʿaqov|Gād]], ʿOvadyāh est « *le deuxième* », juste après [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]] (*1 Chroniques* 12:10 (12:9)). Le texte dit ce que valent ces hommes : « *un pour cent, le petit, et le grand pour mille* » (*1 Chroniques* 12:15 (12:14)). Le plus faible tient tête à cent ennemis, ou bien il en commande cent. L'hébreu permet les deux.
 
-Le pays de Gād est à l'orient du Yařdén. Il a donc fallu passer le fleuve pour atteindre Dāwid.
+Le pays de [[Gad-fils-de-Yaʿaqov|Gād]] est à l'orient du [[Yarden|Yařdén]]. Il a donc fallu passer le fleuve pour atteindre [[Dawid|Dāwid]].
 
 ## Le même nom
 

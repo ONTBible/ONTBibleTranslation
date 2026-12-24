@@ -7,9 +7,9 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-*Naʿămāh* (*Naʿămāh* / נַעֲמָה) veut dire ==l'agréable, la douce==. Le verbe se dit d'une terre où il fait bon vivre (*Genèse* 49:15). Il se dit d'un ami : Dāwid pleure Yəhōnāthān et lui dit « *tu m'étais si doux* » (*2 Samuel* 1:26).
+*Naʿămāh* (*Naʿămāh* / נַעֲמָה) veut dire ==l'agréable, la douce==. Le verbe se dit d'une terre où il fait bon vivre (*Genèse* 49:15). Il se dit d'un ami : [[Dawid|Dāwid]] pleure [[Yehonatan|Yəhōnāthān]] et lui dit « *tu m'étais si doux* » (*2 Samuel* 1:26).
 
 ## Une phrase, et rien d'autre
 
@@ -27,7 +27,7 @@ Le texte biblique ne dit rien de cela. L'ONT s'arrête où il s'arrête. Le dern
 
 ## D'autres Naʿămāh
 
-Une femme de ʿAmmōn porte le même nom : c'est la mère du roi Řəḥavʿām, le fils de Shəlomoh (*1 Rois* 14:21). Et une petite ville de Yəhūdāh s'appelle aussi Naʿămāh (*Josué* 15:41).
+Une femme de [[ʿAmmon|ʿAmmōn]] porte le même nom : c'est la mère du roi [[Reḥavʿam|Řəḥavʿām]], le fils de [[Shelomoh|Shəlomoh]] (*1 Rois* 14:21). Et une petite ville de [[Yehudah|Yəhūdāh]] s'appelle aussi Naʿămāh (*Josué* 15:41).
 
 ## Voir aussi
 

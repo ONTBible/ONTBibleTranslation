@@ -6,15 +6,15 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănānī* / חֲנָנִי) vient de *ḥānan*, se pencher vers quelqu'un avec bonté.
 
 ## Monter les marches en jouant
 
-Ḥănānī est le dernier des huit musiciens nommés dans le premier cortège (*Néhémie* 12:36). Leur chemin n'est pas plat. Après la porte de la Source, ils montent les marches de la ville de Dāwid, jusqu'à la porte de l'Eau, du côté de l'orient (*Néhémie* 12:37).
+Ḥănānī est le dernier des huit musiciens nommés dans le premier cortège (*Néhémie* 12:36). Leur chemin n'est pas plat. Après la porte de la Source, ils montent les marches de la ville de [[Dawid|Dāwid]], jusqu'à la porte de l'Eau, du côté de l'orient (*Néhémie* 12:37).
 
-Nəḥèmyāh a un [[Ḥanani-frere-de-Neḥemyah|frère nommé Ḥănānī]]. C'est lui qui avait apporté la nouvelle du mur détruit (*Néhémie* 1:2-3). Le musicien est un autre homme, d'après la famille que le texte lui donne.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] a un [[Ḥanani-frere-de-Neḥemyah|frère nommé Ḥănānī]]. C'est lui qui avait apporté la nouvelle du mur détruit (*Néhémie* 1:2-3). Le musicien est un autre homme, d'après la famille que le texte lui donne.
 
 ## Voir aussi
 

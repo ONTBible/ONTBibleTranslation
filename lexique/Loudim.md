@@ -7,17 +7,17 @@
 - *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Lūdīm* / לוּדִים) est le premier fils de [[Mitsrayim|Mitsřayim]]. Comme ses frères, il porte un nom au pluriel : ==ce n'est pas un homme, c'est un peuple==. Il vivait en Afrique, près de Mitsřayim. On ne sait pas exactement où.
+(*Lūdīm* / לוּדִים) est le premier fils de [[Mitsrayim|Mitsřayim]]. Comme ses frères, il porte un nom au pluriel : ==ce n'est pas un homme, c'est un peuple==. Il vivait en Afrique, près de [[Mitsrayim|Mitsřayim]]. On ne sait pas exactement où.
 
 La table des peuples connaît aussi [[Loud|Lūd]], au singulier, un fils de [[Shem-fils-de-Noaḥ|Shém]]. Celui-là fait penser aux Lydiens d'Anatolie. Le texte range les deux dans deux familles, et ne les relie pas.
 
 ## Ceux qui tendent l'arc
 
-On les revoit une fois, et ils sont armés. *Jérémie* 46:9 décrit l'armée de Mitsřayim qui se met en marche. Voici [[Koush|Kūsh]] et [[Put|Pūt]], « *qui tiennent le bouclier* ». Et voici « *les Lūdīm, qui manient et tendent l'arc* ».
+On les revoit une fois, et ils sont armés. *Jérémie* 46:9 décrit l'armée de [[Mitsrayim|Mitsřayim]] qui se met en marche. Voici [[Koush|Kūsh]] et [[Put|Pūt]], « *qui tiennent le bouclier* ». Et voici « *les Lūdīm, qui manient et tendent l'arc* ».
 
-Chacun a son arme. ==Le **nāvīʾ** les a regardés passer comme on regarde un défilé.== Mais la bataille est déjà perdue : Mitsřayim sera battu près de l'Euphrate.
+Chacun a son arme. ==Le **nāvīʾ** les a regardés passer comme on regarde un défilé.== Mais la bataille est déjà perdue : [[Mitsrayim|Mitsřayim]] sera battu près de l'Euphrate.
 
 ## Voir aussi
 

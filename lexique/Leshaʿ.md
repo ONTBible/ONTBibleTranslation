@@ -7,7 +7,7 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Lāshaʿ* / לָשַׁע). ==On ne sait pas où c'était.== Le nom vient une seule fois dans le texte hébreu, en *Genèse* 10:19, et rien ne l'explique.
 
@@ -20,7 +20,7 @@ C'est le dernier mot de la description. Celui qui l'écrivait savait où l'on ar
 ## Les lieux qu'on a proposés
 
 - ==Des sources chaudes== à l'orient de la mer Morte, *Kallirrhoé*. Jérôme, vers l'an 400, le comprenait ainsi. Mais elles sont trop haut vers le septentrion pour fermer cette ligne.
-- ==Layish==, la ville que la tribu de Dān prendra tout au septentrion du pays. Il faut alors changer une lettre du mot : lire *Lèshèm*, son autre nom en *Josué* 19:47.
+- [[Dan|Layish]], la ville que la tribu de [[Dan|Dān]] prendra tout au septentrion du pays. Il faut alors changer une lettre du mot : lire *Lèshèm*, son autre nom en *Josué* 19:47.
 
 Aucune des deux ne s'impose. L'ONT garde donc le nom, et laisse la place vide sur la carte.
 

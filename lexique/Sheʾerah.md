@@ -9,15 +9,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shèʾĕřāh* / שֶׁאֱרָה). Le même mot désigne une parente, une femme du même sang.
 
 ## Une femme qui bâtit des villes
 
-Le livre vient de parler de Bəřīʿāh. Il continue : « *et sa fille, Shèʾĕřāh* » (*1 Chroniques* 7:24). C'est la fille de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], ou bien celle d'ʾÈfřayim ; la phrase permet les deux.
+Le livre vient de parler de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]. Il continue : « *et sa fille, Shèʾĕřāh* » (*1 Chroniques* 7:24). C'est la fille de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], ou bien celle d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] ; la phrase permet les deux.
 
-==Elle bâtit trois villes== : Béth Ḥōřōn la basse, Béth Ḥōřōn la haute, et ʾUzzén Shèʾĕřāh, qui porte son nom. Les deux Béth Ḥōřōn tiennent une route en pente, entre la montagne et la plaine. Des armées y passeront souvent. Bien plus tard, Shəlomoh les entoure de murs, avec des portes et des verrous (*2 Chroniques* 8:5).
+==Elle bâtit trois villes== : Béth Ḥōřōn la basse, Béth Ḥōřōn la haute, et ʾUzzén Shèʾĕřāh, qui porte son nom. Les deux Béth Ḥōřōn tiennent une route en pente, entre la montagne et la plaine. Des armées y passeront souvent. Bien plus tard, [[Shelomoh|Shəlomoh]] les entoure de murs, avec des portes et des verrous (*2 Chroniques* 8:5).
 
 ## Voir aussi
 

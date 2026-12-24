@@ -8,13 +8,13 @@
 - *ře* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Řəfāyāh* / רְפָיָה). Le nom veut dire « Yāh a guéri », du verbe *řāfāʾ*, guérir. Yāh est une forme courte de **YHWH**.
 
 ## Le deuxième des six frères
 
-Řəfāyāh est nommé en deuxième parmi les six fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], juste après [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] (*1 Chroniques* 7:2). La liste donne ensuite les enfants et petits-enfants de ʿUzzī. De ceux de Řəfāyāh, elle ne dit rien. Il est chef de sa maison, dans la tribu de Yissākhāř.
+Řəfāyāh est nommé en deuxième parmi les six fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], juste après [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] (*1 Chroniques* 7:2). La liste donne ensuite les enfants et petits-enfants de [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]. De ceux de Řəfāyāh, elle ne dit rien. Il est chef de sa maison, dans la tribu de [[Yissakhar|Yissākhāř]].
 
 ## Voir aussi
 

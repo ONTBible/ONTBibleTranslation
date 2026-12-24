@@ -8,19 +8,19 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) — *ḥānan* (חָנַן), ==se pencher vers==, le verbe du *ḥén*, et *Yāh*. ==**YHWH** s'est penché.== Le nom nomme celui qui se penche, et ne dit rien de celui vers qui. [[Ḥănānī]] en est la forme courte, où le sujet est tombé.
 
-==Le nom est très porté== : le texte l'écrit pour une bonne douzaine d'hommes. Celui-ci, le texte le nomme en entier une fois — *Ḥănanyāh bén ʿAzzūř ha-nāvīʾ ʾăshèř mi-Givʿōn*, par son père, sa fonction et sa ville (*Jérémie* 28:1) —, puis lui garde son titre de **nāvīʾ** jusqu'à sa mort (28:17).
+==Le nom est très porté== : le texte l'écrit pour une bonne douzaine d'hommes. Celui-ci, le texte le nomme en entier une fois — *Ḥănanyāh bén [[ʿAzzur-pere-de-Ḥananyah|ʿAzzūř]] ha-nāvīʾ ʾăshèř mi-[[Givʿon|Givʿōn]]*, par son père, sa fonction et sa ville (*Jérémie* 28:1) —, puis lui garde son titre de **nāvīʾ** jusqu'à sa mort (28:17).
 
 ## Le nāvīʾ du joug brisé
 
-La quatrième année du roi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], au cinquième mois, ==dans la maison de **YHWH**, sous les yeux des **kohănīm** et de tout le peuple==, il parle à [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 28:1). [[Yirmeyahu|Yiřməyāhū]] porte au cou ==un joug de bois==, signe que les peuples devront servir [[Bāvèl]] (*Jérémie* 27:2). Ḥănanyāh annonce le contraire, au nom de **YHWH** : *j'ai brisé le joug du roi de Bāvèl*. ==Dans deux ans==, les **kélīm** de la maison reviendront, et Yəkhonyāh, et tous les déportés (28:2-4).
+La quatrième année du roi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], au cinquième mois, ==dans la maison de **YHWH**, sous les yeux des **kohănīm** et de tout le peuple==, il parle à [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 28:1). [[Yirmeyahu|Yiřməyāhū]] porte au cou ==un joug de bois==, signe que les peuples devront servir [[Bāvèl]] (*Jérémie* 27:2). Ḥănanyāh annonce le contraire, au nom de **YHWH** : *j'ai brisé le joug du roi de [[Bavel|Bāvèl]]*. ==Dans deux ans==, les **kélīm** de la maison reviendront, et [[Yehoyakhin|Yəkhonyāh]], et tous les déportés (28:2-4).
 
 [[Yirmeyahu|Yiřməyāhū]] répond d'abord : ==amen, que **YHWH** fasse ainsi== (28:6). Puis il rappelle que les **nəvīʾīm** d'autrefois ont annoncé la guerre ; celui qui annonce le **shālōm**, on saura que **YHWH** l'a envoyé ==quand sa parole viendra== (28:8-9).
 
-Alors Ḥănanyāh prend le joug sur le cou de [[Yirmeyahu|Yiřməyāhū]] ==et le brise== devant tous : *ainsi je briserai le joug du roi de Bāvèl* (28:10-11). [[Yirmeyahu|Yiřməyāhū]] s'en va sur son chemin.
+Alors Ḥănanyāh prend le joug sur le cou de [[Yirmeyahu|Yiřməyāhū]] ==et le brise== devant tous : *ainsi je briserai le joug du roi de [[Bavel|Bāvèl]]* (28:10-11). [[Yirmeyahu|Yiřməyāhū]] s'en va sur son chemin.
 
 ## Le bois et le fer
 
@@ -34,9 +34,9 @@ La sentence reprend le même verbe, et le retourne : « *Voici, je t'envoie, de
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compagnon de Dāniyyéʾl]], emmené à [[Bāvèl]] et renommé Shadřakh ; [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]], à [[Yerushalayim|Yəřūshālayim]], qui ment sur le prix d'un champ. ==Trois hommes, et un même nom qui dit un **YHWH** qui se penche.==
+Le même **shém**, porté par d'autres : [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compagnon de Dāniyyéʾl]], emmené à [[Bāvèl]] et renommé [[Ḥananyah-compagnon-de-Daniyyeʾl|Shadřakh]] ; [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]], à [[Yerushalayim|Yəřūshālayim]], qui ment sur le prix d'un champ. ==Trois hommes, et un même nom qui dit un **YHWH** qui se penche.==
 
-D'autres le portent encore : le disciple de [[Dammeseq|Dammèsèq]] envoyé à [[Shaʾul-de-Tarsos|Shāʾūl]] aveugle (*Actes des apôtres* 9:10-17), le **kohén gādōl** qui fait frapper Shāʾūl sur la bouche (*Actes des apôtres* 23:2), le chef de la citadelle à qui [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] confie la ville, ==un homme de vérité, qui craignait **ʾĔlohīm** plus que beaucoup== (*Néhémie* 7:2).
+D'autres le portent encore : le disciple de [[Dammeseq|Dammèsèq]] envoyé à [[Shaʾul-de-Tarsos|Shāʾūl]] aveugle (*Actes des apôtres* 9:10-17), le **kohén gādōl** qui fait frapper [[Shaʾul-de-Tarsos|Shāʾūl]] sur la bouche (*Actes des apôtres* 23:2), le chef de la citadelle à qui [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] confie la ville, ==un homme de vérité, qui craignait **ʾĔlohīm** plus que beaucoup== (*Néhémie* 7:2).
 
 Son nom court : [[Ḥănānī]]. Celui qu'il contredit : [[Yirmeyahu|Yiřməyāhū]]. Le roi de cette année-là : [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Sa ville : [[Givʿōn]].
 

@@ -6,7 +6,7 @@
 
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾél* / יוֹאֵל). Le nom veut dire « **YHWH** est **ʾÉl** », **YHWH** est Dieu. *Yō* est une forme courte de **YHWH**.
 
@@ -18,11 +18,11 @@ Tous deux acceptent de l'argent pour fausser leurs décisions (*1 Samuel* 8:3). 
 
 ## Le père d'un chanteur
 
-Les *Chroniques* donnent de lui une autre image. Son fils [[Heman-le-chanteur|Hémān]] est un chanteur que Dāwid établit pour le service de la maison de **YHWH** : « *Hémān le chanteur, fils de Yōʾél, fils de Shəmūʾél* » (*1 Chroniques* 6:18 (6:33)). Le petit-fils de Shəmūʾél chante là où le coffre de **YHWH** a trouvé sa place.
+Les *Chroniques* donnent de lui une autre image. Son fils [[Heman-le-chanteur|Hémān]] est un chanteur que [[Dawid|Dāwid]] établit pour le service de la maison de **YHWH** : « [[Heman-le-chanteur|Hémān]] *le chanteur, fils de Yōʾél, fils de [[Shemuʾel|Shəmūʾél]]* » (*1 Chroniques* 6:18 (6:33)). Le petit-fils de [[Shemuʾel|Shəmūʾél]] chante là où le coffre de **YHWH** a trouvé sa place.
 
 ## Un nom tombé du texte
 
-Un verset pose une difficulté. La liste des fils de Shəmūʾél dit en hébreu : « *le premier-né Washnī, et ʾĂviyyāh* » (*1 Chroniques* 6:13 (6:28)). Or *washnī* ressemble fort au mot qui veut dire « et le second ». Le nom de Yōʾél a sans doute été perdu en recopiant. On lisait d'abord : le premier-né Yōʾél, et le second ʾĂviyyāh.
+Un verset pose une difficulté. La liste des fils de [[Shemuʾel|Shəmūʾél]] dit en hébreu : « *le premier-né Washnī, et [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]]* » (*1 Chroniques* 6:13 (6:28)). Or *washnī* ressemble fort au mot qui veut dire « et le second ». Le nom de Yōʾél a sans doute été perdu en recopiant. On lisait d'abord : le premier-né Yōʾél, et le second [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]].
 
 ## Voir aussi
 

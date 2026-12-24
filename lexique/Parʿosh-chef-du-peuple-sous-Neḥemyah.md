@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Pařʿosh* / פַּרְעֹשׁ) veut dire « puce », le petit insecte qui saute.
 
 ## Toujours en tête
 
-Quand on compte les familles rentrées de Bāvèl, [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] est la première : 2 172 hommes (*Esdras* 2:3). Quand les chefs du peuple scellent l'engagement, au temps de Nəḥèmyāh, Pařʿosh est encore le premier (*Néhémie* 10:15 (10:14)).
+Quand on compte les familles rentrées de [[Bavel|Bāvèl]], [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] est la première : 2 172 hommes (*Esdras* 2:3). Quand les chefs du peuple scellent l'engagement, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], Pařʿosh est encore le premier (*Néhémie* 10:15 (10:14)).
 
 Entre les deux, plusieurs générations ont passé. Le chef qui pose son sceau porte peut-être le nom de l'ancêtre, ou bien il signe au nom de la famille. Le texte n'en dit rien.
 

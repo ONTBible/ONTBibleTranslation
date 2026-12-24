@@ -7,7 +7,7 @@
 - *ye* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yəmīmāh* / יְמִימָה). Le nom veut dire « colombe ».
 

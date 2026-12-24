@@ -19,7 +19,7 @@ Un arbre **ʿāřél** ! Voilà qui surprend, car le mot désigne d'ordinaire un
 
 Le plus souvent, le mot trace une frontière. Le descendant d'[[ʾAvraham|ʾAvřāhām]] qui reste **ʿāřél** est retranché de son peuple : il a rompu la **bəřīth** (*Genèse* 17:14). L'homme **ʿāřél** ne mange pas la Pâque (*Exode* 12:48).
 
-C'est aussi un mot que l'on jette à la figure de l'ennemi. Dāwid regarde le géant qui défie l'armée : « *Qui est ce **ʿāřél** de [[Pelishtim|Pəlishtī]], pour avoir insulté les lignes de l'**ʾĔlohīm** vivant ?* » (*1 Samuel* 17:26)
+C'est aussi un mot que l'on jette à la figure de l'ennemi. [[Dawid|Dāwid]] regarde le géant qui défie l'armée : « *Qui est ce **ʿāřél** de [[Pelishtim|Pəlishtī]], pour avoir insulté les lignes de l'**ʾĔlohīm** vivant ?* » (*1 Samuel* 17:26)
 
 Ésaïe met le mot à côté de l'impur : dans la ville **qodèsh** n'entreront plus « *ni **ʿāřél**, ni* tāméʾ » (*Ésaïe* 52:1).
 
@@ -31,7 +31,7 @@ Mais la Bible ne s'arrête pas à la chair. Elle emploie le mot pour ==tout ce q
 - L'oreille. « *Leur oreille est* ʿăřélāh, *ils ne peuvent pas écouter* » (*Jérémie* 6:10).
 - Le cœur. *Lévitique* 26:41 parle d'un **lévāv** **ʿāřél** qui finit par se courber.
 
-Et c'est là que le mot se retourne. Jérémie fait la liste des peuples voisins, et il y glisse le sien. Puis il conclut : tous les **gōyim** sont *ʿăřélīm*, et « *toute la maison de Yisřāʾél est **ʿāřél** de cœur* » (*Jérémie* 9:25 (9:26)). ==Ceux qui portaient le signe se croyaient dedans.==
+Et c'est là que le mot se retourne. Jérémie fait la liste des peuples voisins, et il y glisse le sien. Puis il conclut : tous les **gōyim** sont *ʿăřélīm*, et « *toute la maison de [[Yisraʾel|Yisřāʾél]] est **ʿāřél** de cœur* » (*Jérémie* 9:25 (9:26)). ==Ceux qui portaient le signe se croyaient dedans.==
 
 ## Ouvrir
 

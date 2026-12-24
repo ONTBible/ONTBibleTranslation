@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīʿèzèř* / אֲבִיעֶזֶר). Le nom veut dire « mon père est une aide ».
 
 ## Un homme de Binyāmin
 
-ʾĂvīʿèzèř vient d'ʿĂnāthōth, un village proche de Yəřūshālayim, sur la terre de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Bien plus tard, le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], qui parla au nom de **YHWH**, naîtra au même endroit (*Jérémie* 1:1).
+ʾĂvīʿèzèř vient d'[[ʿAnatot|ʿĂnāthōth]], un village proche de [[Yerushalayim|Yəřūshālayim]], sur la terre de [[Binyamin|Binyāmin]]. Bien plus tard, le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], qui parla au nom de **YHWH**, naîtra au même endroit (*Jérémie* 1:1).
 
-Il fait partie des Trente, l'élite des combattants de [[Dawid|Dāwid]] (*2 Samuel* 23:27). Binyāmin est pourtant la tribu de Shāʾūl, le roi que Dāwid a remplacé. Des hommes de ce côté-là l'ont donc suivi.
+Il fait partie des Trente, l'élite des combattants de [[Dawid|Dāwid]] (*2 Samuel* 23:27). [[Binyamin|Binyāmin]] est pourtant la tribu de [[Shaʾul-fils-de-Qish|Shāʾūl]], le roi que [[Dawid|Dāwid]] a remplacé. Des hommes de ce côté-là l'ont donc suivi.
 
 ## Le neuvième mois
 

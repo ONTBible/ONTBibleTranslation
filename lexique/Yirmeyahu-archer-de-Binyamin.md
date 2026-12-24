@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ) veut peut-être dire « Yāhū délie ». *Yāhū* est une forme courte de **YHWH**. Le verset l'écrit en plus court : Yiřməyāh.
 
 ## Trois Yiřməyāh pour Dāwid
 
-Trois hommes de ce nom rejoignent Dāwid pendant sa fuite. Les deux autres sont des chefs de la tribu de Gād, le cinquième et le dixième de leur liste. Celui-ci est de Binyāmin (*1 Chroniques* 12:5 (12:4)).
+Trois hommes de ce nom rejoignent [[Dawid|Dāwid]] pendant sa fuite. Les deux autres sont des chefs de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], le cinquième et le dixième de leur liste. Celui-ci est de [[Binyamin|Binyāmin]] (*1 Chroniques* 12:5 (12:4)).
 
 Il arrive à Tsīqəlag avec [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél]] et d'autres archers. Aucun des trois n'est le [[Yirmeyahu|Yiřməyāhū]] du livre de *Jérémie*, qui vivra bien plus tard.
 

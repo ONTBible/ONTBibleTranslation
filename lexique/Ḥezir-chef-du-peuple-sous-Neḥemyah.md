@@ -7,7 +7,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥézīř* / חֵזִיר) ressemble beaucoup à *ḥăzīř*, le porc. On n'est pas sûr que ce soit le sens du nom.
 
@@ -15,7 +15,7 @@
 
 Ḥézīř est le vingt-troisième des chefs du peuple, après [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām]] (*Néhémie* 10:21 (10:20)). Avec les autres, il promet de porter chaque année au temple les premiers produits de sa terre et les premiers fruits de chaque arbre (*Néhémie* 10:36 (10:35)).
 
-L'autre [[Ḥezir-kohen-du-dix-septieme-tour|Ḥézīř]] de la Bible est un **kohén** du temps de Dāwid, chef du dix-septième groupe (*1 Chroniques* 24:15).
+L'autre [[Ḥezir-kohen-du-dix-septieme-tour|Ḥézīř]] de la Bible est un **kohén** du temps de [[Dawid|Dāwid]], chef du dix-septième groupe (*1 Chroniques* 24:15).
 
 ## Le même nom
 

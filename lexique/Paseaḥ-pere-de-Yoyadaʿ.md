@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Pāséaḥ* / פָּסֵחַ) veut dire « celui qui boite ».
 
 ## Un surnom devenu un nom ?
 
-Le même verbe, boiter, sert à raconter l'accident de Məfīvoshèth, le petit-fils de Shāʾūl : à cinq ans, il tombe des bras de sa nourrice (*2 Samuel* 4:4). De Pāséaḥ, on ne sait pas s'il boitait. On connaît son fils, [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]], qui refait la porte de la Yəshānāh à Yəřūshālayim (*Néhémie* 3:6). Une famille de serviteurs du Temple s'appelle aussi [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esdras* 2:49).
+Le même verbe, boiter, sert à raconter l'accident de [[Mefivoshet|Məfīvoshèth]], le petit-fils de [[Shaʾul-fils-de-Qish|Shāʾūl]] : à cinq ans, il tombe des bras de sa nourrice (*2 Samuel* 4:4). De Pāséaḥ, on ne sait pas s'il boitait. On connaît son fils, [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]], qui refait la porte de la Yəshānāh à [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 3:6). Une famille de serviteurs du Temple s'appelle aussi [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esdras* 2:49).
 
 ## Voir aussi
 

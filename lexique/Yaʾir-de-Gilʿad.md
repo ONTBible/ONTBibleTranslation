@@ -7,21 +7,21 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*Yāʾīř* / יָאִיר) — de *ʾōř* (*ʾōř* / אוֹר), ==la lumière==. La forme est celle d'un verbe : ==il fait luire==, ou ==il éclairera==. Le **shém** est ancien en [[Yisřāʾél]], et il appartient surtout à ==l'orient du [[Yařdén]]==. Le texte nomme celui-ci par son pays : *Yāʾīř ha-Gilʿādī*, Yāʾīř le Gilʿādī (*Juges* 10:3) — comme les Hébreux distinguaient un homme d'un autre du même nom.
+(*Yāʾīř* / יָאִיר) — de *ʾōř* (*ʾōř* / אוֹר), ==la lumière==. La forme est celle d'un verbe : ==il fait luire==, ou ==il éclairera==. Le **shém** est ancien en [[Yisřāʾél]], et il appartient surtout à ==l'orient du [[Yařdén]]==. Le texte nomme celui-ci par son pays : *Yāʾīř ha-[[Gilʿad|Gilʿādī]]*, Yāʾīř le [[Gilʿad|Gilʿādī]] (*Juges* 10:3) — comme les Hébreux distinguaient un homme d'un autre du même nom.
 
 ==C'est le même **shém**== que celui du chef de synagogue des *Bəsōřōth*, [[Yaʾir-chef-de-synagogue|Yāʾīř]]. Le français a écrit « Jaïr » pour l'un et « Jaïrus » pour l'autre ; c'est un seul nom.
 
 ## Vingt-deux ans
 
-Après Tōlāʿ, ==se leva Yāʾīř le Gilʿādī==, et il exerça la fonction de **shofét** en Yisřāʾél vingt-deux ans (*Juges* 10:3). Le texte ne lui prête ni guerre, ni délivrance, ni parole. Il dit ce qu'il avait :
+Après [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], ==se leva Yāʾīř le [[Gilʿad|Gilʿādī]]==, et il exerça la fonction de **shofét** en [[Yisraʾel|Yisřāʾél]] vingt-deux ans (*Juges* 10:3). Le texte ne lui prête ni guerre, ni délivrance, ni parole. Il dit ce qu'il avait :
 
 « *Il eut trente fils, montés sur trente ânons, et ils avaient trente villes* » (*Juges* 10:4).
 
 L'hébreu écrit ==deux fois le même mot== : *ʿăyāřīm* (עֲיָרִים), les ânons, et *ʿăyāřīm* encore pour leurs villes, là où l'on attendrait *ʿāřīm*. Rashi explique le second par *ʿăyāřōth*, des bourgs sans muraille. Mais les deux mots sont écrits de la même façon, et la phrase sonne comme une rime : trente fils, trente montures, trente villes.
 
-Monter un ânon, dans ce monde, est le fait de ceux qui ont rang : le chant de [[Devorah|Dəvōřāh]] s'adresse à ceux qui montent des ânesses blanches (*Juges* 5:10), et un autre **shofét**, ʿAvdōn, a des fils et des petits-fils montés sur soixante-dix ânons (*Juges* 12:14).
+Monter un ânon, dans ce monde, est le fait de ceux qui ont rang : le chant de [[Devorah|Dəvōřāh]] s'adresse à ceux qui montent des ânesses blanches (*Juges* 5:10), et un autre **shofét**, [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], a des fils et des petits-fils montés sur soixante-dix ânons (*Juges* 12:14).
 
 Les villes ==portent son nom jusqu'à ce jour== : (*Ḥawwoth Yāʾīř* / חַוֺּת יָאִיר), les campements de Yāʾīř, au pays de [[Gilʿād]]. Puis : « *Yāʾīř mourut, et il fut enseveli à Qamon* » (*Juges* 10:5).
 
@@ -33,7 +33,7 @@ Le texte ne dit pas comment les deux se tiennent : deux hommes du même **shém*
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[Yaʾir-chef-de-synagogue|Yāʾīř]]. Le texte hébreu le donne encore à Yāʾīř fils de Mənashshèh, qui nomme les *Ḥawwoth Yāʾīř*, et au père de [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5).
+Le même **shém**, porté par d'autres : [[Yaʾir-chef-de-synagogue|Yāʾīř]]. Le texte hébreu le donne encore à [[Yaʾir-fils-de-Seguv|Yāʾīř]] fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]], qui nomme les *Ḥawwoth Yāʾīř*, et au père de [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5).
 
 Son pays : [[Gilʿād]], et [[Bāshān]] au septentrion. **shofét**, pour la fonction qu'il exerce.
 

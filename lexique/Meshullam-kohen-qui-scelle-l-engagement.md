@@ -10,7 +10,7 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). On ne sait pas au juste ce que ce nom veut dire. Une vingtaine d'hommes le portent dans la Bible.
 
@@ -18,7 +18,7 @@
 
 Məshullām est le seizième des **kohănīm** qui scellent l'engagement du peuple, devant [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]] (*Néhémie* 10:8 (10:7)). Un [[Meshullam-chef-du-peuple-sous-Neḥemyah|autre Məshullām]], chef du peuple, scelle le même document.
 
-Le jour où l'on fête la muraille achevée, deux chœurs partent dessus, chacun de son côté. Dans le premier marchent « *ʿĂzařyāh, ʿÈzřāʾ et Məshullām* » (*Néhémie* 12:33). C'est peut-être ce **kohén**. Mais tant de Məshullām vivent alors à Yəřūshālayim que l'on ne peut pas en être sûr.
+Le jour où l'on fête la muraille achevée, deux chœurs partent dessus, chacun de son côté. Dans le premier marchent « [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]]*, [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]] et Məshullām* » (*Néhémie* 12:33). C'est peut-être ce **kohén**. Mais tant de Məshullām vivent alors à [[Yerushalayim|Yəřūshālayim]] que l'on ne peut pas en être sûr.
 
 ## Le même nom
 

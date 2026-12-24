@@ -9,15 +9,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. *Yāh* est une forme courte de **YHWH**.
 
 ## Qui est le Shilonī ?
 
-Zəkhařyāh est un ancêtre de [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], un chef de Yəhūdāh qui habite Yəřūshālayim. Au-dessus de lui, le verset ne donne plus un nom mais un surnom. Il est « *fils du Shilonī* » (*Néhémie* 11:5).
+Zəkhařyāh est un ancêtre de [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], un chef de [[Yehudah|Yəhūdāh]] qui habite [[Yerushalayim|Yəřūshālayim]]. Au-dessus de lui, le verset ne donne plus un nom mais un surnom. Il est « *fils du Shilonī* » (*Néhémie* 11:5).
 
-Ce mot se comprend de deux façons. Il peut désigner un homme de la ville de Shiloh. Il peut aussi désigner la famille de Shélāh, un des fils de Yəhūdāh : elle porte un nom très proche, Shélānī (*Nombres* 26:20). Le texte ne tranche pas.
+Ce mot se comprend de deux façons. Il peut désigner un homme de la ville de [[Shiloh]]. Il peut aussi désigner la famille de [[Shelah|Shélāh]], un des fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] : elle porte un nom très proche, [[Shelah|Shélānī]] (*Nombres* 26:20). Le texte ne tranche pas.
 
 ## Voir aussi
 

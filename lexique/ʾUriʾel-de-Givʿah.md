@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾŪřīʾél* / אוּרִיאֵל) veut dire « flamme de **ʾÉl** », ou bien « ma lumière est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Grand-père d'un roi
 
-La mère du **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] s'appelle ici « *Mīkhāyāhū, fille d'ʾŪřīʾél, de Givʿāh* » (*2 Chroniques* 13:2). Ailleurs, elle s'appelle [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], fille d'ʾAvshālōm (*2 Chroniques* 11:20). On explique souvent l'écart ainsi : ʾŪřīʾél aurait épousé une fille d'ʾAvshālōm, et la mère du roi serait la petite-fille de celui-ci. En hébreu, « fille » peut avoir ce sens. Mais aucun verset ne le dit.
+La mère du **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] s'appelle ici « [[Maʿakhah-mere-d-ʾAviyyah|Mīkhāyāhū]]*, fille d'ʾŪřīʾél, de Givʿāh* » (*2 Chroniques* 13:2). Ailleurs, elle s'appelle [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], fille d'[[ʾAvshalom|ʾAvshālōm]] (*2 Chroniques* 11:20). On explique souvent l'écart ainsi : ʾŪřīʾél aurait épousé une fille d'[[ʾAvshalom|ʾAvshālōm]], et la mère du roi serait la petite-fille de celui-ci. En hébreu, « fille » peut avoir ce sens. Mais aucun verset ne le dit.
 
 ## Voir aussi
 

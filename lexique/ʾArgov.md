@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
-(*ʾAřgov* / אַרְגֹּב). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'une région du Bāshān, à l'orient du Yařdén (*Deutéronome* 3:14).
+(*ʾAřgov* / אַרְגֹּב). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'une région du [[Bashan|Bāshān]], à l'orient du [[Yarden|Yařdén]] (*Deutéronome* 3:14).
 
 ## Un nom dans un complot
 
-[[Peqaḥ|Pèqaḥ]], un officier, tue le **mèlèkh** [[Peqaḥyah|Pəqaḥyāh]] dans son palais de Shoməřōn. Cinquante hommes de Gilʿād sont avec lui. Au milieu de la phrase se trouvent deux noms, ʾAřgov et [[ʾAryeh|ʾAřyéh]] (*2 Rois* 15:25).
+[[Peqaḥ|Pèqaḥ]], un officier, tue le **mèlèkh** [[Peqaḥyah|Pəqaḥyāh]] dans son palais de [[Shomron|Shoməřōn]]. Cinquante hommes de [[Gilʿad|Gilʿād]] sont avec lui. Au milieu de la phrase se trouvent deux noms, ʾAřgov et [[ʾAryeh|ʾAřyéh]] (*2 Rois* 15:25).
 
-L'hébreu ne dit pas clairement leur rôle. Ils peuvent être deux fidèles du **mèlèkh**, tués avec lui. Ils peuvent aussi être deux complices de Pèqaḥ. Comme ʾAřgov est ailleurs un nom de lieu, certains pensent même qu'il n'y a ici aucune personne.
+L'hébreu ne dit pas clairement leur rôle. Ils peuvent être deux fidèles du **mèlèkh**, tués avec lui. Ils peuvent aussi être deux complices de [[Peqaḥ|Pèqaḥ]]. Comme ʾAřgov est ailleurs un nom de lieu, certains pensent même qu'il n'y a ici aucune personne.
 
 ## D'où nous le savons
 

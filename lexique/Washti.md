@@ -7,13 +7,13 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
-(*Washtī* / וַשְׁתִּי). C'est un nom de Pāřas, la Perse. On ne sait pas ce qu'il veut dire.
+(*Washtī* / וַשְׁתִּי). C'est un nom de [[Paras|Pāřas]], la Perse. On ne sait pas ce qu'il veut dire.
 
 ## La fête des femmes
 
-[[ʾAḥashwerosh|ʾĂḥashwéřōsh]] règne sur cent vingt-sept provinces, de l'Inde au pays de Kūsh. La troisième année, il invite ses **sāřīm** et leur montre ses richesses pendant cent quatre-vingts jours. Puis il ouvre son jardin à toute la ville de Shūshan pour sept jours de plus. On boit dans des coupes d'or.
+[[ʾAḥashwerosh|ʾĂḥashwéřōsh]] règne sur cent vingt-sept provinces, de l'Inde au pays de [[Koush|Kūsh]]. La troisième année, il invite ses **sāřīm** et leur montre ses richesses pendant cent quatre-vingts jours. Puis il ouvre son jardin à toute la ville de Shūshan pour sept jours de plus. On boit dans des coupes d'or.
 
 Washtī est la **malkāh**, la reine. Pendant ce temps, elle donne un festin aux femmes, dans la maison royale (*Esther* 1:9). C'est la première chose qu'on apprend d'elle.
 
@@ -27,7 +27,7 @@ Le septième jour, le roi a bu. Il envoie sept serviteurs du palais chercher Was
 
 Le roi consulte ceux qui connaissent la loi. [[Memukhan|Məmūkhān]], l'un des sept grands du royaume, voit loin. Washtī n'a pas seulement offensé le roi, dit-il. Toutes les femmes vont l'apprendre et mépriser leur mari (*Esther* 1:16-17).
 
-Il propose une loi qu'on ne pourra pas reprendre : Washtī ne viendra plus devant ʾĂḥashwéřōsh, et sa place ira à une autre, « *meilleure qu'elle* » (*Esther* 1:19). Elle avait refusé de venir une fois. On lui interdit de venir pour toujours. Des lettres partent dans toutes les provinces, chacune dans son écriture.
+Il propose une loi qu'on ne pourra pas reprendre : Washtī ne viendra plus devant [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], et sa place ira à une autre, « *meilleure qu'elle* » (*Esther* 1:19). Elle avait refusé de venir une fois. On lui interdit de venir pour toujours. Des lettres partent dans toutes les provinces, chacune dans son écriture.
 
 ## La place vide
 

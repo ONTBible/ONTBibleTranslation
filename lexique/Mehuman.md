@@ -9,7 +9,7 @@
 - *ou* : comme dans « loup ».
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Məhūmān* / מְהוּמָן). C'est sans doute un nom de Perse. On ne sait pas ce qu'il veut dire.
 
@@ -17,7 +17,7 @@
 
 « *Le septième jour, comme le **lév** du roi était gai de vin, il dit à Məhūmān…* » (*Esther* 1:10). Le **lév** est le dedans de l'homme, là où il décide. Celui d'[[ʾAḥashwerosh|ʾĂḥashwéřōsh]] est décidé par la boisson.
 
-Məhūmān est le premier des sept serviteurs à recevoir l'ordre : amener la reine Washtī, couronne en tête, pour que tous la voient. L'ordre passe par eux, et le refus aussi. C'est la seule fois que son nom est écrit.
+Məhūmān est le premier des sept serviteurs à recevoir l'ordre : amener la reine [[Washti|Washtī]], couronne en tête, pour que tous la voient. L'ordre passe par eux, et le refus aussi. C'est la seule fois que son nom est écrit.
 
 ## D'où nous le savons
 

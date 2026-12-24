@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Mānōaḥ* / מָנוֹחַ) — de *nūaḥ* (*nūaḥ* / נוּחַ), ==se poser, se reposer==. Le mot ordinaire *mānōaḥ* dit ==l'endroit où l'on se pose== : c'est lui que la colombe ne trouve pas pour la paume de son pied, quand elle revient à la *tévāh* de [[Noaḥ]] — et l'on entend ces lettres dans le **shém** de [[Noaḥ]] lui-même. Le mot revient pour [[Rut|Řūth]] : « *ma fille, ne chercherai-je pas pour toi un* mānōaḥ *?* », demande [[Naʿomi|Noʿŏmī]] (*Ruth* 3:1). Un lieu où se poser, après la route.
 
 ## Ce que le corpus en fait
 
-Un **ʾīsh** de Tsořʿāh, du clan des Dānī (*Juges* 13:2). Sa **ʾishshāh** n'enfante pas, et le texte ==ne lui donne pas de **shém**==. C'est à elle que vient le **malʾākh** de **YHWH**, et à elle seule. Elle rapporte à son **ʾīsh** : un **ʾīsh** d'**ʾĔlohīm** est venu, son aspect était celui d'un **malʾākh**, terrible ; « *je ne lui ai pas demandé d'où il était, et son **shém**, il ne me l'a pas dit* ».
+Un **ʾīsh** de Tsořʿāh, du clan des [[Dan|Dānī]] (*Juges* 13:2). Sa **ʾishshāh** n'enfante pas, et le texte ==ne lui donne pas de **shém**==. C'est à elle que vient le **malʾākh** de **YHWH**, et à elle seule. Elle rapporte à son **ʾīsh** : un **ʾīsh** d'**ʾĔlohīm** est venu, son aspect était celui d'un **malʾākh**, terrible ; « *je ne lui ai pas demandé d'où il était, et son **shém**, il ne me l'a pas dit* ».
 
 Mānōaḥ prie pour qu'il revienne et leur apprenne quoi faire de l'enfant. Il revient — ==de nouveau à elle, dans un champ, Mānōaḥ n'étant pas là==. Elle court le chercher.
 

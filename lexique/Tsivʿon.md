@@ -9,7 +9,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Tsivʿōn* / צִבְעוֹן). « Hyène ».
 
@@ -17,7 +17,7 @@
 
 Tsivʿōn est nommé parce que sa petite-fille [[ʾOholivamah|ʾOhŏlīvāmāh]] épouse [[ʾEdom|ʿÉsāw]] (*Genèse* 36:2). Il a des ânes, que son fils [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]] mène paître au désert (*Genèse* 36:24).
 
-De quel peuple est-il ? Un verset l'appelle [[Ḥiwwi|Ḥiwwī]] (*Genèse* 36:2). Un peu plus loin, Tsivʿōn est un fils de [[Seʿir|Séʿīř]], un Ḥořī, et l'un des chefs de la montagne (*Genèse* 36:20 ; 36:29). Les deux mots se ressemblent beaucoup en hébreu. Le texte garde les deux.
+De quel peuple est-il ? Un verset l'appelle [[Ḥiwwi|Ḥiwwī]] (*Genèse* 36:2). Un peu plus loin, Tsivʿōn est un fils de [[Seʿir|Séʿīř]], un [[Ḥorim|Ḥořī]], et l'un des chefs de la montagne (*Genèse* 36:20 ; 36:29). Les deux mots se ressemblent beaucoup en hébreu. Le texte garde les deux.
 
 ## Voir aussi
 

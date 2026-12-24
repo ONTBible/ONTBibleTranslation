@@ -7,13 +7,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zikhřī* / זִכְרִי) vient de *zākhař*, se souvenir.
 
 ## Le père du gardien
 
-Zikhřī descend de Moshèh par ʾĔlīʿèzèř. Il est le fils de [[Yoram-fils-de-Yeshaʿyahu|Yořām]] (*1 Chroniques* 26:25). La Bible ne raconte rien de lui, mais on connaît le travail de son fils [[Shelomot-fils-de-Zikhri|Shəlomōth]]. Avec ses frères, il garde tout ce que Dāwid et ses chefs ont offert à **YHWH** après leurs guerres (*1 Chroniques* 26:26). Ces frères sont peut-être d'autres fils de Zikhřī. Le mot peut aussi désigner des parents.
+Zikhřī descend de [[Mosheh|Moshèh]] par [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. Il est le fils de [[Yoram-fils-de-Yeshaʿyahu|Yořām]] (*1 Chroniques* 26:25). La Bible ne raconte rien de lui, mais on connaît le travail de son fils [[Shelomot-fils-de-Zikhri|Shəlomōth]]. Avec ses frères, il garde tout ce que [[Dawid|Dāwid]] et ses chefs ont offert à **YHWH** après leurs guerres (*1 Chroniques* 26:26). Ces frères sont peut-être d'autres fils de Zikhřī. Le mot peut aussi désigner des parents.
 
 ## Voir aussi
 

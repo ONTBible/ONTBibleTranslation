@@ -9,11 +9,11 @@
 
 ## « N'as-tu qu'une seule bəřākhāh, mon père ? »
 
-Yitsḥāq est vieux, et il ne voit plus. Il a senti le vêtement de son fils, et il a dit : « *l'odeur de mon fils est comme l'odeur d'un champ* » (*Genèse* 27:27). Il lui a souhaité la rosée, le blé, le vin nouveau.
+[[Yitsḥaq|Yitsḥāq]] est vieux, et il ne voit plus. Il a senti le vêtement de son fils, et il a dit : « *l'odeur de mon fils est comme l'odeur d'un champ* » (*Genèse* 27:27). Il lui a souhaité la rosée, le blé, le vin nouveau.
 
 Puis l'autre fils entre. Le vieil homme se met à trembler. Il s'est trompé de fils, et pourtant il dit : « *je l'ai* bāřakh ; *aussi* bāřūkh *sera-t-il* » (27:33).
 
-ʿÉsāw crie. « *N'as-tu qu'une seule* bəřākhāh, *mon père ?* » Et il pleure (27:38).
+[[ʿEsaw|ʿÉsāw]] crie. « *N'as-tu qu'une seule* bəřākhāh, *mon père ?* » Et il pleure (27:38).
 
 Voilà ce que pèse le mot. *Bāřakh* (בָּרַךְ), ==ce n'est pas souhaiter du bien et passer à autre chose==. Quelque chose a été donné. On ne le reprend pas.
 
@@ -31,21 +31,21 @@ Le contraire est *ʾāřař*, frapper de dysfonctionnement. L'**ʾădāmāh** fr
 
 ## Des mains croisées
 
-Un autre vieil homme, bien plus tard. On amène à Yaʿăqov ses deux petits-fils, l'aîné du côté droit. Il tend les mains, et il les croise. La droite va sur la tête du plus jeune (*Genèse* 48:14).
+Un autre vieil homme, bien plus tard. On amène à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ses deux petits-fils, l'aîné du côté droit. Il tend les mains, et il les croise. La droite va sur la tête du plus jeune (*Genèse* 48:14).
 
-Yōséf veut corriger : pas ainsi, mon père. « *Je sais, mon fils, je sais* », dit le vieillard (48:19). Lui qui avait pris jadis la place de l'aîné, dans le noir, sait cette fois ce qu'il fait.
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] veut corriger : pas ainsi, mon père. « *Je sais, mon fils, je sais* », dit le vieillard (48:19). Lui qui avait pris jadis la place de l'aîné, dans le noir, sait cette fois ce qu'il fait.
 
-Il y a eu aussi la nuit au bord de la rivière. Yaʿăqov tient un inconnu et ne lâche pas : « *je ne te laisserai pas aller que tu ne m'aies* bāřakh » (32:27 (32:26)). Il l'obtient. ==Au lever du soleil, il boite.==
+Il y a eu aussi la nuit au bord de la rivière. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tient un inconnu et ne lâche pas : « *je ne te laisserai pas aller que tu ne m'aies* bāřakh » (32:27 (32:26)). Il l'obtient. ==Au lever du soleil, il boite.==
 
 ## Trois phrases sur de l'argent
 
-Aux fils d'ʾAhăřon, on a confié des mots précis.
+Aux fils d'[[ʾAharon|ʾAhăřon]], on a confié des mots précis.
 
 > « ***YHWH** te dote et te garde. **YHWH** fasse briller sa face vers toi, et te donne sa faveur. **YHWH** lève sa face vers toi, et te donne **shālōm**.* »
 
 C'est *Nombres* 6:24-26. Le verset suivant dit qui agit : « *et moi, je les doterai* » (6:27). Les **kohănīm** prononcent ; ==ce n'est pas eux qui donnent==.
 
-En 1979, près de Yəřūshālayim, on a trouvé dans une tombe deux petits rouleaux d'argent. Une fois déroulés, on y a lu des mots de ces phrases. Ils ont environ 2 600 ans. Quelqu'un, sans doute, les avait portés sur lui.
+En 1979, près de [[Yerushalayim|Yəřūshālayim]], on a trouvé dans une tombe deux petits rouleaux d'argent. Une fois déroulés, on y a lu des mots de ces phrases. Ils ont environ 2 600 ans. Quelqu'un, sans doute, les avait portés sur lui.
 
 ## Et quand c'est l'homme qui bāřakh Dieu ?
 
@@ -53,7 +53,7 @@ Le même verbe va dans l'autre sens : « bāřakh ***YHWH**, ma **nèfèsh*** 
 
 C'est aussi un bonjour. Le maître du champ dit aux moissonneurs : « ***YHWH** soit avec vous* ». Ils répondent : « *que **YHWH** te* bāřakhe » (*Ruth* 2:4).
 
-Et parfois, au plus noir, il sert à ne pas écrire son contraire. La femme de ʾIyyōv lui crie : « bāřakh ***ʾĔlohīm**, et meurs* » (*Job* 2:9). Tout le monde comprend : maudis-le. ==Le texte n'a pas voulu écrire l'autre mot.==
+Et parfois, au plus noir, il sert à ne pas écrire son contraire. La femme de [[ʾIyyov|ʾIyyōv]] lui crie : « bāřakh ***ʾĔlohīm**, et meurs* » (*Job* 2:9). Tout le monde comprend : maudis-le. ==Le texte n'a pas voulu écrire l'autre mot.==
 
 ## Le genou
 
@@ -63,7 +63,7 @@ L'image est belle, et l'on a souvent expliqué l'un par l'autre. L'étude la plu
 
 ## Voir aussi
 
-**ʾÉl ʿÈlyōn**, par qui Malkī-Tsèdèq dote [[ʾAvřām]]. **shālōm**, qui vient avec. **ḥèsèd**, la fidélité.
+**ʾÉl ʿÈlyōn**, par qui [[Malki-tsedeq|Malkī-Tsèdèq]] dote [[ʾAvřām]]. **shālōm**, qui vient avec. **ḥèsèd**, la fidélité.
 
 ## D'où nous le savons
 

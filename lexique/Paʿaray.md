@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Paʿăřay* / פַּעֲרַי). Le nom ressemble à un verbe qui veut dire « ouvrir grand la bouche ». Le lien n'est pas sûr.
 
 ## L'ʾAřbī
 
-Paʿăřay est nommé parmi les Trente, l'élite de Dāwid, après [[Ḥetsro|Ḥètsřō]] le Kařməlī. On l'appelle « *l'ʾAřbī* » (*2 Samuel* 23:35). Il venait peut-être d'ʾĂřāv, un village de la montagne de Yəhūdāh (*Josué* 15:52).
+Paʿăřay est nommé parmi les Trente, l'élite de [[Dawid|Dāwid]], après [[Ḥetsro|Ḥètsřō]] le [[Karmel|Kařməlī]]. On l'appelle « *l'ʾAřbī* » (*2 Samuel* 23:35). Il venait peut-être d'ʾĂřāv, un village de la montagne de [[Yehudah|Yəhūdāh]] (*Josué* 15:52).
 
-L'autre liste met à cette place « *Naʿăřay, fils d'ʾÈzbāy* » (*1 Chroniques* 11:37). En hébreu, les deux noms ne diffèrent que par la première lettre. C'est peut-être un seul homme, dont un copiste a mal lu le nom.
+L'autre liste met à cette place « [[Naʿaray|Naʿăřay]]*, fils d'[[ʾEzbay|ʾÈzbāy]]* » (*1 Chroniques* 11:37). En hébreu, les deux noms ne diffèrent que par la première lettre. C'est peut-être un seul homme, dont un copiste a mal lu le nom.
 
 ## D'où nous le savons
 

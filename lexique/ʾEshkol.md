@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈshkol* / אֶשְׁכֹּל), ==la grappe==. C'est le mot ordinaire pour une grappe de raisin.
 

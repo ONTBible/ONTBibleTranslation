@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Pəřizzī* / פְּרִזִּי). On y entend *pəřāzī* (פְּרָזִי), ==celui des villages ouverts==. *Deutéronome* 3:5 oppose les villes « *fortifiées, avec une haute muraille, des portes et une barre* » et les villes du *pəřāzī*, qui n'ont rien de tout cela.
 
@@ -16,11 +16,11 @@ Le Pəřizzī serait donc l'homme des hameaux, celui qui dort sans muraille. C'e
 
 ## Ceux qui étaient déjà là
 
-Les bergers d'[[ʾAvřām]] et ceux de [[Lōt]] se disputent les pâturages. Et la phrase s'interrompt : « *le Kənaʿănī et le Pəřizzī habitaient alors dans le pays* » (*Genèse* 13:7).
+Les bergers d'[[ʾAvřām]] et ceux de [[Lōt]] se disputent les pâturages. Et la phrase s'interrompt : « *le [[Kenaʿani|Kənaʿănī]] et le Pəřizzī habitaient alors dans le pays* » (*Genèse* 13:7).
 
 Pourquoi le dire ici ? Le texte ne l'explique pas. On peut l'entendre de deux façons. ==La terre est déjà occupée==, il n'y a donc pas assez de place. Ou bien : ==des gens regardent==, et la querelle de deux frères se fait devant témoins. [[ʾAvřām]] répond aussitôt : « *qu'il n'y ait pas de dispute entre moi et toi, car nous sommes des frères* » (*Genèse* 13:8).
 
-Une génération après l'autre, le regard des voisins compte. Quand ses fils ont massacré les hommes de Shəkhèm, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tremble devant « *le Kənaʿănī et le Pəřizzī* » : nous sommes peu nombreux, ils vont se rassembler contre nous (*Genèse* 34:30).
+Une génération après l'autre, le regard des voisins compte. Quand ses fils ont massacré les hommes de [[Shekhem|Shəkhèm]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tremble devant « *le [[Kenaʿani|Kənaʿănī]] et le Pəřizzī* » : nous sommes peu nombreux, ils vont se rassembler contre nous (*Genèse* 34:30).
 
 ## Un nom dans les listes
 

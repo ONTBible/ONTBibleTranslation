@@ -7,13 +7,13 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Tsādōq* / צָדוֹק). Le nom veut dire « juste », celui qui est droit.
 
 ## Celui qui sait compter et écrire
 
-Dans les réserves de la maison de Dieu arrivent du blé, du vin nouveau et de l'huile. Il faut les ranger, puis en donner à chacun sa part. Nəḥèmyāh met trois hommes à la tête de ce travail : un **kohén**, un scribe et un Léwī (*Néhémie* 13:13).
+Dans les réserves de la maison de Dieu arrivent du blé, du vin nouveau et de l'huile. Il faut les ranger, puis en donner à chacun sa part. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] met trois hommes à la tête de ce travail : un **kohén**, un scribe et un [[Lewi|Léwī]] (*Néhémie* 13:13).
 
 Tsādōq est le scribe, l'homme de l'écriture. Le verset ne détaille pas sa tâche. Il dit seulement que tous ces gardiens étaient jugés dignes de confiance. Plusieurs autres Tsādōq vivent à la même époque. Rien ne dit s'il est l'un d'eux.
 

@@ -4,15 +4,15 @@
 
 *mal-KI* — on appuie sur *KI*.
 
-## Le shém
+## Le **Shém**
 
 (*Malkī* / מַלְכִּי | *Melkhi* / Μελχί). Ce nom hébreu, écrit ici à la grecque, veut dire « mon roi ». On y reconnaît **mèlèkh**, le roi.
 
 ## « Mon roi », dans une famille sans trône
 
-Malkī est le fils d'[[Ianna]] et le père de [[Lewi-fils-de-Malki|Léwī]] (*Luc* 3:24). La liste le range parmi les descendants de Dāwid.
+Malkī est le fils d'[[Ianna]] et le père de [[Lewi-fils-de-Malki|Léwī]] (*Luc* 3:24). La liste le range parmi les descendants de [[Dawid|Dāwid]].
 
-À son époque, plus personne de cette famille ne règne. Le dernier **mèlèkh** de la maison de Dāwid est tombé des siècles plus tôt, quand Bāvèl a pris Yəřūshālayim. Le texte ne dit pas à quel roi pensaient ceux qui ont choisi ce nom. Un [[Malki-fils-d-Addi|autre Malkī]] paraît plus haut dans la même liste.
+À son époque, plus personne de cette famille ne règne. Le dernier **mèlèkh** de la maison de [[Dawid|Dāwid]] est tombé des siècles plus tôt, quand [[Bavel|Bāvèl]] a pris [[Yerushalayim|Yəřūshālayim]]. Le texte ne dit pas à quel roi pensaient ceux qui ont choisi ce nom. Un [[Malki-fils-d-Addi|autre Malkī]] paraît plus haut dans la même liste.
 
 ## Voir aussi
 

@@ -6,7 +6,7 @@
 
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Tāfath* / טָפַת). On ne sait pas ce que ce nom veut dire.
 

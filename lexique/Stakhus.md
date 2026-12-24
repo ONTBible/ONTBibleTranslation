@@ -8,15 +8,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *u* : le *u* de « lune ».
 
-## Le shém
+## Le **Shém**
 
 (*Stakhus* / Στάχυς) est un mot grec courant : « l'épi », celui du blé.
 
 ## Un nom pris aux champs
 
-Shāʾūl salue Stakhus à Rōmē, dans la même phrase qu'[[Ourbanos]]. Les deux saluts ne se ressemblent pas. Ourbanos est « *notre compagnon de travail* ». Stakhus est « *mon bien-aimé* » (*Romains* 16:9), le mot que Shāʾūl vient d'employer pour [[Amplias]].
+[[Shaʾul-de-Tarsos|Shāʾūl]] salue Stakhus à Rōmē, dans la même phrase qu'[[Ourbanos]]. Les deux saluts ne se ressemblent pas. [[Ourbanos]] est « *notre compagnon de travail* ». Stakhus est « *mon bien-aimé* » (*Romains* 16:9), le mot que [[Shaʾul-de-Tarsos|Shāʾūl]] vient d'employer pour [[Amplias]].
 
-C'est donc un ami. Où se sont-ils connus, puisque Shāʾūl n'est pas encore allé à Rōmē ? La lettre ne le raconte pas.
+C'est donc un ami. Où se sont-ils connus, puisque [[Shaʾul-de-Tarsos|Shāʾūl]] n'est pas encore allé à Rōmē ? La lettre ne le raconte pas.
 
 ## D'où nous le savons
 

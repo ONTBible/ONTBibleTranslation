@@ -8,7 +8,7 @@
 - *sh* : le « ch » de « chat ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) veut dire « Dieu rétablit », Dieu remet en place.
 
@@ -18,9 +18,9 @@ Dans la maison de Dieu, des pièces servent à ranger le grain, le vin nouveau, 
 
 ## Les meubles dehors
 
-Nəḥèmyāh n'est pas là : il est retourné auprès du roi. Quand il revient, il comprend ce qu'ʾÈlyāshīv a fait (*Néhémie* 13:7). « *Je jetai tous les objets de la maison de Tōviyyāh dehors, hors de la pièce* » (*Néhémie* 13:8). Puis il y fait remettre les offrandes et l'encens.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] n'est pas là : il est retourné auprès du roi. Quand il revient, il comprend ce qu'ʾÈlyāshīv a fait (*Néhémie* 13:7). « *Je jetai tous les objets de la maison de [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] dehors, hors de la pièce* » (*Néhémie* 13:8). Puis il y fait remettre les offrandes et l'encens.
 
-Le [[ʾElyashiv-fils-de-Yoyaqim|grand kohén]] de cette époque s'appelle aussi ʾÈlyāshīv. Est-ce lui ? Le livre dit ici seulement « *le **kohén*** », et ne tranche pas.
+Le [[ʾElyashiv-fils-de-Yoyaqim|grand kohén]] de cette époque s'appelle aussi [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]. Est-ce lui ? Le livre dit ici seulement « *le **kohén*** », et ne tranche pas.
 
 ## Le même nom
 

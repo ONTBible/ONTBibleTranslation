@@ -8,7 +8,7 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Pəlāʾyāh* / פְּלָאיָה) vient du verbe *pālāʾ*, qui parle de ce qui est à part, étonnant. Le nom dit que « Yāh a distingué » quelqu'un. Yāh est une forme courte de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Treize hommes sont nommés pour avoir fait comprendre la *tōřāh* au peuple. Pəlāʾyāh est le treizième, juste après [[Ḥanan-qui-explique-la-torah|Ḥānān]] (*Néhémie* 8:7). Ce jour-là, la foule rentre chez elle manger et boire avec une grande joie, « *car ils avaient compris les paroles* » (*Néhémie* 8:12).
 
-Il est aussi parmi les Ləwiyyim qui scellent l'engagement du peuple. Ḥānān est de nouveau son voisin, mais cette fois Pəlāʾyāh passe devant (*Néhémie* 10:11 (10:10)).
+Il est aussi parmi les [[Lewi|Ləwiyyim]] qui scellent l'engagement du peuple. [[Ḥanan-qui-explique-la-torah|Ḥānān]] est de nouveau son voisin, mais cette fois Pəlāʾyāh passe devant (*Néhémie* 10:11 (10:10)).
 
 ## D'où nous le savons
 

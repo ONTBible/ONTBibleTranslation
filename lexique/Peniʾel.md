@@ -7,9 +7,9 @@
 - *pe* : un *e* très bref, presque avalé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
-(*Pənīʾél* / פְּנִיאֵל) — *pəné*, ==la face de==, et **ʾÉl**. ==Face d'ʾÉl.== C'est [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] qui le donne, et le texte dit pourquoi : « *car j'ai vu **ʾĔlohīm** face à face, et ma **nèfèsh** a été délivrée* » (*kī-řāʾīthī ʾĔlohīm pānīm ʾèl-pānīm wa-tinnātsél nafshī* / כִּי־רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים וַתִּנָּצֵל נַפְשִׁי), *Genèse* 32:31 (32:30).
+(*Pənīʾél* / פְּנִיאֵל) — *pəné*, ==la face de==, et **ʾÉl**. ==Face d'**ʾÉl**.== C'est [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] qui le donne, et le texte dit pourquoi : « *car j'ai vu **ʾĔlohīm** face à face, et ma **nèfèsh** a été délivrée* » (*kī-řāʾīthī ʾĔlohīm pānīm ʾèl-pānīm wa-tinnātsél nafshī* / כִּי־רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים וַתִּנָּצֵל נַפְשִׁי), *Genèse* 32:31 (32:30).
 
 ==Le texte écrit le nom de deux façons, à un verset d'écart.== Quand [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le donne : *Pənīʾél*, avec un *i*. Au verset suivant, quand il en repart : *Pənūʾél* (פְּנוּאֵל), avec un *ū* — et c'est cette seconde forme que gardent tous les autres livres. C'est le même lieu.
 

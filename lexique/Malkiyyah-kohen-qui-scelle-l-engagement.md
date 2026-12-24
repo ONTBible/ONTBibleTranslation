@@ -7,7 +7,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) veut dire « mon roi est Yāh ». Yāh est une forme courte de **YHWH**.
 
@@ -15,7 +15,7 @@
 
 Malkiyyāh est le sixième des **kohănīm** qui mettent leur sceau sur l'engagement du peuple, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 10:4 (10:3)). Il suit [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]].
 
-Bien avant lui, sous Dāwid, le cinquième des vingt-quatre groupes de **kohănīm** s'appelait déjà [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh]] (*1 Chroniques* 24:9). Celui du document en descend peut-être. Mais ce nom ne paraît pas sur la liste des **kohănīm** du premier retour (*Néhémie* 12:1-7).
+Bien avant lui, sous [[Dawid|Dāwid]], le cinquième des vingt-quatre groupes de **kohănīm** s'appelait déjà [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh]] (*1 Chroniques* 24:9). Celui du document en descend peut-être. Mais ce nom ne paraît pas sur la liste des **kohănīm** du premier retour (*Néhémie* 12:1-7).
 
 ## Le même nom
 

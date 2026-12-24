@@ -6,15 +6,15 @@
 
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*Yōsé* / יוֹסֵי | *Iōsēs* / Ἰωσῆς). C'est une forme courte de Yōséf, « il ajoute ».
 
 ## Un nom, deux formes
 
-Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à la synagogue de sa ville, les habitants énumèrent ses frères. *Marc* écrit Yōsé, en deuxième place : « *frère de Yaʿăqov, de Yōsé, de Yəhūdāh et de Shimʿōn* » (*Marc* 6:3). *Matthieu* donne au même frère la forme entière, Yōséf (*Matthieu* 13:55). C'était aussi le nom de l'époux de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], leur mère.
+Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à la synagogue de sa ville, les habitants énumèrent ses frères. *Marc* écrit Yōsé, en deuxième place : « *frère de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], de Yōsé, de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] et de [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn]]* » (*Marc* 6:3). *Matthieu* donne au même frère la forme entière, Yōséf (*Matthieu* 13:55). C'était aussi le nom de l'époux de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], leur mère.
 
-Un autre [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] est cité près de la croix, comme fils d'une autre Miřyām. On s'est demandé si c'était le même. Le texte ne le dit pas.
+Un autre [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] est cité près de la croix, comme fils d'une autre [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]. On s'est demandé si c'était le même. Le texte ne le dit pas.
 
 ## Voir aussi
 

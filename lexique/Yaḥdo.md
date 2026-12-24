@@ -6,15 +6,15 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Yaḥdō* / יַחְדּוֹ). Le nom ressemble au mot *yaḥad*, « ensemble ». Son sens exact n'est pas sûr.
 
 ## Au bout de la liste
 
-Dans la lignée d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], un homme de la tribu de Gād, Yaḥdō est l'avant-dernier nom. Après lui, il ne reste que son père, [[Buz-de-la-tribu-de-Gad|Būz]] (*1 Chroniques* 5:14).
+Dans la lignée d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], un homme de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], Yaḥdō est l'avant-dernier nom. Après lui, il ne reste que son père, [[Buz-de-la-tribu-de-Gad|Būz]] (*1 Chroniques* 5:14).
 
-Six générations séparent Yaḥdō d'ʾĂvīḥayil. Cela fait plus d'un siècle. Une famille de bergers, à l'orient du Yařdén, savait donc encore le nom d'un aïeul mort depuis longtemps. On ne sait rien de plus de lui.
+Six générations séparent Yaḥdō d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]. Cela fait plus d'un siècle. Une famille de bergers, à l'orient du [[Yarden|Yařdén]], savait donc encore le nom d'un aïeul mort depuis longtemps. On ne sait rien de plus de lui.
 
 ## Voir aussi
 

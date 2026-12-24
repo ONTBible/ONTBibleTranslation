@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « *Yāh* a aidé ». *Yāh* est une forme courte de **YHWH**.
 
 ## Au milieu de la descente
 
-En partant d'ʿAttay, le petit-fils de Shéshān, la liste compte treize noms. ʿĂzařyāh est le septième : juste au milieu. Son père est [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]], son fils [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]] (*1 Chroniques* 2:38-39).
+En partant d'[[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], le petit-fils de [[Sheshan|Shéshān]], la liste compte treize noms. ʿĂzařyāh est le septième : juste au milieu. Son père est [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]], son fils [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]] (*1 Chroniques* 2:38-39).
 
-Le nom était très aimé. Un roi de Yəhūdāh, plusieurs **kohănīm** et un compagnon de Dāniyyéʾl l'ont porté. Le même chapitre en cite déjà un [[ʿAzaryah-fils-d-ʾEtan|autre]], fils d'ʾÉthān (*1 Chroniques* 2:8).
+Le nom était très aimé. Un roi de [[Yehudah|Yəhūdāh]], plusieurs **kohănīm** et un compagnon de [[Daniyyeʾl|Dāniyyéʾl]] l'ont porté. Le même chapitre en cite déjà un [[ʿAzaryah-fils-d-ʾEtan|autre]], fils d'[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] (*1 Chroniques* 2:8).
 
 ## Voir aussi
 

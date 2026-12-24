@@ -7,7 +7,7 @@
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Iōsēkh* / Ἰωσήχ). On ne sait pas ce que ce nom veut dire. Aucun nom hébreu connu ne lui correspond vraiment.
 

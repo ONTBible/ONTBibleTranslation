@@ -17,11 +17,11 @@ Ce sont deux gestes différents, et l'hébreu nomme le second.
 
 **Mōřèh** (מוֹרֶה) vient de *yāřāh* (*yāřāh* / יָרָה) — et le premier sens de ce verbe n'est pas d'enseigner. C'est ==jeter, lancer, décocher==. Le chant de la mer l'emploie pour ce qu'on fait d'une armée : *yāřāh va-yām* (*yāřāh va-yām* / יָרָה בַיָּם) — il l'a ==jetée== dans la mer (*Exode* 15:4). Rien d'un professeur.
 
-Et le mot **mōřèh** lui-même, exactement sous cette forme, désigne ==l'archer en train de tirer==. Yəhōnāthān envoie son garçon chercher les flèches *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — celles que je décoche —, et la fin du verset redit le verbe nu : il tira la flèche (*1 Samuel* 20:36). Le participe et le verbe se répondent dans le même souffle, et ils ne parlent que de trajectoire.
+Et le mot **mōřèh** lui-même, exactement sous cette forme, désigne ==l'archer en train de tirer==. [[Yehonatan|Yəhōnāthān]] envoie son garçon chercher les flèches *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — celles que je décoche —, et la fin du verset redit le verbe nu : il tira la flèche (*1 Samuel* 20:36). Le participe et le verbe se répondent dans le même souffle, et ils ne parlent que de trajectoire.
 
 La même forme sert ailleurs pour un homme méprisable qui ==fait des signes des doigts== : *mōřèh bə-ʾètsbəʿothāw* (*mōřèh bə-ʾètsbəʿothāw* / מֹרֶה בְּאֶצְבְּעֹתָיו), au livre des *Proverbes* (6:13). ==Il pointe==, et cela suffit à désigner.
 
-Et voici le geste du début, celui du chemin. Yaʿăqov descend vers son fils Yōséf, et il envoie Yəhūdāh devant lui *lə-hōřoth* (*lə-hōřoth* / לְהוֹרֹת), ==pour montrer la route== jusqu'à Goshèn (*Genèse* 46:28). C'est le même verbe. Il ne s'agit pas d'une leçon : il s'agit d'arriver.
+Et voici le geste du début, celui du chemin. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] descend vers son fils [[Yosef-fils-de-Yaʿaqov|Yōséf]], et il envoie [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] devant lui *lə-hōřoth* (*lə-hōřoth* / לְהוֹרֹת), ==pour montrer la route== jusqu'à Goshèn (*Genèse* 46:28). C'est le même verbe. Il ne s'agit pas d'une leçon : il s'agit d'arriver.
 
 Voilà le mot entier. Une main qui lance, une main qui montre : ==un seul geste, et il part toujours d'ici vers là-bas==. Enseigner, dans cette langue, c'est ==diriger l'attention de quelqu'un vers un endroit précis==. Ce n'est pas remplir — c'est viser.
 
@@ -73,7 +73,7 @@ Le plus beau passage est chez *Yəshaʿyāhū*. « *Tes yeux verront ton **mō�
 
 Le mot français dit quelqu'un qui ==possède un savoir== et le transmet. On mesure sa compétence à ce qu'il sait, et l'on peut savoir beaucoup sans avoir rien vécu.
 
-L'hébreu met le **mōřèh** à côté de la **daʿath**. « *À qui enseignera-t-il* (yōřèh) *la* déʿāh *?* », demande *Yəshaʿyāhū* (*Ésaïe* 28:9), avec un mot de la même famille. Et les lèvres du **kohén** « *gardent la **daʿath*** » quand on cherche la *tōřāh* à sa bouche (*Malachie* 2:7). Or ce connaître-là se dit aussi de l'**ʾādām** et de Ḥawwāh, son **ʾishshāh** (*Genèse* 4:1). C'est connaître ==pour s'être approché==, non pour avoir lu.
+L'hébreu met le **mōřèh** à côté de la **daʿath**. « *À qui enseignera-t-il* (yōřèh) *la* déʿāh *?* », demande *Yəshaʿyāhū* (*Ésaïe* 28:9), avec un mot de la même famille. Et les lèvres du **kohén** « *gardent la **daʿath*** » quand on cherche la *tōřāh* à sa bouche (*Malachie* 2:7). Or ce connaître-là se dit aussi de l'**ʾādām** et de [[Ḥawwah|Ḥawwāh]], son **ʾishshāh** (*Genèse* 4:1). C'est connaître ==pour s'être approché==, non pour avoir lu.
 
 Autrement dit :
 
@@ -88,11 +88,11 @@ Le même mot nomme ==un lieu==, et le lecteur qui touche l'un arrive donc ici. C
 
 Imagine l'arrivée. Un homme a quitté sa maison, sa parenté, la ville de son père. Il avance dans un pays qu'il n'a jamais vu et où il ne possède ==rien== — pas un champ, pas un puits, pas une tombe. Il n'a aucun droit sur ce sol. Le corpus prend la peine de le préciser dans la même phrase : ==le [[Kenaʿani|Kənaʿănī]] était alors dans le pays==.
 
-Il traverse jusqu'au ==lieu== de [[Shekhem|Shəkhèm]] — et le verset dit littéralement *məqōm Shəkhèm* (*məqōm Shəkhèm* / מְקוֹם שְׁכֶם), le **māqōm**, ce qui fait tenir debout ce qui s'y trouve. Puis il s'arrête sous un arbre : *ʾélōn Mōřèh* (*ʾélōn Mōřèh* / אֵלוֹן מוֹרֶה).
+Il traverse jusqu'au ==lieu== de [[Shekhem|Shəkhèm]] — et le verset dit littéralement *məqōm [[Shekhem|Shəkhèm]]* (*məqōm Shəkhèm* / מְקוֹם שְׁכֶם), le **māqōm**, ce qui fait tenir debout ce qui s'y trouve. Puis il s'arrête sous un arbre : *ʾélōn Mōřèh* (*ʾélōn Mōřèh* / אֵלוֹן מוֹרֶה).
 
 On ne sait pas au juste quel arbre c'était. La traduction grecque dit « le grand chêne », et bien des savants penchent pour un térébinthe.
 
-Un grand arbre isolé, dans ce monde, n'est pas un décor. C'est ==ce qu'on voit de loin== quand tout le reste est plat et sec, le seul endroit d'ombre à des heures de marche, le repère qu'on donne à qui doit vous retrouver. On s'assied là parce que c'est là qu'on s'assied. ==Ce qui suit est une lecture, non le verset== : on a vu dans *ʾélōn Mōřèh* un arbre où l'on venait chercher une direction. Le nom s'y prête, et le corpus connaît d'autres arbres où l'on vient chercher une parole : le palmier où l'on monte vers Dəvōřāh pour le **mishpāt** (*Juges* 4:5), et, près de Shəkhèm justement, l'*ʾélōn məʿōnənīm*, « l'arbre des devins » (*Juges* 9:37). ==Le verset, lui, ne nomme que le lieu et l'arbre.==
+Un grand arbre isolé, dans ce monde, n'est pas un décor. C'est ==ce qu'on voit de loin== quand tout le reste est plat et sec, le seul endroit d'ombre à des heures de marche, le repère qu'on donne à qui doit vous retrouver. On s'assied là parce que c'est là qu'on s'assied. ==Ce qui suit est une lecture, non le verset== : on a vu dans *ʾélōn Mōřèh* un arbre où l'on venait chercher une direction. Le nom s'y prête, et le corpus connaît d'autres arbres où l'on vient chercher une parole : le palmier où l'on monte vers [[Devorah|Dəvōřāh]] pour le **mishpāt** (*Juges* 4:5), et, près de [[Shekhem|Shəkhèm]] justement, l'*ʾélōn məʿōnənīm*, « l'arbre des devins » (*Juges* 9:37). ==Le verset, lui, ne nomme que le lieu et l'arbre.==
 
 Donc [[ʾAvřām]] n'est pas dans un désert. Il est ==au point le plus visible du pays d'un autre==, sans rien pour l'y tenir.
 
@@ -112,11 +112,11 @@ Le nom revient deux fois, et jamais comme un simple point sur une carte.
 
 *Dəvāřīm* le rappelle ==au pluriel== — *ʾélōné Mořèh* (*ʾélōné Mořèh* / אֵלוֹנֵי מֹרֶה), les arbres de Mořèh — pour situer deux montagnes, Gəřizīm et ʿÉvāl, en face de Gilgal (*Deutéronome* 11:29-30).
 
-*Shofətīm* nomme une ==colline== (*Juges* 7:1) : *Givʿath ha-Mōřèh* (*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). Gidʿōn campe en face, à la source de Ḥăřod ; le camp de Midyān s'étend au septentrion, dans la vallée, ==depuis cette colline-là==. Le lieu qui montre la direction est cette fois du côté de ce qu'il faut affronter.
+*Shofətīm* nomme une ==colline== (*Juges* 7:1) : *Givʿath ha-Mōřèh* (*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). [[Gidʿon|Gidʿōn]] campe en face, à la source de Ḥăřod ; le camp de [[Midyan|Midyān]] s'étend au septentrion, dans la vallée, ==depuis cette colline-là==. Le lieu qui montre la direction est cette fois du côté de ce qu'il faut affronter.
 
 ## Sa place parmi les cinq
 
-Shəmūʾél, au moment de céder la conduite du peuple à un roi, lui promet encore une chose : « *je vous enseignerai le chemin qui est **tōv** et droit* » (*1 Samuel* 12:23). C'est le verbe du **mōřèh**, dans la bouche d'un **nāvīʾ**.
+[[Shemuʾel|Shəmūʾél]], au moment de céder la conduite du peuple à un roi, lui promet encore une chose : « *je vous enseignerai le chemin qui est **tōv** et droit* » (*1 Samuel* 12:23). C'est le verbe du **mōřèh**, dans la bouche d'un **nāvīʾ**.
 
 L'ONT range donc l'enseignement parmi les cinq tâches qu'elle compte au **nāvīʾ**, et celle-ci est ==celle qui reste après lui==. Le **məvasséř** porte au dehors, le **ḥozèh** pénètre ce qui est voilé, le **řoʿèh** conduit. Le **mōřèh** ==construit ce qui durera== : des gens capables de recevoir, et donc de transmettre à leur tour.
 

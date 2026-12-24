@@ -4,15 +4,15 @@
 
 *i-an-NA* — on appuie sur *NA*.
 
-## Le shém
+## Le **Shém**
 
 (*Ianna* / Ἰαννά). On ne sait pas ce que ce nom veut dire. Il vient sans doute de l'hébreu, mais la forme de départ n'est pas sûre. On le trouve aussi écrit *Iannai* en grec.
 
 ## Six générations avant Yéshūaʿ
 
-En remontant depuis Yéshūaʿ, on compte Yōséf, ʿÉlī, Mattāth, Léwī, Malkī, puis Ianna (*Luc* 3:23-24). Il est le père de [[Malki-fils-d-Ianna|Malkī]] et le fils d'un [[Yosef-fils-de-Mattityah|Yōséf]] plus ancien.
+En remontant depuis [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], on compte [[Yosef-epoux-de-Miryam|Yōséf]], [[ʿEli-fils-de-Mattat|ʿÉlī]], [[Mattat-pere-de-ʿEli|Mattāth]], [[Lewi-fils-de-Malki|Léwī]], [[Malki-fils-d-Ianna|Malkī]], puis Ianna (*Luc* 3:23-24). Il est le père de [[Malki-fils-d-Ianna|Malkī]] et le fils d'un [[Yosef-fils-de-Mattityah|Yōséf]] plus ancien.
 
-Il a dû vivre un ou deux siècles avant la naissance de Yéshūaʿ. Aucun récit de la Bible ne parle de lui.
+Il a dû vivre un ou deux siècles avant la naissance de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Aucun récit de la Bible ne parle de lui.
 
 ## Voir aussi
 

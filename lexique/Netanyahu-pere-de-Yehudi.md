@@ -10,15 +10,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Nəthanyāhū* / נְתַנְיָהוּ) veut dire « Yāhū a donné ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Le père du lecteur
 
-Nəthanyāhū est le père de [[Yehudi|Yəhūdī]], l'homme que l'on envoie chercher le rouleau de Yiřməyāhū, et qui le lira devant le **mèlèkh** pendant qu'on le brûle.
+Nəthanyāhū est le père de [[Yehudi|Yəhūdī]], l'homme que l'on envoie chercher le rouleau de [[Yirmeyahu|Yiřməyāhū]], et qui le lira devant le **mèlèkh** pendant qu'on le brûle.
 
-Le texte donne aussi le nom de son propre père, [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], et celui de son grand-père, Kūshī (*Jérémie* 36:14). La famille devait être connue au palais. On n'en sait pas davantage.
+Le texte donne aussi le nom de son propre père, [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], et celui de son grand-père, [[Kushi-ancêtre-de-Yehudi|Kūshī]] (*Jérémie* 36:14). La famille devait être connue au palais. On n'en sait pas davantage.
 
 ## Voir aussi
 

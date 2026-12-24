@@ -7,7 +7,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Miřyām* / מִרְיָם) — le nom de la sœur de [[Moshèh]] et d'[[ʾAhăřon]]. Le texte ne l'explique pas, et les lectures qu'on en a données sont chez [[Miryam-sœur-de-Mosheh|elle]]. ==C'est le même **shém**.== Une femme de [[Gālīl]] porte, bien des siècles après, le nom de celle qui dansait au bord de la mer.
 
@@ -15,7 +15,7 @@ Le grec l'appelle Μαρία ἡ Μαγδαληνή, *Maria hē Magdalēnē* —
 
 ## Celles qui suivent
 
-*Luc* 8:1-3 la nomme parmi les femmes qui suivent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec les Douze, de ville en village, et qui les soutiennent de leurs biens : Miřyām, « *de qui sept démons étaient sortis* » ; puis Yoḥanah, femme de l'intendant d'*Hērōdēs*, et Shoshannah. Le texte ne dit rien de plus de sa vie.
+*Luc* 8:1-3 la nomme parmi les femmes qui suivent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec les Douze, de ville en village, et qui les soutiennent de leurs biens : Miřyām, « *de qui sept démons étaient sortis* » ; puis [[Yoḥanah|Yōḥānāh]], femme de l'intendant d'*Hērōdēs*, et Shoshannah. Le texte ne dit rien de plus de sa vie.
 
 ## Là, jusqu'au bout
 
@@ -25,11 +25,11 @@ Elle est là ==quand il meurt==, à distance, avec d'autres femmes (*Marc* 15:40
 
 *Jean* 20:11-18 la laisse seule devant le tombeau, en pleurs. Quelqu'un lui parle, et elle le prend pour le jardinier.
 
-Il dit son nom. Le récit grec l'appelait Μαρία, *Maria* ; dans la bouche de Yéshūaʿ, il écrit Μαριάμ, *Mariam* (*Jean* 20:16) — ==la forme qui garde le nom hébreu==. Tous les manuscrits ne sont pas d'accord, et le texte byzantin écrit Μαρία ici aussi.
+Il dit son nom. Le récit grec l'appelait Μαρία, *Maria* ; dans la bouche de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], il écrit Μαριάμ, *Mariam* (*Jean* 20:16) — ==la forme qui garde le nom hébreu==. Tous les manuscrits ne sont pas d'accord, et le texte byzantin écrit Μαρία ici aussi.
 
 Elle se retourne, et elle répond *rabbuni*, mon maître. ==En hébreu==, ajoute le texte.
 
-Chez *Jean*, elle est ==la première à le voir==, et la première envoyée dire aux autres qu'elle l'a vu (*Jean* 20:17-18). La finale longue de *Marc* le dit aussi : il lui apparut d'abord (*Marc* 16:9). *Matthieu*, lui, la montre avec une autre Miřyām quand il vient à leur rencontre (*Matthieu* 28:1, 9).
+Chez *Jean*, elle est ==la première à le voir==, et la première envoyée dire aux autres qu'elle l'a vu (*Jean* 20:17-18). La finale longue de *Marc* le dit aussi : il lui apparut d'abord (*Marc* 16:9). *Matthieu*, lui, la montre avec une autre [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]] quand il vient à leur rencontre (*Matthieu* 28:1, 9).
 
 ## Ce que le texte ne dit pas
 

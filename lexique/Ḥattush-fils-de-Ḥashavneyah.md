@@ -9,13 +9,13 @@
 - *sh* : le « ch » de « chat ».
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥattūsh* / חַטּוּשׁ). On ne sait pas ce que ce nom veut dire.
 
 ## Une part sans adresse
 
-Le livre de Néhémie suit la muraille de Yəřūshālayim morceau par morceau, et dit qui répare chacun. Son voisin [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] travaille en face de sa propre maison. Pour Ḥattūsh, le verset donne seulement le nom de son père, [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] (*Néhémie* 3:10). On ne sait donc pas où il habitait. Un [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] figure plus tard parmi les **kohănīm** qui signent un engagement (*Néhémie* 10:5 (10:4)). Rien ne dit que ce soit lui.
+Le livre de Néhémie suit la muraille de [[Yerushalayim|Yəřūshālayim]] morceau par morceau, et dit qui répare chacun. Son voisin [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] travaille en face de sa propre maison. Pour Ḥattūsh, le verset donne seulement le nom de son père, [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] (*Néhémie* 3:10). On ne sait donc pas où il habitait. Un [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] figure plus tard parmi les **kohănīm** qui signent un engagement (*Néhémie* 10:5 (10:4)). Rien ne dit que ce soit lui.
 
 ## Voir aussi
 

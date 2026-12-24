@@ -69,7 +69,7 @@ Ce verbe est ==presque éteint en hébreu et bien vivant en araméen==, où la B
 
 Et voilà exactement où la mesure s'arrête. Le texte hébreu donne *yəhō-*, *-yāhū*, *-yāh*. ==Il ne donne pas la voyelle de la fin.==
 
-Le morceau de queue s'arrête à *-yahu* — il est déjà tronqué, et il ne dira jamais ce qui venait après. Ni « Yahvé » ni aucune autre reconstruction ne se lit dans le texte hébreu. Elles se tirent d'ailleurs, surtout d'auteurs grecs des premiers siècles. Les Juifs d'Éléphantine, en Mitsřayim, au cinquième siècle avant notre ère, écrivaient le Nom avec trois lettres seulement, יהו : là non plus, la fin ne se voit pas.
+Le morceau de queue s'arrête à *-yahu* — il est déjà tronqué, et il ne dira jamais ce qui venait après. Ni « Yahvé » ni aucune autre reconstruction ne se lit dans le texte hébreu. Elles se tirent d'ailleurs, surtout d'auteurs grecs des premiers siècles. Les Juifs d'Éléphantine, en [[Mitsrayim|Mitsřayim]], au cinquième siècle avant notre ère, écrivaient le Nom avec trois lettres seulement, יהו : là non plus, la fin ne se voit pas.
 
 L'ONT ne rend pas ==YHWH== par « le Seigneur ». Le procédé est ancien : c'est celui des lecteurs qui disaient **ʾĂdonāy**. Mais il a un coût que le lecteur ne peut pas voir : il ==efface la différence entre un nom propre et un titre==, et rend illisibles les pages qui jouent précisément sur cet écart, où le texte dit **ʾĔlohīm** à un verset et ==YHWH== au suivant parce que la relation vient de changer de registre.
 

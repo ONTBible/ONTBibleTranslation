@@ -8,17 +8,17 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *m* : il s'entend : on dit *é*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Mənaḥém* / מְנַחֵם) — le participe de **nāḥam**, à la forme intensive, le *piel* : ==celui qui console==. Le verbe dit d'abord être saisi au fond de soi, puis reconsidérer depuis là ; *mənaḥém* est ==celui qui fait passer un autre par ce chemin==. Le grec écrit *Manaēn* (Μαναήν). On y lit d'ordinaire la forme grecque de Mənaḥém ; c'est le nom que l'ONT lui rend. ==C'est le même **shém**== que celui d'un roi de Shoməřōn, huit siècles plus tôt.
+(*Mənaḥém* / מְנַחֵם) — le participe de **nāḥam**, à la forme intensive, le *piel* : ==celui qui console==. Le verbe dit d'abord être saisi au fond de soi, puis reconsidérer depuis là ; *mənaḥém* est ==celui qui fait passer un autre par ce chemin==. Le grec écrit *Manaēn* (Μαναήν). On y lit d'ordinaire la forme grecque de Mənaḥém ; c'est le nom que l'ONT lui rend. ==C'est le même **shém**== que celui d'un roi de [[Shomron|Shoməřōn]], huit siècles plus tôt.
 
 ## À Antiokheia
 
-Il paraît une seule fois, dans les *Gəvūřōth ha-Nəvīʾīm*. À *Antiokheia* (Antioche), dans le **qāhāl**, il y a des **nəvīʾīm** et des enseignants : Barnabas, [[Shimʿon-appelé-Niger|Shimʿōn]] qu'on appelle Niger, *Loukios* le *Kurēnaios*, ==Mənaḥém==, et [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes des apôtres* 13:1).
+Il paraît une seule fois, dans les *Gəvūřōth ha-Nəvīʾīm*. À *Antiokheia* (Antioche), dans le **qāhāl**, il y a des **nəvīʾīm** et des enseignants : [[Barnabas]], [[Shimʿon-appelé-Niger|Shimʿōn]] qu'on appelle Niger, *Loukios* le *Kurēnaios*, ==Mənaḥém==, et [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes des apôtres* 13:1).
 
 Le texte ajoute une seule chose sur lui, et elle suffit : il est ==le *suntrofos* de *Hērōdēs* (Hérode) le tétrarque== (Ἡρῴδου τοῦ τετραάρχου σύντροφος) — nourri avec lui. Le mot dit un frère de lait, ou plus largement un compagnon d'enfance. On ne sait pas lequel des deux il fut. Ce tétrarque est celui qui a fait trancher la tête de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] l'immergeur, et devant qui [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a été envoyé, le jour de sa mort.
 
-Un homme qui a grandi à cette table se tient maintenant parmi ceux qui jeûnent et servent. Et c'est pendant qu'ils servent que la **Řūaḥ ha-Qodèsh** parle : ==mettez à part pour moi Barnabas et Shāʾūl== (13:2). Mənaḥém est de ceux qui imposent les mains et qui les laissent partir (13:3). ==Lui reste.== Le texte ne le nomme plus.
+Un homme qui a grandi à cette table se tient maintenant parmi ceux qui jeûnent et servent. Et c'est pendant qu'ils servent que la **Řūaḥ ha-Qodèsh** parle : ==mettez à part pour moi [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]]== (13:2). Mənaḥém est de ceux qui imposent les mains et qui les laissent partir (13:3). ==Lui reste.== Le texte ne le nomme plus.
 
 ## Voir aussi
 
@@ -26,7 +26,7 @@ Un homme qui a grandi à cette table se tient maintenant parmi ceux qui jeûnent
 
 La racine de son nom : **nāḥam**, et [[Noaḥ]].
 
-Le même **shém**, porté par un autre : [[Menaḥem-fils-de-Gadi|Mənaḥém]], roi de Yisřāʾél à [[Shomron|Shoməřōn]].
+Le même **shém**, porté par un autre : [[Menaḥem-fils-de-Gadi|Mənaḥém]], roi de [[Yisraʾel|Yisřāʾél]] à [[Shomron|Shoməřōn]].
 
 ## Le même nom
 

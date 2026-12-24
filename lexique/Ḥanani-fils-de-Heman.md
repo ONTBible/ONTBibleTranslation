@@ -6,13 +6,13 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănānī* / חֲנָנִי) vient de *ḥānan*, se pencher vers quelqu'un avec bonté.
 
 ## Deux frères, presque le même nom
 
-Dans la liste des fils de [[Heman-le-chanteur|Hémān]], Ḥănānī suit [[Ḥananyah-fils-de-Heman|Ḥănanyāh]]. Leurs noms viennent du même verbe. Celui de son frère dit en plus qui se penche : Yāh, c'est-à-dire **YHWH** (*1 Chroniques* 25:4). Le tirage au sort les garde presque voisins. Ḥănanyāh a le seizième tour de chant, et Ḥănānī le dix-huitième (*1 Chroniques* 25:25). Entre eux passe un autre de leurs frères.
+Dans la liste des fils de [[Heman-le-chanteur|Hémān]], Ḥănānī suit [[Ḥananyah-fils-de-Heman|Ḥănanyāh]]. Leurs noms viennent du même verbe. Celui de son frère dit en plus qui se penche : Yāh, c'est-à-dire **YHWH** (*1 Chroniques* 25:4). Le tirage au sort les garde presque voisins. [[Ḥananyah-fils-de-Heman|Ḥănanyāh]] a le seizième tour de chant, et Ḥănānī le dix-huitième (*1 Chroniques* 25:25). Entre eux passe un autre de leurs frères.
 
 ## Voir aussi
 

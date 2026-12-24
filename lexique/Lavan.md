@@ -7,7 +7,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Lāvān* / לָבָן) — ==blanc==. C'est l'adjectif de tous les jours : la couleur du lait (*Genèse* 49:12), de la manne (*Exode* 16:31), des vêtements de fête (*Ecclésiaste* 9:8). La lune s'appelle parfois *ləvānāh*, la blanche (*Cantique* 6:10). Le texte ne commente pas ce nom. Mais une fois, il semble en jouer, et c'est contre celui qui le porte.
 
@@ -27,7 +27,7 @@
 
 ### La poursuite, et les seuls mots d'araméen de la *Tōřāh*
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] s'enfuit avec les filles de Lāvān et ses propres troupeaux. Lāvān le poursuit sept jours. La nuit, **ʾĔlohīm** vient à Lāvān « *l'ʾĂřammī* » en songe : « *garde-toi de parler avec [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » — *mi-tōv ʿad-řaʿ*, de **tōv** jusqu'à **řaʿ** (*Genèse* 31:24). Les deux bouts pour dire ==rien du tout==.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] s'enfuit avec les filles de Lāvān et ses propres troupeaux. Lāvān le poursuit sept jours. La nuit, **ʾĔlohīm** vient à Lāvān « *l'[[ʾAram|ʾĂřammī]]* » en songe : « *garde-toi de parler avec [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » — *mi-tōv ʿad-řaʿ*, de **tōv** jusqu'à **řaʿ** (*Genèse* 31:24). Les deux bouts pour dire ==rien du tout==.
 
 Il finit par la question qui le brûle : « *pourquoi as-tu volé mes **ʾĕlohīm** ?* » (31:30). Il fouille la tente de [[Řāḥél]], qui est assise dessus.
 
@@ -37,7 +37,7 @@ Ils dressent enfin un monceau de pierres comme témoin entre eux. Lāvān le nom
 
 Sa maison : [[Řivqāh]] sa sœur ; [[Léʾāh]] et [[Řāḥél]] ses filles ; [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et [[Milkāh]] ses grands-parents ; [[Ḥāřān]] où il vit.
 
-Son peuple : [[ʾĂřām]], dont il est dit *hā-ʾĂřammī*.
+Son peuple : [[ʾĂřām]], dont il est dit *hā-[[ʾAram|ʾĂřammī]]*.
 
 Celui qu'il accueille et qui le quitte : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 

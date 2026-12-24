@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāyāh* / מִיכָיָה). Le nom est une question : « Qui est comme Yāh ? » *Yāh* est une forme courte de **YHWH**.
 
 ## Un nom, deux orthographes
 
-Mīkhāyāh paraît derrière son fils [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], l'un des cinq hommes envoyés chez Ḥuldāh par [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Rois* 22:12).
+Mīkhāyāh paraît derrière son fils [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], l'un des cinq hommes envoyés chez [[Ḥuldah|Ḥuldāh]] par [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Rois* 22:12).
 
-Le livre des *Chroniques* raccourcit son nom en Mīkhāh, et il appelle son fils ʿAvdōn (*2 Chroniques* 34:20). Mīkhāh est la même question, sans le nom de **YHWH** écrit à la fin. Du père, on ne sait rien de plus : ni sa ville, ni son métier.
+Le livre des *Chroniques* raccourcit son nom en Mīkhāh, et il appelle son fils [[ʿAkhbor-fils-de-Mikhayah|ʿAvdōn]] (*2 Chroniques* 34:20). Mīkhāh est la même question, sans le nom de **YHWH** écrit à la fin. Du père, on ne sait rien de plus : ni sa ville, ni son métier.
 
 ## Voir aussi
 

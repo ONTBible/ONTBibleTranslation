@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařʾél* / עֲזַרְאֵל) veut dire « **ʾÉl** a aidé ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## La dernière tribu de la liste
 
-ʿĂzařʾél, fils de [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], est le chef de la tribu de Dān. Avec lui, la liste s'arrête : « *voilà les **sāřīm** des tribus de Yisřāʾél* », leurs chefs (*1 Chroniques* 27:22). Pourtant, il manque du monde. On a lu le chef de Řəʾūvén, celui de Yəhūdāh, celui de Binyāmin… mais ni celui de Gād, ni celui d'ʾĀshéř. Le texte ne dit pas pourquoi ces deux tribus sont absentes.
+ʿĂzařʾél, fils de [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], est le chef de la tribu de [[Dan|Dān]]. Avec lui, la liste s'arrête : « *voilà les **sāřīm** des tribus de [[Yisraʾel|Yisřāʾél]]* », leurs chefs (*1 Chroniques* 27:22). Pourtant, il manque du monde. On a lu le chef de [[Reʾuven|Řəʾūvén]], celui de [[Yehudah|Yəhūdāh]], celui de [[Binyamin|Binyāmin]]… mais ni celui de [[Gad-fils-de-Yaʿaqov|Gād]], ni celui d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Le texte ne dit pas pourquoi ces deux tribus sont absentes.
 
 ## Voir aussi
 

@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂmāsay* / עֲמָשַׂי). On ne sait pas ce que ce nom veut dire. On l'a rapproché d'un verbe qui veut dire « charger un fardeau », sans certitude.
 
 ## Un ancêtre de Shəmūʾél
 
-ʿĂmāsay est de la tribu de Léwī, fils d'[[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] (*1 Chroniques* 6:10 (6:25)). La suite de sa famille mène à [[Shemuʾel|Shəmūʾél]], le **nāvīʾ**, puis au petit-fils de celui-ci, Hémān le chanteur (*1 Chroniques* 6:18-20 (6:33-35)).
+ʿĂmāsay est de la tribu de [[Lewi|Léwī]], fils d'[[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] (*1 Chroniques* 6:10 (6:25)). La suite de sa famille mène à [[Shemuʾel|Shəmūʾél]], le **nāvīʾ**, puis au petit-fils de celui-ci, [[Heman-le-chanteur|Hémān]] le chanteur (*1 Chroniques* 6:18-20 (6:33-35)).
 
-Le nom revient sous le **mèlèkh** Ḥizqiyyāhū, dans la même famille. Un certain Maḥath, « *fils de ʿĂmāsay* », aide alors à purifier le temple (*2 Chroniques* 29:12).
+Le nom revient sous le **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], dans la même famille. Un certain [[Maḥat-fils-de-ʿAmasay|Maḥath]], « *fils de ʿĂmāsay* », aide alors à purifier le temple (*2 Chroniques* 29:12).
 
 ## Voir aussi
 

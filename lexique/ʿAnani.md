@@ -6,13 +6,13 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂnānī* / עֲנָנִי). Le nom ressemble à *ʿānān*, le nuage. On ne sait pas s'il en vient vraiment.
 
 ## Le dernier nom de la maison de Dāwid
 
-Le chapitre 3 de *1 Chroniques* s'ouvre sur les fils nés à Dāwid à Ḥèvřōn. Il descend de roi en roi, passe par la captivité à Bāvèl, puis par [[Zerubbavel|Zəřubbāvèl]] et ses descendants. ==Le tout dernier nom est celui de ʿĂnānī==, septième fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chroniques* 3:24). Après lui, le verset compte « *sept* », et le chapitre suivant parle d'autres familles de Yəhūdāh. ʿĂnānī vivait donc peut-être au temps où la liste a été écrite.
+Le chapitre 3 de *1 Chroniques* s'ouvre sur les fils nés à [[Dawid|Dāwid]] à [[Ḥevron|Ḥèvřōn]]. Il descend de roi en roi, passe par la captivité à [[Bavel|Bāvèl]], puis par [[Zerubbavel|Zəřubbāvèl]] et ses descendants. ==Le tout dernier nom est celui de ʿĂnānī==, septième fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chroniques* 3:24). Après lui, le verset compte « *sept* », et le chapitre suivant parle d'autres familles de [[Yehudah|Yəhūdāh]]. ʿĂnānī vivait donc peut-être au temps où la liste a été écrite.
 
 ## Voir aussi
 

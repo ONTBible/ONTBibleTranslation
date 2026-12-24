@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shèmèř* / שֶׁמֶר). Le nom est proche du verbe *shāmař*, garder.
 
 ## Près de la source de la famille
 
-Shèmèř est presque en haut de la liste. Au-dessus de lui, il n'y a plus que quatre noms : [[Maḥli-fils-de-Mushi|Maḥlī]], Mūshī, Məřāřī et Léwī (*1 Chroniques* 6:31-32 (6:46-47)). En dessous viennent [[Bani-fils-de-Shemer|Bānī]], son fils, et toute la suite jusqu'au chanteur ʾÉthān.
+Shèmèř est presque en haut de la liste. Au-dessus de lui, il n'y a plus que quatre noms : [[Maḥli-fils-de-Mushi|Maḥlī]], [[Mushi|Mūshī]], [[Merari|Məřāřī]] et [[Lewi-fils-de-Yaʿaqov|Léwī]] (*1 Chroniques* 6:31-32 (6:46-47)). En dessous viennent [[Bani-fils-de-Shemer|Bānī]], son fils, et toute la suite jusqu'au chanteur [[ʾEtan-fils-de-Qishi|ʾÉthān]].
 
-Un autre [[Shemer-proprietaire-de-la-montagne|Shèmèř]] est plus connu : il a vendu la montagne où fut bâtie la ville de Shoməřōn (*1 Rois* 16:24).
+Un autre [[Shemer-proprietaire-de-la-montagne|Shèmèř]] est plus connu : il a vendu la montagne où fut bâtie la ville de [[Shomron|Shoməřōn]] (*1 Rois* 16:24).
 
 ## Voir aussi
 

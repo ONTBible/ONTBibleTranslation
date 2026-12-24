@@ -8,21 +8,21 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). Le texte grec écrit ce nom hébreu à la grecque. Il veut dire « **YHWH** a montré sa faveur ».
 
 ## « J'ai entendu parler de cet homme »
 
-Ḥănanyāh est un disciple de Dammèsèq. Le Seigneur l'appelle dans une vision : qu'il se lève, aille dans la rue appelée Droite et demande Shāʾūl, un homme de Tarsos.
+Ḥănanyāh est un disciple de [[Dammeseq|Dammèsèq]]. Le Seigneur l'appelle dans une vision : qu'il se lève, aille dans la rue appelée Droite et demande [[Shaʾul-de-Tarsos|Shāʾūl]], un homme de Tarsos.
 
-Ḥănanyāh a peur. ==Shāʾūl est venu avec le pouvoir d'arrêter les disciples de la ville.== Ḥănanyāh répond qu'on lui a raconté tout le mal que cet homme a fait à Yəřūshālayim (*Actes* 9:13). Le Seigneur insiste : il a choisi Shāʾūl pour porter son **shém** devant les **gōyim**, les autres peuples, et devant des rois.
+Ḥănanyāh a peur. ==[[Shaʾul-de-Tarsos|Shāʾūl]] est venu avec le pouvoir d'arrêter les disciples de la ville.== Ḥănanyāh répond qu'on lui a raconté tout le mal que cet homme a fait à [[Yerushalayim|Yəřūshālayim]] (*Actes* 9:13). Le Seigneur insiste : il a choisi [[Shaʾul-de-Tarsos|Shāʾūl]] pour porter son **shém** devant les **gōyim**, les autres peuples, et devant des rois.
 
 ## « Shāʾūl, mon frère »
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est aveugle depuis trois jours. Ḥănanyāh entre dans la maison, pose les mains sur lui et l'appelle « *Shāʾūl, frère* » (*Actes* 9:17). Quelque chose comme des écailles tombe des yeux de Shāʾūl. Il voit, se lève et reçoit la **təvīlāh**, l'immersion.
+[[Shaʾul-de-Tarsos|Shāʾūl]] est aveugle depuis trois jours. Ḥănanyāh entre dans la maison, pose les mains sur lui et l'appelle « [[Shaʾul-de-Tarsos|Shāʾūl]]*, frère* » (*Actes* 9:17). Quelque chose comme des écailles tombe des yeux de [[Shaʾul-de-Tarsos|Shāʾūl]]. Il voit, se lève et reçoit la **təvīlāh**, l'immersion.
 
-Shāʾūl racontera plus tard cette visite devant la foule de Yəřūshālayim. Il présente Ḥănanyāh comme un homme fidèle à la *tōřāh*, dont tous les Yəhūdīm de Dammèsèq disaient du bien (*Actes* 22:12).
+[[Shaʾul-de-Tarsos|Shāʾūl]] racontera plus tard cette visite devant la foule de [[Yerushalayim|Yəřūshālayim]]. Il présente Ḥănanyāh comme un homme fidèle à la *tōřāh*, dont tous les [[Yehudah|Yəhūdīm]] de [[Dammeseq|Dammèsèq]] disaient du bien (*Actes* 22:12).
 
 ## Le même nom
 

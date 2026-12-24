@@ -9,19 +9,19 @@
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shallūm* / שַׁלּוּם). Le nom veut peut-être dire « rétribution », ce qu'on rend à quelqu'un pour ce qu'il a fait.
 
 ## Un meurtre devant tout le monde
 
-À Shoməřōn règne depuis six mois [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]], dernier héritier d'une famille au pouvoir depuis quatre générations. Shallūm complote contre lui. Il ne le tue pas en secret : il le frappe devant le peuple, puis il règne à sa place (*2 Rois* 15:10). Le livre n'explique pas ce qu'il voulait.
+À [[Shomron|Shoməřōn]] règne depuis six mois [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]], dernier héritier d'une famille au pouvoir depuis quatre générations. Shallūm complote contre lui. Il ne le tue pas en secret : il le frappe devant le peuple, puis il règne à sa place (*2 Rois* 15:10). Le livre n'explique pas ce qu'il voulait.
 
 ## Un mois de règne
 
-==Il tient un mois.== [[Menaḥem-fils-de-Gadi|Mənaḥém]], fils de [[Gadi|Gādī]], monte de Tiřtsāh, l'ancienne capitale. Il entre dans Shoməřōn, tue Shallūm et devient **mèlèkh** (*2 Rois* 15:13-14).
+==Il tient un mois.== [[Menaḥem-fils-de-Gadi|Mənaḥém]], fils de [[Gadi|Gādī]], monte de [[Tirtsah|Tiřtsāh]], l'ancienne capitale. Il entre dans [[Shomron|Shoməřōn]], tue Shallūm et devient **mèlèkh** (*2 Rois* 15:13-14).
 
-Le livre des *Rois* juge chaque **mèlèkh** de Yisřāʾél, presque toujours en mal. Sur Shallūm, il ne donne aucun avis. Il renvoie seulement à un autre livre, aujourd'hui perdu, pour « *le complot qu'il a formé* » (*2 Rois* 15:15).
+Le livre des *Rois* juge chaque **mèlèkh** de [[Yisraʾel|Yisřāʾél]], presque toujours en mal. Sur Shallūm, il ne donne aucun avis. Il renvoie seulement à un autre livre, aujourd'hui perdu, pour « *le complot qu'il a formé* » (*2 Rois* 15:15).
 
 ## Voir aussi
 

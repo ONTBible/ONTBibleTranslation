@@ -8,13 +8,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlnāthān* / אֶלְנָתָן) veut dire « **ʾÉl** a donné ». **ʾÉl** est un nom de Dieu.
 
 ## Un homme qui comprend
 
-Pour convaincre des Ləwiyyim de quitter leur maison, ʿÈzřāʾ n'envoie pas que des chefs. Il ajoute deux *məvīnīm* : des hommes qui comprennent et savent faire comprendre. Le premier est [[Yoyariv-envoye-vers-ʾIddo|Yōyāřīv]], le second est cet ʾÈlnāthān (*Esdras* 8:16).
+Pour convaincre des [[Lewi|Ləwiyyim]] de quitter leur maison, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] n'envoie pas que des chefs. Il ajoute deux *məvīnīm* : des hommes qui comprennent et savent faire comprendre. Le premier est [[Yoyariv-envoye-vers-ʾIddo|Yōyāřīv]], le second est cet ʾÈlnāthān (*Esdras* 8:16).
 
 C'est le troisième du nom dans la liste, et le dernier des onze envoyés. Les deux autres, [[ʾElnatan-premier-envoye-de-ce-nom|le premier]] et [[ʾElnatan-deuxieme-envoye-de-ce-nom|le deuxième]], sont rangés parmi les chefs.
 

@@ -6,19 +6,19 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Bař-Talmay* / בַּר־תַּלְמַי | *Bartholomaios* / Βαρθολομαῖος). Le grec écrit d'un seul mot un nom araméen. *Bař* veut dire « fils ». L'ensemble veut dire « fils de Talmay ».
 
 ## Connu par le nom de son père
 
-Ce nom dit de qui il est le fils. Il avait peut-être aussi un nom à lui, que les listes ne donnent pas. Le nom de Talmay est ancien : c'était celui d'un roi de Gəshūř, dont la fille avait épousé Dāwid (*2 Samuel* 3:3).
+Ce nom dit de qui il est le fils. Il avait peut-être aussi un nom à lui, que les listes ne donnent pas. Le nom de Talmay est ancien : c'était celui d'un roi de Gəshūř, dont la fille avait épousé [[Dawid|Dāwid]] (*2 Samuel* 3:3).
 
 ## Quatre listes, aucun récit
 
-Bař-Talmay est l'un des Douze que Yéshūaʿ choisit pour être avec lui et pour les envoyer parler en son nom. Trois listes le placent juste après [[Filippos-l-un-des-Douze|Filippos]] (*Matthieu* 10:3 ; *Marc* 3:18 ; *Luc* 6:14).
+Bař-Talmay est l'un des Douze que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] choisit pour être avec lui et pour les envoyer parler en son nom. Trois listes le placent juste après [[Filippos-l-un-des-Douze|Filippos]] (*Matthieu* 10:3 ; *Marc* 3:18 ; *Luc* 6:14).
 
-La quatrième liste vient après que Yéshūaʿ est monté au ciel. Les onze disciples qui restent se retrouvent à Yəřūshālayim, dans la chambre haute. Là, Bař-Talmay est nommé avec [[Mattityahu|Mattithyāhū]] (*Actes* 1:13). Aucun livre ne rapporte une parole ou un geste de lui.
+La quatrième liste vient après que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est monté au ciel. Les onze disciples qui restent se retrouvent à [[Yerushalayim|Yəřūshālayim]], dans la chambre haute. Là, Bař-Talmay est nommé avec [[Mattityahu|Mattithyāhū]] (*Actes* 1:13). Aucun livre ne rapporte une parole ou un geste de lui.
 
 ## D'où nous le savons
 

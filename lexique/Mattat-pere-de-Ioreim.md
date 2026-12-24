@@ -7,15 +7,15 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattāth* / מַתָּת | *Matthat* / Ματθάτ). Le grec reprend un mot hébreu tout simple, qui veut dire « don », « cadeau ».
 
 ## Le plus ancien des deux
 
-Ce Mattāth vit au temps des rois de Yəhūdāh, onze générations après Dāwid selon la liste. Il est le fils de [[Lewi-fils-de-Shimʿon|Léwī]] et le père de [[Ioreim|Iōreim]] (*Luc* 3:29).
+Ce Mattāth vit au temps des rois de [[Yehudah|Yəhūdāh]], onze générations après [[Dawid|Dāwid]] selon la liste. Il est le fils de [[Lewi-fils-de-Shimʿon|Léwī]] et le père de [[Ioreim|Iōreim]] (*Luc* 3:29).
 
-Un [[Mattat-pere-de-ʿEli|second Mattāth]], fils lui aussi d'un Léwī, est le grand-père de Yōséf, l'époux de Miřyām. Certains se sont demandé si la liste ne répétait pas une ligne par erreur. On ne peut pas le savoir.
+Un [[Mattat-pere-de-ʿEli|second Mattāth]], fils lui aussi d'un [[Lewi-fils-de-Malki|Léwī]], est le grand-père de [[Yosef-epoux-de-Miryam|Yōséf]], l'époux de [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. Certains se sont demandé si la liste ne répétait pas une ligne par erreur. On ne peut pas le savoir.
 
 ## Voir aussi
 

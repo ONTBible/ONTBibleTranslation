@@ -7,19 +7,19 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥélon* / חֵלֹן). On ne sait pas avec certitude ce que ce nom veut dire. On l'a rapproché de *ḥayil*, la force.
 
 ## Cinq fois le même nom
 
-Ḥélon est de la tribu de [[Zevulun|Zəvūlun]]. La Bible ne dit rien de sa vie. Elle le cite cinq fois, et seulement pour présenter son fils : « *ʾĔlīʾāv, fils de Ḥélon* ».
+Ḥélon est de la tribu de [[Zevulun|Zəvūlun]]. La Bible ne dit rien de sa vie. Elle le cite cinq fois, et seulement pour présenter son fils : « [[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]]*, fils de Ḥélon* ».
 
-En hébreu, on nomme souvent un homme avec le nom de son père. Ici, c'est utile. Au même moment, dans le même camp, vit un autre ʾĔlīʾāv, le fils de Pallūʾ, de la tribu de Řəʾūvén. Sans leurs pères, on les confondrait.
+En hébreu, on nomme souvent un homme avec le nom de son père. Ici, c'est utile. Au même moment, dans le même camp, vit un autre [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], le fils de [[Palluʾ|Pallūʾ]], de la tribu de [[Reʾuven|Řəʾūvén]]. Sans leurs pères, on les confondrait.
 
 ## Ce que fait son fils
 
-[[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]] aide Moshèh à compter la tribu. Il la range à l'orient du camp, apporte une offrande le troisième jour, puis la conduit au départ du Sīnay (*Nombres* 10:16).
+[[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]] aide [[Mosheh|Moshèh]] à compter la tribu. Il la range à l'orient du camp, apporte une offrande le troisième jour, puis la conduit au départ du [[Sinai|Sīnay]] (*Nombres* 10:16).
 
 Dans ce dernier verset, le nom de Ḥélon est écrit avec une lettre de plus que dans les autres. Il se lit de la même façon.
 

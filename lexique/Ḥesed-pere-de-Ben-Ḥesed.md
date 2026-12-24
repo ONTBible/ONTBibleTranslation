@@ -8,7 +8,7 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèsèd* / חֶסֶד). C'est le mot **ḥèsèd** lui-même : la bonté fidèle envers ceux à qui l'on est lié.
 

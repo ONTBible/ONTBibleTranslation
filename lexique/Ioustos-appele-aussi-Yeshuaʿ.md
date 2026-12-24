@@ -7,15 +7,15 @@
 - *ou* : comme dans « loup ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Ioustos* / Ἰοῦστος). C'est un nom latin écrit à la grecque. Il veut dire « juste ».
 
 ## Un autre Yéshūaʿ
 
-« *Yéshūaʿ, celui qu'on appelle Ioustos* » (*Colossiens* 4:11) : cet homme a deux noms, un hébreu et un latin. Yéshūaʿ était alors un nom courant en Yisřāʾél. Le second nom évitait sans doute de le confondre avec un autre.
+« *Yéshūaʿ, celui qu'on appelle Ioustos* » (*Colossiens* 4:11) : cet homme a deux noms, un hébreu et un latin. Yéshūaʿ était alors un nom courant en [[Yisraʾel|Yisřāʾél]]. Le second nom évitait sans doute de le confondre avec un autre.
 
-Shāʾūl est en prison. Parmi ceux qui portent la **mīlāh**, c'est-à-dire les hommes de Yisřāʾél, trois seulement travaillent avec lui : Aristarkhos, Markos et Ioustos. Il dit d'eux : « *Ils ont été pour moi une consolation.* » Un autre [[Ioustos-de-Korintos|Ioustos]] habite à Korinthos, à côté de la synagogue.
+[[Shaʾul-de-Tarsos|Shāʾūl]] est en prison. Parmi ceux qui portent la **mīlāh**, c'est-à-dire les hommes de [[Yisraʾel|Yisřāʾél]], trois seulement travaillent avec lui : [[Aristarkhos]], [[Markos]] et Ioustos. Il dit d'eux : « *Ils ont été pour moi une consolation.* » Un autre [[Ioustos-de-Korintos|Ioustos]] habite à Korinthos, à côté de la synagogue.
 
 ## Le même nom
 

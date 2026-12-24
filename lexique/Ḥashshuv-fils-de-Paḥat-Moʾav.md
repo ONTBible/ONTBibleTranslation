@@ -10,7 +10,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *shsh* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥashshūv* / חַשּׁוּב) veut dire « attentionné », celui qui pense aux autres.
 

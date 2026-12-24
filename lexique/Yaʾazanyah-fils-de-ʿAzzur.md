@@ -8,13 +8,13 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yaʾăzanyāh* / יַאֲזַנְיָה). Le nom veut dire « Yāh entend ». *Yāh* est une forme courte de **YHWH**.
 
 ## La marmite et la viande
 
-Yaʾăzanyāh est l'un des **sāřīm** du peuple, un de ses chefs. En vision, Yəḥèzqéʾl le voit à la porte orientale du temple, parmi vingt-cinq hommes (*Ézéchiel* 11:1).
+Yaʾăzanyāh est l'un des **sāřīm** du peuple, un de ses chefs. En vision, [[Yeḥezqeʾl|Yəḥèzqéʾl]] le voit à la porte orientale du temple, parmi vingt-cinq hommes (*Ézéchiel* 11:1).
 
 Ils ont une image à eux pour parler du danger : « *Elle est la marmite, et nous sommes la viande* » (*Ézéchiel* 11:3). « Elle », c'est la ville. Ils pensent sans doute que ses murs les protègent, comme la marmite garde la viande du feu. **YHWH** retourne l'image : la viande, ce sont les morts dont ils ont rempli les rues, et eux seront tirés dehors (*Ézéchiel* 11:7).
 

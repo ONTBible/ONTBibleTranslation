@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿOvadyāhū* / עֹבַדְיָהוּ) veut dire « serviteur de Yāhū ». Yāhū est une forme courte de **YHWH**.
 
 ## Des musiciens sur le chantier
 
-ʿOvadyāhū est un Léwī de la branche de [[Merari|Məřāřī]]. Il surveille les ouvriers qui réparent le Temple, avec [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]] et deux autres. Le même verset ajoute un détail étonnant : il y a là aussi des Ləwiyyim « *habiles avec les instruments de musique* » (*2 Chroniques* 34:12). Ils dirigent les porteurs. Peut-être leur musique donnait-elle le rythme ; le livre ne le précise pas.
+ʿOvadyāhū est un [[Lewi|Léwī]] de la branche de [[Merari|Məřāřī]]. Il surveille les ouvriers qui réparent le Temple, avec [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]] et deux autres. Le même verset ajoute un détail étonnant : il y a là aussi des [[Lewi|Ləwiyyim]] « *habiles avec les instruments de musique* » (*2 Chroniques* 34:12). Ils dirigent les porteurs. Peut-être leur musique donnait-elle le rythme ; le livre ne le précise pas.
 
 ## Le même nom
 

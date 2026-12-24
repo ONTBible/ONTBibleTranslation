@@ -2,7 +2,7 @@
 
 ## Elle s'en va
 
-Elle est de Béth Lèḥèm. [[Le-Lewi-de-Givʿah|Un homme de la tribu de Léwī]] l'a prise pour **ʾishshāh** de second rang, une épouse qui a moins de droits. Le texte ne donne pas son nom.
+Elle est de [[Beit-Leḥem|Béth Lèḥèm]]. [[Le-Lewi-de-Givʿah|Un homme de la tribu de Léwī]] l'a prise pour **ʾishshāh** de second rang, une épouse qui a moins de droits. Le texte ne donne pas son nom.
 
 Elle le quitte et rentre chez son père. Le verset hébreu dit qu'elle s'est prostituée, ou qu'elle lui a été infidèle. Une ancienne traduction grecque dit qu'elle s'est fâchée contre lui. Les deux lectures existent.
 

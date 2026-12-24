@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAvdāʾ* / עַבְדָּא). Le nom veut dire « serviteur de *Yāh* ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le père du chef des corvées
 
-ʿAvdāʾ est connu par son fils ʾĂdonīřām, appelé ailleurs [[ʾAdoram|ʾĂdořām]]. La liste des hommes de Shəlomoh dit que ce fils est « *sur la corvée* » (*1 Rois* 4:6). Il commande ceux qui doivent travailler pour le roi sans l'avoir choisi.
+ʿAvdāʾ est connu par son fils [[ʾAdoram|ʾĂdonīřām]], appelé ailleurs [[ʾAdoram|ʾĂdořām]]. La liste des hommes de [[Shelomoh|Shəlomoh]] dit que ce fils est « *sur la corvée* » (*1 Rois* 4:6). Il commande ceux qui doivent travailler pour le roi sans l'avoir choisi.
 
 Le père porte un nom de serviteur, et le fils dirige des hommes forcés de servir. Le texte ne fait pas lui-même le rapprochement. Plus tard, le peuple en colère tua ce fils à coups de pierres (*1 Rois* 12:18).
 

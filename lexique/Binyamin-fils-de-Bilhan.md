@@ -6,15 +6,15 @@
 
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Binyāmin* / בִּנְיָמִן) veut dire « fils de la main droite ».
 
 ## Le nom de l'ancêtre
 
-[[Bilhan-fils-de-Yediʿaʾel|Bilhān]] a sept fils. Il appelle le deuxième Binyāmin (*1 Chroniques* 7:10). C'est le nom de son propre grand-père, [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], le fils de Yaʿăqov, dont toute la tribu descend.
+[[Bilhan-fils-de-Yediʿaʾel|Bilhān]] a sept fils. Il appelle le deuxième Binyāmin (*1 Chroniques* 7:10). C'est le nom de son propre grand-père, [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], le fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], dont toute la tribu descend.
 
-Le premier Binyāmin avait reçu ce nom de son père, le jour où sa mère Řāḥél est morte en le mettant au monde (*Genèse* 35:18). Trois générations plus tard, la famille le redonne à un enfant.
+Le premier Binyāmin avait reçu ce nom de son père, le jour où sa mère [[Raḥel|Řāḥél]] est morte en le mettant au monde (*Genèse* 35:18). Trois générations plus tard, la famille le redonne à un enfant.
 
 ## Voir aussi
 

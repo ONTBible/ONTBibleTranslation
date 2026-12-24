@@ -7,7 +7,7 @@
 - *ou* : comme dans « loup ».
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Lūd* / לוּד). On y voit le plus souvent ==les Lydiens==, un peuple de l'occident de l'Asie Mineure, dans la Turquie d'aujourd'hui. Flavius Josèphe le disait déjà au premier siècle. Le texte n'explique pas le nom.
 
@@ -21,7 +21,7 @@ Personne n'a jamais bien expliqué pourquoi. Certains ont donc cherché un autre
 
 Ailleurs, Lūd a toujours ==une arme à la main==.
 
-- *Ézéchiel* 27:10 : il sert dans l'armée de Tsoř, avec Pāřas et [[Pūt]]. Ces hommes « *suspendaient chez toi le bouclier et le casque* » : la ville portait leurs armes comme une parure.
+- *Ézéchiel* 27:10 : il sert dans l'armée de [[Tsor|Tsoř]], avec [[Paras|Pāřas]] et [[Pūt]]. Ces hommes « *suspendaient chez toi le bouclier et le casque* » : la ville portait leurs armes comme une parure.
 - *Ézéchiel* 30:5 : il tombe par l'épée, avec ceux qui soutenaient [[Mitsřayim]].
 - *Ésaïe* 66:19 : il est « *tireur d'arc* », parmi les peuples lointains à qui l'on ira raconter la **kāvōd** de **YHWH**.
 

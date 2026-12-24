@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Laʿdāh* / לַעְדָּה). On ne sait pas ce que ce nom veut dire.
 
 ## Une ville et des tisserands
 
-Laʿdāh est fils de [[Shelah|Shélāh]] et petit-fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Il est « *père de Māřéshāh* », une ville des collines basses (*1 Chroniques* 4:21).
+Laʿdāh est fils de [[Shelah|Shélāh]] et petit-fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Il est « *père de [[Mareshah-fils-de-Laʿdah|Māřéshāh]]* », une ville des collines basses (*1 Chroniques* 4:21).
 
-Le même verset cite ensuite « *les familles de la maison du travail du lin fin* ». Chez les gens de Shélāh, un métier passait donc de père en fils dans des maisons entières. On ne sait pas si ces tisserands descendaient de Laʿdāh ou d'un de ses frères.
+Le même verset cite ensuite « *les familles de la maison du travail du lin fin* ». Chez les gens de [[Shelah|Shélāh]], un métier passait donc de père en fils dans des maisons entières. On ne sait pas si ces tisserands descendaient de Laʿdāh ou d'un de ses frères.
 
 ## Voir aussi
 

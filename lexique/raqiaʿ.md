@@ -39,7 +39,7 @@ Le mot *řāqīaʿ* n'est pas dans ce verset. Mais on reconnaît les deux réser
 
 ## Au-dessus
 
-Yəḥèzqéʾl a vu un *řāqīaʿ* de près. Il était tendu au-dessus de quatre vivants, « *comme l'éclat d'une glace redoutable* » (*Ézéchiel* 1:22). Et sur cette glace, il y avait un trône (1:26).
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] a vu un *řāqīaʿ* de près. Il était tendu au-dessus de quatre vivants, « *comme l'éclat d'une glace redoutable* » (*Ézéchiel* 1:22). Et sur cette glace, il y avait un trône (1:26).
 
 ==Ce qui est un plafond pour nous est un sol pour un autre.==
 

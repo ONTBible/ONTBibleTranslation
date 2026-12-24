@@ -7,7 +7,7 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Malʾākhī* / מַלְאָכִי) — ==mon **malʾākh**==, mon envoyé. Le mot de l'envoyé, avec le possessif de la première personne. Ou bien la forme brève de *Malʾākh-Yāh*, ==l'envoyé de *Yāh*==. Les deux se défendent, mais aucun homme de la Bible hébraïque ne porte la forme longue.
 
@@ -19,7 +19,7 @@ Le livre s'ouvre ainsi : « *fardeau de la parole de* **YHWH** *à* [[Yisřāʾ
 
 Alors on a lu le titre de deux façons. ==Un homme qui s'appelait ainsi==. Ou ==un livre anonyme qui a pris pour nom le mot de son troisième chapitre==.
 
-La Septante a choisi la seconde : elle ne lit pas un nom, elle lit « *par la main de son envoyé* » (*en kheiri angelou autou*). Le Targum araméen, plus tard, lui donne un visage : ==c'est ʿÈzřāʾ le scribe==. Le Talmud rapporte la même opinion, et l'opinion contraire : Malʾākhī était bien son nom. Le texte hébreu, lui, s'arrête au mot.
+La Septante a choisi la seconde : elle ne lit pas un nom, elle lit « *par la main de son envoyé* » (*en kheiri angelou autou*). Le Targum araméen, plus tard, lui donne un visage : ==c'est [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] le scribe==. Le Talmud rapporte la même opinion, et l'opinion contraire : Malʾākhī était bien son nom. Le texte hébreu, lui, s'arrête au mot.
 
 ## Ce que le livre porte
 

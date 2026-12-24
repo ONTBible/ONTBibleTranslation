@@ -6,7 +6,7 @@
 
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Dalfōn* / דַּלְפוֹן). On n'est pas sûr du sens. Le nom ressemble au verbe hébreu *dālaf*, goutter, comme un toit qui fuit. Mais il peut être perse, comme ceux de ses frères.
 

@@ -8,15 +8,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shèkhèm* / שֶׁכֶם). Le même mot veut dire « épaule » en hébreu. C'est aussi le nom d'une ville.
 
 ## Parmi les six familles
 
-Shèkhèm est le quatrième des six fils de [[Gilʿad-fils-de-Makhir|Gilʿād]]. Moshèh compte sa famille avant l'entrée en Kənaʿan, et on l'appelle les Shikhmī (*Nombres* 26:31). Plus tard, elle reçoit une terre avec le reste de [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Josué* 17:2).
+Shèkhèm est le quatrième des six fils de [[Gilʿad-fils-de-Makhir|Gilʿād]]. [[Mosheh|Moshèh]] compte sa famille avant l'entrée en [[Kenaʿan|Kənaʿan]], et on l'appelle les Shikhmī (*Nombres* 26:31). Plus tard, elle reçoit une terre avec le reste de [[Menashsheh|Mənashshèh]] (*Josué* 17:2).
 
-La frontière de cette tribu passe justement près de la ville de Shəkhèm (*Josué* 17:7). Le texte ne dit pas si l'homme et la ville ont un lien. La ville, elle, existait déjà au temps de Yaʿăqov.
+La frontière de cette tribu passe justement près de la ville de [[Shekhem|Shəkhèm]] (*Josué* 17:7). Le texte ne dit pas si l'homme et la ville ont un lien. La ville, elle, existait déjà au temps de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## Voir aussi
 

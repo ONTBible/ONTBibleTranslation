@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĀmōq* / עָמוֹק) est un mot courant en hébreu : « profond ».
 
 ## L'un des derniers de la liste
 
-Le livre de *Néhémie* garde les noms des chefs de **kohănīm** rentrés de Bāvèl avec Zəřubbāvèl et [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. ʿĀmōq est dans le dernier groupe, entre [[Sallu|Sallū]] et [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Néhémie* 12:7). Personne d'autre ne porte ce nom dans la Bible.
+Le livre de *Néhémie* garde les noms des chefs de **kohănīm** rentrés de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]] et [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. ʿĀmōq est dans le dernier groupe, entre [[Sallu|Sallū]] et [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Néhémie* 12:7). Personne d'autre ne porte ce nom dans la Bible.
 
 Sa famille se retrouve à la génération suivante. Son chef s'appelle alors [[ʿEver-de-la-famille-d-ʿAmoq|ʿÉvèř]] (*Néhémie* 12:20). Puis on n'entend plus parler d'elle.
 

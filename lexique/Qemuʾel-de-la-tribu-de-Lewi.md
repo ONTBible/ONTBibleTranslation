@@ -9,13 +9,13 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Qəmūʾél* / קְמוּאֵל). On ne sait pas ce que ce nom veut dire. On y reconnaît seulement **ʾÉl**, Dieu.
 
 ## Trois Qəmūʾél
 
-Le premier est un neveu d'ʾAvřāhām (*Genèse* 22:21). [[Qemuʾel-fils-de-Shiftan|Le deuxième]] est choisi, au temps de Moshèh, pour aider à partager le pays (*Nombres* 34:24). Le troisième est celui-ci. Il est de la tribu de Léwī, qui n'a pas reçu de part dans ce partage. Son fils [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh]] en est le chef sous Dāwid (*1 Chroniques* 27:17).
+Le premier est un neveu d'[[ʾAvraham|ʾAvřāhām]] (*Genèse* 22:21). [[Qemuʾel-fils-de-Shiftan|Le deuxième]] est choisi, au temps de [[Mosheh|Moshèh]], pour aider à partager le pays (*Nombres* 34:24). Le troisième est celui-ci. Il est de la tribu de [[Lewi|Léwī]], qui n'a pas reçu de part dans ce partage. Son fils [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh]] en est le chef sous [[Dawid|Dāwid]] (*1 Chroniques* 27:17).
 
 ## Voir aussi
 

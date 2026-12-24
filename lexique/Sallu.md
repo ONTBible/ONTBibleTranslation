@@ -7,13 +7,13 @@
 - *ou* : comme dans « loup ».
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Sallū* / סַלּוּ). On ne sait pas ce que ce nom veut dire.
 
 ## Sallū ou Sallay
 
-Sallū rentre de Bāvèl avec les premiers exilés. Il est chef d'une famille de **kohănīm**, les hommes qui servent au sanctuaire (*Néhémie* 12:7). Une génération passe, et la même famille est appelée *Sallay*. Son chef est alors [[Qallay]] (*Néhémie* 12:20). En hébreu, les deux formes ne diffèrent que par la fin. Il est probable qu'on parle bien de la même maison, puisqu'elle est à la même place dans les deux listes, juste avant [[ʿAmoq|ʿĀmōq]].
+Sallū rentre de [[Bavel|Bāvèl]] avec les premiers exilés. Il est chef d'une famille de **kohănīm**, les hommes qui servent au sanctuaire (*Néhémie* 12:7). Une génération passe, et la même famille est appelée *Sallay*. Son chef est alors [[Qallay]] (*Néhémie* 12:20). En hébreu, les deux formes ne diffèrent que par la fin. Il est probable qu'on parle bien de la même maison, puisqu'elle est à la même place dans les deux listes, juste avant [[ʿAmoq|ʿĀmōq]].
 
 ## D'où nous le savons
 

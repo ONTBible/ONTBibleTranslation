@@ -10,15 +10,15 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəkhanyāh* / שְׁכַנְיָה) veut dire « Yāh a établi sa demeure ». Yāh est une forme courte de **YHWH**.
 
 ## Celui qui prend la parole
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] est par terre devant la maison de Dieu. Il pleure : des hommes du peuple ont épousé des femmes étrangères, malgré les instructions de Moshèh. Une grande foule pleure avec lui.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] est par terre devant la maison de Dieu. Il pleure : des hommes du peuple ont épousé des femmes étrangères, malgré les instructions de [[Mosheh|Moshèh]]. Une grande foule pleure avec lui.
 
-Alors Shəkhanyāh, fils de [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]], parle. « *Maintenant, il y a un espoir pour Yisřāʾél* », dit-il (*Esdras* 10:2). Il propose de s'engager devant Dieu à renvoyer ces femmes et leurs enfants. Puis il presse ʿÈzřāʾ : « *Lève-toi, car l'affaire te revient* » (*Esdras* 10:4). ʿÈzřāʾ se lève.
+Alors Shəkhanyāh, fils de [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]], parle. « *Maintenant, il y a un espoir pour [[Yisraʾel|Yisřāʾél]]* », dit-il (*Esdras* 10:2). Il propose de s'engager devant Dieu à renvoyer ces femmes et leurs enfants. Puis il presse [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] : « *Lève-toi, car l'affaire te revient* » (*Esdras* 10:4). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se lève.
 
 Plus tard, un fils de Shəkhanyāh, [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], gardien de la porte de l'Orient, répare la muraille (*Néhémie* 3:29). On ne sait pas si c'est du même Shəkhanyāh qu'il s'agit.
 

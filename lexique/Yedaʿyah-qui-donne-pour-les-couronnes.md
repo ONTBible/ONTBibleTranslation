@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yədaʿyāh* / יְדַעְיָה). Le nom vient de *yādaʿ*, connaître. Il veut dire « Yāh a connu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Des couronnes gardées au temple
 
-Yədaʿyāh revient de Bāvèl. Avec [[Ḥelday|Ḥèlday]] et Tōviyyāh, il apporte une part de l'argent et de l'or dont on fera les couronnes de Yəhōshuaʿ (*Zacharie* 6:10-11).
+Yədaʿyāh revient de [[Bavel|Bāvèl]]. Avec [[Ḥelday|Ḥèlday]] et [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]], il apporte une part de l'argent et de l'or dont on fera les couronnes de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] (*Zacharie* 6:10-11).
 
 Ces couronnes ne resteront pas sur sa tête. On les déposera au temple de **YHWH**, pour qu'on se souvienne de ceux qui ont donné : quatre noms, dont celui de Yədaʿyāh (*Zacharie* 6:14). Un groupe de **kohănīm** porte le même nom. Le texte ne dit pas s'il en faisait partie.
 

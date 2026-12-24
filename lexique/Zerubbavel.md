@@ -10,19 +10,19 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *bb* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Zəřubbāvèl* / זְרֻבָּבֶל) — un nom ==venu de la langue de [[Bāvèl]]==. En akkadien, *zēr Bābili* veut dire ==semence de Bāvèl==. Son nom dit où se trouvait sa famille quand il est né. Une oreille hébraïque y entend aussitôt *zèřaʿ*, la semence, et Bāvèl : la lignée de [[Dāwid]] continue, ==mais c'est là-bas qu'elle a germé==.
+(*Zəřubbāvèl* / זְרֻבָּבֶל) — un nom ==venu de la langue de [[Bāvèl]]==. En akkadien, *zēr Bābili* veut dire ==semence de [[Bavel|Bāvèl]]==. Son nom dit où se trouvait sa famille quand il est né. Une oreille hébraïque y entend aussitôt *zèřaʿ*, la semence, et [[Bavel|Bāvèl]] : la lignée de [[Dāwid]] continue, ==mais c'est là-bas qu'elle a germé==.
 
 ## D'où il vient
 
-Il est de la maison de [[Dāwid]] : petit-fils de Yəkhonyāh, le roi emmené en exil (*1 Chroniques* 3:17-19). Deux généalogies ne disent pas tout à fait la même chose. *Esdras* et *Aggée* le disent ==fils de Shəʾaltīʾél== (*Esdras* 3:2 ; *Aggée* 1:1) ; *1 Chroniques* 3:19 le dit ==fils de Pədāyāh==, frère de Shəʾaltīʾél. Le texte garde les deux, et ne les accorde pas.
+Il est de la maison de [[Dāwid]] : petit-fils de [[Yehoyakhin|Yəkhonyāh]], le roi emmené en exil (*1 Chroniques* 3:17-19). Deux généalogies ne disent pas tout à fait la même chose. *Esdras* et *Aggée* le disent ==fils de [[Sheʾaltiʾel|Shəʾaltīʾél]]== (*Esdras* 3:2 ; *Aggée* 1:1) ; *1 Chroniques* 3:19 le dit ==fils de [[Pedayah-pere-de-Zerubbavel|Pədāyāh]]==, frère de [[Sheʾaltiʾel|Shəʾaltīʾél]]. Le texte garde les deux, et ne les accorde pas.
 
-*Aggée* lui donne un titre : ==*paḥath Yəhūdāh*, gouverneur de Yəhūdāh== (1:1). Le mot *pèḥāh* vient de l'akkadien ; les livres de l'époque perse l'emploient pour les gouverneurs du roi.
+*Aggée* lui donne un titre : ==*paḥath [[Yehudah|Yəhūdāh]]*, gouverneur de [[Yehudah|Yəhūdāh]]== (1:1). Le mot *pèḥāh* vient de l'akkadien ; les livres de l'époque perse l'emploient pour les gouverneurs du roi.
 
 ## Le retour
 
-Il rentre avec les premiers, après le décret de [[Kōřèsh]] (*Esdras* 1:1 ; 2:2). Avant les murs, avant la maison, il rebâtit ==l'autel==, avec Yéshūaʿ le **kohén**, pour y offrir les **ʿoloth** (3:2).
+Il rentre avec les premiers, après le décret de [[Kōřèsh]] (*Esdras* 1:1 ; 2:2). Avant les murs, avant la maison, il rebâtit ==l'autel==, avec [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] le **kohén**, pour y offrir les **ʿoloth** (3:2).
 
 Puis on pose les fondations. Beaucoup crient de joie. Les vieux, ==ceux qui avaient vu la première maison==, pleurent à grande voix. ==Et le peuple ne pouvait distinguer le cri de joie du bruit des pleurs==, et le son s'entendait de loin (*Esdras* 3:12-13).
 
@@ -40,7 +40,7 @@ Puis une question : ==qui donc a méprisé le jour des petites choses ?== On se 
 
 [[Ḥaggai|Ḥaggay]] finit sur lui : « *en ce jour-là, je te prendrai, Zəřubbāvèl… mon serviteur, et je ferai de toi comme un sceau, car je t'ai choisi* » (*Aggée* 2:23). *Je te prendrai* : le verbe est **lāqaḥ**.
 
-Le mot *sceau* a une histoire dans sa famille. À son grand-père Konyāhū, **YHWH** avait dit : « *quand tu serais le sceau de ma main droite, je t'en arracherais* » (*Jérémie* 22:24). Le sceau ôté au grand-père est posé sur le petit-fils. *Aggée* ne cite pas *Jérémie* ; c'est le même mot.
+Le mot *sceau* a une histoire dans sa famille. À son grand-père [[Yehoyakhin|Konyāhū]], **YHWH** avait dit : « *quand tu serais le sceau de ma main droite, je t'en arracherais* » (*Jérémie* 22:24). Le sceau ôté au grand-père est posé sur le petit-fils. *Aggée* ne cite pas *Jérémie* ; c'est le même mot.
 
 Et puis le texte se tait. Quand la maison est achevée, la sixième année de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] (*Esdras* 6:15), ==son nom n'est plus là==. Le récit l'a nommé pour la dernière fois en *Esdras* 5:2. On ne sait pas ce qu'il devient.
 

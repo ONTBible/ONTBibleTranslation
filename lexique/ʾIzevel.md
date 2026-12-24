@@ -7,12 +7,12 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĪzèvèl* / אִיזֶבֶל) — un nom phénicien, et son sens est ==débattu==. Il y a trois lectures, et l'ONT n'en retient aucune contre les autres.
 
-- Dans les tablettes d'Ougarit, [[Baʿal]] est descendu chez les morts, les sillons se dessèchent, et l'on demande : *ʾiy zbl bʿl ʾarṣ* — ==où est le prince, Baʿal de la terre ?== Le nom serait ce cri, celui qu'on pousse en attendant que le dieu revienne.
-- *ʾi* peut aussi dire ==non, sans== — comme dans le nom d'ʾĪ-Khāvōd, ==sans **kāvōd**==, donné à un enfant en *1 Samuel* 4:21. Le nom dirait alors ==sans élévation==.
+- Dans les tablettes d'Ougarit, [[Baʿal]] est descendu chez les morts, les sillons se dessèchent, et l'on demande : *ʾiy zbl bʿl ʾarṣ* — ==où est le prince, [[Baʿal]] de la terre ?== Le nom serait ce cri, celui qu'on pousse en attendant que le dieu revienne.
+- *ʾi* peut aussi dire ==non, sans== — comme dans le nom d'[[ʾI-Khavod|ʾĪ-Khāvōd]], ==sans **kāvōd**==, donné à un enfant en *1 Samuel* 4:21. Le nom dirait alors ==sans élévation==.
 - Une troisième lecture tient la voyelle du texte hébreu pour ==une déformation voulue== du nom phénicien, par ceux qui le copiaient.
 
 Le mot *zəvul*, l'élévation, la demeure haute, est hébreu aussi : c'est celui de [[Shelomoh|Shəlomoh]] quand il bâtit à **YHWH** ==une maison de *zəvul*== (*1 Rois* 8:13). Et c'est lui qu'on retrouve dans [[Baʿal-Zevul|Baʿal-Zəvūl]].
@@ -21,15 +21,15 @@ Le mot *zəvul*, l'élévation, la demeure haute, est hébreu aussi : c'est celu
 
 Le texte l'introduit par une gradation : ==comme si c'était peu de chose== de suivre les fautes de [[Yarovʿam|Yāřovʿām]], [[ʾAḥʾāv]] prend pour femme ʾĪzèvèl, fille d'[[ʾEtbaʿal|ʾÈthbaʿal]], roi des gens de [[Tsīdon]] — et il se met à servir [[Baʿal]]. ==Le mariage est l'étape d'après.==
 
-Elle ne porte pas la couronne, et elle tient presque tout. Elle retranche les **nəvīʾīm** de **YHWH** ; l'intendant [[ʿOvadyāh]] en cache cent, cinquante par cinquante, dans une grotte, avec du pain et de l'eau. Quatre cent cinquante **nəvīʾīm** de Baʿal, et quatre cents de l'[[ʾĂshéřāh]] ==qui mangent à sa table==.
+Elle ne porte pas la couronne, et elle tient presque tout. Elle retranche les **nəvīʾīm** de **YHWH** ; l'intendant [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] en cache cent, cinquante par cinquante, dans une grotte, avec du pain et de l'eau. Quatre cent cinquante **nəvīʾīm** de [[Baʿal]], et quatre cents de l'[[ʾĂshéřāh]] ==qui mangent à sa table==.
 
 Après le [[Kařmèl]], elle envoie un seul message à [[ʾÉliyyāhū]] : « Que les **ʾĕlohīm** me fassent ainsi, et plus encore, si demain à cette heure je ne fais pas de ta **nèfèsh** ce qu'est devenu le leur. » L'homme qui a tenu seul devant quatre cent cinquante ==fuit devant une phrase==, et marche jusqu'à [[Ḥořév]].
 
-La vigne de [[Navot|Nāvōth]] la montre au travail. ʾAḥʾāv boude sur son lit ; elle se lève : « Est-ce toi qui exerces maintenant la **məlūkhāh** sur Yisřāʾél ? » Elle écrit des lettres ==au nom du roi==, les scelle ==de son sceau==, ordonne un jeûne, place deux faux témoins. Ils accusent Nāvōth d'avoir fait *bāřakh* sur **ʾĔlohīm** et sur le roi : le verbe qui dote, mis par euphémisme ==là où l'on veut dire maudire==, pour ne pas l'écrire. Nāvōth est lapidé hors de la ville. Elle revient : « Lève-toi, prends possession de la vigne : ==Nāvōth n'est plus vivant, il est mort==. »
+La vigne de [[Navot|Nāvōth]] la montre au travail. [[ʾAḥʾav|ʾAḥʾāv]] boude sur son lit ; elle se lève : « Est-ce toi qui exerces maintenant la **məlūkhāh** sur [[Yisraʾel|Yisřāʾél]] ? » Elle écrit des lettres ==au nom du roi==, les scelle ==de son sceau==, ordonne un jeûne, place deux faux témoins. Ils accusent [[Navot|Nāvōth]] d'avoir fait *bāřakh* sur **ʾĔlohīm** et sur le roi : le verbe qui dote, mis par euphémisme ==là où l'on veut dire maudire==, pour ne pas l'écrire. [[Navot|Nāvōth]] est lapidé hors de la ville. Elle revient : « Lève-toi, prends possession de la vigne : ==[[Navot|Nāvōth]] n'est plus vivant, il est mort==. »
 
-Puis vient [[Yéhūʾ]]. Elle l'apprend, se fard les yeux, pare sa tête, et se met ==à la fenêtre==. Quand il passe la porte, elle lui lance : « *hă-shālōm*, Zimřī, assassin de ton maître ? » — Zimřī avait tué son roi et n'avait régné que sept jours. Elle appelle l'usurpeur du nom d'un usurpeur d'une semaine.
+Puis vient [[Yéhūʾ]]. Elle l'apprend, se fard les yeux, pare sa tête, et se met ==à la fenêtre==. Quand il passe la porte, elle lui lance : « *hă-shālōm*, [[Zimri-melekh-pendant-sept-jours|Zimřī]], assassin de ton maître ? » — [[Zimri-melekh-pendant-sept-jours|Zimřī]] avait tué son roi et n'avait régné que sept jours. Elle appelle l'usurpeur du nom d'un usurpeur d'une semaine.
 
-« Qui est avec moi ? » demande Yéhūʾ. Deux ou trois eunuques se penchent. « Jetez-la. » Il entre manger et boire, puis se ravise : enterrez-la, ==c'est une fille de roi==. On ne trouve plus que le crâne, les pieds et les paumes des mains.
+« Qui est avec moi ? » demande [[Yehuʾ|Yéhūʾ]]. Deux ou trois eunuques se penchent. « Jetez-la. » Il entre manger et boire, puis se ravise : enterrez-la, ==c'est une fille de roi==. On ne trouve plus que le crâne, les pieds et les paumes des mains.
 
 Le récit se ferme sur son nom. Son corps sera comme du fumier sur le champ de Yizřəʿèʾl, ==en sorte qu'on ne puisse plus dire : c'est ʾĪzèvèl==. Un **shém** qui ne peut plus se poser sur rien.
 

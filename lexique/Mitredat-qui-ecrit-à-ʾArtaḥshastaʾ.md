@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ře* : un *e* très bref, presque avalé.
 
-## Le shém
+## Le **Shém**
 
-(*Mithřədāth* / מִתְרְדָת). C'est un nom de Pāřas, le grand royaume de l'orient. La Bible n'en donne pas le sens.
+(*Mithřədāth* / מִתְרְדָת). C'est un nom de [[Paras|Pāřas]], le grand royaume de l'orient. La Bible n'en donne pas le sens.
 
 ## Le deuxième signataire
 
 Mithřədāth écrit au **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] avec [[Bishlam|Bishlām]], [[Taveʾel|Tāvəʾél]] et d'autres compagnons (*Esdras* 4:7). On ne sait ni quelle charge il avait, ni où il vivait.
 
-Le même livre parle d'un autre [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]], plus ancien. Celui-là était trésorier du **mèlèkh** Kōřèsh. Il a compté les objets de la maison de **YHWH** qu'on renvoyait à Yəřūshālayim (*Esdras* 1:8).
+Le même livre parle d'un autre [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]], plus ancien. Celui-là était trésorier du **mèlèkh** [[Koresh|Kōřèsh]]. Il a compté les objets de la maison de **YHWH** qu'on renvoyait à [[Yerushalayim|Yəřūshālayim]] (*Esdras* 1:8).
 
 ## Le même nom
 

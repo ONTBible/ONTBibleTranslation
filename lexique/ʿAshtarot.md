@@ -9,23 +9,23 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
-(*ʿAshtāřōth* / עַשְׁתָּרוֹת) — le pluriel d'[[ʿAshtoret|ʿAshtořèth]] : ==les ʿAshtart==. Une ville porte le nom de la déesse, sans doute parce qu'on l'y servait.
+(*ʿAshtāřōth* / עַשְׁתָּרוֹת) — le pluriel d'[[ʿAshtoret|ʿAshtořèth]] : ==les [[ʿAshtoret|ʿAshtart]]==. Une ville porte le nom de la déesse, sans doute parce qu'on l'y servait.
 
-Le même mot désigne ailleurs les déesses elles-mêmes, ou leurs images : « *ils servirent le Baʿal et les ʿAshtāřōth* » (*Juges* 2:13). ==Même mot, deux emplois== ; le contexte les sépare — une ville a des habitants, les ʿAshtāřōth ont des serviteurs.
+Le même mot désigne ailleurs les déesses elles-mêmes, ou leurs images : « *ils servirent le [[Baʿal]] et les ʿAshtāřōth* » (*Juges* 2:13). ==Même mot, deux emplois== ; le contexte les sépare — une ville a des habitants, les ʿAshtāřōth ont des serviteurs.
 
 ## Ce que le corpus en fait
 
-Une ville du [[Bāshān]], le haut plateau au-delà du [[Yařdén]], à l'orient. C'est la ville de [[ʿŌg]], roi du [[Bāshān]], ==le dernier des **řəfāʾīm**== : « *ʿŌg, roi du Bāshān, qui habitait à ʿAshtāřōth, à* [[ʾÈdřèʿī]] » (*Deutéronome* 1:4 ; *Josué* 12:4 ; 13:12).
+Une ville du [[Bāshān]], le haut plateau au-delà du [[Yařdén]], à l'orient. C'est la ville de [[ʿŌg]], roi du [[Bāshān]], ==le dernier des **řəfāʾīm**== : « [[ʿOg|ʿŌg]]*, roi du [[Bashan|Bāshān]], qui habitait à ʿAshtāřōth, à* [[ʾÈdřèʿī]] » (*Deutéronome* 1:4 ; *Josué* 12:4 ; 13:12).
 
 Les deux villes vont ensemble, et elles allaient ensemble ==bien avant le texte hébreu==. Une tablette d'Ougarit nomme un *Rapaʾu*, et le lie à deux lieux que l'on reconnaît comme ʿAshtāřōth et [[ʾÈdřèʿī]]. Son nom ressemble à celui des **řəfāʾīm**. Le texte hébreu ne parle pas de lui ; il place le dernier des **řəfāʾīm** exactement là.
 
-Puis la ville change de main. Elle échoit à la demi-tribu de [[Menashsheh|Mənashshèh]] (*Josué* 13:31), et devient une des villes données aux fils de Géřəshōm, de la tribu de [[Léwī]] (*1 Chroniques* 6:56 (6:71)). ==Le texte ne la rebaptise pas== : elle garde le nom de la déesse en devenant une ville de [[Léwī]]. Un de ses fils figure parmi les **gibbořīm** de [[Dāwid]] : ʿUziyyāʾ *hā-ʿĂshtəřāthī*, l'homme d'ʿAshtāřōth (*1 Chroniques* 11:44).
+Puis la ville change de main. Elle échoit à la demi-tribu de [[Menashsheh|Mənashshèh]] (*Josué* 13:31), et devient une des villes données aux fils de Géřəshōm, de la tribu de [[Léwī]] (*1 Chroniques* 6:56 (6:71)). ==Le texte ne la rebaptise pas== : elle garde le nom de la déesse en devenant une ville de [[Léwī]]. Un de ses fils figure parmi les **gibbořīm** de [[Dāwid]] : [[ʿUzziyyaʾ|ʿUziyyāʾ]] *hā-ʿĂshtəřāthī*, l'homme d'ʿAshtāřōth (*1 Chroniques* 11:44).
 
 ## ʿAshtāřōth et ʿAshtəřoth Qařnayim
 
-*Genèse* 14:5 nomme [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==ʿAshtart des deux cornes==, dans la même région, et c'est là que les **řəfāʾīm** sont frappés. Les deux noms sont proches. Une même ville, deux villes voisines, ou ʿAshtāřōth désignée par l'attribut de sa déesse : le texte ne le dit pas.
+*Genèse* 14:5 nomme [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==[[ʿAshtoret|ʿAshtart]] des deux cornes==, dans la même région, et c'est là que les **řəfāʾīm** sont frappés. Les deux noms sont proches. Une même ville, deux villes voisines, ou ʿAshtāřōth désignée par l'attribut de sa déesse : le texte ne le dit pas.
 
 ## Voir aussi
 

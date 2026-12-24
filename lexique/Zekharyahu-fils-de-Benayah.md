@@ -10,13 +10,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu », de *zākhař*, se souvenir. Yāhū est une forme courte de **YHWH**.
 
 ## Le père de Yaḥăzīʾél
 
-Mōʾāv et ʿAmmōn attaquent Yəhūdāh. Le **mèlèkh** Yəhōshāfāt prie devant tout le peuple et finit ainsi : « *Nous ne savons pas quoi faire* » (*2 Chroniques* 20:12).
+[[Moʾav|Mōʾāv]] et [[ʿAmmon|ʿAmmōn]] attaquent [[Yehudah|Yəhūdāh]]. Le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] prie devant tout le peuple et finit ainsi : « *Nous ne savons pas quoi faire* » (*2 Chroniques* 20:12).
 
 Alors le fils de Zəkhařyāhū, [[Yaḥaziʾel|Yaḥăzīʾél]], se met à parler au milieu du **qāhāl**, l'assemblée réunie (*2 Chroniques* 20:14). Il leur dit de ne pas avoir peur : « *Ce combat n'est pas le vôtre, il est à **ʾĔlohīm*** » (*2 Chroniques* 20:15). De Zəkhařyāhū, le texte ne donne que le nom et la famille.
 

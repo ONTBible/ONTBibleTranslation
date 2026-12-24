@@ -8,15 +8,15 @@
 - *she* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəfatyāh* / שְׁפַטְיָה). Le nom veut dire « Yāh a jugé », au sens de rendre justice à quelqu'un. *Yāh* est une forme courte de **YHWH**.
 
 ## Un frère discret
 
-Shəfatyāh est le cinquième fils de [[Dawid|Dāwid]], né à Ḥèvřōn. Sa mère est [[ʾAvital|ʾĂvītāl]] (*2 Samuel* 3:4).
+Shəfatyāh est le cinquième fils de [[Dawid|Dāwid]], né à [[Ḥevron|Ḥèvřōn]]. Sa mère est [[ʾAvital|ʾĂvītāl]] (*2 Samuel* 3:4).
 
-Trois de ses frères aînés ont une histoire violente : ʾAmnōn est assassiné, ʾAvshālōm se révolte, ʾĂdoniyyāhū réclame le trône. De Shəfatyāh, le récit ne raconte rien. Il était peut-être à la fête où ʾĂdoniyyāhū a invité « *tous ses frères, les fils du **mèlèkh*** » (*1 Rois* 1:9). Mais son nom n'y est pas écrit.
+Trois de ses frères aînés ont une histoire violente : [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] est assassiné, [[ʾAvshalom|ʾAvshālōm]] se révolte, [[ʾAdoniyyah|ʾĂdoniyyāhū]] réclame le trône. De Shəfatyāh, le récit ne raconte rien. Il était peut-être à la fête où [[ʾAdoniyyah|ʾĂdoniyyāhū]] a invité « *tous ses frères, les fils du **mèlèkh*** » (*1 Rois* 1:9). Mais son nom n'y est pas écrit.
 
 ## Voir aussi
 

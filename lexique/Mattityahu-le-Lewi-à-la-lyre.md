@@ -9,19 +9,19 @@
 - *ou* : comme dans « loup ».
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattithyāhū* / מַתִּתְיָהוּ) veut dire « don de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## En tête des lyres
 
-Quand [[Dawid|Dāwid]] fait monter le coffre de **YHWH** à Yəřūshālayim, six Ləwiyyim jouent de la lyre pour conduire le chant. Mattithyāhū est nommé le premier (*1 Chroniques* 15:21). Une fois le coffre dans sa tente, il reste parmi les musiciens d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5).
+Quand [[Dawid|Dāwid]] fait monter le coffre de **YHWH** à [[Yerushalayim|Yəřūshālayim]], six [[Lewi|Ləwiyyim]] jouent de la lyre pour conduire le chant. Mattithyāhū est nommé le premier (*1 Chroniques* 15:21). Une fois le coffre dans sa tente, il reste parmi les musiciens d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5).
 
 ## Un père qui joue du même instrument
 
-Dāwid organise ensuite le chant pour la future maison de **YHWH**. Un Mattithyāhū est alors compté parmi les fils de [[Yedutun|Yədūthūn]] (*1 Chroniques* 25:3). Il s'agit sans doute du même homme. Le père dirige ses fils avec une lyre, et porte la parole de Dieu en jouant, « *pour remercier et louer* » **YHWH**.
+[[Dawid|Dāwid]] organise ensuite le chant pour la future maison de **YHWH**. Un Mattithyāhū est alors compté parmi les fils de [[Yedutun|Yədūthūn]] (*1 Chroniques* 25:3). Il s'agit sans doute du même homme. Le père dirige ses fils avec une lyre, et porte la parole de Dieu en jouant, « *pour remercier et louer* » **YHWH**.
 
-Le verset annonce six fils, mais il n'en nomme que cinq. Le sixième paraît plus loin : c'est Shimʿī (*1 Chroniques* 25:17).
+Le verset annonce six fils, mais il n'en nomme que cinq. Le sixième paraît plus loin : c'est [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]] (*1 Chroniques* 25:17).
 
 ## Le quatorzième tour
 

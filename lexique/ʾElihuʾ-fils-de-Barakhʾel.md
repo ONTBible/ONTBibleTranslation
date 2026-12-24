@@ -8,13 +8,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīhūʾ* / אֱלִיהוּא). Le nom veut dire « il est mon Dieu ».
 
 ## Celui qui attendait son tour
 
-[[ʾIyyov|ʾIyyōv]] et ses trois amis discutent depuis des chapitres. Un quatrième homme écoutait, et personne ne l'avait signalé. ʾĔlīhūʾ s'est tu parce que les autres étaient plus âgés que lui. Quand les amis se taisent, il explose. Il est en colère contre ʾIyyōv, qui se croit plus juste que Dieu. Il est en colère contre les amis, qui l'ont condamné sans trouver de réponse (*Job* 32:2-3).
+[[ʾIyyov|ʾIyyōv]] et ses trois amis discutent depuis des chapitres. Un quatrième homme écoutait, et personne ne l'avait signalé. ʾĔlīhūʾ s'est tu parce que les autres étaient plus âgés que lui. Quand les amis se taisent, il explose. Il est en colère contre [[ʾIyyov|ʾIyyōv]], qui se croit plus juste que Dieu. Il est en colère contre les amis, qui l'ont condamné sans trouver de réponse (*Job* 32:2-3).
 
 ## Une outre prête à éclater
 
@@ -24,7 +24,7 @@ Il parle pendant six chapitres, en reprenant plusieurs fois son souffle (*Job* 3
 
 ## Personne ne lui répond
 
-ʾIyyōv ne réplique pas. **YHWH** parle ensuite, du milieu de la tempête, et c'est à ʾIyyōv qu'il s'adresse. À la fin, il blâme les trois amis. ʾĔlīhūʾ n'est ni blâmé ni approuvé : le livre ne le nomme plus.
+[[ʾIyyov|ʾIyyōv]] ne réplique pas. **YHWH** parle ensuite, du milieu de la tempête, et c'est à [[ʾIyyov|ʾIyyōv]] qu'il s'adresse. À la fin, il blâme les trois amis. ʾĔlīhūʾ n'est ni blâmé ni approuvé : le livre ne le nomme plus.
 
 ## Voir aussi
 

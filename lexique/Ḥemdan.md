@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèmdān* / חֶמְדָּן). Le nom veut dire peut-être « agréable ». Il ressemble au verbe *ḥāmad*, désirer, trouver beau.
 
 ## Ḥèmdān devient Ḥamřān
 
-Il est le premier nommé des fils de [[Dishan-pere-de-Ḥemdan|Dīshān]], un chef des Ḥořī au pays de Séʿīř (*Genèse* 36:26).
+Il est le premier nommé des fils de [[Dishan-pere-de-Ḥemdan|Dīshān]], un chef des [[Ḥorim|Ḥořī]] au pays de [[Seʿir|Séʿīř]] (*Genèse* 36:26).
 
 Le livre des *Chroniques* recopie cette famille, mais il l'appelle Ḥamřān (*1 Chroniques* 1:41). En hébreu, le *dālèt* (ד) et le *řésh* (ר) ne diffèrent que par un petit coin de la lettre. Un copiste a dû prendre l'une pour l'autre. Les trois frères qui suivent sont les mêmes, dans le même ordre.
 

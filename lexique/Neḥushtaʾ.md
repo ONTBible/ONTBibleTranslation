@@ -10,7 +10,7 @@
 - *sh* : le « ch » de « chat ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Nəḥushtāʾ* / נְחֻשְׁתָּא). Le nom ressemble à *nəḥoshèth*, le cuivre. Il viendrait de là.
 
@@ -18,7 +18,7 @@
 
 Nəḥushtāʾ est l'**ʾishshāh** de [[Yehoyaqim|Yəhōyāqīm]]. Son fils [[Yehoyakhin|Yəhōyākhīn]] devient **mèlèkh** à dix-huit ans, et elle est nommée à cette occasion (*2 Rois* 24:8).
 
-Trois mois plus tard, l'armée de Bāvèl est là. Le jeune roi sort se rendre, « *lui et sa mère* » (*2 Rois* 24:12). Elle part avec lui pour Bāvèl. Yiřməyāhū l'avait annoncé au fils : toi et « *ta mère qui t'a mis au monde* », vous mourrez là-bas (*Jérémie* 22:26).
+Trois mois plus tard, l'armée de [[Bavel|Bāvèl]] est là. Le jeune roi sort se rendre, « *lui et sa mère* » (*2 Rois* 24:12). Elle part avec lui pour [[Bavel|Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] l'avait annoncé au fils : toi et « *ta mère qui t'a mis au monde* », vous mourrez là-bas (*Jérémie* 22:26).
 
 ## Voir aussi
 

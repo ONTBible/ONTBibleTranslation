@@ -9,15 +9,15 @@
 - *sh* : le « ch » de « chat ».
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥūshīm* / חוּשִׁים). On ne sait pas ce que ce nom veut dire. Ailleurs, ce sont des hommes qui le portent : [[Ḥushim-fils-de-Dan|le fils de Dān]] s'appelle ainsi (*Genèse* 46:23).
 
 ## Renvoyée, puis nommée comme mère
 
-[[Shaḥarayim|Shaḥăřayim]], un homme de Binyāmin, renvoie deux de ses femmes : Ḥūshīm et [[Baʿaraʾ|Baʿăřāʾ]] (*1 Chroniques* 8:8).
+[[Shaḥarayim|Shaḥăřayim]], un homme de [[Binyamin|Binyāmin]], renvoie deux de ses femmes : Ḥūshīm et [[Baʿaraʾ|Baʿăřāʾ]] (*1 Chroniques* 8:8).
 
-Trois versets plus loin, la liste revient à elle : « *et de Ḥushīm, il engendra ʾĂvītūv et ʾÈlpaʿal* » (*1 Chroniques* 8:11). Le nom de la mère sert à ranger les fils. ==C'est du fils de la femme renvoyée, [[ʾElpaʿal|ʾÈlpaʿal]], que descendent les hommes qui ont bâti les villes de ʾŌnō et de Lod== (*1 Chroniques* 8:12).
+Trois versets plus loin, la liste revient à elle : « *et de [[Ḥushim-fils-de-Dan|Ḥushīm]], il engendra [[ʾAvituv|ʾĂvītūv]] et [[ʾElpaʿal|ʾÈlpaʿal]]* » (*1 Chroniques* 8:11). Le nom de la mère sert à ranger les fils. ==C'est du fils de la femme renvoyée, [[ʾElpaʿal|ʾÈlpaʿal]], que descendent les hommes qui ont bâti les villes de ʾŌnō et de Lod== (*1 Chroniques* 8:12).
 
 ## Voir aussi
 

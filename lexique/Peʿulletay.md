@@ -10,7 +10,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Pəʿulləthay* / פְּעֻלְּתַי) vient d'un mot hébreu qui veut dire « travail ».
 

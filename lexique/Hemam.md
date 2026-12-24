@@ -7,13 +7,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Hémām* / הֵימָם). On ne sait pas ce que ce nom veut dire.
 
 ## Hémām ou Hōmām
 
-Hémām est le second fils de [[Lotan|Lōtān]], un chef des Ḥořī. Sa tante [[Timnaʿ|Timnāʿ]] est nommée dans le même verset que lui (*Genèse* 36:22). Elle est entrée dans la maison de ʿÉsāw, comme concubine de son fils aîné.
+Hémām est le second fils de [[Lotan|Lōtān]], un chef des [[Ḥorim|Ḥořī]]. Sa tante [[Timnaʿ|Timnāʿ]] est nommée dans le même verset que lui (*Genèse* 36:22). Elle est entrée dans la maison de [[ʿEsaw|ʿÉsāw]], comme concubine de son fils aîné.
 
 *1 Chroniques* 1:39 recopie ce verset et écrit Hōmām. Une seule lettre a changé, un *yōd* devenu *wāw*. On ne sait pas laquelle des deux formes est la première.
 

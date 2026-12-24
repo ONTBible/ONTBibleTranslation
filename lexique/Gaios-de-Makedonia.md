@@ -7,15 +7,15 @@
 - *g* : toujours dur, comme dans « gare ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Gaios* / Γάϊος) est un nom latin, Gaius, écrit à la grecque. Il était très courant. On ne sait pas ce qu'il veut dire.
 
 ## Pris à la place de Shāʾūl
 
-Les orfèvres d'Efesos ont mis la ville en colère. La foule se jette vers le théâtre et emporte deux hommes au passage : Gaios et [[Aristarkhos]], des Macédoniens, compagnons de voyage de [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 19:29). Shāʾūl veut y aller. Les disciples le retiennent. La plupart des gens rassemblés ne savent même pas pourquoi ils sont là (*Actes* 19:32).
+Les orfèvres d'Efesos ont mis la ville en colère. La foule se jette vers le théâtre et emporte deux hommes au passage : Gaios et [[Aristarkhos]], des Macédoniens, compagnons de voyage de [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 19:29). [[Shaʾul-de-Tarsos|Shāʾūl]] veut y aller. Les disciples le retiennent. La plupart des gens rassemblés ne savent même pas pourquoi ils sont là (*Actes* 19:32).
 
-Un [[Gaios-de-Derbe|autre Gaios]] accompagne Shāʾūl un peu plus loin, mais il est de Derbē, dans un autre pays.
+Un [[Gaios-de-Derbe|autre Gaios]] accompagne [[Shaʾul-de-Tarsos|Shāʾūl]] un peu plus loin, mais il est de Derbē, dans un autre pays.
 
 ## Le même nom
 

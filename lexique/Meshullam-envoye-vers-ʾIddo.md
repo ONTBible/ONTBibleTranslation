@@ -10,15 +10,15 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם) : on ne sait pas au juste ce que ce nom veut dire. Une vingtaine d'hommes le portent dans la Bible.
 
 ## Le dernier des chefs
 
-Məshullām ferme la liste des neuf chefs que ʿÈzřāʾ envoie chercher des Ləwiyyim, les hommes de Léwī (*Esdras* 8:16). Il vient après [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]].
+Məshullām ferme la liste des neuf chefs que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envoie chercher des [[Lewi|Ləwiyyim]], les hommes de [[Lewi|Léwī]] (*Esdras* 8:16). Il vient après [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]].
 
-Quelques mois plus tard, à Yəřūshālayim, un [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] intervient dans l'affaire des mariages avec des étrangères (*Esdras* 10:15). Est-ce le même homme ? L'époque et la ville conviennent, mais le nom est trop courant pour en être sûr.
+Quelques mois plus tard, à [[Yerushalayim|Yəřūshālayim]], un [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] intervient dans l'affaire des mariages avec des étrangères (*Esdras* 10:15). Est-ce le même homme ? L'époque et la ville conviennent, mais le nom est trop courant pour en être sûr.
 
 ## Le même nom
 

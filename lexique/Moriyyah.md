@@ -8,9 +8,9 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Mořiyyāh* / מֹרִיָּה), que le français appelle Moriah. Le texte hébreu l'écrit deux fois, et les deux fois avec l'article : ==*ha-Mōřiyyāh*==, « la Mořiyyāh ». Son sens est ==débattu==, et aucun des deux versets ne l'explique en toutes lettres. La finale *-yah* peut être le nom divin abrégé. Devant elle, on a lu :
+(*Mořiyyāh* / מֹרִיָּה), que le français appelle Moriah. Le texte hébreu l'écrit deux fois, et les deux fois avec l'article : ==*ha-Mořiyyāh*==, « la Mořiyyāh ». Son sens est ==débattu==, et aucun des deux versets ne l'explique en toutes lettres. La finale *-yah* peut être le nom divin abrégé. Devant elle, on a lu :
 
 - *řāʾāh* — ==voir== : « ce que *Yāh* voit », ou « là où *Yāh* se fait voir » ;
 - *yāřāh* — ==indiquer, pointer la direction==, la racine de *tōřāh* et de **mōřèh** ;

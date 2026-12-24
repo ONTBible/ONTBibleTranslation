@@ -6,7 +6,7 @@
 
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Molèkh* / מֹלֶךְ) — Moloch. ==Les consonnes de *mèlèkh*==, le roi, avec d'autres voyelles. Le nom paraît huit fois ainsi ponctué, et sept fois avec l'article : *la-Molèkh*, ==au Molèkh==.
 

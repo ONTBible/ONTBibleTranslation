@@ -10,7 +10,7 @@
 - *ou* : comme dans « loup ».
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Tsidqiyyāhū* / צִדְקִיָּהוּ) veut dire « ma justice est **YHWH** ». Le mot hébreu, *tsèdèq*, dit ce qui est droit, ce qui est à sa place.
 
@@ -22,7 +22,7 @@ La lettre de [[Yirmeyahu|Yiřməyāhū]] les démasque tous les deux. **YHWH** d
 
 ## Le feu
 
-Le **mèlèkh** de Bāvèl les fera rôtir au feu. La lettre annonce que leur mort deviendra un dicton chez les exilés. Quand on voudra souhaiter un malheur, on dira : que **YHWH** te traite comme Tsidqiyyāhū et ʾAḥʾāv (*Jérémie* 29:22).
+Le **mèlèkh** de [[Bavel|Bāvèl]] les fera rôtir au feu. La lettre annonce que leur mort deviendra un dicton chez les exilés. Quand on voudra souhaiter un malheur, on dira : que **YHWH** te traite comme Tsidqiyyāhū et [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] (*Jérémie* 29:22).
 
 ## Voir aussi
 

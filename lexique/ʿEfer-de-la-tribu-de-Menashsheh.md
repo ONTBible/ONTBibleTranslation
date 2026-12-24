@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉfèř* / עֵפֶר). On ne sait pas ce que ce nom veut dire. On l'a rapproché de *ʿofèř*, le jeune cerf ou la jeune gazelle, sans certitude.
 
 ## Un nom perdu avant le sien ?
 
-ʿÉfèř est le premier des sept chefs de la demi-tribu de Mənashshèh, à l'orient du Yařdén (*1 Chroniques* 5:24).
+ʿÉfèř est le premier des sept chefs de la demi-tribu de [[Menashsheh|Mənashshèh]], à l'orient du [[Yarden|Yařdén]] (*1 Chroniques* 5:24).
 
-En hébreu, la liste commence d'une façon étrange : « *Voici les chefs de la maison de leurs pères : et ʿÉfèř, et Yishʿī…* » On n'attend pas ce premier « et ». Un nom est peut-être tombé juste avant, quand on a recopié le livre. Ce n'est qu'une supposition.
+En hébreu, la liste commence d'une façon étrange : « *Voici les chefs de la maison de leurs pères : et ʿÉfèř, et [[Yishʿi-de-la-tribu-de-Menashsheh|Yishʿī]]…* » On n'attend pas ce premier « et ». Un nom est peut-être tombé juste avant, quand on a recopié le livre. Ce n'est qu'une supposition.
 
 ## Le même nom
 

@@ -8,7 +8,7 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Tiqwāh* / תִּקְוָה). Le nom veut dire « espoir », ce qu'on attend.
 

@@ -8,7 +8,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAzzāh* / עַזָּה), c'est ==Gaza==. La ville porte encore son nom.
 
@@ -16,19 +16,19 @@ On l'explique souvent par *ʿaz*, « fort ». C'est possible, mais pas sûr. L
 
 ## La porte du midi
 
-La route entre Mitsřayim et la Syrie passe par là. Qui tient Gaza tient le passage. Au quinzième siècle avant notre ère, le pharaon Thoutmosis III en a fait sa base. La table des peuples y met la limite du pays du [[Kenaʿani|Kənaʿănī]] (*Genèse* 10:19).
+La route entre [[Mitsrayim|Mitsřayim]] et la Syrie passe par là. Qui tient Gaza tient le passage. Au quinzième siècle avant notre ère, le pharaon Thoutmosis III en a fait sa base. La table des peuples y met la limite du pays du [[Kenaʿani|Kənaʿănī]] (*Genèse* 10:19).
 
 Ensuite, les [[Pelishtim|Pəlishtīm]] s'y installent. C'est la plus au midi de leurs cinq villes.
 
 ## Shimshōn
 
-Une nuit, la ville croit tenir [[Shimshon|Shimshōn]]. On l'attend à la porte jusqu'au matin. Lui se lève à minuit, arrache les battants avec les poteaux, les met sur ses épaules et les monte au sommet de la montagne qui regarde Ḥèvřōn (*Juges* 16:1-3).
+Une nuit, la ville croit tenir [[Shimshon|Shimshōn]]. On l'attend à la porte jusqu'au matin. Lui se lève à minuit, arrache les battants avec les poteaux, les met sur ses épaules et les monte au sommet de la montagne qui regarde [[Ḥevron|Ḥèvřōn]] (*Juges* 16:1-3).
 
-Shimshōn y reviendra enchaîné, les yeux crevés, pour tourner la meule de la prison (16:21). Puis on le place entre les colonnes de la maison où l'on fait la fête. Il s'appuie sur elles, et tout s'écroule (16:29-30). ==La ville dont il avait emporté la porte est celle où il meurt.==
+[[Shimshon|Shimshōn]] y reviendra enchaîné, les yeux crevés, pour tourner la meule de la prison (16:21). Puis on le place entre les colonnes de la maison où l'on fait la fête. Il s'appuie sur elles, et tout s'écroule (16:29-30). ==La ville dont il avait emporté la porte est celle où il meurt.==
 
 ## Ce que disent les *Nəvīʾīm*
 
-*Amos* 1:6 lui reproche une chose précise : avoir déporté une population entière pour la livrer à ʾĔdōm.
+*Amos* 1:6 lui reproche une chose précise : avoir déporté une population entière pour la livrer à [[ʾEdom|ʾĔdōm]].
 
 *Sophonie* 2:4 joue sur son nom : *ʿAzzāh ʿăzūvāh thihyèh*, « *ʿAzzāh sera abandonnée* ». À l'oreille, les deux mots se touchent. ==Si le nom faisait penser à la force, le **nāvīʾ** y fait entendre l'abandon.==
 

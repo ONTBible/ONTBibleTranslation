@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂdīʾél* / עֲדִיאֵל) veut dire « **ʾÉl** est une parure », un beau bijou que l'on porte. **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le père du trésorier
 
-Son fils [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] garde les trésors du **mèlèkh** Dāwid (*1 Chroniques* 27:25). ʿĂdīʾél n'est nommé que pour dire de qui ce trésorier est le fils. On ne sait pas de quelle tribu il était. La liste où il paraît est celle des hommes qui s'occupent des biens de Dāwid : l'or, les champs, les vignes, les oliviers, les bêtes.
+Son fils [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] garde les trésors du **mèlèkh** [[Dawid|Dāwid]] (*1 Chroniques* 27:25). ʿĂdīʾél n'est nommé que pour dire de qui ce trésorier est le fils. On ne sait pas de quelle tribu il était. La liste où il paraît est celle des hommes qui s'occupent des biens de [[Dawid|Dāwid]] : l'or, les champs, les vignes, les oliviers, les bêtes.
 
 ## Voir aussi
 

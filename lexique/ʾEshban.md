@@ -8,13 +8,13 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈshbān* / אֶשְׁבָּן). On ne sait pas ce que ce nom veut dire.
 
 ## Second de la liste
 
-ʾÈshbān est nommé après [[Ḥemdan|Ḥèmdān]] parmi les quatre fils de [[Dishan-pere-de-Ḥemdan|Dīshān]] (*Genèse* 36:26). Son grand-père est Séʿīř le Ḥořī, dont la montagne porte le nom.
+ʾÈshbān est nommé après [[Ḥemdan|Ḥèmdān]] parmi les quatre fils de [[Dishan-pere-de-Ḥemdan|Dīshān]] (*Genèse* 36:26). Son grand-père est [[Seʿir|Séʿīř]] le [[Ḥorim|Ḥořī]], dont la montagne porte le nom.
 
 Personne d'autre ne s'appelle ainsi dans la Bible. *1 Chroniques* 1:41, qui change le nom de son frère aîné, garde le sien tel quel.
 

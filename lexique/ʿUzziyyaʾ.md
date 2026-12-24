@@ -9,15 +9,15 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzziyyāʾ* / עֻזִּיָּא) est une autre façon d'écrire ʿUzziyyāh, « Yāh est ma force ». *Yāh* est une forme courte de **YHWH**.
 
 ## L'homme de ʿAshtāřōth
 
-ʿUzziyyāʾ vient de loin. Sa ville, ʿAshtāřōth, est au-delà du Yařdén, dans le Bāshān. Autrefois, c'était celle de [[ʿOg|ʿŌg]], le **mèlèkh**, le roi, que Moshèh a vaincu (*Deutéronome* 1:4). Elle porte le nom d'une déesse du pays, ʿAshtořèth.
+ʿUzziyyāʾ vient de loin. Sa ville, [[ʿAshtarot|ʿAshtāřōth]], est au-delà du [[Yarden|Yařdén]], dans le [[Bashan|Bāshān]]. Autrefois, c'était celle de [[ʿOg|ʿŌg]], le **mèlèkh**, le roi, que [[Mosheh|Moshèh]] a vaincu (*Deutéronome* 1:4). Elle porte le nom d'une déesse du pays, [[ʿAshtoret|ʿAshtořèth]].
 
-Et de cette ville sort un homme dont le nom dit que Yāh est sa force. Il se bat pour Dāwid, et sa place est dans la liste des hommes forts (*1 Chroniques* 11:44).
+Et de cette ville sort un homme dont le nom dit que Yāh est sa force. Il se bat pour [[Dawid|Dāwid]], et sa place est dans la liste des hommes forts (*1 Chroniques* 11:44).
 
 ## D'où nous le savons
 

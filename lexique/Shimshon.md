@@ -8,7 +8,7 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shimshōn* / שִׁמְשׁוֹן) — bâti sur *shèmèsh* (*shèmèsh* / שֶׁמֶשׁ), ==le soleil==, avec une terminaison qui peut faire un diminutif ou un adjectif : ==petit soleil==, ou ==celui du soleil==. Le pays de sa naissance porte le même mot. Tsořʿāh, son village, regarde la vallée de Sōřéq, et Béth-Shèmèsh — ==la maison du soleil== — se tient de l'autre côté. Le texte n'explique pas le **shém**, et ne le relie à rien. Un nom voisin, *Shamshānu*, se lit sur des tablettes de Babylonie : c'était donc un nom qu'on portait.
 
@@ -26,7 +26,7 @@ Le reste est une suite de gestes seuls. Une énigme sur du miel trouvé dans une
 
 On lui crève les yeux. L'homme qui porte le soleil dans son **shém** tourne la meule, sans yeux, dans une prison de [[ʿAzzāh]]. Le texte ne fait pas lui-même ce rapprochement.
 
-Ses cheveux repoussent. Dans la maison de Dagon, entre deux colonnes, il appelle **ʾĂdonāy YHWH** : *souviens-toi de moi*. Et son dernier mot porte **nèfèsh** — *tāmōth nafshī ʿim-Pəlishtīm* (*tāmōth nafshī ʿim-Pəlishtīm* / תָּמוֹת נַפְשִׁי עִם־פְּלִשְׁתִּים), ==que ma **nèfèsh** meure avec les [[Pelishtim|Pəlishtīm]]==. Le texte compte : il en fit mourir plus par sa mort que par sa vie (*Juges* 16:30).
+Ses cheveux repoussent. Dans la maison de Dagon, entre deux colonnes, il appelle **ʾĂdonāy YHWH** : *souviens-toi de moi*. Et son dernier mot porte **nèfèsh** — *tāmōth nafshī ʿim-[[Pelishtim|Pəlishtīm]]* (*tāmōth nafshī ʿim-Pəlishtīm* / תָּמוֹת נַפְשִׁי עִם־פְּלִשְׁתִּים), ==que ma **nèfèsh** meure avec les [[Pelishtim|Pəlishtīm]]==. Le texte compte : il en fit mourir plus par sa mort que par sa vie (*Juges* 16:30).
 
 ## Voir aussi
 

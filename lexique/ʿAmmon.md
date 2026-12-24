@@ -8,7 +8,7 @@
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAmmōn* / עַמּוֹן) — de *ʿam* (*ʿam* / עַם), ==le peuple==, et d'abord ==la parenté==, ceux qui sont du même sang. C'est le second mot de [[Bèn-ʿAmmī]], *fils de ma parenté* : le peuple porte le **shém** de son ancêtre, et le **shém** dit ==la maison==.
 
@@ -26,15 +26,15 @@ Ce peuple a laissé sa propre écriture. Une bouteille de bronze trouvée à Tel
 
 D'abord ==un pays donné==. Quand [[Yisřāʾél]] longe sa frontière, **YHWH** dit : « *ne les attaque pas, car je ne te donnerai rien du pays des fils d'ʿAmmōn : c'est aux fils de* [[Lōt]] *que je l'ai donné* » (*Deutéronome* 2:19). Les fils d'ʿAmmōn y avaient eux-mêmes dépossédé un peuple plus ancien, qu'ils nommaient les [[Zamzummīm]].
 
-Puis ==une porte fermée==. « *L'ʿAmmōnī et le Mōʾāvī n'entreront pas dans le* **qāhāl** *de* **YHWH** », parce qu'ils ne sont pas venus au-devant d'[[Yisřāʾél]] avec le pain et l'eau, sur le chemin (*Deutéronome* 23:4-5 (23:3-4)).
+Puis ==une porte fermée==. « *L'ʿAmmōnī et le [[Moʾav|Mōʾāvī]] n'entreront pas dans le* **qāhāl** *de* **YHWH** », parce qu'ils ne sont pas venus au-devant d'[[Yisřāʾél]] avec le pain et l'eau, sur le chemin (*Deutéronome* 23:4-5 (23:3-4)).
 
-Puis ==un adversaire constant==. Yiftāḥ le Gilʿādī les combat (*Juges* 11). Le premier geste de Shāʾūl roi est de délivrer Yāvésh de [[Gilʿād]] que Nāḥāsh l'ʿAmmōnī menace de crever l'œil droit (*1 Samuel* 11). [[Dāwid]] fait assiéger Řabbāh, et c'est pendant ce siège, resté à [[Yerushalayim|Yəřūshālayim]], qu'il fait venir [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*2 Samuel* 11).
+Puis ==un adversaire constant==. [[Yiftaḥ|Yiftāḥ]] le [[Gilʿad|Gilʿādī]] les combat (*Juges* 11). Le premier geste de [[Shaʾul-fils-de-Qish|Shāʾūl]] roi est de délivrer [[Yavesh|Yāvésh]] de [[Gilʿād]] que [[Naḥash-qui-assiege-Yavesh-Gilʿad|Nāḥāsh]] l'ʿAmmōnī menace de crever l'œil droit (*1 Samuel* 11). [[Dāwid]] fait assiéger Řabbāh, et c'est pendant ce siège, resté à [[Yerushalayim|Yəřūshālayim]], qu'il fait venir [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*2 Samuel* 11).
 
 Et jusqu'au bout. [[Yehoshafat|Yəhōshāfāt]] voit monter contre [[Yehudah|Yəhūdāh]] une coalition des fils de [[Mōʾāv]], des fils d'ʿAmmōn et de la montagne de [[Séʿīř]] (*2 Chroniques* 20). Les **nəvīʾīm** les nomment parmi les peuples à qui le **mishpāt** est annoncé.
 
 ### Ce qui entre quand même
 
-Le corpus ==ne ferme pas tout à fait==. [[Shelomoh|Shəlomoh]] prend des femmes ʿAmmŏniyyōth, et avec elles leur dieu, [[Milkom]] — ce que le texte lui reproche (*1 Rois* 11:1-7). Mais l'une d'elles, Naʿămāh l'ʿAmmōnīth, ==est la mère de Řəḥavʿām== (*1 Rois* 14:21), et c'est par elle que passe toute la lignée des rois de [[Yehudah|Yəhūdāh]].
+Le corpus ==ne ferme pas tout à fait==. [[Shelomoh|Shəlomoh]] prend des femmes ʿAmmŏniyyōth, et avec elles leur dieu, [[Milkom]] — ce que le texte lui reproche (*1 Rois* 11:1-7). Mais l'une d'elles, [[Naʿamah-mere-de-Reḥavʿam|Naʿămāh]] l'ʿAmmōnīth, ==est la mère de [[Reḥavʿam|Řəḥavʿām]]== (*1 Rois* 14:21), et c'est par elle que passe toute la lignée des rois de [[Yehudah|Yəhūdāh]].
 
 La même histoire que [[Mōʾāv]], et le corpus la laisse dans le même état : ==une parenté refusée, et une parenté qui revient==.
 

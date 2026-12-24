@@ -17,9 +17,9 @@ En revanche le texte montre ==ce qu'une ville a==, et c'est là qu'il faut regar
 
 Vous marchez depuis des jours. Ce qui paraît d'abord n'est pas une masse de toits, c'est ==un mur==. Ici, ce qui est dedans n'est plus ce qui est dehors.
 
-Puis ==une porte==, et des hommes assis. Ils ne sont pas là par hasard. La porte est ==l'endroit où l'on tranche==. C'est là qu'on amène une affaire aux anciens, *Deutéronome* 21:19, là que Boʿaz règle le rachat d'un champ devant dix témoins, *Ruth* 4:1-2. Et c'est là que [[Lōt]] est assis, à [[Sedom|Sədom]], quand les **malʾākhīm** arrivent, *Genèse* 19:1.
+Puis ==une porte==, et des hommes assis. Ils ne sont pas là par hasard. La porte est ==l'endroit où l'on tranche==. C'est là qu'on amène une affaire aux anciens, *Deutéronome* 21:19, là que [[Boʿaz]] règle le rachat d'un champ devant dix témoins, *Ruth* 4:1-2. Et c'est là que [[Lōt]] est assis, à [[Sedom|Sədom]], quand les **malʾākhīm** arrivent, *Genèse* 19:1.
 
-On a retrouvé de ces portes. À Lākhīsh, dans le pays de Yəhūdāh, celle du huitième siècle avant notre ère compte six salles, trois de chaque côté de la rue. Dans l'une d'elles, il y a encore ==des bancs==.
+On a retrouvé de ces portes. À Lākhīsh, dans le pays de [[Yehudah|Yəhūdāh]], celle du huitième siècle avant notre ère compte six salles, trois de chaque côté de la rue. Dans l'une d'elles, il y a encore ==des bancs==.
 
 ## Le mur, la taille
 
@@ -41,7 +41,7 @@ Retenez la scène telle qu'elle est, sans la juger. ==Celui qui ne peut plus se 
 
 Le texte ne dit jamais que la ville en elle-même est mauvaise. ==Il dit qui a bâti laquelle, et ce qui s'y est fait.==
 
-- [[Nimřod]] a un royaume, et ce royaume se dit ==comme une liste de villes== : « *le commencement de sa **mamlākhāh** fut [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] et Kalnéh* », *Genèse* 10:10. Puis vient [[Ninweh|Nīnəwéh]], avec d'autres.
+- [[Nimřod]] a un royaume, et ce royaume se dit ==comme une liste de villes== : « *le commencement de sa **mamlākhāh** fut [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] et [[Kalneh|Kalnéh]]* », *Genèse* 10:10. Puis vient [[Ninweh|Nīnəwéh]], avec d'autres.
 - À [[Bāvèl]], on énonce le projet en toutes lettres : « *bâtissons-nous une ville et une tour, sa tête dans les **shāmayim**, et faisons-nous un **shém*** », *Genèse* 11:4. La ville est un moyen. Ce qu'on veut obtenir, c'est un nom.
 - À [[Sedom|Sədom]], elle est ==jugée d'un seul tenant==. [[ʾAvřāhām]] demande combien de **tsaddīqīm** il y faudrait pour que « *tout le lieu* » soit épargné, *Genèse* 18:26. Quelques-uns pourraient tenir pour tous.
 

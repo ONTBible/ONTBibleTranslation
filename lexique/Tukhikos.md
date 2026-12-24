@@ -8,17 +8,17 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Tukhikos* / Τυχικός) est un nom grec. Il vient de *tukhē*, la chance : « celui qui a de la chance ».
 
 ## Un homme d'Asia sur la route
 
-Tukhikos est de la province d'Asia, celle d'Efesos. Le texte le nomme avec [[Trofimos]], à la fin de la liste des sept hommes qui accompagnent [[Shaʾul-de-Tarsos|Shāʾūl]] vers Yəřūshālayim (*Actes* 20:4).
+Tukhikos est de la province d'Asia, celle d'Efesos. Le texte le nomme avec [[Trofimos]], à la fin de la liste des sept hommes qui accompagnent [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Yerushalayim|Yəřūshālayim]] (*Actes* 20:4).
 
 ## Celui qui dit le reste de vive voix
 
-Shāʾūl est en prison. Il envoie Tukhikos à Kolossai et le présente ainsi : « *le frère aimé, le serviteur fidèle* » (*Colossiens* 4:7). La lettre ne raconte presque rien de la vie du prisonnier. ==Elle annonce que Tukhikos le racontera lui-même.== Il doit aussi encourager ceux qui écoutent.
+[[Shaʾul-de-Tarsos|Shāʾūl]] est en prison. Il envoie Tukhikos à Kolossai et le présente ainsi : « *le frère aimé, le serviteur fidèle* » (*Colossiens* 4:7). La lettre ne raconte presque rien de la vie du prisonnier. ==Elle annonce que Tukhikos le racontera lui-même.== Il doit aussi encourager ceux qui écoutent.
 
 Il ne part pas seul. [[Onesimos|Onēsimos]], un homme de Kolossai, fait la route avec lui (*Colossiens* 4:9).
 
@@ -26,9 +26,9 @@ La lettre aux Éphésiens finit presque avec les mêmes mots : Tukhikos fera to
 
 ## Encore deux voyages
 
-Dans la lettre à Tite, Shāʾūl pense envoyer en Krētē [[Artemas]] « *ou Tukhikos* ». Tite pourra alors le rejoindre pour l'hiver (*Tite* 3:12). On ne sait pas lequel des deux est parti.
+Dans la lettre à Tite, [[Shaʾul-de-Tarsos|Shāʾūl]] pense envoyer en Krētē [[Artemas]] « *ou Tukhikos* ». Tite pourra alors le rejoindre pour l'hiver (*Tite* 3:12). On ne sait pas lequel des deux est parti.
 
-Ailleurs, la décision est prise : « *Tukhikos, je l'ai envoyé à Efesos* » (*2 Timothée* 4:12). Shāʾūl est alors presque seul. Il n'a plus que Loukas auprès de lui.
+Ailleurs, la décision est prise : « *Tukhikos, je l'ai envoyé à Efesos* » (*2 Timothée* 4:12). [[Shaʾul-de-Tarsos|Shāʾūl]] est alors presque seul. Il n'a plus que [[Loukas]] auprès de lui.
 
 ## D'où nous le savons
 

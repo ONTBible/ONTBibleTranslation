@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAdnaḥ* / עַדְנַח). On ne sait pas au juste ce que ce nom veut dire.
 
 ## Le jour où Dāwid est renvoyé
 
-Les Pəlishtīm partent en guerre contre Shāʾūl. Dāwid est avec eux, mais leurs chefs ne lui font pas confiance et le renvoient (*1 Chroniques* 12:20 (12:19)). Il reprend le chemin de Tsīqəlag.
+Les [[Pelishtim|Pəlishtīm]] partent en guerre contre [[Shaʾul-fils-de-Qish|Shāʾūl]]. [[Dawid|Dāwid]] est avec eux, mais leurs chefs ne lui font pas confiance et le renvoient (*1 Chroniques* 12:20 (12:19)). Il reprend le chemin de Tsīqəlag.
 
-Pendant cette marche, sept chefs de [[Menashsheh-fils-de-Yosef|Mənashshèh]] passent de son côté. ʿAdnaḥ est le premier nommé (*1 Chroniques* 12:21 (12:20)). Chacun commande mille hommes. Dāwid va avoir besoin d'eux : à Tsīqəlag, une bande a brûlé la ville et emmené les familles (*1 Samuel* 30:1-2).
+Pendant cette marche, sept chefs de [[Menashsheh|Mənashshèh]] passent de son côté. ʿAdnaḥ est le premier nommé (*1 Chroniques* 12:21 (12:20)). Chacun commande mille hommes. [[Dawid|Dāwid]] va avoir besoin d'eux : à Tsīqəlag, une bande a brûlé la ville et emmené les familles (*1 Samuel* 30:1-2).
 
 ## D'où nous le savons
 

@@ -7,7 +7,7 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Tiberios* / Τιβέριος). C'est un nom latin, *Tiberius*. Il vient probablement du Tibre, le fleuve qui traverse Rōmē.
 
@@ -27,11 +27,11 @@ La même scène est racontée trois fois, chez *Matthieu*, *Marc* et *Luc*. L'em
 
 ## La réponse retournée
 
-Yéshūaʿ est arrêté et conduit devant [[Pilatos]], le gouverneur. On l'accuse d'empêcher les gens « *de donner des impôts à Kaisar* », et de se dire l'Oint, un **mèlèkh** (*Luc* 23:2). Un **mèlèkh** est un roi : devant un homme de Rōmē, l'accusation est grave.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est arrêté et conduit devant [[Pilatos]], le gouverneur. On l'accuse d'empêcher les gens « *de donner des impôts à Kaisar* », et de se dire l'Oint, un **mèlèkh** (*Luc* 23:2). Un **mèlèkh** est un roi : devant un homme de Rōmē, l'accusation est grave.
 
 ## « L'ami de Kaisar »
 
-Pilatos cherche à relâcher Yéshūaʿ. Dehors, on crie : « *Si tu le relâches, tu n'es pas l'ami de Kaisar* » (*Jean* 19:12). Pilatos doit sa place à l'empereur. À ces mots, il fait sortir Yéshūaʿ et s'assied pour juger.
+[[Pilatos]] cherche à relâcher [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Dehors, on crie : « *Si tu le relâches, tu n'es pas l'ami de Kaisar* » (*Jean* 19:12). [[Pilatos]] doit sa place à l'empereur. À ces mots, il fait sortir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et s'assied pour juger.
 
 Il demande encore s'il doit mettre en croix leur **mèlèkh**. Les premiers des **kohănīm**, ceux qui servent au Temple, répondent : « *Nous n'avons pas de **mèlèkh**, sinon Kaisar* » (*Jean* 19:15). Alors il le livre. Tiberios n'a sans doute rien su de cette journée ; le texte ne dit pas qu'on l'en ait averti.
 

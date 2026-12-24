@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾImřī* / אִמְרִי). Le sens n'est pas sûr. Le nom veut peut-être dire « grand », ou bien « qui parle bien ».
 
 ## Connu par son fils
 
-Au début du chantier de la muraille, tout près de la porte des Brebis, un homme travaille seul à sa part : [[Zakkur-fils-d-ʾImri|Zakkūř]], fils d'ʾImřī (*Néhémie* 3:2). ʾImřī n'est nommé que là, pour dire de qui Zakkūř est le fils. Un autre [[ʾImri-fils-de-Bani|ʾImřī]], de la tribu de Yəhūdāh, est l'ancêtre d'un habitant de Yəřūshālayim (*1 Chroniques* 9:4).
+Au début du chantier de la muraille, tout près de la porte des Brebis, un homme travaille seul à sa part : [[Zakkur-fils-d-ʾImri|Zakkūř]], fils d'ʾImřī (*Néhémie* 3:2). ʾImřī n'est nommé que là, pour dire de qui [[Zakkur-fils-d-ʾImri|Zakkūř]] est le fils. Un autre [[ʾImri-fils-de-Bani|ʾImřī]], de la tribu de [[Yehudah|Yəhūdāh]], est l'ancêtre d'un habitant de [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 9:4).
 
 ## Voir aussi
 

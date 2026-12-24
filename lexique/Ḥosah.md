@@ -8,13 +8,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥosāh* / חֹסָה) veut dire « refuge », l'endroit où l'on court se mettre à l'abri.
 
 ## Portier devant une tente
 
-Le coffre de **YHWH** est à Yəřūshālayim, mais sa maison n'est pas encore bâtie. Il est posé sous une tente. [[Dawid|Dāwid]] y laisse des chanteurs pour le service de chaque jour, et des portiers. Ḥosāh est portier, avec [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] et ses soixante-huit frères (*1 Chroniques* 16:38). Il est de la famille de [[Merari|Məřāřī]], un fils de Léwī.
+Le coffre de **YHWH** est à [[Yerushalayim|Yəřūshālayim]], mais sa maison n'est pas encore bâtie. Il est posé sous une tente. [[Dawid|Dāwid]] y laisse des chanteurs pour le service de chaque jour, et des portiers. Ḥosāh est portier, avec [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] et ses soixante-huit frères (*1 Chroniques* 16:38). Il est de la famille de [[Merari|Məřāřī]], un fils de [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
 ## Un chef qui n'est pas l'aîné
 
@@ -22,7 +22,7 @@ Le coffre de **YHWH** est à Yəřūshālayim, mais sa maison n'est pas encore b
 
 ## La porte de l'occident
 
-Dāwid prépare le service de la future maison de **YHWH**. On tire au sort les portes, pour les petits comme pour les grands. Ḥosāh reçoit l'occident, avec la porte Shallèkhèth, « *sur la route qui monte* ». Les gardes s'y tiennent les uns en face des autres (*1 Chroniques* 26:16).
+[[Dawid|Dāwid]] prépare le service de la future maison de **YHWH**. On tire au sort les portes, pour les petits comme pour les grands. Ḥosāh reçoit l'occident, avec la porte Shallèkhèth, « *sur la route qui monte* ». Les gardes s'y tiennent les uns en face des autres (*1 Chroniques* 26:16).
 
 ## Voir aussi
 

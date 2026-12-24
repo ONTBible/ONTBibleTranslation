@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉř* / עֵר). Le nom veut dire « éveillé ».
 
 ## Le nom d'un oncle mort jeune
 
-Yəhūdāh avait eu un premier fils nommé [[ʿEr-fils-de-Yehudah|ʿÉř]]. Il mourut sans enfant, « **řaʿ** *aux yeux de* **YHWH** », mauvais devant lui (*Genèse* 38:7). Le plus jeune frère, [[Shelah|Shélāh]], a survécu. Et voici que Shélāh a lui-même un fils appelé ʿÉř (*1 Chroniques* 4:21).
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] avait eu un premier fils nommé [[ʿEr-fils-de-Yehudah|ʿÉř]]. Il mourut sans enfant, « **řaʿ** *aux yeux de* **YHWH** », mauvais devant lui (*Genèse* 38:7). Le plus jeune frère, [[Shelah|Shélāh]], a survécu. Et voici que [[Shelah|Shélāh]] a lui-même un fils appelé ʿÉř (*1 Chroniques* 4:21).
 
 A-t-il voulu garder le nom de son frère ? C'est possible, mais le texte ne le dit pas. Cet ʿÉř-là a une descendance : il est « *père de [[Lekhah|Lékhāh]]* », sans doute un village.
 

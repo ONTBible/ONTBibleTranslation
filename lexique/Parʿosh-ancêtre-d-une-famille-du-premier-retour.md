@@ -8,17 +8,17 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
-(*Pařʿosh* / פַּרְעֹשׁ) veut dire « puce », le petit insecte. Dāwid se compare un jour à « *une seule puce* » que le roi Shāʾūl perd son temps à poursuivre (*1 Samuel* 24:15).
+(*Pařʿosh* / פַּרְעֹשׁ) veut dire « puce », le petit insecte. [[Dawid|Dāwid]] se compare un jour à « *une seule puce* » que le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] perd son temps à poursuivre (*1 Samuel* 24:15).
 
 ## La première famille comptée
 
-Après les noms des chefs, la liste du retour de Bāvèl compte le peuple. Elle commence par « *les fils de Pařʿosh* » : 2 172 hommes (*Esdras* 2:3). *Néhémie* 7:8 donne exactement le même nombre. De Pařʿosh lui-même, on ne sait rien. Son nom est devenu celui d'une grande famille, qui l'a gardé pendant tout le séjour à Bāvèl.
+Après les noms des chefs, la liste du retour de [[Bavel|Bāvèl]] compte le peuple. Elle commence par « *les fils de Pařʿosh* » : 2 172 hommes (*Esdras* 2:3). *Néhémie* 7:8 donne exactement le même nombre. De Pařʿosh lui-même, on ne sait rien. Son nom est devenu celui d'une grande famille, qui l'a gardé pendant tout le séjour à [[Bavel|Bāvèl]].
 
 ## Ce que devient la famille
 
-Tous n'étaient pas partis. Plus tard, 150 autres hommes de Pařʿosh prennent la route avec ʿÈzřāʾ, conduits par Zəkhařyāh (*Esdras* 8:3). À Yəřūshālayim, l'enquête sur les mariages avec des étrangères trouve sept hommes de cette famille. [[Ramyah|Řamyāh]] est le premier nommé (*Esdras* 10:25). Un fils de Pařʿosh, [[Pedayah-fils-de-Parʿosh|Pədāyāh]], travaille aussi à relever la muraille de la ville (*Néhémie* 3:25). Il est peut-être de la même famille.
+Tous n'étaient pas partis. Plus tard, 150 autres hommes de Pařʿosh prennent la route avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], conduits par [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]] (*Esdras* 8:3). À [[Yerushalayim|Yəřūshālayim]], l'enquête sur les mariages avec des étrangères trouve sept hommes de cette famille. [[Ramyah|Řamyāh]] est le premier nommé (*Esdras* 10:25). Un fils de Pařʿosh, [[Pedayah-fils-de-Parʿosh|Pədāyāh]], travaille aussi à relever la muraille de la ville (*Néhémie* 3:25). Il est peut-être de la même famille.
 
 ## Le même nom
 

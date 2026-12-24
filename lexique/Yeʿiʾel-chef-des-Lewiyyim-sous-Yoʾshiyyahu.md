@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire.
 
 ## Jusqu'à la nuit
 
-Yəʿīʾél est le cinquième des six chefs des Ləwiyyim qui offrent des bêtes pour *pèsaḥ* (*2 Chroniques* 35:9). Le jour de la fête, les **kohănīm** sont pris à l'autel jusqu'à la nuit. Les Ləwiyyim préparent donc aussi leur repas. Ils en gardent pour les chanteurs et pour les portiers, qui ne peuvent pas quitter leur poste (*2 Chroniques* 35:14-15). Le livre ne dit pas ce que Yəʿīʾél faisait lui-même ce jour-là.
+Yəʿīʾél est le cinquième des six chefs des [[Lewi|Ləwiyyim]] qui offrent des bêtes pour *pèsaḥ* (*2 Chroniques* 35:9). Le jour de la fête, les **kohănīm** sont pris à l'autel jusqu'à la nuit. Les [[Lewi|Ləwiyyim]] préparent donc aussi leur repas. Ils en gardent pour les chanteurs et pour les portiers, qui ne peuvent pas quitter leur poste (*2 Chroniques* 35:14-15). Le livre ne dit pas ce que Yəʿīʾél faisait lui-même ce jour-là.
 
 ## Le même nom
 

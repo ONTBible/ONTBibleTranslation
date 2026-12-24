@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yaḥăzīʾél* / יַחֲזִיאֵל) veut dire « **ʾÉl** voit ». **ʾÉl** est un nom de Dieu.
 
 ## Le coffre ne voyage plus
 
-Yaḥăzīʾél est le troisième des quatre fils de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chroniques* 23:19 et 24:23). Sa famille appartient au groupe de Qəhāth, qui portait autrefois sur l'épaule les objets du sanctuaire. Mais Dāwid annonce un changement : les Ləwiyyim n'auront plus à porter la demeure de **YHWH** (*1 Chroniques* 23:26). Elle va rester à Yəřūshālayim. Ils s'occuperont des cours, des salles, des pains, et du chant du matin et du soir.
+Yaḥăzīʾél est le troisième des quatre fils de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chroniques* 23:19 et 24:23). Sa famille appartient au groupe de [[Qehat|Qəhāth]], qui portait autrefois sur l'épaule les objets du sanctuaire. Mais [[Dawid|Dāwid]] annonce un changement : les [[Lewi|Ləwiyyim]] n'auront plus à porter la demeure de **YHWH** (*1 Chroniques* 23:26). Elle va rester à [[Yerushalayim|Yəřūshālayim]]. Ils s'occuperont des cours, des salles, des pains, et du chant du matin et du soir.
 
 ## Voir aussi
 

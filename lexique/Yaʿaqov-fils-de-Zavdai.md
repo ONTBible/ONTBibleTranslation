@@ -8,11 +8,11 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 Le nom est celui du patriarche, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Yaʿăqov* / יַעֲקֹב) : le talon, et celui qui marche sur les talons d'un autre. La fiche du patriarche raconte le nom en entier.
 
-Le père, Zavday, Ζεβεδαῖος en grec, porte un nom de la famille de *zāvad* (זָבַד) : ==doter==. C'est le verbe de [[Léʾāh]] à la naissance de son sixième fils : « **ʾĔlohīm** *m'a dotée d'une dot* **tōv** » (Genèse 30:20) — le seul emploi du verbe dans tout le texte hébreu. On y lit aussi le nom *Zavdī*, et la forme longue *Zəvadyāh* — ==**YHWH** a doté==. *Zavday* en serait une forme courte.
+Le père, [[Zavday]], Ζεβεδαῖος en grec, porte un nom de la famille de *zāvad* (זָבַד) : ==doter==. C'est le verbe de [[Léʾāh]] à la naissance de son sixième fils : « **ʾĔlohīm** *m'a dotée d'une dot* **tōv** » (Genèse 30:20) — le seul emploi du verbe dans tout le texte hébreu. On y lit aussi le nom *Zavdī*, et la forme longue *Zəvadyāh* — ==**YHWH** a doté==. *Zavday* en serait une forme courte.
 
 Ce *Yaʿăqov* n'est pas le frère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Les textes en connaissent plusieurs ; celui-ci se reconnaît à son père, et à son frère [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
 
@@ -20,11 +20,11 @@ Ce *Yaʿăqov* n'est pas le frère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Les te
 
 On le rencontre dans une barque, sur la mer de [[Gālīl]]. Avec son frère, il répare les filets. On les appelle, et ils laissent leur père dans la barque, avec les ouvriers qu'il emploie (Marc 1:19-20). Une entreprise de pêche, et deux fils qui s'en vont.
 
-Yéshūaʿ leur donne un surnom, que Marc traduit : ==« fils du tonnerre »== (Marc 3:17). Le mot que Marc transcrit, Βοανηργές, ne se laisse pas ramener sans peine à l'hébreu ou à l'araméen ; le sens qu'il en donne, lui, est clair.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur donne un surnom, que Marc traduit : ==« fils du tonnerre »== (Marc 3:17). Le mot que Marc transcrit, Βοανηργές, ne se laisse pas ramener sans peine à l'hébreu ou à l'araméen ; le sens qu'il en donne, lui, est clair.
 
-Et le surnom n'est pas volé. Quand un village de [[Shomron|Shoməřōn]] refuse de les recevoir, les deux frères proposent de faire descendre le feu du ciel sur lui (Luc 9:54). Le texte grec byzantin ajoute : « *comme l'a fait ʾÉliyyāhū* » — qui avait fait descendre le feu sur les hommes d'un roi (2 Rois 1:10).
+Et le surnom n'est pas volé. Quand un village de [[Shomron|Shoməřōn]] refuse de les recevoir, les deux frères proposent de faire descendre le feu du ciel sur lui (Luc 9:54). Le texte grec byzantin ajoute : « *comme l'a fait [[ʾEliyyahu|ʾÉliyyāhū]]* » — qui avait fait descendre le feu sur les hommes d'un roi (2 Rois 1:10).
 
-Avec [[Kéfāʾ]] et Yōḥānān, il est de ceux qu'on emmène seuls : dans la maison de [[Yaʾir-chef-de-synagogue|Yāʾīř]], sur la haute montagne, à [[Gat-Shemanim|Gath-Shəmānīm]] (Marc 5:37 ; 9:2 ; 14:33).
+Avec [[Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], il est de ceux qu'on emmène seuls : dans la maison de [[Yaʾir-chef-de-synagogue|Yāʾīř]], sur la haute montagne, à [[Gat-Shemanim|Gath-Shəmānīm]] (Marc 5:37 ; 9:2 ; 14:33).
 
 ## La coupe
 
@@ -32,9 +32,9 @@ Un jour, les deux frères demandent à siéger, l'un à droite et l'autre à gau
 
 La réponse est une question : « *pouvez-vous boire la coupe que je bois ?* » Ils disent : nous le pouvons. Et il leur est répondu : ==vous la boirez== (Marc 10:38-39).
 
-Pour lui, la phrase s'accomplit vite. Hérode Agrippa « *fit mourir par l'épée Yaʿăqov, le frère de Yōḥānān* » (Actes des apôtres 12:2). Un seul verset, sans récit. Il est ==le seul des Douze dont les *Gəvūřōth ha-Nəvīʾīm* racontent l'exécution==.
+Pour lui, la phrase s'accomplit vite. Hérode Agrippa « *fit mourir par l'épée Yaʿăqov, le frère de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]* » (Actes des apôtres 12:2). Un seul verset, sans récit. Il est ==le seul des Douze dont les *Gəvūřōth ha-Nəvīʾīm* racontent l'exécution==.
 
-Sa mère, elle, était parmi les femmes qui regardaient de loin la mort de Yéshūaʿ (Matthieu 27:55-56).
+Sa mère, elle, était parmi les femmes qui regardaient de loin la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (Matthieu 27:55-56).
 
 ## Voir aussi
 

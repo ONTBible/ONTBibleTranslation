@@ -7,21 +7,21 @@
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Iasōn* / Ἰάσων). C'est un nom grec. On y entend le verbe *iaomai*, guérir.
 
 ## La foule à sa porte
 
-Iasōn habite Thessalonikē. Il loge Shāʾūl et Silas, venus annoncer que Yéshūaʿ est l'Oint. Plusieurs les suivent. Des Yəhūdīm de la ville en sont jaloux. Ils ramassent des hommes qui traînent sur la place, forment une bande et se jettent sur la maison d'Iasōn (*Actes* 17:5).
+Iasōn habite Thessalonikē. Il loge [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]], venus annoncer que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est l'Oint. Plusieurs les suivent. Des [[Yehudah|Yəhūdīm]] de la ville en sont jaloux. Ils ramassent des hommes qui traînent sur la place, forment une bande et se jettent sur la maison d'Iasōn (*Actes* 17:5).
 
 Les deux hommes n'y sont pas. ==On traîne donc Iasōn à leur place, avec quelques frères, devant les chefs de la ville.== « *Ces gens qui ont mis le monde sens dessus dessous sont ici aussi* », crient-ils, et Iasōn les a reçus (*Actes* 17:6-7). On les accuse d'agir contre les décrets de César, en disant qu'il y a un autre roi, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## Relâché contre une garantie
 
-Les chefs prennent une garantie à Iasōn et aux autres, puis les laissent partir (*Actes* 17:9). La nuit même, les frères font quitter la ville à Shāʾūl et à Silas.
+Les chefs prennent une garantie à Iasōn et aux autres, puis les laissent partir (*Actes* 17:9). La nuit même, les frères font quitter la ville à [[Shaʾul-de-Tarsos|Shāʾūl]] et à [[Silas]].
 
-Un Iasōn salue les disciples de Rōmē à la fin d'une lettre de Shāʾūl, qui le dit de sa parenté (*Romains* 16:21). C'est peut-être le même homme. Rien ne le prouve.
+Un Iasōn salue les disciples de Rōmē à la fin d'une lettre de [[Shaʾul-de-Tarsos|Shāʾūl]], qui le dit de sa parenté (*Romains* 16:21). C'est peut-être le même homme. Rien ne le prouve.
 
 ## D'où nous le savons
 

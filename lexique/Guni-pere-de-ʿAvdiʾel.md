@@ -6,15 +6,15 @@
 
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Gūnī* / גּוּנִי). On ne sait pas ce que ce nom veut dire.
 
 ## Le grand-père du chef
 
-Gūnī est de la tribu de Gād. Son petit-fils [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī]] est à la tête d'une grande famille (*1 Chroniques* 5:15). C'est pour le présenter que le texte remonte jusqu'à Gūnī.
+Gūnī est de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Son petit-fils [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī]] est à la tête d'une grande famille (*1 Chroniques* 5:15). C'est pour le présenter que le texte remonte jusqu'à Gūnī.
 
-L'autre [[Guni-fils-de-Naftali|Gūnī]] de la Bible est un fils de Naftālī. Il est du nombre de ceux qui descendent à Mitsřayim avec Yaʿăqov (*Genèse* 46:24).
+L'autre [[Guni-fils-de-Naftali|Gūnī]] de la Bible est un fils de [[Naftali|Naftālī]]. Il est du nombre de ceux qui descendent à [[Mitsrayim|Mitsřayim]] avec [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genèse* 46:24).
 
 ## Voir aussi
 

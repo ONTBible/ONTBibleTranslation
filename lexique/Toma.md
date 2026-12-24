@@ -6,11 +6,11 @@
 
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 Ce n'est pas un nom : c'est un surnom, et il dit ce qu'il est. En araméen, *Tōmāʾ* veut dire ==le jumeau==. *Jean* le traduit lui-même, chaque fois qu'il le présente : « *Toma, qu'on appelle Didumos* » (*Jean* 11:16 ; 20:24 ; 21:2) — et *didumos*, en grec, c'est encore « jumeau ». Le texte double le nom dans les deux langues, comme on explique un sobriquet à qui ne parle pas celle du village.
 
-L'hébreu a le même mot, *təʾōm* (תְּאוֹם), et le texte hébreu ne l'emploie que quatre fois. Les deux premières sont des naissances. Dans le ventre de [[Řivqāh]], « *voici, des jumeaux* » (*Genèse* 25:24) : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et ʿÉsāw, dont l'un tient le talon de l'autre. Puis ceux de Tāmāř (*Genèse* 38:27).
+L'hébreu a le même mot, *təʾōm* (תְּאוֹם), et le texte hébreu ne l'emploie que quatre fois. Les deux premières sont des naissances. Dans le ventre de [[Řivqāh]], « *voici, des jumeaux* » (*Genèse* 25:24) : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et [[ʿEsaw|ʿÉsāw]], dont l'un tient le talon de l'autre. Puis ceux de [[Tamar-belle-fille-de-Yehudah|Tāmāř]] (*Genèse* 38:27).
 
 Les textes ne disent jamais ==de qui il est le jumeau==. Le nom désigne un lien dont l'autre bout manque.
 
@@ -18,15 +18,15 @@ Les textes ne disent jamais ==de qui il est le jumeau==. Le nom désigne un lien
 
 Il paraît dans les quatre listes des Douze (*Matthieu* 10:3 ; *Marc* 3:18 ; *Luc* 6:15 ; *Actes des apôtres* 1:13), et dans les trois premières, juste à côté de [[Mattityahu|Mattithyāhū]]. Pour le reste, c'est *Jean* seul qui le fait parler — trois fois, et chaque fois ==pour dire une chose simple, tout haut==.
 
-La première fois, Yéshūaʿ décide de retourner en Yəhūdāh, là où l'on a voulu le lapider peu avant. Les autres lui rappellent le danger. Toma dit : « *allons-y nous aussi, pour mourir avec lui* » (*Jean* 11:16).
+La première fois, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] décide de retourner en [[Yehudah|Yəhūdāh]], là où l'on a voulu le lapider peu avant. Les autres lui rappellent le danger. Toma dit : « *allons-y nous aussi, pour mourir avec lui* » (*Jean* 11:16).
 
-La deuxième fois, Yéshūaʿ parle du lieu où il va, comme si chacun le connaissait. Toma l'interrompt : « *nous ne savons pas où tu vas ; comment saurions-nous le chemin ?* » (*Jean* 14:5). Il pose la question concrète, celle d'un homme qui veut savoir où mettre les pieds.
+La deuxième fois, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle du lieu où il va, comme si chacun le connaissait. Toma l'interrompt : « *nous ne savons pas où tu vas ; comment saurions-nous le chemin ?* » (*Jean* 14:5). Il pose la question concrète, celle d'un homme qui veut savoir où mettre les pieds.
 
-La troisième fois, il n'était pas là. Après la mort de Yéshūaʿ, les autres lui disent l'avoir vu. Il répond qu'il n'en tiendra rien pour sûr tant qu'il n'aura pas vu dans ses mains la marque des clous, et mis le doigt dedans (*Jean* 20:25).
+La troisième fois, il n'était pas là. Après la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], les autres lui disent l'avoir vu. Il répond qu'il n'en tiendra rien pour sûr tant qu'il n'aura pas vu dans ses mains la marque des clous, et mis le doigt dedans (*Jean* 20:25).
 
-Huit jours plus tard, Yéshūaʿ est là, et lui dit d'avancer son doigt et sa main (*Jean* 20:27). ==Le texte ne dit pas qu'il le fait.== Il dit seulement qu'il répond, et le récit s'arrête sur sa réponse.
+Huit jours plus tard, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est là, et lui dit d'avancer son doigt et sa main (*Jean* 20:27). ==Le texte ne dit pas qu'il le fait.== Il dit seulement qu'il répond, et le récit s'arrête sur sa réponse.
 
-On le retrouve une dernière fois au bord du lac, parmi ceux qui sont retournés pêcher avec [[Kéfāʾ]] et les fils de Zavday (*Jean* 21:2).
+On le retrouve une dernière fois au bord du lac, parmi ceux qui sont retournés pêcher avec [[Kéfāʾ]] et les fils de [[Zavday]] (*Jean* 21:2).
 
 ## Voir aussi
 

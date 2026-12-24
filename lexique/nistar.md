@@ -44,7 +44,7 @@ Les traducteurs grecs l'ont entendu ainsi. Sur quarante-quatre emplois que nous 
 
 Les **Nistāřōth** sont l'un des quatre modes de la Kənèsèth — celui de la traversée architecturale : le conseil divin, les hiérarchies célestes, les puissances derrière les empires. On croirait donc que ce mode ==lève== le voile, et que son nom désigne ce qui a cessé d'être voilé. ==C'est l'inverse.==
 
-Le verset ne dit pas que le voilé le restera. Il dit ==à qui il appartient==, et cela ==reste vrai après qu'on l'a vu==. Celui qui voit traverse et revient : ce qu'il a vu ne lui est pas ==remis==. Il en garde la charge, non la propriété. Dāniyyéʾl le dit après une vision : « *je fus malade des jours entiers* […] *et personne ne comprenait* » (Daniel 8:27).
+Le verset ne dit pas que le voilé le restera. Il dit ==à qui il appartient==, et cela ==reste vrai après qu'on l'a vu==. Celui qui voit traverse et revient : ce qu'il a vu ne lui est pas ==remis==. Il en garde la charge, non la propriété. [[Daniyyeʾl|Dāniyyéʾl]] le dit après une vision : « *je fus malade des jours entiers* […] *et personne ne comprenait* » (Daniel 8:27).
 
 C'est aussi pourquoi le mode porte ce nom, et non « apocalypse », qui vient du grec et veut dire ==dévoilement== : un état qui a changé. **Nistāřōth** nomme ce qui ==ne change pas d'état quand on le regarde==.
 

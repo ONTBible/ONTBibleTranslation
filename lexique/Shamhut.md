@@ -10,13 +10,13 @@
 - *ou* : comme dans « loup ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Shamhūth* / שַׁמְהוּת) : on ne sait pas ce que ce nom veut dire.
 
 ## Le cinquième mois
 
-Shamhūth est le **sař**, le chef, de la troupe du cinquième mois : 24 000 hommes (*1 Chroniques* 27:8). Il est dit *Yizřāḥ*, sans doute de la famille de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], dans la tribu de Yəhūdāh. Presque tous les chefs des douze mois se retrouvent parmi les combattants célèbres de Dāwid. Son nom exact n'y est pas. On y lit en revanche un Shammōth (*1 Chroniques* 11:27) et un Shammāh (*2 Samuel* 23:25). C'est peut-être le même homme.
+Shamhūth est le **sař**, le chef, de la troupe du cinquième mois : 24 000 hommes (*1 Chroniques* 27:8). Il est dit *Yizřāḥ*, sans doute de la famille de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], dans la tribu de [[Yehudah|Yəhūdāh]]. Presque tous les chefs des douze mois se retrouvent parmi les combattants célèbres de [[Dawid|Dāwid]]. Son nom exact n'y est pas. On y lit en revanche un Shammōth (*1 Chroniques* 11:27) et un [[Shammah-le-Ḥarodi|Shammāh]] (*2 Samuel* 23:25). C'est peut-être le même homme.
 
 ## D'où nous le savons
 

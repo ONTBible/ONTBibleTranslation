@@ -20,7 +20,7 @@ De là jusqu'à la sortie du Jardin, les deux noms sont ensemble (*YHWH ʾĔloh�
 
 **ʾĔlohīm** dit ==ce qu'il est== : Dieu, celui qui fait et qui ordonne. D'autres peuvent porter ce mot ; les nations aussi ont leurs **ʾĕlohīm**.
 
-**YHWH** dit ==qui il est==. C'est un nom propre, un nom par lequel on peut l'appeler. Le récit le dit plus loin : c'est au temps d'ʾĔnōsh qu'on commença « *à invoquer le **Shém** de **YHWH*** » (Genèse 4:26).
+**YHWH** dit ==qui il est==. C'est un nom propre, un nom par lequel on peut l'appeler. Le récit le dit plus loin : c'est au temps d'[[ʾEnosh|ʾĔnōsh]] qu'on commença « *à invoquer le **Shém** de **YHWH*** » (Genèse 4:26).
 
 ## Ce qui change dans le récit
 

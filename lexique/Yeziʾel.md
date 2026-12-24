@@ -7,7 +7,7 @@
 - *ye* : un *e* très bref, presque avalé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəzīʾél* / יְזִיאֵל). On ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, « Dieu ».
 
@@ -15,7 +15,7 @@
 
 Même les anciens copistes ont hésité. Dans la ligne, ils ont écrit יזואל. À la lecture, on prononçait Yəzīʾél. Une seule lettre change.
 
-L'homme, lui, est fils de [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth]] et frère de [[Pelet-fils-de-ʿAzmawet|Pèlèt]] (*1 Chroniques* 12:3). Tous deux sont de Binyāmin, la tribu de Shāʾūl. Ils passent pourtant du côté de Dāwid. Ils savent tirer à l'arc et lancer une pierre avec les deux mains, ce qui surprend toujours l'adversaire.
+L'homme, lui, est fils de [[ʿAzmawet-pere-de-Yeziʾel|ʿAzmāwèth]] et frère de [[Pelet-fils-de-ʿAzmawet|Pèlèt]] (*1 Chroniques* 12:3). Tous deux sont de [[Binyamin|Binyāmin]], la tribu de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Ils passent pourtant du côté de [[Dawid|Dāwid]]. Ils savent tirer à l'arc et lancer une pierre avec les deux mains, ce qui surprend toujours l'adversaire.
 
 ## Voir aussi
 

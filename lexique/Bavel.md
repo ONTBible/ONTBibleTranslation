@@ -22,7 +22,7 @@ Au chapitre suivant, on y bâtit une ville et une tour pour ==se faire un **shé
 
 ## Ce qu'elle devient
 
-Elle devient ==le nom de l'empire qui déporte==. Son roi emmène Yəhūdāh loin de sa terre (2 Rois 25:21), et le livre de Jérémie la nomme à lui seul 169 fois.
+Elle devient ==le nom de l'empire qui déporte==. Son roi emmène [[Yehudah|Yəhūdāh]] loin de sa terre (2 Rois 25:21), et le livre de Jérémie la nomme à lui seul 169 fois.
 
 Les **nəvīʾīm** annoncent alors ce qui monte contre elle : [[Madai|Māday]] (Ésaïe 13:17), puis [[ʾĂřāřāt]] et [[ʾAshkenaz|ʾAshkənaz]] (Jérémie 51:27). Et Jérémie retrouve la vieille image de la tour : « *même si Bāvèl montait au* **shāmayim** […], *de chez moi lui viendraient des dévastateurs* » (51:53).
 

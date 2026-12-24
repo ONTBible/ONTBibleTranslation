@@ -8,7 +8,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Yismakhyāhū* / יִסְמַכְיָהוּ) veut dire « **YHWH** soutient ». On y entend *sāmakh*, appuyer sa main, soutenir.
 

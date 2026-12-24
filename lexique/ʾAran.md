@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂřān* / אֲרָן). Le nom veut dire peut-être « chèvre sauvage ».
 
 ## Dernier petit-fils de Séʿīř
 
-*Genèse* 36 parcourt les sept fils de Séʿīř un par un et donne leurs enfants. Le septième est [[Dishan-pere-de-ʿUts|Dīshān]]. Il a deux fils, [[ʿUts-fils-de-Dishan|ʿŪts]] et ʾĂřān (*Genèse* 36:28).
+*Genèse* 36 parcourt les sept fils de [[Seʿir|Séʿīř]] un par un et donne leurs enfants. Le septième est [[Dishan-pere-de-ʿUts|Dīshān]]. Il a deux fils, [[ʿUts-fils-de-Dishan|ʿŪts]] et ʾĂřān (*Genèse* 36:28).
 
-ʾĂřān est donc le tout dernier nom de cette partie. Juste après, le chapitre reprend les chefs depuis le début. *1 Chroniques* 1:42 finit aussi par lui, avant de passer aux rois d'ʾĔdōm.
+ʾĂřān est donc le tout dernier nom de cette partie. Juste après, le chapitre reprend les chefs depuis le début. *1 Chroniques* 1:42 finit aussi par lui, avant de passer aux rois d'[[ʾEdom|ʾĔdōm]].
 
 ## Voir aussi
 

@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlpālèt* / אֶלְפָּלֶט) veut dire « **ʾÉl** est délivrance ». **ʾÉl** est un nom de Dieu.
 
 ## Deux frères, presque un seul nom
 
-[[Dawid|Dāwid]] a de nombreux fils à Yəřūshālayim. ʾÈlpālèt est l'un d'eux. *1 Chroniques* 14:5 écrit son nom ainsi. *1 Chroniques* 3:6 l'écrit en plus long : ʾĔlīfālèt. Or le dernier fils de la même liste porte aussi ce nom long (*1 Chroniques* 3:8). Dāwid aurait donc donné deux fois le même nom. Le récit de *2 Samuel* 5:14-16 donne la même famille, mais avec un seul ʾĔlīfālèt, le dernier. Le texte n'explique pas cette différence.
+[[Dawid|Dāwid]] a de nombreux fils à [[Yerushalayim|Yəřūshālayim]]. ʾÈlpālèt est l'un d'eux. *1 Chroniques* 14:5 écrit son nom ainsi. *1 Chroniques* 3:6 l'écrit en plus long : [[ʾElifalet|ʾĔlīfālèt]]. Or le dernier fils de la même liste porte aussi ce nom long (*1 Chroniques* 3:8). [[Dawid|Dāwid]] aurait donc donné deux fois le même nom. Le récit de *2 Samuel* 5:14-16 donne la même famille, mais avec un seul [[ʾElifalet|ʾĔlīfālèt]], le dernier. Le texte n'explique pas cette différence.
 
 ## Voir aussi
 

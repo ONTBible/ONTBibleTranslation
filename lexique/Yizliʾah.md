@@ -7,13 +7,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yizlīʾāh* / יִזְלִיאָה). On ne sait pas ce que ce nom veut dire.
 
 ## Un nom unique
 
-Dans cette liste, beaucoup de noms servent plusieurs fois. Celui-ci ne sert qu'une fois. Yizlīʾāh est le sixième des fils d'[[ʾElpaʿal|ʾÈlpaʿal]] nommés à la suite, juste avant le dernier, [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] (*1 Chroniques* 8:18). Il est de la tribu de Binyāmin. Si l'on suit la liste, une de ses grands-mères est [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], la femme que Shaḥăřayim avait renvoyée.
+Dans cette liste, beaucoup de noms servent plusieurs fois. Celui-ci ne sert qu'une fois. Yizlīʾāh est le sixième des fils d'[[ʾElpaʿal|ʾÈlpaʿal]] nommés à la suite, juste avant le dernier, [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] (*1 Chroniques* 8:18). Il est de la tribu de [[Binyamin|Binyāmin]]. Si l'on suit la liste, une de ses grands-mères est [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], la femme que [[Shaḥarayim|Shaḥăřayim]] avait renvoyée.
 
 ## Voir aussi
 

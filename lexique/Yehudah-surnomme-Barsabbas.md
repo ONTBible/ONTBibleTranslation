@@ -8,19 +8,19 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). C'est le nom hébreu Yəhūdāh, écrit à la grecque. Léʾāh l'avait donné à son fils en disant : « *Cette fois, je louerai **YHWH*** » (*Genèse* 29:35). On surnomme cet homme Barsabbas. *Bar* veut dire « fils » en araméen ; le sens du reste est discuté.
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). C'est le nom hébreu Yəhūdāh, écrit à la grecque. [[Leʾah|Léʾāh]] l'avait donné à son fils en disant : « *Cette fois, je louerai **YHWH*** » (*Genèse* 29:35). On surnomme cet homme Barsabbas. *Bar* veut dire « fils » en araméen ; le sens du reste est discuté.
 
 ## Une lettre à porter
 
-Faut-il que les disciples venus des **gōyim**, les autres peuples, reçoivent la **mīlāh**, le signe incisé dans la chair ? À Yəřūshālayim, on répond non, et on l'écrit. Il faut des hommes sûrs pour porter la lettre à Antiokheia. On choisit Yəhūdāh et [[Silas]], « *des hommes qui conduisent les frères* » (*Actes* 15:22). [[Barnabas]] et Shāʾūl font la route avec eux.
+Faut-il que les disciples venus des **gōyim**, les autres peuples, reçoivent la **mīlāh**, le signe incisé dans la chair ? À [[Yerushalayim|Yəřūshālayim]], on répond non, et on l'écrit. Il faut des hommes sûrs pour porter la lettre à Antiokheia. On choisit Yəhūdāh et [[Silas]], « *des hommes qui conduisent les frères* » (*Actes* 15:22). [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] font la route avec eux.
 
 ## Plus que des messagers
 
 La lettre le dit : ces deux hommes répéteront de vive voix ce qui est écrit (*Actes* 15:27). Ainsi, personne ne pourra croire à un faux.
 
-À Antiokheia, on lit la lettre et on se réjouit. Yəhūdāh et Silas sont aussi des **nəvīʾīm**, des porteurs de la parole d'**ʾĔlohīm**. Ils parlent longuement aux frères et les affermissent (*Actes* 15:32). Ils restent quelque temps, puis on les laisse repartir en **shālōm**. Après cela, on n'entend plus parler de Yəhūdāh.
+À Antiokheia, on lit la lettre et on se réjouit. Yəhūdāh et [[Silas]] sont aussi des **nəvīʾīm**, des porteurs de la parole d'**ʾĔlohīm**. Ils parlent longuement aux frères et les affermissent (*Actes* 15:32). Ils restent quelque temps, puis on les laisse repartir en **shālōm**. Après cela, on n'entend plus parler de Yəhūdāh.
 
 ## Le même nom
 

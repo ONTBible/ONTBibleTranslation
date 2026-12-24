@@ -8,13 +8,13 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Zaʿăwān* / זַעֲוָן). On ne sait pas ce que ce nom veut dire.
 
 ## Entre deux frères
 
-[[ʾEtser|ʾÉtsèř]], le sixième fils de Séʿīř, a trois fils ; Zaʿăwān est celui du milieu (*Genèse* 36:27). Il suit [[Bilhan-fils-de-ʾEtser|Bilhān]] et précède [[Yaʿaqan|Yaʿăqān]].
+[[ʾEtser|ʾÉtsèř]], le sixième fils de [[Seʿir|Séʿīř]], a trois fils ; Zaʿăwān est celui du milieu (*Genèse* 36:27). Il suit [[Bilhan-fils-de-ʾEtser|Bilhān]] et précède [[Yaʿaqan|Yaʿăqān]].
 
 La liste de *1 Chroniques* 1:42 est la même. Aucun autre homme ne porte ce nom dans la Bible.
 

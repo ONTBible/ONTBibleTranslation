@@ -8,7 +8,7 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). On ne sait pas ce que ce nom veut dire. Des hommes et des femmes le portent dans la Bible.
 
@@ -16,7 +16,7 @@
 
 Avec Maʿăkhāh se termine la liste des enfants de [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. Sa mère est [[Reʾumah|Řəʾūmāh]], la concubine (*Genèse* 22:24). On compte d'habitude Maʿăkhāh parmi les fils, mais le verset ne dit ni « fils » ni « fille ».
 
-Un peuple porte aussi ce nom, les Maʿăkhāthī, voisins du pays de Bāshān (*Deutéronome* 3:14). Le texte ne dit pas s'ils descendent de cet enfant de Nāḥōř.
+Un peuple porte aussi ce nom, les Maʿăkhāthī, voisins du pays de [[Bashan|Bāshān]] (*Deutéronome* 3:14). Le texte ne dit pas s'ils descendent de cet enfant de [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
 
 ## Voir aussi
 

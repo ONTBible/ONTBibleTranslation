@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Bařzillay* / בַּרְזִלַּי). Le nom veut dire « homme de fer ». Le fer, en hébreu, se dit *bařzèl*.
 
 ## Le grand-père de cinq condamnés
 
-Cinq des sept hommes que [[Dawid|Dāwid]] livre aux gens de Givʿōn sont les fils de [[ʿAdriʾel|ʿAdřīʾél]], « *fils de Bařzillay le Məḥolāthī* », l'homme de Məḥōlāh (*2 Samuel* 21:8). Bařzillay est leur grand-père du côté du père. Leur autre grand-père est [[Shaʾul-fils-de-Qish|Shāʾūl]].
+Cinq des sept hommes que [[Dawid|Dāwid]] livre aux gens de [[Givʿon|Givʿōn]] sont les fils de [[ʿAdriʾel|ʿAdřīʾél]], « *fils de Bařzillay le Məḥolāthī* », l'homme de Məḥōlāh (*2 Samuel* 21:8). Bařzillay est leur grand-père du côté du père. Leur autre grand-père est [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-Le verset donne Mīkhal pour leur mère. Or le récit disait plus tôt que ʿAdřīʾél avait épousé sa sœur [[Merav|Méřav]] (*1 Samuel* 18:19). De Bařzillay lui-même, on n'apprend rien d'autre.
+Le verset donne [[Mikhal|Mīkhal]] pour leur mère. Or le récit disait plus tôt que [[ʿAdriʾel|ʿAdřīʾél]] avait épousé sa sœur [[Merav|Méřav]] (*1 Samuel* 18:19). De Bařzillay lui-même, on n'apprend rien d'autre.
 
 ## Voir aussi
 

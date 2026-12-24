@@ -10,7 +10,7 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). On ne sait pas au juste ce que ce nom veut dire. Une vingtaine d'hommes le portent dans la Bible.
 
@@ -18,7 +18,7 @@
 
 Məshullām et son père [[Meshillemit|Məshillémīth]] ont des noms de la même racine hébraïque. À l'oreille, le fils répond au père.
 
-Il fait partie des ancêtres de Maʿsay, un **kohén** qui habite Yəřūshālayim après le retour de Bāvèl (*1 Chroniques* 9:12). La liste de *Néhémie* 11:13, qui donne presque la même lignée, ne le nomme pas. Elle passe de ʾAḥzay à Məshillémōth.
+Il fait partie des ancêtres de [[Maʿsay]], un **kohén** qui habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]] (*1 Chroniques* 9:12). La liste de *Néhémie* 11:13, qui donne presque la même lignée, ne le nomme pas. Elle passe de ʾAḥzay à [[Meshillemit|Məshillémōth]].
 
 ## Voir aussi
 

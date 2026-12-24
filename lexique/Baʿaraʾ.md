@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Baʿăřāʾ* / בַּעֲרָא). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Une femme renvoyée
 
-Baʿăřāʾ est une des femmes de [[Shaḥarayim|Shaḥăřayim]], un homme de la tribu de Binyāmin. Il la renvoie, en même temps que [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], son autre femme (*1 Chroniques* 8:8). Il a ensuite des enfants au pays de Mōʾāv, avec une troisième.
+Baʿăřāʾ est une des femmes de [[Shaḥarayim|Shaḥăřayim]], un homme de la tribu de [[Binyamin|Binyāmin]]. Il la renvoie, en même temps que [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], son autre femme (*1 Chroniques* 8:8). Il a ensuite des enfants au pays de [[Moʾav|Mōʾāv]], avec une troisième.
 
-La liste donne deux fils à Ḥūshīm. À Baʿăřāʾ, elle n'en donne aucun. Elle ne dit pas non plus pourquoi son mari l'a renvoyée, ni où elle est allée.
+La liste donne deux fils à [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]]. À Baʿăřāʾ, elle n'en donne aucun. Elle ne dit pas non plus pourquoi son mari l'a renvoyée, ni où elle est allée.
 
 ## Voir aussi
 

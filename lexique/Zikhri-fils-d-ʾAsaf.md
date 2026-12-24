@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zikhřī* / זִכְרִי). Le nom se rattache au verbe *zākhař*, se souvenir.
 
 ## Zikhřī, Zavdī ou Zakkūř
 
-Zikhřī est le grand-père de [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], le Léwī qui entonne la louange après le retour de Bāvèl. *1 Chroniques* 9:15 le nomme « *Zikhřī, fils d'ʾĀsāf* ». À la même place, *Néhémie* 11:17 écrit Zavdī. En hébreu, les deux noms se ressemblent beaucoup : זכרי et זבדי. Un copiste a pu les confondre.
+Zikhřī est le grand-père de [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], le [[Lewi|Léwī]] qui entonne la louange après le retour de [[Bavel|Bāvèl]]. *1 Chroniques* 9:15 le nomme « *Zikhřī, fils d'[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]* ». À la même place, *Néhémie* 11:17 écrit Zavdī. En hébreu, les deux noms se ressemblent beaucoup : זכרי et זבדי. Un copiste a pu les confondre.
 
-Une lignée très proche, dans *Néhémie* 12:35, porte Zakkūř. Ce nom-là vient aussi du verbe « se souvenir ».
+Une lignée très proche, dans *Néhémie* 12:35, porte [[Zakkur-fils-d-ʾAsaf|Zakkūř]]. Ce nom-là vient aussi du verbe « se souvenir ».
 
 ## Voir aussi
 

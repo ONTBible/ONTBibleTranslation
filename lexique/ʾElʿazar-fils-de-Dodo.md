@@ -8,17 +8,17 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר). Le nom veut dire « **ʾÉl** a aidé ». **ʾÉl** est un nom de Dieu.
 
 ## La main collée à l'épée
 
-ʾÈlʿāzāř, fils de [[Dodo-pere-d-ʾElʿazar|Dōdō]], est l'un des trois plus grands combattants de [[Dawid|Dāwid]]. Un jour, face aux Pəlishtīm, les hommes de Yisřāʾél reculent. Lui reste. Il frappe « *jusqu'à ce que sa main soit lasse, et sa main resta collée à l'épée* » (*2 Samuel* 23:10).
+ʾÈlʿāzāř, fils de [[Dodo-pere-d-ʾElʿazar|Dōdō]], est l'un des trois plus grands combattants de [[Dawid|Dāwid]]. Un jour, face aux [[Pelishtim|Pəlishtīm]], les hommes de [[Yisraʾel|Yisřāʾél]] reculent. Lui reste. Il frappe « *jusqu'à ce que sa main soit lasse, et sa main resta collée à l'épée* » (*2 Samuel* 23:10).
 
 **YHWH** donna ce jour-là une grande victoire, dit le récit. La troupe revint derrière lui, seulement pour ramasser le butin.
 
-Le livre des *Chroniques* le place aussi à Pas Dammīm, avec Dāwid, près d'un champ d'orge que le peuple avait abandonné (*1 Chroniques* 11:13).
+Le livre des *Chroniques* le place aussi à Pas Dammīm, avec [[Dawid|Dāwid]], près d'un champ d'orge que le peuple avait abandonné (*1 Chroniques* 11:13).
 
 ## Voir aussi
 

@@ -7,13 +7,13 @@
 - *ye* : un *e* très bref, presque avalé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřémay* / יְרֵמַי) : on ne sait pas ce que ce nom veut dire. Il ne se lit qu'une fois dans la Bible.
 
 ## Le cinquième de Ḥāshum
 
-La famille de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] est revenue de Bāvèl avec 223 hommes (*Esdras* 2:19). Plus tard, sept des siens sont relevés pour avoir épousé des femmes d'autres peuples. Yəřémay est le cinquième, entre [[ʾElifelet-de-la-famille-de-Ḥashum|ʾĔlīfèlèt]] et [[Menashsheh-de-la-famille-de-Ḥashum|Mənashshèh]] (*Esdras* 10:33). Le projet, accepté par le **qāhāl**, l'assemblée du peuple, était de renvoyer ces femmes avec leurs enfants (*Esdras* 10:3 et 10:12). Ce qui s'est passé dans sa maison n'est pas raconté.
+La famille de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] est revenue de [[Bavel|Bāvèl]] avec 223 hommes (*Esdras* 2:19). Plus tard, sept des siens sont relevés pour avoir épousé des femmes d'autres peuples. Yəřémay est le cinquième, entre [[ʾElifelet-de-la-famille-de-Ḥashum|ʾĔlīfèlèt]] et [[Menashsheh-de-la-famille-de-Ḥashum|Mənashshèh]] (*Esdras* 10:33). Le projet, accepté par le **qāhāl**, l'assemblée du peuple, était de renvoyer ces femmes avec leurs enfants (*Esdras* 10:3 et 10:12). Ce qui s'est passé dans sa maison n'est pas raconté.
 
 ## D'où nous le savons
 

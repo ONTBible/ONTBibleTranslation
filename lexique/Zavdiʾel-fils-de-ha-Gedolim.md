@@ -7,13 +7,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Zavdīʾél* / זַבְדִּיאֵל) veut dire « mon cadeau, c'est **ʾÉl** ». **ʾÉl** est un nom de Dieu.
 
 ## À la tête de cent vingt-huit hommes
 
-Zavdīʾél est responsable d'un groupe de **kohănīm**, ceux qui servent au sanctuaire de Yəřūshālayim. Ils sont 128, et le texte les appelle « ***gibbōřīm** de valeur* » (*Néhémie* 11:14). Le mot désigne souvent des combattants. Ici, il s'agit d'hommes solides, capables d'un travail dur : le livre des *Chroniques* le dit de **kohănīm** employés pour « *le travail du service de la maison de Dieu* » (*1 Chroniques* 9:13).
+Zavdīʾél est responsable d'un groupe de **kohănīm**, ceux qui servent au sanctuaire de [[Yerushalayim|Yəřūshālayim]]. Ils sont 128, et le texte les appelle « ***gibbōřīm** de valeur* » (*Néhémie* 11:14). Le mot désigne souvent des combattants. Ici, il s'agit d'hommes solides, capables d'un travail dur : le livre des *Chroniques* le dit de **kohănīm** employés pour « *le travail du service de la maison de Dieu* » (*1 Chroniques* 9:13).
 
 ## Voir aussi
 

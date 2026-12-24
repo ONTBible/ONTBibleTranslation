@@ -7,9 +7,9 @@
 - *ou* : comme dans « loup ».
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Pūt* / פּוּט) est un peuple d'Afrique, très probablement ==les Libyens==, à l'occident de Mitsřayim.
+(*Pūt* / פּוּט) est un peuple d'Afrique, très probablement ==les Libyens==, à l'occident de [[Mitsrayim|Mitsřayim]].
 
 Le roi perse Darius les compte parmi ses sujets. Dans l'inscription de son tombeau, ils s'appellent *Putāya*. La traduction grecque de la Bible écrit souvent « Libyens » là où l'hébreu écrit Pūt. Quelques savants ont pensé à un autre pays, *Pount*, plus au midi, sur la mer Rouge.
 
@@ -17,10 +17,10 @@ Le roi perse Darius les compte parmi ses sujets. Dans l'inscription de son tombe
 
 Chez les *Nəvīʾīm*, on ne voit Pūt qu'à la guerre.
 
-- Il sert dans l'armée de Tsoř, avec Pāřas et [[Loud|Lūd]] : « *ils suspendaient chez toi le bouclier et le casque* » (*Ézéchiel* 27:10).
-- Il combat pour Mitsřayim, avec [[Koush|Kūsh]] : « *ceux qui tiennent le bouclier* » (*Jérémie* 46:9).
+- Il sert dans l'armée de [[Tsor|Tsoř]], avec [[Paras|Pāřas]] et [[Loud|Lūd]] : « *ils suspendaient chez toi le bouclier et le casque* » (*Ézéchiel* 27:10).
+- Il combat pour [[Mitsrayim|Mitsřayim]], avec [[Koush|Kūsh]] : « *ceux qui tiennent le bouclier* » (*Jérémie* 46:9).
 - Il vient au secours de la grande ville de Thèbes, *Noʾ ʾĀmōn*, qui tombe quand même (*Nahoum* 3:8-10).
-- Il est dans l'armée de Gōg, avec Pāřas et [[Koush|Kūsh]] (*Ézéchiel* 38:5).
+- Il est dans l'armée de [[Gog|Gōg]], avec [[Paras|Pāřas]] et [[Koush|Kūsh]] (*Ézéchiel* 38:5).
 
 Relis la liste : ==il se bat toujours pour quelqu'un d'autre.==
 

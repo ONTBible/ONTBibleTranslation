@@ -6,15 +6,15 @@
 
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉlāʾ* / אֵלָא). Le nom veut peut-être dire « grand arbre », comme le mot *ʾélāh*, dont il est très proche.
 
 ## Le père de Shimʿī
 
-ʾÉlāʾ est nommé pour présenter son fils, [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], intendant dans la tribu de Binyāmin (*1 Rois* 4:18).
+ʾÉlāʾ est nommé pour présenter son fils, [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], intendant dans la tribu de [[Binyamin|Binyāmin]] (*1 Rois* 4:18).
 
-La précision est utile. Un autre Shimʿī, de Binyāmin lui aussi, avait maudit Dāwid et lui avait jeté des pierres. Mais celui-là était fils de Géřāʾ (*2 Samuel* 16:5). Le fils d'ʾÉlāʾ est un autre homme, à qui [[Shelomoh|Shəlomoh]] fait confiance.
+La précision est utile. Un autre [[Shimʿi-fils-de-Geraʾ|Shimʿī]], de [[Binyamin|Binyāmin]] lui aussi, avait maudit [[Dawid|Dāwid]] et lui avait jeté des pierres. Mais celui-là était fils de [[Geraʾ-pere-de-Shimʿi|Géřāʾ]] (*2 Samuel* 16:5). Le fils d'ʾÉlāʾ est un autre homme, à qui [[Shelomoh|Shəlomoh]] fait confiance.
 
 ## Voir aussi
 

@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Naʿămān* / נַעֲמָן). Le nom vient d'un mot qui veut dire « agrément », ce qui est agréable. Un chef de l'armée d'ʾĂřām, guéri dans le Yařdén, le portera aussi (*2 Rois* 5:1).
+(*Naʿămān* / נַעֲמָן). Le nom vient d'un mot qui veut dire « agrément », ce qui est agréable. Un chef de l'armée d'[[ʾAram|ʾĂřām]], guéri dans le [[Yarden|Yařdén]], le portera aussi (*2 Rois* 5:1).
 
 ## Une famille de Binyāmin
 
-Naʿămān est le deuxième fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], après [[ʾArd-fils-de-Belaʿ|ʾAřd]]. Quand Moshèh compte les tribus, ses descendants forment une famille à part, les Naʿămī (*Nombres* 26:40).
+Naʿămān est le deuxième fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], après [[ʾArd-fils-de-Belaʿ|ʾAřd]]. Quand [[Mosheh|Moshèh]] compte les tribus, ses descendants forment une famille à part, les Naʿămī (*Nombres* 26:40).
 
-*1 Chroniques* 8:4 le cite aussi parmi les fils de Bèlaʿ, qui sont alors neuf. ʾAřd manque dans cette liste ; on y trouve un ʾAddāř, dont le nom s'écrit avec les mêmes lettres, dans un autre ordre.
+*1 Chroniques* 8:4 le cite aussi parmi les fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], qui sont alors neuf. [[ʾArd-fils-de-Belaʿ|ʾAřd]] manque dans cette liste ; on y trouve un [[ʾAddar|ʾAddāř]], dont le nom s'écrit avec les mêmes lettres, dans un autre ordre.
 
 ## Voir aussi
 

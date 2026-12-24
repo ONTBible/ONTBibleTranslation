@@ -9,17 +9,17 @@
 - *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥāshum* / חָשֻׁם) : on ne sait pas ce que ce nom veut dire.
 
 ## Une famille du retour
 
-Les fils de Ḥāshum quittent Bāvèl avec le premier convoi, celui de Zəřubbāvèl. *Esdras* compte 223 hommes (*Esdras* 2:19), *Néhémie* en compte 328 (*Néhémie* 7:22). La famille n'est pas nommée parmi celles qui montent plus tard avec ʿÈzřāʾ. Elle était peut-être rentrée tout entière la première fois.
+Les fils de Ḥāshum quittent [[Bavel|Bāvèl]] avec le premier convoi, celui de [[Zerubbavel|Zəřubbāvèl]]. *Esdras* compte 223 hommes (*Esdras* 2:19), *Néhémie* en compte 328 (*Néhémie* 7:22). La famille n'est pas nommée parmi celles qui montent plus tard avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Elle était peut-être rentrée tout entière la première fois.
 
 ## Sept noms sur la liste des mariages
 
-ʿÈzřāʾ apprend que beaucoup d'hommes ont épousé des femmes des peuples voisins. Une enquête relève leurs noms. Sept sont de la famille de Ḥāshum (*Esdras* 10:33). Le premier est [[Mattenay-de-la-famille-de-Ḥashum|Mattənay]]. Le deuxième s'appelle [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh]], et les deux noms viennent du même mot hébreu, « don ». Quand ʿÈzřāʾ lit la loi devant le peuple, debout sur une estrade de bois, un [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] se tient à sa gauche (*Néhémie* 8:4). Il est peut-être de cette famille.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] apprend que beaucoup d'hommes ont épousé des femmes des peuples voisins. Une enquête relève leurs noms. Sept sont de la famille de Ḥāshum (*Esdras* 10:33). Le premier est [[Mattenay-de-la-famille-de-Ḥashum|Mattənay]]. Le deuxième s'appelle [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh]], et les deux noms viennent du même mot hébreu, « don ». Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lit la loi devant le peuple, debout sur une estrade de bois, un [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] se tient à sa gauche (*Néhémie* 8:4). Il est peut-être de cette famille.
 
 ## Le même nom
 

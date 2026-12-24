@@ -6,15 +6,15 @@
 
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Sōkhō* / שׂוֹכוֹ). C'est d'abord un nom de ville. On le rapproche d'un verbe qui veut dire « entourer d'une haie ».
 
 ## Un fils qui est une ville
 
-« *[[Ḥever-pere-de-Sokho|Ḥèvèř]], père de Sōkhō* », écrit la liste (*1 Chroniques* 4:18). Dans ce passage, chaque « père » est suivi d'un nom de lieu. Sōkhō est donc sans doute une ville, et Ḥèvèř celui qui l'a fondée.
+« *[[Ḥever-pere-de-Sokho|Ḥèvèř]], père de Sōkhō* », écrit la liste (*1 Chroniques* 4:18). Dans ce passage, chaque « père » est suivi d'un nom de lieu. Sōkhō est donc sans doute une ville, et [[Ḥever-pere-de-Sokho|Ḥèvèř]] celui qui l'a fondée.
 
-Yəhūdāh en avait deux de ce nom (*Josué* 15:35 et 15:48). C'est près de l'une d'elles que les Pəlishtīm se rassemblèrent, avec Golyāth, le géant que Dāwid allait abattre (*1 Samuel* 17:1).
+[[Yehudah|Yəhūdāh]] en avait deux de ce nom (*Josué* 15:35 et 15:48). C'est près de l'une d'elles que les [[Pelishtim|Pəlishtīm]] se rassemblèrent, avec [[Golyat|Golyāth]], le géant que [[Dawid|Dāwid]] allait abattre (*1 Samuel* 17:1).
 
 ## Voir aussi
 

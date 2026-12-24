@@ -8,19 +8,19 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Pařʿoh* / פַּרְעֹה). Ce mot est un titre, celui des rois de Mitsřayim. Le texte ne dit pas comment ce roi-ci s'appelait.
+(*Pařʿoh* / פַּרְעֹה). Ce mot est un titre, celui des rois de [[Mitsrayim|Mitsřayim]]. Le texte ne dit pas comment ce roi-ci s'appelait.
 
 ## Un peuple trop nombreux
 
-Un nouveau **mèlèkh** règne sur Mitsřayim. Il n'a pas connu Yōséf, l'homme qui avait sauvé le pays de la faim. Il voit seulement que les fils de Yisřāʾél sont partout, et il a peur : en cas de guerre, ils se mettraient du côté de l'ennemi. « *Allons, soyons habiles avec lui* », dit-il en parlant de ce peuple (*Exode* 1:10).
+Un nouveau **mèlèkh** règne sur [[Mitsrayim|Mitsřayim]]. Il n'a pas connu [[Yosef-fils-de-Yaʿaqov|Yōséf]], l'homme qui avait sauvé le pays de la faim. Il voit seulement que les fils de [[Yisraʾel|Yisřāʾél]] sont partout, et il a peur : en cas de guerre, ils se mettraient du côté de l'ennemi. « *Allons, soyons habiles avec lui* », dit-il en parlant de ce peuple (*Exode* 1:10).
 
-Il place sur eux des **sāřīm**, des chefs de corvée. Les fils de Yisřāʾél lui bâtissent deux villes de réserves, Pithom et Řaʿamsés (*Exode* 1:11). On leur rend la vie amère avec l'argile et les briques. Mais plus on les écrase, plus ils se multiplient.
+Il place sur eux des **sāřīm**, des chefs de corvée. Les fils de [[Yisraʾel|Yisřāʾél]] lui bâtissent deux villes de réserves, Pithom et Řaʿamsés (*Exode* 1:11). On leur rend la vie amère avec l'argile et les briques. Mais plus on les écrase, plus ils se multiplient.
 
 ## L'ordre donné aux accoucheuses
 
-Pařʿoh essaie alors en secret. Il fait venir deux accoucheuses, [[Shifrah|Shifřāh]] et Pūʿāh : à la naissance, qu'elles tuent les garçons et laissent vivre les filles. Elles n'obéissent pas. Quand il les interroge, elles répondent que ces femmes-là accouchent trop vite, avant leur arrivée (*Exode* 1:19).
+Pařʿoh essaie alors en secret. Il fait venir deux accoucheuses, [[Shifrah|Shifřāh]] et [[Puʿah-l-accoucheuse|Pūʿāh]] : à la naissance, qu'elles tuent les garçons et laissent vivre les filles. Elles n'obéissent pas. Quand il les interroge, elles répondent que ces femmes-là accouchent trop vite, avant leur arrivée (*Exode* 1:19).
 
 Il donne donc l'ordre à tout son peuple : « *Tout fils qui naîtra, vous le jetterez au fleuve* » (*Exode* 1:22).
 
@@ -30,9 +30,9 @@ Sa propre fille descend se laver au fleuve. Elle voit une caisse dans les roseau
 
 ==L'enfant que l'ordre de Pařʿoh condamnait grandit ainsi comme le fils de sa fille.==
 
-Devenu homme, Moshèh tue un Mitsřī qui frappait un de ses frères. Pařʿoh l'apprend et veut le faire mourir. Moshèh s'enfuit au pays de Midyān (*Exode* 2:15).
+Devenu homme, [[Mosheh|Moshèh]] tue un [[Mitsri|Mitsřī]] qui frappait un de ses frères. Pařʿoh l'apprend et veut le faire mourir. [[Mosheh|Moshèh]] s'enfuit au pays de [[Midyan|Midyān]] (*Exode* 2:15).
 
-Le **mèlèkh** meurt longtemps après. Les fils de Yisřāʾél, eux, sont toujours esclaves, et ils crient (*Exode* 2:23).
+Le **mèlèkh** meurt longtemps après. Les fils de [[Yisraʾel|Yisřāʾél]], eux, sont toujours esclaves, et ils crient (*Exode* 2:23).
 
 ## Le même nom
 

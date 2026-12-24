@@ -6,7 +6,7 @@
 
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Kéfāʾ* / כֵּיפָא) est un mot araméen, celui de la langue qu'on parlait en [[Gālīl]] : ==le roc, la pierre==. Le grec l'a reçu de deux façons. Il l'a transcrit — Κηφᾶς, *Kēfas* —, et il l'a traduit — Πέτρος, *Petros*, la pierre. *Jean* 1:42 fait les deux d'un coup : « *tu seras appelé Kéfāʾ — ce qui se traduit* Petros ». Le français a gardé la traduction, « Pierre », et perdu le nom.
 
@@ -16,11 +16,11 @@ L'hébreu a un mot parent, *kéf* (כֵּף), qui ne paraît qu'au pluriel, et d
 
 ## Un shém donné à un homme qui en avait un
 
-Il s'appelait Shimʿōn. Les textes lui donnent un père, et ne s'accordent pas sur son nom : « *fils de Yōḥānān* » chez *Jean* (*Jean* 1:42 ; 21:15), *Bař-Yōnāh*, « fils de Yōnāh », chez *Matthieu* (*Matthieu* 16:17). Une des éditions grecques porte *Yōnāh* chez *Jean* aussi. L'ONT ne tranche pas.
+Il s'appelait Shimʿōn. Les textes lui donnent un père, et ne s'accordent pas sur son nom : « *fils de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]* » chez *Jean* (*Jean* 1:42 ; 21:15), *Bař-Yōnāh*, « fils de [[Yonah|Yōnāh]] », chez *Matthieu* (*Matthieu* 16:17). Une des éditions grecques porte *Yōnāh* chez *Jean* aussi. L'ONT ne tranche pas.
 
-Trois *Bəsōřōth* racontent le nouveau nom, et ne le placent pas au même moment. Chez *Jean*, il est donné ==à la première rencontre== : son frère Andreas l'amène, Yéshūaʿ le regarde, et parle (*Jean* 1:42). Chez *Marc*, quand les Douze sont établis (*Marc* 3:16). Chez *Matthieu*, plus tard, dans la région de *Kaisareia* de *Filippos*, avec le jeu de la pierre (*Matthieu* 16:18).
+Trois *Bəsōřōth* racontent le nouveau nom, et ne le placent pas au même moment. Chez *Jean*, il est donné ==à la première rencontre== : son frère [[Andreas]] l'amène, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le regarde, et parle (*Jean* 1:42). Chez *Marc*, quand les Douze sont établis (*Marc* 3:16). Chez *Matthieu*, plus tard, dans la région de *Kaisareia* de *Filippos*, avec le jeu de la pierre (*Matthieu* 16:18).
 
-Le corpus connaît des **shémōth** qui changent : [[ʾAvřām]] devient [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] devient [[Yisřāʾél]]. Ici, rien ne s'efface. Au dernier chapitre de *Jean*, au bord du lac, Yéshūaʿ l'appelle encore trois fois « *Shimʿōn, fils de Yōḥānān* » (*Jean* 21:15-17). ==Le nouveau nom s'ajoute à l'ancien, il ne le remplace pas.==
+Le corpus connaît des **shémōth** qui changent : [[ʾAvřām]] devient [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] devient [[Yisřāʾél]]. Ici, rien ne s'efface. Au dernier chapitre de *Jean*, au bord du lac, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'appelle encore trois fois « *Shimʿōn, fils de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]* » (*Jean* 21:15-17). ==Le nouveau nom s'ajoute à l'ancien, il ne le remplace pas.==
 
 ## Le pêcheur
 
@@ -28,15 +28,15 @@ On le rencontre dans l'eau. Lui et son frère lancent le filet dans la mer de [[
 
 La nuit de l'arrestation, il entre dans la cour du **kohén gādōl** et se chauffe au feu avec les serviteurs. Une servante le reconnaît. Il nie, trois fois. Un coq chante, et il pleure (*Marc* 14:66-72).
 
-*Jean* lui rend la scène en miroir. Au bord du lac, après un repas de poissons, Yéshūaʿ lui pose trois fois la même question, et trois fois lui confie le troupeau : « *fais paître mes agneaux* », « *sois le berger de mes brebis* » (*Jean* 21:15-17). ==Le pêcheur devient **řoʿèh**== — le mot hébreu de celui qui fait paître un troupeau.
+*Jean* lui rend la scène en miroir. Au bord du lac, après un repas de poissons, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui pose trois fois la même question, et trois fois lui confie le troupeau : « *fais paître mes agneaux* », « *sois le berger de mes brebis* » (*Jean* 21:15-17). ==Le pêcheur devient **řoʿèh**== — le mot hébreu de celui qui fait paître un troupeau.
 
 ## Celui qu'on va voir
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle presque toujours de son nom araméen, même quand il écrit en grec aux gens de *Korinthos* ou de *Galatia* : *Kēfas* huit fois, *Petros* deux fois. Trois ans après Dammèsèq, il monte à [[Yerushalayim|Yəřūshālayim]] pour faire sa connaissance, et reste quinze jours chez lui (*Galates* 1:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle presque toujours de son nom araméen, même quand il écrit en grec aux gens de *Korinthos* ou de *Galatia* : *Kēfas* huit fois, *Petros* deux fois. Trois ans après [[Dammeseq|Dammèsèq]], il monte à [[Yerushalayim|Yəřūshālayim]] pour faire sa connaissance, et reste quinze jours chez lui (*Galates* 1:18).
 
-Il le compte parmi les trois qu'on tient pour ==des colonnes==, avec [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Galates* 2:9). Et il raconte, sans l'adoucir, le jour où il s'est opposé à lui en face, à *Antiokheia* : Kéfāʾ mangeait avec les **gōyim**, et s'est retiré de leur table quand des gens sont venus de chez Yaʿăqov (*Galates* 2:11-12). ==Le corpus raconte aussi ses reculs.==
+Il le compte parmi les trois qu'on tient pour ==des colonnes==, avec [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Galates* 2:9). Et il raconte, sans l'adoucir, le jour où il s'est opposé à lui en face, à *Antiokheia* : Kéfāʾ mangeait avec les **gōyim**, et s'est retiré de leur table quand des gens sont venus de chez [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Galates* 2:11-12). ==Le corpus raconte aussi ses reculs.==
 
-Dans l'assemblée de [[Yerushalayim|Yəřūshālayim]], Yaʿăqov l'appelle Συμεών (*Actes des apôtres* 15:14) — la forme la plus proche de l'hébreu, celle que la Septante donne au fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], et non Σίμων, le nom grec qu'on lui donne d'ordinaire. À [[Yāfō]], sur un toit, il voit une toile descendre, et c'est de là qu'on l'envoie dans la maison d'un officier romain (*Actes des apôtres* 10).
+Dans l'assemblée de [[Yerushalayim|Yəřūshālayim]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'appelle Συμεών (*Actes des apôtres* 15:14) — la forme la plus proche de l'hébreu, celle que la Septante donne au fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], et non Σίμων, le nom grec qu'on lui donne d'ordinaire. À [[Yāfō]], sur un toit, il voit une toile descendre, et c'est de là qu'on l'envoie dans la maison d'un officier romain (*Actes des apôtres* 10).
 
 Deux *ʾIggəřōth* portent son nom. L'ONT range la première avant la destruction du Temple, et la seconde après. Son nom y marquerait alors ==d'où vient l'enseignement==, plutôt que la main qui l'a écrit. La seconde s'ouvre sur Συμεὼν Πέτρος (*2 Pierre* 1:1 ; une des éditions grecques lit Σίμων) : les deux noms, côte à côte.
 

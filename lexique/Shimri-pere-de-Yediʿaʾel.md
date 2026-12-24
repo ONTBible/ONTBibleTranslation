@@ -8,15 +8,15 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shimřī* / שִׁמְרִי) vient du verbe *shāmař*, « garder », veiller sur quelque chose.
 
 ## Deux fils à la guerre
 
-Shimřī a vu partir deux fils, [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] et [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Tous les deux sont comptés parmi les hommes forts de Dāwid (*1 Chroniques* 11:45).
+Shimřī a vu partir deux fils, [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] et [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Tous les deux sont comptés parmi les hommes forts de [[Dawid|Dāwid]] (*1 Chroniques* 11:45).
 
-De lui-même, on n'apprend que son nom et peut-être son origine : la famille est « Tītsī », un mot que personne ne sait plus expliquer. Un portier du sanctuaire s'appelle aussi Shimřī (*1 Chroniques* 26:10). Un gardien nommé d'après le verbe « garder » : le nom lui va bien.
+De lui-même, on n'apprend que son nom et peut-être son origine : la famille est « Tītsī », un mot que personne ne sait plus expliquer. Un portier du sanctuaire s'appelle aussi [[Shimri-fils-de-Ḥosah|Shimřī]] (*1 Chroniques* 26:10). Un gardien nommé d'après le verbe « garder » : le nom lui va bien.
 
 ## Voir aussi
 

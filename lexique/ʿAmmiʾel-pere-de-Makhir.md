@@ -8,21 +8,21 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAmmīʾél* / עַמִּיאֵל). Le nom veut dire « **ʾÉl** est mon parent » : **ʾÉl** est un nom de Dieu, et le début parle de la famille, des proches.
 
 ## Une maison à Loʾ Dəvāř
 
-On connaît ʿAmmīʾél par son fils, [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]. Chaque fois que ce fils paraît, il est présenté de la même façon : « *Mākhīř, fils d'ʿAmmīʾél* », de Loʾ Dəvāř (*2 Samuel* 9:4-5).
+On connaît ʿAmmīʾél par son fils, [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]. Chaque fois que ce fils paraît, il est présenté de la même façon : « [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]*, fils d'ʿAmmīʾél* », de Loʾ Dəvāř (*2 Samuel* 9:4-5).
 
-C'est dans cette maison que vit caché le petit-fils de Shāʾūl, [[Mefivoshet|Məfīvoshèth]], quand [[Dawid|Dāwid]] le fait chercher. Le texte ne dit pas si ʿAmmīʾél était encore en vie quand son fils a ouvert sa porte au jeune homme.
+C'est dans cette maison que vit caché le petit-fils de [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Mefivoshet|Məfīvoshèth]], quand [[Dawid|Dāwid]] le fait chercher. Le texte ne dit pas si ʿAmmīʾél était encore en vie quand son fils a ouvert sa porte au jeune homme.
 
 ## Un nom porté par d'autres
 
-Son nom revient une dernière fois quand Dāwid, en fuite, reçoit de quoi manger. Mākhīř est l'un des trois hommes qui l'aident (*2 Samuel* 17:27).
+Son nom revient une dernière fois quand [[Dawid|Dāwid]], en fuite, reçoit de quoi manger. [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]] est l'un des trois hommes qui l'aident (*2 Samuel* 17:27).
 
-Un autre verset parle d'un ʿAmmīʾél, père de Bath-Shūaʿ, une **ʾishshāh** de Dāwid (*1 Chroniques* 3:5). Rien n'indique que ce soit celui de Loʾ Dəvāř. *2 Samuel* 11:3 appelle d'ailleurs ce père ʾĔlīʿām.
+Un autre verset parle d'un ʿAmmīʾél, père de [[Bat-Shevaʿ|Bath-Shūaʿ]], une **ʾishshāh** de [[Dawid|Dāwid]] (*1 Chroniques* 3:5). Rien n'indique que ce soit celui de Loʾ Dəvāř. *2 Samuel* 11:3 appelle d'ailleurs ce père [[ʾEliʿam-pere-de-Bat-Shevaʿ|ʾĔlīʿām]].
 
 ## Voir aussi
 

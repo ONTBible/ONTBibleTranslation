@@ -9,13 +9,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʾāh* / שִׁמְאָה). On ne sait pas ce que ce nom veut dire. La seconde liste l'écrit Shimʾām (*1 Chroniques* 9:38).
 
 ## Une famille installée en ville
 
-Shimʾāh est le fils de [[Miqlot-pere-de-Shimʾah|Miqlōth]], d'une famille de Givʿōn (*1 Chroniques* 8:32). Le texte ajoute : « *eux aussi, en face de leurs frères, habitèrent à Yəřūshālayim* ». Avec lui, une branche de la famille vit donc dans la grande ville, à côté d'autres parents de la tribu de Binyāmin. On ne sait pas à quelle époque ils s'y sont installés.
+Shimʾāh est le fils de [[Miqlot-pere-de-Shimʾah|Miqlōth]], d'une famille de [[Givʿon|Givʿōn]] (*1 Chroniques* 8:32). Le texte ajoute : « *eux aussi, en face de leurs frères, habitèrent à [[Yerushalayim|Yəřūshālayim]]* ». Avec lui, une branche de la famille vit donc dans la grande ville, à côté d'autres parents de la tribu de [[Binyamin|Binyāmin]]. On ne sait pas à quelle époque ils s'y sont installés.
 
 ## Voir aussi
 
