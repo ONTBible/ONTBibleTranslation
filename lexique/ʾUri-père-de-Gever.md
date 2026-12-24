@@ -16,13 +16,13 @@ De *ʾūř* (אוּר) — ==la flamme, le feu qui éclaire== : *ʾŪřī*, ==ma
 
 Il ne paraît qu'une fois, et il n'y fait rien : il sert à désigner son fils. [[Shelomoh|Shəlomoh]] a douze intendants, les *nitstsāvīm*, sur tout [[Yisraʾel|Yisřāʾél]] ; chacun nourrit le roi et sa maison un mois par an (*1 Rois* 4:7). Le dernier de la liste est « [[Gever-fils-de-ʾUri|Gèvèř]]*, fils d'ʾŪřī, au pays de [[Gilʿad|Gilʿād]] — le pays de [[Siḥon|Sīḥōn]],* **mèlèkh** *des [[ʾEmori|ʾĔmořī]], et d'[[ʿOg|ʿŌg]],* **mèlèkh** *du [[Bashan|Bāshān]]* » (4:19). Le fils tient donc ==l'ancien royaume d'[[ʿŌg]]==, le [[Bāshān]], avec le [[Gilʿād]].
 
-Le nom du père a son utilité. Quelques versets plus haut, un autre intendant s'appelle *Bèn-Gèvèř*, le fils de [[Gever-fils-de-ʾUri|Gèvèř]], et il siège lui aussi en [[Gilʿad|Gilʿād]], à [[Ramot-Gilʿad|Řāmoth]] (4:13). ==Pour le lecteur, ʾŪřī est ce qui sépare les deux.==
+Le nom du père a son utilité. Quelques versets plus haut, un autre intendant s'appelle [[Ben-Gever|Bèn-Gèvèř]], le fils de [[Gever-fils-de-ʾUri|Gèvèř]], et il siège lui aussi en [[Gilʿad|Gilʿād]], à [[Ramot-Gilʿad|Řāmoth]] (4:13). ==Pour le lecteur, ʾŪřī est ce qui sépare les deux.==
 
 ## Deux remarques de lettre
 
 Le texte hébreu écrit ici le nom ==sans le *waw*==, אֻרִי, la seule fois où il le fait. C'est le même nom, noté plus court.
 
-Et le nom du fils, *Gèvèř*, s'écrit comme **gèvèř**, l'homme en tant qu'il prévaut. Ici, c'est un nom propre.
+Et le nom du fils, [[Gever-fils-de-ʾUri|Gèvèř]], s'écrit comme **gèvèř**, l'homme en tant qu'il prévaut. Ici, c'est un nom propre.
 
 ## Voir aussi
 

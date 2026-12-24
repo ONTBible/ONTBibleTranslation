@@ -27,7 +27,7 @@ Sa maison : [[Gereshom-fils-de-Mosheh|Géřəshom]] son père.
 
 Six autres personnes le portent.
 
-- [[Yonatan|Yōnāthān, fils d'ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, fils d'ʾÈvyāthāř]]
 - [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de Shəmaʿyāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, envoyé par Yəhōshāfāt]]
 - [[Yehonatan|Yəhōnāthān, fils de Shāʾūl]]

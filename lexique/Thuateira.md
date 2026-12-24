@@ -14,7 +14,7 @@
 
 ## La ville des métiers
 
-C'est une ville de l'intérieur, en Asia, la province de [[Rome|Rōmē]] à l'occident de la Turquie d'aujourd'hui. Elle s'appelle maintenant Akhisar. Tisserands, teinturiers, potiers, boulangers, forgerons du bronze : chaque métier avait son association. On le sait par les pierres gravées de la ville.
+C'est une ville de l'intérieur, en [[Asia]], la province de [[Rome|Rōmē]] à l'occident de la Turquie d'aujourd'hui. Elle s'appelle maintenant Akhisar. Tisserands, teinturiers, potiers, boulangers, forgerons du bronze : chaque métier avait son association. On le sait par les pierres gravées de la ville.
 
 [[Ludia|Ludia]] vient de là. Elle vend des étoffes teintes en pourpre. [[Shaʾul-de-Tarsos|Shāʾūl]] la rencontre loin de chez elle, à [[Filippoi|Filippoi]], au bord d'une rivière (*Actes* 16:14).
 

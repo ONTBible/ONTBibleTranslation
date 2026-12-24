@@ -34,7 +34,7 @@ Les *Bəsōřōth* placent un homme de ce nom parmi les Douze (*Marc* 3:18 ; *Lu
 
 Le bureau de péage n'est pas un détail. Celui qui y siège lève l'argent pour le compte du pouvoir en place, et les *Bəsōřōth* le rangent d'un mot avec ceux qu'on tient à l'écart : on reproche à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de manger avec les gens du péage et les **ḥattāʾīm** (*Marc* 2:15-16). C'est de ce bureau que l'homme se lève.
 
-Une question reste ouverte. *Marc* et *Luc* racontent la même scène — le même bureau, le même appel, le même lever —, mais l'homme s'y appelle *Léwī* (*Luc* 5:27) — *Léwī* fils de *Halfaios*, précise *Marc* (*Marc* 2:14). Et la liste des Douze, chez *Matthieu*, est la seule à préciser : « *Mattithyāhū, le collecteur de taxes* » (*Matthieu* 10:3). La tradition a fait des deux noms un seul homme ; ==les textes ne le disent pas==, et l'ONT ne tranche pas.
+Une question reste ouverte. *Marc* et *Luc* racontent la même scène — le même bureau, le même appel, le même lever —, mais l'homme s'y appelle [[Lewi-fils-de-Ḥalfay|Léwī]] (*Luc* 5:27) — [[Lewi-fils-de-Ḥalfay|Léwī]] fils de [[Ḥalfay|Halfaios]], précise *Marc* (*Marc* 2:14). Et la liste des Douze, chez *Matthieu*, est la seule à préciser : « *Mattithyāhū, le collecteur de taxes* » (*Matthieu* 10:3). La tradition a fait des deux noms un seul homme ; ==les textes ne le disent pas==, et l'ONT ne tranche pas.
 
 ## La bəsōřāh qui porte son nom
 

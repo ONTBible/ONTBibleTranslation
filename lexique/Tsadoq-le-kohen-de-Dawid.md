@@ -25,7 +25,7 @@ Tsādōq, fils d'[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], sert au sa
 
 ## Des oreilles dans la ville
 
-Ce retour sert aussi [[Dawid|Dāwid]]. [[Ḥushay|Ḥūshay]], son ami, fait semblant de se rallier à [[ʾAvshalom|ʾAvshālōm]]. Tout ce qu'il entend au palais, il le répète à Tsādōq et à [[ʾEvyatar|ʾÈvyāthāř]]. Leurs deux fils, [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] et [[Yonatan|Yəhōnāthān]], courent porter les nouvelles (*2 Samuel* 15:35-36).
+Ce retour sert aussi [[Dawid|Dāwid]]. [[Ḥushay|Ḥūshay]], son ami, fait semblant de se rallier à [[ʾAvshalom|ʾAvshālōm]]. Tout ce qu'il entend au palais, il le répète à Tsādōq et à [[ʾEvyatar|ʾÈvyāthāř]]. Leurs deux fils, [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] et [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]], courent porter les nouvelles (*2 Samuel* 15:35-36).
 
 Une nuit, le message est urgent : [[Dawid|Dāwid]] doit passer le [[Yarden|Yařdén]] tout de suite (*2 Samuel* 17:16). Il le reçoit à temps. Au lever du jour, tout son monde est sur l'autre rive.
 

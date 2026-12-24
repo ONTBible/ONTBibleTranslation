@@ -13,7 +13,7 @@
 
 ## Une ville de l'autre côté
 
-Avant de mourir, [[Mosheh|Moshèh]] partage les terres situées à l'orient du [[Yarden|Yařdén]]. Il en donne une part à la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Pour en dire les limites, le texte va de ville en ville : « *depuis [[Ḥeshbon|Ḥèshbōn]] jusqu'à Řāmath ha-Mitspèh et Bətonīm* » (*Josué* 13:26).
+Avant de mourir, [[Mosheh|Moshèh]] partage les terres situées à l'orient du [[Yarden|Yařdén]]. Il en donne une part à la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Pour en dire les limites, le texte va de ville en ville : « *depuis [[Ḥeshbon|Ḥèshbōn]] jusqu'à [[Ramat-ha-Mitspeh|Řāmath ha-Mitspèh]] et Bətonīm* » (*Josué* 13:26).
 
 C'est la seule fois où la ville est nommée. On l'a cherchée à Batneh, à quelques kilomètres d'es-Salt, dans l'actuelle Jordanie. Le nom ressemble, mais ce n'est pas prouvé.
 

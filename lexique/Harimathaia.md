@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Harimathaia* / Ἁριμαθαία). C'est sans doute un nom hébreu écrit à la grecque, *hā-Řāmāthayim* (הָרָמָתַיִם), « les deux hauteurs ».
+(*Harimathaia* / Ἁριμαθαία). C'est sans doute un nom hébreu écrit à la grecque, [[Ramah|hā-Řāmāthayim]] (הָרָמָתַיִם), « les deux hauteurs ».
 
 ## La ville d'un seul homme
 

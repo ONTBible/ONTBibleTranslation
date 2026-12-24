@@ -41,7 +41,7 @@ Près de trois siècles plus tard, deux de ses descendants aident à purifier ce
 
 ## Et le psaume 88 ?
 
-Ce psaume est attribué à « *Hémān l'[[ʾEzraḥi|ʾÈzřāḥī]]* » (*Psaumes* 88:1). Son titre parle aussi des fils de [[Qoraḥ|Qořaḥ]], la famille du chanteur. Mais le mot *ʾÈzřāḥī* fait plutôt penser à [[Heman-fils-de-Maḥol|un autre Hémān]], un sage auquel on compare [[Shelomoh|Shəlomoh]]. On ne sait pas lequel des deux est nommé là.
+Ce psaume est attribué à « *Hémān l'[[ʾEzraḥi|ʾÈzřāḥī]]* » (*Psaumes* 88:1). Son titre parle aussi des fils de [[Qoraḥ|Qořaḥ]], la famille du chanteur. Mais le mot [[ʾEzraḥi|ʾÈzřāḥī]] fait plutôt penser à [[Heman-fils-de-Maḥol|un autre Hémān]], un sage auquel on compare [[Shelomoh|Shəlomoh]]. On ne sait pas lequel des deux est nommé là.
 
 ## Voir aussi
 

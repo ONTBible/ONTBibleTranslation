@@ -12,7 +12,7 @@
 
 (*Ḥănanyāh* / חֲנַנְיָה) — *ḥānan* (חָנַן), ==se pencher vers==, le verbe du *ḥén*, et *Yāh*. ==**YHWH** s'est penché.== C'est ==le même **shém**== que celui du **nāvīʾ** de [[Givʿōn]] et du compagnon de [[Dāniyyéʾl]]. Les *Gəvūřōth ha-Nəvīʾīm* l'écrivent en grec, et le grec a gardé le nom : l'édition SBLGNT l'écrit *Hananias* (Ἁνανίας), ==avec un souffle à l'initiale== ; l'édition byzantine écrit *Ananias* (Ἀνανίας), sans souffle.
 
-Le texte ne le nomme que par sa femme : *avec [[Shappiraʾ|Shappīřāʾ]], sa* **ʾishshāh** (*Actes* 5:1). Et quand il parle d'elle ensuite, il dit de lui ==son **ʾīsh**== (5:9-10). Elle porte un nom araméen : *shappīř* (שַׁפִּיר) veut dire ==beau==, c'est l'adjectif que *Daniel* 4:9 (4:12) donne au feuillage de l'arbre, et *Shappīřāʾ* (Σαπφίρη, *Sapfirē*) en est le féminin.
+Le texte ne le nomme que par sa femme : *avec [[Shappiraʾ|Shappīřāʾ]], sa* **ʾishshāh** (*Actes* 5:1). Et quand il parle d'elle ensuite, il dit de lui ==son **ʾīsh**== (5:9-10). Elle porte un nom araméen : *shappīř* (שַׁפִּיר) veut dire ==beau==, c'est l'adjectif que *Daniel* 4:9 (4:12) donne au feuillage de l'arbre, et [[Shappiraʾ|Shappīřāʾ]] (Σαπφίρη, *Sapfirē*) en est le féminin.
 
 ## Le champ vendu
 

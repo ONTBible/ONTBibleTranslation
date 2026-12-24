@@ -26,7 +26,7 @@ Jean le dit sans ménagement : ses frères ==ne lui accordaient pas leur confian
 
 On le trouve à [[Yerushalayim|Yəřūshālayim]], et au centre. Quand [[Shaʾul-de-Tarsos|Shāʾūl]] y monte pour la première fois, il ne voit, en dehors de [[Kéfāʾ]], que lui — « *Yaʿăqov, le frère du maître* » (Galates 1:19). Plus tard, il le compte parmi les trois qu'on tient pour ==des colonnes==, avec [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (Galates 2:9). Et quand des gens arrivent à Antioche « *de chez Yaʿăqov* », [[Kefaʾ|Kéfāʾ]] se retire de la table des **gōyim** (Galates 2:12) : son nom suffit à peser à distance.
 
-Dans l'assemblée de [[Yerushalayim|Yəřūshālayim]], c'est lui qui parle le dernier (Actes des apôtres 15:13-21). Il appelle [[Kefaʾ|Kéfāʾ]] Συμεών, *Sumeōn*, plus près de l'hébreu *Shimʿōn* que le *Simōn* habituel. Et pour dire ce qui arrive aux **gōyim** qui viennent, il va chercher un **nāvīʾ** : « *je relèverai la hutte de [[Dāwid]] qui est tombée* » (Actes des apôtres 15:16, citant Amos 9:11). Une hutte de branchages, celle qu'on dresse pour la fête — non un palais.
+Dans l'assemblée de [[Yerushalayim|Yəřūshālayim]], c'est lui qui parle le dernier (Actes des apôtres 15:13-21). Il appelle [[Kefaʾ|Kéfāʾ]] Συμεών, [[Kefaʾ|Sumeōn]], plus près de l'hébreu *Shimʿōn* que le *Simōn* habituel. Et pour dire ce qui arrive aux **gōyim** qui viennent, il va chercher un **nāvīʾ** : « *je relèverai la hutte de [[Dāwid]] qui est tombée* » (Actes des apôtres 15:16, citant Amos 9:11). Une hutte de branchages, celle qu'on dresse pour la fête — non un palais.
 
 ## Sa mort, et le nom qu'on lui donne
 

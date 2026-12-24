@@ -21,7 +21,7 @@ Alors Hāmān juge trop petit de porter la main sur un seul homme. ==Il cherche 
 
 ### Ce qu'*ʾĂgāgī* fait entendre
 
-Le texte ne dit pas ce que veut dire *ʾĂgāgī*. Mais ailleurs dans la Bible, [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] est le nom d'un roi d'[[ʿĂmāléq]] — celui que le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] épargna contre l'ordre reçu (*1 Samuel* 15:8-9). Et *Esther* 2:5 donne à [[Mordekhai|Mořdŏkhay]] une généalogie qui remonte à un *Qīsh*, ==un homme de [[Binyamin|Binyāmin]]== — le nom même du père de [[Shaʾul-fils-de-Qish|Shāʾūl]], et la même formule, *ʾīsh [[Binyamin|Yəmīnī]]* (*1 Samuel* 9:1). Le texte pose les deux lignées face à face et ne commente pas. Flavius Josèphe, au premier siècle, le dit en clair : Hāmān était ==« [[ʿAmaleq|ʿĂmāléqite]] de naissance »==.
+Le texte ne dit pas ce que veut dire *ʾĂgāgī*. Mais ailleurs dans la Bible, [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] est le nom d'un roi d'[[ʿĂmāléq]] — celui que le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] épargna contre l'ordre reçu (*1 Samuel* 15:8-9). Et *Esther* 2:5 donne à [[Mordekhai|Mořdŏkhay]] une généalogie qui remonte à un [[Qish-ancêtre-de-Mordokhay|Qīsh]], ==un homme de [[Binyamin|Binyāmin]]== — le nom même du père de [[Shaʾul-fils-de-Qish|Shāʾūl]], et la même formule, *ʾīsh [[Binyamin|Yəmīnī]]* (*1 Samuel* 9:1). Le texte pose les deux lignées face à face et ne commente pas. Flavius Josèphe, au premier siècle, le dit en clair : Hāmān était ==« [[ʿAmaleq|ʿĂmāléqite]] de naissance »==.
 
 ### Tout ce qu'il prépare lui revient
 

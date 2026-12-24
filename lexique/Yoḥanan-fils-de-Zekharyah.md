@@ -33,7 +33,7 @@ Il immerge pour la **təshūvāh** (*Marc* 1:4) : la **təvīlāh**. Se laver le
 
 ## Sa mort
 
-*Hērōdēs* [[Herodes-le-tetrarque-de-Galil|Antipas]] (Hérode Antipas), qui tient le [[Gālīl]], le fait enfermer : Yōḥānān lui disait qu'il ne lui était pas permis d'avoir la femme de son frère (*Marc* 6:17-18). Puis il le fait décapiter, au soir d'un banquet, et ses disciples viennent prendre le corps et le mettent dans un tombeau (*Marc* 6:21-29). 
+[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] [[Herodes-le-tetrarque-de-Galil|Antipas]] (Hérode Antipas), qui tient le [[Gālīl]], le fait enfermer : Yōḥānān lui disait qu'il ne lui était pas permis d'avoir la femme de son frère (*Marc* 6:17-18). Puis il le fait décapiter, au soir d'un banquet, et ses disciples viennent prendre le corps et le mettent dans un tombeau (*Marc* 6:21-29). 
 
 *Yōséf bén Mattithyāhū* (Josèphe) raconte aussi sa mort, et il en donne une autre raison. Yōḥānān, écrit-il, était un homme de bien, qui appelait les siens à la justice entre eux et à la piété, et à venir à l'immersion. La foule l'écoutait. Hérode a craint un soulèvement, et l'a fait mettre à mort dans la forteresse de *Makhairous*.
 

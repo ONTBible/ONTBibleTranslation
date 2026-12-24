@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*ʾĂdoniyyāh* / אֲדֹנִיָּה) — de *ʾādōn*, ==le seigneur, le maître==, et de *-yāh*, **YHWH** : ==mon seigneur est Yāh==. C'est le mot dont **ʾĂdonāy** est la forme d'adresse. Le texte hébreu écrit plus souvent la forme longue, *ʾĂdoniyyāhū*, et passe de l'une à l'autre dans le même récit.
+(*ʾĂdoniyyāh* / אֲדֹנִיָּה) — de *ʾādōn*, ==le seigneur, le maître==, et de *-yāh*, **YHWH** : ==mon seigneur est Yāh==. C'est le mot dont **ʾĂdonāy** est la forme d'adresse. Le texte hébreu écrit plus souvent la forme longue, [[ʾAdoniyyahu-de-la-tribu-de-Lewi|ʾĂdoniyyāhū]], et passe de l'une à l'autre dans le même récit.
 
 ## Ce que le corpus en fait
 

@@ -26,7 +26,7 @@ D'autres hommes portent ce nom dans le texte hébreu :
 
 La vieille traduction grecque de *Job* se termine par une note que l'hébreu n'a pas. Elle dit que [[ʾIyyov|ʾIyyōv]] « *s'appelait auparavant Iōbab* », et qu'il régna sur [[ʾEdom|ʾĔdōm]]. ==Elle parle donc du roi d'[[ʾEdom|ʾĔdōm]], pas du fils de [[Yoqtān]].==
 
-En hébreu, les deux noms ne s'écrivent pas pareil : יוֹבָב et אִיּוֹב. C'est en grec qu'ils se ressemblent, *Iōbab* et *Iōb*. L'ONT signale cette tradition, et ne la suit pas.
+En hébreu, les deux noms ne s'écrivent pas pareil : יוֹבָב et אִיּוֹב. C'est en grec qu'ils se ressemblent, *Iōbab* et [[ʾIyyov|Iōb]]. L'ONT signale cette tradition, et ne la suit pas.
 
 ## Voir aussi
 

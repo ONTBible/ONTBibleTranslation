@@ -12,7 +12,7 @@
 
 ## Un nom de délivrance au retour de Bāvèl
 
-La famille de Pādōn sert au temple. Elle est parmi les *nəthīnīm*, les « donnés », que l'on compte au retour de [[Bavel|Bāvèl]], après celles de [[Qeros|Qéřos]] et de [[Siʿahaʾ|Sīʿăhāʾ]] (*Esdras* 2:44 ; *Néhémie* 7:47). Pādōn, l'ancêtre, a vécu avant ce retour, on ne sait pas quand. Personne ne peut dire pourquoi ses parents l'avaient appelé « rançon ». Aucun autre homme ne porte ce nom dans la Bible.
+La famille de Pādōn sert au temple. Elle est parmi les [[Netinim|nəthīnīm]], les « donnés », que l'on compte au retour de [[Bavel|Bāvèl]], après celles de [[Qeros|Qéřos]] et de [[Siʿahaʾ|Sīʿăhāʾ]] (*Esdras* 2:44 ; *Néhémie* 7:47). Pādōn, l'ancêtre, a vécu avant ce retour, on ne sait pas quand. Personne ne peut dire pourquoi ses parents l'avaient appelé « rançon ». Aucun autre homme ne porte ce nom dans la Bible.
 
 ## D'où nous le savons
 

@@ -12,7 +12,7 @@
 
 Le nom est celui du patriarche, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Yaʿăqov* / יַעֲקֹב) : le talon, et celui qui marche sur les talons d'un autre. La fiche du patriarche raconte le nom en entier.
 
-Le père, [[Zavday]], Ζεβεδαῖος en grec, porte un nom de la famille de *zāvad* (זָבַד) : ==doter==. C'est le verbe de [[Léʾāh]] à la naissance de son sixième fils : « **ʾĔlohīm** *m'a dotée d'une dot* **tōv** » (Genèse 30:20) — le seul emploi du verbe dans tout le texte hébreu. On y lit aussi le nom *Zavdī*, et la forme longue *Zəvadyāh* — ==**YHWH** a doté==. *Zavday* en serait une forme courte.
+Le père, [[Zavday]], Ζεβεδαῖος en grec, porte un nom de la famille de *zāvad* (זָבַד) : ==doter==. C'est le verbe de [[Léʾāh]] à la naissance de son sixième fils : « **ʾĔlohīm** *m'a dotée d'une dot* **tōv** » (Genèse 30:20) — le seul emploi du verbe dans tout le texte hébreu. On y lit aussi le nom *Zavdī*, et la forme longue *Zəvadyāh* — ==**YHWH** a doté==. [[Zavday|Zavday]] en serait une forme courte.
 
 Ce *Yaʿăqov* n'est pas le frère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Les textes en connaissent plusieurs ; celui-ci se reconnaît à son père, et à son frère [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
 

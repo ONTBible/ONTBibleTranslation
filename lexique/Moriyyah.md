@@ -18,7 +18,7 @@
 
 Les rabbins proposaient les deux dernières, et une autre encore : la myrrhe qu'on brûlait au Temple. La version samaritaine, elle, comprenait « ==la vision== ».
 
-Le grec de la Septante, en *Genèse* 22:2, ne transcrit pas le nom : il écrit ==« la terre élevée »==. La tradition samaritaine, elle, place la scène sur sa propre montagne, près de [[Shekhem|Shəkhèm]], là où se trouvait le chêne de *Mōřèh* (*Genèse* 12:6). La version syriaque lit « la terre des Amorites ». ==Aucune ne s'impose.==
+Le grec de la Septante, en *Genèse* 22:2, ne transcrit pas le nom : il écrit ==« la terre élevée »==. La tradition samaritaine, elle, place la scène sur sa propre montagne, près de [[Shekhem|Shəkhèm]], là où se trouvait le chêne de [[Moreh|Mōřèh]] (*Genèse* 12:6). La version syriaque lit « la terre des Amorites ». ==Aucune ne s'impose.==
 
 ## Ce que le corpus en fait
 

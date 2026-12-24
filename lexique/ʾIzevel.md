@@ -33,7 +33,7 @@ Puis vient [[Yéhūʾ]]. Elle l'apprend, se fard les yeux, pare sa tête, et se 
 
 Le récit se ferme sur son nom. Son corps sera comme du fumier sur le champ de [[Yizreʿeʾl|Yizřəʿèʾl]], ==en sorte qu'on ne puisse plus dire : c'est ʾĪzèvèl==. Un **shém** qui ne peut plus se poser sur rien.
 
-Dans le *Maḥăzéh Yōḥānān*, le nom revient comme une figure. Dans la ville de *Thuateira*, ==une femme se dit *profētis*== — en hébreu *nəvīʾāh*, **nāvīʾ** au féminin. Elle égare les serviteurs, et le texte l'appelle ʾĪzèvèl (*Apocalypse* 2:20).
+Dans le *Maḥăzéh Yōḥānān*, le nom revient comme une figure. Dans la ville de [[Thuateira|Thuateira]], ==une femme se dit *profētis*== — en hébreu *nəvīʾāh*, **nāvīʾ** au féminin. Elle égare les serviteurs, et le texte l'appelle ʾĪzèvèl (*Apocalypse* 2:20).
 
 ## Voir aussi
 

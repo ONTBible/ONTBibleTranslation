@@ -14,7 +14,7 @@
 
 ## Une lettre en moins chez Néhémie
 
-*Esdras* écrit Sīʿăhāʾ (*Esdras* 2:44). *Néhémie*, qui recopie la même liste, écrit Sīʿāʾ, sans le ה (*Néhémie* 7:47). C'est la même famille, à la même place, entre [[Qeros|Qéřos]] et [[Padon|Pādōn]]. Elle fait partie des *nəthīnīm*, les serviteurs attachés au temple. À la fin de la liste, on apprend le nombre de tous ces serviteurs, avec les descendants de ceux de [[Shelomoh|Shəlomoh]] : 392 (*Esdras* 2:58).
+*Esdras* écrit Sīʿăhāʾ (*Esdras* 2:44). *Néhémie*, qui recopie la même liste, écrit Sīʿāʾ, sans le ה (*Néhémie* 7:47). C'est la même famille, à la même place, entre [[Qeros|Qéřos]] et [[Padon|Pādōn]]. Elle fait partie des [[Netinim|nəthīnīm]], les serviteurs attachés au temple. À la fin de la liste, on apprend le nombre de tous ces serviteurs, avec les descendants de ceux de [[Shelomoh|Shəlomoh]] : 392 (*Esdras* 2:58).
 
 ## D'où nous le savons
 

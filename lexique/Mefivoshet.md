@@ -13,7 +13,7 @@
 
 (*Məfīvoshèth* / מְפִיבֹשֶׁת) — La fin est claire : *boshèth* (בֹּשֶׁת), ==la honte==. Le début est débattu, et l'ONT ne tranche pas.
 
-Les Chroniques lui donnent un autre nom : *Məřīv Baʿal* (מְרִיב בַּעַל, *1 Chroniques* 8:34 ; 9:40). On l'a compris comme « *Baʿal est mon défenseur* », ou comme « *le héros de [[Baʿal]]* » ; rien n'est sûr. Le même échange touche son oncle, *ʾĪsh-boshèth* dans *Shəmūʾél*, *ʾÈshbāʿal* dans les Chroniques (*1 Chroniques* 8:33), et [[Gidʿōn]], dont le surnom *Yəřubbaʿal* devient *Yəřubbèshèth* (*2 Samuel* 11:21).
+Les Chroniques lui donnent un autre nom : *Məřīv Baʿal* (מְרִיב בַּעַל, *1 Chroniques* 8:34 ; 9:40). On l'a compris comme « *Baʿal est mon défenseur* », ou comme « *le héros de [[Baʿal]]* » ; rien n'est sûr. Le même échange touche son oncle, *ʾĪsh-boshèth* dans *Shəmūʾél*, [[ʾIsh-Boshet|ʾÈshbāʿal]] dans les Chroniques (*1 Chroniques* 8:33), et [[Gidʿōn]], dont le surnom [[Gidʿon|Yəřubbaʿal]] devient [[Gidʿon|Yəřubbèshèth]] (*2 Samuel* 11:21).
 
 Partout le même geste : ==là où le nom portait *baʿal*, le texte de *Shəmūʾél* écrit *boshèth*==. *Baʿal* veut dire « maître », et il a pu nommer **YHWH** lui-même avant d'être réservé au dieu des voisins — *Osée* 2:18 (2:16) annonce le jour où l'on ne dira plus *baʿlī*. Le nom de cet homme porte donc, très probablement, ==la trace d'une correction== : on a remplacé un mot devenu gênant par « honte ».
 

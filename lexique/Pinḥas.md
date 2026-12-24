@@ -45,7 +45,7 @@ Un troisième Pīnəḥās paraît au retour d'exil, dans une liste (*Esdras* 8:
 
 L'autre [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] sert à [[Shiloh]], avec son frère [[Ḥofni|Ḥofnī]]. Le texte les juge en une ligne : « *les fils d'[[ʿEli-kohen-à-Shiloh|ʿÉlī]] étaient des fils de vaurien, ils ne connaissaient pas* **YHWH** » (*1 Samuel* 2:12).
 
-Ils emportent le coffre au combat contre les [[Pelishtim|Pəlishtīm]]. Le coffre est pris, et ils meurent tous les deux (*1 Samuel* 4:11). La femme de Pīnəḥās accouche à la nouvelle et nomme l'enfant *ʾĪ-Khāvōd* — « *où est la* **kāvōd** *?* », ou « *plus de* **kāvōd** » : le petit mot *ʾi* peut dire l'un ou l'autre. Car, dit-elle, ==la **kāvōd** est exilée de [[Yisraʾel|Yisřāʾél]]== (4:21).
+Ils emportent le coffre au combat contre les [[Pelishtim|Pəlishtīm]]. Le coffre est pris, et ils meurent tous les deux (*1 Samuel* 4:11). La femme de Pīnəḥās accouche à la nouvelle et nomme l'enfant [[ʾI-Khavod|ʾĪ-Khāvōd]] — « *où est la* **kāvōd** *?* », ou « *plus de* **kāvōd** » : le petit mot *ʾi* peut dire l'un ou l'autre. Car, dit-elle, ==la **kāvōd** est exilée de [[Yisraʾel|Yisřāʾél]]== (4:21).
 
 Deux hommes, un seul nom, une seule charge. ==L'un arrête la plaie ; l'autre perd le coffre.==
 

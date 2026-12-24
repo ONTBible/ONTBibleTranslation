@@ -15,7 +15,7 @@
 
 ## Le kohén dans le hékhāl
 
-Zəkhařyāh, **kohén** de la classe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]], au temps de *Hērōdēs* (Hérode), roi de [[Yehudah|Yəhūdāh]] (*Luc* 1:5). La classe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] est ==le huitième des vingt-quatre tours de service== que *1 Chroniques* attribue aux **kohănīm** par le sort (*1 Chroniques* 24:10). Sa femme, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], est ==des filles d'[[ʾAharon|ʾAhăřon]]== : les deux maisons sont de **kohănīm**. « *Tous deux étaient* **tsaddīqīm** *devant* **ʾĔlohīm** », et ils n'ont pas d'enfant ; ils sont avancés dans leurs jours (*Luc* 1:6-7).
+Zəkhařyāh, **kohén** de la classe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]], au temps de [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] (Hérode), roi de [[Yehudah|Yəhūdāh]] (*Luc* 1:5). La classe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] est ==le huitième des vingt-quatre tours de service== que *1 Chroniques* attribue aux **kohănīm** par le sort (*1 Chroniques* 24:10). Sa femme, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], est ==des filles d'[[ʾAharon|ʾAhăřon]]== : les deux maisons sont de **kohănīm**. « *Tous deux étaient* **tsaddīqīm** *devant* **ʾĔlohīm** », et ils n'ont pas d'enfant ; ils sont avancés dans leurs jours (*Luc* 1:6-7).
 
 Le sort le désigne pour offrir l'encens dans le *hékhāl* (*Luc* 1:9). ==[[Gavřīʾél]] s'y tient, à droite de l'autel==, et lui annonce un fils. Il demande à quoi il connaîtra la chose (*Luc* 1:18), et il reçoit le silence : ==muet jusqu'à la naissance==. Quand on veut nommer l'enfant comme son père, il demande une tablette et écrit : « [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *est son nom* » (*Luc* 1:63). Alors sa bouche s'ouvre.
 
@@ -23,7 +23,7 @@ Le sort le désigne pour offrir l'encens dans le *hékhāl* (*Luc* 1:9). ==[[Gav
 
 Il est rempli de **Řūaḥ ha-Qodèsh**, et il parle comme parlent les **nəvīʾīm** (*Luc* 1:67). Son chant dit, entre autres, que **ʾĔlohīm** a voulu ==se souvenir de sa **Bəřīth** sainte, du serment== juré à [[ʾAvřāhām]] (*Luc* 1:72-73).
 
-*Zəkhařyāh*, **YHWH** se souvient. *ʾĔlīshèvaʿ*, sa femme, ==mon **ʾÉl** est serment==. ==Les deux noms sont dans la phrase.== [[Loukas|Lūqās]] écrit en grec et ne le relève pas ; c'est l'hébreu derrière les noms qui le fait entendre à l'ONT.
+*Zəkhařyāh*, **YHWH** se souvient. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], sa femme, ==mon **ʾÉl** est serment==. ==Les deux noms sont dans la phrase.== [[Loukas|Lūqās]] écrit en grec et ne le relève pas ; c'est l'hébreu derrière les noms qui le fait entendre à l'ONT.
 
 ## Voir aussi
 

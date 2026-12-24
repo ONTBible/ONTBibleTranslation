@@ -20,7 +20,7 @@ Elle est loin de la mer, sur un haut plateau, au cœur de la Turquie d'aujourd'h
 
 ==Ce jour-là, presque toute la ville vient écouter== (*Actes* 13:44). Cette foule rend jaloux une partie des [[Yehudah|Yəhūdīm]]. Ils contredisent [[Shaʾul-de-Tarsos|Shāʾūl]]. Il répond qu'il se tourne vers les **gōyim**, les autres peuples. Ses adversaires montent contre lui des femmes et des hommes importants de la ville, et on le chasse avec [[Barnabas]]. Les deux hommes secouent la poussière de leurs pieds et partent (*Actes* 13:50-51).
 
-On les poursuit. À [[Lustra]], des gens venus d'Antiokheia et d'Ikonion retournent la foule et jettent des pierres à [[Shaʾul-de-Tarsos|Shāʾūl]]. On le croit mort (*Actes* 14:19). Il se relève, et il revient pourtant voir les disciples d'Antiokheia (*Actes* 14:21). Il s'en souviendra encore dans une lettre à [[Timoteos|Timotheos]] (*2 Timothée* 3:11).
+On les poursuit. À [[Lustra]], des gens venus d'Antiokheia et d'[[Ikonion]] retournent la foule et jettent des pierres à [[Shaʾul-de-Tarsos|Shāʾūl]]. On le croit mort (*Actes* 14:19). Il se relève, et il revient pourtant voir les disciples d'Antiokheia (*Actes* 14:21). Il s'en souviendra encore dans une lettre à [[Timoteos|Timotheos]] (*2 Timothée* 3:11).
 
 ## Voir aussi
 

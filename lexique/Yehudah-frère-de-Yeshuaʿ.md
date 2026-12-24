@@ -36,7 +36,7 @@ Les Douze comptent un autre [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]
 
 ## Ses petits-fils devant l'empereur
 
-*Hēgēsippos* (Hégésippe), un auteur du IIᵉ siècle dont *Eusebios* de *Kaisareia* (Eusèbe de Césarée) a gardé des pages, raconte une scène (*Histoire ecclésiastique* 3, 19-20).
+*Hēgēsippos* (Hégésippe), un auteur du IIᵉ siècle dont *Eusebios* de [[Kaisareia-au-bord-de-la-mer|Kaisareia]] (Eusèbe de Césarée) a gardé des pages, raconte une scène (*Histoire ecclésiastique* 3, 19-20).
 
 Sous l'empereur *Domitianus* (Domitien), on dénonce les petits-fils de Yəhūdāh, qu'on disait frère du maître par le sang : ils sont de la maison de [[Dāwid]]. On les amène devant lui. Il leur demande ce qu'ils possèdent. Une terre de trente-neuf arpents, répondent-ils, qu'ils travaillent eux-mêmes et dont ils paient l'impôt. ==Ils montrent leurs mains==, durcies par le travail. L'empereur les tient pour des gens simples, et les renvoie.
 

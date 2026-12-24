@@ -17,7 +17,7 @@ Le nom ne suffisant pas à dire qui, le texte ajoute un surnom : ==« qu'on app
 
 ## À Antiokheia
 
-Dans le **qāhāl** d'*Antiokheia* (Antioche), il y a des **nəvīʾīm** et des maîtres, et les *Gəvūřōth* en donnent les noms : [[Barnabas]], ==Shimʿōn qu'on appelle Niger==, *Loukios* le *Kurēnaios* (Lucius de Cyrène), [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], nourri avec *Hērōdēs* (Hérode) le tétrarque, et [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes des apôtres* 13:1).
+Dans le **qāhāl** d'[[Antiokheia-de-Syrie|Antiokheia]] (Antioche), il y a des **nəvīʾīm** et des maîtres, et les *Gəvūřōth* en donnent les noms : [[Barnabas]], ==Shimʿōn qu'on appelle Niger==, [[Loukios|Loukios]] le [[Kurene|Kurēnaios]] (Lucius de Cyrène), [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], nourri avec [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] (Hérode) le tétrarque, et [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes des apôtres* 13:1).
 
 Pendant qu'ils assurent le service et qu'ils jeûnent, la **Řūaḥ ha-Qodèsh** dit : « *mettez-moi à part [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour l'œuvre à laquelle je les ai appelés* » (13:2). Alors, après avoir jeûné et prié, on leur pose les mains, et on les laisse partir (13:3). Le texte ne dit pas qui pose les mains : ceux qu'il vient de nommer, ou le **qāhāl** entier. Ce verset est le seul qui nomme Shimʿōn Niger. Mais c'est de son assemblée que [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] partent sur les routes.
 

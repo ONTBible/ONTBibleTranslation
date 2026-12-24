@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*hā-ʾÈzřāḥī* / הָאֶזְרָחִי). C'est un surnom de famille. Il veut sans doute dire « celui de la maison de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] ». En hébreu, on y retrouve les trois lettres de *Zèřaḥ*. Il ressemble aussi à *ʾèzřāḥ*, celui qui est né dans le pays.
+(*hā-ʾÈzřāḥī* / הָאֶזְרָחִי). C'est un surnom de famille. Il veut sans doute dire « celui de la maison de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] ». En hébreu, on y retrouve les trois lettres de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Il ressemble aussi à *ʾèzřāḥ*, celui qui est né dans le pays.
 
 ## Deux hommes célèbres
 

@@ -14,7 +14,7 @@
 - ==Mon roi est **tsèdèq**.== C'est ainsi que se construisent beaucoup de noms anciens, et *Tsèdèq* pourrait même y être un nom divin de la ville.
 - ==Roi de **tsèdèq**.== Josèphe l'entendait ainsi au premier siècle : « *le roi juste* ».
 
-Un autre roi porte un nom bâti pareil : *ʾĂdonī-Tsèdèq*, roi de [[Yerushalayim|Yəřūshālayim]] (*Josué* 10:1).
+Un autre roi porte un nom bâti pareil : [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]], roi de [[Yerushalayim|Yəřūshālayim]] (*Josué* 10:1).
 
 ## Du pain et du vin
 

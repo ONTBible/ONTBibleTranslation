@@ -23,7 +23,7 @@ Puis [[Dawid|Dāwid]] lui-même, chassé par son fils [[ʾAvshalom|ʾAvshālōm]
 
 ## Le puits couvert de grain
 
-Le même jour, ou presque, deux messagers courent prévenir [[Dawid|Dāwid]] : [[Yonatan|Yəhōnāthān]] et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]. On les a vus. À Baḥūřīm, ils descendent dans le puits d'une cour. [[La-femme-de-Baḥurim|La femme de la maison]] étend une couverture sur le trou et répand du grain dessus (17:18-19). Ceux qui les cherchent repartent sans rien trouver.
+Le même jour, ou presque, deux messagers courent prévenir [[Dawid|Dāwid]] : [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]] et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]. On les a vus. À Baḥūřīm, ils descendent dans le puits d'une cour. [[La-femme-de-Baḥurim|La femme de la maison]] étend une couverture sur le trou et répand du grain dessus (17:18-19). Ceux qui les cherchent repartent sans rien trouver.
 
 Le même village a donc jeté des pierres au roi et sauvé ses messagers.
 

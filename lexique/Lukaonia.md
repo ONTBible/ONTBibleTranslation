@@ -12,7 +12,7 @@
 
 ## Un pays qui parle sa langue
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas|Barnabas]] fuient. À Ikonion, on veut leur jeter des pierres. Ils passent alors « *dans les villes de Lukaonia,* [[Lustra|Lustra]] *et* [[Derbe|Derbē]]*, et le pays autour* » (*Actes* 14:6).
+[[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas|Barnabas]] fuient. À [[Ikonion]], on veut leur jeter des pierres. Ils passent alors « *dans les villes de Lukaonia,* [[Lustra|Lustra]] *et* [[Derbe|Derbē]]*, et le pays autour* » (*Actes* 14:6).
 
 C'est une grande plaine sèche, sans arbres, au cœur de la Turquie d'aujourd'hui. Des troupeaux de moutons y paissaient. À [[Lustra|Lustra]], un homme guéri se met à marcher, et la foule crie en *lukaonisti*, la langue du pays (14:11). Il ne reste presque rien de cette langue : quelques noms de gens et de lieux.
 

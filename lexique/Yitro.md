@@ -19,7 +19,7 @@ Le texte appelle le beau-père de [[Mosheh|Moshèh]] de plusieurs façons :
 
 - *Řəʿūʾél* — « ami d'**ʾÉl** » — quand [[Mosheh|Moshèh]] arrive chez lui (*Exode* 2:18) ;
 - *Yèthèř* puis *Yithřō*, dans le même verset (*Exode* 4:18), et *Yithřō* ensuite (*Exode* 3:1 ; 18) ;
-- et *Nombres* 10:29 nomme un *Ḥovāv*, « *fils de Řəʿūʾél, le [[Midyan|Midyānī]], beau-père de [[Mosheh|Moshèh]]* ».
+- et *Nombres* 10:29 nomme un [[Ḥovav|Ḥovāv]], « *fils de Řəʿūʾél, le [[Midyan|Midyānī]], beau-père de [[Mosheh|Moshèh]]* ».
 
 Est-ce un seul homme sous plusieurs noms, un titre et un nom, ou deux hommes d'une même famille ? Le mot *ḥothén* dit d'ordinaire le père de l'**ʾishshāh** ; un mot arabe parent dit plus largement un parent par alliance. *Juges* 4:11 donne ce titre à [[Ḥovav|Ḥovāv]]. Les anciens se partageaient déjà. Rashi compte sept noms pour un seul homme, puis rapporte un autre avis : *Řəʿūʾél* serait le père de *Yithřō*, car des enfants appellent aussi « père » le père de leur père. Ibn Ezra suit cet avis, à cause de *Nombres* 10:29. ==Le texte ne résout pas.==
 

@@ -13,7 +13,7 @@
 
 ## Paltī ou Pəlōnī
 
-Ḥèlèts est l'un des Trente, la troupe d'élite de [[Dawid|Dāwid]]. Une liste l'appelle « *le Paltī* » (*2 Samuel* 23:26). L'autre écrit « *le Pəlōnī* » (*1 Chroniques* 11:27). Ces surnoms disent d'ordinaire le lieu ou la famille d'un homme. On ne sait pas lequel des deux est le bon.
+Ḥèlèts est l'un des Trente, la troupe d'élite de [[Dawid|Dāwid]]. Une liste l'appelle « *le Paltī* » (*2 Samuel* 23:26). L'autre écrit « [[Peloni|le Pəlōnī]] » (*1 Chroniques* 11:27). Ces surnoms disent d'ordinaire le lieu ou la famille d'un homme. On ne sait pas lequel des deux est le bon.
 
 ## Le septième mois
 

@@ -35,7 +35,7 @@ Nāthān ne commence pas par l'accusation. Il raconte ==une histoire de bêtes==
 
 ### Celui qui nomme, et celui qui fait roi
 
-Quand naît [[Shelomoh|Shəlomoh]], Nāthān est envoyé de nouveau, et par sa main l'enfant ==reçoit un second nom== : *Yədīdəyāh*, ==l'aimé de *Yāh*== (*2 Samuel* 12:25). À la fin, le roi est vieux, et [[ʾĂdoniyyāh]] se fait déjà acclamer. C'est Nāthān qui monte le plan avec [[Bat-Shevaʿ|Bath-Shèvaʿ]], qui entre chez le roi au bon moment, et qui ==oint [[Shelomoh|Shəlomoh]] avec [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] le **kohén**== à la source du [[Gīḥōn]] (*1 Rois* 1:11-45). Le **nāvīʾ** qui avait dit non à une maison de pierre ==fait le roi qui la bâtira==.
+Quand naît [[Shelomoh|Shəlomoh]], Nāthān est envoyé de nouveau, et par sa main l'enfant ==reçoit un second nom== : [[Shelomoh|Yədīdəyāh]], ==l'aimé de *Yāh*== (*2 Samuel* 12:25). À la fin, le roi est vieux, et [[ʾĂdoniyyāh]] se fait déjà acclamer. C'est Nāthān qui monte le plan avec [[Bat-Shevaʿ|Bath-Shèvaʿ]], qui entre chez le roi au bon moment, et qui ==oint [[Shelomoh|Shəlomoh]] avec [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] le **kohén**== à la source du [[Gīḥōn]] (*1 Rois* 1:11-45). Le **nāvīʾ** qui avait dit non à une maison de pierre ==fait le roi qui la bâtira==.
 
 ## Trois titres dans un verset
 

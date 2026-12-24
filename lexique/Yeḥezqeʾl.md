@@ -51,7 +51,7 @@ Une chose à savoir : ==le livre n'emploie jamais le mot **mèřkāvāh**==. C'e
 
 Le texte hébreu porte ce nom trois fois. La troisième est ==un autre homme== : le chef de la vingtième des classes de **kohén**, au temps de [[Dāwid]] (*1 Chroniques* 24:16).
 
-Le livre parle aussi d'un *Danʾel* juste et sage, avec [[Noaḥ]] et [[ʾIyyōv]] (*Ézéchiel* 14:14 ; 28:3). Est-ce [[Dāniyyéʾl]], ou un sage plus ancien ? ==L'ONT ne tranche pas.==
+Le livre parle aussi d'un [[Daniyyeʾl|Danʾel]] juste et sage, avec [[Noaḥ]] et [[ʾIyyōv]] (*Ézéchiel* 14:14 ; 28:3). Est-ce [[Dāniyyéʾl]], ou un sage plus ancien ? ==L'ONT ne tranche pas.==
 
 ## Voir aussi
 

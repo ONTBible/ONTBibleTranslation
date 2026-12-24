@@ -29,7 +29,7 @@ Plus tard, le **mèlèkh** lui parle encore en cachette. Si l'on te questionne, 
 
 Six autres personnes le portent.
 
-- [[Yonatan|Yōnāthān, fils d'ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, fils d'ʾÈvyāthāř]]
 - [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de Shəmaʿyāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, envoyé par Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, fils de Géřəshom]]

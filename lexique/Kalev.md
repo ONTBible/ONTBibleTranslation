@@ -55,7 +55,7 @@ Les *Chroniques* nomment aussi un [[Kalev-fils-de-Ḥetsron|Kālév]] fils de [[
 
 Celui qui a vu avec lui : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], fils de [[Nūn]]. Ce qu'ils ont vu : [[Ḥèvřōn]], les [[ʿĂnāqīm]] et [[ʿĂnāq]], les **nəfīlīm**.
 
-Sa tribu : [[Yehudah|Yəhūdāh]]. Le *Ḥūř* des Chroniques : [[Ḥur-de-Yehudah|Ḥūř]].
+Sa tribu : [[Yehudah|Yəhūdāh]]. Le [[Ḥur-de-Yehudah|Ḥūř]] des Chroniques : [[Ḥur-de-Yehudah|Ḥūř]].
 
 **řūaḥ**, pour l'« autre » qui était avec lui.
 

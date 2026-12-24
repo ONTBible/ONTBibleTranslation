@@ -10,7 +10,7 @@
 
 ## Un nom qui a peut-être changé en route
 
-On a pensé à *ʾAlmōdād*, un descendant de [[Shem-fils-de-Noaḥ|Shém]] nommé dans la *Genèse* (*Genèse* 10:26). Un nom hébreu recopié en grec, siècle après siècle, peut finir par être méconnaissable. Ce n'est qu'une supposition.
+On a pensé à [[ʾAlmodad|ʾAlmōdād]], un descendant de [[Shem-fils-de-Noaḥ|Shém]] nommé dans la *Genèse* (*Genèse* 10:26). Un nom hébreu recopié en grec, siècle après siècle, peut finir par être méconnaissable. Ce n'est qu'une supposition.
 
 Dans la liste, Elmōdam est le fils de [[ʿEr-fils-de-Yeshuaʿ|ʿÉř]] et le père de [[Kosam|Kōsam]] (*Luc* 3:28).
 

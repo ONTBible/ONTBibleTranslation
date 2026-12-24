@@ -16,7 +16,7 @@
 
 [[Yisraʾel|Yisřāʾél]] contourne [[ʾEdom|ʾĔdōm]] par le désert. Le peuple est à bout. Des serpents le mordent, beaucoup meurent, et [[Mosheh|Moshèh]] dresse sur une perche un serpent de cuivre : qui le regarde vit (*Nombres* 21:6-9).
 
-La phrase d'après est toute simple : « *Les fils de [[Yisraʾel|Yisřāʾél]] partirent, et ils campèrent à ʾOvoth* » (*Nombres* 21:10). ==La marche reprend.== L'arrêt suivant est ʿIyyé hā-[[ʿAvarim|ʿĂvāřīm]], dans le désert, en face de [[Moʾav|Mōʾāv]], « *du côté du soleil levant* » (*Nombres* 21:11).
+La phrase d'après est toute simple : « *Les fils de [[Yisraʾel|Yisřāʾél]] partirent, et ils campèrent à ʾOvoth* » (*Nombres* 21:10). ==La marche reprend.== L'arrêt suivant est [[ʿIyye-ha-ʿAvarim|ʿIyyé hā-ʿĂvāřīm]], dans le désert, en face de [[Moʾav|Mōʾāv]], « *du côté du soleil levant* » (*Nombres* 21:11).
 
 La grande liste des étapes place ʾOvoth au même endroit de la route, juste après [[Punon|Pūnon]] (*Nombres* 33:43-44).
 

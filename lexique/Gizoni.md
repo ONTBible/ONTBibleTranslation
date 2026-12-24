@@ -14,7 +14,7 @@
 
 [[Dawid|Dāwid]] a une troupe d'élite. Dans la liste de ses hommes, on lit « *les fils de Hāshém le Gizōnī* » (*1 Chroniques* 11:34).
 
-L'autre liste écrit seulement « *les fils de* [[Yashen|Yāshén]] » (*2 Samuel* 23:32). Le surnom y manque. On a pensé à une faute de copiste pour *Gūnī*, le nom d'une famille issue de [[Guni-fils-de-Naftali|Gūnī, fils de Naftālī]]. Rien ne permet de trancher.
+L'autre liste écrit seulement « *les fils de* [[Yashen|Yāshén]] » (*2 Samuel* 23:32). Le surnom y manque. On a pensé à une faute de copiste pour [[Guni-fils-de-Naftali|Gūnī]], le nom d'une famille issue de [[Guni-fils-de-Naftali|Gūnī, fils de Naftālī]]. Rien ne permet de trancher.
 
 ## Voir aussi
 

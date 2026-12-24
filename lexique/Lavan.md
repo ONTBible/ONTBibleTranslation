@@ -31,7 +31,7 @@
 
 Il finit par la question qui le brûle : « *pourquoi as-tu volé mes **ʾĕlohīm** ?* » (*Genèse* 31:30). Il fouille la tente de [[Řāḥél]], qui est assise dessus.
 
-Ils dressent enfin un monceau de pierres comme témoin entre eux. Lāvān le nomme dans sa langue, *Yəgař Sāhădūthāʾ* ; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dans la sienne, *Galʿéd* — ==le même sens, le monceau du témoin, en deux langues== (*Genèse* 31:47). Ces deux mots sont ==le seul araméen de toute la *Tōřāh*==, et ils sont dans la bouche de Lāvān. Le nom hébreu est proche de celui du pays de [[Gilʿād]].
+Ils dressent enfin un monceau de pierres comme témoin entre eux. Lāvān le nomme dans sa langue, [[Gilʿad|Yəgař Sāhădūthāʾ]] ; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dans la sienne, [[Gilʿad|Galʿéd]] — ==le même sens, le monceau du témoin, en deux langues== (*Genèse* 31:47). Ces deux mots sont ==le seul araméen de toute la *Tōřāh*==, et ils sont dans la bouche de Lāvān. Le nom hébreu est proche de celui du pays de [[Gilʿād]].
 
 ## Voir aussi
 

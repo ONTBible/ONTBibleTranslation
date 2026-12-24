@@ -17,7 +17,7 @@
 
 [[Dawid|Dāwid]] va les chercher. On les enterre « *au pays de [[Binyamin|Binyāmin]], à Tsélāʿ, dans le tombeau de [[Qish|Qīsh]], son père* » (*2 Samuel* 21:14). Le roi rentre ainsi parmi les siens.
 
-La ville est aussi dans la liste de [[Binyamin|Binyāmin]] (*Josué* 18:28). Le mot suivant y est *hā-ʾÈlèf*. On ne sait pas s'il s'agit d'une seconde ville ou de la fin du même nom. L'endroit n'a pas été retrouvé.
+La ville est aussi dans la liste de [[Binyamin|Binyāmin]] (*Josué* 18:28). Le mot suivant y est [[ʾElef|hā-ʾÈlèf]]. On ne sait pas s'il s'agit d'une seconde ville ou de la fin du même nom. L'endroit n'a pas été retrouvé.
 
 ## Voir aussi
 

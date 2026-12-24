@@ -17,7 +17,7 @@
 
 Le roi d'[[ʾAssur|ʾAshshūř]] a vidé les villes de [[Shomron|Shoməřōn]] de leurs habitants. Il les remplit avec d'autres peuples vaincus. Il en fait venir de [[Bavel|Bāvèl]], de [[Kutah|Kūthāh]], de ʿAwwāʾ, de [[Ḥamat|Ḥămāth]] et de [[Sefarwayim|Səfařwayim]] (*2 Rois* 17:24).
 
-Chaque groupe refait ses dieux dans sa nouvelle ville (*2 Rois* 17:29). Ceux de ʿAwwāʾ font Nivḥaz et Tařtāq (*2 Rois* 17:31). Ces deux noms ne reviennent nulle part ailleurs dans la Bible.
+Chaque groupe refait ses dieux dans sa nouvelle ville (*2 Rois* 17:29). Ceux de ʿAwwāʾ font [[Nivḥaz]] et [[Tartaq|Tařtāq]] (*2 Rois* 17:31). Ces deux noms ne reviennent nulle part ailleurs dans la Bible.
 
 ## Un nom crié devant la muraille
 

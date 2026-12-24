@@ -34,7 +34,7 @@ Toute l'histoire du peuple repasse par cette épaule.
 
 Le vieux [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] avait joué avec le nom. À [[Yosef-fils-de-Yaʿaqov|Yōséf]], il donne « *une épaule de plus qu'à tes frères* » (*Genèse* 48:22) : une part, et une ville. ==L'hébreu dit les deux d'un seul mot.==
 
-La ville s'appelle aujourd'hui Naplouse, du grec *Neapolis*, « ville neuve ».
+La ville s'appelle aujourd'hui Naplouse, du grec [[Neapolis|Neapolis]], « ville neuve ».
 
 ## Voir aussi
 

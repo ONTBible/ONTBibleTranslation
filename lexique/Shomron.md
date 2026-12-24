@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Shoməřōn* / שֹׁמְרוֹן) — le texte en donne lui-même l'origine. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], roi de [[Yisřāʾél]], achète une colline à un homme nommé *Shèmèř*, pour deux talents d'argent ; il y bâtit une ville, ==et l'appelle du nom de [[Shemer-proprietaire-de-la-montagne|Shèmèř]], le maître de la colline== (*1 Rois* 16:24).
+(*Shoməřōn* / שֹׁמְרוֹן) — le texte en donne lui-même l'origine. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], roi de [[Yisřāʾél]], achète une colline à un homme nommé [[Shemer-proprietaire-de-la-montagne|Shèmèř]], pour deux talents d'argent ; il y bâtit une ville, ==et l'appelle du nom de [[Shemer-proprietaire-de-la-montagne|Shèmèř]], le maître de la colline== (*1 Rois* 16:24).
 
 Sous le nom de l'homme, il y a une racine : *shāmař* (שָׁמַר), ==garder, veiller==. *Shoməřōn*, c'est aussi ==le lieu de garde, le poste de guet==. Les deux ne s'excluent pas — un homme qui s'appelait *garde* a vendu la colline qui garde.
 

@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*ʾĂřammī* / אֲרַמִּי) veut dire « du peuple d'[[ʾAram|ʾĂřām]] ». Pour une femme, on dit *ʾĂřammiyyāh*. La Bible ne donne pas le nom propre de celle-ci.
+(*ʾĂřammī* / אֲרַמִּי) veut dire « du peuple d'[[ʾAram|ʾĂřām]] ». Pour une femme, on dit [[ʾAram|ʾĂřammiyyāh]]. La Bible ne donne pas le nom propre de celle-ci.
 
 ## Une étrangère à l'origine d'une tribu
 

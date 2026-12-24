@@ -39,7 +39,7 @@ Le nom lui-même bouge d'une copie à l'autre : *zukhe*, *zukhej*, *zukhij*. La 
 
 ## Ce qu'il voulait peut-être dire
 
-Personne ne le sait. Un éditeur du texte, Ryszard Rubinkiewicz, y voit sans doute le nom de *Kōřèsh*, Cyrus, le roi des Perses. D'autres noms d'idoles, dans ce livre, ont l'air de cacher un pays ou une moquerie.
+Personne ne le sait. Un éditeur du texte, Ryszard Rubinkiewicz, y voit sans doute le nom de [[Koresh|Kōřèsh]], Cyrus, le roi des Perses. D'autres noms d'idoles, dans ce livre, ont l'air de cacher un pays ou une moquerie.
 
 C'est pourquoi le nom garde ici la forme que donnent les traductions du slavon. Lui rendre des lettres hébraïques serait les inventer.
 

@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Yishay* / יִשַׁי) — Isaï dans nos Bibles. L'origine du nom est ==incertaine==. On y a cherché *yésh* (יֵשׁ), « il y a », suivi du nom de *Yāh*. Mais les Chroniques l'écrivent une fois *ʾĪshay* (*1 Chroniques* 2:13), et d'autres y voient alors la forme courte d'*ʾĂvīshay*, qui est aussi le nom d'un de ses petits-fils. Aucune des deux explications n'est établie.
+(*Yishay* / יִשַׁי) — Isaï dans nos Bibles. L'origine du nom est ==incertaine==. On y a cherché *yésh* (יֵשׁ), « il y a », suivi du nom de *Yāh*. Mais les Chroniques l'écrivent une fois *ʾĪshay* (*1 Chroniques* 2:13), et d'autres y voient alors la forme courte d'[[ʾAvishay|ʾĂvīshay]], qui est aussi le nom d'un de ses petits-fils. Aucune des deux explications n'est établie.
 
 ## Ce que le corpus en fait
 

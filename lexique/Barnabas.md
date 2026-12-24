@@ -13,7 +13,7 @@
 
 ## Un champ vendu
 
-Barnabas est un *Léwī*, né dans une famille installée sur l'île de [[Kupros]]. Il possède un champ. Il le vend, apporte l'argent et le pose aux pieds des **shəlīḥīm** (*Actes* 4:37). À [[Yerushalayim|Yəřūshālayim]], les disciples mettent alors leurs biens en commun.
+Barnabas est un [[Lewi|Léwī]], né dans une famille installée sur l'île de [[Kupros]]. Il possède un champ. Il le vend, apporte l'argent et le pose aux pieds des **shəlīḥīm** (*Actes* 4:37). À [[Yerushalayim|Yəřūshālayim]], les disciples mettent alors leurs biens en commun.
 
 ## Il se porte garant de Shāʾūl
 

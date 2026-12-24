@@ -26,7 +26,7 @@ Une génération plus tard, son fils [[Yitsḥaq|Yitsḥāq]] s'installe au mêm
 
 Puis vient l'histoire de l'eau (*Genèse* 26:15-22). Les [[Pelishtim|Pəlishtīm]] avaient bouché avec de la terre les puits d'[[ʾAvraham|ʾAvřāhām]]. [[Yitsḥaq|Yitsḥāq]] les rouvre, et leur rend les noms que son père leur avait donnés.
 
-Il en creuse d'autres. Au premier, on se dispute. Au deuxième aussi. Au troisième, plus personne ne dit rien. Il l'appelle *Řəḥovōth*, « les larges espaces ».
+Il en creuse d'autres. Au premier, on se dispute. Au deuxième aussi. Au troisième, plus personne ne dit rien. Il l'appelle [[Reḥovot|Řəḥovōth]], « les larges espaces ».
 
 Ensuite le roi de Gəřāř vient le voir. Ils mangent ensemble, ils font un serment, et se quittent « *en* **shālōm** » (26:31). ==Il n'a pas gagné la bataille des puits. Il a creusé plus loin, jusqu'à ce qu'elle s'arrête.==
 

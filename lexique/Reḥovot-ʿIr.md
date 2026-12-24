@@ -25,7 +25,7 @@ Des savants pensent donc que *Genèse* 10:11 parle d'un quartier de [[Ninweh|Nī
 
 ## D'autres places
 
-Le même mot nomme aussi un puits. Les bergers se disputaient chaque trou d'eau, et [[Yitsḥaq|Yitsḥāq]] en creusait un nouveau plus loin. Au troisième, plus de dispute. Il l'appelle *Řəḥovōth* : « *car maintenant **YHWH** nous a mis au large* » (*Genèse* 26:22).
+Le même mot nomme aussi un puits. Les bergers se disputaient chaque trou d'eau, et [[Yitsḥaq|Yitsḥāq]] en creusait un nouveau plus loin. Au troisième, plus de dispute. Il l'appelle [[Reḥovot|Řəḥovōth]] : « *car maintenant **YHWH** nous a mis au large* » (*Genèse* 26:22).
 
 ## Voir aussi
 

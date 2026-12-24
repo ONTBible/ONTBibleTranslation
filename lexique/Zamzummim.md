@@ -31,7 +31,7 @@ Le verset fait partie d'un passage qui ==répète trois fois le même geste==, p
 
 Un quatrième cas s'y ajoute, en une phrase : les [[Kaftorim|Kaftořīm]], sortis de [[Kaftorim|Kaftōř]], ont détruit les [[ʿAwwim|ʿAwwīm]] près de [[ʿAzzah|ʿAzzāh]], et habité à leur place (2:23).
 
-Pour les deux premiers, le texte nomme le peuple ancien ==dans la langue de celui qui l'a remplacé==. Et pour les trois voisins, **YHWH** dit avoir ==donné== le pays : *ʿĀř* aux fils de [[Lōt]], [[Séʿīř]] à [[ʿÉsāw]]. Juste avant, *Deutéronome* 2:19 a donné l'ordre : ne touche pas aux fils d'[[ʿAmmōn]], *car c'est aux fils de [[Lōt]] que j'ai donné ce pays*.
+Pour les deux premiers, le texte nomme le peuple ancien ==dans la langue de celui qui l'a remplacé==. Et pour les trois voisins, **YHWH** dit avoir ==donné== le pays : [[ʿAr|ʿĀř]] aux fils de [[Lōt]], [[Séʿīř]] à [[ʿÉsāw]]. Juste avant, *Deutéronome* 2:19 a donné l'ordre : ne touche pas aux fils d'[[ʿAmmōn]], *car c'est aux fils de [[Lōt]] que j'ai donné ce pays*.
 
 ==Le texte reconnaît aux voisins une histoire à eux==, avec ses propres peuples d'avant, et le même **YHWH** au-dessus.
 

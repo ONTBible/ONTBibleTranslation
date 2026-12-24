@@ -52,7 +52,7 @@ Sa dernière parole : « *si tu reviens en* **shālōm**, **YHWH** *n'a pas par
 
 À ne pas confondre : [[Mīkhāh]], de [[Moreshet-Gat|Mōřèshèth]].
 
-Le même **shém**, porté par un autre : [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], qui entend [[Bāřūkh]] lire le rouleau de [[Yirmeyahu|Yiřməyāhū]], deux siècles et demi plus tard. Un homme d'[[ʾÈfřayim]], aux temps des juges, s'appelle lui aussi deux fois *Mīkhāyhū* avant de devenir [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] (*Juges* 17:1-4). Et le livre des *Chroniques* écrit une fois le nom du fils de [[Yimlah|Yimlāh]] *Mīkhāh*, tout court (*2 Chroniques* 18:14).
+Le même **shém**, porté par un autre : [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], qui entend [[Bāřūkh]] lire le rouleau de [[Yirmeyahu|Yiřməyāhū]], deux siècles et demi plus tard. Un homme d'[[ʾÈfřayim]], aux temps des juges, s'appelle lui aussi deux fois [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāyhū]] avant de devenir [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] (*Juges* 17:1-4). Et le livre des *Chroniques* écrit une fois le nom du fils de [[Yimlah|Yimlāh]] *Mīkhāh*, tout court (*2 Chroniques* 18:14).
 
 Les rois devant qui il parle : [[ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]]. Celui qui le frappe : [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]].
 

@@ -27,7 +27,7 @@ Il marche à la guerre avec [[ʾAḥʾav|ʾAḥʾāv]] : « *Moi comme toi, mon
 
 Un jour, une coalition de [[Mōʾāv]], d'[[ʿAmmōn]] et des gens de [[Séʿīř]] marche sur [[Yehudah|Yəhūdāh]]. ==Il a peur== (20:3). Il proclame un jeûne, et il se tient au milieu du **qāhāl**, dans la maison de **YHWH**. Sa prière finit sur une question où revient le verbe de son nom : « *Notre* **ʾĔlohīm**, *ne les jugeras-tu pas ?* » (*hă-loʾ thishpot bām* / הֲלֹא תִשְׁפָּט בָּם), 20:12. ==Le roi qui s'appelle « **YHWH** a jugé » demande à **YHWH** de juger.== Et il ajoute : « *nous ne savons pas ce que nous devons faire, mais nos yeux sont sur toi* ».
 
-La **řūaḥ** de **YHWH** vient sur un [[Lewi|Léwī]], [[Yaḥăzīʾél]] (20:14), et le roi place des chantres devant l'armée. Ils chantent : « *célébrez* **YHWH**, *car son* **ḥèsèd** *est* **lə-ʿōlām** » (20:21). Les armées ennemies se tournent les unes contre les autres. Le lieu prend un nom : ==la vallée de *Bəřākhāh*==, du verbe *bāřakh* qu'ils y adressent à **YHWH** (20:26).
+La **řūaḥ** de **YHWH** vient sur un [[Lewi|Léwī]], [[Yaḥăzīʾél]] (20:14), et le roi place des chantres devant l'armée. Ils chantent : « *célébrez* **YHWH**, *car son* **ḥèsèd** *est* **lə-ʿōlām** » (20:21). Les armées ennemies se tournent les unes contre les autres. Le lieu prend un nom : ==la vallée de [[ʿEmeq-Berakhah|Bəřākhāh]]==, du verbe *bāřakh* qu'ils y adressent à **YHWH** (20:26).
 
 [[ʾĔlīshāʿ]] lui-même ne parle au roi de [[Yisraʾel|Yisřāʾél]] ==qu'à cause de la face de Yəhōshāfāt== (*2 Rois* 3:14).
 

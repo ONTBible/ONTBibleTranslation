@@ -10,7 +10,7 @@
 
 (*Yōʾél* / יוֹאֵל) — deux noms divins accolés. *Yo-*, la forme brève du Nom qui ouvre tant de **shémōth**, et **ʾÉl**. ==**YHWH** est **ʾÉl**.== C'est la lecture la plus courante ; quelques savants cherchent le nom ailleurs, du côté du phénicien ou de l'arabe.
 
-C'est le nom d'[[ʾÉliyyāhū]] ==à l'envers==. Lui dit *ʾÉliyyāhū*, mon **ʾÉl**, c'est **YHWH**. Celui-ci dit *Yōʾél* : **YHWH**, c'est **ʾÉl**. Les deux mêmes pièces, dans l'autre ordre, et ==la même phrase==.
+C'est le nom d'[[ʾÉliyyāhū]] ==à l'envers==. Lui dit [[ʾEliyyahu|ʾÉliyyāhū]], mon **ʾÉl**, c'est **YHWH**. Celui-ci dit *Yōʾél* : **YHWH**, c'est **ʾÉl**. Les deux mêmes pièces, dans l'autre ordre, et ==la même phrase==.
 
 ## Un nom très porté
 

@@ -14,7 +14,7 @@
 
 (*Ḥizqiyyāhū* / חִזְקִיָּהוּ) — de *ḥāzaq* (*ḥāzaq* / חָזַק), ==être fort, tenir ferme==, et de *-yahu*, **YHWH**. Le nom dit ==Yāh est ma force==, ou ==Yāh a rendu fort== ; la forme permet les deux, et le texte n'explique pas lequel.
 
-Le texte l'écrit de ==quatre façons== pour le même homme : avec la finale longue *-yahu* ou la courte *-yah*, avec ou sans le préfixe *ye-*. *Ḥizqiyyāhū* est la plus fréquente. *Ḥizqiyyāh*, plus courte, ouvre son règne en *2 Rois* 18:1 et paraît en *Proverbes* 25:1. Et *Yəḥizqiyyāhū* (יְחִזְקִיָּהוּ) ajoute en tête le préfixe de l'inaccompli : ==Yāh rend fort==, une action qui se poursuit.
+Le texte l'écrit de ==quatre façons== pour le même homme : avec la finale longue *-yahu* ou la courte *-yah*, avec ou sans le préfixe *ye-*. *Ḥizqiyyāhū* est la plus fréquente. *Ḥizqiyyāh*, plus courte, ouvre son règne en *2 Rois* 18:1 et paraît en *Proverbes* 25:1. Et [[Yeḥizqiyyahu|Yəḥizqiyyāhū]] (יְחִזְקִיָּהוּ) ajoute en tête le préfixe de l'inaccompli : ==Yāh rend fort==, une action qui se poursuit.
 
 ## Ce que le corpus en fait
 

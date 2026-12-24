@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Malkām* / מַלְכָּם). En hébreu, ce mot veut dire « leur roi ». Mais les mêmes consonnes écrivent aussi *Milkom*, le nom du dieu des [[ʿAmmon|ʿAmmonīm]].
+(*Malkām* / מַלְכָּם). En hébreu, ce mot veut dire « leur roi ». Mais les mêmes consonnes écrivent aussi [[Milkom|Milkom]], le nom du dieu des [[ʿAmmon|ʿAmmonīm]].
 
 ## Un nom de l'autre côté du Yařdén
 

@@ -28,7 +28,7 @@ Peut-être le petit-fils portait-il le nom de son grand-père. Peut-être les de
 
 Sa maison : [[ʾEvyatar|ʾÈvyāthāř]] son père.
 
-Son frère : [[Yonatan|Yəhōnāthān]].
+Son frère : [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]].
 
 ## Le même nom
 

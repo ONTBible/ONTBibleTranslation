@@ -71,7 +71,7 @@ La pierre est du neuvième ou du huitième siècle avant notre ère. Quelques sa
 
 Sa maison : [[Yishai|Yishay]] son père, [[ʿŌvéd]] et [[Rut|Řūth]] avant lui, [[Mīkhal]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], [[ʾAvshālōm]], [[ʾĂdoniyyāh]], [[Shelomoh|Shəlomoh]].
 
-Autour de lui : [[Shemuʾel|Shəmūʾél]] qui l'oint, [[Shaʾul-fils-de-Qish|Shāʾūl]] qui le poursuit, [[Yonatan|Yōnāthān]] qui l'aime, [[Golyat|Golyāth]], [[Yōʾāv]], [[Natan-le-naviʾ|Nāthān]].
+Autour de lui : [[Shemuʾel|Shəmūʾél]] qui l'oint, [[Shaʾul-fils-de-Qish|Shāʾūl]] qui le poursuit, [[Yehonatan|Yəhōnāthān]] qui l'aime, [[Golyat|Golyāth]], [[Yōʾāv]], [[Natan-le-naviʾ|Nāthān]].
 
 Ses lieux : [[Beit-Leḥem|Béth Lèḥèm]], [[Ḥèvřōn]], [[Tsiyyōn]], [[Yerushalayim|Yəřūshālayim]].
 

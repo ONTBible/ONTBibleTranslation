@@ -18,7 +18,7 @@ Il aurait pu passer inaperçu, mais la liste s'arrête sur lui le temps d'une ph
 
 ## Une phrase déplacée ?
 
-Voici le problème. Partout ailleurs, les [[Pelishtim|Pəlishtīm]] viennent d'un autre endroit, *Kaftōř*. *Amos* 9:7 le dit clairement : **YHWH** a fait monter « *les* [[Pelishtim|Pəlishtīm]] *de [[Kaftorim|Kaftōř]]* ». *Jérémie* 47:4 aussi.
+Voici le problème. Partout ailleurs, les [[Pelishtim|Pəlishtīm]] viennent d'un autre endroit, [[Kaftorim|Kaftōř]]. *Amos* 9:7 le dit clairement : **YHWH** a fait monter « *les* [[Pelishtim|Pəlishtīm]] *de [[Kaftorim|Kaftōř]]* ». *Jérémie* 47:4 aussi.
 
 Or, dans la liste, les [[Kaftorim|Kaftořīm]] sont le nom suivant. Des savants pensent que la phrase était d'abord écrite après eux, et qu'un copiste l'a glissée un mot trop tôt.
 

@@ -14,7 +14,7 @@
 
 Le nom s'écrit (*Məthūshèlaḥ* / מְתוּשֶׁלַח), et son étymologie est débattue. L'explication la plus répandue y entend ==l'homme au trait==. *Méthū* serait un vieux mot pour « homme », dont la Bible garde le pluriel, *məthīm*. *Shèlaḥ* est l'arme qu'on lance ou qu'on tient : ceux qui rebâtissent le mur de [[Yerushalayim|Yəřūshālayim]] travaillent d'une main, et de l'autre tiennent le *shèlaḥ* (*Néhémie* 4:11 (4:17)).
 
-D'autres pensent que *Shèlaḥ* est ici un nom divin, ou que tout le nom vient de Babylone. Rien de cela n'est établi.
+D'autres pensent que [[Shelaḥ|Shèlaḥ]] est ici un nom divin, ou que tout le nom vient de Babylone. Rien de cela n'est établi.
 
 On propose aussi : ==quand il mourra, cela viendra==, en entendant *mūth*, mourir, et *shālaḥ*, envoyer. Les dictionnaires et le commentaire cités plus bas ne donnent pas cette lecture. Elle tient surtout à ce que disent les nombres, et il faut les regarder.
 

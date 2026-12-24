@@ -12,7 +12,7 @@
 
 (*Pənūʾél* / פְּנוּאֵל) — *pəné*, ==la face de==, et **ʾÉl** : ==Face d'ʾÉl==.
 
-C'est d'abord le nom d'un lieu : celui où [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a lutté toute une nuit et dit avoir vu **ʾĔlohīm** face à face. Le texte l'écrit *Pənīʾél* quand le lieu est nommé, puis *Pənūʾél* dès le verset suivant (voir [[Peniʾel|Pənīʾél]]). Le nom passe ensuite à des hommes : les *Chroniques* en comptent deux, l'un de [[Yehudah|Yəhūdāh]], l'autre de [[Binyāmin]] (*1 Chroniques* 4:4 ; 8:25, où l'écrit porte *Pənīʾél* et la lecture *Pənūʾél*). Celui de *Luc* ne paraît que dans le grec des *Bəsōřōth*, écrit Φανουήλ.
+C'est d'abord le nom d'un lieu : celui où [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a lutté toute une nuit et dit avoir vu **ʾĔlohīm** face à face. Le texte l'écrit [[Peniʾel|Pənīʾél]] quand le lieu est nommé, puis *Pənūʾél* dès le verset suivant (voir [[Peniʾel|Pənīʾél]]). Le nom passe ensuite à des hommes : les *Chroniques* en comptent deux, l'un de [[Yehudah|Yəhūdāh]], l'autre de [[Binyāmin]] (*1 Chroniques* 4:4 ; 8:25, où l'écrit porte [[Peniʾel|Pənīʾél]] et la lecture *Pənūʾél*). Celui de *Luc* ne paraît que dans le grec des *Bəsōřōth*, écrit Φανουήλ.
 
 ## Ce que le corpus en fait
 

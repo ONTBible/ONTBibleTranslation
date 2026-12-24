@@ -24,7 +24,7 @@
 
 ## Un témoin sûr
 
-À la même époque, [[Yeshaʿyahu|Yəshaʿyāhū]], le **nāvīʾ**, doit écrire sur une grande tablette un nom étrange, *Mahéř Shālāl Ḥāsh Baz*, « vite au butin, en hâte au pillage ». Il lui faut deux témoins dignes de confiance. Il prend ʾŪřiyyāh le **kohén** et [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]] (*Ésaïe* 8:2).
+À la même époque, [[Yeshaʿyahu|Yəshaʿyāhū]], le **nāvīʾ**, doit écrire sur une grande tablette un nom étrange, [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]], « vite au butin, en hâte au pillage ». Il lui faut deux témoins dignes de confiance. Il prend ʾŪřiyyāh le **kohén** et [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]] (*Ésaïe* 8:2).
 
 C'est très probablement le même homme : même nom, même charge, même règne.
 

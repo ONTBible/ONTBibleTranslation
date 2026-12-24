@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Néřī* / נֵרִי | *Nēri* / Νηρί). Le texte grec rend un nom hébreu fait avec *néř*, la lampe. Il veut dire « ma lampe », ou bien c'est une forme courte de *Néřiyyāh*, « lampe de Yāh ». Yāh est une forme courte de **YHWH**.
+(*Néřī* / נֵרִי | *Nēri* / Νηρί). Le texte grec rend un nom hébreu fait avec *néř*, la lampe. Il veut dire « ma lampe », ou bien c'est une forme courte de [[Neriyyahu|Néřiyyāh]], « lampe de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Le père que Luc donne à Shəʾaltīʾél
 

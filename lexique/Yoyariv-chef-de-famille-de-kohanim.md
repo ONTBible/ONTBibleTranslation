@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Yōyāřīv* / יוֹיָרִיב) veut dire « **YHWH** plaide » : il prend la défense de quelqu'un, comme dans un procès. Le nom s'écrit aussi en plus long, *Yəhōyāřīv*.
+(*Yōyāřīv* / יוֹיָרִיב) veut dire « **YHWH** plaide » : il prend la défense de quelqu'un, comme dans un procès. Le nom s'écrit aussi en plus long, [[Yehoyariv|Yəhōyāřīv]].
 
 ## Revenu avec Zəřubbāvèl
 

@@ -15,7 +15,7 @@
 
 ## Le bout du pays
 
-Dans le texte, [[Ḥamat|Ḥămāth]] sert surtout de repère. *Ləvōʾ Ḥămāth*, « l'entrée de [[Ḥamat|Ḥămāth]] », c'est ==la limite du septentrion==. Les hommes envoyés explorer le pays vont jusque-là (*Nombres* 13:21). La frontière y passe (*Nombres* 34:8). Et quand [[Shelomoh|Shəlomoh]] fait la fête, on vient « *depuis [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]] jusqu'au torrent de [[Mitsrayim|Mitsřayim]]* » (*1 Rois* 8:65).
+Dans le texte, [[Ḥamat|Ḥămāth]] sert surtout de repère. [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]], « l'entrée de [[Ḥamat|Ḥămāth]] », c'est ==la limite du septentrion==. Les hommes envoyés explorer le pays vont jusque-là (*Nombres* 13:21). La frontière y passe (*Nombres* 34:8). Et quand [[Shelomoh|Shəlomoh]] fait la fête, on vient « *depuis [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]] jusqu'au torrent de [[Mitsrayim|Mitsřayim]]* » (*1 Rois* 8:65).
 
 ## Le va-et-vient des exilés
 

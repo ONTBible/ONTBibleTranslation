@@ -2,7 +2,7 @@
 
 ## Deux hommes dans le puits
 
-Un garçon a dénoncé [[Yonatan|Yəhōnāthān]] et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]. Ils portent un message pour [[Dawid|Dāwid]], en fuite devant son fils [[ʾAvshalom|ʾAvshālōm]]. Ils courent jusqu'à [[Baḥurim|Baḥūřīm]] et entrent chez un homme qui a un puits dans sa cour. Ils descendent dedans.
+Un garçon a dénoncé [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]] et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]. Ils portent un message pour [[Dawid|Dāwid]], en fuite devant son fils [[ʾAvshalom|ʾAvshālōm]]. Ils courent jusqu'à [[Baḥurim|Baḥūřīm]] et entrent chez un homme qui a un puits dans sa cour. Ils descendent dedans.
 
 La suite, c'est la femme de la maison qui la fait. Le texte dit seulement « la femme » et ne donne pas son nom.
 

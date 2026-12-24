@@ -13,7 +13,7 @@
 
 ## Deux familles de Giddél dans la même liste
 
-Au retour de [[Bavel|Bāvèl]], on compte les *nəthīnīm*, les serviteurs « donnés » au temple. Une de leurs familles descend de Giddél. Dans *Esdras*, elle ouvre une ligne, avant celle de [[Gaḥar|Gaḥař]] (*Esdras* 2:47). Dans *Néhémie*, elle est au milieu (*Néhémie* 7:49). Neuf versets plus loin, *Esdras* nomme une seconde famille de [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél]]. Celle-là descend des serviteurs de [[Shelomoh|Shəlomoh]] (*Esdras* 2:56).
+Au retour de [[Bavel|Bāvèl]], on compte les [[Netinim|nəthīnīm]], les serviteurs « donnés » au temple. Une de leurs familles descend de Giddél. Dans *Esdras*, elle ouvre une ligne, avant celle de [[Gaḥar|Gaḥař]] (*Esdras* 2:47). Dans *Néhémie*, elle est au milieu (*Néhémie* 7:49). Neuf versets plus loin, *Esdras* nomme une seconde famille de [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél]]. Celle-là descend des serviteurs de [[Shelomoh|Shəlomoh]] (*Esdras* 2:56).
 
 ## Le même nom
 

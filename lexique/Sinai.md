@@ -8,7 +8,7 @@
 
 (*Sīnay* / סִינַי) — le nom d'une montagne dans le désert. ==On ne sait pas ce qu'il voulait dire==, et l'on ne sait pas non plus avec certitude laquelle c'est. La tradition montre le djebel Moussa, « la montagne de [[Mosheh|Moshèh]] ». D'autres savants l'ont cherchée ailleurs.
 
-Le corpus l'appelle aussi *Ḥořév*.
+Le corpus l'appelle aussi [[Ḥorev|Ḥořév]].
 
 ## Un peuple qu'on appelle
 

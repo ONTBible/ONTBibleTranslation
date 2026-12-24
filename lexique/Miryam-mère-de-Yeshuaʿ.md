@@ -29,7 +29,7 @@ Et Miřyām répond par un chant (*Luc* 1:46-55). Il reprend celui de [[Ḥannah
 
 ## L'enfant
 
-Elle met au monde son fils à [[Beit-Leḥem|Béth Lèḥèm]], et le couche dans une mangeoire (*Luc* 2:7). Elle garde ce qu'on dit de l'enfant (*Luc* 2:19, 51). Au Temple, un vieil homme, [[Shimʿon-le-tsaddiq|Shimʿōn]], prend l'enfant dans ses bras, puis se tourne vers elle seule : « *une épée te traversera la* **nèfèsh** » (*Luc* 2:34-35).
+Elle met au monde son fils à [[Beit-Leḥem|Béth Lèḥèm]], et le couche dans une mangeoire (*Luc* 2:7). Elle garde ce qu'on dit de l'enfant (*Luc* 2:19, 51). Au Temple, un homme, [[Shimʿon-qui-attend-au-Temple|Shimʿōn]], prend l'enfant dans ses bras, puis se tourne vers elle seule : « *une épée te traversera la* **nèfèsh** » (*Luc* 2:34-35).
 
 ## Celle que Jean ne nomme pas
 

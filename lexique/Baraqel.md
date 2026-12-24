@@ -27,7 +27,7 @@ Le livre de *Ḥănōkh* dresse la liste des chefs descendus avec [[Shemiḥazah
 
 Relis la liste des descendus : presque tous leurs noms se terminent par **ʾÉl**. Ils ont quitté leur place, et ==leur nom parle toujours de celui qu'ils ont quitté==.
 
-La *Genèse* en donne un autre exemple, sans le commenter. Dans la maison de [[Qayin]], deux hommes s'appellent [[Meḥouyaʾel|Məḥūyāʾél]] et [[Metoushaʾel|Məthūshāʾél]] (*Genèse* 4:18). Leur lignée finit sur un chant de vengeance (4:23-24). Un maître ancien, Rabbi Yehoshua ben Lévi, a entendu dans *Məḥūyāʾél* le verbe *māḥāh*, effacer, et c'est Dieu qui parle : « *je les efface du monde* ». C'est un jeu de mots, pas une étymologie. Mais il dit ce que les deux récits montrent : ==porter **ʾÉl** dans son nom n'a protégé personne==.
+La *Genèse* en donne un autre exemple, sans le commenter. Dans la maison de [[Qayin]], deux hommes s'appellent [[Meḥouyaʾel|Məḥūyāʾél]] et [[Metoushaʾel|Məthūshāʾél]] (*Genèse* 4:18). Leur lignée finit sur un chant de vengeance (4:23-24). Un maître ancien, Rabbi Yehoshua ben Lévi, a entendu dans [[Meḥouyaʾel|Məḥūyāʾél]] le verbe *māḥāh*, effacer, et c'est Dieu qui parle : « *je les efface du monde* ». C'est un jeu de mots, pas une étymologie. Mais il dit ce que les deux récits montrent : ==porter **ʾÉl** dans son nom n'a protégé personne==.
 
 ## Voir aussi
 

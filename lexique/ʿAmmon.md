@@ -18,7 +18,7 @@ Le texte ne dit presque jamais « ʿAmmōn » tout court. Sur cent six emplois
 
 ## Le pays
 
-À l'orient du [[Yařdén]], au bord du désert, en amont du torrent du [[Yabboq]]. Sa ville est [[Rabbah|Řabbāh]] — *Řabbath bəné ʿAmmōn* —, que le corpus appelle aussi ==la ville de la **məlūkhāh**==. Elle garde son **shém** aujourd'hui encore : c'est ʿAmman. On y montrait le lit de fer d'[[ʿŌg]], le dernier des **řəfāʾīm** (*Deutéronome* 3:11).
+À l'orient du [[Yařdén]], au bord du désert, en amont du torrent du [[Yabboq]]. Sa ville est [[Rabbah|Řabbāh]] — [[Rabbah|Řabbath bəné ʿAmmōn]] —, que le corpus appelle aussi ==la ville de la **məlūkhāh**==. Elle garde son **shém** aujourd'hui encore : c'est ʿAmman. On y montrait le lit de fer d'[[ʿŌg]], le dernier des **řəfāʾīm** (*Deutéronome* 3:11).
 
 Ce peuple a laissé sa propre écriture. Une bouteille de bronze trouvée à Tell Siran, dans ʿAmman, nomme un « *ʿAmmīnādāv, roi des fils d'ʿAmmōn* » : ==ils se disaient comme le texte les dit==. Une pierre de la citadelle, du IXᵉ siècle avant notre ère, porte le nom de leur dieu, [[Milkom]].
 

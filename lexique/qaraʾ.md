@@ -24,7 +24,7 @@ C'est aussi un acte d'autorité. Avant même qu'il ait une compagne, l'**ʾĀdā
 
 ## Le nom reçu, le nom qu'on se fait
 
-C'est ce qui donne leur poids aux changements de nom. « *On ne* qāřāʾ *plus ton* **shém** *ʾAvřām* », dit **YHWH**, « *ton* **shém** *sera [[ʾAvraham|ʾAvřāhām]], car je te fais père d'une multitude de* **gōyim** » (Genèse 17:5). La charge change, et le nom avec elle.
+C'est ce qui donne leur poids aux changements de nom. « *On ne* qāřāʾ *plus ton* **shém** [[ʾAvram|ʾAvřām]] », dit **YHWH**, « *ton* **shém** *sera [[ʾAvraham|ʾAvřāhām]], car je te fais père d'une multitude de* **gōyim** » (Genèse 17:5). La charge change, et le nom avec elle.
 
 Les bâtisseurs de la tour, eux, veulent *se faire* un **shém** (11:4). Personne ne les a appelés. Et le récit se referme sur le verbe : « *c'est pourquoi on* qāřāʾ *son* **shém** [[Bavel|Bāvèl]] » (11:9). ==La ville reçoit un nom, mais ce n'est pas celui qu'ils voulaient.==
 

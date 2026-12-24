@@ -17,7 +17,7 @@ L'hébreu tardif l'abrège en Yéshūaʿ : *yé-SHOU-aʿ*.
 
 Il porte ==le même **shém**== que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], celui qui fit entrer le peuple dans le pays : *Yəhō-*, la forme brève du Nom, et *shūaʿ*, d'une racine qui dit ==sauver, délivrer==. En arabe, un mot parent veut dire ==être large, spacieux==. Un psaume dit la délivrance de cette façon : « *de l'étroit j'ai appelé* Yāh, *il m'a répondu au large* » (*Psaumes* 118:5), et plus loin : « *il a été pour moi* yəshūʿāh » (118:14), un mot de la même racine. ==Délivrer, c'est faire de la place== à qui n'en avait plus. Certains savants séparent les deux mots et lisent « **YHWH** est abondance ».
 
-Le texte hébreu l'écrit ==de deux façons==. Les deux **nəvīʾīm** qui lui parlent de son vivant, [[Ḥaggai|Ḥaggay]] et [[Zekharyah-le-naviʾ|Zəkhařyāh]], disent la forme longue (*Yəhōshuaʿ* / יְהוֹשֻׁעַ), et six fois sur onze avec son père et son office : *Yəhōshuaʿ bén [[Yehotsadaq|Yəhōtsādāq]] ha-kohén ha-gādol*. Le récit d'*Esdras* et de *Néhémie* dit la forme brève (*Yéshūaʿ* / יֵשׁוּעַ), et le nom du père s'y resserre de même : *Yōtsādāq*.
+Le texte hébreu l'écrit ==de deux façons==. Les deux **nəvīʾīm** qui lui parlent de son vivant, [[Ḥaggai|Ḥaggay]] et [[Zekharyah-le-naviʾ|Zəkhařyāh]], disent la forme longue (*Yəhōshuaʿ* / יְהוֹשֻׁעַ), et six fois sur onze avec son père et son office : *Yəhōshuaʿ bén [[Yehotsadaq|Yəhōtsādāq]] ha-kohén ha-gādol*. Le récit d'*Esdras* et de *Néhémie* dit la forme brève (*Yéshūaʿ* / יֵשׁוּעַ), et le nom du père s'y resserre de même : [[Yehotsadaq|Yōtsādāq]].
 
 ==Un seul homme, deux âges de la langue.== C'est par lui qu'on voit que *Yəhōshuaʿ* et *Yéshūaʿ* ne sont qu'un nom — celui que portera aussi [[Yeshuaʿ-de-Natsrat|Yéshūaʿ de Nātsəřath]].
 

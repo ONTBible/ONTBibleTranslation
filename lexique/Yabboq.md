@@ -17,7 +17,7 @@
 
 Il reste seul. « *Et un homme lutta avec lui jusqu'à la montée de l'aube* » (*Genèse* 32:25 (32:24)).
 
-« Il lutta » se dit *wa-yéʾāvéq*. ==Le torrent, la lutte et l'homme se répondent à l'oreille : *Yabboq*, *yéʾāvéq*, *Yaʿăqov*.== Au matin, il boite, et il a un nouveau nom : [[Yisraʾel|Yisřāʾél]].
+« Il lutta » se dit *wa-yéʾāvéq*. ==Le torrent, la lutte et l'homme se répondent à l'oreille : *Yabboq*, *yéʾāvéq*, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].== Au matin, il boite, et il a un nouveau nom : [[Yisraʾel|Yisřāʾél]].
 
 ## Une frontière
 

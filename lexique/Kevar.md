@@ -28,7 +28,7 @@ Le lieu de l'exil est devenu l'étalon : ==on mesure la maison à ce qu'on a vu 
 
 ## Tél ʾĀvīv
 
-Les exilés vivent sur le Kəvāř, à un endroit que le texte appelle *Tél ʾĀvīv* (*Ézéchiel* 3:15). Un *tél* est une colline faite des ruines d'une ville ancienne ; *ʾāvīv*, en hébreu, est l'épi encore tendre de l'orge. On rapproche souvent le nom d'une expression akkadienne, *til abūbi*, ==« la colline du déluge »== : un tas de ruines, comme le déluge en aurait laissé. Les rois d'[[ʾAssur|ʾAshshūř]] l'emploient pour les villes qu'ils ont rasées. Le rapprochement est possible, non prouvé.
+Les exilés vivent sur le Kəvāř, à un endroit que le texte appelle [[Tel-ʾAviv|Tél ʾĀvīv]] (*Ézéchiel* 3:15). Un *tél* est une colline faite des ruines d'une ville ancienne ; *ʾāvīv*, en hébreu, est l'épi encore tendre de l'orge. On rapproche souvent le nom d'une expression akkadienne, *til abūbi*, ==« la colline du déluge »== : un tas de ruines, comme le déluge en aurait laissé. Les rois d'[[ʾAssur|ʾAshshūř]] l'emploient pour les villes qu'ils ont rasées. Le rapprochement est possible, non prouvé.
 
 [[Yeḥezqeʾl|Yəḥèzqéʾl]] y reste ==sept jours, assis parmi eux, frappé de stupeur==.
 

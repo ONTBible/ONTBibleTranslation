@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Baʿal Ḥānān* / בַּעַל חָנָן) veut dire « [[Baʿal]] a montré sa faveur ». *Baʿal*, « le maître », est le nom d'un dieu de [[Kenaʿan|Kənaʿan]].
+(*Baʿal Ḥānān* / בַּעַל חָנָן) veut dire « [[Baʿal]] a montré sa faveur ». [[Baʿal|Baʿal]], « le maître », est le nom d'un dieu de [[Kenaʿan|Kənaʿan]].
 
 ## Des arbres dans le bas pays
 

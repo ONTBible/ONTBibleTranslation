@@ -20,11 +20,11 @@ La foule crie dans la langue du pays : « *Les **ʾĕlohīm** se sont faits sem
 
 ## Les couronnes, puis les pierres
 
-Des [[Yehudah|Yəhūdīm]] arrivent d'[[Antiokheia-de-Pisidia|Antiokheia]] et d'Ikonion, d'où il a dû partir peu avant. Ils retournent la foule. On jette des pierres à [[Shaʾul-de-Tarsos|Shāʾūl]], on le traîne hors de la ville, on le croit mort. Les disciples l'entourent. Il se lève et ==rentre dans la ville== (14:19-20). Le lendemain, il part pour [[Derbe|Derbē]]. Le texte ne dit pas combien de temps sépare les couronnes et les pierres.
+Des [[Yehudah|Yəhūdīm]] arrivent d'[[Antiokheia-de-Pisidia|Antiokheia]] et d'[[Ikonion]], d'où il a dû partir peu avant. Ils retournent la foule. On jette des pierres à [[Shaʾul-de-Tarsos|Shāʾūl]], on le traîne hors de la ville, on le croit mort. Les disciples l'entourent. Il se lève et ==rentre dans la ville== (14:19-20). Le lendemain, il part pour [[Derbe|Derbē]]. Le texte ne dit pas combien de temps sépare les couronnes et les pierres.
 
 ## Il y trouve un compagnon
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] repasse par Lustra. À son voyage suivant, il y rencontre un jeune disciple, [[Timoteos|Timotheos]], dont les frères disent du bien (16:1-2). Il l'emmène avec lui. Bien plus tard, il lui rappelle ce qu'il a subi « *à* [[Antiokheia-de-Pisidia|Antiokheia]]*, à Ikonion, à Lustra* » (*2 Timothée* 3:11).
+[[Shaʾul-de-Tarsos|Shāʾūl]] repasse par Lustra. À son voyage suivant, il y rencontre un jeune disciple, [[Timoteos|Timotheos]], dont les frères disent du bien (16:1-2). Il l'emmène avec lui. Bien plus tard, il lui rappelle ce qu'il a subi « *à* [[Antiokheia-de-Pisidia|Antiokheia]]*, à [[Ikonion]], à Lustra* » (*2 Timothée* 3:11).
 
 ## Où elle se trouve
 

@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Artemas* / Ἀρτεμάς). C'est la forme courte d'un nom grec plus long, sans doute *Artemidōros* : « don d'Artemis », une déesse des Grecs.
+(*Artemas* / Ἀρτεμάς). C'est la forme courte d'un nom grec plus long, sans doute *Artemidōros* : « don d'[[Artemis]] », une déesse des Grecs.
 
 ## Celui qui prendra la relève
 

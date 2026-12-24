@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Yədīdāh* / יְדִידָה). Le nom veut dire « bien-aimée ». Le même mot se trouve dans *Yədīdəyāh*, le nom que le **nāvīʾ** [[Natan-le-naviʾ|Nāthān]] apporte à [[Shelomoh|Shəlomoh]] nouveau-né (*2 Samuel* 12:25).
+(*Yədīdāh* / יְדִידָה). Le nom veut dire « bien-aimée ». Le même mot se trouve dans [[Shelomoh|Yədīdəyāh]], le nom que le **nāvīʾ** [[Natan-le-naviʾ|Nāthān]] apporte à [[Shelomoh|Shəlomoh]] nouveau-né (*2 Samuel* 12:25).
 
 ## La mère d'un roi de huit ans
 

@@ -22,7 +22,7 @@ Le mot pour demeure est *mōshāv* (מוֹשָׁב), ==l'endroit où l'on s'asso
 L'autre borne, [[Sefar|Səfāř]], est peut-être Zafar, au midi de l'Arabie. Méshāʾ serait donc plutôt ==du côté du septentrion==. On a proposé deux solutions :
 
 - la *Mésène*, à l'embouchure de l'Euphrate et du Tigre ;
-- *Massāʾ*, une tribu du désert, issue de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:14). Les consonnes sont les mêmes, on change seulement les voyelles.
+- [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], une tribu du désert, issue de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:14). Les consonnes sont les mêmes, on change seulement les voyelles.
 
 Aucune n'est prouvée. ==Nous connaissons la phrase, et nous avons perdu les deux bouts de la ligne.==
 

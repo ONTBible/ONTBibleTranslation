@@ -34,11 +34,11 @@ Tout ce qu'il a lui est ôté : les troupeaux, les serviteurs, les fils, puis so
 
 ## Ce que les autres livres en gardent
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] le nomme avec [[Noaḥ]] et *Danʾel* — trois hommes qui, au milieu d'un pays condamné, ne sauveraient qu'eux-mêmes par leur **tsədāqāh** (*Ézéchiel* 14:14, 20). Le second est écrit sans *yod* (דנאל) : le texte ne dit pas si c'est le [[Dāniyyéʾl]] de l'exil.
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] le nomme avec [[Noaḥ]] et [[Daniyyeʾl|Danʾel]] — trois hommes qui, au milieu d'un pays condamné, ne sauveraient qu'eux-mêmes par leur **tsədāqāh** (*Ézéchiel* 14:14, 20). Le second est écrit sans *yod* (דנאל) : le texte ne dit pas si c'est le [[Dāniyyéʾl]] de l'exil.
 
 *Jacques* 5:11 rappelle ==l'endurance d'ʾIyyōv== — en grec *hupomonē* (ὑπομονή), le fait de ==demeurer dessous==.
 
-La Septante ajoute à la fin du livre une notice. Elle dit qu'il s'appelait d'abord *Iōbab*, qu'il descendait d'[[ʿÉsāw]], et qu'il fut roi en [[ʾĔdōm]]. L'hébreu ne la porte pas.
+La Septante ajoute à la fin du livre une notice. Elle dit qu'il s'appelait d'abord [[Yovav|Iōbab]], qu'il descendait d'[[ʿÉsāw]], et qu'il fut roi en [[ʾĔdōm]]. L'hébreu ne la porte pas.
 
 ## Voir aussi
 

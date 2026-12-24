@@ -15,7 +15,7 @@ Le grec l'appelle Μαρία ἡ Μαγδαληνή, *Maria hē Magdalēnē* —
 
 ## Celles qui suivent
 
-*Luc* 8:1-3 la nomme parmi les femmes qui suivent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec les Douze, de ville en village, et qui les soutiennent de leurs biens : Miřyām, « *de qui sept démons étaient sortis* » ; puis [[Yoḥanah|Yōḥānāh]], femme de l'intendant d'*Hērōdēs*, et Shoshannah. Le texte ne dit rien de plus de sa vie.
+*Luc* 8:1-3 la nomme parmi les femmes qui suivent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec les Douze, de ville en village, et qui les soutiennent de leurs biens : Miřyām, « *de qui sept démons étaient sortis* » ; puis [[Yoḥanah|Yōḥānāh]], femme de l'intendant d'[[Herodes-le-tetrarque-de-Galil|Hērōdēs]], et Shoshannah. Le texte ne dit rien de plus de sa vie.
 
 ## Là, jusqu'au bout
 

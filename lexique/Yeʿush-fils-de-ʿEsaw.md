@@ -25,7 +25,7 @@ Chez ses demi-frères [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] et [[Reʿuʾel-fils
 
 ## Un nom écrit de deux façons
 
-Deux fois, le texte hébreu écrit ce nom avec les lettres de *Yəʿīsh*, et une note de marge demande de lire *Yəʿūsh* (*Genèse* 36:5 et 36:14). *1 Chroniques* 1:35 écrit directement *Yəʿūsh*.
+Deux fois, le texte hébreu écrit ce nom avec les lettres de [[Yeʿush-fils-de-Bilhan|Yəʿīsh]], et une note de marge demande de lire *Yəʿūsh* (*Genèse* 36:5 et 36:14). *1 Chroniques* 1:35 écrit directement *Yəʿūsh*.
 
 ## Voir aussi
 

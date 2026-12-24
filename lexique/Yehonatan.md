@@ -13,7 +13,7 @@
 
 (*Yəhōnāthān* / יְהוֹנָתָן) — Jonathan dans nos Bibles. *Yəhō-*, le **shém** de **YHWH** en tête de nom, et *nāthān*, donner : ==**YHWH** a donné==.
 
-Le texte l'écrit aussi sous sa forme courte, *Yōnāthān*, et pour ce même homme : presque toujours *Yōnāthān* dans *1 Samuel* 13-14, presque toujours *Yəhōnāthān* à partir du chapitre 18. D'un verset au suivant, la graphie peut changer (*1 Samuel* 19:1-2). ==Deux graphies, un seul homme.== La forme courte sert aussi à en nommer un autre : [[Yonatan|Yōnāthān]].
+Le texte l'écrit aussi sous sa forme courte, *Yōnāthān*, et pour ce même homme : presque toujours *Yōnāthān* dans *1 Samuel* 13-14, presque toujours *Yəhōnāthān* à partir du chapitre 18. D'un verset au suivant, la graphie peut changer (*1 Samuel* 19:1-2). ==Deux graphies, un seul homme.== La forme courte sert aussi à en nommer un autre : [[Yonatan-fils-de-ʾEvyatar|Yōnāthān]].
 
 ## Ce que le texte en fait
 
@@ -35,13 +35,13 @@ La demande de **ḥèsèd** sera tenue : [[Dawid|Dāwid]] fera asseoir à sa tab
 
 ## Voir aussi
 
-Son père : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Sa sœur : [[Mīkhal]]. Son ami : [[Dāwid]]. Son fils : [[Mefivoshet|Məfīvoshèth]]. Le tombeau de la famille : [[Qīsh]]. La forme courte, et l'autre homme qui la porte : [[Yonatan|Yōnāthān]].
+Son père : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Sa sœur : [[Mīkhal]]. Son ami : [[Dāwid]]. Son fils : [[Mefivoshet|Məfīvoshèth]]. Le tombeau de la famille : [[Qīsh]]. La forme courte, et l'autre homme qui la porte : [[Yonatan-fils-de-ʾEvyatar|Yōnāthān]].
 
 ## Le même nom
 
 Six autres personnes le portent.
 
-- [[Yonatan|Yōnāthān, fils d'ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, fils d'ʾÈvyāthāř]]
 - [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la famille de Shəmaʿyāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, envoyé par Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, fils de Géřəshom]]

@@ -14,7 +14,7 @@
 
 ## Au service des Ləwiyyim
 
-Məḥīdāʾ a donné son nom à une famille de *nəthīnīm*, un mot qui veut dire « donnés ». D'après *Esdras* 8:20, [[Dawid|Dāwid]] et ses **sāřīm**, ses chefs, les avaient donnés aux [[Lewi|Ləwiyyim]], qui servent au temple. La famille revient de [[Bavel|Bāvèl]] entre celles de [[Batslut|Batslūth]] et de [[Ḥarshaʾ|Ḥařshāʾ]] (*Esdras* 2:52 ; *Néhémie* 7:54).
+Məḥīdāʾ a donné son nom à une famille de [[Netinim|nəthīnīm]], un mot qui veut dire « donnés ». D'après *Esdras* 8:20, [[Dawid|Dāwid]] et ses **sāřīm**, ses chefs, les avaient donnés aux [[Lewi|Ləwiyyim]], qui servent au temple. La famille revient de [[Bavel|Bāvèl]] entre celles de [[Batslut|Batslūth]] et de [[Ḥarshaʾ|Ḥařshāʾ]] (*Esdras* 2:52 ; *Néhémie* 7:54).
 
 ## D'où nous le savons
 

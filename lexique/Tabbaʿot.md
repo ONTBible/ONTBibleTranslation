@@ -14,7 +14,7 @@
 
 ## Une famille au service du temple
 
-Les fils de Tabbāʿōth sont des *nəthīnīm*, des « donnés » : des familles attachées au temple pour aider les [[Lewi|Ləwiyyim]]. Elles reviennent de [[Bavel|Bāvèl]] avec le premier convoi. Celle de Tabbāʿōth est la troisième, juste derrière celle de [[Ḥasufaʾ|Ḥăsūfāʾ]] (*Esdras* 2:43 ; *Néhémie* 7:46). Plus tard, un ordre du roi de [[Paras|Pāřas]] dispense ces serviteurs de tout impôt, comme les **kohănīm** (*Esdras* 7:24).
+Les fils de Tabbāʿōth sont des [[Netinim|nəthīnīm]], des « donnés » : des familles attachées au temple pour aider les [[Lewi|Ləwiyyim]]. Elles reviennent de [[Bavel|Bāvèl]] avec le premier convoi. Celle de Tabbāʿōth est la troisième, juste derrière celle de [[Ḥasufaʾ|Ḥăsūfāʾ]] (*Esdras* 2:43 ; *Néhémie* 7:46). Plus tard, un ordre du roi de [[Paras|Pāřas]] dispense ces serviteurs de tout impôt, comme les **kohănīm** (*Esdras* 7:24).
 
 ## D'où nous le savons
 

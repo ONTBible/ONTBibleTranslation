@@ -39,7 +39,7 @@ Et *Luc* fait finir sa *bəsōřāh* là (*Luc* 24:50) : [[Yeshuaʿ-de-Natsrat|Y
 
 ## Ne pas confondre
 
-*Jean* 1:28 nomme une autre Béth-ʿAnyāh, ==« au-delà du [[Yařdén]] »==, où [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] immergeait. Ce n'est pas ce village. Eusèbe, au IVᵉ siècle, lisait à cet endroit un autre nom, *Bēthabara*.
+*Jean* 1:28 nomme une autre Béth-ʿAnyāh, ==« au-delà du [[Yařdén]] »==, où [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] immergeait. Ce n'est pas ce village. Eusèbe, au IVᵉ siècle, lisait à cet endroit un autre nom, [[Bethabara|Bēthabara]].
 
 ## Voir aussi
 

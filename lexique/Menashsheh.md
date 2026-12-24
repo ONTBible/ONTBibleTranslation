@@ -45,7 +45,7 @@ Celui dont elle sort : [[Menashsheh-fils-de-Yosef|Mənashshèh, fils de Yōséf]
 
 La tribu sœur et voisine : [[ʾÈfřayim]]. Ses pays au-delà du [[Yařdén]] : [[Gilʿād]], [[Bāshān]]. De sa tribu : [[Gidʿōn]].
 
-Le **shém** paraît encore pour deux hommes du retour d'exil (*Esdras* 10:30, 33), et en *Juges* 18:30 pour le grand-père de [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]], **kohén** de l'idole que s'est faite la tribu de [[Dān]]. Le *nūn* de Mənashshèh y est écrit ==au-dessus de la ligne==, suspendu : sans lui, on lirait *Moshèh*.
+Le **shém** paraît encore pour deux hommes du retour d'exil (*Esdras* 10:30, 33), et en *Juges* 18:30 pour le grand-père de [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]], **kohén** de l'idole que s'est faite la tribu de [[Dān]]. Le *nūn* de Mənashshèh y est écrit ==au-dessus de la ligne==, suspendu : sans lui, on lirait [[Mosheh|Moshèh]].
 
 Les maîtres du Talmud ont expliqué cette lettre. L'homme était bien le petit-fils de [[Moshèh]], disent-ils, car [[Mosheh|Moshèh]] a un fils nommé [[Gereshom-fils-de-Mosheh|Géřəshom]] (*1 Chroniques* 23:15). Mais il a agi comme [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], le **mèlèkh** aux idoles, et le verset l'a rattaché à lui. Rashi ajoute que la lettre a été mise là ==par respect pour [[Mosheh|Moshèh]]==, et suspendue pour qu'on sache que c'était lui.
 

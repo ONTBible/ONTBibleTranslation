@@ -25,7 +25,7 @@ Son mari, [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] le [[Ḥittī]], refuse de rentr
 
 Alors [[Natan-le-naviʾ|Nāthān]] raconte au **mèlèkh** l'histoire d'un pauvre qui n'avait qu'une petite brebis. Elle mangeait de son pain, buvait de sa coupe, dormait contre lui, « *et elle était pour lui comme une fille* » — *kə-vath* (2 Samuel 12:3). La parabole ne la nomme pas. Elle dit seulement ==la première moitié de son nom==.
 
-L'enfant meurt. Le texte écrit alors, pour la première fois, « *Bath-Shèvaʿ sa femme* » : [[Dawid|Dāwid]] la console — le verbe est **nāḥam** —, et elle enfante [[Shelomoh|Shəlomoh]]. **YHWH** l'aime, et [[Natan-le-naviʾ|Nāthān]] lui donne un second nom, *Yədīdəyāh* (2 Samuel 12:24-25).
+L'enfant meurt. Le texte écrit alors, pour la première fois, « *Bath-Shèvaʿ sa femme* » : [[Dawid|Dāwid]] la console — le verbe est **nāḥam** —, et elle enfante [[Shelomoh|Shəlomoh]]. **YHWH** l'aime, et [[Natan-le-naviʾ|Nāthān]] lui donne un second nom, [[Shelomoh|Yədīdəyāh]] (2 Samuel 12:24-25).
 
 Bien des années après, [[Dawid|Dāwid]] est vieux et [[ʾĂdoniyyāh]] se proclame **mèlèkh**. C'est elle qui entre dans la chambre du **mèlèkh**, avec [[Natan-le-naviʾ|Nāthān]], et obtient le serment : [[Shelomoh|Shəlomoh]] régnera (1 Rois 1:11-31). Quand elle vient ensuite parler à son fils, [[Shelomoh|Shəlomoh]] se lève, se prosterne devant elle, et fait placer un trône pour la mère du **mèlèkh**, ==à sa droite== (1 Rois 2:19).
 

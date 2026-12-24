@@ -19,7 +19,7 @@ Il fallait donc que le lecteur connaisse les deux. ==Nous connaissons encore le 
 
 Au quatrième siècle, on montrait pourtant le puits aux voyageurs. ==Le repère s'était effacé, l'eau était restée.==
 
-Un homme s'appelle presque pareil, *Bèřèd*, dans une liste de la tribu d'[[ʾEfrayim|ʾÈfřayim]] (*1 Chroniques* 7:20). Rien ne le relie au lieu.
+Un homme s'appelle presque pareil, [[Bered|Bèřèd]], dans une liste de la tribu d'[[ʾEfrayim|ʾÈfřayim]] (*1 Chroniques* 7:20). Rien ne le relie au lieu.
 
 ## Voir aussi
 

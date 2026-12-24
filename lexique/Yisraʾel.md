@@ -11,11 +11,11 @@
 
 Une nuit, au gué du [[Yabboq]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a fait passer de l'autre côté sa maison, ses troupeaux, tout ce qu'il a. Lui reste en arrière, ==seul== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). Et un **ʾīsh** lutte avec lui jusqu'à ce que monte l'aube.
 
-Le verbe de la lutte est *wa-yéʾāvéq* (וַיֵּאָבֵק) — de *ʾāvāq*, la poussière : on s'empoigne au ras du sol, on roule. Et le texte fait sonner trois mots ensemble : *Yabboq* le gué, *yéʾāvéq* il lutte, *Yaʿăqov* l'homme.
+Le verbe de la lutte est *wa-yéʾāvéq* (וַיֵּאָבֵק) — de *ʾāvāq*, la poussière : on s'empoigne au ras du sol, on roule. Et le texte fait sonner trois mots ensemble : [[Yabboq|Yabboq]] le gué, *yéʾāvéq* il lutte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] l'homme.
 
 L'**ʾīsh** ne l'emporte pas. Il touche le creux de la hanche, et la hanche se démet. Il demande à partir, parce que l'aube monte ; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] refuse : « *je ne te laisserai pas aller que tu ne m'aies doté* ».
 
-Alors vient la question : « *quel est ton **shém** ?* » Et l'homme doit répondre « *Yaʿăqov* » — c'est-à-dire ==le talon, celui qui supplante==. Il doit dire son nom avant d'en recevoir un autre.
+Alors vient la question : « *quel est ton **shém** ?* » Et l'homme doit répondre « [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] » — c'est-à-dire ==le talon, celui qui supplante==. Il doit dire son nom avant d'en recevoir un autre.
 
 כִּי שָׂרִיתָ עִם אֱלֹהִים וְעִם אֲנָשִׁים וַתּוּכָל
 
@@ -49,7 +49,7 @@ C'est le même geste qu'en *Juges* 13:18, où un **malʾākh** refuse son nom à
 
 ## Un nom donné deux fois, et qui ne remplace pas
 
-Il est redonné à [[Bet-ʾEl|Béth-ʾÉl]] (*Genèse* 35:10), par **ʾĔlohīm** lui-même cette fois, et ==sans explication==. Et il ne chasse pas l'ancien. Quand [[ʾAvřām]] devient [[ʾAvřāhām]], le récit ne dit plus *ʾAvřām*. Ici, les deux noms ==alternent jusqu'à la fin== : en *Genèse* 46:2, **ʾĔlohīm** parle « *à Yisřāʾél* » dans une vision de la nuit, et c'est « [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » qu'il appelle.
+Il est redonné à [[Bet-ʾEl|Béth-ʾÉl]] (*Genèse* 35:10), par **ʾĔlohīm** lui-même cette fois, et ==sans explication==. Et il ne chasse pas l'ancien. Quand [[ʾAvřām]] devient [[ʾAvřāhām]], le récit ne dit plus [[ʾAvram|ʾAvřām]]. Ici, les deux noms ==alternent jusqu'à la fin== : en *Genèse* 46:2, **ʾĔlohīm** parle « *à Yisřāʾél* » dans une vision de la nuit, et c'est « [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » qu'il appelle.
 
 Le talon et la lutte ==restent ensemble dans le même homme==. Le récit ne fait pas oublier d'où il vient.
 

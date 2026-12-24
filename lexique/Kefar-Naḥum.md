@@ -18,7 +18,7 @@
 
 ## Ce que le texte en fait
 
-Un village de pêcheurs ==sur la rive septentrionale du lac de *Kinnèřèth*==, un peu à l'occident de l'endroit où le [[Yařdén]] y entre. Des maisons de basalte noir, des barques, un poste de péage (*Matthieu* 9:9).
+Un village de pêcheurs ==sur la rive septentrionale du lac de [[Kinneret|Kinnèřèth]]==, un peu à l'occident de l'endroit où le [[Yařdén]] y entre. Des maisons de basalte noir, des barques, un poste de péage (*Matthieu* 9:9).
 
 C'est là que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'installe en quittant [[Natsrat|Nātsəřath]] (*Matthieu* 4:13). Les Bəsōřōth l'appellent ==« sa ville »== (*Matthieu* 9:1), et quand il y rentre, on dit qu'il est ==« à la maison »== (*Marc* 2:1).
 

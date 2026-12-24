@@ -13,7 +13,7 @@
 
 ## Une ville donnée
 
-Les gens de [[Lewi-fils-de-Yaʿaqov|Léwī]] n'ont pas de terre à eux. Chaque tribu leur donne des villes, avec les pâturages autour. La moitié de [[Menashsheh|Mənashshèh]] donne [[ʿAner|ʿĀnéř]] et Bilʿām aux familles de [[Qehat|Qəhāth]] (*1 Chroniques* 6:55 (6:70)).
+Les gens de [[Lewi-fils-de-Yaʿaqov|Léwī]] n'ont pas de terre à eux. Chaque tribu leur donne des villes, avec les pâturages autour. La moitié de [[Menashsheh|Mənashshèh]] donne [[ʿAner-ville-de-Menashsheh|ʿĀnéř]] et Bilʿām aux familles de [[Qehat|Qəhāth]] (*1 Chroniques* 6:55 (6:70)).
 
 Le livre de *Josué* fait la même liste. À cette place, il nomme deux autres villes, [[Taʿnakh]] et [[Gat-Rimmon|Gath-Řimmōn]] (*Josué* 21:25). Certains pensent qu'un copiste s'est trompé, et que *Josué* disait d'abord *Yivləʿām* au lieu de [[Gat-Rimmon|Gath-Řimmōn]].
 

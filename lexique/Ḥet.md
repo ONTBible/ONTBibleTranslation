@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Ḥéth* / חֵת) est l'ancêtre des ==fils de Ḥéth==, *bəné Ḥéth*, qu'on appelle aussi *Ḥittī*. On traduit « Hittites ». Ce que son nom veut dire, on ne le sait pas.
+(*Ḥéth* / חֵת) est l'ancêtre des ==fils de Ḥéth==, *bəné Ḥéth*, qu'on appelle aussi [[Ḥitti|Ḥittī]]. On traduit « Hittites ». Ce que son nom veut dire, on ne le sait pas.
 
 « Hittites » fait penser au grand empire d'Anatolie, dans la Turquie d'aujourd'hui, et à ses chars. ==Ce ne sont sans doute pas les mêmes gens.== Cet empire n'est jamais descendu jusqu'à [[Ḥevron|Ḥèvřōn]]. Les fils de Ḥéth de la *Genèse* sont des habitants du pays de [[Kenaʿan|Kənaʿan]], et la table des nations dit bien cela : Ḥéth est son fils (*Genèse* 10:15).
 
@@ -27,7 +27,7 @@ Ainsi, ==celui à qui tout le pays est promis n'y achète qu'un tombeau==. C'est
 
 [[ʿEsaw|ʿÉsāw]], lui, se marie chez eux (*Genèse* 26:34). Sa mère n'en peut plus : « *je suis dégoûtée de vivre, à cause des filles de Ḥéth* » (*Genèse* 27:46). Le chapitre suivant les appelle « *filles de [[Kenaʿan|Kənaʿan]]* » (*Genèse* 28:1). Pour le récit, c'est tout un.
 
-On retrouvera des *Ḥittī* jusque dans l'armée de [[Dawid|Dāwid]] : [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], le mari de Bath-shèvaʿ, en est un (*2 Samuel* 11:3).
+On retrouvera des [[Ḥitti|Ḥittī]] jusque dans l'armée de [[Dawid|Dāwid]] : [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], le mari de Bath-shèvaʿ, en est un (*2 Samuel* 11:3).
 
 ## Voir aussi
 

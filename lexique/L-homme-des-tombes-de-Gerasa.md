@@ -22,7 +22,7 @@ Les gardiens courent le raconter. Les gens viennent voir. Ils trouvent l'homme �
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] remonte dans la barque. L'homme le supplie de le laisser venir. Il refuse : « *Va dans ta maison, auprès des tiens, et raconte-leur tout ce que le Seigneur a fait pour toi* » (*Marc* 5:19).
 
-==L'homme qui vivait dans les tombes rentre donc chez lui.== Puis il va plus loin qu'on ne lui a dit : il parle dans toute la *Dekapolis*, le pays des dix villes. Et tous s'étonnent (*Marc* 5:20). Le récit le quitte là.
+==L'homme qui vivait dans les tombes rentre donc chez lui.== Puis il va plus loin qu'on ne lui a dit : il parle dans toute la [[Dekapolis|Dekapolis]], le pays des dix villes. Et tous s'étonnent (*Marc* 5:20). Le récit le quitte là.
 
 ## D'où nous le savons
 

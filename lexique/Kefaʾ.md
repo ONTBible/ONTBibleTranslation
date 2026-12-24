@@ -18,7 +18,7 @@ L'hébreu a un mot parent, *kéf* (כֵּף), qui ne paraît qu'au pluriel, et d
 
 Il s'appelait Shimʿōn. Les textes lui donnent un père, et ne s'accordent pas sur son nom : « *fils de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]* » chez *Jean* (*Jean* 1:42 ; 21:15), *Bař-Yōnāh*, « fils de [[Yonah|Yōnāh]] », chez *Matthieu* (*Matthieu* 16:17). Une des éditions grecques porte *Yōnāh* chez *Jean* aussi. L'ONT ne tranche pas.
 
-Trois *Bəsōřōth* racontent le nouveau nom, et ne le placent pas au même moment. Chez *Jean*, il est donné ==à la première rencontre== : son frère [[Andreas]] l'amène, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le regarde, et parle (*Jean* 1:42). Chez *Marc*, quand les Douze sont établis (*Marc* 3:16). Chez *Matthieu*, plus tard, dans la région de *Kaisareia* de *Filippos*, avec le jeu de la pierre (*Matthieu* 16:18).
+Trois *Bəsōřōth* racontent le nouveau nom, et ne le placent pas au même moment. Chez *Jean*, il est donné ==à la première rencontre== : son frère [[Andreas]] l'amène, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le regarde, et parle (*Jean* 1:42). Chez *Marc*, quand les Douze sont établis (*Marc* 3:16). Chez *Matthieu*, plus tard, dans la région de [[Kaisareia-de-Filippos|Kaisareia]] de [[Filippos-tetrarque-de-l-Itouraia|Filippos]], avec le jeu de la pierre (*Matthieu* 16:18).
 
 Le corpus connaît des **shémōth** qui changent : [[ʾAvřām]] devient [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] devient [[Yisřāʾél]]. Ici, rien ne s'efface. Au dernier chapitre de *Jean*, au bord du lac, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'appelle encore trois fois « *Shimʿōn, fils de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]* » (*Jean* 21:15-17). ==Le nouveau nom s'ajoute à l'ancien, il ne le remplace pas.==
 
@@ -32,9 +32,9 @@ La nuit de l'arrestation, il entre dans la cour du **kohén gādōl** et se chau
 
 ## Celui qu'on va voir
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle presque toujours de son nom araméen, même quand il écrit en grec aux gens de *Korinthos* ou de *Galatia* : *Kēfas* huit fois, *Petros* deux fois. Trois ans après [[Dammeseq|Dammèsèq]], il monte à [[Yerushalayim|Yəřūshālayim]] pour faire sa connaissance, et reste quinze jours chez lui (*Galates* 1:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle presque toujours de son nom araméen, même quand il écrit en grec aux gens de [[Korinthos|Korinthos]] ou de [[Galatia|Galatia]] : *Kēfas* huit fois, *Petros* deux fois. Trois ans après [[Dammeseq|Dammèsèq]], il monte à [[Yerushalayim|Yəřūshālayim]] pour faire sa connaissance, et reste quinze jours chez lui (*Galates* 1:18).
 
-Il le compte parmi les trois qu'on tient pour ==des colonnes==, avec [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Galates* 2:9). Et il raconte, sans l'adoucir, le jour où il s'est opposé à lui en face, à *Antiokheia* : Kéfāʾ mangeait avec les **gōyim**, et s'est retiré de leur table quand des gens sont venus de chez [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Galates* 2:11-12). ==Le corpus raconte aussi ses reculs.==
+Il le compte parmi les trois qu'on tient pour ==des colonnes==, avec [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Galates* 2:9). Et il raconte, sans l'adoucir, le jour où il s'est opposé à lui en face, à [[Antiokheia-de-Syrie|Antiokheia]] : Kéfāʾ mangeait avec les **gōyim**, et s'est retiré de leur table quand des gens sont venus de chez [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Galates* 2:11-12). ==Le corpus raconte aussi ses reculs.==
 
 Dans l'assemblée de [[Yerushalayim|Yəřūshālayim]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'appelle Συμεών (*Actes des apôtres* 15:14) — la forme la plus proche de l'hébreu, celle que la Septante donne au fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], et non Σίμων, le nom grec qu'on lui donne d'ordinaire. À [[Yāfō]], sur un toit, il voit une toile descendre, et c'est de là qu'on l'envoie dans la maison d'un officier romain (*Actes des apôtres* 10).
 

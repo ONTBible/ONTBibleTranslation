@@ -19,7 +19,7 @@
 
 ==Le gué.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] revient de chez [[Lāvān]], et son frère [[ʿÉsāw]] vient au-devant de lui avec quatre cents hommes. La nuit, il fait passer le gué du [[Yabboq]] à ses deux **nāshīm**, à ses deux **shəfāḥōth**, à ses onze enfants, à tout ce qu'il a. « *Et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] resta seul* », *Genèse* 32:25 (32:24).
 
-==La lutte.== « *Un **ʾīsh** lutta avec lui jusqu'à la montée de l'aube.* » Le verbe, *wa-yéʾāvéq*, sonne comme le nom du torrent, *Yabboq*, et comme celui de l'homme, *Yaʿăqov* — le texte les fait entendre ensemble.
+==La lutte.== « *Un **ʾīsh** lutta avec lui jusqu'à la montée de l'aube.* » Le verbe, *wa-yéʾāvéq*, sonne comme le nom du torrent, [[Yabboq|Yabboq]], et comme celui de l'homme, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] — le texte les fait entendre ensemble.
 
 L'**ʾīsh** ne l'emporte pas ; il touche la hanche de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], qui se déboîte. Il demande à partir, car l'aube monte. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] répond : « *je ne te laisserai pas partir que tu ne m'aies doté* ». Il reçoit un autre **shém**, [[Yisřāʾél]]. Il demande le sien à l'**ʾīsh**, qui refuse : « *pourquoi demandes-tu mon **shém** ?* » — et le dote là.
 

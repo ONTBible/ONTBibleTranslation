@@ -15,7 +15,7 @@
 
 ## Les messagers cachés
 
-[[ʾAvshalom|ʾAvshālōm]] s'est soulevé contre [[Dawid|Dāwid]], son père. [[Dawid|Dāwid]] fuit [[Yerushalayim|Yəřūshālayim]]. Il renvoie pourtant dans la ville deux **kohănīm** fidèles, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et [[ʾEvyatar|ʾÈvyāthāř]], avec leurs fils ʾĂḥīmaʿats et [[Yonatan|Yəhōnāthān]]. Les pères écouteront ce qui se dit autour d'[[ʾAvshalom|ʾAvshālōm]]. Les fils porteront les nouvelles (*2 Samuel* 15:36).
+[[ʾAvshalom|ʾAvshālōm]] s'est soulevé contre [[Dawid|Dāwid]], son père. [[Dawid|Dāwid]] fuit [[Yerushalayim|Yəřūshālayim]]. Il renvoie pourtant dans la ville deux **kohănīm** fidèles, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et [[ʾEvyatar|ʾÈvyāthāř]], avec leurs fils ʾĂḥīmaʿats et [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]]. Les pères écouteront ce qui se dit autour d'[[ʾAvshalom|ʾAvshālōm]]. Les fils porteront les nouvelles (*2 Samuel* 15:36).
 
 Les deux jeunes hommes attendent hors des murs, à la source de [[ʿEn-Rogel|Řogél]]. Ils ne peuvent pas entrer dans la ville sans être vus. Une servante vient leur dire ce qu'il faut savoir (*2 Samuel* 17:17).
 

@@ -22,7 +22,7 @@ Dans la Bible hébraïque, le nom [[Kittim|Kittīm]] la désigne sans doute, d'a
 
 [[Barnabas]] est né dans une famille de Kupros (*Actes* 4:36). Quand les disciples doivent fuir [[Yerushalayim|Yəřūshālayim]], certains vont jusque-là. Puis des hommes de Kupros et de [[Kurene|Kurēnē]] passent à [[Antiokheia-de-Syrie|Antiokheia]]. ==Ils y parlent de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à des gens de langue grecque, ce que les autres ne faisaient pas== (*Actes* 11:19-20).
 
-Quand [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] partent pour leur premier voyage, ils commencent par Kupros. Ils débarquent à Salamis et parlent dans les synagogues. Ils traversent toute l'île jusqu'à Pafos. Là vit le gouverneur, [[Sergios-Paulos|Sergios Paulos]], qui veut les entendre. Un magicien, [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]], s'y oppose et perd la vue pour un temps (*Actes* 13:4-12).
+Quand [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] partent pour leur premier voyage, ils commencent par Kupros. Ils débarquent à [[Salamis]] et parlent dans les synagogues. Ils traversent toute l'île jusqu'à [[Pafos]]. Là vit le gouverneur, [[Sergios-Paulos|Sergios Paulos]], qui veut les entendre. Un magicien, [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]], s'y oppose et perd la vue pour un temps (*Actes* 13:4-12).
 
 Plus tard, [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] se séparent. [[Barnabas]] prend [[Markos]] avec lui et retourne à Kupros (*Actes* 15:39).
 

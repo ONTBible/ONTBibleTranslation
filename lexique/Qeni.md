@@ -12,7 +12,7 @@
 
 L'image est belle, et elle est peut-être vraie. Mais aucun verset ne montre un Qénī devant une enclume. Ce que l'on voit d'eux, ce sont des tentes.
 
-Le nom touche aussi celui de [[Qayin]]. *Juges* 4:11 appelle même leur peuple *Qayin*. Le texte ne raconte aucun lien entre eux et le fils de l'**ʾĀdām**.
+Le nom touche aussi celui de [[Qayin]]. *Juges* 4:11 appelle même leur peuple [[Qayin|Qayin]]. Le texte ne raconte aucun lien entre eux et le fils de l'**ʾĀdām**.
 
 ## Les premiers de la liste
 

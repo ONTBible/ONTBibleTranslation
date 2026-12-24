@@ -10,7 +10,7 @@
 
 (*Yōnāh* / יוֹנָה) — ==la colombe==. Le même mot que l'oiseau que [[Noaḥ]] envoie hors de la **tévāh** pour voir si les eaux ont baissé (*Genèse* 8:8).
 
-Son père s'appelle *ʾĂmittay* (אֲמִתַּי), de *ʾĕmèth* (אֱמֶת) — ==la fermeté, ce qui tient==, la famille de l'**ʾĕmūnāh**. ==La colombe, fils de ce qui tient.== Le livre ne joue jamais sur ces deux noms.
+Son père s'appelle [[ʾAmittay|ʾĂmittay]] (אֲמִתַּי), de *ʾĕmèth* (אֱמֶת) — ==la fermeté, ce qui tient==, la famille de l'**ʾĕmūnāh**. ==La colombe, fils de ce qui tient.== Le livre ne joue jamais sur ces deux noms.
 
 Le reste de la Bible, lui, fait de la colombe ==l'oiseau qui fuit et qui gémit== : « *qui me donnera des ailes comme la colombe ? je m'envolerais* » (*Psaumes* 55:7 (55:6)) ; [[ʾÈfřayim]] est « *comme une colombe naïve, sans* **lév** » (*Osée* 7:11). Le rapprochement est au lecteur. ==Le texte ne le fait pas.==
 

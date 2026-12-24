@@ -20,7 +20,7 @@ Celui d'ʾĔdōm est le sixième de la liste. Il succède à [[Samlah|Samlāh]] 
 
 ## « Les places du fleuve »
 
-Il vient de *Řəḥovōth ha-Nāhāř*, un nom qui veut dire « les places du fleuve », des endroits larges au bord de l'eau. De quel fleuve s'agit-il ? Souvent, dans la Bible, « le fleuve » tout court est l'Euphrate, très loin au septentrion. Ce peut être aussi un cours d'eau d'[[ʾEdom|ʾĔdōm]]. Le texte ne tranche pas.
+Il vient de [[Reḥovot-ha-Nahar|Řəḥovōth ha-Nāhāř]], un nom qui veut dire « les places du fleuve », des endroits larges au bord de l'eau. De quel fleuve s'agit-il ? Souvent, dans la Bible, « le fleuve » tout court est l'Euphrate, très loin au septentrion. Ce peut être aussi un cours d'eau d'[[ʾEdom|ʾĔdōm]]. Le texte ne tranche pas.
 
 À sa mort, [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]] règne à sa place (*Genèse* 36:38). *1 Chroniques* 1:48-49 donne les mêmes faits.
 

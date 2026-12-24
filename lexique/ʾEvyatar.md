@@ -29,7 +29,7 @@ En fuyant, ʾÈvyāthāř a emporté un éphod, un objet du sanctuaire. [[Dawid|
 
 [[Dawid|Dāwid]] devenu **mèlèkh**, roi, ʾÈvyāthāř est **kohén** à [[Yerushalayim|Yəřūshālayim]] avec [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. Quand [[ʾAvshalom|ʾAvshālōm]] se révolte contre son père, tous deux sortent de la ville avec le coffre de la **bəřīth**, l'engagement de **ʾĔlohīm**. [[Dawid|Dāwid]] les renvoie : ils lui seront plus utiles sur place.
 
-Ils écoutent ce qui se dit au palais. Leurs fils, [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] et [[Yonatan|Hōnāthān]], portent les nouvelles (*2 Samuel* 15:35-36). Grâce à eux, [[Dawid|Dāwid]] passe le [[Yarden|Yařdén]] avant l'attaque.
+Ils écoutent ce qui se dit au palais. Leurs fils, [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] et [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]], portent les nouvelles (*2 Samuel* 15:35-36). Grâce à eux, [[Dawid|Dāwid]] passe le [[Yarden|Yařdén]] avant l'attaque.
 
 ## Le mauvais choix
 
@@ -47,7 +47,7 @@ Enfin, *Marc* 2:26 place l'épisode du pain au temps d'ʾÈvyāthāř, **kohén 
 
 Sa maison : [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]] son père.
 
-Ses enfants : [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]] et [[Yonatan|Yəhōnāthān]].
+Ses enfants : [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]] et [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]].
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Yōřām* / יוֹרָם) — la forme brève de *Yəhōřām* (יְהוֹרָם). En tête, *Yəhō-*, la forme que prend **YHWH** au début des noms ; puis *řūm* (רוּם), ==être élevé== : ==**YHWH** est élevé==. Le texte hébreu le nomme des deux façons, parfois à quelques versets d'écart : treize fois *Yōřām*, treize fois *Yəhōřām*. ==C'est un seul nom==, et un seul homme.
+(*Yōřām* / יוֹרָם) — la forme brève de [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (יְהוֹרָם). En tête, *Yəhō-*, la forme que prend **YHWH** au début des noms ; puis *řūm* (רוּם), ==être élevé== : ==**YHWH** est élevé==. Le texte hébreu le nomme des deux façons, parfois à quelques versets d'écart : treize fois *Yōřām*, treize fois [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]. ==C'est un seul nom==, et un seul homme.
 
 ## Deux rois en même temps
 

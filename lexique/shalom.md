@@ -39,7 +39,7 @@ L'image est celle d'une plaie mal soignée. ==Dire que tout est entier ne rend r
 
 ## Un nom à ne pas confondre
 
-*ʾAvshālōm* (אַבְשָׁלוֹם), le fils de [[Dawid|Dāwid]], porte le mot dans son nom, à côté de *ʾāv*, « père ». C'est un **shém**, celui d'un homme, et non un emploi du mot **shālōm**.
+[[ʾAvshalom|ʾAvshālōm]] (אַבְשָׁלוֹם), le fils de [[Dawid|Dāwid]], porte le mot dans son nom, à côté de *ʾāv*, « père ». C'est un **shém**, celui d'un homme, et non un emploi du mot **shālōm**.
 
 ## D'où nous le savons
 

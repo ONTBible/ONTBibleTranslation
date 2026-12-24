@@ -14,7 +14,7 @@
 
 ## Le tout dernier nom
 
-La liste des hommes forts de [[Dawid|Dāwid]] commence par [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] et sa lance. Elle se termine par Yaʿăsīʾél (*1 Chroniques* 11:47). Il est le seul des trois hommes du verset à avoir un surnom, « *ha-Mətsovāyāh* ». Le mot est obscur. On y a cherché le nom de [[Tsovah|Tsovāh]], un pays au septentrion. Rien n'est sûr.
+La liste des hommes forts de [[Dawid|Dāwid]] commence par [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] et sa lance. Elle se termine par Yaʿăsīʾél (*1 Chroniques* 11:47). Il est le seul des trois hommes du verset à avoir un surnom, « [[Metsovayah|ha-Mətsovāyāh]] ». Le mot est obscur. On y a cherché le nom de [[Tsovah|Tsovāh]], un pays au septentrion. Rien n'est sûr.
 
 Plus tard, un [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél]] commande la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 27:21). Celui-là a un père connu, [[ʾAvner|ʾAvnéř]].
 

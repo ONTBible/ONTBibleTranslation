@@ -54,7 +54,7 @@ Le mot **kəlī** est courant ; ce qui frappe, c'est où il tombe. Avant même q
 
 ## Voir aussi
 
-Le même **shém**, dans la même tribu : [[Shaʾul-de-Tarsos|Shāʾūl]] — un homme de [[Binyāmin]] venu un millénaire plus tard, qui le nomme en entier dans une synagogue d'*Antiokheia*.
+Le même **shém**, dans la même tribu : [[Shaʾul-de-Tarsos|Shāʾūl]] — un homme de [[Binyāmin]] venu un millénaire plus tard, qui le nomme en entier dans une synagogue d'[[Antiokheia-de-Pisidia|Antiokheia]].
 
 Sa maison : [[Qīsh]] son père ; [[Yehonatan|Yəhōnāthān]] son fils, qui tombe avec lui ; [[Mīkhal]] sa fille ; [[Mefivoshet|Məfīvoshèth]], le fils de [[Yehonatan|Yəhōnāthān]]. Celui qui l'oint : [[Shemuʾel|Shəmūʾél]]. Celui qui le remplace : [[Dāwid]], fils de [[Yishai|Yishay]]. Celle qui prononce son nom sur un autre enfant : [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]. Ceux qu'il combat : les [[Pelishtim|Pəlishtīm]], [[ʿĂmāléq]]. Le serment qu'il rompt : [[Givʿōn]].
 

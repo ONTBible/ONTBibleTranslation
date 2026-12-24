@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Noʾ ʾĀmōn* / נֹא אָמוֹן) est ==Thèbes==, la grande ville du midi de [[Mitsrayim|Mitsřayim]]. *Noʾ* rend un mot égyptien qui veut dire « la ville ». *ʾĀmōn* est Amon, le dieu qu'on y adorait. Noʾ ʾĀmōn est donc « la ville d'Amon ». Souvent, l'hébreu dit seulement *Noʾ*.
+(*Noʾ ʾĀmōn* / נֹא אָמוֹן) est ==Thèbes==, la grande ville du midi de [[Mitsrayim|Mitsřayim]]. *Noʾ* rend un mot égyptien qui veut dire « la ville ». [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] est Amon, le dieu qu'on y adorait. Noʾ ʾĀmōn est donc « la ville d'Amon ». Souvent, l'hébreu dit seulement *Noʾ*.
 
 ## La ville qu'on croyait à l'abri
 

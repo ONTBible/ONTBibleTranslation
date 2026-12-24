@@ -10,7 +10,7 @@
 
 ## Ce que le texte en fait
 
-C'est ==le haut pays du septentrion==. Il s'étend entre le lac de *Kinnèřèth* à l'orient et la côte à l'occident, du pied du [[Levanon|Ləvānōn]] jusqu'à la plaine de [[Yizreʿeʾl|Yizřəʿèʾl]] au midi. Des collines, des sources, et un lac poissonneux en contrebas.
+C'est ==le haut pays du septentrion==. Il s'étend entre le lac de [[Kinneret|Kinnèřèth]] à l'orient et la côte à l'occident, du pied du [[Levanon|Ləvānōn]] jusqu'à la plaine de [[Yizreʿeʾl|Yizřəʿèʾl]] au midi. Des collines, des sources, et un lac poissonneux en contrebas.
 
 Dans la Bible hébraïque, c'est ==une marche==, une terre de frontière qu'on donne et qu'on perd :
 

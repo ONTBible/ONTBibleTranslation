@@ -28,7 +28,7 @@ Et il ferme son décret sur une menace : ==quiconque changera cette parole==, qu
 
 ## La maison mise en service
 
-La maison est achevée le troisième jour du mois d'ʾĀdař, ==la sixième année du règne du roi Dāřəyāwèsh== (*Esdras* 6:15). Et l'on fait, dans la joie, ==la *ḥănukkāh*== de la maison (6:16) — de la racine *ḥānakh*, inaugurer. Le même verbe sert pour une simple maison : « *qui a bâti une maison neuve et ne l'a pas* ḥānakh, *qu'il s'en aille et retourne chez lui* », de peur qu'un autre le fasse à sa place (*Deutéronome* 20:5). Et ici, la fête à peine racontée, on installe les **kohănīm** et les *Ləwiyyim* à leur poste, pour le service (*Esdras* 6:18). ==La *ḥănukkāh* est une mise en service== : le jour où une chose bâtie commence à faire ce pour quoi elle a été bâtie.
+La maison est achevée le troisième jour du mois d'ʾĀdař, ==la sixième année du règne du roi Dāřəyāwèsh== (*Esdras* 6:15). Et l'on fait, dans la joie, ==la *ḥănukkāh*== de la maison (6:16) — de la racine *ḥānakh*, inaugurer. Le même verbe sert pour une simple maison : « *qui a bâti une maison neuve et ne l'a pas* ḥānakh, *qu'il s'en aille et retourne chez lui* », de peur qu'un autre le fasse à sa place (*Deutéronome* 20:5). Et ici, la fête à peine racontée, on installe les **kohănīm** et les [[Lewi|Ləwiyyim]] à leur poste, pour le service (*Esdras* 6:18). ==La *ḥănukkāh* est une mise en service== : le jour où une chose bâtie commence à faire ce pour quoi elle a été bâtie.
 
 ## Voir aussi
 

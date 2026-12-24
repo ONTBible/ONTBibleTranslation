@@ -12,7 +12,7 @@
 
 ## La ville de la déesse
 
-Efesos est un grand port d'Asia, une province de [[Rome|Rōmē]], dans la Turquie d'aujourd'hui. Elle est connue pour une chose : le temple d'Artémis, sa déesse. Il mesure environ 130 mètres de long. Ses 127 colonnes montent à 18 mètres. On vient de loin pour le voir. On y dépose aussi son argent, car le lieu est sûr.
+Efesos est un grand port d'[[Asia]], une province de [[Rome|Rōmē]], dans la Turquie d'aujourd'hui. Elle est connue pour une chose : le temple d'[[Artemis|Artémis]], sa déesse. Il mesure environ 130 mètres de long. Ses 127 colonnes montent à 18 mètres. On vient de loin pour le voir. On y dépose aussi son argent, car le lieu est sûr.
 
 Beaucoup de gens en vivent. Des artisans vendent aux visiteurs de petits temples en argent.
 
@@ -26,7 +26,7 @@ Des gens qui pratiquaient la magie apportent leurs livres et les brûlent devant
 
 [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], qui fabrique les petits temples, réunit les artisans. [[Shaʾul-de-Tarsos|Shāʾūl]], leur dit-il, répète partout que les dieux faits à la main ne sont pas des dieux. Si on l'écoute, notre métier est perdu, et la déesse aussi (*Actes* 19:24-27).
 
-La colère prend la ville. La foule court au théâtre et entraîne [[Gaios-de-Makedonia|Gaios]] et [[Aristarkhos]]. ==« *La plupart ne savaient pas pourquoi ils étaient venus* »== (*Actes* 19:32). Pendant près de deux heures, ils crient : « *Grande est l'Artémis des Efesioi !* » Le secrétaire de la ville finit par les calmer et les renvoie chez eux (*Actes* 19:34-40).
+La colère prend la ville. La foule court au théâtre et entraîne [[Gaios-de-Makedonia|Gaios]] et [[Aristarkhos]]. ==« *La plupart ne savaient pas pourquoi ils étaient venus* »== (*Actes* 19:32). Pendant près de deux heures, ils crient : « *Grande est l'[[Artemis|Artémis]] des Efesioi !* » Le secrétaire de la ville finit par les calmer et les renvoie chez eux (*Actes* 19:34-40).
 
 On voit encore les ruines du théâtre. Du temple, il ne reste que les fondations, retrouvées sous la terre en 1870.
 

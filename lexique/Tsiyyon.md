@@ -26,7 +26,7 @@ Le texte dit pourquoi ce lieu compte : « **YHWH** *a choisi Tsiyyōn, il l'a d
 
 *Psaumes* 48:3 (48:2) appelle Tsiyyōn *yařkəthé tsāfōn*, « *les confins du septentrion* ». Or Tsiyyōn n'est pas aux confins du septentrion : c'est une colline de [[Yehudah|Yəhūdāh]].
 
-À Ougarit, sur la côte de Syrie, *Tsāfōn* est le nom d'une montagne. C'est là que siège [[Baʿal]]. *Ésaïe* 14:13 connaît ce sens : un **mèlèkh** qui veut s'asseoir plus haut que les étoiles y nomme la montagne de l'assemblée, « *aux confins du* tsāfōn ». Ce sont les mots du psaume.
+À Ougarit, sur la côte de Syrie, [[Tsafon|Tsāfōn]] est le nom d'une montagne. C'est là que siège [[Baʿal]]. *Ésaïe* 14:13 connaît ce sens : un **mèlèkh** qui veut s'asseoir plus haut que les étoiles y nomme la montagne de l'assemblée, « *aux confins du* tsāfōn ». Ce sont les mots du psaume.
 
 Le psaume prend donc ==le nom de la montagne du dieu voisin==, et il le donne au lieu où siège **YHWH**. Il ne le commente pas.
 

@@ -13,7 +13,7 @@
 
 ## Une ligne dans le carnet de route
 
-Sur la route du désert, [[Yisraʾel|Yisřāʾél]] vient de [[Taḥat-etape-du-desert|Taḥath]] et campe à Tāřaḥ. Puis « *ils partirent de Tāřaḥ, et ils campèrent à Mithqāh* » (*Nombres* 33:28).
+Sur la route du désert, [[Yisraʾel|Yisřāʾél]] vient de [[Taḥat-etape-du-desert|Taḥath]] et campe à Tāřaḥ. Puis « *ils partirent de Tāřaḥ, et ils campèrent à [[Mitqah|Mithqāh]]* » (*Nombres* 33:28).
 
 C'est tout. Le livre ne dit ni combien de jours on y resta, ni pourquoi l'endroit porte le nom d'un homme. Rien ne le relie au père d'[[ʾAvraham|ʾAvřāhām]]. On n'a pas retrouvé le lieu.
 

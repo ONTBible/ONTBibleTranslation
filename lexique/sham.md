@@ -37,7 +37,7 @@ Le plus beau de ces « là » est au [[Sinai|Sīnay]]. Le peuple reste loin, e
 
 ## Et quand on va vers là
 
-On ajoute une terminaison et le mot devient *shāmmāh*, ==vers là==. C'est la même qui fait *Mitsřaymāh*, « vers [[Mitsrayim|Mitsřayim]] ». Elle marque un mouvement.
+On ajoute une terminaison et le mot devient *shāmmāh*, ==vers là==. C'est la même qui fait [[Mitsrayim|Mitsřaymāh]], « vers [[Mitsrayim|Mitsřayim]] ». Elle marque un mouvement.
 
 Dans la vallée de [[Siddim|Siddīm]], pleine de puits de bitume, les rois de [[Sedom|Sədom]] et de [[ʿAmorah|ʿĂmořāh]] s'enfuient, « *et ils y tombèrent* » (*wa-yippəlū shāmmāh*, *Genèse* 14:10). Le mouvement peut aussi s'user : *Genèse* 49:31 emploie *shāmmāh* pour dire simplement « là », à propos d'une tombe.
 

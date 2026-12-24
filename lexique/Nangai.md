@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Nangai* / Ναγγαί). On ne sait pas ce que ce nom veut dire. Certains le rapprochent de *Nogah*, « la clarté ». Un fils de [[Dawid|Dāwid]] s'appelait ainsi (*1 Chroniques* 3:7). Mais ce n'est pas prouvé.
+(*Nangai* / Ναγγαί). On ne sait pas ce que ce nom veut dire. Certains le rapprochent de [[Nogah|Nogah]], « la clarté ». Un fils de [[Dawid|Dāwid]] s'appelait ainsi (*1 Chroniques* 3:7). Mais ce n'est pas prouvé.
 
 ## Au bout du verset
 

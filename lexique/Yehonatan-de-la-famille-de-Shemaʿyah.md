@@ -21,7 +21,7 @@ Quatre versets plus haut, la même liste cite un [[Yonatan-de-la-famille-de-Mall
 
 Six autres personnes le portent.
 
-- [[Yonatan|Yōnāthān, fils d'ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, fils d'ʾÈvyāthāř]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, envoyé par Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, fils de Géřəshom]]
 - [[Yehonatan|Yəhōnāthān, fils de Shāʾūl]]

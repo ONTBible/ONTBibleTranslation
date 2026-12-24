@@ -14,7 +14,7 @@
 
 ## Un homme d'Asia sur la route
 
-Tukhikos est de la province d'Asia, celle d'[[Efesos]]. Le texte le nomme avec [[Trofimos]], à la fin de la liste des sept hommes qui accompagnent [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Yerushalayim|Yəřūshālayim]] (*Actes* 20:4).
+Tukhikos est de la province d'[[Asia]], celle d'[[Efesos]]. Le texte le nomme avec [[Trofimos]], à la fin de la liste des sept hommes qui accompagnent [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Yerushalayim|Yəřūshālayim]] (*Actes* 20:4).
 
 ## Celui qui dit le reste de vive voix
 

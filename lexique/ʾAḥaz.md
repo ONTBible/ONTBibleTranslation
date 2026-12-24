@@ -29,7 +29,7 @@ Puis une phrase que le français ne peut pas rendre d'un seul tenant : *ʾim lo�
 
 ### Le signe refusé
 
-**YHWH** lui offre un signe, aussi profond ou aussi haut qu'il voudra. ʾĀḥāz refuse, et sa réponse sonne pieuse : ==je ne demanderai pas, je ne mettrai pas **YHWH** à l'épreuve== (7:12). [[Yeshaʿyahu|Yəshaʿyāhū]] répond à la maison de [[Dawid|Dāwid]] : ==est-ce trop peu pour vous de lasser les hommes, que vous lassiez aussi mon **ʾĔlohīm** ?== (7:13). Et le signe est donné quand même : un enfant dont le nom sera *ʿImmānū-ʾÉl* — ==avec nous **ʾÉl**== (7:14). *Matthieu* 1:23 reprendra ce verset.
+**YHWH** lui offre un signe, aussi profond ou aussi haut qu'il voudra. ʾĀḥāz refuse, et sa réponse sonne pieuse : ==je ne demanderai pas, je ne mettrai pas **YHWH** à l'épreuve== (7:12). [[Yeshaʿyahu|Yəshaʿyāhū]] répond à la maison de [[Dawid|Dāwid]] : ==est-ce trop peu pour vous de lasser les hommes, que vous lassiez aussi mon **ʾĔlohīm** ?== (7:13). Et le signe est donné quand même : un enfant dont le nom sera [[ʿImmanu-ʾEl|ʿImmānū-ʾÉl]] — ==avec nous **ʾÉl**== (7:14). *Matthieu* 1:23 reprendra ce verset.
 
 ### L'autel copié
 

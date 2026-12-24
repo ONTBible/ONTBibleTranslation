@@ -20,7 +20,7 @@ Le texte hébreu garde une trace de ce nom qui a bougé. Ses consonnes écrivent
 
 ## Ce que le corpus en fait
 
-On y ==monte==, dit l'hébreu. La ville tient une crête des montagnes de [[Yehudah|Yəhūdāh]], entre deux ravins : le *Qidřōn* à l'orient, et à l'occident et au midi la vallée de [[Hinnom]].
+On y ==monte==, dit l'hébreu. La ville tient une crête des montagnes de [[Yehudah|Yəhūdāh]], entre deux ravins : le [[Qidron|Qidřōn]] à l'orient, et à l'occident et au midi la vallée de [[Hinnom]].
 
 ==La frontière entre deux tribus passe juste sous ses murs.== Josué 15:8 la fait courir au fond de la vallée de [[Hinnom]], « *jusqu'à l'épaule du* [[Yevousi|Yəvūsī]], *au midi — c'est Yəřūshālayim* ». La ville est comptée à [[Binyāmin]] et touche [[Yehudah|Yəhūdāh]].
 

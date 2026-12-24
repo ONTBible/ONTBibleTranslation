@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Pəléthī* / פְּלֵתִי). On ne sait pas ce que ce nom veut dire. Il ressemble à *Pəlishtī*, l'homme des [[Pelishtim|Pəlishtīm]]. C'en est peut-être une autre forme.
+(*Pəléthī* / פְּלֵתִי). On ne sait pas ce que ce nom veut dire. Il ressemble à [[Pelishtim|Pəlishtī]], l'homme des [[Pelishtim|Pəlishtīm]]. C'en est peut-être une autre forme.
 
 ## La garde du roi
 

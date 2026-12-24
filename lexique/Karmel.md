@@ -24,7 +24,7 @@ Le second est ==une petite ville des hauteurs de [[Yehudah|Yəhūdāh]]== (*Josu
 
 ## Ce que le corpus en fait
 
-Trois ans sans pluie. [[ʾÉliyyāhū]] fait rassembler tout [[Yisřāʾél]] sur le Kařmèl, avec quatre cent cinquante **nəvīʾīm** de [[Baʿal]] et quatre cents de l'*ʾĂshéřāh* (*1 Rois* 18:19). Il dit au peuple : « Jusqu'à quand ==boiterez-vous sur deux branches== ? Si **YHWH** est l'**ʾĔlohīm**, suivez-le ; si c'est [[Baʿal]], suivez-le. » Et le peuple ==ne lui répond pas un mot==.
+Trois ans sans pluie. [[ʾÉliyyāhū]] fait rassembler tout [[Yisřāʾél]] sur le Kařmèl, avec quatre cent cinquante **nəvīʾīm** de [[Baʿal]] et quatre cents de l'[[ʾAsherah|ʾĂshéřāh]] (*1 Rois* 18:19). Il dit au peuple : « Jusqu'à quand ==boiterez-vous sur deux branches== ? Si **YHWH** est l'**ʾĔlohīm**, suivez-le ; si c'est [[Baʿal]], suivez-le. » Et le peuple ==ne lui répond pas un mot==.
 
 Les **nəvīʾīm** de [[Baʿal]] crient du matin à midi : « [[Baʿal]], réponds-nous ! » ==Pas de voix, personne qui réponde.== Ils ==boitent== autour de leur autel — le verbe même, *pāsaḥ*, qui disait le peuple boitant sur deux branches. Midi passe. ==Pas de voix, personne qui réponde, personne qui écoute.==
 

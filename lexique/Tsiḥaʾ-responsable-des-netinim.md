@@ -14,9 +14,9 @@
 
 ## À la tête des serviteurs du sanctuaire
 
-Les *nəthīnīm*, « les donnés », aident les [[Lewi|Ləwiyyim]] dans la maison de Dieu. Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], ils habitent [[ʿOfel|ʿOfèl]], tout près de la porte de l'Eau (*Néhémie* 3:26). Tsīḥāʾ et [[Gishpaʾ|Gishpāʾ]] les dirigent (*Néhémie* 11:21).
+Les [[Netinim|nəthīnīm]], « les donnés », aident les [[Lewi|Ləwiyyim]] dans la maison de Dieu. Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], ils habitent [[ʿOfel|ʿOfèl]], tout près de la porte de l'Eau (*Néhémie* 3:26). Tsīḥāʾ et [[Gishpaʾ|Gishpāʾ]] les dirigent (*Néhémie* 11:21).
 
-Dans la liste des *nəthīnīm* revenus de [[Bavel|Bāvèl]], la première famille est celle des [[Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour|fils de Tsīḥāʾ]] (*Esdras* 2:43). Il en est peut-être le chef, désigné par le nom de sa famille. Le texte ne le précise pas.
+Dans la liste des [[Netinim|nəthīnīm]] revenus de [[Bavel|Bāvèl]], la première famille est celle des [[Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour|fils de Tsīḥāʾ]] (*Esdras* 2:43). Il en est peut-être le chef, désigné par le nom de sa famille. Le texte ne le précise pas.
 
 ## Le même nom
 

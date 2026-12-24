@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-Le nom a deux parties. La seconde est claire : *Qayin* (*Qayin* / קַיִן) est ==le nom de l'ancêtre==, celui qui a tué son frère. C'est aussi un mot qui, en arabe et en araméen, veut dire « forgeron ». Pour l'homme qui travaille le métal, le nom convient deux fois.
+Le nom a deux parties. La seconde est claire : [[Qayin|Qayin]] (*Qayin* / קַיִן) est ==le nom de l'ancêtre==, celui qui a tué son frère. C'est aussi un mot qui, en arabe et en araméen, veut dire « forgeron ». Pour l'homme qui travaille le métal, le nom convient deux fois.
 
 La première partie, *Tūval*, est moins sûre. Elle rime avec les noms de ses demi-frères, [[Yāvāl]] et [[Youval|Yūvāl]]. Elle est aussi ==le nom d'un peuple==, [[Tūval]], qui vendait des objets de bronze (*Ézéchiel* 27:13). Beaucoup ont rapproché les deux. Le lien n'est pas prouvé.
 

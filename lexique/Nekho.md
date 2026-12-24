@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Nəkhō* / נְכוֹ) est un nom de [[Mitsrayim|Mitsřayim]]. On ne sait pas ce qu'il veut dire. La Bible l'appelle souvent *Pařʿoh Nəkhoh* : *Pařʿoh* est le titre des rois de [[Mitsrayim|Mitsřayim]], Nəkhō est son nom à lui.
+(*Nəkhō* / נְכוֹ) est un nom de [[Mitsrayim|Mitsřayim]]. On ne sait pas ce qu'il veut dire. La Bible l'appelle souvent *Pařʿoh Nəkhoh* : [[Parʿoh|Pařʿoh]] est le titre des rois de [[Mitsrayim|Mitsřayim]], Nəkhō est son nom à lui.
 
 ## En route vers le fleuve
 

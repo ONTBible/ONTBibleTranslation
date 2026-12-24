@@ -35,7 +35,7 @@ Et la réponse à qui demande ce qu'il faut apporter : ==le **mishpāt** à fair
 
 ## D'autres porteurs
 
-Le nom est très porté. Un homme d'[[ʾÈfřayim]] qui se fait faire une idole, aux temps des juges, s'appelle d'abord *Mīkhāyhū* puis Mīkhāh (*Juges* 17-18). Des [[Lewi|Ləwiyyim]], un descendant du roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. Et [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] fils de Yimlah, que le Chroniste écrit une fois *Mīkhāh* (*2 Chroniques* 18:14) — ==un autre homme==.
+Le nom est très porté. Un homme d'[[ʾÈfřayim]] qui se fait faire une idole, aux temps des juges, s'appelle d'abord [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāyhū]] puis Mīkhāh (*Juges* 17-18). Des [[Lewi|Ləwiyyim]], un descendant du roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. Et [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] fils de Yimlah, que le Chroniste écrit une fois *Mīkhāh* (*2 Chroniques* 18:14) — ==un autre homme==.
 
 ## Le livre qui porte son nom
 

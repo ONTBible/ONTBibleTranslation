@@ -13,7 +13,7 @@
 
 ## La dernière famille des « donnés »
 
-Les *nəthīnīm*, les serviteurs « donnés » au temple, sont comptés au retour de [[Bavel|Bāvèl]] famille par famille. Celle de Ḥătīfāʾ est la toute dernière, après celle de [[Netsiaḥ|Nətsīaḥ]] (*Esdras* 2:54 ; *Néhémie* 7:56). La liste passe ensuite à un autre groupe, les descendants des serviteurs du roi [[Shelomoh|Shəlomoh]].
+Les [[Netinim|nəthīnīm]], les serviteurs « donnés » au temple, sont comptés au retour de [[Bavel|Bāvèl]] famille par famille. Celle de Ḥătīfāʾ est la toute dernière, après celle de [[Netsiaḥ|Nətsīaḥ]] (*Esdras* 2:54 ; *Néhémie* 7:56). La liste passe ensuite à un autre groupe, les descendants des serviteurs du roi [[Shelomoh|Shəlomoh]].
 
 ## D'où nous le savons
 

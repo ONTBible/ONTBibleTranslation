@@ -14,7 +14,7 @@
 
 Un homme se présente : « *Moi,* [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]*, votre frère* ». Il se trouvait « *dans l'île qu'on appelle Patmos, à cause de la parole d'**ʾĔlohīm** et du témoignage de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Apocalypse* 1:9).
 
-Il entend derrière lui une voix forte, comme une trompette : « *Ce que tu vois, écris-le dans un livre* » (1:11). Il doit l'envoyer à sept assemblées, dans sept villes d'Asia, la province de [[Rome|Rōmē]] qui est en face, sur la côte et dans les terres. ==Il se retourne pour voir la voix.== Tout le livre commence là.
+Il entend derrière lui une voix forte, comme une trompette : « *Ce que tu vois, écris-le dans un livre* » (1:11). Il doit l'envoyer à sept assemblées, dans sept villes d'[[Asia]], la province de [[Rome|Rōmē]] qui est en face, sur la côte et dans les terres. ==Il se retourne pour voir la voix.== Tout le livre commence là.
 
 ## Pourquoi y était-il ?
 

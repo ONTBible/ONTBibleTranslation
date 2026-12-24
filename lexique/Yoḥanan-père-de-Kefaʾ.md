@@ -19,7 +19,7 @@ Il ne paraît jamais lui-même. On ne le connaît que par son fils, et seulement
 
 ## Yōḥānān, ou Yōnāh
 
-Les textes ne s'accordent pas sur ce nom. *Matthieu* appelle [[Kefaʾ|Shimʿōn]] *Bař-Yōnāh*, « fils de [[Yonah|Yōnāh]] », en araméen (*Matthieu* 16:17). Et le texte grec dit byzantin, celui du plus grand nombre de manuscrits, porte *Yōnāh* chez *Jean* aussi, aux quatre endroits (*Jean* 1:42 ; 21:15, 16, 17). Les éditions fondées sur les plus anciens manuscrits y écrivent Ἰωάννου, « de Yōḥānān ».
+Les textes ne s'accordent pas sur ce nom. *Matthieu* appelle [[Kefaʾ|Shimʿōn]] [[Kefaʾ|Bař-Yōnāh]], « fils de [[Yonah|Yōnāh]] », en araméen (*Matthieu* 16:17). Et le texte grec dit byzantin, celui du plus grand nombre de manuscrits, porte *Yōnāh* chez *Jean* aussi, aux quatre endroits (*Jean* 1:42 ; 21:15, 16, 17). Les éditions fondées sur les plus anciens manuscrits y écrivent Ἰωάννου, « de Yōḥānān ».
 
 Deux lectures : deux noms pour un même homme, ou *Yōnāh* entendu comme une forme brève de *Yōḥānān*. Les deux noms se mêlaient bien en grec : une partie des manuscrits de la Septante écrit *Iōnas* pour un [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]], en *1 Chroniques* 26:3. ==L'ONT ne tranche pas.== *Yōnāh*, la colombe, est le nom du **nāvīʾ** que la mer rejette.
 

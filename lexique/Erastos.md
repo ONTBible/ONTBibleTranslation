@@ -13,7 +13,7 @@
 
 ## Envoyé en avant avec Timotheos
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est à [[Efesos]] et veut passer en [[Makedonia]], plus à l'occident. Il envoie d'abord deux de ceux qui le servent, [[Timoteos|Timotheos]] et Erastos. Lui reste encore un temps dans la province d'Asia (*Actes* 19:22). Une émeute éclate alors dans la ville. Erastos est déjà parti.
+[[Shaʾul-de-Tarsos|Shāʾūl]] est à [[Efesos]] et veut passer en [[Makedonia]], plus à l'occident. Il envoie d'abord deux de ceux qui le servent, [[Timoteos|Timotheos]] et Erastos. Lui reste encore un temps dans la province d'[[Asia]] (*Actes* 19:22). Une émeute éclate alors dans la ville. Erastos est déjà parti.
 
 ## L'homme qui tient les comptes de la ville
 

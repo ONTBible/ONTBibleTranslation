@@ -22,7 +22,7 @@ De [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|Yiřməyāhū]] écrit que ces
 
 **YHWH** les livrera au **mèlèkh** de [[Bavel|Bāvèl]], qui les fera mourir sous les yeux des exilés. Leur nom servira ensuite à maudire quelqu'un : « *Que **YHWH** te traite comme [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]] et comme ʾAḥʾāv, que le **mèlèkh** de [[Bavel|Bāvèl]] a rôtis au feu* » (*Jérémie* 29:22).
 
-L'hébreu joue avec les sons : *Qōlāyāh*, le père, *qəlālāh*, « malédiction », et *qālām*, « il les a rôtis ». Un **mèlèkh** de [[Yisraʾel|Yisřāʾél]], bien plus ancien, s'appelait aussi [[ʾAḥʾav|ʾAḥʾāv]].
+L'hébreu joue avec les sons : [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]], le père, *qəlālāh*, « malédiction », et *qālām*, « il les a rôtis ». Un **mèlèkh** de [[Yisraʾel|Yisřāʾél]], bien plus ancien, s'appelait aussi [[ʾAḥʾav|ʾAḥʾāv]].
 
 ## Voir aussi
 

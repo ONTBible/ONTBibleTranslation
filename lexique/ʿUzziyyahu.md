@@ -25,7 +25,7 @@ Son nom va loin, ==car il fut merveilleusement aidé jusqu'à devenir fort== (26
 
 ==Quand il fut fort, son **lév** s'éleva== — le verbe est **gāvah** (26:16). Il entre dans le *hékhāl* de **YHWH** pour brûler l'encens sur l'autel des parfums.
 
-Un **kohén** entre derrière lui, avec quatre-vingts **kohănīm**. Il s'appelle *ʿĂzařyāhū* — ==l'autre nom du roi==. Le texte ne le souligne pas.
+Un **kohén** entre derrière lui, avec quatre-vingts **kohănīm**. Il s'appelle [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū]] — ==l'autre nom du roi==. Le texte ne le souligne pas.
 
 Ils se dressent devant lui : « *Ce n'est pas à toi, ʿUzziyyāhū, de brûler l'encens — c'est aux **kohănīm**, les fils d'[[ʾAhăřon]], mis à part pour cela. Sors du lieu saint* » ; ce ne sera pas pour toi une **kāvōd** (26:18).
 

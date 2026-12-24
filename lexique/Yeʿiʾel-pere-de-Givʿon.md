@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Yəʿīʾél* / יְעִיאֵל). Le nom finit par **ʾÉl**, un nom de Dieu. On ne sait pas ce que veut dire le début. Les lettres écrites dans ce verset se lisent plutôt *Yəʿūʾél*. La tradition qui a noté les voyelles demande de lire *Yəʿīʾél*.
+(*Yəʿīʾél* / יְעִיאֵל). Le nom finit par **ʾÉl**, un nom de Dieu. On ne sait pas ce que veut dire le début. Les lettres écrites dans ce verset se lisent plutôt [[Yeʿuʾel|Yəʿūʾél]]. La tradition qui a noté les voyelles demande de lire *Yəʿīʾél*.
 
 ## Le père d'une ville
 

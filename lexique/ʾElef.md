@@ -16,7 +16,7 @@ La tribu de [[Binyamin|Binyāmin]] reçoit sa part de terre, et l'on compte ses 
 
 Il n'y a pas de « et » entre les deux premiers noms. ==Est-ce une ville ou deux ?== On peut lire [[Tselaʿ|Tsélaʿ]], puis hā-ʾÈlèf. On peut aussi lire un seul nom, [[Tselaʿ|Tsélaʿ]] *hā-ʾÈlèf*. Le texte ne tranche pas.
 
-Si c'est une ville à part, elle était près de [[Yerushalayim|Yəřūshālayim]]. On a proposé Lifta, un village tout proche. Mais d'autres pensent que Lifta est la source de Nèftōaḥ (*Josué* 18:15).
+Si c'est une ville à part, elle était près de [[Yerushalayim|Yəřūshālayim]]. On a proposé Lifta, un village tout proche. Mais d'autres pensent que Lifta est la source de [[Neftoaḥ|Nèftōaḥ]] (*Josué* 18:15).
 
 ## Voir aussi
 

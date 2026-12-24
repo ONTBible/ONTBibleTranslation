@@ -19,7 +19,7 @@ Le texte le distingue par ce qu'il fait : il est *mageuōn*, ==celui qui pratiqu
 
 ## Le magicien de Shoməřōn
 
-Avant que *Filippos* (Philippe) vienne annoncer dans la ville de [[Shomron|Shoməřōn]], un homme y pratique la magie depuis longtemps, et tient le peuple dans la stupeur. Tous, du plus petit au plus grand, disent de lui : ==c'est la puissance d'**ʾĔlohīm**, celle qu'on appelle la Grande== (*Actes des apôtres* 8:9-11). Quand les gens de la ville se font immerger, ==il croit lui aussi==, se fait immerger, et ne quitte plus *Filippos*, stupéfait à son tour des signes qu'il voit (8:13).
+Avant que [[Filippos-un-des-Sept|Filippos]] (Philippe) vienne annoncer dans la ville de [[Shomron|Shoməřōn]], un homme y pratique la magie depuis longtemps, et tient le peuple dans la stupeur. Tous, du plus petit au plus grand, disent de lui : ==c'est la puissance d'**ʾĔlohīm**, celle qu'on appelle la Grande== (*Actes des apôtres* 8:9-11). Quand les gens de la ville se font immerger, ==il croit lui aussi==, se fait immerger, et ne quitte plus [[Filippos-un-des-Sept|Filippos]], stupéfait à son tour des signes qu'il voit (8:13).
 
 Puis [[Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] descendent de [[Yerushalayim|Yəřūshālayim]]. Ils posent les mains sur ceux qui ont été immergés, et la **Řūaḥ ha-Qodèsh** leur est donnée. Il le voit, et il leur offre de l'argent : « *donnez-moi aussi ce pouvoir* » (8:14-19).
 

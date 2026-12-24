@@ -33,7 +33,7 @@ Le texte ne dit pas comment les deux se tiennent : deux hommes du même **shém*
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[Yaʾir-chef-de-synagogue|Yāʾīř]]. Le texte hébreu le donne encore à [[Yaʾir-fils-de-Seguv|Yāʾīř]] fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]], qui nomme les *Ḥawwoth Yāʾīř*, et au père de [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5).
+Le même **shém**, porté par d'autres : [[Yaʾir-chef-de-synagogue|Yāʾīř]]. Le texte hébreu le donne encore à [[Yaʾir-fils-de-Seguv|Yāʾīř]] fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]], qui nomme les [[Ḥawwot-Yaʾir|Ḥawwoth Yāʾīř]], et au père de [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5).
 
 Son pays : [[Gilʿād]], et [[Bāshān]] au septentrion. **shofét**, pour la fonction qu'il exerce.
 

@@ -16,7 +16,7 @@
 
 Un bassin ==au pied de la ville==, au bout de la colline de [[Dāwid]] qui descend vers le midi, au point le plus bas. Il ne naît pas là : ==son eau vient d'ailleurs==.
 
-Elle vient de la source *Gīḥōn*, la grande eau vive de la ville, qui jaillit sur l'autre flanc de la colline, dans le ravin du [[Qidron|Qidřōn]], à l'orient. [[Ḥizqiyyāhū]], quand le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] s'avance contre la ville, ==bouche la source et fait descendre ses eaux à l'occident de la ville de [[Dāwid]]== (*2 Chroniques* 32:30). On connaît ce tunnel : plus de cinq cents mètres, taillés dans le roc à partir des deux bouts.
+Elle vient de la source [[Giḥon|Gīḥōn]], la grande eau vive de la ville, qui jaillit sur l'autre flanc de la colline, dans le ravin du [[Qidron|Qidřōn]], à l'orient. [[Ḥizqiyyāhū]], quand le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] s'avance contre la ville, ==bouche la source et fait descendre ses eaux à l'occident de la ville de [[Dāwid]]== (*2 Chroniques* 32:30). On connaît ce tunnel : plus de cinq cents mètres, taillés dans le roc à partir des deux bouts.
 
 En 1880, on y a retrouvé, gravé dans la paroi, un récit en hébreu. Il restait trois coudées à percer quand on entendit ==la voix d'un homme qui appelait l'autre== à travers la pierre. Puis les deux équipes se rejoignirent, pic contre pic, et les eaux coulèrent de la source au bassin.
 

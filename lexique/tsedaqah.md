@@ -27,7 +27,7 @@ La **tsədāqāh** marche souvent avec le **mishpāt** : un verset sur trois les
 
 Le verbe est *ḥāshav*, compter, tenir pour. On l'emploie ailleurs pour des années qu'on calcule (Lévitique 25:27) et pour l'argent dont on demande compte (2 Rois 12:16 (12:15)). Dans la scène, [[ʾAvram|ʾAvřām]] n'accomplit rien. ==Son **ʾĕmūnāh** est comptée comme une chose remise droite.==
 
-Un psaume dit la même phrase d'un autre homme, *Pīnəḥās*, et cette fois pour un acte : « *cela lui fut compté comme* **tsədāqāh** » (Psaumes 106:31). Le texte connaît les deux.
+Un psaume dit la même phrase d'un autre homme, [[Pinḥas|Pīnəḥās]], et cette fois pour un acte : « *cela lui fut compté comme* **tsədāqāh** » (Psaumes 106:31). Le texte connaît les deux.
 
 ## Ce que YHWH attend
 
