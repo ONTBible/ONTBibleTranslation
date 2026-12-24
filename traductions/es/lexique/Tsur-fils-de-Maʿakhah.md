@@ -1,0 +1,44 @@
+# Tsūř, hijo de Maʿăkhāh
+
+## Pronunciación
+
+*TSUŘ* — una sola sílaba.
+
+- *ts*: de un solo golpe, como en «pizza».
+- *u*: como en «luna».
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+
+## El shém
+
+(*Tsūř* / צוּר). El nombre significa «roca».
+
+## El segundo hijo
+
+Tsūř viene justo después del mayor, [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], entre los hijos de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Crónicas* 8:30 y 9:36). A su padre lo llaman «el padre de Givʿōn», una ciudad construida sobre una altura.
+
+[[Tsur-pere-de-Kozbi|Otro Tsūř]] vivía en tiempos de Moshèh. Era un jefe del pueblo de Midyān. A su hija Kozbī la mataron junto con un hombre de Yisřāʾél (*Números* 25:15).
+
+## Ver también
+
+Sus padres: [[ʾAviʾel|ʾĂvīʾél]], su padre, y [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], su madre.
+
+Sus hermanos: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] y [[Miqlot-pere-de-Shimʾah|Miqlōth]].
+
+## El mismo nombre
+
+Otras dos personas lo llevan.
+
+- [[Tsur-melekh-de-Midyan|Tsūř, mèlèkh de Midyān]]
+- [[Tsur-pere-de-Kozbi|Tsūř, padre de Kozbī]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí dos veces.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada צוּר.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · צוּר
+
+Varias personas llevan este nombre; el número 6698 es el de todas ellas.

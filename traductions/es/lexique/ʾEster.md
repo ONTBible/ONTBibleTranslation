@@ -23,7 +23,7 @@ Y no dice de dónde viene. ==Mořdŏkhay se lo ha ordenado== (*Ester* 2:10).
 
 Cuando [[Hāmān]] obtiene el decreto que debe hacer desaparecer a su pueblo, Mořdŏkhay le pide que vaya ante el rey. Ella responde con la ley: quien entra en el patio interior sin ser llamado muere, salvo si el rey tiende hacia él su cetro de oro. ==Y a ella no la han llamado desde hace treinta días== (*Ester* 4:11).
 
-Luego decide. «*Ve, reúne a todos los Yəhūdīm de Shūshān, y ayunen por mí tres días, noche y día… y así entraré ante el rey, lo que no es según la ley; y si perezco, perezco*» (*Ester* 4:16).
+Luego ella decide. «*Ve, reúne a todos los Yəhūdīm de Shūshan, y ayunen por mí tres días, noche y día… y así entraré a ver al rey, lo que no es según la ley; y si perezco, perezco*» (*Ester* 4:16).
 
 Al tercer día, el texto dice: *wa-tilbash ʾÈstéř malkhūth* — «*ʾÈstéř se vistió la* **malkhūth**» (*Ester* 5:1). No dice «vestido»: ==se viste del cargo mismo==, y entra.
 

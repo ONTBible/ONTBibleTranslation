@@ -63,7 +63,7 @@ Y el propio Yéshūaʿ plantea la pregunta en el Templo: si Dāwid llama al *mā
 
 ## Su nombre en la piedra
 
-En 1993 se encontraron en Tel Dan, al septentrión del país, los fragmentos de una estela de basalto grabada en arameo. En ella un rey enemigo cuenta sus victorias, y nombra *byt dwd*: ==la casa de Dāwid==.
+En 1993 se encontraron en Tél Dān, al septentrión del país, los trozos de una estela de basalto grabada en arameo. Un rey enemigo cuenta en ella sus victorias, y nombra *byt dwd*: ==la casa de Dāwid==.
 
 La piedra es del siglo IX o del siglo VIII antes de nuestra era. Algunos estudiosos han propuesto leer esas letras de otra manera; la mayoría reconoce en ellas su nombre. La palabra que se lee allí es la de *2 Samuel* 7 — ==la casa==.
 

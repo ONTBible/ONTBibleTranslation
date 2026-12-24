@@ -1,0 +1,31 @@
+# Yathnīʾél
+
+## Pronunciación
+
+*yath-ni-ʾEL* — el acento va en *ʾEL*.
+
+- *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
+- *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
+
+## El shém
+
+(*Yathnīʾél* / יַתְנִיאֵל) significa «**ʾÉl** toma a su servicio», como se contrata a un obrero. **ʾÉl** es el nombre de Dios en singular.
+
+## Una familia de porteros
+
+La casa de **YHWH** tiene puertas, y hacen falta hombres para guardarlas. [[Meshelemyahu|Məshèlèmyāhū]] y sus siete hijos hacen ese trabajo. Yathnīʾél es el cuarto, en el centro exacto de la lista (*1 Crónicas* 26:2). La suerte confía a su padre la puerta de oriente (*1 Crónicas* 26:14). Es la única puerta donde se ponen seis guardianes. Las demás tienen cuatro por día (*1 Crónicas* 26:17).
+
+## Ver también
+
+Su casa: [[Meshelemyahu|Məshèlèmyāhū]], su padre.
+
+Sus hermanos: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél]], [[Zevadyahu-fils-de-Meshelemyahu|Zəvadyāhū]], [[ʿElam-fils-de-Meshelemyahu|ʿÉlām]], [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]] y [[ʾElyehoʿenay-fils-de-Meshelemyahu|ʾÈlyəhōʿénay]].
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יַתְנִיאֵל.
+
+## Source
+
+3496 · יַתְנִיאֵל

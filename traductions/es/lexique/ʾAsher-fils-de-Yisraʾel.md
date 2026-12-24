@@ -1,0 +1,56 @@
+# ʾĀshéř
+
+## Pronunciación
+
+*ʾa-SHEŘ* — el acento va en *SHEŘ*.
+
+- *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
+- *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+
+## El shém
+
+(*ʾĀshéř* / אָשֵׁר). «Feliz». [[Leʾah|Léʾāh]] dice cuando nace: «*¡Para mi felicidad! Porque las muchachas me llamarán feliz*» (*Génesis* 30:13). En hebreo, la felicidad, «llamar feliz» y el nombre del niño se responden.
+
+## El segundo hijo de Zilpāh
+
+ʾĀshéř es el octavo hijo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Su madre es [[Zilpah|Zilpāh]], la sirvienta de Léʾāh. Como para su hermano [[Gad-fils-de-Yaʿaqov|Gād]], es Léʾāh quien elige el nombre.
+
+Tiene cuatro hijos y una hija, [[Seraḥ|Sèřaḥ]] (*Génesis* 46:17). Las listas nombran rara vez a las hijas. Esta reaparece hasta en el recuento hecho en el desierto, muchas generaciones más tarde (*Números* 26:46).
+
+## Aceite y pan
+
+Todo lo que se dice de ʾĀshéř habla de buena comida. Su padre anuncia que «*su pan es graso*» y que proveerá manjares dignos de un **mèlèkh** (*Génesis* 49:20). Moshèh desea «*que moje su pie en el aceite*» (*Deuteronomio* 33:24).
+
+Su parte de país responde a esas palabras. Es la llanura a lo largo del mar, del Kařmèl hasta cerca de Tsīdon y Tsoř, con veintidós ciudades (*Josué* 19:24-31). Las colinas dan allí olivos.
+
+Pero los grandes puertos quedan en manos de sus habitantes. ʾĀshéř no toma ni ʿAkkō ni Tsīdon. El texto dice incluso que se instala «*en medio*» de la gente de Kənaʿan, y no al revés (*Jueces* 1:31-32).
+
+## Se quedó a la orilla del mar
+
+Un día, Dəvōřāh y Bāřāq llaman a las tribus contra Sīsəřāʾ. Zəvūlun y Naftālī, los vecinos, acuden. ʾĀshéř no se mueve. El canto de victoria lo anota con una punta de reproche: «*ʾĀshéř se quedó en la ribera de los mares*» (*Jueces* 5:17).
+
+La vez siguiente, responde. Cuando Gidʿōn envía a sus mensajeros, los hombres de ʾĀshéř suben con los demás (*Jueces* 6:35). Y son cuarenta mil los que se unen a Dāwid en Ḥèvřōn para hacerlo **mèlèkh** (*1 Crónicas* 12:37 (12:36)).
+
+## Algunos vienen a pesar de todo
+
+Mucho más tarde, el **mèlèkh** Yəḥizqiyyāhū invita a todo Yisřāʾél a celebrar Pèsaḥ en Yəřūshālayim. Sus correos van de ciudad en ciudad, y casi en todas partes se burlan de ellos. Sin embargo, unos hombres de ʾĀshéř aceptan humillarse y hacen el camino (*2 Crónicas* 30:10-11).
+
+El Evangelio de *Lucas* conoce todavía a una mujer de esta tribu: Ḥannāh, una viuda muy anciana, que no se aparta del Templo (*Lucas* 2:36-37).
+
+## Ver también
+
+Sus padres: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], su padre, y [[Zilpah|Zilpāh]], su madre.
+
+Sus hermanos y hermanas: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] y [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
+
+Sus hijos: [[Yimnah-fils-d-ʾAsher|Yimnāh]], [[Yishwah|Yishwāh]], [[Yishwi-fils-d-ʾAsher|Yishwī]], [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]] y [[Seraḥ|Sèřaḥ]].
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí 45 veces.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אָשֵׁר.
+
+## Source
+
+836 · אָשֵׁר

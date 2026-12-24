@@ -1,0 +1,53 @@
+# Tsəfanyāh, hijo de Maʿăséyāh
+
+## Pronunciación
+
+*tse-fan-YA* — el acento va en *YA*.
+
+- *ts*: de un solo golpe, como en «pizza».
+- *tse*: una *e* brevísima, casi comida.
+- *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
+- *h*: al final de la palabra, no se oye.
+
+## El shém
+
+(*Tsəfanyāh* / צְפַנְיָה). El nombre significa «Yāh ha puesto a salvo», como se esconde un tesoro. *Yāh* es una forma corta de **YHWH**.
+
+## Mensajero del mèlèkh
+
+Tsəfanyāh es el segundo **kohén**, en el templo de Yəřūshālayim. Bāvèl hace la guerra a la ciudad. Dos veces, el **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] lo envía con otro hombre a casa de [[Yirmeyahu|Yiřməyāhū]].
+
+La primera vez pregunta si **YHWH** hará un prodigio (*Jeremías* 21:1-2). La segunda dice: «*Ruega, pues, por nosotros a **YHWH**, nuestro **ʾĔlohīm***» (*Jeremías* 37:3). Las respuestas son malas: la ciudad será tomada y quemada.
+
+## Una carta que lee en voz alta
+
+También está encargado del orden en el templo. Desde Bāvèl, un tal Shəmaʿyāhū le escribe: ¿por qué no has hecho callar a Yiřməyāhū? Había que ponerlo en el cepo (*Jeremías* 29:26-27).
+
+Tsəfanyāh no lo detiene. Lee la carta delante del propio Yiřməyāhū (*Jeremías* 29:29). El texto no dice si era para avisarlo o para darle miedo.
+
+## En Řivlāh
+
+La ciudad cae. [[Nevuzarʾadan|Nəvūzařʾădān]] lo toma preso con [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], el primer **kohén**. Los matan en Řivlāh, por orden del **mèlèkh** de Bāvèl (*2 Reyes* 25:18-21).
+
+## Ver también
+
+Su casa: [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh]], su padre.
+
+## El mismo nombre
+
+Otras dos personas lo llevan.
+
+- [[Tsefanyah|Tsəfanyāh, hijo de Kūshī]]
+- [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh, padre de Yoʾshiyyāh]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí seis veces.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada צְפַנְיָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · צְפַנְיָה
+
+Varias personas llevan este nombre; el número 6846 es el de todas ellas.

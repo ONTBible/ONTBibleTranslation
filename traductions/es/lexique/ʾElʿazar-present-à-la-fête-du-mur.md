@@ -1,0 +1,43 @@
+# ʾÈlʿāzāř, presente en la fiesta de la muralla
+
+## Pronunciación
+
+*ʾel-ʿa-ZAŘ* — el acento va en *ZAŘ*.
+
+- *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
+- *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+
+## El shém
+
+(*ʾÈlʿāzāř* / אֶלְעָזָר) significa «Dios ha ayudado».
+
+## El nombre de un hijo de ʾAhăřon
+
+El primer [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] de la Biblia era el hijo de ʾAhăřon, y llegó a ser gran **kohén** después de él. El nombre siguió gustando entre los **kohănīm**. Este está allí cuando se celebra la muralla de Yəřūshālayim. Después de siete trompetistas, el texto cita a ocho hombres más, y ʾÈlʿāzāř es el tercero (*Nehemías* 12:42). El último se llama [[ʿAzer|ʿĀzèř]], un nombre que viene del mismo verbo, ayudar.
+
+## El mismo nombre
+
+Otras nueve personas lo llevan.
+
+- [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]]
+- [[ʾElʿazar-de-la-famille-de-Parʿosh|ʾÈlʿāzāř de la familia de Pařʿosh]]
+- [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř, hijo de ʾĂvīnādāv]]
+- [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř, hijo de ʾĔlīhūd]]
+- [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř, hijo de Dōdō]]
+- [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř, hijo de Maḥlī]]
+- [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř, hijo de Pīnəḥās]]
+- [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, hijo de ʾAhăřon]]
+- [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֶלְעָזָר.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · אֶלְעָזָר
+
+Varias personas llevan este nombre; el número 499 es el de todas ellas.

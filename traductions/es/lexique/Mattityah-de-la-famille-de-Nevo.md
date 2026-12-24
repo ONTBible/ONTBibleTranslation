@@ -1,0 +1,40 @@
+# Mattithyāh de la familia de Nəvō
+
+## Pronunciación
+
+*mat-tith-YA* — el acento va en *YA*.
+
+- *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
+- *h*: al final de la palabra, no se oye.
+- *tt*: uno se detiene un instante en la letra.
+
+## El shém
+
+(*Mattithyāh* / מַתִּתְיָה) significa «don de Yāh». Yāh es una forma corta de **YHWH**.
+
+## Otro está de pie cerca de ʿÈzřāʾ
+
+El día en que ʿÈzřāʾ lee la Tōřāh al pueblo, de pie sobre un estrado de madera, un [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]] está a su derecha (*Nehemías* 8:4). Se ignora si es el mismo hombre. El de esta ficha viene de Nəvō. Es el segundo de los siete hombres de ese lugar que se casaron con extranjeras, después de [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél]] (*Esdras* 10:43).
+
+## El mismo nombre
+
+Otras cinco personas lo llevan.
+
+- [[Mattityah-choisi-par-le-sort|Mattithyāh, elegido por la suerte]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, de pie a la derecha de ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shallum|Mattithyāh, hijo de Shallūm]]
+- [[Mattityah-fils-de-Shimʿi|Mattithyāh, hijo de Shimʿī]]
+- [[Mattityah-fils-de-ʿAmos|Mattithyāh, hijo de ʿĀmōs]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מַתִּתְיָה.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 4993.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · מַתִּתְיָה
+
+Varias personas llevan este nombre; el número 4993 es el de todas ellas.

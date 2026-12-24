@@ -1,0 +1,51 @@
+# Yəhōḥānān, hijo de ʾÈlyāshīv
+
+## Pronunciación
+
+*ye-ho-ḥa-NAN* — el acento va en *NAN*.
+
+- *ye*: una *e* brevísima, casi comida. La *y*, suave, como la *i* de «bien».
+- *h*: un soplo de verdad, como en el inglés *house*. No es muda.
+- *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
+- *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
+
+## El shém
+
+(*Yəhōḥānān* / יְהוֹחָנָן) significa «**YHWH** ha mostrado su favor». *Yəhō* es una forma corta de **YHWH**.
+
+## Una sala para ayunar
+
+Yəhōḥānān, hijo de [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]], tiene una sala suya cerca de la casa de Dios. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se retira allí después de haber llorado ante la multitud. «*No comió pan ni bebió agua*»: está de duelo, a causa de la infidelidad de los que han vuelto del exilio (*Esdras* 10:6).
+
+Mientras tanto, se llama a todo el país a reunirse. Yəhōḥānān mismo no dice nada en el relato. Es probablemente **kohén**, para tener una sala en ese lugar.
+
+## Ver también
+
+Su casa: [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]], su padre.
+
+## El mismo nombre
+
+Otras nueve personas lo llevan.
+
+- [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la familia de ʾĂmařyāh]]
+- [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la familia de Bévay]]
+- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, arquero de Binyāmin]]
+- [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, jefe del ejército de Yəhōshāfāt]]
+- [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de Məshèlèmyāhū]]
+- [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, hijo de Tōviyyāh]]
+- [[Yehoḥanan-present-à-la-fête-du-mur|Yəhōḥānān, presente en la fiesta de la muralla]]
+- [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān, padre de Yishmāʿéʾl]]
+- [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān, padre de ʿĂzařyāhū]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יְהוֹחָנָן.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 3076.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · יְהוֹחָנָן
+
+Varias personas llevan este nombre; el número 3076 es el de todas ellas.

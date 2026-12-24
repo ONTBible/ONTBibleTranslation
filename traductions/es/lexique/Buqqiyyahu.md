@@ -1,0 +1,33 @@
+# Buqqiyyāhū
+
+## Pronunciación
+
+*buq-qiy-YA-hu* — el acento va en *YA*.
+
+- *u*: como en «luna».
+- *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
+- *h*: un soplo de verdad, como en el inglés *house*. No es muda.
+- *qq*: uno se detiene un instante en la letra.
+
+## El shém
+
+(*Buqqiyyāhū* / בֻּקִּיָּהוּ) significa «probado por Yāhū», puesto a prueba por él. *Yāhū* es una forma corta de **YHWH**.
+
+## El mayor de la familia más grande
+
+Tres familias cantan para Dāwid. ʾĀsāf trae cuatro hijos, Yədūthūn seis, y [[Heman-le-chanteur|Hémān]] catorce. Buqqiyyāhū abre la lista de los catorce (*1 Crónicas* 25:4). En el sorteo, los cinco primeros turnos van a las otras dos familias. La de Hémān espera. Su primer turno es el sexto, y le toca a Buqqiyyāhū (*1 Crónicas* 25:13). Ningún otro hombre de la Biblia lleva este nombre.
+
+## Ver también
+
+Su casa: [[Heman-le-chanteur|Hémān]], su padre.
+
+Sus hermanos: [[Mattanyahu-fils-de-Heman|Mattanyāhū]], [[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]], [[Shevuʾel-fils-de-Heman|Shəvūʾél]], [[Yerimot-fils-de-Heman|Yəřīmōth]], [[Ḥananyah-fils-de-Heman|Ḥănanyāh]], [[Ḥanani-fils-de-Heman|Ḥănānī]], [[ʾEliʾatah|ʾĔlīʾāthāh]], [[Giddalti|Giddaltī]], [[Romamti-ʿEzer|Řomamtī ʿÈzèř]], [[Yoshbeqashah|Yoshbəqāshāh]], [[Malloti|Mallōthī]] y [[Hotir|Hōthīř]], y otros.
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí dos veces.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בֻּקִּיָּהוּ.
+
+## Source
+
+1232 · בֻּקִּיָּהוּ

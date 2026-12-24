@@ -55,7 +55,7 @@ El que escribe para él: [[Bāřūkh]], hijo de [[Néřiyyāhū]] (*Jeremías* 3
 
 Los que lo contradicen: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], y el rey [[Yehoyaqim|Yəhōyāqīm]], que quema su rollo.
 
-Los reyes de su tiempo: [[Yoʾshiyyāhū]], [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] — y [[Nevukhadnettsar|Nəvūkhadnèʾttsař]], a quien **YHWH** llama por su boca *mi siervo* (*Jeremías* 27:6).
+Los reyes de su tiempo: [[Yoʾshiyyāhū]], [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] — y [[Nevukhadnettsar|Nəvūkhadnètstsař]], a quien **YHWH** llama por su boca *mi servidor* (*Jeremías* 27:6).
 
 Aquel cuyo recuerdo lo protege, un día en que quieren su muerte: [[Mīkhāh]] (*Jeremías* 26:18).
 

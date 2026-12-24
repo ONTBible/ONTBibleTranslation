@@ -1,0 +1,65 @@
+# relevées par les traducteurs des cinq langues (24 déc.)
+9e711087 / 57f6cdb0 : Ḥilqiyyāhū à la tête de cinq (six en tout) ou l'un des cinq ?
+7e53dcf4 / 5e6af820 : 1 Chroniques 7:12, « fils d'ʾAḥéř » (sing.) contre « les fils » (plur.)
+f8d5c675 : « ses fils, à lui, premier-né d'ʾÈfřāthāh » ambigu
+VÉRIFIÉ sur 2Kgs 22:14 : cinq hommes, Ḥilqiyyāhū compris → 9e711087 à corriger (« part avec quatre hommes »)
+VÉRIFIÉ sur 1Chr 7:12 : בני pluriel → 7e53dcf4 : « *les fils d'ʾAḥéř* »
+f8d5c675 : « Et les fils de ce Ḥūř, premier-né d'ʾÈfřāthāh, »
+À corriger d'un seul coup à la fin, avec les traductions des mêmes clés (en compris).
+VÉRIFIÉ Yaḥath, 1Chr 6:5 (6:20) et 6:28 (6:43) : TIPNR le confond avec Yəḥīʾél (1Chr 23:8, 29:8). Le texte écrit יַחַת, et la fiche de Yəḥīʾél dit elle-même « peut-être ». Donc fiche à part à créer : `Yaḥat-ancêtre-d-ʾAsaf` (fils de Livnī en 6:5, de Géřəshōm en 6:28).
+  Effets : liens et « Sa maison » de Shimʿi-ancêtre-d-ʾAsaf ; « Voir aussi » de Yeḥiʾel-le-gardien-du-tresor (père Livnī/Laʿdān, fils Shimʿī à retirer) et de Livni ; « Le même nom » des quatre autres Yaḥath ; sources/personnes/he-wlc/1Chr.json 6.5 et 6.28.
+bab54412 : « YHWH a aidé » → « Yāh a aidé » (le nom porte Yāh)
+131d9776 « sud », df39ab04 et 27ef274a « nord » → midi / septentrion (les autres « nord/sud » du français aussi, hors notices de sources)
+1c835e85, f0b9318b, 13dd9953 : « arche » → « coffre » quand il s'agit du coffre de YHWH (vérifier chaque phrase)
+dd1a486b : Shaddaï → Shadday ; 1de00693 : « Torah » : regarder
+1ab83f17 (kavash) : 5+1+5 = 11 sur 14, trois emplois non dits → voir la liste au témoin
+c216dae0 « vieux prêtre » → **kohén** ; 32ed787c « les prophètes » → **nəvīʾīm** ; e0c6a27c « sortie d'Égypte » → Mitsřayim
+1ab83f17 VÉRIFIÉ (14 emplois au témoin) : le compte est juste, ajouter « Les trois autres : une femme (*Esther* 7:8), des fautes (*Michée* 7:19), des pierres de fronde (*Zacharie* 9:15). »
+9921037f : « les deux fils d'ʾAvřāhām » → « deux fils d'ʾAvřāhām » (il a aussi ceux de Qətūřāh, Genèse 25:2)
+e57d5c23 : la lettre est adressée au kohén, « au nom du fils de Maʿăséyāh » ambigu ; relire avec Jérémie 29:25
+# lot 103-104 (à vérifier au moment de corriger)
+144c7b9d (Daniyyeʾl) « m'a rendu droit » → « m'a rendu justice » (דנני, Gn 30:6)
+f460fe68 (Dammeseq) la voyelle s'allonge mais la forme donnée est la même → *Dammāsèq* (cf. cbc70bcb)
+43ccb75f, ea8ac40a « la Gālīl » → « le Gālīl » ; e59dc449 « Nazareth » → Nātsəřath
+94287515 (Fugellos) « Le verset suivant montre l'inverse » ambigu ; 211cfc92 (Binyamin) jeu sur « droite » à expliquer ; 0db7068d : ce sont les dictionnaires qui rangent sous un numéro
+# vocabulaire es à unifier : Libro de los Jubileos ; Gat, Getsemaní, Galilea quand on parle de « nos Bibles »
+eaf06e18 / c8ff87b0 (Pinḥas) : « Trois hommes » puis « Tous deux » : compter (petit-fils d'ʾAharon, fils d'ʿEli, père d'ʾElʿazar en Esdras 8:33)
+c8ff87b0 (Pinḥas) → « Les deux plus connus sont **kohănīm**, et ils font… » (les trois ont chacun leur fiche ; Pinḥas.md garde « l'arche » pour le coffre : 2 fois à corriger)
+6ad5bf53 / eb8affe0 (Kasdim) : harmoniser occurrences / versets (compte ci-dessus, 24 déc.)
+2b6fc0f4, fa2e6226, 488cfba9 « sud » → midi ; 082f75b9 (Kemosh) répétition « Le texte »
+# es : relire la seconde moitié du lot 106 et le dernier tiers du lot 115
+6ad5bf53 / eb8affe0 VÉRIFIÉ : 80 emplois dans 80 versets, rien à changer
+# lots 121-122, 127-128, 111-112
+db3b7092 (Yaʾir/Iaeiros) : « Les Bəsōřōth l'appellent » → « *Marc* et *Luc* l'appellent » (Matthieu ne le nomme pas)
+2a7c8df3 « est », 7c443de6 « venus de l'est » → orient ; b897120b « Amos » (l'homme) → ʿĀmōs
+206a80eb / 10ba77ca : Tsəfanyāh, deux gloses (« mis en réserve » / « mis à l'abri ») → garder une seule, צפן : cacher, mettre à l'abri
+3987ac26 « de tout sa » → « de toute sa » ; 2574c861 **nèfèsh** au masculin → féminin ; b09b7df5 virgule après 1987
+383dfd4e (Nombres 6:25) « te fasse grâce » → « te donne sa faveur » (ḥānan, règle §4.7)
+dc0665b4 (Luc 8:3) : retirer « roi », le verset dit « Hērōdēs » ; f895a675 et 639a56bf : « Il » → « Le texte » ; a7093b81 « la **tsèdèq** » → « le »
+# es, vocabulaire à unifier : lettres au féminin (la alef) ; quérub/querub ; reino/reinado ; intendente → administrador
+6627ec0b (581) / 078617e5 (582) : emplois de *sīm*, prendre le compte du témoin (24 déc.)
+9d20ce0c (ruaḥ) répétition « premiers » ; e378e882 (sherets) : « Reptiles » : mot latin, choix de traduction grec
+**ʾèřèts** : féminin partout (« toute l' »)
+# es, lots 137-138 : « cofre » pour le coffre de YHWH → « arca » (table) ; vérifier partout : lot-102.txt lot-115.txt lot-121.txt lot-123.txt lot-124.txt lot-131.txt lot-132.txt lot-134.txt lot-135.txt lot-137.txt lot-138.txt lot-139.txt lot-140.txt lot-143.txt lot-144.txt lot-147.txt 
+43cb0d03 : « *Néhémie* 667 » (un nombre d'hommes) pris pour un renvoi → « *Néhémie* en compte 667 » ou tiret
+db4f49c2 : « le coffre, celui de l'arche » → « le coffre, celui de la **bəřīth** » (regarder)
+1aeae698 (ʾEshkol) : lien vers sa propre fiche (homonyme : l'homme ou la vallée ?) ; 36706c42 (ʾOhyah / Ahyah) : accorder les deux fiches sur « Hahyah / Ahyah »
+7a1adcdc (qomah) : « celles de l'arche » (coffre d'acacia) → « celles du coffre »
+a3f21da9, 838c7618 (ʿAzzah) : nommer [[Shimshōn]] (« le », « Lui » sans antécédent)
+857ed83a (ʿEli) « ses fils » → « les fils d'ʿÉlī » ; 23fb9dc3 titre « Mille hommes d'écart », écart réel 1 100 → « Onze cents »
+654195d9 « neuf hommes au moins » / 19503868 « une douzaine » : compter les ʿOvadyāh
+f7176000 (ʿanawah) « Le conditionnel » → « Le « si » »
+# montage, toutes langues : renvois SANS italique (« Genèse 9 », « Genèse 3:16 », fiche parashah) restent en français → les traduire au montage
+b97e8f07 (Shemiramot, 2Chr 17:8) : c'est le Y (yod) qui passe après le R, pas le M ; fr, en, es à corriger
+# es : 1 Henoc (pas Enoc) ; semilla (pas simiente)
+b3fcaecf (Ḥashum) « *Néhémie* 328 » : un nombre d'hommes → « 328 selon *Néhémie* » (même cas : 43cb0d03)
+0f587bd8 « le nord » → septentrion
+# es : la **ʾèřèts** (fém.) partout ; **shāmayim** au pluriel (los) ; ʿīřīn = los que velan (pas Vigilantes, sauf titre de livre)
+71a0e251 : « le coffre de l'arche » redondant ; « l'arche » → « le coffre » : 358cafd0, e8e2bb85, f49e56fc, 78213904, 3b1da028. Passer TOUT le lexique : grep « l'arche » hors Noaḥ
+e792cd43 : « 19:33 » (2 Samuel) → « 19:33 (19:32) », vérifier le décalage
+3a687779 : « Onze hommes s'appellent Bānī » : compter les fiches
+**kāvōd** : masculin ou féminin en français ? compter les deux (CLAUDE.md écrit « la **kavod** »), puis unifier (4468e166, 2dc64e13)
+1edb0932 (Naḥat, surveillant) « L'autre Naḥath » → « Un autre Naḥath » (il y en a trois : 1 Chroniques 6:11 (6:26))
+# es : Gn 5:29 pena / fatiga ; entraves = cepo
+« a fait grâce » / « a fait faveur » / « fait grâce » (Ninweh, Yoḥanan ×3, Ḥananyah ×3) → « a montré sa faveur » (36 fois ailleurs) ; en : has been gracious → has shown favor
+genre : « la **dāvāř** » (0f806a19) → le ; « la **ʿŏnī** » (05b9b310) → le ; **bāsāř** masculin partout (52ea4216, 27684995, 3f2f138d)

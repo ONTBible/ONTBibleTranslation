@@ -1,0 +1,61 @@
+# gāzaz
+
+## Pronunciación
+
+*ga-ZAZ* — el acento va en *ZAZ*.
+
+## La escena
+
+El hombre toma una oveja, la tumba, la sujeta entre las rodillas. Las hojas pasan a ras de la piel, y la lana de un año se desprende. Luego suelta al animal. Se levanta, flaco y desnudo, y se reúne con los demás.
+
+**Gāzaz** (גָּזַז) es ==esquilar==. El verbo aparece quince veces. La mayoría de las veces se trata de ovejas.
+
+## El cabello, y los ejércitos
+
+También se rapa una cabeza, en señal de duelo. Cuando Job lo ha perdido todo, «*se levantó, rasgó su manto y* **gāzaz** *su cabeza*» (*wa-yāgoz ʾèth řoʾshō* / וַיָּגָז אֶת רֹאשׁוֹ), Job 1:20. Mīkhāh se lo pide a una ciudad cuyos hijos parten al exilio: «*Rápate,* **gāzaz**, *por los hijos que querías*» (Miqueas 1:16).
+
+Y una vez, son unos enemigos numerosos los que serán «*esquilados*»: segados de un golpe, y desaparecidos (Nahúm 1:12).
+
+## La esquila es una fiesta
+
+Los relatos hablan de la esquila como se hablaría de una siega. Se viene de lejos, se come, se bebe. Nāvāl tiene tres mil ovejas, y la noche de la esquila hay en su casa «*un banquete como el banquete del rey*» (1 Samuel 25:36). ʾAvshālōm aprovecha la suya para invitar a todos los hijos del rey (2 Samuel 13:23).
+
+La Biblia hebrea cuenta cuatro esquilas, y cada vez alguien se aprovecha.
+
+- Lāvān se ha ido a esquilar: Řāḥél roba los *təřāfīm* de su padre, y toda la familia huye (Génesis 31:19-20).
+- Yəhūdāh sube hacia sus esquiladores: Tāmāř lo espera al borde del camino (Génesis 38:12-14).
+- Nāvāl celebra su esquila y despide a los hombres de Dāwid con las manos vacías. Morirá por eso (1 Samuel 25).
+- ʾAvshālōm hace matar a su hermano ʾAmnōn en medio del banquete (2 Samuel 13:28).
+
+==El día en que todos están ocupados y corre el vino es también el día en que ya no se vigila nada.== Los relatos no lo dicen, pero vuelven a ello cuatro veces.
+
+## El animal que no se esquila
+
+El primogénito macho del rebaño se pone aparte para **YHWH**. La regla es concreta: «*No harás trabajar al primogénito de tu buey, y tú no* **gāzaz** *al primogénito de tu ganado menor*» (*wə-loʾ thāgoz* / וְלֹא תָגֹז), Deuteronomio 15:19.
+
+No se toma ni su fuerza ni su lana. ==Lo que es **qodèsh** ya no le sirve a quien lo poseía.==
+
+## Ante quienes la esquilan
+
+Isaías 53 describe a un hombre maltratado que no abre la boca. El versículo pone dos imágenes una al lado de la otra: «*como el cordero que llevan al matadero, y como una oveja muda ante quienes la esquilan*» (*ū-khə-řāḥél lifné gozəzèhā nèʾĕlāmāh* / וּכְרָחֵל לִפְנֵי גֹזְזֶיהָ נֶאֱלָמָה), Isaías 53:7.
+
+La esquila deja vivir, el matadero no. El versículo no elige entre las dos. Lo que tienen en común es el silencio.
+
+## La misma palabra entre los vecinos
+
+El acadio dice *gazāzu*, y el árabe *jazza*. Las tablillas de Babilonia muestran una verdadera temporada de trabajo: se compra aceite y hierro para la esquila, se cuentan las tijeras, y se parte «a la esquila de las ovejas del rey».
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008, para los quince usos y los cuatro relatos.
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary) de la Universidad de Chicago, volumen G, 1956, páginas 59 y 60 (*gazāzu*, esquilar ovejas y cabras) y 116-117 (*gizzu*, la esquila, con los textos babilonios sobre el aceite, el hierro y las ovejas del rey).
+- ==Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, en la entrada גזז, para el árabe *jazza* y el arameo.
+- [H. B. Tristram, *The Natural History of the Bible*](https://archive.org/details/naturalhistoryof00trisuoft), a propósito de la oveja: la esquila era para el pastor lo que la siega era para el labrador, con la misma fiesta.
+
+## Formes
+
+gazaz · gozez · gozezim · gozezei · li-gzoz · bi-gzoz · la-goz · tagoz · wa-yagoz · gozzi · nagozzu
+
+## Source
+
+1494 · גָּזַז

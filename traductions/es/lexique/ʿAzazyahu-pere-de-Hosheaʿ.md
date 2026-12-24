@@ -1,0 +1,40 @@
+# ʿĂzazyāhū, padre de Hōshéaʿ
+
+## Pronunciación
+
+*ʿa-zaz-YA-hu* — el acento va en *YA*.
+
+- *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
+- *h*: un soplo de verdad, como en el inglés *house*. No es muda.
+- *u*: como en «luna».
+
+## El shém
+
+(*ʿĂzazyāhū* / עֲזַזְיָהוּ) significa «**YHWH** es fuerte».
+
+## De la tribu de ʾÈfřayim
+
+[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] es una de las grandes tribus del país. Su jefe, bajo Dāwid, es [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], «*hijo de ʿĂzazyāhū*» (*1 Crónicas* 27:20). El padre solo aparece ahí. En la misma época, otro [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] toca la lira delante del arca, el cofre sagrado de **YHWH**, el día en que Dāwid la hace subir a Yəřūshālayim (*1 Crónicas* 15:21).
+
+## Ver también
+
+Su hijo: [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]].
+
+## El mismo nombre
+
+Otras dos personas lo llevan.
+
+- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū, tañedor de lira bajo Dāwid]]
+- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū, supervisor bajo Ḥizqiyyāhū]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עֲזַזְיָהוּ.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · עֲזַזְיָהוּ
+
+Varias personas llevan este nombre; el número 5812 es el de todas ellas.

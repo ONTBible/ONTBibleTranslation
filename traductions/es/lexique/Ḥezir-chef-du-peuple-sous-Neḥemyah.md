@@ -1,0 +1,36 @@
+# Ḥézīř, jefe del pueblo bajo Nəḥèmyāh
+
+## Pronunciación
+
+*ḥe-ZIŘ* — el acento va en *ZIŘ*.
+
+- *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+
+## El shém
+
+(*Ḥézīř* / חֵזִיר) se parece mucho a *ḥăzīř*, el cerdo. No es seguro que ese sea el sentido del nombre.
+
+## El primer fruto del árbol
+
+Ḥézīř es el vigésimo tercero de los jefes del pueblo, después de [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām]] (*Nehemías* 10:21 (10:20)). Con los demás, promete llevar cada año al templo los primeros productos de su tierra y los primeros frutos de cada árbol (*Nehemías* 10:36 (10:35)).
+
+El otro [[Ḥezir-kohen-du-dix-septieme-tour|Ḥézīř]] de la Biblia es un **kohén** del tiempo de Dāwid, jefe del decimoséptimo grupo (*1 Crónicas* 24:15).
+
+## El mismo nombre
+
+Otra persona lo lleva.
+
+- [[Ḥezir-kohen-du-dix-septieme-tour|Ḥézīř, kohén del decimoséptimo turno]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada חֵזִיר.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · חֵזִיר
+
+Varias personas llevan este nombre; el número 2387 es el de todas ellas.

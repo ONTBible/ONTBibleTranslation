@@ -25,7 +25,7 @@
 
 ### El sepulcro, situado dos veces
 
-El texto lo coloca en el camino de ʾÈfřāth, «*que es [[Beit-Leḥem|Béth Lèḥèm]]*» (*Génesis* 35:19; 48:7). *1 Samuel* 10:2 lo coloca «*en el territorio de [[Binyāmīn]]*», en Tsèltsaḥ. ==El texto da los dos==, y cada uno tiene su apoyo. Para el mediodía, están esos dos versículos del *Génesis*, que nombran la ciudad. Para el septentrión, está [[Yirmeyahu|Yiřməyāhū]], que oye a Řāḥél llorar en Řāmāh (*Jeremías* 31:15); y Řāmāh es una ciudad de Binyāmīn (*Josué* 18:25).
+El texto lo sitúa en el camino de ʾÈfřāth, «*que es [[Beit-Leḥem|Béth Lèḥèm]]*» (*Génesis* 35:19; 48:7). *1 Samuel* 10:2 lo sitúa «*en el territorio de [[Binyāmīn]]*», en Tsèltsaḥ. ==El texto da los dos==, y cada uno tiene su apoyo. Para el mediodía, están esos dos versículos del *Génesis*, que nombran la ciudad. Para el septentrión, está [[Yirmeyahu|Yiřməyāhū]], que oye a Řāḥél llorar en Řāmāh (*Jeremías* 31:15); ahora bien, Řāmāh es una ciudad de Binyāmin (*Josué* 18:25).
 
 ## La que llora a sus hijos
 
@@ -35,7 +35,7 @@ Y cuando, a la puerta de [[Beit-Leḥem|Béth Lèḥèm]], los ancianos expresan
 
 ## Ver también
 
-Su casa: [[Lāvān]], su padre; [[Léʾāh]], su hermana; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], su **ʾīsh**; Yōséf y [[Binyamin-fils-de-Yaʿaqov|Binyāmīn]], sus hijos.
+Su casa: [[Lāvān]], su padre; [[Léʾāh]], su hermana; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], su **ʾīsh**; Yōséf y [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], sus hijos.
 
 El nombre que da al morir: [[Bèn-ʾŌnī]].
 

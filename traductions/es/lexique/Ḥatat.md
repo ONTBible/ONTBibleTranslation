@@ -1,0 +1,33 @@
+# Ḥăthath
+
+## Pronunciación
+
+*ḥa-THATH* — el acento va en *THATH*.
+
+- *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
+- *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
+
+## El shém
+
+(*Ḥăthath* / חֲתַת). La misma palabra significa «espanto» (*Job* 6:21).
+
+## El hijo de un vencedor
+
+Su padre es [[ʿOtniʾel|ʿOthnīʾél]]. Kālév había prometido su hija al que tomara la ciudad de Qiřyath Séfèř. ʿOthnīʾél la tomó, y recibió a [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] por **ʾishshāh** (*Jueces* 1:12-13). Más tarde, libró a Yisřāʾél de un rey extranjero (*Jueces* 3:9-10).
+
+De Ḥăthath, el hijo, la Biblia solo conserva una palabra: «*y los hijos de ʿOthnīʾél: Ḥăthath*» (*1 Crónicas* 4:13). El nombre de su madre no se repite.
+
+## Ver también
+
+Su casa: [[ʿOtniʾel|ʿOthnīʾél]], su padre.
+
+Su hermano: [[Meʿonotay|Məʿōnothay]].
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada חֲתַת.
+
+## Source
+
+2867 · חֲתַת

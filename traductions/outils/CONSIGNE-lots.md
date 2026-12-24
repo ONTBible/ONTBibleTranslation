@@ -10,4 +10,13 @@ Dossier de travail : /private/tmp/claude-501/s/853271753156/scratchpad (toujours
 
 Ne touche qu'à tes fichiers `tr/<L>/lot-NNN.txt`. D'autres traducteurs travaillent à côté.
 
-Réponse finale, en 10 lignes au plus : lots finis ou non, erreurs du français (clé + ce qui cloche), choix qui manquent au guide. Pas de résumé de la méthode.
+## Ce que l'anglais a appris
+
+- Jamais de « : » ni de chiffre collé juste après un renvoi (`*2 Samuel* 7 :`) : le script ne le reconnaît plus. Mets un tiret ou une virgule.
+- « son, sa » ne dit pas si la personne est un homme ou une femme : regarde le sujet de la fiche.
+- Une phrase qui parle du français, ou des Bibles françaises, doit devenir vraie pour ton lecteur. « Paris » pris en exemple : prends une ville de sa langue si l'exemple ne marche plus.
+- Quand le français cite un verset, traduis le français, pas une Bible que tu connais.
+- Le nombre de `*`, `==`, `**` reste le même, phrase par phrase.
+- Quand le verificateur refuse une phrase, relis-la : ne déplace pas une marque au hasard pour le faire taire.
+
+Réponse finale, en 10 lignes au plus : lots finis ou non, erreurs de sens du français (clé + ce qui cloche ; pas les simples graphies de noms), choix qui manquent au guide. Pas de résumé de la méthode.

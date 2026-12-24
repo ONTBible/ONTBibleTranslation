@@ -1,0 +1,58 @@
+# Shimʿōn de Kurēnē
+
+## Pronunciación
+
+*shim-ʿON* — el acento va en *ʿON*.
+
+- *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
+- *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
+- *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
+- *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
+
+## El shém
+
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). El griego transcribe un nombre hebreo, que viene de *shāmaʿ*, oír.
+
+## Volvía del campo
+
+Shimʿōn viene de Kurēnē, una ciudad de África, al occidente de Mitsřayim. Allí vivían Yəhūdīm. Ese día llega del campo y pasa por el camino, en Yəřūshālayim. Unos soldados se llevan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] para crucificarlo.
+
+Detienen a Shimʿōn y lo obligan a llevar la cruz (*Marcos* 15:21). Él no ha pedido nada. El ejército de Rōmē podía tomar a un transeúnte para un trabajo forzado. *Lucas* precisa que camina «*detrás de Yéshūaʿ*» (*Lucas* 23:26).
+
+## El padre de Alexandros y de Roufos
+
+*Marcos* añade un detalle que los otros no tienen: Shimʿōn es «*el padre de Alexandros y de Roufos*». No dice quiénes son. Sus primeros lectores debían de conocerlos, pues.
+
+En una carta enviada a Rōmē, Shāʾūl saluda a un [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] (*Romanos* 16:13). ¿Es el hijo de Shimʿōn? No se puede saber, porque el nombre era corriente.
+
+## Ver también
+
+Sus hijos: [[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]] y [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]].
+
+## El mismo nombre
+
+Otras once personas lo llevan.
+
+- [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn de la familia de Ḥāřim]]
+- [[Shimʿon-appelé-Niger|Shimʿōn, llamado Niger]]
+- [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, hijo de Yaʿăqov]]
+- [[Shimʿon-fils-de-Yehudah|Shimʿōn, hijo de Yəhūdāh]]
+- [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn, hermano de Yéshūaʿ]]
+- [[Shimʿon-le-Zele|Shimʿōn, el Celoso]]
+- [[Shimʿon-le-lepreux|Shimʿōn, el leproso]]
+- [[Shimʿon-le-magicien|Shimʿōn, el mago]]
+- [[Shimʿon-le-tanneur|Shimʿōn, el curtidor]]
+- [[Shimʿon-le-tsaddiq|Shimʿōn, el tsaddīq]]
+- [[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn, padre de Yəhūdāh el Iskariōtēs]]
+
+## Cómo lo sabemos
+
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario griego, número 4613.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · שִׁמְעוֹן
+
+El Nuevo Testamento está en griego y solo escribe este nombre así: Σίμων. El hebreo que se da aquí es el nombre que está detrás.

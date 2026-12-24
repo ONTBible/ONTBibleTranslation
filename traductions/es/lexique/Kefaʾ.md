@@ -32,7 +32,7 @@ La noche del arresto, entra en el patio del **kohén gādōl** y se calienta al 
 
 ## Aquel a quien van a ver
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] lo llama casi siempre por su nombre arameo, incluso cuando escribe en griego a la gente de *Korinthos* o de *Galatia*: *Kēfas* ocho veces, *Petros* dos veces. Tres años después de Dammāsèq, sube a [[Yerushalayim|Yəřūshālayim]] para conocerlo, y se queda quince días en su casa (*Gálatas* 1:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] lo llama casi siempre por su nombre arameo, incluso cuando escribe en griego a la gente de *Korinthos* o de *Galatia*: *Kēfas* ocho veces, *Petros* dos veces. Tres años después de Dammèsèq, sube a [[Yerushalayim|Yəřūshālayim]] para conocerlo, y se queda quince días en su casa (*Gálatas* 1:18).
 
 Lo cuenta entre los tres a quienes se tiene por ==columnas==, con [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Gálatas* 2:9). Y cuenta, sin suavizarlo, el día en que se le opuso cara a cara, en *Antiokheia*: Kéfāʾ comía con los **gōyim**, y se retiró de su mesa cuando llegaron unas personas de parte de Yaʿăqov (*Gálatas* 2:11-12). ==El corpus cuenta también sus retrocesos.==
 

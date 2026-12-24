@@ -1,0 +1,23 @@
+# La pequeña sirvienta de Naʿămān
+
+## Capturada en una incursión
+
+Unas bandas venidas de ʾĂřām hicieron una incursión en el país de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. De allí trajeron a «*una muchacha pequeña*» (*2 Reyes* 5:2). El texto no da su nombre. No dice nada de sus padres, ni de qué fue de ellos.
+
+Ahora sirve a la mujer de [[Naʿaman|Naʿămān]]. Él es el **sař** del ejército de ʾĂřām, su jefe, un **gibbōř**, un hombre fuerte y cubierto de honores. Pero tiene una grave enfermedad de la piel.
+
+## Una frase
+
+Ella le dice a su señora: «*¡Ah, si mi señor estuviera ante el **nāvīʾ** que está en Shoməřōn! Él lo libraría de su enfermedad*» (*2 Reyes* 5:3). Habla de ʾĔlīshāʿ, un hombre de su tierra.
+
+Naʿămān va a repetirle sus palabras al rey: «*Esto es lo que ha dicho la muchacha del país de Yisřāʾél*» (*2 Reyes* 5:4). Por la palabra de una esclava, él parte con plata, oro y una carta real. Se sumerge siete veces en el Yařdén y se cura. Su piel vuelve a ser «*como la piel de un niño pequeño*» (*2 Reyes* 5:14).
+
+El texto no dice por qué ella quiso ayudarlo, ni si la devolvieron a su casa.
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008.
+
+## Source
+
+— · *(el texto no da su nombre)*

@@ -1,0 +1,49 @@
+# Yōséf, hijo de Iōnan
+
+## Pronunciación
+
+*yo-SEF* — el acento va en *SEF*.
+
+- *s*: la de «sol», también entre dos vocales.
+
+## El shém
+
+(*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). Nombre hebreo que el griego casi no modifica: «él añade».
+
+## El primer Yōséf de la línea
+
+Tres hombres de esta lista se llaman Yōséf. Este es el más antiguo: viene siete generaciones después de Dāwid (*Lucas* 3:30). El último es [[Yosef-epoux-de-Miryam|el esposo de Miřyām]].
+
+Es el hijo de [[Ionan|Iōnan]], y llama a su hijo [[Yehudah-fils-de-Yosef|Yəhūdāh]]. En el *Génesis*, Yōséf y Yəhūdāh son dos hermanos. Uno había propuesto vender al otro (*Génesis* 37:26-27).
+
+## Ver también
+
+Su casa: [[Ionan|Iōnan]], su padre.
+
+Su hijo: [[Yehudah-fils-de-Yosef|Yəhūdāh]].
+
+## El mismo nombre
+
+Otras nueve personas lo llevan.
+
+- [[Yosef-de-Harimataia|Yōséf de Harimathaia]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf de la familia de Shəvanyāh]]
+- [[Yosef-de-la-seconde-famille-de-Bani|Yōséf de la segunda familia de Bānī]]
+- [[Yosef-appele-Barsabbas|Yōséf, llamado Barsabbas]]
+- [[Yosef-fils-d-ʾAsaf|Yōséf, hijo de ʾĀsāf]]
+- [[Yosef-fils-de-Mattityah|Yōséf, hijo de Mattithyāh]]
+- [[Yosef-fils-de-Yaʿaqov|Yōséf, hijo de Yaʿăqov]]
+- [[Yosef-pere-de-Yigʾal|Yōséf, padre de Yigʾāl]]
+- [[Yosef-epoux-de-Miryam|Yōséf, esposo de Miřyām]]
+
+## Cómo lo sabemos
+
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario griego, número 2501.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · יוֹסֵף
+
+El Nuevo Testamento está en griego y solo escribe este nombre así: Ἰωσήφ. El hebreo que se da aquí es el nombre que está detrás.

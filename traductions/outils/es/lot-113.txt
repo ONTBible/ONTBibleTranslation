@@ -1,0 +1,1076 @@
+@@ 62e3837a
+(*Naftālī* / נַפְתָּלִי). El nombre viene de un verbo que significa luchar, enlazarse como dos luchadores. [[Raḥel|Řāḥél]] se lo da al niño pensando en su rival: «*Luchas de **ʾĔlohīm**, he luchado con mi hermana, y he vencido*» (*Genèse* 30:8).
+@@ 2a2f47aa
+## El niño de una rivalidad
+@@ 97eb8935
+Naftālī es el sexto hijo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Su madre se llama [[Bilhah|Bilhāh]]; es la sirvienta de Řāḥél, que no consigue tener hijos. Es Řāḥél quien habla y quien le pone nombre al pequeño.
+@@ ad935544
+Del hombre mismo no se sabe casi nada. Baja a Mitsřayim con cuatro hijos (*Genèse* 46:24). Su padre, antes de morir, tiene para él una imagen de libertad: «*Naftālī es una cierva suelta*» (*Genèse* 49:21).
+@@ d6dc7577
+## Un país a la orilla del lago
+@@ 8e41ee84
+Sus descendientes reciben las alturas del septentrión y la orilla del lago de Kinnèřèth. Una de sus ciudades, Qèdèsh, sirve de refugio: quien ha matado a alguien sin querer puede correr hasta allí para escapar de la venganza (*Josué* 20:7).
+@@ 4cfb3b5c
+No expulsan a todo el mundo. En Béth Shèmèsh y en Béth ʿĂnāth, la gente de Kənaʿan se queda, y Naftālī vive en medio de ellos (*Juges* 1:33).
+@@ 2acaa53c
+## Diez mil hombres en una montaña
+@@ 70a98ba3
+En Qèdèsh es donde vive Bāřāq. Dəvōřāh lo manda llamar y le dice que tome diez mil hombres de Naftālī y de [[Zevulun|Zəvūlun]]. Enfrente están Sīsəřāʾ y sus carros. Bāřāq acepta, pero no sin ella: «*Si vienes conmigo, iré*» (*Juges* 4:8).
+@@ 296e7285
+Suben juntos al monte Tāvōř, y ganan. En el canto de victoria, Naftālī está «*sobre las alturas del campo*» (*Juges* 5:18), allí donde uno arriesga la vida.
+@@ a6cdedc7
+Más tarde, hombres de Naftālī responden también a la llamada de Gidʿōn (*Juges* 6:35). Y el día en que hacen a Dāwid **mèlèkh** de todo Yisřāʾél, los de Naftālī llegan con asnos, camellos y mulos cargados de harina, higos y vino (*1 Chroniques* 12:41 (12:40)).
+@@ 69e2e0e5
+## El primer país que cae
+@@ b0a375c9
+Naftālī vive en lo más alto del mapa. Cuando un enemigo baja del septentrión, pasa primero por su tierra. El **mèlèkh** de ʾĂřām golpea «*todo el país de Naftālī*» (*1 Rois* 15:20). Luego viene el de ʾAshshūř, que toma las ciudades y se lleva a los habitantes (*2 Rois* 15:29).
+@@ 087d8fd8
+El libro de *Isaías* habla de esta tierra humillada, y anuncia que volverá a tener peso (*Ésaïe* 8:23 (9:1)). El Evangelio de *Mateo* retoma esas líneas cuando Yéshūaʿ viene a vivir a la orilla del lago (*Matthieu* 4:13-15).
+@@ bd9aed79
+(*Naftuḥīm* / נַפְתֻּחִים) son quizá ==la gente del delta del Nilo==, en el septentrión de Egipto. El nombre vendría entonces del egipcio, de una expresión que significa «el país del septentrión».
+@@ b4fa6036
+Pero para llegar a ese sentido hay que suponer que una letra ha cambiado. Otros estudiosos han pensado en la gente de Menfis, la ciudad del dios Ptaḥ. ==Se cuentan al menos cinco explicaciones, y ninguna es segura.==
+@@ 4aa139b1
+## Dos países en uno
+@@ 2a209d2e
+Si se trata en efecto del delta, la lista se vuelve muy elocuente. Un poco más adelante vienen los [[Patrusim|Pathřusīm]], la gente del mediodía de Egipto. Y el nombre hebreo del país, [[Mitsrayim|Mitsřayim]], tiene la forma de las palabras que van de dos en dos, como «las dos manos».
+@@ c87df3a6
+Egipto se veía a sí mismo así: el delta por un lado, el largo valle por el otro. ==La tabla de los pueblos habría dado entonces al padre un nombre doble, y dos de sus hijos a las dos mitades.== Es una lectura hermosa. Se sostiene mientras se sostenga el primer sentido.
+@@ a0078823
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נַפְתֻּחִים: «el país del septentrión», el Bajo Egipto, según el egiptólogo Adolf Erman, que corrige una letra.
+@@ 1fa0fcc9
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/N/naphtuhim.html), ed. James Orr, 1939, en el artículo «Naphtuhim»: las cinco explicaciones.
+@@ 61ab7a29
+*na-hon* — el texto no dice en qué sílaba va el acento.
+@@ ccc0e8fa
+## El dios de hierro
+@@ 163fa344
+El libro empieza con una caída. Un joven, [[ʾAvřāhām]], entra en el templo donde su padre guarda sus dioses. Los hay de madera, de piedra, de oro, de plata, de cobre y de hierro.
+@@ 655ecfdb
+Y encuentra a [[Merumath]], el dios de piedra, ==caído a los pies del dios de hierro==. El dios de hierro se llama Nahon.
+@@ 557e5f07
+Es todo lo que sabremos de él. Estaba de pie, el otro estaba en el suelo, y no hizo nada. ==Un dios que ve caer a su vecino y no lo levanta==: el joven todavía no ha abierto la boca, y la pregunta ya está planteada.
+@@ 817aedd0
+## Otro dios por el suelo
+@@ e72dea5c
+La Biblia cuenta una caída parecida. Los [[Pelishtim|Pəlishtīm]] han puesto el arca de **YHWH** al lado de Dāgōn, su dios. Por la mañana, «*he aquí que Dāgōn había caído sobre su rostro, en tierra*» (*1 Samuel* 5:3). Lo levantan. Al día siguiente ha vuelto a caer, y ==su cabeza está cortada== (5:4).
+@@ 9147583b
+También aquí el dios de piedra está en el suelo, lo levantan, y ==su cabeza se desprende==. El libro no cita ese viejo relato. Pero hay una diferencia: Dāgōn cayó ante **YHWH**. Merumath, en cambio, solo cayó ante ==un trozo de hierro==.
+@@ 1550f73c
+## Un nombre que cambia de copia en copia
+@@ 9daa8de3
+Este libro ya solo existe en eslavo, la antigua lengua de iglesia de los eslavos. Los copistas no escriben todos el mismo nombre: *Naviison*, *Nahon* o *Nahin*.
+@@ 2e71e583
+El manuscrito que escribe *Naviison* probablemente se equivocó, y su forma querría decir «nombrado». ==Lo que el nombre quería decir al principio, no se sabe.== Por eso no le damos letras hebreas.
+@@ bf0b8225
+[[Merumath]], a quien encuentran a sus pies. [[Barisat]], [[Zucheus]] y [[Joavon]], los otros dioses de la casa. [[Tèřaḥ]], que los sirve.
+@@ 5761bc22
+- [*Apocalipsis de Abraham*, traducción de Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), capítulo 1. Escribe el nombre *Nakhon*.
+@@ 62ebd5eb
+- [G. H. Box y J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, página 36, nota, para las tres formas del nombre.
+@@ 9ed628e3
+- ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, en J. H. Charlesworth, *The Old Testament Pseudepigrapha*, volumen 1, 1983, nota al capítulo 1. Explica la forma del manuscrito más antiguo como un error por la palabra eslava «nombrado».
+@@ 1d988e3b
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008, para la caída de Dāgōn, *1 Samuel* 5:3-4.
+@@ 24a17cf9
+(*Nākhōn* / נָכוֹן). Es una palabra corriente del hebreo. Significa «firme», «bien establecido», «listo».
+@@ f5f59d4c
+## Una era junto al camino
+@@ 06d7d56a
+Una era es un suelo duro y llano donde se trilla el trigo. El cortejo que lleva el arca hacia Yəřūshālayim llega a «*la era de Nākhōn*» (*2 Samuel* 6:6). Allí tropiezan los bueyes y allí muere [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] por haber tocado el arca.
+@@ 3592edfb
+Nākhōn es quizá el dueño de esa era. También puede ser el nombre del lugar: el texto no lo precisa. *1 Crónicas* cuenta la misma escena y la llama «*la era de Kīdon*» (*1 Chroniques* 13:9).
+@@ f30389ee
+(*Nangai* / Ναγγαί). No se sabe qué significa este nombre. Algunos lo relacionan con *Nogah*, «la claridad». Un hijo de Dāwid se llamaba así (*1 Chroniques* 3:7). Pero no está probado.
+@@ 56b72ebe
+## Al final del versículo
+@@ 9428214c
+El texto coloca a Nangai en último lugar en *Luc* 3:25, después de [[Esli]], su hijo. Su padre [[Maat|Maath]] abre el versículo siguiente.
+@@ 9cdea2e2
+La división en versículos es reciente: data del siglo XVI. En el texto de *Lucas*, los nombres se siguen sin ningún corte, y de Nangai se pasa directamente a Maath.
+@@ 02c7734d
+Este nombre solo nos llega por el griego del Nuevo Testamento: Ναγγαί.
+@@ 7155cfbf
+Es ==un nombre griego==, que lleva un hombre de [[Yerushalayim|Yəřūshālayim]]: Νικόδημος, *Nikodēmos*, de *nikē*, la victoria, y *dēmos*, el pueblo. ==La victoria del pueblo.==
+@@ 5a7046f2
+El Talmud conoce a un hombre de este nombre, Naqdimon hijo de Guryon, uno de los ricos de la ciudad en tiempos del asedio de Roma. Y hace lo que se hace con un nombre extranjero que se quiere conservar: lo explica en hebreo. Su verdadero nombre, dice, era Buni; lo llamaron Naqdimon porque, por él, ==el sol atravesó== — *niqdera* — las nubes (*Taʿanit* 20a). El mismo relato cuenta que la lluvia había llenado las cisternas, y que el sol había vuelto a brillar con su oración. Un nombre griego releído como una palabra hebrea.
+@@ 06934bb1
+Que se trate del mismo hombre que el de las *Bəsōřōth* no está establecido. Uno viene a ver a Yéshūaʿ hacia el año 30, el otro es rico en tiempos del asedio, hacia el año 70.
+@@ 561063f1
+Solo *Juan* lo conoce, y lo hace aparecer tres veces. La primera escena ocurre ==de noche==, y la última lo recuerda. Entre las dos, el texto nunca comenta el camino.
+@@ c1d90a15
+==La noche.== Un fariseo, uno de los notables, viene a ver a Yéshūaʿ de noche, y lo llama *rabbi* (*Jean* 3:1-2). Naqdimon toma al pie de la letra lo que se le dice, y pregunta cómo sería posible (*Jean* 3:4, 9). El texto no dice cómo se marcha.
+@@ 0739a017
+==El consejo.== Más tarde, los de su rango quieren hacer detener a Yéshūaʿ. Naqdimon hace una sola pregunta, y es una pregunta de derecho: «*¿nuestra Torá juzga a un hombre sin haberlo oído primero, y sin saber lo que hace?*» (*Jean* 7:51). Es el **mishpāt** que pide la Torá — oír antes de decidir. Le responden con una burla: «*¿serás tú también de Gālīl?*» (*Jean* 7:52).
+@@ 50588cc1
+==La tumba.== Después de la muerte de Yéshūaʿ, viene, «*él que primero había venido de noche*», y trae una mezcla de mirra y áloe de unas cien libras (*Jean* 19:39). Una treintena de kilos de aromas. Es mucho. De un rey, la Biblia hebrea cuenta que acostaron a [[ʾĀsāʾ]] «*en un lecho lleno de aromas*» (*2 Chroniques* 16:14). Y esta vez, el texto no dice «de noche».
+@@ 36239655
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], a quien viene a ver. [[Yerushalayim|Yəřūshālayim]], su ciudad. [[Qayafa|Qayyāfāʾ]], que se sienta en el mismo consejo.
+@@ ec3818dc
+**mishpāt**, por la pregunta que hace.
+@@ 4371def1
+- ==El texto griego== de la edición SBLGNT, 2010: *Nikodēmos* aparece allí cinco veces, todas en *Juan* (3:1, 3:4, 3:9, 7:50 y 19:39).
+@@ a49b0703
+- [Thayer, *A Greek-English Lexicon of the New Testament*](https://biblehub.com/greek/3530.htm), 1889, en la entrada Νικόδημος, para las dos palabras del nombre, y para la forma נקדימון de los rabinos.
+@@ 13aefdad
+- [«Nakdimon ben Guryon», *Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nakdimon-ben-guryon). El artículo resume los relatos del Talmud: la lluvia y el sol (*Taʿanit* 19b), el verdadero nombre, Buni (*Taʿanit* 20a).
+@@ 41885e64
+- [El Talmud de Bāvèl, *Gittin* 56a](https://www.come-and-hear.com/gittin/gittin_56.html), en la traducción Soncino: Naqdimon es uno de los tres ricos de la ciudad asediada, y su nombre se explica allí por el sol.
+@@ a15d7f85
+Nakdimon
+@@ a4722cc4
+El nombre solo nos llega por el griego de *Juan*, Νικόδημος. El Talmud lo escribe en letras hebreas, נקדימון, pero sin vocales, y la Biblia hebrea no lo lleva: ==por eso no tiene número==.
+@@ b684bbdf
+(*Narkissos* / Νάρκισσος). Es el nombre de una flor, el narciso.
+@@ 25867b07
+## Una casa dividida
+@@ 41eac080
+«*Saluden a los de la casa de Narkissos que están en el Señor*» (*Romains* 16:11). Shāʾūl no saluda a toda la casa. Precisa: los que están «en el Señor», es decir, unidos a Yéshūaʿ. Quizá había, bajo el mismo techo, gente que no lo estaba.
+@@ 9a2c6fde
+De Narkissos, el dueño de esa casa de Rōmē, no se nos cuenta nada. La carta no lo saluda y no dice lo que pensaba. A [[Herodion|Hērōdiōn]] se lo nombra en la misma frase.
+@@ 6ca838e5
+Este nombre solo nos llega por el griego del Nuevo Testamento: Νάρκισσος.
+@@ 16b2b62e
+## Padre o hermano
+@@ 8db4871a
+Nāthān no está él mismo en la tropa de élite de Dāwid. Se lo nombra allí a causa de un pariente. Una lista cita a «*[[Yigʾal-fils-de-Natan|Yigʾāl]], hijo de Nāthān, de Tsovāh*» (*2 Samuel* 23:36). La otra cita a «*[[Yoʾel-frere-de-Natan|Yōʾél]], hermano de Nāthān*» (*1 Chroniques* 11:38).
+@@ 84f7d36b
+Se trata o bien de dos parientes del mismo Nāthān, o bien de un solo combatiente cuyo nombre se copió de dos maneras. Nada permite tampoco confundirlo con [[Natan-le-naviʾ|Nāthān el **nāvīʾ**]], que hablaba a Dāwid en nombre de **YHWH**.
+@@ e8d7b535
+(*Nāthān* / נָתָן) significa «él ha dado».
+@@ e43677b6
+## Otro Nāthān en torno a ʿÈzřāʾ
+@@ d6202c5f
+El más conocido es [[Natan-le-naviʾ|Nāthān]] el **nāvīʾ**, que llevaba a Dāwid la palabra de **YHWH**. Pero también ʿÈzřāʾ tenía un [[Natan-envoye-vers-ʾIddo|Nāthān]] entre los jefes que envió a buscar servidores para el Templo (*Esdras* 8:16-17). ¿Es el hombre de esta ficha? Nada lo indica. Este es de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], y se casó con una extranjera (*Esdras* 10:39).
+@@ c5fdd790
+## Ir a buscar a los que faltan
+@@ 9c7ef408
+A la orilla del río ʾAhăwāʾ, ʿÈzřāʾ se da cuenta de que ningún hombre de Léwī va en el viaje. Y hacen falta para servir en el santuario de Yəřūshālayim. Elige a once mensajeros. Nāthān es el séptimo, entre un [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]] y [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]] (*Esdras* 8:16).
+@@ 79171d5d
+El [[Natan-le-naviʾ|Nāthān]] más conocido de la Biblia vivió mucho antes que él: es el **nāvīʾ** que hablaba a Dāwid.
+@@ baef0c2f
+## Él ha dado, y otra vez más
+@@ b765ee2f
+Nāthān es el nieto del siervo Yařḥāʿ. Su padre es [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], su hijo [[Zavad-fils-de-Natan|Zāvād]] (*1 Chroniques* 2:36).
+@@ 16f171c8
+Los nombres del padre y del hijo se responden. Nāthān significa «él ha dado». Zāvād significa lo mismo, con otro verbo. En una familia que había estado a punto de extinguirse por falta de un varón, se entiende que se dé gracias por un hijo. El texto, por su parte, no comenta estos nombres.
+@@ c3a462a9
+## Un hermano de Shəlomoh
+@@ a73473bc
+Nāthān es uno de los hijos que [[Dawid|Dāwid]] tuvo en Yəřūshālayim (*2 Samuel* 5:14). Según *1 Chroniques* 3:5, tiene la misma madre que Shəlomoh, [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Shəlomoh llega a ser **mèlèkh**. Nāthān no interviene en ningún relato.
+@@ 91698d26
+Lleva el mismo nombre que el **nāvīʾ** de su padre, que es otro hombre.
+@@ 97f0c5a7
+## Una familia que reaparece más tarde
+@@ ef9c66e7
+El libro de *Zacarías* describe un gran duelo en el país. Cada familia llora por su lado: la casa de Dāwid, luego «*la familia de la casa de Nāthān*» (*Zacharie* 12:12). Se trata probablemente de sus descendientes, pero el versículo no precisa de qué Nāthān habla.
+@@ e92d4bcf
+El evangelio de *Lucas* da la lista de los antepasados de Yéshūaʿ. Se remonta hasta Dāwid pasando por Nāthān (*Luc* 3:31). La de *Mateo* pasa por Shəlomoh (*Matthieu* 1:6).
+@@ abcc9271
+(*Nāthān* / נָתָן) — ==él ha dado==. El verbo *nāthan* (נָתַן), en pasado, sin sujeto. La forma completa diría quién da: *Nəthanyāh*, ==**YHWH** ha dado==, o *Nəthanʾél*. El nombre breve conserva el gesto y calla al que da.
+@@ 39ab8762
+Es ==el **nāvīʾ** de la corte de [[Dāwid]]==. No se sabe de él ni el padre, ni la tribu, ni la ciudad. Entra en el relato ==el día en que el rey por fin se sienta==.
+@@ f910d119
+### La casa que no se construirá
+@@ 8726ef75
+El rey vive en una casa de cedro. El arca de **ʾĔlohīm**, en cambio, ==vive bajo una tela==. [[Dāwid]] se lo dice a Nāthān, y Nāthān responde: ve, haz todo lo que está en tu **lév**, porque **YHWH** está contigo (*2 Samuel* 7:2-3).
+@@ 2ba2e287
+Esa misma noche, ==el **dāvāř** de **YHWH** viene a Nāthān== en sentido contrario. No eres tú quien me construirá una casa. ==Soy yo quien te hará una casa== (*2 Samuel* 7:5-11). La misma palabra, *bayith*, para un edificio y para un linaje.
+@@ 33e9f1ce
+Nāthān vuelve y se lo dice todo al rey. ==El **nāvīʾ** había respondido por su cuenta; luego vino el **dāvāř**, y él lo llevó tal cual.== El texto no se lo reprocha: cuenta las dos cosas.
+@@ 1f7278e5
+### Tú eres el ʾīsh
+@@ de62a09e
+La segunda escena es la más conocida. [[Dāwid]] ha tomado a [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** de ʾŪřiyyāh, y ha hecho matar a ʾŪřiyyāh. **YHWH** ==envía== a Nāthān — el verbo *shālaḥ*, el del **shālīaḥ** (*2 Samuel* 12:1).
+@@ e9e26582
+Nāthān no empieza por la acusación. Cuenta ==una historia de animales==: un rico de rebaños inmensos, un pobre que solo tenía una ovejita, a la que alimentaba con su pan y que dormía junto a él. Llega un viajero; el rico toma la oveja del pobre.
+@@ 3f4345b7
+[[Dāwid]] se enciende: ese hombre merece la muerte. Nāthān dice dos palabras: *ʾattāh hā-ʾīsh* — ==«tú eres el **ʾīsh**»== (*2 Samuel* 12:7). El rey ha pronunciado el **mishpāt** sobre sí mismo antes de saber que era él.
+@@ 05d597fa
+[[Dāwid]] responde: ==«*he* **ḥātāʾ** *contra* **YHWH**»==. Nāthān responde que **YHWH** ha hecho pasar su **ḥattāʾth**, que no morirá — pero que el niño morirá (*2 Samuel* 12:13-14).
+@@ bd23fb9c
+### El que nombra, y el que hace rey
+@@ 13d74603
+Cuando nace [[Shelomoh|Shəlomoh]], Nāthān es enviado de nuevo, y por su mano el niño ==recibe un segundo nombre==: *Yədīdəyāh*, ==el amado de *Yāh*== (*2 Samuel* 12:25). Al final, el rey es viejo, y [[ʾĂdoniyyāh]] ya se hace aclamar. Es Nāthān quien prepara el plan con [[Bat-Shevaʿ|Bath-Shèvaʿ]], quien entra a ver al rey en el momento justo, y quien ==unge a [[Shelomoh|Shəlomoh]] con Tsādōq el **kohén**== en la fuente del [[Gīḥōn]] (*1 Rois* 1:11-45). El **nāvīʾ** que había dicho no a una casa de piedra ==hace al rey que la construirá==.
+@@ 02cf0155
+## Tres títulos en un versículo
+@@ a63ffa38
+Las *Crónicas* dicen dónde están escritos los actos de [[Dāwid]]: en las palabras de [[Shemuʾel|Shəmūʾél]] el **řoʾèh**, en las palabras de Nāthān el **nāvīʾ**, en las palabras de Gad el **ḥozèh** (*1 Chroniques* 29:29). ==Tres hombres, tres títulos, un solo reinado.== El libro de Nāthān no nos ha llegado.
+@@ ce5d18a9
+El título del *Psaume* 51 lo nombra otra vez: ==cuando Nāthān el **nāvīʾ** vino a él==, después de que [[Dāwid]] hubiera venido a [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*Psaumes* 51:2). El mismo verbo, *bōʾ*, «venir», sirve para las dos venidas.
+@@ 824dad7e
+## Los otros Nāthān
+@@ 7b144de3
+Un hijo de [[Dāwid]], nacido en [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 5:14). Es por él, ==y no por [[Shelomoh|Shəlomoh]]==, por donde pasa el linaje de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en Lūqās (*Luc* 3:31), que escribe *Natham*. Las listas nombran a otros más. Nada los une al **nāvīʾ**.
+@@ 85833d1c
+El rey a quien reprende: [[Dāwid]]. Aquella a quien el rey tomó, y cuyo hijo reinará: [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Aquel a quien nombra y unge: [[Shelomoh|Shəlomoh]].
+@@ 0f09ea8c
+Los otros dos títulos del versículo: **řoʾèh** y **ḥozèh**.
+@@ 0e4d5b93
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *2 Samuel* 7 y 12, *1 Rois* 1, *1 Chroniques* 17 y 29:29. El nombre aparece allí cuarenta y dos veces, contando a todas las personas.
+@@ a32e3fe4
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נָתַן, para el verbo y los nombres que se forman con él.
+@@ d70d7d75
+- ==El texto griego== de la *Bəřīth Ḥădāshāh*, en la [edición de la Society of Biblical Literature](https://sblgnt.com/), 2010. *Luc* 3:31.
+@@ 0044e76c
+(*Nātsəřath*), que en español se llama Nazaret. El sentido del nombre está ==en discusión==, y la ONT no decide. Se proponen dos raíces, y las consonantes admiten las dos:
+@@ 3aff429f
+- *nétsèř* (*nétsèř* / נֵצֶר) — ==el brote==, el retoño que vuelve a salir de un tocón. Es la palabra de *Ésaïe* 11:1 — «una rama saldrá del tronco de [[Yishai|Yishay]], y un *nétsèř* de sus raíces dará fruto»;
+@@ 702cb049
+- *nātsař* (נָצַר) — ==guardar, velar==. El nombre diría entonces un puesto de vigía.
+@@ 3de5a911
+*Matthieu* 2:23 dice que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vino a vivir a Nātsəřath «para que se cumpliera lo que habían dicho los **nəvīʾīm**: será llamado *Nazōraios*». ==Ningún versículo de la Biblia hebrea lleva esa frase.== Se oye en ella el *nétsèř* de *Ésaïe* 11:1, o el *nāzīř* que debía ser [[Shimshōn]] (*Juges* 13:5). El texto no dice cuál de los dos.
+@@ 6f2520b0
+Un ==pueblo sin pasado==. Ningún libro de la Biblia hebrea lo nombra. Josefo tampoco, él que tuvo el mando en [[Gālīl]] y cuenta allí doscientas cuarenta ciudades y pueblos.
+@@ 4c1c5e77
+El pueblo ocupa una altura del bajo [[Gālīl]], por encima de la llanura de Yizřəʿèʾl, que se extiende a su mediodía.
+@@ e280f2f9
+Allí es enviado [[Gavřīʾél]], «a una ciudad de [[Gālīl]] llamada Nātsəřath» (*Luc* 1:26). De allí baja [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hacia el [[Yařdén]] (*Marc* 1:9), y es el nombre del pueblo el que queda unido al suyo: *Yéshūaʿ de Nātsəřath*.
+@@ 5957ee64
+### El pueblo que lo conoce demasiado
+@@ 07d523dd
+Un día de Shabbat, en la casa de reunión de su pueblo, le tienden el rollo de [[Yeshaʿyahu|Yəshaʿyāhū]], y lee *Ésaïe* 61. Luego dice que lo escrito se cumple ==hoy==, delante de ellos.
+@@ 02a4aa52
+La asamblea lo admira, y luego recuerda de dónde viene: ==«¿no es este el hijo de Yōséf?»== Él responde que ningún **nāvīʾ** es bien recibido en su patria. Entonces lo empujan fuera de la ciudad, ==hasta el borde de la altura donde está construida==, para arrojarlo abajo. Él pasa en medio de ellos y se va (*Luc* 4:16-30).
+@@ 92498b93
+El desprecio viene también de al lado. Nəthanʾél, de [[Qanah-de-Galil|Qānāh]], en la misma región (*Jean* 21:2): «¿de Nātsəřath puede salir algo bueno?» (*Jean* 1:46).
+@@ 4940de64
+## Un nombre que se vuelve título
+@@ ea15450f
+El letrero puesto sobre la cruz lleva, en hebreo, en latín y en griego: ==«Yéshūaʿ el *Nazōraios*, el **mèlèkh** de los Yəhūdīm»== (*Jean* 19:19-20). Es la palabra de *Matthieu* 2:23, que las Biblias traducen por lo común «de Nazaret» o «nazareno».
+@@ 17f7091c
+Y los que lo siguen reciben el mismo nombre: «la secta de los *Nazōraioi*» (*Actes des apôtres* 24:5).
+@@ be0ef410
+Su región: [[Gālīl]]. Sus vecinas: [[Qanah-de-Galil|Qānāh]], [[Kefar-Naḥum|Kəfař-Naḥūm]], donde [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se instala al dejarla (*Matthieu* 4:13).
+@@ ebea9b57
+- ==El texto griego== de la *Bəřīth Ḥădāshāh*, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/): *Nazaret*, *Nazareth* o *Nazara* para el pueblo, *Nazōraios* para el hombre.
+@@ 3954e118
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נֵצֶר: «brote, retoño», en *Ésaïe* 11:1.
+@@ 03d8a2f9
+- [Flavio Josefo, *Autobiografía*](https://www.gutenberg.org/ebooks/2846), traducción inglesa de William Whiston: cuenta allí doscientas cuarenta ciudades y pueblos en Gālīl. El nombre de Nātsəřath no está ni ahí, ni en *La guerra de los judíos*, ni en las *Antigüedades*.
+@@ c1d98ef6
+- [«Nazareth», *Wikipedia* en inglés](https://en.wikipedia.org/wiki/Nazareth), según Michael Avi-Yonah, *Israel Exploration Journal*, 12, 1962, páginas 137-139: la inscripción de Cesarea, hacia el año 300, que escribe נצרת con una *tsadé*.
+@@ e1eb8821
+Nātsəřath
+@@ e5582b13
+El nombre solo nos llega por el griego de las Bəsōřōth, que lo escribe Ναζαρέτ, Ναζαρέθ o Ναζαρά según los pasajes. Ningún libro de la Biblia hebrea lo lleva. Sus consonantes hebreas, נצרת, solo están atestiguadas más tarde, en una inscripción de Cesarea (siglos III-IV) que enumera las clases de **kohănīm** — ==sin vocales==. No se puede dar, por tanto, ninguna forma con vocales sin inventarla.
+@@ ca2cd6cc
+(*Nāvāl* / נָבָל) El sentido de este nombre no se da con certeza. Pero en el relato, su propia mujer juega con él. Lo relaciona con la palabra *nəvālāh*, una conducta loca y vergonzosa: «*Nāvāl es su **shém**, y la nəvālāh está con él*» (*1 Samuel* 25:25).
+@@ 53e8cc9d
+## Tres mil ovejas
+@@ 914ca9ab
+Nāvāl vive en Māʿōn y trabaja en Kařmèl, en el país de Yəhūdāh. Es de la casa de Kālév. Posee tres mil ovejas y mil cabras. El texto lo presenta con su **ʾishshāh**, su mujer, [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]. Ella tiene buen juicio. Él es duro, y lo que hace es malo.
+@@ b2a37112
+Es la temporada en que se esquila a los animales, un día de fiesta y de buenas comidas. Dāwid vive entonces en el desierto con sus hombres. Le envía diez jóvenes con un saludo de **shālōm**: que nada le falte a él ni a su casa. Sus hombres han protegido a los pastores de Nāvāl sin quitarles nada. Dāwid pide que les den lo que haya a mano (*1 Samuel* 25:5-8).
+@@ 39fcc86c
+## «¿Quién es Dāwid?»
+@@ 0131f98f
+Nāvāl responde: «*¿Quién es Dāwid? ¿Quién es el hijo de Yishay? Son muchos hoy los siervos que se escapan de su amo*» (*1 Samuel* 25:10). Se niega a dar su pan, su agua y su carne a gente venida de no se sabe dónde.
+@@ aa25b9b9
+Dāwid hace tomar las espadas a cuatrocientos hombres. En casa de Nāvāl, los siervos tienen miedo. Uno de ellos dice que los hombres de Dāwid eran para ellos un muro, de noche y de día. Va a ver a ʾĂvīgayil, porque con un amo así no se puede hablar. Ella parte con víveres y detiene a Dāwid en el camino. ==Nāvāl no sabe nada de todo esto.==
+@@ 43cb3604
+## La mañana después del banquete
+@@ 06b31653
+Cuando ella vuelve, él está dando un banquete «*como el banquete del **mèlèkh***», es decir, de un rey. Está de buen humor y completamente borracho. Ella calla hasta la mañana.
+@@ 3d5855b4
+Cuando se le ha pasado el vino, ella se lo cuenta. Entonces «*su **lév** murió dentro de él, y se volvió como una piedra*» (*1 Samuel* 25:37). El **lév** es el corazón, el lugar donde se piensa y se decide. El texto no nombra ninguna enfermedad. Unos diez días más tarde, **YHWH** lo golpea y muere.
+@@ 5e77717e
+Dāwid se entera de su muerte y da gracias a **YHWH** por haberle impedido vengarse él mismo. Después se casa con ʾĂvīgayil. En los relatos siguientes, todavía la llaman «la **ʾishshāh** de Nāvāl», incluso cuando vive con Dāwid (*2 Samuel* 2:2).
+@@ dad377c3
+(*Nāvōth* / נָבוֹת) — su sentido no es seguro. A veces se lo une a *nūv* (נוּב), ==brotar, dar fruto==: el nombre diría ==los brotes==. Nada lo demuestra.
+@@ 61b18bb1
+Tiene una viña en Yizřəʿèʾl, ==al lado del palacio del rey==. Es todo lo que se sabe de él antes de que hable. [[ʾAḥʾāv]] la quiere. Ofrece una viña mejor, o dinero, por el precio que vale. Quiere hacer de ella ==un huerto de verduras==, *gan yāřāq* (גַּן יָרָק), porque linda con su casa.
+@@ 52462294
+La expresión solo tiene otro empleo en todo el texto hebreo: *Deutéronome* 11:10, donde describe a [[Mitsřayim]], ==el país que se riega con el pie como un huerto de verduras==, en contraste con la tierra que bebe la lluvia de los **shāmayim**. El texto no une los dos pasajes. Pero en boca del rey, la herencia se volvería un huerto de verduras: la palabra misma que la Torá reserva al país del que se salió.
+@@ 2ddce7e0
+Nāvōth responde con un juramento: «¡Que **YHWH** me guarde ==de darte la herencia de mis padres==!»
+@@ f1e6a1bc
+No es terquedad. La Torá dice lo mismo que él. La tierra no se vende para siempre, dice **YHWH**, ==porque la tierra es mía== (*Lévitique* 25:23). Y cada hijo de Yisřāʾél ==queda unido== a la herencia de la tribu de sus padres — el verbo es **dāvaq**, la adherencia que no se deshace (*Nombres* 36:7). Una viña de familia no es un bien que se cambia: es ==la parte que una casa ha recibido==.
+@@ a6ee75fb
+Entonces [[ʾĪzèvèl]] escribe cartas en nombre del rey. Se proclama un ayuno, se hace sentar a Nāvōth ==a la cabeza del pueblo==, y dos hombres sin escrúpulos testifican contra él. Lo llevan fuera de la ciudad, y lo apedrean. Tres versículos después, el rey baja a la viña ==para tomar posesión de ella== (*1 Rois* 21:13-16).
+@@ 64b05262
+El relato de la viña calla sobre sus hijos. Es [[Yéhūʾ]] quien los nombra, años después: **YHWH** ha visto ==la sangre de Nāvōth y la sangre de sus hijos== (*2 Rois* 9:26). Con ellos morían los que habrían podido reclamar la viña. El texto no lo dice; solo nombra su sangre.
+@@ a45e908e
+El campo conserva, sin embargo, su nombre. Se llama todavía ==la parte de Nāvōth== cuando Yéhūʾ encuentra allí a [[Yoram-fils-de-ʾAḥʾav|Yōřām]], hijo de ʾAḥʾāv, y arroja allí su cuerpo — «*y te lo devolveré en esta parte*», había dicho **YHWH**. El verbo es *shillém*, el de la restitución, ==la raíz del **shālōm**==.
+@@ 31473ebf
+Los que toman su viña: [[ʾAḥʾāv]] y [[ʾĪzèvèl]]. El que pide cuentas por ella: [[ʾÉliyyāhū]], que espera al rey en la viña misma. Aquel por quien la sangre es devuelta: [[Yéhūʾ]].
+@@ c9063dbc
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008: *1 Rois* 21 y *2 Rois* 9:21-26. *Gan yāřāq* solo aparece allí dos veces, en *1 Rois* 21:2 y *Deutéronome* 11:10. *Lévitique* 25:23 y *Nombres* 36:7 para el derecho de la tierra.
+@@ 52f95773
+- Francis Brown y otros, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la palabra נָבוֹת: el nombre se da allí sin explicación, «un hombre de Yizřəʿèʾl».
+@@ f282fbbc
+(*Nāʿam* / נָעַם). El nombre viene de un verbo que significa «ser dulce», «ser agradable».
+@@ d1841482
+## El tercer hijo de Kālév
+@@ e61e02fd
+Esta dulzura vuelve en un nombre más conocido, el de Noʿŏmī, la suegra de Řūth. En la desgracia, ya no querrá que la llamen así (*Ruth* 1:20).
+@@ 4e92ca18
+Nāʿam es el último de los tres hijos de [[Kalev|Kālév]] en esta lista, después de [[ʿIru|ʿĪřū]] y [[ʾElah-fils-de-Kalev|ʾÉlāh]] (*1 Chroniques* 4:15). El versículo da una continuación a ʾÉlāh, y ninguna a Nāʿam.
+@@ f882faab
+(*Naʿămāh* / נַעֲמָה). El nombre viene de una palabra que significa «agradable», «placentero».
+@@ bc8748dd
+## Una ʿAmmōnīth en Yəřūshālayim
+@@ 5cd714a5
+Naʿămāh viene de ʿAmmōn, un país vecino, al oriente del Yařdén. Es una de las muchas mujeres extranjeras de [[Shelomoh|Shəlomoh]]. El libro de los *Reyes* cita a mujeres de ʿAmmōn entre las que él amó (*1 Rois* 11:1).
+@@ 87ecfe09
+Su hijo [[Reḥavʿam|Řəḥavʿām]] tiene cuarenta y un años cuando llega a ser **mèlèkh** (*1 Rois* 14:21). Y Shəlomoh reinó cuarenta años. El niño había nacido, pues, antes de que su padre subiera al trono, en tiempos de [[Dawid|Dāwid]].
+@@ 708eb6b4
+## Nombrada dos veces
+@@ 1a6da27a
+De cada **mèlèkh** de Yəhūdāh, o casi, el relato da el nombre de la madre. Con Naʿămāh lo hace dos veces: al comienzo del reinado de su hijo, y luego cuando lo entierran. «*Y el **shém** de su madre era Naʿămāh, la ʿAmmōnīth*» (*1 Rois* 14:31). *2 Chroniques* 12:13 lo repite una vez más.
+@@ b6b555c7
+El texto no hace ningún comentario. Sin embargo, ha contado que Shəlomoh había construido un lugar de culto para el dios de ʿAmmōn, en la montaña frente a Yəřūshālayim (*1 Rois* 11:7). No dice si era para ella.
+@@ 43602dd1
+*Naʿămāh* (*Naʿămāh* / נַעֲמָה) significa ==la agradable, la dulce==. El verbo se dice de una tierra donde da gusto vivir (*Genèse* 49:15). Se dice de un amigo: Dāwid llora a Yəhōnāthān y le dice «*me eras tan dulce*» (*2 Samuel* 1:26).
+@@ ddba82a8
+## Una frase, y nada más
+@@ e5e861ac
+> «*Y la hermana de [[Tūval-Qayin]] era Naʿămāh.*» (*Genèse* 4:22)
+@@ 526da9fa
+Eso es todo. Su padre es [[Lamekh-fils-de-Metoushael|Lèmèkh]], su madre [[Tsillāh]]. Sus tres hermanos tienen cada uno su obra: la tienda, la música, el metal. De ella no se dice lo que hace, ni si tuvo hijos.
+@@ 8f0010d2
+Y sin embargo ==se conservó su nombre==. En el capítulo siguiente, ninguna hija tiene nombre. El texto solo dice, de antepasado en antepasado: «*engendró hijos e hijas*». Alguien quiso, pues, que se la recordara.
+@@ fe99d51a
+## Los que quisieron saber más
+@@ 77a40fd4
+Un silencio así da ganas de llenarlo. En *Bereshit Rabbah*, un sabio afirma que fue la **ʾishshāh** de [[Noaḥ]], y que su nombre viene de sus actos, que eran dulces. Otros sabios le responden enseguida: ==no, era otra mujer==.
+@@ cb3495cf
+El texto bíblico no dice nada de eso. La ONT se detiene donde él se detiene. El último nombre del linaje de [[Qayin]] es el de una mujer, y ese nombre dice la dulzura. El versículo siguiente es el canto de la sangre.
+@@ 0b7ed112
+## Otras Naʿămāh
+@@ 4898cb42
+Una mujer de ʿAmmōn lleva el mismo nombre: es la madre del rey Řəḥavʿām, el hijo de Shəlomoh (*1 Rois* 14:21). Y una pequeña ciudad de Yəhūdāh se llama también Naʿămāh (*Josué* 15:41).
+@@ 7daa9637
+Su casa: [[Lamekh-fils-de-Metoushael|Lèmèkh]] y [[Tsillāh]], sus padres; [[Tūval-Qayin]], su hermano; [[Yāvāl]] y [[Youval|Yūvāl]], sus medio hermanos.
+@@ 32b12ed1
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. A la hija de Lèmèkh solo se la nombra allí una vez, *Genèse* 4:22.
+@@ 3922d7b0
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נַעֲמָה, para las dos mujeres y la ciudad; en la entrada נָעֵם para el verbo.
+@@ e9718c83
+- [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), para la discusión de los sabios sobre ella y Noaḥ.
+@@ b89ad6a8
+(*Naʿămān* / נַעֲמָן). El nombre viene de una palabra que significa «encanto», lo que es agradable.
+@@ 50dcea82
+## Un nombre de Binyāmin
+@@ 93cc1ca1
+Este nombre es antiguo en la tribu de Binyāmin. Es ya el de [[Naʿaman-fils-de-Binyamin|un hijo]] del propio Binyāmin (*Genèse* 46:21). Tres versículos antes de nuestro hombre, la misma lista nombra a [[Naʿaman-fils-de-Belaʿ|otro Naʿămān]], entre los hijos de Bèlaʿ (*1 Chroniques* 8:4).
+@@ 798f81e0
+Este encabeza a los tres hombres relacionados con la partida de Gèvaʿ hacia Mānāḥath (*1 Chroniques* 8:7). Fuera de Binyāmin, el nombre se conoce sobre todo por [[Naʿaman|un comandante del ejército de ʾĂřām]] (*2 Rois* 5:1).
+@@ e38bd331
+(*Naʿămān* / נַעֲמָן). El nombre viene de una palabra que significa «encanto», lo que es agradable. Un comandante del ejército de ʾĂřām, curado en el Yařdén, lo llevará también (*2 Rois* 5:1).
+@@ bab73e64
+## Una familia de Binyāmin
+@@ 7a9ed6ec
+Naʿămān es el segundo hijo de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], después de [[ʾArd-fils-de-Belaʿ|ʾAřd]]. Cuando Moshèh cuenta las tribus, sus descendientes forman una familia aparte, los Naʿămī (*Nombres* 26:40).
+@@ 828e5a95
+*1 Chroniques* 8:4 lo cita también entre los hijos de Bèlaʿ, que son entonces nueve. ʾAřd falta en esa lista; se encuentra en ella un ʾAddāř, cuyo nombre se escribe con las mismas letras, en otro orden.
+@@ a61c0b6a
+(*Naʿămān* / נַעֲמָן). El nombre significa «agradable». Un general de ʾĂřām, curado de su enfermedad de la piel en el Yařdén, lo lleva también (*2 Rois* 5:1-14).
+@@ fa8d4141
+## ¿Hijo o nieto?
+@@ e459f856
+Naʿămān es el quinto de los diez hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] en la lista de la partida hacia Mitsřayim (*Genèse* 46:21).
+@@ d85312b5
+En otro lugar, un [[Naʿaman-fils-de-Belaʿ|Naʿămān]] es hijo de Bèlaʿ, y por tanto nieto de Binyāmin, y tiene su clan (*Nombres* 26:40). ¿Es el mismo? En *1 Chroniques* 8:2, ninguno de los cinco hijos de Binyāmin se llama Naʿămān. Se ha propuesto reconocerlo en el cuarto, Nōḥāh, pero los dos nombres se parecen poco.
+@@ 70c7c98d
+(*Naʿămān* / נַעֲמָן) — de *nāʿém* (נָעֵם), ==ser dulce, ser agradable==. El nombre dice ==el encanto==, lo que gusta ver y tener cerca. Un hijo de la casa de Binyāmin lo lleva también (*Genèse* 46:21; *Nombres* 26:40). Este es otro: ==un arameo==.
+@@ 603420f8
+El primer versículo lo levanta como una estatua. Comandante del ejército del rey de [[ʾĂřām]], ==grande ante su señor==, con el rostro en alto; y el texto añade algo que no se lee sin detenerse: ==por él **YHWH** había dado la liberación a ʾĂřām==. La palabra es *təshūʿāh* — la raíz misma del nombre de [[ʾĔlīshāʿ]]. Luego la frase termina con una sola palabra, que da la vuelta a todo lo anterior: *gibbōř ḥayil, mətsořāʿ* — un hombre de valor, ==herido de *tsāřaʿath*==, ese mal de la piel que vuelve **loʾ tāhōř**.
+@@ 8a07584c
+El remedio viene de abajo. Una incursión aramea ha traído de [[Yisřāʾél]] a una ==niña pequeña==, que sirve a la esposa de Naʿămān. Es ella quien habla: «Si mi señor estuviera ante el **nāvīʾ** que está en [[Shomron|Shoməřōn]]…»
+@@ e5839cc7
+El rey de ʾĂřām escribe al rey de Yisřāʾél, que rasga sus vestidos: ¿soy yo **ʾĔlohīm**, para hacer morir y hacer vivir? ʾĔlīshāʿ manda decir: que venga, ==y sabrá que hay un **nāvīʾ** en Yisřāʾél==.
+@@ bf2a1a58
+Naʿămān llega con sus caballos y su carro, y se detiene a la puerta. ʾĔlīshāʿ ==no sale==. Envía a un mensajero: ve, sumérgete siete veces en el [[Yařdén]], tu **bāsāř** volverá a ti, y serás **tāhōř**.
+@@ ab18e2c6
+Naʿămān se va enojado, y dice lo que esperaba: «Yo me decía: va a salir, se pondrá de pie, llamará al **shém** de **YHWH** su **ʾĔlohīm**, agitará la mano sobre el lugar…» Esperaba ==un gesto==. Y los ríos de [[Dammeseq|Dammèsèq]], el Amanah y el Parpar, ¿no valen más que todas las aguas de Yisřāʾél? Sus servidores lo hacen volver: «Padre mío, si el **nāvīʾ** te hubiera pedido una cosa grande, ¿no la habrías hecho?»
+@@ 43cef7dc
+Baja y se sumerge siete veces — el verbo es *tāval*, del que viene la **təvīlāh**. Y su **bāsāř** vuelve a ser ==como el **bāsāř** de un niño pequeño==. El hebreo dice *naʿař qāton*; al comienzo del relato, la cautiva era una *naʿăřāh qətannāh*. ==El gran jefe es devuelto a la infancia por la palabra de una niña.==
+@@ 0fdbdeed
+Vuelve a ponerse ante el **nāvīʾ**: «Ahora sé que no hay **ʾĔlohīm** en toda la **ʾèřèts**, sino en Yisřāʾél.» El regalo es rechazado. Pide entonces ==dos cargas de mulo de **ʾădāmāh**== — tierra de este país, para ofrecer la **ʿolāh** solo a **YHWH**, en su casa. Y pide de antemano que se le perdone una cosa: cuando su señor entre a postrarse en la casa de Rimmon, apoyado en su brazo, él tendrá que inclinarse con él.
+@@ a3cb750d
+ʾĔlīshāʿ responde dos palabras: «Ve lə-**shālōm**.» No decide nada más.
+@@ 184439cc
+En las *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo nombra en [[Natsrat|Nātsəřath]]: en tiempos de ʾĔlīshāʿ, muchos hombres de Yisřāʾél tenían la *tsāřaʿath*, ==y ninguno fue vuelto **tāhōř**, sino Naʿămān el arameo== (*Luc* 4:27).
+@@ 53b00cc2
+El que lo envía al río: [[ʾĔlīshāʿ]]. El que corre detrás de su carro, y a quien se le pega su *tsāřaʿath*: [[Géḥăzī]]. Su país: [[ʾĂřām]], y su capital [[Dammeseq|Dammèsèq]].
+@@ 9d6a0814
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *2 Rois* 5 se ha releído allí. El nombre aparece en él dieciséis veces, once de ellas en este capítulo.
+@@ c0b9e60e
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas נַעֲמָן y נָעֵם: «el encanto»; el hijo de Binyāmin, y el comandante del ejército de ʾĂřām.
+@@ bafbdaa1
+- ==El texto griego== de *Luc* 4:27, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
+@@ c6f890b5
+(*Naʿăřāh* / נַעֲרָה). El nombre es una palabra de todos los días: «muchacha».
+@@ 53ee69e2
+## Madre de cuatro hijos
+@@ 5cbe2c6a
+Naʿăřāh es la segunda **ʾishshāh** de [[ʾAshḥur|ʾAshḥūř]]. El versículo dice: «*Naʿăřāh le dio a luz*» cuatro hijos, y luego concluye: «*estos son los hijos de Naʿăřāh*» (*1 Chroniques* 4:6). Su nombre abre y cierra la lista.
+@@ bfe18782
+A ʾAshḥūř se lo llama «*padre de Təqōaʿ*». Es un pueblo de pastores, al mediodía de Béth Lèḥèm. Siglos después, el **nāvīʾ** ʿĀmōs vendrá de allí (*Amos* 1:1). Una ciudad del país lleva también el nombre de Naʿăřāh (*Josué* 16:7).
+@@ 1004e2b5
+(*Naʿăřay* / נַעֲרַי) viene de *naʿař*, «joven».
+@@ 8f085519
+## ¿N o P?
+@@ ddd5085e
+Un combatiente de Dāwid se llama Naʿăřay, hijo de [[ʾEzbay|ʾÈzbāy]] (*1 Chroniques* 11:37). La otra lista, en *2 Samuel* 23:35, lo nombra [[Paʿaray|Paʿăřay]]. En hebreo, una sola letra los separa, la primera: נ en uno, פ en el otro.
+@@ 821ebee5
+Naʿăřay se entiende mejor: en la tropa de Dāwid había muchos *nəʿāřīm*, jóvenes. No es una prueba. Un copista reemplaza a veces un nombre raro por un nombre que entiende.
+@@ c3ac11df
+(*Noʿŏmī* / נָעֳמִי) — de *noʿam* (*noʿam* / נֹעַם), ==lo que es dulce, agradable de vivir==. *Noʿŏmī*: ==mi dulzura==, o ==mi encanto==. La terminación *-ī* puede ser la de «mi». La misma raíz da el **shém** de [[Naʿămāh]], y el adjetivo de *Psaumes* 133:1, cuando dice que es bueno y dulce vivir juntos.
+@@ e32a926d
+El relato la sigue del primer capítulo al último.
+@@ 642fff55
+En el tiempo en que los **shofətīm** juzgaban (*Ruth* 1:1), el hambre expulsa a su casa de [[Beit-Leḥem|Béth Lèḥèm]] hacia los campos de [[Mōʾāv]]. Allí muere [[ʾĔlīmèlèkh]], su **ʾīsh**. Sus dos hijos se casan con unas Mōʾăviyyōth, y mueren a su vez. Ella se queda ==sin **ʾīsh** y sin hijos==, con dos nueras extranjeras.
+@@ ebf1fc44
+Ella regresa. [[Rut|Řūth]] se aferra a ella y no la deja.
+@@ 3500a5a8
+### No me llamen Noʿŏmī
+@@ 975112a4
+En [[Beit-Leḥem|Béth Lèḥèm]], toda la ciudad se conmueve: *¿es esta Noʿŏmī?* (1:19) Ella responde deshaciendo su propio **shém**:
+@@ 07b477fd
+«*No me llamen Noʿŏmī. Llámenme* Māřāʾ, *porque* Shadday *me ha vuelto muy amarga. Llena me fui, y vacía* **YHWH** *me ha traído de vuelta*» (1:20-21). *Māřāʾ* (מָרָא) es ==la amarga==.
+@@ 30a17f49
+No oculta a quién acusa. Nombra a *Shadday* — el **shém** que se conoce en **ʾÉl Shadday** — y a **YHWH**, uno tras otro. ==El texto no se lo reprocha==, no la corrige, y nunca la llama *Māřāʾ*: para el narrador, sigue siendo Noʿŏmī.
+@@ 6ecf23b0
+### El mānōaḥ
+@@ a10d741f
+Y sin embargo es ella quien ==hace avanzar== todo lo que sigue. Reconoce en [[Boʿaz]] a un *goʾél* de la casa (2:20). Luego le dice a [[Rut|Řūth]]: «*hija mía, ¿no buscaré para ti un* mānōaḥ, *donde estés bien?*» (3:1) Un *mānōaḥ* es un lugar donde posarse. La palabra es la del **shém** de [[Mānōaḥ]], y la de la paloma de [[Noaḥ]], que no lo encontraba (*Genèse* 8:9).
+@@ fc0266ca
+Envía a [[Rut|Řūth]] a la era. Y cuando [[Rut|Řūth]] vuelve de allí, le dice que espere: «*ese hombre no descansará hasta haber terminado el asunto hoy*» (*Ruth* 3:18).
+@@ 876d057a
+### El niño en su seno
+@@ e4a5b1e1
+Al final nace el niño de [[Rut|Řūth]] y de [[Boʿaz]]. Noʿŏmī lo toma, lo pone ==en su seno==, y se convierte para él en *ʾomènèth* — la nodriza, ==la que lleva al niño==. La palabra es de la raíz de la **ʾĕmūnāh**. Y las vecinas dicen: «*le ha nacido un hijo a Noʿŏmī*» (4:16-17). La que había vuelto vacía ==sostiene a un niño==, y son las vecinas quienes le dan al niño su **shém**: [[ʿŌvéd]].
+@@ 0b20690a
+Su casa: [[ʾĔlīmèlèkh]], su **ʾīsh**; [[Rut|Řūth]], su nuera; [[Boʿaz]], el *goʾél*; [[ʿŌvéd]], el niño del que se dice que le ha nacido a ella.
+@@ c8f200d2
+La misma raíz: [[Naʿămāh]].
+@@ 363c450d
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí veintiuna veces, todas en *Rut*.
+@@ ab45c33b
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נָעֳמִי, la suegra de Řūth, y en la entrada אָמַן: *ʾōmèn*, el que lleva y cría a un niño, *ʾomènèth*, la nodriza.
+@@ 67fda676
+Noʿŏmī
+@@ 99a5008d
+(*Naḥam* / נַחַם). El nombre significa «consuelo».
+@@ 3cb7b746
+## Un hermano conocido por todos
+@@ 41dd8bca
+Para situar a una mujer, el texto dice de ella que es «*hermana de Naḥam*» (*1 Chroniques* 4:19). Naḥam tenía que ser, pues, un hombre conocido en Yəhūdāh. Las palabras que siguen, «*padre de Qəʿīlāh*», pueden referirse a él o a uno de los hijos de su hermana.
+@@ 98bb3dea
+Qəʿīlāh es una ciudad de Yəhūdāh. Dāwid, con su pequeña tropa, la salvó de los Pəlishtīm que saqueaban sus eras de trilla (*1 Samuel* 23:1-5).
+@@ dcbc7eef
+(*Naḥămānī* / נַחֲמָנִי) significa «que tiene compasión». Viene del verbo *nāḥam*, que también significa «consolar».
+@@ a44ee6da
+## El nombre que falta en ʿÈzřāʾ
+@@ e7dc7fbf
+Naḥămānī es uno de los doce hombres que suben de Bāvèl a la cabeza del pueblo, con [[Zerubbavel|Zəřubbāvèl]] y [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] (*Néhémie* 7:7). Es el sexto, justo antes de [[Mordokhay-revenu-avec-Zerubbavel|Mořdŏkhay]].
+@@ ca485bd0
+La misma lista se lee en el libro de *Esdras* (*Esdras* 2:2). Allí solo hay once nombres: el que falta es el suyo. Sin *Nehemías*, no se sabría que existió.
+@@ 12abc5ee
+## ¿Una mujer, o un hombre?
+@@ b55f5337
+El nombre aparece de pasada, para presentar a [[ʿAmasaʾ|ʿĂmāsāʾ]], el nuevo comandante del ejército de ʾAvshālōm. Su madre es «*ʾĂvīgal, hija de Nāḥāsh, hermana de Tsəřūyāh*» (*2 Samuel* 17:25).
+@@ 31bd6fb1
+En otro lugar, [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]] y [[Tseruyah|Tsəřūyāh]] son las hermanas de [[Dawid|Dāwid]], cuyo padre se llama [[Yishai|Yishay]] (*1 Chroniques* 2:16). ¿Cómo conciliar las dos cosas? Nāḥāsh es quizá la **ʾishshāh** de Yishay, y por tanto la madre de ellas. O bien es un hombre, el primer marido de su madre. El texto no decide.
+@@ 6d224dad
+## De Řabbāh, entre los hijos de ʿAmmōn
+@@ 37ec8ca0
+A Nāḥāsh se lo nombra una vez, como padre de [[Shovi|Shovī]], un hombre «*de Řabbāh de los hijos de ʿAmmōn*» (*2 Samuel* 17:27). Řabbāh es la capital de ese pueblo, al oriente del Yařdén.
+@@ cd8cd7dc
+Un rey de ʿAmmōn se llamaba justamente Nāḥāsh. [[Dawid|Dāwid]] decía de él que había actuado con él con **ḥèsèd**, con fidelidad (*2 Samuel* 10:2). ¿Es el padre de Shovī? Es posible: la ciudad es la misma, y la amistad por Dāwid también. Pero el versículo no le da el título de **mèlèkh**.
+@@ e8479aa8
+## Un gesto que se recuerda
+@@ 2d4aa3ba
+Nāḥāsh es **mèlèkh** de los hijos de ʿAmmōn, un pueblo que vive al oriente del Yařdén. Acaba de morir. [[Dawid|Dāwid]] declara entonces: «*Actuaré con **ḥèsèd** hacia Ḥānūn, hijo de Nāḥāsh, como su padre actuó con **ḥèsèd** hacia mí*» (*2 Samuel* 10:2).
+@@ 30202965
+El **ḥèsèd** es una bondad fiel, que se mantiene con el tiempo. ¿Qué había hecho, pues, Nāḥāsh por Dāwid? El texto no lo cuenta en ninguna parte. [[Ḥanun-fils-de-Naḥash|Ḥānūn]], por su parte, toma a los enviados de Dāwid por espías y los humilla. La amistad entre las dos casas termina en guerra.
+@@ 0cc380b1
+## ¿El mismo que el enemigo de Shāʾūl?
+@@ 9f6ac421
+En tiempos de Shāʾūl, un [[Naḥash-qui-assiege-Yavesh-Gilʿad|Nāḥāsh]] de ʿAmmōn asedia la ciudad de Yāvésh. Exige sacarles el ojo derecho a todos los habitantes (*1 Samuel* 11:1-2). Es quizá el mismo hombre, enemigo de Shāʾūl y luego amigo de Dāwid. El texto no establece el vínculo.
+@@ b74097d0
+Más tarde, un tal Shovī, «*hijo de Nāḥāsh, de Řabbāh*», trae víveres a Dāwid en su huida (*2 Samuel* 17:27). Řabbāh es la ciudad de los reyes de ʿAmmōn. Shovī sería entonces un hermano de Ḥānūn, pero eso tampoco está escrito.
+@@ dbcffe7a
+(*Nāḥāsh* / נָחָשׁ). El nombre significa «serpiente».
+@@ dbb2612d
+## El ojo derecho
+@@ 5cae6a33
+Nāḥāsh es **mèlèkh** de los hijos de ʿAmmōn, al oriente del río Yařdén. Acampa ante la ciudad de Yāvésh, en el país de Gilʿād. Los habitantes están dispuestos a someterse: haz con nosotros una **bəřīth**, un compromiso, y te serviremos.
+@@ eccac2f0
+Él pone una condición: ==«*que les saque a todos el ojo derecho*»==. Quiere humillar a todo Yisřāʾél (*1 Samuel* 11:2). Los ancianos piden siete días para buscar ayuda, y él los deja hacer.
+@@ 12e34081
+## Vencido antes del mediodía
+@@ 2771b720
+Los mensajeros llegan a casa de [[Shaʾul-fils-de-Qish|Shāʾūl]], que vuelve de los campos detrás de sus bueyes. Él reúne al pueblo. Por la mañana entra en el campamento de Nāḥāsh y golpea a ʿAmmōn hasta la hora del calor (*1 Samuel* 11:11).
+@@ e268ceeb
+Más tarde, Shəmūʾél dirá que fue al ver venir a Nāḥāsh cuando el pueblo reclamó un rey (*1 Samuel* 12:12).
+@@ 1e08cd12
+## ¿Un amigo de Dāwid?
+@@ 77b7a96c
+Un [[Naḥash-pere-de-Ḥanun|Nāḥāsh]] de ʿAmmōn mostró **ḥèsèd**, fidelidad, hacia Dāwid (*2 Samuel* 10:2). Es quizá el mismo hombre. El texto no lo precisa.
+@@ 1b8f5d1c
+(*Naḥath* / נַחַת). La misma palabra existe en hebreo y significa «calma», «descanso». Se lee en *Ecclésiaste* 4:6 — más vale un puñado de descanso que dos puñados de trabajo.
+@@ f2f34a3d
+## A la cabeza de los hijos de Řəʿūʾél
+@@ 7d9f3409
+[[ʾEdom|ʿÉsāw]] tiene dos hijos que le dan muchos nietos, ʾĔlīfaz y [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Naḥath es el primero que se nombra entre los de Řəʿūʾél (*Genèse* 36:13). Su abuela es Bāsəmath, hija de Yishmāʿéʾl.
+@@ 2e81f4f3
+*Genèse* 36:17 lo llama *ʾallūf*, es decir, jefe de clan. Sus tres hermanos también lo son, «*en el país de ʾĔdōm*». En esta familia, cada hijo formó su propio grupo.
+@@ f7cd8bd4
+La lista de *1 Chroniques* 1:37 conserva el mismo orden y comienza también por él. Hombres de Léwī llevarán su nombre mucho más tarde, en Yisřāʾél. Son de otra familia.
+@@ d095038b
+(*Naḥath* / נַחַת). La misma palabra existe en hebreo y significa «calma», «descanso».
+@@ 0b00fd9b
+## El tercer supervisor
+@@ 1edb0932
+Naḥath está colocado entre [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū]] y [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] en la lista de los diez hombres que velan por los almacenes del Templo (*2 Chroniques* 31:13). El otro [[Naḥat-fils-de-Reʿuʾel|Naḥath]] de la Biblia no es de Yisřāʾél: es un nieto de ʿÉsāw (*Genèse* 36:13). Este sirve bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]], en un Templo que acaba de reabrirse. No se conoce su familia.
+@@ 3d06558f
+(*Naḥbī* / נַחְבִּי). El nombre viene quizá de un verbo que significa esconderse.
+@@ 9db8f5ca
+## Un país que devora
+@@ a8e1cc70
+Naḥbī representa a la tribu de [[Naftali|Naftālī]] entre los doce enviados a Kənaʿan (*Nombres* 13:14).
+@@ 4926d19e
+El primer informe, a la vuelta, mezclaba lo bueno y lo malo. Después, diez de los doce ya solo hablan de lo malo. Dicen del país: «*Es una tierra que devora a sus habitantes*» (*Nombres* 13:32). Naḥbī es uno de esos diez. El texto no le da palabras propias; los hace hablar a todos juntos.
+@@ c9bbe261
+(*Nāḥōř* / נָחוֹר). ==El sentido del nombre es oscuro.== Se oye en él una raíz rara que dice ==el soplo ruidoso de los caballos==: *Jérémie* 8:16 habla del «*naḥřath* de sus caballos», su resoplido, que se oye desde Dān. El vínculo con este hombre no está establecido, y el texto no explica nada.
+@@ d62a9a90
+[[Serug|Səřūg]] tiene treinta años cuando nace Nāḥōř. Nāḥōř tiene veintinueve cuando nace [[Tèřaḥ]]: ==de toda la lista, ningún hombre es padre más pronto.== Vive todavía ciento diecinueve años, y tiene otros hijos e hijas (*Genèse* 11:22-25).
+@@ b6f71b08
+Ciento cuarenta y ocho años en total. Es poco, al lado de los suyos: su padre vive doscientos treinta, y el primero de la lista, [[Shem-fils-de-Noaḥ|Shém]], seiscientos. ==Es el que menos tiempo vive.==
+@@ e9ca79bd
+No hace nada más en el relato: nace, engendra, vive. Pero su nombre no se detiene con él. [[Tèřaḥ]] se lo da a uno de sus tres hijos, [[Naḥor-fils-de-Teraḥ|Nāḥōř]], el hermano de [[ʾAvřām]] (*Genèse* 11:26). ==El niño lleva el nombre del abuelo.==
+@@ eb2d5943
+Su línea: [[Serug|Səřūg]], su padre; [[Tèřaḥ]], su hijo; luego [[ʾAvřām]]. Su nieto, del mismo nombre: [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
+@@ e370919a
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí dieciocho veces, para los dos hombres.
+@@ 6e548afe
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas נחר y נָחוֹר: el resoplido del caballo, y un vínculo oscuro con el nombre.
+@@ 45645cab
+- [«Nahor», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahor): los dos hombres, el juramento de *Genèse* 31, y la ciudad de *Naḫur*.
+@@ b9002a44
+Los diccionarios dan un solo número a este nombre, 5152, y dos hombres lo llevan en el *Génesis*. Ninguna de las dos páginas lo lleva, porque designa tanto a uno como al otro.
+@@ 7a46f21c
+Este nombre era ya el de su abuelo, [[Naḥor-fils-de-Serug|Nāḥōř]], hijo de [[Serug|Səřūg]] (*Genèse* 11:22-26). El nieto lo recibió.
+@@ cf896738
+## Aquel a quien no se ve partir
+@@ 1a74ea93
+[[Tèřaḥ]] deja [[ʾŪř Kasdīm]]. El texto nombra a los que lleva consigo: [[ʾAvřām]], [[Lōt]], [[Sarai|Sāřay]] (*Genèse* 11:31). ==Nāḥōř no está en la frase.==
+@@ ec208d49
+No por eso desaparece. Ha tomado por **ʾishshāh** a su sobrina [[Milkāh]], y un día llega la noticia a casa de su hermano: ella le ha dado ocho hijos (*Genèse* 22:20-23). Uno de ellos, Bəthūʾél, es el padre de Řivqāh.
+@@ 9524ecd9
+Entonces se vuelve hacia él. El siervo de [[ʾAvřāhām]] carga diez camellos y parte hacia «*la ciudad de Nāḥōř*», a buscar una **ʾishshāh** para Yitsḥāq (*Genèse* 24:10). Más tarde, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] pregunta a unos pastores: «*¿conocen a Lāvān, hijo de Nāḥōř?*» (*Genèse* 29:5).
+@@ bc28763a
+==La casa que no vino se convierte en la casa donde se va a buscar a las esposas.==
+@@ d3fbb5e8
+## El dios de Nāḥōř
+@@ 38eec471
+Las dos ramas no se confunden. Cuando Lāvān y [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] hacen una alianza, cada uno tiene su garante: «*el Dios de [[ʾAvřāhām]] y el dios de Nāḥōř*» (*Genèse* 31:53). Y *Josué* 24:2 lo dice sin rodeos: más allá del río, los padres «*servían a otros **ʾĕlohīm***».
+@@ 11f41b38
+## Una ciudad del mismo nombre
+@@ 5bb36c98
+Una ciudad llamada *Naḫur* existió de verdad, en la región de [[Ḥāřān]]. Los archivos del palacio de Mari, en el siglo XVIII antes de nuestra era, hablan de ella a menudo. ¿«La ciudad de Nāḥōř» designa esa ciudad, o la ciudad donde vivía Nāḥōř? No se puede decidir.
+@@ c8df5442
+Su casa: [[Tèřaḥ]], su padre; [[ʾAvřāhām]] y [[Hāřān]], sus hermanos; [[Milkāh]], su **ʾishshāh**. Su abuelo, del mismo nombre: [[Naḥor-fils-de-Serug|Nāḥōř]].
+@@ 5c2d243e
+- [«Mari», *Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/mari): *Naḫur* y [[Ḥāřān]] en los archivos de Mari.
+@@ c12e9cdd
+(*Naḥřay* / נַחְרַי). No se sabe con certeza qué significa este nombre.
+@@ 82c25286
+## El que lleva las armas
+@@ 2bbbc6d8
+Naḥřay es uno de los Treinta de Dāwid, y tiene una tarea precisa: lleva las armas de [[Yoʾav|Yōʾāv]], el comandante del ejército (*2 Samuel* 23:37). En el combate está, pues, muy cerca de él.
+@@ b35afbd1
+Es «*el Bəʾéřōthī*», el hombre de Bəʾéřōth. Era una de las ciudades de la gente de Givʿōn, con quienes [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] había hecho la paz (*Josué* 9:17). Dos hombres de Bəʾéřōth habían asesinado a un hijo de Shāʾūl (*2 Samuel* 4:5). Naḥřay, en cambio, sirve en el ejército del rey.
+@@ 3dbb3e09
+(*Naḥshōn* / נַחְשׁוֹן). No se sabe qué significa este nombre. Se parece a la palabra *nāḥāsh*, la serpiente.
+@@ d19ad963
+## Un hombre por tribu
+@@ e00db084
+El pueblo salió de Mitsřayim hace un año. **YHWH** pide a Moshèh que cuente a los hombres capaces de luchar. Para ayudarlo, designa a un jefe en cada tribu. Para [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], es «*Naḥshōn, hijo de ʿAmmīnādāv*» (*Nombres* 1:7).
+@@ 0d1592b4
+Su tribu es la más numerosa: 74 600 hombres. En el campamento, planta sus tiendas al oriente, de cara al sol naciente (*Nombres* 2:3-4).
+@@ 18eb7173
+## El primer día
+@@ 24f4521e
+La tienda de **YHWH** acaba de levantarse. Los doce jefes traen sus presentes, uno por día. ==Naḥshōn pasa el primero.==
+@@ 3eebb4cd
+Ofrece un plato y un cuenco de plata llenos de harina fina con aceite, y una pequeña copa de oro llena de incienso. Luego vienen los animales: un toro, un carnero y un cordero para la **ʿolāh**, la ofrenda que sube entera en humo, un macho cabrío, y con qué preparar una comida compartida (*Nombres* 7:12-17). Los otros once jefes traerán exactamente lo mismo.
+@@ eac90ef8
+## A la cabeza de la marcha
+@@ c9b7b241
+Un día, la nube se levanta por encima de la tienda: hay que partir. El estandarte de Yəhūdāh se pone en marcha «*el primero*», y Naḥshōn manda sus tropas (*Nombres* 10:14). Las otras tribus siguen en orden.
+@@ f9feee2c
+## El cuñado y el antepasado
+@@ 931e7cf7
+Su hermana [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] es la **ʾishshāh** de ʾAhăřon. Naḥshōn es, pues, el tío de los primeros **kohănīm** (*Exode* 6:23).
+@@ 07f775a5
+Su hijo se llama [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]]. Este es el padre de Boʿaz, el hombre que se casará con Řūth. Y Boʿaz es el bisabuelo de Dāwid (*Ruth* 4:20-22). Naḥshōn figura también entre los antepasados de Yéshūaʿ (*Matthieu* 1:4).
+@@ 3122349f
+(*Naḥūm* / נַחוּם | *Naoum* / Ναούμ). Es un nombre hebreo, «consuelo». El griego no tiene letra para el sonido del medio, la *ḥ*, y la deja caer.
+@@ 5deda8d3
+## El padre de un ʿĀmōs
+@@ 62b40fb6
+Naḥūm es el hijo de [[Esli]]. Llama a su hijo [[ʿAmos-fils-de-Naḥum|ʿĀmōs]] (*Luc* 3:25). Padre e hijo tienen, pues, cada uno el nombre de un **nāvīʾ**, un hombre que lleva la palabra de **YHWH**.
+@@ ecdfc8ce
+El [[Naḥum-le-naviʾ|Naḥūm]] cuyo libro conserva la Biblia es otro hombre. Venía de una ciudad llamada ʾÈlqosh, y hablaba contra Nīnəwéh.
+@@ 03428de9
+El Nuevo Testamento está en griego y solo escribe este nombre así: Ναούμ. El hebreo que se da aquí es el nombre que está detrás.
+@@ bcd32ae1
+(*Naḥūm* / נַחוּם). El nombre significa «consuelo».
+@@ 4e3bf3cf
+## Nadie para consolar a Nīnəwéh
+@@ 7a8e9686
+Naḥūm es de un lugar llamado ʾÈlqosh, que ya no se sabe situar. Su libro es corto y va entero contra una ciudad: «*Anuncio sobre Nīnəwéh. Libro de la visión de Naḥūm, el ʾÈlqoshī*» (*Nahoum* 1:1). Nīnəwéh es la capital de ʾAshshūř, el imperio que aplastó a los países que lo rodeaban.
+@@ 12620eae
+El nombre de Naḥūm viene del verbo consolar. Anuncia una ciudad destruida, y pregunta: «*¿Dónde te buscaría consoladores?*» (*Nahoum* 3:7). En hebreo, «consoladores» es de la misma familia que su nombre.
+@@ cf6ca038
+(*Nədavyāh* / נְדַבְיָה). El nombre significa «aquel a quien Yāh impulsa a actuar». *Yāh* es una forma corta de **YHWH**.
+@@ a80f353c
+## El mismo verbo que para los dones
+@@ bf03ea32
+El verbo escondido en este nombre, *nādav*, dice el impulso del que da sin que nadie lo obligue. En el desierto, sirve para la gente a quien su **řūaḥ** impulsaba a traer lo necesario para hacer la tienda de **YHWH** (*Exode* 35:21).
+@@ 52222097
+Nədavyāh es el último de los seis nombres citados después de [[Sheʾaltiʾel|Shəʾaltīʾél]], en la casa de Dāwid, en tiempos de Bāvèl (*1 Chroniques* 3:18). La lista no le da ningún hijo, y la Biblia no vuelve a nombrarlo.
+@@ 8b269932
+(*Nèfèg* / נֶפֶג). No se sabe qué significa este nombre.
+@@ 10e05fbe
+## Un vecino de lista que desaparece
+@@ 5528e137
+Nèfèg es un hijo de [[Dawid|Dāwid]], nacido en Yəřūshālayim de una mujer cuyo nombre no se da. En *2 Samuel* 5:15 viene justo después de ʾĔlīshūaʿ.
+@@ 537ebf78
+Las dos listas de las *Crónicas* intercalan entre los dos a otros hermanos, como [[Nogah]] (*1 Chroniques* 3:7; 14:6). Nogah está ausente de la primera lista. Nèfèg, en cambio, está en las tres, siempre seguido de Yāfīaʿ. Ningún relato lo muestra.
+@@ a6147f36
+(*Nèfèg* / נֶפֶג). No se sabe qué significa este nombre. Un hijo de Dāwid lo lleva también.
+@@ 3b845694
+## El hermano del rebelde
+@@ 49533293
+A Nèfèg se lo nombra una sola vez, entre sus dos hermanos: «*Los hijos de Yitshāř: Qořaḥ, Nèfèg y Zikhřī*» (*Exode* 6:21).
+@@ e5090b19
+El mayor, [[Qoraḥ|Qořaḥ]], se alzará contra Moshèh en el desierto. La lista continúa con los hijos de Qořaḥ, luego pasa a otros. No le da a Nèfèg ningún hijo, y el relato de la rebelión no lo cita. No se sabe, pues, qué partido tomó.
+@@ 4c21c448
+(*Nəkhō* / נְכוֹ) es un nombre de Mitsřayim. No se sabe qué significa. La Biblia lo llama a menudo *Pařʿoh Nəkhoh*: *Pařʿoh* es el título de los reyes de Mitsřayim, Nəkhō es su propio nombre.
+@@ 5490c568
+## En camino hacia el río
+@@ 89af651c
+Nəkhō deja su país con un ejército. Sube hacia el Pəřāth, el gran río del septentrión, hasta la ciudad de Kařkəmīsh (*2 Chroniques* 35:20). *2 Rois* 23:29 dice que va «*contra*» el rey de ʾAshshūř, o bien «*hacia*» él: la pequeña palabra hebrea *ʿal* permite las dos cosas. Los documentos de Bāvèl muestran que Mitsřayim apoyaba entonces a ʾAshshūř.
+@@ 7e1855c3
+Para llegar allí, debe atravesar el país. [[Yoʾshiyyahu|Yoʾshiyyāhū]], el **mèlèkh** de Yəhūdāh, sale a cerrarle el paso.
+@@ 31a249ed
+## Un mensaje antes de la batalla
+@@ 1c1121d4
+Nəkhō no quiere ese combate. Envía mensajeros: «*¿Qué hay entre tú y yo, **mèlèkh** de Yəhūdāh? No es contra ti contra quien vengo hoy*» (*2 Chroniques* 35:21). Añade que **ʾĔlohīm** le ha dicho que se apresure, y que Yoʾshiyyāhū no debe oponerse a ello.
+@@ 71057439
+==El libro le da la razón==: esas palabras venían «*de la boca de **ʾĔlohīm***» (*2 Chroniques* 35:22). Un rey extranjero dice, pues, la verdad, y el rey de Yəhūdāh no lo escucha. Yoʾshiyyāhū se disfraza y viene a combatir en la llanura de Məgiddō. Unos arqueros lo alcanzan. *2 Rois* 23:29 es más breve: Nəkhō «*lo hizo morir en Məgiddō en cuanto lo vio*».
+@@ a00788b1
+## Él elige al rey de Yəhūdāh
+@@ c3750f4b
+El pueblo pone en el trono a [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], un hijo del rey muerto. Reina tres meses. Nəkhō lo hace encadenar en Řivlāh, en el país de Ḥămāth, luego se lo lleva a Mitsřayim, donde morirá (*2 Rois* 23:33-34).
+@@ 1c731e7c
+En su lugar instala a otro hijo, ʾÈlyāqīm, y le cambia el nombre: se llamará [[Yehoyaqim|Yəhōyāqīm]]. Dar un nombre nuevo a un rey es mostrar que uno es su señor. El país debe pagar también cien *kikkāř* de plata y uno de oro. Un *kikkāř* pesa más de treinta kilos. Yəhōyāqīm toma ese dinero de los habitantes, de cada uno según sus bienes (*2 Rois* 23:35).
+@@ 7fcf403e
+## La derrota en Kařkəmīsh
+@@ 1fbed86b
+El dominio de Nəkhō dura poco. El cuarto año de Yəhōyāqīm, [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** de Bāvèl, vence a su ejército a la orilla del Pəřāth, en Kařkəmīsh (*Jérémie* 46:2).
+@@ 0030700e
+El **nāvīʾ** Yiřməyāhū hace con ello un canto de burla. En él se grita: «*Pařʿoh, **mèlèkh** de Mitsřayim: ¡ruido! Ha dejado pasar el momento*» (*Jérémie* 46:17). Esta parte del canto no dice el nombre del rey. Se refiere quizá a Nəkhō, quizá a uno de los que lo siguieron.
+@@ 5286e91a
+*2 Rois* 24:7 da el final de la historia. El rey de Mitsřayim ya no sale de su país, porque Bāvèl le ha quitado todo lo que tenía hasta el Pəřāth.
+@@ 18f5b20e
+- [La crónica babilónica de la caída de Nínive](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/), en el sitio Livius: el ejército de Mitsřayim combate allí al lado de ʾAshshūř.
+@@ e9595908
+(*Nəmūʾél* / נְמוּאֵל). No se sabe qué significa este nombre.
+@@ 7384d03d
+## El hermano a quien no se ve
+@@ c79fc3ae
+[[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], de la tribu de Řəʾūvén, tiene tres hijos. Dos de ellos, [[Datan|Dāthān]] y [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], son célebres: se rebelaron contra Moshèh, y la tierra se los tragó.
+@@ 68b12bde
+El relato de la rebelión no habla nunca del tercero. A Nəmūʾél se lo descubre más tarde, cuando se cuenta al pueblo en las llanuras de Mōʾāv. Incluso se lo nombra antes que a sus hermanos (*Nombres* 26:9). Nada dice que haya tomado parte en su rebelión.
+@@ 7b67111d
+(*Nəqōdāʾ* / נְקוֹדָא) se parece a la palabra *nāqod*, «moteado», que se emplea para los animales de un rebaño. Este sentido no es seguro.
+@@ 228a49cd
+## Una familia sin papeles
+@@ 87b854ef
+A la vuelta de Bāvèl, hay que decir de qué casa se desciende. Los hijos de Nəqōdāʾ no pueden. Están en el mismo caso que los de [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh]] y de Tōviyyāh (*Esdras* 2:59-60; *Néhémie* 7:62). Otro [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]] es el antepasado de unos servidores del templo (*Esdras* 2:48). El libro no dice si hay un vínculo entre ellos.
+@@ c9e5cceb
+(*Nəqōdāʾ* / נְקוֹדָא) se parece a la palabra *nāqod*, «moteado». Es la de los animales que Yaʿăqov pide como salario a Lāvān (*Genèse* 30:32). Este sentido no es seguro.
+@@ ecadf0ca
+## No confundir las dos familias
+@@ 3aa076a6
+Una familia de Nəqōdāʾ forma parte de los servidores del templo que volvieron de Bāvèl. Viene después de la de [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Esdras* 2:48; *Néhémie* 7:50). Otra familia de [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]] aparece doce versículos más adelante. Aquella no logra probar que es de Yisřāʾél (*Esdras* 2:59-60). El libro no dice si las dos eran parientes.
+@@ b6fde568
+*NEŘ* — una sola sílaba.
+@@ f6fcb32a
+(*Néř* / נֵר). El nombre significa «lámpara». Los hombres de Dāwid emplean esa palabra para él: no quieren que se apague «*la lámpara de Yisřāʾél*» (*2 Samuel* 21:17).
+@@ ad85ce64
+## ¿Hermano de Qīsh, o su padre?
+@@ f83f349a
+Néř pertenece a la familia del primer **mèlèkh**, [[Shaʾul-fils-de-Qish|Shāʾūl]]. Su lugar exacto es difícil de fijar, porque los libros no dicen lo mismo.
+@@ 8a981c39
+En *1 Samuel* 14:51, [[Qish|Qīsh]] es el padre de Shāʾūl, y Néř el padre de ʾAvnéř. Los dos parecen ser hijos de ʾĂvīʾél. Néř es entonces el tío de Shāʾūl.
+@@ 3ee7e232
+Pero se lee en *1 Chroniques* 8:33 — «*Néř engendró a Qīsh, y Qīsh engendró a Shāʾūl*». Esta vez, Néř es el abuelo. Otra lista coloca además a un Néř y a un Qīsh entre los hijos de un mismo hombre, en Givʿōn (*1 Chroniques* 9:36). Quizá hubo dos Néř en la familia. El texto no decide.
+@@ ed05d935
+## Un nombre que lleva su hijo
+@@ 384a70dd
+Néř mismo no hace nada y no dice nada. Se lo conoce porque su hijo es célebre: [[ʾAvner|ʾAvnéř]], el comandante del ejército de Shāʾūl. En hebreo, a un hombre se lo presenta por su padre. El nombre de Néř vuelve, pues, en los momentos graves de la vida de su hijo.
+@@ e2cdfb32
+Dāwid lo grita en la noche, cuando despierta al campamento dormido: llama a «*ʾAvnéř, hijo de Néř*» (*1 Samuel* 26:14). Yōʾāv lo oye cuando le anuncian que su enemigo ha venido a ver a Dāwid y que se ha marchado en **shālōm** (*2 Samuel* 3:23).
+@@ 503d8d25
+## Después del asesinato
+@@ 3a7f3fc2
+Yōʾāv mata a ʾAvnéř. Dāwid declara entonces que es inocente, él y su reino, «*de la sangre de ʾAvnéř, hijo de Néř*» (*2 Samuel* 3:28).
+@@ fef62412
+No lo olvida. ==Muy viejo, recuerda todavía ese asesinato a su hijo Shəlomoh==, y nombra al padre junto con el hijo (*1 Rois* 2:5). Shəlomoh hará dar muerte a Yōʾāv.
+@@ 37349c2d
+El nombre de Néř se lee también en las cuentas del santuario. ʾAvnéř había puesto aparte bienes para **YHWH**, y unos guardianes cuidaban de ellos (*1 Chroniques* 26:28).
+@@ 36057040
+(*Nēreus* / Νηρεύς). En los relatos de los griegos, es el nombre de un viejo dios del mar. No se sabe qué significa este nombre.
+@@ a20ba297
+## Tiene una hermana
+@@ 4b91f4ce
+Shāʾūl saluda a «*Nēreus y a su hermana*» (*Romains* 16:15). Ella cuenta lo bastante para recibir un saludo, pero la carta no da su nombre. No lo sabremos.
+@@ 4cc28132
+Los dos forman parte de un grupo de Rōmē, con [[Filologos]], [[Ioulia]] y [[Olumpas]]. Shāʾūl añade a «*todos los que están puestos aparte y que están con ellos*»: gente reservada para servir a **ʾĔlohīm**.
+@@ 652f4c06
+Este nombre solo nos llega por el griego del Nuevo Testamento: Νηρεύς.
+@@ f46d51a5
+*neř-GAL shař-ʾE-tseř* — el acento va en las sílabas en mayúsculas.
+@@ a35d6308
+(*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) es un nombre de Bāvèl. Comienza por el de Néřgal, el dios de la guerra y de la muerte. El resto pide probablemente a ese dios que proteja al rey.
+@@ 6fa2927e
+Cuando cae Yəřūshālayim, los jefes de Bāvèl toman asiento en la Puerta del Medio. A Néřgal Shařʾètsèř se lo nombra el primero (*Jérémie* 39:3).
+@@ e86990b7
+El mismo nombre vuelve al final de la lista, con un título: řav-māg. ¿Había dos hombres del mismo nombre, o uno solo, escrito dos veces? El versículo puede leerse de las dos maneras.
+@@ 3593635f
+(*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) es un nombre de Bāvèl, formado sobre el del dios Néřgal. Pide probablemente a ese dios que proteja al rey.
+@@ 5aa917d8
+## Un jefe que hace salir a Yiřməyāhū
+@@ 3eb253d6
+Néřgal Shařʾètsèř lleva el título de *řav-māg*, un alto cargo en la corte de Bāvèl. Se sienta con los otros jefes en la Puerta del Medio, el día en que Yəřūshālayim es tomada (*Jérémie* 39:3).
+@@ 0d813b60
+Se lo encuentra de nuevo poco después. El **mèlèkh** de Bāvèl ha dado una orden acerca de [[Yirmeyahu|Yiřməyāhū]]: no le hagan ningún mal. Néřgal Shařʾètsèř es uno de los que envían a buscarlo al patio donde estaba bajo guardia (*Jérémie* 39:13-14).
+@@ 12cf0ece
+(*Néřī* / נֵרִי | *Nēri* / Νηρί). El texto griego transcribe un nombre hebreo hecho con *néř*, la lámpara. Significa «mi lámpara», o bien es una forma corta de *Néřiyyāh*, «lámpara de Yāh». Yāh es una forma corta de **YHWH**.
+@@ b9e87493
+## El padre que Lucas da a Shəʾaltīʾél
+@@ bdf66f82
+¿Quién era el padre de [[Sheʾaltiʾel|Shəʾaltīʾél]]? *1 Chroniques* 3:17 lo pone entre los hijos del **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]], el rey llevado a Bāvèl. *Matthieu* 1:12 dice lo mismo.
+@@ 4f1de087
+*Lucas* escribe: «*de Shəʾaltīʾél, de Néřī*» (*Luc* 3:27). Según él, la familia no pasa, pues, por los reyes de Yəhūdāh. El texto no explica esta diferencia.
+@@ b60db592
+El Nuevo Testamento está en griego y solo escribe este nombre así: Νηρί. El hebreo que se da aquí es el nombre que está detrás.
+@@ 10c3fa0e
+(*Néřiyyāhū* / נֵרִיָּהוּ) — *néř* (נֵר), ==la lámpara==, y *Yāhū*. ==Mi lámpara es **YHWH**==, o ==lámpara de **YHWH**==.
+@@ b1723259
+La lámpara, aquí, no es un adorno. Es la pequeña lámpara de barro de una casa habitada. Cuando **YHWH** quiere decir que un país quedará vacío, dice que ya no se verá en él ==la luz de la lámpara== (*Jérémie* 25:10). Y cuando quiere decir que una casa durará, promete a [[Dāwid]] ==una lámpara==, ante su rostro, en [[Yerushalayim|Yəřūshālayim]] — *nīř*, probablemente la misma palabra con otra forma (*1 Rois* 11:36).
+@@ 00b9a70b
+Y el canto de [[Dāwid]] dice casi el nombre, con todas sus letras: *kī ʾattāh néřī* **YHWH** — «*porque tú eres mi lámpara,* **YHWH**» (*2 Samuel* 22:29). El texto no relaciona este versículo con el hombre, pero ==las palabras están ahí==.
+@@ b9775085
+No se conoce de él ==más que a sus hijos y a su padre==. Es hijo de Maḥséyāh — ==**YHWH** es un refugio== (*Jérémie* 32:12). Y es el padre de dos hombres que llevaron los escritos de [[Yirmeyahu|Yiřməyāhū]].
+@@ 280ba7b2
+[[Bāřūkh]], el escriba, escribe el rollo al dictado, lo lee ante el pueblo, lo vuelve a escribir cuando el rey lo ha quemado (*Jérémie* 36).
+@@ 7e73150e
+Səřāyāh, por su parte, sale hacia [[Bāvèl]] con el rey [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. [[Yirmeyahu|Yiřməyāhū]] le confía un libro donde están escritas las desgracias que vendrán sobre [[Bāvèl]]. ==Cuando lo hayas leído, átale una piedra y arrójalo en medio del [[Prat|Pəřāth]]==: así se hundirá [[Bāvèl]] (*Jérémie* 51:59-64). Se conoce un sello antiguo a nombre de ==Səřāyāhū, hijo de Néřiyyāhū==. Es quizá el suyo.
+@@ 3bfeb59b
+El texto no dice con todas las letras que los dos sean hermanos. Les da ==el mismo padre y el mismo abuelo==.
+@@ 3b8c4dbb
+## Una casa de lo escrito
+@@ b41fa8e2
+Dos hijos, dos rollos. Uno ==escribe para que la palabra dure== — en una vasija de barro, luego contra el fuego. El otro ==lleva un escrito para que se hunda==, y para que su naufragio sea el oráculo.
+@@ da6fc9a8
+El corpus no dice nada más de Néřiyyāhū. Está ==detrás de sus hijos==, como una lámpara detrás de lo que alumbra.
+@@ 8422aa87
+Sus hijos: [[Bāřūkh]], y Səřāyāh.
+@@ b908f782
+Aquel a quien sirven: [[Yirmeyahu|Yiřməyāhū]].
+@@ 6fd5aa60
+Donde se hunde el libro: el [[Prat|Pəřāth]], en [[Bāvèl]].
+@@ 3d26de8d
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí diez veces, todas en *Jeremías*: siete veces *Néřiyyāh*, tres veces *Néřiyyāhū*.
+@@ 1548a3a5
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נֵרִיָּהוּ: el padre de Bāřūkh y de Səřāyāh.
+@@ 3214ca2f
+- [Hershel Shanks, *Six Biblical Signatures*](https://cojs.org/six-biblical-signatures/), para el sello de Səřāyāhū, publicado por Nahman Avigad en 1978. Se conocen también dos improntas a nombre de «*Bèrèkhyāhū hijo de Néřiyyāhū, el escriba*». Su autenticidad está [en disputa desde 2014](https://repositorio.uca.edu.ar/bitstream/123456789/7509/4/authenticity-berekhyahu-bullae.pdf), y no nos apoyamos en ellas.
+@@ e71d4f65
+Neriyyah
+@@ 665a29bb
+(*Nerōn* / Νέρων). Es un nombre latino escrito a la griega. No se sabe qué significa.
+@@ 746ba3c8
+## El emperador a quien no se nombra
+@@ 5d226741
+Nerōn es emperador de Rōmē del año 54 al año 68. ==El texto griego nunca da su nombre.== Solo dice «Kaisar», el título de los emperadores.
+@@ 2c0837bb
+[[Shaʾul-de-Tarsos|Shāʾūl]], juzgado lejos de Rōmē, pide comparecer ante él: «*Apelo a Kaisar*» (*Actes* 25:11). Era probablemente Nerōn. Cuando Shāʾūl escribe a Filippoi, gente unida a Yéshūaʿ vive hasta en la casa del emperador: «*los de la casa de Kaisar*» envían su saludo (*Philippiens* 4:22). Eran probablemente sirvientes o esclavos. El nombre de Nerōn se lee en una nota añadida más tarde, en algunas copias, al pie de la segunda carta a [[Timoteos|Timotheos]].
+@@ ae560d4f
+Este nombre solo nos llega por el griego del Nuevo Testamento: Νέρων.
+@@ 0bc5f8a4
+*ne-THAN ME-lekh* — el acento va en las sílabas en mayúsculas.
+@@ 428beb14
+(*Nəthan-Mèlèkh* / נְתַן־מֶלֶךְ). El nombre significa «el rey ha dado». Está hecho del verbo *nāthan*, dar, y de la palabra *mèlèkh*, rey.
+@@ abb84984
+## Caballos para el sol
+@@ b9fc827e
+Unos reyes de Yəhūdāh habían ofrecido caballos y carros al sol, como a un dios. Los caballos estaban en la entrada misma del templo de **YHWH**, cerca de la sala de Nəthan-Mèlèkh. Él es un *sāřīs*, un hombre al servicio del palacio.
+@@ ffa7f5e0
+El **mèlèkh** Yoʾshiyyāhū hace quitar los caballos. «*Los carros del sol, los quemó en el fuego*» (*2 Rois* 23:11). ¿Se ocupaba Nəthan-Mèlèkh de esos caballos? El versículo no lo dice. Su nombre solo sirve para situar el lugar.
+@@ 3e40294d
+(*Nəthanyāh* / נְתַנְיָה) significa «Yāh ha dado», de *nāthan*, dar. *Yāh* es una forma corta de **YHWH**.
+@@ 17d333a4
+## Bajo la mano de su padre
+@@ dcf4e245
+Cuatro hijos de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] cantan con él, y Nəthanyāh es el tercero. El texto dice que están «*bajo la mano de ʾĀsāf*»: es él quien los dirige. Él mismo habla como **nāvīʾ**, en nombre de Dios, por orden del **mèlèkh** (*1 Chroniques* 25:2). En el sorteo, a Nəthanyāh le toca el quinto turno de servicio. Su nombre se escribe entonces con una forma más larga, Nəthanyāhū (*1 Chroniques* 25:12).
+@@ 854bf265
+## El padre de un asesino
+@@ d42b740b
+Nəthanyāh no habla y no hace nada en el relato. Se lo nombra porque su hijo, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], mató a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], el gobernador que Bāvèl había puesto a la cabeza del país.
+@@ ffa13729
+El texto escribe casi en todas partes «*Yishmāʿéʾl hijo de Nəthanyāh*». Se lee cuando llega a Mitspāh, cuando come a la mesa del gobernador, cuando se levanta para golpearlo. Se lee también cuando huye adonde los hijos de ʿAmmōn (*Jérémie* 41:15).
+@@ 5971bd62
+## Una familia real
+@@ 70037f28
+Un detalle explica quizá por qué se insiste en esta familia. Dos veces, el texto se remonta más arriba que Nəthanyāh: «*Yishmāʿéʾl hijo de Nəthanyāh, hijo de ʾĔlīshāmāʿ, de la descendencia real*» (*2 Rois* 25:25; *Jérémie* 41:1).
+@@ 18ac56dd
+Nəthanyāh pertenecía, pues, a la casa de los reyes de Yəhūdāh. A Gədalyāhū, en cambio, no se lo presenta como pariente de los reyes: su padre [[ʾAḥiqam|ʾĂḥīqām]] y su abuelo Shāfān servían en la corte. Bāvèl confió el país a ese hombre. El texto pone a las dos familias una al lado de la otra. No dice que esa sea la razón del asesinato.
+@@ 6fc7bd50
+## Lo que no se sabe de él
+@@ fda494d5
+¿Vivía todavía cuando su hijo entró en Mitspāh con diez hombres? ¿Se lo habían llevado a Bāvèl? Nada lo dice. Otro Nəthanyāh, un músico, vivía en tiempos de Dāwid.
+@@ 223ddea6
+(*Nəthanyāhū* / נְתַנְיָהוּ) significa «**YHWH** ha dado».
+@@ 2c246594
+## Dos nombres para un mismo sentido
+@@ fafddb85
+Nəthanyāhū es el segundo de los nueve hombres de [[Lewi-fils-de-Yaʿaqov|Léwī]] a quienes el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] envía a enseñar (*2 Chroniques* 17:8). Uno de sus compañeros se llama [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān]]. Sus nombres significan lo mismo. Están hechos de los dos mismos trozos, el nombre de **YHWH** y el verbo «dar», pero en orden inverso. En hebreo, las dos formas de hacerlo son corrientes.
+@@ ed7a1060
+(*Nəthanyāhū* / נְתַנְיָהוּ) significa «Yāhū ha dado». *Yāhū* es una forma corta de **YHWH**.
+@@ d9785c8f
+## El padre del lector
+@@ 2d2376db
+Nəthanyāhū es el padre de [[Yehudi|Yəhūdī]], el hombre a quien envían a buscar el rollo de Yiřməyāhū, y que lo leerá ante el **mèlèkh** mientras lo queman.
+@@ f6fd376b
+El texto da también el nombre de su propio padre, [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], y el de su abuelo, Kūshī (*Jérémie* 36:14). La familia debía de ser conocida en el palacio. No se sabe nada más.
+@@ 9663c432
+(*Nəthanʾél* / נְתַנְאֵל) significa «**ʾÉl** ha dado». **ʾÉl** es el nombre de Dios en singular.
+@@ b0bab4e1
+## De ciudad en ciudad
+@@ 31f493cf
+Nəthanʾél es uno de los cinco **sāřīm**, los responsables que el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] elige para enseñar al pueblo (*2 Chroniques* 17:7). No hacen venir a la gente a la capital. Son ellos los que se desplazan: «*recorrieron todas las ciudades de Yəhūdāh*» (*2 Chroniques* 17:9). Nəthanʾél es el cuarto de la lista. No se indican ni su familia ni su ciudad.
+@@ a5881b82
+(*Nəthanʾél* / נְתַנְאֵל | *Nathanaēl* / Ναθαναήλ). Es un nombre hebreo, que el griego sigue de cerca: «**ʾÉl** ha dado». **ʾÉl** es un nombre de Dios.
+@@ acc8af27
+## «¿De Nātsəřath?»
+@@ 9f5ea654
+[[Filippos-l-un-des-Douze|Filippos]] acaba de encontrar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Corre a decírselo a Nəthanʾél: aquel de quien hablan Moshèh y los **nəvīʾīm**, los que llevaban la palabra de **YHWH**, lo hemos encontrado. Viene de Nātsəřath.
+@@ c2f3de56
+Nəthanʾél no está convencido: «*¿De Nātsəřath puede venir algo bueno?*» (*Jean* 1:46). Él mismo es de Kana, un pueblo del mismo Gālīl (*Jean* 21:2). Filippos no discute: «*Ven y mira*».
+@@ fc64a8e1
+## Bajo la higuera
+@@ 8e4b5e51
+Yéshūaʿ lo ve acercarse y dice: «*Aquí está de verdad un hombre de Yisřāʾél, en quien no hay astucia*» (*Jean* 1:47). Nəthanʾél se asombra: ¿de dónde me conoces? «*Antes de que Filippos te llamara, cuando estabas bajo la higuera, te vi*» (*Jean* 1:48).
+@@ 5a58acc3
+No se sabe qué había pasado bajo esa higuera. Pero esas palabras le bastan a Nəthanʾél: «*Rabbi, tú eres el hijo de Dios, tú eres el **mèlèkh** de Yisřāʾél*», su rey (*Jean* 1:49). Yéshūaʿ le promete que verá cosas aún más grandes.
+@@ 73136b27
+## A la orilla del lago
+@@ 667e41b9
+Se lo vuelve a encontrar al final del libro. Yéshūaʿ ha muerto, y luego se ha mostrado vivo. Nəthanʾél pasa una noche pescando con [[Kefaʾ|Kéfāʾ]], [[Toma|Tōmāʾ]] y otros cuatro. No pescan nada. Por la mañana, Yéshūaʿ los espera en la orilla (*Jean* 21:2-4).
+@@ 8e9bcf28
+Su nombre no está en ninguna lista de los Doce. Solo *Juan* habla de él.
+@@ 0a4661e0
+El Nuevo Testamento está en griego y solo escribe este nombre así: Ναθαναήλ. El hebreo que se da aquí es el nombre que está detrás.
+@@ c633315d
+## El último nombre
+@@ 4f47455a
+Nəthanʾél cierra la lista de los jefes de **kohănīm** de tiempos de Yōyāqīm (*Néhémie* 12:21). Su familia es la del [[Yedaʿyah-dernier-des-vingt-deux-chefs|segundo Yədaʿyāh]], que ya era el último en la lista de la vuelta (*Néhémie* 12:7). En una generación, el orden casi no ha cambiado. [[Netanʾel-musicien-à-la-fête-du-mur|Otro Nəthanʾél]] toca música el día en que se celebra la muralla (*Néhémie* 12:36). Nada indica que sea él.
+@@ 5b117c82
+(*Nəthanʾél* / נְתַנְאֵל). El nombre significa «**ʾÉl** ha dado». Viene del verbo *nāthan*, dar.
+@@ d3e1a3de
+## El segundo día
+@@ 88102eec
+Moshèh ha derramado el aceite sobre el altar. Durante doce días, un jefe por día viene a traer una ofrenda. Naḥshōn, de la tribu de Yəhūdāh, abre la serie. Nəthanʾél viene al día siguiente, en nombre de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] (*Nombres* 7:18).
+@@ a25d1325
+Trae un plato de plata y una copa de plata, llenos de harina fina mezclada con aceite, y una pequeña copa de oro llena de incienso. Trae también animales. Los otros once traen exactamente lo mismo, y el texto vuelve a copiar la lista cada vez.
+@@ 0dd1e26b
+## Entre los primeros en partir
+@@ fb4b5475
+Nəthanʾél ayudó primero a Moshèh a contar a los hombres de su tribu: son 54 400 (*Nombres* 1:29). En el campamento, levantan sus tiendas al oriente, al lado de Yəhūdāh (*Nombres* 2:5).
+@@ f41faa10
+Ese lado parte siempre el primero. Cuando la nube se levanta y el pueblo deja el desierto de Sīnay, Nəthanʾél camina, pues, a la cabeza, justo detrás de la gente de Yəhūdāh (*Nombres* 10:15).
+@@ f73e7c72
+## Sin nombre ante Shəmūʾél
+@@ bad20ad0
+El **nāvīʾ** Shəmūʾél viene a Béth Lèḥèm a elegir un rey entre los hijos de [[Yishai|Yishay]]. El padre los hace pasar uno por uno. A los tres primeros se los nombra. Los otros desfilan sin que el relato diga cómo se llaman (*1 Samuel* 16:6-10).
+@@ a202431e
+Una lista llena ese vacío: «*Nəthanʾél, el cuarto*» (*1 Chroniques* 2:14). Es, pues, el primero de los que el relato deja sin nombre. El elegido es su hermano pequeño, [[Dawid|Dāwid]].
+@@ 78d1f02f
+## Dado, dado, dado
+@@ dfb482f9
+El segundo, el cuarto y el quinto hijo de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] tienen nombres que hablan de lo que se recibe. [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]: «**YHWH** ha hecho un don». [[Sakhar|Sākhāř]]: «salario». Y Nəthanʾél, el quinto: «**ʾÉl** ha dado» (*1 Chroniques* 26:4). La lista se cierra con la razón de tantos hijos: «*porque **ʾĔlohīm** lo había bendecido*» (*1 Chroniques* 26:5). Nəthanʾél es portero, como toda la familia.
+@@ b9021491
+(*Nəthanʾél* / נְתַנְאֵל) significa «**ʾÉl** ha dado», de *nāthan*, dar. **ʾÉl** es un nombre de Dios.
+@@ a6bae634
+## Tres hermanos
+@@ 846cb565
+Entre los jefes de los Ləwiyyim hay tres hermanos: [[Konanyahu|Kōnanyāhū]], [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū]] y Nəthanʾél. Con otros tres jefes, dan miles de animales para la fiesta de *pèsaḥ* (*2 Chroniques* 35:9). «Hermanos» puede querer decir aquí que tienen el mismo padre. La palabra sirve también, entre los Ləwiyyim, para hombres del mismo grupo. El versículo no permite elegir.
+@@ e7547d58
+## Ante los jefes de familia
+@@ a450c143
+La investigación sobre los matrimonios con extranjeras comenzó el primer día del décimo mes, en invierno. ʿÈzřāʾ se sienta con unos jefes de familia. Los hombres afectados vienen en fecha fija, con los ancianos y los jueces de su ciudad (*Esdras* 10:14-16).
+@@ f4fb803c
+Nəthanʾél tuvo que pasar ante ellos. Es un **kohén**, de la familia de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. Su nombre está anotado entre [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl]] y [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esdras* 10:22).
+@@ 3f83fd14
+(*Nəthanʾél* / נְתַנְאֵל) significa «**ʾÉl** ha dado», del verbo *nāthan*, dar. **ʾÉl** es un nombre de Dios.
+@@ 8ad5defb
+## La tercera trompeta
+@@ eb3c624b
+El arca de **ʾĔlohīm** se acerca a Yəřūshālayim. Siete **kohănīm** van delante de ella tocando la trompeta. Nəthanʾél es el tercero, entre [[Yoshafat-kohen-à-la-trompette|Yōshāfāt]] y [[ʿAmasay-kohen-à-la-trompette|ʿĂmāsay]] (*1 Chroniques* 15:24). [[Dawid|Dāwid]] sigue al cortejo y baila. Él mismo tiene un [[Netanʾel-fils-de-Yishay|hermano]] llamado Nəthanʾél (*1 Chroniques* 2:14), pero no es este. El hermano de Dāwid es de la tribu de Yəhūdāh, y los **kohănīm** descienden de Léwī.
+@@ 6c3f42b6
+## Hermano de nombre
+@@ 220773f9
+Nəthanʾél toca un instrumento en el primer cortejo de la fiesta (*Néhémie* 12:36). Es «hermano» de [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], el que toca la trompeta, y ese Zəkhařyāh es hijo de [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]. Ahora bien, Yōnāthān significa «**YHWH** ha dado». Si Nəthanʾél es su hijo, el padre y el hijo llevan casi el mismo nombre, con el mismo verbo, dar. Uno nombra a **YHWH**, el otro a **ʾÉl**.
+@@ 62e5c215
+Nəthanʾél no hace nada en el relato. Se lo nombra una vez, para decir de quién es hijo [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] (*1 Chroniques* 24:6). Ese hijo es escriba: sabe escribir, y le confían una lista importante, la de los veinticuatro turnos de los **kohănīm**. Nəthanʾél es, pues, un hombre de Léwī, como él. En hebreo, a menudo se presenta a un hombre por su padre. Eso permite distinguirlo de todos los otros Shəmaʿyāh, y son muchos.
+@@ 9e18d52b
+(*Nətsīaḥ* / נְצִיחַ): el sentido no es seguro. Se encuentran en él las letras de un verbo que significa brillar, o dirigir un trabajo.
+@@ f229679c
+El versículo de Nətsīaḥ es muy corto: «*los hijos de Nətsīaḥ, los hijos de [[Ḥatifaʾ|Ḥătīfāʾ]]*» (*Esdras* 2:54). *Néhémie* 7:56 lo repite sin cambiar nada. Estas dos familias cierran la lista de los servidores del templo que vuelven de Bāvèl. De la vida de Nətsīaḥ no ha quedado nada por escrito.
+@@ 87456992
+(*Nəvāt* / נְבָט). El nombre viene del verbo *nāvat*, mirar con atención.
+@@ 18c9b3c3
+## Un padre ya muerto
+@@ 939116c3
+Nəvāt es un hombre de ʾÈfřayim. Es de la ciudad de Tsəřédāh, o al menos su hijo viene de allí. Cuando el relato lo nombra por primera vez, su mujer [[Tseruʿah|Tsəřūʿāh]] es viuda (*1 Rois* 11:26). Está, pues, ya muerto. La Biblia no cuenta nada de él: ni un gesto, ni una palabra.
+@@ 38b87a7f
+Su hijo, [[Yarovʿam|Yāřovʿām]], trabaja en las obras de [[Shelomoh|Shəlomoh]]. Se alza contra él, y luego llega a ser **mèlèkh** de diez tribus de Yisřāʾél.
+@@ a205ec17
+## Un nombre en una frase que vuelve
+@@ 8da6cb26
+==A Nəvāt se lo nombra en veinticinco versículos, y siempre de la misma manera: «*Yāřovʿām, hijo de Nəvāt*».==
+@@ 2cdfac1a
+Su hijo hizo levantar dos becerros de oro, en Béth ʾÉl y en Dān, para que el pueblo no fuera más a Yəřūshālayim. El relato ve en ello una desviación de la que el país ya no saldrá. Hace de eso una frase ya hecha: «*Yāřovʿām, hijo de Nəvāt, que hizo **ḥātāʾ** a Yisřāʾél*», que le hizo errar el blanco (*1 Rois* 22:53 (22:52)).
+@@ 5c854b78
+Se la vuelve a leer reinado tras reinado. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] sigue ese camino (*1 Rois* 16:26). A [[ʾAḥʾav|ʾAḥʾāv]] le parece todavía demasiado corto (*1 Rois* 16:31). Incluso [[Yehuʾ|Yéhūʾ]], que destruye el culto de Baʿal, conserva los becerros de oro (*2 Rois* 10:29).
+@@ 0b2168f7
+## ¿Por qué nombrar al padre?
+@@ d8a7d016
+Era la costumbre: se llamaba a un hombre por su nombre y el de su padre. Aquí, eso evita además una confusión. Más tarde reina otro Yāřovʿām, hijo de Yōʾāsh. Un mismo versículo habla de los dos: el segundo «*no se apartó*» de lo que había hecho el hijo de Nəvāt (*2 Rois* 14:24).
+@@ 82d14b04
+## Hasta el final
+@@ 34103b3b
+Cuando el país cae, el relato se remonta a la causa. Nombra otra vez al hijo de Nəvāt (*2 Rois* 17:21). Un siglo después, Yoʾshiyyāhū, **mèlèkh** de Yəhūdāh, rompe el altar que Yāřovʿām había hecho en Béth ʾÉl. El nombre de Nəvāt está escrito también allí (*2 Rois* 23:15).
+@@ 25e8d45a
+(*Nəvāyōth* / נְבָיוֹת). No se sabe qué significa este nombre.
+@@ ee2b2697
+Nəvāyōth es el «*primogénito de Yishmāʿéʾl*» (*Genèse* 25:13). Su padre, [[Yishmaʿeʾl|Yishmāʿéʾl]], es él mismo el primer hijo de [[ʾAvraham|ʾAvřāhām]]. Once hermanos siguen en la lista. Cada uno es el jefe de un pueblo.
+@@ 2b50c951
+## El hermano de la novia
+@@ a6a8e8cd
+[[ʾEdom|ʿÉsāw]] ha comprendido que sus mujeres de Kənaʿan desagradan a su padre Yitsḥāq. Va, pues, a casa de su tío Yishmāʿéʾl y toma por **ʾishshāh** a una hija de la familia: Maḥălath, «*la hermana de Nəvāyōth*» (*Genèse* 28:9).
+@@ 57f7194b
+Más adelante, esa hija de Yishmāʿéʾl se llama Bāsəmath, pero sigue siendo «*la hermana de Nəvāyōth*» (*Genèse* 36:3). Es por su hermano mayor como se la sitúa, junto al nombre de su padre.
+@@ 4f906fbd
+## Carneros para el altar
+@@ 44cf3f40
+Nəvāyōth se convierte en el nombre de una tribu de criadores de ganado. Cuando Yəshaʿyāhū habla de cómo se levantará de nuevo Yəřūshālayim, hace venir allí los rebaños de [[Qedar|Qédāř]], y luego «*los carneros de Nəvāyōth*» (*Ésaïe* 60:7). Suben al altar de **YHWH**, y son aceptados. A los dos primeros hijos de Yishmāʿéʾl se los nombra juntos una vez más.
+@@ 1c1cd627
+(*Nəvō* / נְבוֹ) — la etimología está ==en discusión==, y la ONT no decide:
+@@ 0851d84c
+- ==el nombre de un dios==: Nabû, el dios babilónico de la escritura, se escribe exactamente igual. *Ésaïe* 46:1 lo muestra encorvado bajo su carga: «*Bel se ha doblado, Nəvō se desploma*»;
+@@ 5702671f
+- ==la altura==: se relaciona también el nombre con una palabra árabe, *nabāwa*, un lugar elevado.
+@@ 66779247
+Un versículo deja ver que estos nombres molestaban. Cuando los hijos de [[Reʾuven|Řəʾūvén]] reconstruyen Nəvō y Baʿal-Məʿōn, precisa que lo hacen «*cambiando los nombres*» (*Nombres* 32:38). No dice por qué.
+@@ 11de3e23
+## Una montaña y una ciudad
+@@ 4cbf204f
+El nombre designa ==una montaña== del país de [[Mōʾāv]], frente a [[Yeriḥo|Yəřīḥō]], al otro lado del [[Yařdén]] — y ==una ciudad== vecina, que Řəʾūvén recibe y que luego Mōʾāv recupera.
+@@ 591a0ac7
+## Sube, y mira
+@@ cf9fe6d2
+Ese mismo día, **YHWH** habla a Moshèh: «*sube a esta montaña de los ʿĂvāřīm, el monte Nəvō, que está en el país de Mōʾāv, frente a Yəřīḥō; y mira el país de* [[Kenaʿan|Kənaʿan]] *que doy a los hijos de Yisřāʾél. Y muere en la montaña adonde subes*» (*Deutéronome* 32:49-50). ==El país se le da para verlo, no para pisarlo.== «*Porque de lejos verás el país; pero no entrarás en él*» (32:52).
+@@ 7008dbe8
+El gesto tiene un antepasado. A [[ʾAvřām]], al principio, se le había dicho: «*levanta los ojos, y mira*», hacia el septentrión, el mediodía, el oriente y el occidente (*Genèse* 13:14). *Deutéronome* 3:27 vuelve a dar la misma orden a Moshèh, en la cumbre del Pisgah: levanta los ojos hacia los cuatro horizontes, y mira. ==El primero mira un país prometido; el último, un país muy cercano, donde no entrará.== Ni uno ni otro posee todavía nada en él.
+@@ 3f6f4c39
+## La última mirada
+@@ cb9b8a98
+Moshèh sube de las llanuras de Mōʾāv al monte Nəvō, «*a la cumbre del Pisgah*». Y **YHWH** le hace ver todo el país, como se sigue un mapa con el dedo: [[Gilʿād]] hasta [[Dān]]; todo Naftālī; el país de [[ʾÈfřayim]] y de [[Menashsheh|Mənashshèh]]; todo el país de [[Yehudah|Yəhūdāh]] hasta el mar de occidente; el [[Nègèv]]; la llanura, Yəřīḥō la ciudad de las palmeras, hasta [[Tsoʿař]] (*Deutéronome* 34:1-3). «*Este es el país que juré a ʾAvřāhām, a Yitsḥāq y a Yaʿăqov. Te lo he hecho ver con tus ojos; pero allí no pasarás*» (34:4).
+@@ 0507b909
+Moshèh muere allí, «*sobre la boca de* **YHWH**» (*ʿal-pī YHWH*, 34:5) — según su palabra, o, como lo leen los rabinos del Talmud, por un beso. «*Y lo enterró en el valle*» (34:6). ==El texto no dice quién.== El verbo está en singular, y el último nombrado es **YHWH**: así lo entiende Rashi. Rabbi Yishmāʿéʾl, a quien él cita, entiende que Moshèh se enterró a sí mismo. La Septuaginta pone el plural, «*lo enterraron*». El hebreo deja el sujeto vacío, y la ONT lo deja vacío. «*Y nadie conoce su tumba hasta este día.*»
+@@ 3e8f9551
+## La ciudad
+@@ 2ffe6001
+Řəʾūvén construye Nəvō (*Nombres* 32:3, 38). Pero más tarde son los **nəvīʾīm** quienes la lloran ==como una ciudad de Mōʾāv==: «*sobre Nəvō, Mōʾāv aúlla*» (*Ésaïe* 15:2); «*ay de Nəvō, porque está devastada*» (*Jérémie* 48:1).
+@@ 0cbb6050
+Lo que hay entre las dos cosas no lo dice el texto, sino una piedra: la estela de Méshaʿ, **mèlèkh** de Mōʾāv, en el siglo IX antes de nuestra era. Méshaʿ cuenta en ella que [[Kemosh|Kəmōsh]] le dijo: «*ve, toma Nəvō a Yisřāʾél*». Dice que tomó la ciudad entre el alba y el mediodía, que mató a sus siete mil habitantes, y que llevó ante Kəmōsh ==los objetos de **YHWH**==. La piedra está dañada en esa palabra, y se la restituye.
+@@ e966cb99
+A la vuelta del exilio, dos listas nombran a hombres «de Nəvō» en Yəhūdāh, y la segunda precisa: «*del otro Nəvō*» (*Esdras* 2:29; *Néhémie* 7:33).
+@@ cbe9d377
+## Lo que queda de la montaña
+@@ 94bb4b89
+Una tradición del Segundo Templo, escrita en griego, cuenta que en el momento de la caída de [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|Yiřməyāhū]] escondió la tienda, el arca y el altar del incienso en una cueva de la montaña a la que Moshèh había subido (*2 Macabeos* 2:4-8). La Biblia hebrea no dice nada de ello.
+@@ ec72e33a
+El que muere allí: [[Moshèh]]. El que lleva allí a [[Bilʿām]]: [[Bālāq]], a la misma cumbre del Pisgah.
+@@ aa02cfc5
+El país que se ve desde allí: [[Kenaʿan|Kənaʿan]], y la ciudad de enfrente, [[Yeriḥo|Yəřīḥō]]. El dios del vecino: [[Kemosh|Kəmōsh]].
+@@ 0a7eff6d
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La montaña y las ciudades de este nombre aparecen allí 12 veces, el dios una vez.
+@@ c8eba488
+- [La estela de Méshaʿ](https://www.kchanson.com/ANCDOCS/westsem/mesha.html), hacia 830 antes de nuestra era, traducida según W. F. Albright. La piedra está en el Louvre. Es ella la que cuenta la toma de Nəvō.
+@@ 363808e9
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נְבוֹ. Consideran probable un vínculo con el dios Nabû, sin tenerlo por cierto, y citan la palabra árabe para la altura.
+@@ e40dfb8e
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nebo), 2.ª ed., 2007, en el artículo «Nebo». La montaña se identifica con una cumbre de Jordania, frente a Jericó, el yébel Shayḥān; el artículo cita también 2 Macabeos 2.
+@@ 9e8cbbb9
+- [Talmud de Babilonia, *Bava Batra* 17a](https://halakhah.com/bababathra/bababathra_17.html), edición Soncino. Moshèh, ʾAhăřon y Miřyām mueren allí «por un beso», según las palabras «sobre la boca de **YHWH**».
+@@ c2c93956
+- [Rashi sobre *Deutéronome* 34:6](https://www.sefaria.org/Rashi_on_Deuteronomy.34.6), comentarista del siglo XI: el propio **YHWH** lo enterró; o bien, según Rabbi Yishmāʿéʾl, se enterró a sí mismo.
+@@ 1e993c7e
+- [==La Septuaginta==, *Deutéronome* 34](https://ebible.org/grcbrent/DEU34.htm), en la edición de Brenton: *ethapsan*, «enterraron».
+@@ ad10e20d
+Bajo la letra *b* se cuenta al dios babilónico del mismo nombre (*Ésaïe* 46:1).
+@@ 357fe7ed
+(*Nəvūkhadnèʾtstsař* / נְבוּכַדְנֶאצַּר) — un nombre de [[Bāvèl]], no un nombre hebreo. El acadio dice *Nabû-kudurri-uṣur*: «Nabû, protege…». La palabra del medio se discute — *kudurru* es ==el heredero== para unos, ==el mojón== que marca un dominio para otros. El mismo signo cuneiforme servía para escribir las dos palabras. El nombre, en todo caso, es ==una oración dirigida a un dios==.
+@@ 0f5c8a07
+Nabû es el dios de la escritura, y el hebreo lo conoce con el nombre de *Nəvō*. Ésaïe 46:1 lo muestra encorvado, llevado a lomos de animales cansados: ==el dios a quien el nombre pide auxilio se ha vuelto una carga==.
+@@ 677f4f39
+El hebreo escribe el nombre de dos maneras. Ezequiel pone siempre una *ř* en lugar de la segunda *n*: *Nəvūkhadřèʾttsař*, más cercano al acadio. Jeremías lo hace veintinueve veces de treinta y siete, y pasa a la *n* en algunos capítulos, del 27 al 29. Los otros libros dicen siempre *n*.
+@@ d0117f27
+Es el rey que toma [[Yerushalayim|Yəřūshālayim]]. Una crónica de Babilonia, escrita en arcilla, lo anota en pocas palabras: el séptimo año acampa ante «*la ciudad de Judá*», la toma el segundo día del mes de Addaru, captura a su rey y pone a otro de su elección. Era en febrero o marzo de 597.
+@@ 5dec851c
+El relato hebreo cuenta lo que sigue. Asedia la ciudad, se lleva al rey y a los artesanos, y luego, el decimonoveno año de su reinado, su jefe de la guardia quema la casa de **YHWH** (2 Rois 25:8). El texto fecha la ruina por los años del rey que la causa.
+@@ fd5a53e2
+Y es de él de quien **YHWH** dice, por [[Yirmeyahu|Yiřməyāhū]]: ==«*mi siervo*»== (Jérémie 25:9; 27:6). Le da los países, y hasta los animales de los campos. El destructor es ==un instrumento nombrado==, y no lo sabe.
+@@ 9eeb83e6
+El corpus le lleva incluso las cuentas. Su ejército se desgasta contra [[Tsoř]] — ==cada cabeza rapada, cada hombro desollado== — y no recibe ningún salario. Entonces **YHWH** le da [[Mitsřayim]] en pago, ==«*porque han trabajado para mí*»== (Ézéchiel 29:18-20).
+@@ 37cf8b99
+### El rey que habla de sí mismo
+@@ ddb03669
+Los primeros capítulos de Daniel lo siguen. Se lleva los **kélīm** de la casa a la casa de su dios (Daniel 1:2). Sueña con una estatua, luego levanta una de oro, y arroja al horno a los que no se inclinan.
+@@ 35755de9
+Después el libro hace algo extraño: le ==da la palabra==. El capítulo 4 se abre y se cierra con su propia voz — una carta del rey «*a todos los pueblos*». Se pasea por lo alto de su palacio, mira la ciudad y dice: «*¿no es esta Bāvèl la grande, que yo he construido?*» La palabra está todavía en su boca cuando es expulsado de entre los hombres, y come hierba como los bueyes, durante siete tiempos.
+@@ 45175d19
+Al final, ==levanta los ojos hacia los **shāmayim**, y la inteligencia vuelve a él==. Es él quien lo cuenta (Daniel 4).
+@@ 3540c22c
+Su imperio: [[Bāvèl]], los [[Kasdīm]]. Los que se cruzan con él: [[Dāniyyéʾl]], [[Yirmeyahu|Yiřməyāhū]], [[Yeḥezqeʾl|Yəḥèzqéʾl]]. Lo que asedia: [[Yerushalayim|Yəřūshālayim]] y [[Tsoř]]. El que devuelve los **kélīm** que él tomó: [[Kōřèsh]].
+@@ 71c71f92
+- [*Crónica de los primeros años de Nabucodonosor II*](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle?level=2), tablilla babilónica traducida en el sitio Livius (ABC 5), reverso, líneas 11 a 13: la toma de la ciudad en 597. La ruina del templo, más tardía, no está en ella.
+@@ fc0234b6
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen K, 1971, páginas 495 a 497: *kudurru* es el mojón y el territorio, y otro *kudurru* es el hijo. El diccionario coloca el nombre del rey bajo el segundo, y anota que la escritura común de las dos palabras deja una duda.
+@@ 15cb61c9
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נְבוּכַדְרֶאצַּר. Lee «Nabû, protege el mojón», y señala dónde se escribe el nombre con *r* o con *n*.
+@@ 2fb9bd6c
+- [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nebo), 1911, en el artículo «Nebo»: el dios a quien se atribuía la escritura.
+@@ 343effe6
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 59 veces en hebreo y 32 veces en arameo. 2 Rois 24-25, Jérémie 25-52, Ézéchiel 26-30, Daniel 1-5.
+@@ 5cb7adcc
+Nevukhadneʾttsar · Nevukhadreʾttsar · Nevukhadnetsar
+@@ 6acb7116
+(*Nəvūshazbān* / נְבוּשַׁזְבָּן) es un nombre de Bāvèl. Significa «Nəvō me libera». Nəvō era el dios de los escribas.
+@@ 69ba8188
+## Libera a un prisionero
+@@ fb46149e
+Nəvūshazbān es *řav-sāřīs*, jefe de los hombres de confianza del palacio. Yəřūshālayim arde, y se clasifica a los cautivos. Con [[Nevuzarʾadan|Nəvūzařʾădān]] y otros jefes, envía a buscar a [[Yirmeyahu|Yiřməyāhū]] al patio de la guardia (*Jérémie* 39:13-14).
+@@ 2f858e6f
+Lo confían a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], para que vuelva a su casa. Yiřməyāhū, a quien los suyos habían encerrado, es liberado por los vencedores.

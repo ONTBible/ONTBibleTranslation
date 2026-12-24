@@ -1,0 +1,42 @@
+# Bənāyāhū, padre del consejero Yəhōyādāʿ
+
+## Pronunciación
+
+*be-na-YA-hu* — el acento va en *YA*.
+
+- *be*: una *e* brevísima, casi comida.
+- *h*: un soplo de verdad, como en el inglés *house*. No es muda.
+- *u*: como en «luna».
+
+## El shém
+
+(*Bənāyāhū* / בְּנָיָהוּ) significa «Yāhū ha construido». *Yāhū* es una forma corta de **YHWH**.
+
+## Una cuestión de nombres
+
+El Bənāyāhū más célebre es un [[Benayahu-fils-de-Yehoyadaʿ|combatiente de Dāwid]], «hijo de Yəhōyādāʿ». Aquí es al revés. El consejero [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]] es llamado «*hijo de Bənāyāhū*» (*1 Crónicas* 27:34). Hay dos explicaciones posibles. El combatiente quizá tuvo un hijo, y le dio el nombre de su propio padre. O bien los dos nombres se intercambiaron por error al copiar el texto. No se puede decidir.
+
+## Ver también
+
+Su hijo: [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]].
+
+## El mismo nombre
+
+Otras cuatro personas lo llevan.
+
+- [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū, hijo de Yəhōyādāʿ]]
+- [[Benayahu-musicien-devant-le-coffre|Bənāyāhū, músico delante del arca]]
+- [[Benayahu-pere-de-Pelatyahu|Bənāyāhū, padre de Pəlatyāhū]]
+- [[Benayahu-surveillant-sous-Ḥizqiyyahu|Bənāyāhū, supervisor bajo Ḥizqiyyāhū]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בְּנָיָהוּ.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · בְּנָיָהוּ
+
+Varias personas llevan este nombre; el número 1141 es el de todas ellas.

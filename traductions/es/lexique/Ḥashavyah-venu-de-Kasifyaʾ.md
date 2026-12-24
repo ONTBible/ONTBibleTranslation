@@ -1,0 +1,50 @@
+# Ḥăshavyāh, venido de Kāsifyāʾ
+
+## Pronunciación
+
+*ḥa-shav-YA* — el acento va en *YA*.
+
+- *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
+- *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
+- *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
+- *h*: al final de la palabra, no se oye.
+
+## El shém
+
+(*Ḥăshavyāh* / חֲשַׁבְיָה) significa «Yāh ha tenido en cuenta». Yāh es una forma corta de **YHWH**.
+
+## Un refuerzo en el camino
+
+ʿÈzřāʾ acampa con los suyos a orillas de un río, de camino a Yəřūshālayim. No tiene hombres de Léwī para el servicio del santuario. Sus enviados los encuentran en Kāsifyāʾ. Ḥăshavyāh llega con [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] y veinte hombres de su parentela, de la familia de [[Merari|Məřāřī]] (*Esdras* 8:19).
+
+Con [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], recibe la custodia de la plata, el oro y los objetos ofrecidos para la casa de Dios, hasta el final del viaje (*Esdras* 8:24).
+
+## Cantar por turnos
+
+Más tarde, un Ḥăshavyāh pone su sello en el compromiso escrito del pueblo, entre los Ləwiyyim (*Nehemías* 10:12 (10:11)).
+
+Lo encontramos también a la cabeza de los jefes de los Ləwiyyim. Dos grupos se colocan frente a frente para alabar y dar gracias a Dios, como lo había pedido [[Dawid|Dāwid]], «*guardia tras guardia*» (*Nehemías* 12:24). Se trata probablemente del mismo hombre, pero esas listas no dan su padre.
+
+## El mismo nombre
+
+Otras seis personas lo llevan.
+
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh de la familia de Ḥilqiyyāh]]
+- [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh, jefe en Qəʿīlāh]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh, hijo de ʾĂmatsyāh]]
+- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh, hijo de Būnnī]]
+- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh, hijo de Mattanyāh]]
+- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh, hijo de Qəmūʾél]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí cuatro veces.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada חֲשַׁבְיָה.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 2811.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · חֲשַׁבְיָה
+
+Varias personas llevan este nombre; el número 2811 es el de todas ellas.

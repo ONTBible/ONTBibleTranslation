@@ -1,0 +1,1282 @@
+@@ c83c845e
+*NA* — una sola sílaba.
+@@ f0c80a91
+## Una palabrita que no se traduce bien
+@@ 3f8fcaa0
+*Nāʾ* solo tiene dos letras, y vuelve cuatrocientas tres veces. Se pone siempre ==justo después== de otra palabra, casi siempre un verbo: *lèkh nāʾ*, ve, pues; *řəʾéh nāʾ*, mira, pues.
+@@ 33b0c927
+Las traducciones dicen «te ruego», o nada en absoluto. «Te ruego» es a menudo acertado. [[ʾAvřām]] dice a [[Lōt]]: «*que no haya, te ruego, disputa entre yo y tú*» (*ʾal nāʾ thəhī məřīvāh* / אַל־נָא תְהִי מְרִיבָה, *Genèse* 13:8). Un maestro del Talmud lo dice incluso como regla: «*nāʾ no es más que una palabra de petición*». Pero en ciertos versículos no se está rogando.
+@@ fbb1f9e6
+## Cuando no hay nadie a quien rogar
+@@ b5de1847
+**YHWH** habla de [[Sedom|Sədom]], cuyo grito ha subido hasta él: «*que yo baje, pues, y que vea*» (*ʾéřədāh nāʾ wə-ʾèřʾèh* / אֵרֲדָה־נָּא וְאֶרְאֶה, *Genèse* 18:21). ==No le pide permiso a nadie.== Habla de lo que va a hacer él mismo.
+@@ 0fd4a28e
+[[Mosheh|Moshèh]] está solo en el desierto, ante una zarza que arde sin consumirse. Se dice: «*que me desvíe, pues, y que vea esta gran visión*» (*ʾāsuřāh nāʾ wə-ʾèřʾèh* / אָסֻרָה־נָּא וְאֶרְאֶה, *Exode* 3:3). Es el mismo giro, casi las mismas palabras. ==Ni uno ni otro ruega a alguien==: cada uno se decide.
+@@ 6f2633dc
+Las gramáticas dicen que *nāʾ* ==da peso== a lo que se acaba de decir: una petición, una advertencia, una súplica, una resolución. No cambia el contenido de la frase. Hace oír ==que al que habla le importa==, aquí y ahora.
+@@ 280168ae
+Por eso sigue casi siempre a una voluntad: una orden, un deseo, un «que yo haga». Para prohibir, el hebreo tiene dos negaciones. *Nāʾ* va con *ʾal*, «que eso no ocurra»; ==nunca sigue a *loʾ*==, que dice simplemente que eso no es. Se insiste en una petición; no se insiste en un hecho.
+@@ aadedbd8
+## ʾAvřāhām ante YHWH
+@@ a4082c43
+Es ahí donde mejor se la oye. [[ʾAvřāhām]] aboga por la ciudad, y el número baja: cincuenta, cuarenta y cinco, cuarenta, treinta, veinte, diez. En los primeros peldaños habla con sencillez. ==Cuando el número se hace pequeño, llega la palabrita==, y él ya no la suelta:
+@@ 07198fa4
+- en treinta: «*que **ʾĂdonāy**, te ruego, no se encienda, y que yo hable*» (*ʾal nāʾ yiḥař* / אַל־נָא יִחַר, *Genèse* 18:30);
+@@ 25141b72
+- en veinte: «*mira, pues, me atreví a hablar a **ʾĂdonāy***» (*hinnéh nāʾ hōʾaltī* / הִנֵּה־נָא הוֹאַלְתִּי, 18:31);
+@@ 11188e54
+- en diez: «*que **ʾĂdonāy**, te ruego, no se encienda*», una vez más (18:32).
+@@ dfdfd398
+Ya la había dicho una vez, en el momento de llamarse a sí mismo «*polvo y ceniza*» (18:27). Sin estos *nāʾ*, uno leería un regateo. Con ellos, se oye a ==un hombre que sabe a quién habla, y que continúa==.
+@@ b8795cc0
+## Dos compañeras
+@@ 5c814ef0
+==*Hinnéh nāʾ*==, «mira, pues»: se muestra algo, y se quiere que el otro siga. [[Sarai|Sāřay]] dice a [[ʾAvřām]]: «*mira, pues, **YHWH** me ha retenido de dar a luz; ve, pues, a mi **shifḥāh***» (*Genèse* 16:2). Dos *nāʾ* en un solo versículo: uno para mostrar, otro para pedir.
+@@ 60e64094
+==*ʾAl nāʾ*==, «que eso no ocurra, te ruego». [[Lōt]] se lo dice a la multitud que asedia su puerta (19:7). Y en el versículo siguiente, emplea dos veces la palabrita para ofrecer a sus propias hijas: «*miren, pues, tengo dos hijas… que las haga, pues, salir hacia ustedes*» (*ʾōtsīʾāh nāʾ ʾèthhèn ʾălékhèm* / אוֹצִיאָה־נָּא אֶתְהֶן אֲלֵיכֶם, 19:8). La cortesía de la palabra sigue ahí. ==No hace mejor la frase.==
+@@ 00dfdb45
+## El grito más corto
+@@ 76f90f59
+La piel de Miřyām se ha vuelto blanca como la nieve. Su hermano grita a **YHWH**, solo cinco palabras, y dos son *nāʾ*: «==*ʾÉl nāʾ řəfāʾ nāʾ lāh*==» (אֵל נָא רְפָא נָא לָהּ, *Nombres* 12:13). «**ʾÉl**, *por piedad, cúrala, por piedad.*»
+@@ e0d049b0
+## Un matiz de escritura
+@@ b90973d9
+Verás unas veces *nāʾ*, otras *nnāʾ*, con un punto en la nun: נָּא. La letra se duplica cuando la palabra de antes se presta a ello. ==El sentido no cambia.==
+@@ 6ea89ba1
+*hinnéh*, su compañera frecuente. *loʾ*, la negación que nunca la recibe.
+@@ 78f968e5
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008: 403 usos, y ni una vez justo después de *loʾ*.
+@@ 79657f34
+- [Gesenius, Kautzsch y Cowley, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/105._Interjections), 1910, párrafo 105 b: *nāʾ* «sirve para apoyar una petición, una advertencia o una súplica». El [párrafo 108 b](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/108._Use_of_the_Cohortative) coloca *Genèse* 18:21 y *Exode* 3:3 entre las palabras que uno se dice a sí mismo.
+@@ 1497f277
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נָא: una partícula de petición o de exhortación.
+@@ 1b5b095d
+- [Talmud de Babilonia, *Berakhot* 9a](https://www.sefaria.org/Berakhot.9a), para la frase «*nāʾ no es más que una palabra de petición*».
+@@ e14c552a
+naʾ · nnaʾ · hinneh naʾ · ʾal naʾ · ʾim naʾ · ʾeradah naʾ · saʾ naʾ · boʾ naʾ · ʾimri naʾ · habbet naʾ · yuqqaḥ naʾ · suru naʾ · ʾotsiʾah naʾ · hippared naʾ · ʾimmaletah naʾ · ʾéřədāh-nāʾ
+@@ 53696f65
+## Volverse por dentro
+@@ 813cc451
+Yitsḥāq ha perdido a su madre. Le traen a Řivqāh, él la toma, la ama, «*y Yitsḥāq se **nāḥam**ó después de su madre*» (*Genèse* 24:67). El duelo no se borra. Pero algo se mueve en él, y la vida vuelve a andar.
+@@ 8d44d74c
+*Nāḥam* (נָחַם) dice ese movimiento: ==dentro de alguien, algo cambia de lado==. De la pena hacia el alivio, y se traduce «consolar». De un proyecto hacia otro, y se traduce «lamentar» o «volverse atrás». El español necesita varios verbos. El hebreo solo tiene uno.
+@@ 9bdc7da2
+## Consolar a alguien
+@@ 6bb7c57a
+Cuando se le hace a otro, el verbo siempre significa consolar. Los hermanos de Yōséf tiemblan ante él después de la muerte de su padre. Él les promete alimentarlos, «*y los **nāḥam**ó, y habló sobre su corazón*» (*Genèse* 50:21).
+@@ 0b5c6382
+Pero no se consuela a alguien a la fuerza. Ante la túnica manchada de sangre, todos los hijos y todas las hijas de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se levantan para **nāḥam**arlo, «*y él se negó a dejarse **nāḥam**ar*» (37:35). ==El movimiento no se hace.==
+@@ 3c139058
+## El nombre de Noaḥ, y su contrario
+@@ 7ce2d901
+Cuando [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] nombra a su hijo [[Noaḥ]], espera: «*este nos **nāḥam**ará de nuestra labor y de la pena de nuestras manos, venida de la **ʾădāmāh** que **YHWH** hirió*» (*Genèse* 5:29).
+@@ 6de383c3
+Nueve versículos más adelante, antes de las aguas, el texto dice de **YHWH**: «*y **YHWH** se **nāḥam**ó de haber hecho al **ʾĀdām** sobre la **ʾèřèts**, y tuvo pena hasta en su **Lév***» (6:6).
+@@ a94cb744
+Lee las dos frases una tras otra. ==Las tres mismas raíces vuelven en ellas, en el mismo orden==:
+@@ e6eb22cb
+- *nāḥam*: *yənaḥăménū*, luego *wa-yinnāḥèm*;
+@@ e72169e1
+- *ʿāsāh*, hacer: *maʿăsénū*, nuestra labor, luego *ʿāsāh*, él hizo;
+@@ 2c00644b
+- *ʿātsav*, penar: *ʿitstsəvōn*, la pena, luego *wa-yithʿatstsév*, tuvo pena.
+@@ 42c0d86f
+Un hombre esperaba ser aliviado de su pena. ==La pena está ahora en **YHWH**.== Dos versículos más adelante, el texto vuelve al hijo: «*pero [[Noaḥ]] encontró favor*» (6:8).
+@@ 4cc5fa39
+## ¿Puede YHWH **nāḥam**arse?
+@@ 388f87b6
+Las traducciones escriben aquí «se arrepintió», y el lector se asombra. La palabra española habla de culpa. El hebreo habla de ==un movimiento==, y el texto lo dice de **YHWH** sin suavizarlo.
+@@ 7566f828
+Un solo capítulo plantea la pregunta de frente. **YHWH** dice: «*me **nāḥam**o de haber hecho reinar a Shāʾūl*» (*1 Samuel* 15:11). Shəmūʾél declara entonces al rey: la Gloria de Yisřāʾél «*no se **nāḥam**a, porque no es un **ʾādām** para **nāḥam**arse*» (15:29). Y el capítulo termina: «*y **YHWH** se **nāḥam**ó de haber hecho reinar a Shāʾūl*» (15:35). ==El texto pone las dos cosas, y no decide.==
+@@ c8be227f
+Otros relatos muestran para qué sirve la palabra. En Nīnəwéh, la gente se vuelve de su mal camino, «*y el **ʾĔlohīm** se **nāḥam**ó del **řaʿ** que había dicho que les haría, y no lo hizo*» (*Jonas* 3:10). ==Cuando ellos se vuelven, él se vuelve.==
+@@ 6b0df839
+## Naḥămū, naḥămū
+@@ 4af885f8
+Siglos después de [[Noaḥ]], una palabra se abre con este verbo, dos veces: «==*naḥămū, naḥămū ʿammī*==», «*consuelen, consuelen a mi pueblo, dice su **ʾĔlohīm***» (*Ésaïe* 40:1). Es una orden, y se da a varios.
+@@ efbbd860
+El pueblo está en el exilio. No se le pide que esté menos triste. ==Se le anuncia que su situación da la vuelta==: lo que sigue dice que su servicio está cumplido y que el camino de la vuelta va a allanarse.
+@@ c90b2aae
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008: 108 usos.
+@@ d2563118
+- [Benjamin M. Bogerd, «נחם – to comfort, to change one's action, feeling or mind»](https://sahd-online.com/words/n-ch-m/), *Semantics of Ancient Hebrew Database*, 2025, artículo en curso. Muestra que la forma piel siempre significa «consolar», y que la forma niphal dice un cambio de acción, de sentimiento o de pensamiento.
+@@ f62f1cfc
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נחם. Citan un verbo árabe vecino, que dice el resuello corto de un caballo: la palabra hebrea quizá partió de un suspiro.
+@@ afa7ab15
+- ==La Septuaginta== no escribe «se arrepintió» en *Genèse* 6:6, sino un verbo que significa «tomar a pecho». El artículo de Bogerd lo señala: la frase incomodaba ya a los traductores griegos.
+@@ fd3e03fc
+## Lo que tiene sed
+@@ 41d2fcfa
+«*Agua fresca sobre una **nèfèsh** agotada, y una buena noticia de un país lejano*» (*Proverbes* 25:25). Has caminado todo el día, bebes, y algo vuelve en ti. Eso es la **nèfèsh** (*nèfèsh* / נֶפֶשׁ).
+@@ 1ede4c09
+La palabra toca incluso el cuerpo. Un hombre se ahoga y grita: «*las aguas llegaron hasta la **nèfèsh***» (*Psaumes* 69:2 (69:1)). Le llegan ==a la garganta==. El **Shəʾōl**, por su parte, «*ensanchó su **nèfèsh**, y abrió su boca sin medida*» (*Ésaïe* 5:14): un gaznate que traga. En acadio, la lengua de Babilonia, *napištu* es la palabra hermana, y significa «vida» y también «garganta».
+@@ a4d9400d
+La garganta es el sitio por donde pasan el aire, el agua y el pan. Desde ahí se comprende lo demás: lo que respira, lo que tiene hambre, lo que desea. ==La vida, en su forma que necesita.==
+@@ bf12f320
+## Un viviente, todo entero
+@@ 2ad0f402
+Cuando **YHWH** **ʾĔlohīm** sopla en las narices del **ʾĀdām**, el texto no dice que él *reciba* una **nèfèsh**. Dice que se convierte en una: «*y el **ʾĀdām** se convirtió en una **nèfèsh** viva*» (*wa-yəhī hā-ʾādām lə-nèfèsh ḥayyāh* / וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה, *Genèse* 2:7).
+@@ 9ffb8920
+==Y no es el primero.== Los vivientes de las aguas, luego los animales de la Tierra, son ya **nèfèsh** vivas en el capítulo anterior, con las mismas palabras (1:20, 21, 24, 30). Lo que distingue al **ʾādām** está en otra parte: solo él está hecho en el *tsèlèm* de **ʾĔlohīm** (1:27).
+@@ d08fbc15
+Por eso el hebreo cuenta a la gente en **nèfèsh**. [[ʾAvřām]] parte de [[Ḥaran|Ḥāřān]] con «*la **nèfèsh** que habían hecho*», la gente de su casa (12:5). Y la **nèfèsh** de alguien es muchas veces simplemente él: «*que mi **nèfèsh** te bendiga*», dice Yitsḥāq (27:4), es decir, «yo, con todo lo que soy».
+@@ 29f564ee
+## En la sangre
+@@ 57268777
+Si la **nèfèsh** es la vida concreta, ¿dónde está? La Torá responde: «*la **nèfèsh** de la carne está en la sangre*» (*Lévitique* 17:11). Ya se lo había dicho a [[Noaḥ]], al darle la carne: «*pero la carne con su **nèfèsh**, su sangre, no la comerán*» (*Genèse* 9:4).
+@@ 2a086497
+La prohibición se vuelve clara. ==Se puede comer la carne de un animal; no se come su vida.== La sangre va sobre el altar, o sobre la tierra.
+@@ f78128eb
+## ¿Hay que decir «alma»?
+@@ a97eb50e
+La palabra española engaña. Hace pensar en una parte sin cuerpo, opuesta al cuerpo, y la **nèfèsh** tiene sed, hambre, sueño. El texto habla incluso de una «*nèfèsh muerta*» para un cadáver al que no hay que acercarse (*Nombres* 6:6).
+@@ e3205ffb
+Pero tampoco hagas de ella una simple palabra para el cuerpo. Cuando Řāḥél muere de parto, «*su **nèfèsh** salía*» (*Genèse* 35:18). Y ʾÉliyyāhū, tendido sobre un niño muerto, grita: «*que la **nèfèsh** de este niño vuelva dentro de él*» (*1 Rois* 17:21). Muchos estudiosos entienden ahí «la vida». Otros piensan que los antiguos hebreos, como sus vecinos, imaginaban ==una **nèfèsh** capaz de irse==. La cuestión sigue abierta.
+@@ b0ebe187
+## Con toda tu **nèfèsh**
+@@ 6dd34b40
+«*Amarás a **YHWH** tu **ʾĔlohīm** con todo tu **lév**, con toda tu **nèfèsh** y con toda tu fuerza*» (*Deutéronome* 6:5). Vuelve a leerlo con la garganta y la sed. Un canto lo dice exactamente así: «*mi **nèfèsh** tiene sed de ti, en una tierra seca, agotada, sin agua*» (*Psaumes* 63:2 (63:1)).
+@@ d82d80e2
+No es un impulso de la parte más alta de uno mismo. ==Es todo lo que, en ti, necesita para vivir.==
+@@ 4eae77ee
+**nəshāmāh**, el soplo recibido en las narices. **řūaḥ**, el viento y el soplo. *tsèlèm*, lo que distingue al **ʾādām**. **bāsāř**, la carne.
+@@ f7c36ad3
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008: 754 usos, 144 de ellos en los *Salmos*.
+@@ dc00e60d
+- [*The Assyrian Dictionary* de Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen N, 1.ª parte, páginas 296 a 303, en la entrada *napištu*: la vida, una persona, el aliento, la garganta.
+@@ 4d52f09b
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נֶפֶשׁ: el ser vivo, la vida, la persona, el deseo.
+@@ 7a8495d0
+- [Richard C. Steiner, *Disembodied Souls: The* Nefesh *in Israel and Kindred Spirits in the Ancient Near East*](https://repositorio.uca.edu.ar/bitstream/123456789/8010/1/disembodied-souls-nefesh.pdf), 2015, páginas 69 y 124-125. Defiende la idea de una **nèfèsh** que puede dejar el cuerpo, contra la opinión de la mayoría de los estudiosos, que él mismo expone.
+@@ bb79eb52
+- ==La Septuaginta==, por la alineación hebreo-griego del proyecto MACULA: *psukhē*, 644 veces de 669. La alineación es automática: vale para el conjunto, no para un versículo solo.
+@@ 6e81e5ba
+nefesh · ha-nefesh · nafshi · nafshekha · nafsho · ve-nafsho · nefesh ḥayyah · nefesh ha-ḥayyah · himmalet ʿal-nafshekha · we-nikhretah ha-nefesh ha-hiʾ me-ʿammeha
+@@ d9298656
+En un pueblo hay un lugar para cada uno. El herrero tiene el suyo, el pastor el suyo, el anciano sentado a la puerta el suyo. Llega un hombre, sin oficio ni parentela. No se sabe ni qué pedirle, ni dónde sentarlo.
+@@ 3cd66e31
+Amplía eso al tamaño del mundo. Arriba, un dominio con sus habitantes; abajo, otro; entre los dos, una frontera. Todo el primer capítulo del *Génesis* no hizo más que eso: separar, dar a cada uno su lugar.
+@@ 2ac79323
+Cuatro versículos, justo antes del **mabbūl**, cuentan esa frontera franqueada. Unos hijos de **ʾĔlohīm** toman hijas humanas y tienen hijos de ellas. Y el texto dice: «*los ==**nəfīlīm**== estaban sobre la **ʾèřèts** en aquellos días, y también después*» (*Genèse* 6:4). ==No dice claramente si son esos hijos, o si ya estaban ahí.== Luego pasa a otra cosa.
+@@ 44110789
+## Caer
+@@ cbb40e94
+La palabra (*nəfīlīm* / נְפִילִים) se parece al verbo *nāfal*, caer. De ahí se sacan varias lecturas: ==los que han caído== de su dominio; ==los que hacen caer== a los otros; ==los que nacieron de una caída==.
+@@ 8f5d08c5
+Nada es seguro. Los diccionarios dicen que el origen es dudoso, y citan también una palabra aramea, *nəfīlāʾ*, que es el nombre de una constelación, Orión. La ONT conserva la palabra hebrea para no elegir en tu lugar.
+@@ 9e98bb8b
+## Por qué se los creyó gigantes
+@@ 0ce3713e
+La palabra no dice la estatura. Pero el corpus sí habla de ella, y hay que leerlo.
+@@ 304cec35
+Siglos más tarde, doce hombres vuelven de explorar el país de [[Kenaʿan|Kənaʿan]]. Diez de ellos tienen miedo. Dicen que allí solo vieron hombres de gran estatura, y añaden: «*allí vimos a los ==**nəfīlīm**==, hijos de ʿĂnāq; éramos a nuestros ojos como langostas, y lo éramos a los ojos de ellos*» (*Nombres* 13:33).
+@@ 1a41091d
+==Ahí es donde se pudo ver gigantes.== Los traductores griegos escribieron *gigantes*, y la imagen ya no se fue. Fíjate solo en quién habla: unos hombres asustados, cuyo informe el relato llama una calumnia del país (*Nombres* 13:32).
+@@ 588a1c6c
+## El renombre y la desmesura
+@@ 1875e503
+El versículo del *Génesis* termina con los **gibbořīm**, los poderosos, «*los de antaño, los hombres del* **shém**», aquellos cuyo nombre se repite. También aquí, el hebreo deja abierto si esos poderosos son los ==**nəfīlīm**== mismos o los hijos nacidos de la unión.
+@@ 7737e035
+Un libro arameo encontrado en Qumrán, el *Sefar Gibbaraya*, tomó en serio la observación. Entre los **gibbarayaʾ** que esperan el juicio, coloca a ==Gilgamesh==, el héroe que Babilonia cantaba.
+@@ 7383f5ed
+Y su sombra continúa. *Genèse* 10:8 dice de [[Nimřod]] que «*empezó a ser un* **gibbōř**». *Genèse* 14:5 nombra a los **řəfāʾīm**, un pueblo de antes. La brecha no se cerró con las aguas: ==«y también después»==, decía el texto.
+@@ ab9c7954
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra solo aparece allí tres veces, en dos versículos: *Genèse* 6:4 y, dos veces, *Nombres* 13:33.
+@@ ad3c042a
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נְפִלִים. Traduce la palabra por «gigantes» según la Septuaginta, *gigantes*, y dice que su etimología es dudosa, citando el arameo «Orión».
+@@ b357f181
+- [A. L. A. Hogeterp, «The End of the World of Giants», *ARYS*, 10](https://e-revistas.uc3m.es/index.php/ARYS/article/download/4849/3332), 2012, páginas 147-162. Da los fragmentos del *Libro de los Gigantes* donde se nombra a Gilgamesh, en los rollos 4Q530 y 4Q531.
+@@ 5f982386
+nəfīlīm
+@@ 033d9310
+## Una palabra del cuerpo
+@@ 8721a066
+*Nəqévāh* (נְקֵבָה) significa ==la hembra==, entre los animales como entre los humanos. La palabra viene de *nāqav*, «perforar». Cuando un **kohén** quiere una caja para el dinero de la Casa, toma un cofre y «*perforó un agujero en su tapa*» (*2 Rois* 12:10 (12:9)): es ese mismo verbo.
+@@ bcd6b537
+En Jerusalén, en el siglo VIII antes de nuestra era, unos obreros cavaron un túnel en la roca para traer el agua. Grabaron en la pared cómo se habían encontrado. La perforación se llama ahí *nqbh*, ==con las letras mismas de nuestra palabra==. El hebreo nombra, pues, a la *nəqévāh* por la forma de su cuerpo, y por nada más.
+@@ 077209b3
+## Para quién se la emplea
+@@ 986525b1
+La palabra es rara: ==veintidós usos==, casi todos en la Torá.
+@@ 6f756649
+- En la *tévāh*, los animales suben por parejas: «*un* zākhāř *y una nəqévāh*» (*Genèse* 6:19).
+@@ efa1b316
+- Para una ofrenda, se precisa: «*que sea* zākhāř *o nəqévāh, sin defecto*» (*Lévitique* 3:1).
+@@ 5d27e121
+- En el nacimiento de un hijo, es la palabra de la ley, y una niña se dice *nəqévāh* (*Lévitique* 12:5).
+@@ 24155954
+El mismo lenguaje sirve para una cabra y para una niña. No es desprecio: es ==una palabra que solo mira el cuerpo==. Cuando el texto quiere decir la compañera, la persona unida a alguien, toma otra palabra, **ʾishshāh**.
+@@ c68bd8ef
+## En la frase del *tsèlèm*
+@@ 99cfd4b3
+Sin embargo, es esta palabra de nacimiento y de establo la que elige el primer capítulo: «*en el* tsèlèm *de **ʾĔlohīm** lo orquestó,* zākhāř *y nəqévāh los orquestó*» (*zākhāř ū-nəqévāh bāřāʾ ʾothām* / זָכָר וּנְקֵבָה בָּרָא אֹתָם, *Genèse* 1:27).
+@@ 0f054f97
+Mira las dos palabritas que designan al ser humano. La frase dice primero «*lo*», luego «*los*». El **ʾĀdām** es uno, y es dos. ==El *tsèlèm* no se da solo a uno de los dos==: la frase lo dice de los dos juntos, y el versículo siguiente les confía la Tierra a ambos.
+@@ cbd57446
+## Una frase extraña de Yiřməyāhū
+@@ 4b143e28
+Fuera de la Torá, la palabra solo aparece una vez, y nadie está seguro de comprenderla bien. Yiřməyāhū anuncia al pueblo su vuelta, y añade: «**YHWH** *orquestó algo nuevo sobre la **ʾèřèts**: una nəqévāh rodeará a un **gèvèř***» (*Jérémie* 31:22).
+@@ a6478998
+El verbo es *bāřāʾ*, el del primer capítulo. Frente a ella, el texto no pone *zākhāř*, el macho, sino **gèvèř**, el hombre fuerte. ==Es ella la que rodea, y él el que es rodeado.== El texto no dice más.
+@@ 1b494b33
+*zākhāř*, el macho. **ʾishshāh** y **ʾīsh**, las palabras de la relación. *tsèlèm*, el representante.
+@@ 19c26441
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008: 22 usos, 21 de ellos en la Torá.
+@@ c1e79d59
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas נְקֵבָה y נָקַב. Consideran que la palabra es «la perforada», y citan la perforación del túnel de Siloé, *hnqbh*.
+@@ e31b39bf
+- [La inscripción de Siloé](https://en.wikipedia.org/wiki/Siloam_inscription), encontrada en el túnel y fechada en el siglo VIII antes de nuestra era por la forma de las letras.
+@@ 7d468430
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada נְקֵבָה: el mismo origen, y la misma palabra en arameo y en siríaco.
+@@ 0a93d6aa
+neqevah · neqevot · ha-neqevah · u-neqevah · nəqévāh
+@@ 94df7e25
+El primer capítulo nunca muestra a **ʾĔlohīm** tocando cosa alguna. Formula, y eso es. Los vivientes aparecen por familias, la Tierra los hace salir, todo se ordena a distancia.
+@@ 049954c4
+Luego, en el capítulo siguiente, modela con tierra, como un alfarero. Y ==sopla en unas narices==: «*sopló en sus narices una **nəshāmāh** de vida, y el **ʾĀdām** se convirtió en una **nèfèsh** viva*» (*Genèse* 2:7). Para soplar en unas narices, hay que acercar el rostro. La palabra para lo que pasa entonces es **Nəshāmāh** (*nəshāmāh* / נְשָׁמָה).
+@@ b3cb03bb
+Hay que medir lo que el texto hace ahí. Los animales, las aves, los peces son **nèfèsh** vivas en los mismos términos que el **ʾĀdām** — *Génesis* lo dice en 1:20, 1:24 y 2:19. La vida no lo distingue. La palabra tampoco: cuando las aguas del **mabbūl** lo han cubierto todo, muere «*todo lo que tenía la **nəshāmāh** de la **řūaḥ** de vida en sus narices*» (*Genèse* 7:22), animales incluidos.
+@@ a6cfcdcd
+Lo que el relato solo cuenta del **ʾĀdām** es ==el gesto==. También los animales son modelados de la **ʾădāmāh**; solo para él muestra el texto el soplo dado ==boca contra narices==, sin intermediario.
+@@ 3fcb0cf7
+Y no hay que apresurarse a ver ahí un alma. La **nəshāmāh** no es una pieza inmaterial alojada en un cuerpo, que saldría de él al morir para ir a otra parte: el texto no cuenta nada semejante. La **nəshāmāh** es ==el aliento mismo==, el que entra y sale de ti ahora. Cuando el hijo de la viuda de Tsāřəfath está en las últimas, el relato dice que «*ya no quedó en él **nəshāmāh***» (*1 Rois* 17:17). E *Ésaïe* 2:22 hace de ella la medida de un hombre: «*el **ʾĀdām**, que tiene una **nəshāmāh** en sus narices*». Lo más precioso que tiene pende de un aliento.
+@@ 48e4dc26
+Eso da su peso a una frase que de ordinario se lee sin pensar en ella. Después de la fractura, cae la sanción: «*con el sudor de tus* ʾappayim, *comerás pan*» (*Genèse* 3:19). Las traducciones escriben «de tu rostro» o «de tu frente». La palabra hebrea (*ʾappayim* / אַפַּיִם) dice ==las narices==, y por ellas el rostro entero. Es la de *Genèse* 2:7, allí donde se había depositado el soplo. Lo que salía de ahí era la vida recibida; lo que sale ahora es el esfuerzo. El texto no comenta. Emplea dos veces la misma palabra y la deja obrar.
+@@ 4b18ebff
+El corpus tiene, pues, tres palabras que las traducciones funden en una sola: la **nèfèsh**, la vida concreta que tiene sed; la **řūaḥ**, lo que mueve, en el hombre como en el mundo; y la **nəshāmāh**, el aliento que entra por las narices. A menudo se tocan: «*mientras mi **nəshāmāh** esté en mí, y la **řūaḥ** de ʾĔlōah en mis narices*» (*Job* 27:3). Ninguna de las tres es «el alma».
+@@ d6bac46c
+El libro de los *Salmos* se cierra con esta palabra. Después de los cuernos, las arpas y los címbalos, solo queda lo que todo viviente posee: «*que toda la **nəshāmāh** alabe a Yāh*» (*Psaumes* 150:6).
+@@ 43c3e097
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas נְשָׁמָה y אַף. Da «aliento», el de **ʾĔlohīm** y el del hombre, luego «todo ser que respira»; y, para *ʾappayim*, las narices y luego el rostro.
+@@ a8107402
+- ==La Septuaginta==, por la alineación hebreo-griego del proyecto MACULA, en solo 9 usos: *pnoē*, «aliento», 7 veces, y *pneuma* 2 veces.
+@@ 7a5415df
+neshamah · nishmato · nəshāmāh
+@@ 41b7aef6
+## La frase que vuelve a cerrar
+@@ f434ce41
+Fin de la Torá. [[Mosheh|Moshèh]] tiene ciento veinte años y habla ante todo el pueblo reunido. Acaba de extender ante ellos, sin ahorrar nada, lo que espera al que suelta: el cielo de bronce, la tierra de hierro, el nombre borrado de debajo de los **shāmayim**.
+@@ e666433d
+Luego se detiene, y dice una frase que ==vuelve a cerrar lo que acaba de abrir==: *ha-nistāřoth la-YHWH ʾĔlohénū* (הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ), «*lo que está velado es de **YHWH** nuestro **ʾĔlohīm***»; *wə-ha-nigloth lānū ū-lə-vānénū* (וְהַנִּגְלֹת לָׄנׄוּׄ וּׄלְׄבָׄנֵׄיׄנׄוּׄ), «*y lo que está descubierto es de nosotros y de nuestros hijos*» (Deutéronome 29:28 (29:29)).
+@@ 312feb97
+Mira ahora lo que los escribas hicieron con esa línea. Encima de «*de nosotros y de nuestros hijos*», pusieron ==diez puntos==, uno por letra. Están en el hebreo de arriba. La Biblia hebrea solo lleva puntos así en quince lugares.
+@@ a5ecb9cb
+Nadie sabe con certeza qué dicen. Los rabinos daban ya varias lecturas, y no todos contaban las mismas letras. Algunos estudiosos modernos ven en ellos la marca de un copista que dudaba de esas palabras.
+@@ f1ba9755
+==El versículo que nombra lo velado lleva sobre sí mismo una marca cuya clave se ha perdido.==
+@@ 6db5897d
+**Nistāř** (*nistāř* / נִסְתָּר) viene de la raíz ס־ת־ר (*sāthař*), la misma que **séthèř**, el lugar a cubierto. El verbo está ahí en ==niphal==, una forma del hebreo que dice primero lo que uno hace sobre sí mismo: esconder*se*, guardar*se*. El pasivo, «ser escondido», vino después.
+@@ 7e97f1c6
+La diferencia cuenta. En español, «escondido» hace preguntar enseguida: ¿por quién? ==El niphal no plantea la pregunta.== Dice que la cosa está fuera de la vista, y puede detenerse ahí.
+@@ 19d39eb0
+El Deuteronomio emplea la misma forma para unos hombres: «*ha-nishʾāřīm wə-ha-nistāřīm mippānèkhā*» (הַנִּשְׁאָרִים וְהַנִּסְתָּרִים מִפָּנֶיךָ), «*los que quedan y los que se mantienen fuera de tu vista*» (Deutéronome 7:20). Huyen ante un pueblo que avanza. ==Nadie los ha escondido; se han puesto a cubierto ellos mismos.==
+@@ 62b14f07
+## Lo que muestra la cuenta
+@@ 76f2456a
+El texto hebreo emplea esta raíz ==ochenta y una veces==. Cuarenta y cuatro veces en ==hiphil==, la forma que hace actuar: sustraer algo a la mirada. Treinta veces en ==niphal==: sustraerse, estar fuera de la vista. Los otros siete usos se reparten entre tres formas raras.
+@@ 9be314ca
+La forma simple del verbo no aparece nunca. Para decir que se esconde una cosa, el hebreo pasa por el hiphil, y casi siempre habla ==de un rostro==. «*¿Hasta cuándo me esconderás tu rostro?*» pregunta un hombre que ora (Psaumes 13:2 (13:1)).
+@@ e77e1a64
+Los traductores griegos lo entendieron así. De cuarenta y cuatro usos que hemos comparado, escribieron veinticinco veces *apostrefō*, ==apartar, volver hacia otro lado==, y once veces *kruptō*, «esconder». Veían un rostro que se vuelve, más que una mano que entierra.
+@@ 96f52155
+## Lo que la traducción debe rechazar
+@@ 52084740
+==«Los misterios».== En griego, *mustēria* es primero el nombre de los ritos secretos, como los de Eleusis: uno es iniciado en ellos, y el iniciado recibe lo que los otros ignoran. ==El saber cambia allí de manos.== El **nistāř**, en cambio, no cambia de manos: el versículo dice que ==pertenece== a **YHWH**, y no dice en ninguna parte que se lo pueda adquirir.
+@@ 04f17231
+==«Las cosas secretas».== Mejor, y falso de todos modos: eso sugiere un contenido ==que se podría divulgar==, por tanto una retención, por tanto alguien que retiene. **Séthèř** lo muestra: esta raíz no dice lo que se guarda, dice lo que no está en el campo de la vista.
+@@ 6c2c5a43
+## Lo que eso cambia para el cuarto modo
+@@ 2c1477af
+Los **Nistāřōth** son uno de los cuatro modos de la Kənèsèth — el de la travesía arquitectónica: el consejo divino, las jerarquías celestes, los poderes detrás de los imperios. Uno creería, pues, que este modo ==levanta== el velo, y que su nombre designa lo que ha dejado de estar velado. ==Es lo contrario.==
+@@ 7af9c353
+El versículo no dice que lo velado seguirá siéndolo. Dice ==de quién es==, y eso ==sigue siendo verdad después de haberlo visto==. El que ve atraviesa y vuelve: lo que ha visto no le es ==entregado==. Guarda de ello el encargo, no la propiedad. Dāniyyéʾl lo dice después de una visión: «*estuve enfermo días enteros* […] *y nadie comprendía*» (Daniel 8:27).
+@@ 39221924
+Es también la razón por la que el modo lleva este nombre, y no «apocalipsis», que viene del griego y significa ==desvelamiento==: un estado que ha cambiado. **Nistāřōth** nombra lo que ==no cambia de estado cuando se lo mira==.
+@@ 77972ff8
+## Y hay un nistāř por dentro
+@@ 81ca1db6
+La palabra no apunta solo a lo que está arriba. Un hombre ora: «*mi-nistāřōth naqqénī*» (מִנִּסְתָּרוֹת נַקֵּנִי), «*==de lo que me está velado==, purifícame*» (*Psaumes* 19:13 (19:12)). Acaba de preguntar, justo antes: «*los extravíos, ¿quién los discierne?*»
+@@ 5e1fb5cb
+No habla de faltas que estuviera disimulando — esas las conocería. Habla de ==lo que se sustrae a su propia mirada sobre sí mismo==. Misma raíz, misma estructura, misma ausencia de agente: ==no está disimulado, está fuera del campo==.
+@@ 5cb869fd
+Y seis versículos más arriba, en el mismo canto, la palabra aparece una segunda vez: «*wə-ʾén nistāř mé-ḥammāthō*» (וְאֵין נִסְתָּר מֵחַמָּתוֹ), «*y nada se sustrae a su calor*», dicho del sol que sale de un extremo de los **shāmayim** y corre hasta el otro. ==Nada puede tomar esa posición ante él.==
+@@ 38911561
+Un canto, dos usos: lo que escapa a la mirada de un hombre sobre sí mismo, y lo que no escapa al recorrido de la luz. ==El **nistāř** es siempre relativo a una mirada.== La cosa, por su parte, no se ha movido.
+@@ 20c73e73
+- ==El texto hebreo== del códice de Leningrado: los 81 usos de la raíz, contados forma por forma. Solo tres dan la palabra como un nombre: Deutéronome 7:20 y 29:28 (29:29), Psaumes 19:13 (19:12). El manuscrito lleva los diez puntos, sobre las palabras «de nosotros y de nuestros hijos».
+@@ e4328c5c
+- [Gesenius, Kautzsch y Cowley, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/51), 1910. El niphal es primero reflexivo, luego pasivo (párrafo 51); *nistař*, «esconderse», sirve ahí de ejemplo. Los quince lugares con puntos están [en el párrafo 5](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/5), con la opinión de los estudiosos que leen en ellos una duda de copista.
+@@ fd467b70
+- [Talmud de Babilonia, *Sanhédrin* 43b](https://www.sefaria.org/Sanhedrin.43b). Dos maestros explican ahí los puntos de dos maneras. Cuentan también una letra más que nuestro manuscrito.
+@@ 5f77a021
+- [Liddell, Scott y Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%BC%CF%85%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%BF%CE%BD), en la entrada μυστήριον: el rito secreto, luego el secreto en general.
+@@ 6464e441
+nistar · nistarot · Nistarot · ha-nistarot · ha-nistarim · mi-nistarot · nistāřōth
+@@ 9f8c19f7
+## Un rostro vuelto hacia alguien
+@@ d8dd6bae
+Dos amigos se encuentran. Se ponen frente a frente, y se hablan. El hebreo dice: *pānīm ʾèl pānīm*, rostro contra rostro.
+@@ 58c5e32c
+*Pānīm* (פָּנִים) es primero ==el rostro==, el que se lava, el que palidece o el que resplandece. La palabra tiene la forma de un plural, y ==nunca se la encuentra en singular== en la Biblia. Es de la familia del verbo *pānāh*, volverse. Para los diccionarios, el rostro es, pues, ==el lado que uno vuelve hacia el otro==.
+@@ 18e5f1a0
+De ahí vienen palabras muy corrientes. *Lifné*, «al rostro de», significa ==delante de==. *Mippəné*, «del rostro de», significa ==a causa de==, o lejos de. Hasta las aguas y el suelo tienen *pānīm*: su superficie, el lado que presentan.
+@@ ea6d0786
+## El rostro del que se huye
+@@ 3f62d69f
+En el Jardín, el hombre y su **ʾishshāh** oyen venir a **YHWH** **ʾĔlohīm**. Se esconden «*de los* pānīm *de* **YHWH** **ʾĔlohīm**, *en medio de los árboles*» (*Genèse* 3:8). ==Ya no soportan estar frente a él.==
+@@ 695b4bb0
+Un capítulo más adelante, el rostro de [[Qayin]] decae, porque su ofrenda no ha sido mirada (*Genèse* 4:5). Luego es expulsado, y se queja: «*Estaré escondido de tus* pānīm» (*Genèse* 4:14). La misma pérdida, para el hijo después de los padres.
+@@ 65fafeb8
+## El rostro que se espera
+@@ 55708ce7
+Los **kohănīm** tienen una bendición. Pide dos veces un rostro: «*Que **YHWH** haga brillar sus* pānīm *hacia ti*», luego «*Que **YHWH** levante sus* pānīm *hacia ti*» (*Nombres* 6:25-26).
+@@ 510a3620
+Imagina a un rey en su asiento. La gente aguarda, espera. Él levanta la cabeza, y su rostro se ilumina. ==Antes incluso de que hable, ya se sabe.==
+@@ 6b704e64
+## Cara a cara, y sin embargo
+@@ af38e798
+«**YHWH** *hablaba a* [[Mosheh|Moshèh]] pānīm ʾèl pānīm, *como un hombre habla a su compañero*» (*Exode* 33:11).
+@@ 2872f45c
+Nueve versículos más adelante, el mismo hombre pide ver, y oye: «*No podrás ver mis* pānīm, *porque el **ʾādām** no puede verme y vivir*» (33:20). Verá la espalda, no el rostro (33:23).
+@@ 26f55df1
+El mismo capítulo dice, pues, las dos cosas. ==El texto no las pone de acuerdo.== Quizá hablar de frente y ver de frente no sean lo mismo. Deja al lector ante la pregunta.
+@@ 5e7d1813
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ya había creído pasar ese límite. Después de una noche de lucha, nombra el lugar Pənīʾél, rostro de Dios: «*Vi a **ʾĔlohīm*** pānīm ʾèl pānīm, *y mi vida está a salvo*» (*Genèse* 32:31 (32:30)).
+@@ a0580506
+**kohén**, el que pronuncia la bendición. *řāʾāh*, ver. **kāvōd**, lo que [[Mosheh|Moshèh]] pedía ver.
+@@ 801c9cb1
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 2 127 veces, siempre en plural.
+@@ 50873400
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada פָּנֶה: rostro, cara; probablemente «lo que se vuelve hacia alguien».
+@@ 7eeef892
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada פנים: el lado vuelto hacia alguien, del verbo פנה, volver.
+@@ 52bae3bb
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen P, 2005, páginas 84-85, en la entrada *pānu*: la parte delantera, la superficie, el aspecto; en plural, el rostro. El acadio hace el mismo camino que el hebreo.
+@@ 5be33d41
+panim · panaw · pnei · penei · ʿal-pnei · mippnei · lifnei · pəné · ʿal-pəné · lifné · mippəné
+@@ 340a8889
+## El gesto del escriba
+@@ f76f4e80
+Un escriba está sentado ante un rollo. Acaba de escribir el final de una cosa: un relato se ha cumplido, una instrucción se ha dado hasta el final. No traza ningún número. ==Deja un blanco==, y retoma más adelante.
+@@ ed374d13
+Ese vacío es la división. Nada más.
+@@ b95a92a8
+Cuando el blanco corre hasta el borde y lo que sigue parte de una línea nueva, la **pāřāshāh** está ==abierta==, *pəthūḥāh*. Cuando el corte es menos fuerte, el escriba deja el lugar de nueve letras en medio de la línea y continúa ahí. Está ==cerrada==, *səthūmāh*.
+@@ a0cff44b
+La división no está ==puesta sobre== el texto. Está ==en== el texto, hecha de su materia misma: la tinta ausente.
+@@ 6599d0f3
+## Un blanco por vida
+@@ 73ad10a7
+Abre el capítulo 5 del Génesis, la lista de los padres de antes de las aguas. Después de cada «*y murió*», el manuscrito deja un blanco. Después de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], que no muere, deja uno también. ==Una vida, un blanco.==
+@@ 6acd6196
+El escriba no busca, pues, un ritmo regular. La sentencia de [[Ḥawwah|Ḥawwāh]] cabe en un solo versículo, entre dos blancos (Genèse 3:16). En el otro extremo, la estancia de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] en casa de Lāvān corre de Genèse 28:10 a 32:3 sin un solo corte. ==Se cierra cuando una cosa está terminada==, no cuando la página está llena.
+@@ 926c16a6
+*Pāřāshāh* (*pāřāshāh* / פָּרָשָׁה) viene del verbo *pāřash*, ==hacer distinto==. Es la palabra que se emplea cuando un caso oscuro espera ser zanjado: el hombre queda bajo guardia «*hasta que les sea expuesto*» lo que quiere **YHWH** (Lévitique 24:12).
+@@ 2775c79d
+En la Biblia, el nombre solo aparece dos veces, en Ester, y ahí designa ==la exposición exacta== de un asunto. Es la tradición de los escribas la que se lo dio al trozo de texto. Ben-Yehuda ve incluso dos palabras distintas, nacidas de dos raíces que se parecen.
+@@ e7370939
+## Viejos blancos
+@@ bd55133d
+Estos blancos son antiguos. El gran rollo de *Isaías* encontrado en Qumrán, más de mil años anterior a nuestros manuscritos completos, marca ya así sus párrafos.
+@@ b9c42a76
+Los rabinos hicieron de ellos una regla estricta. Un escriba no debe cerrar una **pāřāshāh** abierta, ni abrir una cerrada. ==Un rollo donde se ha equivocado ya no sirve para la lectura.== Sin embargo, no todas las copias concordaban: Maimónides, en el siglo XII, dice haber visto una gran confusión entre los rollos.
+@@ e5872fa1
+## Los capítulos vinieron después
+@@ d333291a
+Los ==capítulos== de nuestras Biblias no vienen de ahí. Son del siglo XIII, y se deben a ==Stephen Langton==, un maestro inglés que enseñaba en París. Hacía falta poder citar un pasaje y volver a encontrarlo.
+@@ b621783f
+Los ==versículos==, en cambio, son antiguos: la Mishná ya los cuenta. Es su ==número== el que es reciente. Se difunde con las Biblias impresas por Robert Estienne, en el siglo XVI.
+@@ c8dd32b0
+Estas señales son útiles, pero están puestas por encima de los blancos, y a veces cortan en medio de una cosa. El capítulo 8 del Génesis empieza cuando **ʾĔlohīm** se acuerda de [[Noaḥ]]: ==el manuscrito no tiene ningún blanco en ese lugar==. Las aguas suben, luego bajan, y es un solo relato.
+@@ dca147ff
+## Lo que hace con ello la ONT
+@@ ba36f436
+La ONT cuenta sus unidades a la manera del escriba. Una **pāřāshāh** se cierra cuando una cosa se cumple. Por eso la séptima del Génesis reúne los capítulos 7 y 8.
+@@ e59b0360
+La referencia habitual sigue visible al lado, para que encuentres «Genèse 9» cuando lo busques.
+@@ df420002
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Sus blancos están anotados uno por uno: 1 181 abiertos y 1 981 cerrados.
+@@ 325714b8
+- [Maimónides, *Mishneh Torah*, leyes del rollo de la Tōřāh, capítulo 8](https://www.sefaria.org/Mishneh_Torah%2C_Tefillin%2C_Mezuzah_and_the_Torah_Scroll.8), para el lugar de nueve letras, el rollo que hay que apartar y la confusión de las copias. La regla está ya en el [Talmud, *Shabbat* 103b](https://www.sefaria.org/Shabbat.103b).
+@@ ee75aa68
+- [*Encyclopaedia Judaica*, «Masorah»](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/masorah), para la antigüedad de esta división y las diferencias entre las tradiciones.
+@@ 1c22b2b4
+- [F. P. Miller, *The Great Isaiah Scroll*](http://www.documentacatholicaomnia.eu/03d/sine-data,_Miller._Fred,_Great_Isaiah_Scroll_%28Photos_And_Translations%29,_EN.pdf), para los finales de párrafo dejados en blanco en Qumrán.
+@@ 430e879b
+- [*Mishná*, *Megillah* 4:4](https://www.sefaria.org/Mishnah_Megillah.4.4), para los versículos ya contados. Para Langton, la [*Catholic Encyclopedia*, 1913](https://en.wikisource.org/wiki/Catholic_Encyclopedia_%281913%29/Stephen_Langton); para Estienne y su Nuevo Testamento de 1551, la [*Encyclopædia Britannica*, 1911](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Estienne).
+@@ 3a3b7ad5
+- ==Ben-Yehuda==, *Thesaurus* de la lengua hebrea, en la entrada פָּרָשָׁה, para las dos palabras distintas. ==Klein==, *Etymological Dictionary*, al contrario, relaciona las dos raíces.
+@@ e5170a00
+parashiyyot · pāřāshiyyōth
+@@ e879259c
+La palabra solo aparece dos veces en la Biblia hebrea, en *Ester*, donde significa ==la exposición exacta== de una suma o de una grandeza. La ONT la emplea en el otro sentido que tomó después: una división del texto.
+@@ 53389a00
+Esta hoja parte de cero. Al final, sabrás decir en voz alta cualquier palabra hebrea de la ONT, aunque no conozcas ni una sola letra hebrea.
+@@ a464af50
+Es larga. Léela en varias veces, ==en voz alta==. Un sonido se aprende con la boca, no con los ojos.
+@@ 8d4bc2dd
+## Leer una palabra en tres gestos
+@@ 290ca802
+1. ==Cortar== la palabra en trozos. Un trozo es una vocal y lo que la rodea: *shā-lōm*.
+@@ 81f2358a
+2. ==Encontrar el trozo donde la voz se apoya==: *sha-LOM*. Es casi siempre el último o el penúltimo.
+@@ a7eff856
+3. ==Decir== el trozo acentuado solo, luego la palabra entera: *LOM*, *sha-LOM*.
+@@ 80a9cbc9
+Todo el resto de esta hoja sirve para hacer estos tres gestos sin error.
+@@ 91d24761
+Cuando mostramos cómo decir una palabra, la escribimos a la española, con el trozo acentuado en mayúsculas. La *u* se lee ahí como en «luna». Las letras cuyo sonido no tiene equivalente seguro en español conservan su signo, como *ř*, *ḥ*, *ʿ*, *kh*, *q*, *th*.
+@@ 40be89d3
+## Una primera palabra, paso a paso
+@@ 332934ca
+Toma [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], חֲנוֹךְ. Quien habla español tiende a leerlo «a-nok», con la hache muda. Esto es lo que debe hacer la boca:
+@@ 66883d60
+- *ḥ*: un soplo caliente desde el fondo de la garganta, como para empañar un vidrio;
+@@ aba22493
+- *ă*: una *a* muy breve;
+@@ f9256e28
+- *n*: la nuestra;
+@@ df10a498
+- *ō*: una *o* que se sostiene;
+@@ 2932d2c7
+- *kh*: el *ch* del alemán *Bach*, como la jota de «jamón», contra el fondo del paladar.
+@@ dc7e8d4c
+Se dice *ḥa-NOKH*, y la voz se apoya en *NOKH*.
+@@ cf8cb45b
+## Los sonidos que hay que aprender uno por uno
+@@ 7fa52f58
+Son siete. Tómalos uno a uno. Cada uno tiene su gesto, un ejercicio y una palabra para practicar.
+@@ 09607390
+### ř — ר
+@@ 822e3c97
+La *r* que rueda, como en español, en italiano o en árabe. La punta de la lengua golpea detrás de los dientes de arriba. ==Nunca es la *r* francesa==, que se hace en la garganta.
+@@ 43de4d78
+*El ejercicio.* Este sonido ya lo tienes. Di «perro» despacio, y quédate en el centro: tu lengua hace rodar una *ř*. Conserva ese movimiento, también al principio y al final de la palabra, y ponlo entre dos *a*: *ařa*.
+@@ 4e95724a
+*Una palabra.* *ʾèřèts*, la tierra: *ʾE-řets*.
+@@ 76a27312
+==Es la *r* de los antiguos hebreos.== El árabe, el etiópico y el arameo antiguo la dicen también con la punta de la lengua. Los primeros traductores griegos, tres siglos antes de nuestra era, incluso la hacen durar: escriben *Sarra*, *Gomorra*.
+@@ 65545b56
+### ḥ — ח
+@@ 39060b3e
+Una *h* fuerte y caliente. Es la ح del árabe.
+@@ c367d695
+*El ejercicio.* Sopla sobre un vidrio para empañarlo. Vuelve a hacerlo cerrando un poco el fondo de la garganta, ahí donde se siente pasar lo que uno traga. El soplo se vuelve más fuerte y más caliente. Es la *ḥ*.
+@@ bdfc09c5
+*La comprobación.* ==Nada raspa y nada vibra.== No es ni la *jota* de «jamón», ni la *r* francesa, ni la hache muda de «hotel».
+@@ 78344ab6
+*Una palabra.* **ḥèsèd**: *ḤE-sed*.
+@@ 56f5c7b5
+### ʿ — ע
+@@ 9ca99557
+La garganta se cierra en el mismo sitio que para la *ḥ*, pero ==la voz pasa==. El sonido es lleno, un poco ahogado. Es la ع del árabe.
+@@ 09f6ebbb
+*El ejercicio.* Di «aaah» como en el médico. Sin detenerte, cierra el fondo de la garganta, como si fueras a tragar. El sonido cambia y se aprieta. Suelta: el paso entre los dos es la *ʿ*.
+@@ 4f77a251
+*Una palabra.* **ʿōlām**: *ʿo-LAM*.
+@@ 0e11ce81
+==Si todavía no te sale==, haz un pequeño corte de la voz en su lugar. No te la saltes: forma parte de la palabra como las otras letras.
+@@ 8456ebc9
+### kh — כ sin punto
+@@ 3b6760bc
+El *ch* del alemán *Bach*, o la *jota* del español en «jamón». El aire roza el fondo del paladar.
+@@ daa20ab0
+*El ejercicio.* Di *k* y retén el aire. Luego déjalo pasar sin despegar del todo la lengua: la *k* se convierte en roce.
+@@ e308052d
+*Una palabra.* **mèlèkh**: *ME-lekh*. El sonido está también al final de la palabra, y se oye.
+@@ b5eb6796
+### q — ק
+@@ f62c47d3
+Una *k* hecha en el fondo mismo de la boca, contra la campanilla. Es la ق del árabe.
+@@ cd4f559e
+*El ejercicio.* Di «cu», y siente dónde toca la lengua. Repítelo tocando lo más atrás posible. El sonido se vuelve más sordo y más hueco.
+@@ f04da64f
+*Una palabra.* **qodèsh**: *QO-desh*. No es la «qu» de «queso».
+@@ 91c46724
+### th — ת sin punto
+@@ 9d3eabd4
+El *th* del inglés *think*, o la zeta de «zapato» tal como se dice en buena parte de España. La punta de la lengua toca los dientes, y el aire pasa.
+@@ 077a976e
+*El ejercicio.* Di *s* adelantando la lengua hasta tocar los dientes de arriba.
+@@ 6bb02ae6
+*Una palabra.* **bəřīth**: *be-ŘITH*. Con un punto, la misma letra se dice *t*: *tōřāh*.
+@@ 7e719b5d
+### ʾ — א
+@@ 66a97015
+Una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
+@@ fa3aa49c
+- *Al principio de una palabra*, apenas se oye: la voz arranca de un golpe limpio. **ʾādām**: *ʾa-DAM*.
+@@ 9cec5cf7
+- *Entre dos vocales*, las separa. No se resbala de una a otra: **Shəʾōl** se dice *she-ʾOL*.
+@@ 83be6bad
+- *Cuando ninguna vocal la sigue*, se escribe y no se oye: *řoʾsh*, la cabeza, se dice *řosh*, de un solo golpe.
+@@ c00c55b9
+## Cuatro parejas que no hay que confundir
+@@ 7c10001f
+Estas parejas son palabras de verdad. Un sonido falso cambia la palabra.
+@@ c7bc88f0
+- *ʾéd*, el vapor, y *ʿéd*, el testigo.
+@@ 9f701295
+- *hāřāh*, encinta, y *ḥāřāh*, «se encendió», dicho de la ira.
+@@ 0a968abe
+- *kol*, todo, y *qōl*, la voz.
+@@ 90b71b26
+- *shām*, allí, y *sām*, «él puso».
+@@ 891861a9
+Y **ḥokhmāh** lleva los dos soplos a la vez: *ḥokh-MA*. La *ḥ* se hace en la garganta, la *kh* contra el paladar. ==Si suenan igual, una de las dos es falsa.==
+@@ 16e31d9f
+## Las letras que engañan al ojo
+@@ 6be64126
+Estas piden poco esfuerzo. Es su escritura la que puede engañar.
+@@ 3bf25fa1
+- *sh*: la del inglés «she», no la «ch» de «chico». *Shabbāth* empieza así.
+@@ 28a1763f
+- *w*: la *w* del inglés «week», con los labios redondeados. *Dāwid*: *da-WID*.
+@@ b3f6f0e0
+- *y*: suave, la «i» de «bien». *Yisřāʾél*.
+@@ eb6110b1
+- *h*: un verdadero soplo, como en el inglés *house*. En español es muda, aquí se oye: *ʾĔlohīm* se dice *ʾe-lo-HIM*, y no «elo-im». Al final de una palabra, casi nunca se oye.
+@@ 40700ac2
+- *g*: siempre la de «gato», nunca la de «gente», incluso ante *i* y *é*: **gibbōř**.
+@@ ad659e42
+- *s*: siempre la de «sol», también entre dos vocales: **ḥèsèd** no lleva ningún zumbido.
+@@ fb437371
+- *z*: zumba, como en el inglés «zoo»; ni «zapato» ni «sol».
+@@ 764c50d9
+- *b*, *d*, *f*, *k*, *l*, *m*, *n*, *p*, *t*: como en español, con la be de «barco» y la de de «dos» siempre firmes. La *v* es la del inglés «very», los dientes sobre el labio; no es una be.
+@@ 45008b39
+==Todas las letras se dicen, incluso la última.== El español deja caer a veces el final, y «verdad» se oye «verdá»; el hebreo, nunca. **ḥèsèd** termina en una *d* que se oye, **bəřīth** en una *th* que se oye.
+@@ 79b67b59
+## Las letras con dos sonidos
+@@ 867e0a4f
+Cuatro letras cambian de sonido según tengan o no un punto en medio. No tienes que adivinar nada: la ONT escribe ya el sonido correcto.
+@@ 0f11d248
+- בּ se dice *b*, y ב se dice *v*.
+@@ 368be797
+- כּ se dice *k*, y כ se dice *kh*.
+@@ 92c80896
+- פּ se dice *p*, y פ se dice *f*.
+@@ 2b0cfaf7
+- תּ se dice *t*, y ת se dice *th*.
+@@ 6876fc48
+Por eso una misma palabra cambia a veces de una frase a otra. *bohū*, el vacío, se convierte en *vohū* en *wā-vohū*, «y vacío» (*Genèse* 1:2), porque la precede una vocal. ==La palabra es la misma; su primera letra se ha suavizado.==
+@@ cc7e26c5
+Otra letra se divide en dos por el lugar de un punto encima: שׁ se dice *sh*, y שׂ se dice *s*.
+@@ fbaa92fa
+## Las vocales
+@@ 8e6847ce
+En hebreo, la consonante es una letra, y la vocal un pequeño signo puesto debajo, encima o dentro. Aquí está cada signo bajo la letra א.
+@@ 8ed458fb
+### a — אַ pataḥ
+@@ 71f89dba
+La *a* de «pata». *ʿam*, el pueblo.
+@@ 916570b8
+### ā — אָ qamets
+@@ 05992f4e
+La misma *a*, llena, que se puede sostener. **ʾādām**: *ʾa-DAM*.
+@@ 1de5469b
+### é — אֵ tséré
+@@ b468b42a
+La *e* de «mesa», más bien cerrada. *shém*, el nombre.
+@@ f78f8a1c
+### è — אֶ segol
+@@ da62a31b
+La *e* de «perro», más abierta. **nèfèsh**: *NE-fesh*.
+@@ 101fd24c
+### i — אִ ḥiriq
+@@ dfff5f84
+La *i* de «mil». Con la letra י detrás, se escribe *ī* y se sostiene: *Dāwid*, pero **nāvīʾ**.
+@@ a4593a85
+### o — אֹ ḥolem
+@@ 28f1b786
+La *o* de «pozo». Con la letra ו, se escribe *ō* y se sostiene: **shālōm**.
+@@ b5069d05
+### u — אֻ qibbuts
+@@ e0b86bd3
+==La «u» de «luna», nunca la «u» muda de «queso».== Con la letra ו, se escribe *ū*: **řūaḥ** se dice *ŘU-aḥ*.
+@@ 921c5615
+### ə — אְ shva
+@@ 7161b646
+Una *e* brevísima, casi comida, como la segunda *e* de «veterano» dicha deprisa. **bəřīth**: *be-ŘITH*. La voz nunca se apoya en ella. Cuando este signo no se pronuncia, la ONT no escribe nada: *Yitsḥāq*.
+@@ 573fa121
+### ă — אֲ y sus dos hermanas
+@@ ced7d2bb
+Las letras de la garganta, ʾ, *h*, *ḥ* y *ʿ*, se dicen mal con una *e* comida. Toman entonces una vocal breve: *ă*, *ĕ* u *ŏ*. Es una *a*, una *e* o una *o* apenas posada. *ʾĔlohīm*: el primer trozo pasa muy deprisa.
+@@ 9a0e3ce6
+## La eme del final se cierra
+@@ 0c02339a
+En español, al final de una palabra, la eme se vuelve fácilmente ene. En hebreo, nunca. Una *a* seguida de una *m* se dice *a*, luego *m*:
+@@ 63bdd379
+- **ʾādām** termina en eme, no como «Adán»;
+@@ c8699780
+- **shālōm** termina en eme, no como «salón»;
+@@ 1836fa4a
+- *ʾāmén*, en cambio, termina en ene, como nuestro «amén».
+@@ 9bb36038
+==Es un error muy frecuente en español==, y fácil de corregir: cierra los labios en la *m*, toca los dientes con la lengua en la *n*.
+@@ 78ef6fa5
+## Sostener una vocal, o pasarla deprisa
+@@ d4d832d0
+Bastan dos casos.
+@@ f841c020
+- ==Se sostiene== si la voz se apoya en ella, o si su trozo termina en ella: *shā-LŌM*, las dos se sostienen.
+@@ 6f6ab10e
+- ==Se pasa deprisa== si su trozo termina en consonante y no está acentuado: la *o* de *ḥokh-MA*, la *i* de *mits-ŘA-yim*.
+@@ 1c0372a8
+La barra de *ī*, *ō*, *ū* dice otra cosa: que una letra, en el texto hebreo, acompaña a la vocal. La de *ā* dice que el signo es un qamets.
+@@ d61522f1
+## Las letras dobles
+@@ c66530b9
+Una letra escrita dos veces se sostiene un instante, como en italiano. **mabbūl**: cierra los labios en la primera *b*, espera, abre en la segunda. *Shabbāth*: *shab-BATH*.
+@@ e0f0ec8f
+==Hay un doble que no se escribe.== Después de *ha-*, que quiere decir «el», «la», «los» o «las», la consonante siguiente se sostiene también. *ha-shāmayim*, los cielos, se dice *hash-sha-MA-yim*. Lo mismo ocurre después de *wa-* ante un verbo: *wa-yoʾmèř*, «y dijo», se dice *way-YO-meř*. Las letras de la garganta y la *ř* no se duplican: *hā-ʾāřèts*, *ha-ʾA-řets*.
+@@ 697d9502
+## La pequeña *a* del final
+@@ 9eb150a7
+**Řūaḥ** se dice *ŘU-aḥ*. La *a* no pertenece a la palabra. La boca está redondeada en la «u», y tiene que abrirse para soplar la *ḥ*: al abrirse, deja pasar una pequeña *a*. Se la llama *pataḥ furtivo*.
+@@ 58afd680
+==La voz nunca se apoya en ella==: *Noaḥ* se dice *NO-aḥ*, y *Yéshūaʿ* se dice *ye-SHU-aʿ*.
+@@ 58c1f97c
+## Cortar una palabra en trozos
+@@ 9bc542ae
+- Cada trozo empieza por una consonante y lleva ==una sola vocal==.
+@@ 31fbd58f
+- Una consonante entre dos vocales va con la segunda: *shā-lōm*.
+@@ cc558b08
+- Dos consonantes seguidas se reparten: *mal-ʾākh*, *yits-ḥāq*.
+@@ 61a2c295
+- *sh*, *ts*, *kh* y *th* cuentan como una sola consonante: *nè-fèsh*.
+@@ 613f052c
+- Una vocal breve, *ə* o *ă*, forma un pequeño trozo muy corto: *bə-řīth*.
+@@ 03dd4d13
+## Dónde apoyar la voz
+@@ 56f95324
+Los escribas anotaron, en cada palabra, la sílaba donde la voz se apoya. Es ==la última tres veces de cada cuatro, y la penúltima una vez de cada cuatro==. Cuatro preguntas bastan para encontrarla casi siempre.
+@@ a4c9f759
+1. ==¿Termina la palabra en *-ayim*?== Apoya la voz en la *a*: *MA-yim*, *mits-ŘA-yim*, *sha-MA-yim*.
+@@ d869706c
+2. ==¿Son sus dos últimas vocales *è-è*, *é-è* u *o-è*, con una consonante al final?== Apoya la voz en la primera de las dos: *ME-lekh*, *SE-feř*, *QO-desh*. Esto no vale ni para *-èh*, ni para *-hèm*, *-khèm* y *-tèm*: ahí la voz se apoya en el final, como en *mo-SHE*.
+@@ 8b5acace
+3. ==¿Termina en *-èkhā*, *-èhā*, *-énū* o *-āhū*?== Apoya la voz en la vocal que abre la terminación: *ʾe-lo-HE-nu*, *yiř-me-YA-hu*.
+@@ eda5daa4
+4. ==Si no, apoya la voz en la última==: *sha-LOM*, *ʾav-řa-HAM*, *to-ŘA*. La pequeña *a* del final no cuenta.
+@@ c0c07a9c
+Hemos probado estas cuatro reglas en todo el texto hebreo, más de doscientas mil palabras. ==Aciertan 88 veces de cada 100.== Para las demás, hay que mirar: cada ficha del léxico escribe en mayúsculas la sílaba donde la voz se apoya, tal como la lleva el texto.
+@@ 47316f1c
+## Nueve palabras descompuestas
+@@ 37f16ed1
+Di cada línea en voz alta antes de pasar a la siguiente.
+@@ d39671fc
+### shālōm — שָׁלוֹם
+@@ 617b6adf
+Dos trozos: *shā*, *lōm*. El final va acentuado.
+@@ f32d691d
+*sh* del inglés «she», *a* sostenida. *l*, *o* sostenida, y los labios se cierran en la *m*.
+@@ 6b975be6
+*LOM*. *sha-LOM*.
+@@ 58c83fb0
+### ʾĔlohīm — אֱלֹהִים
+@@ 4f2154f4
+Tres trozos: *ʾĕ*, *lo*, *hīm*. El final va acentuado.
+@@ fc6fe4da
+El primero pasa muy deprisa. La *h* del tercero se sopla: es la que se olvida.
+@@ e8806a5e
+*HIM*. *lo-HIM*. *ʾe-lo-HIM*.
+@@ 4c0a0104
+### bəřīth — בְּרִית
+@@ fff76adc
+Dos trozos: *bə*, *řīth*. El final va acentuado.
+@@ a33287eb
+La *e* casi se come. La *ř* rueda en la punta de la lengua. La lengua termina contra los dientes, y el aire pasa.
+@@ b58647ed
+*ŘITH*. *be-ŘITH*.
+@@ 0a136daa
+### ḥèsèd — חֶסֶד
+@@ 7b1a8c5c
+Dos trozos: *ḥè*, *sèd*. Es la regla 2: el primero va acentuado.
+@@ 8821103a
+El vaho sobre el vidrio, luego *e*. Una *s* de «sol». La *d* final se oye.
+@@ b314a5fe
+*ḤE*. *ḤE-sed*.
+@@ 135ca973
+### ḥokhmāh — חָכְמָה
+@@ 6336a056
+Dos trozos: *ḥokh*, *māh*. El final va acentuado.
+@@ 0e029b25
+Un soplo en la garganta, una *o* breve, un roce contra el paladar, luego *ma* sostenida. La *h* final no se oye.
+@@ fc8c4e6f
+*MA*. *ḥokh-MA*.
+@@ 392410c3
+### Mitsřayim — מִצְרַיִם
+@@ 0d3796b3
+Tres trozos: *mits*, *řa*, *yim*. Es la regla 1: el medio va acentuado.
+@@ 8cd22b3f
+*mits* termina de un solo gesto, luego la lengua hace rodar la *ř*. *yim* termina con los labios cerrados.
+@@ 4e6588e6
+*ŘA*. *ŘA-yim*. *mits-ŘA-yim*.
+@@ 7de93da9
+### Yaʿăqov — יַעֲקֹב
+@@ 28376182
+Tres trozos: *ya*, *ʿă*, *qov*. El final va acentuado.
+@@ 13d07fd5
+En medio, la garganta se cierra y la voz pasa, muy deprisa. Luego una *q* del fondo, y una *v* que se oye.
+@@ 5c9cee32
+*QOV*. *ʿa-QOV*. *ya-ʿa-QOV*.
+@@ a1a78880
+### řūaḥ — רוּחַ
+@@ cccd4d02
+Un trozo lleno, *řū*, y la pequeña *a* del final.
+@@ 97252ffe
+La lengua rueda, los labios se redondean en la «u». Se abren, pasa una pequeña *a*, y se sopla.
+@@ 5363d60e
+*ŘU*. *ŘU-aḥ*.
+@@ e9304f44
+### bə-řéʾshīth — בְּרֵאשִׁית
+@@ e73c373d
+Tres trozos: *bə*, *řéʾ*, *shīth*. El final va acentuado.
+@@ dc2a3be6
+La *ʾ* se escribe y no se oye. *sh* del inglés «she», *i* sostenida, y la lengua contra los dientes.
+@@ 61ad4a8d
+*SHITH*. *ře-SHITH*. *be-ře-SHITH*. ==Acabas de decir la primera palabra de la Biblia.==
+@@ 2ee3f6d2
+## Leer una frase entera
+@@ 1a76d644
+==La primera frase.== *Genèse* 1:1.
+@@ dcf1fe14
+*bə-řéʾshīth bāřāʾ ʾĔlohīm ʾéth ha-shāmayim wə-ʾéth hā-ʾāřèts*
+@@ 826fbbbf
+*be-ře-SHITH ba-ŘA ʾe-lo-HIM, ʾETH hash-sha-MA-yim we-ʾETH ha-ʾA-řets*
+@@ ce6cc10e
+Respira después de *ʾĔlohīm*: los escribas marcaron ahí el gran descanso del versículo.
+@@ e53a917f
+==Una frase corta.== *Genèse* 1:3.
+@@ b84ba0fc
+*wa-yoʾmèř ʾĔlohīm yəhī ʾōř wa-yəhī ʾōř*
+@@ b6228283
+*way-YO-meř ʾe-lo-HIM: ye-HI ʾOŘ. wa-ye-HI ʾOŘ*
+@@ 65486f9e
+==Una frase cantada.== *Psaumes* 133:1.
+@@ 1e91d8cd
+*hinnéh mah tōv ū-mah nāʿīm shèvèth ʾaḥīm gam yāḥad*
+@@ bf9b4d9c
+*hin-NE ma TOV u-ma na-ʿIM, SHE-veth ʾa-ḤIM gam YA-ḥad*
+@@ 238580b8
+«*Miren qué bueno y qué dulce es que unos hermanos habiten juntos.*»
+@@ 9257234d
+## El nombre de cuatro letras
+@@ 81cad25f
+**YHWH** se escribe con cuatro consonantes, y nosotros solo escribimos lo que sabemos. Los puntos que los escribas le dieron son de ordinario los de otra palabra, **ʾĂdonāy**, «mi Señor»: recordaban al lector que dijera esa palabra en su lugar. Si lees en voz alta, puedes hacer como ellos: *ʾa-do-NAY*. La ficha de **YHWH** dice lo que se sabe de su pronunciación, y lo que se ignora.
+@@ cb29cb6f
+## Los siete errores que hay que evitar
+@@ 43636453
+- Decir la *r* suave de «pero». La del hebreo rueda en la punta de la lengua, como en «perro».
+@@ e39cbf40
+- Cambiar la eme del final en ene: «Adán», «shalón».
+@@ cb0eb633
+- Decir la *v* como en «vaca». Es la del inglés «very».
+@@ 8c706ce6
+- Olvidar la *h* de *ʾĔlohīm* y de *ʾAvřāhām*.
+@@ b350ab6a
+- Comerse la última consonante.
+@@ aa8bf3fa
+- Decir *s* en lugar de una *z*: la zeta hebrea zumba.
+@@ f87cc0b6
+- Apoyar la voz donde lo haría el español. En hebreo, un trozo de la palabra domina a los demás, y es casi siempre el último.
+@@ cd9763c8
+## Practicar
+@@ 1dc2894a
+1. Toma una sola palabra. Di primero el trozo acentuado, luego añade lo que viene antes, trozo a trozo. Así están escritas las nueve palabras de más arriba.
+@@ 99b2ae66
+2. Dila despacio cinco veces, luego a velocidad normal.
+@@ 5ffedcbd
+3. Grábate con tu teléfono, y vuelve a escucharte siguiendo la ficha.
+@@ d03fbada
+4. ==Un sonido nuevo por día basta.== Empieza por la eme del final y la última consonante: no piden ningún gesto nuevo, y ya se te entenderá mejor.
+@@ 97370311
+Para oír un hebreo muy cercano, escucha [*Genèse* 1, versículos 1 a 13, leído por Alex Foreman](https://doi.org/10.11647/OBP.0163.06). Es la lectura de Tiberíades: la sección siguiente dice en qué se diferencia de la nuestra.
+@@ 7334be90
+## Allí donde Tiberíades decía otra cosa
+@@ f30d3be4
+Los puntos y los acentos del texto vienen de escribas que vivían en Tiberíades, a comienzos de la Edad Media. Su manera de leer es la mejor conocida. La nuestra se aparta de ella en algunos sonidos.
+@@ d1651441
+- *w*: en Tiberíades se decía ya *v*. Los nombres escritos en griego y en latín antes de ella suponen una *w*, y los judíos de Irak y del Yemen la han conservado (Khan, páginas 188 a 190).
+@@ f733cc4f
+- *ř*: en Tiberíades se decía a menudo en la garganta (Khan, página 223). Antes, rodaba.
+@@ 6d10289f
+- *ā*: en Tiberíades era una *o* muy abierta, como en el inglés «law» (página 244). Los griegos, mucho antes, escriben ese sonido con una *a* (página 253).
+@@ d4b18b7c
+- *ə*: en Tiberíades era las más de las veces una *a* breve (página 305). Los griegos y los latinos la escriben a menudo con una *e* (páginas 306 y 307).
+@@ 0ff1e67b
+- *d* y *g* sin punto se suavizaban: *d* se convertía en la *th* del inglés *this*, *g* en un roce de la garganta (páginas 154 a 156). La ONT no anota esa diferencia.
+@@ 155d7966
+- *ts*: en Tiberíades era una *s* espesa, la ص del árabe (página 220). La ONT conserva la *ts* que se oye en el hebreo de hoy.
+@@ 89dd55d0
+- *t* se escribe de dos maneras en hebreo, ט y תּ. La primera era más espesa, como la ط del árabe (página 199). La ONT escribe *t* para las dos.
+@@ 2b3376ec
+Nadie grabó la voz de un antiguo hebreo. Se la recupera por cuatro caminos: las lenguas hermanas, los nombres hebreos escritos en griego y en latín, los tratados de los gramáticos de la Edad Media, y las lecturas judías que siguen vivas.
+@@ 07b89e74
+- [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163), volumen I, 2020. Es el estudio de referencia sobre la lectura de Tiberíades, de donde vienen los puntos del texto. Para cada letra: *v* página 150, *w* página 171, *ḥ* página 193, *kh* página 204, *ʿ* página 209, *q* página 221, *ř* página 223, *th* página 237. Las vocales se describen en la página 244, su duración en la página 268, la *e* comida en la página 305, la pequeña *a* del final en la página 289. *Genèse* 1 está transcrito ahí sonido a sonido a partir de la página 614; se ve en él la consonante duplicada después de *ha-* y *wa-*.
+@@ 3e59c9b6
+- [Carlo Meloni, *The Resh Riddle*](https://en-humanities.tau.ac.il/sites/humanities_en.tau.ac.il/files/media_server/humanities/linguistics/Dissertations%20and%20Theses/%D7%A7%D7%A8%D7%9C%D7%95%20%D7%9E%D7%9C%D7%95%D7%A0%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%AA%20%D7%AA%D7%96%D7%94.pdf), Universidad de Tel Aviv, 2021. La *r* rodada de los orígenes, páginas 61 a 67; su paso a la garganta, páginas 67 a 72. En la página 36 se recoge una opinión contraria: Gumpertz pensaba que la *r* de garganta era la primera.
+@@ 9ac2cc9e
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los acentos están contados palabra por palabra: 75 % en la última sílaba, 25 % en la penúltima. Las cuatro reglas de más arriba se han probado con esos mismos acentos.
+@@ 5d4e2a3c
+## Un día apartado de los otros
+@@ ac03f06e
+Todo está hecho. El cielo, la tierra, los animales, el hombre. Queda un día, y **ʾĔlohīm** no fabrica nada en él. «*Bendijo el séptimo día y lo* qādash» (*Genèse* 2:3).
+@@ 5dd8ae6f
+Es la primera vez que la Biblia emplea este verbo, y ==la única vez en todo el *Génesis*==. La primera cosa puesta aparte no es un templo, ni un objeto, ni un hombre. ==Es un día.==
+@@ c7d38485
+*Qādash* (קָדַשׁ) significa ==ser o volverse **qodèsh**==, reservado. En la forma intensiva, la de este versículo, el verbo significa ==hacer que algo lo sea==: poner aparte.
+@@ d666fc0e
+## ¿Cómo se pone aparte?
+@@ 2e739ea2
+El verbo es frecuente, y cada vez hay algo que hacer.
+@@ a3d9f888
+- El pueblo se acerca al [[Sinai|Sīnay]]. Hay que lavar la ropa (*Exode* 19:10). Y la montaña recibe un límite, que no se pasa (19:12, 23).
+@@ e32bb585
+- Se levanta la Morada en el desierto. Se derrama el aceite de unción sobre ella y sobre sus utensilios, y todo se vuelve **qodèsh** (*Exode* 40:9).
+@@ b0b5396a
+- Se eligen ciudades donde podrá refugiarse el que mató sin querer. El texto dice que se las *qādash* (*Josué* 20:7).
+@@ af90a193
+- Antes de que un niño nazca, **YHWH** lo pone aparte: «*Antes de que salieras del vientre, te puse aparte, te di como **nāvīʾ** a los **gōyim***» (*Jérémie* 1:5).
+@@ fa464f2d
+Agua, un límite, aceite, una palabra. ==Lo que cambia es a quién pertenece la cosa desde ahora.==
+@@ 8e586a8e
+## Lavar, reservar
+@@ d873487f
+El acadio tiene el mismo verbo. Ahí significa ==limpiar, purificar para un rito==, y también ==consagrar a un dios==. Los babilonios purificaban así un templo, un hacha de oro, y hasta la arcilla del alfarero.
+@@ d3e5d8f5
+El hebreo conserva un poco de las dos cosas: en el [[Sinai|Sīnay]], uno se lava y se mantiene a distancia. ¿Cuál era el primerísimo sentido, estar limpio o estar separado? Los diccionarios dicen «separar», con un «quizá».
+@@ 6ced029a
+## Observar un día
+@@ f12f3239
+En las diez palabras, el verbo vuelve, y esta vez es para el hombre: «*Acuérdate del día del* shabbāth, *para que lo* qaddésh» (*Exode* 20:8).
+@@ ee0b8924
+**ʾĔlohīm** había puesto aparte ese día al comienzo. ==Al hombre le pide que no vuelva a ponerlo con los otros.==
+@@ 95923a8f
+**qodèsh**, lo que está puesto aparte. *qādōsh*, la palabra que lo califica. *bādal*, separar. **kohén**, el que se ocupa de ello.
+@@ d781df3e
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. El verbo aparece allí 173 veces. En el *Génesis*, una sola vez, en 2:3.
+@@ 4b3db400
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la raíz קדשׁ: quizá, en el origen, la idea de separar; luego el verbo: estar puesto aparte, consagrar.
+@@ 50e3f98b
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen Q, 1982, página 46, en la entrada *qadāšu*: limpiar, purificar para un rito, consagrar.
+@@ 8f648ab9
+Una mujer de Shūném se ha fijado en un hombre que pasa a menudo delante de su casa. Es ʾĔlīshāʿ, y ella dice a su marido: «*Sé que es un hombre de **ʾĔlohīm**,* qādōsh» (*2 Rois* 4:9).
+@@ f820f0b1
+¿Qué hace con ese descubrimiento? No le hace cumplidos. Manda construir un pequeño cuarto en el techo, con una cama, una mesa, un asiento y una lámpara (4:10). ==Para un hombre que no es como los demás, hace falta un lugar aparte.==
+@@ 4df96f7d
+Eso es lo que dice la palabra *qādōsh* (קָדוֹשׁ): ==puesto aparte, reservado==. Es la explicación más corriente, y los textos la muestran bien. El origen lejano de la raíz, en cambio, no es seguro.
+@@ 7563d134
+## ¿Quién es qādōsh?
+@@ 79dfe57c
+La palabra se emplea para personas, lugares, días. Un pueblo entero (*Exode* 19:6). Un día de fiesta en que no se debe llorar (*Néhémie* 8:9). Agua, en una vasija de arcilla (*Nombres* 5:17).
+@@ 13160dd5
+El agua no tiene virtud. ==Está reservada.== Nuestra palabra «santo» hace pensar en una persona admirable. La palabra hebrea empieza de manera más sencilla: esto ya no es para el uso ordinario.
+@@ bc6956be
+## Qādōsh, tres veces
+@@ fede6054
+Pero la palabra va más alto, y es ahí donde es más frecuente. En el templo, Yəshaʿyāhū oye a unos *səřāfīm* gritarse el uno al otro: «Qādōsh, qādōsh, qādōsh, **YHWH** *de los ejércitos*» (*Ésaïe* 6:3).
+@@ 45c73e26
+A él nadie lo ha puesto aparte. ==Es otro, por sí mismo.== Un versículo de *Oseas* lo dice en pocas palabras: «*Soy Dios y no un hombre, en medio de ti soy* qādōsh» (*Osée* 11:9). El libro de Isaías hizo de ello un nombre, «*el* qādōsh *de Yisřāʾél*», que repite veinticinco veces.
+@@ 3783c70a
+¿Qué siente Yəshaʿyāhū ante él? «*¡Ay de mí! Soy un hombre de labios impuros*» (*Ésaïe* 6:5).
+@@ 201dd757
+## «Sean qədoshīm»
+@@ 3e606c31
+«*Sean* qədoshīm, *porque yo soy* qādōsh, *yo, **YHWH** su* **ʾĔlohīm**» (*Lévitique* 19:2).
+@@ fd7c6394
+Uno espera oraciones. Lo que sigue habla del prójimo: dejar al pobre el borde del campo, pagar al obrero antes de la mañana, no insultar a un sordo, tener balanzas justas. ==Estar aparte se ve en la manera de tratar a los demás.==
+@@ 5890d760
+Un capítulo más adelante, el texto se explica a sí mismo: «*Los he separado de los pueblos para que sean míos*» (*Lévitique* 20:26). Separados, y de alguien: ==la palabra sostiene las dos cosas==.
+@@ 0e04b9d3
+**qodèsh**, lo que está reservado. *qādash*, el verbo: poner aparte. **tāhōř**, el estado que permite acercarse. **Řūaḥ ha-Qodèsh**.
+@@ bf2db901
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 118 veces, 38 de ellas en *Isaías*, donde «*el* qādōsh *de Yisřāʾél*» vuelve 25 veces.
+@@ 28272bbe
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada קָדוֹשׁ: sagrado, santo; Dios, como separado y elevado; luego los lugares, las personas, los días. En la raíz: quizá, en el origen, la idea de separar.
+@@ 8f8a2f94
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la raíz קדשׁ: el primer sentido es «probablemente» separar.
+@@ 6a3d8590
+## Uno no va, uno es llamado
+@@ 5aad3687
+Una palabra española traduce casi siempre ==qāhāl== (*qāhāl* / קָהָל): «asamblea». No es falso, y le falta algo. Entre nosotros, una asamblea es un grupo de gente reunida, y se supone que decidieron venir.
+@@ 6d0bbd62
+El ==qāhāl== es primero una reunión ==que alguien ha convocado==. El verbo que lo acompaña dice esa llamada. La raíz se relaciona, además, con *qōl*, ==la voz==: un ==qāhāl== sería gente a la que una voz ha hecho venir. Es probable, no está probado.
+@@ ab6dd213
+## El día del qāhāl
+@@ c8785715
+El Deuteronomio tiene una expresión para un día preciso: *yōm ha-qāhāl*, «*el día del ==qāhāl==*» (Deutéronome 9:10). Es el día en que un pueblo salido de la esclavitud está de pie ante una montaña, en el desierto.
+@@ 91a0847e
+Y así comenzó ese día. **YHWH** dice a [[Mosheh|Moshèh]]: «*haqhèl lī ʾèth hā-ʿām*» (הַקְהֶל לִי אֶת הָעָם), «*==convócame== al pueblo, y les haré oír mis palabras*» (Deutéronome 4:10). Nadie propuso la reunión. Se traza un límite al pie del [[Sinai|Sīnay]], y cruzarlo es morir (Exode 19:12).
+@@ f66498b4
+## El verbo se escribe con las mismas letras
+@@ 78e1634e
+El texto hebreo emplea el nombre ciento veintitrés veces, y el verbo treinta y ocho veces. Sin sus puntos, nada los distingue: ==la llamada y los que vienen llevan las mismas letras==.
+@@ dd8a5e2d
+El verbo tiene dos formas, casi a partes iguales. El hiphil, *wa-yaqhél*, «y convocó», tiene por sujeto ==al que llama==: Moshèh, o los reyes Dāwid y Shəlomoh. El niphal, *wa-yiqqāhălū*, «y se reunieron», tiene por sujeto ==a los que vienen==.
+@@ 52835c23
+A veces nadie ha llamado. Al pie mismo del Sīnay, el pueblo se reúne contra ʾAhăřon y le reclama dioses que caminen delante de él (Exode 32:1). Más tarde, se reúnen contra Moshèh y ʾAhăřon juntos (Nombres 16:3 y 20:2). ==El verbo es el mismo; lo que falta es la voz que convoca.==
+@@ b0860c90
+## No dice si se reúnen para bien
+@@ aca195b7
+La palabra es más amplia que el culto. Es también una multitud que avanza: «*ahora este ==qāhāl== va a pacer todo lo que nos rodea, como el buey pace la hierba del campo*», dice [[Moʾav|Mōʾāv]] al ver llegar a Yisřāʾél (Nombres 22:4). Es el «*==qāhāl== de los malhechores*» (Psaumes 26:5), e incluso el de los **řəfāʾīm**, los muertos (Proverbes 21:16).
+@@ f3f80431
+==Lo que da su valor a la reunión es aquel de quien es.== De ahí la expresión *qəhal YHWH*, el ==qāhāl== de **YHWH** (Nombres 16:3).
+@@ c9977f3c
+Los traductores griegos tomaron sobre todo dos palabras. De ciento cinco usos que hemos comparado, escribieron *ekklēsia* sesenta y ocho veces y *sunagōgē* treinta y una veces. La primera dará «iglesia», la segunda «sinagoga».
+@@ 59b47e5b
+*Ekklēsia* no era una mala elección. En una ciudad griega, es la asamblea de los ciudadanos ==debidamente convocada==: la palabra viene de *ekklētos*, «llamado». La pérdida vino después, cuando «iglesia» empezó a nombrar una institución, luego un edificio. ==La llamada ya no se oye en ella.==
+@@ c05e6ac1
+## La misma palabra, de una montaña a otra
+@@ 63156ff6
+En el Sīnay, la presencia desciende ==sobre la montaña==, y el ==qāhāl== se mantiene ==al pie==. Un límite pasa entre los dos.
+@@ 46e947f9
+Los Hechos nombran a ese pueblo «*la* ekklēsia *en el desierto*» (Actes 7:38). Y Shāʾūl escribe a la *ekklēsia* de Corinto que el soplo de Dios ==habita en ella== (1 Corinthiens 1:2 y 3:16). La presencia ya no está por encima de aquellos a quienes llama: está ==dentro==.
+@@ 424f5516
+Traduce por «asamblea» de un lado y por «iglesia» del otro, y creerás leer dos cosas. Conserva la palabra, y verás lo que se ha movido. ==El pueblo se ha convertido en la montaña.==
+@@ 529203f4
+## Una palabra vecina, casi sin uso
+@@ 23eefded
+*Qəhillāh* (קְהִלָּה) solo aparece ==dos veces== (Deutéronome 33:4; Néhémie 5:7). Sale de la misma raíz y nombra también una asamblea. No se construye una distinción sobre dos usos: se señala, no se explica.
+@@ d9f752b5
+[[Sinai|Sīnay]], donde se pone la palabra. **kāvōd** y **Řūaḥ ha-Qodèsh**, para lo que desciende y para lo que permanece. **ʿōlām**, para lo que la nube esconde. Y la ḥuqqāh de los cuatro modos de presencia, cuyo cuarto estrato lleva esta palabra.
+@@ 30193371
+- ==El texto hebreo== del códice de Leningrado: 123 usos del nombre y 38 del verbo (20 en hiphil, 18 en niphal), contados uno por uno.
+@@ 86e7e00a
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada קָהָל: el consejo, el ejército, los exiliados que vuelven, la asamblea del culto, la multitud de los muertos.
+@@ dd09f6b2
+- ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, en la entrada קהל: el vínculo con *qōl*, «la voz», dado como probable. Señala otra opinión, que parte de un verbo árabe, «reprender».
+@@ 0551cbe5
+- [Liddell, Scott y Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%90%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B1), en la entrada ἐκκλησία: la asamblea debidamente convocada, luego la Iglesia, luego el edificio.
+@@ bf8e143d
+qahal · Qahal · ha-qahal · qehal · bi-qhal · qehalim · yom ha-qahal · kol ha-qahal · wa-yaqhel · wa-yiqqahel · wa-yiqqahalu · niqhalu · yaqhel · hiqhil · nuqhal · qehillah · qehillat
+@@ aee6524d
+## Piedras y palabras
+@@ 0c169a97
+El rey Dāwid deja su ciudad, vencido. Por la colina de enfrente, un hombre lo sigue. Se llama Shimʿī, y grita: «*¡Vete, vete, hombre de sangre!*» Tira piedras, tira polvo. El texto resume: él *qillél* (*2 Samuel* 16:5-13).
+@@ e30b1012
+Se traduce por «maldecir» o «insultar». Es acertado. Pero ==la raíz dice otra cosa: ser ligero==.
+@@ c615628d
+Bajo esta raíz se encuentra la ligereza más sencilla. La paloma sale del arca para ver «*si las aguas se han* qallū», si se han aligerado, si han bajado (*Genèse* 8:8). Y *qillél* (קִלֵּל), la forma intensiva, es ==tratar a alguien como una cosa sin peso==.
+@@ 484fd027
+## Pesado y ligero
+@@ 455765fa
+Lo contrario es *kāvéd*, ser pesado. Es la raíz de la **kāvōd**, el peso de una persona, su honor.
+@@ 2cc00005
+Un versículo pone los dos en la misma balanza. **YHWH** habla: «*A los que me dan peso, les daré peso; los que me desprecian serán ligeros*» (*1 Samuel* 2:30).
+@@ 3f7318f3
+Dos leyes se responden también. «*Da peso a tu padre y a tu madre*» (*Exode* 20:12). Y a la inversa, el que *qillél* a su padre o a su madre es castigado con la muerte (*Exode* 21:17). ==Honrar es dar peso. Maldecir es quitarlo.==
+@@ 1cc0a6f9
+## El sordo no oye
+@@ 0e43d1d4
+«*No* qallél *a un sordo*» (*Lévitique* 19:14).
+@@ 8d9f09fa
+¿Por qué esta ley? No oirá nada. Ni siquiera quedará herido. Pero ==se lo habrá tratado como nada==, y alguien más ha oído: «*Temerás a tu* **ʾĔlohīm**», añade el versículo.
+@@ db66d5d4
+## Después de las aguas
+@@ ffa92bfb
+[[Noaḥ]] ha salido del arca. **YHWH** respira el olor de la ofrenda y se dice: «*Ya no volveré a* qallél *la **ʾădāmāh** por causa del* **ʾādām**» (*Genèse* 8:21).
+@@ 29c76f80
+En el Jardín, el suelo había sido herido, pero con otra palabra: era *ʾāřūř* (*Genèse* 3:17). El texto no dice, pues, que la **ʾădāmāh** haya sido «aligerada» ese día. No se sabe si mira hacia el Jardín o hacia las aguas que acaban de cubrirlo todo. El final del versículo habla de las aguas: «*ya no heriré a todo viviente*».
+@@ aa288820
+Escucha sin embargo la raíz. Un poco más arriba, sirvió dos veces para las aguas: ellas *qallū*, se hicieron ligeras (8:8 y 8:11). Vuelve aquí en la forma intensiva, la de Shimʿī y sus piedras. ==Las aguas han perdido su peso, y **YHWH** dice que ya no tratará el suelo como una cosa que no lo tiene.==
+@@ b61f441b
+## Dos palabras para maldecir
+@@ d0809b97
+*Qillél* y *ʾāřūř* no son el mismo gesto. *Genèse* 12:3 los pone juntos — al que *qillél* a [[ʾAvram|ʾAvřām]], **YHWH** lo hará *ʾāřūř*. El hombre desprecia. **YHWH** responde con otra palabra, la que hirió a la serpiente y al suelo (*Genèse* 3:14, 17).
+@@ 82f4dabf
+**kāvōd**, el peso. *ʾāřūř*, la otra palabra. *bāřakh*, bendecir. **ʾădāmāh**, el suelo.
+@@ 5ab674c3
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La raíz aparece allí 82 veces. *Genèse* 8:21 es el único versículo donde este verbo tiene la **ʾădāmāh** por objeto.
+@@ 7ef88470
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada קָלַל: ser ligero, rápido, de poco valor; en la forma intensiva, maldecir, propiamente «hacer despreciable».
+@@ 5902dc10
+qillél
+@@ e8b064de
+## Diecisiete piezas de plata
+@@ 2b13c114
+Yəřūshālayim está sitiada. El rey ha hecho encerrar a Yiřməyāhū. Un primo viene a verlo, y le propone comprar un campo. Yiřməyāhū lo compra: pesa la plata, diecisiete piezas, firma, hace venir testigos (*Jérémie* 32:9-10).
+@@ 375814a5
+El verbo es *qānāh* (קָנָה): ==adquirir, comprar==. Es una palabra de mercado. Se *qānāh* un campo, un buey, una vasija de barro. E incluso la sabiduría: «*Adquiere la* **ḥokhmāh**» (*Proverbes* 4:7).
+@@ 19cf42d1
+## El hijo de una mujer
+@@ 668b190b
+El primer uso está en boca de una madre. [[Ḥawwah|Ḥawwāh]] acaba de dar a luz, y dice: «Qānīthī *un **ʾīsh** con **YHWH***» (*Genèse* 4:1). Nombra al niño [[Qayin]], y las dos palabras suenan casi igual.
+@@ e16be719
+¿Qué dice exactamente? He adquirido un hombre. O bien: he hecho un hombre. ==No se sabe.== Acaba de dar la vida, y dice que no fue ella sola.
+@@ b9dba8a8
+## El *qonéh* del cielo y de la tierra
+@@ ecbe935e
+[[Malki-tsedeq|Malkī-Tsèdèq]] bendice a [[ʾAvram|ʾAvřām]] «*por **ʾÉl ʿÈlyōn**,* qonéh *de los **shāmayim** y de la* **ʾèřèts**» (*Genèse* 14:19).
+@@ fe649dae
+¿Hay que leer «el que posee», o «el que ha hecho»? Los estudiosos lo discuten desde hace mucho.
+@@ e15b9062
+- Casi en todas partes, *qānāh* significa adquirir, poseer.
+@@ 656a99fb
+- Pero en unos pocos versos de poesía, con Dios por sujeto, parece decir ==crear==. «*Eres tú quien* qānāh *mis riñones, me tejiste en el vientre de mi madre*» (*Psaumes* 139:13). Y *Deutéronome* 32:6 — «*¿No es él tu padre, tu* qonéh? *Es él quien te hizo.*»
+@@ 59addaba
+- En Ugarit, antigua ciudad de la costa siria, el verbo vecino *qny* significa crear, producir.
+@@ 6afdf1a2
+El título mismo era conocido por los vecinos. En Karatepe, en el sur de Turquía, un jefe hizo grabar en fenicio una maldición contra quien arrancara su puerta. Invoca a *ʾl qn ʾrṣ*, «==El, que hizo la tierra==». Son casi las palabras de [[Malki-tsedeq|Malkī-Tsèdèq]].
+@@ 7abbf39a
+La ONT conserva los dos sentidos. ==Aquel que ha hecho una cosa, y de quien ella es.==
+@@ fc72fd20
+## El buey conoce al suyo
+@@ f68772fc
+El libro de Isaías se abre casi con esta palabra: «*El buey conoce a su* qonéh, *y el asno el pesebre de su amo. Yisřāʾél no conoce*» (*Ésaïe* 1:3).
+@@ a4f8e95f
+El buey no ha leído a los estudiosos. ==Sabe de quién es, y quién lo alimenta.==
+@@ 82664041
+[[Qayin]], cuyo nombre responde a este verbo. **ʾÉl ʿÈlyōn**, a quien se da el título. *bāřāʾ*, el verbo reservado a Dios.
+@@ 96924c83
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. El verbo aparece allí 85 veces.
+@@ b26f0eeb
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada קָנָה: adquirir, comprar; y, en poesía, Dios que da nacimiento, que crea (*Genèse* 14:19, 22; *Deutéronome* 32:6; *Psaumes* 139:13; *Proverbes* 8:22).
+@@ 5e44249e
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la raíz קנה: el ugarítico *qny*, crear, producir; el fenicio y el árabe, adquirir.
+@@ 86afa2c0
+- [*DEAPS*, ediciones digitales de textos arameos y fenicios, Universidad Estatal de Ohio](https://deaps.osu.edu/text_objects/11466), inscripción de Karatepe, texto fenicio, línea 58 de la edición: *ʾl qn ʾrṣ*, traducido «El creador de la tierra».
+@@ f05a4093
+Dos hombres están en los dos extremos de un campo, y uno ==llama== al otro. Ese es el gesto de partida: ==qāřāʾ== (*qāřāʾ* / קָרָא) es hacer llegar la voz hasta alguien.
+@@ 6455ec37
+De ahí vienen sentidos que el español separa. Se grita, se llama, se convoca. Se proclama ante una ciudad. Se nombra. Y ==se lee==, porque leer, en ese mundo, se hace en voz alta: Moshèh toma el libro de la **bəřīth** y *qāřāʾ* «*a los oídos del pueblo*» (Exode 24:7).
+@@ 2a9109b8
+## Nombrar es instalar
+@@ 7a2ba398
+**ʾĔlohīm** separa la luz de la oscuridad, luego ==qāřāʾ== a una día y a la otra noche (Genèse 1:4-5). Nosotros creemos ver un gesto secundario, una etiqueta puesta después.
+@@ 11d20980
+En ese mundo, el nombre cuenta de otro modo. *Enūma eliš*, el gran poema babilonio de la creación, se abre con estas palabras: «*Cuando, en lo alto, los cielos aún no habían sido nombrados, y abajo la tierra no había recibido nombre…*». Mientras nada tiene nombre, nada está todavía en su lugar. Separar traza la frontera; ==qāřāʾ== ==instala en el oficio== lo que la frontera delimita.
+@@ 07b93e71
+Es también un acto de autoridad. Antes incluso de tener compañera, el **ʾĀdām** recibe este trabajo: **YHWH** **ʾĔlohīm** lleva ante él a los vivientes «*para ver cómo los* qāřāʾ» (Genèse 2:19). Lo que él dice se convierte en su **shém**. Se le confía una parte del gobierno, y se ejerce con la voz.
+@@ fcc064d2
+## El nombre recibido, el nombre que uno se hace
+@@ 147c70c8
+Es lo que da su peso a los cambios de nombre. «*Ya no se* qāřāʾ *tu* **shém** *ʾAvřām*», dice **YHWH**, «*tu* **shém** *será ʾAvřāhām, porque te hago padre de una multitud de* **gōyim**» (Genèse 17:5). El encargo cambia, y el nombre con él.
+@@ d632b730
+Los constructores de la torre, en cambio, quieren *hacerse* un **shém** (11:4). Nadie los ha llamado. Y el relato se cierra con el verbo: «*por eso se* qāřāʾ *su* **shém** Bāvèl» (11:9). ==La ciudad recibe un nombre, pero no es el que ellos querían.==
+@@ 043e61a4
+## Llamar a YHWH
+@@ 6b5708ae
+Cuando un hombre se vuelve hacia **YHWH**, el hebreo emplea también este verbo: *qāřāʾ bə-shém YHWH*, llamar por el **Shém** de **YHWH**. Se lee desde Genèse 4:26, luego con ʾAvřām ante el altar de Béth-ʾÉl (12:8).
+@@ 3f9aa24b
+- ==El texto hebreo== del códice de Leningrado: 735 usos del verbo.
+@@ 8691183f
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada *qāřāʾ*: llamar, proclamar, leer, convocar, nombrar.
+@@ 66df97b0
+- [*The Assyrian Dictionary of the Oriental Institute of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen N, primera parte, página 34. Los dos primeros versos de *Enūma eliš* se citan y traducen ahí, en el verbo *nabû*, «nombrar».
+@@ 347b50b0
+wa-yiqraʾ · wa-tiqraʾ · qaraʾ · wa-yiqraʾu · wa-yiqraʾ be-shem YHWH · qoreʾ
+@@ b80a0145
+## El pan que no se come
+@@ 5eab47c4
+Dāwid huye de Shāʾūl. Tiene hambre, y entra en un santuario: «Dame cinco panes.» El **kohén** está en un apuro. «*No tengo pan* ḥol *a mano, solo hay pan **qodèsh***» (*1 Samuel* 21:5 (21:4)).
+@@ 62d94320
+Dos clases de pan. El primero es *ḥol*, ordinario: se come. El segundo fue puesto ante **YHWH**, y se retira el día en que se pone pan caliente en su lugar (21:7 (21:6)). Es pan, como el otro. ==Pero ya no es de todo el mundo.==
+@@ b157e088
+**Qodèsh** (קֹדֶשׁ) quiere decir eso: ==lo que está reservado a Dios, y el estado de lo que está reservado==. Y ese día, el **kohén** dio el pan al hombre que tenía hambre.
+@@ be8dbb8e
+## Separar los dos
+@@ 043c9d67
+Aprender a distinguir los dos es un oficio. Es el de los hijos de ʾAhăřon: «*separar entre el **qodèsh** y el* ḥol, *entre lo impuro y lo* **tāhōř**» (*Lévitique* 10:10).
+@@ 16f8244a
+Nuestra palabra «santidad» hace pensar en una gran cualidad moral. En la Biblia, el **qodèsh** puede ser un terreno, un aceite, una vestidura, una porción de carne. ==No se pregunta si la cosa es buena. Se pregunta de quién es.==
+@@ 0635bbc9
+## «Quítate las sandalias»
+@@ fb0763a9
+La primera vez que aparece esta palabra, un pastor camina detrás de sus ovejas. Una zarza arde. Una voz lo detiene: «*Quítate las sandalias de los pies, porque el **māqōm** donde estás de pie es una **ʾădāmāh** de* **qodèsh**» (*Exode* 3:5).
+@@ 5458435e
+Es tierra del desierto, como la de al lado. Nadie la ha consagrado. ==Alguien está ahí, y el suelo ya no es el mismo.==
+@@ e5033a4d
+El *Génesis*, por su parte, nunca emplea este nombre. Solo tiene el verbo, una vez, para el séptimo día (*Genèse* 2:3).
+@@ f0bf14f6
+## Lo que no vuelve atrás
+@@ d44344e6
+El **qodèsh** no es una etiqueta que se pega y se despega. «*Todo lo que toca el altar se vuelve* **qodèsh**» (*Exode* 29:37): ==pasa por el contacto==.
+@@ b6ea66e5
+Un día, doscientos cincuenta hombres presentan incienso sin tener derecho a hacerlo, y mueren. Sus incensarios quedan. ¿Qué hacer con esos objetos? Ya no se pueden usar, no se pueden tirar, «*porque los presentaron ante **YHWH**, y se han vuelto* **qodèsh**». Los baten a martillo en láminas, y con ellas cubren el altar (*Nombres* 17:2-4 (16:37-39)).
+@@ 893ee7ed
+*qādōsh*, la palabra que califica. *qādash*, el verbo. **tāhōř**, el estado que permite acercarse. **Řūaḥ ha-Qodèsh**, que lleva esta palabra en su nombre.
+@@ 6bce67f0
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 466 veces. La primera está en *Exode* 3:5; ninguna está en el *Génesis*.
+@@ 3072f1d4
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada קֹדֶשׁ: lo que está aparte, sagrado; su contrario es חֹל, lo común, en *Lévitique* 10:10 y *1 Samuel* 21:5 (21:4).
+@@ 70250f04
+## Tres números, en el mismo orden
+@@ 7fbc6765
+El artesano tiene delante una caja de acacia. Le dictan: dos codos y medio ==su longitud==, un codo y medio ==su anchura==, un codo y medio ==su **qōmāh**== (*Exode* 25:10). Primero el suelo, en los dos sentidos. Luego lo que la cosa alcanza al alzarse.
+@@ 77dc5bd3
+La mesa, el altar, el atrio se dictan así. Y más tarde, la Casa que construye Shəlomoh, con sus columnas y sus bases. ==Treinta y dos de los cuarenta y cinco usos de la palabra== son una altura contada en codos.
+@@ 7a1adcdc
+La primerísima vez, es una caja que va a flotar. «*Trescientos codos la longitud de la* tévāh, *cincuenta codos su anchura, y treinta codos su **qōmāh***» (*Genèse* 6:15). [[Noaḥ]] recibe sus medidas en el orden en que [[Mosheh|Moshèh]] recibirá las del arca de acacia.
+@@ 1097ab88
+## Lo que se alcanza al estar de pie
+@@ c840534a
+**Qōmāh** (*qōmāh* / קוֹמָה) viene de **qūm**, levantarse, estar de pie. **Māqōm**, el lugar, viene también de ahí. La **qōmāh** se toma desde el suelo, hacia arriba: ==es la talla de lo que está de pie==.
+@@ 4399cc92
+Se dice, pues, también de los vivientes. Un hombre mira a la que ama: «*tu **qōmāh** se parece a la palmera*» (*Cantique* 7:8 (7:7)).
+@@ 2fbedd15
+## El más alto de la familia
+@@ f0833fd8
+Shəmūʾél llega a casa de Yishay. Debe encontrar allí a un rey. Entra el hijo mayor, y Shəmūʾél piensa: es él. **YHWH** lo detiene.
+@@ 1fa79b1e
+> «*No mires su apariencia, ni la altura de su **qōmāh**, porque lo he rechazado. […] El **ʾādām** ve lo que aparece a los ojos, y **YHWH** ve hasta el **lévāv**.*»
+@@ 80077921
+Es *1 Samuel* 16:7. El rey de antes ya le sacaba una cabeza a todo el pueblo (*1 Samuel* 10:23). Se sabe cómo acabó.
+@@ 6f274d95
+El libro emplea la palabra una segunda vez, y es precisamente para él. Shāʾūl no ha comido nada en todo el día. Acaba de oír que morirá mañana. Cae a tierra «*con toda la plenitud de su **qōmāh***» (*1 Samuel* 28:20). ==Toda esa talla, de golpe, tendida por tierra.==
+@@ 780ef35b
+## **qōmāh** y **govah**
+@@ 1d69b614
+El hebreo tiene otra palabra para la altura, **govah**. Las dos se encuentran a menudo, y sirven a veces para la misma cosa. Golyāth tiene un **govah** de seis codos y un palmo (*1 Samuel* 17:4). El versículo de Shəmūʾél dice incluso, palabra por palabra, «*lo alto de su **qōmāh***».
+@@ 5339a718
+La diferencia se ve por dentro. ==**Govah** puede subir hasta el **lév**==: «*Yəḥizqiyyāhū se rebajó, del **govah** de su **lév***» (*2 Chroniques* 32:26). Dice entonces el orgullo. La **qōmāh**, en cambio, sigue siendo una talla. Incluso para el gran cedro que van a talar, el reproche está en el otro verbo: «*te elevaste en **qōmāh***» (*Ézéchiel* 31:10).
+@@ 412aeff5
+Se puede ser alto sin ser altivo. ==**Qōmāh** es lo que se mide; **govah** es lo que puede subirse a la cabeza.==
+@@ 52de007e
+**qūm**, levantarse. **māqōm**, el lugar donde una cosa se tiene en pie. **govah** y **gāvah**, la otra altura.
+@@ 05401415
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los 45 usos están leídos uno por uno, y comparados con los de **govah**, **gāvoah** y **gāvah**.
+@@ a9f66719
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada קוֹמָה: «altura», y la talla de un hombre. La palabra está colocada ahí bajo **qūm**, «levantarse».
+@@ 1ba55048
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada קוֹמָה, para el mismo origen.
+@@ 87a102b4
+qomah · qomato · qomatah · qomatam · qomatekh · qomat · be-qomah · ha-qomah
+@@ 6fe1b089
+*QUM* — una sola sílaba.
+@@ 52ad508d
+## Ponerse de pie
+@@ be743f18
+Estabas sentado. Ahora estás de pie. ==Eso es todo el verbo.==
+@@ 3ad1deee
+[[Lot|Lōt]] está sentado a la puerta de [[Sedom|Sədom]] cuando llegan dos viajeros, al anochecer. Los ve, *wa-yāqom*, «*y se levanta*» para recibirlos (*Genèse* 19:1). *Qūm* (קוּם) no es más que eso. Y la Biblia va a hacer de él uno de sus verbos más empleados.
+@@ bef9730d
+## Levantarse para, levantarse contra
+@@ 2ae3dc0e
+Un hombre que se levanta va a hacer algo. El verbo no dice qué, y la frase siguiente lo revela.
+@@ 0cc0ac04
+- [[Lot|Lōt]] se levanta para abrir su casa.
+@@ 71dbb68b
+- [[Qayin]] se levanta en un campo: «*Se levantó contra* [[Hevel|Hèvèl]] *su hermano, y lo mató*» (*Genèse* 4:8).
+@@ 44fc30fa
+- [[ʾAvram|ʾAvřām]] recibe una orden: «*Levántate, recorre la **ʾèřèts***» (*Genèse* 13:17).
+@@ ca376df0
+==La acogida, el asesinato, la partida empiezan con el mismo gesto.==
+@@ 58c3b944
+## Poner de pie
+@@ acb58da3
+Una forma del verbo significa ==hacer levantarse==. Se pone de pie la Morada, con sus tablones y sus columnas (*Exode* 40:18). Se alzan doce piedras en el [[Yarden|Yařdén]] (*Josué* 4:9). Y **YHWH** pone de pie una palabra: la cumple (*Jérémie* 29:10).
+@@ b07afe64
+En el *Génesis*, es sobre todo la **bəřīth** la que se pone de pie. De los dieciséis usos del verbo en los diecinueve primeros capítulos, ==siete tienen a **ʾĔlohīm** por sujeto y la **bəřīth** por objeto==: cuatro veces con [[Noaḥ]], tres veces en el capítulo donde [[ʾAvraham|ʾAvřāhām]] recibe su nombre.
+@@ 47591e11
+## Cortar, alzar
+@@ bf788eca
+De ordinario, sin embargo, una **bəřīth** se ==corta==. El hebreo dice *kāřath bəřīth*, y es con mucho el giro más frecuente. *Genèse* 15:18 lo emplea — ese día, **YHWH** «*cortó una* **bəřīth**» con [[ʾAvram|ʾAvřām]], después de que el fuego pasara entre los animales partidos.
+@@ 063ea69f
+Dos capítulos más adelante, el verbo cambia: «*Haré tenerse en pie mi* **bəřīth**» (*Genèse* 17:7). Algunos leen: la estableceré. Otros: la mantendré, puesto que ya existe. El texto no explica la diferencia.
+@@ b269c459
+La ONT conserva la imagen. ==Una cosa alzada se sostiene por aquel que la ha alzado.==
+@@ 93e4e1df
+## El lugar, y los que ya no se levantan
+@@ b772e86b
+De este verbo viene **māqōm**, el lugar: ==el sitio donde uno está de pie==.
+@@ 50bbae5d
+¿Y cuando uno cae? «*Caí, me he levantado*» (*Michée* 7:8). El verbo dice también eso. Pero *Amós* llora a la que «*ha caído y no volverá a levantarse*» (*Amos* 5:2), e *Ésaïe* 26:19 responde un día por los muertos: «*Se levantarán.*»
+@@ ef7d3c1f
+**māqōm**, el lugar. **bəřīth**, lo que se alza. **qōmāh**, la altura de lo que está de pie.
+@@ 2889b8c7
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. El verbo aparece allí 628 veces. La forma «hacer levantarse» tiene la **bəřīth** por objeto en *Genèse* 6:18, 9:9, 9:11, 9:17, 17:7, 17:19 y 17:21.
+@@ 047e0c41
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada קוּם: levantarse, estar de pie, mantenerse; y en la forma causativa, alzar, establecer, cumplir. La palabra מָקוֹם está colocada ahí bajo esta raíz: el lugar donde uno está de pie.
+@@ 23af6e29
+qum · qumu · qumi · wa-yaqom · wa-tiqom · wa-yaqumu · meqim · haqimoti · wa-haqimoti · ʾaqim · qum hithallekh ba-ʾarets · qūm hithhallékh bā-ʾāřèts
+@@ 1547c55a
+## El versículo, y lo que se hizo con él
+@@ 5657435b
+El hombre es hecho *tsèlèm*, y el versículo sigue enseguida: «*que* ==řādāh==» sobre los peces, las aves, los animales y toda la **ʾèřèts** (*Genèse* 1:26). Se traduce «que dominen». Con esta palabra, muchos se creyeron autorizados a tomarlo todo.
+@@ b9f451ae
+La mejor manera de saber lo que dice ==řādāh== (*řādāh* / רָדָה) es mirar ==quién lo hace, en el resto de la Biblia, y sobre quién==.
+@@ 2daa6101
+## Un verbo de amo y de rey
+@@ e009840c
+Es una palabra fuerte. No hay que suavizarla. Shəlomoh *řādāh* sobre todos los reyes de un lado del Río (*1 Rois* 5:4 (4:24)). Tres mil trescientos capataces *řādāh* al pueblo que talla las piedras del Templo (*1 Rois* 5:30 (5:16)). Cuando Yisřāʾél se extravía, son sus enemigos quienes lo *řādāh* (*Lévitique* 26:17).
+@@ b9426b69
+La palabra dice, pues, ==una autoridad real, que se hace obedecer==. No dice todavía si es buena.
+@@ 4c35649b
+## Lo que la Torá le prohíbe
+@@ 1a202db6
+Es la frase alrededor del verbo la que lo juzga. Un hermano caído en la miseria se vende a ti. Trabajará a tus órdenes. Pero: «*no lo ==řādāh== con brutalidad, temerás a tu* **ʾĔlohīm**» (*Lévitique* 25:43). La misma prohibición vuelve tres veces en el capítulo.
+@@ bf52f163
+Yəḥèzqéʾl retoma esas palabras contra los pastores de Yisřāʾél, es decir, sus jefes. A la oveja débil no la fortalecieron; a la enferma no la cuidaron; a la perdida no la buscaron. «*Las ==řādāh== por la fuerza y con brutalidad*» (*Ézéchiel* 34:4).
+@@ 8aaac717
+El Psaume 72 muestra el otro rostro. Desea al rey que *řādāh* «*de un mar al otro*», y dice por qué: ==«*porque libra al pobre que grita*»== (*Psaumes* 72:8, 12).
+@@ 5672d337
+## La estatua en la provincia
+@@ be44be5d
+Salmanasar III, rey de Asiria, toma la capital de un enemigo. Cuenta lo que hace después: una gran estatua de sí mismo como rey, que instala en el templo de la ciudad. La palabra que emplea, *ṣalmu*, es la hermana del hebreo *tsèlèm*. ==Allí donde el rey no está, su estatua dice quién reina.==
+@@ 181b31a5
+Ahora bien, *Genèse* 1:26 dice las dos cosas de un solo aliento — que el **ʾādām** sea *tsèlèm*, y que ==řādāh==. El hombre es ahí como una estatua viva, puesta en el dominio de otro. Gobierna, pero ==no gobierna para sí==.
+@@ 0daf7750
+Los antiguos comentaristas judíos oían la advertencia en el verbo mismo. Sin sus vocales, «*dominarán*» puede leerse también «*descenderán*». Si el hombre es digno de ello, escribe Rashi, domina a los animales; si no, cae más bajo que ellos.
+@@ 7c41acc5
+## El verbo de al lado
+@@ 7d28a554
+Dos versículos más adelante viene *kāvash*: «*llenen la **ʾèřèts** y kāvash-la*» (*Genèse* 1:28). También ese es rudo. En otros lugares se dice de un país conquistado (*Josué* 18:1), e incluso de gente reducida a la esclavitud (*Néhémie* 5:5). Un suelo que hay que desbrozar resiste, y el verbo lo sabe.
+@@ 228f20d9
+Pero justo después, el hombre solo recibe como alimento plantas y frutos (*Genèse* 1:29). ==Gobierna animales que no se le dan para comer.==
+@@ 5661adbd
+Y en el capítulo siguiente, el encargo cambia de palabras. Es puesto en el Jardín para *ʿāvad* y *shāmař*, servirlo y guardarlo (*Genèse* 2:15). Son los dos verbos que la Torá reúne para los hombres de Léwī, que guardan la tienda y sirven en ella (*Nombres* 3:7). ==El palacio y el santuario dicen el mismo oficio.==
+@@ ecbd08cd
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El verbo aparece allí 24 veces en este sentido, contadas una por una; un verbo de la misma forma significa raspar (*Juges* 14:9).
+@@ 390b8e0b
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas רדה, «tener autoridad, reinar, dominar», y כבשׁ, «someter, reducir a servidumbre».
+@@ 1c3498f9
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen Ṣ, 1962, en la entrada *ṣalmu*, p. 78-81: las estatuas de reyes, entre ellas la de Salmanasar III en la capital de un vencido.
+@@ 090f1b19
+- [Rashi sobre *Genèse* 1:26](https://www.sefaria.org/Rashi_on_Genesis.1.26), y antes de él [*Bereshit Rabbah* 8:12](https://www.sefaria.org/Bereishit_Rabbah.8.12), un comentario judío antiguo — dominar, o descender.
+@@ 7227ed40
+## El oro que se bate
+@@ 32f6af39
+Un artesano pone un trozo de oro sobre la piedra. Golpea. El oro se extiende, se hace lámina, tan fina que se la puede cortar en hilos y tejerlos en una vestidura (*Exode* 39:3).
+@@ e3642b73
+Ese gesto se dice *řāqaʿ*: ==batir un metal para extenderlo==. Y de ese verbo viene *řāqīaʿ* (רָקִיעַ), ==lo que está extendido por encima de nosotros==.
+@@ 055937a0
+Levanta los ojos. El azul parece liso y tenso de un borde al otro. El libro de *Job* conserva la imagen del taller: ¿extendiste con él las nubes, «*sólidas como un espejo de metal fundido*»? (*Job* 37:18)
+@@ 4a844c4f
+## Un muro entre dos aguas
+@@ 12396347
+En el segundo día, solo hay agua. **ʾĔlohīm** dice: «*Que haya un* řāqīaʿ *en medio de las aguas, y que separe las aguas de las aguas*» (*Genèse* 1:6).
+@@ d4b36feb
+Ese es su trabajo. Sostiene una parte de las aguas arriba, otra abajo, y ==deja en medio un espacio donde se puede vivir==. **ʾĔlohīm** lo llama **shāmayim** (1:8). Dos días más tarde, coloca en él las luminarias, como lámparas en un techo (1:14-17).
+@@ b5144743
+¿Se imaginaban los antiguos una verdadera bóveda, dura? Probablemente. Los traductores lo entendieron así: el griego dice *stereōma*, el latín *firmamentum*, algo firme. Pero el texto no se detiene en la materia. ==Dice para qué sirve.==
+@@ 676334b4
+## Una historia de Babilonia
+@@ 156c67c6
+Los babilonios contaban también unas aguas cortadas en dos. En su poema, el dios Marduk mata a Tiamat, la mar. La parte «*como una concha*». De una mitad hace un techo para el cielo, pone un cerrojo y guardias, y les ordena ==que no dejen salir sus aguas==.
+@@ fff20902
+En el *Génesis*, hay aguas arriba y una separación. ==No hay ni combate, ni cadáver, ni guardias.== Basta una palabra.
+@@ 2cde0b44
+## El día en que todo vuelve a abrirse
+@@ 8c855bbc
+Más tarde vienen las grandes aguas. «*Todas las fuentes del gran* təhōm *se partieron, y las ventanas de los **shāmayim** se abrieron*» (*Genèse* 7:11). El agua llega de abajo y de arriba.
+@@ 05abefe9
+La palabra *řāqīaʿ* no está en ese versículo. Pero se reconocen las dos reservas del segundo día, la de abajo y la de arriba (1:7). Lo que había sido separado se junta: ==la separación se deshace==. Y cuando todo se detiene, el texto vuelve a cerrar las dos mismas puertas, en el mismo orden: las fuentes del *təhōm*, luego las ventanas de los **shāmayim** (8:2).
+@@ af3b3d79
+## Por encima
+@@ 4699259a
+Yəḥèzqéʾl vio un *řāqīaʿ* de cerca. Estaba extendido por encima de cuatro vivientes, «*como el resplandor de un hielo temible*» (*Ézéchiel* 1:22). Y sobre ese hielo había un trono (1:26).
+@@ c35d5b21
+==Lo que es un techo para nosotros es un suelo para otro.==
+@@ 845f8cbf
+**shāmayim**, el nombre que recibe el *řāqīaʿ*. *təhōm*, las aguas de abajo. *bādal*, separar. **mabbūl**, las grandes aguas.
+@@ 4f9513d7
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 17 veces: nueve en *Genèse* 1, cinco en *Ezequiel*, dos en los *Salmos*, una en *Daniel*.
+@@ df1ed962
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada רָקִיעַ: una extensión sólida, como batida a martillo, que sostiene las aguas de arriba; el griego *stereōma*, el latín *firmamentum*. En la entrada רָקַע: batir, extender.
+@@ 4d88c49a
+- [*Enūma eliš*, el poema babilonio de la creación](https://crivoice.org/enumaelish.html), tablilla IV, versos 137 a 140, en una traducción inglesa basada en la de E. A. Speiser (1969): Marduk parte a Tiamat y retiene sus aguas.
+@@ b6d214d1
+raqiaʿ · raqiaʿ ha-shamayim · řəqīaʿ ha-shāmayim · řəqīaʿ ha-shāmāyim

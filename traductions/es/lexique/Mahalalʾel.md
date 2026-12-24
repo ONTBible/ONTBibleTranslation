@@ -1,0 +1,52 @@
+# Mahălalʾél, hijo de Qénān
+
+## Pronunciación
+
+*ma-ha-lal-ʾEL* — el acento va en *ʾEL*.
+
+- *h*: un soplo de verdad, como en el inglés *house*. No es muda.
+- *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
+
+## El shém
+
+*Mahălalʾél* (*Mahălalʾél* / מַהֲלַלְאֵל) reúne dos palabras: *mahălāl*, la alabanza, y **ʾÉl**. ==«La alabanza de **ʾÉl**»==. También se puede entender, con la Septuaginta: «el que alaba a **ʾÉl**».
+
+Ya conoces la raíz, *hālal*. Es la de *haləlū-Yāh*, «alaben a *Yāh*», el grito que abre varios salmos (*Salmos* 113:1). La palabra *mahălāl* misma es rara: solo se lee una vez, en un proverbio donde el hombre es puesto a prueba «*por la alabanza que recibe*» (*Proverbios* 27:21).
+
+## Dos generaciones después de la llamada
+
+En tiempos de [[ʾĔnōsh]], «*se empezó a llamar el **Shém** de* **YHWH**» (*Génesis* 4:26). [[ʾĔnōsh]] engendró a [[Qénān]], y [[Qénān]] engendró a Mahălalʾél. ==Dos generaciones después de la llamada nace un hombre cuyo nombre es una alabanza.==
+
+El texto no relaciona las dos cosas. Es la ONT la que las pone una al lado de la otra, porque el mismo linaje las lleva.
+
+El otro linaje conoce también nombres con **ʾÉl**: [[Meḥouyaʾel|Məḥūyāʾél]] y [[Metoushaʾel|Məthūshāʾél]]. Un nombre no basta, pues, para decir de qué lado está uno.
+
+## Lo que se sabe de él
+
+Engendró a [[Yèřèd]] a los sesenta y cinco años, y murió a los ochocientos noventa y cinco (*Génesis* 5:15-17). El texto no añade nada.
+
+Su nombre siguió vivo. Mucho más tarde, en tiempos de Nəḥèmyāh, un hombre de Yəhūdāh tiene un antepasado que se llama también Mahălalʾél (*Nehemías* 11:4).
+
+## Ver también
+
+Su línea: [[Qénān]], su padre; [[Yèřèd]], su hijo.
+
+Aquel en cuyo tiempo se empezó a llamar: [[ʾĔnōsh]].
+
+## El mismo nombre
+
+Otra persona lo lleva.
+
+- [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél, padre de Shəfatyāh]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí siete veces: cinco en *Génesis* 5, luego *1 Crónicas* 1:2 y *Nehemías* 11:4.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מַהֲלַלְאֵל: «alabanza de Dios».
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 131, para la otra lectura, «el que alaba», la de la Septuaginta.
+
+## Source
+
+— · מַהֲלַלְאֵל
+
+Varias personas llevan este nombre; el número 4111 es el de todas ellas.

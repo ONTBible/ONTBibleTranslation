@@ -1,0 +1,43 @@
+# Bèřèkhyāh, hijo de ʾĀsāʾ
+
+## Pronunciación
+
+*be-řekh-YA* — el acento va en *YA*.
+
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+- *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
+- *h*: al final de la palabra, no se oye.
+
+## El shém
+
+(*Bèřèkhyāh* / בֶּרֶכְיָה) significa «Yāh bendice». *Yāh* es una forma corta de **YHWH**.
+
+## La aldea de los cantores
+
+Bèřèkhyāh cierra la lista de los Ləwiyyim, antes de la de los porteros. El versículo termina con estas palabras: «*que vive en las aldeas de Nətofāthī*» (*1 Crónicas* 9:16). Pueden hablar de él, o de su abuelo [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
+
+En esas aldeas vivían cantores. El día en que se celebra la muralla de Yəřūshālayim, por fin reconstruida, van a buscarlos hasta allí (*Nehemías* 12:28). El versículo no dice si Bèřèkhyāh cantaba.
+
+## Ver también
+
+Su casa: [[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]], su padre.
+
+## El mismo nombre
+
+Otras tres personas lo llevan.
+
+- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh, hijo de Məshézavʾél]]
+- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, hijo de Zəřubbāvèl]]
+- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh, hijo de ʿIddōʾ]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בֶּרֶכְיָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · בֶּרֶכְיָה
+
+Varias personas llevan este nombre; el número 1296 es el de todas ellas.

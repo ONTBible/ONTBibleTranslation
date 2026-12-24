@@ -1,0 +1,73 @@
+# Yōḥānān, hijo de Qāřéaḥ
+
+## Pronunciación
+
+*yo-ḥa-NAN* — el acento va en *NAN*.
+
+- *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
+- *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
+
+## El shém
+
+(*Yōḥānān* / יוֹחָנָן) significa «**YHWH** ha mostrado su favor». *Yō* es una forma corta de **YHWH**, y *ḥānan* significa inclinarse hacia alguien con bondad.
+
+## El que había avisado
+
+Yəřūshālayim ha caído. Yōḥānān manda una tropa que resiste todavía en el campo. Viene a Mitspāh a presentarse a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], el gobernador nombrado por Bāvèl.
+
+Vuelve pronto con los otros jefes: uno de los suyos, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], ha sido enviado para matar al gobernador. Gədalyāhū no les cree.
+
+Yōḥānān le habla entonces a solas. Matará a Yishmāʿéʾl, y nadie lo sabrá. Si no, todo Yəhūdāh será dispersado, y lo que queda del pueblo perecerá (*Jeremías* 40:15). «*No hagas eso*», responde Gədalyāhū. Poco después, Yishmāʿéʾl lo asesina.
+
+## Trae de vuelta a los cautivos
+
+El asesino huye llevándose a toda la gente de Mitspāh. Yōḥānān y los jefes toman a sus hombres y lo alcanzan cerca de las grandes aguas de Givʿōn. Los cautivos los ven, se alegran y corren hacia Yōḥānān (*Jeremías* 41:13-14). Yishmāʿéʾl se le escapa con ocho hombres.
+
+Hay allí soldados, mujeres y niños. Yōḥānān no los lleva de vuelta a Mitspāh. Se detiene cerca de Béth Lèḥèm, en el camino de Mitsřayim. Tiene miedo: el gobernador de Bāvèl ha muerto, y Bāvèl puede vengarse (*Jeremías* 41:17-18).
+
+## La pregunta hecha a Yiřməyāhū
+
+Los jefes van a ver al **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], el que lleva la palabra de **YHWH**. Que pregunte a **YHWH** qué camino tomar. Prometen obedecer, les guste o no la respuesta (*Jeremías* 42:6).
+
+La respuesta llega al cabo de diez días. Yiřməyāhū llama a Yōḥānān, a los jefes y a todo el pueblo. Quédense en el país, y no tengan miedo del **mèlèkh** de Bāvèl. Si van a Mitsřayim, la espada que temen los alcanzará allí.
+
+## El camino de Mitsřayim
+
+Yōḥānān y otros hombres responden: «*Es mentira lo que dices*» (*Jeremías* 43:2). Es casi la frase que Gədalyāhū le había dicho a él, cuando decía la verdad.
+
+==Toma a todo el mundo y parte hacia Mitsřayim.== Se lleva a los hombres, a las mujeres, a los niños, a las hijas del **mèlèkh**, e incluso a Yiřməyāhū y a [[Barukh|Bāřūkh]]. Llegan a Taḥpanḥés (*Jeremías* 43:5-7). Después de esto, el texto ya no nombra a Yōḥānān.
+
+## Ver también
+
+Su casa: [[Qareaḥ|Qāřéaḥ]], su padre.
+
+Su hermano: [[Yonatan-fils-de-Qareaḥ|Yōnāthān]].
+
+## El mismo nombre
+
+Otras once personas lo llevan.
+
+- [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la familia del kohén gādōl]]
+- [[Yoḥanan-fils-de-Resa|Yōḥānān, hijo de Rēsa]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, hijo de Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de Zəkhařyāh]]
+- [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, hijo de ha-Qātān]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, hijo de ʾÈlyōʿénay]]
+- [[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān, hijo de ʿĂzařyāh]]
+- [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, octavo de los jefes de Gād]]
+- [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, padre de Kéfāʾ]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí quince veces.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יוֹחָנָן.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 3110.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · יוֹחָנָן
+
+Varias personas llevan este nombre; el número 3110 es el de todas ellas.

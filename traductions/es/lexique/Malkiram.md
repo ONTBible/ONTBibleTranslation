@@ -1,0 +1,33 @@
+# Malkīřām
+
+## Pronunciación
+
+*mal-ki-ŘAM* — el acento va en *ŘAM*.
+
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+- *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
+
+## El shém
+
+(*Malkīřām* / מַלְכִּירָם). El nombre significa «mi rey es alto». El rey del que habla es **YHWH**.
+
+## Mientras un rey está en la cárcel
+
+Malkīřām abre un grupo de seis nombres de la casa de Dāwid (*1 Crónicas* 3:18). Es hijo de Yəhōyākhīn, llamado también Yəkhonyāh, o bien hijo de [[Sheʾaltiʾel|Shəʾaltīʾél]]: la lista permite las dos cosas.
+
+Yəhōyākhīn fue **mèlèkh** tres meses en Yəřūshālayim. Después quedó cautivo en Bāvèl. En el año treinta y siete, un nuevo rey de Bāvèl lo saca de la cárcel y lo hace comer a su mesa (*2 Reyes* 25:27-29). En la familia de este rey sin trono, un niño se llama «mi rey es alto».
+
+## Ver también
+
+Su casa: [[Sheʾaltiʾel|Shəʾaltīʾél]], su padre.
+
+Sus hermanos: [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] y [[Nedavyah|Nədavyāh]].
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מַלְכִּירָם.
+
+## Source
+
+4443 · מַלְכִּירָם

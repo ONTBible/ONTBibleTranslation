@@ -1,0 +1,57 @@
+# Ḥănanyāh de Dammèsèq
+
+## Pronunciación
+
+*ḥa-nan-YA* — el acento va en *YA*.
+
+- *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
+- *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
+- *h*: al final de la palabra, no se oye.
+
+## El shém
+
+(*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). El texto griego escribe este nombre hebreo a la griega. Significa «**YHWH** ha mostrado su favor».
+
+## «He oído hablar de ese hombre»
+
+Ḥănanyāh es un discípulo de Dammèsèq. El Señor lo llama en una visión: que se levante, vaya a la calle llamada Recta y pregunte por Shāʾūl, un hombre de Tarsos.
+
+Ḥănanyāh tiene miedo. ==Shāʾūl ha venido con poder para arrestar a los discípulos de la ciudad.== Ḥănanyāh responde que le han contado todo el mal que ese hombre hizo en Yəřūshālayim (*Hechos de los Apóstoles* 9:13). El Señor insiste: ha elegido a Shāʾūl para llevar su **shém** ante los **gōyim**, los otros pueblos, y ante reyes.
+
+## «Shāʾūl, hermano mío»
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] está ciego desde hace tres días. Ḥănanyāh entra en la casa, pone las manos sobre él y lo llama «*Shāʾūl, hermano*» (*Hechos de los Apóstoles* 9:17). Algo como escamas cae de los ojos de Shāʾūl. Ve, se levanta y recibe la **təvīlāh**, la inmersión.
+
+Shāʾūl contará más tarde esa visita ante la multitud de Yəřūshālayim. Presenta a Ḥănanyāh como un hombre fiel a la *tōřāh*, de quien todos los Yəhūdīm de Dammèsèq hablaban bien (*Hechos de los Apóstoles* 22:12).
+
+## El mismo nombre
+
+Otras quince personas lo llevan.
+
+- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la familia de Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la familia de Yiřməyāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compañero de Dāniyyéʾl]]
+- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, hijo de Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, hijo de Shèlèmyāh]]
+- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, hijo de Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, hijo de Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, hijo de ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, abuelo de Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, trompetista en la fiesta]]
+- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, el kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|Ḥănanyāh, el perfumista]]
+- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař de la fortaleza]]
+- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]]
+
+## Cómo lo sabemos
+
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario griego, número 367.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · חֲנַנְיָה
+
+El Nuevo Testamento está en griego y solo escribe este nombre así: Ἀνανίας. El hebreo que se da aquí es el nombre que está detrás.

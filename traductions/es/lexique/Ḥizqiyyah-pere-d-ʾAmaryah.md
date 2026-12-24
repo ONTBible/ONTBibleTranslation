@@ -1,0 +1,44 @@
+# Ḥizqiyyāh, padre de ʾĂmařyāh
+
+## Pronunciación
+
+*ḥiz-qiy-YA* — el acento va en *YA*.
+
+- *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
+- *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
+- *h*: al final de la palabra, no se oye.
+- *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
+
+## El shém
+
+(*Ḥizqiyyāh* / חִזְקִיָּה). El nombre significa «YHWH ha fortalecido». *Yāh* es una forma corta de **YHWH**.
+
+## ¿El rey, u otro?
+
+Ḥizqiyyāh es el más antiguo de los cuatro padres que nombra el libro de [[Tsefanyah|Tsəfanyāh]] (*Sofonías* 1:1). Remontarse tan lejos no es habitual. De ahí se ha sacado una idea: este Ḥizqiyyāh sería el **mèlèkh** de Yəhūdāh, el que le hizo frente a ʾAshshūř, y Tsəfanyāh sería de sangre real.
+
+El tiempo transcurrido lo permite. Pero el versículo no lo llama **mèlèkh**, cuando sí da ese título a Yoʾshiyyāhū justo después. La pregunta queda abierta.
+
+## Ver también
+
+Su hijo: [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]].
+
+## El mismo nombre
+
+Otras tres personas lo llevan.
+
+- [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh de la familia de ʾĀtéř]]
+- [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh, jefe del pueblo bajo Nəḥèmyāh]]
+- [[Ḥizqiyyah-fils-de-Neʿaryah|Ḥizqiyyāh, hijo de Nəʿařyāh]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada חִזְקִיָּה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · חִזְקִיָּה
+
+Varias personas llevan este nombre; el número 2396 es el de todas ellas.

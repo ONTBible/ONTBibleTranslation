@@ -1,0 +1,1126 @@
+@@ 4d6d199a
+*ʿOG* — una sola sílaba.
+@@ cddadc5d
+(*ʿŌg* / עוֹג) — ==el texto no lo explica==, y la etimología es desconocida. Los rabinos se divirtieron con él: lo sacaron de las *ʿugōth*, las tortas, la palabra de *Genèse* 18:6 para las que amasa [[Sāřāh]]. Un estudioso del siglo XIX, Robertson Smith, veía en él el nombre de un dios. ==No se sabe.==
+@@ f94bf412
+## El último de los řəfāʾīm
+@@ eb432504
+Es **mèlèkh** del [[Bāshān]], la alta meseta de basalto al oriente del [[Yařdén]]. Reina desde [[ʿAshtarot|ʿAshtāřōth]] y [[ʾÈdřèʿī]] (*Josué* 12:4; 13:12). Y el texto lo presenta con una frase que reserva solo para él:
+@@ 09a23bba
+«*Porque solo ʿŌg,* **mèlèkh** *del Bāshān, había quedado del resto de los* **řəfāʾīm**» (*kī řaq ʿŌg mèlèkh ha-Bāshān nishʾař mi-yèthèř hā-řəfāʾīm* / כִּי רַק עוֹג מֶלֶךְ הַבָּשָׁן נִשְׁאַר מִיֶּתֶר הָרְפָאִים), *Deutéronome* 3:11.
+@@ b57e6430
+Los **řəfāʾīm** son ==los seres de una estatura temible==, y la misma palabra designa también ==las sombras de los muertos==. Los primeros habitaban ya este país en tiempos de [[ʾAvřām]]: en *Genèse* 14:5, la coalición de los reyes de levante golpea a los **řəfāʾīm** en [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]]. ʿŌg es ==lo que queda de ellos==.
+@@ a8e0c15e
+## La cama de hierro
+@@ 585a82c1
+El versículo continúa, y es el único objeto que el texto le deja: «*he aquí que su cama era una cama de hierro; ¿no está en Řabbath de los hijos de ʿAmmōn? Nueve codos de largo, cuatro de ancho, según el codo de un hombre.*» Un codo mide entre cuarenta y cuatro y cincuenta y tres centímetros: eso da una cama de cuatro metros, o un poco más. El texto no dice que fuera alto; ==muestra su cama==, y dice dónde se la puede ver todavía.
+@@ c5218991
+La palabra *ʿèřès* designa el lecho donde se duerme. Algunos ven en ella ==una tumba==: el estudioso Timo Veijola piensa en un dolmen, una tumba hecha de grandes piedras. El Bāshān está cubierto de ellos, y se encontró uno cerca de ʿAmmān, la antigua Řabbath, más o menos con las medidas del versículo. Otros conservan el sentido corriente, el que *ʿèřès* tiene en los *Salmos* y en *Amós*: una cama.
+@@ ab2b4821
+## La batalla, y el recuerdo
+@@ baadc8bd
+ʿŌg sale con todo su pueblo al encuentro de Yisřāʾél, en [[ʾÈdřèʿī]]. Y **YHWH** dice a Moshèh: «*no lo temas, porque lo he entregado en tu mano*» (*Nombres* 21:34). Lo golpean, a él, a sus hijos y a todo su pueblo, ==sin dejarle un sobreviviente==. Las sesenta ciudades de su **mamlākhāh**, de altas murallas, son tomadas (*Deutéronome* 3:3-5).
+@@ 1f770735
+Luego el nombre se convierte en ==un estribillo==. Sīḥōn y ʿŌg, casi siempre juntos, se cuentan los dos entre los [[ʾĔmořī]]: [[Řāḥāv]] los cita en Yəřīḥō para decir lo que el país ha oído (*Josué* 2:10), los hombres de Givʿōn para explicar su miedo (*Josué* 9:10). Y la alabanza los guarda: «*y a ʿŌg,* **mèlèkh** *del Bāshān — porque* **lə-ʿolām** *es su* **ḥèsèd**» (*Psaumes* 136:20).
+@@ fd310ea6
+==El último de los řəfāʾīm termina en una letanía del **ḥèsèd**.==
+@@ 1b88cd3b
+Una tablilla de Ugarit, en la costa de Siria, del siglo XIII antes de nuestra era, canta a un dios Rapiʾu, de la misma raíz que **řəfāʾīm**. Lo llama *rey de eternidad* y, según la traducción de Nicolas Wyatt, lo hace sentarse en ʿAshtarat y reinar en ʾEdreʿi. ==Serían las dos ciudades de ʿŌg.== La relación se discute: sigue siendo una hipótesis.
+@@ f66fbcd4
+El Talmud, por su parte, hizo de ʿŌg un sobreviviente del **mabbūl**, nieto de un tal Shamḥazaï. El texto bíblico no dice nada de eso.
+@@ 7b7bd606
+Su país: [[Bāshān]]. Sus ciudades: [[ʿAshtarot|ʿAshtāřōth]], [[ʾÈdřèʿī]]. Los **řəfāʾīm** de antes de él: [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]].
+@@ dcf49344
+Quien se acuerda de él: [[Řāḥāv]]. El administrador que gobernará su antiguo país: ver [[ʾUri-père-de-Gever|ʾŪřī]].
+@@ 2c055582
+**řəfāʾīm**, por lo que él es el último en ser.
+@@ 0cf4dd11
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 22 veces, diez de ellas en el *Deuteronomio* y seis en *Josué*.
+@@ 3e8cdc37
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עוֹג, que cita a Robertson Smith. [*Bə-řéʾshīth Řabbāh* 42:8](https://www.sefaria.org/Bereshit_Rabbah.42.8): el nombre sacado de las *ʿugōth*.
+@@ 5294da5e
+- [Laura Quick, *Og, King of Bashan*](https://www.thetorah.com/article/og-king-of-bashan-underworld-ruler-or-ancient-giant), TheTorah.com, 2020: las lecturas de la cama de hierro, entre ellas la de Timo Veijola.
+@@ 9cd3ab4a
+- [*Og*](https://en.wikipedia.org/wiki/Og), Wikipedia en inglés: la tablilla de Ugarit KTU 1.108 en la traducción de Wyatt, y el dolmen registrado cerca de ʿAmmān por Gustaf Dalman en 1918. [*Cubit*](https://en.wikipedia.org/wiki/Cubit): la longitud del codo.
+@@ a5cce895
+- [Talmud de Babilonia, *Niddāh* 61a](https://www.sefaria.org/Niddah.61a): ʿŌg, sobreviviente del diluvio.
+@@ 62fa2236
+(*ʿOkhřān* / עׇכְרָן). El nombre viene probablemente de *ʿākhař*, enturbiar, como se enturbia un agua al removerla. Significaría «el que enturbia».
+@@ 9fd81df4
+## Un nombre difícil de llevar
+@@ a45f6c55
+El mismo verbo vuelve en una historia del libro de *Josué*. Un hombre, ʿĀkhān, escondió un botín bajo su tienda. Yəhōshuaʿ le reprocha haber enturbiado a todo Yisřāʾél, y el lugar donde muere se llama el valle de ʿĀkhōř, «la turbación» (*Josué* 7:25-26).
+@@ 671de1db
+Nada explica por qué habían llamado así a ʿOkhřān. Sus padres pensaban quizá en una desgracia del momento, o en otra cosa muy distinta.
+@@ c47d3c08
+## Padre del jefe de ʾĀshéř
+@@ 49d22273
+Es de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Su hijo [[Pagʿiʾel|Pagʿīʾél]] la representa ante Moshèh (*Nombres* 1:13). A ʿOkhřān se lo cita siempre con él, cinco veces en total, y nunca por sí mismo.
+@@ 77c47200
+ʿOmřī es el abuelo de [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]]. Su familia es de la tribu de Yəhūdāh, por [[Perets-fils-de-Yehudah|Pèřèts]] (*1 Chroniques* 9:4).
+@@ 90308bb4
+No hay que confundirlo con [[ʿOmri-melekh-d-Yisraʾel|el rey ʿOmřī]]. Aquel mandaba el ejército de Yisřāʾél cuando sus soldados lo hicieron rey. Compró una colina y construyó en ella una capital, Shoməřōn (*1 Rois* 16:16 y 16:24). Al abuelo de ʿŪthay solo se lo conoce por este versículo.
+@@ cb1de185
+## Antes del rey del mismo nombre
+@@ ca91ee16
+ʿOmřī es el quinto de los nueve hijos de [[Bekher-fils-de-Binyamin|Bèkhèř]], un hijo de Binyāmin (*1 Chroniques* 7:8). Es jefe de una casa de su tribu.
+@@ 03d56c46
+Mucho más tarde, un comandante del ejército llamado [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] llega a ser **mèlèkh**, rey, de Yisřāʾél. Es él quien construye la ciudad de Shoməřōn (*1 Rois* 16:24). La Biblia no dice de qué tribu era, y nada lo une a este.
+@@ 392b7035
+(*ʿOmřī* / עׇמְרִי): no se sabe qué significa este nombre.
+@@ 1b72b039
+## Antes del mèlèkh del mismo nombre
+@@ 6bf8fc8d
+Unas generaciones después de Dāwid, un general llamado [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] tomará el poder y llegará a ser **mèlèkh** de Yisřāʾél (*1 Rois* 16:16). El ʿOmřī de esta ficha es más antiguo y mucho menos conocido. Es el jefe de la tribu de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], en tiempos de Dāwid, y el hijo de Mīkhāʾél (*1 Chroniques* 27:18). El libro da su nombre y su tribu, sin contar nada de él.
+@@ 038a95ec
+## Elegido por los soldados
+@@ e8c4a356
+ʿOmřī es el general del ejército de Yisřāʾél. Acampa con sus hombres delante de Gibbəthōn, una ciudad de los Pəlishtīm. Se enteran de que [[Zimri-melekh-pendant-sept-jours|Zimřī]], un oficial de los carros, ha matado al **mèlèkh** en Tiřtsāh. Ese mismo día, en pleno campamento, los soldados hacen de ʿOmřī su **mèlèkh** (*1 Rois* 16:16).
+@@ 293917ae
+Levanta el sitio y marcha sobre Tiřtsāh. La ciudad cae. Zimřī arde con el palacio.
+@@ fb9d7fef
+## Un país partido en dos
+@@ ec24fcfa
+Todavía no hay nada ganado. La mitad del pueblo quiere otro **mèlèkh**, [[Tivni|Tivnī]], hijo de [[Ginat|Gīnath]]. El texto no cuenta la lucha. Da su resultado: «*Tivnī murió, y ʿOmřī reinó*» (*1 Rois* 16:22).
+@@ 15fc712d
+Según las fechas, esa división duró varios años. Zimřī muere el año vigésimo séptimo de [[ʾAsaʾ|ʾĀsāʾ]], y el reinado de ʿOmřī se cuenta a partir del trigésimo primero (*1 Rois* 16:15.23).
+@@ 90e941d3
+## Compra una montaña
+@@ 3ea4e120
+Durante seis años, ʿOmřī reina en Tiřtsāh. Luego se da una capital nueva.
+@@ a202e934
+Elige una montaña y se la compra a su dueño, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], por dos *kikkāř* de plata. Un *kikkāř* pesa más de treinta kilos. ==Construye en ella una ciudad y la llama Shoməřōn, por el nombre del vendedor== (*1 Rois* 16:24). Los **məlākhīm** de Yisřāʾél reinarán en ella hasta el fin del país, y allí lo entierran.
+@@ c700a4b3
+## Lo que el libro recuerda de él
+@@ 9dde3ca9
+El libro de los *Reyes* habla de su poder, pero no cuenta nada de él. Remite al lector a otro libro, hoy perdido. Su juicio cabe en una frase: ʿOmřī hizo el **řaʿ**, lo que destruye, «*más que todos los que habían sido antes de él*» (*1 Rois* 16:25). Conservó los becerros de oro de Yāřovʿām.
+@@ df63e136
+Su hijo [[ʾAḥʾav|ʾAḥʾāv]] le sucede. El texto dirá de él lo mismo, en peor (*1 Rois* 16:30).
+@@ c391c436
+## Hasta Yəřūshālayim
+@@ 6dab1fda
+Su familia entra también en la casa de Dāwid. A [[ʿAtalyah|ʿĂthalyāhū]], madre de un **mèlèkh** de Yəhūdāh, se la llama «*hija de ʿOmřī*» (*2 Rois* 8:26). Otro versículo dice que el marido se había casado con una hija de ʾAḥʾāv (*2 Rois* 8:18). Sería, pues, la nieta de ʿOmřī: en hebreo, «hija» también puede decir eso.
+@@ 9f4818b3
+Más de un siglo después de su muerte, todavía se habla de él. El **nāvīʾ** Mīkhāh reprocha a la gente de su tiempo que guarde «*las reglas de ʿOmřī*» y que haga como la casa de ʾAḥʾāv (*Michée* 6:16).
+@@ b6c3f968
+(*ʿOřév* / עֹרֵב). El nombre significa «cuervo». El hombre capturado con él se llama Zəʾév, «lobo».
+@@ 4260ef22
+## La roca que lleva su nombre
+@@ 8982bff6
+ʿOřév es uno de los dos **sāřīm** de Midyān, sus jefes de guerra. [[Gidʿon|Gidʿōn]] sorprendió su campamento en plena noche, y el ejército huye hacia el río Yařdén. Los hombres de ʾÈfřayim le cortan el camino.
+@@ 8b88c325
+Capturan a ʿOřév y a [[Zeʾev|Zəʾév]]. ==Matan a ʿOřév «*en la roca de ʿOřév*»== y llevan las dos cabezas a Gidʿōn, al otro lado del río (*Juges* 7:25). El lugar conserva el nombre del hombre.
+@@ 149dc12a
+## Lo que se hace de su muerte
+@@ 92a8b901
+Los hombres de ʾÈfřayim estaban furiosos: Gidʿōn no los había llamado al combate. Él los calma recordando esa captura. **ʾĔlohīm** entregó a ʿOřév y a Zəʾév en manos de ustedes, les dice; ¿qué hice yo, al lado de ustedes? Su cólera cae (*Juges* 8:3).
+@@ 23e56224
+La roca vuelve en *Isaías*. **YHWH** golpeará a ʾAshshūř como golpeó a «*Midyān en la roca de ʿOřév*» (*Ésaïe* 10:26). Y un salmo pide que los enemigos de hoy terminen como ʿOřév y como Zəʾév (*Psaumes* 83:12 (83:11)).
+@@ 91a78dea
+(*ʿOřpāh* / עׇרְפָּה). No se sabe qué significa este nombre. Se parece a la palabra hebrea *ʿořèf*, la nuca, pero ʿOřpāh es de Mōʾāv.
+@@ 6cd29263
+## Un beso, y el regreso
+@@ cb0a42d0
+Su marido [[Kilyon|Kilyōn]] ha muerto. Noʿŏmī, su suegra, vuelve a Béth Lèḥèm. ʿOřpāh y [[Rut|Řūth]] se ponen en camino con ella, y las dos dicen: «*Contigo volveremos, a tu pueblo*» (*Ruth* 1:10).
+@@ bcef7b33
+Noʿŏmī insiste: ya no tiene hijos que darles. Ellas lloran. ==ʿOřpāh besa a su suegra; Řūth se aferra a ella== (*Ruth* 1:14). ʿOřpāh vuelve con los suyos. El libro no se lo reprocha: la propia Noʿŏmī se lo había pedido.
+@@ b5c5c0c2
+(*ʿOthnī* / עׇתְנִי): no se sabe qué significa este nombre.
+@@ 193fae0c
+## El primero de los nietos
+@@ 72ca5203
+[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] es el primogénito de ʿOvéd ʾĔdōm, un portero de la casa de **YHWH**. Él mismo tiene hijos, y a ʿOthnī se lo nombra a la cabeza (*1 Chroniques* 26:7). La frase que los presenta dice dos cosas. Dirigen la casa de su padre, y son **gibbōřīm** de valor, hombres fuertes (*1 Chroniques* 26:6). Guardar una puerta pide, pues, tanta fuerza como confianza. El nombre de ʿOthnī no se lee en ningún otro lugar.
+@@ cf61a2b2
+(*ʿOthnīʾél* / עׇתְנִיאֵל). No hay seguridad sobre el sentido de este nombre. Termina en **ʾÉl**, Dios.
+@@ b3a1d1ee
+## Una ciudad a cambio de un matrimonio
+@@ f282ddb2
+[[Kalev|Kālév]] promete su hija [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] al que tome Qiřyath Séfèř. ʿOthnīʾél, hijo de [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], la toma (*Josué* 15:17). Con su mujer, recibe una tierra seca, y luego, porque ella lo pide, fuentes.
+@@ 221ddb07
+## El primer juez
+@@ 4565f1a9
+Después de la muerte de Yəhōshuaʿ, Yisřāʾél se vuelve hacia otros dioses. [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], un rey venido de lejos, lo domina ocho años. El pueblo clama, y **YHWH** hace levantarse a ʿOthnīʾél (*Juges* 3:9).
+@@ 13551322
+«*La **řūaḥ** de **YHWH** estuvo sobre él*»: su soplo, su fuerza. Juzga a Yisřāʾél, sale al combate y vence. El relato cabe en tres versículos. No describe ni la batalla ni las armas. Después el país está tranquilo cuarenta años, hasta la muerte de ʿOthnīʾél (*Juges* 3:11).
+@@ 78a4b225
+## Su nombre, mucho más tarde
+@@ 885ad6b9
+En tiempos de Dāwid, el comandante de las tropas del duodécimo mes, [[Ḥelev|Ḥèlday]], es «*de ʿOthnīʾél*» (*1 Chroniques* 27:15). La familia existía, pues, todavía.
+@@ 37bfb265
+(*ʿŪts* / עוּץ) — ==el país de ʿŪts==, en algún lugar al oriente de [[Kenaʿan|Kənaʿan]]. No se conoce el sentido del nombre.
+@@ 55da7aee
+El corpus da indicios, y no todos van al mismo lugar. Tres hombres llevan este nombre. Uno es hijo de [[ʾĂřām]] (*Genèse* 10:23), otro es el primogénito de [[Naḥor-fils-de-Teraḥ|Nāḥōř]], el hermano de ʾAvřāhām (*Genèse* 22:21): eso lleva ==al septentrión, entre los arameos==. El tercero es de Séʿīř, en ʾĔdōm (*Genèse* 36:28), y las *Lamentaciones* hablan de la «*hija de ʾĔdōm que habita en el país de ʿŪts*» (4:21): eso lleva ==al mediodía==. La cuestión sigue abierta.
+@@ 9c0d30fe
+Es allí donde vive ==ʾIyyōv==.
+@@ ebb55d53
+El libro que lleva su **shém** se abre así: *ʾīsh hāyāh bə-ʾèřèts-ʿŪts* — ==un **ʾīsh** había en el país de ʿŪts== (*Job* 1:1). Cuatro palabras en hebreo, y el libro está abierto.
+@@ 168ad003
+Este detalle geográfico no es un detalle. La pregunta más dura del corpus — la del **ʾīsh** **tsaddīq** que sufre sin razón, y que pide cuentas — ==no se plantea desde Yisřāʾél==. Se plantea ==desde el interior del mundo semítico==, en un hombre del que el libro dice que era «*más grande que todos los hijos de oriente*» (*Job* 1:3).
+@@ 9117a568
+La tabla de los pueblos había colocado a un ʿŪts con [[Shem-fils-de-Noaḥ|Shém]], mucho antes. La ONT relaciona los dos: ==el sufrimiento del **tsaddīq** es una pregunta más amplia que Yisřāʾél.==
+@@ d5223619
+Lo que sucede allí: el libro de *ʾIyyōv*, y el Consejo Divino donde **ha-sātān** toma la palabra.
+@@ 98939573
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí ocho veces, para hombres y para un país.
+@@ eb8c8fc1
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עוּץ. Ven en él un nombre vago para un país de oriente, y recogen la opinión de Friedrich Delitzsch, que lo situaba en el Ḥauran, aunque la dan por dudosa.
+@@ 53768446
+- ==La Septuaginta== de *Job* 42:17, leída en la [traducción inglesa de Brenton](https://biblehub.com/sep/job/42.htm). Añade una nota que no está en el hebreo, y sitúa el país «en los confines de Idumea y de Arabia», es decir, del lado de ʾĔdōm.
+@@ fdf1c971
+ʿŪts
+@@ 74640641
+## Dieciséis hombres para un libro
+@@ a74c2287
+ʿOvadyāh parte con un grupo de dieciséis hombres: cinco jefes del rey, de los que él es el segundo, nueve hombres de [[Lewi-fils-de-Yaʿaqov|Léwī]] y dos **kohănīm**, que sirven en el altar (*2 Chroniques* 17:7-8). La gente del palacio y la del santuario viajan, pues, juntas. La orden viene del **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], en el tercer año de su reinado. Llevan consigo el libro de la *tōřāh*, la enseñanza de **YHWH**.
+@@ 20899227
+(*ʿOvadyāh* / עֹבַדְיָה). El nombre significa «servidor de Yāh». *Yāh* es una forma corta de **YHWH**.
+@@ f8d3bab5
+## Una casa, no un relato
+@@ 654195d9
+Al menos nueve hombres se llaman así en la Biblia. Uno de ellos es un **nāvīʾ**, y un libro pequeño lleva su nombre, *Abdías*. Este pertenece a la casa de Dāwid, después del regreso de Bāvèl. El versículo ni siquiera habla directamente de él: dice «*los hijos de ʿOvadyāh*», sin nombrarlos (*1 Chroniques* 3:21). Se sitúa en la rama de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], como hijo suyo o como un pariente más lejano.
+@@ 21da6f70
+## El segundo
+@@ 8f244c9c
+En la lista de los jefes de Gād, ʿOvadyāh es «*el segundo*», justo después de [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]] (*1 Chroniques* 12:10 (12:9)). El texto dice lo que valen esos hombres: «*uno por cien, el pequeño, y el grande por mil*» (*1 Chroniques* 12:15 (12:14)). El más débil hace frente a cien enemigos, o bien manda a cien. El hebreo permite las dos cosas.
+@@ e7c28f65
+El país de Gād está al oriente del Yařdén. Hubo, pues, que pasar el río para llegar hasta Dāwid.
+@@ 03690bcd
+(*ʿOvadyāh* / עֹבַדְיָה). El nombre significa «servidor de *Yāh*». *Yāh* es una forma corta de **YHWH**.
+@@ 901db649
+A ʿOvadyāh se lo nombra entre [[Sheʿaryah|Shəʿařyāh]] y [[Ḥanan-fils-d-ʾAtsel|Ḥānān]], entre los seis hijos de [[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:38 y 9:44). Es de la familia del rey Shāʾūl.
+@@ 5d5e523a
+Muchos hombres tienen este nombre. Un libro corto de la Biblia, el [[ʿOvadyah|del **nāvīʾ** ʿOvadyāh]], un hombre que transmite una palabra de Dios, lo lleva también (*Abdias* 1:1). No es el mismo hombre.
+@@ 5f5f5fee
+ʿOvadyāh es un hombre de Léwī. Se instala en Yəřūshālayim después del regreso de Bāvèl. *1 Chroniques* 9:16 da su línea: hijo de [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], hijo de Gālāl, hijo de Yədūthūn.
+@@ f966fe7d
+*Néhémie* 11:17 sigue la misma línea, pero llama al hombre ʿAvdāʾ, hijo de Shammūaʿ. ʿAvdāʾ viene de la misma palabra que ʿOvadyāh, «servidor». Es simplemente más corto: el nombre de Dios ya no está en él. Es muy probablemente la misma persona.
+@@ 3a7c79d8
+## En las puertas
+@@ 0cf9b2ee
+Se cita a un ʿOvadyāh una tercera vez, con otros cinco. Montan guardia junto a las puertas, allí donde están los almacenes (*Néhémie* 12:25). Tres de esos vecinos están también en las listas de habitantes: [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], Talmōn y ʿAqqūv. Se piensa, pues, en el mismo ʿOvadyāh, sin poder estar seguros, porque el versículo no da ningún padre.
+@@ df61c3fc
+(*ʿOvadyāh* / עֹבַדְיָה) significa «servidor de Yāh». Yāh es una forma corta de **YHWH**.
+@@ bc703175
+## A la cabeza de doscientos dieciocho hombres
+@@ 236cf809
+ʿOvadyāh, hijo de [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél]], es uno de los jefes de familia que ʿÈzřāʾ reúne en Bāvèl para volver a subir a Yəřūshālayim. Conduce a la familia de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]: doscientos dieciocho hombres (*Esdras* 8:9).
+@@ f2f09fc9
+Un solo grupo es más grande que el suyo, el de Shəkhanyāh, que cuenta con trescientos. Entre los dos, son más de un tercio de los hombres de la lista.
+@@ 4f41cbe4
+(*ʿOvadyāh* / עֹבַדְיָה). El nombre significa «servidor de Yāh». Yāh es una forma corta de **YHWH**.
+@@ 809d3129
+## Una generación, cuatro nombres vueltos hacia Dios
+@@ e4f4e656
+ʿOvadyāh es el segundo hijo de [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], en la tribu de Yissākhāř (*1 Chroniques* 7:3). Él y sus tres hermanos tienen todos un nombre donde se oye **YHWH** o **ʾÉl**, Dios. Su padre también.
+@@ eb5cd06d
+Esos hermanos son jefes. Su tribu entera cuenta con 87 000 combatientes inscritos (*1 Chroniques* 7:5).
+@@ bc58b3f9
+## La leña del fuego
+@@ d712fd8f
+ʿOvadyāh es el duodécimo de los veintiún **kohănīm** que ponen su sello en el compromiso del pueblo. Viene después de [[Meremot-fils-d-ʾUriyyah|Məřémōth]] (*Néhémie* 10:6 (10:5)).
+@@ 20152bfa
+Una de las promesas toca de cerca a los **kohănīm**. Hace falta leña, todo el año, para el fuego del altar. Se echa, pues, a suertes, entre los **kohănīm**, los Ləwiyyim y el pueblo, quién la traerá y cuándo (*Néhémie* 10:35 (10:34)). La Biblia no dice nada más sobre este ʿOvadyāh.
+@@ 1f374de1
+(*ʿOvadyāh* / עֹבַדְיָה) — *ʿōvéd*, ==el que sirve==, y *Yāh*. ==El que sirve a **YHWH**.== El verbo es *ʿāvad* (עָבַד), el del servicio del santuario: lo que hacen los Ləwiyyim por la tienda, y el **ʾĀdām** en el Jardín. Un ==servidor== en el sentido de un cargo, no de una condición.
+@@ 4a730550
+## Dos hombres bajo este nombre
+@@ 19503868
+La Biblia hebrea se lo da a ==una docena de hombres==. Dos cuentan aquí, y la tradición los fundió a veces en uno. ==El texto, en cambio, no los une.==
+@@ e5790f25
+### El administrador del rey
+@@ 41f36540
+El primero es ==el administrador del palacio del rey [[ʾAḥʾāv]]== — *ʾăshèř ʿal ha-bayith*, el que está sobre la casa (*1 Rois* 18:3). El primer servidor de un rey que sirve al [[Baʿal]].
+@@ 9459b7a2
+Y el texto dice de él, de un solo trazo: ==temía mucho a **YHWH**== — la **yiřʾāh**, la postura de quien se mantiene en su lugar ante lo que lo sobrepasa. Lo prueba ==en secreto==. Cuando [[ʾĪzèvèl]] hace matar a los **nəvīʾīm** de **YHWH**, él toma a cien, los esconde en grupos de cincuenta en una cueva, y ==los alimenta con pan y agua== (*1 Rois* 18:4). En el mismo palacio que los persigue.
+@@ 551b2d5b
+### El encuentro en el camino
+@@ b97bbde2
+Es el tercer año de la sequía. El rey y su administrador se reparten el país para buscar hierba para los caballos: ʾAḥʾāv por un camino, ʿOvadyāhū por el otro (*1 Rois* 18:5-6). En el suyo, ==encuentra a [[ʾÉliyyāhū]]==, y cae sobre su rostro. ʾÉliyyāhū le dice: ve a decir a tu señor que estoy aquí.
+@@ 65635651
+Entonces el hombre que escondió a cien **nəvīʾīm** tiene miedo. Sabe cómo desaparece ʾÉliyyāhū: «*la* **řūaḥ** *de* **YHWH** *te llevará no sé adónde, iré a decírselo a* [[ʾAḥʾāv]], *él no te encontrará, y me matará*» (*1 Rois* 18:12). ==Recuerda lo que hizo, no para jactarse de ello: para no ser entregado.==
+@@ 76e9c17f
+ʾÉliyyāhū jura que se mostrará. Y ʿOvadyāhū va.
+@@ 124b0e53
+### El nāvīʾ del libro
+@@ e2d9d443
+El segundo es ==el **nāvīʾ**== cuyo nombre lleva el libro: «*visión de ʿOvadyāh*» (*Abdias* 1:1). Ni padre, ni ciudad, ni fecha. ==Veintiún versículos==, el libro más corto de la Biblia hebrea, dirigido por entero contra [[ʾĔdōm]] — el hermano que miró caer a [[Yerushalayim|Yəřūshālayim]] y se apostó en los cruces de caminos para cortar la huida de los sobrevivientes.
+@@ 958d3f6a
+Una parte de su oráculo se encuentra casi palabra por palabra en [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 49:7-22). Y el libro termina con una línea corta: ==la **məlūkhāh** será de **YHWH**== (*Abdias* 1:21).
+@@ 89f5addc
+### ¿Un solo hombre?
+@@ 200fa3dc
+El Talmud hace del administrador de [[ʾAḥʾāv]] el **nāvīʾ** del libro: habría recibido esa parte por haber escondido a los cien. Y un maestro, Rabbi Méʾīř, hace de él un hombre de [[ʾĔdōm]] que vino a **YHWH**. ==El texto no lo dice en ninguna parte==, y los dos relatos no tienen en común ni fecha ni detalle. La ONT no decide.
+@@ 21e6693b
+Los que lo rodean: [[ʾAḥʾāv]], a quien sirve; [[ʾĪzèvèl]], a quien burla; [[ʾÉliyyāhū]], a quien teme anunciar.
+@@ fb9c3a03
+A quien apunta el libro: [[ʾĔdōm]], [[ʿÉsāw]].
+@@ bd23ff51
+Lo que tiene: la **yiřʾāh**.
+@@ d1f951f0
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí veinte veces, bajo una forma larga, *ʿOvadyāhū*, y una forma corta. El administrador lleva siempre la larga, el **nāvīʾ** la corta.
+@@ b1849d41
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עֹבַדְיָה: «servidor de Yāh». Separan al administrador, al **nāvīʾ** y a una decena de otros hombres. El fenicio tiene nombres construidos igual, «servidor de Baʿal».
+@@ c4df9758
+- [El Talmud de Bāvèl, *Sanhédrin* 39b](https://www.come-and-hear.com/sanhedrin/sanhedrin_39.html), en la traducción Soncino, para el hombre de ʾĔdōm y para la parte de **nāvīʾ** dada al administrador.
+@@ 66ced569
+ʿOvadyahu
+@@ 200fb1ae
+(*ʿOvadyāhū* / עֹבַדְיָהוּ) significa «servidor de Yāhū». *Yāhū* es una forma corta de **YHWH**.
+@@ 5a4e04d9
+ʿOvadyāhū es de la tribu de [[Zevulun|Zəvūlun]]. Su hijo [[Yishmaʿyahu|Yishmaʿyāhū]] la dirige en tiempos de Dāwid (*1 Chroniques* 27:19). Al padre solo se lo nombra para decir de quién es hijo el jefe. Más tarde, otro [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] se ocupará de la casa del **mèlèkh** ʾAḥʾāv, y esconderá a cien **nəvīʾīm** en cuevas para salvarles la vida (*1 Rois* 18:4).
+@@ 8029adb6
+(*ʿOvadyāhū* / עֹבַדְיָהוּ). El nombre significa «servidor de Yāh». *Yāh* es una forma corta de **YHWH**.
+@@ 2b9e5e6a
+## Cien hombres escondidos
+@@ 37ddac90
+ʿOvadyāhū dirige el palacio de [[ʾAḥʾav|ʾAḥʾāv]]. Respeta a **YHWH** desde su juventud. Ahora bien, la reina, [[ʾIzevel|ʾĪzèvèl]], hace matar a los **nəvīʾīm** de **YHWH**, los que llevan su palabra.
+@@ 9596e5c6
+Él toma a cien y los esconde en cuevas, de cincuenta en cincuenta. Les lleva pan y agua (*1 Rois* 18:4). Y conserva su puesto junto al **mèlèkh**.
+@@ 4b117845
+## Un encuentro en el camino
+@@ 60ef9e8b
+No ha llovido desde hace mucho tiempo. ʾAḥʾāv y él se reparten el país para buscar hierba y salvar a los caballos. Cada uno parte solo, por su lado.
+@@ d788d6ba
+En su camino, ʿOvadyāhū se encuentra con [[ʾEliyyahu|ʾÉliyyāhū]], a quien el **mèlèkh** hace buscar por todas partes. Se echa con el rostro en tierra: «*¿Eres de verdad tú, mi señor ʾÉliyyāhū?*» (*1 Rois* 18:7).
+@@ 6d4a3e25
+## «Me matará»
+@@ cebd2b98
+El **nāvīʾ** le pide que vaya a anunciarlo a ʾAḥʾāv. ʿOvadyāhū se asusta. Si te dejo, dice, la **řūaḥ** de **YHWH**, su soplo, te llevará no sé adónde. ʾAḥʾāv no te encontrará, y «*me matará*» (*1 Rois* 18:12).
+@@ 8d88f634
+ʾÉliyyāhū le jura que se mostrará ese mismo día. ʿOvadyāhū va, pues, a avisar al **mèlèkh** (*1 Rois* 18:16). El relato no vuelve a hablar de él.
+@@ ab94fbca
+(*ʿOvadyāhū* / עֹבַדְיָהוּ) significa «servidor de Yāhū». Yāhū es una forma corta de **YHWH**.
+@@ bdfe22c6
+## Músicos en la obra
+@@ 87a18b24
+ʿOvadyāhū es un hombre de Léwī, de la rama de [[Merari|Məřāřī]]. Supervisa a los obreros que reparan el Templo, con [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]] y otros dos. El mismo versículo añade un detalle sorprendente: hay allí también Ləwiyyim «*hábiles con los instrumentos de música*» (*2 Chroniques* 34:12). Dirigen a los cargadores. Quizá su música daba el ritmo; el libro no lo precisa.
+@@ 9197b95d
+(*ʿŌvāl* / עוֹבָל). El texto no explica este nombre, y ==los propios copistas dudaban== sobre su forma. *Genèse* 10:28 escribe ʿŌvāl; *1 Chroniques* 1:22 escribe ʿÉvāl. Cambia una sola letra, una *wāw* se convierte en una *yōd*, y las dos letras se parecen mucho a la vista.
+@@ a8199535
+## El que falta a la llamada
+@@ a9a041b3
+Es el octavo de los hijos de [[Yoqtān]]. ==Muchos manuscritos de la antigua traducción griega se lo saltaron.== En ellos solo se cuentan entonces doce hijos en lugar de trece.
+@@ c146146b
+¿Cuál de las dos cuentas es la primera? Algunos piensan que la lista tenía doce nombres al principio. El texto hebreo, en cambio, lo conserva, y la lista tiene trece.
+@@ 0fef27b9
+Se ha relacionado ʿŌvāl con un nombre de lugar corriente en Yemen, *ʿAbīl*. Es una suposición.
+@@ 881ea6b6
+Hay, en el mismo libro, otro ʿÉvāl: un nieto de Séʿīř (*Genèse* 36:23). Y una montaña lleva también este nombre, enfrente de Gərizzīm (*Deutéronome* 11:29). Nada los une a él.
+@@ 252951ff
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Un uso de cada forma.
+@@ 2ffa48a3
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עוֹבָל: un pueblo de Arabia, el mismo que el ʿÉvāl de las *Crónicas*.
+@@ 8fdefbc8
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 221: la ausencia del nombre en muchos manuscritos griegos, la cuenta de doce, y el nombre yemení *ʿAbīl*.
+@@ 70205de0
+(*ʿŌvéd* / עוֹבֵד). El nombre significa «el que sirve», en el sentido de servir a Dios.
+@@ e3324f14
+## El mismo nombre que el abuelo del rey
+@@ 848c9710
+[[ʿOved|Otro ʿŌvéd]], el hijo de Řūth y de Boʿaz, es el abuelo de Dāwid. También él es de la tribu de Yəhūdāh, y se lo nombra en el mismo capítulo (*1 Chroniques* 2:12).
+@@ b6ad32c6
+Este pertenece a otra rama, la de Yəřaḥməʾél. Desciende de Yařḥāʿ, un hombre que estaba al servicio en casa de su suegro. La palabra «servir» es la misma en hebreo. Su padre es [[ʾEflal|ʾÈflāl]], su hijo [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]] (*1 Chroniques* 2:37-38).
+@@ 33aacf59
+(*ʿŌvéd* / עוֹבֵד) significa «el que sirve», el que rinde culto a Dios.
+@@ d71fbcb2
+El abuelo se llama [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. El nieto lleva la primera mitad de ese nombre. Es el tercer hijo nombrado de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chroniques* 26:7). ʿŌvéd y sus hermanos no son simples guardias: el versículo anterior dice que los hijos de Shəmaʿyāh dirigen la casa de su padre (*1 Chroniques* 26:6). Su servicio es guardar las puertas de la casa de **YHWH**.
+@@ 80229aab
+(*ʿŌvéd* / עוֹבֵד) significa «el que sirve».
+@@ f2e37661
+## El nombre del abuelo de Dāwid
+@@ cb90684d
+Cuando Řūth da a luz un hijo, en Béth Lèḥèm, las vecinas lo llaman [[ʿOved|ʿŌvéd]] (*Ruth* 4:17). Ese niño será el abuelo de Dāwid.
+@@ 203a9ed8
+Años más tarde, otro ʿŌvéd forma parte de los hombres fuertes del rey. Su nombre es el penúltimo de la lista (*1 Chroniques* 11:47). Nada dice que sea de la misma familia. Pero cada vez que lo llamaban, Dāwid oía el nombre de su abuelo.
+@@ 59b72b1d
+(*ʿŌvéd* / עוֹבֵד) significa «el que sirve»: aquí, el que sirve a Dios.
+@@ 60215145
+## Padre de un oficial
+@@ 533a4b2f
+El hijo de ʿŌvéd se llama [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū]]. Manda a cien hombres, y es el tercero de los oficiales que se comprometen con [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] para poner fin al reinado de ʿĂthalyāhū (*2 Chroniques* 23:1).
+@@ aefc064e
+No se sabe nada más de este ʿŌvéd. Su nombre se conoce sobre todo por [[ʿOved|un antepasado de Dāwid]], el hijo que Řūth da a luz en Béth Lèḥèm (*Ruth* 4:17). Este vive mucho más tarde, cuando un descendiente de Dāwid está en peligro.
+@@ eb224e00
+*ʿo-VED ʾe-DOM* — el acento va en las sílabas en mayúsculas.
+@@ 8ddbff2e
+(*ʿOvéd ʾĔdōm* / עֹבֵד אֱדוֹם). El nombre significa «servidor de ʾĔdōm». ʾĔdōm sería aquí el nombre de un dios. Es también el de un pueblo vecino de Yisřāʾél.
+@@ 352178ad
+## El arca que da miedo
+@@ 4c9ae204
+[[Dawid|Dāwid]] conduce el arca hacia Yəřūshālayim. Es el gran cofre de la **bəřīth**, el compromiso de **YHWH**. En el camino, un hombre la toca y muere. Dāwid se asusta: «*¿Cómo vendría a mi casa el arca de **YHWH**?*» (*2 Samuel* 6:9).
+@@ 409163f5
+Se niega a guardarla cerca de él. La hace depositar en la casa de ʿOvéd ʾĔdōm, «*el Gittī*», el hombre de Gath (*2 Samuel* 6:10). El texto no dice si le pidieron su opinión.
+@@ ad057b6e
+## Tres meses bajo su techo
+@@ 0786c559
+El arca se queda tres meses en esa casa. No sucede nada malo. Al contrario, **YHWH** dota a ʿOvéd ʾĔdōm y a todos los suyos: les concede prosperar (*2 Samuel* 6:11).
+@@ c4646273
+La noticia llega hasta el **mèlèkh**. ==Lo que Dāwid ve en casa de ʿOvéd ʾĔdōm le devuelve el ánimo.== Vuelve a buscar el arca y la hace subir a su ciudad, con alegría (*2 Samuel* 6:12).
+@@ dc10a607
+## Liras y puertas
+@@ 86195fed
+Un ʿOvéd ʾĔdōm participa en esa segunda subida. Está entre los que tocan la lira (*1 Chroniques* 15:21). Se lo nombra también con Yəḥiyyāh como portero del arca (*1 Chroniques* 15:24).
+@@ beb97799
+Una vez instalada el arca, él sigue a su servicio. Se lo encuentra entre los músicos de ʾĀsāf (*1 Chroniques* 16:5). Se lo encuentra también en las puertas, con sesenta y ocho parientes (*1 Chroniques* 16:38).
+@@ ac6161bb
+## Ocho hijos
+@@ 1f8e8201
+La lista de los porteros da el nombre de sus ocho hijos, del primogénito al último. Se detiene un instante para explicar ese número: «*porque **ʾĔlohīm** lo había dotado*» (*1 Chroniques* 26:5).
+@@ b72080f6
+Con sus hijos y sus hermanos, son sesenta y dos, todos firmes en la tarea (*1 Chroniques* 26:8). Cuando se echan a suertes las entradas, ʿOvéd ʾĔdōm recibe la del mediodía. Sus hijos reciben la casa de los almacenes (*1 Chroniques* 26:15).
+@@ 4a6b3a43
+## ¿Un solo hombre?
+@@ 01b10bce
+Nada asegura que todas esas líneas hablen de la misma persona. El anfitrión del arca es un hombre de Gath. Gath es una ciudad de los Pəlishtīm, pero una ciudad de la tribu de Léwī se llama también Gath-Řimmōn (*Josué* 21:24). El portero, por su parte, está colocado entre los hijos de Léwī.
+@@ 4a53ab07
+Un solo versículo cita dos veces este nombre, la segunda vez con un padre: «*ʿOvéd ʾĔdōm, hijo de Yədīthūn*» (*1 Chroniques* 16:38). ¿Se trata del anfitrión, de otro, o de dos hombres? El texto no decide.
+@@ 3b6a23e6
+Mucho más tarde, el **mèlèkh** Yōʾāsh saquea Yəřūshālayim. Se lleva el oro y la plata que se encontraban en la casa de **ʾĔlohīm** «*con ʿOvéd ʾĔdōm*» (*2 Chroniques* 25:24). El nombre designa entonces probablemente a un descendiente, o a toda la familia.
+@@ 6434ebc7
+Sus hijos: [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], [[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]], [[Sakhar|Sākhāř]], [[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]], [[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]], [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]] y [[Peʿulletay|Pəʿulləthay]].
+@@ 41ed716b
+(*ʿŌvéd* / עוֹבֵד) — el participio de *ʿāvad* (*ʿāvad* / עָבַד), ==servir==. *ʿŌvéd*: ==el que sirve==. El verbo va del trabajo de la tierra al servicio del santuario: el **ʾĀdām** es puesto en el Jardín ==para servirlo y guardarlo== (*Genèse* 2:15), y los hijos de Léwī hacen el servicio de la tienda. De ahí que el diccionario de Brown, Driver y Briggs entienda el nombre como «el que adora».
+@@ 28d2815b
+El texto no dice a quién sirve. Otro nombre de la Biblia lo dice entero: [[ʿOvadyāh]], el que sirve a *Yāh*.
+@@ 2fb62ae2
+Nace en la última página de *Řūth*. Su nacimiento cabe en medio versículo — **YHWH** concede a [[Rut|Řūth]] concebir, y ella da a luz —, y luego ==todo se dice del lado de [[Naʿomi|Noʿŏmī]]==.
+@@ d012dfa5
+[[Naʿomi|Noʿŏmī]] toma al niño, lo pone en su regazo, y se convierte en la que lo cría. Las vecinas dicen: *le ha nacido un hijo a Noʿŏmī*. Y ==son ellas quienes le ponen nombre== — *wa-tiqřèʾnāh lō ha-shəkhénōth shém*, las vecinas le dieron un **shém**. Un niño nombrado ==por unas vecinas==: el texto hebreo no lo cuenta de ningún otro. No es la madre, ni el padre, ni [[Naʿomi|Noʿŏmī]]; son las mujeres de la ciudad.
+@@ 0e3a1aca
+### Lo que sale de él
+@@ eb7ad784
+El libro se cierra enseguida: ==es el padre de [[Yishai|Yishay]], padre de [[Dāwid]]==. Luego viene una lista, de Pèřèts a [[Dāwid]], donde ocupa el octavo lugar.
+@@ be514ca2
+El relato ha trabajado para levantar el **shém** de un muerto en la casa de [[ʾĔlīmèlèkh]]. ==Llega a un niño que se llama *el que sirve*==, y cuyo nieto será **mèlèkh**. *Matthieu* 1:5 y *Luc* 3:32 lo conservan en el linaje de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+@@ c893a859
+Otros cuatro hombres llevan este **shém**, todos en *Divřé ha-Yāmīm*: un descendiente de Yəhūdāh (*1 Chroniques* 2:37), un guerrero de [[Dāwid]] (11:47), un portero de la casa de **YHWH** (26:7), y el padre de un jefe de cien hombres (*2 Chroniques* 23:1).
+@@ 3e9fcf18
+Su casa: [[Boʿaz]] y [[Rut|Řūth]]; [[Naʿomi|Noʿŏmī]], que lo cría; [[Yishai|Yishay]], su hijo; [[Dāwid]], su nieto.
+@@ 64ef520e
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Ruth 4:13-22 y 1 Chroniques 2:12, para el hijo de Řūth. El nombre aparece allí diez veces, sumando a todos los que lo llevan.
+@@ 1b1568da
+- ==El texto griego== de la *Bəřīth Ḥădāshāh*, en [la edición de la Society of Biblical Literature](https://sblgnt.com/) (SBLGNT, 2010): Matthieu 1:5 y Luc 3:32, en los linajes de Yéshūaʿ.
+@@ 813b6e34
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עוֹבֵד: «el que adora», y los cinco hombres que llevan el nombre.
+@@ 7a01feee
+(*ʿUnnī* / עֻנִּי). No se sabe qué significa este nombre. El texto hebreo lleva incluso dos maneras de escribirlo, ʿUnnī y ʿUnnō.
+@@ 96c35088
+## En su turno de guardia
+@@ 8af6016c
+Los Ləwiyyim que volvieron con Zəřubbāvèl tienen a su cargo los cantos de alabanza. ʿUnnī y [[Baqbuqyah|Baqbuqyāh]] están enfrente de sus hermanos, «*según las guardias*» (*Néhémie* 12:9). Una guardia es el tiempo de servicio de un grupo, antes de que otro lo reemplace. En tiempos de Dāwid, [[ʿUnni-joueur-de-harpe-sous-Dawid|otro ʿUnnī]] tocaba el arpa delante del arca de Dios (*1 Chroniques* 15:20).
+@@ 3a379749
+(*ʿUnnī* / עֻנִּי): no se sabe qué significa este nombre.
+@@ f48c5205
+## Quinta arpa
+@@ 369b5630
+ʿUnnī es un hombre de Léwī. Lo eligen para tocar mientras se lleva a Yəřūshālayim el arca de **YHWH** (*1 Chroniques* 15:18). Le dan un arpa. Es el quinto de los ocho, entre [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]] y [[ʾEliʾav-joueur-de-harpe-sous-Dawid|ʾĔlīʾāv]] (*1 Chroniques* 15:20). A esos dos vecinos los conservan después al servicio del arca. A ʿUnnī, no (*1 Chroniques* 16:5). [[ʿUnni-en-face-des-chanteurs|Otro ʿUnnī]], también hombre de Léwī, vive después del regreso de Bāvèl (*Néhémie* 12:9).
+@@ db399d7e
+(*ʿŪthay* / עוּתַי). No se sabe qué significa este nombre.
+@@ fa9b8ddc
+## La última línea de la lista
+@@ 57a4de50
+La lista de las familias que dejan Bāvèl con ʿÈzřāʾ termina con la de [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]. ʿŪthay la conduce con [[Zakkur-de-la-famille-de-Bigway|Zakkūř]]. Tienen setenta hombres (*Esdras* 8:14).
+@@ 899be259
+La familia ya había enviado 2 056 hombres en el primer regreso (*Esdras* 2:14). Otro [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], de la tribu de Yəhūdāh, vive en Yəřūshālayim después del exilio (*1 Chroniques* 9:4).
+@@ 35e97432
+(*ʿŪthay* / עוּתַי). No se sabe con certeza qué significa este nombre.
+@@ 29ebe476
+## De vuelta en una ciudad por repoblar
+@@ f1c82816
+Gente de Yəhūdāh fue deportada a Bāvèl. Cuando vuelven, Yəřūshālayim es grande y está casi vacía. *1 Chroniques* 9 da la lista de los que se instalan en ella, y ʿŪthay es el primero nombrado (*1 Chroniques* 9:4). Desciende de [[Perets-fils-de-Yehudah|Pèřèts]], un hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
+@@ c8cf7911
+*Néhémie* 11:4 tiene una lista muy cercana. En el mismo lugar se lee otro nombre, ʿĂthāyāh, y otros antepasados. Quizá sea el mismo hombre, o un pariente.
+@@ 818e54ca
+(*ʿŪts* / עוּץ). No se sabe qué significa este nombre. Es también el de un país.
+@@ d70efa21
+## Un nombre unido al país de ʾĔdōm
+@@ c1f1143d
+ʿŪts es el primero de los dos hijos de [[Dishan-pere-de-ʿUts|Dīshān]], entre los Ḥořī de Séʿīř (*Genèse* 36:28; *1 Chroniques* 1:42).
+@@ 3eafe681
+Tres hombres se llaman así en el *Génesis*. Este vive en la montaña que será ʾĔdōm. Ahora bien, las *Lamentaciones* se dirigen a la «*hija de ʾĔdōm, que habitas en el país de ʿŪts*» (*Lamentations* 4:21). Es también «*en el país de ʿŪts*» donde vive ʾIyyōv (*Job* 1:1). Ese país debe quizá su nombre al hijo de Dīshān, pero ningún versículo lo afirma.
+@@ 32b8f037
+(*ʿŪts* / עוּץ). No se sabe qué significa este nombre. Es también el nombre de un país, hacia el oriente.
+@@ 8e0ad27b
+## El primogénito de Nāḥōř
+@@ 8f5d4066
+[[Naḥor-fils-de-Teraḥ|Nāḥōř]] y [[Milkah|Milkāh]] tienen ocho hijos. ʿŪts es «*su primogénito*» (*Genèse* 22:21). Su tío [[ʾAvraham|ʾAvřāhām]] se entera de su nacimiento de lejos, con el de todos los demás.
+@@ aa532b55
+Su nombre es también el del país donde vive ʾIyyōv: «*Había un hombre en el país de ʿŪts*» (*Job* 1:1). Pero hay otros dos ʿŪts en la Biblia, y nada dice de cuál habría recibido su nombre ese país.
+@@ 6c09abe9
+(*ʿUzzāh* / עֻזָּה). El nombre viene de *ʿoz*, «la fuerza».
+@@ 92c49274
+Siete hombres se siguen de padre a hijo, en la familia de Məřāřī, de la tribu de Léwī. ʿUzzāh es el cuarto: tres antes de él, tres después (*1 Chroniques* 6:14-15 (6:29-30)). Es hijo de [[Shimʿi-fils-de-Livni|Shimʿī]].
+@@ c7adedb6
+Su nombre se parece al de [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]], el hombre que tocó el arca para sujetarla y que murió por ello (*2 Samuel* 6:6-7). En hebreo, cambia la última letra. Son dos hombres diferentes.
+@@ 36149797
+(*ʿUzzāʾ* / עֻזָּא) viene de *ʿoz*, «la fuerza».
+@@ c3a04acb
+## El mismo nombre que el hombre del arca
+@@ d32e156c
+En tiempos de Dāwid, un [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] conduce la carreta que lleva el arca, el cofre sagrado. La sujeta con la mano y muere (*2 Samuel* 6:6-7). El ʿUzzāʾ de esta ficha es el antepasado de una familia de servidores del templo. Ella vuelve de Bāvèl entre las de [[Gazzam|Gazzām]] y de [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esdras* 2:48-49; *Néhémie* 7:51). Solo el nombre acerca a los dos hombres.
+@@ 2032d027
+(*ʿUzzāʾ* / עֻזָּא). El nombre viene de *ʿoz*, «la fuerza».
+@@ c9ecda05
+## ¿Nacido después de la partida?
+@@ 5972ea36
+A la familia de [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] se la acaban de llevar de Gèvaʿ a Mānāḥath. Justo después se lee: «*y engendró a ʿUzzāʾ y a ʾĂḥīḥud*» (*1 Chroniques* 8:7). El orden de las palabras hace pensar que los dos niños nacieron en la nueva ciudad. El texto no lo dice claramente. Tampoco dice si su padre es Géřāʾ o [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]].
+@@ 162c4317
+Otro [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] conducía la carreta que llevaba el arca de **ʾĔlohīm**, en tiempos de Dāwid (*2 Samuel* 6:3).
+@@ 8157f22b
+(*ʿUzzāʾ* / עֻזָּא). El nombre viene de *ʿoz*, «la fuerza». El texto lo escribe también ʿUzzāh, con otra letra al final.
+@@ 1368a6d9
+[[Dawid|Dāwid]] hace subir el arca, el gran cofre de la **bəřīth**, el compromiso de **YHWH**. Sale de la casa de [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]] en una carreta nueva. Sus hijos ʿUzzāʾ y [[ʾAḥyo-fils-d-ʾAvinadav|ʾAḥyō]] la conducen. Todo el pueblo toca música.
+@@ 51df5158
+Cerca de la era de [[Nakhon|Nākhōn]], un suelo llano donde se trilla el trigo, los bueyes tropiezan. ʿUzzāʾ extiende la mano y agarra el arca. **YHWH** se enciende contra él. ==Muere allí, al lado del arca== (*2 Samuel* 6:7).
+@@ e6177860
+## ¿Por qué?
+@@ a9b2d00d
+*2 Samuel* 6:7 da la razón con una palabra cuyo sentido no es seguro. *1 Crónicas* es más claro: es «*porque había extendido su mano sobre el arca*» (*1 Chroniques* 13:10). La regla decía, en efecto, que ni siquiera sus portadores debían tocar los objetos del santuario, bajo pena de muerte (*Nombres* 4:15).
+@@ 0cd8573e
+Más tarde, Dāwid reconoce un error desde la partida. El arca debía ser llevada sobre los hombros de los hijos de Léwī, con varas. No se había hecho «*según el **mishpāt***», según la regla (*1 Chroniques* 15:13).
+@@ d14c3806
+## El nombre de un lugar
+@@ 371eefec
+En el momento, Dāwid se enoja, y luego tiene miedo. El arca no irá más lejos ese día. El lugar recibe un nombre, Pèřèts ʿUzzāh, «la brecha de ʿUzzāh», porque **YHWH** abrió allí una brecha (*2 Samuel* 6:8).
+@@ 8c575712
+## Una casa de casi mil hombres
+@@ c545f420
+La familia de [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]] cuenta con muchos **kohănīm**, los hombres que sirven en el santuario. Eran 973 al volver de Bāvèl (*Esdras* 2:36). Una generación más tarde, en tiempos del gran **kohén** Yōyāqīm, ʿUzzī está a su cabeza (*Néhémie* 12:19).
+@@ 04c4aaee
+Dos familias de esta lista llevan el nombre de Yədaʿyāh. La de ʿUzzī es la primera. La [[Yedaʿyah-dernier-des-vingt-deux-chefs|segunda]] tiene por jefe a Nəthanʾél, dos versículos más adelante (*Néhémie* 12:21).
+@@ 9c28747e
+## El cantor que dirige a los Ləwiyyim
+@@ fc859efa
+Doscientos ochenta y cuatro Ləwiyyim viven en Yəřūshālayim (*Néhémie* 11:18). ʿUzzī es su responsable. Viene de una familia de músicos, «*de entre los hijos de ʾĀsāf, los cantores*» (*Néhémie* 11:22).
+@@ d7f20b2b
+Esos cantores tienen un lugar particular: una orden del **mèlèkh**, el rey, les asegura cada día lo que necesitan (*Néhémie* 11:23). El país depende entonces del rey de Persia. Probablemente es él. ʿUzzī dirige, pues, a hombres que pueden cantar sin tener que buscar su pan.
+@@ a58d652b
+(*ʿUzzī* / עֻזִּי). El nombre se une a la palabra *ʿoz*, la fuerza.
+@@ 9791e790
+ʿUzzī es el segundo hijo de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]. El tercero se llama [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]: la misma palabra, con el nombre de Dios añadido (*1 Chroniques* 7:7). Su familia, en la tribu de Binyāmin, cuenta con 22 034 combatientes.
+@@ ced3c4d4
+Unas líneas más arriba, otro [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] dirige una familia de Yissākhāř (*1 Chroniques* 7:2).
+@@ 8f236b33
+(*ʿUzzī* / עֻזִּי). El nombre está construido sobre *ʿoz*, «la fuerza». Varios hombres lo llevan, sobre todo en la tribu de Léwī.
+@@ 9dfeb708
+## Una familia que no se ve
+@@ a57f1782
+ʿUzzī es de la familia de los **kohănīm**, los que sirven en el santuario. Es hijo de [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] y padre de [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] (*1 Chroniques* 5:31-32 (6:5-6)). Ocupa el sexto lugar, si se cuenta a ʾAhăřon como el primero.
+@@ 029f289f
+En tiempos de la infancia de [[Shemuʾel|Shəmūʾél]], el santuario está en Shiloh. El **kohén** se llama ʿÉlī (*1 Samuel* 1:9). ==Ahora bien, ʿÉlī no está en la lista de ʿUzzī.== Otra rama servía, pues, en Shiloh. ¿Qué hacía la familia de ʿUzzī durante ese tiempo? El texto no lo dice.
+@@ f8cfa6a8
+## Guardado en los registros
+@@ 07dc399c
+Sin embargo, su nombre no se perdió. Está escrito una segunda vez en las *Crónicas* (*1 Chroniques* 6:36 (6:51)), y luego entre los antepasados de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 7:4).
+@@ 1da77cf9
+(*ʿUzzī* / עֻזִּי). El nombre viene de *ʿoz*, «la fuerza».
+@@ 8dcad32b
+## Entre un abuelo y un nieto
+@@ c86bfa19
+A ʿUzzī se lo nombra en medio de tres hombres: [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], su hijo, viene antes, y [[Mikhri|Mikhřī]], su padre, viene después (*1 Chroniques* 9:8). Es el orden de esas listas, que parten del vivo y remontan. ʾÉlāh vive en Yəřūshālayim. A ʿUzzī, en cambio, no se lo cuenta entre los habitantes.
+@@ a7ca654c
+En la misma tribu, mucho antes, [[ʿUzzi-fils-de-Belaʿ|un hijo de Bèlaʿ]] se llamaba ya ʿUzzī (*1 Chroniques* 7:7).
+@@ 0e0ff3fa
+## Una familia de 36 000 hombres
+@@ b510a2a1
+ʿUzzī es el primero nombrado de los seis hijos de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], en la tribu de Yissākhāř (*1 Chroniques* 7:2). Es el único del que la lista da la continuación: su hijo [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], y luego cuatro nietos (*1 Chroniques* 7:3).
+@@ bbf9d609
+==Sus tropas de guerra cuentan con 36 000 hombres.== El libro da la razón: «*tenían muchas mujeres e hijos*» (*1 Chroniques* 7:4).
+@@ 856b4939
+## En la casa de Dios
+@@ 817e4262
+Antes de la fiesta, los **kohănīm** y los Ləwiyyim se prepararon. Hicieron puros, en el sentido de listos para acercarse a Dios, al pueblo, las puertas y el muro (*Néhémie* 12:30). Luego todos marcharon. A la llegada, ʿUzzī es uno de los ocho hombres nombrados después de las trompetas (*Néhémie* 12:42). [[ʿUzzi-fils-de-Bani|Otro ʿUzzī]] dirigía entonces a los Ləwiyyim de la ciudad (*Néhémie* 11:22). Podría tratarse de él.
+@@ 54bf4dbf
+(*ʿUzziyyāh* / עֻזִּיָּה). El nombre significa «mi fuerza es Yāh». *Yāh* es una forma corta de **YHWH**.
+@@ c5fcee45
+## Dos nombres, como el mèlèkh
+@@ 5f78b0cb
+ʿUzziyyāh es de la tribu de Léwī, hijo de [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]] y padre de [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1 Chroniques* 6:9 (6:24)). En la lista que remonta desde Hémān, el hombre colocado allí se llama ʿĂzařyāh (*1 Chroniques* 6:21 (6:36)).
+@@ c3f5d2ca
+Hay un caso semejante, y es seguro. A un **mèlèkh** de Yəhūdāh se lo nombra unas veces [[ʿUzziyyahu|ʿUzziyyāh]], otras ʿĂzařyāh. Los dos nombres se parecen y pudieron servir para una sola persona.
+@@ bb1f0808
+(*ʿUzziyyāh* / עֻזִּיָּה) significa «mi fuerza es **YHWH**».
+@@ e24d9d8a
+## El padre del que se instala
+@@ 60244bd5
+El hijo de ʿUzziyyāh, [[ʿAtayah|ʿĂthāyāh]], viene a vivir a Yəřūshālayim después del regreso de Bāvèl. El texto no dice si ʿUzziyyāh vivía ya allí, ni siquiera si estaba todavía vivo (*Néhémie* 11:4). Da solamente su lugar: el primero de los cinco antepasados nombrados, en la tribu de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Un **mèlèkh** de Yəhūdāh, un rey, había llevado el mismo nombre, tres siglos antes.
+@@ eb7f7d13
+(*ʿUzziyyāh* / עֻזִּיָּה) significa «mi fuerza es Yāh». Yāh es una forma corta de **YHWH**.
+@@ 841fb294
+Un **mèlèkh** de Yəhūdāh se había llamado así, trescientos años antes. Un día había entrado en el templo para quemar el incienso, lo que correspondía solo a los **kohănīm** (*2 Chroniques* 26:16-18).
+@@ 75ee4003
+Aquí el nombre lo lleva un **kohén**. ʿUzziyyāh es el último de los cinco hombres de la familia de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] que se casaron con extranjeras, después de [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] (*Esdras* 10:21).
+@@ d95be64d
+(*ʿUzziyyāhū* / עֻזִּיָּהוּ) significa «mi fuerza es Yāhū». *Yāhū* es una forma corta de **YHWH**.
+@@ 899d486d
+A este ʿUzziyyāhū solo se lo nombra como padre. Su hijo [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]] supervisa los almacenes de Dāwid en los campos (*1 Chroniques* 27:25). No se conoce ni su tribu, ni su oficio. Mucho más tarde, un **mèlèkh** de Yəhūdāh llevará el mismo nombre: [[ʿUzziyyahu|ʿUzziyyāhū]]. También él tendrá muchas tierras, viñas y animales (*2 Chroniques* 26:10).
+@@ 0cfa3912
+(*ʿUzziyyāhū* / עֻזִּיָּהוּ) — de *ʿoz* (*ʿoz* / עֹז), ==la fuerza==, y de *-yahu*, **YHWH**: ==mi fuerza es Yāh==.
+@@ caca099f
+Tiene ==un segundo nombre==. *2 Reyes* lo llama casi en todas partes *ʿĂzařyāh* (*ʿĂzařyāh* / עֲזַרְיָה) — de *ʿāzař*, ==ayudar==: Yāh ha ayudado (*2 Rois* 14:21; 15:1). Los dos nombres se parecen por sus consonantes, y el texto no dice por qué lleva dos. El mismo libro lo llama también *ʿUzziyyāh* (15:13) y *ʿUzziyyāhū* (15:32). En los **nəvīʾīm**, nunca es *ʿĂzařyāh*.
+@@ 7456dc62
+## El rey que fue ayudado
+@@ 9063a4a4
+Llega a ser rey a los dieciséis años, y reina cincuenta y dos años en [[Yerushalayim|Yəřūshālayim]] (*2 Chroniques* 26:3) — uno de los reinados más largos de Yəhūdāh. Busca a **ʾĔlohīm** mientras vive un tal Zəkhařyāhū, ==que comprendía las visiones de **ʾĔlohīm**== (26:5). Construye torres en el desierto, excava cisternas, tiene labradores en la llanura y viñadores en las montañas — ==porque amaba la **ʾădāmāh**== (26:10).
+@@ 817324af
+Su nombre llega lejos, ==porque fue maravillosamente ayudado hasta hacerse fuerte== (26:15). *Ayudado*: el verbo es *ʿāzař*, el de su otro nombre. *Fuerte* se dice aquí con otra palabra que *ʿoz*, pero el sentido responde al primero.
+@@ 519654b2
+### El incensario
+@@ 7debd9d7
+==Cuando fue fuerte, su **lév** se elevó== — el verbo es **gāvah** (26:16). Entra en el *hékhāl* de **YHWH** para quemar el incienso en el altar de los perfumes.
+@@ 1345e2bb
+Un **kohén** entra detrás de él, con ochenta **kohănīm**. Se llama *ʿĂzařyāhū* — ==el otro nombre del rey==. El texto no lo subraya.
+@@ 865cb216
+Se plantan delante de él: «*No te corresponde a ti, ʿUzziyyāhū, quemar el incienso — es a los **kohănīm**, los hijos de [[ʾAhăřon]], apartados para eso. Sal del lugar santo*»; eso no será para ti una **kāvōd** (26:18).
+@@ aff52097
+Él se encoleriza, con el incensario en la mano. Y mientras se enfurece contra ellos, ==la *tsāřaʿath* brota en su frente== — lo que las Biblias en español llaman la lepra —, delante de los **kohănīm**, en la casa de **YHWH**, al lado del altar de los perfumes (26:19). Lo apremian a salir, y ==él mismo se apresura==, porque **YHWH** lo ha golpeado (26:20).
+@@ 6325dae1
+Vive hasta su muerte en una casa aparte, ==excluido de la casa de **YHWH**==; su hijo Yōthām gobierna en su lugar (26:21). Lo entierran con sus padres, pero en el campo que pertenece a los reyes: ==es un leproso==, dicen (26:23).
+@@ b2711b47
+### El año de su muerte
+@@ b58baf87
+Los libros se sirven de él como de una fecha. [[Yeshaʿyahu|Yəshaʿyāhū]] comienza así: ==el año de la muerte del rey ʿUzziyyāhū, vi a **ʾĂdonāy** sentado en un trono alto y elevado, y los bordes de su vestidura llenaban el *hékhāl*== (*Ésaïe* 6:1). La visión tiene lugar en el *hékhāl* — el mismo lugar donde el rey había entrado con el incensario. El texto pone las dos cosas ante los ojos del lector, a libros de distancia, y ==no las une él mismo==.
+@@ e1df4caf
+Los **nəvīʾīm** fechan por él. [[Hōshéaʿ]] habla ==en los días de ʿUzziyyāh== (*Osée* 1:1). ʿĀmōs, el pastor de [[Teqoaʿ|Təqōaʿ]], habla ==dos años antes del terremoto== (*Amos* 1:1). Y mucho más tarde, el libro de [[Zekharyah-le-naviʾ|Zəkhařyāh]] se acuerda todavía: ==ustedes huirán como huyeron ante el terremoto en los días de ʿUzziyyāh== (*Zacharie* 14:5).
+@@ f421da86
+El suelo quizá guardó la huella. En Ḥātsōř, en Lākhīsh, en Gèzèř, geólogos y arqueólogos registraron muros inclinados o tumbados de una pieza, que fechan a mediados del siglo VIII antes de nuestra era.
+@@ 9b617e88
+### El mismo día, según Josefo
+@@ c9c1dc13
+La Biblia cuenta el incensario por un lado, el terremoto por otro. El historiador Flavio Josefo, en el siglo I, ==los reúne en una sola escena==: el rey amenaza a los sacerdotes, la tierra tiembla, el Templo se agrieta, y un rayo de sol cae sobre su rostro. Es su versión; ni los *Reyes* ni las *Crónicas* la dan.
+@@ bbe2b864
+## Huellas en la piedra
+@@ 86388c18
+Dos sellos antiguos llevan el nombre de un «*servidor de ʿUzziyyō*», es decir, de un ministro del rey. No se sabe dónde se encontraron.
+@@ db5ee4da
+Una placa del siglo I, grabada en arameo, dice también: «*Aquí fueron traídos los huesos de ʿUzziyyāh, rey de Yəhūdāh. No abrir.*» ==Siete siglos después de su muerte, todavía se cuidaban sus huesos.==
+@@ 43b637ac
+Su línea: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]], su padre; [[ʾĀḥāz]], su nieto; [[Dāwid]], su antepasado.
+@@ 4c8a79b3
+Los que fechan por él: [[Yeshaʿyahu|Yəshaʿyāhū]], [[Hōshéaʿ]], [[Zekharyah-le-naviʾ|Zəkhařyāh]], y el pueblo de [[Teqoaʿ|Təqōaʿ]].
+@@ bc7443ca
+Lo que lo perdió: **gāvah**, **lév**. Lo que quiso tomar: el oficio de los **kohănīm**, hijos de [[ʾAhăřon]].
+@@ 4d08c825
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *ʿUzziyyāhū* y *ʿUzziyyāh* aparecen allí 27 veces, *ʿĂzařyāh* y *ʿĂzařyāhū* 48 veces; los dos nombres designan también a otros hombres.
+@@ 0c7c99e5
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עֻזִּיָּה: «mi fuerza es Yāh».
+@@ 596dde17
+- [Flavio Josefo, *Antigüedades judías*](https://www.gutenberg.org/ebooks/2848), libro IX, capítulo 10, 4.
+@@ f3db2f49
+- [*Uzziah*](https://en.wikipedia.org/wiki/Uzziah), Wikipedia en inglés, para los dos sellos, conocidos desde el siglo XIX, la placa aramea y las huellas del sismo.
+@@ 8a879204
+El mismo número lleva también la forma corta *ʿUzziyyāh* (עֻזִּיָּה), y designa a otros hombres de este nombre en las listas. Su otro nombre, *ʿĂzařyāh*, tiene su propio número, 5838, que comparten más de veinte hombres.
+@@ e4f257dc
+(*ʿUzziyyāʾ* / עֻזִּיָּא) es otra manera de escribir ʿUzziyyāh, «Yāh es mi fuerza». *Yāh* es una forma corta de **YHWH**.
+@@ ad6a7903
+## El hombre de ʿAshtāřōth
+@@ aeba53f9
+ʿUzziyyāʾ viene de lejos. Su ciudad, ʿAshtāřōth, está más allá del Yařdén, en el Bāshān. En otro tiempo era la de [[ʿOg|ʿŌg]], el **mèlèkh**, el rey, al que venció Moshèh (*Deutéronome* 1:4). Lleva el nombre de una diosa del país, ʿAshtořèth.
+@@ 45676e45
+Y de esa ciudad sale un hombre cuyo nombre dice que Yāh es su fuerza. Combate por Dāwid, y su lugar está en la lista de los hombres fuertes (*1 Chroniques* 11:44).
+@@ 1c0f9ed7
+(*ʿUzzīʾél* / עֻזִּיאֵל) significa «mi fuerza es **ʾÉl**». **ʾÉl** es un nombre de Dios.
+@@ d4f324ca
+## El nombre número catorce
+@@ 3763adb8
+La lista se detiene con él. ʿUzzīʾél desciende de [[Yedutun|Yədūthūn]], un maestro de canto de tiempos de Dāwid (*2 Chroniques* 29:14). Los catorce hombres no trabajan solos: cada uno va primero a buscar a sus hermanos (*2 Chroniques* 29:15). Traen también los objetos que ʾĀḥāz había desechado. Los vuelven a poner en buen estado y los colocan delante del altar de **YHWH** (*2 Chroniques* 29:19).
+@@ 4f0bfe3b
+(*ʿUzzīʾél* / עֻזִּיאֵל). El nombre significa «Mi fuerza es **ʾÉl**», mi fuerza es Dios.
+@@ cecb63ef
+## Un jefe en la tribu de Binyāmin
+@@ 562922c3
+ʿUzzīʾél está colocado en medio de los cinco hijos de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chroniques* 7:7). El versículo los llama «*jefes de casa de los padres*»: cada uno tiene detrás a su parentela, con sus hombres en edad de combatir. Se inscribió a toda esa gente en una lista, familia por familia, y se encontraron 22 034 hombres.
+@@ bbbaa2fe
+(*ʿUzzīʾél* / עֻזִּיאֵל) significa «mi fuerza es **ʾÉl**». **ʾÉl** es el nombre de Dios en singular.
+@@ e638cfdc
+## ¿ʿUzzīʾél o ʿĂzařʾél?
+@@ 927830c3
+ʿUzzīʾél es el tercer hijo de [[Heman-le-chanteur|Hémān]] (*1 Chroniques* 25:4). Pero en el sorteo, su nombre no sale. En su lugar, el undécimo turno le toca a un ʿĂzařʾél del que no se había hablado (*1 Chroniques* 25:18). Todos los demás hijos de Hémān están allí. Se piensa, pues, que es el mismo hombre. Los dos nombres se parecen. Uno dice «mi fuerza», el otro dice «ha ayudado». El texto no explica la diferencia.
+@@ c5c9948c
+(*ʿUzzīʾél* / עֻזִּיאֵל). El nombre significa «Mi fuerza es **ʾÉl**».
+@@ 2e43811a
+## Dos hijos llamados para un trabajo terrible
+@@ ddac482d
+ʿUzzīʾél es el último de los cuatro hijos de [[Qehat|Qəhāth]], y el tío de [[ʾAharon|ʾAhăřon]].
+@@ eac24fa5
+En el desierto, una desgracia golpea la casa de ʾAhăřon. Dos de sus hijos llevan ante **YHWH** un fuego que él no había pedido. Un fuego sale y los mata. Hay que retirar los cuerpos, y su padre no debe dejar la tienda.
+@@ bd9c196d
+Moshèh llama entonces a [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]] y a ʾÈltsāfān, «*hijos de ʿUzzīʾél, tío de ʾAhăřon*» (*Lévitique* 10:4). Los dos primos se acercan y se llevan a los muertos fuera del campamento, en sus túnicas.
+@@ 9437361b
+## La rama más joven a la cabeza de las otras
+@@ 98107691
+Los descendientes de los cuatro hermanos forman un solo grupo, el de Qəhāth. Acampan al mediodía de la tienda de **YHWH**. En cada partida, llevan el arca, la mesa y el candelabro.
+@@ e4f943d3
+Se esperaría a su cabeza a un hijo del primogénito. Sin embargo, es [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], «*hijo de ʿUzzīʾél*» (*Nombres* 3:30), quien los manda. Es el mismo hombre que ʾÈltsāfān: su nombre se escribe de dos maneras. El texto no explica esa elección.
+@@ 36a174c7
+## Ciento doce hombres para el arca
+@@ ae265014
+En tiempos de Dāwid, la familia sigue existiendo. Cuando el arca de **YHWH** sube a Yəřūshālayim, envía a [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv]], su **sař**, su jefe, con ciento doce hombres (*1 Chroniques* 15:10). A la gente de ʾĔlītsāfān se la cuenta aparte: son doscientos.
+@@ a487a5ad
+Luego Dāwid reparte el trabajo para la casa que su hijo va a construir. Dos jefes están inscritos por ʿUzzīʾél: [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]], el primero, y Yishshiyyāh, el segundo (*1 Chroniques* 23:20).
+@@ 1402d5a3
+(*ʿUzzīʾél* / עֻזִּיאֵל). El nombre significa «mi fuerza es **ʾÉl**». **ʾÉl** es el nombre de Dios en singular.
+@@ 09980388
+## El cuarto comandante
+@@ fc32b5dc
+ʿUzzīʾél es el último nombrado de los cuatro hijos de [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]. Están «*a la cabeza*» de quinientos hombres de Shimʿōn que parten a combatir a Séʿīř (*1 Chroniques* 4:42).
+@@ 959a7e35
+El texto no dice cómo se repartían el mando los cuatro hermanos. Solo da el orden de sus nombres y el resultado: la tropa vence, y habita la montaña.
+@@ a3c098f6
+(*ʿUzzīʾél* / עֻזִּיאֵל) significa «mi fuerza es **ʾÉl**». **ʾÉl** significa Dios.
+@@ 0c189776
+## El orfebre
+@@ f5789a70
+ʿUzzīʾél funde y trabaja los metales preciosos. En la obra de la muralla, repara un tramo entre los hombres de Givʿōn y [[Ḥananyah-le-parfumeur|Ḥănanyāh]] el perfumista (*Néhémie* 3:8). No es el único de su oficio que acude: otros orfebres cierran la vuelta a la ciudad, con los comerciantes, cerca de la Puerta de las Ovejas (*Néhémie* 3:32). El libro no dice nada más de él.
+@@ 0f4f4851
+*ʿAD* — una sola sílaba.
+@@ 8e9611f5
+## Hasta
+@@ 3f72c0c7
+*ʿAd* (*ʿad* / עַד) significa ==hasta==. El español dice exactamente lo mismo, y no se pierde nada al traducir. Pero esta palabra pequeña pone límites, y los límites de un relato merecen que se los mire.
+@@ d31efefe
+[[Teraḥ|Tèřaḥ]] deja [[ʾUr Kasdim|ʾŪř Kasdīm]] con los suyos «*para ir hacia el país de Kənaʿan, y llegaron ʿad [[Ḥaran|Ḥāřān]], y se instalaron allí*» (*Genèse* 11:31). La frase dice adónde querían ir, y luego ==hasta dónde fueron==. Todo está en la distancia. Unos versículos más adelante, [[ʾAvřām]] vuelve a partir y atraviesa el país «*ʿad el lugar de Shəkhèm*» (12:6).
+@@ b7c5f2d6
+## «Hasta tu regreso»
+@@ 524169e6
+**YHWH** **ʾĔlohīm** dice al **ʾĀdām** después de la fractura: «*con el sudor de tu rostro comerás pan, ʿad tu regreso a la **ʾădāmāh***» (*ʿad shūvəkhā ʾèl hā-ʾădāmāh* / עַד שׁוּבְךָ אֶל־הָאֲדָמָה, *Genèse* 3:19).
+@@ 80ea9103
+Es la primera vez que la palabra aparece en el *Génesis*. ==Pone un límite a una vida, y ese límite es la muerte.==
+@@ f78354c4
+## «Del joven al viejo»
+@@ d7943061
+Con *min*, «desde», dice ==todo== al nombrar los dos extremos. Los hombres de [[Sedom|Sədom]] rodean la casa de [[Lōt]] «*del joven al viejo*» (*mi-naʿař wə-ʿad zāqén* / מִנַּעַר וְעַד־זָקֵן, *Genèse* 19:4). La frase no describe una multitud de edades variadas. Dice que ==nadie se quedó en casa==, y el versículo lo añade: «*todo el pueblo, sin excepción*».
+@@ b2a326ae
+Del mismo modo, antes de las aguas, **YHWH** borrará «*del **ʾādām** ʿad la bestia, ʿad el reptante, y ʿad el ave de los **shāmayim***» (6:7). Cada *ʿad* ensancha el círculo.
+@@ dd7d2b95
+## Hasta donde ya no se ve
+@@ b50d0e56
+**YHWH** muestra el país a [[ʾAvřām]]: «*te lo daré, a ti y a tu semilla, **ʿad-ʿōlām***» (*Genèse* 13:15). La palabra que pone los límites se une aquí a **ʿōlām**, ==el horizonte que se esconde==. «Hasta» aquello cuyo final no se ve.
+@@ 487cbc9a
+## Tres palabras bajo dos letras
+@@ c681589c
+El hebreo tiene otras palabras que se escriben ע־ד:
+@@ 6d862476
+- *ʿad*, «hasta»: 1 262 usos;
+@@ a0c42208
+- *ʿad*, «siempre, la duración sin fin»: 51 usos, como en *lā-ʿad*, «para siempre»;
+@@ f22587f8
+- *ʿéd*, «el testigo»: 70 usos. «*Ustedes son ʿédīm hoy*», dice Boʿaz a los ancianos de la puerta (*Ruth* 4:9).
+@@ 3d4df01d
+==Las dos primeras se pronuncian igual.== Solo la frase las distingue. Los diccionarios piensan, por lo demás, que son parientes: las dos vendrían de un verbo que significa «avanzar».
+@@ b146fabf
+**ʿōlām**, el horizonte del tiempo. *ʿōd*, «todavía», su vecina con una letra de diferencia.
+@@ 0ae374f4
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008, para las cuentas de las tres palabras.
+@@ 055c80c1
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas עַד. Señalan que, con *ʿad*, el límite está incluido en la cuenta.
+@@ 19f1fe1a
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en las entradas עַד: el parentesco probable de las dos primeras palabras, y las formas hermanas en arameo, en ugarítico y en acadio.
+@@ 88cada68
+ʿad · ʿadei · ʿad ha-yom · ʿad-shuvekha · mi-naʿar we-ʿad-zaqen
+@@ b9681ea9
+## Doblegar a alguien
+@@ 62464a30
+El sol se pone, y un sueño pesado cae sobre [[ʾAvřām]]. En la oscuridad, una palabra le anuncia lo que espera a sus hijos. Serán extranjeros en un país que no es suyo, servirán, «*y los doblegarán, cuatrocientos años*» (*wə-ʿinnū ʾothām* / וְעִנּוּ אֹתָם, *Genèse* 15:13).
+@@ 0bb4d96e
+Es la primera vez que aparece el verbo. **ʿĀnāh** (עָנָה) significa ==doblegar, hacer que alguien se doble==. Se lo traduce por «oprimir», «humillar», «afligir». El hebreo conserva la imagen de una espalda.
+@@ f42b4a5e
+Y esa espalda la dobló alguien. ==Cincuenta y ocho usos de ochenta== están en una forma del verbo que expresa una acción hecha a otro. No se «sufre», en esta palabra. Se hace sufrir.
+@@ 1e45390b
+## Una palabra de rey
+@@ d72fac9a
+Un vecino de Yisřāʾél la hizo grabar en la piedra. Hacia el año 840 antes de nuestra era, Méshaʿ, rey de Mōʾāv, erige una estela de basalto. Cuenta en ella que ʿOmřī, rey de Yisřāʾél, había «*doblegado a Mōʾāv durante largos días*». ==Es nuestro verbo==, en una lengua hermana del hebreo. Esta vez es Yisřāʾél quien doblega.
+@@ 8ed187df
+## La casa del durmiente
+@@ 9cd7e62d
+Un solo capítulo después del anuncio del sueño, el verbo vuelve, y no es [[Mitsřayim]] quien actúa. [[Hāgāř]], la **shifḥāh** mitsřīth de [[Sarai|Sāřay]], está embarazada de [[ʾAvřām]]. Él deja a su mujer libre de hacer con ella lo que quiera, «*y [[Sarai|Sāřay]] la doblegó*», y [[Hāgāř]] huye (*Genèse* 16:6).
+@@ 3126722f
+Pon las dos frases una al lado de la otra. ==Gente de [[Mitsřayim]] doblegará a los hijos de [[ʾAvřām]]; y primero, la casa de [[ʾAvřām]] doblega a una mujer de [[Mitsřayim]].== El texto no lo hace notar, pero el verbo es el mismo, y Ramban, en el siglo XIII, no lo dejó pasar: «*nuestra madre faltó al doblegarla así, y ʾAvřāhām también, al dejar que lo hiciera*». Añade que el hijo de [[Hāgāř]] doblegará a su vez a los hijos de ellos.
+@@ d16e0c39
+Luego un **malʾākh** encuentra a la fugitiva y le dice: «*vuelve a tu señora, y doblégate bajo sus manos*» (16:9). El verbo ha cambiado de forma. ==Ya no será doblegada, se doblegará.==
+@@ 8f4fef80
+## Cuanto más lo doblegaban
+@@ 35c428d6
+El anuncio llega a su hora. En [[Mitsřayim]], ponen sobre el pueblo capataces de trabajo forzado «*para doblegarlo bajo sus cargas*» (*Exode* 1:11). Y el versículo siguiente dice lo inesperado: «*y cuanto más lo doblegaban, más se multiplicaba, y más se desbordaba*» (1:12).
+@@ 45b5a40d
+## La palabra de las violencias
+@@ 6bb5c344
+Hay que saberlo al leer: este verbo designa también la violación. Shəkhèm toma a Dīnāh, se acuesta con ella, «*y la doblegó*» (*Genèse* 34:2). ʾAmnōn es más fuerte que su hermana Tāmāř, «*y la doblegó*» (*2 Samuel* 13:14). ==El texto no nombra un deseo: nombra lo que se le hace a alguien.==
+@@ 4e9293c1
+## La ley y el ayuno
+@@ 47cce232
+El pueblo al que habían doblegado recibe una prohibición: «*a ninguna viuda ni a ningún huérfano doblegarán ustedes*» (*Exode* 22:21 (22:22)). Lo que sigue es una promesa y una advertencia: «*si lo doblegas y clama a mí, oír, oiré su clamor*» (22:22 (22:23)).
+@@ 547ccf7a
+En el día de las Expiaciones, el verbo se vuelve hacia uno mismo. Cada uno debe «*doblegar su **nèfèsh***» (*Lévitique* 16:29), y se entiende de ordinario: ayunar. ==El hambre que otros imponen, uno se la impone un día al año.==
+@@ b7f96722
+Y el propio desierto se dice con esta palabra. **YHWH** condujo a su pueblo cuarenta años «*para doblegarte, para probarte, para conocer lo que había en tu **lévāv***» (*Deutéronome* 8:2).
+@@ f3618cb1
+## Otro verbo se escribe igual
+@@ 86c83589
+*ʿĀnāh* significa también «responder», y ese es cuatro veces más frecuente. Las letras son las mismas. ==Son, sin embargo, dos palabras diferentes==, y los diccionarios las separan. Para saber cuál lees, pregunta quién hace qué: si uno habla después del otro, responde; si uno pesa sobre el otro, doblega.
+@@ 863e9e3f
+**ʿānī**, el que ha sido doblegado. **ʿŏnī**, la carga que doblega. **ʿānāw**, el que se mantiene doblegado. **ʿănāwāh**, esa manera de mantenerse.
+@@ a929c5b8
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008: 80 usos, 27 de ellos en la Torá. «Responder» cuenta con 314.
+@@ 11f27b4c
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la tercera entrada עָנָה: «estar doblegado, afligido». Separan cuatro verbos escritos de la misma manera, y citan la estela de Méshaʿ.
+@@ fa10fcee
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la cuarta entrada ענה. Compara el árabe *ʿanā*, «ser rebajado, sometido».
+@@ a7d8e316
+- [La estela de Méshaʿ](https://en.wikipedia.org/wiki/Mesha_Stele), líneas 5 y 6, conservada en el Louvre: texto moabita y traducción.
+@@ 06473fc0
+- [Ramban sobre *Genèse* 16:6](https://www.sefaria.org/Ramban_on_Genesis.16.6), siglo XIII: la falta de Sāřay y de ʾAvřāhām hacia Hāgāř.
+@@ 216d87a1
+ʿinnah · ʿinnu · we-ʿinnu · we-ʿinnitem · wa-teʿanneha · we-hitʿanni · ʿannoto · yeʿannu · ʿannotekha · teʿannun · ʿanneh · meʿannayikh
+@@ 7e6ec6aa
+## Un solo hombre
+@@ 3a34039c
+En el desierto, Miřyām y ʾAhăřon hablan contra su hermano [[Mosheh|Moshèh]]: «*¿acaso solo por [[Mosheh|Moshèh]] ha hablado **YHWH**? ¿No ha hablado también por nosotros?*» (*Nombres* 12:2). El versículo añade que **YHWH** oyó. De la respuesta de [[Mosheh|Moshèh]], el texto no dice nada.
+@@ 33f85bc8
+En su lugar desliza una frase sobre él: «*ahora bien, el **ʾīsh** [[Mosheh|Moshèh]] era muy **ʿānāw**, más que todo el **ʾādām** que está sobre la faz de la **ʾădāmāh***» (*wə-hā-ʾīsh Moshèh ʿānāw məʾod* / וְהָאִישׁ מֹשֶׁה עָנָו מְאֹד, 12:3).
+@@ 3f78f656
+==Es la única vez que la Torá emplea esta palabra.== Y mira para quién: el que entró a ver a Pařʿoh y le hizo frente. No es un tímido. Atacado por los suyos, calla, y es **YHWH** quien responde por él.
+@@ 25ac69de
+## Una espalda doblada
+@@ 4202b27a
+Se traduce por «humilde», «manso», «paciente». **ʿĀnāw** (עָנָו) viene del verbo **ʿānāh**, ==doblegar, hacer que alguien se doble==, como su hermano **ʿānī**, que se traduce por «pobre». La palabra partió, pues, de una postura, antes de llegar a ser una cualidad.
+@@ 9934cc49
+La ONT conserva esa imagen. El que se mantiene doblegado ==no se yergue para defender su rango==. Se discute su lugar, y no hay combate, porque él no se había puesto delante. Un hombre puede ser eso y no retroceder ante ningún rey.
+@@ f76ddd7a
+## Los ʿănāwīm
+@@ f87ffac2
+[[Mosheh|Moshèh]] es una excepción también en el otro sentido. ==De veinte usos, diecinueve están en plural.== La palabra nombra casi siempre a un grupo, y ese grupo recibe una promesa:
+@@ 8cd783ce
+- «*Los **ʿănāwīm** heredarán la tierra, y se deleitarán con un gran **shālōm***» (*Psaumes* 37:11).
+@@ 00169071
+- «*Los **ʿănāwīm** aumentarán su alegría en **YHWH***» (*Ésaïe* 29:19).
+@@ 0cc4e5fb
+- «**YHWH** *me ha ungido para llevar el anuncio a los **ʿănāwīm***» (*Ésaïe* 61:1).
+@@ 68a9bd5e
+Son aquellos a los que los poderosos apartan del camino (*Amos* 2:7). Y el rey que viene, dice Yəshaʿyāhū, «*decidirá con rectitud por los **ʿănāwīm** de la tierra*» (*Ésaïe* 11:4).
+@@ 78d255b6
+## ¿Pobre o humilde?
+@@ 25a8a123
+En plural, **ʿānāw** y **ʿānī** solo se diferencian en una letra: *ʿănāwīm* con una vav, *ʿăniyyīm* con una yod. Las dos letras se parecen mucho.
+@@ ba0c3ba6
+==En ocho lugares, el texto escribe una y pide leer la otra.== Tres veces se escribe *ʿănāwīm* y se lee *ʿăniyyīm*. Cinco veces es al revés. Los escribas conservaron las dos, una en la línea, la otra en el margen.
+@@ d0d658e5
+El español elige: de un lado una miseria, del otro una virtud. El hebreo tiene dos palabras casi gemelas, y ==la misma espalda doblada detrás de las dos==. Por eso la ONT no las traduce como dos personajes diferentes.
+@@ 7261aea9
+**ʿānāh**, el verbo: doblegar. **ʿānī**, el que ha sido doblegado. **ʿŏnī**, la carga que doblega. **ʿănāwāh**, esa manera de mantenerse. **gāvah**, elevarse, el movimiento contrario.
+@@ 739ba4ad
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008: 20 usos, 11 de ellos en los *Salmos*. En *Nombres* 12:3, las consonantes son ענו, y el margen pide leer עָנָיו — la misma pronunciación, con una letra más.
+@@ 9f921202
+- Lo escrito y lo leído difieren en *Psaumes* 9:19 (9:18), *Ésaïe* 32:7 y *Amos* 8:4; luego, en sentido inverso, en *Psaumes* 9:13 (9:12) y 10:12, *Proverbes* 3:34, 14:21 y 16:19.
+@@ 355d3797
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada עָנָו: «humilde, afligido, manso; pobre», sacado del verbo «estar doblegado».
+@@ a95dade6
+- ==La Septuaginta==, por la alineación hebreo-griego del proyecto MACULA, sobre 19 usos. Duda como nosotros: *praus*, «manso», 6 veces; *ptōkhos* y *penēs*, «pobre», 8 veces; *tapeinos*, «rebajado», 3 veces. La alineación es automática: vale para el conjunto, no para un versículo solo.
+@@ 384cf823
+ʿanaw · ʿanayw · ʿanawim · wa-ʿanawim · ʿanwei · le-ʿanwei
+@@ 6f53efd7
+## Lo que marcha delante
+@@ fe126a4a
+Un maestro de sabiduría da a su alumno una frase corta, fácil de guardar: «*la **yiřʾath YHWH** es una disciplina de **ḥokhmāh**, y delante de la **kāvōd**, la **ʿănāwāh***» (*wə-lifné khāvōd ʿănāwāh* / וְלִפְנֵי כָבוֹד עֲנָוָה, *Proverbes* 15:33).
+@@ 72799699
+Mira la palabra pequeña *lifné*, «delante». La frase no dice que una valga más que la otra. Da ==un orden de marcha==: la **ʿănāwāh** pasa primero, la **kāvōd** viene después.
+@@ 03e10f18
+Ahora bien, la **kāvōd** es el peso de una persona, lo que hace que cuente. Y la **ʿănāwāh** (עֲנָוָה) viene de **ʿānāh**, doblegar: ==es mantenerse doblegado==. Se traduce «la humildad precede a la gloria». El hebreo deja ver dos posiciones del cuerpo. Primero uno se dobla; después pesa.
+@@ d46945f3
+## Dos caminos
+@@ 3bf59adf
+La misma colección retoma la frase, y esta vez pone enfrente el camino inverso: «*delante de la rotura, el **lév** de un **ʾīsh** se eleva; y delante de la **kāvōd**, la **ʿănāwāh***» (*Proverbes* 18:12).
+@@ cd6ca448
+El verbo «elevarse» es **gāvah**, estar alto. ==Lo que se yergue va hacia la rotura; lo que se dobla va hacia el peso.== El que ha visto caer una rama demasiado alta lo comprende sin explicación.
+@@ 9f662c67
+Y una tercera vez: «*lo que sigue a la **ʿănāwāh**, a la **yiřʾath YHWH**, es riqueza, y **kāvōd**, y vida*» (*Proverbes* 22:4). Tres veces la **kāvōd** viene al final.
+@@ 457ff5cf
+## Búsquenla
+@@ 9973a72a
+El cuarto y último uso es una llamada. Antes del día de la cólera, Tsəfanyāh habla a los que ya están doblegados: «*busquen a **YHWH**, todos ustedes, los **ʿănāwīm** de la tierra… busquen el **tsèdèq**, busquen la **ʿănāwāh**; quizá sean escondidos*» (*Sophonie* 2:3).
+@@ 4a1d010b
+==Incluso los doblegados deben buscar serlo.== La **ʿănāwāh** no es, pues, una suerte que se sufre. Es un lugar donde uno elige mantenerse.
+@@ 2b5b1003
+## Una palabra rara
+@@ ab3ce733
+Cuatro usos, y ninguno en la Torá. El verbo **ʿānāh** es, sin embargo, corriente en ella, y se encuentran allí también **ʿānī** y **ʿānāw**. La Torá habla ==de gente doblegada, y de los que la doblegan==. El nombre de la cosa, en cambio, se lee en un maestro de sabiduría y en un **nāvīʾ**.
+@@ ef51d65c
+## Cuando la palabra se dice a **YHWH**
+@@ 02a942e6
+Un canto de Dāwid da las gracias: «*me has dado el escudo de tu salvación, tu diestra me sostiene, y tu ʿanwāh me hace crecer*» (*Psaumes* 18:36 (18:35)). *ʿAnwāh* es una forma hermana, un poco diferente. Si significa lo mismo, entonces ==**YHWH** también se inclina==, y eso es lo que levanta a alguien.
+@@ f7176000
+El «si» es necesario. El mismo canto está copiado en el libro de *Samuel*, y la palabra se escribe allí de otro modo: *ʿănothəkhā*, que se puede entender como «tu respuesta» (*2 Samuel* 22:36). ==Los estudiosos no están seguros de la palabra original.==
+@@ e1d94fea
+**ʿānāh**, el verbo: doblegar. **ʿānāw** y **ʿānī**, los que están doblegados. **ʿŏnī**, la carga que doblega. **kāvōd**, el peso. **gāvah**, elevarse.
+@@ afa508ec
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008: 4 usos, *Proverbes* 15:33, 18:12, 22:4 y *Sophonie* 2:3. La forma *ʿanwāh* tiene 2, *Psaumes* 18:36 (18:35) y 45:5.
+@@ ba137e4f
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עֲנָוָה. Señalan la duda sobre *Psaumes* 18:36 (18:35).
+@@ 0ce8653d
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada עֲנָוָה: el nombre está formado sobre el verbo «estar doblegado».
+@@ 64173100
+ʿanawah
+@@ 95b73d8b
+No confundir con **ʿŏnī**: *ʿa-NI* es el que carga, *ʿo-NI* lo que carga.
+@@ 34e35607
+## El hombre doblegado
+@@ c0685701
+La puerta de la ciudad, allí donde se juzga. Un hombre avanza. Ya no tiene de qué vivir, y viene a pedir dinero prestado.
+@@ d335170e
+Para él está escrita la primera frase de la Biblia donde aparece esta palabra. «*Si prestas dinero a mi pueblo, al **ʿānī** que está contigo, no serás para él como un acreedor; ustedes no le impondrán interés.*» (*Exode* 22:24 (22:25))
+@@ b61e2542
+La palabra viene del verbo **ʿānāh**: ==doblegar, hacer que alguien se doble==. Y ese verbo se encuentra tres versículos más arriba, como una prohibición: «*A ninguna viuda ni a ningún huérfano doblegarán ustedes*» (*Exode* 22:21 (22:22)). Luego **YHWH** promete escuchar su clamor. Primero el gesto prohibido, después el hombre al que le sucede ese gesto.
+@@ 1335b5f2
+Nuestras traducciones dicen «pobre», «desdichado», «afligido». Todo eso es verdad. Pero la palabra hebrea conserva una imagen que esas palabras no tienen: ==una espalda doblada==.
+@@ d39dcdb5
+## Lo que se le debe
+@@ d6f1eb92
+Las leyes no piden tener piedad del **ʿānī**. Piden gestos precisos.
+@@ 4f99c914
+- Devolverle antes de la noche el manto tomado en prenda, porque es su manta (*Exode* 22:25-26 (22:26-27)).
+@@ b6ed8fa7
+- Pagarle su salario el mismo día, antes de la puesta del sol (*Deutéronome* 24:14-15).
+@@ 7123eb4f
+- Dejarle los racimos caídos y el borde del campo (*Lévitique* 19:9-10).
+@@ b92f7e0d
+Una posición se endereza con actos. ==Es lo que organizan estas leyes.==
+@@ f169d1ad
+## Dos palabras, una sola letra
+@@ 2dca8d37
+El hebreo tiene una palabra muy cercana: **ʿānāw**, el que se mantiene doblegado, que se traduce a menudo por «humilde». En plural, las dos palabras solo se diferencian en una letra. *ʿĂniyyīm* tiene una yod, *ʿănāwīm* tiene una vav, y esas dos letras se parecen mucho.
+@@ 996b3720
+Ahora bien, ==en ocho lugares, el texto escribe una y pide leer la otra==. Los escribas dejaron en la línea las consonantes recibidas, y anotaron en el margen la palabra que hay que pronunciar. Cinco veces se escribe *ʿăniyyīm* y se lee *ʿănāwīm*. Tres veces es al revés.
+@@ d85d3430
+Uno de esos versículos es muy conocido: «*Más vale un soplo bajo con los **ʿănāwīm** que repartir el botín con los altivos*» (*Proverbes* 16:19). Se lo cita por la humildad. Sus consonantes, sin embargo, escriben ==los pobres==.
+@@ ba09225f
+¿Por qué esta vacilación? Las dos letras se confunden fácilmente, y las dos palabras son casi la misma.
+@@ a3314d4b
+Su verbo, sobre todo, es el mismo, y va en los dos sentidos. Se doblega a otro, a la viuda o al huérfano (*Exode* 22:21 (22:22)). Y uno se doblega a sí mismo: «*doblégate bajo su mano*», dice el **malʾākh** a [[Hagar|Hāgāř]] (*Genèse* 16:9), y Dāniyyéʾl quiso «*doblegarse ante*» su **ʾĔlohīm** (*Daniel* 10:12).
+@@ c6f41614
+El español separa una miseria que se sufre y una humildad que se elige. ==El hebreo dice las dos con una espalda doblada.==
+@@ 22d1a403
+## Con qué se juzga un reino
+@@ 219b3185
+En los **nəvīʾīm**, el **ʿānī** se convierte en una medida. Se mira lo que un reino hace con él.
+@@ 4ab5195f
+«*¿Qué tienen ustedes para aplastar a mi pueblo, para moler el rostro de los **ʿăniyyīm**?*», pregunta **YHWH** a los jefes (*Ésaïe* 3:15). Más adelante, reprende a los que escriben leyes para «*arrebatar el **mishpāt** de los **ʿăniyyīm** de mi pueblo*» (*Ésaïe* 10:2).
+@@ 468b50d2
+¿Y el rey que se espera? *Zacharie* 9:9 lo muestra entrando en la ciudad: «*Es **tsaddīq** y socorrido, **ʿānī**, y montado en un asno*». La palabra de las espaldas dobladas se ha convertido en ==la de un rey==.
+@@ 58dfba36
+**ʿānāw**, el que se mantiene doblegado. **ʿānāh**, el verbo. **ʿŏnī**, la miseria misma. **mishpāt**, el derecho que se le debe.
+@@ 28e4588e
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 76 veces. La palabra escrita y la palabra leída difieren en *Psaumes* 9:13 (9:12), 10:12, *Proverbes* 3:34, 14:21 y 16:19, y luego, en sentido inverso, en *Ésaïe* 32:7, *Amos* 8:4 y *Psaumes* 9:19 (9:18).
+@@ 00034918
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עָנִי: pobre, afligido, humilde; la palabra está sacada del verbo עָנָה, estar doblegado.
+@@ 5e9e2210
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la raíz ענה: el verbo se relaciona con el árabe *ʿanā*, ser rebajado, someterse.
+@@ e87eafc2
+ʿani · ʿaniyyim · ʿaniyyei · ʿaniyyah · he-ʿani · le-ʿani · la-ʿaniyyekha · me-ʿani · ha-ʿaniyyim · we-ʿani
+@@ 65437dad
+## Un árbol de tres años
+@@ 05a71ffc
+Entras en el país. Plantas una higuera, una viña. Al año siguiente hay frutos, y no tienes derecho a tocarlos.
+@@ 12f46f24
+«*Tres años, serán para ustedes* ʿăřélīm, *no se comerá de ellos*» (*Lévitique* 19:23). El cuarto año, los frutos son **qodèsh**, van a **YHWH**. El quinto, comes.
+@@ c7854a2d
+¡Un árbol **ʿāřél**! Es algo que sorprende, porque la palabra designa de ordinario a un hombre: ==el que no está circuncidado==, el que tiene todavía su **ʿořlāh**, su prepucio. El árbol ayuda a comprender. No es malo. Está ahí, da fruto, y ==todavía no es para tomar==.
+@@ 0d506f0b
+## El de fuera
+@@ 6f4397d6
+Las más de las veces, la palabra traza una frontera. El descendiente de [[ʾAvraham|ʾAvřāhām]] que sigue siendo **ʿāřél** es cortado de su pueblo: ha roto la **bəřīth** (*Genèse* 17:14). El hombre **ʿāřél** no come la Pascua (*Exode* 12:48).
+@@ 1045e110
+Es también una palabra que se arroja a la cara del enemigo. Dāwid mira al gigante que desafía al ejército: «*¿Quién es este **ʿāřél** de [[Pelishtim|Pəlishtī]], para haber insultado las líneas del **ʾĔlohīm** vivo?*» (*1 Samuel* 17:26)
+@@ 72853c77
+Isaías pone la palabra al lado del impuro: en la ciudad **qodèsh** no entrarán más «*ni **ʿāřél**, ni* tāméʾ» (*Ésaïe* 52:1).
+@@ ae695690
+## Labios, un oído, un corazón
+@@ 74ea73f7
+Pero la Biblia no se detiene en la carne. Emplea la palabra para ==todo lo que está cerrado==.
+@@ 6efb937e
+- Los labios. [[Mosheh|Moshèh]] debe hablar a [[Parʿoh|Pařʿoh]]. Objeta que es «**ʿāřél** *de labios*» (*Exode* 6:12). Su palabra no sale.
+@@ c709d967
+- El oído. «*Su oído es* ʿăřélāh, *no pueden escuchar*» (*Jérémie* 6:10).
+@@ 31faf74d
+- El corazón. *Lévitique* 26:41 habla de un **lévāv** **ʿāřél** que termina por doblegarse.
+@@ cdeac8ba
+Y ahí es donde la palabra se vuelve del revés. Jeremías hace la lista de los pueblos vecinos, y desliza en ella el suyo. Luego concluye: todos los **gōyim** son *ʿăřélīm*, y «*toda la casa de Yisřāʾél es **ʿāřél** de corazón*» (*Jérémie* 9:25 (9:26)). ==Los que llevaban el signo se creían dentro.==
+@@ 00bd4a77
+## Abrir
+@@ 84f81de6
+¿Qué hacer con un corazón cerrado? El *Deuteronomio* retoma el gesto de la **mīlāh**: «*Circuncidarán ustedes la **ʿořlāh** de su **lév***» (*Deutéronome* 10:16). Más adelante, es el propio **YHWH** quien lo hará (*Deutéronome* 30:6).
+@@ 184a7df9
+Rashi, en el siglo XI, reunió versículos como esos y les da un solo sentido: ==lo que está tapado==. Unos labios tapados, un oído tapado, un corazón tapado. Quitar lo que tapa es devolver la carne a la **bəřīth**, el oído a la escucha, los labios a la palabra.
+@@ 93934d65
+**ʿořlāh**, lo que cubre. **mīlāh**, el gesto que lo quita. **bəřīth**, de la que es el signo.
+@@ 93001dc0
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 35 veces, 16 de ellas en *Ezequiel*.
+@@ 376b114f
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עָרֵל: no circuncidado; luego, en sentido figurado, los labios, el oído, el corazón, y el árbol frutal.
+@@ cda9913d
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada ערל: el árabe *ʾaghral*, que significa también no circuncidado.
+@@ 7d267dad
+- [Rashi, *Comentario del Éxodo*, 6:12](https://www.sefaria.org/Rashi_on_Exodus.6.12), siglo XI, para el sentido «tapado» y la lista de los versículos.
+@@ 0123ab92
+## El verbo de todos los días
+@@ a0dac783
+Sāřāh hace tortas para tres viajeros (*Genèse* 18:6). [[Noaḥ]] hace un arca. Un padre hace una hermosa túnica para su hijo preferido (*Genèse* 37:3). En hebreo, todo eso se dice con un solo verbo: *ʿāsāh* (עָשָׂה), ==hacer==.
+@@ 33ccb75b
+Es una de las palabras más frecuentes de la Biblia: aparece en ella más de dos mil seiscientas veces. Y este verbo corriente se encuentra en el primer capítulo, al lado de un verbo raro.
+@@ d707eb15
+## Dos verbos en un mismo capítulo
+@@ 3f9caee3
+El verbo raro es *bāřāʾ*. En su forma simple, la Biblia nunca le da más que un sujeto: ==Dios==. En el primer capítulo, vuelve en tres momentos: al comienzo (1:1), para los grandes animales de las aguas y todo lo que vuela (1:21), para el **ʾādām** (1:27).
+@@ e3907636
+*ʿĀsāh* hace el resto. **ʾĔlohīm** ==hace== la bóveda (1:7), las luminarias (1:16), las bestias de la tierra (1:25).
+@@ 8bcc1673
+Los dos se cruzan para el hombre. «*Hagamos un* **ʾādām**», dice **ʾĔlohīm** en 1:26, con *ʿāsāh*. Y en el versículo siguiente, el texto dice tres veces *bāřāʾ*. ¿Es la misma acción, vista desde dos lados? Isaías los alinea para un mismo ser: «*lo he* bāřāʾ, *lo he modelado, sí, lo he* ʿāsāh» (*Ésaïe* 43:7).
+@@ 27ebc5ea
+¿Qué muestra entonces cada uno? *ʿĀsāh* es el verbo de las cosas que se fabrican, la túnica o el arca. *Bāřāʾ* viene varias veces con un nombre que se da: «*macho y hembra los* bāřāʾ […] *y llamó su* **shém** **ʾādām**» (*Genèse* 5:2). O ante las estrellas: «*¿quién ha* bāřāʾ *esto? El que hace salir su ejército por número, y las llama a todas por un* **shém**» (*Ésaïe* 40:26). ==De un lado, fabricar; del otro, contar, nombrar, dar su lugar.==
+@@ a409e672
+Ramban lo entiende de otro modo: *bāřāʾ* es sacar de la nada, y *ʿāsāh*, trabajar lo que ya está ahí. El texto, en cambio, no da definición.
+@@ 1bf42539
+Al final, los dos verbos están en la misma frase. **ʾĔlohīm** cesa su obra, «*que había* bāřāʾ *para hacer*» (*Genèse* 2:3). El hebreo es tan extraño como el español: *bāřāʾ*… *la-ʿăsōth*. ==El primer relato se cierra con este verbo pequeño: hacer.==
+@@ 965682b5
+Un tercer verbo espera más adelante. *Yātsař*, modelar como el alfarero, no está en este capítulo. Llega en *Genèse* 2:7, cuando **YHWH** **ʾĔlohīm** toma polvo del suelo.
+@@ 458c55c1
+## La misma obra
+@@ 99bfe3f3
+La obra que **ʾĔlohīm** acaba se llama *məlāʾkhāh* (*Genèse* 2:2). Es una palabra de artesano.
+@@ cd99f8ef
+Se la encuentra de nuevo en el desierto, cuando hay que construir la Morada. Un hombre es llenado de la **řūaḥ** de **ʾĔlohīm**, de **ḥokhmāh** y de **daʿath**, «*para hacer toda* məlāʾkhāh»: tallar la piedra, la madera, el metal (*Exode* 31:3-5). ==El mundo y el santuario se hacen con las mismas palabras.==
+@@ 44c7a58d
+*bāřāʾ*, el verbo reservado a Dios. *yātsař*, el verbo del alfarero. *məlāʾkhāh*, la obra. *bānāh*, construir.
+@@ 55d6805f
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. *ʿĀsāh* aparece allí 2 626 veces. *Bāřāʾ*, en la forma simple y en su forma pasiva, nunca tiene allí otro sujeto que Dios.
+@@ 24d3299e
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עָשָׂה: hacer, fabricar, cumplir. En la entrada בָּרָא: formar, crear, siempre una actividad de Dios en la forma simple.
+@@ 324b6093
+- [Ramban sobre *Genèse* 1:1](https://www.sefaria.org/Ramban_on_Genesis.1.1), siglo XIII: *bāřāʾ*, sacar de la nada.
+@@ d1babb3a
+wa-yaʿas · naʿaseh · ʿasah · wa-yaʿasu · la-ʿasot
+@@ 90023fa9
+## Trabajar, servir
+@@ 393143cf
+«*Y no había **ʾādām** para ==servir== a la **ʾădāmāh***» (*Genèse* 2:5). Antes de que el hombre exista, el texto dice ya lo que falta: ==alguien que la sirva==.
+@@ 1226f72a
+*ʿĀvad* (עָבַד) es trabajar, y es servir. El hebreo no tiene dos verbos. Qayin es «*un servidor de la **ʾădāmāh***» (*ʿovéd ʾădāmāh*), un hombre que trabaja el suelo (4:2). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sirve siete años por Řāḥél (29:20). Un pueblo sirve a un rey, y se sirve a un dios. Es siempre *ʿāvad*. En cada caso, ==se da la propia fuerza a alguien más grande que uno, o a lo que a uno le han confiado==.
+@@ d8458d18
+De este verbo viene *ʿèvèd*, «el servidor, el esclavo». La misma palabra nombra al esclavo de una casa, al ministro de un rey, y a Moshèh, «*ʿèvèd de **YHWH***» (*Josué* 22:5). ==Todo depende de a quién se sirve.==
+@@ 7d69c7f1
+## En el Jardín
+@@ 27b734c6
+«**YHWH** **ʾĔlohīm** *tomó al **ʾĀdām** y lo puso en el Jardín de ʿÉdèn, para ==servirlo== y para ==guardarlo==*» (*lə-ʿovdāh ū-lə-shomřāh* / לְעָבְדָהּ וּלְשָׁמְרָהּ, *Genèse* 2:15). Se traduce «para cultivarlo y guardarlo», y se ve a un jardinero. No es falso.
+@@ f539beae
+Pero los dos verbos se encuentran lado a lado en otra parte, y es en el desierto, alrededor de la Morada. Los hombres de Léwī «*guardarán*» su cargo «*para ==servir== el servicio de la Morada*» (*Nombres* 3:7-8, y también 8:26 y 18:7). En esos versículos, guardar viene primero y servir después.
+@@ ca36c845
+Varios lectores han concluido de ello que ==el **ʾĀdām** ocupa en el Jardín el lugar de un servidor del santuario==. La idea es antigua: un comentario judío del *Génesis* oía ya en esos dos verbos las ofrendas. El libro de los *Jubileos*, más viejo todavía, dice del jardín de ʿÉdèn que es «*el santo de los santos, y la morada del Señor*» (*Jubilés* 8:19).
+@@ 58f37017
+El versículo, en cambio, no nombra ni altar ni ofrenda. Y los dos verbos van también juntos para Yaʿăqov, que sirve y guarda por una **ʾishshāh** (*Osée* 12:13 (12:12)).
+@@ 3dd9325b
+## Después de la fractura
+@@ 34e0454b
+**YHWH** **ʾĔlohīm** echa al hombre del Jardín «*para ==servir== a la **ʾădāmāh** de donde había sido tomado*» (*Genèse* 3:23). ==Es el mismo verbo.== El hombre no ha perdido su servicio. Ha perdido el lugar, y el suelo ya no responde como antes.
+@@ 2859c76c
+Para Qayin, es más duro todavía: «*cuando ==sirvas== a la **ʾădāmāh**, ella no te dará más su fuerza*» (4:12). Servirá a una tierra que no devuelve.
+@@ 7f03e5ed
+## Cambiar de amo
+@@ 25cd26c7
+El libro del *Éxodo* gira por entero alrededor de esta palabra. [[Mitsřayim]] hace servir a los hijos de Yisřāʾél «*con dureza*» (1:13). Y lo que Moshèh viene a pedir a Pařʿoh, una y otra vez, cabe en una frase: «*deja partir a mi pueblo, y que me ==sirvan== en el desierto*» (7:16).
+@@ 326bcc23
+A la orilla del mar, el pueblo tiene miedo y lo dice crudamente: «*déjanos, que ==sirvamos== a [[Mitsřayim]]*» (14:12). No se trata, pues, de pasar del servicio a la ausencia de servicio. ==Se trata de saber a quién se sirve.== **YHWH** lo había anunciado en la zarza: «*ustedes ==servirán== al **ʾĔlohīm** en esta montaña*» (3:12).
+@@ 1d25b970
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008: 289 usos del verbo, 800 del nombre *ʿèvèd*. Servir y guardar se siguen en catorce versículos.
+@@ 01f7ed73
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עָבַד: trabajar, trabajar para otro, servir a **YHWH**, «con el servicio de los hombres de Léwī».
+@@ e5056231
+- [*Bereshit Rabbah* 16:5](https://www.sefaria.org/Bereishit_Rabbah.16.5), un comentario judío antiguo del *Génesis*: «*para servirlo y para guardarlo: son las ofrendas*».
+@@ 10e82050
+- [G. K. Beale, «Garden Temple»](https://reformedperspectives.org/articles/gk_beale/gre_beale.GardenTemplept1.html), que defiende hoy la lectura del Jardín como santuario y del hombre como servidor del santuario.
+@@ fdcc57dc
+- ==La Septuaginta==, por la alineación hebreo-griego del proyecto MACULA, sobre 162 usos: *douleuō*, «servir a un amo», 74 veces; *latreuō*, «servir a un dios», 32 veces; *ergazomai*, «trabajar», 17 veces. El griego separa lo que el hebreo mantiene unido. La alineación es automática: vale para el conjunto, no para un versículo solo.
+@@ e6ece77b
+- [*Livre des Jubilés* 8:19](https://www.sefaria.org/Book_of_Jubilees.8.19), escrito hacia el siglo II antes de nuestra era, para el jardín de ʿÉdèn como santo de los santos.
+@@ 9bb414f6
+## La hora del pozo
+@@ 76b66a4e
+El sol desciende. Fuera de la ciudad, cerca del pozo, un viajero hace arrodillarse a sus camellos. «*Era la hora de la tarde, la hora en que salen las que sacan agua*» (*Genèse* 24:11). El calor baja, y las mujeres vienen a buscar el agua.
+@@ aa3e4964
+Ese momento se llama *ʿèřèv* (עֶרֶב). ==La palabra designa la puesta del sol.== El acadio, la lengua de Babilonia, tiene el mismo verbo: *erēbu*, entrar. Por la tarde, el sol «entra», y la expresión *ereb šamši*, la entrada del sol, significa a la vez el poniente y el oeste. En árabe, *gharb* es el occidente.
+@@ 4c4d5175
+A veces se lee que *ʿèřèv* significa «mezcla», porque todo se confunde cuando llega la noche. La imagen es hermosa. Existe, en efecto, una palabra escrita igual que significa una mezcla: la multitud de todos los orígenes que sale de [[Mitsrayim|Mitsřayim]] (*Exode* 12:38). Pero los diccionarios ven en ella ==otra raíz==.
+@@ 2bba924a
+## El día comienza por la tarde
+@@ bfa8d0be
+«*Hubo una tarde, hubo una mañana*» (*Genèse* 1:5). La frase vuelve seis veces en el primer capítulo, y ==en ella siempre se nombra primero la tarde==.
+@@ 6f746e6f
+El calendario de las fiestas cuenta del mismo modo. Para el día de Kippurim está escrito: «*De una tarde a la otra tarde, observarán ustedes su* shabbāth» (*Lévitique* 23:32). Y cuando Nehemías quiere proteger el *shabbāth*, hace cerrar las puertas de la ciudad la víspera, en cuanto la sombra desciende sobre ellas (*Néhémie* 13:19).
+@@ ab2c4afa
+El primer capítulo va también de la oscuridad a la luz. A la ONT le gusta ver en ello el movimiento del relato entero. Pero el texto no lo explica: cuenta los días, simplemente.
+@@ ba38dd64
+## Lo que la tarde termina
+@@ b0828a28
+La tarde cierra cosas. El que ha tocado ciertos animales muertos es *tāméʾ* «*hasta la tarde*» (*Lévitique* 11:24): no puede acercarse a lo que es **qodèsh**. El sol se pone, y la prohibición cae.
+@@ 8946ade8
+También regula el trabajo. Un salmo describe la jornada del mundo: de noche, las bestias del bosque se mueven; por la mañana, se recogen; entonces el hombre sale «*a su obra, hasta la tarde*» (*Psaumes* 104:20-23). ==Las bestias y el hombre se reparten la tierra por turnos.==
+@@ 7df389ef
+## Entre las dos tardes
+@@ 277519b4
+Al cordero de la Pascua lo degüellan *bén hā-ʿařbāyim*, «*entre las dos tardes*» (*Exode* 12:6). La palabra lleva ahí la terminación de las cosas que van de dos en dos, como los ojos o las manos. Se piensa de ordinario en el tiempo que separa la puesta del sol y la noche. ==Pero el versículo no lo explica==, y las opiniones han sido numerosas.
+@@ 004e1e35
+*boqèř*, la mañana, su contraparte. *yōm*, el día que las dos hacen juntas.
+@@ 7cad32eb
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 134 veces.
+@@ 562b9383
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עֶרֶב: la tarde, en su origen la puesta del sol. La palabra de la mezcla tiene allí otra entrada. «Entre las dos tardes»: probablemente entre la puesta del sol y la noche.
+@@ f340c71a
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la raíz ערב I, ponerse: el acadio *erēbu*, entrar, y el árabe *gharb*, el occidente.
+@@ 0aec74bb
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen E, 1958, páginas 258-259, en las entradas *erbu* y *erēbu*: la puesta del sol, el oeste; entrar.
+@@ c2df5065
+ʿerev · ha-ʿerev · vaʿerev · ʿarbayim
+@@ fd9e2823
+*ʿETS* — una sola sílaba.
+@@ 387ccef7
+## Una sola palabra para el árbol y para la madera
+@@ c453522b
+Una higuera cargada de frutos. Una viga en un techo. En español, son dos palabras: el árbol y la madera. En hebreo, es la misma: *ʿéts* (עֵץ).
+@@ 1e628e14
+La lengua vecina hacía igual. En acadio, la lengua de Babilonia, *iṣu* significa el árbol, luego la madera de construcción, luego el objeto de madera.
+@@ 575a88f1
+El traductor debe, pues, elegir en cada frase. ==Y el lector ya no ve que era una sola palabra.==
+@@ 699203e1
+## Del Jardín al arca
+@@ 31107dc3
+En el Jardín, el texto habla de árboles. **YHWH** **ʾĔlohīm** hace brotar «*todo* ʿéts *deseable a la vista y **tōv** para comer*» (*Genèse* 2:9). En medio se alzan *ʿéts ha-ḥayyīm*, el árbol de la Vida, y el árbol de la **daʿath** del **tōv** y del **řaʿ**.
+@@ 1e21741e
+Cuatro capítulos más adelante, [[Noaḥ]] recibe una orden: «*Hazte un arca de* ʿătsé gofèř» (*Genèse* 6:14). Esta vez son tablas. Nadie sabe qué madera es el *gofèř*: ==la palabra no se encuentra en ningún otro lugar de la Biblia==.
+@@ a92f0779
+El árbol del que no había que comer y la madera de la caja que salva la vida llevan el mismo nombre. El texto no lo hace notar. La ONT lo señala solamente porque el español lo oculta.
+@@ 15cdf5ec
+## Deseable a la vista
+@@ cc83deb6
+*Genèse* 2:9 dice dos cosas de los árboles del Jardín: son hermosos, y alimentan. Un capítulo más adelante, la **ʾishshāh** mira el árbol prohibido. Ve que es «**tōv** *para comer*» y «*deseable*» (*Genèse* 3:6).
+@@ 653f1858
+Esas dos palabras estaban ya en el primer versículo, y hablaban de todos los árboles. A la vista, este no tiene nada de repulsivo. ==Solo una palabra lo había puesto aparte.==
+@@ e9f01aee
+## La madera que se lleva, el árbol que se respeta
+@@ 3342ce2c
+La palabra vuelve en escenas muy diferentes.
+@@ 5840699d
+- [[ʾAvraham|ʾAvřāhām]] toma «*la leña de la* **ʿolāh**» y la carga sobre [[Yitsḥaq|Yitsḥāq]], su hijo (*Genèse* 22:6).
+@@ e12043d8
+- Al panadero de [[Parʿoh|Pařʿoh]] lo colgarán de un *ʿéts* (*Genèse* 40:19). Aquí no se sabe si es un árbol o un poste.
+@@ 1a2ec3e1
+- Un ejército sitia una ciudad. La ley le prohíbe talar los árboles frutales: comerás de ellos, no los cortarás (*Deutéronome* 20:19).
+@@ 2a35da9c
+Este último versículo añade una frase curiosa, que se puede leer como una pregunta: ¿es el árbol del campo un hombre, para que lo sities? ==Se hace la guerra a una ciudad, no a sus árboles.==
+@@ 3e540ad6
+**daʿath**, cuyo nombre lleva un árbol. **tōv** y **řaʿ**, los dos términos de ese nombre. **kəřuvīm**, que cierran el camino del árbol de la Vida. **ʿolāh**, la ofrenda que esta leña hace subir.
+@@ a8872788
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 329 veces; *gofèř* una sola vez, en *Genèse* 6:14.
+@@ 02bfde11
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עֵץ: el árbol en pie, unas 150 veces, y la madera, unas 175 veces.
+@@ f9800877
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen I-J, 1960, página 214, en la entrada *iṣu*: árbol; madera de construcción, madera, objeto de madera.
+@@ 6ac2fad7
+ʿets · ʿetz · ʿetsim · ʿatsei · ʿets gofer · ʿets ha-ḥayyim · ʿets ha-daʿat

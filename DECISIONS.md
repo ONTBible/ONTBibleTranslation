@@ -678,4 +678,4 @@ se découvre pas le jour où l'ordre de lecture changera.
 
 ---
 
-*7317 fichiers parcourus · 3510 fiches dans `lexique/`.*
+*10803 fichiers parcourus · 3510 fiches dans `lexique/`.*

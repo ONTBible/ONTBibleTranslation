@@ -1,0 +1,42 @@
+# Miřyām de Rōmē
+
+## Pronunciación
+
+*miř-YAM* — el acento va en *YAM*.
+
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+- *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
+
+## El shém
+
+(*Miřyām* / מִרְיָם | *Maria* / Μαρία). El texto griego escribe este nombre hebreo a la griega. No se sabe qué significa.
+
+## «Ella ha trabajado mucho por ustedes»
+
+Shāʾūl todavía no ha ido nunca a Rōmē, pero conoce a gente allí. Saluda una por una a más de veinte personas. Miřyām es la cuarta, con una frase para ella: «*ella ha trabajado mucho por ustedes*» (*Romanos* 16:6).
+
+La palabra griega es la del trabajo que cansa. Shāʾūl no dice qué hizo ella: la gente de Rōmē probablemente lo sabía. Varias mujeres llevan este nombre alrededor de Yéshūaʿ, entre ellas [[Miryam-mère-de-Yeshuaʿ|su madre]]. Nada permite decir que esta sea una de ellas.
+
+## El mismo nombre
+
+Otras siete personas lo llevan.
+
+- [[Miryam-de-Beit-Anyah|Miřyām de Béth-ʿAnyāh]]
+- [[Miryam-de-Migdal|Miřyām de Migdāl]]
+- [[Miryam-enfant-de-la-famille-de-Mered|Miřyām, hijo o hija de la familia de Mèřèd]]
+- [[Miryam-mere-de-Markos|Miřyām, madre de Markos]]
+- [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām, madre de Yaʿăqov y de Yōsé]]
+- [[Miryam-mère-de-Yeshuaʿ|Miřyām, madre de Yéshūaʿ]]
+- [[Miryam-sœur-de-Mosheh|Miřyām, hermana de Moshèh]]
+
+## Cómo lo sabemos
+
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario griego, número 3137.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · מִרְיָם
+
+El Nuevo Testamento está en griego y solo escribe este nombre así: Μαρία. El hebreo que se da aquí es el nombre que está detrás.

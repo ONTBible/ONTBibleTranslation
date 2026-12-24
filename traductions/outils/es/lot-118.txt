@@ -1,0 +1,1150 @@
+@@ 581c2384
+(*Shāʾūl* / שָׁאוּל). El nombre significa «pedido». Es también el nombre del primer **mèlèkh** de Yisřāʾél.
+@@ f2ead51c
+## El hijo de la mujer de Kənaʿan
+@@ a8a85fba
+Shāʾūl es el último de los seis hijos de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Es el único de quien la lista señala a la madre: «*Shāʾūl, hijo de la [[ha-Kenaʿanit-mere-de-Shaʾul|Kənaʿănīth]]*» (*Genèse* 46:10). Ella era, pues, del país de Kənaʿan. ¿Tienen los otros otra madre? Así se suele entender, pero el texto no lo dice.
+@@ 84a0120f
+## La rama cuyos nombres se siguen
+@@ 59d420e6
+En el desierto, sus descendientes forman un clan, como los de sus hermanos (*Nombres* 26:13). *1 Crónicas* va más lejos. De todos los hijos de Shimʿōn, es de Shāʾūl de quien da la descendencia: [[Shallum-fils-de-Shaʾul|Shallum]], luego Mivsām, luego Mishmāʿ (*1 Chroniques* 4:25).
+@@ 6d8776c6
+Tres generaciones más abajo viene un tal Shimʿī, padre de dieciséis hijos y de seis hijas. Sus hermanos, en cambio, tienen pocos hijos. La tribu nunca llega a ser tan numerosa como la de Yəhūdāh (*1 Chroniques* 4:27).
+@@ 6334bb05
+(*Shāʾūl* / שָׁאוּל). El nombre significa «pedido»: un niño que se ha pedido. Es también el del primer **mèlèkh** de Yisřāʾél.
+@@ 5dc2c319
+## ¿Shāʾūl o Yōʾél?
+@@ efc844c4
+Este Shāʾūl es de la tribu de Léwī, en la familia de Qəhāth. Su padre es [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]] (*1 Chroniques* 6:9 (6:24)).
+@@ eddfb139
+La misma familia se da una segunda vez, remontando desde el cantor Hémān. En el lugar de Shāʾūl se lee allí Yōʾél, hijo de ʿĂzařyāh (*1 Chroniques* 6:21 (6:36)). ¿Es un solo hombre con dos nombres, o un error de copia? El texto no permite elegir.
+@@ e08c203c
+(*Shāʾūl* / שָׁאוּל). El nombre significa «pedido». Uno imagina a unos padres que han pedido un hijo.
+@@ c755345d
+## El mismo nombre que el primer mèlèkh de Yisřāʾél
+@@ 38acfe0f
+La lista de los reyes de ʾĔdōm precisa que reinaron «*antes de que un **mèlèkh** reinara para los hijos de Yisřāʾél*» (*Genèse* 36:31). Y el primer rey de Yisřāʾél se llamará [[Shaʾul-fils-de-Qish|Shāʾūl]]. ==ʾĔdōm tuvo, pues, su rey Shāʾūl antes que él.==
+@@ a23af19c
+El de ʾĔdōm es el sexto de la lista. Sucede a [[Samlah|Samlāh]] (*Genèse* 36:37).
+@@ 6935da1c
+## «Las plazas del río»
+@@ ddda3e6f
+Viene de *Řəḥovōth ha-Nāhāř*, un nombre que significa «las plazas del río», lugares anchos al borde del agua. ¿De qué río se trata? A menudo, en la Biblia, «el río» a secas es el Éufrates, muy lejos al septentrión. Puede ser también una corriente de agua de ʾĔdōm. El texto no decide.
+@@ 3ee0010a
+A su muerte, [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]] reina en su lugar (*Genèse* 36:38). *1 Chroniques* 1:48-49 da los mismos hechos.
+@@ 408f53e7
+(*Shaʿaf* / שַׁעַף). No se sabe qué significa este nombre.
+@@ f2677aa4
+## ¿Un solo hombre o dos?
+@@ 89ffb4fc
+Shaʿaf es el último de los seis hijos de [[Yohday]] (*1 Chroniques* 2:47). Dos versículos más adelante, un [[Shaʿaf-pere-de-Madmannah|Shaʿaf]] nace de Maʿăkhāh, una concubina de Kālév (*1 Chroniques* 2:49).
+@@ 9d57bdab
+Los dos no tienen la misma madre, ni el mismo lugar en la lista. Se los considera, pues, dos personas. Como el nombre es muy raro, cabe preguntarse si no se desplazó una línea. Nada permite comprobarlo.
+@@ 79102adb
+## Un fundador
+@@ 704c50a3
+Shaʿaf es un hijo de [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]], concubina de [[Kalev-fils-de-Ḥetsron|Kālév]]. Es nombrado después de sus dos hermanos mayores, en una frase aparte, con un título: «*padre de [[Madmannah|Madmannāh]]*» (*1 Chroniques* 2:49).
+@@ ad934d55
+Madmannāh es una ciudad en el extremo mediodía de Yəhūdāh. Shaʿaf es su antepasado o su fundador. El otro [[Shaʿaf-fils-de-Yohday|Shaʿaf]], dos versículos más arriba, no tiene ninguna ciudad a su nombre.
+@@ 4840a43d
+(*Shaʿăshgaz* / שַׁעֲשְׁגַז). Es un nombre de Persia. No se sabe qué significa.
+@@ 7204eb13
+## La segunda casa
+@@ 55415930
+Las jóvenes elegidas para el rey viven primero en casa de Hégay. Una noche, una de ellas es conducida al rey. Por la mañana, no vuelve con Hégay. Entra en otra casa, la de las concubinas, que guarda Shaʿăshgaz (*Esther* 2:14).
+@@ 696a7b8d
+Allí se queda. Solo volverá a ver al rey si él lo desea y «*la llama por su nombre*». Shaʿăshgaz guarda, pues, a todas las que no fueron elegidas como reina. ʾÈstéř evitará esa suerte.
+@@ 48b88250
+(*Shaḥăřayim* / שַׁחֲרַיִם). El nombre viene probablemente de *shaḥař*, «la aurora», con una terminación que marca un par: «dos auroras».
+@@ fd581797
+## Tres mujeres y nueve hijos
+@@ 06eeee45
+Shaḥăřayim es de la tribu de Binyāmin, pero tiene hijos «*en los campos de Mōʾāv*», un país vecino, al oriente del mar de la Sal. Primero despidió a dos mujeres, [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] y [[Baʿaraʾ|Baʿăřāʾ]] (*1 Chroniques* 8:8). Luego [[Ḥodesh|Ḥodèsh]], su **ʾishshāh**, le da siete hijos. Todos llegan a ser jefes de familia (*1 Chroniques* 8:9-10). Ḥūshīm le había dado dos.
+@@ e705b3ec
+Nada explica por qué vive en Mōʾāv. Otros fueron allí a causa del hambre, como la familia de Noʿŏmī (*Ruth* 1:1).
+@@ d2fc150a
+Sus mujeres: [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], [[Baʿaraʾ|Baʿăřāʾ]] y [[Ḥodesh|Ḥodèsh]].
+@@ c703a850
+(*Shədéʾūř* / שְׁדֵיאוּר). No se sabe con certeza qué significa este nombre. El final se parece a la palabra *ʾūř*, la llama.
+@@ e18a3b7a
+## Cinco veces detrás de su hijo
+@@ 70209307
+Shədéʾūř es de la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. Su hijo [[ʾElitsur|ʾĔlītsūř]] es su jefe en el desierto.
+@@ bee8c64c
+En el censo, **YHWH** dicta a Moshèh los nombres de los que lo ayudarán. Los da con el de su padre: «*Por Řəʾūvén, ʾĔlītsūř, hijo de Shədéʾūř*» (*Nombres* 1:5). La fórmula vuelve cuando se colocan las tiendas, el día en que ʾĔlītsūř lleva sus presentes, y otra vez en el momento de la partida (*Nombres* 2:10; 7:30; 7:35; 10:18).
+@@ a97eb051
+No se sabe nada más de Shədéʾūř. El texto no dice si seguía vivo en ese momento.
+@@ 0e49c070
+(*Shəfatyāh* / שְׁפַטְיָה) significa «**YHWH** ha juzgado»: ha hecho justicia a alguien.
+@@ f50ce4b0
+## La segunda familia de la lista
+@@ 56fe0b0b
+Cuando el pueblo vuelve de Bāvèl con Zəřubbāvèl, se cuentan las familias. La de Shəfatyāh viene en segundo lugar, después de los hijos de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]: 372 hombres (*Esdras* 2:4). Nəḥèmyāh, que copia la lista, da el mismo número (*Néhémie* 7:9). Más adelante, otra familia lleva también este nombre, entre [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|los sirvientes de Shəlomoh]] (*Esdras* 2:57).
+@@ c2229acb
+## Ochenta hombres más
+@@ 95244c69
+Una parte de la familia se quedó en Bāvèl. Muchos años después, ʿÈzřāʾ prepara una segunda partida. [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], hijo de Mīkhāʾél, viene del clan de Shəfatyāh con ochenta hombres (*Esdras* 8:8). El libro cuenta el camino: podía haber enemigos emboscados, y sin embargo los viajeros llegan sanos y salvos a Yəřūshālayim (*Esdras* 8:31-32).
+@@ 3086ca54
+## El único nombre claro de su línea
+@@ e1382e72
+Una gran familia de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], 372 hombres, es contada al principio de la lista del regreso (*Esdras* 2:4). Esta es diferente. Desciende de los sirvientes del rey Shəlomoh, y viene mucho más abajo, antes de la de [[Ḥattil|Ḥattīl]] (*Esdras* 2:57; *Néhémie* 7:59). A su alrededor, los nombres son raros o extranjeros. El suyo lleva el de **YHWH**.
+@@ daad7f7e
+(*Shəfatyāh* / שְׁפַטְיָה). El nombre significa «Yāh ha juzgado», en el sentido de hacer justicia a alguien. *Yāh* es una forma corta de **YHWH**.
+@@ b5168b21
+## Un hermano discreto
+@@ 8a2eed61
+Shəfatyāh es el quinto hijo de [[Dawid|Dāwid]], nacido en Ḥèvřōn. Su madre es [[ʾAvital|ʾĂvītāl]] (*2 Samuel* 3:4).
+@@ acedc6a2
+Tres de sus hermanos mayores tienen una historia violenta: ʾAmnōn es asesinado, ʾAvshālōm se rebela, ʾĂdoniyyāhū reclama el trono. De Shəfatyāh, el relato no cuenta nada. Quizá estaba en la fiesta a la que ʾĂdoniyyāhū invitó a «*todos sus hermanos, los hijos del **mèlèkh***» (*1 Rois* 1:9). Pero su nombre no está escrito allí.
+@@ 245ec584
+(*Shəfatyāh* / שְׁפַטְיָה) significa «**YHWH** ha juzgado», en el sentido de hacer justicia a alguien.
+@@ 91d10201
+## Una rama de Pèřèts
+@@ d6ee6bd2
+Shəfatyāh es un antepasado de [[ʿAtayah|ʿĂthāyāh]], que se instala en Yəřūshālayim cuando se repuebla la ciudad (*Néhémie* 11:4). Los separan cuatro generaciones. La familia desciende de [[Perets-fils-de-Yehudah|Pèřèts]], como la de Dāwid. Por cierto, uno de los hijos de Dāwid se llamaba también [[Shefatyah-fils-de-Dawid|Shəfatyāh]] (*2 Samuel* 3:4), pero no es él: aquí, el padre es Mahălalʾél.
+@@ d425a144
+(*Shəfatyāh* / שְׁפַטְיָה) significa «**YHWH** ha juzgado».
+@@ 55b393b0
+## Cuatro hombres ante el mèlèkh
+@@ c15cd880
+Shəfatyāh es el primero de los cuatro altos responsables que oyen a [[Yirmeyahu|Yiřməyāhū]] hablar al pueblo (*Jérémie* 38:1). Según ellos, desanima a los soldados y solo busca la desgracia de la ciudad. Piden su muerte.
+@@ 58cf0624
+El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] les responde: «*Aquí está, en sus manos*» (*Jérémie* 38:5). No lo matan con sus propias manos: lo dejan en una cisterna sin agua, donde se hunde en el barro.
+@@ 3db23ae8
+## Un padre en la lista del regreso
+@@ ead6843f
+Shəfatyāh es el padre de [[Meshullam-fils-de-Shefatyah|Məshullām]], un jefe de familia de Binyāmin en Yəřūshālayim (*1 Chroniques* 9:8). Dāwid ya había dado este nombre a [[Shefatyah-fils-de-Dawid|uno de sus hijos]], nacido en Ḥèvřōn (*2 Samuel* 3:4). En la lista paralela, una familia de Yəhūdāh cuenta también con [[Shefatyah-fils-de-Mahalalʾel|un Shəfatyāh]] entre sus antepasados (*Néhémie* 11:4).
+@@ 5966bf04
+(*Shəfatyāhū* / שְׁפַטְיָהוּ) significa «Yāhū ha juzgado», ha dado su decisión. *Yāhū* es una forma corta de **YHWH**.
+@@ 90c79869
+## Un apodo con dos lecturas
+@@ 036efcad
+De los cinco hombres de Binyāmin nombrados en el versículo, solo él tiene un apodo (*1 Chroniques* 12:6 (12:5)). Pero se escribe de una manera y se lee de otra: *Ḥařīfī* o *Ḥařūfī*. Quizá sea el nombre de una familia. De hecho, se encuentran unos «*hijos de Ḥāřīf*» en el regreso de Bāvèl (*Néhémie* 7:24).
+@@ 69191c24
+Shəfatyāhū llega a Tsīqəlag con [[Shemaryahu|Shəmařyāhū]], citado justo antes que él.
+@@ 51dd35ba
+(*Shəfatyāhū* / שְׁפַטְיָהוּ) significa «**YHWH** ha juzgado», en el sentido de que hace justicia a alguien.
+@@ 9d12e8d5
+## El jefe de Shimʿōn
+@@ ac537673
+Shəfatyāhū dirige la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] en tiempos de Dāwid (*1 Chroniques* 27:16). Viene en segundo lugar en la lista, justo después de ʾĔlīʿèzèř, el jefe de Řəʾūvén. El orden es el de los nacimientos: Řəʾūvén y Shimʿōn son los dos primeros hijos de Yaʿăqov. La lista termina con estas palabras: «*estos son los **sāřīm** de las tribus de Yisřāʾél*», es decir, sus jefes (*1 Chroniques* 27:22).
+@@ 753e9630
+Shəfatyāhū termina la lista de los seis hermanos de [[Yoram-fils-de-Yehoshafat|Yəhōřām]] (*2 Chroniques* 21:2). Su padre, [[Yehoshafat|Yəhōshāfāt]], había previsto una parte para cada uno: el reino para el primogénito, riquezas y ciudades fortificadas para los más jóvenes.
+@@ a1afebee
+Ese reparto no los protege. Yəhōřām los hace matar a todos, una vez asegurado su poder (*2 Chroniques* 21:4). Solo reina ocho años, y muere de una enfermedad del vientre (*2 Chroniques* 21:18-20).
+@@ e1759348
+(*Shəfō* / שְׁפוֹ). No se sabe qué significa este nombre.
+@@ fcb6447f
+## No confundir con Tsəfō
+@@ a972a161
+En el mismo capítulo del *Génesis*, dos hombres tienen nombres que suenan casi igual. [[Tsefo|Tsəfō]] es un nieto de ʿÉsāw, entre los recién llegados. Shəfō es un hijo de [[Shoval-fils-de-Seʿir|Shōvāl]], entre los antiguos habitantes, los Ḥořī (*Genèse* 36:23).
+@@ 15a25e38
+Sus nombres sufrieron el mismo cambio: *1 Crónicas* escribe Tsəfī para uno (*1 Chroniques* 1:36) y Shəfī para el otro (*1 Chroniques* 1:40).
+@@ 7acc5a05
+(*Shəkhanyāh* / שְׁכַנְיָה). El nombre significa «**YHWH** ha tomado morada», ha venido a habitar. Termina en *Yāh*, una forma corta de **YHWH**.
+@@ 5d2a11f4
+## Por él, la lista continúa
+@@ 8671fb47
+El capítulo ha citado cuatro familias en un solo versículo. Tres se detienen ahí. La de Shəkhanyāh es la única que se sigue: su hijo [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], y luego los hijos de este (*1 Chroniques* 3:21-22).
+@@ db7d406e
+Cuando ʿÈzřāʾ sube de Bāvèl, lo acompaña un [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]] de la casa de Dāwid. Las palabras «*de los hijos de Shəkhanyāh*» siguen enseguida a su nombre (*Esdras* 8:2-3). Y nuestro Shəkhanyāh tiene un nieto llamado Ḥattūsh. Quizá se trate de la misma familia.
+@@ cdacf3cd
+(*Shəkhanyāh* / שְׁכַנְיָה) significa «**YHWH** ha fijado su morada». Yāh, al final, es una forma corta de **YHWH**.
+@@ fe0e342c
+## El suegro de Tōviyyāh
+@@ 62cbcb81
+Circulan cartas entre los notables de Yəhūdāh y [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], que no quiere la muralla. ¿Por qué le escriben? Nəḥèmyāh lo explica: Tōviyyāh es «*el yerno de Shəkhanyāh, hijo de ʾĀřaḥ*» (*Néhémie* 6:18).
+@@ cd2e7500
+Shəkhanyāh dio, pues, su hija a ese hombre. Muchos, en Yəhūdāh, están ligados a Tōviyyāh por juramento. Alaban sus cualidades ante Nəḥèmyāh, y luego le cuentan a él lo que Nəḥèmyāh ha respondido (*Néhémie* 6:19).
+@@ 368c5ed5
+## El grupo más numeroso
+@@ c909c61c
+ʿÈzřāʾ cuenta los hombres de cada familia que vuelve con él de Bāvèl. ==La familia de Shəkhanyāh da trescientos: ninguna otra tiene tantos== (*Esdras* 8:5).
+@@ 2f00783b
+El versículo lo llama hijo de [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]. Pero puede que Shəkhanyāh sea solo el nombre de la familia, y que el del jefe haya desaparecido de la frase. Dos versículos más arriba, otro [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] es citado, también sin nombre de jefe.
+@@ c1b6e770
+## El que toma la palabra
+@@ 46e25cca
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] está en el suelo ante la casa de Dios. Llora: hombres del pueblo se han casado con mujeres extranjeras, a pesar de las instrucciones de Moshèh. Una gran multitud llora con él.
+@@ bfe71821
+Entonces habla Shəkhanyāh, hijo de [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]]. «*Ahora hay una esperanza para Yisřāʾél*», dice (*Esdras* 10:2). Propone comprometerse ante Dios a despedir a esas mujeres y a sus hijos. Luego apremia a ʿÈzřāʾ: «*Levántate, porque el asunto te corresponde*» (*Esdras* 10:4). ʿÈzřāʾ se levanta.
+@@ 083e3371
+Más tarde, un hijo de Shəkhanyāh, [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], guardián de la Puerta del Oriente, repara la muralla (*Néhémie* 3:29). No se sabe si se trata del mismo Shəkhanyāh.
+@@ 78af4331
+## Un nombre que se quedó solo
+@@ 8e4f3ccf
+En la lista de los que parten con ʿÈzřāʾ, cada familia va seguida del nombre de su jefe. Aquí se lee «*de los hijos de Shəkhanyāh*», y nada después. El texto pasa enseguida a la familia de [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]] (*Esdras* 8:3).
+@@ 1a19e4ac
+Estas palabras quizá terminan la frase anterior, que habla de Ḥattūsh, de la familia de Dāwid. Porque un [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] descendiente de Dāwid tiene justamente un Ḥattūsh en su familia (*1 Chroniques* 3:22). El texto no permite estar seguro.
+@@ 246e0fff
+(*Shəkhanyāhū* / שְׁכַנְיָהוּ) significa «**YHWH** ha hecho su morada», de *shākhan*, habitar.
+@@ ad9157dc
+## El último de los seis
+@@ 9e953bb2
+Shəkhanyāhū termina la lista de los hombres enviados a las ciudades de los **kohănīm** (*2 Chroniques* 31:15). No dan al azar. Unos registros dicen quién tiene derecho a una parte: los **kohănīm** por familia, los Ləwiyyim a partir de los veinte años, y también sus mujeres, sus hijos y sus hijas (*2 Chroniques* 31:17-18). Incluso los que viven en los campos, alrededor de las ciudades, reciben la suya (*2 Chroniques* 31:19).
+@@ c4c8caaa
+(*Shəkhanyāhū* / שְׁכַנְיָהוּ) significa «**YHWH** ha establecido su morada». El nombre termina en Yāhū, una forma corta de **YHWH**.
+@@ 74cc7106
+## El décimo turno
+@@ e6889f0e
+Las veinticuatro familias de **kohănīm** se echan a suertes. [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]] tiene el noveno turno y Shəkhanyāhū el décimo (*1 Chroniques* 24:11). Su nombre conviene al momento. [[Dawid|Dāwid]] prepara la casa donde **YHWH** hará su morada, y esas familias servirán en ella por turnos. Un Shəkhanyāh es citado más tarde entre los jefes de los **kohănīm** que volvieron de Bāvèl (*Néhémie* 12:3). Quizá venga de la misma familia.
+@@ 96bd3f29
+(*Shèkhèm* / שֶׁכֶם). La misma palabra significa «hombro» en hebreo. Es también el nombre de una ciudad.
+@@ f11083c7
+## Entre las seis familias
+@@ a96767f6
+Shèkhèm es el cuarto de los seis hijos de [[Gilʿad-fils-de-Makhir|Gilʿād]]. Moshèh cuenta su familia antes de la entrada en Kənaʿan, y se los llama los Shikhmī (*Nombres* 26:31). Más tarde, ella recibe una tierra con el resto de [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Josué* 17:2).
+@@ 0ffbcacf
+La frontera de esta tribu pasa justamente cerca de la ciudad de Shəkhèm (*Josué* 17:7). El texto no dice si el hombre y la ciudad tienen relación. La ciudad, en todo caso, existía ya en tiempos de Yaʿăqov.
+@@ 3eabbdb1
+## ¿El sobrino, o el hermano?
+@@ e46e3603
+Shèkhèm es aquí el segundo hijo de [[Shemidaʿ|Shəmīdāʿ]] (*1 Chroniques* 7:19). En el libro de los *Números*, un [[Shekhem-fils-de-Gilʿad|Shèkhèm]] es, al contrario, el hermano de Shəmīdāʿ: los dos son hijos de Gilʿād (*Nombres* 26:31-32).
+@@ 3293028b
+¿Se trata de dos hombres, un tío y su sobrino, o de una sola familia puesta en dos lugares? Las dos lecturas son posibles.
+@@ ceb1d53a
+(*Shəkhèm* / שְׁכֶם). Es el nombre de su ciudad, y la palabra que significa «el hombro». Su padre, [[Ḥamor|Ḥămōř]], manda en el país de alrededor.
+@@ 838b5e10
+## Toma, y luego ama
+@@ 8d0c68cc
+[[Dinah|Dīnāh]], la hija de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], sale a ver a las muchachas del país. Shəkhèm la ve. La toma, se acuesta con ella y la humilla (*Genèse* 34:2). Tres verbos, y ni una palabra de ella.
+@@ 14171525
+Después se apega a ella. La ama, habla a su **lév**, y pide a su padre que se la consiga como **ʾishshāh** (*Genèse* 34:3-4). El texto pone las dos cosas una al lado de la otra. No borra la primera.
+@@ 312728da
+## Dispuesto a pagarlo todo
+@@ 331a3ddd
+Él mismo va a hablar con el padre y los hermanos: «*Pídanme mucho, una dote y regalos, daré lo que me digan*» (*Genèse* 34:12). Habla de precio. No dice nada de lo que ha hecho.
+@@ 12aa6e53
+Los hermanos tienen lista su respuesta, y es una trampa: que todos los hombres de la ciudad lleven primero la señal de la **mīlāh** en su carne. Shəkhèm no espera. Era, dice el relato, «*el más honrado de toda la casa de su padre*» (*Genèse* 34:19). Convence a la ciudad junto con Ḥămōř.
+@@ 04da1f4a
+## El tercer día
+@@ 9edcc0ba
+Cuando los hombres todavía tienen dolor, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] y [[Lewi-fils-de-Yaʿaqov|Léwī]] entran en la ciudad con sus espadas y matan a todos los hombres. Shəkhèm y su padre mueren también. Dīnāh estaba en su casa: sus hermanos la sacan de allí (*Genèse* 34:25-26).
+@@ 888b8f11
+Yaʿăqov se lo reprocha. Ellos responden con una pregunta, y el relato se detiene en ella: «*¿Se tratará a nuestra hermana como a una prostituta?*» (*Genèse* 34:31).
+@@ 5347feec
+(*Shəkhèm* / שְׁכֶם) — ==el hombro==. El lugar del cuerpo donde se pone lo que pesa. Cuando Shém y [[Yafet|Yèfèth]] llevan el manto de su padre, se lo ponen «*sobre el hombro de los dos*», y es esa palabra (*Genèse* 9:23).
+@@ 8fc9d7c8
+La ciudad está ==en un paso entre dos montañas==, el Gəřizīm y el ʿÉvāl. De lejos, se puede ver allí un hombro. De ahí viene probablemente el nombre.
+@@ 7ea0b0ab
+## La primera parada
+@@ c2e1fdd6
+[[ʾAvřāhām]] lo ha dejado todo por un país que no le han nombrado. Lo atraviesa, y ==esta es la primera parada que el texto nombra==, «*hasta la encina de Mōřèh*» (*Genèse* 12:6).
+@@ 6e6afdc8
+Y la frase siguiente encoge el corazón: «*el Kənaʿănī estaba entonces en el país*». La tierra está ocupada.
+@@ 8d604057
+Es allí, sin embargo, donde **YHWH** se deja ver por él y dice: «*a tu semilla daré esta tierra*» (12:7). [[ʾAvřāhām]] no discute. ==Construye un altar, el primero de su camino.==
+@@ 8c9b8f1e
+## El lugar al que se vuelve
+@@ b0296b86
+Toda la historia del pueblo vuelve a pasar por este hombro.
+@@ 11ceb8e8
+- [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] compra allí el campo donde plantó su tienda (*Genèse* 33:19). Más tarde, entierra bajo un árbol ==los dioses extranjeros== de su casa (35:4).
+@@ 2783120c
+- Yəhōshuaʿ, ya viejo, reúne allí a todas las tribus (*Josué* 24:1).
+@@ c6efd2e4
+- Allí se depositan los huesos de Yōséf, traídos de [[Mitsřayim]] (24:32).
+@@ 9ed62f23
+- Y es allí donde el reino de Dāwid se partirá en dos (*1 Rois* 12:1-19).
+@@ f2e88167
+El viejo [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] había jugado con el nombre. A Yōséf le da «*un hombro más que a tus hermanos*» (*Genèse* 48:22): una parte, y una ciudad. ==El hebreo dice las dos con una sola palabra.==
+@@ a42962a1
+La ciudad se llama hoy Nablus, del griego *Neapolis*, «ciudad nueva».
+@@ f9145204
+Quiénes se detienen allí: [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. La parada siguiente: [[Bet-ʾEl|Béth-ʾÉl]]. El país: [[Kenaʿan|Kənaʿan]].
+@@ f926860f
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008, leído para todos los versículos citados. El nombre de la ciudad aparece allí sesenta y tres veces, contando el de algunos hombres.
+@@ 9cfea788
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las dos entradas שְׁכֶם, para el hombro, para el hombro de la montaña, y para Nablus.
+@@ 1500d302
+- [*International Standard Bible Encyclopedia*, artículo «Shechem»](https://www.internationalstandardbible.com/S/shechem.html), 1915, para el paso entre las dos montañas.
+@@ 3dd487d2
+(*Shélāh* / שֵׁלָה). No se sabe qué significa este nombre. Se lo puso su madre, en Kəzīv (*Genèse* 38:5).
+@@ cc1ef64a
+## El que se guarda en casa
+@@ 7af89232
+Shélāh tiene dos hermanos mayores, y los dos murieron después de haber tomado a [[Tamar-belle-fille-de-Yehudah|Tāmāř]] como **ʾishshāh**. Ahora le toca a él dar un hijo a esa casa.
+@@ 2c3346ae
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], su padre, tiene miedo. Manda a Tāmāř de vuelta a casa de su propio padre, «*hasta que crezca Shélāh, mi hijo*». Para sus adentros, piensa: «*No sea que muera él también, como sus hermanos*» (*Genèse* 38:11).
+@@ cedd2412
+Shélāh crece. No pasa nada. Tāmāř ve bien que no se lo dan (*Genèse* 38:14), y actúa sola. Más tarde, Yəhūdāh reconocerá que se equivocó: «*no la di a Shélāh, mi hijo*» (*Genèse* 38:26).
+@@ 5e543a5e
+En todo este asunto, Shélāh no dice ni una palabra. No se sabe qué pensaba de ello.
+@@ dc91e9f7
+## Tejedores y alfareros
+@@ dbbc40c9
+Tuvo hijos, de una mujer que la Biblia no nombra. En el desierto, sus descendientes forman un clan de Yəhūdāh, el de los Shélānī (*Nombres* 26:20).
+@@ 6f6f3bbd
+*1 Chroniques* 4:21-23 habla de ellos con detalles raros en una lista. El primer hijo de Shélāh se llama [[ʿEr-fils-de-Shelah|ʿÉř]], como el tío muerto. Algunas familias trabajan el lino fino. Otros son alfareros y viven junto al **mèlèkh**, a su servicio. «*Estas cosas son antiguas*», anota el texto.
+@@ 846bf6cf
+(*Shèlaḥ* / שֶׁלַח). Se oye en él *shālaḥ* (שָׁלַח), ==enviar==. Es el verbo de **shālīaḥ**, aquel a quien se envía con un encargo.
+@@ 58e0e0d7
+El hebreo tiene también una palabra *shèlaḥ*, escrita con las mismas letras: ==un arma==, el dardo que se lanza. *Néhémie* 4:11 (4:17) hace de ella una escena. Los constructores de la muralla trabajan con una mano, «*y la otra sostenía el shèlaḥ*».
+@@ d28511be
+¿Cuál de las dos cosas dice el nombre? ==El texto no lo explica.== Se relaciona también este nombre con el final de [[Metoushelaḥ|Məthūshèlaḥ]], el hombre que vivió más tiempo. Algunos han visto en él el nombre de un antiguo dios. Nada es seguro.
+@@ 74bc2e06
+Es hijo de [[ʾAřpakhshad]], y padre de [[ʿÉvèř]] (*Genèse* 10:24). El texto no le atribuye ni palabra ni gesto. Cuenta sus años: treinta antes del nacimiento de [[ʿÉvèř]], y luego cuatrocientos tres (*Genèse* 11:14-15). ==Cuatrocientos treinta y tres años, y ni una escena.==
+@@ b70201e7
+Es por él por donde pasa la línea para llegar a [[ʾAvřām]]. La antigua traducción griega añade incluso a un hombre antes de él, llamado Kainán. El texto hebreo no lo conoce.
+@@ cf4d4fa7
+A la ONT le gusta oír *enviar* en su nombre. El verbo volverá por todas partes después: **YHWH** enviará a Moshèh, y luego a los **nəvīʾīm**. Es una lectura, y no prueba nada sobre el origen del nombre.
+@@ 79b78e78
+Su casa: [[ʾAřpakhshad]], su padre; [[ʿÉvèř]], su hijo; [[Shem-fils-de-Noaḥ|Shém]], más arriba.
+@@ 83d2f778
+El verbo que se oye en él: **shālīaḥ**.
+@@ 504ca3bf
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí nueve veces, y se cuentan sus años.
+@@ b85bc3ea
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas שָׁלַח y שֶׁלַח: enviar, y el arma que se lanza.
+@@ 8eb534f7
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 232: la relación con el final de [[Metoushelaḥ|Məthūshèlaḥ]], la hipótesis de un nombre de dios, y el hombre añadido por la traducción griega.
+@@ a3c43982
+(*Shālèf* / שָׁלֶף). Se oye en él *shālaf* (שָׁלַף), ==sacar fuera==. Es casi siempre el gesto de la espada. En *Juges* 8:20, un muchacho muy joven «*no sacó su espada, porque tenía miedo*».
+@@ a7818af5
+El mismo verbo tiene un uso muy pacífico. En *Ruth* 4:8, un hombre cede su derecho de rescate, y para mostrarlo «*se quitó la sandalia*».
+@@ 16f78520
+==El texto no explica el nombre.== Oír la espada o la sandalia en Shālèf es escuchar el parecido, nada más.
+@@ 16efa53e
+## Una tribu del Yemen
+@@ 808cd206
+Shālèf es el segundo de los trece hijos de [[Yoqtān]] (*Genèse* 10:26). Solo vuelve en la lista de *1 Chroniques* 1:20.
+@@ bd52f27b
+Pero en otra parte se lo ha encontrado. ==Una tribu o un distrito del Yemen lleva este nombre== en inscripciones de Saba, grabadas en la piedra, y en los geógrafos árabes. Es uno de los pocos nombres de esta lista que se sitúan con seguridad.
+@@ baf1e9cc
+Su casa: [[Yoqtān]], su padre; [[ʿÉvèř]], su abuelo. Entre sus hermanos: [[ʾAlmōdād]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Shevaʾ|Shəvāʾ]].
+@@ d8156f20
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí dos veces; el verbo, veinticinco veces.
+@@ f56333e5
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שׁלף: sacar la espada, quitarse la sandalia.
+@@ f05f9ec8
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 221: la tribu del Yemen, en las inscripciones de Saba y en los geógrafos árabes.
+@@ 00aa70a5
+Shālèf
+@@ 7e518ba0
+(*Shèlèmyāh* / שֶׁלֶמְיָה) contiene Yāh, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. El sentido exacto no es seguro.
+@@ af002ac6
+## Dos en la misma familia
+@@ 6eef6abe
+La familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] cuenta con dos hombres de este nombre casados con extranjeras, a dos versículos uno del otro. Este es el decimosexto de la lista (*Esdras* 10:39). [[Shelemyahu-de-la-seconde-famille-de-Bani|El otro]] es el vigésimo tercero, y su nombre está escrito en su forma larga, Shèlèmyāhū (*Esdras* 10:41). Es el mismo nombre. Esa pequeña diferencia ayuda a no confundirlos.
+@@ 608bb5b7
+(*Shèlèmyāh* / שֶׁלֶמְיָה) une *Yāh*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. El sentido exacto se discute.
+@@ a9d328bc
+## Entre un abuelo y un guardia
+@@ 5c7c32e4
+Shèlèmyāh es nombrado en la presentación de su hijo [[Yirʾiyyayh|Yiřʾiyyāyh]], el oficial de guardia en la puerta de Binyāmin (*Jérémie* 37:13). Es ese hijo quien toma a Yiřməyāhū por un traidor y lo detiene.
+@@ 283fa057
+En Yəřūshālayim había entonces varios hombres de este nombre. El texto añade, pues, al abuelo, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], para que se sepa de cuál habla.
+@@ 8eccd376
+## Almacenes que guardar
+@@ 7a14c5d6
+El pueblo debía llevar una parte de su trigo, de su vino y de su aceite para los que sirven en la casa de Dios. Ya no se les daba nada. Se habían vuelto a trabajar sus campos (*Néhémie* 13:10).
+@@ 45041061
+Nəḥèmyāh los hace volver, y los almacenes se llenan. Hace falta entonces gente de confianza para guardarlos. Shèlèmyāh, un **kohén**, es el primero nombrado. Con los demás, está encargado «*de repartir entre sus hermanos*» (*Néhémie* 13:13).
+@@ 7a1e7cc7
+(*Shèlèmyāh* / שֶׁלֶמְיָה) asocia *Yāh*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. No se está seguro del sentido exacto.
+@@ fbb8c11c
+## Su hijo ante Yiřməyāhū
+@@ 2c8ede98
+Shèlèmyāh tiene un hijo al servicio del **mèlèkh** Tsidqiyyāhū: [[Yehukhal|Yəhūkhal]]. Primero envían a ese hijo a pedirle a [[Yirmeyahu|Yiřməyāhū]] que ore por la ciudad (*Jérémie* 37:3). Reaparece después entre los que quieren hacerlo morir (*Jérémie* 38:1).
+@@ cde8b972
+En el mismo capítulo, el oficial que detiene a Yiřməyāhū es también hijo de un Shèlèmyāh. Ese otro Shèlèmyāh es presentado como hijo de Ḥănanyāh, y el texto no dice que sea el mismo hombre.
+@@ c27b1a8d
+(*Shèlèmyāh* / שֶׁלֶמְיָה) contiene Yāh, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida ofrecida a Dios para darle las gracias. El sentido del conjunto no es seguro.
+@@ 7c251fb8
+## Un nombre frecuente
+@@ 3863d617
+Shèlèmyāh tiene un hijo, [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]], que repara la muralla hacia el final de la vuelta a la ciudad (*Néhémie* 3:30). Es todo lo que se sabe de él. Más tarde, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] confía los almacenes del Templo a unos hombres considerados de confianza. Uno de ellos es un **kohén** llamado [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh]] (*Néhémie* 13:13). El texto no relaciona a los dos.
+@@ 934333af
+(*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) contiene Yāhū, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. El sentido exacto no es seguro.
+@@ 245e2242
+## La forma larga del nombre
+@@ 1a573157
+Dos versículos más arriba, un hombre de la misma familia se llama [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh]] (*Esdras* 10:39). Es el mismo nombre, más corto. Este, con la forma larga, es el vigésimo tercero de los hombres de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] que se casaron con extranjeras (*Esdras* 10:41). Se encuentra la misma forma larga antes del exilio, en tiempos de Yiřməyāhū (*Jérémie* 36:14 y 36:26).
+@@ 02900baf
+(*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) contiene *Yāhū*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. El sentido exacto no es seguro.
+@@ b159d70a
+## Entre Kūshī y Yəhūdī
+@@ 06b979fd
+Shèlèmyāhū es el abuelo de [[Yehudi|Yəhūdī]], un mensajero del palacio en tiempos del **mèlèkh** Yəhōyāqīm (*Jérémie* 36:14).
+@@ 2af11c2c
+Su padre se llama «hombre de Kūsh», su nieto «hombre de Yəhūdāh». Algunos lectores ven ahí la historia de una familia venida de lejos, instalada poco a poco en el país. El texto, por su parte, solo da los nombres.
+@@ e5de93fd
+(*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) reúne *Yāhū*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. Su sentido exacto sigue siendo incierto.
+@@ 90b822f5
+## El tercer hombre
+@@ f6955304
+Tres hombres parten por orden del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]: el hijo del **mèlèkh**, el hijo de ʿAzřīʾél, y Shèlèmyāhū, hijo de [[ʿAvdeʾel|ʿAvdəʾél]]. Deben traer al escriba Bāřūkh y al **nāvīʾ** Yiřməyāhū (*Jérémie* 36:26).
+@@ 1451f784
+Vuelven sin nadie. Escondido, Yiřməyāhū dicta de nuevo todo el rollo, y Bāřūkh lo escribe por segunda vez (*Jérémie* 36:32).
+@@ b7c89788
+(*Shélèsh* / שֵׁלֶשׁ). El nombre se relaciona con *shālosh*, el número tres.
+@@ fa36ab02
+Shélèsh tiene un nombre que recuerda la cifra tres, y es el tercero de los cuatro hijos de [[Ḥotam-fils-de-Ḥever|Ḥōthām]] (*1 Chroniques* 7:35). Quizá sea una casualidad. El libro no hace ninguna observación al respecto.
+@@ 163e58f2
+En la misma familia de ʾĀshéř, un hijo de su hermano [[Tsofaḥ|Tsōfaḥ]] se llama Shilshāh. Ese nombre viene de la misma palabra (*1 Chroniques* 7:37).
+@@ d87ebb8d
+(*Shəlomī* / שְׁלֹמִי). El nombre viene de **shālōm**, el estado de una cosa a la que nada le falta.
+@@ 375c7ece
+## En una lista de jefes
+@@ 5a039942
+Los diez hombres que repartirán Kənaʿan son nombrados cada uno con su padre. A [[ʾAḥihud|ʾĂḥīhūd]], por la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], se lo llama «*hijo de Shəlomī*» (*Nombres* 34:27).
+@@ 683717fc
+El nombre es corto y se encuentran otros muy parecidos en la Biblia, como Shəlomoh, el hijo de Dāwid. Este solo aparece una vez. A Shəlomī se lo conoce, pues, por una sola cosa: su hijo fue elegido.
+@@ 87c6aa7d
+(*Shəlomīth* / שְׁלֹמִית). El nombre se relaciona con **shālōm**, el estado de aquel a quien nada le falta.
+@@ bddfcc91
+## ¿Hijo o hija?
+@@ ab9173f3
+Shəlomīth es el último nombre de los cuatro que [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] da a luz al **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2 Chroniques* 11:20). El versículo da los nombres sin decir «hijo» ni «hija». Y este nombre lo llevan en la Biblia hombres y mujeres. El versículo siguiente cuenta veintiocho hijos y sesenta hijas para este rey (*2 Chroniques* 11:21). No se puede saber, pues, si se trata de un príncipe o de una princesa.
+@@ 56f56fbc
+(*Shəlomīth* / שְׁלֹמִית). El nombre se relaciona con **shālōm**, el estado de aquel a quien nada le falta. También lo llevan hombres.
+@@ bdace3d4
+## La única mujer nombrada del libro
+@@ d88cba06
+Shəlomīth es de la tribu de Dān. Tuvo un hijo con un hombre de Mitsřayim. Un día, en el campamento, ese hijo se pelea con un hombre de Yisřāʾél. Pronuncia el **shém** de **YHWH** y maldice (*Lévitique* 24:11).
+@@ 148f2cb4
+Lo tienen encerrado hasta saber qué decide **YHWH**. Luego lo llevan fuera del campamento, y el pueblo lo mata a pedradas (*Lévitique* 24:23). El relato calla el nombre del hijo y da el de la madre. No dice qué es de ella.
+@@ 3f1b7d0a
+## «*Su hermana*»
+@@ 32695f21
+El capítulo 3 de *1 Crónicas* alinea decenas de hombres de la casa de Dāwid. Las hijas son allí muy raras. Al principio, después de los hijos de Dāwid, se lee: «*y Tāmāř, su hermana*» (*1 Chroniques* 3:9). Diez versículos más adelante, la misma fórmula vuelve para Shəlomīth, «*su hermana*», después de [[Meshullam-fils-de-Zerubbavel|Məshullām]] y [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] (*1 Chroniques* 3:19).
+@@ a9503579
+Es la única hija nombrada de [[Zerubbavel|Zəřubbāvèl]], que condujo el regreso de Bāvèl. El texto no dice por qué se conservó su nombre.
+@@ 1c181efc
+(*Shəlomīth* / שְׁלֹמִית) se relaciona con **shālōm**, el estado de aquel a quien nada le falta. También lo llevan mujeres.
+@@ 6d595feb
+## Ausente de una lista, jefe en la otra
+@@ dc5b67e4
+[[Yitshar|Yitshāř]] es el tío de Moshèh. El libro del *Éxodo* le da tres hijos, y Shəlomīth no está entre ellos (*Exode* 6:21). En tiempos de [[Dawid|Dāwid]], es sin embargo él «*el jefe*» de los hijos de Yitshāř (*1 Chroniques* 23:18). «Hijo» probablemente quiere decir aquí «descendiente». En el capítulo siguiente, su nombre se escribe Shəlomōth, y [[Yaḥat-fils-de-Shelomit|Yaḥath]] es nombrado después de él (*1 Chroniques* 24:22).
+@@ 79894ad8
+(*Shəlōmīth* / שְׁלוֹמִית). El nombre se relaciona con **shālōm**, el estado de aquel a quien nada le falta. Lo llevan hombres y mujeres.
+@@ bdb8455f
+## Un nombre de familia
+@@ 011faa2d
+Cuando ʿÈzřāʾ sale de Bāvèl, ciento sesenta hombres parten bajo el nombre de Shəlōmīth, «*hijo de Yōsifyāh*» (*Esdras* 8:10). El hebreo dice claramente «hijo»: aquí, Shəlōmīth sería, pues, un hombre.
+@@ 35130dcc
+Las otras líneas de la lista dan la familia, luego el jefe, luego su padre. Quizá a esta le falte un nombre. En ese caso, Shəlōmīth sería solo la familia, y el hijo de [[Yosifyah|Yōsifyāh]] un jefe que ya no se conoce.
+@@ 4f7016ce
+(*Shəlomōth* / שְׁלֹמוֹת) se relaciona con **shālōm**, el estado de aquel a quien nada le falta.
+@@ ad039422
+Shəlomōth abre la lista de los tres hijos de [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], unos Ləwiyyim de la rama de Géřəshōn (*1 Chroniques* 23:9). Su nombre se escribe de dos maneras. Las letras del texto dan Shəlomōth. La lectura anotada al margen por los copistas da Shəlomīth. En hebreo, basta un trazo más o menos largo para pasar de uno a otro. [[Shelomot-fils-de-Zikhri|Otro Shəlomōth]], descendiente de Moshèh, guarda el botín de guerra dado a **YHWH** (*1 Chroniques* 26:26).
+@@ 8d460798
+## Desde Moshèh hasta él
+@@ bb15bf77
+Shəlomōth desciende de Moshèh por su segundo hijo, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. El libro da toda la línea, de padre a hijo, hasta él (*1 Chroniques* 26:25). Otro descendiente de Moshèh, Shəvūʾél, es el jefe de los tesoros. Shəlomōth recibe una parte precisa de ese cargo: las cosas puestas aparte para **YHWH**.
+@@ 132f9e9f
+## El botín de cuatro jefes
+@@ 5f0c2845
+Cuando un jefe de guerra vencía, podía ofrecer una parte del botín. Esos dones servían para mantener en buen estado la casa de **YHWH** (*1 Chroniques* 26:27). Dāwid los dio, y también sus **sāřīm**, sus comandantes.
+@@ 1d9d6e42
+El almacén guarda también dones más antiguos. El texto cita cuatro nombres: Shəmūʾél, el que ve; [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh**; ʾAvnéř, su general; Yōʾāv, el general de Dāwid (*1 Chroniques* 26:28). En vida, varios de estos hombres combatieron entre sí. Yōʾāv incluso mató a ʾAvnéř (*2 Samuel* 3:27). ==Sus dones están guardados juntos, bajo la mano de Shəlomōth y de sus hermanos.== En este último versículo, su nombre está escrito Shəlomīth.
+@@ 4cd115c6
+(*Shəlumīʾél* / שְׁלֻמִיאֵל). El nombre reúne dos palabras: **shālōm**, el estado de aquello a lo que nada le falta, y **ʾÉl**, Dios. Se puede entender «**shālōm** de **ʾÉl**».
+@@ 252b2df8
+## Contar a los hombres de Shimʿōn
+@@ b6253854
+Desde la salida de Mitsřayim ha pasado un año. En el desierto de Sīnay, **YHWH** pide a Moshèh que cuente a los hombres de veinte años o más, los que pueden ir a la guerra. En cada tribu, un jefe debe ayudarlo. Para [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], es Shəlumīʾél (*Nombres* 1:6).
+@@ ea850d0a
+Resultan 59 300 hombres (*Nombres* 1:23). Solo dos tribus tienen más: Yəhūdāh y Dān.
+@@ f1c51498
+## Del lado del mediodía
+@@ 452d44c9
+El campamento rodea la tienda de **YHWH** por sus cuatro lados. Shəlumīʾél instala a los suyos al mediodía, al lado de Řəʾūvén (*Nombres* 2:12). El quinto día de las ofrendas, lleva la suya para el altar (*Nombres* 7:36). Cuando el pueblo se pone en marcha, conduce a su tribu (*Nombres* 10:19).
+@@ 73d75256
+Años más tarde, se vuelve a contar. ==La tribu ya solo tiene 22 200 hombres== (*Nombres* 26:14). A Shəlumīʾél ya no se lo nombra.
+@@ 0844512a
+*SHEM* — una sola sílaba.
+@@ 97a163e5
+## Un hombre que se llama Nombre
+@@ d1781b4a
+(*Shém* / שֵׁם) — y *shém*, en hebreo, es la palabra **shém**: ==el nombre==. Un padre llama a su hijo «Nombre».
+@@ ec038a85
+En el texto hebreo, nada separa a los dos. No hay mayúsculas. ==Solo la frase te dice si se habla del hombre o de la palabra.==
+@@ a64d277d
+Para el hebreo, el **shém** no es una etiqueta: es aquello por lo que una cosa existe y ocupa su lugar. Y las páginas que siguen son largas listas de nombres, transmitidos de padre a hijo. A la ONT le gusta que el hombre puesto a la cabeza se llame ==Nombre==.
+@@ dd0fe34d
+## ¿Es el primogénito?
+@@ 81c9e6ab
+Siempre se lo nombra el primero: «*Shém,* [[Ḥām]] *y* [[Yafet|Yèfèth]]» (*Genèse* 5:32). Pero eso no es una prueba.
+@@ bb42ce0f
+Otra frase habla del mayor, y se puede leer de dos maneras: Shém, «*el hermano mayor de* [[Yafet|Yèfèth]]», o bien Shém, «*el hermano de* [[Yafet|Yèfèth]] *el mayor*» (10:21). ==El hebreo deja las dos abiertas.==
+@@ 82b02e35
+## Camina hacia atrás
+@@ 340d4db3
+[[Noaḥ]] ha plantado una viña, ha bebido, y está desnudo en medio de su tienda. [[Ḥām]] lo ve, sale, y lo cuenta fuera.
+@@ cc4d7a93
+Shém y [[Yafet|Yèfèth]] toman el manto. Se lo ponen sobre los hombros, entran ==caminando hacia atrás==, y cubren a su padre. «*Sus rostros estaban vueltos hacia atrás, y la desnudez de su padre no la vieron*» (*Genèse* 9:23).
+@@ 08256ab0
+El texto dice dos veces que estaban de espaldas. ==No mirar era su manera de honrarlo.==
+@@ d0ae32b1
+Al despertar, [[Noaḥ]] habla. Uno espera una palabra para Shém, y él dice: «*Bendito sea **YHWH**, el **ʾĔlohīm** de Shém*» (*Genèse* 9:26).
+@@ 625479e1
+==Se vuelve hacia **YHWH**, y es ahí donde aparece el nombre de su hijo.== No dice que Shém sea más grande. Dice de quién es.
+@@ 22389259
+De él descenderá [[ʿÉvèř]], y más adelante [[Tèřaḥ]], y luego [[ʾAvřāhām]] (*Genèse* 11:10-26).
+@@ 361052cb
+La palabra que lleva: **shém**.
+@@ 5c5e567c
+Su casa: [[Noaḥ]], su padre; [[Ḥām]] y [[Yafet|Yèfèth]], sus hermanos. Su linaje: [[ʿÉvèř]], [[Tèřaḥ]], [[ʾAvřāhām]].
+@@ 75cde65c
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008, leído para todos los versículos citados. El hombre es nombrado allí diecisiete veces: catorce en el *Génesis*, tres en *1 Crónicas*.
+@@ 9881b433
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las dos entradas שֵׁם, la palabra y el hombre.
+@@ 2e0bc7c8
+(*Shəmařyāh* / שְׁמַרְיָה) significa «**YHWH** ha guardado», ha protegido.
+@@ 2912031f
+## El octavo y último
+@@ 1fa8cb0b
+Con Shəmařyāh termina la familia de Ḥāřim, ocho hombres en total, que tomaron mujeres de otros pueblos (*Esdras* 10:31-32). Otro [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]] está en el mismo caso, nueve versículos más adelante (*Esdras* 10:41). Siglos antes, [[Shemaryah-fils-de-Reḥavʿam|un hijo]] del **mèlèkh** Řəḥavʿām, rey de Yəhūdāh, llevaba también este nombre (*2 Chroniques* 11:19). De este, solo se conocen la familia y el matrimonio.
+@@ 02c74255
+## Dos veces en la investigación
+@@ 364ab09f
+El nombre aparece una primera vez al final de la línea de Ḥāřim; es [[Shemaryah-de-la-famille-de-Ḥarim|otro Shəmařyāh]] (*Esdras* 10:32). Este es de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], la más afectada por la investigación. En ella es el vigésimo cuarto, y solo quedan tres nombres después de él (*Esdras* 10:41). Su mujer era de otro pueblo. La Biblia no dice nada más sobre él.
+@@ 03dc77bc
+(*Shəmařyāh* / שְׁמַרְיָה) significa «Yāh ha guardado». *Yāh* es una forma corta de **YHWH**.
+@@ a9712ad4
+## Príncipes en las ciudades fuertes
+@@ 1c65e59f
+Shəmařyāh es el segundo hijo de [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] y del **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2 Chroniques* 11:19). Solo un hijo puede reinar. El rey dispersa a los demás por las ciudades fortificadas de Yəhūdāh y de Binyāmin. Les da mucho alimento y pide para ellos muchas esposas (*2 Chroniques* 11:23). Shəmařyāh probablemente vivió así, lejos de la capital.
+@@ 205d2430
+(*Shəmařyāhū* / שְׁמַרְיָהוּ) significa «Yāhū ha guardado», ha protegido. *Yāhū* es una forma corta de **YHWH**.
+@@ 16d252c9
+## Guardado, él también
+@@ 52a858dd
+El verbo *shāmař* se dice de un pastor que vela por sus animales, o de un guardia ante una puerta. Es ese verbo el que lleva el nombre de Shəmařyāhū.
+@@ 1fa1be7b
+Es de Binyāmin. Se une a Dāwid en Tsīqəlag, con [[Beʿalyah|Bəʿalyāh]] y otros tres (*1 Chroniques* 12:6 (12:5)). La ciudad será quemada poco después, un día en que Dāwid y sus hombres se habían marchado (*1 Samuel* 30:1). No se sabe si Shəmařyāhū estaba en esa partida.
+@@ 1f5cb99b
+(*Shèmaʿ* / שֶׁמַע). Es una palabra del hebreo: lo que se oye, una noticia, un rumor. Viene de *shāmaʿ*, oír.
+@@ ca39e08a
+## El valle donde se detuvo la luna
+@@ c7d814e6
+ʾAyyālōn es una ciudad por encima de un valle. Yəhōshuaʿ había pedido allí a la luna que se quedara inmóvil (*Josué* 10:12). Shèmaʿ es uno de sus jefes, con [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Juntos, expulsan a la gente de Gath, una ciudad de los Pəlishtīm (*1 Chroniques* 8:13).
+@@ 1c77fc44
+Los hijos de Bəřiʿāh son nombrados justo después. Los de Shèmaʿ no lo son. Más adelante, sin embargo, la lista da nueve hijos a un tal Shimʿī (*1 Chroniques* 8:19-21): el nombre es muy parecido, y quizá sea el mismo hombre.
+@@ af6476b1
+(*Shèmaʿ* / שֶׁמַע) viene del verbo *shāmaʿ*, oír. Es «lo que se oye», una noticia, un ruido.
+@@ 01690fb9
+## Un nombre hecho para ese día
+@@ ae7f87e2
+Todo, aquella mañana, pasa por el oído. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lee ante todos los que son capaces «*de comprender escuchando*», hombres y mujeres, «*y los oídos de todo el pueblo hacia el libro*» (*Néhémie* 8:2-3).
+@@ f6960a3c
+Shèmaʿ es el segundo a la derecha del lector, entre [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]] y [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|ʿĂnāyāh]] (*Néhémie* 8:4). El texto no se detiene en su nombre. Es todo lo que se sabe de él.
+@@ 72dd681b
+(*Shèmaʿ* / שֶׁמַע). El nombre viene del verbo *shāmaʿ*, oír. En hebreo, *shémaʿ* es el ruido que se oye, la noticia que circula.
+@@ 437f3e04
+## Una familia de ganaderos
+@@ 27f16c54
+Shèmaʿ es el abuelo de [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], de la tribu de Řəʾūvén (*1 Chroniques* 5:8). Sus descendientes tienen tantos animales que sus tierras se extienden hasta el borde del desierto (*1 Chroniques* 5:9).
+@@ 3cd5fe88
+En tiempos del **mèlèkh** Shāʾūl, esta tribu hace la guerra a los Hagřiʾīm, un pueblo del desierto. Vence y se instala en sus tiendas (*1 Chroniques* 5:10). El texto no dice si Shèmaʿ vivió antes o después de esa guerra.
+@@ 39cfff36
+(*Shèmaʿ* / שֶׁמַע). El nombre viene del verbo *shāmaʿ*, oír. La misma palabra designa una noticia que se oye, un rumor que corre.
+@@ 3eb4b066
+## El último hermano, el primero al que se sigue
+@@ 378556ef
+Shèmaʿ es el cuarto y último hijo de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chroniques* 2:43). Es por él, sin embargo, por quien continúa la lista. Él «*engendró a [[Raḥam|Řaḥam]], padre de Yořqŏʿām*» (*1 Chroniques* 2:44).
+@@ 6f3d72c3
+Una ciudad del mediodía de Yəhūdāh se llama Shəmaʿ, con las mismas letras (*Josué* 15:26). El texto no dice si tiene relación con él.
+@@ 40aad25e
+(*Shəmāʿāh* / שְׁמָעָה) se parece al verbo *shāmaʿ*, «oír». No se sabe exactamente qué significa el nombre.
+@@ d8524618
+## «El» Shəmāʿāh
+@@ 307470de
+El hebreo escribe algo raro: «*los hijos de ha-Shəmāʿāh*», con el artículo, como si se dijera «el Shəmāʿāh» (*1 Chroniques* 12:3). En hebreo, un nombre de persona casi nunca lleva artículo. Quizá era un apodo.
+@@ 379f7247
+El hombre es de Givʿāh, la ciudad de Shāʾūl. Sus dos hijos se pasaron al lado de Dāwid. [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]] manda a los arqueros de Binyāmin, y [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] está a su lado.
+@@ c412a9d8
+## Una familia que subió de rango
+@@ 351b9868
+Shəmaʿyāh conduce a doscientos hombres, los hijos de [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*1 Chroniques* 15:8). En el desierto, ese ʾĔlītsāfān estaba a la cabeza de todas las familias de Qəhāth, las que guardaban el arca de **YHWH** (*Nombres* 3:30-31). Mucho más tarde, sus descendientes forman un grupo aparte, con su propio **sař**, su jefe. [[Dawid|Dāwid]] pide a Shəmaʿyāh y a los suyos que se preparen, y luego que hagan subir el arca a Yəřūshālayim (*1 Chroniques* 15:11-12).
+@@ 9677fff5
+## Quizá nombrado dos veces
+@@ c9ce083c
+Shəmaʿyāh es el último de los tres jefes de la familia de [[ʾAdoniqam|ʾĂdonīqām]]. Con [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] y [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]], conduce a sesenta hombres fuera de Bāvèl (*Esdras* 8:13).
+@@ d9880df7
+Tres versículos más adelante, ʿÈzřāʾ elige en el campamento a unos jefes para una misión. Uno de ellos se llama [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] (*Esdras* 8:16). Quizá sea él, pero el texto no da ningún otro detalle.
+@@ b9a3e43a
+## Dos familias de Ḥāřim
+@@ 4b2e4253
+Dos familias que volvieron de Bāvèl se llaman Ḥāřim. [[Ḥarim-kohen-du-troisieme-tour|Una]] está hecha de **kohănīm**, los que sirven en el santuario. La otra es del resto del pueblo (*Esdras* 2:32 y 2:39). Cada una tiene un Shəmaʿyāh casado con una extranjera. [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|El]] de los **kohănīm** es citado primero (*Esdras* 10:21). Este viene diez versículos más adelante. Es el cuarto de la segunda familia, entre [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh]] y [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn]] (*Esdras* 10:31).
+@@ cafc92da
+(*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído», de *shāmaʿ*, oír. Yāh es una forma corta de **YHWH**.
+@@ bc629f2e
+## La última familia llamada
+@@ 8ffb7783
+[[Yedutun|Yədūthūn]] era uno de los tres maestros de canto de Dāwid, con ʾĀsāf y Hémān. Sus descendientes cierran la lista de los que vienen a limpiar el Templo: Shəmaʿyāh, y luego [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél]] (*2 Chroniques* 29:14). Las tres familias de cantores están así todas presentes. Al final, el grupo va a decir al **mèlèkh**: «*Hemos purificado toda la casa de **YHWH***» (*2 Chroniques* 29:18).
+@@ c0338f92
+## Un jefe tomado en el campamento
+@@ 8917d24b
+ʿÈzřāʾ necesita mensajeros. Los elige entre la gente reunida con él al partir de Bāvèl. Shəmaʿyāh es el tercero, después de [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]] y [[ʾAriʾel-envoye-vers-ʾIddo|ʾĂřīʾél]] (*Esdras* 8:16).
+@@ dc17136b
+Un [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]] acaba justamente de ser nombrado entre los jefes de familia del viaje (*Esdras* 8:13). Quizá sea a él a quien ʿÈzřāʾ envía. El versículo no da ni su padre, ni su familia.
+@@ 85e7de7e
+## Una advertencia pagada
+@@ 140aa0f2
+La muralla de Yəřūshālayim está casi terminada. Nəḥèmyāh, el gobernador, entra en casa de Shəmaʿyāh, que se queda encerrado allí. El texto no dice por qué. Shəmaʿyāh le propone que se escondan los dos en el fondo del templo: «*de noche vienen a matarte*» (*Néhémie* 6:10).
+@@ 85343984
+Nəḥèmyāh se niega. Un hombre como él no huye. Luego comprende: **ʾĔlohīm** no ha enviado a Shəmaʿyāh. ==Dos enemigos de la muralla, Tōviyyāh y Sanvallat, le pagaron para que le diera miedo== (*Néhémie* 6:12-13).
+@@ 7ed59e45
+## El mismo verbo, sin Yāh
+@@ e5192634
+Shəmaʿyāh es nombrado para presentar a su hijo [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]], un hombre de Léwī de Yəřūshālayim tras el regreso de Bāvèl (*1 Chroniques* 9:16). *Néhémie* 11:17 lo llama Shammūaʿ. Los dos nombres vienen del verbo *shāmaʿ*, oír. Uno dice quién ha oído, el otro no.
+@@ 4d1af891
+La misma diferencia se ve en su hijo: ʿOvadyāh en una lista, ʿAvdāʾ en la otra. El padre y el hijo tienen, pues, los dos un nombre largo y un nombre corto.
+@@ 96e8d7bc
+## Una familia donde se hace música
+@@ ab5ab402
+En esta familia, se toca y se canta de padre a hijo. El antepasado es [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], a quien Dāwid había elegido para el canto. [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], el nieto de Shəmaʿyāh, toca la trompeta sobre el muro de Yəřūshālayim (*Néhémie* 12:35). En el mismo cortejo, [[Shemaʿyah-musicien-à-la-fête-du-mur|otro Shəmaʿyāh]] toca un instrumento. Si es el hermano de Zəkhařyāh, lleva el nombre de su abuelo (*Néhémie* 12:36).
+@@ 654b989d
+Shəmaʿyāh es el hijo de [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], en la tribu de Řəʾūvén, al oriente del Yařdén (*1 Chroniques* 5:4). De él desciende una familia de jefes.
+@@ 56ea1992
+Cuatro versículos más adelante, un [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]] es también «*hijo de Yōʾél*», en la misma tribu (*1 Chroniques* 5:8). Los dos nombres vienen del verbo oír. ¿Se trata de un solo hombre, cuyo nombre estaría escrito de dos maneras? El texto no permite decirlo.
+@@ aa0a60d2
+(*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído», de *shāmaʿ*, oír. *Yāh* es una forma corta de **YHWH**.
+@@ b3b66e01
+Shəmaʿyāh es el primogénito de los ocho hijos de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] (*1 Chroniques* 26:4). La familia está encargada de guardar las puertas y los almacenes de la casa de **YHWH**. En la época en que Dāwid organiza este servicio, es con mucho la más numerosa de las familias de porteros: sesenta y dos hombres, frente a dieciocho y trece de las otras dos.
+@@ f6ad68a7
+## Hijos que mandan
+@@ 31c78f2e
+De sus hermanos, solo se sabe el nombre y el rango. De él, se sabe algo más. Tiene hijos, y ellos dirigen la casa de su padre, «*porque son **gibbōřīm** de valor*», hombres fuertes y capaces (*1 Chroniques* 26:6). El versículo siguiente da sus nombres: ʿOthnī, Řəfāʾél, ʿŌvéd y ʾÈlzāvād, luego ʾĔlīhū y Səmakhyāhū (*1 Chroniques* 26:7). ==Tres generaciones de la misma familia son, pues, contadas juntas en las puertas.== El abuelo, ʿOvéd ʾĔdōm, recibió el lado del mediodía. Sus hijos tienen los almacenes (*1 Chroniques* 26:15).
+@@ ac8d395e
+## El primero de 284
+@@ a7f46d1f
+Tras el regreso de Bāvèl, hacen falta habitantes en Yəřūshālayim. Se echa a suertes: un hombre de cada diez deja su aldea por la ciudad (*Néhémie* 11:1). Los Ləwiyyim, que sirven alrededor del santuario, son allí 284 (*Néhémie* 11:18).
+@@ 92b534d1
+Shəmaʿyāh es nombrado a la cabeza de ese grupo, en las dos listas de habitantes (*1 Chroniques* 9:14 y *Néhémie* 11:15). Es de la rama de [[Merari|Məřāřī]]. Dos versículos más adelante, en la primera lista, se lee otro [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], hijo de Gālāl.
+@@ f9465b93
+## El guardián repara
+@@ c5934877
+Shəmaʿyāh guarda la Puerta del Oriente, la que mira al sol naciente (*Néhémie* 3:29). Es probablemente una puerta del Templo. Un guardián abre por la mañana, cierra por la noche y vigila quién pasa. Durante las obras, repara además un trozo de la muralla, a continuación de [[Tsadoq-fils-de-ʾImmer|Tsādōq]]. Su padre se llama [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]]. Otro [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], en la misma época, se deja pagar para asustar a Nəḥèmyāh (*Néhémie* 6:10-12).
+@@ d6ee8f36
+Shəmaʿyāh es un **kohén**, el tercero de los cinco hombres de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] casados con extranjeras (*Esdras* 10:21).
+@@ e5b4ae85
+Diez versículos más adelante, la misma lista nombra a otra familia de Ḥāřim, que no es de **kohănīm**. Se encuentra en ella otro [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]] (*Esdras* 10:31). Mismo nombre, mismo nombre de familia, mismo asunto: son, sin embargo, dos hombres, si se sigue el orden de la lista.
+@@ bf276c06
+## Una casa de kohănīm
+@@ 5eeb5543
+Shəmaʿyāh es un jefe de **kohănīm**, los que sirven en el santuario. Sube de Bāvèl en el primer regreso. Su nombre es el decimosexto de la lista, delante de [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Néhémie* 12:6). En la generación siguiente, [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān]] dirige su familia (*Néhémie* 12:18).
+@@ b9508280
+## El último sello de los kohănīm
+@@ 79c4a959
+En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el pueblo pone sus promesas por escrito. Los **kohănīm** sellan los primeros, después del gobernador. Shəmaʿyāh cierra su fila: «*estos son los **kohănīm***», dice el texto justo después de su nombre (*Néhémie* 10:9 (10:8)).
+@@ aa068cab
+## Sobre la muralla
+@@ 4f9878c8
+Un Shəmaʿyāh camina también en la fiesta de la muralla terminada, entre [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin]] y [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] (*Néhémie* 12:34).
+@@ 0e4787fc
+Del regreso a esa fiesta han pasado dos generaciones. Hay, pues, probablemente varios hombres detrás de este nombre, el primero y uno o dos descendientes. El texto no los distingue.
+@@ 961327f9
+(*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». *Yāh* es una forma corta de **YHWH**. Se lo llama también Nèḥĕlāmī, por su lugar o su familia, que no se conoce.
+@@ 2ab39630
+## Una queja enviada desde Bāvèl
+@@ ccc358ac
+[[Yirmeyahu|Yiřməyāhū]] ha escrito a los exiliados: será largo, construyan casas. En Bāvèl, Shəmaʿyāh se indigna. Escribe a Yəřūshālayim, en su propio nombre, a todo el pueblo y al **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]].
+@@ 2b4e4975
+Le recuerda su cargo: poner en el cepo y en la argolla a todo loco que se haga pasar por **nāvīʾ**, portador de una palabra de **YHWH**. «*¿Por qué, pues, no has amenazado a Yiřməyāhū?*» (*Jérémie* 29:27).
+@@ a70af297
+## La carta se vuelve contra él
+@@ a4496a9e
+Tsəfanyāh no detiene a nadie. Lee la carta en voz alta delante de Yiřməyāhū. Entonces sale una respuesta hacia todos los exiliados.
+@@ 989d0c5b
+**YHWH** no ha enviado a Shəmaʿyāh, que les ha hecho creer una mentira. Ninguno de sus descendientes quedará en medio del pueblo. No verá el **tōv**, ese bien que **YHWH** prepara para los suyos (*Jérémie* 29:32).
+@@ 6e317bbc
+## El que sostiene la pluma
+@@ 91280cac
+Los **kohănīm**, los que sirven en el altar, han llegado a ser demasiado numerosos para trabajar todos juntos. Se los reparte en veinticuatro grupos, y la suerte decide su orden. Shəmaʿyāh, hijo de [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél]], va escribiendo los nombres (*1 Chroniques* 24:6). Es escriba, y hombre de Léwī.
+@@ 21b07440
+No trabaja solo en un rincón. El **mèlèkh** (el rey) [[Dawid|Dāwid]] está allí, con los jefes, con [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] y [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]]. Todos ven lo que escribe.
+@@ e4d2f76a
+## El primero de los ocho
+@@ d2ec4fb6
+El texto nombra a ocho músicos en el primer cortejo, y Shəmaʿyāh abre la lista (*Néhémie* 12:36). Ese día, el mismo nombre vuelve sin cesar. Un [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] camina con los jefes (*Néhémie* 12:34). Un [[Shemaʿyah-fils-de-Mattanyah|segundo]] es el abuelo del que toca la trompeta (*Néhémie* 12:35). [[Shemaʿyah-present-à-la-fête-du-mur|Otro más]] está en la casa de Dios al final de la marcha (*Néhémie* 12:42).
+@@ 6608f5f5
+## Un ejército que da media vuelta
+@@ c75a2eb8
+Diez tribus acaban de dejar a [[Reḥavʿam|Řəḥavʿām]]. Él reúne a ciento ochenta mil hombres para traerlas de vuelta por la fuerza.
+@@ 113a28fa
+Shəmaʿyāh, «*hombre de **ʾĔlohīm***», recibe entonces una palabra para él y para toda la tropa: «*No subirán ni pelearán contra sus hermanos*». Que cada uno vuelva a su casa, porque «*de mí ha venido esto*» (*1 Rois* 12:22-24). Ellos escuchan, y se vuelven. La guerra no tiene lugar.
+@@ 5bf5d032
+## Ante Shīshaq
+@@ 8b0e1cd4
+Cinco años después, el peligro viene de Mitsřayim. [[Shishaq|Shīshaq]] ha tomado las ciudades fortificadas, y los **sāřīm** se han refugiado en Yəřūshālayim. Shəmaʿyāh, llamado esta vez **nāvīʾ**, viene a decirles por qué: han abandonado a **YHWH** (*2 Chroniques* 12:5).
+@@ afa3a2da
+El **mèlèkh** y los jefes se inclinan y dicen: «***YHWH** es justo*». Llega una segunda palabra, más suave: «*No los destruiré*» (*2 Chroniques* 12:7). La ciudad es saqueada, pero sigue en pie.
+@@ b63a4821
+## También escribió
+@@ d5f6b025
+La historia de Řəḥavʿām, «*del principio al fin*», se encontraba en las palabras de Shəmaʿyāh el **nāvīʾ** y de [[ʿIddo-celui-qui-voit|ʿIddō]] el vidente (*2 Chroniques* 12:15). Ese libro se ha perdido.
+@@ 35a2d7b5
+(*Shəmaʿyāh* / שְׁמַעְיָה). El nombre significa «Yāh ha oído». *Yāh* es una forma corta de **YHWH**, y *shāmaʿ* significa oír.
+@@ 6b94b53b
+## El más antiguo del linaje
+@@ 68167013
+Los antepasados del jefe [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] se dan uno tras otro: Shifʿī, ʾAllōn, Yədāyāh, Shimřī, y por fin Shəmaʿyāh (*1 Chroniques* 4:37). El texto se detiene en él. No dice quién era su padre, ni cómo se vincula a Shimʿōn, el antepasado de la tribu.
+@@ 1adf8c2b
+Más de veinte hombres se llaman Shəmaʿyāh en la Biblia. A este solo se lo conoce por este versículo.
+@@ 80c46972
+## Uno de los nombres más llevados
+@@ b76fe022
+Más de veinte hombres se llaman Shəmaʿyāh. Para reconocer a este, hace falta su familia: es hijo de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]], en la casa de Dāwid (*1 Chroniques* 3:22).
+@@ efc5cb3b
+Cuando Nəḥèmyāh vuelve a levantar la muralla de Yəřūshālayim, un [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh hijo de Shəkhanyāh]] trabaja también en ella. Guarda la Puerta del Oriente (*Néhémie* 3:29). Mismo nombre, mismo nombre de padre. El texto no dice si es un solo hombre.
+@@ 0045afa2
+## Oír y hacerse oír
+@@ a3618798
+Shəmaʿyāh es el segundo de los ocho hombres citados después de los que tocan la trompeta (*Néhémie* 12:42). Su nombre contiene el verbo *shāmaʿ*, oír. Ese verbo vuelve dos veces en lo que sigue del relato: los cantores «se hacen oír», y la alegría de Yəřūshālayim «se oye» de lejos (*Néhémie* 12:42-43). Es posible que el autor no buscara este acercamiento. En voz alta, en hebreo, sin embargo, se nota.
+@@ b8a97539
+(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) significa «Yāh ha oído», de *shāmaʿ*, oír. Yāh es una forma corta de **YHWH**.
+@@ 828461cf
+## Enseñar de ciudad en ciudad
+@@ 08bb5d15
+Yəhōshāfāt es **mèlèkh** de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] desde hace tres años. Envía a dieciséis hombres a enseñar en sus ciudades: cinco **sāřīm**, sus jefes, luego nueve Ləwiyyim y dos **kohănīm**, que sirven en el santuario. Shəmaʿyāhū es el primero de los nueve Ləwiyyim (*2 Chroniques* 17:8).
+@@ 79dc1c5e
+No llegan con las manos vacías. Llevan consigo «*el libro de la tōřāh de **YHWH***» (*2 Chroniques* 17:9), su enseñanza puesta por escrito. Recorren todas las ciudades, y enseñan al pueblo.
+@@ d303ba2d
+(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) significa «Yāhū ha oído», de *shāmaʿ*, oír. Yāhū es una forma corta de **YHWH**.
+@@ fac436c3
+## El cuarto nombre
+@@ 7004d76d
+Bajo Ḥizqiyyāhū, se organiza el reparto de los dones ciudad por ciudad. Shəmaʿyāhū es el cuarto de los seis hombres encargados de ello, con [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] y [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] antes que él (*2 Chroniques* 31:15). Dan a gente a quienes el versículo llama «*sus hermanos*». Ellos mismos son, pues, probablemente **kohănīm** o Ləwiyyim.
+@@ de39860a
+## Un don venido de los jefes
+@@ 19a96926
+Para la fiesta de *pèsaḥ* de Yoʾshiyyāhū, todo el mundo da. El rey da al pueblo, los jefes del Templo dan a los **kohănīm**, los jefes de los Ləwiyyim a los Ləwiyyim. Shəmaʿyāhū es de estos últimos. Es nombrado el segundo, justo después de su hermano [[Konanyahu|Kōnanyāhū]] y antes de [[Netanʾel-frere-de-Konanyahu|Nəthanʾél]] (*2 Chroniques* 35:9).
+@@ 43503724
+(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) significa «Yāhū ha oído». *Yāhū* es una forma corta de **YHWH**.
+@@ 710db107
+## El padre de un hombre asesinado
+@@ 6e6efd5b
+Shəmaʿyāhū es el padre de [[ʾUriyyahu|ʾŪřiyyāhū]], que hablaba en nombre de **YHWH** contra Yəřūshālayim. El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] lo hizo morir por la espada.
+@@ 6f3936a0
+La familia venía de Qiřyath Yəʿāřīm, «la ciudad de los bosques» (*Jérémie* 26:20). Es allí donde el arca de **YHWH** había permanecido mucho tiempo, antes de que Dāwid la hiciera subir a Yəřūshālayim. El texto no dice nada más sobre el padre.
+@@ f7e8045d
+## El padre de un alto responsable
+@@ 9c13bd7a
+Shəmaʿyāhū tiene un hijo en el palacio, [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]. Ese hijo es uno de los hombres a quienes se les cuenta la lectura hecha por Bāřūkh (*Jérémie* 36:12), y pedirá al **mèlèkh** que no queme el rollo.
+@@ 6ec09cdb
+En la misma época, el padre de ʾŪřiyyāhū, el hombre matado por ese mismo **mèlèkh**, se llama también Shəmaʿyāhū. Nada dice que sea la misma persona.
+@@ 0e92ea71
+(*Shèmèř* / שֶׁמֶר). El nombre está cerca del verbo *shāmař*, guardar.
+@@ 8c89e76e
+## Cerca de la fuente de la familia
+@@ 0a430f1d
+Shèmèř está casi en lo alto de la lista. Por encima de él ya solo hay cuatro nombres: [[Maḥli-fils-de-Mushi|Maḥlī]], Mūshī, Məřāřī y Léwī (*1 Chroniques* 6:31-32 (6:46-47)). Por debajo vienen [[Bani-fils-de-Shemer|Bānī]], su hijo, y toda la serie hasta el cantor ʾÉthān.
+@@ c6bbc075
+Otro [[Shemer-proprietaire-de-la-montagne|Shèmèř]] es más conocido: vendió la montaña donde fue construida la ciudad de Shoməřōn (*1 Rois* 16:24).
+@@ c25a36ea
+## La montaña vendida
+@@ fefd3517
+Shèmèř posee una montaña. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** de Yisřāʾél, se la compra por dos *kikkāř* de plata, más de sesenta kilos. Construye allí una ciudad.
+@@ 01ffd57a
+Habría podido darle su propio nombre. Toma el del vendedor: «*según el **shém** de Shèmèř, el dueño de la montaña*», la llama Shoməřōn (*1 Rois* 16:24). Será la capital del país.
+@@ 2617be91
+(*Shəmīdāʿ* / שְׁמִידָע). El nombre quizá significa «el **shém** sabe», el nombre sabe.
+@@ c73e293a
+## Una familia de Mənashshèh
+@@ 4d752fe1
+[[Gilʿad-fils-de-Makhir|Gilʿād]] tiene seis hijos. En el recuento de las tribus, a orillas del Yařdén, Shəmīdāʿ es el penúltimo (*Nombres* 26:32). En el reparto de la tierra, pasa al último lugar, después de [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]] (*Josué* 17:2). Los dos hermanos han intercambiado su lugar, y nada lo explica.
+@@ 15f9a868
+## Cuatro hijos
+@@ 1554e06d
+*1 Chroniques* 7:19 añade lo que los otros libros no dicen: los nombres de sus hijos. Son cuatro, y uno de ellos, [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]], lleva el nombre de su tío.
+@@ bc3700a1
+Este versículo llega solo, después de la familia de una hermana de Gilʿād. No dice de quién es hijo Shəmīdāʿ. Es el libro de los *Números* el que permite saberlo. Los cuatro hijos no reaparecen en ninguna parte.
+@@ 731f7392
+(*Shəmīřāmōth* / שְׁמִירָמוֹת): no se sabe qué significa este nombre.
+@@ b97e8f07
+En este versículo, las letras del nombre están en otro orden: la M viene después de la R. La tradición de lectura corrige, y se dice Shəmīřāmōth, como para [[Shemiramot-joueur-de-harpe-sous-Dawid|un músico]] del tiempo de Dāwid (*1 Chroniques* 15:18).
+@@ 20ba3ccf
+Este vive más tarde, bajo el **mèlèkh** Yəhōshāfāt. Es uno de los nueve Ləwiyyim enviados a las ciudades de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] para enseñar al pueblo (*2 Chroniques* 17:8). Se lo encuentra en medio de la lista, en quinto lugar.
+@@ 920de90e
+## Tercera arpa
+@@ 0ea3c232
+Shəmīřāmōth es uno de los Ləwiyyim que [[Dawid|Dāwid]] hace elegir para el gran día. El arca de **YHWH** va a entrar en Yəřūshālayim. Los tres maestros golpean címbalos de bronce. Detrás de ellos, Shəmīřāmōth toca el arpa, el tercero de los ocho (*1 Chroniques* 15:20).
+@@ 074d32dd
+Dāwid danza delante de todo el mundo. Desde una ventana, su **ʾishshāh** Mīkhal lo mira y lo desprecia (*1 Chroniques* 15:29).
+@@ f4521945
+## Se queda
+@@ 6eb6cac5
+Después de la fiesta, no se conserva a todos los músicos. A Shəmīřāmōth sí. Toca en adelante ante la tienda del arca, en el equipo de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5). En las tres listas, lo sigue el mismo hombre, [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]].
+@@ 7502af56
+Más de un siglo después, [[Shemiramot-Lewi-envoye-par-Yehoshafat|otro hombre de Léwī]] del mismo nombre recorre las ciudades de Yəhūdāh para enseñar al pueblo (*2 Chroniques* 17:8).
+@@ fc95380d
+*she-mi-ḥa-za* — el texto no dice en qué sílaba va el acento.
+@@ 9a898520
+## El juramento en la montaña
+@@ 428a8c56
+Son doscientos, y han visto a las hijas de los hombres. Su jefe duda: teme cargar solo con la falta. «*Juremos todos*», responden, y se ligan por un juramento en la cumbre del Ḥeřmōn. Así abre 1 Henoc la historia de los **ʿīřīn** (6:1-6), y ==su jefe se llama Shemiḥazah==.
+@@ e5a2ce72
+El nombre es arameo, y los fragmentos de Qumrán lo escriben שמיחזה. Se reconocen en él *shəmī* (שְׁמִי), ==mi **shém**==, y *ḥāzāh* (חָזָה), ==ver==. Józef Milik, que editó esos fragmentos, lo traduce: ==«mi **Shém** ha visto»==.
+@@ 5d85e196
+Otros lo cortan o lo entienden de otra manera, y el libro no explica este nombre. No se puede, pues, decir con seguridad de quién es ese **shém**, ni qué ha visto.
+@@ 8ce50f6a
+Es ==el jefe de los **ʿīřīn**== que dejaron su guardia. La lista de los jefes lo pone a la cabeza (1 Henoc 6:7), y la orden dada a [[Mikhaʾel|Mīkhāʾél]] apunta a él el primero: ata a Shemiḥazah y a sus compañeros, que se unieron a las mujeres (10:11).
+@@ daafea00
+Su nombre deja oír *ḥāzāh*, y ese verbo tiene peso. Es el de la visión del **nāvīʾ**, el *ḥāzōn*, y el del **ḥozèh**.
+@@ b5f5720f
+Y 1 Henoc opone dos maneras de ver. Ḥănōkh cuenta una visión «*que los ángeles me mostraron*» (1:2). Los descendidos, en cambio, «*vieron*» a las hijas de los hombres y las desearon (6:2). Luego Ḥănōkh debe decirles: «*estaban en el cielo, pero todavía no se les habían revelado todos los misterios*», y lo que sabían, lo entregaron a las mujeres (16:3). ==Uno recibe lo que se le muestra, los otros toman.== El libro no lo relaciona con el nombre de su jefe; es el verbo escondido en ese nombre el que hace pensar en ello.
+@@ bb45900f
+En el libro de los **gibbarayaʾ**, es padre. Sus dos hijos, [[ʾOhyah]] y [[Hahyah]], tienen sueños que los despiertan, y es a él a quien corren a contárselos.
+@@ fa69a23f
+Es a él y a sus compañeros a quienes [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] escribe la segunda tablilla. Los acusa de haber corrompido la tierra, y les dice que se pongan a orar.
+@@ df7a3856
+Aquellos a quienes conduce: los **ʿīřīn**, entre ellos [[Bařaqel]] y [[ʿĂzāʾzél]].
+@@ 212958bb
+Lo que nace de ello: los **gibbarayaʾ**, entre ellos [[ʾOhyah]], [[Hahyah]], [[Mahaway]].
+@@ 44bf4ee3
+Quién pronuncia sobre él: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], por la carta.
+@@ dc3b47ae
+- [J. T. Milik, *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4*](https://archive.org/details/MILIKEnochInAramaicQumranCave4), 1976. El nombre y su sentido están en el cuadro de los ángeles, hacia la página 152; los sueños de los dos hijos, página 304; la segunda tablilla, páginas 314 y 315.
+@@ 486206e8
+- [R. H. Charles, *The Book of Enoch*, capítulo 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06) y [capítulo 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). Es la traducción leída aquí para el juramento y para la orden de atarlo. Para las dos maneras de ver: [capítulo 1](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_01) y [capítulo 16](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_16).
+@@ 8d2e1131
+- [Werner Sundermann, *Giants, the Book of*, en la *Encyclopædia Iranica*](https://web.archive.org/web/2018/https://iranicaonline.org/articles/giants-the-book-of), 2001. El artículo muestra que el libro de Mani conserva el nombre, con la forma *Shahmīzād*.
+@@ 096df23b
+El nombre es arameo. Se lee en los fragmentos de Qumrán, sin vocales (4Q203). No aparece en ningún libro del texto hebreo: no tiene, pues, número.
+@@ b166e310
+(*Shəmūʾél* / שְׁמוּאֵל). El nombre significa probablemente «nombre de **ʾÉl**», nombre de Dios.
+@@ 25fa3968
+Este Shəmūʾél es el último nombrado de los seis hijos de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], en la tribu de Yissākhāř (*1 Chroniques* 7:2). Está a la cabeza de una casa de combatientes.
+@@ ddfe4845
+No hay que tomarlo por el gran [[Shemuʾel|Shəmūʾél]], el **nāvīʾ**, el que lleva la palabra de **YHWH** y derrama el aceite sobre la cabeza de Dāwid. Aquel es hijo de ʾÈlqānāh.
+@@ 336f5b03
+(*Shəmūʾél* / שְׁמוּאֵל). El nombre significa probablemente «nombre de **ʾÉl**», nombre de Dios. Es también el del **nāvīʾ** que derramará el aceite sobre Dāwid, mucho más tarde.
+@@ b9841b2c
+## Por la tribu de Shimʿōn
+@@ a3b7b556
+Shəmūʾél es el segundo de los diez hombres encargados de repartir Kənaʿan, en nombre de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Nombres* 34:20). Su tribu es entonces la más pequeña: veintidós mil doscientos hombres (*Nombres* 26:14).
+@@ 26f5cb69
+Su parte será particular. Shimʿōn no recibe un territorio separado, sino ciudades tomadas en medio de Yəhūdāh, que tenía demasiada tierra para él solo (*Josué* 19:9).
+@@ 0df9cfed
+(*Shèmʾévèř* / שֶׁמְאֵבֶר), rey de [[Tsevoyim|Tsəvoyīm]]. No se sabe qué significa este nombre.
+@@ 6a416eeb
+Se oye en él **shém**, el nombre, al principio, y *ʾévèř*, el ala, al final. *Bereshit Rabbah* hizo de él un hombre que alza el vuelo para ir a buscar la riqueza. Otros textos antiguos ni siquiera escriben este nombre: un rollo de Qumrán lleva *Shemiabad*, donde se puede oír «mi nombre se ha perdido». ==El nombre ya vacilaba hace dos mil años.==
+@@ 32c382ee
+## El cuarto, y el último nombrado
+@@ b71869bd
+En la lista de los cinco rebeldes, es el cuarto, y ==el último cuyo nombre se da== (*Genèse* 14:2). El quinto es solo «*el rey de [[Bèlaʿ]]*». Combate en el valle de [[Siddīm]], es vencido, y el relato no vuelve a él.
+@@ 4c5b6e88
+Su ciudad caerá más tarde. *Deutéronome* 29:22 (29:23) la pone con [[Sedom|Sədom]], [[ʿĂmořāh]] y [[ʾAdmāh]] entre las ciudades que **YHWH** derribó. No hay que mezclar las dos historias. En el capítulo 14, es una guerra entre reyes, por un tributo. ==El capítulo 19 cuenta otra cosa.==
+@@ 9fd6234a
+- [*El Apócrifo del Génesis*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rollo arameo de Qumrán, traducción inglesa de John C. Reeves, columna 21: la forma *Shemiabad*.
+@@ 7c81a1e3
+- [*Bereshit Rabbah*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), en el párrafo 5: el juego sobre el ala y el vuelo.
+@@ f6e95129
+- [Flavio Josefo, *Antigüedades judías*, I, 9](https://www.gutenberg.org/ebooks/2848), traducción inglesa de William Whiston: el mismo rey, llamado *Sumobor*.
+@@ 2ec859d3
+Este nombre se lee en *Genèse* 14:2.
+@@ cca5fcf1
+(*Shènʾatstsař* / שֶׁנְאַצַּר). No es un nombre hebreo. Viene probablemente de la lengua de Bāvèl, y su sentido no es seguro.
+@@ 0e88c763
+## Un nombre del país de los vencedores
+@@ 2249843f
+En el mismo versículo, cuatro nombres de seis llevan una forma corta de **YHWH**: [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], Yəqamyāh, Yəhōshāmāʿ y Nədavyāh. Shènʾatstsař, en medio de ellos, tiene un nombre de Bāvèl (*1 Chroniques* 3:18). Esta familia de la casa de Dāwid vive entonces allí en cautiverio.
+@@ 6f241d4a
+En el regreso, los objetos de la casa de **YHWH** son entregados a un jefe de Yəhūdāh llamado Shéshbatstsař (*Esdras* 1:8). Los dos nombres se parecen. ¿Es el mismo hombre? Ningún versículo lo dice.
+@@ c7c62d62
+(*Shéřévəyāh* / שֵׁרֵבְיָה) quizá significa «Yāh ha enviado un calor ardiente». Yāh es una forma corta de **YHWH**.
+@@ 4903c23d
+## Un sello
+@@ 15d797b5
+Shéřévəyāh es un hombre de Léwī, de la tribu que sirve en el templo. En tiempos de Nəḥèmyāh, el pueblo de Yəřūshālayim pone por escrito sus promesas a Dios. Diecisiete Ləwiyyim ponen allí su sello, que vale como firma. Shéřévəyāh es el decimotercero, entre [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] y [[Shevanyah-Lewi-nomme-apres-Shereveyah|Shəvanyāh]] (*Néhémie* 10:13 (10:12)).
+@@ 9c84ceb8
+## Cantar frente a frente
+@@ 0c281975
+Su nombre está también en la lista de los Ləwiyyim del primer regreso de Bāvèl (*Néhémie* 12:8), y en la de sus jefes, más tarde. Ahí se sabe qué hacen. Con [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] y [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ]], se coloca ante sus hermanos, un grupo frente al otro, para alabar y dar gracias a **YHWH**. Así lo había pedido Dāwid (*Néhémie* 12:24).
+@@ c3910edb
+## ¿Uno o varios?
+@@ 6a8fd9c1
+Un [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] llegó de Bāvèl con ʿÈzřāʾ, mucho después del primer regreso. Guarda la plata del templo, y luego explica la *tōřāh* al pueblo. Quizá sea él quien sella y quien canta. El de *Néhémie* 12:8 sería entonces un antepasado del mismo nombre. El texto no los separa.
+@@ 5aa6e0ac
+(*Shéřévəyāh* / שֵׁרֵבְיָה). El nombre quizá significa «Yāh ha enviado el calor ardiente». Yāh es una forma corta de **YHWH**.
+@@ 01b76a21
+## «Un hombre sensato»
+@@ 10462400
+ʿÈzřāʾ va camino de Yəřūshālayim, y le faltan Ləwiyyim, los hombres de Léwī que sirven en el santuario. Manda buscarlos. Le traen primero a Shéřévəyāh, «*un hombre sensato*» de la familia de [[Maḥli-fils-de-Merari|Maḥlī]], con dieciocho hijos y hermanos (*Esdras* 8:18).
+@@ 5cbe88fd
+## El oro confiado
+@@ 30263eae
+ʿÈzřāʾ le entrega enseguida un pesado encargo. Con [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], otros diez y unos jefes de los **kohănīm**, debe guardar la plata, el oro y los objetos destinados a la casa de Dios. ==Todo se pesa a la salida, y se pesará de nuevo a la llegada== (*Esdras* 8:24-30).
+@@ e8de295f
+## De pie en las gradas
+@@ d0320e95
+En Yəřūshālayim, un Shéřévəyāh ayuda al pueblo a comprender la *tōřāh*, las instrucciones de Moshèh, mientras ʿÈzřāʾ la lee (*Néhémie* 8:7). Unas semanas más tarde, el pueblo ayuna. Shéřévəyāh está en el estrado de los Ləwiyyim. Con ellos, clama a **YHWH**, y luego llama a la multitud: «*Levántense, bendigan a **YHWH** su **ʾĔlohīm**.*» (*Néhémie* 9:5).
+@@ f73d3d02
+Es probablemente el hombre que vino con ʿÈzřāʾ. Un [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]] firma también el compromiso del pueblo; puede ser él otra vez.
+@@ 598be4e8
+(*Shéshān* / שֵׁשָׁן). No se sabe qué significa este nombre.
+@@ a6b41c75
+## «No hijos, sino hijas»
+@@ 6c59a4bd
+Shéshān desciende de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], en la tribu de Yəhūdāh. Una primera frase le da un descendiente, [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] (*1 Chroniques* 2:31). Otra precisa: «*Shéshān no tuvo hijos, sino hijas*» (*1 Chroniques* 2:34). ʾAḥlāy es, pues, probablemente una hija.
+@@ 0a4ce5dc
+En ese mundo, la tierra y el nombre pasan por los hijos varones. Sin varón, la familia corre el riesgo de desaparecer.
+@@ ae27cc82
+## Un sirviente se convierte en su yerno
+@@ 29163671
+Shéshān tiene en su casa a un sirviente venido de Mitsřayim, [[Yarḥaʿ|Yařḥāʿ]]. Le da a su hija como **ʾishshāh**, como mujer (*1 Chroniques* 2:35). Nace un hijo, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]].
+@@ d57e5963
+El niño no se pierde en la familia del sirviente extranjero. Se lo cuenta en la de Shéshān. ==A partir de él, la lista da trece generaciones sin una sola interrupción== (*1 Chroniques* 2:36-41). Es una de las más largas del capítulo.
+@@ ac2a1144
+(*Shéshay* / שֵׁשַׁי). No se sabe qué significa este nombre.
+@@ d031c00b
+## Uno de los tres de Ḥèvřōn
+@@ 880406a4
+Shéshay vive en Ḥèvřōn con sus hermanos [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] y [[Talmay-fils-de-ʿAnaq|Talmay]]. La ciudad se llama entonces Qiřyath ʾAřbaʿ, por el nombre de ʾAřbaʿ, el padre de [[ʿAnaq|ʿĂnāq]] (*Josué* 15:13).
+@@ 62b8a90e
+Los exploradores enviados por Moshèh los ven al pasar (*Nombres* 13:22). No se atreven a enfrentarlos. De vuelta en el campamento, hablan de ellos como de una razón para no entrar en el país.
+@@ 8e4dfd45
+## El fin de los tres hermanos
+@@ 9038e759
+Cuando se rehace la lista, muchos años después, Shéshay es nombrado el primero. Es el día de la derrota.
+@@ 81689622
+El libro de *Josué* dice que [[Kalev|Kālév]] los expulsa de la ciudad (*Josué* 15:14). El de los *Jueces* dice que los hombres de Yəhūdāh los derrotan (*Juges* 1:10). En los dos relatos, Ḥèvřōn cambia de manos, y no se vuelve a oír hablar de los tres hermanos.
+@@ fc36efdd
+(*Shéshbatstsař* / שֵׁשְׁבַּצַּר). Es un nombre de Bāvèl. Contiene probablemente el de un dios de allí, *Shamash*, el sol.
+@@ 44c929cd
+## Aquel a quien se lo devuelven todo
+@@ f57fee7e
+Unos cincuenta años antes, el ejército de Bāvèl vació la casa de **YHWH**. [[Koresh|Kōřèsh]], el nuevo señor, hace sacar los objetos. Su tesorero [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]] los cuenta uno por uno ante Shéshbatstsař, «*el jefe de Yəhūdāh*» (*Esdras* 1:8). Son cinco mil cuatrocientos, de oro y de plata. Los sube a Yəřūshālayim con los cautivos que vuelven (*Esdras* 1:11).
+@@ 3a8b798d
+## Los cimientos
+@@ 3e6da034
+Años después, se pregunta a los constructores quién les permitió construir. Ellos cuentan: Kōřèsh había nombrado gobernador a Shéshbatstsař, «*entonces vino ese Shéshbatstsař, puso los cimientos de la casa de Dios*» (*Esdras* 5:14-16).
+@@ 14cf64df
+## ¿Es Zəřubbāvèl?
+@@ 0931e06d
+Otro hombre es también gobernador, y se dice también que sus manos fundaron la casa: [[Zerubbavel|Zəřubbāvèl]] (*Zacharie* 4:9). Algunos piensan que un solo hombre llevaba dos nombres. Otros ven ahí a dos gobernadores, uno después del otro. ==El texto nunca los relaciona, la ONT los deja separados.==
+@@ 6f5912f1
+- [«Sheshbazzar», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/sheshbazzar.html): el nombre de Bāvèl, y las dos opiniones sobre Zəřubbāvèl.
+@@ d45aef27
+*SHETH* — una sola sílaba.
+@@ 9a70b2ae
+*Shéth* (*Shéth* / שֵׁת) deja oír el verbo *shīth* (*shīth* / שִׁית), ==poner==. Se pone una piedra en un muro, en el lugar donde falta una. Así explica su madre su nombre:
+@@ 40fedfd8
+> «*Ella lo llamó Shéth, porque **ʾĔlohīm** me ha puesto otra semilla en lugar de [[Hèvèl]], ya que [[Qayin]] lo mató.*» (*Genèse* 4:25)
+@@ 3fdda46e
+Había un vacío, y ==alguien es puesto en él==. Shéth no reemplaza a su hermano, cuyo nombre se dice en la misma frase. Viene al lugar que quedó.
+@@ 9146086d
+La explicación juega con los sonidos, como a menudo para estos nombres antiguos. El verdadero origen del nombre es desconocido.
+@@ cfc91d09
+## Nombrado dos veces
+@@ f7cd374b
+El capítulo siguiente cuenta su nacimiento una segunda vez, y de otra manera:
+@@ 7ea465e5
+> «*El **ʾĀdām** vivió ciento treinta años. Engendró a su semejanza, según su* tsèlèm*, y lo llamó Shéth.*» (*Genèse* 5:3)
+@@ 3e20834b
+En el capítulo 4, es la madre quien pone el nombre. En el capítulo 5, es el padre, y no se recuerda ni a [[Qayin]] ni a [[Hèvèl]]. ==El texto conserva los dos relatos, sin elegir.== Uno mira el duelo, el otro la semejanza que pasa del padre al hijo.
+@@ 3768e2a4
+## El linaje que atraviesa las aguas
+@@ 2d64a545
+El linaje de [[Qayin]] se detiene al final del capítulo 4. El de Shéth continúa: [[ʾĔnōsh]], su hijo, luego [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Metoushelaḥ|Məthūshèlaḥ]], y [[Noaḥ]]. Es por él por donde se pasa al otro lado del **mabbūl**.
+@@ da3dc74c
+Shéth vive novecientos doce años (*Genèse* 5:8). Y cuando nace su hijo, dice el texto, «*se empezó a invocar el **Shém** de* **YHWH**» (*Genèse* 4:26).
+@@ 1c34bab0
+## El que guarda la memoria
+@@ 28d94b14
+Relatos más tardíos le dieron un papel. En la Vida de Adán y Eva, que la ONT traduce con el nombre de *Tōlədōth ʾĀdām wə-Ḥawwāh*, su padre está muriendo. Shéth parte con [[Ḥawwāh]] hasta el jardín, a pedir el aceite que lo aliviaría. Una bestia lo ataca y lo hiere. ==Vuelve sin el aceite, pero ha hecho el camino.==
+@@ 514d211b
+Josefo cuenta otra cosa. Los hijos de Shéth habrían grabado su saber en dos columnas, una de ladrillo y otra de piedra, para que ni el agua ni el fuego lo borraran.
+@@ a174100f
+Su casa: [[Ḥawwāh]], su madre; [[Qayin]] y [[Hèvèl]], sus hermanos; [[ʾĔnōsh]], su hijo.
+@@ 7a86e1c0
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *Genèse* 4:25-26 y 5:3-8.
+@@ d38a6adb
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, páginas 125 a 126, para la explicación por los sonidos y el origen desconocido del nombre.
+@@ 1217c8b6
+- [*Encyclopaedia Judaica*, «Seth»](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/seth), que distingue las dos tradiciones, la del capítulo 4 y la del capítulo 5.
+@@ 8bb5c1ce
+- [*La Vida de Adán y Eva*, versión griega](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html), capítulos 9 a 14.
+@@ a286a4f8
+- [Josefo, *Antigüedades judías* 1, 70](https://lexundria.com/j_aj/1.70/wst), para las dos columnas.
+@@ a606753d
+*she-THAŘ bo-ze-NAY* — el acento va en las sílabas en mayúsculas.
+@@ 72095651
+(*Shəthař Bōzənay* / שְׁתַר בּוֹזְנַי). Este nombre viene de una lengua extranjera. La Biblia no da su sentido.
+@@ d05f514c
+## Una visita a la obra
+@@ 6dd050e3
+En Yəřūshālayim, se ha vuelto a construir la casa de Dios. Llegan hombres del rey de Pāřas. [[Tattenay|Tattənay]], el gobernador, va a la cabeza. Shəthař Bōzənay es nombrado justo después de él, con sus compañeros.
+@@ 02da0d7f
+Hacen dos preguntas: ¿quién les dio la orden de construir, y cuáles son los nombres de los que dirigen (*Esdras* 5:3-4)? Ven grandes piedras, y madera que se coloca en los muros. No detienen nada. Escriben al **mèlèkh** [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] para saber si los constructores dicen la verdad.
+@@ b29c3bd5
+## «Manténganse lejos de allí»
+@@ 4029fe63
+Dāřəyāwèsh encuentra la orden dada en otro tiempo por el **mèlèkh** Kōřèsh: esa casa debe ser reconstruida. Su respuesta nombra a Shəthař Bōzənay. Él y los demás deben mantenerse a distancia y dejar hacer (*Esdras* 6:6). Deben incluso pagar las obras con el impuesto de la región.
+@@ 9ddc679a
+Quien cambiara esa orden sería atado a una viga arrancada de su propia casa (*Esdras* 6:11). Shəthař Bōzənay y sus compañeros obedecen con cuidado (*Esdras* 6:13).
+@@ e293a304
+(*Shéthāř* / שֵׁתָר). Es un nombre extranjero, probablemente persa. No se sabe qué significa.
+@@ f5f09957
+## Al lado del rey
+@@ 14d669c2
+En la lista de los siete grandes de Pāřas y de Māday, Shéthāř sigue a [[Karshenaʾ|Kařshənāʾ]] (*Esther* 1:14). Pāřas y Māday son dos pueblos vecinos, los persas y los medos, unidos bajo un solo rey. El versículo no precisa de cuál de los dos viene Shéthāř.
+@@ 7ec5a2c7
+Asiste al consejo donde se decide que Washtī ya no será reina. Una ley de los dos pueblos, se dice allí, no se retira (*Esther* 1:19). Shéthāř es de los que lo aprueban.
+@@ 3342fe2a
+## El tercero del mismo nombre
+@@ e7e373e2
+En el compromiso del pueblo, Shəvanyāh está escrito tres veces. [[Shevanyah-kohen-chef-de-famille|El primero]] es un **kohén** (*Néhémie* 10:5 (10:4)). [[Shevanyah-Lewi-sur-les-marches|El segundo]] es un hombre de Léwī, ya visto en las gradas el día del ayuno (*Néhémie* 10:11 (10:10)).
+@@ 08befda2
+Este viene dos versículos más adelante, después de [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] y [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. Es también un hombre de Léwī, el decimocuarto de los diecisiete (*Néhémie* 10:13 (10:12)). No se da ningún padre para distinguir a los dos Ləwiyyim. Al último solo se lo conoce por esta línea.
+@@ 3e31d79f
+## Clamar, y luego bendecir
+@@ 1c1d6c19
+Shəvanyāh es un hombre de Léwī, de la tribu que sirve en el templo. Vive en Yəřūshālayim en tiempos de Nəḥèmyāh. El vigésimo cuarto día del séptimo mes, el pueblo ayuna, vestido de tela de saco. Ocho Ləwiyyim suben a las gradas y claman a **YHWH**. Shəvanyāh es el cuarto (*Néhémie* 9:4).
+@@ 3425c51f
+Justo después, ocho Ləwiyyim dicen a la multitud que se levante para bendecir a **YHWH**. No todos son los mismos. Shəvanyāh, en cambio, está en los dos grupos, penúltimo esta vez, delante de [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]] (*Néhémie* 9:5).
+@@ 2c316abf
+## Una promesa por escrito
+@@ 28f5c4d1
+Al final de la oración, se escribe un compromiso. Jefes, Ləwiyyim y **kohănīm** ponen en él su sello, que vale como firma. El nombre de Shəvanyāh viene justo después de los tres Ləwiyyim del principio, delante de [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Néhémie* 10:11 (10:10)).
+@@ 0e4dead9
+Tres hombres llamados Shəvanyāh sellan este documento: este, [[Shevanyah-Lewi-nomme-apres-Shereveyah|otro hombre de Léwī]] y [[Shevanyah-kohen-chef-de-famille|un **kohén**]].
+@@ 1969d9df
+## Una pequeña barra de tinta
+@@ fbaedc96
+En hebreo, dos letras se parecen mucho: ב y כ. Una pequeña barra abajo, un poco más larga, marca la diferencia.
+@@ 985a1034
+En la lista de los **kohănīm** que subieron de Bāvèl en el primer regreso, se lee Shəkhanyāh, con una כ (*Néhémie* 12:3). En la generación siguiente, el mismo lugar de la lista lleva Shəvanyāh, con una ב. La familia está entonces dirigida por [[Yosef-de-la-famille-de-Shevanyah|Yōséf]] (*Néhémie* 12:14). Es probablemente un solo nombre, que un copista leyó mal. No se sabe cuál de las dos formas es la primera.
+@@ c1dd5197
+## El kohén que sella
+@@ f94055da
+En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], es Shəvanyāh lo que se lee en el compromiso escrito del pueblo. Es el octavo de los **kohănīm**, entre [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] y [[Mallukh-kohen-chef-de-famille|Mallūkh]] (*Néhémie* 10:5 (10:4)). ¿Es el hombre que volvió de Bāvèl, un descendiente, o toda la familia bajo un solo nombre? El texto deja la pregunta abierta. Dos Ləwiyyim llamados Shəvanyāh sellan también, más abajo.
+@@ dd7eea86
+(*Shəvanyāhū* / שְׁבַנְיָהוּ): no se sabe bien qué significa este nombre. El final, Yāhū, es una forma corta de **YHWH**.
+@@ af3dfd67
+## El primero de los siete
+@@ d54d518e
+Shəvanyāhū es **kohén**: sirve en el santuario. Cuando [[Dawid|Dāwid]] hace traer el arca de **ʾĔlohīm**, siete **kohănīm** tocan la trompeta delante de ella. Shəvanyāhū es nombrado el primero (*1 Chroniques* 15:24). La mayoría de los otros nombres de la jornada son los de Ləwiyyim: portadores, cantores, porteros. Este versículo da la parte de los **kohănīm**. Sus trompetas anuncian que llega el arca.
+@@ 951daaa9
+(*Shəvāʾ* / שְׁבָא). No se sabe qué significa este nombre. Es también el de un pueblo de Arabia.
+@@ e737d860
+## El Shəvāʾ de la familia de ʾAvřāhām
+@@ faebb25d
+Tres hombres se llaman Shəvāʾ en el *Génesis*. Este es el único que desciende de [[ʾAvraham|ʾAvřāhām]]: es el hijo de [[Yoqshan|Yoqshān]], y por tanto su nieto (*Genèse* 25:3).
+@@ b59e5590
+Tiene un hermano, [[Dedan-fils-de-Yoqshan|Dədān]]. La lista da hijos a Dədān, y ninguno a Shəvāʾ. *1 Chroniques* 1:32 repite sus dos nombres, y luego pasa a la familia de Midyān.
+@@ 03b5ba62
+(*Shəvāʾ* / שְׁבָא). No se sabe qué significa este nombre. Es también el de un pueblo y de su país, al mediodía de Arabia, del lado del occidente.
+@@ 41707d48
+## Un nombre que viaja
+@@ d82ec443
+Shəvāʾ es el décimo de los trece hijos de [[Yoqtan|Yoqtān]] (*Genèse* 10:28). La Biblia no cuenta nada de él.
+@@ 2b741c9e
+El país del mismo nombre, en cambio, es célebre. Su **malkāh**, su reina, llega un día a Yəřūshālayim con camellos cargados de especias aromáticas, de oro y de piedras preciosas (*1 Rois* 10:2). Pero tres hombres se llaman Shəvāʾ en el *Génesis*, y el texto no dice de cuál toma su nombre ese país.
+@@ 51027bef
+(*Shəvāʾ* / שְׁבָא) es ==Saba==, un reino del mediodía de Arabia, en el Yemen de hoy. Se enriqueció con el comercio del incienso y de los perfumes. Dos reyes asirios dicen haber recibido de él oro, incienso y camellos, en 733 y en 715 antes de nuestra era.
+@@ d4b06e53
+No lo confundas con [[Sevaʾ|Səvāʾ]], que se escribe con una *s*.
+@@ 602e779f
+## Tres veces en las familias
+@@ 872868bb
+Búscalo en el *Génesis*. Lo encuentras tres veces, con tres padres diferentes:
+@@ f68cf474
+- hijo de [[Raʿamah|Řaʿmāh]], en la casa de [[Ḥam|Ḥām]] (10:7);
+@@ 9afe5c98
+- hijo de [[Yoqtan|Yoqtān]], en la casa de [[Shem-fils-de-Noaḥ|Shém]] (10:28);
+@@ aae44403
+- nieto de [[ʾAvraham|ʾAvřāhām]] (25:3).
+@@ 557d0b28
+¿Es un solo pueblo, o varios? El texto no lo dice. Hay una explicación posible: unos mercaderes se instalan por todas partes, en África, al septentrión de Arabia, y cada región los cuenta entre los suyos.
+@@ 8e959c6e
+## La reina
+@@ debd9dd3
+Un día, la reina de Shəvāʾ oye hablar de Shəlomoh. Viene con sus camellos, oro, especias aromáticas y piedras preciosas. No ha venido a vender. ==Ha venido a plantearle enigmas== (*1 Rois* 10:1-2).
+@@ 5d74b28c
+Él responde a todo. Ella mira la casa, la mesa, los sirvientes, y «*ya no hubo en ella* **řūaḥ**» (10:5). Se queda sin aliento, se diría en español. El hebreo dice casi lo mismo.
+@@ 2dbba076
+Luego habla, y es a **YHWH** a quien bendice: ha hecho de Shəlomoh un rey «*para cumplir* **mishpāt** *y* **tsədāqāh**» (10:9). ==La extranjera le dice al rey para qué sirve un rey.==
+@@ fc11b59e
+## El incienso no basta
+@@ 07bf900a
+*Ésaïe* 60:6 ve volver los camellos de Shəvāʾ, con el oro y el incienso. Pero *Jérémie* 6:20 hace una pregunta más dura, de parte de **YHWH**: «*¿para qué el incienso que viene de Shəvāʾ?*» El versículo anterior dice por qué: el pueblo ha rechazado su *tōřāh*. ==El incienso más hermoso no cubre eso.==
+@@ c59465a9
+Su casa: [[Raʿamah|Řaʿmāh]], su padre; [[Koush|Kūsh]], su abuelo; su hermano [[Dedan|Dədān]].
+@@ 5b79c421
+El nombre que se le parece: [[Sevaʾ|Səvāʾ]].
+@@ 5fd3c71c
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí veintitrés veces, y el pueblo, *Shəvāʾīm*, una vez, en *Joël* 4:8 (3:8).
+@@ e089f313
+- [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sabaeans), 1911, volumen 23, página 955, en el artículo «Sabaeans»: el reino, los tributos recibidos por los reyes de Asiria, y la explicación de las genealogías por las colonias de mercaderes.
+@@ f9ffde65
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sheba), editorial Zondervan, en el artículo «Sheba»: el Yemen, las caravanas, y la cuestión de uno o de varios pueblos.
+@@ ec4bc384
+(*Shèvaʿ* / שֶׁבַע). En hebreo, *shèvaʿ* significa «siete».
+@@ ec2a4324
+## Un hermano de siete
+@@ 9bbecf96
+ʾĂvīḥayil, de la tribu de Gād, tiene siete hijos. Uno de ellos se llama justamente «Siete» (*1 Chroniques* 5:13). No es, sin embargo, el séptimo: en la lista, viene en tercer lugar, después de [[Meshullam-fils-d-ʾAviḥayil|Məshullām]].
+@@ ca789192
+Otro [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] ha quedado en los relatos. Aquel toca el cuerno y subleva a una parte del pueblo contra Dāwid (*2 Samuel* 20:1). El de Gād solo ha dejado su nombre.
+@@ 6a316dc4
+## Un toque de cuerno
+@@ d68f637d
+[[ʾAvshalom|ʾAvshālōm]] ha muerto y [[Dawid|Dāwid]] vuelve. Las tribus ya discuten a su alrededor. Shèvaʿ, un hombre de Binyāmin a quien el texto trata de canalla, toca el cuerno: «*No tenemos parte con Dāwid*». Y llama a cada uno a volver a su casa, «*a sus tiendas*» (*2 Samuel* 20:1).
+@@ 54e83484
+Los hombres de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] lo siguen. Solo los de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] permanecen apegados a su rey.
+@@ b1e5283d
+## La persecución
+@@ 09db48a0
+Dāwid se inquieta. Shèvaʿ puede hacer más daño que ʾAvshālōm, si encuentra ciudades fortificadas (*2 Samuel* 20:6). Lanza a sus mejores soldados tras él.
+@@ dd11d305
+Shèvaʿ atraviesa todo el país hacia el septentrión y se encierra en la ciudad de ʾĀvél Béth Maʿăkhāh. [[Yoʾav|Yōʾāv]] lo asedia y hace atacar la muralla.
+@@ 83dbdfaf
+## La mujer sobre el muro
+@@ 1d173d10
+Una mujer sabia llama a Yōʾāv desde la ciudad. ¿Por qué destruir una ciudad entera? Yōʾāv solo quiere a un hombre, el que «*ha levantado la mano contra el **mèlèkh***». Ella responde: «*Su cabeza te será arrojada por encima del muro*» (*2 Samuel* 20:21).
+@@ 228711b2
+==Habla a los habitantes, y ellos cortan la cabeza de Shèvaʿ.== Yōʾāv toca a su vez el cuerno. Cada uno vuelve a sus tiendas (*2 Samuel* 20:22).
+@@ e5d73ba9
+(*Shèvèř* / שֶׁבֶר). La misma palabra tiene dos sentidos en hebreo: «rotura», y «grano» que se compra para comer. No se sabe cuál está en el nombre.
+@@ 7121f200
+## Una palabra de tiempos de hambre
+@@ 008265d2
+Shèvèř es el primer hijo que [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]] da a [[Kalev-fils-de-Ḥetsron|Kālév]] (*1 Chroniques* 2:48).
+@@ 75d2a89a
+La palabra se lee en la historia de Yōséf. El hambre golpea, y [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se entera de «*que hay shèvèř en Mitsřayim*» (*Genèse* 42:1), es decir, grano en venta. Envía allí a sus hijos. Como nombre de hombre, Shèvèř solo aparece una vez.
+@@ 0d50572f
+(*Shèvnāʾ* / שֶׁבְנָא) — ==un nombre cuyo sentido no es seguro==. A menudo se ve en él una forma corta de *Shəvanyāhū*, un nombre construido sobre *-yahu*, **YHWH**; otros lo creen arameo. El texto no lo explica. Lo escribe de dos maneras: con una alef final, *Shèvnāʾ*, y con una he, *Shèvnāh* (שֶׁבְנָה), en *2 Rois* 18.
+@@ 4f6657cf
+Es ==el que está sobre la casa== (*ʾăshèř ʿal ha-bayith*) en tiempos de [[Ḥizqiyyāhū]]: el administrador del palacio, el primero de los servidores del rey. [[Yeshaʿyahu|Yəshaʿyāhū]] recibe la orden de ir a verlo. ==Ve, entra en casa de ese *sokhén*, en casa de Shèvnāʾ, que está sobre la casa== (*Ésaïe* 22:15). La palabra *sokhén*, el administrador, solo se emplea aquí; la Biblia no la retoma más que en femenino, para ʾĂvīshag, que cuidaba del viejo [[Dāwid]] (*1 Rois* 1:2, 4).
+@@ 120a5eec
+Y el **nāvīʾ** lo sorprende en un trabajo preciso: ==¿qué tienes aquí, y a quién tienes aquí, para haberte tallado aquí una tumba?== Se talla su tumba en lo alto, se cava en la roca una morada (22:16). Tres veces *aquí*, en el mismo aliento. Y *morada* traduce *mishkān* — la palabra de la tienda donde **YHWH** habita en medio del pueblo.
+@@ e08074c0
+### La caída
+@@ 3bb33914
+**YHWH** lo hará rodar ==como una bola== hacia una **ʾèřèts** ancha; ==allí morirás, y allí estarán los carros de tu **kāvōd**, oh vergüenza de la casa de tu señor== (22:18). *Vergüenza* traduce *qālōn*, de un verbo que significa ==ser tenido en poco==. Es lo contrario de la **kāvōd**, lo que pesa. El versículo pone las dos palabras una junto a la otra: los carros de su peso, y lo poco que es.
+@@ f60883a3
+==Te echaré de tu puesto, y te arrancarán de tu lugar== (22:19). Luego viene el otro nombre: [[ʾÈlyāqīm]], hijo de Ḥilqiyyāhū, que recibirá su túnica, su cinturón y su cargo (22:20-21).
+@@ f8f9a53b
+### Lo que los relatos conservan de ello
+@@ 695eb78a
+Cuando el ejército de [[ʾAssur|ʾAshshūř]] acampa bajo el muro, tres hombres salen a hablar con el oficial del rey: ==ʾÈlyāqīm, que está sobre la casa, Shèvnāʾ el escriba==, y Yōʾāḥ hijo de [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]], el canciller (*2 Rois* 18:18; *Ésaïe* 36:3). Shèvnāʾ ya no está *sobre la casa*: es *el escriba*, y es ʾÈlyāqīm quien tiene el cargo. ==El texto no dice que sea la misma caída==; ordena los títulos, y deja que el lector los compare.
+@@ 1b068fac
+Una tumba tallada en la roca en Silwan, frente a la ciudad de [[Dāwid]], lleva la inscripción de un hombre ==«que está sobre la casa»==. El principio del nombre está roto, y solo se lee su final, *-yahu*. La escritura es del tiempo de Ḥizqiyyāhū, y algunos han propuesto leer Shəvanyāhū. El que la publicó lo dice él mismo: ==es una conjetura==.
+@@ 6922e832
+El que lo reemplaza: [[ʾÈlyāqīm]]. Su rey: [[Ḥizqiyyāhū]]. El que lo interpela: [[Yeshaʿyahu|Yəshaʿyāhū]].
+@@ fdc63237
+Lo que quiso pesar: **kāvōd**.
+@@ 77e4f35b
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí nueve veces, cuatro en *2 Rois* 18-19 y cinco en *Ésaïe* 22, 36 y 37.
+@@ a2f0698a
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas שֶׁבְנָא y קָלוֹן: el secretario y administrador de Ḥizqiyyāhū; *qālōn*, de *qālāh*, «ser tenido en poco, ser deshonrado».
+@@ 9260f27e
+- [«Shebna», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/shebna.html), 1939: el título de *sokhén*, la hipótesis de un nombre arameo, y la cuestión del escriba y del administrador.
+@@ 62162886
+- [«Royal Steward inscription», *Wikipedia*](https://en.wikipedia.org/wiki/Shebna_inscription): la inscripción de Silwan, hallada en 1870, hoy en el British Museum, con las reservas de Nahman Avigad (*Israel Exploration Journal*, 3, 1953, páginas 137-152).
+@@ 849a6624
+(*Shəvūʾél* / שְׁבוּאֵל): no se sabe bien qué significa este nombre. Termina en **ʾÉl**, un nombre de Dios. Se escribe también Shūvāʾél (*1 Chroniques* 24:20).
+@@ edeb2c94
+## La familia de Moshèh
+@@ 2c2d5f86
+[[Mosheh|Moshèh]] tiene dos hijos, [[Gereshom-fils-de-Mosheh|Géřəshom]] y ʾĔlīʿèzèř. Los hijos de su hermano ʾAhăřon son **kohănīm**: sirven en el altar. Los de Moshèh, no. Se los cuenta con los demás Ləwiyyim (*1 Chroniques* 23:14). Shəvūʾél es «*el jefe*» de los hijos de Géřəshom (*1 Chroniques* 23:16).
+@@ 1d6e1e32
+## Responsable de los tesoros
+@@ 076013f7
+[[Dawid|Dāwid]] hace guardar los tesoros de la casa de **YHWH** y todo lo que se le ha dado. Shəvūʾél está puesto por encima de los guardianes (*1 Chroniques* 26:24). El versículo recuerda de dónde viene: «*hijo de Géřəshom, hijo de Moshèh*».
+@@ 8374163a
+Sin embargo, siglos separan a Moshèh de Dāwid. «Hijo» puede querer decir aquí «descendiente». También puede ser que el nombre sea el de toda la familia. El texto no lo precisa.

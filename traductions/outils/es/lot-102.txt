@@ -1,0 +1,1112 @@
+@@ a02d5174
+(*Baʿal Ḥānān* / בַּעַל חָנָן) significa «Baʿal ha mostrado su favor». *Baʿal*, «el señor», es el nombre de un dios de Kənaʿan.
+@@ 0b992c96
+## Árboles en las tierras bajas
+@@ 7dd4e7c6
+Baʿal Ḥānān viene de Gédèř o de Gədéřāh. Dāwid le confía los olivos y los sicómoros de las tierras bajas, entre las montañas y el mar (*1 Chroniques* 27:28). El olivo da el aceite. El sicómoro da higos pequeños y una madera útil. Había tantos en esa región que se usaban para decir «mucho» (*1 Rois* 10:27). Un antiguo rey de ʾĔdōm llevaba el mismo nombre (*Genèse* 36:38).
+@@ 421629bb
+(*baʿal* / בַּעַל) es primero ==una palabra de todos los días==: el señor, aquel a quien pertenece una cosa. El *baʿal ha-bayith* (בַּעַל הַבַּיִת) es el señor de la casa; el *baʿal* de un buey es su dueño; el *baʿal* de una mujer es su marido.
+@@ 17c8b643
+Con el artículo, la palabra se convierte en un título: *ha-Baʿal* (Baal), ==el Señor==. El texto no dice de quién. Se sabe por el mundo de aquel tiempo: las tablillas de Ugarit, en la costa al septentrión de [[Kenaʿan|Kənaʿan]], llaman así al dios de la tormenta.
+@@ 36a79ac9
+Allí lo llaman «*el que cabalga las nubes*». Vence al Mar. Luego la Muerte lo reclama en sus fauces, y los dioses lo creen muerto. Entonces *ʾÉl*, el padre de los dioses, sueña que «*los cielos hacen llover aceite, y los torrentes corren con miel*»: el señor de la tormenta vuelve, y la lluvia con él.
+@@ 68b01579
+En un país sin gran río, donde todo crece o muere según lo que cae de arriba (*Deutéronome* 11:10-11), ==el Señor es el que da la lluvia==.
+@@ c6320017
+==Lo golpea en su propio terreno.== [[ʾÉliyyāhū]] anuncia a [[ʾAḥʾāv]] que no habrá ni rocío ni lluvia (*1 Rois* 17:1). El tercer año (18:1), en el [[Kařmèl]], cuatrocientos cincuenta **nəvīʾīm** del Baʿal gritan desde la mañana hasta el mediodía: *ha-Baʿal ʿănénū* (הַבַּעַל עֲנֵנוּ), «¡Baʿal, respóndenos!»
+@@ 4816d7d6
+El narrador no comenta. Anota: *wə-ʾén qōl wə-ʾén ʿonèh* — ==ni voz, ni nadie que responda== (*1 Rois* 18:26). [[ʾÉliyyāhū]] se burla: griten más fuerte, quizá está de viaje, o duerme (18:27). Luego el fuego cae sobre la **ʿolāh** preparada para **YHWH**, y llega la lluvia (18:38, 45). El dios de la lluvia no hizo llover.
+@@ f5caf53d
+==Le quita su título.== En [[Hōshéaʿ]], **YHWH** habla a su pueblo como a una esposa: me llamarás *ʾīshī* (אִישִׁי), mi **ʾīsh**, y ya no *baʿlī* (בַּעְלִי), mi señor; y quitaré de tu boca los nombres de los *Bəʿālīm* (*Osée* 2:18-19 (2:16-17)). El título vuelve a ser una palabra común — y **YHWH** rechaza para sí incluso esa palabra.
+@@ 6fbcd78a
+==Lo reemplaza por la vergüenza.== Unos hijos de la casa de [[Shaʾul-fils-de-Qish|Shāʾūl]] llevaban el título en su nombre: *ʾÈshbāʿal*, *Məřīv-baʿal* (*1 Chroniques* 8:33-34). El texto de *Shəmūʾél* los escribe *ʾĪsh-boshèth* y [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 2:8; 4:4): *boshèth* (בֹּשֶׁת), ==la vergüenza==, allí donde estaba el Señor. [[Gidʿōn]], llamado *Yəřubbaʿal*, pasa a ser *Yəřubbèshèth* (*2 Samuel* 11:21). Y [[Yirmeyahu|Yiřməyāhū]] pone las dos palabras en paralelo: altares «para la vergüenza», altares «para el Baʿal» (*Jérémie* 11:13).
+@@ 74ce3688
+==Y lo pone en plural.== *Ha-Bəʿālīm*, los Baʿal (*Juges* 2:11): el título que cada lugar daba a su señor — Baʿal-Pəʿōř, Baʿal-Bəřīth, [[Baʿal-Zevuv|Baʿal Zəvūv]] en [[ʿÈqřōn]]. Un nombre de persona, en hebreo, no lleva ni artículo ni plural; este tiene los dos. Se comporta como *ha-mèlèkh*, «el rey»: ==es un rango==, y no alguien.
+@@ 25a9ab90
+Un señor local: [[Baʿal-Zevuv|Baʿal Zəvūv]], el dios de [[ʿÈqřōn]].
+@@ eacebf11
+Lo que se levantaba junto a sus altares: [[ʾĂshéřāh]].
+@@ 60d2c7d1
+Los que lo sirvieron en [[Yisřāʾél]]: [[ʾAḥʾāv]] e [[ʾĪzèvèl]], hija de [[ʾEtbaʿal|ʾÈthbaʿal]], rey de [[Tsīdon]].
+@@ 04540721
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El dios aparece allí setenta y seis veces, siempre con el artículo, veinticuatro de ellas en *2 Rois* y trece en *1 Rois*.
+@@ ea89f96d
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בַּעַל. La palabra designa al dueño, al marido, al habitante de una ciudad, y luego al dios.
+@@ 8a406ff1
+- [«Baal», *Encyclopedia of Religion*](https://www.encyclopedia.com/philosophy-and-religion/ancient-religions/ancient-religion/baal), en línea en Encyclopedia.com: el dios de las tablillas de Ugarit, encontradas a partir de 1929. El artículo cita «*the rider of the clouds*» y «*the heavens rain oil and the wadis run with honey*». Precisa que el texto está dañado, y que no se sabe si Baʿal muere de verdad.
+@@ 86f024a1
+El texto hebreo tiene también un homógrafo, *1168 b*: dos hombres y una localidad del mismo nombre en las *Crónicas* (*1 Chroniques* 4:33; 5:5; 8:30). La palabra común, «señor», lleva otro número, 1167.
+@@ 864697d4
+(*Baʿălīs* / בַּעֲלִיס). No se sabe qué significa este nombre.
+@@ 7b610226
+## Un rey vecino detrás de un asesinato
+@@ b407885e
+Baʿălīs es **mèlèkh** de los hijos de ʿAmmōn, al oriente del Yařdén. Unos comandantes de tropas vienen a advertir al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]: «*¿Sabes bien que Baʿălīs ha enviado a [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] para matarte?*» (*Jérémie* 40:14).
+@@ ecd0a097
+Gədalyāhū no les cree, y es asesinado. El asesino se refugia después entre los hijos de ʿAmmōn, lo que apoya la acusación. El texto no dice qué esperaba ganar Baʿălīs con ello.
+@@ 50f311a4
+(*Baʿănāh* / בַּעֲנָה). No se sabe con certeza qué significa este nombre.
+@@ 02f1a1fe
+## El último sello de todos
+@@ c0265906
+La lista de los que firman empieza por Nəḥèmyāh, el gobernador. Luego vienen los **kohănīm**, los Ləwiyyim y cuarenta y cuatro jefes del pueblo. Baʿănāh cierra la lista (*Néhémie* 10:28 (10:27)). Después de él, el texto ya no da nombres: el resto del pueblo, con las mujeres, los hijos y las hijas, se compromete a su vez. Un [[Baʿanah-revenu-avec-Zerubbavel|Baʿănāh]] era también el último de los jefes vueltos de Bāvèl con Zəřubbāvèl (*Néhémie* 7:7). Nada dice que los dos estén vinculados.
+@@ b8fbe17a
+(*Baʿănāh* / בַּעֲנָה). No se sabe qué significa este nombre.
+@@ 7255ea1d
+## Al servicio de aquel a quien va a matar
+@@ e08ca006
+Baʿănāh y su hermano [[Rekhav-fils-de-Rimmon|Řékhāv]] mandan bandas armadas para el hijo de Shāʾūl, [[ʾIsh-Boshet|ʾĪsh-Boshèth]]. Son de Bəʾéřōth, una ciudad contada en la tribu de Binyāmin (*2 Samuel* 4:2). Es también la tribu de Shāʾūl. Son, pues, de los suyos.
+@@ f2584ffa
+ʾAvnéř, el hombre fuerte del reino, acaba de ser asesinado. Todo el mundo tiene miedo.
+@@ 223427ec
+## El asesinato
+@@ c57ba38b
+Los dos hermanos llegan en pleno calor. Su señor duerme la siesta. Entran en la casa como para tomar trigo, lo hieren en el vientre y escapan (*2 Samuel* 4:6).
+@@ efaaa5d6
+El versículo siguiente retoma la escena con más detalles: el hombre está acostado en su cama, en su habitación. Lo matan, le cortan la cabeza y caminan toda la noche para llevarla a Dāwid.
+@@ 23599927
+## A orillas del estanque
+@@ f08378d2
+Baʿănāh y Řékhāv creían que le agradarían. [[Dawid|Dāwid]] los hace ejecutar. Les cortan las manos y los pies, y los cuelgan junto al estanque de Ḥèvřōn (*2 Samuel* 4:12).
+@@ 4e77085e
+## Un hombre de Nətofāh
+@@ 842340c7
+Baʿănāh es conocido por su hijo [[Ḥelev|Ḥélèv]], un combatiente de élite de Dāwid (*2 Samuel* 23:29). La familia es de Nətofāh, una aldea citada al lado de Béth Lèḥèm.
+@@ 112ee61b
+El mismo libro habla de [[Baʿanah-fils-de-Rimmon|otro Baʿănāh]], que había matado a un hijo de Shāʾūl en su cama y llevado su cabeza a Dāwid (*2 Samuel* 4:8). Dāwid lo había hecho matar. Los dos hombres solo tienen en común el nombre.
+@@ c561ba1d
+(*Baʿănāh* / בַּעֲנָה): no se sabe qué significa este nombre.
+@@ 1935c3fe
+## El último del grupo de cabeza
+@@ 3b2a73fc
+Gente de Yəhūdāh llevada por la fuerza a Bāvèl puede por fin volver. *Esdras* nombra a once hombres a la cabeza de la caravana. [[Zerubbavel|Zəřubbāvèl]] es el primero, Baʿănāh el undécimo (*Esdras* 2:2). Justo después de su nombre empieza la cuenta del pueblo, familia por familia. Mucho más tarde, Nəḥèmyāh encuentra esta lista escrita y la copia. Esta vez hay doce nombres, y Baʿănāh sigue siendo el último (*Néhémie* 7:7).
+@@ ffcb0c77
+(*Baʿănāʾ* / בַּעֲנָא). El nombre significa «hijo de la angustia».
+@@ 0b187382
+## Las ciudades del gran valle
+@@ f37f8c34
+Baʿănāʾ es el quinto de los doce administradores de [[Shelomoh|Shəlomoh]]. Su territorio está descrito con cuidado: Taʿnakh, Məgiddō, todo Béth Shəʾān por debajo de Yizřəʿèʾl, y todavía hasta ʾĀvél Məḥōlāh (*1 Rois* 4:12).
+@@ 35a78f98
+Su padre se llama [[ʾAḥilud|ʾĂḥīlūd]]. Unas líneas más arriba, otro hijo de ʾĂḥīlūd tiene un cargo en la corte: [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], el que lleva los anales (*1 Rois* 4:3). Los dos hombres son, pues, probablemente hermanos.
+@@ 40ad3c63
+(*Baʿănāʾ* / בַּעֲנָא). El nombre significa «hijo de la angustia». Otro administrador de la misma lista se llama también [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]].
+@@ 3fcb2ea0
+## Quizá el hijo de un amigo de Dāwid
+@@ a46faac6
+Baʿănāʾ es el noveno de los doce administradores. Se ocupa del país de ʾĀshéř y de Bəʿālōth (*1 Rois* 4:16).
+@@ 2a3937ee
+Su padre se llama [[Ḥushay|Ḥūshay]]. Es el nombre de un amigo fiel de Dāwid, que volvió a la ciudad para servirlo en secreto durante la rebelión de ʾAvshālōm (*2 Samuel* 15:37). Muchos piensan que es el mismo hombre. El **mèlèkh** Shəlomoh habría dado entonces un cargo al hijo del que había ayudado a su padre. El versículo no lo precisa.
+@@ 81770ac3
+(*Baʿănāʾ* / בַּעֲנָא) significa «hijo de la angustia».
+@@ 98f4164b
+## El padre de un constructor
+@@ 1bbb4cb5
+Después de la Puerta del Pescado, tres hombres reparan la muralla uno al lado del otro. El tercero es [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], hijo de Baʿănāʾ (*Néhémie* 3:4). Para los dos primeros, el libro se remonta hasta el abuelo. Para Tsādōq, se detiene en el padre. Cinco siglos antes, dos administradores de Shəlomoh se llamaban también Baʿănāʾ (*1 Rois* 4:12 y 4:16).
+@@ 12b5b75d
+(*Baʿăřāʾ* / בַּעֲרָא). No se sabe qué significa este nombre. Nadie más lo lleva en la Biblia.
+@@ 8cd1cfe1
+## Una mujer repudiada
+@@ 52f9377d
+Baʿăřāʾ es una de las mujeres de [[Shaḥarayim|Shaḥăřayim]], un hombre de la tribu de Binyāmin. Él la repudia, al mismo tiempo que a [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], su otra mujer (*1 Chroniques* 8:8). Tiene después hijos en el país de Mōʾāv, con una tercera.
+@@ 0909834b
+La lista da dos hijos a Ḥūshīm. A Baʿăřāʾ no le da ninguno. Tampoco dice por qué la repudió su marido, ni adónde fue ella.
+@@ fa390a43
+(*Baʿăséyāh* / בַּעֲשֵׂיָה). El nombre termina en Yāh, una forma corta de **YHWH**. El principio podría venir del verbo *ʿāsāh*, «hacer». El sentido sigue siendo incierto.
+@@ a475c4a3
+## Un nombre escrito una sola vez
+@@ c222dbc0
+Ningún otro hombre de la Biblia se llama Baʿăséyāh. Se lo lee en la familia del cantor ʾĀsāf, entre [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]], su padre, y [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]], su hijo (*1 Chroniques* 6:25 (6:40)). ʾĀsāf viene cuatro generaciones después de él. El libro no dice qué oficio tenía Baʿăséyāh, ni dónde vivía.
+@@ a4e18c4e
+(*Baʿshāʾ* / בַּעְשָׁא). No se sabe qué significa este nombre.
+@@ ede1ce2a
+## Un trono tomado durante un asedio
+@@ fb94ac4f
+Baʿshāʾ es hijo de [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]], de la tribu de Yissākhāř. El ejército de Yisřāʾél rodea Gibbəthōn, una ciudad de los Pəlishtīm. Su **mèlèkh**, [[Nadav-fils-de-Yarovʿam|Nādāv]], está con él. Baʿshāʾ conspira, lo mata allí mismo y reina en su lugar (*1 Rois* 15:27-28).
+@@ cfb5cbfb
+Luego hace morir a toda la familia de [[Yarovʿam|Yāřovʿām]], el padre de Nādāv. Un **nāvīʾ** había anunciado el fin de esa casa. Baʿshāʾ se instala en Tiřtsāh y reina veinticuatro años.
+@@ ee4c03d9
+## La ciudad que cierra el camino
+@@ 6d58db0e
+Está en guerra toda su vida con [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de Yəhūdāh. Se pone a fortificar Řāmāh, muy cerca de Yəřūshālayim, «*para no dejar a nadie salir ni entrar*» en la tierra de ʾĀsāʾ (*1 Rois* 15:17).
+@@ a2b09d17
+ʾĀsāʾ toma la plata y el oro que quedan en la casa de **YHWH**. Los envía a [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], **mèlèkh** de ʾĂřām, que era el aliado de Baʿshāʾ. Bèn-Hădad cambia de bando y ataca las ciudades del septentrión. Baʿshāʾ tiene que abandonar su obra.
+@@ 8b841540
+ʾĀsāʾ llama entonces a todo Yəhūdāh, sin excepción. Se llevan las piedras y la madera de Řāmāh, y con ellas construyen otras dos ciudades, Gèvaʿ y Mitspāh (*1 Rois* 15:22).
+@@ 1da0aa7e
+*2 Chroniques* 16:1 sitúa este asunto en el año treinta y seis de ʾĀsāʾ. Para el libro de los *Reyes*, Baʿshāʾ murió diez años antes (*1 Rois* 16:8). Las dos fechas no concuerdan.
+@@ dc204ee5
+## «Te levanté del polvo»
+@@ 9a5f0d80
+El **nāvīʾ** [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ]], hijo de Ḥănānī, le trae una palabra de **YHWH**: «*Te levanté del polvo y te hice jefe de mi pueblo*». Pero Baʿshāʾ ha caminado como Yāřovʿām. ==Su casa acabará, pues, como la que él destruyó== (*1 Rois* 16:2-3).
+@@ 71d16c59
+El relato añade un motivo: es también «*porque la había golpeado*» (*1 Rois* 16:7). La matanza estaba anunciada, y sin embargo se le reprocha.
+@@ 18ed6891
+Baʿshāʾ muere y lo entierran en Tiřtsāh. Su hijo [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] reina dos años. Un oficial, Zimřī, lo mata y no deja vivo a ningún hombre de la familia (*1 Rois* 16:11).
+@@ b3bb4390
+Su nombre queda como una advertencia. Se lo citan a [[ʾAḥʾav|ʾAḥʾāv]]: tu casa será «*como la casa de Baʿshāʾ*» (*1 Rois* 21:22).
+@@ 2efddde6
+Queda también un agujero en la tierra. Por miedo a él, ʾĀsāʾ había hecho cavar una gran cisterna. Tres siglos más tarde, un asesino arroja en ella los cuerpos de sus víctimas (*Jérémie* 41:9).
+@@ 9bade22b
+(*Bədad* / בְּדַד). El nombre se parece a la palabra *bādād*, «solo», «aparte». Quizá es ese su sentido.
+@@ ce1f3fa1
+## El padre del vencedor
+@@ 39c52bd5
+Bədad es el padre de [[Hadad-fils-de-Bedad|Hădad]], el cuarto **mèlèkh** de ʾĔdōm, el que derrotó a Midyān (*Genèse* 36:35). En hebreo, padre e hijo tienen casi el mismo nombre: *Hădad bèn Bədad*, solo cambia una letra.
+@@ 8c7e4c76
+La lista no lo pone entre los reyes. El trono pasó a su hijo a la muerte de [[Ḥusham|Ḥushām]], un hombre de otra región. *1 Chroniques* 1:46 repite el versículo.
+@@ 5e5f2f72
+(*Bədān* / בְּדָן). No se sabe qué significa este nombre.
+@@ 81704a6b
+## Un nombre que recuerda a otro
+@@ d05c04a5
+Bədān es el hijo de [[ʾUlam-fils-de-Sharesh|ʾŪlām]], en la tribu de Mənashshèh. Con él se detiene la lista de la gente de Gilʿād (*1 Chroniques* 7:17).
+@@ b85224b5
+Un Bədān aparece en un discurso de Shəmūʾél. Este recuerda al pueblo a los que **YHWH** envió para librarlo de sus enemigos: Yəřubbaʿal, Bədān, Yiftāḥ (*1 Samuel* 12:11). Ningún otro libro cuenta lo que hizo ese salvador. ¿Es el mismo hombre? El texto no lo dice.
+@@ 35da9db5
+## Un salvador de quien nadie cuenta nada
+@@ 60a5b109
+[[Shemuʾel|Shəmūʾél]] es viejo. Recuerda al pueblo a todos los que **YHWH** envió para sacarlo de las manos de sus enemigos: [[Gidʿon|Yəřubbaʿal]], Bədān, [[Yiftaḥ|Yiftāḥ]], y él mismo (*1 Samuel* 12:11).
+@@ 114563ad
+Los otros tres son conocidos. Él, no. El libro de los *Jueces*, que cuenta esa época, no habla de ningún Bədān.
+@@ 0551d1f3
+## ¿Bāřāq, mal copiado?
+@@ 1ba7b3cc
+La antigua traducción griega escribe aquí [[Baraq|Bāřāq]], un salvador que todo el mundo conoce. En hebreo, los dos nombres se parecen: בדן y ברק. Un copista pudo confundirlos. O bien Bədān existió, y su historia se perdió. ==El hebreo lleva Bədān, la ONT conserva Bədān.==
+@@ a50f5bfc
+- [«Bedan», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/bedan.html): lo que leen las antiguas traducciones.
+@@ 4015f909
+(*Bédəyāh* / בֵּדְיָה) termina en Yāh, una forma corta de **YHWH**. No se sabe qué significa el principio.
+@@ 74281624
+Un versículo de tres palabras, y son tres nombres: [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh]], Bédəyāh, [[Keluhu|Kəlūhū]] (*Esdras* 10:35). Bédəyāh es el quinto de los veintisiete hombres de Bānī que se casaron con extranjeras. Nadie más lleva este nombre en la Biblia. Se parece mucho al de su vecino Bənāyāh: en hebreo, una sola letra los separa.
+@@ 7310adf9
+*BETH ʿan-YA* — el acento va en las sílabas en mayúsculas.
+@@ 1e97dbf9
+La aldea solo nos es nombrada en griego, *Bēthania* (Βηθανία), que el español llama Betania. *Béth* (בֵּית) es ==la casa de== — la forma que toma *bayith* delante de otra palabra. El resto es ==incierto==. Hay tres lecturas posibles:
+@@ 15178522
+- *ʿanyah* — ==la casa del doblegado==, de la familia de **ʿānī**, aquel a quien la vida ha hecho ceder;
+@@ 8c875095
+- *Ḥănanyāh* — ==la casa de Ḥănanyāh==, un nombre de persona;
+@@ 21f3b171
+- o un eco de ʿĂnānəyāh, un pueblo de [[Binyāmīn]] que *Néhémie* 11:32 nombra por esos parajes.
+@@ 12189f2d
+El griego no puede decidir: ==no escribe ni la ʿayin ni la alef, y a menudo tampoco la ḥéth== — Ḥănanyāh se convierte allí en *Ananias*. Las tres lecturas darían la misma palabra. La ONT escribe *ʿAnyāh*, según la primera; es una elección, no una letra que un texto hebreo hubiera conservado.
+@@ 6db4e421
+Una aldea del monte de los Olivos, ==a quince estadios de [[Yerushalayim|Yəřūshālayim]]== — un poco menos de tres kilómetros (*Jean* 11:18). Por allí pasa el camino que baja hacia [[Yeriḥo|Yəřīḥō]] y el desierto.
+@@ ce8bf9aa
+Es ==la casa a la que se vuelve por la noche==. Durante los últimos días, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sube al Bayith durante el día, y baja a dormir a Béth-ʿAnyāh (*Marc* 11:11). La ciudad está al lado, y él no se aloja en ella. Tres personas viven allí: Marta, su hermana [[Miryam-de-Beit-Anyah|Miřyām]], y el hermano de ambas, [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]].
+@@ cf43d818
+### La tumba abierta
+@@ 12784b97
+[[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] cae enfermo, y sus hermanas mandan decir a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «aquel a quien amas está enfermo». Él espera dos días. Cuando llega, ==el muerto lleva cuatro días en la tumba==, y Marta advierte que ya huele.
+@@ e6e0db85
+Hacen rodar la piedra. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] grita con voz fuerte: ==«¡ʾÈlʿāzāř, sal fuera!»== Y el muerto sale, con las manos y los pies atados con vendas, el rostro envuelto en un paño (*Jean* 11:1-44). Es ==a causa de lo que ocurrió allí== que se decide hacerlo morir (*Jean* 11:53).
+@@ cebe35b3
+### El perfume
+@@ 2f2fe5bd
+Poco antes de Pèsaḥ, le ofrecen una comida en Béth-ʿAnyāh. *Marcos* cuenta que una mujer rompe un frasco de nardo puro y lo derrama sobre su cabeza (*Marc* 14:3-9). *Juan* la nombra — es [[Miryam-de-Beit-Anyah|Miřyām]] — y dice que le unge los pies y los seca con sus cabellos. ==La casa se llena del olor del perfume== (*Jean* 12:1-8).
+@@ b1529d79
+Y *Lucas* hace terminar allí su *bəsōřāh* (*Luc* 24:50): [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] conduce a los suyos ==«hasta cerca de Béth-ʿAnyāh»==, alza las manos, y se separa de ellos.
+@@ e3a43d27
+## No confundir
+@@ e749cb9d
+*Jean* 1:28 nombra otra Béth-ʿAnyāh, ==«más allá del [[Yařdén]]»==, donde [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sumergía. No es esta aldea. Eusebio, en el siglo IV, leía en ese lugar otro nombre, *Bēthabara*.
+@@ c913b02b
+La ciudad que se ve desde la cresta: [[Yerushalayim|Yəřūshālayim]]. El jardín al pie del mismo monte: [[Gat-Shemanim|Gath-Shəmānīm]].
+@@ 213ac809
+- ==El texto griego== de la *Bəřīth Ḥădāshāh*, en la edición [SBLGNT](https://sblgnt.com/), 2010: Βηθανία aparece allí doce veces. *Jean* 11:18 da la distancia.
+@@ d5e1650e
+- Eusebio de Cesarea, [*Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), siglo IV, en los nombres *Bēthania* y *Bēthaabara*: una aldea a dos millas de la ciudad, en la ladera del monte de los Olivos, donde se mostraba todavía la tumba de *Lazaros*.
+@@ 86ba5275
+- Francis Brown y otros, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la palabra עֲנַנְיָה: el pueblo de *Néhémie* 11:32, que este diccionario sitúa en otra parte, al septentrión-occidente de la ciudad. Es una razón para dudar de la tercera lectura.
+@@ 0d7931af
+Béth-ʿAnyāh
+@@ 09db56b8
+La aldea solo nos llega por el griego de las Bəsōřōth, Βηθανία. Ningún libro hebreo la nombra, y ==no se puede dar ninguna forma hebrea sin elegir== entre las lecturas de arriba.
+@@ ca141877
+*BETH LE-ḥem* — el acento va en las sílabas en mayúsculas.
+@@ 3f724fb7
+(*Béth lèḥèm* / בֵּית לֶחֶם), que el español llama Belén. *Béth*, ==la casa de==; *lèḥèm* (לֶחֶם), ==el pan==, y más ampliamente el alimento. ==La casa del pan.== Así es como la oye el hebreo.
+@@ a81fa319
+Se ha propuesto leer en él, más antiguamente, el nombre de una divinidad, *Laḫmu*. Es ==una hipótesis==, poco seguida, y la ONT no decide. El texto hebreo, por su parte, deja oír el pan. El árabe de hoy, *Bayt Laḥm*, dice ==la casa de la carne==: la misma palabra, que cada lengua ha conservado para lo que se come.
+@@ c6085161
+Otro nombre lo acompaña: ==ʾÈfřāthāh==, o ʾÈfřāth. *Genèse* 35:19 dice los dos de un mismo aliento: «*el camino de ʾÈfřāthāh — es Béth Lèḥèm*».
+@@ b509a570
+Un pueblo de las colinas de [[Yehudah|Yəhūdāh]], ==al mediodía de [[Yerushalayim|Yəřūshālayim]]==, a dos horas a pie, en el camino de [[Ḥèvřōn]]. Allí se siega la cebada, y luego el trigo (*Ruth* 2:23), y hay un pozo cerca de la puerta. Existe otra Béth Lèḥèm, en Zəvūlun (*Josué* 19:15). El texto dice a menudo ==Béth Lèḥèm de [[Yehudah|Yəhūdāh]]==, y la precisión no es vana: hay dos casas del pan.
+@@ 34cde1fc
+El relato pasa por allí con duelos y nacimientos:
+@@ 12e288d4
+- [[Řāḥél]] muere de parto en el camino, y la entierran allí; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] levanta una estela sobre su tumba (*Genèse* 35:16-20);
+@@ 370c25d8
+- un hambre empuja a [[ʾĔlīmèlèkh]] y a [[Naʿomi|Noʿŏmī]] fuera de ==la casa del pan==; [[Naʿomi|Noʿŏmī]] vuelve allí vacía, con [[Rut|Řūth]], al comienzo de la siega de la cebada (*Ruth* 1:1-22);
+@@ 364e803f
+- [[Shemuʾel|Shəmūʾél]] viene allí a ungir al más joven de los hijos de [[Yishai|Yishay]], al que habían dejado con los animales: [[Dāwid]] (*1 Samuel* 16:1-13).
+@@ 15aaad94
+### El agua de la puerta
+@@ c05c1682
+Años más tarde, [[Dāwid]] está escondido en una cueva, y una guarnición de los [[Pelishtim|Pəlishtīm]] ocupa su ciudad. Dice solamente: «*¿quién me dará a beber agua del pozo de Béth Lèḥèm, el que está junto a la puerta?*» Tres de sus **gibbořīm** atraviesan el campamento enemigo, sacan agua, y se la traen. Él se niega a beberla. La derrama ante **YHWH**: «*la sangre de estos hombres, que fueron al precio de su* **nèfèsh**» (*2 Samuel* 23:13-17).
+@@ 1baebc6f
+### La pequeña entre los millares
+@@ 87ba7504
+*Michée* 5:1 (5:2) se dirige a ella: «*y tú, Béth Lèḥèm ʾÈfřāthāh, pequeña para contar entre los millares de* [[Yehudah|Yəhūdāh]], *de ti saldrá para mí el que gobernará* [[Yisřāʾél]] *— y sus orígenes son de antaño, de los días* de **ʿōlām**.» *Matthieu* 2 cita este versículo para el nacimiento de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]; *Luc* 2:4 llama a Béth Lèḥèm «*la ciudad de* [[Dāwid]]». Y cuando el rey hace matar a los niños del pueblo, *Matthieu* 2:18 retoma *Jérémie* 31:15 — ==[[Řāḥél]] llora a sus hijos== — la que está enterrada en ese camino.
+@@ b5bb0e58
+Los que vienen de allí: [[Dāwid]], [[Yishai|Yishay]], [[Boʿaz]], [[Naʿomi|Noʿŏmī]], [[Rut|Řūth]].
+@@ 822fbce4
+La que está enterrada en su camino: [[Řāḥél]].
+@@ ad28b125
+El **nāvīʾ** que la llamó pequeña: [[Mīkhāh]].
+@@ 4cdb4aee
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí cuarenta y una veces, de *Genèse* 35 a las *Crónicas*.
+@@ 4116e0f4
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בֵּית לֶחֶם: «lugar del pan», y en árabe «lugar de la carne»; el pueblo está a dos horas al mediodía de Jerusalén. La otra Béth Lèḥèm está a siete millas al septentrión-occidente de Nazaret.
+@@ 7f91ec2c
+- [«Bethlehem», *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bethlehem), 1911, volumen 3: la hipótesis del dios *Lakhmu*, que el artículo juzga la más dudosa de las dos.
+@@ 0e6a4de9
+- [«Earliest Evidence of Bethlehem Found in Jerusalem», *Sci-News*](https://www.sci.news/archaeology/article00342.html), 24 de mayo de 2012: ==un sello de arcilla== encontrado en la Ciudad de David, en Jerusalén. Tres líneas de hebreo antiguo: «en el séptimo», «*Bat Léḥèm*», y el final de la palabra «rey». El excavador, Eli Shukron, ve en él el sello de un envío de la ciudad al rey, hacia el siglo VIII o el VII antes de nuestra era.
+@@ bec7078b
+- ==El texto griego== de la *Bəřīth Ḥădāshāh*, en la edición de la Society of Biblical Literature (SBLGNT, 2010): *Matthieu* 2:1-18 y *Luc* 2:4.
+@@ 49119e72
+Béth Lèḥèm
+@@ dfdd7e58
+*BETH tsai-DA* — el acento va en las sílabas en mayúsculas.
+@@ b04ea6c1
+(*Béth-Tsaydāʾ*), que el español llama Betsaida. *Béth*, ==la casa de==. *Tsaida* es de la raíz *tsūd* (צוּד) — ==acechar, atrapar con red o en la caza==. El hebreo saca de ella *tsayid*, la presa de caza, y *tsayyād*, el que caza (Jérémie 16:16). El arameo tiene del mismo modo *tsédāʾ*, la captura, la presa.
+@@ ac2db8bd
+El nombre sería, pues, ==la casa de la captura==, la del cazador o la del pescador. La lectura conviene a una aldea a orillas de un lago, pero ninguno de los textos que la nombran lo explica.
+@@ e66c7a1a
+Una aldea ==al septentrión del lago de *Kinnèřèth*==, cerca del lugar donde entra en él el [[Yařdén]] — al oriente del río, en la tierra que gobernaba Filippos, uno de los hijos del rey. Josefo cuenta que este Filippos elevó la aldea al rango de ciudad y la llamó Julias, por el nombre de la hija del emperador. ==Dónde estaba exactamente está en discusión==: dos sitios se la disputan, et-Tell, en una altura tierra adentro, y el-Araj, a la orilla del agua.
+@@ 22cacf96
+Tres de los primeros que siguen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vienen de allí: Filippos — otro distinto del príncipe —, Andreas, y su hermano [[Kéfāʾ]] (Jean 1:44). Pescadores, en una aldea cuyo nombre dice quizá la pesca.
+@@ 9a3ccdd9
+### El ciego a quien llevan fuera
+@@ 7a90ae55
+En Béth-Tsaydāʾ, llevan a un ciego ante [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Él lo toma de la mano y ==lo conduce fuera de la aldea==. Le escupe en los ojos, pone las manos sobre él, y pregunta: «¿ves algo?» El hombre levanta los ojos: ==«veo hombres; son como árboles, y caminan.»== Entonces [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pone de nuevo las manos sobre sus ojos, y el hombre lo ve todo, con nitidez, de lejos.
+@@ 89dc04d8
+Luego lo manda a su casa, diciéndole: «no entres en la aldea» (Marc 8:22-26). ==El relato no dice por qué== lo sacaron, ni por qué no debe volver a entrar.
+@@ c6bb4d61
+### El reproche
+@@ e197c2b9
+Y es una de las tres ciudades del lago a las que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dirige el «ay de ti»: Korazin, Béth-Tsaydāʾ, y luego [[Kefar-Naḥum|Kəfař-Naḥūm]]. Si los actos de poder hechos en ellas se hubieran hecho en [[Tsoř]] y en [[Tsīdon]], aquellas ciudades ==habrían hecho **təshūvāh** hace mucho tiempo, bajo la tela de saco y la ceniza== (Matthieu 11:21; Luc 10:13).
+@@ 471fcefc
+Sus vecinas junto al lago: [[Kefar-Naḥum|Kəfař-Naḥūm]], [[Migdāl]]. Su región: [[Gālīl]].
+@@ a9283860
+No confundir con [[Beit-Ḥesda|Béth-Ḥèsdāʾ]], el estanque de [[Yerushalayim|Yəřūshālayim]] — ==el latín de la Vulgata lo llama también Bethsaida== (Jean 5:2).
+@@ 3c0a71b3
+- ==El texto griego== del Nuevo Testamento, edición de la Society of Biblical Literature (SBLGNT, 2010). La aldea es nombrada allí siete veces: Matthieu 11:21, Marc 6:45 y 8:22, Luc 9:10 y 10:13, Jean 1:44 y 12:21.
+@@ aba52bfe
+- [Flavio Josefo, *Antigüedades judías*](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII), XVIII, 28 (XVIII, 2, 1): la aldea de Betsaida, a orillas del lago de Genesaret, convertida en ciudad con el nombre de Julias. [*La guerra de los judíos*](https://en.wikisource.org/wiki/The_War_of_the_Jews/Book_II), II, 168, sitúa Julias en la baja Gaulanítide, al oriente del río.
+@@ 6c633c3f
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/bethsaida), en el artículo «Bethsaida»: los sitios propuestos, y las excavaciones.
+@@ e169922d
+- [Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*](https://www.sefaria.org/Jastrow), 1903, en la entrada צֵידָא: la caza, la presa.
+@@ 97b9cbda
+- [==La Vulgata==](https://www.newadvent.org/bible/joh005.htm), en Jean 5:2, para el estanque de Yəřūshālayim: «*quæ cognominatur hebraice Bethsaida*».
+@@ 07ad4a6f
+Béth-Tsaydāʾ
+@@ 6ff178cb
+La aldea solo nos llega por el griego de las Bəsōřōth, Βηθσαϊδά. Ningún libro del texto hebreo la nombra. La forma aramea que se le supone no está atestiguada en ninguna parte: ==darla aquí sería reconstruirla==.
+@@ 955ff3bd
+*BETH ḥes-DA* — el acento va en las sílabas en mayúsculas.
+@@ 8643cb07
+(*Béth-Ḥèsdāʾ*), que el español llama Betesda. *Jean* 5:2 dice que el lugar se llama así ==«en hebreo»==, sin decir qué significa el nombre. Se lee en él la mayoría de las veces *béth ḥèsdāʾ*, en arameo — ==la casa del **ḥèsèd**==, la fidelidad que se debe a aquel con quien se está vinculado.
+@@ b28474c8
+Pero ==el nombre mismo no es seguro==, y la ONT no decide. Los manuscritos griegos de este versículo no lo escriben todos igual. Las ediciones se dividen: unas imprimen *Bēthesda*, otras *Bēthzatha*, y hay manuscritos que llevan incluso *Bēthsaida*. Un rollo de cobre encontrado en Qumrán, una lista de escondites de tesoros, nombra también un lugar que la mayoría de los estudiosos reconocen como este.
+@@ df7fcd10
+Un estanque ==al septentrión del Bayith==, cerca de la Puerta de las Ovejas — *shaʿař ha-tsoʾn*, la que *Néhémie* 3:1 hace reconstruir por los **kohănīm**, y cuyo nombre dice qué animales se hacían pasar por ella. *Juan* le da ==cinco pórticos==. Se han encontrado allí, cerca de la iglesia de Santa Ana, dos grandes estanques uno al lado del otro, separados por un dique. Cuatro lados y una separación hacen cinco: así se explican de ordinario los cinco pórticos.
+@@ 1608a20c
+Bajo los pórticos, ==una multitud acostada==: ciegos, cojos, paralíticos, que esperan que el agua se agite. El versículo que lo explica por un **malʾākh** que bajó a remover el agua (*Jean* 5:4) ==falta en los manuscritos más antiguos==, y las ediciones críticas no lo imprimen.
+@@ 46c0be34
+### El hombre que no tiene a nadie
+@@ 92e34f03
+Hay allí un hombre enfermo desde hace treinta y ocho años. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo ve acostado, y le pregunta: ==«¿quieres quedar sano?»== El hombre no responde que sí. Responde que ==no tiene a nadie==: «no tengo a un hombre que me eche en el estanque cuando el agua se agita; mientras voy, otro baja antes que yo.»
+@@ 478470da
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice: «levántate, toma tu estera, y camina.» Y el hombre se levanta, toma su estera, y camina. ==Era un Shabbat==, y eso es lo que le reprochan enseguida: llevar su estera (*Jean* 5:1-16).
+@@ 456da507
+Si el nombre es realmente *Béth-Ḥèsdāʾ*, el relato pone una al lado del otro ==una casa que lleva el **ḥèsèd** en su nombre, y un hombre que dice no tener a nadie==. *Juan* no lo comenta.
+@@ 171c2a4e
+La ciudad: [[Yerushalayim|Yəřūshālayim]]. La otra agua de la ciudad adonde es enviado un hombre: [[Shiloaḥ]].
+@@ d6ea331f
+No confundir con [[Beit-Tsaida|Béth-Tsaydāʾ]], la aldea del lago, cuyo nombre dan algunos manuscritos a este estanque.
+@@ fae5857a
+- ==El texto griego== de *Jean* 5, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/). Imprime *Bēthesda*, con Tregelles y el texto bizantino; Westcott y Hort y Nestle-Aland imprimen *Bēthzatha*.
+@@ 5a16467b
+- [«Pool of Bethesda», *Wikipedia* en inglés](https://en.wikipedia.org/wiki/Pool_of_Bethesda): las excavaciones del siglo XIX y de 1964, los dos grandes estanques y el dique que los separa.
+@@ 138dee18
+- [«Pools of Bethesda», *See the Holy Land*](https://www.seetheholyland.net/pools-of-bethesda/): cuatro pórticos alrededor de los estanques, y un quinto sobre el dique.
+@@ dcf25e98
+- [E. W. G. Masterman, «Bethesda», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/bethesda.html), 1939: la lectura *béth ḥisdāʾ*, que él traduce por «casa de misericordia», y las otras formas del nombre.
+@@ 02150835
+- [«The Copper Scroll», *COJS*](https://cojs.org/?p=5267): el rollo de cobre de Qumrán, fechado en el siglo I, y el lugar que se relaciona en él con este (columna IX).
+@@ 962b1818
+Béth-Ḥèsdāʾ
+@@ 730d706e
+El nombre solo nos llega por el griego de *Jean* 5:2, que lo da por hebreo, y los manuscritos no concuerdan sobre su forma. ==No se puede dar ninguna forma hebrea o aramea sin elegir entre ellos.==
+@@ d34f95b5
+(*Bèkhèř* / בֶּכֶר). El nombre significa «camello joven».
+@@ 174fa74e
+## Presente en una lista, ausente de la otra
+@@ d264d0d5
+Bèkhèř es el segundo de los tres hijos de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] contados a orillas del Yařdén, antes de la entrada en Kənaʿan. Su familia se llama los Bakhřī (*Nombres* 26:35).
+@@ 6d8d3a5a
+*1 Chroniques* 7:20 da otra lista de los descendientes de ʾÈfřayim. Bèkhèř no está en ella. Un hijo de Binyāmin, [[Bekher-fils-de-Binyamin|Bèkhèř]], lleva el mismo nombre. Él, al contrario, falta en la cuenta del libro de los *Números*. La Biblia no explica estas ausencias.
+@@ defc4b77
+## Presente aquí, ausente allá
+@@ 913934b5
+Bèkhèř es el segundo de los hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] que bajan a Mitsřayim (*Genèse* 46:21). A orillas del Yařdén, su familia debería contarse con las otras. No está allí (*Nombres* 26:38-41).
+@@ 025b0ca3
+Un clan del mismo nombre se encuentra en otra tribu, la de ʾÈfřayim (*Nombres* 26:35). ¿Había cambiado de tribu la familia, por un matrimonio, por ejemplo? Algunos lo han supuesto. El texto no habla de ello.
+@@ bfef250b
+## Nueve hijos y dos aldeas
+@@ 7faa926a
+*1 Chroniques* 7:6 lo vuelve a poner entre los hijos de Binyāmin, y luego le da nueve hijos. Dos de ellos, [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] y [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]], llevan nombres de aldeas del país de Binyāmin. En ʿĂnāthōth nacerá el **nāvīʾ** Yiřməyāhū (*Jérémie* 1:1).
+@@ db5c5e93
+Sus descendientes son veinte mil doscientos, todos **gibbōřīm**, dispuestos a combatir (*1 Chroniques* 7:9).
+@@ fe636b3e
+(*Bəkhōřath* / בְּכוֹרַת). El nombre viene de la palabra que designa al primogénito, el mayor de los hijos.
+@@ d41ba0ee
+## Un primogénito en la tribu más pequeña
+@@ 31f8994e
+Bəkhōřath es un antepasado de Shāʾūl. Es el hijo de [[ʾAfiaḥ|ʾĂfīaḥ]] y el padre de [[Tseror|Tsəřōř]] (*1 Samuel* 9:1). No hay nada más escrito sobre él.
+@@ 70b2cfad
+Su nombre habla de primogenitura. Sin embargo, cuando anuncian a Shāʾūl un gran porvenir, él se extraña: es de Binyāmin, una de las tribus más pequeñas de Yisřāʾél, y su familia es la menor de todas (*1 Samuel* 9:21).
+@@ 891e09e3
+(*Bèlaʿ* / בֶּלַע). La misma palabra significa «lo que se traga». No se sabe si es el sentido del nombre. Una pequeña ciudad cerca del mar de la Sal se llamó también Bèlaʿ (*Genèse* 14:2).
+@@ c9d70ee2
+## El primer mèlèkh de ʾĔdōm
+@@ 62a9e2e9
+*Genèse* 36 contiene una lista de ocho reyes. Empieza así: «*Estos son los reyes que reinaron en el país de ʾĔdōm, antes de que un **mèlèkh** reinara para los hijos de Yisřāʾél*» (*Genèse* 36:31).
+@@ e4fb8d09
+==Bèlaʿ es el primero de todos.== Se conoce a su padre, [[Beʿor-pere-de-Belaʿ|Bəʿōř]], y su ciudad, Dinhāvāh (*Genèse* 36:32). La Biblia no habla en ningún otro lugar de esa ciudad, y no se sabe dónde estaba.
+@@ f3e48aba
+El pueblo de ʾĔdōm desciende de ʿÉsāw, y Yisřāʾél de su gemelo Yaʿăqov. Los primos tuvieron, pues, un rey mucho antes.
+@@ ecb4c3fd
+## Un trono sin heredero
+@@ 874694e9
+«*Bèlaʿ murió*», y [[Yovav-fils-de-Zeraḥ|Yōvāv]] reinó en su lugar (*Genèse* 36:33). Yōvāv tiene otro padre y viene de otra ciudad.
+@@ c9195ff4
+Será así hasta el final de la lista: nunca un hijo sucede en ella a su padre. El texto no dice cómo se elegía al nuevo rey. *1 Chroniques* 1:43-44 cuenta lo mismo con las mismas palabras.
+@@ e8153f9f
+(*Bèlaʿ* / בֶּלַע). El nombre significa quizá «lo que se traga», del verbo *bālaʿ*, tragar. Una pequeña ciudad cerca del mar de la Sal se llamaba también Bèlaʿ (*Genèse* 14:2).
+@@ d3b23537
+## Primero en todas partes
+@@ 634d3e55
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] es el último hijo de Yaʿăqov, y Bèlaʿ es su primogénito. Abre la lista en la partida hacia Mitsřayim (*Genèse* 46:21).
+@@ 91466042
+Las listas siguientes cambian mucho: se añaden nombres, otros desaparecen. ==Pero todas empiezan por Bèlaʿ.== «*Binyāmin engendró a Bèlaʿ, su primogénito*» (*1 Chroniques* 8:1).
+@@ f79afff5
+## Hijos que se convierten en clanes
+@@ 9f936582
+A orillas del Yařdén, su familia forma un clan, y dos de sus hijos forman cada uno otro: [[ʾArd-fils-de-Belaʿ|ʾAřd]] y [[Naʿaman-fils-de-Belaʿ|Naʿămān]] (*Nombres* 26:38-40). En el *Génesis*, esos dos nombres eran los de sus hermanos. El texto no explica este desplazamiento.
+@@ 2727ab6f
+*Crónicas* da todavía dos listas de sus hijos, muy diferentes. Una cuenta cinco hijos, jefes de casa, todos **gibbōřīm**; veintidós mil treinta y cuatro hombres descienden de ellos (*1 Chroniques* 7:7). La otra nombra a nueve, dos de los cuales se llaman Géřāʾ (*1 Chroniques* 8:3-5). Estas listas vienen quizá de épocas diversas, en las que contaban otras familias.
+@@ df9560ce
+Sus hijos: [[ʾArd-fils-de-Belaʿ|ʾAřd]], [[Naʿaman-fils-de-Belaʿ|Naʿămān]], [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]], [[ʿUzzi-fils-de-Belaʿ|ʿUzzī]], [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]], [[Yerimot-fils-de-Belaʿ|Yəřīmōth]], [[ʿIri|ʿĪřī]], [[ʾAddar|ʾAddāř]], [[Geraʾ-fils-de-Belaʿ|Géřāʾ]], [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]], [[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]] y [[ʾAḥoaḥ|ʾĂḥōaḥ]].
+@@ 6fe0aeea
+(*Bèlaʿ* / בֶּלַע). La misma palabra significa «lo que se traga». No se sabe si es el sentido del nombre.
+@@ 22c9c6a2
+## Demasiados rebaños
+@@ e96222b1
+Bèlaʿ, de la tribu de Řəʾūvén, vive al oriente del mar de la Sal, desde ʿĂřoʿéř hasta Nəvō (*1 Chroniques* 5:8). Nəvō es también el nombre de la montaña desde donde Moshèh miró el país antes de morir.
+@@ f64e08fa
+Hacia el oriente, llega hasta la entrada del desierto, el que se extiende desde el río Pəřāth. El texto da la razón: «*sus rebaños se habían multiplicado en el país de Gilʿād*» (*1 Chroniques* 5:9). El versículo habla de él, y luego de todos los suyos.
+@@ ded5179a
+(*Bèlaʿ* / בֶּלַע), y el texto añade enseguida: «*es [[Tsoʿař]]*». Es el antiguo nombre de la ciudad.
+@@ 83badda9
+Las mismas letras hacen el verbo *bālaʿ*, ==tragar, engullir==. *Bereshit Rabbah* saca de ahí una historia: la ciudad se llamaba así porque sus habitantes habían sido tragados. El texto, en cambio, no cuenta nada parecido. Por otra parte, también hay hombres que llevan este nombre, como un rey de ʾĔdōm (*Genèse* 36:32).
+@@ 2c4bcadd
+## La ciudad sin rey nombrado
+@@ 979e89f1
+Cinco reyes se rebelan. Cuatro tienen un nombre. ==El quinto es solo «*el rey de Bèlaʿ*»== (*Genèse* 14:2 y 14:8). El relato ha dado dos nombres a la ciudad, y ninguno a su rey.
+@@ 45967029
+¿Por qué dos nombres? Porque el lector los necesitará. Cinco capítulos más adelante, [[Lōt]] huye de [[Sedom|Sədom]] al alba. No llegará hasta la montaña, lo sabe. Entonces señala una ciudad con el dedo: está muy cerca, es pequeña, *mitsʿāř*. Pide salvarse en ella, y se lo conceden. «*Por eso llamaron a la ciudad [[Tsoʿař]]*» (19:22), la pequeña.
+@@ 8b8724f9
+La ciudad rebelde del capítulo 14 es, pues, ==la que será perdonada en el capítulo 19==. Al dar los dos nombres, el texto permite reconocerla.
+@@ 4f5761d5
+En qué se convertirá: [[Tsoʿař]], el refugio de [[Lōt]].
+@@ 96e22ded
+- ==El texto hebreo== del códice de Leningrado, contado: el nombre aparece allí catorce veces, dos de ellas para la ciudad, en *Genèse* 14:2 y 14:8. Las otras son hombres.
+@@ f62b1369
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בֶּלַע: la ciudad, es decir, Tsoʿař, y el verbo *engullir*.
+@@ 44ca398d
+- [*Bereshit Rabbah*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), en el párrafo 5: la historia de los habitantes tragados.
+@@ 4e505610
+(*Bélshaʾtstsař* / בֵּלְשַׁאצַּר) es un nombre de Bāvèl. Significa «Bél, protege al rey». Bél es un dios de Bāvèl.
+@@ 9952d548
+## Las copas del templo
+@@ 810aa191
+Bélshaʾtstsař es **mèlèkh**, rey, en Bāvèl. Da un gran banquete a mil de sus grandes, y bebe vino delante de ellos. El vino le da una idea: que traigan las copas de oro y de plata tomadas en otro tiempo de la casa de Dios, en Yəřūshālayim. Es [[Nevukhadnettsar|Nəvūkhadnètstsař]] quien se las había llevado. El rey, sus mujeres y sus grandes beben en ellas. Cantan a sus dioses de oro, de plata, de bronce, de hierro, de madera y de piedra (*Daniel* 5:1-4).
+@@ ac494232
+## La mano en la pared
+@@ 62c94776
+Aparecen entonces los dedos de una mano de hombre, y escriben en el yeso de la pared, frente a la lámpara. El rey palidece. Sus rodillas chocan una contra otra. Ninguno de sus sabios sabe leer las palabras.
+@@ 0ba457b0
+Hacen venir a [[Daniyyeʾl|Dāniyyéʾl]]. Él lee: contado, pesado, dividido. Los días del reinado están contados. El rey ha sido pesado en la balanza, y es demasiado ligero. Su reino está dividido (*Daniel* 5:25-28). Bélshaʾtstsař cumple su promesa: viste a Dāniyyéʾl de púrpura y le pone un collar de oro. ==Lo matan esa misma noche== (*Daniel* 5:29-30).
+@@ 256c91e0
+## ¿De quién es hijo?
+@@ 7ff0fb3d
+El libro lo llama hijo de Nəvūkhadnètstsař (*Daniel* 5:22). Las tablillas de Bāvèl lo dicen hijo de otro rey, Nabonido. Lo conocen como príncipe, y no como rey.
+@@ 5a1202de
+- [«Belshazzar», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/belshazzar.html): lo que dicen de él las tablillas de Bāvèl.
+@@ 59ef9d75
+*BEN DE-qeř* — el acento va en las sílabas en mayúsculas.
+@@ fd2b5e06
+(*Bèn-Dèqèř* / בֶּן־דֶּקֶר). El nombre significa «hijo de Dèqèř». ¿Era su verdadero nombre, o una manera de llamarlo por su padre? El texto no lo dice.
+@@ da2215fa
+## Cuatro ciudades al occidente
+@@ ad7a35c1
+Bèn-Dèqèř es el segundo de los doce administradores de [[Shelomoh|Shəlomoh]]. Le confían cuatro ciudades: Māqats, Shaʿalvīm, Béth Shèmèsh y ʾÉlōn Béth Ḥānān (*1 Rois* 4:9).
+@@ 49ea1f69
+Un mes al año, hace llevar a Yəřūshālayim lo necesario para alimentar la mesa del **mèlèkh**. Para un solo día hacen falta, entre otras cosas, treinta bueyes y cien ovejas (*1 Rois* 5:3 (4:23)).
+@@ b75e3d1c
+*BEN GUE-veř* — el acento va en las sílabas en mayúsculas.
+@@ e91b07a9
+(*Bèn-Gèvèř* / בֶּן־גֶּבֶר). El nombre significa «hijo de Gèvèř». *Gèvèř* es también una palabra corriente: el hombre, en su fuerza.
+@@ 25a83854
+## Sesenta ciudades fortificadas
+@@ bb19d3e2
+Bèn-Gèvèř es el sexto administrador de [[Shelomoh|Shəlomoh]]. Tiene su puesto en Řāmoth Gilʿād, al otro lado del Yařdén. Tiene las aldeas de [[Yaʾir-fils-de-Seguv|Yāʾīř]] y la región de ʾAřgov, en el país de Bāshān: «*sesenta grandes ciudades, con muralla y cerrojo de bronce*» (*1 Rois* 4:13).
+@@ 7592e861
+Al final de la lista, un tal [[Gever-fils-de-ʾUri|Gèvèř]] tiene también un cargo en el país de Gilʿād. ¿Es su padre? El texto no lo dice.
+@@ cd2b438a
+(*Bèn-Hădad* / בֶּן־הֲדַד). El nombre significa «hijo de Hădad». Hădad es un dios adorado en ʾĂřām. Varios **məlākhīm** de Dammèsèq se llamaron así.
+@@ 527fdf9c
+## Un aliado al que se compra
+@@ 54699c31
+Bèn-Hădad reina en Dammèsèq. Tiene un acuerdo con [[Baʿshaʾ|Baʿshāʾ]], **mèlèkh** de Yisřāʾél. Pero [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de Yəhūdāh, está amenazado por Baʿshāʾ. Le envía plata y oro con este mensaje: «*Ve, rompe tu **bəřīth** con Baʿshāʾ*», tu compromiso con él (*1 Rois* 15:19).
+@@ 8e7ddc9d
+Bèn-Hădad acepta. Envía sus tropas contra Dān y toda la tierra de Naftālī (*1 Rois* 15:20).
+@@ a2ea9591
+## ¿El mismo, o su hijo?
+@@ 965a759e
+En tiempos de [[ʾAḥʾav|ʾAḥʾāv]], un Bèn-Hădad ataca a Yisřāʾél. ¿Es todavía el hijo de [[Tavrimmon|Tavřimmon]]? Dice que su padre tomó ciudades al padre de ʾAḥʾāv (*1 Rois* 20:34). Muchos ven, pues, en él a otro **mèlèkh** del mismo nombre. El texto no decide.
+@@ 5a66ede2
+## Borracho al mediodía
+@@ 953702c7
+Este Bèn-Hădad viene con treinta y dos **məlākhīm** y rodea Shoməřōn. Exige la plata, el oro, las mujeres y los hijos de ʾAḥʾāv, y luego el derecho de registrar las casas. ʾAḥʾāv se niega. Bèn-Hădad jura reducir la ciudad a polvo. Le responden: «*Que el que se pone el cinturón no se jacte como el que se lo quita*» (*1 Rois* 20:11).
+@@ 7bc3bfda
+Al mediodía, bebe con sus aliados bajo las tiendas. Una pequeña tropa sale de la ciudad. Él ordena, borracho, que tomen vivos a esos hombres, vengan por la paz o por la guerra. Ellos ponen en fuga a su ejército. Él escapa a caballo.
+@@ 1bf3556f
+## «Es mi hermano»
+@@ 9c01d9c8
+Sus servidores explican la derrota: el dios de Yisřāʾél es un dios de las montañas; en la llanura, ganaremos. Al año siguiente, combaten, pues, en la llanura, cerca de ʾĂféq. Pierden de nuevo, y Bèn-Hădad se esconde de habitación en habitación (*1 Rois* 20:30).
+@@ fc1b6cb0
+Sus hombres salen con telas de saco alrededor de la cintura y cuerdas en la cabeza. Piden la vida para él. «*¿Vive todavía? Es mi hermano*», responde ʾAḥʾāv (*1 Rois* 20:32). ==Lo hace subir a su carro, concluye con él una **bəřīth**, y lo deja partir.== Un **nāvīʾ** se lo reprocha enseguida.
+@@ c4664af8
+## Un nombre para unos palacios
+@@ 9466a2a5
+Mucho más tarde, *Jérémie* 49:27 anuncia un fuego que quemará «*los palacios de Bèn-Hădad*», en Dammèsèq. El nombre designa entonces a toda la casa real.
+@@ 4162f702
+(*Bèn-Hădad* / בֶּן־הֲדַד). El nombre significa «hijo de Hădad». Hădad es un dios. Antes que él, otros reyes de ʾĂřām llevaron este nombre, y su padre tomó el lugar de uno de ellos.
+@@ e2d64e05
+## Tres derrotas
+@@ e9f8d7e5
+Durante años, [[Ḥazaʾel|Ḥăzāʾél]] y luego su hijo Bèn-Hădad tienen a Yisřāʾél bajo su mano (*2 Rois* 13:3). Algunas ciudades cambian de dueño, y el ejército de Yisřāʾél ya no es casi nada.
+@@ 1ed57dc0
+A la muerte de su padre, Bèn-Hădad se convierte en **mèlèkh** en Dammèsèq. El viento cambia. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** de Yisřāʾél, lo derrota tres veces y recupera las ciudades que Ḥăzāʾél había quitado al padre de Yōʾāsh (*2 Rois* 13:24-25).
+@@ 08ebcc6c
+## Palacios en llamas
+@@ 7b65e844
+El **nāvīʾ** ʿĀmōs anuncia un fuego contra Dammèsèq. **YHWH** dice allí: «*Enviaré un fuego a la casa de Ḥăzāʾél, y devorará los palacios de Bèn-Hădad*» (*Amos* 1:4). Le reprocha haber aplastado el país de Gilʿād con rastras de hierro. El versículo puede apuntar a este **mèlèkh**. Puede también hablar de todos los que llevaron este nombre.
+@@ dfa98970
+(*Bèn-Hădad* / בֶּן־הֲדַד). El nombre significa «hijo de Hădad». Hădad es un dios. Varios reyes de ʾĂřām se llamaron así. Es, pues, difícil distinguirlos. Un Bèn-Hădad ya hizo la guerra a ʾAḥʾāv (*1 Rois* 20). El texto no dice si es el mismo.
+@@ 9bb8bf31
+## Una ciudad que muere de hambre
+@@ 7e8dde34
+Bèn-Hădad reúne a todo su ejército y rodea Shoməřōn (*2 Rois* 6:24). El hambre llega a ser tan grande que una cabeza de asno se vende por ochenta piezas de plata.
+@@ c0a39ed2
+Una noche, sus soldados creen oír carros y caballos. Piensan que llega un ejército extranjero y huyen, dejando sus tiendas, sus asnos y sus víveres (*2 Rois* 7:6-7). La ciudad se salva.
+@@ d0c4d6f4
+## «¿Viviré?»
+@@ 2e60b676
+Más tarde, Bèn-Hădad está enfermo en Dammèsèq. Se entera de que [[ʾElishaʿ|ʾĔlīshāʿ]] está en la ciudad. Le envía a [[Ḥazaʾel|Ḥăzāʾél]], con cuarenta camellos cargados de regalos y esta pregunta: «*¿Viviré, después de esta enfermedad?*» (*2 Rois* 8:9).
+@@ 3dad444b
+ʾĔlīshāʿ responde dos cosas. El **mèlèkh** puede curarse de su enfermedad, y sin embargo **YHWH** ha mostrado que va a morir. Ḥăzāʾél solo transmite la primera parte. ==Al día siguiente, una manta empapada en agua es extendida sobre el rostro del enfermo==, y él muere. Ḥăzāʾél reina en su lugar (*2 Rois* 8:15).
+@@ 53f206c9
+*BEN zo-ḤETH* — el acento va en las sílabas en mayúsculas.
+@@ a59ab93f
+(*Bèn-Zōḥéth* / בֶּן־זוֹחֵת). El nombre significa «hijo de Zōḥéth». No se sabe qué significa Zōḥéth.
+@@ 7a11ca6c
+## El versículo se detiene demasiado pronto
+@@ 20b174ee
+«*Y los hijos de [[Yishʿi-pere-de-Zoḥet|Yishʿī]]: Zōḥéth y Bèn-Zōḥéth*» (*1 Chroniques* 4:20). Un hermano de [[Zoḥet|Zōḥéth]] que se llama «hijo de Zōḥéth» es extraño. Quizá el texto decía: «y el hijo de Zōḥéth», seguido de un nombre que se perdió. La lista pasa, en efecto, enseguida a otra familia. Bèn-Zōḥéth sería entonces un nieto de Yishʿī, cuyo nombre ya no tenemos.
+@@ 843b9eb4
+(*Bén* / בֵּן) significa «hijo». Es una de las palabras más corrientes del hebreo.
+@@ 4a6f82a9
+## ¿Un hombre, o una palabra de más?
+@@ 50666fe6
+Para acompañar el arca de **YHWH**, los Ləwiyyim eligen músicos. Bén es nombrado justo después de [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] (*1 Chroniques* 15:18). Pero «hijo» pide de ordinario el nombre de un padre, y aquí no sigue nada. Dos versículos más adelante, los mismos músicos vuelven con sus instrumentos, y Bén ya no está (*1 Chroniques* 15:20-21). ==El texto quizá perdió un nombre: Zəkhařyāhū, hijo de alguien.== Bén no sería entonces una persona.
+@@ 271c877e
+*BEN ʾa-vi-na-DAV* — el acento va en las sílabas en mayúsculas.
+@@ 29ec8445
+(*Bèn-ʾĂvīnādāv* / בֶּן־אֲבִינָדָב). El nombre significa «hijo de ʾĂvīnādāv».
+@@ a468854f
+## Yerno del mèlèkh
+@@ 0d9d6dae
+Bèn-ʾĂvīnādāv es el cuarto de los doce administradores. Tiene a su cargo toda la región de Doʾř (*1 Rois* 4:11).
+@@ 78ffaf01
+El versículo añade una cosa sobre su vida: [[Tafat|Tāfath]], hija de [[Shelomoh|Shəlomoh]], «*fue su **ʾishshāh***». El que alimenta un mes al año la mesa del **mèlèkh** es, pues, también de su familia. Solo otro administrador está en ese caso, [[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]], en Naftālī.
+@@ 276a5273
+*BEN ʾo-NI* — el acento va en las sílabas en mayúsculas.
+@@ 45c6e336
+(*Bèn-ʾŌnī* / בֶּן־אוֹנִי) — *bén*, el hijo, y *ʾōnī*. ==Y esta segunda palabra tiene dos lecturas==, que las letras no permiten separar.
+@@ 6f2b5c9d
+==El vigor.== *ʾōn* (אוֹן) es la fuerza que engendra. Es la palabra que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] emplea para su primogénito: «[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], *tú eres mi fuerza y el comienzo de mi* ʾōn» (*řéʾshīth ʾōnī*), *Genèse* 49:3. Son exactamente las letras del nombre.
+@@ 657564f9
+==La pena.== *ʾāwèn* (אָוֶן) dice el duelo, el dolor. El texto la escribe con las mismas letras en *Osée* 9:4, «*como un pan de duelo*» (*kə-lèḥèm ʾōnīm*), y casi así en *Deutéronome* 26:14, «*no comí de ello en mi duelo*» (*bə-ʾōnī*).
+@@ 589d762f
+*Hijo de mi vigor* o *hijo de mi pena*. La mayoría entiende la pena: la Septuaginta traduce ya «*hijo de mi dolor*». Pero el texto hebreo no explica el nombre, y la ONT no decide.
+@@ 6c246c8b
+El nombre solo vive ==el tiempo de una frase==.
+@@ c34f8d78
+[[Řāḥél]] había llamado a su primer hijo Yōséf, *que él añada*: «*que **YHWH** me añada otro hijo*» (*Genèse* 30:24). Años más tarde, en el camino de Efrat, llega el otro hijo, y el parto es duro. La partera le dice: «*no temas, porque también este es para ti un hijo*» — ==el que ella había pedido==.
+@@ dab59432
+Y el texto continúa: «*cuando salía su **nèfèsh** — pues moría — llamó su **shém** Bèn-ʾŌnī; y su padre lo llamó [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]*» (*Genèse* 35:18). Es ==el último acto de [[Řāḥél]]==: poner un nombre. Da al hijo un nombre que contiene su propia fuerza, o su propio dolor, en el momento en que una y otro la abandonan.
+@@ 96be78b8
+El padre lo reemplaza enseguida. ==El texto no dice por qué.== No culpa ni a la madre ni al padre: pone los dos nombres uno al lado del otro, y es el segundo el que queda. Bèn-ʾŌnī no vuelve en ningún otro lugar.
+@@ 6c811462
+## Un nombre reemplazado existió
+@@ 6e2ee098
+El corpus conserva así [[ʾAvřām]] al lado de [[ʾAvřāhām]], y [[Sarai|Sāřay]] al lado de [[Sāřāh]]. ==El primer nombre dice lo que el segundo ya no dice== — y aquí, es la última palabra de una madre.
+@@ 2c6b4f4d
+El nombre que lo reemplaza: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
+@@ 0073a1bf
+La que lo da: [[Řāḥél]]; el que lo cambia: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
+@@ 81a021e1
+El otro *ʾōnī* del corpus: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], el primogénito, llamado ==el comienzo de su ʾōn==.
+@@ d3de850e
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí una sola vez, en *Genèse* 35:18. Las mismas letras se leen en *Genèse* 49:3, *Deutéronome* 26:14 y *Osée* 9:4.
+@@ 76d7e098
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בֶּן־אוֹנִי. Entienden «*hijo de mi pena*». Dan aparte las dos palabras vecinas, אָוֶן, la pena, y אוֹן, el vigor.
+@@ 865185b5
+- [La Septuaginta, texto griego de la edición Brenton](https://ebible.org/grcbrent/GEN35.htm), *Genèse* 35:18 — *huios odunēs mou*, «*hijo de mi dolor*».
+@@ 7b9ea41b
+*BEN ʿam-MI* — el acento va en las sílabas en mayúsculas.
+@@ 46e5b77a
+(*Bèn-ʿAmmī* / בֶּן־עַמִּי) — *bèn*, «hijo»; *ʿammī*, «mi *ʿam*». Y esta pequeña palabra tiene dos sentidos.
+@@ 30a98d1e
+De ordinario, *ʿam* significa ==el pueblo==. Pero tiene también un sentido más antiguo y más cercano: ==el pariente por el lado del padre==. En árabe, *ʿamm* es todavía el tío paterno. Se puede oír, pues, «hijo de mi pueblo», o «hijo de mi pariente».
+@@ ab3fed20
+## Dos hermanas, dos nombres
+@@ 795d60fa
+La escena ocurre en una cueva, después del fin de [[Sedom|Sədom]]. Solo quedan [[Lōt]] y sus dos hijas. Ellas piensan que ya no hay ningún hombre en la tierra, hacen beber a su padre, y cada una tiene un hijo de él.
+@@ 1d4debeb
+La mayor llama al suyo [[Mōʾāv]]. Se oye en él *mé-ʾāv*, ==«del padre»==: ella no esconde nada.
+@@ 35f6d1ad
+La menor dice *Bèn-ʿAmmī*, «hijo de mi pariente». Es lo mismo, ==dicho desde más lejos==: la palabra «padre» ya no está.
+@@ 4e8c5d71
+Rashi, en el siglo XI, ya señalaba esta diferencia. La mayor habla sin pudor, escribe; la menor habla «*en lenguaje limpio*». Él ve la huella de ello mucho más tarde. Para Mōʾāv, la orden es: no los provoques «*a la guerra*» (*Deutéronome* 2:9). Para ʿAmmōn, es más amplia: no los provoques, sin nada más (2:19). El relato, por su parte, da los dos nombres y sigue adelante.
+@@ 248eb3de
+## Un pueblo, y una tierra
+@@ 1e34aee8
+«*Él es el padre de los hijos de ʿAmmōn, hasta este día*» (*Genèse* 19:38). El nombre del niño se convierte en el de un pueblo, que vivirá al otro lado del [[Yařdén]]. Será un vecino, y a menudo un enemigo.
+@@ c431e49e
+Sin embargo, cuando Yisřāʾél pasa cerca de ellos, **YHWH** lo detiene. No los ataques, dice, no te daré nada de su país: «*es a los hijos de* [[Lōt]] *a quienes lo he dado en posesión*» (*Deutéronome* 2:19).
+@@ af002688
+==Lo que empezó en una cueva recibió una tierra, y nadie tiene derecho a quitársela.==
+@@ 58abd3b2
+Su casa: [[Lōt]], y [[Mōʾāv]], su medio hermano. La ciudad de donde huyeron: [[Sedom|Sədom]].
+@@ 22b4ffd6
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008, leído para *Genèse* 19:30-38 y *Deutéronome* 2:19. El nombre aparece allí una sola vez.
+@@ e1060829
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas בֶּן־עַמִּי y עַם, para el sentido de pariente por el lado del padre.
+@@ 07e40b55
+- ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, en la entrada עַם, para el árabe *ʿamm*, el tío paterno.
+@@ 7c2348bb
+- [Rashi sobre *Genèse* 19:37](https://www.sefaria.org/Rashi_on_Genesis.19.37), y [*Bereshit Rabbah* 51:11](https://www.sefaria.org/Bereishit_Rabbah.51.11), un comentario judío antiguo, para la diferencia entre los dos nombres y entre las dos órdenes del *Deuteronomio*.
+@@ abb40726
+Los diccionarios cuentan este nombre como uno solo, con el número 1151, aunque se escribe en dos palabras: בֶּן, «hijo de», y luego עַמִּי, «mi pueblo» (*Genèse* 19:38).
+@@ c2f147c1
+*BEN ḥa-NAN* — el acento va en las sílabas en mayúsculas.
+@@ a2d0765e
+(*Bèn-Ḥānān* / בֶּן־חָנָן). El nombre significa «hijo de Ḥānān». *Ḥānān* viene de un verbo que dice «inclinarse con bondad hacia alguien».
+@@ d7384181
+Se suelen contar cuatro hijos de [[Shimon|Shīmōn]], y Bèn-Ḥānān sería el tercero (*1 Chroniques* 4:20). Pero el hebreo no pone «y» delante de su nombre, mientras que lo pone delante de los otros. Se puede leer, pues, también: «*y Řinnāh, hijo de Ḥānān*». En ese caso, Bèn-Ḥānān no es una persona más. Esas palabras dicen de quién es hijo [[Rinnah|Řinnāh]].
+@@ d412f481
+*BEN ḤA-yil* — el acento va en las sílabas en mayúsculas.
+@@ 61f8d9f6
+(*Bèn-Ḥayil* / בֶּן־חַיִל) significa «hijo de fuerza», es decir, un hombre fuerte.
+@@ 89c8b225
+## El rey envía a enseñar
+@@ 1f1b3f51
+El tercer año de su reinado, [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de Yəhūdāh, toma una decisión rara. Envía a cinco de sus **sāřīm**, hombres que tienen un cargo junto a él, «*para enseñar en las ciudades de Yəhūdāh*» (*2 Chroniques* 17:7). Bèn-Ḥayil es el primero nombrado. Su nombre le va bien a un soldado, pero lo envían con un libro, el de la *tōřāh*, la enseñanza de **YHWH** (*2 Chroniques* 17:9).
+@@ 7b78b343
+*BEN ḤE-sed* — el acento va en las sílabas en mayúsculas.
+@@ ba918707
+(*Bèn-Ḥèsèd* / בֶּן־חֶסֶד). El nombre significa «hijo de Ḥèsèd». Ahora bien, **ḥèsèd** es también una palabra corriente: la bondad fiel hacia aquellos con quienes se está vinculado.
+@@ 44bca302
+## El país de Ḥéfèř
+@@ b404ce75
+Bèn-Ḥèsèd es el tercero de los doce administradores de [[Shelomoh|Shəlomoh]]. Tiene su puesto en ʾĂřubbōth. «*Suyos, Sokhoh y todo el país de Ḥéfèř*», precisa la lista (*1 Rois* 4:10).
+@@ d2861356
+Debe encontrar allí, un mes al año, el alimento de la casa del **mèlèkh**. Los administradores suministran también la cebada y la paja de los caballos (*1 Rois* 5:8 (4:28)).
+@@ ff508644
+*BEN ḤUŘ* — el acento va en las sílabas en mayúsculas.
+@@ 7634754f
+(*Bèn-Ḥūř* / בֶּן־חוּר). El nombre significa «hijo de Ḥūř».
+@@ e85c174e
+## El primero de los doce
+@@ 05a42b41
+Shəlomoh divide el país en doce regiones. En cada una, un administrador debe alimentar al rey y a su casa durante un mes del año (*1 Rois* 4:7).
+@@ 71d8a149
+Bèn-Ḥūř es el primero de la lista. Tiene la montaña de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], en el centro del país (*1 Rois* 4:8). No se sabe si tenía también un nombre propio. A varios administradores de esta lista se los llama de la misma manera, solo por el nombre de su padre.
+@@ f2411fc0
+(*Bənāyāh* / בְּנָיָה). El nombre significa «*Yāh* ha construido». *Yāh* es una forma corta de **YHWH**.
+@@ d9bf5b3e
+## Una ciudad de ʾÈfřayim
+@@ 59986097
+Bənāyāh es uno de los Treinta, la tropa de élite de [[Dawid|Dāwid]] (*2 Samuel* 23:30). Viene de Piřʿāthōn, una ciudad de la tribu de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Un jefe de otro tiempo, [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], estaba enterrado allí (*Juges* 12:15).
+@@ 1b8b8b8b
+Otro Bənāyāh, mucho más célebre, vive en la misma época: [[Benayahu-fils-de-Yehoyadaʿ|el hijo de Yəhōyādāʿ]], comandante de la guardia del rey. La ciudad permite no confundirlos.
+@@ bda6fb70
+## El undécimo mes
+@@ e1d2d9d6
+El ejército de Dāwid está dividido en doce tropas de veinticuatro mil hombres. Cada una presta servicio un mes al año. Bənāyāh de Piřʿāthōn manda la del undécimo mes. La lista repite que es «*de los hijos de ʾÈfřayim*» (*1 Chroniques* 27:14).
+@@ aace728e
+## El último nombre de todos
+@@ 28e6f717
+==La lista de los hombres casados con extranjeras cuenta más de cien nombres, y se detiene en el de Bənāyāh== (*Esdras* 10:43). Es el séptimo de los hombres de Nəvō, después de [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]]. La frase que sigue termina también el libro de *Esdras*: todos esos hombres habían tomado mujeres extranjeras, y algunas habían tenido hijos (*Esdras* 10:44). El libro se cierra ahí, sin decir qué fue de ellas.
+@@ 7c4b418a
+## Cuatro veces en la misma lista
+@@ 5eba33a3
+La lista de los hombres casados con extranjeras cuenta cuatro Bənāyāh, en cuatro familias. Este es el primero. Es de la familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], una de las más grandes, y viene en ella en séptimo y último lugar, después de [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh]] (*Esdras* 10:25).
+@@ e45a2263
+El [[Benayah-de-la-famille-de-Paḥat-Moʾav|siguiente]] es de la familia de Paḥath Mōʾāv. El nombre se daba mucho en aquellos años en que se reconstruía. El texto no establece la relación.
+@@ fb2491ad
+## Uno de los cuatro Bənāyāh de la lista
+@@ 13005f86
+Cuatro hombres llamados Bənāyāh se casaron con extranjeras, en cuatro familias diferentes (*Esdras* 10:25, 30, 35 y 43). Este es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], una de las más numerosas en el primer regreso de Bāvèl: 2812 hombres (*Esdras* 2:6). Es el tercero de los ocho nombres de su línea, después de [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] y [[Kelal|Kəlāl]]. La Biblia no cuenta nada más de él.
+@@ 48d10454
+## Bānī, Bənāyāh
+@@ 72fa26be
+En *Bənāyāh* se oye el verbo *bānāh*, construir. El nombre de su familia, [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], viene quizá del mismo verbo. Es el cuarto de los veintisiete hombres de esta familia que tomaron mujeres extranjeras (*Esdras* 10:35). Otros tres Bənāyāh están en la lista, uno por familia: en la de [[Benayah-de-la-famille-de-Parʿosh|Pařʿosh]], en la de [[Benayah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv]] y en la de [[Benayah-de-la-famille-de-Nevo|Nəvō]].
+@@ dd3ea883
+(*Bənāyāh* / בְּנָיָה). El nombre significa «Yāh ha construido». *Yāh* es una forma corta de **YHWH**.
+@@ 0529e9c9
+Bənāyāh cierra una línea de siete nombres, todos jefes de la tribu de Shimʿōn (*1 Chroniques* 4:36). Es citado después de [[Yesimiʾel|Yəsīmiʾél]].
+@@ 94fa7a32
+El texto dice de estos hombres que «*vinieron por sus nombres*»: cada uno está inscrito, uno por uno, como jefe de su clan (*1 Chroniques* 4:38). Es todo lo que se sabe de Bənāyāh. El nombre era corriente. El más célebre que lo lleva es un combatiente de Dāwid, más de dos siglos antes que él.
+@@ f779552a
+## El abuelo del que habla
+@@ 38df0a82
+Un gran ejército marcha contra Yəhūdāh. Todo el pueblo está de pie delante del Templo, con las mujeres y los niños pequeños, y espera una respuesta de **YHWH**.
+@@ 8eeaf11b
+Es un hombre de Léwī quien la da: [[Yaḥaziʾel|Yaḥăzīʾél]], el nieto de Bənāyāh. Antes de referir sus palabras, el libro remonta su familia cuatro generaciones (*2 Chroniques* 20:14). Bənāyāh está en medio, entre su hijo [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]] y su padre [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél]]. No se sabe nada más de él.
+@@ 715fae9e
+(*Bənāyāhū* / בְּנָיָהוּ). El nombre significa «**YHWH** ha construido». Termina en *Yāhū*, una forma corta de **YHWH**.
+@@ dda42567
+## Un león, un día de nieve
+@@ 995d8486
+Bənāyāhū, hijo de [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]], viene de Qavtsəʾél, una ciudad del mediodía de Yəhūdāh. El texto cuenta tres de sus hazañas.
+@@ 03da675f
+Mató a los dos ʾĂřiʾél de Mōʾāv; no se sabe bien qué designa esta palabra. Un día de nieve, bajó a una cisterna y mató allí a un león (*2 Samuel* 23:20).
+@@ ac9f7b06
+Se enfrentó también a un hombre de Mitsřayim, un gigante de cinco codos, más de dos metros, armado con una lanza enorme (*1 Chroniques* 11:23). Bənāyāhū solo tenía un bastón. ==Le arrancó la lanza de las manos y lo mató con ella.==
+@@ 5301f9f2
+## El comandante de la guardia
+@@ a01b5c18
+[[Dawid|Dāwid]] tiene a su alrededor treinta **gibbōřīm**, combatientes de élite, y otros tres por encima de todos. Bənāyāhū es más honrado que los treinta, sin igualar a los tres. Dāwid lo pone a la cabeza de su guardia (*2 Samuel* 23:23).
+@@ 4b3b651f
+Manda a los Kəřéthī y a los Pəléthī, soldados adscritos a la persona del **mèlèkh** (*2 Samuel* 20:23). Otra lista le da también la tropa del tercer mes: veinticuatro mil hombres, de los que su hijo [[ʿAmmizavad|ʿAmmīzāvād]] se ocupa con él (*1 Chroniques* 27:5-6).
+@@ 582295bf
+## «ʾĀmén»
+@@ 18630920
+Dāwid envejece. Su hijo [[ʾAdoniyyah|ʾĂdoniyyāhū]] se proclama **mèlèkh** sin avisarle. Bənāyāhū no lo sigue (*1 Rois* 1:8).
+@@ 3c974477
+Dāwid elige a [[Shelomoh|Shəlomoh]] y da sus órdenes. Bənāyāhū responde el primero: «*¡ʾĀmén! Que así hable **YHWH**, el **ʾĔlohīm** de mi señor el **mèlèkh***» (*1 Rois* 1:36). Luego escolta a Shəlomoh hasta la fuente de Giḥōn con sus hombres.
+@@ 38fab9a1
+## El hombre que ejecuta
+@@ c437af6b
+Convertido en **mèlèkh**, Shəlomoh se deshace de aquellos a quienes teme. Cada vez, envía a Bənāyāhū. ʾĂdoniyyāhū muere el primero (*1 Rois* 2:25).
+@@ 79bbe1d1
+Llega el turno de [[Yoʾav|Yōʾāv]], el viejo comandante del ejército. Se ha refugiado en la tienda de **YHWH** y se agarra al altar. Bənāyāhū le dice que salga. Yōʾāv se niega: «*No, es aquí donde moriré*» (*1 Rois* 2:30). Bənāyāhū no lo hiere. Vuelve a preguntar qué debe hacer. La orden se confirma, y él obedece.
+@@ c5621d15
+Tres años más tarde, mata todavía a Shimʿī, un hombre que había maldecido a Dāwid (*1 Rois* 2:46).
+@@ c5de6100
+## En el lugar de Yōʾāv
+@@ 15a0fa8a
+Shəlomoh le confía todo el ejército, el puesto mismo del hombre al que acaba de matar (*1 Rois* 2:35). Bənāyāhū es nombrado de nuevo en ese cargo en la lista de los **sāřīm** de Shəlomoh, sus responsables (*1 Rois* 4:4). La Biblia no cuenta su muerte.
+@@ 968ccae5
+(*Bənāyāhū* / בְּנָיָהוּ) significa «Yāh ha construido». Yāh y Yāhū son formas cortas de **YHWH**.
+@@ 0ac69ba5
+## Un arpa
+@@ a008c492
+[[Dawid|Dāwid]] quiere que el arca de **YHWH** entre en Yəřūshālayim con música. Pide a los jefes de los Ləwiyyim que coloquen cantores con arpas, liras y címbalos (*1 Chroniques* 15:16). Bənāyāhū está en segunda fila, detrás de los tres maestros. Toca el arpa con otros siete (*1 Chroniques* 15:20).
+@@ 01f43a0a
+Cuando el arca es puesta en su tienda, él sigue a su servicio. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] dirige con sus címbalos, y Bənāyāhū toca bajo sus órdenes (*1 Chroniques* 16:5).
+@@ d715cc1e
+## Una trompeta
+@@ 3eceeed3
+En el mismo cortejo, un Bənāyāhū camina delante del arca y toca la trompeta (*1 Chroniques* 15:24). Ese es **kohén**: sirve en el santuario. Dāwid lo conserva después con [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél]], para tocar «*sin cesar*» delante del arca de la **bəřīth**, el compromiso de **ʾĔlohīm** (*1 Chroniques* 16:6).
+@@ e8c57edd
+En el capítulo 16, los dos empleos se siguen: un Bənāyāhū al arpa en el versículo 5, un Bənāyāhū a la trompeta en el versículo 6. Se trata, pues, probablemente de dos hombres, un músico de Léwī y un **kohén**. El texto no lo dice claramente, y no da el padre ni de uno ni del otro.
+@@ 1531a8e5
+(*Bənāyāhū* / בְּנָיָהוּ). El nombre significa «Yāh ha construido». *Yāhū* y *Yāh* son formas cortas de **YHWH**.
+@@ c0e129d2
+## Nombrado dos veces con su hijo
+@@ 544bdf1a
+Bənāyāhū es el padre de [[Pelatyahu|Pəlatyāhū]], uno de los jefes del pueblo en Yəřūshālayim. Su nombre abre y cierra la misma escena. La primera vez, su hijo está de pie a la puerta del templo, con otros veinticuatro hombres (*Ézéchiel* 11:1). La segunda vez, su hijo cae muerto (*Ézéchiel* 11:13).
+@@ 01c27c34
+En este segundo versículo, el nombre está escrito más corto: *Bənāyāh*. Del propio Bənāyāhū no se cuenta nada.
+@@ 50fbb460
+(*Bənāyāhū* / בְּנָיָהוּ) significa «Yāhū ha construido». *Yāhū* es una forma corta de **YHWH**.
+@@ 21f48597
+## Una cuestión de nombres
+@@ 09a5813d
+El Bənāyāhū más célebre es un [[Benayahu-fils-de-Yehoyadaʿ|combatiente de Dāwid]], «hijo de Yəhōyādāʿ». Aquí es al revés. El consejero [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]] es llamado «*hijo de Bənāyāhū*» (*1 Chroniques* 27:34). Hay dos explicaciones posibles. El combatiente quizá tuvo un hijo, y le dio el nombre de su propio padre. O bien los dos nombres se intercambiaron por error al copiar el texto. No se puede decidir.
+@@ 0fb8deda
+(*Bənāyāhū* / בְּנָיָהוּ) significa «Yāhū ha construido». Yāhū es una forma corta de **YHWH**.
+@@ 5d05df2c
+## El último de los diez
+@@ 38ae0ae6
+Bənāyāhū cierra la lista de los supervisores del Templo. Justo después de su nombre, el versículo explica su cargo: están bajo la autoridad de [[Konanyahu|Kōnanyāhū]] y de [[Shimʿi-frere-de-Konanyahu|Shimʿī]], por orden del **mèlèkh** (*2 Chroniques* 31:13). El [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] más conocido mandaba la guardia de Dāwid. Este guarda provisiones.
+@@ 9e1feaad
+(*Bənīnū* / בְּנִינוּ) significa quizá «nuestro hijo». *Bén*, en hebreo, es «hijo».
+@@ b944544a
+## El último hombre de Léwī
+@@ 0b546c3a
+Diecisiete Ləwiyyim se comprometen por escrito con el pueblo de Yəřūshālayim. Bənīnū es el decimoséptimo (*Néhémie* 10:14 (10:13)). Justo después de él empieza la lista de los jefes del pueblo.
+@@ e3f34711
+En su versículo, los tres nombres son cortos y se siguen sin explicación: [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh]], [[Bani-second-du-nom-sur-les-marches|Bānī]], Bənīnū. Nadie más lleva el suyo en la Biblia.
+@@ 536de3c6
+(*Bənō* / בְּנוֹ) significa «su hijo». Es una palabra muy corriente.
+@@ 12dcee83
+## ¿Un nombre o dos palabras?
+@@ bfbf15be
+La familia de [[Merari|Məřāřī]] tiene una rama poco conocida, la de [[Yaʿaziyyahu|Yaʿăziyyāhū]]. El texto escribe: «*los hijos de Yaʿăziyyāhū: Bənō*» (*1 Chroniques* 24:26). Se puede leer Bənō como un nombre de hombre. Se puede también traducir «Yaʿăziyyāhū, su hijo», es decir, el hijo de Məřāřī. El versículo siguiente retoma la misma palabra, seguida de tres nombres (*1 Chroniques* 24:27). ==Quizá Bənō no es una persona.== El texto no permite decidir.
+@@ 7c5cea2a
+(*Bəřākhāh* / בְּרָכָה) significa «bendición», o «regalo».
+@@ b225c7f9
+## Un hombre y un valle
+@@ c6e3602b
+Esta palabra se dice todos los días en hebreo. Como nombre de hombre, solo se encuentra aquí. Bəřākhāh es uno de los arqueros de Binyāmin que vinieron a ver a Dāwid en Tsīqəlag (*1 Chroniques* 12:3). Es citado sin padre y sin ciudad.
+@@ 39866046
+Un valle lleva el mismo nombre. Mucho después de Dāwid, un pueblo salvado de la guerra se reúne allí para bendecir a **YHWH**. Desde entonces, lo llaman «*el valle de Bəřākhāh*» (*2 Chroniques* 20:26).
+@@ f05af13d
+(*Bəřāʾyāh* / בְּרָאיָה). El nombre significa «Yāh ha creado». *Yāh* es una forma corta de **YHWH**.
+@@ e795e0ea
+## El verbo del comienzo
+@@ 124918f5
+En este nombre se oye *bāřāʾ*, el verbo del primer versículo de la Biblia: «*en el comienzo*, **ʾĔlohīm** *creó*» (*Genèse* 1:1). Unos padres se lo dieron a su hijo, quizá para decir de quién venía.
+@@ 6f6fbaa8
+El hombre mismo es casi desconocido. Es el octavo hijo de [[Shimʿi-pere-de-Yaqim|Shimʿī]], de la tribu de Binyāmin (*1 Chroniques* 8:21). Nadie más que él lleva este nombre en la Biblia.
+@@ 2b67681c
+(*Bèřaʿ* / בֶּרַע) — rey de [[Sedom|Sədom]]. No se conoce el sentido del nombre. Los rabinos oyeron en él *bèn řaʿ*, ==«hijo malo»==, como oyeron «hijo malvado» en el de su vecino [[Biřshaʿ]]. Es una manera de juzgar al hombre por su nombre. El texto, por su parte, no lo explica.
+@@ 300166ce
+Dirige a los cinco rebeldes, es derrotado, y en la huida ==se cae en los pozos de betún== del valle de [[Siddīm]] (*Genèse* 14:10).
+@@ f01a9561
+Luego el rey de Sədom vuelve a aparecer. El texto no repite su nombre. Después de la victoria de [[ʾAvřāhām]], ==sale a su encuentro== y le ofrece un trato: «*dame las **nèfèsh**, y toma los bienes para ti*» (*Genèse* 14:21). Y [[ʾAvřāhām]] lo rechaza todo — ==hasta un hilo y una correa de sandalia== — «*para que no digas: soy yo quien enriqueció a [[ʾAvřāhām]]*» (*Genèse* 14:23).
+@@ 8cd735af
+La escena está tejida con la de [[Malkī-Tsèdèq]]. El rey de Sədom sale al encuentro (14:17), el otro rey llega con pan (14:18), y luego el rey de Sədom habla (14:21). El contraste es el tema. ==Un rey trae pan y vino y dota en nombre de **ʾÉl ʿÈlyōn**; el otro propone un reparto.== [[ʾAvřāhām]] recibe del primero y no toma nada del segundo.
+@@ f8aed97e
+Los cuatro reyes de la coalición: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. Los cinco reyes rebeldes: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], y el rey de [[Bèlaʿ]].
+@@ adcfc885
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בֶּרַע: raíz desconocida. Anotan que la Septuaginta escribe *Balla*.
+@@ 0edde6bd
+- [*Bereshit Rabbah* 42:5](https://www.sefaria.org/Bereshit_Rabbah.42.5), comentario rabínico antiguo, para el juego con los nombres de los reyes.
+@@ f5b35965
+(*Bèřèd* / בֶּרֶד). El nombre se parece a *bāřād*, el granizo. No es seguro que venga de ahí.
+@@ 02070f70
+## De padre a hijo
+@@ f082567c
+La lista de ʾÈfřayim avanza una generación con cada nombre: [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], «*Bèřèd su hijo, Taḥath su hijo*», y así sucesivamente (*1 Chroniques* 7:20). Bèřèd es, pues, un nieto de ʾÈfřayim, él mismo hijo de Yōséf.
+@@ 605d1db5
+Un lugar lleva también este nombre, en el desierto del mediodía. El pozo donde se detuvo Hāgāř se encuentra entre Qādésh y él (*Genèse* 16:14).
+@@ 573cceb1
+(*Bèřèkhyāh* / בֶּרֶכְיָה) significa «Yāh bendice». *Yāh* es una forma corta de **YHWH**.
+@@ a11df05c
+## La aldea de los cantores
+@@ 3fc717b6
+Bèřèkhyāh cierra la lista de los Ləwiyyim, antes de la de los porteros. El versículo termina con estas palabras: «*que vive en las aldeas de Nətofāthī*» (*1 Chroniques* 9:16). Pueden hablar de él, o de su abuelo [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
+@@ 7a73ffe5
+En esas aldeas vivían cantores. El día en que se celebra la muralla de Yəřūshālayim, por fin reconstruida, van a buscarlos hasta allí (*Néhémie* 12:28). El versículo no dice si Bèřèkhyāh cantaba.
+@@ 7ab10dc3
+(*Bèřèkhyāh* / בֶּרֶכְיָה) significa «Yāh bendice». Yāh es una forma corta de **YHWH**.
+@@ 3f862bcf
+## Nombrado tres veces, siempre por su hijo
+@@ c8503ec8
+El nombre de Bèřèkhyāh solo se lee al lado del de su hijo, [[Meshullam-fils-de-Berekhyah|Məshullām]]. Cuando Məshullām repara la muralla de Yəřūshālayim cerca de la Puerta del Pescado, es «*hijo de Bèřèkhyāh, hijo de Məshézavʾél*» (*Néhémie* 3:4). Cuando repara otra parte, delante de su propia sala, es de nuevo «*hijo de Bèřèkhyāh*» (*Néhémie* 3:30).
+@@ ad0daf4f
+## Una nieta casada en casa del adversario
+@@ 192b777a
+La tercera vez se trata de un matrimonio. La hija de Məshullām se casó con [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]], el hijo de [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] (*Néhémie* 6:18). Pero Tōviyyāh intenta detener la obra. La nieta de Bèřèkhyāh vive, pues, en la familia de un hombre a quien su padre, en la muralla, tiene en contra. El libro no dice si Bèřèkhyāh vivía todavía en ese momento.
+@@ d6950881
+(*Bèřèkhyāh* / בֶּרֶכְיָה). El nombre significa «Yāh bendice». *Yāh* es una forma corta de **YHWH**.
+@@ 8a15dc60
+## En medio de los cinco
+@@ 9931bf70
+Los hijos de [[Zerubbavel|Zəřubbāvèl]] se dan en dos grupos. Hay primero dos hijos varones y su hermana. Luego vienen otros cinco nombres, contados aparte: «*cinco*», dice el final del versículo (*1 Chroniques* 3:20). Bèřèkhyāh es el tercero de esos cinco. El texto no dice por qué se los separa. Quizá tenían otra madre. En la misma época vive otro [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], el padre del **nāvīʾ** Zəkhařyāh (*Zacharie* 1:1).
+@@ b2ce770a
+## Unas veces nombrado, otras omitido
+@@ 6a86c813
+Bèřèkhyāh es el padre de [[Zekharyah-le-naviʾ|Zəkhařyāh]]. El libro de su hijo lo nombra dos veces, el segundo año del reinado de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], cuando los exiliados han vuelto de Bāvèl (*Zacharie* 1:1 y 1:7).
+@@ 81b95496
+*Esdras* 5:1 presenta al mismo Zəkhařyāh de otra manera: «*hijo de ʿIddōʾ*». Bèřèkhyāh no está ahí. En hebreo, «hijo» puede significar nieto, e ʿIddōʾ es el abuelo. El texto no explica por qué falta el padre.
+@@ 98d00290
+(*Bèřèkhyāhū* / בֶּרֶכְיָהוּ) significa «Yāhū bendice». Yāhū es una forma corta de **YHWH**.
+@@ 05eca5e1
+## Ropa para los cautivos
+@@ 03d2c45a
+Bèřèkhyāhū es uno de los cuatro jefes de ʾÈfřayim que se niegan a retener a los prisioneros de Yəhūdāh (*2 Chroniques* 28:12). Los soldados dejan allí a los cautivos y el botín. Entonces se levantan unos hombres «*designados por su nombre*». Quizá son esos cuatro. ==Con el botín, visten a los que están desnudos==; les dan sandalias, de comer, de beber, y montan a los más débiles en asnos (*2 Chroniques* 28:15).
+@@ 78576a25
+(*Bèřèkhyāhū* / בֶּרֶכְיָהוּ). El nombre significa «Yāh bendice». Yāh es una forma corta de **YHWH**.
+@@ f743d7e2
+## El padre de un cantor
+@@ 358cafd0
+Dāwid ha hecho traer el arca, el cofre del compromiso con **ʾĔlohīm**, a Yəřūshālayim. Ella ha encontrado un lugar donde descansar. Ahora hacen falta hombres para cantar delante de ella.
+@@ 4ad4e428
+Tres cantores son puestos a la cabeza. [[Heman-le-chanteur|Hémān]] está en medio. A su derecha está [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el hijo de Bèřèkhyāhū (*1 Chroniques* 6:24 (6:39)). El texto remonta luego de padre en padre, desde Bèřèkhyāhū hasta Léwī, para decir de qué familia viene ʾĀsāf.
+@@ e8e2bb85
+## El día en que sube el arca
+@@ f49e56fc
+El nombre vuelve el día del traslado del arca. Los Ləwiyyim, los hombres de la tribu de Léwī, eligen a sus músicos: ʾĀsāf, «*hijo de Bèřèkhyāhū*», es uno de ellos (*1 Chroniques* 15:17). Tocará címbalos de bronce.
+@@ 78213904
+Unas líneas más adelante, un Bèřèkhyāh guarda la entrada junto al arca con [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh]]: son «*porteros para el arca*» (*1 Chroniques* 15:23). Es el mismo nombre, un poco más corto. ¿Es el padre de ʾĀsāf, u otro hombre? El texto no lo dice.
+@@ 3d260d92
+(*Béřī* / בֵּרִי). No es seguro el sentido de este nombre.
+@@ 8b99cf19
+## El cuarto de una gran familia
+@@ 24ce8562
+Béřī tiene diez hermanos. Su padre es [[Tsofaḥ|Tsōfaḥ]], de la tribu de ʾĀshéř (*1 Chroniques* 7:36). Su nombre es corto y solo se lee aquí. Se parece a Bəʾéřī, el nombre del padre del **nāvīʾ** Hōshéaʿ, un hombre que lleva la palabra de **YHWH** (*Osée* 1:1). Son dos personas diferentes, sin vínculo conocido.
+@@ 6113671f
+(*Bəřiʿāh* / בְּרִעָה). No se sabe qué significa este nombre. Para [[Beriʿah-fils-d-ʾEfrayim|otro Bəřīʿāh]], hijo de ʾÈfřayim, el texto lo oye como «en la desgracia» (*1 Chroniques* 7:23).
+@@ d89fb598
+## Los de Gath huyen
+@@ 892dec20
+Bəřiʿāh y [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]] son jefes de familia en ʾAyyālōn. Gath es una ciudad de los Pəlishtīm, hacia la llanura. Los dos hombres «*pusieron en fuga a los habitantes de Gath*» (*1 Chroniques* 8:13). El relato se detiene ahí: ni fecha, ni batalla.
+@@ 001d0655
+Los hombres de Gath habían matado a unos hijos de ʾÈfřayim, y fue después de ese duelo cuando el otro Bəřīʿāh recibió su nombre (*1 Chroniques* 7:21-23). El texto no une las dos historias. Luego son nombrados nueve hijos de nuestro Bəřiʿāh (*1 Chroniques* 8:14-16).
+@@ 12d6e231
+(*Bəřīʿāh* / בְּרִיעָה). No se sabe qué significa este nombre. En la tribu de ʾÈfřayim, un padre se lo da a su hijo porque hubo desgracia, *řāʿāh*, en su casa (*1 Chroniques* 7:23). Nada dice que este haya recibido el suyo por la misma razón.
+@@ eaee6478
+## Ya padre en la partida
+@@ 69ca2697
+Bəřīʿāh es el cuarto hijo de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Cuando la familia parte hacia Mitsřayim, ya tiene dos hijos varones, [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] y [[Malkiʾel|Malkīʾél]]. La lista los nombra con él (*Genèse* 46:17). Es raro: de todos los nietos de Yaʿăqov, solo Pèřèts y Bəřīʿāh aparecen en ella con hijos.
+@@ 7ee82d92
+## Tres clanes para una familia
+@@ f8c0d7c1
+A orillas del Yařdén, se cuenta «*el clan del Bəřīʿī*», y luego otros dos clanes, los de sus hijos (*Nombres* 26:44-45). De los cinco clanes de ʾĀshéř, tres vienen, pues, de él.
+@@ 02c8f53c
+*1 Chroniques* 7 continúa la lista de sus descendientes durante varias generaciones. Termina con jefes de familia y **gibbōřīm**, hombres dispuestos para el combate (*1 Chroniques* 7:30-40).
+@@ 99314dfd
+(*Bəřīʿāh* / בְּרִיעָה). El texto explica el nombre con un juego de sonidos: *Bəřīʿāh* se parece a *bəřāʿāh*, «en la desgracia».
+@@ 4d319526
+## El hijo de después del duelo
+@@ 2ea496d6
+[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] acaba de perder a unos hijos, matados por los hombres de Gath. Los llora mucho tiempo. Sus hermanos vienen a consolarlo.
+@@ 0e027550
+Luego va hacia su **ʾishshāh**. Ella espera un hijo y da a luz un varón. Su padre lo llama Bəřīʿāh, «*porque la desgracia estaba en su casa*» (*1 Chroniques* 7:23). ==El niño que nace lleva en su nombre la pena de su padre.==
+@@ 0fb19bcd
+En otras familias, tres hombres se llaman también Bəřīʿāh. Ningún relato explica su nombre.
+@@ 144086ee
+(*Bəřīʿāh* / בְּרִיעָה): no se sabe qué significa este nombre. Otro Bəřīʿāh recibe el suyo porque la desgracia, *řāʿāh*, entró en la casa de su padre (*1 Chroniques* 7:23).
+@@ 7b63e194
+## Demasiado pocos hijos
+@@ 0eedd6da
+Bəřīʿāh es el cuarto y último hijo de [[Shimʿi-fils-de-Gereshon|Shimʿī]] (*1 Chroniques* 23:10). Entre los Ləwiyyim, cada familia forma una casa y toma su parte del servicio. Pero Bəřīʿāh y su hermano [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] «*no tuvieron muchos hijos*». Los cuentan, pues, juntos, como una sola casa (*1 Chroniques* 23:11). Sus dos hermanos mayores no tienen ese problema.
+@@ 51b62f7a
+(*Bernikē* / Βερνίκη) es un nombre griego: *ferō*, llevar, y *nikē*, la victoria. «La que trae la victoria».
+@@ b241a398
+## ¿Quién es?
+@@ 965777ff
+Llega a Kaisareia con el rey [[Agrippas]], para saludar al nuevo gobernador, [[Festos|Fēstos]] (*Actes* 25:13). El texto da su nombre y nada más. No dice que sea la **ʾishshāh** del rey. El historiador Josefo, que vivía en la misma época, dice que es su hermana. Los dos son de la familia de los Hērōdēs.
+@@ bc47e90e
+## Tres veces presente, nunca oída
+@@ 0251f6bb
+Al día siguiente, entra con Agrippas en la sala de audiencias, «*con gran pompa*» (*Actes* 25:23). Traen a [[Shaʾul-de-Tarsos|Shāʾūl]] encadenado. Él habla largamente y se dirige al rey, nunca a ella.
+@@ ca984956
+Cuando ha terminado, el rey se levanta, luego el gobernador, luego Bernikē (*Actes* 26:30). Salen y discuten entre ellos: este hombre no merece ni la muerte ni la cárcel. Ella está, pues, entre los que lo dicen, pero el libro no le atribuye ninguna palabra a ella sola.
+@@ d1213314
+- Josefo, [*Antigüedades judías*, libro 19](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XIX), en la traducción inglesa de Whiston: es la hija del primer Agrippas, y la hermana del segundo.
+@@ 12443a93
+Este nombre solo nos llega por el griego del Nuevo Testamento: Βερνίκη.
+@@ f252ae1a
+(*Bésay* / בֵּסַי): no se sabe qué significa este nombre.
+@@ 299d9c8f
+## Una línea más arriba, una línea más abajo
+@@ 2b853af4
+La familia de Bésay sirve en el templo y vuelve de Bāvèl. En *Esdras*, cierra el versículo que empieza por [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Esdras* 2:49). En *Nehemías*, abre el versículo siguiente (*Néhémie* 7:52). El orden de las familias es, sin embargo, el mismo: solo ha cambiado el corte entre las líneas. Nadie más se llama Bésay en la Biblia.
+@@ 5cfa4e8e
+(*Bəsōdəyāh* / בְּסוֹדְיָה) significa quizá «en el secreto de Yāh», en el pequeño círculo de aquellos en quienes él confía. Yāh es una forma corta de **YHWH**.
+@@ b2539e2f
+## Su hijo en la puerta vieja
+@@ 96b43611
+Una puerta de Yəřūshālayim se llamaba la puerta de la Yəshānāh, «la vieja». Dos hombres la reparan juntos: [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] y [[Meshullam-fils-de-Besodeyah|Məshullām]], hijo de Bəsōdəyāh (*Néhémie* 3:6). El nombre de Bəsōdəyāh solo está escrito en este versículo. Nadie más lo lleva en la Biblia.
+@@ ec3ba5d3
+*BETH řa-FA* — el acento va en las sílabas en mayúsculas.
+@@ 4329448d
+(*Béth Řāfāʾ* / בֵּית רָפָא). El nombre está hecho de dos palabras: «casa de Řāfāʾ». *Béth*, la casa, abre muchos nombres de aldeas, como Béth Lèḥèm.
+@@ 4b7fee43
+## Un hombre o una aldea
+@@ 46023409
+[[ʾEshton|ʾÈshtōn]] «*engendró a Béth Řāfāʾ*», con otros dos hijos, [[Paseaḥ-fils-de-ʾEshton|Pāséaḥ]] y Təḥinnāh (*1 Chroniques* 4:12). Tomado al pie de la letra, es un hijo. Pero apenas se llama a un niño «casa de». Se trata más bien de una familia o de una aldea de Yəhūdāh nacida de ʾÈshtōn. No se sabe quién era Řāfāʾ.
+@@ 8d91c12b
+*BETH ʾEL* — el acento va en las sílabas en mayúsculas.
+@@ 83591ea4
+(*Béth-ʾÉl* / בֵּית־אֵל). Dos palabras que el hebreo mantiene separadas: *béth*, la casa de, y **ʾÉl**. ==La casa de **ʾÉl**.==
+@@ 0c63a21a
+Era una ciudad de las alturas, a unos buenos quince kilómetros al septentrión de Yəřūshālayim. Se la reconoce de ordinario en la aldea de Beitin.
+@@ 3ca537a8
+## Una tienda y un altar
+@@ 493e653d
+[[ʾAvřām]] acaba de llegar al país. Planta su tienda en la montaña, «*Béth-ʾÉl al occidente y [[ʿAi|ʿAy]] al oriente*». Construye un altar, e invoca el **shém** de **YHWH** (*Genèse* 12:8).
+@@ ea43c04a
+Después de su bajada a [[Mitsřayim]], vuelve exactamente allí, «*al lugar donde estaba su tienda al comienzo*» (*Genèse* 13:3-4). Cuando uno se ha extraviado, vuelve a veces al último lugar donde sabía orar.
+@@ f0044106
+## La noche de Yaʿăqov
+@@ 6d7c6f0f
+Su nieto [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] pasa por allí huyendo. Es de noche, toma una piedra para su cabeza, y duerme.
+@@ 8b6a6fc2
+Ve un *sullām* erguido sobre la tierra, cuya cima toca los **shāmayim**. Unos **malʾākhīm** de **ʾĔlohīm** suben y bajan por él (*Genèse* 28:12). ==Esta palabra, *sullām*, no vuelve en ningún otro lugar.== Se traduce «escalera». Está sacada de un verbo que dice la elevación.
+@@ a9c1f066
+Al despertar, tiene miedo: «*¡qué temible es este lugar! No es otra cosa que la casa de **ʾĔlohīm**, y esta es la puerta de los **shāmayim***» (*Genèse* 28:17). Levanta la piedra, derrama aceite sobre ella, y ==da al lugar su nombre==: Béth-ʾÉl. El versículo precisa: «*pero Lūz era el nombre de la ciudad, antes*» (*Genèse* 28:19).
+@@ 0e120c58
+En tiempos de [[ʾAvřām]], la ciudad se llamaba, pues, todavía Lūz. El relato emplea el nombre que sus lectores conocían.
+@@ e0a6ecb6
+## En qué se convirtió la casa
+@@ c3bad49d
+Siglos más tarde, el reino se desgarra. El rey Yāřovʿām instala ==un becerro de oro en Béth-ʾÉl==, y otro en Dān (*1 Rois* 12:28-29). La casa de **ʾÉl** se convierte en «*un santuario de rey*». Es lo que el sacerdote del lugar responde a ʿĀmōs, al echarlo (*Amos* 7:13).
+@@ 0f96ac89
+El mismo nombre, la misma colina. ==Un lugar no conserva por sí solo lo que su nombre promete.==
+@@ ba471173
+Los que pasan por allí: [[ʾAvřām]], luego [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. La ciudad de enfrente: [[ʿAi|ʿAy]].
+@@ 683aee30
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La ciudad es nombrada allí más de setenta veces, y *sullām* una sola.
+@@ b60aace6
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בֵּית־אֵל: el nombre antiguo, Lūz, y el lugar de culto.
+@@ db30aae8
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la palabra סֻלָּם: una palabra empleada una sola vez, sacada del verbo «elevar».
+@@ 0f119eb3
+- [«Bethel», *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bethel), 11.ª edición, 1911: el sitio, su distancia de Yəřūshālayim, y las extrañas rocas que lo rodean.
+@@ 16417f8b
+El nombre se escribe en dos palabras, pero los diccionarios lo cuentan como un solo nombre, con un solo número (*Genèse* 12:8).
+@@ 369b4e6a
+(*Bətsalʾél* / בְּצַלְאֵל) significa «a la sombra de **ʾÉl**», es decir, bajo la protección de Dios.
+@@ 53679ffb
+## El nombre del artesano del desierto
+@@ e26ea31a
+Solo otro hombre se llama así en la Biblia. Es [[Betsalʾel|el artesano]] que trabaja el oro, la plata, el bronce, la piedra y la madera para el santuario del desierto, en tiempos de Moshèh (*Exode* 31:2-5). El segundo Bətsalʾél vive después del regreso de Bāvèl. Es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Se conoce su nombre porque se casó con una extranjera (*Esdras* 10:30). No se sabe cuál era su oficio.
+@@ d4cfc105
+Tres piezas, y una frase: *b-* (בְּ), ==en==; *tsél* (צֵל), ==la sombra==; y **ʾÉl**. *Bətsalʾél*: ==en la sombra de **ʾÉl**==.
+@@ 50a0a90f
+Hay que estar en el desierto para oírlo. En mitad del día, la sombra no es una falta de luz: es ==el lugar donde se puede vivir==. Estar en la sombra de alguien es estar bajo su custodia. «*El que habita en el* **séthèř** *de ʿÈlyōn pasa la noche a la sombra de Shadday*» (*Psaumes* 91:1); «**YHWH** *es tu sombra, a tu mano derecha*» (*Psaumes* 121:5).
+@@ aaf7d991
+## Llamado por su nombre
+@@ 36129e40
+**YHWH** dice a Moshèh: «*mira: he llamado por su* **shém** *a Bətsalʾél, hijo de ʾŪřī, hijo de Ḥūř, de la tribu de Yəhūdāh*» (*Exode* 31:2). No es un **nāvīʾ**, ni un **kohén**, ni un jefe. Es ==un artesano==. Y la fórmula es la que *Isaías* empleará para [[Yisřāʾél]] (43:1) y para [[Kōřèsh]] (45:3-4): llamar por el **shém** (*qāřāʾ və-shém*).
+@@ 62ab19fc
+«*Lo he llenado de la* **řūaḥ** de **ʾĔlohīm**, *de* **ḥokhmāh**, *de discernimiento, de* **daʿath** *y de toda obra*» (*wā-ʾămalléʾ ʾothō řūaḥ ʾĔlohīm bə-ḥokhmāh ū-vi-thvūnāh ū-və-daʿath ū-və-khol məlāʾkhāh* / וָאֲמַלֵּא אֹתוֹ רוּחַ אֱלֹהִים בְּחָכְמָה וּבִתְבוּנָה וּבְדַעַת וּבְכָל מְלָאכָה), *Exode* 31:3.
+@@ 4e6d5d73
+Mira las palabras. La **ḥokhmāh** es ==la competencia que hace llegar a término== — la que tienen el tejedor y el herrero, no el pensador. La *təvūnāh* es de la raíz de la **bīnāh**, ==separar entre==. La **daʿath** ==conoce desde dentro==. Y *məlāʾkhāh*, la obra, es la palabra misma que *Genèse* 2:2 emplea para ==la obra de **ʾĔlohīm**== que él acaba el séptimo día.
+@@ a4b65e92
+La **řūaḥ** de **ʾĔlohīm** llena aquí a un hombre ==para que sepa trabajar el oro, la plata y el bronce, tallar la piedra y esculpir la madera== (*Exode* 31:4-5). Es la misma expresión que en *Genèse* 1:2.
+@@ 520a8b24
+## Lo que hicieron sus manos
+@@ 43d8cb98
+Recibe como compañero a ʾOhŏlīʾāv, de la tribu de [[Dān]]. Y recibe un don más: ==el de enseñar== (*ū-le-hōřoth*, *Exode* 35:34), de la raíz que da *Tōřāh*. No construye solo; ==hace construir==.
+@@ 71a0e251
+Hace con sus manos la caja del arca, de madera de acacia, dos codos y medio (*Exode* 37:1). Y el texto resume todo su trabajo en una frase: «*hizo todo lo que* **YHWH** *había ordenado a Moshèh*» (*Exode* 38:22). ==La orden fue dada a otro; es él quien la hizo tenerse en pie.==
+@@ 881fff74
+## Lo que queda de él
+@@ a7b4e4b3
+Varios siglos más tarde, el altar de bronce ==que Bətsalʾél había hecho== está todavía allí, delante del *Mishkān*, en [[Givʿōn]]. [[Shelomoh|Shəlomoh]] y todo el **qāhāl** vienen a buscarlo allí (*2 Chroniques* 1:5). El texto ==designa el altar por el que lo hizo==: no el altar de Moshèh, ni el altar del desierto, sino el altar que hizo Bətsalʾél.
+@@ ccabd0b0
+Otro Bətsalʾél aparece a la vuelta del exilio, en una lista (*Esdras* 10:30).
+@@ cc417bff
+Su linaje: [[ʾUri-fils-de-Ḥur|ʾŪřī]], su padre; [[Ḥur-de-Yehudah|Ḥūř]], su abuelo, de la tribu de [[Yehudah|Yəhūdāh]].
+@@ 6d2c1c36
+El que recibe la orden: [[Mosheh|Moshèh]]. El que vuelve a encontrar su altar: [[Shelomoh|Shəlomoh]], en [[Givʿōn]].
+@@ 89a37142
+**ḥokhmāh**, **bīnāh** y **daʿath**, por aquello de lo que está lleno. **řūaḥ**, por lo que lo llena.
+@@ 60879dc2
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí nueve veces: ocho para el artesano, seis de ellas en el *Éxodo*, y una para el hombre de *Esdras* 10:30.
+@@ d59f0270
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בְּצַלְאֵל: «en la sombra, bajo la protección de **ʾÉl**». Relacionan el nombre con el de un rey de Gaza citado por los asirios, *Ṣil-Bêl*, «la sombra de Bel».
+@@ f2507ed7
+(*Bétsāy* / בֵּצָי): no se sabe qué significa este nombre.
+@@ ad5e0504
+## Trescientos veintitrés, o veinticuatro
+@@ 2068b902
+La familia de Bétsāy vuelve de Bāvèl con Zəřubbāvèl. *Esdras* 2:17 cuenta 323 hombres, *Néhémie* 7:23 cuenta uno más. El orden también cambia. En *Esdras*, Bétsāy viene antes que [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. En *Nehemías*, viene después de él. Cuando el pueblo firma más tarde un compromiso, los nombres de Ḥāshum y de [[Betsay-chef-du-peuple-sous-Neḥemyah|Bétsāy]] siguen uno al lado del otro (*Néhémie* 10:19 (10:18)).
+@@ 67a61e30
+(*Bétsāy* / בֵּצָי). No se sabe qué significa este nombre.
+@@ cb7846d0
+## Nada el día de descanso
+@@ 84cfa5b2
+Bétsāy es el decimoséptimo de los jefes del pueblo, después de [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Néhémie* 10:19 (10:18)). Una familia [[Betsay-ancêtre-d-une-famille-du-premier-retour|Bétsāy]], de 323 hombres, había vuelto de Bāvèl en el primer regreso (*Esdras* 2:17). Quizá él es su jefe.
+@@ 1d3bbb07
+Promete con los demás no comprar nada el día del *shabbāth*, aunque mercaderes de otros pueblos vengan a vender grano (*Néhémie* 10:32 (10:31)). Más tarde, sin embargo, Nəḥèmyāh encontrará vendedores de pescado en la ciudad, en ese día (*Néhémie* 13:16).
+@@ dc292849
+(*Bètsèř* / בֶּצֶר) significa «fortaleza», un lugar donde no se puede entrar.
+@@ 588c4774
+## El hombre y la ciudad del desierto
+@@ ea34b510
+Bètsèř es el sexto hijo de [[Tsofaḥ|Tsōfaḥ]], en la tribu de ʾĀshéř (*1 Chroniques* 7:37).
+@@ 791a06f6
+Una ciudad lleva el mismo nombre, muy lejos de allí, al otro lado del Yařdén, en la meseta de Řəʾūvén. Es una de las ciudades de refugio: el que ha matado a alguien sin querer puede correr allí y seguir con vida (*Josué* 20:8-9). Nada indica un vínculo entre la ciudad y este hombre.
+@@ 6ec178e1
+(*Bəthūʾél* / בְּתוּאֵל). No se sabe qué significa este nombre. Una ciudad de la tribu de Shimʿōn lo lleva también (*1 Chroniques* 4:30).
+@@ f5172fd5
+## El octavo hijo
+@@ 99eecb3d
+Bəthūʾél es el último de los ocho hijos de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] y de [[Milkah|Milkāh]]. Es un ʾĂřammī, un hombre de ʾĂřām. Desde la lista de los nacimientos, el texto se detiene en él para añadir: «*Bəthūʾél engendró a Řivqāh*» (*Genèse* 22:23). Se comprende por qué dos capítulos más adelante.
+@@ bf6f7f81
+## La petición de matrimonio
+@@ 926f3b75
+El servidor de [[ʾAvraham|ʾAvřāhām]] busca una **ʾishshāh** para [[Yitsḥaq|Yitsḥāq]]. Junto al pozo, una muchacha le da de beber, a él y a sus camellos. Él pregunta de quién es hija. «*Soy la hija de Bəthūʾél*», responde [[Rivqah|Řivqāh]] (*Genèse* 24:24).
+@@ f54d0fa8
+En la casa, es sobre todo el hermano de ella, [[Lavan|Lāvān]], quien recibe al visitante. ==Bəthūʾél solo habla una vez, y su hijo es nombrado antes que él==: «*La cosa viene de **YHWH**, no podemos decirte nada, ni **řaʿ** ni **tōv***», ni mal ni bien (*Genèse* 24:50).
+@@ 3ef8134a
+Después, no se lo vuelve a ver. Los regalos van al hermano y a la madre (*Genèse* 24:53). Son ellos también quienes quisieran retener a Řivqāh unos días más. El texto no explica este silencio del padre.
+@@ dd233b18
+## Una casa a la que se vuelve
+@@ 6e7f8178
+Una generación más tarde, Yitsḥāq envía a su hijo Yaʿăqov a Paddan ʾĂřām, «*a la casa de Bəthūʾél, padre de tu madre*» (*Genèse* 28:2). Debe encontrar allí una **ʾishshāh** entre las hijas de Lāvān.
+@@ 2568777c
+(*Bévay* / בֵּבַי): no se sabe qué significa este nombre. No parece hebreo.
+@@ 56648c35
+## Una familia de seiscientos hombres
+@@ 963d7eb2
+Los hijos de Bévay vuelven de Bāvèl con Zəřubbāvèl. Son 623 según *Esdras* 2:11, y 628 según *Néhémie* 7:16. Cinco hombres separan las dos copias de la lista. No se sabe cuál tiene razón.
+@@ 890b2c3b
+## Veintiocho hombres con ʿÈzřāʾ
+@@ d2e6c42a
+En la segunda partida, la familia solo envía a veintiocho hombres. Es el más pequeño de los grupos cuyo número se da. Su jefe es [[Zekharyah-fils-de-Bevay|Zəkhařyāh]], y su padre se llama también [[Bevay-pere-de-Zekharyah|Bévay]], como el antepasado (*Esdras* 8:11). Se daba, pues, todavía ese nombre en la familia. Más tarde, cuatro hombres de Bévay son nombrados porque se casaron con extranjeras. [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]] es el primero (*Esdras* 10:28).
+@@ ec6c8c04
+(*Bévay* / בֵּבַי). No se sabe qué significa este nombre. Viene quizá de una lengua distinta del hebreo.
+@@ 4679d480
+## Una familia que volvió en dos veces
+@@ 8463d43e
+Bévay es el octavo de los jefes del pueblo en el compromiso escrito, después de [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]] (*Néhémie* 10:16 (10:15)).
+@@ 3e2be0ba
+La familia [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] había vuelto de Bāvèl con 623 hombres (*Esdras* 2:11). Mucho tiempo después, otros veintiocho hacen el viaje con ʿÈzřāʾ (*Esdras* 8:11). El Bévay del documento es quizá su jefe, o un hombre que firma por todos ellos.
+@@ ba68b4b0
+## El mismo nombre que su familia
+@@ c59b9ec1
+«*De los hijos de Bévay: Zəkhařyāh, hijo de Bévay*» (*Esdras* 8:11). El nombre vuelve dos veces en la frase. La primera vez, es [[Bevay-ancêtre-d-une-famille-du-premier-retour|el antepasado]] de toda la familia. La segunda, es el padre del jefe, [[Zekharyah-fils-de-Bevay|Zəkhařyāh]].
+@@ c0f95ef0
+El padre llevaba quizá el nombre del antepasado. O bien «hijo de Bévay» significa dos veces lo mismo: descendiente de Bévay. El texto no decide.
+@@ 65b57593
+*be-ʾEŘ la-ḤAI řo-ʾI* — el acento va en las sílabas en mayúsculas.
+@@ 9dc3a26d
+(*Bəʾéř Laḥay řoʾī* / בְּאֵר לַחַי רֹאִי). Un nombre en tres piezas: *bəʾéř*, ==el pozo==; *laḥay*, ==del Viviente==; *řoʾī*, ==que me ve==.
+@@ a7b2b6c5
+==El pozo del Viviente que me ve.== Es la lectura más sencilla del texto, tal como está vocalizado. Pero la frase de [[Hāgāř]] que lo explica es oscura, y se puede oír también: el pozo de «*el que me ve vive*». Otros piensan que el nombre es más antiguo que el relato, y que su primer sentido se ha perdido.
+@@ 216753f9
+Hay que medir lo que ocurre allí. Una **shifḥāh** venida de [[Mitsřayim]], encinta, en fuga, ==da un **Shém** a **YHWH**==: «*llamó el **Shém** de **YHWH** que le hablaba: tú eres **ʾÉl Řŏʾī***» (*Genèse* 16:13). En otros lugares, los patriarcas dan, por él, nombre a un lugar (*Genèse* 22:14) o a un *mizbéaḥ* (*Genèse* 33:20). Ella es a él a quien da nombre.
+@@ 33cdb951
+El lugar recibe su nombre después: «*por eso se llamó al pozo Bəʾéř Laḥay Řoʾī*» (*Genèse* 16:14). ==Se llamó==: el texto no dice que fuera ella. Lo que ella dijo sola, otros lo repitieron.
+@@ fa99ea1b
+El pozo conserva, pues, ==la huella de un encuentro== que nadie vio. El relato no muestra allí ningún *mizbéaḥ*. Solo queda el nombre.
+@@ e769cfad
+Y el corpus vuelve allí dos veces. [[Yitsḥāq]] viene de allí cuando ve llegar a Řivqāh (*Genèse* 24:62), y allí se instala después de la muerte de su padre (*Genèse* 25:11). ==El hijo de la promesa vive allí donde la sirvienta en fuga había sido vista.==
+@@ 1080e99e
+De dónde le viene su nombre: de [[Hāgāř]], y del **Shém** que ella dio, **ʾÉl Řŏʾī**.
+@@ 2da4d583
+Dónde se encuentra: entre [[Qādésh]] y [[Bāřèd]], en el camino de [[Shūř]] (*Genèse* 16:7 y 16:14). No se sabe dónde estaba [[Bāřèd]], así que el lugar exacto del pozo se ha perdido.
+@@ 84a05ded
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El pozo es nombrado allí tres veces: *Genèse* 16:14, 24:62 y 25:11.
+@@ ead00ac0
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, páginas 288 y 289. Da las dos lecturas del nombre, dice que la frase de 16:13 es oscura y quizá está dañada, y que [[Bāřèd]] es desconocido.
+@@ cf8a75a3
+Bəʾéř laḥay řoʾī
+@@ d6463d55
+El nombre se escribe en tres palabras, pero los diccionarios lo cuentan como un solo nombre, con un solo número (*Genèse* 16:14).

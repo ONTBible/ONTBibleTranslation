@@ -1,0 +1,44 @@
+# ʿĂdāyāh, hijo de Yōyāřīv
+
+## Pronunciación
+
+*ʿa-da-YA* — el acento va en *YA*.
+
+- *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
+- *h*: al final de la palabra, no se oye.
+
+## El shém
+
+(*ʿĂdāyāh* / עֲדָיָה) significa «**YHWH** se ha adornado», como quien se pone una joya.
+
+## Un antepasado a medio camino
+
+[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], de la tribu de Yəhūdāh, es uno de los jefes que viven en Yəřūshālayim después de la vuelta de Bāvèl. El versículo remonta su familia a lo largo de siete nombres. ʿĂdāyāh es el cuarto partiendo de él (*Nehemías* 11:5). Un [[ʿAdayah-fils-de-Yeroḥam|kohén del mismo nombre]] vive en Yəřūshālayim en esa época y aparece en el mismo capítulo (*Nehemías* 11:12). No es ni la misma tribu ni la misma generación.
+
+## Ver también
+
+Su casa: [[Yoyariv-fils-de-Zekharyah|Yōyāřīv]], su padre.
+
+Su hijo: [[Ḥazayah|Ḥăzāyāh]].
+
+## El mismo nombre
+
+Otras cinco personas lo llevan.
+
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh de la primera familia de Bānī]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh de la segunda familia de Bānī]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh, hijo de Shimʿī]]
+- [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh, hijo de Yəřoḥām]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh, padre de Yədīdāh]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עֲדָיָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · עֲדָיָה
+
+Varias personas llevan este nombre; el número 5718 es el de todas ellas.

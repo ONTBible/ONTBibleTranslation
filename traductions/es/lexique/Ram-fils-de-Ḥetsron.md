@@ -1,0 +1,54 @@
+# Řām, hijo de Ḥètsřōn
+
+## Pronunciación
+
+*ŘAM* — una sola sílaba.
+
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+- *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
+
+## El shém
+
+(*Řām* / רָם). El nombre significa «elevado», «alto».
+
+## El tercero de una lista de diez
+
+El libro de *Rut* se cierra con una lista de padres e hijos. Parte de Pèřèts, hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], y llega a Dāwid en diez nombres. Řām es el tercero: «*Ḥètsřōn engendró a Řām, y Řām engendró a ʿAmmīnādāv*» (*Rut* 4:19).
+
+No tiene historia propia, pero sus descendientes sí la tienen. Su nieto [[Naḥshon|Naḥshōn]] es el jefe de los hijos de Yəhūdāh (*1 Crónicas* 2:10). Más abajo en la misma lista viene Boʿaz, el marido de Řūth.
+
+## Entre dos hermanos
+
+*1 Crónicas* 2:9 da a [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] tres hijos: Yəřaḥməʾél, Řām y Kəlūvāy. Řām no es, pues, el primogénito. Sin embargo, es por él por quien pasa la familia de Dāwid, y el libro comienza por sus descendientes. El primogénito, Yəřaḥməʾél, tiene también un hijo al que llama Řām (*1 Crónicas* 2:25). El tío y el sobrino llevan el mismo nombre.
+
+## Hasta Yéshūaʿ
+
+*Mateo* 1:3-4 retoma esta lista para presentar a la familia de Yéshūaʿ. *Lucas* 3:33 hace lo mismo remontando de hijo a padre. En griego, el nombre pasa a ser Aram en *Mateo*. En *Lucas*, no todas las ediciones del texto griego lo escriben igual.
+
+## Ver también
+
+Su casa: [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], su padre.
+
+Sus hermanos: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] y [[ʾAshḥur|ʾAshḥūř]].
+
+Su hijo: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]].
+
+## El mismo nombre
+
+Otras dos personas lo llevan.
+
+- [[Ram-de-la-famille-d-ʾElihuʾ|Řām de la familia de ʾĔlīhūʾ]]
+- [[Ram-fils-de-Yeraḥmeʾel|Řām, hijo de Yəřaḥməʾél]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí cuatro veces.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada רָם.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 7410.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · רָם
+
+Varias personas llevan este nombre; el número 7410 es el de todas ellas.

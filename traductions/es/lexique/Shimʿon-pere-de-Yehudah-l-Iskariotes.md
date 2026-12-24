@@ -1,0 +1,58 @@
+# Shimʿōn, padre de Yəhūdāh el Iskariōtēs
+
+## Pronunciación
+
+*shim-ʿON* — el acento va en *ʿON*.
+
+- *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
+- *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
+- *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
+- *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
+
+## El shém
+
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Bajo la forma griega hay un nombre hebreo hecho con *shāmaʿ*, oír. Léʾāh se lo da a su segundo hijo porque **YHWH** la ha oído (*Génesis* 29:33).
+
+## El padre del que entregó a Yéshūaʿ
+
+Shimʿōn no aparece nunca él mismo. *Juan* lo cita para decir de qué Yəhūdāh habla: «*Yəhūdāh, hijo de Shimʿōn Iskariōtēs*» (*Juan* 6:71). Es el discípulo que va a entregar a Yéshūaʿ, y *Juan* lo anuncia desde ese versículo.
+
+Su nombre vuelve en la última cena. Yéshūaʿ moja un trozo de pan y se lo tiende a «*Yəhūdāh, hijo de Shimʿōn Iskariōtēs*» (*Juan* 13:26). Yəhūdāh lo toma y sale a la noche. Los otros libros no nombran a este padre.
+
+## ¿De quién es el apodo?
+
+Se suele llamar al hijo «el Iskariōtēs», y *Juan* también lo hace (*Juan* 12:4). Pero en griego, en *Juan* 6:71 y 13:26, el apodo se refiere al padre. Era, pues, de toda la familia.
+
+A menudo se ve en él el hebreo *ʾīsh Qəřiyyōth*, «hombre de Qəřiyyōth», una ciudad del mediodía de Yəhūdāh. El padre y el hijo vendrían de allí. Este sentido se discute, y el texto no lo explica.
+
+## Ver también
+
+Su hijo: [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]].
+
+## El mismo nombre
+
+Otras once personas lo llevan.
+
+- [[Shimʿon-de-Kurene|Shimʿōn de Kurēnē]]
+- [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn de la familia de Ḥāřim]]
+- [[Shimʿon-appelé-Niger|Shimʿōn, llamado Niger]]
+- [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, hijo de Yaʿăqov]]
+- [[Shimʿon-fils-de-Yehudah|Shimʿōn, hijo de Yəhūdāh]]
+- [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn, hermano de Yéshūaʿ]]
+- [[Shimʿon-le-Zele|Shimʿōn, el Celoso]]
+- [[Shimʿon-le-lepreux|Shimʿōn, el leproso]]
+- [[Shimʿon-le-magicien|Shimʿōn, el mago]]
+- [[Shimʿon-le-tanneur|Shimʿōn, el curtidor]]
+- [[Shimʿon-le-tsaddiq|Shimʿōn, el tsaddīq]]
+
+## Cómo lo sabemos
+
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario griego, número 4613.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · שִׁמְעוֹן
+
+El Nuevo Testamento está en griego y solo escribe este nombre así: Σίμων. El hebreo que se da aquí es el nombre que está detrás.

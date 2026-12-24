@@ -1,0 +1,34 @@
+# Néřī
+
+## Pronunciación
+
+*ne-ŘI* — el acento va en *ŘI*.
+
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+
+## El shém
+
+(*Néřī* / נֵרִי | *Nēri* / Νηρί). El texto griego transcribe un nombre hebreo hecho con *néř*, la lámpara. Significa «mi lámpara», o bien es una forma corta de *Néřiyyāh*, «lámpara de Yāh». Yāh es una forma corta de **YHWH**.
+
+## El padre que Lucas da a Shəʾaltīʾél
+
+¿Quién era el padre de [[Sheʾaltiʾel|Shəʾaltīʾél]]? *1 Crónicas* 3:17 lo pone entre los hijos del **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]], el rey llevado a Bāvèl. *Mateo* 1:12 dice lo mismo.
+
+*Lucas* escribe: «*de Shəʾaltīʾél, de Néřī*» (*Lucas* 3:27). Según él, la familia no pasa, pues, por los reyes de Yəhūdāh. El texto no explica esta diferencia.
+
+## Ver también
+
+Su casa: [[Malki-fils-d-Addi|Malkī]], su padre.
+
+Su hijo: [[Sheʾaltiʾel|Shəʾaltīʾél]].
+
+## Cómo lo sabemos
+
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario griego, número 3518.
+
+## Source
+
+— · נֵרִי
+
+El Nuevo Testamento está en griego y solo escribe este nombre así: Νηρί. El hebreo que se da aquí es el nombre que está detrás.

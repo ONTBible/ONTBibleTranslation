@@ -1,0 +1,150 @@
+@@ 1de42450
+Un campamento en un desierto. Hay que construir la morada adonde **YHWH** vendrá en medio del pueblo: tablones de acacia, cortinas de lino, **kəřūvīm** de oro, una lámpara con cálices en flor de almendro. El hombre elegido para dirigir la obra se llama Bətsalʾél. Es un artesano.
+@@ 5a31ae51
+**YHWH** dice de él a [[Mosheh|Moshèh]]: «*lo he llenado de **Řūaḥ** de **ʾĔlohīm**, en ḥokhmāh, en təvūnāh y en **daʿath***». Y nombra los trabajos: el oro, la plata y el bronce, la piedra que se talla, la madera que se esculpe (Exode 31:3-5).
+@@ 854581ed
+La palabra que se suele traducir por «sabiduría» nombra, pues, aquí ==una mano que sabe hacer==. Eso es, ante todo, la ==ḥokhmāh== (*ḥokhmāh* / חָכְמָה): ==el saber que lleva las cosas a buen término==.
+@@ 3fe47b13
+## Quién la tiene
+@@ 35c776ba
+- ==Las mujeres que hilan.== Para esa misma morada, hilan «*en ḥokhmāh*» el pelo de cabra (Exode 35:26).
+@@ 1628020c
+- ==El fundidor de bronce.== Ḥīřām, hijo de una viuda, viene de Tsoř a trabajar para Shəlomoh. Está lleno de ḥokhmāh, de *təvūnāh* y de **daʿath** (1 Rois 7:14), las tres palabras de Bətsalʾél, en el mismo orden.
+@@ ecec854c
+- ==Los marineros.== En la tempestad, dan vueltas y se tambalean como un hombre ebrio, «*y toda su ḥokhmāh es tragada*» (Psaumes 107:27). Su oficio ya no les sirve de nada.
+@@ bc703fb5
+- ==Una mujer en una ciudad sitiada.== Les habla a todos «*con su ḥokhmāh*», y el ejército levanta el sitio (2 Samuel 20:22).
+@@ c4e37d5f
+Nosotros tenemos dos palabras, «sabiduría» y «habilidad», y las ponemos en dos mundos: la mente por un lado, las manos por el otro. ==El hebreo solo tiene una para las dos.==
+@@ 3e8dc99d
+## Mishlé, o el arte de conducir la propia vida
+@@ dd2e9a9a
+Es en *Mishlé*, los Proverbios, donde más vuelve la palabra: 39 veces de 149. El libro habla de justicia y de rectitud, y habla también de cuentas, de trabajo, de ira, de la lengua que se refrena. Leído con Bətsalʾél en mente, cambia de color: ==conducir la propia vida se vuelve en él un oficio==, que se aprende y en el que se progresa.
+@@ c76c913a
+Se puede entonces relacionar la ḥokhmāh con **tōv**. Una es el gesto, el otro es lo que se constata cuando el gesto ha dado en el blanco. El texto no hace él mismo esa relación; es la ONT quien la propone.
+@@ feabad1d
+## La primera de las seis
+@@ 542898af
+Sobre el rey prometido reposa la **Řūaḥ** de **YHWH**, y ella trae seis capacidades (Ésaïe 11:2). La ==ḥokhmāh== abre la lista, y **bīnāh** la acompaña: ==lograr y discernir==, dos cosas distintas, y hacen falta las dos.
+@@ c30edfe7
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 149 veces: 39 en los Proverbios, 28 en el Eclesiastés, 18 en Job.
+@@ fa31a3d4
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada חָכְמָה. Empiezan por la habilidad de los artesanos y de los marineros, y luego vienen la administración, la prudencia y la sabiduría religiosa.
+@@ 0ffcfde3
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la raíz חכם: la palabra se encuentra también en ugarítico, en arameo y en árabe.
+@@ c468115e
+- ==La Septuaginta==, la traducción griega antigua, por la alineación hebreo-griego del proyecto MACULA. En 124 usos comparados, escribe *sofia* 116 veces. La alineación es automática: se puede confiar en ella para una cuenta de conjunto, no para un versículo solo.
+@@ 9985d845
+Baja a una cueva, apaga la luz, espera. Al cabo de un rato, ya no es una sala oscura: es ==un espacio sin bordes==. Ya no sabes si puedes extender el brazo.
+@@ 8d626484
+El libro del Éxodo cuenta eso de un país entero. [[Mosheh|Moshèh]] extiende la mano, y durante tres días hay «*un ḥoshèkh que se palpa*». «*Ya no se vieron unos a otros, y nadie se levantó de su lugar*» (Exode 10:21-23). Eso es el ==ḥoshèkh== (*ḥoshèkh* / חֹשֶׁךְ): ==ya no se distingue nada, y ya no se puede hacer nada==.
+@@ af334672
+## Antes de que nada esté separado
+@@ 133985c3
+La palabra está ahí desde la segunda frase de la Biblia: «*y ḥoshèkh sobre la faz del* təhōm», las aguas profundas (Genèse 1:2). Nada tiene todavía contorno.
+@@ 30747bab
+Luego viene la *ʾōř*. Y mira bien lo que hace **ʾĔlohīm**: ==no suprime el ḥoshèkh==. ==Separa== la *ʾōř* y el ḥoshèkh, y le da un nombre a cada uno. «*Y al ḥoshèkh lo llamó noche*» (Genèse 1:4-5). Lo que se extendía por todas partes recibe un lugar y un nombre. La noche alterna ahora con el día.
+@@ 5b70cb94
+## ¿Es una potencia del mal?
+@@ 44489896
+A menudo tenemos en la cabeza dos reinos en guerra, la luz contra las tinieblas. Aquí no hay combate. Un versículo lo dice de la manera más nítida: «*yo modelo la* ʾōř *y creo el ḥoshèkh… yo, **YHWH**, hago todo eso*» (Ésaïe 45:7). ==No es el reino de ningún otro.==
+@@ 098d9c84
+La palabra, sin embargo, no es neutra. Los poetas le dan gestos: cubre la tierra (Ésaïe 60:2), reclama un día maldito (Job 3:5). Dice la angustia, la cárcel, la muerte. ʾIyyōv llama al país de los muertos una tierra «*sin orden*», donde hasta la claridad es como la noche (Job 10:21-22).
+@@ 87685f86
+## El día que se vuelve noche
+@@ c17f2b30
+Los **nəvīʾīm** se sirven de ella para el día en que **YHWH** viene a juzgar. Lo esperaban como una fiesta, y ʿĀmōs responde: «*es ḥoshèkh, y no* ʾōř» (Amos 5:18). Para un lector que ha guardado en la memoria la primera página, la imagen es fuerte: ==el mundo vuelve a ser lo que era antes de ser separado==.
+@@ 52ae5f46
+Un salmo tiene la última palabra: «*ni siquiera el ḥoshèkh es oscuro para ti, y la noche alumbra como el día*» (Psaumes 139:12).
+@@ 2419dcdc
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 80 veces: 23 en Job, 14 en Isaías, 11 en los Salmos.
+@@ 2f69f8aa
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada חֹשֶׁךְ. Separan la oscuridad misma, los lugares escondidos y los sentidos figurados: angustia, juicio, ignorancia, mal.
+@@ 8fc5108f
+- ==La Septuaginta==, la traducción griega antigua, por la alineación hebreo-griego del proyecto MACULA. En 70 usos comparados, escribe *skotos*, «tinieblas», 68 veces. La alineación es automática: se puede confiar en ella para una cuenta de conjunto, no para un versículo solo.
+@@ 810de77e
+Está ver, y está ==mantener la mirada en algo hasta que ese algo se abra==.
+@@ ccd20750
+Conocemos la diferencia sin nombrarla. Se puede mirar un rostro y no saber nada de él; se puede mirarlo de otro modo, y leer en él lo que no dice. No es una cuestión de agudeza visual — es ==otra manera de mirar==.
+@@ 6d315386
+El hebreo tiene dos palabras donde el español solo suele tener una.
+@@ 7cbf06b9
+**Ḥozèh** (חֹזֶה) viene de *ḥāzāh* (*ḥāzāh* / חָזָה) — ==contemplar, percibir en la visión==. En arameo, este verbo es la palabra de todos los días para «ver». En hebreo es mucho menos corriente, y casi siempre está en poemas o en visiones. Bilʿām dice así de sí mismo que «*contempla la visión de Shadday*» (*Nombres* 24:4).
+@@ 7a2dd6b0
+También puede servir para una elección que pide discernimiento: Yithřō le dice a [[Moshèh]] que «*discierna entre todo el pueblo*» hombres de valor (*Exode* 18:21). ==No es un vistazo. Es una mirada que se queda.==
+@@ 66f0eb0e
+## Tres palabras en un versículo
+@@ 10a20085
+Al final de la vida de Dāwid, el cronista remite a sus fuentes, y le da a cada uno su título: «*las palabras de Shəmūʾél el **řoʾèh**, las palabras de Nāthān el **nāvīʾ**, las palabras de Gād el **ḥozèh***» (*1 Chroniques* 29:29).
+@@ 53c6b01f
+Las tres palabras están ahí, una al lado de otra, y el texto no dice qué las separa. Un mismo hombre puede llevar dos: Gād es «*el **nāvīʾ**, el **ḥozèh** de Dāwid*» (*2 Samuel* 24:11). Y a ʿĀmōs lo llama **ḥozèh** el sacerdote que quiere echarlo (*Amos* 7:12).
+@@ 3f0fffe4
+## Lo que lo separa del řoʾèh
+@@ 1d39d9e5
+El texto no lo dice, y se discute.
+@@ 71179110
+- ==Quizá nada.== *Ésaïe* 30:10 los pone en paralelo, como a dos vecinos: «*a los* řoʾīm *les dicen: no vean; y a los* ḥozīm *les dicen: no contemplen para nosotros cosas rectas*». Los diccionarios modernos los tienen por sinónimos.
+@@ 4f5259e0
+- ==Quizá la mirada.== Malbim, en el siglo XIX, parte de los dos verbos. *Ḥāzāh* se dice de lo que se ve con los ojos de dentro, y el **ḥozèh** contempla lo que **YHWH** muestra. El **řoʾèh**, en cambio, ve con sus ojos de carne lo que pasa entre la gente.
+@@ 5a6249f2
+Muchos versículos van en el sentido de Malbim. *Ḥāzāh* da *ḥāzōn*, la visión, la primera palabra del libro de Yəshaʿyāhū (*Ésaïe* 1:1). Y Bilʿām contempla «*caído, con los ojos descubiertos*» (*Nombres* 24:4). Al **řoʾèh**, al contrario, vienen a preguntarle dónde están unas asnas perdidas (*1 Samuel* 9:6-11).
+@@ 4b1f1c03
+Aun así, uno no está por encima del otro. Sería ==otra profundidad de mirada==, no otro rango.
+@@ 78ba9a4b
+## Lo que el griego hizo con las tres palabras
+@@ 3cf4dbb3
+La Septuaginta empieza el trabajo sin acabarlo. El **nāvīʾ** se convierte en ella casi siempre en *profētēs*, ==el que habla delante==. Pero para el **řoʾèh** guarda a menudo una palabra de mirada, *blepōn*, «el que ve», y para el **ḥozèh** duda entre *profētēs* y *horōn*, que todavía ve. Es el griego de la *Bəřīth Ḥădāshāh* el que lo acaba: solo tiene ya *profētēs* para **ḥozèh**, **řoʾèh** y **nāvīʾ**.
+@@ 81003a8d
+Mira lo que retiene esa palabra única: ==una función de portavoz==. Alguien que transmite un mensaje. Y mira lo que pierde: ==la diferencia de las miradas==. Después de esa traducción, ya no se puede decir, al leer un texto, si se habla de una identidad, de una visión ordinaria o de una contemplación de lo que está velado. Las tres llevan la misma ropa.
+@@ 31528283
+> Es el caso en que mejor se mide la pérdida: ==entran tres palabras, sale una
+@@ f793be5c
+> sola==, y nada en la palabra que sale dice que se ha tragado otras dos.
+@@ 5e25b69e
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los 21 usos de **ḥozèh** se han leído en él uno por uno.
+@@ 19ff2c60
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada חָזָה. Dice que el verbo es casi únicamente poético en hebreo y ordinario en arameo, y cita un verbo árabe que dice la percepción interior.
+@@ 2e44e101
+- ==La Septuaginta==, por la alineación hebreo-griego del proyecto MACULA: *profētēs* 240 veces de 257 para el **nāvīʾ**; *blepōn* 6 veces de 10 para el **řoʾèh**; para el **ḥozèh**, *profētēs* 3 veces de 6 y una palabra de mirada 3 veces. Es suficiente para ver que los tres no se fundieron, demasiado poco para un porcentaje.
+@@ d3324a38
+- [Malbim, *Béʾūř ha-Millōth* sobre *Ésaïe* 30:10](https://www.sefaria.org/Malbim_Beur_Hamilot_on_Isaiah.30.10), para la diferencia entre *řāʾāh* y *ḥāzāh*. Brown, Driver y Briggs dan, al contrario, **řoʾèh** como sinónimo.
+@@ 4df3de61
+Un hombre está en cuclillas ante una pared de roca, con un cincel en una mano y un mazo en la otra. No traza: ==quita materia==. Cada golpe arranca una esquirla que no volverá.
+@@ c7d839ad
+**Ḥuqqāh** (חֻקָּה) viene de *ḥāqaq* (*ḥāqaq* / חָקַק), ==grabar, hacer una incisión==. El verbo sirve para la tumba que un hombre rico se hace tallar en la roca (Ésaïe 22:16), para el plano de una ciudad trazado en un ladrillo de arcilla (Ézéchiel 4:1), para un escrito que debe durar (Ésaïe 30:8).
+@@ f2f81c78
+Mira lo que eso implica. Una palabra se retira, un rollo se corrige. ==Una muesca en la roca, no.== Lo que está grabado se sostiene por sí mismo, y lo demás se apoya encima.
+@@ 7af35c97
+Por eso la ONT no traduce esta palabra por «ley». Una **ḥuqqāh** no dice solamente «haz esto». Dice: ==así es como se sostiene esto, de ahora en adelante==.
+@@ b0b8080d
+## Lo que el texto llama así
+@@ 1d9c1171
+La mayoría de las veces son las reglas del servicio: la Pèsaḥ, el día de la expiación, las lámparas del santuario. Veintitrés veces, el texto añade **ʿōlām**: *ḥuqqath ʿōlām*, una ordenanza cuyo fin no se ve (Exode 12:14, Lévitique 16:34).
+@@ 1263d960
+Pero el cielo también tiene las suyas. **YHWH** le pregunta a ʾIyyōv: «*¿conoces las* ḥuqqōth *del cielo?*» (Job 38:33). En Yiřməyāhū, son las de la luna y las estrellas (Jérémie 31:35). La misma palabra regula el curso de los astros y los gestos del santuario.
+@@ 272d418b
+Y los otros pueblos tienen sus propias *ḥuqqōth*, que Yisřāʾél no debe seguir (Lévitique 18:3). La palabra no juzga, pues, lo que está grabado. Solo dice que ==está establecido==.
+@@ 9f79a6f1
+## Su gemelo, ḥoq
+@@ 30f10110
+El hebreo tiene una segunda palabra de la misma raíz, en masculino: *ḥoq* (*ḥoq* / חֹק). Los diccionarios dan a las dos el mismo sentido de partida: ==lo que está prescrito==. Cada una tiene, sin embargo, sus usos.
+@@ 42f7a8ad
+| | dónde se la encuentra sobre todo |
+@@ 74e6e18c
+| *ḥoq* (חֹק) | la parte que le toca a alguien, la tarea fijada, el límite que no se pasa — el mar tiene el suyo (Jérémie 5:22) |
+@@ df78a63e
+| **ḥuqqāh** (חֻקָּה) | la regla de un rito, la ordenanza que permanece |
+@@ a6b39080
+No fuerces la diferencia. Lo que Yiřməyāhū llama *ḥuqqōth* en un versículo, lo llama *ḥuqqīm* en el siguiente (Jérémie 31:35-36). Y la regla de la Pèsaḥ lleva los dos nombres en el mismo capítulo (Exode 12:14 y 12:24).
+@@ e56ee461
+## Por qué la ONT llama así a sus textos
+@@ 46a0a786
+La ONT da este nombre a los textos donde pone, una vez, lo que tiene por establecido. Como la muesca, cada uno ==se sostiene solo==: se puede leer uno solo.
+@@ e04f873a
+El grabador, en cambio, no puede ==añadir== nada. Si se equivoca, excava más hondo, o vuelve a empezar en otra parte. Por eso cada **ḥuqqāh** de la ONT termina diciendo ==dónde deja de sostenerse por sí sola==.
+@@ 9fa89350
+- ==El texto hebreo== del códice de Leningrado, hacia 1008. **Ḥuqqāh** aparece allí un centenar de veces, *ḥoq* unas 130. Los usos se han contado, y el verbo *ḥāqaq* se ha mirado versículo por versículo.
+@@ afca9230
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas חָקַק, חֹק y חֻקָּה. Comparan allí los dos nombres: *ḥoq* ʿōlām es la mayoría de las veces una parte debida, *ḥuqqath* ʿōlām la mayoría de las veces una ordenanza.
+@@ f2e77573
+- [Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary%2C_%D7%97%D7%A7%D7%A7), 1987, en la entrada חקק. El verbo existe también en arameo, «grabar»; en árabe, la misma raíz da *ḥaqq*, lo que es justo y debido.

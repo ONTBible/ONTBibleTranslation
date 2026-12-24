@@ -1,0 +1,42 @@
+# Mattattāh, hijo de Nāthān
+
+## Pronunciación
+
+*mat-tat-TA* — el acento va en *TA*.
+
+- *h*: al final de la palabra, no se oye.
+- *tt*: uno se detiene un instante en la letra.
+
+## El shém
+
+(*Mattattāh* / מַתַּתָּה | *Mattatha* / Ματταθά). El griego traslada un nombre hebreo, probablemente una forma corta de Mattithyāh, «don de Yāh». Yāh es a su vez una forma corta de **YHWH**.
+
+## El nieto de Dāwid
+
+Entre los hijos de Dāwid nacidos en Yəřūshālayim están Shəlomoh, que llega a ser **mèlèkh**, y [[Natan-fils-de-Dawid|Nāthān]], su hermano. *Mateo* hace pasar su lista por Shəlomoh. *Lucas* elige a Nāthān, y por tanto a Mattattāh, su hijo (*Lucas* 3:31).
+
+==Es aquí donde las dos listas se separan.== Los libros hebreos no siguen la descendencia de Nāthān. *Lucas* es el único que habla de este Mattattāh.
+
+## Ver también
+
+Su casa: [[Natan-fils-de-Dawid|Nāthān]], su padre.
+
+Su hijo: [[Mainan]].
+
+## El mismo nombre
+
+Otra persona lo lleva.
+
+- [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh de la familia de Ḥāshum]]
+
+## Cómo lo sabemos
+
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario griego, número 3160.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · מַתַּתָּה
+
+El Nuevo Testamento está en griego y solo escribe este nombre así: Ματταθά. El hebreo que se da aquí es el nombre que está detrás.

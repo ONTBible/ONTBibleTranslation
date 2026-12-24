@@ -1,0 +1,1162 @@
+@@ 2b547da1
+(*Khloē* / Χλόη). El nombre es griego. Dice el verde tierno, el del brote joven.
+@@ 3503065a
+## Por ella llega la noticia
+@@ c0b7612f
+En Korinthos se pelean. Uno dice: «*Yo soy de Shāʾūl*»; otro: «*Yo, de Kéfāʾ*» (*1 Corinthiens* 1:12). Shāʾūl está lejos. Sin embargo se ha enterado, y dice cómo: «*por los de la casa de Khloē*» (*1 Corinthiens* 1:11).
+@@ 689f2e27
+Esas personas son quizá sus servidores, o su familia. Khloē era lo bastante conocida para que bastara con su nombre. No se sabe si vivía en Korinthos, ni si ella misma se había unido a Yéshūaʿ.
+@@ 8c41d290
+Este nombre solo nos llega por el griego del Nuevo Testamento: Χλόη.
+@@ e5b62511
+(*Khouzas* / Χουζᾶς). No se sabe qué significa este nombre, ni de qué lengua viene.
+@@ 4a55b31a
+## Un hombre de la casa de Hērōdēs
+@@ 94334691
+Khouzas es el administrador de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]]: gestiona sus bienes. Es un puesto de confianza junto al príncipe que gobierna el Gālīl.
+@@ c10c55d4
+Ahora bien, su **ʾishshāh**, [[Yoḥanah|Yōḥānāh]], sigue a Yéshūaʿ de pueblo en pueblo y lo ayuda con sus propios bienes (*Luc* 8:3). Hērōdēs, por su parte, había mandado cortar la cabeza a Yōḥānān, el que sumergía a la gente (*Luc* 9:9). El texto no dice qué pensaba Khouzas de la elección de su **ʾishshāh**, ni si vivía todavía.
+@@ f9735cc0
+Este nombre solo nos llega por el griego del Nuevo Testamento: Χουζᾶς.
+@@ ec5b148f
+(*Kilyōn* / כִּלְיוֹן). El nombre significa quizá «agotamiento» o «destrucción».
+@@ d56f44c1
+## Irse a causa del hambre
+@@ a606c9c2
+Ya no hay pan en Béth Lèḥèm. [[ʾElimelekh|ʾĔlīmèlèkh]] se lleva a su **ʾishshāh** y a sus dos hijos al país de Mōʾāv, al otro lado del mar de la Sal. Kilyōn es el segundo de los dos (*Ruth* 1:2). El padre muere allí.
+@@ 15d8e2d3
+Los hijos se casan con mujeres de Mōʾāv. La de Kilyōn es [[ʿOrpah|ʿOřpāh]]. Pasan unos diez años. Luego Kilyōn muere, como su hermano, y no se nombra a ningún hijo (*Ruth* 1:5).
+@@ 4078efe2
+## Lo que era suyo
+@@ a15899d3
+Su nombre vuelve al final del libro, en un asunto de tierras. En la puerta de la ciudad, ante los ancianos, [[Boʿaz]] declara que le compra a Noʿŏmī «*todo lo que era de Kilyōn y de Maḥlōn*» (*Ruth* 4:9). Esta vez, Kilyōn es nombrado el primero.
+@@ be1b97dc
+(*Kilʾāv* / כִּלְאָב). No se sabe qué significa este nombre.
+@@ e6e4b96f
+## Un hijo, dos nombres
+@@ 7522bcb5
+Kilʾāv es el segundo hijo de [[Dawid|Dāwid]], nacido en Ḥèvřōn. Su madre es [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]. El versículo recuerda que antes había sido la **ʾishshāh** de Nāvāl, un rico ganadero que murió antes de que ella se casara con Dāwid (*2 Samuel* 3:3).
+@@ 0299c46a
+La otra lista de los hijos de Dāwid da en ese lugar otro nombre: «*el segundo, Dāniyyéʾl, de ʾĂvīgayil*» (*1 Chroniques* 3:1). El mismo puesto, la misma madre: es probablemente el mismo hijo.
+@@ 02fa97c4
+No se lo nombra en ningún relato, ni siquiera cuando sus hermanos se disputan el trono.
+@@ 33a6c9e4
+(*Kimhām* / כִּמְהָם). No se sabe qué significa este nombre. El mismo relato lo escribe una vez *Kimhān*.
+@@ 368d99ad
+## En lugar de un anciano
+@@ 8302d73b
+[[Dawid|Dāwid]] quiere llevar a Yəřūshālayim a [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]], que lo alimentó durante su huida. A los ochenta años, Bařzillay se niega. Presenta a otro: «*Aquí está tu servidor Kimhām: que pase con mi señor el **mèlèkh***» (*2 Samuel* 19:38 (19:37)).
+@@ dc7ceb05
+Dāwid acepta. Promete hacer por Kimhām todo lo que a Bařzillay le parezca **tōv**, bueno. Y Kimhām cruza el Yařdén a su lado, hasta el Gilgāl (*2 Samuel* 19:41 (19:40)).
+@@ 70b23277
+## Su hijo, probablemente
+@@ c54abdd4
+El texto no indica qué es él para Bařzillay. Se piensa en un hijo: al final de su vida, Dāwid pide que «*los hijos de Bařzillay*» coman a la mesa real (*1 Rois* 2:7).
+@@ 7e332949
+Unos cuatro siglos después, unas personas que huyen hacia Mitsřayim se detienen cerca de Béth Lèḥèm, la ciudad de Dāwid, en un lugar llamado Géřūth Kimhām (*Jérémie* 41:17). Quizá Kimhām había recibido allí una tierra. El libro de *Jeremías* no explica ese nombre.
+@@ cae27dd4
+(*Kislōn* / כִּסְלוֹן). No se está seguro del sentido de este nombre.
+@@ 4e1557ad
+## Padre del jefe de Binyāmin
+@@ 325b1cc3
+Kislōn aparece en una lista de diez hombres, al final de los años en el desierto. Deben repartir Kənaʿan entre las tribus, con el **kohén** ʾÈlʿāzāř y con Yəhōshuaʿ. El de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] se llama [[ʾElidad|ʾĔlīdād]], y Kislōn es su padre (*Nombres* 34:21).
+@@ d814601e
+De Kislōn no se sabe nada más. Su hijo debe entrar en el país. Él era probablemente de los que murieron en el camino, como casi todos los hombres de su edad (*Nombres* 26:65).
+@@ 2016d1be
+(*Kittīm* / כִּתִּים) designa primero, según la lectura más extendida, ==Chipre==. Una de sus ciudades se llamaba Kition, y Josefo, en el siglo I, ya hacía la relación. Añade que los hebreos sacaron de ahí el nombre de ==todas las islas== y de la mayoría de las costas del mar. Algunos estudiosos sitúan más bien a este pueblo más lejos hacia occidente, por la parte de Italia.
+@@ 30e74cbd
+## Lo que viene del mar
+@@ 4a6d2e73
+En sus ocho apariciones, el nombre mira casi siempre hacia mar abierto. De allí viene la madera de los barcos de Tsoř, adornada con marfil (*Ézéchiel* 27:6). Allí se huye cuando cae Tsīdon (*Ésaïe* 23:12). Y cuando *Jeremías* quiere decir «vayan a ver al fin del mundo», dice: «*pasen a las islas de los Kittiyyīm, y vean*» (*Jérémie* 2:10).
+@@ 0107b2dc
+Pero lo que está lejos puede venir. Bilʿām lo anuncia: «*barcos, del lado de Kittīm*» (*Nombres* 24:24). La palabra no dice quién va en ellos; dice ==de dónde vienen==. *Daniel* 11:30 la retoma: «*barcos de Kittīm vendrán contra él*»; «él» es el rey del septentrión. La traducción latina escribe allí ==«los romanos»==.
+@@ 11801398
+Los rollos encontrados cerca del mar Muerto hacen lo mismo. En el comentario de *Habacuc*, los Kittīm son ==los romanos==, que acaban de entrar en la historia del país; en el rollo de la Guerra, marchan con los hijos de las tinieblas. Un nombre de isla acaba designando ==la potencia que viene del mar==, sea cual sea en el momento en que se escribe.
+@@ 7d77c820
+Dónde vuelve el nombre: la palabra de Bilʿām, *Daniel*, y los rollos del mar Muerto.
+@@ 6ea6c9e7
+- [Josefo, *Antigüedades judías* 1, 128](https://lexundria.com/j_aj/1.128/wst), para Chipre, la ciudad de Kition y el sentido ampliado a las islas.
+@@ df5c7c86
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada כִּתִּי: los chipriotas, luego las costas del Mediterráneo, y la Grecia de Macedonia en *Daniel* 11:30. [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 199, da la opinión contraria, que busca más hacia occidente.
+@@ b0241df8
+- El Museo de Israel, para los rollos del mar Muerto: [el comentario de *Habacuc*](http://dss.collections.imj.org.il/habakkuk), donde los Kittīm son los romanos, y [el rollo de la Guerra](http://dss.collections.imj.org.il/war), donde pone un signo de interrogación.
+@@ 3aa546c1
+- [La Vulgata, *Daniel* 11:30](https://vulgate.org/ot/daniel_11.htm): *trieres et Romani*, «trirremes y los romanos».
+@@ 0df739d6
+(*Klaudia* / Κλαυδία). Es un nombre latino, el femenino de Klaudios, nombre de una gran familia de Rōmē. No se sabe qué significa.
+@@ 8a79c4bc
+## La única mujer nombrada
+@@ 62e71db4
+En su último saludo a Timotheos, Shāʾūl, preso, transmite los saludos de cuatro personas: [[Euboulos]], [[Poudes|Poudēs]], [[Linos]] y Klaudia (*2 Timothée* 4:21). Es la única mujer de los cuatro, y la última nombrada.
+@@ 840b2f33
+Timotheos debía de conocerla, puesto que basta con su nombre. ¿Estaba casada con uno de los tres hombres? Se lo ha imaginado. Nada en la carta lo dice.
+@@ 9011aed7
+Este nombre solo nos llega por el griego del Nuevo Testamento: Κλαυδία.
+@@ 0a8d7cb5
+(*Klaudios* / Κλαύδιος). Es el nombre de una antigua familia romana. No se sabe con certeza qué significa. El hombre es emperador en Rōmē, del año 41 al año 54. Se lo llama también *Kaisar*, César, como a todos los emperadores.
+@@ 277ba089
+## El hambre
+@@ 4daf68bc
+En Antiokheia, un **nāvīʾ** llamado [[Agabos]] anuncia una gran hambre. El libro de los *Hechos* añade: «*tuvo lugar bajo Klaudios*» (*Actes* 11:28). Los discípulos de la ciudad no esperan. Cada uno da según lo que tiene, y el dinero sale para los hermanos de Yəhūdāh.
+@@ ae98c815
+## Fuera, todos los Yəhūdīm
+@@ 6e883f25
+Klaudios ordena a todos los Yəhūdīm que se vayan de Rōmē (*Actes* 18:2). El texto no dice por qué.
+@@ d19f3cb8
+==Esa orden echa a los caminos a un hombre y a su **ʾishshāh**: [[Akulas]] y [[Priskilla]].== Dejan Italia y se instalan en Korinthos. Es allí donde Shāʾūl los encuentra y trabaja con ellos.
+@@ 53a62624
+## Acusados de traicionar a César
+@@ b13d2293
+En Thessalonikē, una multitud arrastra a [[Iason|Iasōn]] ante los jefes de la ciudad. Ha alojado a Shāʾūl. La acusación es grave: esa gente actúa «*contra los decretos de César*», pues dicen «*que hay otro rey, Yéshūaʿ*» (*Actes* 17:7). César, en ese momento, es probablemente Klaudios.
+@@ 407150ac
+## «Apelo a César»
+@@ c46eef89
+Mucho más tarde, [[Shaʾul-de-Tarsos|Shāʾūl]] está preso en Kaisareia. El gobernador [[Festos|Fēstos]] le propone ser juzgado en Yəřūshālayim. Él se niega: «*Apelo a César*» (*Actes* 25:11). Un ciudadano romano puede pedir que lo juzgue el emperador. Fēstos responde: «*A César irás*» (*Actes* 25:12). Por eso Shāʾūl se embarca hacia Rōmē.
+@@ a310a881
+Esos capítulos dicen solamente «César». No dan su nombre. Se trata quizá ya de Nerōn, el emperador siguiente.
+@@ 9cbafe85
+Este nombre solo nos llega por el griego del Nuevo Testamento: Κλαύδιος.
+@@ 4c54c8cc
+(*Klēmēs* / Κλήμης). Es un nombre latino, Clemens, escrito a la griega. Significa «apacible, indulgente».
+@@ 727ff593
+## Un nombre en el libro de la vida
+@@ addaedae
+En Filippoi, dos mujeres se han enfadado. Shāʾūl recuerda que lucharon a su lado para dar a conocer el anuncio de Yéshūaʿ, «*también con Klēmēs, y los demás que trabajan conmigo*» (*Philippiens* 4:3).
+@@ ee5a751a
+Klēmēs es el único de esos compañeros al que se nombra. De los demás, Shāʾūl dice solamente que sus nombres «*están en el libro de la vida*». No necesita escribirlos: ya lo están en otra parte.
+@@ 23bcef22
+Este nombre solo nos llega por el griego del Nuevo Testamento: Κλήμης.
+@@ 7a2fff49
+(*Kleopas* / Κλεόπας). Es probablemente una forma corta de un nombre griego, *Kleopatros*. Se oye en él *kleos*, la fama, y *patēr*, el padre.
+@@ a0d3c87e
+## En el camino de Emmaous
+@@ 0e5d0bd7
+Dos discípulos dejan Yəřūshālayim, tres días después de la muerte de Yéshūaʿ. Caminan hacia un pueblo, Emmaous. Un hombre los alcanza y les pregunta de qué hablan. Ellos se detienen, con aire sombrío.
+@@ a8f7ce0a
+Kleopas responde: «*¿Eres tú el único, de paso por Yəřūshālayim, que no sabe lo que ha pasado allí estos días?*» (*Luc* 24:18). ==Le habla al propio Yéshūaʿ, y no lo reconoce.== Sus ojos no se abren hasta la noche, a la mesa, cuando el desconocido parte el pan (*Luc* 24:30-31). *Lucas* no dice quién era el otro caminante.
+@@ 375053a8
+Este nombre solo nos llega por el griego del Nuevo Testamento: Κλεόπας.
+@@ d8e20eea
+(*Klōpas* / Κλωπᾶς). No se sabe qué significa este nombre. Viene probablemente del arameo, la lengua del país.
+@@ d70cd0a1
+## «Miřyām de Klōpas»
+@@ 3ddb0ed2
+Unas mujeres están de pie cerca de la cruz de Yéshūaʿ. Una es «*[[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]] de Klōpas*» (*Jean* 19:25). El griego no precisa el vínculo. Se entiende por lo común que es su **ʾishshāh**, pero podría ser su hija.
+@@ d2783593
+El nombre se parece al de [[Kleopas]], el caminante de Emmaous. Uno se escribe con *ō*, el otro con *eo*. ¿Es el mismo hombre? Se ha pensado a menudo. Nada en el texto permite decirlo.
+@@ 420396bd
+Este nombre solo nos llega por el griego del Nuevo Testamento: Κλωπᾶς.
+@@ 53406cb4
+*KOL ḥo-ZE* — el acento va en las sílabas en mayúsculas.
+@@ 5a969fd1
+(*Kol-Ḥozèh* / כׇּל־חֹזֶה) está hecho de dos palabras: *kol*, «todo», y *ḥozèh*, el que ve lo que los demás no ven. Se puede entender «todo vidente».
+@@ a2e2edcf
+## Ver, de padre a hijo
+@@ 442b0a9a
+El nombre de su padre, [[Ḥazayah|Ḥăzāyāh]], viene del mismo verbo, *ḥāzāh*, ver. ==El padre se llama «Yāh ha visto», y el hijo «todo vidente».== El texto no dice si alguien tenía ese cargo en la familia. Nombra a Kol-Ḥozèh porque su nieto, [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], vive en Yəřūshālayim (*Néhémie* 11:5).
+@@ da4cdc6d
+Un [[Kol-Ḥozeh-pere-de-Shallun|Kol-Ḥozèh]] es también el padre de Shallūn, que reparó una puerta de la ciudad (*Néhémie* 3:15). Es quizá el mismo hombre.
+@@ 6276caa2
+## El padre del constructor de la Fuente
+@@ 6239e4da
+[[Shallun|Shallūn]], hijo de Kol-Ḥozèh, reconstruye la Puerta de la Fuente, en la parte baja de la ciudad (*Néhémie* 3:15). Un [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]] es también el antepasado de un hombre de Yəhūdāh que vino a vivir a Yəřūshālayim (*Néhémie* 11:5). El nombre es tan raro que se trata quizá del mismo hombre. El libro no dice si tenía visiones, como su nombre deja pensar.
+@@ f490969e
+(*Kōnanyāhū* / כּוֹנַנְיָהוּ) significa «Yāhū ha establecido», ha hecho sólido. Yāhū es una forma corta de **YHWH**.
+@@ 7625b161
+## El hombre de los almacenes
+@@ 895ed67d
+Bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]], los dones desbordan. Hay tanto grano, vino y aceite que se acondicionan salas en el Templo para guardarlo todo. El jefe de esos almacenes es Kōnanyāhū, un hombre de Léwī. Su hermano [[Shimʿi-frere-de-Konanyahu|Shimʿī]] es su segundo (*2 Chroniques* 31:12). Diez vigilantes trabajan a sus órdenes. El rey y [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū]], el jefe del Templo, los nombraron (*2 Chroniques* 31:13).
+@@ 8d874718
+El libro precisa que los dones entraron «*con fidelidad*»: se podía confiar.
+@@ f74ce1b6
+## Un Kōnanyāhū cien años después
+@@ 0125b5b1
+El nombre vuelve bajo el **mèlèkh** Yoʾshiyyāhū, para una gran fiesta de *pèsaḥ*. Kōnanyāhū es entonces uno de los **sāřīm**, de los jefes, de los Ləwiyyim. Con sus hermanos y otros tres jefes, ofrece a los Ləwiyyim cinco mil cabezas de ganado menor y quinientas de ganado mayor (*2 Chroniques* 35:9).
+@@ 0e4f4fc6
+Entre los dos relatos pasaron unos cien años. Se trata, pues, probablemente de dos hombres. El segundo era quizá de la misma familia, pero el texto no lo dice.
+@@ 96745080
+(*Kōřèsh* / כּוֹרֶשׁ) — el Ciro de las traducciones al español. No es un nombre hebreo: es el nombre del rey en la lengua de [[Pāřas]], *Kuruš* en las inscripciones en persa antiguo, puesto en letras hebreas. Lo que *Kuruš* quería decir no se sabe con seguridad.
+@@ 1fa99a64
+## El rey al que se llama por su nombre
+@@ 7d154596
+El corpus lo nombra ==antes de que haya hecho nada== por [[Yerushalayim|Yəřūshālayim]]. En *Ésaïe* 44:28, **YHWH** dice de él: «*mi* **řoʿèh**» — el que conduce el rebaño — «*él cumplirá todo lo que yo quiero*».
+@@ b698b5b9
+Luego, en el versículo siguiente, una palabra que el texto hebreo no da a ==ningún otro rey extranjero==: *məshīḥō*, «su ungido», aquel sobre quien se derrama el aceite para un cargo. «*Así habla **YHWH** a su ungido, a Kōřèsh, cuya mano derecha he tomado*» (*Ésaïe* 45:1). La Septuaginta escribe aquí *khristos*. Y el texto añade: «*te llamé por tu **shém**… y tú no me conocías*» (*Ésaïe* 45:4).
+@@ 7be66e82
+## La misma mano, reclamada dos veces
+@@ 7af0a622
+Lo que sigue no viene del texto: es ==lo que se sabe del mundo de aquel tiempo==. Un cilindro de arcilla, escrito en [[Bāvèl]] para el rey, cuenta una escena parecida con otro dios: Marduk buscó un rey justo, ==tomó su mano y lo llamó por su nombre, Kuruš==.
+@@ 357b2ae0
+Los dos gestos son los mismos, y en los dos textos: ==la mano tomada, el nombre llamado==. ¿Era una manera habitual de hablar de un rey elegido, o uno de los textos responde al otro? No se sabe. Pero *Isaías* atribuye el gesto a **YHWH**, y dice dos veces que Kōřèsh, por su parte, no lo conocía (45:4-5).
+@@ 049601ea
+## El decreto
+@@ 77f79af1
+«**YHWH** *despertó la* **řūaḥ** *de Kōřèsh, rey de* [[Pāřas]]» — y el rey manda pregonar en todo su reino: «*todos los reinos de* la **ʾèřèts**, **YHWH** *me los ha dado, y me ha encargado edificarle una casa en Yəřūshālayim*» (*Esdras* 1:1-2).
+@@ 1b0d5ca5
+Luego devuelve lo que [[Nevukhadnettsar|Nəvūkhadnètstsař]] había tomado. *Esdras* 1:7 emplea ==el mismo verbo para los dos reyes==: Kōřèsh *hace salir* los **kélīm** de la casa de **YHWH**, que Nəvūkhadnètstsař había *hecho salir* de Yəřūshālayim. Cinco mil cuatrocientos objetos de oro y de plata suben con los exiliados. *Ésaïe* 45:13 lo había dicho de antemano: él dejará volver a los exiliados «*ni por un precio, ni por un regalo*».
+@@ 939028ee
+El decreto termina con una sola palabra: *wə-yāʿal* — «*y que suba*» (*2 Chroniques* 36:23). En el orden de los libros que da el Talmud de Bāvèl, y que siguen las Biblias hebreas impresas, es la última palabra de toda la Biblia hebrea.
+@@ 28d612d9
+Su reino: [[Pāřas]], y [[Madai|Māday]] a su lado. Aquel cuya obra deshace: [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Lo que manda reconstruir: [[Yerushalayim|Yəřūshālayim]]. El rey que confirmará su decreto: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]. Cómo se lo llama: **řoʿèh**.
+@@ 4d4633e2
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008: *Ésaïe* 44:28 – 45:13, *Esdras* 1:1-11, *2 Chroniques* 36:22-23. *Māshīaḥ* no se dice allí de ningún otro rey extranjero.
+@@ 66fdcf76
+- [*El cilindro de Ciro*](https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/), hacia 539 antes de nuestra era, línea 12, traducción en línea de Livius: Marduk toma al rey de la mano y lo llama por su nombre.
+@@ 2ae071d1
+- [*Cyrus the Great*](https://www.livius.org/articles/person/cyrus-the-great/), Livius: la forma del nombre en persa antiguo, *Kuruš*.
+@@ 034fc636
+- La Septuaginta de [*Ésaïe 45*](https://ebible.org/grcbrent/ISA45.htm), edición de Brenton: *tō khristō mou Kurō*, «a mi ungido, a Kōřèsh».
+@@ 1a5ea9ce
+- El Talmud de Babilonia, [*Bava Batra 14b*](https://www.sefaria.org/Bava_Batra.14b): en el orden de los Escritos, las *Crónicas* vienen al final.
+@@ ed226a65
+(*Kornēlios* / Κορνήλιος). Es un nombre romano, el de una gran familia. No se sabe qué significa.
+@@ 7ff97d19
+## Un oficial romano que ora
+@@ abf869ea
+Kornēlios es centurión en Kaisareia, un puerto a la orilla del mar. Manda a un centenar de soldados en una tropa llamada la Itálica. No es de Yisřāʾél. Sin embargo teme a **ʾĔlohīm**, con toda su casa. Da mucho a los pobres y ora sin cesar (*Actes* 10:2).
+@@ eff97a1e
+Un día, hacia las tres de la tarde, ve con claridad a un **malʾākh**, un enviado de **ʾĔlohīm**, entrar en su casa y llamarlo por su nombre. Tiene miedo. El enviado lo tranquiliza: sus oraciones y sus dones han subido hasta **ʾĔlohīm**. Luego le da una orden: hacer venir de Yāfō a un hombre llamado Shimʿōn, al que apodan Kéfāʾ.
+@@ 730675e8
+## Tres hombres en camino
+@@ d7ee5cce
+Kornēlios llama a dos servidores y a un soldado piadoso. Se lo cuenta todo y los envía a Yāfō (*Actes* 10:7-8).
+@@ 55fdd75c
+[[Kefaʾ|Kéfāʾ]] se aloja allí, en casa de [[Shimʿon-le-tanneur|Shimʿōn]] el curtidor. Los hombres le presentan a su señor como un **tsaddīq**, un hombre recto, de quien todo el pueblo de los Yəhūdīm habla bien (*Actes* 10:22).
+@@ 0fc76a1f
+El paso es delicado. Un Yəhūdī no entra en casa de un hombre de otro pueblo. Pero Kéfāʾ acaba de tener una visión, y la **Řūaḥ** le dice que los siga sin dudar (*Actes* 10:20).
+@@ 8a7d2e28
+## «Yo también soy un hombre»
+@@ ee63d1af
+Kornēlios espera. Ha reunido a sus parientes y a sus amigos cercanos. Cuando Kéfāʾ entra, cae a sus pies. Kéfāʾ lo levanta: «*Levántate; yo también soy un hombre*» (*Actes* 10:26).
+@@ 6b814749
+La casa está llena. Kéfāʾ explica lo que **ʾĔlohīm** le ha mostrado: no decir de ningún hombre que es impuro. Kornēlios cuenta su visión, y luego dice: aquí estamos todos, para escuchar (*Actes* 10:33).
+@@ b7a39f72
+## La Řūaḥ antes que el agua
+@@ 96f0455d
+Kéfāʾ habla de Yéshūaʿ, de su muerte y de cómo fue levantado. ==No ha terminado cuando la **Řūaḥ ha-Qodèsh** cae sobre todos los que lo escuchan== (*Actes* 10:44).
+@@ 56d4577d
+Los Yəhūdīm que vinieron con él no salen de su asombro: también se da a los **gōyim**, los otros pueblos. Kéfāʾ pregunta quién podría negarles el agua. Kornēlios y los suyos reciben la **təvīlāh**, la inmersión. Luego le ruegan que se quede unos días.
+@@ 047ee50e
+En Yəřūshālayim le reprochan a Kéfāʾ haber entrado en casa de gente sin la **mīlāh**, la señal grabada en la carne, y haber comido con ellos (*Actes* 11:3). Él lo cuenta todo desde el principio, y se calman.
+@@ 69d74ed2
+Este nombre solo nos llega por el griego del Nuevo Testamento: Κορνήλιος.
+@@ 48b006db
+(*Kōsam* / Κωσάμ). No se sabe qué significa este nombre. Se lo ha relacionado con una palabra hebrea que designa la adivinación, *qèsèm*, sin poder probarlo.
+@@ d38639b5
+Nadie más en la Biblia se llama Kōsam. *Lucas* lo coloca en medio de cinco nombres, entre [[Addi]], su hijo, y [[Elmodam|Elmōdam]], su padre (*Luc* 3:28).
+@@ 882e93cd
+Este versículo es uno de los más oscuros de la lista: de esos cinco hombres no se sabe absolutamente nada.
+@@ e360a153
+Este nombre solo nos llega por el griego del Nuevo Testamento: Κωσάμ.
+@@ dfde8c6a
+(*Kouartos* / Κούαρτος). Es un nombre latino escrito a la griega. Significa «el cuarto».
+@@ 7e68b45f
+## «El hermano»
+@@ 8e481e4d
+Alrededor de Shāʾūl, en el momento en que termina su carta a los de Rōmē, varias personas quieren añadir su saludo. [[Gaios-hôte-de-Shaʾul|Gaios]] es quien lo aloja. [[Erastos]] es el administrador de la ciudad. El último es solamente «*Kouartos, el hermano*» (*Romains* 16:23).
+@@ 086de75b
+¿Hermano de quién? Entre ellos, los que se unían a Yéshūaʿ se llamaban «hermanos». Es probablemente lo que la palabra quiere decir aquí. No se sabe nada más de él.
+@@ 2b44b713
+Este nombre solo nos llega por el griego del Nuevo Testamento: Κούαρτος.
+@@ 7f70d781
+*KUSH* — una sola sílaba.
+@@ 3bce770e
+Remonta el Nilo más allá de [[Mitsřayim]], pasa Səwénéh, la última ciudad: ahí empieza Kūsh (*Kūsh* / כּוּשׁ). Es ==Nubia==, hoy el norte de Sudán. Los griegos la llamaban Etiopía; no es el país que lleva ese nombre ahora.
+@@ 8e5a44d3
+El corpus no explica el nombre. Lo usaban también los vecinos: los egipcios y los asirios decían Kush.
+@@ 887076e7
+## Un país que se envidia
+@@ 129cb418
+Es ==un extremo del mundo==: el imperio de Persia va «*de la India hasta Kūsh*» (*Esther* 1:1). De allí se trae una piedra preciosa tan bella que ʾIyyōv se sirve de ella para decir lo que vale la sabiduría (*Job* 28:19). Yəshaʿyāhū habla de sus barcas de papiro, y de gente esbelta, de piel lisa, «*un pueblo temido cerca y lejos*» (*Ésaïe* 18:2).
+@@ b748d373
+Y no es solo un país lejano. En el siglo VII antes de nuestra era, un rey de Kūsh reina también sobre [[Mitsřayim]]. El corpus lo nombra: cuando los asirios asedian el reino de Yəhūdāh, corre el rumor de que «*Tiřhāqāh, rey de Kūsh, ha salido para combatirte*» (*2 Rois* 19:9). Es el faraón Taharqa. ==Se ha encontrado su pirámide.==
+@@ 145f7ee6
+A la mujer de [[Moshèh]] se la llama *kūshīth* (*Nombres* 12:1). Miřyām habla mal de ella, y es a Miřyām a quien **YHWH** reprende.
+@@ eb4a8906
+## En la tabla de las naciones
+@@ e1c6eacf
+Es el primer hijo de [[Ḥām]], antes que [[Mitsřayim]], [[Put|Pūt]] y [[Kenaʿan|Kənaʿan]] (*Genèse* 10:6).
+@@ 2793e468
+Luego viene una sorpresa. «*Kūsh engendró a [[Nimrod|Nimřod]]; este empezó a ser un **gibbōř** sobre la tierra*» (*Genèse* 10:8). Ahora bien, el reino de [[Nimrod|Nimřod]] no está a orillas del Nilo. Empieza en [[Bāvèl]], entre los dos ríos de oriente, y de allí salen las ciudades de Asiria (*Genèse* 10:10-11).
+@@ 56d621d0
+Algunos estudiosos piensan que hay aquí ==dos Kūsh==: el del Nilo, y los casitas, un pueblo de Babilonia cuyo nombre sonaba casi igual. El texto, en cambio, solo escribe uno. ==La ONT guarda el nombre y la pregunta.==
+@@ 18a78b6f
+## Lo que dicen de él los profetas
+@@ f7646f72
+El corpus no habla de Kūsh como de un enemigo perdido. «*Kūsh tenderá pronto sus manos hacia* **ʾĔlohīm**» (*Psaumes* 68:32 (68:31)). Y *Amós* rebaja con él el orgullo de los suyos: «*¿no son ustedes para mí como los hijos de los Kūshiyyīm, hijos de Yisřāʾél?*» (*Amos* 9:7).
+@@ aeecd928
+Su casa: [[Ḥām]], su padre; [[Mitsřayim]] y [[Kenaʿan|Kənaʿan]], sus hermanos.
+@@ f9099499
+Lo que sale de él: [[Nimrod|Nimřod]], y con él [[Bāvèl]] y [[Ninweh|Nīnəwéh]].
+@@ 3f0c9f7b
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 29 veces, contadas una por una.
+@@ 3db1815b
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada כּוּשׁ: el valle del Nilo al sur de Siena (Asuán), que los griegos llaman Etiopía. Da también, para *Genèse* 10:8, la hipótesis de los casitas (*Kaššu*).
+@@ 895b302b
+- [Timothy Kendall, *Jebel Barkal and Ancient Napata: An Historical Overview*](https://sites.lsa.umich.edu/jbap/wp-content/uploads/sites/934/2021/08/1-Jebel-Barkal-and-Ancient-Napata.pdf), sobre el reino de Kush en Sudán, el rey Taharqa y su pirámide de Nuri.
+@@ 5a9d874b
+- [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, II](https://archive.org/details/LuckenbillAncientRecordsAssyria02), 1927, donde los reyes de Asiria llaman a Taharqa «rey de Egipto y de Kush».
+@@ cad36d2c
+Kūsh
+@@ 580e928e
+(*Kozbī* / כָּזְבִּי). El nombre se parece al verbo *kāzav*, mentir. No se sabe si de verdad viene de ahí.
+@@ af738bca
+## La hija de un jefe
+@@ 0dff47f0
+Kozbī es una mujer de Midyān. Su padre, [[Tsur-pere-de-Kozbi|Tsūř]], es allí jefe de varios clanes. [[Zimri-fils-de-Saluʾ|Zimřī]], un jefe de Yisřāʾél, la trae al campamento, y mueren juntos, atravesados de una lanzada (*Nombres* 25:8; 25:15).
+@@ 1e59c84b
+El relato no recoge ninguna palabra suya. Pero su nombre vuelve justo después: **YHWH** ordena combatir a Midyān, a causa de lo que pasó en Pəʿōř y «*a causa de Kozbī*» (*Nombres* 25:18).
+@@ 7cb57831
+(*Krēskēs* / Κρήσκης). Es un nombre latino escrito a la griega. Significa «el que crece».
+@@ 3717eac0
+## Se fue a Galatia
+@@ 4c613b16
+Shāʾūl, preso, cuenta a los que ya no están cerca de él. [[Demas|Dēmas]] lo ha abandonado. Luego vienen dos nombres y dos países: «*Krēskēs a Galatia, [[Titos]] a Dalmatia*» (*2 Timothée* 4:10).
+@@ 2039ae9c
+Para Krēskēs no hay reproche. Probablemente se fue a trabajar, quizá a petición de Shāʾūl. Galatia está en el centro de la actual Turquía. Allí vivían ya asambleas: Shāʾūl les escribió la carta a los *Gálatas*.
+@@ 99a95d59
+Este nombre solo nos llega por el griego del Nuevo Testamento: Κρήσκης.
+@@ a783f2fd
+(*Krispos* / Κρίσπος). Es un nombre latino, *Crispus*, escrito a la griega: «el que tiene el pelo rizado».
+@@ 6e64a380
+## El jefe de la sinagoga
+@@ aa018377
+En Korinthos, Shāʾūl acaba de dejar la sinagoga, donde lo han insultado. Y Krispos es su jefe. Sin embargo da su confianza al Señor, «*con toda su casa*» (*Actes* 18:8). Mucha gente de la ciudad hace lo mismo y recibe la **təvīlāh**, la inmersión.
+@@ 0eef1f68
+Más tarde, los discípulos de Korinthos se pelean: cada uno invoca a un maestro. Shāʾūl se alegra de no haber sumergido a casi nadie entre ellos. Solo cita a Krispos, a [[Gaios-hôte-de-Shaʾul|Gaios]] y la casa de un tercero (*1 Corinthiens* 1:14-16).
+@@ 8ce829ae
+Este nombre solo nos llega por el griego del Nuevo Testamento: Κρίσπος.
+@@ cfdcb814
+(*Kurēnios* / Κυρήνιος). Es la forma griega de un nombre latino, *Quirinius*. No se sabe qué significa este nombre.
+@@ 80f200df
+## Un nombre para dar la fecha
+@@ 2bc0b9ac
+En aquella época no se contaban los años como nosotros. Para fechar un suceso, se decía quién gobernaba. *Lucas* habla de la inscripción ordenada por [[Augoustos]], y luego precisa: era la primera, «*cuando Kurēnios gobernaba Siria*» (*Luc* 2:2).
+@@ 5a2dafde
+*Hechos* recuerda también «*los días de la inscripción*»: un tal [[Yehudah-de-Galil|Yəhūdāh]], del Gālīl, había arrastrado entonces a gente tras él (*Actes* 5:37). A Kurēnios, en cambio, solo se lo nombra una vez.
+@@ b591c097
+Este nombre solo nos llega por el griego del Nuevo Testamento: Κυρήνιος.
+@@ c8a1cac8
+(*Kūsh* / כּוּשׁ). No se sabe qué significa este nombre. Es también el de un hijo de Ḥām y de su país, al mediodía de Mitsřayim.
+@@ 27d0ca5c
+## Palabras que hirieron a Dāwid
+@@ 6e4a95e4
+El séptimo salmo se abre con una línea que dice por qué se cantó. [[Dawid|Dāwid]] lo canta a **YHWH** «*acerca de las palabras de Kūsh, un hombre de Binyāmin*» (*Psaumes* 7:1).
+@@ f9996cc2
+No se sabe qué había dicho Kūsh. El salmo deja adivinar una acusación. Dāwid pide ser salvado de los que lo persiguen, y luego se defiende: si ha devuelto mal a quien vivía en paz con él, que el enemigo pisotee su vida por tierra (*Psaumes* 7:5-6). Ningún relato de la Biblia cuenta este asunto.
+@@ e5fe319e
+*ku-SHAN řish-ʿa-THA-yim* — el acento va en las sílabas en mayúsculas.
+@@ c1305db9
+(*Kūshan Řishʿāthayim* / כּוּשַׁן רִשְׁעָתַיִם). La segunda parte significa «doble maldad». Es probablemente un apodo que le pusieron sus enemigos, y no el nombre que él se daba.
+@@ 88b58510
+## Un rey venido de muy lejos
+@@ 9e2bd3c3
+Kūshan es el **mèlèkh**, el rey, de ʾĂřam Nahăřāyim, «ʾĂřām de los dos ríos». Es el país entre los grandes ríos, muy al septentrión de Kənaʿan.
+@@ 0c6ff8e8
+[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] se ha puesto a servir a otros dioses. **YHWH** lo entrega a ese rey, y el pueblo le sirve ocho años (*Juges* 3:8).
+@@ 945ab08e
+## Ocho años, y luego un hombre se levanta
+@@ 3ded8f86
+El pueblo clama a **YHWH**. Un hombre de Yəhūdāh, [[ʿOtniʾel|ʿOthnīʾél]], sale al combate, y Kūshan Řishʿāthayim es entregado en sus manos (*Juges* 3:10).
+@@ dba0143f
+El relato es muy corto. No dice dónde se combatió, ni qué fue del rey. Pero repite su nombre entero cuatro veces en tres versículos, con la «doble maldad».
+@@ ccb244c6
+(*Kūshī* / כּוּשִׁי) significa «hombre de Kūsh», el país que se extiende al mediodía de Mitsřayim.
+@@ 74caa911
+## Tres generaciones en una frase
+@@ 63a99964
+Los altos responsables del **mèlèkh** Yəhōyāqīm envían a un hombre a buscar a Bāřūkh. Ese hombre es [[Yehudi|Yəhūdī]], «*hijo de Nəthanyāhū, hijo de Shèlèmyāhū, hijo de Kūshī*» (*Jérémie* 36:14). Es raro remontarse tan lejos por un simple mensajero.
+@@ 066eba6d
+¿Venía Kūshī de verdad de Kūsh, o solo llevaba ese nombre? No se puede saber. El padre del **nāvīʾ** Tsəfanyāh también se llamaba Kūshī, y nada relaciona a los dos hombres.
+@@ 59a838f2
+(*Kūshī* / כּוּשִׁי). El nombre significa «el de Kūsh». Kūsh es el país al mediodía de Mitsřayim, a lo largo del Nilo.
+@@ afdcf953
+## El padre de Tsəfanyāh
+@@ 6cc10764
+Kūshī es el padre de [[Tsefanyah|Tsəfanyāh]], que lleva la palabra de **YHWH** en tiempos del **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*Sophonie* 1:1).
+@@ e6579a95
+Su nombre puede hacer creer en un origen extranjero. Sin embargo, su padre y su abuelo llevan nombres muy hebreos, que terminan en *Yāh*. ¿Venía de Kūsh por su madre, o es solo un nombre que gustaba dar? El versículo no dice nada de ello. Más adelante, el mismo libro habla de la gente de Kūsh (*Sophonie* 2:12).
+@@ 53b52e02
+## La tercera burla
+@@ ae86bcc5
+Está en la cruz, al lado de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. *Lucas* lo llama malhechor. No dice ni su nombre, ni lo que hizo.
+@@ b32050fb
+Abajo, los jefes se burlan: ese hombre salvó a otros, que se salve a sí mismo. Los soldados retoman la misma idea (*Luc* 23:35-37). Él la oye, y la repite a su vez: «*¿No eres tú el Ungido? ¡Sálvate a ti mismo, y a nosotros también!*» (*Luc* 23:39).
+@@ 433f0dc6
+Es el único que añade «y a nosotros también». Los otros se ríen de un condenado. Él va a morir de la misma muerte. ¿Es solo un insulto, o hay una petición dentro? *Lucas* dice que insultaba a Yéshūaʿ, y no dice más.
+@@ d8cd91ca
+## Nadie le responde, salvo el otro
+@@ 8d8585ce
+Yéshūaʿ no le dice nada. Es [[Le-condamne-qui-demande-qu-on-se-souvienne|el tercer condenado]] quien lo reprende: «*¿Ni siquiera temes a **ʾĔlohīm**, tú que sufres la misma pena?*» (*Luc* 23:40). *Lucas* no recoge ninguna respuesta suya.
+@@ d52d7d12
+*Juan* cuenta el final del día. Los cuerpos no deben quedar en la cruz durante el Shabbāth. Para apresurar su muerte, unos soldados quiebran las piernas a los dos hombres crucificados con Yéshūaʿ (*Jean* 19:31-32). Él es uno de los dos.
+@@ 571add74
+## Llevado de la mano
+@@ 86497ab6
+Béth-Tsaydāʾ es un pueblo cerca del lago de Gālīl. Allí le traen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] un ciego, y le suplican que lo toque. Yéshūaʿ lo toma de la mano y lo lleva fuera del pueblo (*Marc* 8:23). El hombre camina al lado de alguien a quien no ve. El texto no dice su nombre.
+@@ 16bdfb54
+## Árboles que caminan
+@@ c6f9bdbc
+Yéshūaʿ le pone saliva en los ojos, pone las manos sobre él y pregunta: «*¿Ves algo?*» El hombre responde con exactitud: «*Veo a la gente: los veo como árboles, y caminan*» (*Marc* 8:24). Todo está todavía borroso.
+@@ 19c6f93f
+Sabe, pues, cómo es un árbol. *Marcos* dice también que fue «*restablecido*». Probablemente no había nacido ciego.
+@@ 1e94f00f
+## La segunda vez
+@@ d6498065
+Yéshūaʿ pone de nuevo las manos sobre sus ojos. Esta vez, «*lo veía todo con nitidez*» (*Marc* 8:25). ==Es la única curación de los relatos que se hace en dos veces.== *Marcos*, el único que la cuenta, no dice por qué.
+@@ 20cc7898
+Yéshūaʿ lo manda a su casa: «*Ni siquiera entres en el pueblo*» (*Marc* 8:26). Los que lo habían traído esperaban quizá allí. El texto se detiene antes de su regreso a casa.
+@@ 11180748
+## El barro en los ojos
+@@ aff65515
+Nació ciego, y mendiga sentado (*Jean* 9:8). Los discípulos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hablan de él al pasar: ¿quién faltó, él o sus padres, para que naciera así? «*Ni él, ni sus padres*», responde Yéshūaʿ (*Jean* 9:3).
+@@ 0ad0c628
+Escupe en el suelo, hace barro, lo pone en los ojos del ciego y lo envía a lavarse al estanque de Shiloaḥ. El hombre va. «*Se lavó y volvió: veía*» (*Jean* 9:7). Su nombre no se dice.
+@@ 9c55a5e2
+## ¿De verdad es él?
+@@ d3322ef8
+Sus vecinos discuten. Unos lo reconocen, otros piensan que es un hombre que se le parece. Tiene que decirlo él mismo: «*Soy yo*» (*Jean* 9:9). Cuenta lo del barro y lo del estanque. Le preguntan dónde está ese hombre. No lo sabe: nunca lo ha visto.
+@@ 708c67f0
+Lo llevan entonces ante los *Farisaioi*, un grupo que quiere guardar la *tōřāh* en todos sus detalles. Y ocurrió un Shabbāth, el día en que se deja el trabajo. Algunos dicen que Yéshūaʿ, por tanto, no viene de **ʾĔlohīm**. Otros preguntan cómo podría entonces hacer tales cosas. Interrogan al hombre. Él responde: «*Es un **nāvīʾ***», un portador de la palabra de **YHWH** (*Jean* 9:17).
+@@ 8608741b
+## Sus padres tienen miedo
+@@ ef2ef64f
+Hacen venir a sus padres. Ellos dicen que es su hijo y que nació ciego. En cuanto a lo demás: «*Pregúntenle a él, ya es bastante mayor*» (*Jean* 9:21). Se protegen. Quien dijera que Yéshūaʿ es el Ungido sería expulsado de la sinagoga (*Jean* 9:22).
+@@ c34da473
+## «Solo sé una cosa»
+@@ 2f9493fb
+Lo vuelven a llamar. Quieren que reconozca que Yéshūaʿ obra torcidamente. Él responde: ==«*Si obra torcidamente, no lo sé. Sé una cosa: yo era ciego, y ahora veo*»== (*Jean* 9:25).
+@@ 2430a3d9
+Le preguntan otra vez cómo ocurrió. Él pierde la paciencia: ya lo ha dicho, no han escuchado. «*¿Quieren también ustedes hacerse discípulos suyos?*» (*Jean* 9:27). Ellos lo insultan. Ellos son discípulos de [[Mosheh|Moshèh]], y no saben de dónde viene ese hombre.
+@@ 51874b91
+El mendigo les da entonces una lección. Eso sí que es asombroso, dice: ustedes no saben de dónde es, y a mí me ha abierto los ojos. «*Si ese no viniera de **ʾĔlohīm**, no podría hacer nada*» (*Jean* 9:33). Lo echan fuera.
+@@ 9dc4a829
+## Por fin lo ve
+@@ 453d1b57
+Yéshūaʿ se entera y va a buscarlo. Le pregunta si se apoya en el Hijo del hombre. El hombre pregunta quién es. «*Lo has visto: es el que te habla*» (*Jean* 9:37). Todavía no había visto nunca su rostro. Responde: «*Me apoyo en él, Señor*», y se postra (*Jean* 9:38).
+@@ f2d6215d
+## Una discusión de mayores
+@@ 5c141adf
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y los suyos llegan a Kəfař-Naḥūm. Una vez en la casa, él pregunta de qué hablaban en el camino. Ellos callan. Habían discutido para saber cuál de ellos era el más grande (*Marc* 9:34).
+@@ 760c81ae
+Yéshūaʿ se sienta y llama a los Doce: «*Si alguien quiere ser el primero, será el último de todos y el servidor de todos*» (*Marc* 9:35).
+@@ d9035b40
+## En medio de ellos
+@@ b99607c1
+Hay allí un niño. No se sabe de dónde viene, ni de quién es. La palabra griega, *paidion*, significa «niño pequeño» y no precisa si es varón o mujer. El texto no da su nombre.
+@@ e5d119c5
+En *Marcos*, Yéshūaʿ lo toma, lo coloca en medio de los Doce, y luego lo estrecha en sus brazos (*Marc* 9:36). En *Mateo*, lo llama, y el niño viene (*Matthieu* 18:2). En *Lucas*, lo pone a su lado (*Luc* 9:47).
+@@ 7f4685e3
+## Lo que se dice por encima de su cabeza
+@@ 2fb498d0
+En una casa, el niño pequeño es el que no manda a nadie. Es a él a quien Yéshūaʿ elige para responder a la discusión: «*El que acoge a uno de estos niños pequeños en mi nombre, a mí me acoge*» (*Marc* 9:37). Y el que lo acoge a él acoge al que lo envió.
+@@ f3ac7995
+*Mateo* recoge otra palabra: «*Si no se vuelven y no se hacen como los niños pequeños, no entrarán en el reinado de los cielos*» (*Matthieu* 18:3). Luego señala al que está de pie ante ellos. El más grande será el «*que se haga pequeño como este niño*» (*Matthieu* 18:4).
+@@ f1c3d375
+## El niño no dice nada
+@@ 7ef28a8b
+Ningún relato le atribuye una palabra ni un gesto de rechazo. No se lo ve marcharse. *Marcos* cuenta un poco más adelante que los discípulos quieren impedir que la gente lleve a sus hijos a Yéshūaʿ, y que él se enfada (*Marc* 10:13-14). Sin embargo, habían visto a este en sus brazos.
+@@ 577acf54
+## Grita contra un altar
+@@ 494ded82
+Viene de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. El relato lo llama «el hombre de **ʾĔlohīm**» y no da su nombre. En Béth-ʾÉl, el rey [[Yarovʿam|Yāřovʿām]] está de pie cerca del altar que ha mandado construir.
+@@ 5951089b
+El hombre no le habla al rey. Le habla a la piedra: «*¡Altar, altar!*» (*1 Rois* 13:2). Un día nacerá un hijo en la casa de [[Dawid|Dāwid]], y sobre ti se quemarán huesos humanos. Dice incluso su nombre: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+@@ fb2f0ecc
+El rey extiende la mano para hacerlo detener. Su mano se seca, y ya no puede recogerla. El altar se parte. El rey le pide entonces que ore por él. El hombre ora, y la mano se cura.
+@@ ac8d86e8
+## Ni un pedazo de pan
+@@ 576c8515
+El rey lo invita a comer. Él se niega: «*Aunque me dieras la mitad de tu casa, no iría contigo*» (*1 Rois* 13:8). **YHWH** le ha dado tres órdenes: no comer pan, no beber agua, no volver por el mismo camino. Se marcha, pues, por otra ruta.
+@@ 9d4a825c
+[[Le-vieux-naviʾ-de-Bet-ʾEl|Un viejo **nāvīʾ**]] de la ciudad lo alcanza, sentado bajo un gran árbol, y lo invita a su vez. Él responde lo mismo. Pero el anciano le dice que un **malʾākh**, un enviado, le ha hablado de parte de **YHWH** y ha dicho lo contrario. El narrador avisa al lector: «*Le mentía*» (*1 Rois* 13:18). Al hombre, en cambio, nadie lo avisa. Da media vuelta, come y bebe.
+@@ cc574e29
+## El león y el asno
+@@ dece327c
+Durante la comida viene una palabra de **YHWH**, esta vez de verdad, por la boca del mentiroso. Él ha desobedecido. Su cuerpo no entrará en la tumba de sus padres.
+@@ b3e9bfbc
+Se marcha sobre un asno. «*Un león lo encontró en el camino y le dio muerte*» (*1 Rois* 13:24). Unos caminantes ven una cosa extraña. El cuerpo está en el suelo, y el asno y el león están de pie a su lado, sin moverse. ==El león no se ha comido el cuerpo, y no ha tocado al asno.==
+@@ 4c076ddd
+El anciano viene a buscarlo, lo llora y lo pone en su propia tumba: «*¡Ay, hermano mío!*» (*1 Rois* 13:30). El relato no explica por qué muere el engañado y no el que engañó.
+@@ d6d9ec1c
+## Muchos reinados después
+@@ 081f956a
+El rey Yoʾshiyyāhū nace, como él había dicho. Destruye el altar de Béth-ʾÉl y quema en él los huesos de las tumbas vecinas. Luego ve un monumento y pregunta qué es. Es la tumba del hombre venido de Yəhūdāh, responde la gente, el que había anunciado todo eso. «*Déjenlo, que nadie mueva sus huesos*» (*2 Rois* 23:18).
+@@ eb58bc8a
+## Corre desde la batalla
+@@ 18d4fc42
+[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] acaba de ser derrotado por los Pəlishtīm. Un hombre de la tribu de Binyāmin deja las filas y corre hasta Shiloh, el mismo día. Tiene la ropa desgarrada y tierra sobre la cabeza (*1 Samuel* 4:12). Son señales de duelo. El texto no dice su nombre.
+@@ d2e58973
+## El que no ve
+@@ 2dc02657
+[[ʿEli-kohen-à-Shiloh|ʿÉlī]], el viejo **kohén**, espera sentado al borde del camino. Tiembla por el arca de **ʾĔlohīm**, que el ejército se ha llevado. Pero tiene noventa y ocho años y ya no ve. No puede ver la ropa desgarrada. El hombre habla primero a la ciudad, y toda la ciudad grita. ʿÉlī oye los gritos y pregunta qué pasa.
+@@ a8f73452
+El hombre se apresura entonces a ir hacia él. Se presenta: «*Soy yo el que llega de las filas. De las filas he huido hoy*» (*1 Samuel* 4:16).
+@@ fdf97216
+## Cuatro noticias
+@@ 5a082b9c
+ʿÉlī pregunta: «*¿Cómo ha sido la cosa, hijo mío?*» El hombre lo dice todo de un tirón. Yisřāʾél ha huido. El pueblo ha sufrido una gran matanza. «*También tus dos hijos han muerto, [[Ḥofni|Ḥofnī]] y Pīnəḥās, y el arca de **ʾĔlohīm** ha sido tomada*» (*1 Samuel* 4:17).
+@@ 18474467
+El anciano escucha hasta el final. ==Es al oír la palabra «arca» cuando cae de su asiento==, hacia atrás, y se rompe la nuca (*1 Samuel* 4:18). El texto llama al corredor *məvasséř*, «el que trae el anuncio». De costumbre, esa palabra sirve más bien para una buena noticia. No se sabe qué fue después de ese hombre.
+@@ 8f487317
+## Vive en las tumbas
+@@ fa044a88
+Al otro lado del lago, en el país de Gerasa, un hombre vive entre las tumbas. Una **řūaḥ** lo tiene, un soplo que no es **tāhōř**. Esta palabra se dice de lo que puede acercarse al santuario. Lo han atado a menudo. Ha roto las cadenas y ha quebrado los grilletes de sus pies. «*Nadie tenía fuerza para domarlo*» (*Marc* 5:4).
+@@ a137f35b
+Noche y día, en las tumbas y en las colinas, grita y se hiere con piedras. *Luc* 8:27 añade que desde hace mucho tiempo ya no lleva ropa. Su nombre de hombre no está escrito en ninguna parte. *Matthieu* 8:28 cuenta una escena parecida, con dos hombres.
+@@ ff5f49d5
+## «Mi nombre es Legión»
+@@ d93a5fc7
+Ve a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de lejos. Corre, se echa ante él y grita: «*¿Qué quieres de mí, Yéshūaʿ, hijo del **ʾĔlohīm** altísimo?*» (*Marc* 5:7). Le suplica que no lo atormente. Ya no se sabe muy bien quién habla, si el hombre o lo que lo tiene.
+@@ 22f199ac
+Yéshūaʿ le pregunta su nombre. La respuesta no es el nombre del hombre: «*Mi nombre es Legión, porque somos muchos*» (*Marc* 5:9). Una legión es un ejército de Rōmē, miles de soldados.
+@@ 1aa8c584
+## Dos mil cerdos
+@@ 40ac9e6e
+Una gran piara de cerdos come en la ladera. Los soplos piden entrar en ella, y Yéshūaʿ lo permite. La piara se arroja desde lo alto de la ladera al lago y se ahoga. Había unos dos mil animales (*Marc* 5:13).
+@@ 8dc0c3ce
+Los que los cuidaban corren a contarlo. La gente viene a ver. Encuentran al hombre «*sentado, vestido y en su sano juicio*» (*Marc* 5:15). Es entonces cuando tienen miedo. Piden a Yéshūaʿ que se vaya de su país.
+@@ d97ec102
+## Quería irse con él
+@@ 28b11c37
+Yéshūaʿ vuelve a subir a la barca. El hombre le suplica que lo deje ir. Él se niega: «*Ve a tu casa, con los tuyos, y cuéntales todo lo que el Señor ha hecho por ti*» (*Marc* 5:19).
+@@ bfa83fa6
+==El hombre que vivía en las tumbas vuelve, pues, a su casa.== Luego va más lejos de lo que le dijeron: habla en toda la *Dekapolis*, el país de las diez ciudades. Y todos se asombran (*Marc* 5:20). El relato lo deja ahí.
+@@ 2c9012fb
+## Un joven perdido
+@@ 2fa9e5d4
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] viene de Ḥèvřōn. Su padre lo ha enviado a ver si sus hermanos están bien, ellos y el rebaño. Al llegar a Shəkhèm, no encuentra a nadie.
+@@ 0b6907ae
+«*Un hombre lo encontró, y he aquí que andaba errante por el campo*» (*Genèse* 37:15). El texto dice solamente **ʾīsh**, «un hombre». Ni nombre, ni oficio, ni de dónde viene. Es él quien ve a Yōséf y quien habla primero: «*¿Qué buscas?*»
+@@ ae123a01
+## Se fueron a Dothān
+@@ d3ea172e
+Yōséf responde: «*Es a mis hermanos a quienes busco*» (*Genèse* 37:16). El hombre sabe algo: «*Se fueron de aquí, porque los oí decir: Vamos a Dothān*» (*Genèse* 37:17). Se cruzó, pues, con los hermanos y recordó sus palabras.
+@@ 51d1c859
+Yōséf sigue la indicación y los encuentra. En Dothān, sus hermanos lo arrojan a una cisterna, y luego es vendido para Mitsřayim. El hombre no sabe nada de ello, y el texto no vuelve a hablar de él. Sin su respuesta, Yōséf quizá habría vuelto a casa de su padre.
+@@ 5ccce541
+## Veinticuatro dedos
+@@ cf6b654d
+Hay otra batalla más en Gath, entre los Pəlishtīm. En sus filas está «*un hombre de gran estatura*» (*1 Chroniques* 20:6). El texto cuenta sus dedos: seis en cada mano, seis en cada pie, «*veinticuatro en total*» (*2 Samuel* 21:20). No da su nombre, aunque nombra a los otros tres guerreros de la misma familia.
+@@ 582cb048
+Es un descendiente de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], el antepasado de cuatro combatientes temibles, todos nacidos en Gath.
+@@ 3d7ca6e8
+## Se burla, y cae
+@@ 05646230
+«*Insultó a [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]*» (*2 Samuel* 21:21). El relato no dice más de él. Sus palabras no se recogen.
+@@ 7c3468cc
+El hombre que lo mata se llama Yəhōnāthān, hijo de [[Shimʿah-fils-de-Yishay|Shimʿāh]], un hermano de [[Dawid|Dāwid]]. Es, pues, un sobrino del rey. Años antes, Dāwid se había enfrentado a Golyāth, que también era de Gath.
+@@ 0fa98b0f
+El capítulo termina con una cuenta: esos cuatro «*cayeron por la mano de Dāwid y por la mano de sus servidores*» (*2 Samuel* 21:22). De este no se nos dice ni su estatura exacta, ni sus armas.
+@@ 50390104
+## Treinta y ocho años
+@@ fc9ac8f3
+En Yəřūshālayim, cerca de la Puerta de las Ovejas, hay un estanque rodeado de cinco galerías. Se llama Béth-Ḥesdāʾ. Allí están acostados muchos enfermos: ciegos, cojos, gente con miembros secos. Uno de ellos está enfermo desde hace treinta y ocho años (*Jean* 5:5). El texto no dice ni su nombre, ni su mal. Solo se ve que no puede moverse deprisa.
+@@ d02d7901
+## «No tengo a nadie»
+@@ b5a08c18
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo ve acostado. Sabe que eso dura desde hace mucho y le pregunta: «*¿Quieres curarte?*» (*Jean* 5:6).
+@@ f89da340
+El hombre no dice que sí. Explica por qué nunca lo consigue: «*Señor, no tengo a nadie que me eche al estanque cuando el agua se agita. Mientras voy, otro baja antes que yo*» (*Jean* 5:7). Se pensaba, pues, que el agua curaba en ese momento. A su alrededor hay una multitud, y nadie que lo lleve.
+@@ 2fa4763c
+Yéshūaʿ no lo mete en el agua. Le dice: «*Levántate, toma tu lecho y camina*» (*Jean* 5:8). El hombre queda curado al instante. Toma su lecho y camina.
+@@ f5140019
+## Interrogado
+@@ 6947dce8
+Es un día de Shabbāth, en que se deja el trabajo. Unos Yəhūdīm lo detienen: no tiene derecho a llevar su lecho ese día. Él se defiende: «*El que me curó me dijo: “Toma tu lecho y camina”*» (*Jean* 5:11). Preguntan quién es. ==Él no lo sabe.== Yéshūaʿ había desaparecido entre la multitud.
+@@ c7726fc8
+## En el Templo
+@@ 74b032f3
+Más tarde, Yéshūaʿ lo encuentra en el Templo. Le dice: «*Ya estás curado. No yerres más el blanco, para que no te pase algo peor*» (*Jean* 5:14). Errar el blanco es obrar torcidamente. El texto no dice en qué piensa.
+@@ c280dabf
+El hombre va a decir a los Yəhūdīm que es Yéshūaʿ quien lo curó (*Jean* 5:15). A partir de ahí, la toman con Yéshūaʿ. ¿Quería el hombre denunciarlo, o solo responder a la pregunta que le habían hecho? El texto no decide. No se lo vuelve a ver.
+@@ 02b6a99b
+## Leña, un día de Shabbāth
+@@ c1a82c0b
+El pueblo de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] está en el desierto. «*Encontraron a un hombre que recogía leña el día del Shabbāth*» (*Nombres* 15:32). El séptimo día, nadie debe trabajar. El texto no dice ni su nombre, ni para qué iba a servir la leña.
+@@ 2b3b076b
+Los que lo vieron lo llevan ante [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] y toda la asamblea. Lo encierran, «*porque no se había precisado lo que había que hacerle*» (*Nombres* 15:34).
+@@ 206a2d67
+Una orden más antigua decía ya que quien trabaja ese día debe morir (*Exode* 31:15). No decía cómo. **YHWH** responde a Moshèh: «*Morir, ese hombre morirá*». Toda la asamblea le arrojará piedras, fuera del campamento (*Nombres* 15:35).
+@@ e6f9383f
+Es lo que ocurre: «*Le arrojaron piedras, y murió*» (*Nombres* 15:36). El relato no recoge ninguna palabra suya, ni excusa, ni desafío. No se sabe si él sabía a qué se arriesgaba.
+@@ 8add4aec
+## Llega corriendo
+@@ 315022cb
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se pone otra vez en camino. Un hombre corre hacia él, cae de rodillas y pregunta: «*Maestro bueno, ¿qué debo hacer para heredar la vida del **ʿōlām**?*» (*Marc* 10:17). El **ʿōlām** es el tiempo cuyo final no se ve.
+@@ 1ab23ff0
+No se sabe su nombre. *Matthieu* 19:20 dice que es un joven. *Luc* 18:18 dice que es un jefe. Los tres dicen que es rico, pero *Marcos* no lo revela hasta el final.
+@@ 309769e0
+## «Todo eso lo he guardado»
+@@ 06f7bd14
+Yéshūaʿ le recuerda las palabras dadas a Moshèh: no matar, no tomar la mujer de otro, no robar, no mentir contra alguien, honrar a su padre y a su madre. El hombre responde: «*Maestro, todo eso lo he guardado desde mi juventud*» (*Marc* 10:20).
+@@ f3b6f33f
+Yéshūaʿ no lo contradice. En *Matthieu* 19:20, el propio hombre hace la pregunta siguiente: «*¿Qué me falta todavía?*»
+@@ eeffab13
+## Una sola cosa
+@@ 8ef93bd7
+«*Yéshūaʿ lo miró y lo amó*» (*Marc* 10:21). Es después de esa mirada cuando le responde: «*Una sola cosa te falta. Ve, vende todo lo que tienes, dáselo a los pobres, y tendrás un tesoro en los cielos. Luego ven, sígueme*» (*Marc* 10:21).
+@@ da59ea74
+La invitación es la misma que para los discípulos. Kéfāʾ recuerda un poco más adelante que ellos lo dejaron todo para seguirlo (*Marc* 10:28).
+@@ ae4fca5a
+## Se marcha
+@@ 713197a6
+Su rostro se ensombrece. «*Se fue muy triste, porque tenía grandes bienes*» (*Marc* 10:22). No ha respondido nada. Había venido corriendo, y nadie lo retiene.
+@@ c1983727
+Yéshūaʿ mira entonces a sus discípulos y dice qué difícil es, cuando se tienen riquezas, entrar en el reinado de **ʾĔlohīm** (*Marc* 10:23). Los discípulos preguntan quién puede entonces salvarse. Él responde: «*Para los hombres es imposible, pero no para **ʾĔlohīm***» (*Marc* 10:27).
+@@ f0f40095
+El texto no dice si el hombre volvió, ni qué hizo con sus bienes.
+@@ a6bb6016
+## Traído por otros
+@@ 1c4f8f3f
+La Dekapolis, «las diez ciudades», es una región al oriente del lago de Gālīl. Allí le traen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] un hombre que no oye y que habla con dificultad. Son los otros los que piden por él: que ponga la mano sobre él (*Marc* 7:32). El texto no dice su nombre. *Marcos* es el único que cuenta esta historia.
+@@ bbd69f77
+## Gestos que él puede entender
+@@ d627e21b
+Yéshūaʿ se lo lleva aparte, lejos de la multitud. El hombre no oye lo que le dicen, pero ve y siente. Yéshūaʿ le mete los dedos en los oídos. Escupe y le toca la lengua. Levanta los ojos al cielo y suspira. Luego dice: «*Effatha*», que significa: «*Ábrete*» (*Marc* 7:34). *Marcos* escribe en griego, pero guardó esa palabra en la lengua en que se dijo.
+@@ 046e1f80
+«*Sus oídos se abrieron, la atadura de su lengua se soltó, y hablaba correctamente*» (*Marc* 7:35).
+@@ b109ef9a
+## Imposible de ocultar
+@@ b2abb4db
+Yéshūaʿ pide que no se lo cuenten a nadie. Cuanto más lo pide, más lo cuentan. La gente dice: «*Todo lo ha hecho bien. Hace oír a los sordos y hablar a los mudos*» (*Marc* 7:37). Del hombre mismo no se recoge ninguna palabra. Solo se sabe que se le entiende cuando habla.
+@@ b97b1402
+## Observado sin quererlo
+@@ 7fc79b59
+Es Shabbāth, el día en que se deja el trabajo. Un hombre está en la sinagoga. Tiene una mano seca: ya no se mueve. *Lucas* precisa que es la derecha (*Luc* 6:6), la que más se usa para trabajar. Ningún relato da su nombre.
+@@ 7fb319b6
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entra. Hay gente que lo vigila. Esperan a ver si va a curar a ese hombre un día de Shabbāth, «*para acusarlo*» (*Marc* 3:2). El hombre no ha pedido nada. Su mano sirve de trampa.
+@@ 2493e6e4
+## De pie delante de todos
+@@ 650733af
+Yéshūaʿ sabe lo que piensan. No lo cura aparte. Le dice: «*Levántate, ven al medio*» (*Marc* 3:3). El hombre se levanta y se queda de pie, bajo todas las miradas.
+@@ e39bb916
+Yéshūaʿ hace entonces su pregunta a los otros: «*¿Está permitido, un día de Shabbāth, hacer el bien o hacer el mal, salvar una vida o matar?*» (*Marc* 3:4). Nadie responde.
+@@ 5cce5c80
+En *Mateo*, añade una imagen. Si uno de ellos no tiene más que una oveja y esta cae en un hoyo, ¿no va a sacarla de allí, incluso ese día? «*¡Un hombre vale mucho más que una oveja!*» (*Matthieu* 12:12).
+@@ 92db2fa2
+## «Extiende la mano»
+@@ 0d941934
+Yéshūaʿ los mira a todos, enojado y entristecido al verlos tan duros. Luego le dice al hombre: «*Extiende la mano*» (*Marc* 3:5). Es justamente lo que no puede hacer. La extiende, y vuelve a ser como la otra.
+@@ 4103667c
+==Yéshūaʿ no lo ha tocado, y no ha hecho ningún trabajo==: solo ha hablado.
+@@ 4cd20fda
+## Lo que su curación desencadena
+@@ 611542c9
+Los *Farisaioi*, empeñados en guardar la *tōřāh* en todos sus detalles, salen enseguida. Se ponen de acuerdo con partidarios de Hērōdēs, que gobierna el Gālīl, para dar muerte a Yéshūaʿ (*Marc* 3:6). El hombre curado ya no se menciona. No se sabe si se enteró de lo que se había decidido ese día.
+@@ 69ed8a9b
+## Nunca había caminado
+@@ a6f1a81e
+En Lustra, una ciudad de Asia Menor, un hombre está sentado. Sus pies no lo sostienen. Está así desde su nacimiento: «*nunca había caminado*» (*Actes* 14:8). Su nombre no está escrito.
+@@ 02d22c73
+Escucha hablar a [[Shaʾul-de-Tarsos|Shāʾūl]]. Shāʾūl lo mira fijamente y ve que tiene la **ʾĕmūnāh** para ser salvado: ese hombre se apoya ya en lo que oye. Le dice con voz fuerte: «*¡Levántate, derecho sobre tus pies!*» (*Actes* 14:10). El hombre salta y camina.
+@@ 7008555d
+## La ciudad se entusiasma
+@@ 15ef79b5
+La multitud grita, en su propia lengua, el licaonio: «*¡Los **ʾĕlohīm** se han hecho semejantes a hombres y han bajado hasta nosotros!*» (*Actes* 14:11). La gente toma a [[Barnabas]] por Zeus y a Shāʾūl por Hermes, dos dioses de los griegos. Ya traen toros para ofrecérselos. Los dos hombres se desgarran la ropa y les cuesta mucho detenerlos (*Actes* 14:12-18).
+@@ 4d3d93f5
+En ese ruido se pierde de vista al que acaba de dar sus primeros pasos. El relato no vuelve a él.
+@@ b607375a
+## Llevado cada día
+@@ be128648
+No camina desde su nacimiento. Tiene más de cuarenta años (*Actes* 4:22). Cada día lo llevan, en Yəřūshālayim, ante la puerta del Templo que llaman la Hermosa. Allí mendiga a los que entran. El texto no dice quién lo lleva, ni cómo se llama.
+@@ 8bcee7da
+## Ni plata, ni oro
+@@ 4df7bc40
+Hacia las tres de la tarde, a la hora de la oración, [[Kefaʾ|Kéfāʾ]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] suben al Templo. Él les pide una moneda, como a los demás. Kéfāʾ lo mira fijamente: «*Míranos*» (*Actes* 3:4). Él los mira. Piensa que va a recibir algo.
+@@ be50bd74
+«*Plata y oro no tengo. Pero lo que tengo, te lo doy: en el nombre de Yéshūaʿ el Ungido, el nazareno, ¡camina!*» (*Actes* 3:6). Kéfāʾ le toma la mano derecha y lo levanta. Sus pies y sus tobillos se vuelven firmes.
+@@ 2be70579
+## Salta
+@@ e9839c44
+Da un salto, se pone de pie, camina. Luego entra con ellos en el Templo, «*caminando, saltando y alabando a **ʾĔlohīm***» (*Actes* 3:8). Hasta entonces, el relato siempre lo ha mostrado sentado a la puerta.
+@@ 1920bc24
+El pueblo lo reconoce: es el hombre que mendigaba en la Puerta Hermosa. Acuden a su alrededor, en la galería que lleva el nombre de Shəlomoh. Él ya no suelta a Kéfāʾ ni a Yōḥānān (*Actes* 3:11).
+@@ f2289703
+## De pie ante los jueces
+@@ 0375124d
+Kéfāʾ habla a la multitud de Yéshūaʿ. Los guardias del Templo lo detienen junto con Yōḥānān, y pasan la noche encerrados. Al día siguiente, los jefes les preguntan en nombre de quién han hecho eso.
+@@ 6bc3a0d0
+El hombre también está allí. ==«*Viendo de pie con ellos al hombre curado, no tenían nada que responder*»== (*Actes* 4:14). No dice una palabra, y no se la piden. Los jefes acaban soltando a los dos discípulos. De él, el libro no vuelve a hablar.
+@@ 1674afa2
+## Un padre sube a Kana
+@@ e4feaa76
+Está al servicio del rey, dice el griego. Ese rey es probablemente [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], que gobierna el Gālīl. Vive en Kəfař-Naḥūm, a orillas del lago, y su hijo se está muriendo allí. Se entera de que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está en Kana, en las alturas. Deja al niño y va a buscarlo él mismo (*Jean* 4:47). Su nombre no se da.
+@@ 04cac3ac
+## Insiste
+@@ 2015d5c2
+Le pide a Yéshūaʿ que baje con él. La respuesta es dura: «*Si no ven señales y prodigios, nunca se apoyarán en mí*» (*Jean* 4:48).
+@@ d5c41ae0
+Él no discute. Repite lo que urge: «*Señor, baja antes de que muera mi niño pequeño*» (*Jean* 4:49).
+@@ ee0e9167
+## Marcharse con una frase
+@@ c66d1011
+«*Ve, tu hijo vive*» (*Jean* 4:50). Yéshūaʿ no baja. El hombre no ha visto nada, y no tiene nada que llevar de vuelta. Se apoya en esa palabra y se pone en camino.
+@@ e5715ff0
+En el camino, sus servidores salen a su encuentro: el niño vive. Pregunta a qué hora empezó a estar mejor. «*Ayer, a la hora séptima, lo dejó la fiebre*» (*Jean* 4:52). Es hacia la una de la tarde. ==Es la hora en que Yéshūaʿ le había hablado.==
+@@ 0e3b29b1
+Entonces se apoya en Yéshūaʿ, él y toda su casa (*Jean* 4:53). *Juan* cuenta esta curación como la segunda señal hecha en Gālīl. La primera también había tenido lugar en Kana: el agua convertida en vino.
+@@ 3c5abf29
+## El brazo del rey
+@@ aae522c2
+Shoməřōn está sitiada, y allí se mueren de hambre. Una cabeza de asno se vende por ochenta monedas de plata. [[ʾElishaʿ|ʾĔlīshāʿ]] anuncia sin embargo: mañana, a esta hora, la harina y la cebada se venderán casi por nada, a la puerta de la ciudad.
+@@ ec07bd18
+El oficial «*en cuya mano se apoyaba el rey*» está allí (*2 Rois* 7:2). Es un hombre de confianza. El texto no da su nombre.
+@@ 4f192296
+Él responde: «*Aunque **YHWH** hiciera ventanas en el cielo, ¿podría ocurrir eso?*» (*2 Rois* 7:2). ʾĔlīshāʿ le dice: «*Lo verás con tus ojos, pero no comerás de ello.*»
+@@ 307bb676
+## En la puerta
+@@ 501644b3
+Durante la noche, el ejército de ʾĂřām huye dejándolo todo. Cuatro enfermos de la piel descubren el campamento vacío y dan el aviso. La multitud hambrienta sale y saquea las tiendas.
+@@ 6474bf8d
+El rey ha puesto a ese oficial a vigilar la puerta. La avalancha pasa por allí. «*El pueblo lo pisoteó en la puerta, y murió*» (*2 Rois* 7:17). La harina se vende al precio anunciado. Él lo vio, y no comió de ello.
+@@ 8c1c798b
+El narrador cuenta su muerte dos veces y repite palabra por palabra la conversación de la víspera (*2 Rois* 7:18-20). No dice que la multitud le guardara rencor.
+@@ a7fa9a06
+## Junto al pozo, a mediodía
+@@ 12e9230b
+Cerca de la ciudad de Sukhar, en el país de Shoməřōn, está el pozo de Yaʿăqov, el antepasado de Yisřāʾél. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se ha sentado al borde, cansado del camino. Es alrededor de mediodía. Una mujer viene a sacar agua. El texto no da su nombre.
+@@ aa543b42
+Él le dice: «*Dame de beber*» (*Jean* 4:7). Ella se asombra: «*¡Cómo! ¿Tú, un Yəhūdī, me pides de beber a mí, una mujer de Shoməřōn?*» (*Jean* 4:9). Los dos pueblos no se tratan.
+@@ 51a19983
+## El agua viva
+@@ 49c356de
+Él le responde que, si ella supiera quién le habla, sería ella quien pediría, y que él le daría «*agua viva*» (*Jean* 4:10). El agua viva es el agua que corre, la de un manantial. Ella mira las cosas como son: «*Señor, no tienes nada para sacar agua, y el pozo es profundo*» (*Jean* 4:11). ¿Sería él más grande que el padre de ellos, Yaʿăqov?
+@@ 3375664a
+Él dice que quien beba de su agua nunca más tendrá sed. Ella se lo toma al pie de la letra: «*Dame esa agua, para que no tenga más sed y no venga más aquí a sacarla*» (*Jean* 4:15). Le gustaría mucho librarse de esa tarea.
+@@ c6019ecb
+## Cinco maridos
+@@ 24e19f9b
+Él le dice que vaya a buscar a su marido. «*No tengo marido*», responde ella. Él le dice que es verdad: ha tenido cinco, y el hombre con quien vive no es su marido (*Jean* 4:17-18). El texto no dice por qué cinco. Pudieron morir, pudieron repudiarla. Yéshūaʿ no le hace ningún reproche.
+@@ b0c7606b
+Ella ve que es un **nāvīʾ**, un hombre que lleva la palabra de **YHWH**. Le hace entonces la pregunta que divide a sus dos pueblos: ¿dónde hay que postrarse? ¿En la montaña de aquí, como sus padres, o en Yəřūshālayim? Él responde que llega la hora en que no será ni aquí, ni allá, sino «*en **řūaḥ** y en verdad*» (*Jean* 4:23).
+@@ 3c33fee0
+Ella dice que espera al Ungido, el que lo explicará todo. ==«*Soy yo, yo que te hablo*», dice él== (*Jean* 4:26).
+@@ a661628b
+## Deja su cántaro
+@@ 300c4a04
+Vuelven los discípulos, sorprendidos de que hable con una mujer. Ninguno se atreve a decirlo. Ella deja su cántaro al borde del pozo y vuelve a la ciudad: «*Vengan a ver a un hombre que me ha dicho todo lo que he hecho. ¿No será el Ungido?*» (*Jean* 4:29).
+@@ d83365d9
+La gente sale y viene. Muchos se apoyan en Yéshūaʿ por lo que ella ha dicho. Le ruegan que se quede, y se queda dos días. Después le dicen a la mujer: «*Ya no es por tus palabras: nosotros mismos hemos oído*» (*Jean* 4:42). El relato se detiene ahí para ella.
+@@ 2467a6b6
+## Acostada con fiebre
+@@ f58d51f0
+En Kəfař-Naḥūm, a orillas del lago, [[Kefaʾ|Kéfāʾ]] y su hermano [[Andreas]] tienen una casa. Allí está acostada la suegra de Kéfāʾ. Tiene fiebre, «*una gran fiebre*», dice *Luc* 4:38. Su nombre no se da, ni el de [[La-femme-de-Kefaʾ|su hija]].
+@@ f448914c
+Es día de Shabbāth, el día en que se deja el trabajo (*Marc* 1:21). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sale de la sinagoga y entra en la casa. Enseguida le hablan de la enferma (*Marc* 1:29-30).
+@@ 01bc0119
+## La mano
+@@ b339d1a3
+Los tres relatos no muestran el mismo gesto. En *Matthieu* 8:15, él le toca la mano. En *Marc* 1:31, se acerca, le toma la mano y la hace levantarse. En *Luc* 4:39, se queda de pie por encima de ella y habla con dureza a la fiebre, como a alguien a quien se echa. Los tres terminan igual: la fiebre la deja.
+@@ 0c5ed035
+## De pie, sirve
+@@ 7a43e111
+No se queda acostada para recobrar fuerzas. «*En cuanto se levantó, les servía*» (*Luc* 4:39). Hay gente a la que alimentar: la familia, Yéshūaʿ, y otros dos discípulos que vinieron con él, Yaʿăqov y Yōḥānān (*Marc* 1:29).
+@@ ab1b9278
+No se recoge ninguna palabra suya. No vuelve a aparecer en los relatos.
+@@ 7bc08a3c
+## Entra sin estar invitada
+@@ d6793507
+Un hombre llamado [[Shimʿon-le-lepreux|Shimʿōn]] ha invitado a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a comer. Shimʿōn es un *Farisaios*: es de los que quieren guardar la *tōřāh*, la enseñanza recibida de Moshèh, hasta en las cosas pequeñas. Durante la comida, entra una mujer.
+@@ f7c34636
+Toda la ciudad la conoce por sus faltas (*Luc* 7:37). El texto no dice cuáles. Tampoco dice su nombre. Se ha enterado de que Yéshūaʿ estaba allí, y ha traído un vaso de alabastro, una piedra blanca y blanda, lleno de perfume.
+@@ ff872c2d
+## Sus lágrimas y sus cabellos
+@@ 85bfe3d2
+Los invitados comen recostados, con los pies hacia fuera. Ella se coloca, pues, detrás de él, a sus pies. Llora, y sus lágrimas le mojan los pies. Los seca con sus cabellos, los besa, y derrama el perfume sobre ellos (*Luc* 7:38).
+@@ e0750f70
+No pronuncia una palabra, ni en ese momento, ni después.
+@@ de40b46a
+## Lo que piensa Shimʿōn
+@@ 25095610
+Shimʿōn se dice que, si ese hombre fuera un **nāvīʾ**, sabría quién lo toca. No lo dice en voz alta. Yéshūaʿ le responde de todos modos, con una pregunta. Dos hombres deben dinero al mismo prestamista: uno quinientos denarios, el otro cincuenta. Ninguno puede pagar, y el prestamista borra las dos deudas. ¿Cuál lo amará más? «*Aquel, supongo, a quien le perdonó más*», dice Shimʿōn (*Luc* 7:43).
+@@ b54114a8
+Entonces Yéshūaʿ se vuelve hacia la mujer, mientras le habla a su anfitrión: «*¿Ves a esta mujer?*» (*Luc* 7:44). Y cuenta. Shimʿōn no dio agua para los pies: ella ha dado sus lágrimas. No dio un beso: ella no ha dejado de darlos. No derramó aceite sobre la cabeza: ella ha derramado perfume sobre los pies.
+@@ 37465f98
+## «Ve en paz»
+@@ db255ad5
+«*Sus muchas faltas le son perdonadas, porque ha amado mucho*» (*Luc* 7:47). La frase se lee de dos maneras: su amor le ha valido ese perdón, o bien muestra que ya lo ha recibido. La historia de las dos deudas va en el segundo sentido.
+@@ 4b23e78d
+Luego le habla a ella: «*Tus faltas están perdonadas*», y «*Tu **ʾĕmūnāh** te ha salvado, ve en paz*» (*Luc* 7:48 y 7:50). La **ʾĕmūnāh** es apoyarse en alguien que se mantiene firme.
+@@ 330c5ec6
+Una tradición más tardía dijo que era Miřyām de Magdala. *Lucas* no lo dice.
+@@ 1c275028
+## Dieciocho años sin enderezarse
+@@ 993cb46c
+Un día de Shabbāth, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseña en una sinagoga. Hay allí una mujer. Una **řūaḥ** de debilidad la tiene desde hace dieciocho años. «*Estaba toda encorvada, y no podía enderezarse de ningún modo*» (*Luc* 13:11). Ve el suelo y los pies de la gente.
+@@ 8c78859f
+El texto no da su nombre. No dice que viniera para que la curaran. Ella no pide nada.
+@@ 6d1999fa
+## Derecha
+@@ aaca76d8
+Yéshūaʿ la ve y la llama: «*Mujer, quedas desatada de tu debilidad*» (*Luc* 13:12). Pone las manos sobre ella. Al instante se endereza, y da **kāvōd** a **ʾĔlohīm**: dice en voz alta su grandeza.
+@@ 8aa640f5
+## Discuten por causa de ella
+@@ 083b910c
+El jefe de la sinagoga está enfadado. El Shabbāth es el día en que se deja el trabajo. No la toma ni con ella, ni con Yéshūaʿ: habla a la multitud. Hay seis días para trabajar, dice, vengan a que los curen en esos días.
+@@ 675ae3cb
+Yéshūaʿ responde que cada uno desata su buey o su asno, también ese día, para llevarlo a beber. Y a ella, «*una hija de ʾAvřāhām, a quien el acusador había atado hace dieciocho años*», ¿no había que desatarla? (*Luc* 13:16). Los adversarios se avergüenzan, la multitud se alegra. A la mujer, de pie, ya no se la menciona.
+@@ 3d972d18
+## Ella también lo ha perdido todo
+@@ 72399854
+Es la mujer de [[ʾIyyov|ʾIyyōv]]. El texto no da su nombre. Sus diez hijos murieron el mismo día, bajo una casa derrumbada. Los rebaños ya no están. Ahora su marido está cubierto de llagas, sentado en la ceniza, y se rasca con un trozo de cerámica. Del dolor de ella, el relato no habla.
+@@ 7bdc0796
+## Una frase
+@@ 4aa02aa6
+Ella le dice: «*¿Todavía te mantienes firme en tu integridad? ¡Bendice a **ʾĔlohīm** y muere!*» (*Job* 2:9).
+@@ 6b57bec1
+El hebreo escribe, en efecto, «bendice». La mayoría de los lectores entienden «maldice», porque se evitaba escribir esa palabra al lado del nombre de **ʾĔlohīm**. ¿Es ira, desprecio, o el deseo de verlo dejar de sufrir? El texto no decide.
+@@ aa3fc106
+ʾIyyōv la reprende con dureza: «*Hablas como hablaría una insensata. Recibimos de **ʾĔlohīm** el **tōv**, y el **řaʿ**, ¿no lo recibiríamos?*» (*Job* 2:10). El **tōv** y el **řaʿ** son lo que va bien y lo que daña. Él dice «nosotros».
+@@ 434490ec
+## Lo que él dice de ella después
+@@ b3729664
+Ella no vuelve a hablar. Él la menciona todavía: «*Mi aliento se ha vuelto extraño para mi mujer*» (*Job* 19:17). Ya no soporta acercarse a él.
+@@ cddbc735
+Al final, ʾIyyōv tiene de nuevo siete hijos y tres hijas (*Job* 42:13). El libro no dice si ella es su madre.
+@@ b8eada3a
+## Dos hombres en el pozo
+@@ a1fc6549
+Un muchacho ha denunciado a [[Yonatan|Yəhōnāthān]] y a [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]. Llevan un mensaje para [[Dawid|Dāwid]], que huye de su hijo [[ʾAvshalom|ʾAvshālōm]]. Corren hasta Baḥūřīm y entran en casa de un hombre que tiene un pozo en su patio. Bajan a él.
+@@ 5ed9cb1a
+Lo que sigue lo hace la mujer de la casa. El texto dice solamente «la mujer» y no da su nombre.
+@@ 5e189083
+## Grano puesto a secar
+@@ 8a2ad860
+«*La mujer tomó la cubierta, la extendió sobre el pozo y esparció grano encima. No se notó nada*» (*2 Samuel* 17:19). Un patio con grano secándose es algo que se ve en todas partes.
+@@ 944da278
+Los servidores de ʾAvshālōm llegan y preguntan dónde están los dos hombres. Ella responde: «*Han pasado el arroyo*» (*2 Samuel* 17:20). Buscan, no encuentran nada y vuelven a Yəřūshālayim.
+@@ c54bc000
+Los dos mensajeros suben del pozo y corren a avisar a Dāwid: «*Levántense, pasen el agua deprisa*» (*2 Samuel* 17:21). Por la mañana, todos han cruzado el Yařdén.
+@@ aa3b1859
+El texto no dice por qué ella corrió ese riesgo, ni si Dāwid supo lo que le debía.
+@@ bc8988a5
+## Conocida por su madre
+@@ 965a84fd
+Ningún relato la muestra. Se sabe que [[Kefaʾ|Kéfāʾ]] está casado porque [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], al entrar en su casa, encuentra a [[La-belle-mere-de-Kefaʾ|su suegra]] acostada con fiebre (*Matthieu* 8:14). La madre está en la casa. A la hija no se la menciona, y su nombre no se da en ninguna parte.
+@@ d87a3201
+## Por los caminos
+@@ 8ce736a0
+Vuelve a aparecer años más tarde, en una carta de Shāʾūl a la gente de Korinthos. En ella defiende los derechos de los que viajan para llevar el anuncio. Pregunta: «*¿No tenemos derecho a llevar con nosotros a una hermana, una mujer, como los otros **shəlīḥīm**, los hermanos del Señor y Kéfāʾ?*» (*1 Corinthiens* 9:5). Los **shəlīḥīm** son los enviados. «Hermana» quiere decir que ella también se apoya en Yéshūaʿ. Acompañaba, pues, a su marido en sus viajes. Shāʾūl no dice adónde fueron, ni qué hacía ella allí.
+@@ 12344d58
+## Una mujer venida de Kūsh
+@@ 6aedeff1
+[[Mosheh|Moshèh]] tomó por **ʾishshāh** a una mujer de Kūsh, el país al mediodía de Mitsřayim. Un solo versículo habla de ella, y no da su nombre: «*Miřyām y ʾAhăřon hablaron contra Moshèh a causa de la mujer de Kūsh que él había tomado*» (*Nombres* 12:1).
+@@ 39bd6b5d
+El versículo lo dice dos veces: «*porque había tomado a una mujer de Kūsh*». Lo que se le reprocha, a ella o a él, no se explica.
+@@ 158b094d
+## ¿Es Tsippořāh?
+@@ bebc64ea
+Moshèh ya se había casado con Tsippořāh, que es de Midyān. Algunos piensan que es la misma mujer, porque un poema nombra uno junto al otro Kūshān y Midyān (*Habacuc* 3:7). Otros piensan en una segunda esposa. El texto no decide.
+@@ f4eb69f6
+[[Miryam-sœur-de-Mosheh|Miřyām]] y [[ʾAharon|ʾAhăřon]] pasan enseguida a otro reproche, y **YHWH** defiende a Moshèh. De la mujer de Kūsh no se oye nada.
+@@ 075b9290
+## Sacada de Sədom de la mano
+@@ 76cb31a6
+Vive en Sədom con [[Lot|Lōt]] y las dos hijas de ambos. El texto no da su nombre. Al alba, los enviados de **YHWH** apremian a Lōt: «*Levántate, toma a tu **ʾishshāh** y a tus dos hijas*» (*Genèse* 19:15). La ciudad va a ser destruida.
+@@ ec6d3f17
+Lōt se demora. Entonces los hombres le agarran la mano, luego la mano de su **ʾishshāh**, luego las de las dos hijas. Los hacen salir y los dejan fuera de la ciudad (*Genèse* 19:16).
+@@ bd342aaa
+## Una mirada atrás
+@@ 362b9e02
+Fuera, cae una orden: «*Salva tu vida, no mires detrás de ti*» (*Genèse* 19:17). La orden se le dice solo a Lōt, en singular. El texto no precisa si ella la oyó.
+@@ d4429cb7
+El azufre y el fuego caen sobre Sədom. Ella camina detrás de él. «*Su **ʾishshāh** miró hacia atrás, y se convirtió en una columna de sal*» (*Genèse* 19:26). El versículo se detiene ahí. No dice ni por qué se volvió, ni lo que vio. Lōt y sus hijas siguen sin ella.
+@@ 7f59a6bc
+## Una frase, mucho más tarde
+@@ 0a1830e8
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] habla de un día en que habrá que marcharse sin volver a bajar a buscar las cosas. Añade: «*Acuérdense de la mujer de Lōt*» (*Luc* 17:32).
+@@ ab1e6f8e
+## Esperada a bordo
+@@ 639742f6
+**ʾĔlohīm** anuncia las aguas a [[Noaḥ]] y le dice quién subirá a la gran caja de madera: «*tú, tus hijos, tu **ʾishshāh** y las mujeres de tus hijos contigo*» (*Genèse* 6:18). Ella tiene, pues, su lugar antes de que nada empiece. Es a Noaḥ a quien se le dice. El relato no cuenta cómo se entera ella.
+@@ 4caa6482
+Su nombre no se da nunca. A los tres hijos, en cambio, se los nombra en cada etapa. El libro de los Jubileos, mucho más tardío, la llama Emzara.
+@@ f5cfa4ee
+## Más de un año encerrada
+@@ 4c5493b6
+Entra el mismo día en que llegan las aguas, con su marido, sus tres hijos y las tres mujeres de estos (*Genèse* 7:13). Son ocho. Se quedan allí algo más de un año, según las fechas del relato (*Genèse* 7:11 y 8:14). El texto habla de la lluvia, de las montañas cubiertas, del cuervo y de la paloma. No dice nada de lo que ella hace durante todo ese tiempo, y no recoge ninguna de sus palabras.
+@@ c426934d
+## Fuera
+@@ 79efd323
+Cuando la tierra está seca, **ʾĔlohīm** dice que salgan. Esta vez, habla de ella justo después de su marido: «*tú, tu **ʾishshāh**, tus hijos y las mujeres de tus hijos*» (*Genèse* 8:16). Ella sale con los demás. ==Según el relato, todos los pueblos de la tierra vienen de los tres hijos que salieron con ella== (*Genèse* 9:19). ¿Es su madre? Se supone, pero no está escrito. Después no vuelve a aparecer.
+@@ fd3c94ba
+- [*El libro de los Jubileos*, capítulo 4](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/noncanonical-literature-ot-pseudepigrapha/the-book-of-jubilees/), en la traducción inglesa de Charles: el matrimonio de Noaḥ.
+@@ 97ca27b7
+## Un mensaje durante el juicio
+@@ 06155b97
+Su marido, [[Pilatos]], gobierna Yəhūdāh en nombre del emperador. Está sentado en el estrado donde juzga, con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ante él. Ella le hace llegar un mensaje: «*Que no haya nada entre tú y ese justo, porque hoy he sufrido mucho, en sueños, a causa de él*» (*Matthieu* 27:19).
+@@ 7327cbbb
+## Sin respuesta
+@@ 15752fab
+Ella no cuenta su sueño. *Mateo* tampoco dice qué piensa Pilatos de ello. Un poco más adelante, él se lava las manos ante la multitud y se declara inocente de esa sangre (*Matthieu* 27:24). Luego entrega a Yéshūaʿ. El texto no da el nombre de su mujer. Una tradición más tardía la llama Procula.
+@@ 895d91bf
+## Acuéstate conmigo
+@@ 9de95471
+Su marido es Pōtīfař, el jefe de los guardias de Pařʿoh, en Mitsřayim. El texto no da el nombre de ella. La llama «la mujer de su señor», porque la mira desde el lugar de [[Yosef-fils-de-Yaʿaqov|Yōséf]], el esclavo de la casa.
+@@ d6946c67
+Yōséf es hermoso, y el señor se lo ha confiado todo. Ella alza los ojos hacia él y dice dos palabras en hebreo: «*Acuéstate conmigo*» (*Genèse* 39:7).
+@@ 6bcf7de1
+Él se niega. Su señor no le ha prohibido nada, salvo ella, «*porque tú eres su **ʾishshāh***» (*Genèse* 39:9). Habla de su señor, y luego de **ʾĔlohīm**. Ella vuelve a empezar «*día tras día*» (*Genèse* 39:10). Él no la escucha.
+@@ 15f7e714
+## La ropa en la mano
+@@ 1a69a98c
+Un día, él entra a trabajar. No hay allí ningún hombre de la casa. Ella lo agarra por la ropa y repite: «*Acuéstate conmigo.*» Él le deja la ropa en la mano y huye afuera (*Genèse* 39:12).
+@@ 080a5d6d
+Ella mira lo que tiene, y luego la puerta por donde él se fue. Entonces llama a la gente de la casa.
+@@ b2511c41
+## Dos relatos del mismo día
+@@ 0149d2b1
+A los servidores les dice: «*Miren, nos ha traído a un hombre hebreo para burlarse de nosotros*» (*Genèse* 39:14). El que lo ha traído es su marido. Ella dice «nosotros», y pone a los servidores de su lado. Afirma que Yōséf quería acostarse con ella y que ella gritó.
+@@ 142ab30c
+Guarda la ropa a su lado hasta que vuelve el señor. A él le dice: «*el esclavo hebreo que tú nos trajiste*» (*Genèse* 39:17). El hombre se ha convertido en un esclavo, y la culpa recae un poco sobre el marido. ==La misma ropa sirve de prueba para una historia falsa.==
+@@ 3d282b53
+## Lo que sigue
+@@ 6090ba89
+El marido se enfurece. El versículo no dice contra quién (*Genèse* 39:19). Echa a Yōséf en la cárcel donde están los presos del rey. Nadie le pide a Yōséf su versión, y el texto no recoge ninguna.
+@@ 95307811
+Ella no vuelve a aparecer. No se sabe si su marido la creyó hasta el final.
+@@ a0281c9f
+## Al oriente de ʿÉdèn
+@@ 409ed219
+[[Qayin]] ha matado a su hermano. Deja la presencia de **YHWH** y se instala en el país de Nōd, al oriente de ʿÉdèn (*Genèse* 4:16). Su **ʾishshāh** aparece en la frase siguiente, sin que se la presente. Está encinta y da a luz a [[Ḥanokh-fils-de-Qayin|Ḥănōkh]]. Qayin construye una ciudad y le da el nombre de ese hijo (*Genèse* 4:17).
+@@ 9e9539af
+## ¿De dónde viene?
+@@ 3359e997
+El relato solo ha nombrado hasta ahora a cuatro personas: ʾĀdām, Ḥawwāh y sus dos hijos. No explica de dónde sale esta mujer y no dice su nombre. Más adelante se lee que ʾĀdām tuvo también «*hijos e hijas*» (*Genèse* 5:4). ¿Era ella una de esas hijas? El texto no establece el vínculo. El libro de los Jubileos, escrito mucho más tarde, la llama Awan y hace de ella la hermana de Qayin.
+@@ c34b6059
+- [*El libro de los Jubileos*, capítulo 4](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/noncanonical-literature-ot-pseudepigrapha/the-book-of-jubilees/), en la traducción inglesa de Charles: «Qayin tomó a Awan, su hermana, por mujer».
+@@ 5efc0274
+## Una habitación en el techo
+@@ 6a5b5106
+Vive en Shūném. El texto dice «*una gran mujer*» (*2 Rois* 4:8), es decir, rica y respetada. No da su nombre.
+@@ 5bab107f
+[[ʾElishaʿ|ʾĔlīshāʿ]] pasa a menudo por allí. Ella insiste para que coma en su casa. Luego le propone a su marido construirle una pequeña habitación arriba: «*Pongamos allí para él una cama, una mesa, una silla y una lámpara*» (*2 Rois* 4:10).
+@@ cd18b668
+ʾĔlīshāʿ quiere agradecérselo. ¿Hay que hablar por ti al rey, o al comandante del ejército? Ella responde: «*Vivo en medio de mi pueblo*» (*2 Rois* 4:13). Tiene a los suyos, no pide nada.
+@@ 5f89ca66
+## No me mientas
+@@ 2275c42d
+Es [[Geḥazi|Géḥăzī]], el servidor, quien se fija en que no tiene hijo y en que su marido es viejo. La vuelven a llamar. Ella se queda de pie en la puerta. «*El año próximo, por esta época, estrecharás a un hijo en tus brazos.*» Ella responde: «*No, mi señor, hombre de **ʾĔlohīm**, no le mientas a tu sirvienta*» (*2 Rois* 4:16).
+@@ db8c3daf
+Un año más tarde, tiene un hijo.
+@@ 4c2fe0ae
+## Una sola palabra
+@@ 7e5a0fae
+[[Le-fils-de-la-femme-de-Shunem|El niño]] crece. Un día, le duele la cabeza en el campo. Se lo llevan a ella. «*Estuvo sentado sobre sus rodillas hasta el mediodía, y murió*» (*2 Rois* 4:20).
+@@ fb495df2
+Ella no grita. Lo acuesta en la cama del hombre de **ʾĔlohīm**, cierra la puerta y pide un asna. Su marido se extraña: ¿por qué ir allá hoy? Ella solo responde: «***shālōm***» (*2 Rois* 4:23). La palabra quiere decir que todo está entero, que no falta nada. Al servidor que corre a su encuentro y le pregunta si el niño está bien, le responde otra vez: «***shālōm***» (*2 Rois* 4:26). ==Solo a ʾĔlīshāʿ le dice la verdad.==
+@@ 87c38f9e
+Le agarra los pies. «*¿Acaso le había pedido yo un hijo a mi señor? ¿No dije: no me engañes?*» (*2 Rois* 4:28).
+@@ 074ce690
+## No te dejaré
+@@ ec86f779
+ʾĔlīshāʿ envía a Géḥăzī por delante, con su bastón. Ella no se conforma con eso: «*Por la vida de **YHWH** y por la vida de tu **nèfèsh**, no te dejaré*» (*2 Rois* 4:30). Él se levanta y la sigue.
+@@ 4d783ab3
+El bastón no hace nada. ʾĔlīshāʿ se encierra con el niño, y el niño vuelve a abrir los ojos. «*Toma a tu hijo*» (*2 Rois* 4:36). Ella se echa a sus pies, toma a su hijo y sale.
+@@ bae646d3
+## Su casa y su campo
+@@ 0a508bbb
+Más tarde, ʾĔlīshāʿ le advierte de una hambruna. Ella se va siete años a vivir entre los Pəlishtīm con los suyos. A la vuelta, tiene que reclamarle al rey su casa y su campo.
+@@ 5bd07e49
+Y ese día, justamente, Géḥăzī le está contando la historia de ella al rey. «*Esta es la mujer, y este es su hijo*» (*2 Rois* 8:5). El rey le pregunta, ella cuenta. Él hace que se lo devuelvan todo, con las cosechas de los siete años.
+@@ 2c9dcabd
+## La que él vio
+@@ 6f3512bf
+Es de Timnāh, una hija de los Pəlishtīm. [[Shimshon|Shimshōn]] la ve y dice a sus padres: «*Tómenla para mí, porque es recta a mis ojos*» (*Juges* 14:3). Es su manera de decir que le gusta. El texto no da su nombre, y no dice lo que ella piensa de él.
+@@ fdaa6c2d
+## Siete días de boda
+@@ 77279f63
+Durante la fiesta, Shimshōn propone un enigma a treinta jóvenes de la ciudad. La apuesta es alta: treinta túnicas y treinta vestidos. Ellos no lo encuentran. Entonces la toman con ella: «*Seduce a tu marido para que nos explique el enigma, si no, te quemaremos a ti y a la casa de tu padre*» (*Juges* 14:15).
+@@ 3c6c1fb7
+Ella llora sobre Shimshōn: «*No haces más que odiarme, no me amas*» (*Juges* 14:16). Él le responde que tampoco les ha dicho nada a su padre ni a su madre. Ella no le habla de la amenaza, o bien el texto no lo dice. Llora hasta el séptimo día. Él acaba cediendo, y ella da la respuesta a los suyos.
+@@ a40720e0
+Shimshōn comprende enseguida: «*Si no hubieran arado con mi novilla, no habrían encontrado mi enigma*» (*Juges* 14:18). Va a matar a treinta hombres en ʾAshqəlōn para pagar su deuda, y luego vuelve a casa de su padre, furioso.
+@@ 23a0b938
+## Dada a otro
+@@ 22181a6d
+El padre de ella cree que el matrimonio ha terminado. La da a uno de los compañeros de boda (*Juges* 14:20).
+@@ de28cf21
+En la siega del trigo, Shimshōn vuelve con un cabrito: «*Quiero entrar donde mi **ʾishshāh**, en la habitación*» (*Juges* 15:1). El padre le cierra el paso. «*De verdad pensé que la odiabas*» (*Juges* 15:2). Propone en su lugar a la hermana menor. A ella nadie le pregunta nada.
+@@ d7ef3473
+Shimshōn se venga. Ata antorchas a la cola de trescientos zorros y quema las mieses y los olivos. Los Pəlishtīm buscan al culpable y se enteran de por qué lo hizo. Suben a Timnāh.
+@@ 6f7adc1d
+«*La quemaron, a ella y a su padre, con fuego*» (*Juges* 15:6). ==Es exactamente aquello con lo que la habían amenazado durante su boda==, y ella había obedecido para evitarlo.
+@@ 791efc95
+## Disfrázate
+@@ e31aa3a0
+Su marido es [[Yarovʿam|Yāřovʿām]], rey de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. El hijo de ambos, [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh]], ha caído enfermo. El texto la llama «la mujer de Yāřovʿām» y no da su nombre.
+@@ 7cd3a500
+El rey quiere consultar al **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]], en Shiloh, pero no quiere que se sepa. La envía a ella: «*Levántate, disfrázate, y que no se sepa que eres la mujer de Yāřovʿām*» (*1 Rois* 14:2). Llevará diez panes, tortas y un tarro de miel. Ella no dice nada, y va.
+@@ d3fb6c1b
+## El ruido de sus pasos
+@@ 65ac0a7b
+ʾĂḥiyyāh es viejo y ya no ve. El disfraz no sirve de nada ante un ciego. Y **YHWH** le ha avisado de su visita.
+@@ 2ac5475a
+Él oye sus pasos en la puerta: «*Entra, mujer de Yāřovʿām. ¿Por qué te disfrazas? Tengo el encargo de decirte una cosa dura*» (*1 Rois* 14:6). Ella no ha tenido tiempo de hacer su pregunta.
+@@ 081525e9
+Él le da un mensaje para que se lo lleve a su marido. **YHWH** lo había hecho rey, y él se ha fabricado otros **ʾĕlohīm**. Su familia será barrida. A sus muertos se los comerán los perros y las aves.
+@@ 70bf89da
+## Cuando tus pies entren en la ciudad
+@@ aa2eb057
+Luego le habla a ella: «*Y tú, levántate, ve a tu casa. Cuando tus pies entren en la ciudad, el niño morirá*» (*1 Rois* 14:12).
+@@ 229bc0f5
+Añade una sola cosa dulce. Todo Yisřāʾél llorará a ese hijo, y será el único de la familia que tenga una tumba, «*porque se ha encontrado en él algo de **tōv***» (*1 Rois* 14:13), algo justo y bueno ante **YHWH**.
+@@ f0176312
+Tiene, pues, que volver sabiendo que su regreso será la hora de la muerte. El texto no dice si caminó más despacio. «*Ella se levantó, se fue y llegó a Tiřtsāh. Cuando cruzaba el umbral de la casa, el muchacho murió*» (*1 Rois* 14:17).
+@@ 053e99e4
+Lo entierran, y todo el país lo llora (*1 Rois* 14:18). Ella no ha pronunciado una palabra en todo el relato. No se sabe qué le repitió a su marido.
+@@ cbe8997c
+## Una línea sobre ella
+@@ 52652888
+Yəshaʿyāhū escribe que se acercó a «la *nəvīʾāh*», y que «*ella quedó encinta y dio a luz un hijo*» (*Ésaïe* 8:3). Es todo lo que se lee de ella. Él no da su nombre.
+@@ f878902e
+*Nəvīʾāh* es el femenino de **nāvīʾ**, el que lleva la palabra de **YHWH**. ¿Llevaba ella misma esa palabra, o se la llama así porque está casada con un **nāvīʾ**? El texto no decide.
+@@ 189b24e8
+## Un hijo de nombre extraño
+@@ 17062fab
+**YHWH** elige el nombre del niño: [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]], «rápido al botín, saqueo veloz». Antes de que sepa decir «*papá*» y «*mamá*», las riquezas de Dammèsèq y de Shoməřōn serán llevadas por el rey de ʾAshshūř (*Ésaïe* 8:4). Las primeras palabras del pequeño servirán, pues, para contar el tiempo.
+@@ 8fff8af7
+## El deseo de sus ojos
+@@ f80d73c9
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] vive en el exilio en Bāvèl. **YHWH** le dice: «*Voy a quitarte de golpe el deseo de tus ojos*» (*Ézéchiel* 24:16). Es su **ʾishshāh**. El texto no da su nombre. No dice cómo era, solamente que era lo que a los ojos de él les gustaba mirar.
+@@ ff2b6fdb
+Sigue una orden. No tendrá derecho a llorarla delante de los demás. «*Gime en silencio*» (*Ézéchiel* 24:17). Se dejará el turbante en la cabeza y las sandalias en los pies, cuando la gente en duelo se los quita. No comerá el pan que traen los vecinos.
+@@ baa3dc75
+## Por la mañana, por la tarde
+@@ 400799d5
+«*Hablé al pueblo por la mañana, y mi mujer murió por la tarde. A la mañana siguiente, hice como me habían ordenado*» (*Ézéchiel* 24:18). Una sola frase, y nada sobre su enfermedad ni sobre sus últimas palabras. No se sabe si a ella la habían avisado.
+@@ e7b71dde
+## ¿Por qué haces eso?
+@@ db6baf46
+La gente ve que no llora y le pregunta qué quiere decir eso para ellos. Él responde. **YHWH** va a dejar profanar su casa en Yəřūshālayim, «*el deseo de los ojos de ustedes*» (*Ézéchiel* 24:21). Sus hijos y sus hijas que quedaron allá caerán por la espada.
+@@ 81087928
+Ellos tampoco podrán hacer duelo. «*Yəḥèzqéʾl será para ustedes una señal: todo lo que él ha hecho, ustedes lo harán*» (*Ézéchiel* 24:24).
+@@ 8724bdff
+==Las mismas palabras sirven para ella y para el Templo.== El día en que la pierde, él se convierte en la imagen de lo que todo el pueblo va a perder. De su propia pena no escribe nada más.
+@@ 9bdd1ace
+## Un oficio prohibido
+@@ 6dcba4d0
+Vive en ʿÉn-Dōř. Hace hablar a los muertos. Está prohibido: el rey [[Shaʾul-fils-de-Qish|Shāʾūl]] echó él mismo del país a quienes lo hacen. El texto no da su nombre.
+@@ 2e8dc26d
+Pero el rey tiene miedo. El ejército de los Pəlishtīm está allí, y **YHWH** ya no le responde. Pide a sus servidores que le busquen a una mujer que interrogue a los muertos. Ellos saben enseguida adónde ir.
+@@ c64aa66d
+## La visita de noche
+@@ 8848c64a
+Él se cambia de ropa y va de noche, con dos hombres. Ella desconfía: «*Tú sabes lo que ha hecho Shāʾūl. ¿Por qué tiendes una trampa a mi **nèfèsh**, para hacerme morir?*» (*1 Samuel* 28:9). La **nèfèsh** es su vida misma. Él le jura por **YHWH** que no le pasará nada.
+@@ cbb4ac7c
+«*¿A quién haré subir para ti?*» Él responde: a [[Shemuʾel|Shəmūʾél]]. Ella lo ve, y grita: «*¿Por qué me has engañado? ¡Tú eres Shāʾūl!*» (*1 Samuel* 28:12). El texto no explica cómo lo comprende en ese instante.
+@@ 704bc942
+## Lo que ella ve
+@@ b6d110c6
+El rey, por su parte, no ve nada. Tiene que preguntárselo. «*He visto **ʾĕlohīm** subir de la tierra*» (*1 Samuel* 28:13). La palabra, en plural, designa aquí lo que viene del otro mundo. ¿Qué aspecto tiene? «*Sube un anciano, envuelto en un manto*» (*1 Samuel* 28:14). Shāʾūl reconoce a Shəmūʾél.
+@@ a63fbd03
+El muerto anuncia al rey la derrota: «*Mañana, tú y tus hijos estarán conmigo*» (*1 Samuel* 28:19). Shāʾūl cae cuan largo es. No ha comido nada desde hace un día y una noche.
+@@ ab64efc4
+## Un pedazo de pan
+@@ a5562561
+Ella se acerca y ve que está trastornado. Le habla con sensatez. Yo arriesgué mi vida por escucharte. «*Ahora, escucha tú también la voz de tu sirvienta. Pondré ante ti un pedazo de pan, y come*» (*1 Samuel* 28:22).
+@@ aa863b85
+Él se niega. Ella insiste, con los dos hombres, y él cede. Ella había dicho un pedazo de pan. ==Mata el ternero que engordaba en su casa==, amasa la harina y cuece tortas (*1 Samuel* 28:24). Es la última comida del rey. Se van esa misma noche.
+@@ 7fe217b9
+## Se va
+@@ e0967fc5
+Es de Béth Lèḥèm. [[Le-Lewi-de-Givʿah|Un hombre de la tribu de Léwī]] la tomó por **ʾishshāh** de segundo rango, una esposa que tiene menos derechos. El texto no da su nombre.
+@@ e0f694f9
+Ella lo deja y vuelve a casa de su padre. El versículo hebreo dice que se prostituyó, o que le fue infiel. Una antigua traducción griega dice que se enojó con él. Existen las dos lecturas.
+@@ 95afddfe
+Se queda cuatro meses. Cuando él viene a buscarla, es ella quien lo hace entrar en la casa (*Juges* 19:3). Después, los dos hombres comen y beben durante días. De ella no se recoge ni una palabra, ni aquí ni más adelante.
+@@ b0e63a69
+## La puerta de Givʿāh
+@@ 056184ba
+En el camino de vuelta, duermen en Givʿāh, en casa de [[Le-vieil-homme-de-Givʿah|un anciano]]. Unos hombres de la ciudad rodean la casa. Quieren a su marido. El anciano les ofrece a su propia hija y a ella. Ellos no escuchan.
+@@ bbfc2ac3
+Entonces su marido la agarra y la empuja fuera. «*La conocieron y la maltrataron toda la noche, hasta la mañana*» (*Juges* 19:25). «Conocer» quiere decir aquí que la violan. La dejan ir cuando despunta el día.
+@@ 7b38d22f
+## Las manos en el umbral
+@@ ae8be64a
+«*La mujer llegó al rayar la mañana y cayó a la entrada de la casa del hombre donde estaba su señor, hasta que hubo luz*» (*Juges* 19:26). La puerta siguió cerrada. Cuando él la abre, ella está allí, «*con las manos en el umbral*» (*Juges* 19:27).
+@@ 2db85928
+Él le dice que se levante. Ella no responde. El versículo no dice en qué momento murió. Él dirá más tarde: «*La violaron, y murió*» (*Juges* 20:5).
+@@ 9327bfdb
+## Doce pedazos
+@@ 495e9a26
+Él corta su cuerpo en doce y envía los pedazos por todo [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Ella no tiene tumba en el relato.
+@@ bf69b2cd
+Los que lo ven dicen: «*Piensen en ella, tomen consejo y hablen*» (*Juges* 19:30). Más adelante, el narrador la llama «*la mujer asesinada*» (*Juges* 20:4).
+@@ b8bc7c2c
+## Traída delante de todos
+@@ ae081b7b
+Es el alba, en el Templo. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está sentado y enseña. Unos escribas y unos *Farisaioi*, hombres que estudian y guardan la *tōřāh*, le traen a una mujer y la colocan en medio. «*Maestro, esta mujer ha sido sorprendida en el acto mismo de cometer adulterio*» (*Jean* 8:4). El texto no dice su nombre.
+@@ e5f387d3
+El hombre que estaba con ella no está allí. Nadie lo hace notar. Sin embargo, la *tōřāh* los condena a los dos (*Deutéronome* 22:22).
+@@ cb40db61
+## Una trampa en la que ella es el cebo
+@@ 7e8c07fb
+«*En la tōřāh, [[Mosheh|Moshèh]] nos ordenó lapidar a esas mujeres. Tú, ¿qué dices?*» (*Jean* 8:5). Lapidar es matar a pedradas. Buscan de qué acusar a Yéshūaʿ. Hablan de ella delante de ella, y no le preguntan nada.
+@@ 52d826c4
+Yéshūaʿ se agacha y escribe en el suelo con el dedo. El texto no dice qué. Ellos insisten. Él se endereza: «*El que de ustedes nunca haya errado el blanco, que sea el primero en tirarle la piedra*» (*Jean* 8:7). Errar el blanco es obrar torcidamente. Luego se agacha de nuevo y sigue escribiendo.
+@@ 2724b359
+## Se van uno por uno
+@@ 135879e6
+Salen uno tras otro, los más viejos primero. Solo quedan Yéshūaʿ, y la mujer, de pie donde la habían puesto.
+@@ 0b935e59
+Él se endereza y le habla. Es la primera vez que alguien le dirige la palabra: «*¿Dónde están los que te acusaban? ¿Nadie te ha condenado?*» (*Jean* 8:10). Ella responde: «*Nadie, Señor*». ==En griego son dos palabras, las únicas que pronuncia.==
+@@ cdf8aa8d
+«*Yo tampoco te juzgo. Ve, y no yerres más el blanco*» (*Jean* 8:11). Él no dice que ella no haya hecho nada. Ella se va viva. El relato no dice adónde va, ni quién la espera.
+@@ af17c56d
+## Una página que ha viajado
+@@ 9a6571e8
+Las copias más antiguas de *Juan* no tienen este relato. Se encuentra en muchas copias más recientes. No se sabe quién lo escribió, ni cuándo entró en el libro.
+@@ 002b2a9c
+- ==El texto griego== del Nuevo Testamento, en [la edición bizantina de Robinson y Pierpont](https://github.com/byztxt/byzantine-majority-text). [La edición de la Society of Biblical Literature](https://www.sblgnt.com/), hecha a partir de las copias más antiguas, no tiene este relato.
+@@ 63c23d0a
+## Doce años de médicos
+@@ cc57f5bf
+Pierde sangre desde hace doce años. «*Había sufrido mucho a manos de muchos médicos*» (*Marc* 5:26). Ha gastado todo lo que tenía, y está peor que antes. El texto no da su nombre.
+@@ 2b04da23
+Ese mal también la separa de los demás. Mientras la sangre fluye, una mujer no está **tāhōř**: no puede acercarse al santuario. Quien toca su cama o su asiento debe lavarse, y esperar a la tarde (*Lévitique* 15:25-27).
+@@ 04c15ac5
+## Por la espalda, entre la multitud
+@@ 40436505
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] camina en medio de la multitud. Va a casa de Yāʾīř, cuya [[La-fille-de-Yaʾir|hija]] se está muriendo. La mujer llega por detrás y toca su ropa. *Luc* 8:44 precisa: el borde del manto. Ella se había dicho: «*Si toco aunque solo sea su ropa, seré salvada*» (*Marc* 5:28).
+@@ 7152c33b
+La sangre se detiene al instante. Ella lo siente en su cuerpo. Nadie a su alrededor ha visto nada.
+@@ ccce9aaf
+## «¿Quién me ha tocado?»
+@@ 7b5a0651
+Yéshūaʿ, en cambio, se detiene. Ha sentido que una fuerza salía de él. Pregunta quién lo ha tocado. La pregunta extraña a los discípulos: todo el mundo lo aprieta por todas partes. Él sigue mirando a su alrededor.
+@@ 7dcb60b6
+Ella podría callarse. Se adelanta temblando, cae ante él y le dice «*toda la verdad*» (*Marc* 5:33). En *Luc* 8:47, habla ante todo el pueblo: por qué lo tocó, y cómo quedó curada.
+@@ 7cbd0a4f
+## «Hija mía»
+@@ edb6db09
+Él responde: «*Hija, tu **ʾĕmūnāh** te ha salvado. Ve en paz, y queda curada de tu mal*» (*Marc* 5:34). La **ʾĕmūnāh** es apoyarse en alguien que sostiene. Ella lo había hecho con una mano, sin pedir nada.
+@@ 636f4fb3
+==Es la única mujer a la que Yéshūaʿ llama «hija» en estos relatos.== En ese mismo momento, llega gente de casa de Yāʾīř para decir que la suya ha muerto. La niña tiene doce años: la edad del mal de esta mujer.
+@@ 4616f482
+## Un papel que representar
+@@ f41ea2c0
+[[Yoʾav|Yōʾāv]], el comandante del ejército, ve que el rey Dāwid piensa en su hijo [[ʾAvshalom|ʾAvshālōm]]. Ese hijo mandó matar a su medio hermano, y huyó. Yōʾāv quiere hacerlo volver. Manda buscar en Təqōaʿ a «*una mujer sabia*» (*2 Samuel* 14:2). El texto no da su nombre.
+@@ 32c1b3f2
+«Sabia» quiere decir aquí hábil, capaz de lograr lo que emprende. Él le dice que se haga pasar por una mujer de duelo desde hace mucho tiempo: ropa de luto, nada de aceite en la piel. Y «*Yōʾāv puso las palabras en su boca*» (*2 Samuel* 14:3).
+@@ 9bf3c5a4
+## La última brasa
+@@ 8374566a
+Ella cae rostro en tierra: «*¡Socorro, oh rey!*» Es viuda, dice. Sus dos hijos se pelearon en un campo, sin nadie que los separara, y uno mató al otro. La familia reclama al superviviente para darle muerte.
+@@ 711ea3f0
+«*Apagarían la brasa que me queda*» (*2 Samuel* 14:7). Su marido ya no tendría ni **shém** ni descendencia sobre la tierra. El **shém** es el nombre, lo que queda de alguien entre los vivos.
+@@ c94864fc
+El rey quiere despedirla con una promesa vaga. Ella no se va. Habla otra vez, y otra más, hasta que él jura por **YHWH**: «*Ni un cabello de tu hijo caerá a tierra*» (*2 Samuel* 14:11).
+@@ 5d86f5f1
+## Y ahora, tú
+@@ e25981cf
+Ya tiene su juramento. Entonces pregunta: ¿puedo decir una palabra más? «*Al decir esa palabra, el rey es como culpable, puesto que no hace volver al que ha desterrado*» (*2 Samuel* 14:13). La historia de los dos hermanos era la del rey.
+@@ 0b63f72b
+Continúa con una imagen: «*Morir, moriremos. Somos como el agua derramada en tierra, que no se puede recoger*» (*2 Samuel* 14:14). Pero **ʾĔlohīm**, dice ella, busca cómo no dejar lejos al que está desterrado.
+@@ e400e29c
+## ¿Es la mano de Yōʾāv?
+@@ bcbbf46d
+El rey ha comprendido. «*¿Está la mano de Yōʾāv contigo en todo esto?*» Ella no lo niega: «*Es tu servidor Yōʾāv quien me dio la orden*» (*2 Samuel* 14:19). Añade que el rey es sabio como un **malʾākh** de **ʾĔlohīm**, un enviado.
+@@ 039910bb
+El texto no dice qué venía de Yōʾāv y qué encontró ella en el momento, frente al rey. Pero obtuvo lo que él quería. Yōʾāv va a buscar a ʾAvshālōm y lo trae de vuelta a Yəřūshālayim. Sin embargo, el rey se niega a ver a su hijo (*2 Samuel* 14:24). De ella no se sabe nada más.

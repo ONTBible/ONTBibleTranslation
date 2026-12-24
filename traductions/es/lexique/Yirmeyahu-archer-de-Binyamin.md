@@ -1,0 +1,41 @@
+# Yiřməyāhū, arquero de Binyāmin
+
+## Pronunciación
+
+*yiř-me-YA-hu* — el acento va en *YA*.
+
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+- *me*: una *e* brevísima, casi comida.
+- *h*: un soplo de verdad, como en el inglés *house*. No es muda.
+- *u*: como en «luna».
+
+## El shém
+
+(*Yiřməyāhū* / יִרְמְיָהוּ) quizá significa «Yāhū desata». *Yāhū* es una forma corta de **YHWH**. El versículo lo escribe más corto: Yiřməyāh.
+
+## Tres Yiřməyāh para Dāwid
+
+Tres hombres de este nombre se unen a Dāwid durante su huida. Los otros dos son jefes de la tribu de Gād, el quinto y el décimo de su lista. Este es de Binyāmin (*1 Crónicas* 12:5 (12:4)).
+
+Llega a Tsīqəlag con [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél]] y otros arqueros. Ninguno de los tres es el [[Yirmeyahu|Yiřməyāhū]] del libro de *Jeremías*, que vivirá mucho más tarde.
+
+## El mismo nombre
+
+Otras cuatro personas lo llevan.
+
+- [[Yirmeyahu-de-Livnah|Yiřməyāhū de Livnāh]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū, décimo de los jefes de Gād]]
+- [[Yirmeyahu|Yiřməyāhū, hijo de Ḥilqiyyāhū]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū, hijo de Ḥăvatstsinyāh]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יִרְמְיָהוּ.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · יִרְמְיָהוּ
+
+Varias personas llevan este nombre; el número 3414 es el de todas ellas.

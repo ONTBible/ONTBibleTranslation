@@ -24,9 +24,9 @@ Nace en *Tarsos* (Tarso), en *Kilikia* (Cilicia), y crece en [[Yerushalayim|Yə�
 
 El relato lo hace entrar en silencio. Unos hombres lapidan a *Stefanos* (Esteban) fuera de la ciudad, y los testigos dejan sus ropas «*a los pies de un joven al que llamaban* Saulos» (*Hechos de los Apóstoles* 7:58). Luego entra en las casas y arrastra fuera a los del **qāhāl**, hombres y mujeres (*Hechos de los Apóstoles* 8:3).
 
-## En el camino de Dammāsèq
+## En el camino de Dammèsèq
 
-Pide al **kohén gādōl** cartas para las sinagogas de [[Dammeseq|Dammāsèq]], y parte (*Hechos de los Apóstoles* 9:1-2). Cerca de la ciudad, una luz venida de los **shāmayim** lo envuelve. Cae a tierra, y oye una voz. Más tarde precisará que le hablaba ==en hebreo== — es la palabra del griego, que puede designar el arameo que se hablaba entonces: «*Shāʾūl, Shāʾūl, ¿por qué me persigues?*» (*Hechos de los Apóstoles* 26:14).
+Pide al **kohén gādōl** cartas para las sinagogas de [[Dammeseq|Dammèsèq]], y parte (*Hechos de los Apóstoles* 9:1-2). Cerca de la ciudad, una luz venida de los **shāmayim** lo envuelve. Cae a tierra, y oye una voz. Más tarde precisará que le hablaba ==en hebreo== — es la palabra del griego, que puede designar el arameo que se hablaba entonces: «*Shāʾūl, Shāʾūl, ¿por qué me persigues?*» (*Hechos de los Apóstoles* 26:14).
 
 Se levanta con los ojos abiertos, y no ve nada. Lo llevan de la mano hasta la ciudad, donde se queda tres días sin ver, sin comer ni beber (*Hechos de los Apóstoles* 9:8-9).
 
@@ -50,7 +50,7 @@ Estas palabras no son nuevas. *Ek koilias mētros mou*, «desde el vientre de mi
 
 El relato cuenta esta llamada tres veces. A la tercera, la voz habla como hablaba a los **nəvīʾīm** (*Hechos de los Apóstoles* 26:16-18). «*Levántate, y ponte sobre tus pies*»: es lo que oye [[Yeḥezqeʾl|Yəḥèzqéʾl]] (*Ezequiel* 2:1). «*Te libraré… a ellos te envío*»: es la promesa hecha a Yiřməyāhū (*Jeremías* 1:7-8). «*Para abrir sus ojos*»: es la tarea del siervo (*Isaías* 42:7).
 
-Y la primera escena que el relato cuenta de su envío es un **mishpāt**. En *Kupros*, lleno de la **Řūaḥ ha-Qodèsh**, se vuelve hacia un mago a quien el texto llama (*pseudoprofētēs* / ψευδοπροφήτης), un falso **nāvīʾ**, y le dice: «*la mano del Señor está sobre ti*». El hombre se queda ciego, y busca a su alrededor quien lo lleve de la mano (*Hechos de los Apóstoles* 13:6-11). El griego emplea la misma palabra que para él, en el camino de Dammāsèq (*Hechos de los Apóstoles* 9:8). El texto no comenta nada.
+Y la primera escena que el relato cuenta de su envío es un **mishpāt**. En *Kupros*, lleno de la **Řūaḥ ha-Qodèsh**, se vuelve hacia un mago a quien el texto llama (*pseudoprofētēs* / ψευδοπροφήτης), un falso **nāvīʾ**, y le dice: «*la mano del Señor está sobre ti*». El hombre se queda ciego, y busca a su alrededor quien lo lleve de la mano (*Hechos de los Apóstoles* 13:6-11). El griego emplea la misma palabra que para él, en el camino de Dammèsèq (*Hechos de los Apóstoles* 9:8). El texto no comenta nada.
 
 El relato le da también visiones de noche (*Hechos de los Apóstoles* 16:9; 18:9), y en una de ellas la voz le dice lo que decía a Yiřməyāhū: «*no temas… porque yo estoy contigo*» (*Hechos de los Apóstoles* 18:9-10; *Jeremías* 1:8). Él mismo habla de «*visiones y desvelamientos del Señor*» (*2 Corintios* 12:1).
 
@@ -58,7 +58,7 @@ El relato le da también visiones de noche (*Hechos de los Apóstoles* 16:9; 18:
 
 ## El hombre que nombra al mèlèkh
 
-Es en su boca, y en ningún otro lugar del griego de la Bəřīth Ḥădāshāh, donde vuelve a aparecer el otro Shāʾūl. En una sinagoga de *Antiokheia* de *Pisidia*, cuenta la historia de [[Yisřāʾél]], llega al tiempo en que el pueblo pidió un **mèlèkh**, y lo nombra entero: «*Shāʾūl, hijo de Qīsh, un hombre de la tribu de Binyāmīn*», cuarenta años (*Hechos de los Apóstoles* 13:21).
+Es en su boca, y en ningún otro lugar del griego de la Bəřīth Ḥădāshāh, donde vuelve a aparecer el otro Shāʾūl. En una sinagoga de *Antiokheia* de *Pisidia*, cuenta la historia de [[Yisřāʾél]], llega al tiempo en que el pueblo pidió un **mèlèkh**, y lo nombra entero: «*Shāʾūl, hijo de Qīsh, un hombre de la tribu de Binyāmin*», cuarenta años (*Hechos de los Apóstoles* 13:21).
 
 ==El hombre que lleva el nombre del **mèlèkh** nombra al **mèlèkh**.==
 
@@ -72,7 +72,7 @@ La ONT coloca bajo su nombre diez *ʾIggəřōth* escritas antes del *Ḥurban*,
 
 El mismo **shém**, en la misma tribu: [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh** de [[Yisřāʾél]], de [[Binyāmīn]] como él — aquel a quien nombra en *Antiokheia*.
 
-[[Dammeseq|Dammāsèq]], donde es detenido. [[Yerushalayim|Yəřūshālayim]], donde creció. [[Kéfāʾ]] y [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], a quienes va a ver a Yəřūshālayim. [[Shimʿon-appelé-Niger|Shimʿōn]] llamado Niger y [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], con quienes es contado en *Antiokheia*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], cuya voz lo detiene.
+[[Dammeseq|Dammèsèq]], donde es detenido. [[Yerushalayim|Yəřūshālayim]], donde creció. [[Kéfāʾ]] y [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], a quienes va a ver a Yəřūshālayim. [[Shimʿon-appelé-Niger|Shimʿōn]] llamado Niger y [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], con quienes es contado en *Antiokheia*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], cuya voz lo detiene.
 
 **nāvīʾ**, por lo que es. **shālīaḥ**, **ḥozèh**, **məvasséř** y **mōřèh**, por los rostros de la función que se ven en él. **kəlī**, por la palabra de la voz.
 

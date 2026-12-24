@@ -1,0 +1,1006 @@
+@@ 5fb5a7f8
+(*Məgiddō* / מְגִדּוֹ) — ==no se conoce la etimología==. Se ha propuesto la raíz *gādad*, cortar, juntarse en tropa; los diccionarios consideran poco claro el vínculo. El texto hebreo lo escribe también *Məgiddōn* (*Məgiddōn* / מְגִדּוֹן), con una *n* final, una sola vez, en *Zacharie* 12:11. Es esa forma la que atravesará los siglos.
+@@ 4179fc1f
+Una ciudad sobre una loma, al borde de una gran llanura abierta, ==allí donde la ruta de la costa cruza la montaña== para bajar hacia el interior. Era la gran ruta de Egipto a Mesopotamia. En el siglo XV antes de nuestra era, el rey de Egipto Tutmosis III asedia la ciudad, y sus anales le hacen decir: «*tomar Məgiddō es tomar mil ciudades*».
+@@ 9df9aad2
+De ahí lo que el corpus hace con ella: ==un lugar de batallas==.
+@@ 34efa26a
+Los reyes de [[Kenaʿan|Kənaʿan]] combaten allí contra [[Devorah|Dəvōřāh]] y Bāřāq, ==en Taʿnakh, cerca de las aguas de Məgiddō==, y no se llevan plata (*Juges* 5:19).
+@@ 54a8e974
+[[Shelomoh|Shəlomoh]] la edifica, con [[Ḥātsōř]] y Gèzèř (*1 Rois* 9:15).
+@@ d372a322
+Dos reyes de [[Yehudah|Yəhūdāh]] son heridos allí, o mueren allí. ʾĂḥazyāh, herido, huye a la ciudad y muere en ella (*2 Rois* 9:27). Y [[Yoʾshiyyāhū]] sube al encuentro del [[Pařʿoh]] Nəkhō, ==que le manda decir que no se ponga en medio==. Va de todos modos, disfrazado, y los arqueros lo alcanzan ==en la llanura de Məgiddō== (*2 Chroniques* 35:21-23).
+@@ 5ae13098
+Los dos relatos no cuentan el mismo final. *2 Rois* 23:29-30 lo hace morir en Məgiddō, y lo traen ya muerto. *2 Chroniques* 35:24 lo trae herido a [[Yerushalayim|Yəřūshālayim]], donde muere, y todo [[Yehudah|Yəhūdāh]] lo llora.
+@@ 9a66c55d
+### La llanura del duelo
+@@ 722ff8f2
+El **nāvīʾ** Zəkhařyāh anuncia un día en que se llorará en [[Yerushalayim|Yəřūshālayim]] ==como el duelo de Hădad-Řimmōn en la llanura de Məgiddōn== (*Zacharie* 12:11), con la forma en *n*. ¿De qué duelo se trata? ==El texto no lo dice.==
+@@ 4cdb617a
+El Targum pone aquí dos duelos: el del rey [[ʾAḥʾav|ʾAḥʾāv]], muerto a manos de un hombre llamado Hădad-Řimmōn, y el de [[Yoʾshiyyāhū]], muerto en la llanura de Məgiddō. Otros piensan en un rito para un dios, porque el nombre junta dos nombres de dioses de la tormenta: Hădad, y *Rammânu*, como lo llamaban los asirios.
+@@ 21f367de
+### Har Məgiddō
+@@ a14b7a4a
+Luego, un último texto retoma el **shém**. *Apocalypse* 16:16 reúne a los reyes de toda la tierra ==en el lugar llamado en hebreo== Ἁρμαγεδών — *Hař Məgiddōn*, ==la montaña de Məgiddōn==. La palabra plantea una pregunta que el texto no resuelve: Məgiddō es una loma al borde de una llanura, no una montaña. Por eso se han propuesto otras lecturas, entre ellas *hař mōʿéd*, ==la montaña de la asamblea== de *Ésaïe* 14:13, donde el rey de [[Bāvèl]] quiere sentarse por encima de las estrellas.
+@@ 2001ab70
+La primera lectura tiene a su favor las letras: el griego escribe el nombre casi como *Zacarías*, con su *n*. La segunda tiene a su favor la montaña, y la *g* del griego puede representar aquí la ayin de *mōʿéd*, como lo hace en el nombre de ʿAzzāh, Gaza. ==El texto dice que el nombre es hebreo, y no lo explica.==
+@@ 871eb96a
+Los que combaten allí: [[Devorah|Dəvōřāh]], [[Yoʾshiyyāhū]]. El que la edifica: [[Shelomoh|Shəlomoh]], con [[Ḥātsōř]].
+@@ e767d77c
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008: *Juges* 1:27 y 5:19, *1 Rois* 9:15, *2 Rois* 9:27 y 23:29-30, *2 Chroniques* 35:20-25, *Zacharie* 12:11. El texto griego de *Apocalypse* 16:16 se lee en la edición [SBLGNT](https://sblgnt.com/), 2010.
+@@ 142b2f2d
+- Brown, Driver y Briggs, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906: *Məgiddō*, con un vínculo poco claro con *gādad*, y *Rimmôn*, el *Rammânu* de los asirios.
+@@ cef7e945
+- James Henry Breasted, [*An Account of the Battle of Megiddo*](https://en.wikisource.org/wiki/An_Account_of_the_Battle_of_Megiddo), 1906: los anales de Tutmosis III, traducidos. La ruta se describe en el artículo [Battle of Megiddo](https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)).
+@@ 1190e4d3
+- El [Targum Jonathan sobre *Zacharie* 12:11](https://www.sefaria.org/Targum_Jonathan_on_Zechariah.12.11): los dos duelos.
+@@ 6e7c4dfb
+- Phillip J. Long, [*Armageddon*](https://readingacts.com/tag/armageddon/): la lectura *hař mōʿéd*, propuesta por C. C. Torrey en 1938 y retomada por M. Kline.
+@@ 53cce93c
+Megiddon
+@@ 1d840068
+(*Məhétavʾél* / מְהֵיטַבְאֵל). El nombre significa «**ʾÉl** hace bien». Se reconoce en él la familia de la palabra **tōv**.
+@@ 49f483ee
+## La única esposa de la lista
+@@ 31cbc9de
+Ocho reyes de ʾĔdōm se suceden en *Genèse* 36. Para siete de ellos no se nombra a ninguna mujer. El octavo, [[Hadad-mari-de-Mehetavʾel|Hădad]], vive en la ciudad de Pāʿū, y el texto añade: «*el **shém** de su **ʾishshāh** era Məhétavʾél*» (*Genèse* 36:39).
+@@ 4796c651
+Da después a su madre, [[Matred|Matřéd]], y luego a Mé Zāhāv. *1 Chroniques* 1:50 conserva esos tres nombres. No se le conoce ningún hijo.
+@@ ec626304
+(*Məhétavʾél* / מְהֵיטַבְאֵל) significa «**ʾÉl** hace bien». **ʾÉl** significa Dios.
+@@ d34941c4
+Cuando Nəḥèmyāh habla de [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], el hombre pagado para asustarlo, da el nombre de su padre, [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]], y el de su abuelo, Məhétavʾél (*Néhémie* 6:10). Lo señala así con precisión, porque muchos hombres se llaman Shəmaʿyāh en esa época. El nombre de Məhétavʾél, en cambio, es muy raro. La única otra persona que lo lleva es [[Mehetavʾel-fille-de-Matred|una mujer]], la esposa de un rey de ʾĔdōm (*Genèse* 36:39).
+@@ 5fcf1d57
+(*Məhūmān* / מְהוּמָן). Es probablemente un nombre de Persia. No se sabe qué significa.
+@@ d6f00a0e
+## El primero en ser llamado
+@@ 0da24c38
+«*El séptimo día, cuando el **lév** del rey estaba alegre por el vino, dijo a Məhūmān…*» (*Esther* 1:10). El **lév** es el interior del hombre, allí donde decide. El de [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] lo decide la bebida.
+@@ 068582db
+Məhūmān es el primero de los siete servidores que reciben la orden: traer a la reina Washtī, con la corona en la cabeza, para que todos la vean. La orden pasa por ellos, y la negativa también. Es la única vez que se escribe su nombre.
+@@ 6bb12b87
+(*Məlatyāh* / מְלַטְיָה) significa «**YHWH** ha librado».
+@@ 4f071c23
+Məlatyāh es «*el Givʿōnī*», el hombre de Givʿōn. En tiempos de Yəhōshuaʿ, la gente de esa ciudad era extranjera. Había salvado la vida con una astucia, con pan seco y ropa gastada (*Josué* 9:3-15). Muchos siglos después, un Givʿōnī viene a ayudar a levantar la muralla de Yəřūshālayim. Trabaja al lado de [[Yadon|Yādōn]], con hombres de su ciudad y de Mitspāh (*Néhémie* 3:7).
+@@ a80cde14
+(*Meleas* / Μελεᾶς). No se sabe qué significa este nombre, ni de qué lengua viene.
+@@ 8d5e6efc
+## Dos nombres que se parecen
+@@ 8084eba3
+Meleas y su padre [[Mainan]] se siguen al comienzo de *Luc* 3:31. En griego se lee «*tou Melea tou Menna*»: los dos nombres suenan casi igual. Ninguno de los dos se lee en otra parte de la Biblia.
+@@ 3f4e9fa4
+Meleas es el padre de [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]]. Dāwid es su tatarabuelo, si la lista no se ha saltado a nadie.
+@@ ddcbd75b
+Este nombre solo nos llega por el griego del Nuevo Testamento: Μελεᾶς.
+@@ 1bd2ffcc
+(*Mèlèkh* / מֶלֶךְ). Es la palabra «rey».
+@@ faac3e06
+## Un nombre de rey en una familia que ya no reina
+@@ 82acacb6
+Mèlèkh desciende de Shāʾūl, el primer **mèlèkh**, el primer rey de Yisřāʾél. Entre los dos están Yəhōnāthān, Məfīvoshèth y [[Mikhah-fils-de-Mefivoshet|Mīkhāh]], su padre (*1 Chroniques* 8:34-35). Cuando nace, el trono ha pasado hace mucho a la familia de Dāwid. Aun así, sus padres lo llamaron «rey». ¿Pensaban en su antepasado, o en Dios? El texto no lo explica. Lo nombra otra vez en la segunda lista (*1 Chroniques* 9:41).
+@@ b59fd990
+(*Mèltsař* / מֶּלְצַר). Es una palabra de Bāvèl, que quizá significa «guardián». El hebreo escribe «*el mèltsař*», con el artículo: probablemente es, por tanto, un título. No se conoce el nombre del hombre.
+@@ 59b5b04c
+## Acepta la prueba
+@@ e432d30a
+El jefe de los servidores del palacio le ha encargado que cuide de cuatro muchachos de Yəhūdāh. [[Daniyyeʾl|Dāniyyéʾl]] le pide que los alimente con legumbres y agua durante diez días, y que luego juzgue por su aspecto (*Daniel* 1:11-13).
+@@ 1a74f566
+El jefe había tenido miedo de perder la cabeza. El guardián, en cambio, dice que sí. La prueba sale bien, y él continúa: retira la carne y el vino del rey, y les da legumbres (*Daniel* 1:16).
+@@ a66aa8cf
+(*Məmūkhān* / מְמוּכָן). Es un nombre de Persia. No se sabe qué significa.
+@@ c1ce2be6
+## El último en ser nombrado habla el primero
+@@ c367fd24
+El rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] tiene siete consejeros, que se sientan muy cerca de él. Məmūkhān es el séptimo de la lista (*Esther* 1:14). La reina [[Washti|Washtī]] acaba de negarse a mostrarse ante los invitados, y el rey pregunta qué prevé la ley. Es Məmūkhān quien responde.
+@@ b446550e
+## Una disputa convertida en ley
+@@ 472bf496
+Él agranda el asunto. Washtī, dice, no ha ofendido «*solo al rey*», sino a todos los jefes y a todos los pueblos (*Esther* 1:16). Cuando las mujeres se enteren, despreciarán a sus maridos. Desde hoy mismo, las de los **sāřīm** responderán como ella.
+@@ fc733bf3
+Propone escribir una ley que ya no se podrá cambiar. Washtī pierde su lugar, y otra lo recibe (*Esther* 1:19). Entonces, asegura, todas las mujeres respetarán a sus maridos.
+@@ ef6ee958
+## Cartas en todas las lenguas
+@@ 1b580c80
+El consejo le gusta al rey, que actúa «*según la palabra de Məmūkhān*» (*Esther* 1:21). Salen cartas hacia las ciento veintisiete provincias: que cada hombre mande en su casa (*Esther* 1:22). Sin saberlo, Məmūkhān acaba de dejar libre el lugar donde se va a sentar ʾÈstéř.
+@@ ebfdebb8
+(*Mənashshèh* / מְנַשֶּׁה) significa «el que hace olvidar». Cuando Yōséf da este nombre a [[Menashsheh-fils-de-Yosef|su hijo primogénito]], dice que **ʾĔlohīm** le hizo olvidar toda su pena (*Genèse* 41:51).
+@@ 05a8feda
+## El último de los ocho
+@@ ea363193
+Este Mənashshèh vive mucho tiempo después del hijo de Yōséf. Es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], y su nombre cierra la línea de los ocho hombres que se casaron con extranjeras (*Esdras* 10:30). Otro [[Menashsheh-de-la-famille-de-Ḥashum|Mənashshèh]] está en el mismo caso, tres versículos más adelante, en la familia de Ḥāshum (*Esdras* 10:33). El hijo primogénito de Yōséf, por su parte, había nacido de una madre de Mitsřayim (*Genèse* 41:50-51).
+@@ 2d9733ca
+(*Mənashshèh* / מְנַשֶּׁה) significa «el que hace olvidar», del verbo *nāshāh*, olvidar.
+@@ bcdbb5af
+## Un nombre de rey
+@@ 7ba0f9bb
+Un **mèlèkh** de Yəhūdāh, un rey, se llamaba [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], mucho antes de la caída de Yəřūshālayim. Este vive después de la vuelta de Bāvèl. Es de la familia de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], y su mujer viene de otro pueblo. Es el penúltimo de los siete hombres de Ḥāshum en ese caso (*Esdras* 10:33). Otro [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]] está anotado tres versículos más arriba, en la familia de Paḥath Mōʾāv.
+@@ a4ee9fab
+(*Mənashshèh* / מְנַשֶּׁה) — de *nāshāh* (*nāshāh* / נָשָׁה), ==olvidar==: *el que hace olvidar*. Nace en [[Mitsřayim]], ==antes de que llegue el año del hambre==, de ʾĀsənath, hija de Pōtī-Fèřaʿ, **kohén** de ʾŌn (*Genèse* 41:50). Es Yōséf quien le da su nombre, y dice por qué: «*porque* **ʾĔlohīm** *me hizo olvidar toda mi pena y toda la casa de mi padre*» (*kī-nashshanī ʾĔlohīm ʾèth-kol-ʿămālī wə-ʾéth kol-béth ʾāvī* / כִּי־נַשַּׁנִי אֱלֹהִים אֶת־כָּל־עֲמָלִי וְאֵת כָּל־בֵּית אָבִי), *Genèse* 41:51.
+@@ 7c0415a9
+Hay que ver lo que hace un nombre así. ==Lo pronunciarán cada día== — y cada vez volverán a decir la casa que había que olvidar. El texto no señala esa paradoja. Pero unos capítulos más adelante, cuando los hermanos se presentan ante Yōséf sin reconocerlo, escribe: *wa-yizkoř Yōséf* — ==Yōséf se acordó==. Lo que le vuelve a la memoria son ==los sueños== que había tenido sobre ellos, en la casa de su padre (*Genèse* 42:9).
+@@ 8d3208ad
+## Adoptado
+@@ 65daec9d
+Yōséf lleva a sus dos hijos ante [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], enfermo. El anciano los toma para sí: «*ʾÈfřayim y Mənashshèh, como Řəʾūvén y Shimʿōn, serán míos*» (*Genèse* 48:5). ==Dos nietos se convierten en dos hijos==, y cada uno tendrá su tribu.
+@@ 9c00354f
+## El primogénito puesto en segundo lugar
+@@ 65dccd9d
+Yōséf pone a Mənashshèh hacia la mano derecha del anciano, porque es el primogénito, y a [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] hacia su izquierda. El anciano ==cruza las manos== y pone la derecha sobre ʾÈfřayim, el más joven (*Genèse* 48:13-14).
+@@ 022001a1
+El versículo dice: *sikkél ʾèth-yādāw kī Mənashshèh ha-bəkhōř*. El *kī* se puede leer ==porque== — había que cruzar las manos, ya que el primogénito estaba puesto a la derecha — o ==aunque== — las cruzó, a pesar de que Mənashshèh era el primogénito. El texto no decide.
+@@ 1f27e6d5
+Yōséf quiere corregir el gesto. El padre se niega: «*lo sé, hijo mío, lo sé; también él llegará a ser un pueblo, y también él será grande; pero su hermano, el más pequeño, será más grande que él*» (48:19). Luego los dota, y la dotación se convierte en una fórmula: «*por ti dotará Yisřāʾél, diciendo: que **ʾĔlohīm** te ponga como a ʾÈfřayim y como a Mənashshèh*» — ==y puso a ʾÈfřayim delante de Mənashshèh== (48:20).
+@@ ae91241c
+## Sobre las rodillas de Yōséf
+@@ 2504ecf1
+Yōséf vive lo bastante para ver la tercera generación de ʾÈfřayim; ==y los hijos de Mākhīř, hijo de Mənashshèh, nacen sobre las rodillas de Yōséf== (*Genèse* 50:23). Nacer sobre las rodillas de alguien es probablemente ser recibido por él como suyo: es el gesto que pide Řāḥél para el hijo de su sirvienta, «*que dé a luz sobre mis rodillas*» (*Genèse* 30:3).
+@@ bb881b56
+## Lo que sale de él
+@@ 795f69bb
+Yaʿăqov lo había dicho: ==también él llegará a ser un pueblo==. El nombre pasa del hombre a la tribu, [[Menashsheh|Mənashshèh]]. Sin embargo, el texto conserva la huella del hombre en las genealogías: *Mākhīř bén Mənashshèh*, *Yāʾīř bén Mənashshèh* (*Nombres* 32:39-41). ==Hijo de Mənashshèh==, es decir, de su casa, sea cual sea la distancia de las generaciones.
+@@ 09ebadc6
+La tribu que sale de él: [[Menashsheh|Mənashshèh]]. El mismo **shém**, llevado por un rey de Yəhūdāh: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, hijo de Ḥizqiyyāhū]].
+@@ d367eb46
+Su hermano: [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. El que cruza las manos: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. El país donde nace: [[Mitsřayim]].
+@@ ba696a43
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 146 veces; es la tribu y su país, mucho más a menudo que el hombre. Para el hombre: *Genèse* 41:50-51, 46:20, 48:1-20 y 50:23.
+@@ 94f78f77
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מְנַשֶּׁה: el nombre se entiende, en *Genèse* 41:51, como la forma causativa de *nāshāh*, olvidar.
+@@ bb118109
+Los diccionarios clasifican este nombre bajo el número 4519, el de la tribu, Mənashshèh: de ciento cuarenta y seis empleos, la tribu y su país tienen casi dos tercios, y el hombre mismo alrededor de un sexto.
+@@ 8e2a553e
+(*Mənashshèh* / מְנַשֶּׁה) — de *nāshāh* (*nāshāh* / נָשָׁה), ==olvidar==: *el que hace olvidar*. Es el nombre del primer hijo de Yōséf, [[Menashsheh-fils-de-Yosef|Mənashshèh, hijo de Yōséf]], y de la tribu que sale de él, [[Menashsheh|Mənashshèh]]. Un rey de [[Yehudah|Yəhūdāh]] recibe, pues, ==el nombre de una tribu de la casa de Yōséf==. Su padre, [[Ḥizqiyyāhū]], había visto caer [[Shomron|Shoməřōn]] (*2 Rois* 18:9-11), y había escrito a ʾÈfřayim y a Mənashshèh para que subieran al Pèsaḥ de [[Yerushalayim|Yəřūshālayim]] (*2 Chroniques* 30:1). El texto no dice por qué el hijo lleva este nombre.
+@@ 1cbb28c5
+## El rey que reina más tiempo
+@@ de9e87cc
+Sube al trono a los doce años, y reina ==cincuenta y cinco años== en Yəřūshālayim — el reinado más largo de todos los reyes de Yəhūdāh (*2 Rois* 21:1). Su madre se llama Ḥèftsī-vāh, *mi placer está en ella*.
+@@ fe71c631
+*2 Rois* 21 no dice nada bueno de él. Reconstruye los lugares altos que su padre había derribado, levanta un altar a [[Baʿal]] y una [[ʾĂshéřāh]], y coloca la imagen de *hā-ʾĂshéřāh* en la casa de **YHWH** (21:7). Hace pasar a su hijo por el fuego (21:6), y ==derrama la sangre inocente hasta llenar con ella Yəřūshālayim== — *pèh lā-fèh*, de boca a boca (21:16).
+@@ 1004aa15
+Cuando la ciudad caiga, el libro escribirá que fue «*a causa de las* **ḥattāʾth** *de Mənashshèh*» (*2 Rois* 24:3). Y *Yiřməyāhū* lo repite: «*a causa de Mənashshèh, hijo de Yəḥizqiyyāhū,* **mèlèkh** *de Yəhūdāh, por lo que hizo en Yəřūshālayim*» (*Jérémie* 15:4).
+@@ ed608733
+## Lo que *2 Reyes* no cuenta
+@@ 9184b760
+*2 Chroniques* 33 cuenta una continuación que *2 Reyes* no conoce. Los comandantes del ejército de [[ʾAssur|ʾAshshūř]] lo toman con garfios, lo atan con cadenas de bronce y lo llevan a [[Bāvèl]]. En su angustia, implora a **YHWH**, se hace muy bajo ante el **ʾĔlohīm** de sus padres, reza; **YHWH** se deja conmover y lo devuelve a Yəřūshālayim, a su realeza. «*Y Mənashshèh supo*» — *kī YHWH hūʾ hā-ʾĔlohīm*, que **YHWH** es **ʾĔlohīm** (33:11-13).
+@@ ea583bc2
+==Dos libros, dos relatos del mismo reinado.== Uno calla el cautiverio, el otro hace de él el punto de giro. Nada, en el texto, los pone de acuerdo.
+@@ d69f1e5d
+Qumrán ha conservado en hebreo un trozo de oración con este título: «*Oración de Mənashshèh, rey de Yəhūdāh, cuando el rey de ʾAshshūř lo encarceló*».
+@@ ed122ee2
+## Su nombre entre los reyes de ʾAshshūř
+@@ bbdec9a7
+Los asirios lo nombraron. Su rey ʾÉsař-Ḥaddōn hace la lista de veintidós reyes obligados a suministrar vigas y piedras para su palacio de [[Ninweh|Nīnəwéh]]. ==Mənashshèh, rey de Yəhūdāh, viene en segundo lugar==, justo después del rey de [[Tsoř]]. La inscripción no habla ni de rebelión ni de cautiverio: en ella paga, como los demás.
+@@ a2dea4d6
+## En el linaje
+@@ b8d98851
+Aparece todavía en el linaje de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], entre su padre y su hijo ʾĀmōn (*Matthieu* 1:10).
+@@ 6a9a4d46
+El mismo **shém**: [[Menashsheh-fils-de-Yosef|Mənashshèh, hijo de Yōséf]], el hijo de Yōséf, y la tribu que sale de él, [[Menashsheh|Mənashshèh]].
+@@ 0ebe3b9f
+Su linaje: [[Ḥizqiyyāhū]], su padre; [[ʾĀḥāz]], su abuelo; [[Dāwid]], su antepasado. El que derriba sus altares: [[Yoʾshiyyāhū]], su nieto (*2 Rois* 23:12).
+@@ 594ce37d
+Lo que levanta: [[Baʿal]], [[ʾĂshéřāh]].
+@@ 13b07878
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El rey se nombra allí veinticuatro veces: once en *2 Reyes*, once en *2 Crónicas*, una en *1 Chroniques* 3:13, una en *Jérémie* 15:4.
+@@ d359105c
+- [Inscripción de Esarhaddón, Nínive A, columna V, líneas 54-55](https://web.archive.org/web/2023/http://oracc.museum.upenn.edu/rinap/rinap4/Q003230/html), en la edición RINAP 4 de la Universidad de Pensilvania: la lista de los reyes. Presentación y traducción también [en Livius](https://www.livius.org/sources/content/anet/291-esarhaddons-prism-b/).
+@@ 4fbcaa1d
+- [Geza Vermes, *The Complete Dead Sea Scrolls in English*](https://archive.org/details/pdfy-Uy_BZ_QGsaLiJ4Zs), Penguin: la «Oración de Manasés», entre los salmos del manuscrito 4Q381.
+@@ cb98272d
+El texto hebreo lleva este nombre ciento cuarenta y seis veces (4519), para el hijo de Yōséf, la tribu y algunos otros: el rey tiene veinticuatro.
+@@ 1f2610e8
+(*Mənashshèh* / מְנַשֶּׁה) — de *nāshāh* (*nāshāh* / נָשָׁה), ==olvidar==: *el que hace olvidar*. Es el nombre que Yōséf da en [[Mitsřayim]] a su primer hijo, [[Menashsheh-fils-de-Yosef|Mənashshèh]]: «*porque* **ʾĔlohīm** *me hizo olvidar toda mi pena y toda la casa de mi padre*» (*Genèse* 41:51). Luego el nombre pasa a ser el de un pueblo. Yaʿăqov lo había dicho del muchacho: «*también él llegará a ser un pueblo*» (*Genèse* 48:19).
+@@ 1a74148b
+Aquí se trata de ==la tribu y de su país==. El hombre y el rey que llevaron este **shém** tienen cada uno su página.
+@@ 541d2bab
+## La tribu cortada en dos
+@@ 44baf8af
+Es la única tribu ==cortada en dos por el [[Yařdén]]==.
+@@ 8a9ed6e6
+Cuando [[Reʾuven|Řəʾūvén]] y Gad piden a [[Moshèh]] el país de ganado al oriente del río, Mənashshèh no pide nada. Pero en el momento del reparto, ==la mitad de su tribu aparece en el versículo==: Moshèh da el reino de Sīḥōn y el de [[ʿŌg]] a los hijos de Gad, a los hijos de Řəʾūvén, «*y a la mitad de la tribu de Mənashshèh, hijo de Yōséf*» (*Nombres* 32:33). Los hijos de Mākhīř, hijo de Mənashshèh, van a [[Gilʿād]] y lo toman (32:39). La media tribu del oriente tiene Gilʿād y [[Bāshān]] (*Deutéronome* 3:13; *Josué* 13:29-31).
+@@ 44790b2f
+La otra mitad recibe su lote al occidente, en las colinas, ==porque era el primogénito de Yōséf== — *kī hūʾ bəkhōř Yōséf* (*Josué* 17:1). No expulsa de allí a todos los habitantes: en Béth-Shəʾān, en Taʿnakh, en Məgiddō, ==el Kənaʿănī se empeña en quedarse== (*Josué* 17:12; *Juges* 1:27).
+@@ 309557db
+## El altar a la orilla del río
+@@ 54c3f3f1
+El río que corta la tribu está a punto de causar una guerra.
+@@ a4f56532
+De vuelta en su tierra, los hijos de Řəʾūvén, de Gad y ==la mitad de Mənashshèh== edifican un altar cerca del Yařdén, ==un gran altar, para que se vea== (*Josué* 22:10). Las otras tribus se reúnen para subir contra ellos: creen que es una ruptura.
+@@ 72f0f719
+Los del oriente responden que el altar no es para ofrecer. Lo han edificado por temor a que un día los hijos del occidente digan a los suyos: ==ustedes no tienen parte en **YHWH**== (22:24-27). Y los hijos de Řəʾūvén y de Gad le dan un nombre: *ʿéd*, ==testigo== — «*porque es testigo entre nosotros de que* **YHWH** *es* **ʾĔlohīm**» (22:34).
+@@ 3a62cdff
+## Los que salen de ella
+@@ ff7d82e1
+De esta tribu vienen ==las hijas de Tsəlofḥād==, de la casa de Mākhīř. Su padre murió sin hijos varones. Ellas se presentan ante Moshèh, ante [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] el **kohén** y ante toda la asamblea, y reclaman su parte. **YHWH** les da la razón, y su petición se convierte en una ley (*Nombres* 27:1-11; 36). Y [[Gidʿōn]], que objeta: «*mira, mi millar es el más débil en Mənashshèh, y yo el más pequeño en la casa de mi padre*» (*Juges* 6:15).
+@@ f6584f7c
+## Un nombre que los libros retoman
+@@ 6fa483a7
+Los *Təhillīm* ponen la tribu en boca de **ʾĔlohīm**: «*mío es Gilʿād, mío es Mənashshèh*» (*Psaumes* 60:9 (60:7)). Y *Yəshaʿyāhū* muestra a los dos hermanos uno contra el otro: «*Mənashshèh contra ʾÈfřayim, y ʾÈfřayim contra Mənashshèh; juntos, están contra Yəhūdāh*» (*Ésaïe* 9:20 (9:21)). En el reparto de *Yəḥèzqéʾl*, cada tribu recibe una franja de oriente a occidente, y Mənashshèh ==una sola== (*Ézéchiel* 48:4).
+@@ ee7a5330
+Aquel de quien sale: [[Menashsheh-fils-de-Yosef|Mənashshèh, hijo de Yōséf]]. El mismo **shém**, llevado por un rey de Yəhūdāh: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, hijo de Ḥizqiyyāhū]].
+@@ f85ef45c
+La tribu hermana y vecina: [[ʾÈfřayim]]. Sus países más allá del [[Yařdén]]: [[Gilʿād]], [[Bāshān]]. De su tribu: [[Gidʿōn]].
+@@ f01f2aff
+El **shém** aparece también para dos hombres de la vuelta del exilio (*Esdras* 10:30, 33), y en *Juges* 18:30 para el abuelo de Yəhōnāthān, **kohén** del ídolo que se hizo la tribu de [[Dān]]. La *nūn* de Mənashshèh está escrita allí ==por encima de la línea==, suspendida: sin ella, se leería *Moshèh*.
+@@ d324df54
+Los maestros del Talmud explicaron esa letra. El hombre era en verdad el nieto de [[Moshèh]], dicen, porque Moshèh tiene un hijo llamado Gēřəshōm (*1 Chroniques* 23:15). Pero actuó como Mənashshèh, el **mèlèkh** de los ídolos, y el versículo lo vinculó a él. Rashi añade que la letra se puso allí ==por respeto a Moshèh==, y suspendida para que se supiera que era él.
+@@ ffab2174
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre está escrito allí 146 veces, desde el *Génesis* hasta las *Crónicas*. Se ve en él la letra suspendida de *Juges* 18:30.
+@@ 1959c5ec
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מנשׁה. El nombre se vincula allí con el verbo *nāshāh*, olvidar, según *Genèse* 41:51; los empleos se reparten entre el hombre, la tribu del occidente, la del oriente y el rey.
+@@ 323cbe83
+- [Talmud de Babilonia, *Bava Batra* 109b](https://www.sefaria.org/Bava_Batra.109b): el nieto de Moshèh vinculado a Mənashshèh porque actuó como él.
+@@ db722cda
+- [Rashi, *Comentario de los Jueces*, 18:30](https://www.sefaria.org/Rashi_on_Judges.18.30), siglo XI: la letra añadida por respeto a Moshèh, y suspendida para decirlo.
+@@ f134bbf7
+Este número sigue al nombre, no a la persona. De sus ciento cuarenta y seis empleos, la tribu y su país tienen casi dos tercios; el hijo de Yōséf y el rey, alrededor de un sexto cada uno. Por eso el número va a la tribu.
+@@ a6d63b96
+(*Mənaḥém* / מְנַחֵם) — el participio de **nāḥam**, en la forma intensiva, el *piel*: ==el que consuela==. El verbo tiene dos vertientes: quedar conmovido en lo más hondo de sí, y cambiar desde ahí. *Mənaḥém* es ==el que hace pasar a otro por ese camino==. Es el verbo que emplea el padre de [[Noaḥ]] al nombrar a su hijo: «*este nos consolará*» (*Genèse* 5:29). Y es el verbo de *Ésaïe* 40:1, *naḥămū, naḥămū ʿammī*.
+@@ 8709230f
+Es rey de [[Yisřāʾél]], en el tiempo en que el reino del septentrión se deshace. Mənaḥém, hijo de Gādī, sube de Tiřtsāh, hiere en [[Shomron|Shoməřōn]] a Shallum, que solo ha reinado un mes, y toma su lugar (*2 Rois* 15:14). Una ciudad, Tifsaḥ, no le abre sus puertas: la golpea, ==y abre el vientre de sus mujeres embarazadas== (15:16). Reina diez años, y hace el **řaʿ**; el texto dice que no se aparta de las faltas de [[Yarovʿam|Yāřovʿām]], ==todos sus días== (15:18).
+@@ 9fc1fc93
+Pūl, rey de [[ʾAssur|ʾAshshūř]], entra en el país. Mənaḥém le da mil talentos de plata, ==para que su mano lo ayude a sostener la **mamlākhāh**==, y los cobra a los notables de Yisřāʾél, cincuenta siclos por cabeza (15:19-20). Pūl es el otro nombre de Tiglatpileser III, que reina de 745 a 727. Sus anales nombran también a ==*Menihimmu* de *Samerina*== entre los reyes que pagan tributo. No se sabe si se trata del mismo pago.
+@@ e6f9dadb
+El nombre dice ==el que consuela==. El relato no dice nada que consuele, y no comenta el contraste.
+@@ fcf04f7e
+En Shoməřōn: [[Shomron|Shoməřōn]], y el imperio que lo hace pagar, [[ʾAssur|ʾAshshūř]]. La raíz de su nombre: **nāḥam**, y [[Noaḥ]].
+@@ 8f56fba9
+El mismo **shém**, llevado por otro, ocho siglos más tarde: [[Menaḥem-nourri-avec-Hērōdēs]], del **qāhāl** de *Antiokheia*.
+@@ e110a618
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Este rey se nombra allí ocho veces, todas en *2 Rois* 15:14-23. Nadie más lleva este nombre en él.
+@@ 318ee539
+- [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-1), 1926, volumen I, n.º 772: el tributo de *Menihimmu* (Menahem) de *Samerina* (Samaria), entre el de Damasco y el de Tiro.
+@@ ee3c048d
+- [«Menahem», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/menahem): *Pūl* es Tiglatpileser III; el tributo de los anales está fechado en 738, y su vínculo con los mil talentos no es seguro.
+@@ b1780406
+El texto hebreo solo nombra así a este rey, ocho veces, todas en *2 Rois* 15.
+@@ 945e9abf
+(*Mənaḥém* / מְנַחֵם) — el participio de **nāḥam**, en la forma intensiva, el *piel*: ==el que consuela==. El verbo dice primero quedar conmovido en lo más hondo de sí, y luego reconsiderar desde ahí; *mənaḥém* es ==el que hace pasar a otro por ese camino==. El griego escribe *Manaēn* (Μαναήν). Suele leerse en él la forma griega de Mənaḥém; es el nombre que la ONT le devuelve. ==Es el mismo **shém**== que el de un rey de Shoməřōn, ocho siglos antes.
+@@ 190a7fa5
+## En Antiokheia
+@@ 5c2ce150
+Aparece una sola vez, en los *Gəvūřōth ha-Nəvīʾīm*. En *Antiokheia* (Antioquía), en el **qāhāl**, hay **nəvīʾīm** y hombres que enseñan: Barnabas, [[Shimʿon-appelé-Niger|Shimʿōn]], a quien llaman Niger, *Loukios* el *Kurēnaios*, ==Mənaḥém==, y [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes des apôtres* 13:1).
+@@ 251cdefa
+El texto añade una sola cosa sobre él, y basta: es ==el *suntrofos* de *Hērōdēs* (Herodes) el tetrarca== (Ἡρῴδου τοῦ τετραάρχου σύντροφος) — criado con él. La palabra dice un hermano de leche o, más ampliamente, un compañero de infancia. No se sabe cuál de los dos fue. Ese tetrarca es el que mandó cortar la cabeza de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] el que sumergía, y ante quien [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fue enviado el día de su muerte.
+@@ 9507433f
+Un hombre que creció en esa mesa está ahora entre los que ayunan y sirven. Y es mientras sirven cuando la **Řūaḥ ha-Qodèsh** habla: ==apártenme a Barnabas y a Shāʾūl== (13:2). Mənaḥém es de los que imponen las manos y los dejan partir (13:3). ==Él se queda.== El texto no vuelve a nombrarlo.
+@@ 7d716682
+En *Antiokheia*: [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shimʿon-appelé-Niger]]. Aquel a quien *Hērōdēs* hizo morir: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
+@@ 67331632
+La raíz de su nombre: **nāḥam**, y [[Noaḥ]].
+@@ 2d05c73e
+El mismo **shém**, llevado por otro: [[Menaḥem-fils-de-Gadi|Mənaḥém]], rey de Yisřāʾél en [[Shomron|Shoməřōn]].
+@@ 7a2f1b3b
+- ==El texto griego== de la edición SBLGNT, 2010: *Manaēn* solo aparece allí una vez, en *Actes des apôtres* 13:1.
+@@ 540fe5bf
+- [Thayer, *A Greek-English Lexicon of the New Testament*](https://biblehub.com/greek/3127.htm), 1889, en la entrada Μαναήν, para el nombre hebreo; y en la entrada [σύντροφος](https://biblehub.com/greek/4939.htm): «criado con», y luego «compañero de infancia y de juventud». *1 Maccabées* 1:6 y *2 Maccabées* 9:29 emplean la palabra para los que crecieron con un rey.
+@@ 55de2d75
+- [«Manaen», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/M/manaen.html). El artículo piensa que pudo ser pariente de un Mənaḥém más antiguo, un esenio a quien el rey Herodes honraba, según Josefo (*Antigüedades judías* XV, 10, 5). Es una suposición.
+@@ 635af914
+Solo nos llega por el griego de los *Gevurot*, Μαναήν; el nombre hebreo que se reconoce en él es este. Los diccionarios clasifican este nombre bajo el número 4505, el de Mənaḥém, hijo de Gadi, el único que nombra el texto hebreo.
+@@ 64c0fb60
+(*Məřāřī* / מְרָרִי). El nombre se parece a la palabra *mař*, amargo. Quizá significa «amargo». El texto no lo explica.
+@@ ce26f30f
+Məřāřī es el último de los tres hijos de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Baja a Mitsřayim con la familia de Yaʿăqov (*Genèse* 46:11). Tiene dos hijos, [[Maḥli-fils-de-Merari|Maḥlī]] y [[Mushi|Mūshī]] (*Exode* 6:19). *1 Chroniques* 24:26-27 le añade otro, Yaʿăziyyāhū.
+@@ 9ebd2645
+## La carga más pesada
+@@ bcad17f4
+En el desierto, la morada de **YHWH** se desmonta y se vuelve a montar en cada etapa. Los hijos de Məřāřī llevan su armazón: las tablas, los travesaños, las columnas, las basas, e incluso las estacas y las cuerdas del patio (*Nombres* 3:36-37). Se les hace una lista, y cada objeto queda anotado por su nombre (*Nombres* 4:32).
+@@ 9cf24160
+Son tres mil doscientos para hacer ese trabajo, más numerosos que en cada una de las otras dos ramas de Léwī (*Nombres* 4:44). [[Mosheh|Moshèh]] reparte seis carros. ==Les da cuatro, con ocho bueyes==: el doble de lo que recibe Géřəshōn (*Nombres* 7:8). [[ʾItamar|ʾĪthāmāř]], un hijo de ʾAhăřon, dirige su servicio.
+@@ de0ab2b8
+Su lugar en el campamento está del lado del septentrión (*Nombres* 3:35). Cuando se ponen en marcha, van delante, con la familia de Géřəshōn. Al llegar, la morada ya está en pie cuando vienen los que llevan el arca (*Nombres* 10:17-21).
+@@ c5813b3d
+## Doce ciudades
+@@ 62e639e6
+Los hijos de Məřāřī reciben doce ciudades, en las tierras de Řəʾūvén, de Gād y de Zəvūlun (*Josué* 21:7). Dos de esas tres tribus viven al otro lado del Yařdén, al oriente.
+@@ eefac3a5
+Una de las ciudades es Řāmoth, en el país de Gilʿād. Quien ha matado a alguien puede refugiarse allí (*Josué* 21:38).
+@@ 028486d9
+## En la puerta, en el canto, en la obra
+@@ 2183b37c
+En la casa de **YHWH**, en Yəřūshālayim, un hombre de Məřāřī, ʾÉthān, canta a la izquierda de Hémān (*1 Chroniques* 6:29 (6:44)). Ḥosāh y sus hijos guardan una puerta, al occidente (*1 Chroniques* 26:10-16). Bajo el **mèlèkh** Yoʾshiyyāhū se repara el edificio, y dos hombres de esta familia vigilan a los obreros (*2 Chroniques* 34:12).
+@@ 7c5b1152
+## A la orilla del río
+@@ b13b5b68
+Siglos después, ʿÈzřāʾ trae de vuelta a un grupo desde Bāvèl. Se detiene tres días a la orilla de un río para ver quién está allí. Encuentra **kohănīm**, pero «*hijos de Léwī, no encontré*» (*Esdras* 8:15).
+@@ 59e586ee
+Manda a buscarlos. Llegan treinta y ocho hombres: Shéřévəyāh con los suyos, de la familia de Maḥlī, y luego Ḥăshavyāh y Yəshaʿyāh, «*de los hijos de Məřāřī*», con los suyos (*Esdras* 8:18-19). Como Maḥlī es hijo de Məřāřī, todos los hijos de Léwī nombrados allí son de esta familia.
+@@ 07c7065d
+(*Méřav* / מֵרַב). No se sabe qué significa este nombre.
+@@ fce68a39
+## Prometida a Dāwid
+@@ 05e93077
+Méřav es la mayor de las dos hijas de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 14:49). Su padre se la propone a [[Dawid|Dāwid]], el joven que gana sus combates: «*Mira a mi hija mayor, Méřav. Es ella a quien te daré por **ʾishshāh***» (*1 Samuel* 18:17). A cambio, Dāwid tendrá que combatir.
+@@ 20808857
+El relato dice lo que Shāʾūl tiene en mente. Espera que los Pəlishtīm maten a Dāwid en su lugar.
+@@ e4f8a821
+Dāwid responde que él es muy poca cosa para convertirse en yerno del **mèlèkh**. Llegado el momento, Méřav es entregada a [[ʿAdriʾel|ʿAdřīʾél]] (*1 Samuel* 18:19). Nadie explica por qué, y no se sabe qué piensa ella. Es con su hermana Mīkhal con quien se casa Dāwid.
+@@ 8da3f1af
+## Cinco hijos condenados a muerte
+@@ c2ed783b
+Shāʾūl había hecho morir a gente de Givʿōn. Años después, ellos reclaman a siete hombres de su familia. Dāwid les entrega a dos hijos de Shāʾūl y a cinco de sus nietos, hijos de ʿAdřīʾél (*2 Samuel* 21:8).
+@@ f158f525
+El hebreo dice que su madre es Mīkhal. Pero Mīkhal no tuvo hijos (*2 Samuel* 6:23), y ʿAdřīʾél es el marido de Méřav. Por eso varias traducciones escriben aquí «Méřav».
+@@ 792adedb
+(*Məřāyāh* / מְרָיָה). No se sabe qué significa este nombre. Nadie más lo lleva en la Biblia.
+@@ ae7c1db1
+## El primero de la nueva generación
+@@ d1a42829
+Veintidós jefes de **kohănīm** habían vuelto de Bāvèl. Pasa el tiempo, y [[Yoyaqim|Yōyāqīm]] llega a ser gran **kohén**. El libro retoma entonces la lista de las familias, en el mismo orden o casi, con el nombre de quien las dirige ahora. [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] iba a la cabeza la primera vez. Es, pues, Məřāyāh, el jefe de su familia, quien abre la segunda lista (*Néhémie* 12:12).
+@@ 468e18a0
+(*Məřāyōth* / מְרָיוֹת). No se sabe con exactitud qué significa este nombre. Se parece a palabras hebreas que hablan de rebelión.
+@@ 819e2821
+## En el linaje de los kohănīm
+@@ 4d1fa53c
+Məřāyōth es hijo de [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] y padre de [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] (*1 Chroniques* 5:32-33 (6:6-7)). Desciende de ʾAhăřon, el primer **kohén**. Entre sus bisnietos está [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], el **kohén** de Dāwid.
+@@ 11baff01
+## Seis nombres saltados
+@@ 5d61e3da
+El libro de *Esdras* da también este linaje, remontándose desde ʿÈzřāʾ. Allí se lee: «*hijo de ʿĂzařyāh, hijo de Məřāyōth*» (*Esdras* 7:3). En las *Crónicas*, seis hombres se colocan entre esos dos.
+@@ d1a2137b
+En hebreo, «hijo» puede significar «descendiente». La lista de *Esdras* es más corta, y no por ello es necesariamente falsa. También es posible que un copista se saltara una línea, porque varios nombres se repiten.
+@@ 2a02b27f
+## Cambiado de lugar
+@@ 895ac214
+Otras dos listas nombran a los **kohănīm** instalados en Yəřūshālayim. Məřāyōth es en ellas «*hijo de ʾĂḥītūv*» y padre de Tsādōq (*1 Chroniques* 9:11; *Néhémie* 11:11). En el primer linaje era, al contrario, el abuelo de un [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]. ¿Es un segundo Məřāyōth, o el mismo en otro lugar? El texto no decide.
+@@ bed75187
+Después de la vuelta de Bāvèl, una familia de **kohănīm** lleva todavía su nombre (*Néhémie* 12:15).
+@@ 918ea57d
+(*Mèřèd* / מֶרֶד). La misma palabra significa «rebelión».
+@@ 6d761dca
+## El yerno de Pařʿoh
+@@ 211e806e
+Mèřèd es hijo de [[ʿEzrah|ʿÈzřāh]]. Tiene dos mujeres. A una la llaman «*la Yəhudiyyāh*», la mujer de Yəhūdāh. La otra es [[Bityah|Bithyāh]], «*hija de Pařʿoh, a la que Mèřèd había tomado*» (*1 Chroniques* 4:18). Pařʿoh es el título del rey de Mitsřayim. ¿Cómo se casó un hombre de Yəhūdāh con su hija? Ningún relato lo cuenta.
+@@ 890e706b
+De esta casa salen varias ciudades: ʾÈshtəmoaʿ, Gədōř, Sōkhō, Zānōaḥ. A los hijos se los llama «padres» de ellas.
+@@ 5ef1a175
+Los dos versículos parecen desordenados. No siempre se ve qué madre tuvo a qué hijos.
+@@ 8df663ad
+(*Məřémōth* / מְרֵמוֹת): no se sabe qué significa este nombre.
+@@ 6125a256
+## El otro Məřémōth pesó el oro
+@@ 3cdfe6cb
+Al mismo tiempo vive un [[Meremot-fils-d-ʾUriyyah|Məřémōth]] más conocido, un **kohén**, que sirve en el santuario. En sus manos se pesan la plata y el oro traídos de Bāvèl (*Esdras* 8:33). Este es del resto del pueblo. Viene de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], el octavo de veintisiete, entre Wanyāh y ʾÈlyāshīv. De él, el libro dice solamente que su mujer era extranjera (*Esdras* 10:36).
+@@ 7abdea79
+## El oro en sus manos
+@@ 59c97c23
+ʿÈzřāʾ llega de Bāvèl con una fortuna destinada a la casa de Dios. El cuarto día, la pesan. ==Es a Məřémōth, hijo del **kohén** [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], a quien se entregan la plata, el oro y los objetos== (*Esdras* 8:33). El peso se escribe enseguida.
+@@ 6360a24d
+## Dos tramos de muralla
+@@ 8b14b915
+Cuando Nəḥèmyāh hace levantar de nuevo los muros de Yəřūshālayim, Məřémōth repara un tramo cerca de la Puerta del Pescado (*Néhémie* 3:4). Luego se encarga de un segundo. Ese bordea la casa del **kohén** [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], desde la puerta hasta el final (*Néhémie* 3:21).
+@@ 6a2a7069
+Su abuelo o su antepasado se llama [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]. Una familia de ese nombre había sido apartada del servicio en la primera vuelta, porque no encontraba la lista de sus antepasados (*Esdras* 2:61-62). ¿Es la misma? El texto no lo dice.
+@@ 0b349005
+## En las listas de kohănīm
+@@ 307ba779
+Un Məřémōth pone su sello en el compromiso del pueblo, entre los **kohănīm** (*Néhémie* 10:6 (10:5)). Otro, o una familia de ese nombre, ya había vuelto con Zəřubbāvèl, mucho antes que ʿÈzřāʾ (*Néhémie* 12:3). Difícilmente puede ser el mismo hombre.
+@@ f38bfd25
+(*Mèřès* / מֶרֶס). Es un nombre extranjero, probablemente persa. No se sabe qué significa.
+@@ f1ab258f
+## Sentado en primera fila
+@@ 0e0e3138
+Mèřès es el quinto de los siete **sāřīm** que «*se sientan los primeros en el reino*» (*Esther* 1:14). Ese reino va desde la India hasta el país de Kūsh.
+@@ 7887d589
+Esos siete hombres tienen una cuestión que resolver: la reina Washtī no vino cuando el rey la llamó. Solo uno de los siete, [[Memukhan|Məmūkhān]], da su opinión. «*La cosa le gustó al rey y a los **sāřīm***» (*Esther* 1:21): es todo lo que se sabe de la opinión de Mèřès.
+@@ e581d14f
+*me-řo-DAKH bal-ʾa-DAN* — el acento va en las sílabas en mayúsculas.
+@@ d202a72a
+(*Məřodakh Balʾădān* / מְרֹדַךְ בַּלְאֲדָן) es un nombre de Bāvèl. Significa «Marduk ha dado un hijo». Marduk, en hebreo Məřodakh, era el gran dios de esa ciudad. *2 Rois* 20:12 escribe el nombre con una *b*: Bəřoʾdakh.
+@@ 7cb1e474
+## Cartas y un regalo
+@@ 48ac5af5
+Məřodakh Balʾădān es **mèlèkh** de Bāvèl. Se entera de que [[Ḥizqiyyahu|Ḥizqiyyāhū]], **mèlèkh** de Yəhūdāh, ha estado enfermo y se ha recuperado. Le envía cartas y un regalo (*Ésaïe* 39:1).
+@@ 22d4bc88
+Ḥizqiyyāhū se alegra y se lo muestra todo a los enviados: la plata, el oro, los aromas, el aceite fino, las armas. El **nāvīʾ** Yəshaʿyāhū le pregunta: ¿qué han visto? Todo. ==Entonces todo será llevado a Bāvèl, no quedará nada== (*Ésaïe* 39:6).
+@@ fe5ecedc
+*me-ru-math* — el texto no dice en qué sílaba va el acento.
+@@ 2d333b78
+## Un dios caído
+@@ bfb10eb7
+[[ʾAvřāhām]] entra en el templo donde su padre guarda sus dioses. Uno de ellos está tallado en piedra y se llama Merumath. ==Está en el suelo==, a los pies del dios de hierro.
+@@ a8d9ebe4
+El joven quisiera volver a ponerlo en su lugar, pero pesa demasiado. Va a buscar a su padre. Lo levantan entre los dos, y mientras [[ʾAvřāhām]] lo sostiene por la cabeza, ==la cabeza se desprende==.
+@@ b0768b9b
+## El padre lo repara
+@@ 8ebd061b
+[[Tèřaḥ]] no se inmuta. Pide un hacha y un cincel. Talla otro cuerpo, sin cabeza, en otra piedra. Le pone encima la cabeza caída, y luego rompe el resto del primero.
+@@ ffec2460
+Mira lo que está ahora en pie. La cabeza viene de una piedra, el cuerpo de otra. ==Y lo siguen llamando Merumath.==
+@@ 6e4db8e8
+Un **shém**, en el mundo hebreo, dice lo que una cosa es y el lugar que ocupa. Este se traslada con un cincel, en una mañana.
+@@ 4ae516e1
+El propio libro se burla de ello. En el camino, [[ʾAvřāhām]] piensa en su padre: ¿no es más bien «*un dios para sus dioses*», ya que son sus herramientas las que los hacen existir (3:3)? De vuelta en casa, se lo dice a la cara: los dioses son bendecidos por ti, «*ya que tú eres un dios para ellos, ya que tú los hiciste*» (4:3). ==Es el artesano quien decide dónde está el dios.==
+@@ 14b91eca
+## Lo que quizá esconde el nombre
+@@ 1bf2ef1f
+El libro ya solo existe en eslavo eclesiástico, la vieja lengua de iglesia de los eslavos. Probablemente se escribió en hebreo o en arameo, y el nombre sufrió con el viaje.
+@@ 85e8f8b5
+Dos estudiosos, en 1918, propusieron reconocer en él el hebreo *ʾèvèn məřūmāh* (אֶבֶן מְרוּמָה), ==«piedra de engaño»==. Para un ídolo, no se puede soñar nada mejor. Pero un traductor más reciente, Alexander Kulik, restablece otra forma, *Mar-Umath*. ==La primera lectura es hermosa, no es segura.==
+@@ 54ec5eaf
+[[Barisat]], el dios de madera, al que se come el fuego. [[Nahon]], el dios de hierro, a cuyos pies lo encuentran. [[Zucheus]] y [[Joavon]], el oro y la plata. [[Tèřaḥ]], que lo talla.
+@@ 47a53454
+- [*Apocalipsis de Abraham*, traducción de Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), capítulo 1, para todo el relato, y capítulos 3 y 4 para lo que dice de él ʾAvřāhām. El eslavo escribe *Marumafa*; Kulik restablece *Mar-Umath(a)*.
+@@ 6f94deb0
+- [G. H. Box y J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, página 36, nota, para la lectura «piedra de engaño».
+@@ 5b6c09e6
+- [Andrei Orlov, «The Gods of My Father Terah», *Journal for the Study of the Pseudepigrapha*, 18](https://www.marquette.edu/maqom/terah123.pdf), 2008, páginas 48-50. Muestra que el libro llama a esas estatuas «cuerpos», y que Tèřaḥ hace en él el papel de un creador.
+@@ 41c301ab
+(*Méshāʾ* / מֵישָׁא). No se sabe qué significa este nombre.
+@@ b1361d86
+## Casi el nombre de un rey de Mōʾāv
+@@ 0f8cb41f
+Méshāʾ es el tercero de los siete hijos que [[Shaḥarayim|Shaḥăřayim]] tiene de [[Ḥodesh|Ḥodèsh]], en el campo de Mōʾāv (*1 Chroniques* 8:9).
+@@ 1df32573
+Ese país tuvo un **mèlèkh**, un rey, llamado Méshaʿ. Criaba ovejas y debía entregar cien mil al rey de Yisřāʾél (*2 Rois* 3:4). Los dos nombres se parecen al oído, pero no terminan con la misma letra. La Biblia no establece ningún vínculo entre los dos hombres.
+@@ f53e3360
+(*Méshāʾ* / מֵשָׁא). ==Es un lugar, y no se sabe dónde está.== El texto no explica su nombre, y solo lo menciona una vez.
+@@ c3ccd7b5
+## De un extremo al otro
+@@ b16072e5
+Después de los trece hijos de [[Yoqtān]], *Genèse* 10:30 traza su país en una línea: «*su morada iba desde Méshāʾ, yendo hacia [[Sefar|Səfāř]], la montaña del oriente*».
+@@ 7e763a31
+La palabra para morada es *mōshāv* (מוֹשָׁב), ==el lugar donde uno se sienta==. Viene del verbo *yāshav*, sentarse, quedarse. Esa gente no está de paso: está en su casa.
+@@ c65363e6
+## ¿Dónde situarlo?
+@@ bef776fc
+El otro límite, [[Sefar|Səfāř]], es quizá Zafar, en el mediodía de Arabia. Méshāʾ estaría entonces más bien ==del lado del septentrión==. Se han propuesto dos soluciones:
+@@ 36f5242f
+- *Mesene*, en la desembocadura del Éufrates y del Tigris;
+@@ d08858f7
+- *Massāʾ*, una tribu del desierto, salida de Yishmāʿéʾl (*Genèse* 25:14). Las consonantes son las mismas, solo se cambian las vocales.
+@@ 67424512
+Ninguna está probada. ==Conocemos la frase, y hemos perdido los dos extremos de la línea.==
+@@ b75632be
+El otro límite: [[Sefar|Səfāř]]. Los que viven entre los dos: los hijos de [[Yoqtān]].
+@@ 35817a7e
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Este lugar aparece allí una sola vez.
+@@ 19cab6ea
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 222: la dirección probable, *Mesene*, *Massāʾ*, y Zafar para el otro límite.
+@@ c7d17081
+- [«Mesha», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/M/mesha.html), bajo la dirección de James Orr: ninguna identificación segura.
+@@ d6369496
+(*Méshāʿ* / מֵישָׁע). El nombre significa «liberación».
+@@ 936cd676
+## El padre de Zīf
+@@ 4a5a62fc
+Méshāʿ es el primogénito de [[Kalev-fils-de-Ḥetsron|Kālév]], en esta parte de la lista. Es «*padre de Zīf*» (*1 Chroniques* 2:42).
+@@ 5226dd87
+Zīf es una aldea al mediodía de Ḥèvřōn. Cuando Dāwid huía del rey Shāʾūl, se escondió en las alturas, muy cerca. La gente de Zīf fue a denunciarlo (*1 Samuel* 23:19). Méshāʿ es, pues, el antepasado, o el fundador, de esa aldea. [[Meshaʿ-roi-de-Moʾav|Un rey de Mōʾāv]] lleva casi el mismo nombre.
+@@ 4b609eb0
+(*Méshaʿ* / מֵישַׁע). El nombre significa «liberación».
+@@ 0ffb9399
+## Cien mil corderos
+@@ 5e9bb95b
+Méshaʿ es **mèlèkh** de Mōʾāv, al oriente del mar Muerto, y cría ovejas. Depende del **mèlèkh** de Yisřāʾél. Por eso debe entregarle cien mil corderos y la lana de cien mil carneros (*2 Rois* 3:4).
+@@ 064b3770
+A la muerte de ʾAḥʾāv, se rebela. Tres reyes marchan contra él, destruyen sus ciudades y ciegan sus manantiales. Encerrado en su última ciudad, intenta una salida con setecientos hombres, y fracasa. Entonces toma a su hijo mayor, el que debía reinar después de él, y lo ofrece en **ʿolāh**, quemado sobre la muralla. Los sitiadores se van (*2 Rois* 3:27).
+@@ 33dd5f17
+(*Mèshèkh* / מֶשֶׁךְ) es ==un pueblo de Anatolia==, en la Turquía de hoy. Los asirios lo llaman *Mushki* y lo combaten desde el siglo XII antes de nuestra era. Los griegos dicen *Moskhoi*, los moscos. En su época viven más al oriente, cerca del mar Negro.
+@@ bf154731
+Aparece casi siempre con [[Tuval|Tūvāl]]. *Yəḥèzqéʾl* los ve en el mercado de Tsoř (*Ézéchiel* 27:13), entre los muertos (32:26), y en el ejército de Gōg (38:2).
+@@ e9f1fbcb
+## Demasiado tiempo lejos
+@@ 66ac8ead
+Una sola vez, el nombre aparece sin [[Tuval|Tūvāl]] en medio de una oración. *Psaumes* 120:5 — «*ay de mí, porque residí en Mèshèkh, habité cerca de las tiendas de Qédāř*».
+@@ 02a5aebe
+Toma un mapa. Mèshèkh está al septentrión, en Anatolia. Qédāř es un pueblo del desierto, que *Ézéchiel* 27:21 nombra junto con Arabia. ==Nadie vive en los dos a la vez.== El que habla no da su dirección. Nombra dos extremos del mundo para decir: vivo entre gente que no es la mía.
+@@ b103dbad
+Lo que sigue dice lo que le pesa. «*Demasiado tiempo ha habitado mi **nèfèsh** con quien odia el **shālōm**. Yo soy **shālōm**; pero en cuanto hablo, ellos están por la guerra*» (120:6-7). ==La lejanía de la que se queja no es una distancia. Es vivir en medio del odio.==
+@@ a4747607
+Su compañero de camino: [[Tuval|Tūvāl]].
+@@ f3397eaa
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí nueve veces. En *1 Chroniques* 1:17 está escrito probablemente por error en lugar de *Mash*, el nombre que da *Genèse* 10:23.
+@@ da0ae3b5
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מֶשֶׁךְ: el asirio *Mushki*, el griego *Moskhoi*, y el desplazamiento del pueblo hacia el oriente.
+@@ 6d090e28
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/meshech), 2.ª ed., 2007, en el artículo «Meshech»: un pueblo de Asia Menor, conocido por los asirios desde el siglo XII aproximadamente.
+@@ 2023adeb
+- [Heródoto, *Historias* III, 94](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=3:chapter=94): los moscos, súbditos del rey de Persia, al lado de los tibarenos.
+@@ 40073863
+(*Məshèlèmyāhū* / מְשֶׁלֶמְיָהוּ). Se reconoce en él *Yāhū*, una forma corta de **YHWH**, y un verbo que significa «devolver», «completar». El sentido exacto no es seguro. El nombre se escribe también Məshèlèmyāh.
+@@ 9c6cdf79
+## Dieciocho hombres para una puerta
+@@ e1b34499
+En tiempos de Dāwid se organiza a los porteros del santuario. Məshèlèmyāhū abre la lista. Es hijo de [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]], de la familia de Qořaḥ (*1 Chroniques* 26:1). Tiene siete hijos. Con sus hermanos, suman dieciocho hombres «*de fuerza*» (*1 Chroniques* 26:9). Hacen falta, para sostener una puerta y detener a una multitud.
+@@ d31a67ca
+Los puestos no se eligen, se echan a suertes. «*La suerte cayó al oriente para Shèlèmyāhū*» (*1 Chroniques* 26:14). Es otra vez él, con un nombre acortado. El oriente es el lado del sol naciente. Seis Ləwiyyim montan guardia allí, frente a cuatro por día en el septentrión y en el mediodía (*1 Chroniques* 26:17).
+@@ 2505e971
+Su hijo mayor, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], guarda ya la entrada de la tienda (*1 Chroniques* 9:21). Recibe la puerta del septentrión.
+@@ ce59ecdb
+(*Məshézavʾél* / מְשֵׁיזַבְאֵל) significa «**ʾÉl** libra». **ʾÉl** es el nombre de Dios en singular.
+@@ 6d3c881a
+## Tres veces en unas pocas páginas
+@@ c5e31929
+El nombre solo se lee en el libro de *Nehemías*. [[Meshezavʾel-grand-pere-de-Meshullam|Un Məshézavʾél]] es el abuelo de un constructor de la muralla (*Néhémie* 3:4). [[Meshezavʾel-pere-de-Petaḥyah|Otro]] es el padre de Pəthaḥyāh, que se ocupa de los asuntos del pueblo ante el **mèlèkh** de Persia (*Néhémie* 11:24).
+@@ 820eda98
+Este es el vigésimo cuarto de los jefes que sellan el compromiso, antes de [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] (*Néhémie* 10:22 (10:21)). Podría ser el padre de Pəthaḥyāh. El texto no lo precisa.
+@@ 2f8767c4
+(*Məshézavʾél* / מְשֵׁיזַבְאֵל) significa «**ʾÉl** libra». **ʾÉl** significa Dios. La primera parte del nombre viene de un verbo arameo, la lengua que se hablaba en Bāvèl.
+@@ 9df5d94e
+## Tres generaciones en una línea
+@@ a6dba8eb
+El libro presenta así a un hombre que repara la muralla: «*[[Meshullam-fils-de-Berekhyah|Məshullām]], hijo de [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], hijo de Məshézavʾél*» (*Néhémie* 3:4). Məshézavʾél solo aparece aquí. Quizá vivió en Bāvèl, como su nombre hace pensar, pero el texto no lo dice. Un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] firma más tarde el compromiso del pueblo de seguir la Tōřāh (*Néhémie* 10:22 (10:21)).
+@@ fc59e2e7
+(*Məshézavʾél* / מְשֵׁיזַבְאֵל) significa «librado por **ʾÉl**». **ʾÉl** es un nombre de Dios.
+@@ 056ea4a6
+## El padre de un hombre del rey
+@@ f79b34a0
+Su hijo [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] se ocupa, ante el rey de Persia, de todo lo que atañe al pueblo (*Néhémie* 11:24). La familia es de la tribu de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], en la rama de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Otros dos hombres llevan este nombre en el mismo momento. Uno es el abuelo de un [[Meshezavʾel-grand-pere-de-Meshullam|obrero del muro]] (*Néhémie* 3:4). El otro [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|firma el compromiso]] del pueblo (*Néhémie* 10:22 (10:21)). Quizá sea a veces el mismo hombre.
+@@ 4e9e4b51
+(*Məshillémīth* / מְשִׁלֵּמִית). No se sabe con exactitud qué significa este nombre. Se parece al verbo *shillém*, devolver lo que se debe.
+@@ 14664fce
+Məshillémīth es hijo de [[ʾImmer-pere-de-Meshillemit|ʾImméř]], cuyo nombre es el de una gran familia de **kohănīm**. Así se lee en *1 Chroniques* 9:12. *Néhémie* 11:13 lo escribe Məshillémōth. En hebreo cambia una sola letra, y las dos letras se parecen: י y ו.
+@@ 7d0a1939
+En la primera lista tiene por hijo a [[Meshullam-fils-de-Meshillemit|Məshullām]]. La segunda se salta ese nombre.
+@@ d0139815
+(*Məshillémōth* / מְשִׁלֵּמוֹת): no se sabe con exactitud qué significa este nombre. Se parece al verbo *shillém*, devolver lo que se debe.
+@@ 991b2e11
+## El padre de un jefe de ʾÈfřayim
+@@ f930d6cb
+Cuatro hombres se levantan en Shoməřōn para defender a unos cautivos. Uno de ellos es [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]], «*hijo de Məshillémōth*» (*2 Chroniques* 28:12). Es todo lo que se sabe del padre. La acción del hijo, en cambio, tiene una continuación: los prisioneros vuelven con sus hermanos en Yəřīḥō, «*la ciudad de las palmeras*» (*2 Chroniques* 28:15).
+@@ 5ecbd9fd
+(*Məshōvāv* / מְשׁוֹבָב). El nombre viene del verbo *shūv*, volver. Significa «traído de vuelta».
+@@ 526791dd
+## El primero de la lista de los jefes
+@@ 78effd63
+Trece jefes de Shimʿōn se nombran uno tras otro, y Məshōvāv va a la cabeza, antes de [[Yamlekh|Yamlékh]] (*1 Chroniques* 4:34). Sus casas se habían «*desbordado en gran número*» (*1 Chroniques* 4:38). Faltaba espacio alrededor de sus ciudades del mediodía. Por eso partieron con sus rebaños hacia Gədoř, al oriente del valle. Məshōvāv es de ese viaje. No se da ni su padre ni su aldea.
+@@ 3c507273
+## ¿Cuál de ellos?
+@@ 20e97d87
+Məshullām es el vigésimo segundo de los jefes del pueblo en el compromiso escrito (*Néhémie* 10:21 (10:20)). Más arriba, [[Meshullam-kohen-qui-scelle-l-engagement|un Məshullām]] ya ha sellado, entre los **kohănīm**.
+@@ cf357ec4
+Dos hombres de este nombre trabajaron en la muralla: [[Meshullam-fils-de-Berekhyah|el hijo de Bèřèkhyāh]] y [[Meshullam-fils-de-Besodeyah|el hijo de Bəsōdəyāh]] (*Néhémie* 3:4 y 3:6). Otro estaba al lado de ʿÈzřāʾ para la gran lectura (*Néhémie* 8:4). El jefe puede ser uno de los tres, o un cuarto. El documento solo da su nombre.
+@@ ab1f4f72
+## Dirige la casa de ʿÈzřāʾ
+@@ 5a8f2dd1
+La familia lleva el nombre de [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]], un **kohén** que volvió de Bāvèl con los primeros exiliados. No es el escriba del mismo nombre. En tiempos del gran **kohén** Yōyāqīm, Məshullām es su jefe (*Néhémie* 12:13).
+@@ 611010d6
+Tres versículos más adelante, la misma lista cita a un [[Meshullam-de-la-famille-de-Ginneton|segundo Məshullām]], a la cabeza de otra familia (*Néhémie* 12:16). Para distinguirlos, solo se tiene el nombre de su casa.
+@@ 3b15b2f2
+(*Məshullām* / מְשֻׁלָּם): no se sabe qué significa este nombre.
+@@ 5f54c514
+## ¿El que intervino?
+@@ 62b36e93
+Cuando el pueblo acepta despedir a las extranjeras, dos hombres se levantan contra la decisión, o bien se encargan de ella: el hebreo permite las dos cosas. Un [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] los apoya, con un hombre de Léwī llamado Shabbəthay (*Esdras* 10:15). Más adelante, un Məshullām de la familia de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] está en la lista de los hombres casados con una extranjera (*Esdras* 10:29). ¿Es el mismo? El texto no lo dice, y el nombre era muy común.
+@@ 76169497
+## El segundo Məshullām de la lista
+@@ 8a234c47
+En tiempos del gran **kohén** Yōyāqīm, Məshullām es jefe de la familia de [[Ginneton|Ginnəthōn]] (*Néhémie* 12:16). Esa casa de **kohănīm** estaba ya en la primera vuelta (*Néhémie* 12:4). Se encuentra de nuevo el nombre de Ginnəthōn bajo el compromiso firmado en tiempos de Nəḥèmyāh, y el de un [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] justo después, con un solo nombre de por medio (*Néhémie* 10:7-8 (10:6-7)). Son familias que permanecen, aunque los hombres cambien.
+@@ cdd3c1c1
+## El último de la fila
+@@ 1186a6e3
+A la derecha de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], seis hombres. A la izquierda, siete. Məshullām es el séptimo, y su nombre cierra la lista (*Néhémie* 8:4).
+@@ 209129a9
+Hombres llamados Məshullām los hay por todas partes alrededor de ʿÈzřāʾ y de Nəḥèmyāh. [[Meshullam-envoye-vers-ʾIddo|Uno]] ayuda a encontrar Ləwiyyim para el viaje (*Esdras* 8:16). [[Meshullam-fils-de-Berekhyah|Otro]] repara la muralla (*Néhémie* 3:4). Este podría ser uno de ellos. El texto no da el nombre de su padre, y la pregunta queda abierta.
+@@ 562476cb
+(*Məshullām* / מְשֻׁלָּם): no se sabe con exactitud qué significa este nombre. Una veintena de hombres lo llevan en la Biblia.
+@@ c98921c2
+## El último de los jefes
+@@ ab2130ca
+Məshullām cierra la lista de los nueve jefes que ʿÈzřāʾ envía a buscar Ləwiyyim, los hombres de Léwī (*Esdras* 8:16). Viene después de [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]].
+@@ 41fa0aa6
+Unos meses más tarde, en Yəřūshālayim, un [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] interviene en el asunto de los matrimonios con extranjeras (*Esdras* 10:15). ¿Es el mismo hombre? La época y la ciudad encajan, pero el nombre es demasiado común para estar seguros.
+@@ fc32f699
+## El único de Gād
+@@ 725b6469
+La mayoría de los Məshullām viven mucho más tarde, después de la vuelta de Bāvèl: reparan los muros, firman compromisos, sirven en el templo. Este es más antiguo. Es de la tribu de Gād, al oriente del Yařdén.
+@@ 87420d80
+Es el segundo de los siete hijos de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], después de [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]] (*1 Chroniques* 5:13). El texto no dice nada más sobre él.
+@@ 6a4e45ab
+## Tres veces en Binyāmin
+@@ 499bce17
+Məshullām es el segundo hijo de [[ʾElpaʿal|ʾÈlpaʿal]] en la segunda parte de la lista, después de [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]] (*1 Chroniques* 8:17). El nombre gustaba en su tribu. En el capítulo siguiente, entre la gente de Binyāmin que vive en Yəřūshālayim, se encuentra todavía [[Meshullam-fils-de-Hodawyah|un Məshullām]], y luego [[Meshullam-fils-de-Shefatyah|otro]] (*1 Chroniques* 9:7-8). No son hijos suyos: el texto da el nombre de sus padres.
+@@ a8efdc04
+## Dos partes de muralla
+@@ 3047e5e2
+Məshullām ocupa primero su lugar cerca de la Puerta del Pescado, entre [[Meremot-fils-d-ʾUriyyah|Məřémōth]] y [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]] (*Néhémie* 3:4). Lo encontramos de nuevo hacia el final del recorrido, al oriente de la ciudad. Repara allí el muro «*frente a su sala*» (*Néhémie* 3:30). La palabra empleada designa en otro lugar una pieza del Templo (*Néhémie* 13:7). Quizá Məshullām tenía allí, pues, un cargo.
+@@ 3739756c
+## Su hija en casa de Tōviyyāh
+@@ 47df6d50
+[[Toviyyah-l-ʿAmmoni|Tōviyyāh]], el ʿAmmonī, hace todo lo posible para que la muralla no se termine. ==Ahora bien, su hijo [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] se casó con la hija de Məshullām== (*Néhémie* 6:18).
+@@ 8101e390
+El libro cita ese matrimonio para explicar por qué tanta gente de Yəhūdāh sigue ligada a Tōviyyāh, le escribe y habla a su favor. No dice lo que Məshullām pensaba de ello. Solo se sabe que construyó su parte, dos veces.
+@@ 2f5b1a5c
+## Dos Məshullām en la misma muralla
+@@ 3d02144e
+Un [[Meshullam-fils-de-Berekhyah|Məshullām]], hijo de Bèřèkhyāh, trabaja cerca de la Puerta del Pescado (*Néhémie* 3:4). Dos versículos más adelante, aquí hay otro, en la puerta de la Yəshānāh. El nombre del padre evita confundirlos. Este forma equipo con [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]. Entre los dos rehacen toda la puerta, desde las vigas hasta las barras que la cierran (*Néhémie* 3:6).
+@@ 895a595a
+## Un padre, dos listas
+@@ 1b33eb45
+Məshullām es el padre de [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], un hombre de Binyāmin instalado en Yəřūshālayim. Aquí es hijo de [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1 Chroniques* 9:7).
+@@ 84c30b2d
+El libro de Nehemías da también un [[Salluʾ-descendant-de-Yoʿed|Sallūʾ, hijo de Məshullām]], en la misma tribu y la misma ciudad. Pero los antepasados anteriores no son los mismos: allí, Məshullām es hijo de Yōʿéd (*Néhémie* 11:7). Una de las listas quizá se saltó nombres. También es posible que sean dos familias.
+@@ 46439f79
+## Un nombre sacado del de su padre
+@@ 33199faf
+Məshullām y su padre [[Meshillemit|Məshillémīth]] tienen nombres de la misma raíz hebrea. Al oído, el hijo responde al padre.
+@@ a2365a06
+Forma parte de los antepasados de Maʿsay, un **kohén** que vive en Yəřūshālayim después de la vuelta de Bāvèl (*1 Chroniques* 9:12). La lista de *Néhémie* 11:13, que da casi el mismo linaje, no lo nombra. Pasa de ʾAḥzay a Məshillémōth.
+@@ 3f57e6c2
+## Una familia que cuenta a sus antepasados
+@@ 0115dff8
+Este Məshullām vive en Yəřūshālayim. Es uno de los jefes de familia de Binyāmin, y de todo el versículo es él quien tiene la serie más larga de antepasados: [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], [[Yivniyyah|Yivniyyāh]] (*1 Chroniques* 9:8).
+@@ 8803310b
+El versículo anterior nombraba a [[Meshullam-fils-de-Hodawyah|otro Məshullām]], el padre de Sallūʾ. Dos familias vecinas, en la misma tribu, tenían pues cada una el suyo.
+@@ e83a2860
+## El padre de Sallūʾ
+@@ 8bb73a32
+El hijo de Məshullām, [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], es el primer habitante de Yəřūshālayim citado por la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*Néhémie* 11:7). El libro de las *Crónicas* conoce también a un Sallūʾ hijo de [[Meshullam-fils-de-Hodawyah|Məshullām]], en el mismo lugar de una lista parecida (*1 Chroniques* 9:7). Pero el padre de aquel Məshullām es Hōdawyāh, y el del nuestro es [[Yoʿed|Yōʿéd]]. No se puede decir, pues, si es un solo hombre.
+@@ 3104abc2
+(*Məshullām* / מְשֻׁלָּם). No se sabe con exactitud qué significa este nombre. Es muy frecuente después de la vuelta de Bāvèl.
+@@ 22ba129b
+## El primero en ser nombrado
+@@ ea422283
+Məshullām va a la cabeza de los hijos de [[Zerubbavel|Zəřubbāvèl]] (*1 Chroniques* 3:19). Por lo general, ese lugar es el del primogénito. El versículo no lo dice, y no le da ningún hijo. La continuación de la lista pasa por su hermano [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]. Su padre dirigió Yəhūdāh para el rey de Persia, pero no reinó. Məshullām, descendiente de reyes, no es pues hijo de rey.
+@@ d69c545e
+## El primer nombre de una familia de escribas
+@@ 752980f6
+Məshullām se cita una sola vez, al final de la presentación de su nieto: «*Shāfān, hijo de ʾĂtsalyāhū, hijo de Məshullām, el escriba*» (*2 Rois* 22:3). Es [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] el escriba, el hombre que escribe y lee para el **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+@@ 7947ff1b
+Decir el padre y el abuelo es mostrar de dónde viene un hombre. El texto no precisa si Məshullām ya era escriba.
+@@ b266c67e
+## Un sello y una marcha
+@@ 0075cc92
+Məshullām es el decimosexto de los **kohănīm** que sellan el compromiso del pueblo, antes de [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]] (*Néhémie* 10:8 (10:7)). [[Meshullam-chef-du-peuple-sous-Neḥemyah|Otro Məshullām]], jefe del pueblo, sella el mismo documento.
+@@ 09e6e322
+El día en que se celebra la muralla terminada, dos coros salen a recorrerla, cada uno por su lado. En el primero marchan «*ʿĂzařyāh, ʿÈzřāʾ y Məshullām*» (*Néhémie* 12:33). Quizá sea este **kohén**. Pero viven entonces tantos Məshullām en Yəřūshālayim que no se puede estar seguro.
+@@ 1fa2bcc9
+(*Məshullām* / מְשֻׁלָּם): no se sabe con exactitud qué significa este nombre.
+@@ 737bdf52
+## Un apoyo
+@@ d543325f
+Durante el asunto de los matrimonios con extranjeras, [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] y [[Yaḥzeyah|Yaḥzəyāh]] toman posición. Məshullām y [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]] «*los ayudaron*» (*Esdras* 10:15). ¿Los ayudaron a rechazar la decisión, o a llevarla a cabo? Depende del comienzo de la frase, que no está claro.
+@@ 590852ed
+Un [[Meshullam-de-la-famille-de-Bani|Məshullām]] figura después en la lista de los hombres casados con extranjeras (*Esdras* 10:29). Nada prueba que sea él.
+@@ 20317d2b
+## Guardar lo que se ha apartado
+@@ 5b79cc52
+Cerca de las puertas hay cuartos donde se guardan provisiones. Hace falta alguien que los vigile. Məshullām es uno de los seis porteros que montan guardia «*sobre los almacenes de las puertas*» (*Néhémie* 12:25). Se lo nombra entre [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]] y [[Talmon|Talmōn]]. En otra lista de porteros, con Talmōn y [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]], se encuentra a un tal Shallūm (*1 Chroniques* 9:17). Los dos nombres se parecen, y quizá sea el mismo hombre.
+@@ 5f584842
+## El cuarto jefe de obra
+@@ 36accb3f
+Məshullām es un hombre de Léwī, de la rama de [[Qehat|Qəhāth]]. Con [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh]], dirige las reparaciones del Templo bajo Yoʾshiyyāhū (*2 Chroniques* 34:12). Otro [[Meshullam-grand-pere-de-Shafan|Məshullām]] toca la misma historia: es el abuelo de Shāfān, el escriba que lleva el dinero de las obras (*2 Rois* 22:3). Nada dice que los dos hombres sean parientes.
+@@ a0194626
+(*Məshullèmèth* / מְשֻׁלֶּמֶת). Es la forma femenina de Məshullām, un nombre muy común. No se sabe con exactitud qué significa.
+@@ b7ee8f3d
+## Madre en la corte de Yəřūshālayim
+@@ 34fe8343
+Məshullèmèth es la **ʾishshāh** de [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], el **mèlèkh** que reinó más tiempo sobre Yəhūdāh. Viene de Yotvāh. Su hijo [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] reina a los veintidós años (*2 Rois* 21:19).
+@@ f9384648
+Dos años más tarde lo asesinan en su casa. El texto no dice si Məshullèmèth vivía todavía. *2 Chroniques* 33:21, que cuenta el mismo reinado, no da su nombre.
+@@ fa4a719d
+*Məthūshāʾél* (*Məthūshāʾél* / מְתוּשָׁאֵל) se divide en tres trozos: *məthū*, el hombre; *shā*, «de»; y **ʾÉl**. El conjunto daría ==«el hombre de **ʾÉl**»==.
+@@ 96517d6a
+*Məthū* es una palabra antigua. El hebreo solo la conserva por sí sola en plural, *məthīm*, «hombres». El pequeño *shā* no es hebreo: sería babilonio, como en *mutu ša ili*, «el hombre del dios». Es la explicación más extendida. Tiene un punto débil: los especialistas que la propusieron no conocían a ningún hombre que llevara ese nombre en Babilonia.
+@@ 14a871ea
+Un oído hebreo puede oír otra cosa. *Shāʾal* (*shāʾal* / שָׁאַל) significa «pedir». Se oiría entonces a un hombre al que han ==pedido==. Es un eco, no una prueba.
+@@ 6f90ac6a
+## En la casa de Qayin
+@@ 59a8b3dd
+Es el quinto del linaje, contando a [[Qayin]]. Su padre, [[Meḥouyaʾel|Məḥūyāʾél]], lleva también **ʾÉl** en su nombre. El texto no cuenta nada ni del uno ni del otro.
+@@ 1b623954
+Sin embargo, ese detalle importa. [[Qayin]] salió «*de delante de* **YHWH**» (*Genèse* 4:16). ==Y dos de sus descendientes llevan todavía **ʾÉl** en su nombre.== Se habría podido creer que su familia ya no nombraba así a nadie.
+@@ 37c4e09d
+Después de él viene [[Lamekh-fils-de-Metoushael|Lèmèkh]], el que canta la sangre derramada.
+@@ 703c29b5
+## No confundirlo
+@@ d2f1a501
+En el otro linaje, el de [[Shet|Shéth]], un hombre lleva un nombre casi igual: [[Metoushelaḥ|Məthūshèlaḥ]], el hombre que vive más tiempo. El comienzo es el mismo, *məthū*. La Septuaginta fue más lejos: da ==el mismo nombre== a los dos hombres, *Mathousala*.
+@@ 5dbac371
+El nombre vecino: [[Metoushelaḥ|Məthūshèlaḥ]].
+@@ f3a3e06a
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre solo aparece allí en *Genèse* 4:18, dos veces.
+@@ 2bd49699
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מְתוּשָׁאֵל, para la forma babilonia *mutu-ša-ili*, «hombre de dios».
+@@ 35967b47
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada מְתִים, para *məthū*, que solo vive en nombres compuestos.
+@@ bffb4e98
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 117, que señala las dificultades de esta explicación.
+@@ 91838502
+Məthūshāʾél
+@@ c2cc5443
+El nombre se escribe (*Məthūshèlaḥ* / מְתוּשֶׁלַח), y su etimología se discute. La explicación más extendida oye en él ==el hombre del dardo==. *Méthū* sería una vieja palabra para «hombre», de la que la Biblia conserva el plural, *məthīm*. *Shèlaḥ* es el arma que se lanza o que se lleva en la mano: los que reconstruyen el muro de Yəřūshālayim trabajan con una mano, y con la otra sostienen el *shèlaḥ* (*Néhémie* 4:11 (4:17)).
+@@ 0d2a07cc
+Otros piensan que *Shèlaḥ* es aquí un nombre divino, o que todo el nombre viene de Babilonia. Nada de eso está establecido.
+@@ 62e64cdd
+Se propone también: ==cuando él muera, eso vendrá==, oyendo *mūth*, morir, y *shālaḥ*, enviar. Los diccionarios y el comentario citados más abajo no dan esta lectura. Se apoya sobre todo en lo que dicen los números, y hay que mirarlos.
+@@ 23d4e2ce
+## El hombre más viejo del corpus
+@@ 89b71130
+Novecientos sesenta y nueve años (*Genèse* 5:27). Ninguna de las edades que da la Biblia hebrea es mayor.
+@@ c3f17d90
+Y esa duración no es una curiosidad: es ==un lugar en una cuenta==. Nace de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], de quien el texto no dice «*y murió*»: «*ya no estuvo, porque **ʾĔlohīm** se lo había llevado*» (*Genèse* 5:24). Solo ʾÉliyyāhū, mucho más tarde, partirá como él, llevado vivo (*2 Rois* 2:11). Al padre se lo llevan sin morir; el hijo es el que vive más tiempo antes de morir.
+@@ 08b0ead1
+Engendra a [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], que engendra a [[Noaḥ]]. Cuenta los años: 187 años hasta [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], 182 más hasta [[Noaḥ]], 600 más hasta las aguas (*Genèse* 5:25, 5:28 y 7:6). Eso suma 969. Muere ==el mismo año del **mabbūl**==. El texto no lo subraya; da los números y deja contar.
+@@ 4e137a06
+Los otros textos antiguos cuentan de otra manera. El Pentateuco samaritano le da 720 años, y muere también el año de las aguas. Antiguos manuscritos de la Septuaginta lo hacen engendrar a los 167 años, y entonces habría vivido ==catorce años después del **mabbūl**==, sin haber subido al arca. Otros manuscritos llevan 187, como el hebreo: es probablemente la corrección de un copista que había hecho la cuenta.
+@@ cad28e11
+Su casa: [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], su padre; [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], su hijo; [[Noaḥ]], su nieto.
+@@ 1dce8db6
+El **shém** vecino que no hay que confundir: [[Metoushaʾel|Məthūshāʾél]], de la línea de [[Qayin]] — un nombre cercano, otro linaje.
+@@ 311c8a64
+Lo que toca su **shém**: el **mabbūl**, cuya fecha el capítulo deja calcular, y la muerte de la que su padre escapó.
+@@ 7892b28f
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los números son los de *Genèse* 5:25-28 y 7:6, sumados aquí.
+@@ 855a5edb
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, páginas 132 a 134. Da «hombre del dardo» como la explicación común, propone ver en él un nombre divino, y compara los números del hebreo, del samaritano y de la Septuaginta.
+@@ c9702802
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מְתוּשֶׁלַח. Pone un signo de interrogación a «hombre del dardo» y considera más probable un origen babilonio; y en la entrada שֶׁלַח, «dardo, arma».
+@@ 199d7670
+Məthūshèlaḥ
+@@ 92253dc9
+(*Məʿōnothay* / מְעוֹנֹתַי). El nombre se parece a una palabra que significa «mis moradas». Ese sentido no es seguro.
+@@ 76a09f30
+El versículo 13 dice: «*los hijos de ʿOthnīʾél: Ḥăthath*». El versículo 14 prosigue: «*y Məʿōnothay engendró a ʿOfřāh*» (*1 Chroniques* 4:14). ¿De dónde sale Məʿōnothay? Quizá sea un segundo hijo de [[ʿOtniʾel|ʿOthnīʾél]], olvidado en el versículo anterior. El hebreo escribe, además, «los hijos», en plural, y solo nombra a uno. También puede ser hijo de [[Ḥatat|Ḥăthath]]. El texto no lo dice.
+@@ 0153caa8
+(*Məḥīdāʾ* / מְחִידָא): no se sabe qué significa este nombre.
+@@ a77e7f24
+## Al servicio de los Ləwiyyim
+@@ 46826c57
+Məḥīdāʾ dio su nombre a una familia de *nəthīnīm*, una palabra que significa «dados». Según *Esdras* 8:20, Dāwid y sus **sāřīm**, sus jefes, los habían dado a los Ləwiyyim, que sirven en el templo. La familia vuelve de Bāvèl entre las de [[Batslut|Batslūth]] y [[Ḥarshaʾ|Ḥařshāʾ]] (*Esdras* 2:52; *Néhémie* 7:54).
+@@ 2bb7cf44
+(*Məḥīř* / מְחִיר). El nombre es una palabra corriente: «precio», lo que se paga para comprar.
+@@ 355c3227
+## Entre el padre y el hijo
+@@ b4863935
+Məḥīř es hijo de [[Keluv-pere-de-Meḥir|Kəlūv]], en la tribu de Yəhūdāh. El versículo añade: «*él es el padre de [[ʾEshton|ʾÈshtōn]]*» (*1 Chroniques* 4:11). La palabra de su nombre vuelve cuando Dāwid quiere comprar una era. Se la ofrecen por nada, y él se niega: «*te la compraré por su precio en plata*», le dice al dueño (*2 Samuel* 24:24). Ningún relato habla del propio Məḥīř.
+@@ 378dd493
+El nombre termina en **ʾÉl**. Es ==el primero de este linaje== en llevar esa palabra. El comienzo es más difícil, y se discute.
+@@ de780533
+- La lectura más corriente ve en él el verbo *māḥāh* (*māḥāh* / מָחָה), «borrar»: ==borrado por **ʾÉl**==, o golpeado por **ʾÉl**.
+@@ f734a1de
+- Otra ve en él la vida: ==**ʾÉl** hace vivir==. El filósofo judío Filón, en el siglo I, ya entendía así el nombre, «de la vida de Dios».
+@@ 9554b8d2
+Los dos sentidos son casi contrarios. No se sabe cuál es el bueno.
+@@ 24374fd2
+El propio texto hebreo vacila. En un solo versículo escribe el nombre de dos maneras:
+@@ 02f16d15
+> «[[ʿĪřād]] *engendró a Məḥūyāʾél, y Məḥiyyāʾél engendró a [[Metoushaʾel|Məthūshāʾél]].*» (*Genèse* 4:18)
+@@ 462842d9
+Cambia una sola letra: una *waw* (ו) se convierte en una *yod* (י). Las dos letras se parecen mucho, y la diferencia depende de un trazo. ==El mismo hombre, en la misma frase, está escrito de dos maneras==, y los copistas conservaron las dos.
+@@ 67eef7b6
+Məḥūyāʾél es el cuarto del linaje, contando a [[Qayin]]. El texto no cuenta nada de él.
+@@ 0d8ca504
+Si la primera lectura es la buena, su nombre anuncia una palabra terrible. El verbo *māḥāh* volverá cuando **YHWH** diga: «*borraré al **ʾādām** que he creado*» (*Genèse* 6:7), y dirá lo que hace el **mabbūl** (*Genèse* 7:23). Es ==un eco que la ONT hace oír==. El texto no lo comenta.
+@@ 435f34cd
+Su línea: [[ʿĪřād]], su padre; [[Metoushaʾel|Məthūshāʾél]], su hijo; luego [[Lamekh-fils-de-Metoushael|Lèmèkh]].
+@@ 4730be7f
+Lo que quizá anuncia su **shém**: el **mabbūl**.
+@@ e2c1f716
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre solo aparece allí en *Genèse* 4:18, dos veces, con dos ortografías.
+@@ 2ef2364c
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מְחוּיָאֵל, que da el origen por dudoso y cita las dos lecturas.
+@@ 966ca8b2
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 117, para la lectura de Filón y de Jerónimo.
+@@ 4a0dfb3f
+- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2), donde un sabio oye ya en este nombre «yo los borraré».
+@@ 70040d12
+Məḥūyāʾél
+@@ 61cb2682
+(*Midyān* / מִדְיָן). No se sabe qué significa este nombre.
+@@ 05342490
+## Enviado hacia el oriente
+@@ 198de09e
+Midyān es el cuarto de los seis hijos de [[ʾAvraham|ʾAvřāhām]] y de [[Qeturah|Qətūřāh]] (*Genèse* 25:2). Él mismo tendrá cinco hijos, todos nombrados (*Genèse* 25:4). Ninguno de sus hermanos tiene tantos en la lista.
+@@ 0f632243
+No se queda junto a [[Yitsḥaq|Yitsḥāq]], el heredero. Su padre hace regalos a los hijos de sus concubinas y los envía «*al país del oriente*» (*Genèse* 25:6).
+@@ e4d90f3d
+## Un pueblo y un país
+@@ 28a270ab
+De él, la Biblia no cuenta ninguna historia. Su nombre, en cambio, vuelve muy a menudo: es el de un pueblo de Arabia y el del país donde vive.
+@@ f905936e
+Unos mercaderes de Midyān pasan cuando Yōséf está en el fondo de la fosa (*Genèse* 37:28). Más tarde, Moshèh huye de Pařʿoh y se detiene «*en el país de Midyān*», cerca de un pozo (*Exode* 2:15). El **kohén** de ese país tiene siete hijas, y una de ellas se convierte en la **ʾishshāh** de Moshèh.
+@@ 890741f1
+En tiempos de Gidʿōn, ese mismo pueblo sube contra Yisřāʾél en cuanto los campos están sembrados (*Juges* 6:3). ==Toda esa gente viene, según la lista, de un hijo de ʾAvřāhām.==
+@@ c3e91e72
+(*Migdāl*), que el español llama Magdala. De *gādal* (גָּדַל) — ==ser grande, crecer==. Un *migdāl* (מִגְדָּל) es lo que se hace crecer en altura: ==una torre==. El nombre de la ciudad dice, pues, ==la Torre==.
+@@ 565e6baf
+El primer *migdāl* del texto hebreo es el de [[Bāvèl]], «*una torre, y su cabeza en los* **shāmayim**» (*Genèse* 11:4). Varios lugares se llaman después *Migdāl-* algo, como *Migdal-ʾÉl* (*Josué* 19:38). ==Ningún texto dice que uno de esos lugares sea esta ciudad==, ni vincula su nombre con la torre de Bāvèl.
+@@ 61c3861c
+Una ciudad de la orilla occidental del lago de *Kinnèřèth*, al mediodía de [[Kefar-Naḥum|Kəfař-Naḥūm]]. ==Una ciudad de pescado==, por lo que dicen los vecinos. El Talmud nombra una *Migdal Nūnayyāʾ*, ==la Torre de los peces==, a una milla de Tiberíades. Estrabón, un geógrafo griego, habla de un lugar llamado *Tarikheai*, «las salazones», donde el lago da «*excelentes peces para salar*». Josefo tuvo allí su campamento durante la guerra contra Roma.
+@@ 0e1b781c
+Por lo general se considera que esos nombres son los de una sola ciudad. Ninguno de esos textos lo dice.
+@@ 8a811f13
+En 2009 se desenterró allí ==una sinagoga anterior a la ruina del Bayith==. En ella había una piedra esculpida, con la *mənōřāh* de siete brazos.
+@@ a7a3d495
+Las Bəsōřōth no cuentan nada que ocurra allí. El nombre solo vive en ellas ==en el de una mujer==: [[Miryam-de-Migdal|Miřyām]] de Migdāl, a quien el griego llama *Magdalēnē*.
+@@ b1abee59
+## La mujer que lleva el nombre
+@@ fb4a0940
+*Luc* 8:2 la presenta entre las que siguen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y lo sostienen con sus bienes: Miřyām, «*de quien habían salido siete demonios*». El texto no dice nada más de su vida, y ==no dice lo que una tradición más tardía le atribuyó==.
+@@ 65795cf6
+Lo que el texto dice, en cambio, es preciso. Ella está ahí ==cuando él muere==, a distancia (*Marc* 15:40). Está ahí ==cuando lo ponen en el sepulcro==, y mira dónde (*Marc* 15:47). Vuelve ==el primer día de la semana, cuando todavía está oscuro==, y encuentra la piedra quitada (*Jean* 20:1).
+@@ 343d5da1
+Y *Jean* 20:11-18 la deja sola ante el sepulcro, llorando. Alguien le habla, y ella lo toma por el jardinero. Él dice su nombre: «*Miřyām*». Ella se vuelve. En *Juan*, es ==la primera en verlo==, y la primera enviada a decir a los demás que lo ha visto. *Marc* 16:9 dice también que se le aparece primero a ella. *Matthieu* 28:1-10 la muestra con otra Miřyām, y lo ven juntas.
+@@ ea94aecd
+La que lleva su nombre: [[Miryam-de-Migdal|Miřyām]].
+@@ 055da3c8
+Sus vecinas en el lago: [[Kefar-Naḥum|Kəfař-Naḥūm]], [[Beit-Tsaida|Béth-Tsaydāʾ]]. Su región: [[Gālīl]].
+@@ 5555cd2f
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra *migdāl* aparece allí 49 veces, la primera en *Genèse* 11:4.
+@@ 6e7d9f54
+- ==El texto griego== de la *Bəřīth Ḥădāshāh*, leído en [la edición de la SBL](https://sblgnt.com/), 2010. El sobrenombre *Magdalēnē* en las cuatro *Bəsōřōth*, y *Matthieu* 15:39, comparado con el texto bizantino de Robinson y Pierpont.
+@@ 260c2500
+- [Talmud de Babilonia, *Pesahim* 46a](https://www.sefaria.org/Pesachim.46a): *Migdal Nūnayyāʾ*, a una milla de Tiberíades.
+@@ 0d82f8c9
+- [Estrabón, *Geografía*, XVI, 2, 45](https://archive.org/details/geographyofstrab07strauoft), comienzos del siglo I, traducción inglesa de H. L. Jones: los peces para salar de *Tarikheai*.
+@@ 03982af5
+- [«Magdala», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/magdala). El artículo identifica la ciudad con *Tarikheai* y resume las excavaciones de los años setenta. Para la sinagoga de 2009 y su piedra: [«Magdala», *Wikipedia* en inglés](https://en.wikipedia.org/wiki/Magdala).
+@@ 5cd663a6
+La ciudad solo nos llega por el griego de las Bəsōřōth, a través del sobrenombre *Magdalēnē*. En *Matthieu* 15:39, la edición de la SBL lee *Magadan*, y el texto bizantino *Magdala*. Ningún libro hebreo la nombra. La palabra *migdāl* sí está en ellos, pero ==es una palabra, no esta ciudad==.
+@@ 5283789e
+(*Mīkhāh* / מִיכָה). Es la forma corta de Mīkhāyhū, su nombre al comienzo del relato: «¿quién es como **YHWH**?».
+@@ d26535ab
+Mīkhāh le robó mil cien piezas de plata a su madre. Ella maldijo al ladrón delante de él. Él confiesa: «*La plata está en mi casa, fui yo quien la tomó*» (*Juges* 17:2). Enseguida, ella lo bendice.
+@@ a7167101
+Él lo devuelve todo. Su madre había prometido esa plata a **YHWH**, para hacer con ella una imagen. Le da doscientas piezas al fundidor. ==El hombre cuyo nombre pregunta «¿quién es como **YHWH**?» tiene ahora una estatua en su casa.==
+@@ 1ed1898a
+## Un santuario en casa
+@@ dc6eab11
+Mīkhāh tiene una casa de **ʾĕlohīm**, un lugar de culto propio. Fabrica un *ʾéfōd*, un objeto que sirve para consultar a Dios, y unos *tərāfīm*, figuras que se guardan en casa. Toma a uno de sus hijos como **kohén** (*Juges* 17:5). El relato comenta: «*En aquellos días no había **mèlèkh** en Yisřāʾél; cada uno hacía lo que era recto a sus ojos*» (*Juges* 17:6).
+@@ 36180417
+Un joven de Léwī, de Béth Lèḥèm, pasa por allí. Busca dónde instalarse. Mīkhāh le ofrece diez piezas de plata al año, ropa y comida. Está encantado: «*Ahora sé que **YHWH** me hará bien, ya que tengo al hombre de Léwī por **kohén***» (*Juges* 17:13).
+@@ adc061ca
+## Seiscientos hombres armados
+@@ 3269f6bf
+La tribu de Dān busca tierras. Cinco de sus hombres duermen en casa de Mīkhāh y se fijan en lo que posee. Cuando vuelven a pasar, los acompañan seiscientos hombres armados. Se llevan la estatua, el *ʾéfōd*, los *tərāfīm*.
+@@ e2032c29
+El joven protesta. Le dicen que se calle: ¿qué vale más, ser **kohén** para un solo hombre, o para toda una tribu? Su **lév** se alegra, y parte con ellos (*Juges* 18:20).
+@@ 5b8c7564
+## «¿Qué me queda?»
+@@ e743942d
+Mīkhāh reúne a sus vecinos y corre tras ellos. Ellos se vuelven y le preguntan qué le pasa. Él responde: ==«*Mis **ʾĕlohīm**, los que hice, ustedes se los han llevado, con el **kohén**, y se van. ¿Qué me queda?*»== (*Juges* 18:24).
+@@ debc0f78
+Le aconsejan que baje la voz si aprecia su vida. Mīkhāh ve que son más fuertes que él, y vuelve a su casa.
+@@ 2b7f3fcb
+Los hombres de Dān queman la ciudad de Layish, la reconstruyen y levantan en ella la estatua. Permanece allí todo el tiempo que la casa de **ʾĔlohīm** está en Shiloh (*Juges* 18:31).
+@@ 7a8085b3
+(*Mīkhāh* / מִיכָה). Es una forma corta de Mīkhāyāh, «¿quién es como Yāh?». *Yāh* es una forma corta de **YHWH**. Uno de los dos libros que hablan de él lo escribe con otra letra al final, sin que cambie el sonido.
+@@ 9a9c5f0e
+## Un niño pequeño en la corte de Dāwid
+@@ ebd27b76
+Mīkhāh es el bisnieto de [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer rey. Su abuelo, [[Yehonatan|Yəhōnāthān]], murió en la guerra el mismo día que Shāʾūl. Su padre, [[Mefivoshet|Məfīvoshèth]], está lisiado de los dos pies desde la infancia.
+@@ 36c13c97
+Ahora reina Dāwid. Un nuevo rey podía mandar matar a la familia del anterior. Dāwid hace lo contrario: busca si queda alguien, por su amistad con Yəhōnāthān. Devuelve a Məfīvoshèth los campos de Shāʾūl y lo hace comer a su mesa. Es ahí donde nos enteramos de que existe el niño: «*Məfīvoshèth tenía un niño pequeño, y su nombre era Mīkhāʾ*» (*2 Samuel* 9:12).
+@@ 99f52908
+## La familia del rey continúa
+@@ 7ab0bd0a
+==Por este único niño, la casa de Shāʾūl no se extingue.== La lista de Binyāmin le da cuatro hijos, [[Piton|Pīthōn]], [[Melekh-fils-de-Mikhah|Mèlèkh]], [[Taʾreaʿ|Taʾřéaʿ]] y [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]] (*1 Chroniques* 8:34-35). Por ʾĀḥāz sigue a sus descendientes durante varias generaciones. En esos capítulos, su padre se llama Məřīv-Baʿal: es el otro nombre de Məfīvoshèth.
+@@ 1d8afca0
+(*Mīkhāh* / מִיכָה). Es una forma corta de Mīkhāyāh, que es una pregunta: «¿quién es como Yāh?» *Yāh* es una forma corta de **YHWH**.
+@@ 80d97af0
+Mīkhāh pertenece a la tribu de Řəʾūvén (*1 Chroniques* 5:5). Esta vive al oriente del río Yařdén, en un país de rebaños. Él es el quinto de una lista de ocho hombres que se suceden de padre a hijo.
+@@ 592c5ffd
+Su nieto lleva el nombre de [[Baʿal-fils-de-Reʾayah|Baʿal]], el de un dios del país. En la misma familia, un nombre pregunta «¿quién es como Yāh?», y otro dice «Baʿal».
+@@ 99d1610c
+(*Mīkhāh* / מִיכָה) es una forma corta de Mīkhāyāh: «¿Quién es como Yāh?» Yāh es una forma corta de **YHWH**.
+@@ d412c946
+## Unos hijos que el Éxodo no conoce
+@@ 18da31c5
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] es hijo de Qəhāth y nieto de Léwī. El *Éxodo* le da tres hijos: Mīshāʾél, ʾÈltsāfān y Sithřī (*Exode* 6:22). Mīkhāh no está entre ellos.
+@@ 0561f8c7
+Aparece en tiempos de [[Dawid|Dāwid]], cuando se cuenta a los Ləwiyyim. Es entonces «*el jefe*» de los hijos de ʿUzzīʾél, y [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]] es el segundo (*1 Chroniques* 23:20). Han pasado siglos desde ʿUzzīʾél. Mīkhāh es, pues, probablemente un descendiente lejano, a la cabeza de la familia.
+@@ e86b046a
+## Echados a suertes
+@@ ffebd6c8
+En el capítulo siguiente se echa a suertes el orden del servicio. Cada casa está representada por un nombre. Para la de Mīkhāh es [[Shamir|Shāmīř]] (*1 Chroniques* 24:24). Para la de su hermano es Zəkhařyāhū (*1 Chroniques* 24:25).
+@@ 3192584d
+El sorteo se hace ante Dāwid, ante Tsādōq y ante los jefes de familia de los **kohănīm** y de los Ləwiyyim (*1 Chroniques* 24:31).
+@@ 2e5a91d3
+(*Mīkhāh* / מִיכָה) — ==una pregunta==. *Mi*, ¿quién? *kha*, como. Y el nombre divino, que se cayó: la forma plena es *Mīkhāyāh*, ==¿quién es como *Yāh*?== El texto hebreo la conserva una vez para él. Cuando los ancianos de [[Yehudah|Yəhūdāh]] recuerdan su oráculo, lo llaman *Mīkhāyāh ha-Mōřashtī* (*Jérémie* 26:18) — el texto escribe מיכיה, el nombre entero.
+@@ a27a2318
+Es la pregunta que hace también [[Mīkhāʾél]] — *¿quién es como* **ʾÉl**? Una pregunta que ==no espera respuesta==, porque la respuesta es: nadie.
+@@ 0d2fa9b7
+Y su libro ==termina con su nombre==. Las últimas líneas preguntan: *mi-ʾÉl kāmōkhā* — «*¿quién es un* **ʾÉl** *como tú, que carga con la falta y pasa por alto la rebelión… porque se complace en el* **ḥèsèd**?» (*Michée* 7:18). El texto no dice que sea su nombre. ==Plantea su pregunta, en la última página== — con **ʾÉl** en lugar de *Yāh*.
+@@ 260eb534
+Es ==de Mōřèshèth-Gath==, un pueblo de las Tierras Bajas, al mediodía-occidente de [[Yerushalayim|Yəřūshālayim]], hacia la llanura de los [[Pelishtim|Pəlishtīm]] (*Michée* 1:1, 14). Un hombre del campo, que habla contra las dos capitales — [[Shomron|Shoməřōn]] y [[Yerushalayim|Yəřūshālayim]] —, en tiempos de Yōthām, de [[ʾĀḥāz]] y de [[Ḥizqiyyāhū]]. El contemporáneo de [[Yeshaʿyahu|Yəshaʿyāhū]]. Dice lo que nadie quería oír en la ciudad de la casa de **YHWH**: «[[Tsiyyōn]] *será arada como un campo, Yəřūshālayim se convertirá en montones de ruinas, y la montaña de la casa, en alturas boscosas*» (*Michée* 3:12).
+@@ 9b1da5db
+### Un oráculo que salva a otro hombre
+@@ 39251c56
+Un siglo más tarde, [[Yirmeyahu|Yiřməyāhū]] dice lo mismo en el patio de la casa de **YHWH**, y los **kohănīm** y los **nəvīʾīm** quieren su muerte. Entonces unos ancianos se levantan y recuerdan a Mīkhāh: ==él había dicho eso bajo [[Ḥizqiyyāhū]], y el rey no lo había matado==: había implorado el rostro de **YHWH** (*Jérémie* 26:17-19).
+@@ 346bf4af
+==Un libro de **nāvīʾ** cita aquí a otro **nāvīʾ** por su nombre, y casi letra por letra==: «ruinas» se escribe *ʿiyyīn* en Mīkhāh, *ʿiyyīm* en Yiřməyāhū, y el resto es idéntico. Y la cita sirve para mantener con vida a un hombre.
+@@ 16766fa7
+### Lo que se conservó de él
+@@ 1b7d5eb1
+El oráculo de las espadas convertidas en rejas de arado, que [[Yeshaʿyahu|Yəshaʿyāhū]] lleva también, casi palabra por palabra (*Michée* 4:1-3; *Ésaïe* 2:2-4). ==El corpus no dice cuál de los dos lo recibió primero.==
+@@ cdd83f21
+[[Beit-Leḥem|Béth Lèḥèm]] ʾÈfřāthāh, ==demasiado pequeña para contar entre los clanes de [[Yehudah|Yəhūdāh]]==, de donde saldrá el que debe gobernar (*Michée* 5:1 (5:2)). Las Bəsōřōth lo citarán para decir dónde nace [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 2:6).
+@@ 34041fdd
+Y la respuesta a quien pregunta qué hay que llevar: ==el **mishpāt** que hacer, el **ḥèsèd** que amar, y caminar con recato con su **ʾĔlohīm**== — *hatsnéaʿ lèkhèth* (*Michée* 6:8).
+@@ 67b65088
+El nombre es muy frecuente. Un hombre de [[ʾÈfřayim]] que se manda hacer un ídolo, en tiempos de los jueces, se llama primero *Mīkhāyhū* y luego Mīkhāh (*Juges* 17-18). Unos hombres de Léwī, un descendiente del rey Shāʾūl. Y [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], hijo de Yimlah, a quien el Cronista escribe una vez *Mīkhāh* (*2 Chroniques* 18:14) — ==otro hombre==.
+@@ 486098e7
+*Mīkhāh*, uno de los doce libros pequeños de los **Nəvīʾīm**.
+@@ 68797a5e
+No confundir: [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], hijo de Yimlah, ante el rey [[ʾAḥʾāv]].
+@@ b499af9f
+La misma pregunta en otro nombre: [[Mīkhāʾél]].
+@@ fdff48d2
+Su contemporáneo: [[Yeshaʿyahu|Yəshaʿyāhū]]. Aquel a quien protege un siglo más tarde: [[Yirmeyahu|Yiřməyāhū]].
+@@ 471d9cb1
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008: *Michée* 1, 3 a 7; *Jérémie* 26:17-19, donde las consonantes escritas dan el nombre entero, מיכיה, y donde el oráculo de *Michée* 3:12 vuelve con una sola letra de diferencia.
+@@ c0a13556
+- ==El texto griego== de la *Bəřīth Ḥădāshāh*, en la edición [SBLGNT](https://sblgnt.com/), 2010: *Matthieu* 2:6.
+@@ 4aaae072
+- Francis Brown y otros, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la palabra מִיכָה: los siete portadores del nombre, y las formas largas *Mīkhāyāh* y *Mīkhāyhū*.
+@@ e55513f0
+(*Mīkhal* / מִיכַל) — Mical en nuestras Biblias. Suele leerse en él una forma breve de [[Mīkhāʾél]] — «==¿quién es como **ʾÉl**?==» —, la pregunta sin su final. La etimología no es segura, y la ONT no la da por establecida.
+@@ 9e211150
+Es la más joven de las dos hijas de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 14:49). El relato la mantiene ==entre su padre y su marido==, y la coloca dos veces en una ventana.
+@@ baf0d1cc
+«*Mīkhal, hija de Shāʾūl, amó a Dāwid*» (*1 Samuel* 18:20). En los relatos de la Biblia hebrea, es ==la única mujer de la que se dice que ama a un hombre que no es su hijo==. Solo la amada del *Cantar* lo dice también, en un poema. Shāʾūl se sirve de ello: como dote, pide cien **ʿořlāh** de [[Pelishtim|Pəlishtīm]], con la esperanza de que [[Dāwid]] caiga. Dāwid trae doscientos, y la recibe (*1 Samuel* 18:25-27).
+@@ f296cb34
+La primera ventana. Los hombres de Shāʾūl vigilan la casa para matar a Dāwid por la mañana. Mīkhal lo hace bajar por la ventana, y él huye. Luego acuesta los *təřāfīm* en la cama, pone a la cabecera una labor de pelo de cabra — la palabra hebrea no es segura —, y lo cubre todo con una prenda (*1 Samuel* 19:12-13). Ante su padre, miente para encubrir a su marido.
+@@ bf99c9b1
+Shāʾūl la da entonces a otro hombre, Palti, hijo de Layish (*1 Samuel* 25:44). Años más tarde, Dāwid exige que se la devuelvan. Su marido la sigue llorando hasta Baḥūřīm, y hace falta que ʾAvnéř le diga: «*Ve, vuélvete*» (*2 Samuel* 3:16). El texto da las lágrimas de él. No dice nada de lo que siente ella.
+@@ eb03ac79
+La segunda ventana. El arca entra en la ciudad de Dāwid, y Dāwid salta y da vueltas ante **YHWH**. «*Mīkhal, hija de Shāʾūl, miraba por la ventana*» — el texto no dice «mujer de Dāwid» — «*y lo despreció en su **lév***» (*2 Samuel* 6:16).
+@@ 4b6857c6
+Ella sale a su encuentro, y su palabra trata de la **kāvōd**: «*¡Qué **kāvōd** se ha dado hoy el **mèlèkh** de [[Yisřāʾél]], al descubrirse ante las sirvientas de sus servidores!*» Dāwid le responde con la misma palabra: ante esas sirvientas, ==es ahí donde tendrá peso== (*2 Samuel* 6:20-22). La disputa trata de lo que pesa.
+@@ f5a0a152
+El capítulo termina con una frase: «*Y Mīkhal, hija de Shāʾūl, no tuvo hijos hasta el día de su muerte*» (*2 Samuel* 6:23). El texto la pone a continuación, ==sin decir de qué se desprende==.
+@@ d1a5f739
+Un último versículo la nombra todavía, y plantea una dificultad. *2 Samuel* 21:8 habla de los cinco hijos «*que Mīkhal, hija de Shāʾūl, dio a luz para ʿAdřīʾél*». Ahora bien, ʿAdřīʾél era el marido de su hermana Méřav (*1 Samuel* 18:19), y una parte de las traducciones antiguas, griegas y siríaca, lee aquí «Méřav». El texto recibido no resuelve la diferencia.
+@@ 13eaf612
+Su padre: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Su hermano: [[Yehonatan|Yəhōnāthān]]. Su marido: [[Dāwid]]. El nombre del que el suyo sería la forma breve: [[Mīkhāʾél]].
+@@ 22d39714
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 18 veces, en 17 versículos: diez veces en *1 Samuel*, siete en *2 Samuel*, una en *1 Crónicas* (15:29), que retoma la escena de la ventana. El recuento de los empleos del verbo *ʾāhav*, «amar», con una mujer como sujeto se ha hecho sobre el mismo texto.
+@@ 8ffc8526
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מִיכַל: quizá una contracción de Mīkhāʾél. Consideran que Mīkhal, en *2 Samuel* 21:8, es un error en lugar de Méřav.
+@@ b81cb442
+- [«Michal», *Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/michal), para las traducciones antiguas de *2 Samuel* 21:8 y para la referencia al Talmud (*Sanedrín* 19b), que discute la diferencia.
+@@ d4491a8d
+(*Mīkhāyāh* / מִיכָיָה) es una pregunta: «¿Quién es como Yāh?» *Yāh* es una forma corta de **YHWH**.
+@@ 2ab0a0df
+## Una pregunta en medio de las trompetas
+@@ ee8c9011
+Siete **kohănīm** están de pie en la casa de Dios con trompetas, al final de la gran marcha sobre el muro. Mīkhāyāh es el cuarto, el del medio (*Néhémie* 12:41). No hay que confundirlo con el [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]] del versículo 35, que es un antepasado lejano de uno de los músicos. Este está vivo, y sopla.
+@@ c7357f4f
+(*Mīkhāyāh* / מִיכָיָה). El nombre es una pregunta: «¿Quién es como Yāh?» *Yāh* es una forma corta de **YHWH**.
+@@ e44bdcff
+Mīkhāyāh aparece detrás de su hijo [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], uno de los cinco hombres enviados a casa de Ḥuldāh por [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Rois* 22:12).
+@@ 4a62e1ac
+El libro de las *Crónicas* acorta su nombre a Mīkhāh, y llama a su hijo ʿAvdōn (*2 Chroniques* 34:20). Mīkhāh es la misma pregunta, sin el nombre de **YHWH** escrito al final. Del padre no se sabe nada más: ni su ciudad, ni su oficio.
+@@ 8b99c1e4
+(*Mīkhāyāhū* / מִיכָיָהוּ) es una pregunta: «¿quién es como Yāhū?» *Yāhū* es una forma corta de **YHWH**.
+@@ 03d5d0de
+## El quinto enviado
+@@ 6ba69cfb
+Mīkhāyāhū es el último de los cinco **sāřīm**, los jefes que [[Yehoshafat|Yəhōshāfāt]] envía a enseñar en las ciudades (*2 Chroniques* 17:7). El mismo rey se encontrará más tarde con otro [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], un **nāvīʾ**, que anunciará una desgracia que el rey de Yisřāʾél no quería oír (*1 Rois* 22:17). Los dos nombres son casi iguales, pero no son los mismos hombres. Este sirve al rey en su propio reino.
+@@ 90447194
+(*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, ¿quién? *kha*, como. Y *Yāhū*. ==¿Quién es como **YHWH**?== Una pregunta que no espera respuesta.
+@@ 0847118d
+## El que oye, y lo repite
+@@ 57066a3c
+En el quinto año del rey [[Yehoyaqim|Yəhōyāqīm]], en el noveno mes, se proclama un ayuno ante **YHWH**. El pueblo de [[Yerushalayim|Yəřūshālayim]] está allí, y los que han venido de las ciudades de [[Yehudah|Yəhūdāh]] (*Jérémie* 36:9).
+@@ 913308e4
+[[Bāřūkh]] lee el rollo. Lo lee en la casa de **YHWH**, en la cámara de Gəmařyāhū, hijo de Shāfān, en el patio superior, a la entrada de la Puerta Nueva, ==a oídos de todo el pueblo== (36:10). El rollo lleva los **dəvāřīm** de [[Yirmeyahu|Yiřməyāhū]].
+@@ b7baf289
+El hijo de Gəmařyāhū está allí, y escucha. El texto dice que oye ==los **dəvāřīm** de **YHWH**== — el versículo anterior decía los de Yiřməyāhū — «*de encima del libro*» (36:11). No comenta ese deslizamiento.
+@@ 74cb8982
+Baja a la casa del rey, a la cámara del escriba. Todos los príncipes están sentados allí, y su padre entre ellos. ==Les repite todo lo que ha oído== (36:12-13). Los príncipes mandan venir a Bāřūkh, lo oyen a su vez, y tienen miedo (36:14-16).
+@@ 099dced3
+El rollo llega ante el rey, que se calienta ante un brasero: es invierno. A medida que leen, tres o cuatro columnas cada vez, él las ==rasga== con el cortaplumas del escriba y las echa al fuego, hasta el final del rollo. Gəmařyāhū, el padre de Mīkhāyhū, suplicó al rey que no lo quemara; él no escuchó (36:22-25).
+@@ dcfa829f
+Y el texto anota: ==ni el rey ni sus servidores rasgaron sus vestiduras== (36:24). Es el mismo verbo, *qāřaʿ*, para el cortaplumas del rey y para las vestiduras que no se rasgan — y es el de [[Yoʾshiyyāhū]], que había rasgado las suyas al oír leer el libro encontrado en la casa de **YHWH** (*2 Rois* 22:11). Aquel libro fue un Shāfān, escriba del rey, quien lo había leído ante él (*2 Rois* 22:10). Por lo general se considera que ese Shāfān es el abuelo de Mīkhāyhū; ==el texto no lo dice==.
+@@ e2bf4e24
+La tierra quizá conservó la huella de su padre. En 1982, en la ciudad de [[Dāwid]], se encontró un cuarto lleno de improntas de sellos en la arcilla; los documentos que cerraban se habían quemado. Una de ellas dice: «*de Gəmařyāhū, hijo de Shāfān*». Es el mismo nombre, el mismo padre y la misma época. Nada prueba allí que sea el mismo hombre.
+@@ 55b5330f
+El texto no dice nada más de Mīkhāyhū. No es ni **nāvīʾ**, ni escriba, ni príncipe: es ==el que oyó, y lo repitió==.
+@@ 572f361f
+El mismo **shém**, llevado por otro: [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], el **nāvīʾ** que está de pie ante [[ʾAḥʾāv]], dos siglos y medio antes.
+@@ 77c17586
+Los de la escena: [[Bāřūkh]], que lee; [[Yirmeyahu|Yiřməyāhū]], cuyos **dəvāřīm** se leen; [[Yehoyaqim|Yəhōyāqīm]], que quema el rollo. El rey que había escuchado el otro libro: [[Yoʾshiyyāhū]].
+@@ 61bfbb29
+Lo que lleva: el **dāvāř**, que se oye y se repite.
+@@ 5492d962
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *Jérémie* 36:9-25 y *2 Rois* 22:8-11. El nombre está escrito allí dieciocho veces, para varios hombres; este solo aparece en *Jérémie* 36:11 y 13.
+@@ 58d419dd
+- [«Four Bullas from the City of David», *The Posen Library*](https://www.posenlibrary.com/entry/four-bullas-city-david): el texto del sello, «*Belonging to Gemaryahu son of Shaphan*». Los editores escriben que quizá sea el hombre de *Jérémie* 36:10.
+@@ 8029d8bf
+- [«The Seal Impression of Gemaryahu Son of Shaphan», Ciudad de David](https://timeline.cityofdavid.org.il/event/the-seal-of-gemaryhau-son-of-shaphan): el descubrimiento de Yigal Shiloh en 1982, con cincuenta y una improntas en un solo cuarto.
+@@ 02d0bcfc
+Este nombre tiene el número 4321, que va a Mīkhāyhū, hijo de Yimlāh, el más nombrado de los dos. En *Jérémie* 36:11 y 13 está escrito sin la primera *yod*: מִכָיְהוּ.

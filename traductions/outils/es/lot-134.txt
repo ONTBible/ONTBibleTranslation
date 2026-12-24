@@ -1,0 +1,1114 @@
+@@ 7e0574aa
+*Enūma eliš*, el gran poema babilónico de la creación, se abre así: «*Cuando, en lo alto, los cielos no habían sido nombrados todavía, y abajo la tierra no había recibido un nombre…*». Un lector de hoy ve ahí una bonita manera de decir «en el comienzo». Para el escriba, la frase dice más: ==lo que todavía no tiene nombre todavía no está ahí==.
+@@ c43dff07
+La Biblia hebrea nació en ese mundo, y hay que entrar en él para leer esta palabra. Un ==shém== (*shém* / שֵׁם) es ante todo un nombre, sencillamente, el de un hombre, de una ciudad, de un río. Pero ese nombre no es una etiqueta puesta sobre una cosa ya lista. Dice su lugar, su oficio, su entrada en el orden.
+@@ d8521cae
+No se sabe de dónde viene la palabra. Es antigua: el acadio dice *šumu*, el árabe *ism*, y los estudiosos no conocen su raíz.
+@@ 8f3c1dd9
+## Separar, y luego nombrar
+@@ dccd036e
+Mira la primera página de otra manera. **ʾĔlohīm** separa la luz de la oscuridad, y luego ==llama== a la luz día y a la oscuridad noche (Genèse 1:4-5). El segundo gesto termina el primero. Separar traza la frontera, nombrar instala lo que ella delimita.
+@@ 99ea1da8
+Y mira lo que se le da a hacer al hombre. **YHWH** **ʾĔlohīm** lleva ante él a los seres vivos, «*para ver cómo los llamaría*; *y todo lo que el* **ʾĀdām** *llamara, cada* **nèfèsh** *viva, ese es su* **shém**» (Genèse 2:19). No es un juego. Es una parte del gobierno que se le confía.
+@@ b49ecd02
+## Recibir un shém, o hacerse uno
+@@ 4047f7e9
+A partir de ahí, otras páginas se aclaran. [[ʾAvraham|ʾAvřām]] se convierte en [[ʾAvraham|ʾAvřāhām]], y **YHWH** da enseguida la razón: «*pues te hago padre de una multitud de* **gōyim**» (Genèse 17:5). Su nombre cambia porque su cargo cambia.
+@@ 8172b23e
+A la inversa, Job habla de gente a la que expulsan del país y la llama *bəné vəlī shém*, «*hijos sin* **shém**» (Job 30:8). No son desconocidos. Son personas a las que nadie reconoce un lugar.
+@@ c0f57ed2
+Los constructores de [[Bāvèl]] dicen: «*hagámonos un* **shém**» (Genèse 11:4). Unos versículos más adelante, **YHWH** le dice a ʾAvřām: «*haré grande tu* **shém**» (12:2). ==Unos se lo fabrican, el otro lo recibe==, y el relato pone las dos frases casi una al lado de la otra.
+@@ 85db1867
+## El renombre
+@@ aafb9be4
+La palabra dice también lo que corre lejos, la reputación. Los **gibbořīm** de antes de las aguas son *ʾanshé ha-shém*, «*los hombres del* **shém**» (Genèse 6:4). Su nombre es conocido en todas partes, y el texto no dice a qué lugar corresponde. Un maestro antiguo, Rabbi Aḥa, se extrañaba de ello, con el versículo de Job en la mano: son gente «*sin* **shém**», ¿y los llamas «*los hombres del* **shém**»? Responde con un juego sobre las letras, *shém*, el nombre, y *shāmam*, devastar: son «*los que devastaron el mundo*». ==Un gran nombre, y el vacío detrás de él.==
+@@ ead2f2c0
+## La misma palabra para un hombre
+@@ 2973b7d6
+==Shém== es también el nombre propio de uno de los hijos de [[Noaḥ]]. El hebreo escribe los dos exactamente igual. La ONT los distingue para ti: el nombre propio abre la ficha de ese hombre, [[Shem-fils-de-Noaḥ|Shém]], y la palabra dorada abre esta.
+@@ b89ddce1
+- ==El texto hebreo== del códice de Leningrado: 864 empleos de la palabra, sin contar al hijo de Noaḥ.
+@@ 4d18edc0
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada *shém*. La raíz se da allí como desconocida, con las palabras emparentadas, y el sentido de reputación se clasifica con Genèse 11:4 y 12:2.
+@@ bb75cf46
+- [*Bereshit Rabbah*, 26, 7](https://www.sefaria.org/Bereshit_Rabbah.26.7), la gran recopilación de los antiguos maestros sobre el Génesis, para la palabra de Rabbi Aḥa. [Rashi](https://www.sefaria.org/Rashi_on_Genesis.6.4) la retoma en el siglo XI.
+@@ 551ad36a
+shémōth
+@@ ef69c2dd
+## Una forma para los pares
+@@ 5fdbd434
+*Shənayim* (שְׁנַיִם) significa ==dos==. Escucha su final: *-ayim*. Es la terminación de una forma que el español no tiene, el ==dual==. El hebreo tiene el singular, el plural, y esta tercera forma para ==lo que va de dos en dos==.
+@@ 3dfcb0f6
+- *yādayim*, las dos manos;
+@@ 1b292678
+- *ʾoznayim*, las dos orejas;
+@@ eead3e27
+- *naʿălayim*, un par de sandalias;
+@@ 780612e2
+- *yōmayim*, dos días, y *shənāthayim*, dos años.
+@@ 831b78dc
+Solo los nombres la toman: ni los verbos, ni los adjetivos. Y sigue unida al par incluso cuando se cuenta más allá. Los seres que Yəshaʿyāhū ve alrededor del trono tienen «*seis alas*», y «alas» conserva ahí la forma de dos (*Ésaïe* 6:2).
+@@ 33a03dd2
+Cuidado con dos palabras muy conocidas: **shāmayim**, los cielos, y *mayim*, las aguas. Terminan también en *-ayim*, y a menudo se las toma por duales. Los gramáticos explican que ==no lo son==: son plurales, que solo tienen esa apariencia. No hay, pues, «dos cielos» escondidos en la palabra.
+@@ 035b0b66
+## Concuerda, y eso no va a durar
+@@ 65200ddb
+*Shənayim* acompaña a un nombre masculino, *shətayim* a un nombre femenino. Nada extraño para nosotros. La sorpresa viene con el número siguiente: de tres a diez, el hebreo ==cruza los géneros==, y una forma de aspecto femenino cuenta nombres masculinos. *ḥāmésh*, cinco, lo muestra bien.
+@@ c1bc8a22
+## La forma que uno encuentra
+@@ 0ca2a040
+En una frase, se lee a menudo *shəné*, «los dos de», o *shəté* en femenino.
+@@ 4888b557
+- *shəné ha-məʾořoth*, «las dos luminarias», la grande y la pequeña (*Genèse* 1:16);
+@@ b4968ebc
+- *shəté nāshīm*, «dos **nāshīm**», las que toma [[Lamekh-fils-de-Metoushael|Lèmèkh]]: es el primer hombre del *Génesis* del que se dice eso (*Genèse* 4:19);
+@@ a04bcd80
+- *shəné ha-malʾākhīm*, «los dos **malʾākhīm**» que llegan por la tarde a [[Sedom|Sədom]] (*Genèse* 19:1).
+@@ 483678d2
+Y se encuentra *shənayim* entero en la historia de [[Noaḥ]]. Los animales vienen hacia él *shənayim shənayim*, «*dos, dos*» (*Genèse* 7:9). ==El hebreo repite el número, allí donde nosotros decimos «de dos en dos».==
+@@ 622fe770
+## Por qué hay que ser dos
+@@ 5ddd9c7a
+Un número puede llevar una regla. «*Por la palabra de dos testigos, o de tres*», un hombre puede ser condenado. Por la palabra de uno solo, nunca (*Deutéronome* 17:6). ==Con dos, una palabra empieza a tenerse en pie.==
+@@ 2ca29a76
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El número aparece allí 768 veces.
+@@ 1991039f
+- [Wilhelm Gesenius y Emil Kautzsch, *Gesenius' Hebrew Grammar*, capítulo 88](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/88): el dual, lo que sirve para decir, y *mayim* y *shāmayim*, que no lo son (párrafos d a f).
+@@ 584c917e
+- [Wilhelm Gesenius y Emil Kautzsch, *Gesenius' Hebrew Grammar*, capítulo 97](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/97): los números, y la concordancia cruzada de tres a diez.
+@@ efed7b4b
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada שְׁנַיִם: el acadio y el árabe tienen la misma palabra.
+@@ 5eefb84b
+shenayim · shnei · shney · shtayim · shtey · shneim · shəné
+@@ 70ddd97e
+Inclínate sobre una charca en verano. Ya no ves animales, ves ==un movimiento==. Eso es el ==shèřèts== (*shèřèts* / שֶׁרֶץ): ==lo que pulula==.
+@@ 9a194ce4
+La palabra llega en el quinto día, con su verbo, *shāřats*, y los dos suenan juntos: *yishřətsū ha-mayim shèřèts*, «*que las aguas pululen con un pulular de **nèfèsh** vivas*» (*Genèse* 1:20). El *shèřèts* no es una especie. Es ==una manera de ocupar un lugar==, por el número más que por el tamaño.
+@@ bbe74667
+El versículo siguiente pone muy cerca de él a su contrario: los grandes *tannīnim*. ==Lo innumerable y lo inmenso, en las mismas aguas.==
+@@ 41e5174f
+## La primera palabra de crecimiento
+@@ 70158b3d
+Lo que pulula recibe algo que nadie ha recibido todavía. **ʾĔlohīm** *bāřakh* a los seres vivos de las aguas y a las aves, y les dice: «*fructifiquen, háganse numerosos, llenen las aguas*» (*Genèse* 1:22). Es la primera vez que aparece este verbo.
+@@ 208f7e01
+La proliferación no es, pues, un desorden que se tolera. ==Es una capacidad dada.==
+@@ 67eda6ae
+## No solo en el agua
+@@ eeb24caf
+Desde el relato del **mabbūl**, se encuentra «*el* shèřèts *que pulula sobre la **ʾèřèts***» (*Genèse* 7:21). Y es sobre todo el *Levítico* el que emplea la palabra, doce veces de quince, cuando clasifica lo que se puede comer. Pone en ella pequeños animales de la tierra, entre ellos el ratón (*Lévitique* 11:29), y también insectos, «*el* shèřèts *alado*» (*Lévitique* 11:20).
+@@ 9edf555a
+Un ratón, una langosta, animales de agua: en zoología, nada los reúne. Para el ojo, sí: ==se los ve en masa, no se los cuenta uno por uno==.
+@@ e378e882
+«Reptiles», que se lee a veces, sigue al griego. La Septuaginta eligió *herpeton*, «lo que repta». La palabra hebrea no habla de reptar, habla de hormiguear.
+@@ 8ad12964
+## Ranas, y niños
+@@ 5fd32a44
+Sigue el verbo, va lejos.
+@@ 13b0008a
+- El río de [[Mitsrayim|Mitsřayim]] «*pululará de ranas*», hasta en la cama de Pařʿoh (*Exode* 7:28 (8:3)).
+@@ 64196ebe
+- Después de las aguas, **ʾĔlohīm** se lo dice a unos hombres, a [[Noaḥ]] y a sus hijos: «*pululen sobre la **ʾèřèts***» (*Genèse* 9:7).
+@@ 126248bf
+- Y el *Éxodo* se abre con él. Los hijos de Yisřāʾél «*fructificaron, pulularon, se hicieron numerosos*», hasta el punto de que «*la **ʾèřèts** se llenó de ellos*» (*Exode* 1:7).
+@@ 89230207
+Fructificar, hacerse numerosos, llenar: son las palabras del quinto día. ==Un pueblo se pone a crecer como las aguas del comienzo.==
+@@ 4e56733d
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 15 veces, 12 de ellas en el *Levítico*, y el verbo 14 veces.
+@@ d6fe4f35
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שׁרץ: «pulular, abundar», y «lo que pulula».
+@@ c89b0cbb
+- ==La Septuaginta==, por la alineación hebreo-griego del proyecto MACULA: *herpeton* seis veces de siete. Es automática; uno puede fiarse de ella para una cuenta de conjunto.
+@@ 9ea580fe
+shāřətsū
+@@ 5040cbb5
+## Siete corderas junto a un pozo
+@@ 5dc781b8
+Dos hombres se disputan un pozo. [[ʾAvraham|ʾAvřāhām]] lo cavó, la gente del rey se lo quitó. Hay que ponerse de acuerdo. [[ʾAvraham|ʾAvřāhām]] pone entonces siete corderas aparte, y el rey pregunta qué quiere decir eso.
+@@ b6924113
+«*Tomarás las siete corderas de mi mano, para que sea un testimonio de que yo cavé este pozo*» (*Genèse* 21:30). Se prestan juramento, y el lugar se llama Bəʾéř Shèvaʿ, ==el pozo del siete, o el pozo del juramento== (21:31).
+@@ ca263353
+Porque en hebreo las dos palabras son de la misma familia. *Shèvaʿ* (שֶׁבַע) es siete. *Nishbaʿ* es jurar. Muchos estudiosos piensan que jurar era, en su origen, ==atarse por siete cosas==.
+@@ 70e8dd2e
+## El número que va hasta el final
+@@ 085bb834
+A la Biblia le gusta este número, y a menudo cierra algo.
+@@ 4b8aaf04
+- El séptimo día, **ʾĔlohīm** ha terminado su obra (*Genèse* 2:2).
+@@ b6b1b9f0
+- El séptimo año, la tierra descansa, no se siembra (*Lévitique* 25:4).
+@@ cdd7f7cc
+- Alrededor de Yəřīḥō, siete **kohănīm** llevan siete cuernos, y el séptimo día se da la vuelta siete veces (*Josué* 6:4).
+@@ 68a0166c
+- Un general enfermo tiene que sumergirse siete veces en el [[Yarden|Yařdén]]. Al cabo de la séptima, está curado (*2 Rois* 5:10-14).
+@@ 9d2b6a9d
+Ningún texto dice: «siete significa plenitud». Es el uso el que lo muestra. ==Se va hasta siete, y la cosa está hecha.==
+@@ 5b23fc7c
+## En el arca
+@@ 9e58abab
+[[Noaḥ]] recibe una consigna sobre los animales: «*De todo animal **tāhōř**, tomarás* shivʿāh shivʿāh», de siete en siete; de los otros, dos (*Genèse* 7:2). Al salir, tomará animales **tāhōř** para la ofrenda. ==Hacía falta que quedaran.==
+@@ ab956edf
+Luego bajan las aguas. Suelta la paloma, espera siete días, la suelta otra vez, espera otra vez siete días (8:10-12).
+@@ 3c7b9eea
+Pero siete no siempre es una señal. Cuando [[Shet|Shéth]] vive ochocientos siete años después del nacimiento de su hijo (5:7), ==es una cuenta, y nada más==.
+@@ 4d21f087
+## Concuerda al revés
+@@ 099f9de7
+Como los números de tres a diez, siete tiene dos formas, y se cruzan.
+@@ 85a50752
+| Forma | Hebreo | Ante un nombre |
+@@ 5c38b9ea
+| *shèvaʿ*, sin terminación | שֶׁבַע | femenino |
+@@ 9e249241
+| *shivʿāh*, con la terminación *-āh* | שִׁבְעָה | masculino |
+@@ ab7eb837
+La terminación *-āh* es por lo común la del femenino. Aquí, va con el masculino. *Shānāh*, el año, es femenino en hebreo: se dice, pues, *shèvaʿ shānīm*, siete años. Lo mismo le pasa a *ḥāmésh*, cinco.
+@@ 0fa1ccdb
+## Un vecino que no hay que confundir
+@@ e4d22707
+El país de Saba se escribe [[Shevaʾ|Shəvāʾ]]. Termina con una alef, y el número con una ayin. ==Para nuestros oídos, es casi igual. En hebreo, son dos palabras.==
+@@ 247024d4
+*ḥāmésh*, cinco, que concuerda de la misma manera. **tāhōř**, los animales que se toman de siete en siete. *qādash*, lo que le sucede al séptimo día.
+@@ 762492f3
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. El número aparece allí 393 veces, bajo sus dos formas.
+@@ e6453e61
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שֶׁבַע: siete, con sus parientes acadio, árabe, etíope y arameo. En la entrada שָׁבַע: jurar, «probablemente» atarse por siete cosas.
+@@ 84979cec
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la raíz שׁבע II: jurar viene de siete.
+@@ 0eb98157
+- [Gesenius, Kautzsch y Cowley, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/97._Numerals._%28a%29_Cardinal_Numbers), 1910, capítulo 97: de tres a diez, el número toma la forma contraria al género de lo que cuenta.
+@@ fba6948e
+shivʿah · shivʿat
+@@ 7f4158ff
+Una casa de tiendas, en algún lugar entre [[Kenaʿan|Kənaʿan]] y el desierto. Está la señora, está su **ʾīsh**, están los animales, y hay una mujer de la que todo el mundo sabe de quién depende. Esa mujer es una **shifḥāh** (*shifḥāh* / שִׁפְחָה).
+@@ 8f291939
+Ella no ha aceptado un empleo. No le preguntan qué quiere hacer, ni si quiere quedarse. ==Se la cuenta entre lo que pertenece a la casa.== Cuando Pařʿoh colma a [[ʾAvřām]], la lista dice: ganado menor y ganado mayor, asnos, servidores, **shəfāḥōth**, asnas y camellos, *Genèse* 12:16.
+@@ bfdfb4fd
+«Sirvienta» es la palabra española más cercana. Deja creer que una puede despedirse e irse.
+@@ bfb90609
+### La otra palabra, *ʾāmāh*
+@@ ba05bfcf
+El hebreo tiene una segunda palabra para la misma mujer: *ʾāmāh* (אָמָה). Se ha buscado qué las separa, y ==el texto pasa de una a otra sin avisar==. Řāḥél le dice a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: «*aquí está mi* ʾāmāh, *Bilhāh*». En el versículo siguiente, le da a «*Bilhāh, su **shifḥāh***», *Genèse* 30:3-4. La propia [[Hāgāř]] es **shifḥāh** en el capítulo 16, y *ʾāmāh* en el capítulo 21.
+@@ c0cccdf0
+Un versículo deja sentir, sin embargo, un matiz. ʾĂvīgayil se echa a tierra ante los hombres de Dāwid: «*aquí está tu* ʾāmāh *como **shifḥāh**, para lavar los pies de los servidores de mi señor*», *1 Samuel* 25:41. Ahí, **shifḥāh** parece ==más bajo==. Y a menudo, pero no siempre, la **shifḥāh** es la de una mujer de la casa.
+@@ ca314bf6
+### Aquella a la que se puede dar
+@@ c221be9d
+Porque pertenece, puede ser ==dada==. Lāvān da la suya a su hija el día en que la casa, *Genèse* 29:24. Y una señora sin hijos puede dar la suya a su **ʾīsh**, para tener un hijo por medio de ella.
+@@ 16fc73f9
+Es lo que hace [[Sarai|Sāřay]]: da a [[Hāgāř]] a [[ʾAvřām]] «*por **ʾishshāh***», *Genèse* 16:3. Řāḥél y Léʾāh harán lo mismo. El gesto no era una invención de estas mujeres. Una tablilla de Nuzi, en el norte de Mesopotamia, lo pone en un contrato de matrimonio. Las leyes de Hammurabi, en [[Bāvèl]], hablan de ello como de algo corriente.
+@@ a27c7a5d
+Esas leyes dicen también el reverso. Si la sirvienta ha dado a luz y se pone al nivel de su señora, ya no se la puede vender, pero se la puede devolver al número de las sirvientas.
+@@ 08080eb6
+### Hāgāř
+@@ 4d508739
+Es la historia misma de *Genèse* 16. [[Hāgāř]] concibe, y su señora «*se volvió ligera a sus ojos*» (*wa-téqal gəviřtāh bə-ʿénèhā* / וַתֵּקַל גְּבִרְתָּהּ בְּעֵינֶיהָ). Ligero, en hebreo, es lo contrario de lo que tiene **kāvōd**, peso. ==El vientre de la **shifḥāh** acaba de volcar el orden de la casa.== Se lo hacen pagar, y ella huye al desierto.
+@@ f6fd4f26
+Allí, un **malʾākh** de **YHWH** la encuentra, y la llama por su **shém**, y luego por su rango: «[[Hāgāř]], **shifḥāh** *de [[Sarai|Sāřay]], ¿de dónde vienes, y adónde vas?*», *Genèse* 16:8. En todo el capítulo, ni [[Sarai|Sāřay]] ni [[ʾAvřām]] la habían llamado por su nombre: decían «mi **shifḥāh**», «tu **shifḥāh**».
+@@ f58e61ee
+La manda de vuelta a casa de su señora. Pero le hace también una promesa, y ==es ella, la **shifḥāh** en fuga, quien da un **shém** al que le habla==: «*tú eres **ʾÉl Řŏʾī***», *Genèse* 16:13.
+@@ 06b85fba
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. **shifḥāh** aparece allí 63 veces, *ʾāmāh* 56 veces. Las dos palabras designan a la misma mujer en *Genèse* 30:3-4, y a [[Hāgāř]] en *Genèse* 16 y 21:10.
+@@ 69b0cf58
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שִׁפְחָה. Ve en ella un sinónimo de *ʾāmāh*, señala que a menudo pertenece a una señora, y que a veces está en el rango más bajo.
+@@ 76779237
+- [*Lexham Bible Dictionary*, «Adoption»](https://biblia.com/books/lbd/offset/450431), 2016, que cita la tablilla de Nuzi en la traducción de Speiser: si la esposa no da hijos, tomará otra mujer para su marido. La página advierte que la tablilla está dañada y que su lectura es en parte incierta.
+@@ 590b7b54
+- [*The Code of Hammurabi*, traducción de Robert Francis Harper](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, leyes 144 a 147.
+@@ e6a3774b
+shəfāḥōth
+@@ 8fc16839
+## Bajo una palmera
+@@ c7525645
+«*Dəvōřāh, una **ʾishshāh*** nəvīʾāh, *juzgaba a Yisřāʾél en aquel tiempo.*» Se sienta bajo una palmera, en la montaña, «*y los hijos de Yisřāʾél subían a ella para el **mishpāt***» (*Juges* 4:4-5). Ni sala, ni toga. Un árbol, alguien que escucha, y gente que camina hasta ella para que se resuelva un asunto.
+@@ 1cbca98a
+Al que hace eso se lo llama ==shofét== (*shofét* / שֹׁפֵט). La palabra viene del verbo *shāfat*, juzgar, y el **mishpāt** es lo que él dicta. Moshèh pasa en ello sus días: se sienta a juzgar, «*y el pueblo estuvo de pie ante Moshèh desde la mañana hasta la tarde*» (*Exode* 18:13).
+@@ 1c07586e
+## Juzgar, y gobernar
+@@ 4e03e582
+Nuestro «juez» es un oficio aparte. El verbo hebreo es más amplio. Cuando los ancianos reclaman un rey, dicen: «*danos un **mèlèkh** para juzgarnos, como todos los **gōyim***» (*1 Samuel* 8:5). Y cuando Shəlomoh llega a ser rey, pide un corazón que escuche, «*para juzgar a tu pueblo*» (*1 Rois* 3:9).
+@@ a9b1f854
+==Un solo verbo para resolver un litigio y para conducir a un pueblo.==
+@@ e0740ca0
+La palabra **mishpāt**, de la misma raíz, ayuda a ver lo que los dos tienen en común. La tienda del desierto debe levantarse «*según su **mishpāt***» (*Exode* 26:30): tal como debe ser. Y *Yəshaʿyāhū* pide: «*juzguen al huérfano*» (*Ésaïe* 1:17), es decir, denle lo que se le debe. ==Juzgar es volver a poner las cosas como deben estar.==
+@@ 97c87e5d
+Los vecinos también usaban la palabra. En Cartago, ciudad fundada por fenicios, los grandes magistrados llevaban este título. Los romanos lo escribían *sufes*, y Tito Livio los compara con sus cónsules.
+@@ d618a40a
+## El libro de los *Jueces*
+@@ 97a346e5
+Su título hebreo es *Shofətīm*, y siempre sorprende. Uno espera procesos, y encuentra sobre todo combates.
+@@ 34d37589
+El libro lo explica enseguida: «***YHWH** hizo levantarse **shofətīm**, y los salvaron de la mano de los que los saqueaban*» (*Juges* 2:16). ==Aquí, juzgar es también liberar.== Cuando un pueblo está aplastado, devolverle su lugar empieza por liberarlo.
+@@ e73abb70
+Otra sorpresa: pasado ese capítulo, a ninguno de estos hombres se lo vuelve a llamar *shofét*. El libro solo dice de tal o cual que «*juzgó a Yisřāʾél*». El título mismo vuelve allí una sola vez, y es para otro: «*que **YHWH**, el **shofét**, juzgue hoy*» (*Juges* 11:27).
+@@ ff23f931
+## El **shofét** de toda la **ʾèřèts**
+@@ 7daecbcc
+Así lo llama [[ʾAvraham|ʾAvřāhām]], cuando intercede por [[Sedom|Sədom]]. Teme que el **tsaddīq** sea arrastrado con el **řāshāʿ**, y dice: «*¿El **shofét** de toda la **ʾèřèts** no haría **mishpāt**?*» (*Genèse* 18:25).
+@@ 1002486e
+Mira cómo está hecha la pregunta. No pide un favor. Nombra el cargo de aquel a quien habla, y le pide ==que lo cumpla==.
+@@ def5a97c
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El verbo y el título suman allí 203 empleos. Los del libro de los *Jueces* se han leído uno por uno.
+@@ b9c864f5
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שׁפט: «juzgar, gobernar», y la misma raíz en fenicio.
+@@ 27e5e1e2
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada שׁפט: el púnico que dio el latín *sufes*, y el verbo acadio emparentado.
+@@ 8ce06b16
+- [Tito Livio, *Historia de Roma*, libro 30, capítulo 7](https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_30), para los *sufetes* de Cartago comparados con los cónsules.
+@@ ef955e5c
+shofətīm
+@@ 95ffa36c
+*SHUV* — una sola sílaba.
+@@ 4196b9ef
+## La paloma vuelve
+@@ e9b4ed01
+[[Noaḥ]] abre la ventana y suelta un cuervo. El ave se va, *yātsōʾ wā-shōv*, «*saliendo y volviendo*» (*Genèse* 8:7). Luego suelta una paloma. No encuentra dónde posar la pata. «*Volvió a él, al arca, porque había agua por todas partes. Él tendió la mano, la tomó y la hizo entrar*» (8:9).
+@@ 8b173512
+*Shūv* (שׁוּב) es eso: ==dar media vuelta, volver==. Es un verbo de todos los días, y uno de los más frecuentes de la Biblia.
+@@ 573e201d
+## Dos vueltas difíciles
+@@ 05d2836f
+La misma palabra lleva a veces mucho más peso.
+@@ 95cb23bd
+Al **ʾādām**, en el Jardín: comerás tu pan «*hasta que vuelvas a la* **ʾădāmāh**, *pues de ella fuiste tomado*» (*Genèse* 3:19). ==Morir es rehacer el camino al revés.==
+@@ a3eb24cc
+A [[Hagar|Hāgāř]], embarazada, que ha huido de casa de su señora: «*Vuelve*» (16:9). Una sola palabra, la palabra de la paloma. Le pide a una mujer que regrese allí donde sufrió.
+@@ 719927a6
+## El camino de Béth Lèḥèm
+@@ 94359d57
+En el primer capítulo de *Rut*, el verbo vuelve ==doce veces==.
+@@ 58f49262
+Noʿŏmī lo ha perdido todo en tierra de [[Moʾav|Mōʾāv]], a su marido y a sus dos hijos. Regresa. En el camino, les dice a sus nueras: «*Vayan, vuelva cada una a casa de su madre*» (*Ruth* 1:8). Una obedece. Řūth se niega: «*No me insistas en que te deje, en que me vuelva*» (1:16).
+@@ 1e7e5f52
+Y al final, el texto dice de Řūth que «*volvió*» de [[Moʾav|Mōʾāv]] (1:22). Sin embargo, nunca ha vivido en Béth Lèḥèm. ==Vuelve a un país al que todavía no había ido.==
+@@ ca318470
+## Volver hacia alguien
+@@ ef91959d
+Los **nəvīʾīm** tomaron este verbo del camino para hablarle a un pueblo entero. «*Vuelve, Yisřāʾél, hasta **YHWH** tu* **ʾĔlohīm**» (*Osée* 14:2 (14:1)). En *Amos* 4, un reproche cae cinco veces, como un estribillo: «*Y ustedes no han vuelto hasta mí.*»
+@@ e87aa3a8
+La vuelta va en los dos sentidos: «*Vuelvan a mí, y yo volveré a ustedes*» (*Malachie* 3:7).
+@@ 48835faf
+De este verbo viene el nombre **təshūvāh**, la vuelta. A menudo se lo traduce por «arrepentimiento», y uno piensa en un pesar. El hebreo piensa primero en unos pies. ==Uno se había ido, uno regresa.==
+@@ 9c29e87b
+## «Volver, volveré»
+@@ 66f35c5a
+Un visitante anuncia un hijo a [[ʾAvraham|ʾAvřāhām]]: *shōv ʾāshūv*, «*volver, volveré a ti*» (*Genèse* 18:10). El hebreo duplica el verbo para insistir. ==Es una promesa firme.==
+@@ d7d5acc9
+**təshūvāh**, el nombre sacado de este verbo. *bōʾ*, venir. *yātsāʾ*, salir. **nāḥam**, el otro verbo del cambio.
+@@ 9d94cf3b
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. El verbo aparece allí 1 056 veces, 111 de ellas en *Jeremías* y 12 en el primer capítulo de *Rut*.
+@@ 57878e98
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שׁוּב: darse la vuelta, volver; el árabe *thāba* y el arameo *tūb*, volver.
+@@ bcc99c50
+shuv · shuvi · wa-yashov · wa-yashuvu · tashuv · shov ʾashuv · yatsoʾ wa-shuv · halokh wa-shuv · ʿad-shuvekha ʾel-ha-ʾadamah · ʾel-ʿafar tashuv · wa-yashov ʾavraham li-mqomo · hālōkh wā-shōv
+@@ 8dccdb85
+*SIM* — una sola sílaba.
+@@ c2498373
+## Una piedra bajo la cabeza
+@@ b8112b02
+El sol se ha puesto. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] está solo, lejos de su casa. Recoge una piedra, la ==pone== bajo su cabeza, y se duerme (*Genèse* 28:11). Por la mañana, toma la misma piedra y la ==pone== de pie, y vierte aceite encima (28:18).
+@@ 2afb7dae
+Por la noche, era una almohada. Por la mañana, es un monumento. ==Solo ha cambiado el lugar donde la puso.==
+@@ a8c2d35a
+Las dos veces, el hebreo dice *sīm* (שִׂים): ==poner, colocar en un lugar==.
+@@ 12ef4c3f
+## Una madre, un rey, una playa
+@@ e734b97d
+Es un gesto de la mano. La madre de [[Mosheh|Moshèh]] ==pone== al niño en una cesta, y ==pone== la cesta entre los juncos (*Exode* 2:3).
+@@ 1a4957cb
+Es también ==establecer==, fijar una cosa para que se sostenga. «*Puse la arena como límite al mar*», dice **YHWH** (*Jérémie* 5:22). Las olas se agitan, y no pasan.
+@@ 921ec503
+Es también ==nombrar para un cargo==. Los ancianos van a buscar a Shəmūʾél: «*Ponnos un rey*» (*1 Samuel* 8:5). El mismo verbo va de la cuna hasta el trono.
+@@ 814dded8
+**YHWH** **ʾĔlohīm** planta un jardín, «*y puso allí al* **ʾādām** *que había modelado*» (*Genèse* 2:8). El hombre no brotó allí. ==Lo pusieron allí.==
+@@ e15beaff
+En el capítulo 4, [[Qayin]] ha matado y tiene miedo. **YHWH** «*le puso a* [[Qayin]] *una señal*», para que nadie lo golpeara (4:15). La misma mano, el mismo verbo.
+@@ 77cc8a4e
+El hebreo tiene un verbo cercano, *nāthān*, dar. A veces sirve también para colocar: es con *nāthān* como las luminarias son puestas en el *řāqīaʿ* (1:17). Los dos se tocan. *Nāthān* hace pensar en el que recibe, *sīm* en el lugar.
+@@ 222dd8a6
+## Poner un nombre
+@@ ca69a7af
+El hebreo dice también «poner un **shém**». Se lo encuentra cuando un nombre reemplaza a otro, o cuando un amo da el suyo.
+@@ 249b83e0
+- **YHWH** le pone a [[ʾAvram|ʾAvřām]] el **shém** de [[ʾAvraham|ʾAvřāhām]] (*Néhémie* 9:7).
+@@ 4a005425
+- En Babilonia, un oficial les pone nombres nuevos a Dāniyyéʾl y a sus compañeros (*Daniel* 1:7).
+@@ 8ba9605a
+- Los **kohănīm** bendicen al pueblo, y **YHWH** dice: «*Pondrán mi **shém** sobre los hijos de Yisřāʾél, y yo los bendeciré*» (*Nombres* 6:27).
+@@ 919c134a
+En una lengua vecina, el acadio, el verbo emparentado *šâmu* significa ==fijar un destino==: los dioses «decretan» lo que cada uno será. El hebreo no dice tanto. Pero también ahí, ==poner un nombre sobre alguien es darle su lugar==.
+@@ 25393c12
+*nāthān*, dar, colocar. **shém**, lo que se pone sobre alguien. **māqōm**, el lugar.
+@@ 078617e5
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. El verbo aparece allí 582 veces.
+@@ 768618d7
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שׂוּם: poner, colocar, establecer, nombrar para un cargo; relacionado con el acadio *šâmu*, fijar, determinar.
+@@ cc721ba1
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen Š, primera parte, 1989, página 358, en la entrada *šâmu* B: atribuir un poder, un papel, una suerte; decretar un destino.
+@@ 550f8a0e
+sim · wa-yasem · sam · lasim · yasim
+@@ 2c45f433
+Un hombre acaba de enterrar a su padre. Ha hecho lo que tenía que hacer. Y durante siete días, no puede acercarse al santuario, porque ha tocado a un muerto (Nombres 19:11). No es culpable. No está sucio. Está *tāméʾ*, y espera. Cuando el tiempo ha pasado y se ha lavado, está de nuevo ==tāhōř== (*tāhōř* / טָהוֹר).
+@@ 9d86a01a
+La pregunta no es «¿es bueno?». Es: ==¿le permite su estado acercarse?==
+@@ f87b5adc
+## Lo que vuelve tāméʾ
+@@ 846a84f6
+- Tocar a un muerto (Nombres 19:11).
+@@ 9a4dbe9a
+- Traer un hijo al mundo (Lévitique 12:2).
+@@ be448283
+- Tener ciertas enfermedades de la piel, y es la curación la que vuelve *tāhōř* (Lévitique 13 y 14).
+@@ 4e34eea4
+Muchos de esos estados son inevitables, y algunos son incluso deberes. El propio **kohén**, que debe guardarse más que los demás, puede enterrar a su madre, a su padre, a su hijo (Lévitique 21:1-3). ==Esos estados pasan.== El texto dice cuántos días esperar y cómo lavarse.
+@@ 94c59204
+Tampoco es cuestión de higiene: muchas cosas sucias no vuelven *tāméʾ*.
+@@ 48dc7412
+## La palabra puede hablar también del corazón
+@@ e99be4d2
+No hay que concluir de ello que la palabra ignore la conducta. Tiene también un uso muy concreto: el oro del santuario es «*oro tāhōř*», sin mezcla (Exode 25:11). A partir de ahí, la palabra sube hasta el interior del hombre: «*un corazón tāhōř, créalo para mí, **ʾĔlohīm***» (Psaumes 51:12 (51:10)). Ciertas faltas graves, por su lado, vuelven *tāméʾ* de otra manera, y ningún baño las borra (Lévitique 18:24-25).
+@@ abbd4ba2
+==Hay, pues, dos cosas que no hay que confundir==: el estado de un día, que no acusa a nadie, y la falta, que daña de verdad. Nuestras palabras «puro» e «impuro» las mezclan.
+@@ 5fd4cc0b
+La distinción es más vieja que el Sinaí en el relato. Antes de las aguas, [[Noaḥ]] debe tomar animales *tāhōř* «*siete y siete, el macho y su hembra*», y dos de los otros (Genèse 7:2). Nadie le explica cuáles. ==El texto hace como si él ya lo supiera.==
+@@ 3086a419
+## El que aprende a distinguir
+@@ 4af45f03
+Los **kohănīm** tienen por cargo «*separar entre… el tāméʾ y el tāhōř*», y enseñarle eso al pueblo (Lévitique 10:10-11). Yəḥèzqéʾl lo repite mucho más tarde (Ézéchiel 44:23). Separar entre dos cosas que se tocan es el gesto mismo de la **bīnāh**.
+@@ db3095b1
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El adjetivo *tāhōř* aparece allí 93 veces, y *tāméʾ* 88 veces. «El oro *tāhōř*» vuelve 27 veces.
+@@ bdbcb00f
+- [«Purity and Impurity, Ritual», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/purity-and-impurity-ritual). El artículo separa la impureza ritual, que no es una falta, y la impureza moral. Señala que el sistema no apunta a la higiene.
+@@ 7585dd4e
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas טָהוֹר y טָמֵא: puro en el sentido del rito, sin mezcla para el oro, y puro de corazón.
+@@ d5ed32a3
+tahor · tehorah · təhōřāh · təhořāh · tehorim · təhōřīm
+@@ 75bc8acb
+## Los más grandes del quinto día
+@@ e2d67c8f
+Las aguas pululan, las aves vuelan. Y en medio de esa multitud, el texto se detiene para nombrar a algunos: «*Y **ʾĔlohīm*** bāřāʾ *los grandes* tannīnim» (*ha-tannīnim ha-gədolīm* / הַתַּנִּינִם הַגְּדֹלִים), *Genèse* 1:21.
+@@ 601a0ad8
+El verbo *bāřāʾ* es raro en este capítulo. Abre el relato en el primer versículo, volverá para el **ʾādām**, y entre los dos solo sirve aquí. ==De todos los animales, son los únicos que el texto nombra justo después de él.== ¿Por qué ellos?
+@@ 575e430c
+## Lo que evocaba un *tannīn*
+@@ 67053ed2
+El *tannīn* (תַּנִּין) es ==una gran serpiente==, o un monstruo de las aguas. La palabra es vieja. Ya se usaba en Ugarit, una ciudad de la costa de Siria, mucho antes de que se escribiera el *Génesis*.
+@@ d18f2426
+En Babilonia, se contaba el nacimiento del mundo como una guerra. El mar es allí una diosa, Tiamat. El dios Marduk la mata, la parte en dos «*como un pez plano*», y con una mitad hace la bóveda del cielo.
+@@ 9fc03413
+Vuelve a leer ahora el quinto día. ==Ningún combate.== Los grandes *tannīnim* están en la lista, con los peces y las aves. **ʾĔlohīm** los hizo como a los demás, «*y **ʾĔlohīm** vio que era **tōv***». Lo que daba miedo se ha vuelto ==una criatura entre las otras==. Un salmo va todavía más lejos, con otro monstruo de las aguas: «*Liwyāthān, a quien modelaste para jugar con él*» (*Psaumes* 104:26).
+@@ bbd410c2
+## En otros lugares, el combate quedó
+@@ 4008d1dc
+Sería falso decir que el hebreo lo ha olvidado. Sus poemas lo recuerdan muy bien.
+@@ 208fa692
+- «*Quebraste las cabezas de los* tannīnim *sobre las aguas*» (*Psaumes* 74:13).
+@@ 948f0e7b
+- «*¿No eres tú quien cortó a Řahav en pedazos, quien traspasó al* tannīn*?*» (*Ésaïe* 51:9).
+@@ 2895d189
+- Un día, **YHWH** «*matará al* tannīn *que está en el mar*» (*Ésaïe* 27:1).
+@@ 6b1adb8b
+Las dos imágenes viven, pues, en la misma Biblia. Un salmo hasta los llama a cantar: «*alaben a **YHWH** desde la **ʾèřèts**,* tannīnim *y todos los* təhōm» (*Psaumes* 148:7).
+@@ f30fa360
+## Un bastón, y un rey
+@@ 0fcb0e38
+La palabra puede designar también una serpiente que se ve de cerca. Ante Pařʿoh, ʾAhăřon arroja su bastón, y se convierte en un *tannīn*. Los hombres de Pařʿoh hacen lo mismo. Entonces el bastón de ʾAhăřon se traga los de ellos (*Exode* 7:10-12).
+@@ 3f876d00
+Mucho más tarde, el nombre vuelve a caer sobre un Pařʿoh. **YHWH** le habla: «*aquí estoy contra ti, gran* tannīm *echado en medio de tus ríos*», tú que dices «*mi río es mío*» (*Ézéchiel* 29:3). ==Un rey se cree el amo de las aguas, y lo llaman con el nombre de la bestia.==
+@@ 78bf6bfa
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 14 veces, leído entero.
+@@ 75bfa0c1
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada תַּנִּין: «serpiente, dragón, monstruo marino».
+@@ 9d7fad83
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada תַּנִּין: la palabra emparentada de Ugarit, *tnn*.
+@@ aab5e191
+- [Leonard King, *The Seven Tablets of Creation*](https://archive.org/details/the-seven-tablets-of-creation.-vol.-1), 1902, volumen I, tablilla IV, línea 137 y siguientes: Tiamat partida en dos.
+@@ d17f7083
+tannin · tannīn · tannīnīm · tannīnim
+@@ b65ab230
+## Lo que cae
+@@ 0bafbf68
+Mira al hombre del Jardín. Acaba de nombrar a todos los animales, y no ha encontrado a nadie que le haga frente. Entonces algo ==le cae encima==. «***YHWH** **ʾĔlohīm** hizo caer una **tařdémāh** sobre el **ʾādām**, y se durmió*» (*Genèse* 2:21).
+@@ f9eda065
+Duerme, pues, y el texto lo dice. Pero no es el sueño de alguien que está cansado. Mientras tanto, le toman uno de sus lados, y se edifica a la **ʾishshāh**. ==Lo que va a cambiar su vida se hace sin él.==
+@@ 120ed198
+## Una palabra que va con «caer»
+@@ aec66eda
+La **tařdémāh** aparece siete veces. Seis veces, está con el verbo *nāfal*, ==caer==, o hacer caer.
+@@ e1f6463f
+- **YHWH** **ʾĔlohīm** la hace caer sobre el **ʾādām** (*Genèse* 2:21).
+@@ 278d38e9
+- Cae sobre [[ʾAvram|ʾAvřām]] a la puesta del sol (*Genèse* 15:12).
+@@ 612f591c
+- Ha caído sobre el campamento de Shāʾūl (*1 Samuel* 26:12).
+@@ 2c6b0ef3
+- Cae sobre los hombres, de noche, a la hora de las visiones (*Job* 4:13 y 33:15).
+@@ 20cf2cd2
+- La pereza la hace caer (*Proverbes* 19:15).
+@@ 65a15bcc
+La séptima vez, el verbo cambia y la imagen queda. **YHWH** ==vierte== sobre unas gentes «*una **řūaḥ** de **tařdémāh***» (*Ésaïe* 29:10).
+@@ a6e79d9c
+==Nadie entra en ella por sí mismo.== Un sueño profundo se tiene. Una **tařdémāh** se recibe. Y «torpor» dice bien que uno está entumecido, pero no que eso viene de otra parte.
+@@ d02c0b9e
+## En medio de un campamento dormido
+@@ 7d78c09e
+La historia más viva es la de Dāwid. Shāʾūl lo persigue para matarlo. De noche, Dāwid baja a su campamento, avanza entre los soldados y toma la lanza y la cantimplora puestas cerca de la cabeza del **mèlèkh**.
+@@ f12d4b4d
+«*Nadie vio, nadie supo, nadie se despertó. Todos dormían, porque una **tařdémāh** de **YHWH** había caído sobre ellos*» (*1 Samuel* 26:12). ==Tres mil hombres, y ni un ruido.==
+@@ c3b23f0b
+## Mientras [[ʾAvram|ʾAvřām]] no puede hacer nada
+@@ fae77445
+[[ʾAvram|ʾAvřām]] ha partido los animales en dos y ha espantado a las aves rapaces que bajaban sobre ellos. Ha hecho lo que podía. El sol se pone, la **tařdémāh** cae sobre él, con un gran espanto.
+@@ 8db0669b
+Luego un horno que humea y una antorcha de fuego pasan entre los trozos. Ese día, **YHWH** corta una **bəřīth** con él (*Genèse* 15:17-18). ==[[ʾAvram|ʾAvřām]], por su parte, no pasa.== No camina entre las mitades.
+@@ 537c9915
+La ONT acerca las dos escenas. En el Jardín como aquí, el acto que lo funda todo se hace ==fuera del alcance de aquel a quien concierne==.
+@@ b1005568
+## No siempre es un favor
+@@ 9de56fd6
+En *Ésaïe* 29, la **tařdémāh** es ==un juicio==: cierra los ojos de los que debían ver. En *Proverbes* 19, es la pereza la que la trae, y sigue el hambre.
+@@ 1f44d3ee
+La palabra dice ==una cosa sufrida==. Es el relato el que dice lo que vale. El **séthèř**, el lugar cubierto, funciona de la misma manera: uno se abriga en él, uno se embosca en él, y la palabra no juzga.
+@@ d1386b74
+## Un verbo al lado
+@@ ec11ba8b
+La misma raíz da un verbo, *řādam*, ==dormir profundamente==. Tiene siete empleos propios. Es el sueño de Yōnāh en el fondo del barco durante la tempestad (*Jonas* 1:5), y el de Daniel, con el rostro en tierra, cuando le hablan (*Daniel* 8:18). A menudo se cita este último versículo como una **tařdémāh**. El nombre no está ahí, es el verbo.
+@@ 91ba781e
+La **ʾishshāh**, edificada durante la primera. La **bəřīth**, concluida durante la segunda. El **séthèř**, que tampoco juzga lo que hay en él.
+@@ 632760cb
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí siete veces, el verbo *řādam* siete veces, y ningún versículo tiene los dos.
+@@ 09ae8f48
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada תַּרְדֵּמָה: un sueño profundo, enviado la mayoría de las veces desde lo alto.
+@@ e9a82e8d
+- ==La Septuaginta== traduce por *ekstasis*, «salida de sí», en *Genèse* 2:21 y 15:12, y por *thambos*, «estupor», en *1 Samuel* 26:12.
+@@ a26938d2
+tardemah · tardemat · we-tardemah
+@@ 8be71aff
+Antes de todo, hay agua. No un mar con orillas — agua sin fondo y sin borde, donde nada flota porque no hay ni arriba ni abajo. El hebreo la llama ==təhōm== (*thəhōm* / תְהוֹם). En el segundo versículo, «*tinieblas sobre la faz del* təhōm*, y la **Řūaḥ** de **ʾĔlohīm** planeaba sobre la faz de las aguas*» (*Genèse* 1:2).
+@@ 3cdf08f0
+Los vecinos conocían esta palabra, o a su prima. En Ugarit, se escribía *thm*. En Babilonia, *tiamtu* o *tâmtu* es simplemente ==el mar==. Y en el gran poema babilónico de la creación, ese mar es una diosa, ==Tiamat==. El dios Marduk la mata, la parte en dos «*como un pez plano*», y con una de las mitades hace la bóveda del cielo. El parecido de los nombres no es casualidad: las lenguas son hermanas, y las dos palabras tienen el mismo origen.
+@@ aac96c6a
+Mira entonces lo que hace este capítulo — y sobre todo lo que no hace. Ningún combate. Ninguna divinidad. Ni una palabra de hostilidad. El *təhōm* está ==ahí==, simplemente, y **ʾĔlohīm** no lo derriba: ==separa== las aguas de las aguas (*Genèse* 1:6), y despeja entre ellas un espacio habitable. Lo que era una guerra entre los vecinos se vuelve aquí ==una operación de orden==.
+@@ 0cce05e2
+Otros textos hebreos, en cambio, conservaron el combate. Un salmo le dice a **ʾĔlohīm**: «*quebraste las cabezas de los* tannīnim *sobre las aguas*» (*Psaumes* 74:13). *Isaías* llama al brazo de **YHWH**, que partió a Řahav y «*secó el mar, las aguas del gran* təhōm» (*Ésaïe* 51:9-10). ==El relato de los siete días, por su parte, no lo cuenta.==
+@@ 98bf7bb5
+Hace lo mismo con los otros poderes: los ==devuelve a su rango==. Los grandes *tannīnim*, que el salmo muestra combatidos, no son en el quinto día más que seres vivos entre otros (*Genèse* 1:21). El sol y la luna, a los que se quemaban ofrendas hasta en Yəhūdāh (*2 Rois* 23:5), ni siquiera son nombrados: el texto dice «*la luminaria grande*» y «*la luminaria pequeña*» (*Genèse* 1:16), y les da un trabajo.
+@@ 768ef0c8
+Este *təhōm* no es, pues, un enemigo. Está echado bajo la tierra y la alimenta: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] bendice a Yōséf con «*bendiciones del* təhōm *que está echado debajo*» (*Genèse* 49:25). Pero uno puede perderse en él. «*El* təhōm *me rodea*», dice Yōnāh en el fondo del mar (*Jonas* 2:6 (2:5)).
+@@ e826d661
+Eso le da al **mabbūl** su verdadera amplitud. «*Todas las fuentes del gran* təhōm *se partieron, y las esclusas de los **shāmayim** se abrieron*» (*Genèse* 7:11). Llueve, por supuesto. Pero el agua sube también desde abajo: es ==el agua de antes que vuelve==. La separación cede, y el mundo regresa al estado en que nada tiene borde.
+@@ 68372ad1
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada תְּהוֹם: la palabra es pariente del acadio *tiamtu*, «mar», de Tiamat, y del ugarítico *thm*. Ben-Yehuda da los mismos parentescos.
+@@ efde2553
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen T, páginas 150 y siguientes, en la entrada *tâmtu*, «mar, océano», incluido el Mar como divinidad.
+@@ 6470c2b4
+- [Leonard King, *The Seven Tablets of Creation*](https://archive.org/details/the-seven-tablets-of-creation.-vol.-1), 1902, volumen I, tablilla IV, línea 137 y siguientes, para Tiamat partida en dos.
+@@ 257fff66
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas תְּהוֹם y תַּנִּין. Ve en Řahav y en el *tannīn* de *Ésaïe* 51:9 el caos hecho persona.
+@@ 94042a47
+thəhōm
+@@ 2cbf55ef
+## Una media vuelta
+@@ 3b6583bd
+Un hombre camina por un camino. Se detiene, se da la vuelta, parte de nuevo en el otro sentido. Esa es la imagen. La palabra viene del verbo *shūv*, ==volver==, y la ==təshūvāh== (*təshūvāh* / תְּשׁוּבָה) es ==la vuelta==.
+@@ 885eb1c8
+En la Biblia hebrea, el nombre no dice casi más que eso, y lo dice con sencillez. Solo tiene ocho empleos.
+@@ 60c23f9f
+- Shəmūʾél hace su recorrido de juez, y luego viene «*su vuelta a Řāmāh, pues allí estaba su casa*» (*1 Samuel* 7:17).
+@@ 7b3043cc
+- Cinco veces, es «*la vuelta del año*», la estación en que los reyes vuelven a salir a la guerra (*2 Samuel* 11:1; *1 Rois* 20:22).
+@@ 648f8200
+- Dos veces, en *Job*, es ==una respuesta==: la palabra que vuelve (*Job* 21:34 y 34:36).
+@@ 4aa3322e
+## «Vuelvan»
+@@ 0f378758
+La vuelta hacia **YHWH** está, sí, en esos libros. Pero es ==el verbo== el que la lleva, y a menudo en imperativo.
+@@ cc7243a1
+- «*Vuelve, Yisřāʾél, hasta **YHWH** tu **ʾĔlohīm***» (*Osée* 14:2 (14:1)).
+@@ ae4dcc47
+- «*Vuelvan a mí, y yo volveré a ustedes*» (*Zacharie* 1:3; *Malachie* 3:7).
+@@ c166b927
+Escucha la segunda frase. ==El mismo verbo va en los dos sentidos.== Uno vuelve, el otro vuelve también. No es un culpable que se explica, son dos presencias que se reencuentran.
+@@ f7d292dd
+Más tarde, entre los rabinos, el nombre **təshūvāh** tomará todo ese sentido: la vuelta hacia **ʾĔlohīm**. Es el sentido en que la ONT lo emplea. Es más joven que la Biblia hebrea, y crece sobre un verbo que ella repite por todas partes.
+@@ b4f09661
+## Lo que nuestras palabras le añaden
+@@ 43cf4faf
+«Arrepentimiento» hace pensar en un sentimiento: el pesar, la culpabilidad. «Penitencia» añade una pena que pagar. El verbo hebreo, en cambio, habla de ==dirección==. Uno se había alejado, uno vuelve.
+@@ 1e936fa7
+Supone, pues, un lugar del que uno partió. Solo se vuelve hacia alguien a quien se ha conocido. El *Deuteronomio* pone las dos cosas en la misma frase: «*volverás hasta* **YHWH** *tu* **ʾĔlohīm**», pues «*él no olvidará la* **bəřīth** *de tus padres*» (4:30-31). ==Se puede volver porque el lazo resiste todavía.==
+@@ 7920ca97
+La **ʾĕmūnāh** es de la misma clase. Se la toma por un sentimiento, y el hebreo la dice primero de un cuerpo: las manos de Moshèh, que otros sostienen, quedan **ʾĕmūnāh**, firmes, hasta la puesta del sol (*Exode* 17:12). ==Darse la vuelta, mantenerse firme: gestos, antes de ser estados de ánimo.==
+@@ 039f6048
+La **təvīlāh**, el paso por las aguas, puede ser su gesto: el cuerpo entra en el agua, y sale de ella vuelto hacia aquel a quien busca.
+@@ d321922c
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí ocho veces, leído entero. El verbo *shūv* aparece 1 056 veces.
+@@ 40369f12
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada תְּשׁוּבָה, bajo la raíz שׁוב: «vuelta, respuesta».
+@@ f5c00e5f
+- Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, en la entrada תְּשׁוּבָה: entre los rabinos, la vuelta hacia **ʾĔlohīm**, por ejemplo en *Avot* 4:11.
+@@ 91fc56ed
+- Eliezer Ben-Yehuda, *Thesaurus* de la lengua hebrea, en la entrada תשובה, que lee de otra manera los dos versículos de *Job*.
+@@ 3334f451
+təshūvāh
+@@ 0ddb2ce9
+## Un cajón, no un barco
+@@ 2e431d54
+*Tévāh* (תֵּבָה) designa ==un cajón==. Lee las consignas dadas a [[Noaḥ]], y busca el navío (*Genèse* 6:14-16). Hay madera, compartimentos, pez por dentro y por fuera, una puerta en el costado. Trescientos codos de largo, cincuenta de ancho, treinta de alto: una caja larga.
+@@ 823a0b1c
+No hay ==ni timón, ni remo, ni vela==. Y eso que el hebreo tiene palabras para «navío»: *ʾŏniyyāh*, por ejemplo, el que toma Yōnāh para huir. El relato no emplea ninguna. Esta cosa no se conduce. Flota.
+@@ 1cabc08f
+Y cuando todos están dentro, el que está en el interior ni siquiera cierra la puerta: «*y **YHWH** cerró tras él*» (*Genèse* 7:16).
+@@ 79600b72
+## Dos relatos, y ningún otro
+@@ c6661e54
+La palabra aparece 28 veces en toda la Biblia hebrea. Veintiséis veces para el cajón de [[Noaḥ]]. Las otras dos están en el *Éxodo*.
+@@ b14ea357
+Pařʿoh ha ordenado arrojar al río a los niños varones de los hebreos. Una madre ha escondido al suyo tres meses, y ya no puede más. Toma una *tévāh* de papiro, la unta de betún y de pez, mete en ella al niño, y la pone «*entre los juncos, a la orilla del río*» (*Exode* 2:3). La hija de Pařʿoh la ve y manda a buscarla (*Exode* 2:5). El niño será [[Mosheh|Moshèh]].
+@@ 0f3bf991
+Pon las dos escenas una al lado de la otra. ==Una caja untada, unas aguas que matan, y una vida guardada en el interior.== El texto no explica este acercamiento. Está en la palabra: solo existen estas dos *tévāh*. Y la madre miró a su hijo, y vio «*que era **tōv***» (*Exode* 2:2), como **ʾĔlohīm** miraba sus obras (*Genèse* 1).
+@@ 5c4dba68
+Rashi, en el siglo XI, ya comparaba los dos cajones. El de [[Noaḥ]] está untado de pez por dentro y por fuera, porque las aguas son violentas. El del niño solo tiene la pez por fuera: el agua del río está tranquila, y así el pequeño no sentirá su olor.
+@@ 7d0cb275
+## Lo que la forma deja ver
+@@ 4c8c0bdc
+Una *tévāh* no sirve para ir a ninguna parte. Sirve para ==resistir mientras lo demás se deshace==. Ni [[Noaḥ]] ni el niño eligen adónde van. Uno espera que bajen las aguas, el otro que una mano abra.
+@@ 71881bc7
+## Por qué decimos «arca»
+@@ 49dd0a0d
+En hebreo, el cajón de [[Noaḥ]] y el cofre de la **bəřīth** que se lleva por el desierto tienen ==dos nombres diferentes==: *tévāh* para el uno, *ʾărōn* para el otro.
+@@ 06602f28
+La Septuaginta tradujo los dos con la misma palabra, *kibōtos*, «cofre». El español hizo lo mismo, y decimos «el arca de Noé» y «el arca de la alianza». De ahí la idea, bastante extendida, de que el hebreo los une. ==Ese lazo viene de la traducción.==
+@@ 8ffa7920
+Y el lazo que hace el hebreo, el griego lo perdió. Para el niño del río, emplea otra palabra más, *thibis*.
+@@ 7ad838be
+Probablemente de la lengua de [[Mitsrayim|Mitsřayim]], donde una palabra cercana significa «cofre», y también «ataúd». Es la opinión más corriente. No todos la dan por segura.
+@@ 6573cd87
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 28 veces: 26 en *Genèse* 6 a 9, dos en *Exode* 2. Las palabras de navío se han contado aparte.
+@@ 36ce72a6
+- ==La Septuaginta==, por la alineación hebreo-griego del proyecto MACULA: *kibōtos* 24 veces de 24 en el *Génesis*, y 172 veces de 176 para *ʾărōn*. La palabra *thibis* se lee en [*Exode* 2](https://ebible.org/grcbrent/EXO02.htm), edición de Brenton.
+@@ 302b1795
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada תֵּבָה: el préstamo del egipcio.
+@@ 8bec585f
+- Eliezer Ben-Yehuda, *Thesaurus* de la lengua hebrea, en la entrada תבה, que lo pone en duda.
+@@ 18e5b798
+- [Rashi sobre *Genèse* 6:14](https://www.sefaria.org/Rashi_on_Genesis.6.14) y [sobre *Exode* 2:3](https://www.sefaria.org/Rashi_on_Exodus.2.3), para la comparación de los dos cajones.
+@@ 1814766d
+tevah · ha-tevah · ba-tevah · tevat
+@@ 75cbfe71
+## Lo que se pone sobre las columnas
+@@ 614069d2
+Una mujer canta. Ha estado mucho tiempo sin hijos, y acaba de devolver al que recibió. Su canto no habla de ella: habla de lo que se da la vuelta — el pobre levantado del polvo, el indigente sacado del montón de ceniza y sentado entre los príncipes. Luego, para terminar, dice dónde ocurre todo eso: «*kī la-YHWH mətsuqé ʾèřèts, wa-yāshèth ʿăléhèm tévél*» (כִּי לַיהוָה מְצֻקֵי אֶרֶץ וַיָּשֶׁת עֲלֵיהֶם תֵּבֵל) — «*los pilares de la **ʾèřèts** son de **YHWH**, y él ha ==puesto encima== el **tévél***» (*1 Samuel* 2:8).
+@@ b21bfbe7
+Quédate con la imagen, porque es la palabra entera: unas columnas, y sobre las columnas, ==algo que se pone==. El **tévél** no es el suelo. ==Es lo que el suelo sostiene.==
+@@ f456babe
+## La tercera tierra
+@@ 8123569c
+El español tiene una sola palabra, «tierra», allí donde el hebreo tiene tres. Traducirlas todas por la misma hace desaparecer dos distinciones que la lengua mantenía sin esfuerzo.
+@@ a0c5a52b
+La **ʾèřèts** es ==el dominio==: se la habita, se la recibe, lo expulsan a uno de ella. Tiene bordes, un rey, fronteras, y puede darse.
+@@ 14a9332f
+La **ʾădāmāh** es ==el suelo==: se la trabaja, uno sale de ella, uno vuelve a ella. Puede ser herida de disfunción.
+@@ f996b0a5
+El **tévél** es ==la extensión habitada==, y con él no se hace ==nada==. Es la tercera palabra la que decide, y hay que detenerse en ella: las dos primeras nombran cosas que se manejan, esta nombra ==la extensión en cuanto sostiene seres vivos==. Quita a los seres vivos, y la palabra se vuelve un reproche: el rey de [[Bāvèl]] es el que «*hizo del **tévél** un desierto, y arrasó sus ciudades*» (*Ésaïe* 14:17).
+@@ 53301eb6
+## Tres cosas que el texto muestra
+@@ 97b7540b
+==Nunca lleva artículo.== El texto hebreo lo emplea 36 veces, y ==nunca== con el *ha-*. La **ʾèřèts**, en cambio, aparece 2 504 veces y lleva artículo una vez de cada dos. El **tévél** se comporta, pues, como un nombre propio: ==nombra, no designa un ejemplar entre otros==. No hay varios **tévél** de los que este sería el bueno.
+@@ d7efb7fd
+==Nunca aparece en prosa.== Los treinta y seis empleos están ==todos en poemas== — los salmos, los oráculos de los **nəvīʾīm**, *ʾIyyōv*, *Mishlé*, *ʾÉkhāh*, y tres cantos engastados en los relatos, entre ellos el de la mujer que devuelve a su hijo. ==Ni una sola vez para situar un campo, una ciudad, una frontera.== Al **tévél** no se viaja. Se lo canta.
+@@ 250df671
+==Arrastra consigo a sus habitantes.== Ocho veces, el mismo versículo nombra a «los que moran en él». En otros lugares, son pueblos, o «todo lo que sale de él»: «*tévél wə-yoshəvé vāh*» (תֵּבֵל וְיֹשְׁבֵי בָהּ), «*el **tévél** y los que moran en él*» (*Psaumes* 24:1); «*tévél wə-khol tsèʾĕtsāʾèhā*» (תֵּבֵל וְכָל צֶאֱצָאֶיהָ), «*el **tévél** y todo lo que sale de él*» (*Ésaïe* 34:1). La poesía lo pone también frente a **ʾèřèts**, verso contra verso, sin insistir siempre en lo que los separa.
+@@ fff58fa9
+## Lo que «el mundo» importa
+@@ ff6bcf9d
+Traducir **tévél** por «el mundo» instala el *kosmos* griego: ==un todo ordenado que se contempla desde fuera==, del que se puede hacer la teoría precisamente porque uno no está en él. Es un objeto de mirada. El **tévél** nunca es mirado desde fuera. Está ==bajo los pies y lleno de gente==. Nadie, en el corpus, lo contempla: se vive en él, se es juzgado en él, la **Ḥokhmāh** juega en él.
+@@ 3a4835e3
+Y «el universo» no es mejor: es ==un total de cosas==, cuando el **tévél** es ==un total de seres vivos==.
+@@ ca7be0ae
+Los traductores griegos vieron lo mismo. De treinta pasajes comparados, escribieron veinticinco veces *oikoumenē* — ==la tierra habitada==, formado sobre el verbo *habitar*. Solo tres veces tomaron *gē*, su palabra corriente para la **ʾèřèts**. Y *kosmos*, ==ni una sola vez==.
+@@ 3f976f21
+La que eligieron es la que dará «ecuménico», y el español lleva todavía su huella: lo ecuménico es lo que se extiende a todos los que habitan.
+@@ cfc67434
+No se sabe con certeza. El acadio, la lengua de [[Bāvèl]], tiene un *tābalu* que significa «la tierra firme», aquella a la que se llega al bajar del barco. Varios estudiosos ven ahí el origen de **tévél**. Otros lo han vinculado con una raíz hebrea, *yāval*, llevar, producir: sería entonces la tierra que da sus cosechas.
+@@ 6c1548e0
+Tres empleos bastan para mostrar la función.
+@@ 3d8edab0
+==Está puesto, y se sostiene.== «*Tikkōn tévél bal timmōt*» (תִּכּוֹן תֵּבֵל בַּל תִּמּוֹט), «*el **tévél** está establecido, no vacilará*» (*Psaumes* 96:10). La frase sigue inmediatamente a «**YHWH** reina»: ==la estabilidad de la extensión habitada es el efecto del reinado==, no una propiedad de la materia. Retira el reinado, y no es la materia lo que falta — es la firmeza, lo que ya dice el **māqōm**.
+@@ af12a83f
+==No tiene ningún propietario humano.== «*kī lī thévél ū-məloʾāh*» (כִּי לִי תֵבֵל וּמְלֹאָהּ), «*pues mío es el **tévél** y lo que lo llena*» (*Psaumes* 50:12). Se compra un campo de **ʾădāmāh**, se recibe una **ʾèřèts** en herencia. ==El **tévél**, nunca==: el corpus no conoce a nadie que posea una parte de él.
+@@ 9c0ccd38
+==Es el objeto del juicio.== «*Yishpot tévél bə-tsèdèq*» (יִשְׁפֹּט תֵּבֵל בְּצֶדֶק), «*juzgará al **tévél** con **tsèdèq***» (*Psaumes* 9:9 (9:8)). Y es coherente hasta el final: ==no se juzga un suelo==. El **mishpāt** solo se pronuncia allí donde hay seres vivos, y es precisamente lo que esta palabra nombra.
+@@ ca2163c0
+- ==El texto hebreo== del códice de Leningrado, hacia 1008. Los 36 empleos se han leído allí uno por uno: 15 en los *Salmos*, 9 en *Isaías*, ninguno con artículo, ninguno en prosa.
+@@ 70b7821b
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada תֵּבֵל. Ven en ella un sinónimo poético de **ʾèřèts**, por lo común sin artículo. Proponen la raíz de la cosecha, sin afirmarla, y señalan la palabra acadia.
+@@ c235f159
+- ==Ben-Yehuda==, *Thesaurus* de la lengua hebrea, en la entrada תֵּבֵל, y Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987. Los dos prefieren el préstamo del acadio.
+@@ 4b10dbf0
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen T, página 21, en la entrada *tābalu*, «tierra firme». La palabra se opone allí a menudo al río.
+@@ 1331a504
+tevel · we-tevel · be-tevel · u-mi-tevel
+@@ 7b61c681
+Se baja al agua. Se desaparece por completo. Luego se vuelve a subir. El gesto dura unos segundos y no tiene nada de complicado: es ==el cuerpo que hace lo que la **təshūvāh** pide==.
+@@ 0c6927d6
+El nombre **təvīlāh** no está en la Biblia hebrea: viene de los textos judíos posteriores. Pero el verbo sí está, *tāval*, «mojar, sumergir». Aparece dieciséis veces, y casi siempre para ==una cosa que se moja==: un dedo en la sangre (*Lévitique* 4:6), un trozo de pan (*Ruth* 2:14), la túnica de Yōséf (*Genèse* 37:31).
+@@ 185b3c0c
+Una sola vez, un hombre se sumerge a sí mismo entero. Es Naʿămān, el comandante de [[ʾĂřām]]: «*bajó, y se sumergió en el* Yařdén *siete veces […]; y su carne volvió, como la carne de un niño pequeño, y quedó **tāhōř***» (*2 Rois* 5:14). Todo lo que la palabra dirá más tarde ya está ahí: ==bajar, desaparecer, volver==.
+@@ 25619ce2
+Porque la **təshūvāh** es una media vuelta: uno iba en un sentido, uno vuelve. Se ve en la trayectoria de una vida, a lo largo de meses. La **təvīlāh** (*təvīlāh* / טְבִילָה) la hace visible de golpe: se bajan los escalones de una pila, y se pasa por un punto en que uno ya no es visible. La ONT acerca los dos gestos; es una lectura.
+@@ 99049e07
+Vuelve **tāhōř**, y esta palabra no habla ni de suciedad ni de falta: dice que uno puede acercarse de nuevo a lo que está puesto aparte. Nada mágico en ello. Es un paso, y el corpus cuenta algunos grandes: las aguas del **mabbūl** de las que un mundo sale, el mar que un pueblo atraviesa a pie seco (*Exode* 14:29), el Yařdén cruzado del mismo modo para entrar en la tierra (*Josué* 3:17). Cada vez, del otro lado, uno ya no está donde estaba.
+@@ a719a292
+Por eso «bautismo» no conviene. La palabra viene, sin embargo, del buen lugar: es el verbo griego que la Septuaginta emplea para Naʿămān, *ebaptisato*, «se sumergió». Pero hoy designa un rito de entrada en una comunidad, que se hace una vez. La **təvīlāh** del Segundo Templo es otra cosa: un gesto ==repetido==, que se hace cuando hace falta. Nadie entraba en el patio del Templo para servir en él sin haberse sumergido antes, «*incluso* **tāhōř**», dice la *Mishnah*.
+@@ 93062b74
+Las pilas siguen ahí. Las excavaciones han sacado a la luz un gran número de estos *miqwāʾōth*, pilas revestidas a las que se baja por escalones. En Jerusalén, la mayoría estaban ==en el sótano de las casas==.
+@@ f39e6d9e
+Es en ese mundo donde hay que entender la inmersión que Yōḥānān practica en el Yařdén. *Marc* 1:4 la llama *baptisma metanoias*, ==una inmersión de vuelta==: es la **təshūvāh** en griego. Josefo, que también habla de él, dice otra cosa: el agua no borraba las faltas, volvía puro el cuerpo, una vez enderezado el interior por una vida justa.
+@@ f5396f9e
+El gesto, todo el mundo lo conocía. Lo que cambia es lo que se le pide: ==la media vuelta de todo un pueblo==. Y uno ya no se sumerge solo: es sumergido «*por él*» (*Marc* 1:5).
+@@ 0faedb23
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los 16 empleos del verbo *tāval* se han leído uno por uno; el nombre no está.
+@@ 3a42dab0
+- [Marcus Jastrow, *Dictionary of the Targumim, Talmud Babli, Yerushalmi and Midrashic Literature*](https://www.sefaria.org/Jastrow), 1903, en la entrada טְבִילָה: «mojar», y luego «inmersión».
+@@ a7d6750b
+- [La Septuaginta, *2 Rois* 5:14](https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=12&page=5), para el verbo griego; y [*Mishnah Yoma* 3:3](https://www.sefaria.org/Mishnah_Yoma.3.3), para la inmersión antes de servir en el Templo.
+@@ 672d8145
+- [*Encyclopaedia Judaica*, «Mikveh», reproducida por la Jewish Virtual Library](https://www.jewishvirtuallibrary.org/mikveh), para las pilas encontradas en Jerusalén, la mayoría de las veces en el sótano de las casas.
+@@ 316ec8e2
+- [Josefo, *Antigüedades judías* 18, 116-119](https://lexundria.com/j_aj/18.116-18.119/wst), y el texto griego de *Marc* 1:4-5, para la inmersión de Yōḥānān.
+@@ f24b01c4
+təvīlāh
+@@ bc45f4e9
+La Biblia hebrea no emplea este nombre: no tiene, pues, número. Emplea el verbo del que viene, *tāval* (2881), mojar, sumergir, dieciséis veces. El nombre **təvīlāh** apareció más tarde, para hablar del *miqwèh*, el baño en el que uno se sumerge.
+@@ 1b6058eb
+Raíz: 2881 · *tāval*.
+@@ e229c21a
+*TO-hu wa-VO-hu* — el acento va en las sílabas en mayúsculas.
+@@ ea73e887
+## Una obra que no ha empezado
+@@ b49a3bc2
+«*Y la **ʾèřèts** era* thohū wā-vohū» (*Genèse* 1:2). Se traduce a menudo «informe y vacía», y uno imagina la nada. Mira, sin embargo, lo que hay en este versículo: tinieblas, agua, y la **Řūaḥ** de **ʾĔlohīm** que planea. Eso no es la nada.
+@@ 6c623cd9
+Piensa más bien en un terreno donde se va a construir. Todo está ahí, y ==nada tiene todavía su lugar==. No se sabe dónde está la puerta, ni dónde se dormirá. Nadie puede vivir ahí.
+@@ 7364527a
+## El desierto donde uno se pierde
+@@ 21a13f4c
+La primera palabra, *tohū* (תֹּהוּ), vive muy bien sin la segunda. Aparece veinte veces, y huele a polvo.
+@@ ee638319
+- Es ==el desierto sin camino==: las caravanas «*suben al* tohū *y se pierden*» (*Job* 6:18). Es ahí donde **YHWH** encuentra a su pueblo, «*en un* tohū *de aullidos*» (*Deutéronome* 32:10).
+@@ b709f1eb
+- Es también ==lo que no sirve para nada==: cosas «*que no son de ningún provecho y no liberan, pues son* tohū» (*1 Samuel* 12:21).
+@@ 2ba00e4d
+Un lugar sin referencias, una cosa sin uso. ==La palabra habla de lo que no le sirve de nada a nadie, más que de lo que no existe.==
+@@ 2091e1ad
+*Bohū* (בֹּהוּ), en cambio, nunca sale solo. Tres empleos en total, y cada vez al lado de *tohū*. No se sabe bien qué añade. Quizá sobre todo su eco: *tohū wā-vohū*.
+@@ abdc037c
+## «No *tohū*: para ser habitada»
+@@ cb7236d7
+Un versículo de *Isaías* da casi la definición. Habla del que modeló la **ʾèřèts**: «*no* tohū *la* bāřāʾ*: para ser habitada la modeló*» (*loʾ thohū vəřāʾāh, lā-shèvèth yətsāřāh*, *Ésaïe* 45:18).
+@@ 887d1efb
+==Lo contrario de *tohū* es habitado.==
+@@ 5bb96d64
+Es lo que cuenta el resto del capítulo. **ʾĔlohīm** separa, nombra, da a cada lugar sus habitantes. La ONT sigue aquí a John Walton, un especialista del Próximo Oriente antiguo: para él, ese primer estado del mundo es «improductivo», y el capítulo cuenta cómo todo recibe su lugar y su función. Otros lectores le responden que el texto habla también de fabricar. La discusión está abierta.
+@@ 8a9843dc
+## Cuando un país vuelve a ese estado
+@@ cdf073f0
+Las dos palabras vuelven juntas en Yiřməyāhū, y es terrible. «*Miré la **ʾèřèts**, y he aquí:* thohū wā-vohū; *y los **shāmayim**: su luz ya no estaba*» (*Jérémie* 4:23).
+@@ 10be335e
+Continúa, y es el primer capítulo el que se deshace ante sus ojos. Ya no hay luz. Ya no hay **ʾādām**. Todas las aves han huido. El huerto es un desierto, y «*todas sus ciudades estaban derribadas*» (*Jérémie* 4:25-26). ==Ya no es un lugar donde se pueda vivir.==
+@@ def9d852
+La tercera vez es *Ésaïe* 34:11, sobre un país condenado: se tiende sobre él «*la cuerda del* tohū *y las piedras del* bohū». La cuerda y las piedras son las herramientas del albañil. Aquí, sirven para medir una ruina. ==La imagen de la obra está en el texto, dada la vuelta.==
+@@ 62e5dea4
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *Tohū* aparece allí veinte veces, *bohū* tres veces, siempre con él.
+@@ dac7e63c
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas תֹּהוּ y בֹּהוּ: «ausencia de forma, confusión, vacío», y la confesión de que el sentido primero es difícil de captar.
+@@ a4e81e92
+- [Peter Leithart, «Genesis 1 in Ancient Perspective?», *First Things*](https://firstthings.com/genesis-1-in-ancient-perspective/), 20 de junio de 2014. Resume la lectura de John Walton en *The Lost World of Genesis One*, con sus páginas, y la critica.
+@@ a302a32e
+thohū wā-vohū
+@@ 81bcbd65
+## Lo que ha salido de
+@@ 5c4c2222
+*Tōlədōth* (תּוֹלְדוֹת) viene de *yālad*, ==dar a luz==. La palabra designa lo que ha sido dado a luz, y todo lo que deriva de ello. En español, se la traduce a menudo por «genealogía». A veces es exacto, y a menudo demasiado estrecho.
+@@ 8c87f2c9
+## Los **shāmayim** no tienen abuelo
+@@ a8893ca7
+La primera vez que aparece la palabra, no hay ningún antepasado en la frase: «*Estos son los* tōlədoth *de los **shāmayim** y de la **ʾèřèts***» (*Genèse* 2:4). No se traza el árbol genealógico del cielo. El versículo habla de lo que ha ==salido== de ellos, de lo que les sucedió después: un jardín, un **ʾādām**, una historia.
+@@ f7a1dee3
+Ve ahora a *Genèse* 37:2 — «*Estos son los* tōlədoth *de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Yōséf tenía diecisiete años…*» Esperas una lista, y es un relato lo que arranca. Los *tōlədoth* de Yaʿăqov son ==sus hijos, y lo que les va a suceder==.
+@@ 781467b1
+## El armazón del libro
+@@ 43d2fe67
+La fórmula «estos son los *tōlədoth* de» vuelve a lo largo del *Génesis*, como una serie de puertas.
+@@ 63870b59
+- Los **shāmayim** y la **ʾèřèts** (2:4).
+@@ 0c72be16
+- **ʾĀdām**, en una variante: «*Este es el libro de los* tōlədoth *de **ʾĀdām***» (5:1).
+@@ 85407852
+- [[Noaḥ]] (6:9), luego sus hijos (10:1).
+@@ 1be82b99
+- [[Shem-fils-de-Noaḥ|Shém]] (11:10), luego [[Teraḥ|Tèřaḥ]] (11:27).
+@@ 91daad02
+- [[Yishmaʿeʾl|Yishmāʿéʾl]] (25:12), luego [[Yitsḥaq|Yitsḥāq]] (25:19).
+@@ 41aabdc8
+- ʿÉsāw (36:1 y 36:9), luego [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (37:2).
+@@ a65c28fa
+Mira sobre quién se abre la puerta. La de [[Teraḥ|Tèřaḥ]] lleva a la historia de [[ʾAvraham|ʾAvřāhām]]. La de [[Yitsḥaq|Yitsḥāq]] lleva a la de sus gemelos. ==Se nombra al padre, y se cuenta a los hijos.==
+@@ 5f40ed36
+## Y cuando sí es una lista
+@@ 8f6b1f52
+Eso ocurre. *Genèse* 5 y *Genèse* 10 despliegan nombres. Y el libro de los *Números* emplea trece veces la palabra, sobre todo para censar los clanes. Una lista de descendientes es, en efecto, una manera de decir lo que ha salido de un hombre. ==No es la única.==
+@@ e0666555
+La última del género es corta. «*Estos son los* tōlədoth *de Pèřèts*», dice el final del libro de *Rut* (4:18): diez nombres, y el último es Dāwid.
+@@ 2a74679b
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 39 veces: 13 en el *Génesis*, 13 en los *Números*, 9 en *1 Chroniques*, 3 en el *Éxodo*, una en *Rut*.
+@@ 87013a65
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada תּוֹלְדוֹת, bajo la raíz ילד. En *Genèse* 2:4, entiende: «el relato de los cielos y de la tierra, y de lo que ha salido de ellos».
+@@ 27efd9ef
+toledot · toledotam · toledotaw · ʾelleh toledot
+@@ abf8c290
+*TOV me-ʾOD* — el acento va en las sílabas en mayúsculas.
+@@ 6f74874b
+Un artesano termina. Durante seis días, ha mirado cada pieza a medida que salía de sus manos, y ha dicho cada vez: está bien. Ahora da unos pasos atrás. Ya no mira una pieza. Mira ==el conjunto==.
+@@ 465986ce
+«*Y **ʾĔlohīm** examinó todo lo que había hecho, y he aquí: **tōv məʾod***» (Genèse 1:31).
+@@ 75035519
+==tōv məʾod== (*tōv məʾod* / טוֹב מְאֹד) se compone de dos palabras. **tōv** dice que una cosa es como debe ser. *Məʾod* viene a añadir la fuerza: ==muy, mucho, extremadamente==. Es ante todo un nombre, que significa «la fuerza, la abundancia». Se lo oye todavía en la frase «*amarás a **YHWH** tu **ʾĔlohīm** con todo tu **lév**, con toda tu **nèfèsh** y con todo tu* məʾod» (Deutéronome 6:5): con todo lo que puedes.
+@@ 3f0ec703
+## Seis veces, y luego una
+@@ 050cf66c
+Cuenta con el capítulo. El simple **tōv** vuelve seis veces:
+@@ 2f831b6e
+1. para la *ʾōř* (versículo 4);
+@@ 5dd7f55e
+2. para la tierra seca y los mares (versículo 10);
+@@ f295db64
+3. para las plantas (versículo 12);
+@@ adf01d56
+4. para las luminarias (versículo 18);
+@@ 3a61d3e0
+5. para los seres vivos de las aguas y del cielo (versículo 21);
+@@ 6559a743
+6. para los animales de la tierra (versículo 25).
+@@ aa897a6a
+La séptima vez, la fórmula se agranda. La mirada se dirige esta vez a «*todo lo que había hecho*».
+@@ 81eb546b
+==Un día no recibió nada.== En el segundo, cuando se separan las aguas, el texto hebreo no dice **tōv**. La traducción griega lo añadió. Se lo ha explicado así: el trabajo de las aguas solo se termina en el tercer día. El texto no lo dice.
+@@ 3e344ca8
+## Lo que el conjunto tiene de más
+@@ 5843b562
+Las luminarias marcan los tiempos. La tierra da lo que alimenta. Cada dominio tiene sus habitantes. Tomadas una a una, las piezas ya eran **tōv**. ¿Qué añade *məʾod*? Sforno, en el siglo XVI, responde: el fin del conjunto es «**tōv** *məʾod*, *más que los fines particulares*». Ramban lo decía antes que él, y añadía algo más grave: en el conjunto hay también **řaʿ**, y el todo es, sin embargo, **tōv məʾod**. ==Las piezas se sostienen juntas, incluso las que uno no habría elegido.==
+@@ 85f55172
+## En otros lugares de la Biblia
+@@ fd27c63f
+La expresión no está reservada a este versículo. Los dos enviados que vuelven de [[Kenaʿan|Kənaʿan]] dicen del país que es «*tōv məʾod məʾod*», con la palabra duplicada (Nombres 14:7). Y Yiřməyāhū ve en una cesta unos higos *tōvōth məʾod* (Jérémie 24:2-3).
+@@ 3fd3a32a
+==Pero una sola vez se refiere a todo.== Y en el capítulo siguiente llega el contraste, con el primer *loʾ tōv*: «*no es **tōv** que el **ʾĀdām** esté solo*» (Genèse 2:18).
+@@ c3756fb0
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008, para los siete empleos de Genèse 1 y los otros versículos citados.
+@@ ac18ee6e
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, páginas 8 y 9: la fórmula falta en el segundo día en hebreo, y la traducción griega la pone.
+@@ 82e00a65
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מְאֹד: un nombre, «abundancia, fuerza», convertido en la palabra corriente para decir «muy».
+@@ 14677207
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada מְאֹד: el acadio *maʾādu*, «ser numeroso», es de la misma familia.
+@@ 2c717b12
+- [Ramban](https://www.sefaria.org/Ramban_on_Genesis.1.31), siglo XIII, y [Sforno](https://www.sefaria.org/Sforno_on_Genesis.1.31), siglo XVI, sobre *Genèse* 1:31 — lo que el conjunto tiene de más.
+@@ 28c36814
+tōv məʾod
+@@ b871be08
+*TOV wa-ŘAʿ* — el acento va en las sílabas en mayúsculas.
+@@ d129abab
+Un jardín, y un árbol en medio. El texto no dice qué fruto da. Lo nombra por lo que se gana con él: el árbol de la **daʿath** ==tōv wā-řāʿ== (*ʿéts ha-daʿath tōv wā-řāʿ* / עֵץ הַדַּעַת טוֹב וָרָע), «el conocimiento de lo que es **tōv** y de lo que es **řaʿ**» (Genèse 2:9).
+@@ c8c79808
+**tōv** dice lo que es como debe ser, lo que hace vivir. **řaʿ** dice lo contrario: lo que es malo, lo que daña. Pero ¿qué se gana con conocer los dos? El relato no lo explica. ==Hay que escuchar cómo emplea la Biblia estas palabras en otros lugares.==
+@@ 6cb6d60b
+## Los dos extremos de un mismo hilo
+@@ 46601415
+Al hebreo le gusta decir una totalidad nombrando sus dos extremos. «Los cielos y la tierra» es el mundo entero. Del mismo modo, **ʾĔlohīm** advierte a Lāvān que no le diga nada a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] «*del tōv hasta el řaʿ*» (Genèse 31:24): ==nada en absoluto==.
+@@ bc61eb5a
+*Tōv wā-řāʿ* puede, pues, querer decir: todo, de un extremo al otro.
+@@ 8731e27d
+## Quién sabe ver la diferencia
+@@ 545026e9
+- ==Los niños pequeños todavía no lo saben.== [[Mosheh|Moshèh]] habla de «*los hijos de ustedes, que hoy no conocen ni tōv ni řaʿ*» (Deutéronome 1:39).
+@@ 71ad201d
+- ==Un anciano ya no lo sabe.== Bařzillay tiene ochenta años. Ya no saborea lo que come, ya no oye a los cantores. «*¿Puedo todavía distinguir el tōv del řaʿ?*» (2 Samuel 19:36 (19:35)).
+@@ 91e3006a
+- ==Un rey lo pide.== Shəlomoh quisiera un corazón que escuche, «*para discernir entre el tōv y el řaʿ*», porque debe juzgar a un pueblo (1 Rois 3:9).
+@@ 3b5c7489
+El conocimiento del árbol se parece, pues, a ==lo que tiene un adulto, y sobre todo un juez==: el poder de decir él mismo lo que es tōv y lo que es řaʿ.
+@@ 43446476
+## El lugar del juez
+@@ 49003050
+Hasta ahí, en el relato, es **ʾĔlohīm** quien mira y quien juzga. Siete veces, en el primer capítulo, ve que es **tōv**. Luego la **ʾishshāh** mira el árbol, y el giro es el mismo: ella «*vio que el árbol era **tōv***» (*wa-téřèʾ … kī tōv*, Genèse 3:6). ==Por primera vez, alguien distinto de él mira y juzga.==
+@@ 6bc907e2
+La serpiente había prometido ese lugar: «*serán como **ʾĔlohīm**, conociendo tōv wā-řāʿ*» (Genèse 3:5). Y al final, **YHWH** **ʾĔlohīm** retoma casi sus palabras: «*he aquí que el **ʾĀdām** se ha vuelto como uno de nosotros, para conocer tōv wā-řāʿ*» (Genèse 3:22). La vieja traducción aramea, Onqelos, entiende: conocer «*por sí mismo*». Entonces se cierra el camino del árbol de la Vida.
+@@ 8be1d777
+Existen otras lecturas. Ramban, en el siglo XIII, ve en ello la voluntad: el poder de elegir una cosa o su contrario. Se ha visto también la conciencia moral, el saber que construye las ciudades y los oficios, o simplemente el paso de la infancia a la edad adulta. ==El versículo no designa ninguna.==
+@@ 9381a06c
+## Cuando se le da la vuelta a la palabra
+@@ bb814641
+Yəshaʿyāhū denuncia más tarde a «*los que le dicen al řaʿ: tōv, y al tōv: řaʿ, los que hacen del* ḥoshèkh *una* ʾōř» (Ésaïe 5:20). Cuando cada uno ocupa el lugar del juez, las dos palabras pueden cambiar de lado.
+@@ b0b6dabf
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, páginas 95 y 96. Recoge los mismos versículos sobre el niño, el anciano y el juez, y luego sopesa las explicaciones propuestas. No decide entre las dos últimas.
+@@ 612c6b28
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas טוֹב y רַע.
+@@ 0cd3fba0
+- [Onqelos sobre *Genèse* 3:22](https://www.sefaria.org/Onkelos_Genesis.3.22), antigua traducción aramea: «*es único en el mundo, por sí mismo, para conocer*».
+@@ c7081b0e
+- [Ramban sobre *Genèse* 2:9](https://www.sefaria.org/Ramban_on_Genesis.2.9): la palabra **daʿath** dice allí la voluntad, y el fruto da la elección.
+@@ b9e23297
+tov wa-raʿ · Tov wa-raʿ
+@@ 1e0d0357
+*TOV* — una sola sílaba.
+@@ 67e47f9e
+Un hombre prueba una hoja en una rama. Corta limpiamente. Asiente con la cabeza. Si hablara hebreo, podría decir: ==tōv== (*tōv* / טוֹב). ==Es como debe ser.==
+@@ 343ce40d
+Es una palabra de todos los días, una de las más corrientes de la Biblia. Dice que una cosa conviene, que da gusto o que hace bien. Según lo que se mire, el español la traduce de diez maneras:
+@@ f90b21ea
+- ==el oro== de un país es **tōv**: es de buena calidad (Genèse 2:12);
+@@ 44cfa2b5
+- ==un árbol== es **tōv** para comer: alimenta (Genèse 2:9);
+@@ f665556c
+- ==un recién nacido== es **tōv**: su madre lo ve hermoso y sano, y lo esconde (Exode 2:2);
+@@ 4cff5eff
+- ==una joven== es **tōv** a la vista: es hermosa (Genèse 24:16).
+@@ e5f05cb8
+## La primera página
+@@ 2e9b3b1e
+**ʾĔlohīm** hace la *ʾōř*, y luego ==mira==: «*y **ʾĔlohīm** examinó la* ʾōř *— y constató que era tōv*» (Genèse 1:4). La fórmula vuelve a lo largo del capítulo, siete veces en total.
+@@ b51614b0
+Es la mirada del que comprueba su obra. El Éxodo lo muestra con las mismas palabras, cuando la Morada está terminada: Moshèh «*vio toda la obra, y he aquí que la habían hecho como* **YHWH** *lo había ordenado*» (Exode 39:43; compara Genèse 1:31). Aquí, la tierra da plantas, las luminarias alumbran, los animales pueblan su dominio: ==cada cosa está ajustada a aquello para lo que es==. No es un elogio, es una constatación.
+@@ e337c2f2
+Luego viene la primera nota discordante: «*no es tōv que el **ʾĀdām** esté solo*» (Genèse 2:18). Nadie ha cometido una falta. Falta alguien. ==El primer «no tōv» de la Biblia es una soledad.==
+@@ 7b408bca
+## ¿Y la moral?
+@@ 3538993d
+En español, «el bien» hace pensar enseguida en la moral. En hebreo, la palabra parte de más abajo: el gusto, la calidad, la salud, el uso. Pero sube hasta allí. ʿĀmōs grita: «*busquen el tōv y no el **řaʿ**, para que vivan*» (Amos 5:14), y habla de jueces y de pobres.
+@@ 36c1c6d8
+==La misma palabra va, pues, del fruto maduro a la conducta recta.== Un acto puede ser tōv como un fruto es tōv: es lo que debe ser, y hace vivir.
+@@ e65b4dbe
+Su contrario es **řaʿ**, que sigue el mismo camino: desde el higo incomible hasta el crimen.
+@@ a0bf4cd8
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El adjetivo y el nombre aparecen allí unas 500 veces.
+@@ 45aed05c
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada טוֹב. Empiezan por «agradable a los sentidos», luego vienen la calidad, la utilidad, la belleza y por fin el bien moral.
+@@ f5d5e883
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la raíz טוב: el árabe *ṭāba*, «ser bueno, agradable», y el acadio *ṭābu*, «bueno», son de la misma familia.
+@@ bcb36dec
+- ==La Septuaginta==, la antigua traducción griega, por la alineación hebreo-griego del proyecto MACULA. De 433 empleos comparados, escribe *agathos*, «bueno», 258 veces y *kalos*, «hermoso, bueno», 82 veces: también ella tuvo que elegir. La alineación es automática: uno puede fiarse de ella para una cuenta de conjunto, no para un versículo solo.
+@@ 3cd59700
+En el mercado, se pone una piedra en un platillo, y se espera que pese lo que anuncia. La ley lo pide: «*balanzas de **tsèdèq**, piedras de **tsèdèq***» (*moʾzəné tsèdèq, ʾavné tsèdèq* / מֹאזְנֵי צֶדֶק אַבְנֵי צֶדֶק), *Lévitique* 19:36. Una piedra de **tsèdèq** no es una piedra virtuosa. ==Es exacta.== Es lo que dice ser.
+@@ c71643fa
+Un **nāvīʾ** toma otra imagen, la del constructor: «*pondré el **mishpāt** por cuerda, y la **tsədāqāh** por nivel*», *Ésaïe* 28:17. Un muro se sostiene porque es recto.
+@@ 5bf2ba7f
+El **tsaddīq** (*tsaddīq* / צַדִּיק) es de esta familia. Es ==alguien que está a plomo==.
+@@ a7700c0e
+### Aquel a quien se da la razón
+@@ 95ecea16
+La palabra sirve primero en el tribunal. Dos hombres tienen un pleito, van ante los jueces, «*y se declarará **tsaddīq** al **tsaddīq**, y **řāshāʿ** al **řāshāʿ***», *Deutéronome* 25:1. El **tsaddīq** es, pues, ==el que tiene razón en el asunto==. Enfrente, el **řāshāʿ** es el que no la tiene.
+@@ 10af7209
+Así habla Pařʿoh, vencido por el granizo: «**YHWH** *es el **tsaddīq**, y yo y mi pueblo, los **řəshāʿīm***», *Exode* 9:27. No recita una oración. Reconoce que ha perdido su pleito.
+@@ 4b5571b9
+Y así habla Yəhūdāh, cuando Tāmāř le muestra su sello y su bastón: «*ella tiene razón contra mí*» (*tsādəqāh mimmènnī* / צָדְקָה מִמֶּנִּי), *Genèse* 38:26. Ella había engañado a los suyos. Pero reclamaba lo que se le debía, y él no se lo había dado.
+@@ e7efe304
+### No un hombre sin mancha
+@@ e82aa423
+Nuestro «justo» hace pensar en alguien irreprochable. El hebreo no llega hasta ahí. [[Noaḥ]] es el primero al que el texto llama **tsaddīq**, *Genèse* 6:9. Tres capítulos más adelante, se lo encuentra ebrio y descubierto en su tienda, *Genèse* 9:21, y el texto no retira nada.
+@@ 01dc4978
+Un proverbio lo dice a su manera: «*siete veces cae el **tsaddīq**, y se levanta*», *Proverbes* 24:16. Y un sabio añade que no hay sobre la **ʾèřèts** un **tsaddīq** «*que haga el **tōv** y nunca falle*», *Ecclésiaste* 7:20. ==Se puede caer y seguir siendo **tsaddīq**.== Lo que cuenta es el lado en que uno está.
+@@ 2f3ed083
+### ¿Y ʾAvřām?
+@@ cacc3b68
+El texto nunca llama a [[ʾAvřāhām]] **tsaddīq**. Dice otra cosa. [[ʾAvřām]] se apoya en una palabra de **YHWH**, «*y él se lo contó como **tsədāqāh***» (*wa-yaḥshəvèhā lō tsədāqāh* / וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה), *Genèse* 15:6. El verbo es el de la estimación: se evalúa una cosa, se la tiene por tal.
+@@ a22bc8f9
+Más tarde, es él quien intercede con esta palabra, ante [[Sedom|Sədom]]: «*¿vas a arrastrar al **tsaddīq** con el **řāshāʿ**?*», *Genèse* 18:23. La palabra vuelve siete veces en la negociación. Todo depende de ellos: ==diez personas a plomo, y la ciudad quedaba en pie==.
+@@ 6cc215ff
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 206 veces. Los versículos citados aquí se han releído uno por uno.
+@@ b9df10fa
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas צַדִּיק y צֶדֶק. Parte de los pesos y de las medidas justas, y luego pasa al juez, a la ley, y al que tiene razón en su causa.
+@@ 6a6f1789
+- ==La Biblia griega de los Setenta==, por la alineación hebreo-griego del proyecto MACULA: de 195 empleos, 182 dan δίκαιος, *dikaios*, «justo». La alineación es automática: vale para una cuenta de conjunto, no para un versículo solo.
+@@ 29b05bcc
+Un comerciante pone piedras en el platillo de una balanza. El cliente mira. Si la piedra pesa lo que dice, la balanza es *tsèdèq*: el Levítico pide «*balanzas de* **tsèdèq**» y «*piedras de* **tsèdèq**» (Lévitique 19:36). ==Está ajustada.== De esta familia viene la ==tsədāqāh== (*tsədāqāh* / צְדָקָה).
+@@ 3b6a364c
+La palabra dice lo mismo de un mundo, y de lo que se hace en él. Un pobre te ha dejado su manto en prenda. Se lo devuelves antes de la noche, porque no tiene otra cosa para dormir. «*Y será para ti* tsədāqāh *ante* **YHWH**» (Deutéronome 24:13). Una cosa se había inclinado; ==alguien la ha enderezado==.
+@@ 15604954
+## Con el mishpāt
+@@ 5749fade
+La **tsədāqāh** camina a menudo con el **mishpāt**: un versículo de cada tres las pone juntas. Se las puede entender así: la **tsədāqāh** es ==el orden justo==, el **mishpāt** es ==la decisión que lo restablece==. El español dice «justicia» para las dos.
+@@ c618bf21
+*Yəshaʿyāhū* juega con su sonido. **YHWH** esperaba de su viña el **mishpāt**, y he aquí *mispāḥ*, probablemente la sangre derramada. Esperaba la **tsədāqāh**, y he aquí *tsəʿāqāh*, ==el grito== (Ésaïe 5:7). Una sola letra cambia, y todo está perdido.
+@@ 2dcec011
+## Lo que se le cuenta a ʾAvřām
+@@ fe18970d
+[[ʾAvraham|ʾAvřām]] no tiene hijos. **YHWH** le muestra las estrellas y le dice: así será tu descendencia. ʾAvřām se apoya en esa palabra. «*Y él se lo contó como* **tsədāqāh**» (Genèse 15:6).
+@@ b954420f
+El verbo es *ḥāshav*, contar, tener por. En otros lugares se lo emplea para años que se calculan (Lévitique 25:27) y para el dinero del que se piden cuentas (2 Rois 12:16 (12:15)). En la escena, ʾAvřām no realiza nada. ==Su **ʾĕmūnāh** se cuenta como una cosa enderezada.==
+@@ a5991420
+Un salmo dice la misma frase de otro hombre, *Pīnəḥās*, y esta vez por un acto: «*eso se le contó como* **tsədāqāh**» (Psaumes 106:31). El texto conoce las dos cosas.
+@@ 36ba625a
+## Lo que YHWH espera
+@@ 92d4c563
+Más adelante, **YHWH** dice por qué eligió a [[ʾAvřāhām]]: para que su casa «*guarde el camino de* **YHWH** *haciendo* **tsədāqāh** *y* **mishpāt**» (Genèse 18:19). Son cosas que se ==hacen==. *ʿĀmōs* las querría como el agua: «*que el* **mishpāt** *ruede como las aguas, y la* **tsədāqāh** *como un torrente que no se seca*» (Amos 5:24).
+@@ 7c8b130f
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra se cuenta allí 157 veces, en 150 versículos; 46 de ellos llevan también **mishpāt**.
+@@ 26b30809
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas צְדָקָה y חָשַׁב. Para el abanico de los usos, desde el tribunal hasta la vida de cada día.
+@@ 6ae49672
+- ==Klein==, diccionario etimológico del hebreo, en la entrada צְדָקָה. Señala que, más tarde, la palabra designó sobre todo la ayuda que se da a los pobres.
+@@ 235c7bcd
+tsədāqāh · tsədāqāh ū-mishpāt
+@@ 4448df89
+## La balanza del mercado
+@@ dbe313c8
+Un comerciante tiene dos piedras en su bolsa. La grande, para comprar. La pequeña, para vender. El cliente no ve nada.
+@@ c1d6012e
+La ley conoce la trampa: «*No tendrás en tu bolsa piedra y piedra, una grande y una pequeña*» (*Deutéronome* 25:13). Hacen falta «*balanzas de **tsèdèq**, piedras de **tsèdèq***» (*Lévitique* 19:36).
+@@ 259d0972
+Esa es la palabra en su forma más sencilla. *Tsèdèq* (צֶדֶק), ==es lo que es justo como una balanza es justa==: la cosa es conforme a lo que debe ser, y ==eso se comprueba==.
+@@ 97a9acc2
+## Tres palabras de una misma familia
+@@ b278315e
+- El **tsèdèq** es la medida justa, el orden recto.
+@@ 0b1b1169
+- La **tsədāqāh** es de la misma raíz; dice a menudo el acto o el estado del que se mantiene en él.
+@@ 055377ac
+- El **tsaddīq** es el hombre que está en ese orden.
+@@ 92af78ca
+Las dos primeras están tan cerca que la Biblia las emplea a veces una por otra. Frente a ellas está el **řāshāʿ**, aquel a quien el juez quita la razón.
+@@ 7954fd63
+Nuestra palabra «justicia» hace pensar en una idea, o en un tribunal. El **tsèdèq** puede estar en una piedra, en el fondo de una bolsa.
+@@ 0ae08a5f
+## En la ciudad
+@@ 45fde028
+El juez tiene la misma obligación que el comerciante: «*Con **tsèdèq** juzgarás a tu prójimo*», sin favorecer ni al pobre ni al grande (*Lévitique* 19:15). El *Deuteronomio* lo repite dos veces seguidas, como quien golpea con el puño: «**tsèdèq**, **tsèdèq**, *perseguirás*» (*Deutéronome* 16:20).
+@@ a6f9a78b
+La palabra camina a menudo con el **mishpāt**, la decisión del juez: treinta versículos las tienen juntas. Mira cómo se ensamblan. Se dicta «*un* **mishpāt** *de* **tsèdèq**» (*Deutéronome* 16:18). Y el versículo siguiente advierte que el **mishpāt**, por su parte, puede inclinarse: «*no harás inclinarse el* **mishpāt**» (16:19). Un salmo espera el movimiento inverso: «*hasta el* **tsèdèq** *volverá el* **mishpāt**» (*Psaumes* 94:15). ==El **tsèdèq** es la medida, el **mishpāt** es la decisión que se pesa con ella.==
+@@ 2dc1816a
+Yəshaʿyāhū mira Yəřūshālayim y recuerda: «*El **tsèdèq** pasaba allí la noche, ¡y ahora asesinos!*» (*Ésaïe* 1:21) Habla de él como de un habitante que hubiera dejado la casa. Un día, dice, la llamarán de nuevo «*ciudad del* **tsèdèq**» (*Ésaïe* 1:26).
+@@ 06eb1ba9
+## Un rey que lleva ese nombre
+@@ eb7390d3
+[[Malki-tsedeq|Malkī-Tsèdèq]]: *malkī*, mi rey, y **tsèdèq**. Sale al encuentro de [[ʾAvram|ʾAvřām]] con pan y vino (*Genèse* 14:18). Es rey, es **kohén**, bendice. Luego desaparece.
+@@ 0d1c354d
+Su nombre solo vuelve una vez en la Biblia hebrea, en un salmo dirigido a un rey: «*Tú eres **kohén** para **ʿōlām**, a la manera de* [[Malki-tsedeq|Malkī-Tsèdèq]]» (*Psaumes* 110:4).
+@@ 8b0dcfc8
+**tsədāqāh**, **tsaddīq**, las dos palabras de su familia. **mishpāt**, su compañero. **řāshāʿ**, el reverso. [[Malki-tsedeq|Malkī-Tsèdèq]], que lo lleva en su nombre.
+@@ 83925b86
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 119 veces, 49 de ellas en los *Salmos* y 25 en *Isaías*. Treinta versículos la tienen junto con **mishpāt**.
+@@ c69fe040
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada צֶדֶק: lo que es recto, justo, conforme; las balanzas y los pesos justos son allí los primeros ejemplos.
+@@ 849a06cf
+## Una estatua que reina
+@@ bac70682
+Un rey de Asiria gobierna un país inmenso. La mayoría de sus súbditos no lo verán nunca. Hace, pues, levantar estatuas de sí mismo, en templos, hasta en la capital de un enemigo vencido.
+@@ 6f812ae2
+En acadio, su lengua, esa estatua se llama *ṣalmu*. En hebreo, es la palabra hermana: *tsèlèm* (צֶלֶם). Y es la que la Biblia elige para el ser humano: «**ʾĔlohīm** bāřāʾ *al **ʾādām** a su* tsèlèm» (*Genèse* 1:27).
+@@ e39e41ae
+==Allí donde el rey no está, su estatua dice quién reina.== La frase que anuncia al hombre pasa también enseguida a un cargo: «*y que dominen sobre los peces del mar, sobre las aves…*» (*Genèse* 1:26).
+@@ 870226f3
+Unos sabios judíos pensaron en la misma imagen. Hillel, se cuenta, iba un día a lavarse, y decía que iba a cumplir un deber. A un hombre le pagan, explicaba, por lavar las estatuas de los reyes en los teatros. Con mayor razón yo, «*que fui creado al* tsèlèm».
+@@ 6086496d
+## El rey, imagen de un dios
+@@ 1fe79126
+Los asirios ya decían de un hombre que era la imagen de un dios. Se lee en una carta al rey: «*El padre del rey, mi señor, era la imagen misma de Bél; y el rey, mi señor, es también él la imagen misma de Bél.*»
+@@ babd37a3
+Se decía también del sacerdote que recitaba las palabras del dios Marduk. ==Era el honor de unos pocos.== El *Génesis* emplea la palabra para el **ʾādām**, hombre y mujer. No cita a ningún rey: la comparación se apoya en la palabra, que es la misma. Pero hace oír lo que la frase tenía de inaudito.
+@@ 52c3fa98
+## ¿Se parece la imagen?
+@@ 24b1ee6b
+Sí, la palabra puede decir un parecido. El **ʾādām** engendra un hijo «*a su* dəmūth, *como su* tsèlèm» (*Genèse* 5:3): el hijo se parece a su padre. En otros lugares, son ratones de oro, hechos en forma de ratones (*1 Samuel* 6:5), o soldados pintados de rojo en un muro (*Ézéchiel* 23:14).
+@@ 9b8607d0
+Una estatua encontrada en Siria lleva las dos palabras del *Génesis*. Su texto arameo, de hacia el siglo IX antes de nuestra era, la llama *dmwtʾ*, y luego *ṣlm*. ==Para una misma estatua, un rey empleaba las dos.==
+@@ 146d24d4
+¿En qué se parece el **ʾādām** a **ʾĔlohīm**? Se ha pensado en la razón, la palabra, la conciencia. El versículo no nombra ninguna. ==Nombra solamente lo que el **ʾādām** tendrá que hacer.==
+@@ ad2c7a4f
+## Un cargo, con sus límites
+@@ baab709d
+Los dos verbos que siguen son duros. *Řādāh* es dominar como un amo. *Kāvash* es poner un país bajo los pies. No hay que suavizarlos.
+@@ d91ecb88
+Lo que los limita es todo lo que los rodea. La estatua recibe su lugar de otro. Como alimento, el hombre recibe las plantas, no los animales (*Genèse* 1:29). Y en el Jardín es puesto «*para servirlo y guardarlo*» (*Genèse* 2:15). ==El que reina en nombre de un rey no reina para sí mismo.==
+@@ 2916dcb6
+## La sangre y el metal
+@@ b15cfe8a
+La palabra vuelve después de las grandes aguas, y protege: «*Quien derrame la sangre del **ʾādām**, por el **ʾādām** su sangre será derramada, pues al* tsèlèm *de **ʾĔlohīm** hizo él al* **ʾādām**» (*Genèse* 9:6).
+@@ f4c90b53
+En otros lugares, la misma palabra nombra los ídolos, que se rompen en el templo de Baʿal (*2 Rois* 11:18). ==La Biblia hace destruir las imágenes de metal, y prohíbe tocar la imagen viva.== No lo dice en una frase.
+@@ a8b7acf8
+Un antiguo comentario judío del *Éxodo*, la *Mekhilta*, lo contó. Un rey entra en un país, y le levantan estatuas. Más tarde, las derriban y las rompen: es a él a quien han disminuido. Del mismo modo, dice, derramar la sangre es «*disminuir el parecido*», y cita nuestro versículo.
+@@ f557efc4
+*dəmūth*, el parecido, su compañera. *řādāh* y *kāvash*, los dos verbos del cargo. **ʾādām**, el que lo recibe.
+@@ 265de088
+- ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 17 veces, cinco de ellas en el *Génesis*.
+@@ 111fc97a
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen Ṣ, 1962, en la entrada *ṣalmu*: páginas 78-81, las estatuas de reyes, entre ellas la de Salmanasar III en la capital de un vencido; página 85, el rey «imagen misma de Bél», en una carta, y el sacerdote «imagen de Marduk».
+@@ 655630ad
+- [*DEAPS*, ediciones digitales de textos arameos y fenicios, Universidad Estatal de Ohio](https://deaps.osu.edu/text_objects/11749), texto de la estatua de Tell Fekheriye, líneas 1, 12 y 15: *dmwtʾ* y *ṣlm* designan allí la estatua del rey Hadad-yisʿi.
+@@ 93f98a96
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada צֶלֶם: imagen, estatua, figura.
+@@ 6f16406b
+- [*Wa-yiqřāʾ Rabbah* 34:3](https://www.sefaria.org/Vayikra_Rabbah.34.3), un antiguo comentario judío del *Levítico*, para Hillel y las estatuas de los reyes.
+@@ d72066cf
+- [*Mekhilta de Rabbi Yishmaʿel*, *Ba-ḥodesh* 8](https://www.sefaria.org/Mekhilta_DeRabbi_Yishmael,_Tractate_Bachodesh.8.17), para el rey cuyas estatuas se rompen, a propósito de «*no matarás*».
+@@ 3417eeda
+### Los de la tierra seca
+@@ 1942dd96
+La palabra está construida probablemente sobre *tsiyyāh* (צִיָּה), ==la tierra seca==. Un salmo la describe desde dentro, por la sed: «*en una **ʾèřèts** de sequía, agotada, sin agua*» (*bə-ʾèřèts tsiyyāh wə-ʿāyéf bəlī māyim* / בְּאֶרֶץ צִיָּה וְעָיֵף בְּלִי מָיִם), *Psaumes* 63:2 (63:1).
+@@ 0b76acda
+La terminación *-i* hace de un lugar una pertenencia, como *Mitsřī* hace de [[Mitsřayim]] a alguien que es de allí. Un **tsiyyī** es, pues, ==alguien de la *tsiyyāh*==.
+@@ 7d17f817
+No es la única explicación. Otros oyen en ella un verbo que querría decir «gritar», y el **tsiyyī** sería ==el aullador==. Otros piensan en el nombre árabe del gato montés. El vínculo con la tierra seca es el que la mayoría retiene, y es el que la ONT sigue. En ese caso, la palabra no dice lo que son. Dice ==de dónde son==.
+@@ 1e42c07c
+### Una ciudad juzgada, y los que la habitan
+@@ 530ddd90
+El **nāvīʾ** anuncia que [[Bāvèl]] será como [[Sedom|Sədom]] y [[ʿĂmořāh]] derribadas, *Ésaïe* 13:19. El nómada de la estepa ya no levantará allí su tienda, y «*los **řoʿīm** ya no harán echarse allí sus rebaños*» (*wə-řoʿīm loʾ yařbitsū shām* / וְרֹעִים לֹא יַרְבִּצוּ שָׁם), *Ésaïe* 13:20.
+@@ 2eadb783
+El versículo siguiente retoma ==el mismo verbo==: «*y allí se echarán los **tsiyyīm***» (*wə-řāvətsū shām tsiyyīm* / וְרָבְצוּ שָׁם צִיִּים), *Ésaïe* 13:21. Allí donde los rebaños ya no se echarán, ellos se echarán.
+@@ 3c095944
+Luego el mismo versículo llena la ciudad: «*sus casas se llenarán de* ʾoḥīm, *unas* bənōth yaʿănāh *habitarán allí, y unos **səʿīřīm** danzarán allí*». Son animales cuyos nombres ya no se conocen bien, y seres que el texto nombra sin describirlos. ==La ciudad no queda vacía. Está habitada por otros.==
+@@ e84f7b3c
+El mismo cuadro vuelve sobre ʾĔdōm. Se tiende sobre el país «*la cuerda del* tohū *y las piedras del* vohū» (*qaw thohū wə-ʾavné vohū* / קַו תֹהוּ וְאַבְנֵי בֹהוּ), *Ésaïe* 34:11. Son las dos palabras de *Genèse* 1:2, el estado de antes del orden: el país es devuelto a lo que no tenía ni función ni habitante.
+@@ 2bb537f5
+Y es ahí, tres versículos más adelante, donde aparecen los **tsiyyīm**: «*los **tsiyyīm** encontrarán allí a los* ʾiyyīm, *y el **sāʿīř** llamará a su compañero; allí mismo, Līlīth se ha posado, y se ha encontrado un lugar de reposo*» (*ū-fāgəshū tsiyyīm ʾèth ʾiyyīm* / וּפָגְשׁוּ צִיִּים אֶת אִיִּים), *Ésaïe* 34:14.
+@@ bc26b21e
+Yiřməyāhū retoma la pareja sobre [[Bāvèl]]: «*por eso los **tsiyyīm** habitarán con los* ʾiyyīm» (*lā-khén yéshəvū tsiyyīm ʾèth ʾiyyīm* / לָכֵן יֵשְׁבוּ צִיִּים אֶת אִיִּים), *Jérémie* 50:39.
+@@ 65593644
+### Ante el rey
+@@ 11b90133
+Un salmo para el rey emplea la misma palabra, y la escena es muy distinta: «*ante él doblarán la rodilla unos **tsiyyīm**, y sus enemigos lamerán el polvo*» (*ləfānāw yikhřəʿū tsiyyīm wə-ʾoyəvāw ʿāfāř yəlaḥékhū* / לְפָנָיו יִכְרְעוּ צִיִּים וְאֹיְבָיו עָפָר יְלַחֵכוּ), *Psaumes* 72:9.
+@@ c005da49
+El versículo siguiente trae a los reyes de [[Tařshīsh]], de las islas, de [[Shevaʾ|Shəvāʾ]] y de [[Sevaʾ|Səvāʾ]], que aportan sus dones. Aquí, todo el contexto hace de ellos ==pueblos==, que vienen a inclinarse. El empleo está tan aislado que algunos estudiosos sospechan un error de copia: proponen leer *tsāřīm*, «adversarios», junto a los «enemigos» de la línea siguiente. Pero el manuscrito escribe claramente **tsiyyīm**.
+@@ 584cda47
+El oído oye además la pareja de las ruinas, *tsiyyīm* y luego *ʾiyyīm*. Pero los *ʾiyyīm* de este salmo son las islas. Los que se responden en los palacios desiertos de [[Bāvèl]] (*Ésaïe* 13:22) son animales. ==Mismo sonido, otra palabra.==
+@@ c97026ec
+Otro salmo recuerda una victoria de los primeros tiempos: «*eres tú quien aplastó las cabezas de Liwyāthān; lo diste como alimento al pueblo, a los **tsiyyīm***» (*tittənènnū maʾăkhāl lə-ʿām lə-tsiyyīm* / תִּתְּנֶנּוּ מַאֲכָל לְעָם לְצִיִּים), *Psaumes* 74:14. El pueblo del desierto, o los animales del desierto: el versículo no dice más.
+@@ 01ff944e
+El sexto empleo es el más oscuro. Habla del país de los [[Kasdīm]]: «[[ʾAssur|ʾAshshūř]] *lo fundó para los **tsiyyīm***» (*ʾAshshūř yəsādāh lə-tsiyyīm* / אַשּׁוּר יְסָדָהּ לְצִיִּים), *Ésaïe* 23:13. El resto del versículo habla de torres y de palacios arruinados, y el texto es allí difícil de leer.
+@@ a5ca3707
+### Lo que la palabra deja abierto
+@@ 805b14bc
+Seis empleos, y el texto nunca dice qué son los **tsiyyīm**. Se echan entre animales, en *Ésaïe* 13:21. Doblan la rodilla como pueblos, en *Psaumes* 72:9. Se encuentran con el **sāʿīř** y son vecinos de Līlīth, en *Ésaïe* 34:14.
+@@ 7c1e3210
+Los primeros traductores, los de la Biblia griega, también dudaron. En *Ésaïe* 13:21, escriben θηρία, *thēria*, «animales salvajes». En *Ésaïe* 34:14, δαιμόνια, *daimonia*, poderes invisibles. En *Jérémie* 50:39, ἰνδάλματα, *indalmata*, «apariciones». Y en los dos salmos, Αἰθίοπες, *Aithiopes*, «los etíopes».
+@@ 59742cf6
+==Cuatro palabras griegas para una sola palabra hebrea.== El griego eligió según el versículo; el hebreo, en cambio, escribió seis veces lo mismo. Por eso la ONT conserva la palabra, y deja al relato la tarea de decir quiénes son.
+@@ 95e27949
+### No confundir: el navío
+@@ 4cdd70fa
+Otra palabra se escribe casi igual: *tsī* (צִי), ==el navío==. Aparece cuatro veces, y se la cree tomada del egipcio. «*Y navíos, de la mano de [[Kittīm]]*» (*wə-tsīm mi-yad Kittīm* / וְצִים מִיַּד כִּתִּים), *Nombres* 24:24.
+@@ bf86cd78
+En *Daniel* 11:30, su plural se escribe ==exactamente como el nuestro==, mismas letras y mismas vocales: «*navíos de [[Kittīm]] vendrán contra él*» (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). Nada en la letra separa las dos palabras. Solo el sentido las separa.
+@@ 0f291dda
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí seis veces: *Ésaïe* 13:21, 23:13 y 34:14, *Jérémie* 50:39, *Psaumes* 72:9 y 74:14. La tierra seca, *tsiyyāh*, aparece dieciséis veces.
+@@ 35cb8ddb
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada צִי. Da las tres explicaciones de la palabra, dice que la mayoría sigue la tierra seca, y juzga que el texto de *Psaumes* 72:9 está probablemente dañado.
+@@ a9019b7e
+- Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, en las dos entradas צִי. Presenta las mismas explicaciones, y el origen egipcio del navío.
+@@ d8339d0f
+- [==La Biblia griega de los Setenta==, *Ésaïe* 13](https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=43&page=13), y en el mismo sitio *Ésaïe* 34, *Jérémie* 27 (el capítulo 50 del hebreo), *Psaumes* 71 y 73 (los salmos 72 y 74 del hebreo). En *Ésaïe* 23:13, el griego no traduce la palabra.
+@@ 25ca8ca9
+tsiyyi · tsiyyim · le-tsiyyim
+@@ 87b62419
+El texto hebreo solo emplea el plural: *tsiyyīm* cuatro veces, *lə-tsiyyīm* dos veces. El singular צִיִּי es la forma del diccionario. Ningún versículo lo escribe. *Tsī*, el navío, es otra palabra (6716).

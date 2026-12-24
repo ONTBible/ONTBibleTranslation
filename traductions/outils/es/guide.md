@@ -61,3 +61,49 @@ Español neutro, legible en España y en América. Frases cortas, presente de na
 - *Siracide* se queda como está si lleva número; el programa pone *Eclesiástico*.
 - Ante *Ésaïe* con número (será *Isaías*): «e *Ésaïe* 53:7», no «y»; ante *Osée* (*Oseas*): «u».
 - Descriptores: ver `descripteurs.txt` («jefe bajo ⟦2⟧», «kohén que sella el compromiso», «turno», «almacenes», «fiesta de la muralla»); « enfant de » de sexo desconocido → «hijo o hija de»; « parent de » → «padre o madre de».
+
+## Mots fixés pour toute la langue
+
+Plusieurs traducteurs travaillent en même temps : ces mots-là se rendent tous pareil. Si la table contredit le reste du guide ou `gabarits.txt`, c'est le reste du guide qui gagne. Accorde-les selon la phrase.
+
+| français | ici |
+|---|---|
+| le coffre (de YHWH, de la bəřīth) | el arca |
+| l'arche (de Noaḥ) | el arca |
+| la caisse (de Moshèh, sur le Nil) | la cesta |
+| la Demeure ; les tentures ; le rideau | la Morada ; las cortinas ; el velo |
+| le chef (tribu, famille) ; le chef (armée) | el jefe ; el comandante |
+| ʾallūf, un chef de clan | jefe de clan |
+| le grand kohén ; kohén en chef | el gran **kohén** ; **kohén** principal |
+| un Léwī, un lévite | un hombre de Léwī |
+| le portier ; le chanteur, le chantre | el portero ; el cantor |
+| l'engagement (Néhémie 10) ; une bəřīth, un engagement | el compromiso ; un compromiso |
+| sceller ; le sceau | sellar ; el sello |
+| le tour (de service) | el turno |
+| les réserves (salles) | los almacenes |
+| le premier convoi ; le retour d'exil | la primera caravana ; la vuelta del exilio |
+| le second morceau (du mur) | el segundo tramo |
+| la porte des Brebis, des Poissons, des Eaux, des Ordures | la Puerta de las Ovejas, del Pescado, de las Aguas, de la Basura |
+| la mer du Sel, la mer Salée | el mar de la Sal |
+| manquer la cible | errar el blanco |
+| doter ; la dotation | dotar ; la dotación |
+| orchestrer ; édifier ; façonner | orquestar ; edificar ; modelar |
+| formuler (la parole de Dieu) | formular |
+| frappé de dysfonctionnement | herido de disfunción |
+| courber (ʿānāh) ; celui qui est courbé | doblegar ; el que está doblegado |
+| l'éveillé (ʿīř) | el que vela |
+| s'appuyer sur (ʾĕmūnāh) | apoyarse en |
+| le représentant fonctionnel | el representante en función |
+| le retour, se retourner vers (təshūvāh) | la vuelta, volverse hacia |
+| l'offrande qui monte | la ofrenda que sube |
+| l'Oint ; oindre | el Ungido ; ungir |
+| les annonces ; l'annonce (bəsōřāh) | los anuncios ; el anuncio |
+| l'assemblée (Lettres) ; la maison de réunion | la asamblea ; la casa de reunión |
+| le collecteur de taxes | el recaudador de impuestos |
+| l'intendant ; l'échanson ; l'eunuque | el administrador ; el copero ; el eunuco |
+| engendra, fit naître | engendró |
+| droit d'aînesse ; l'aîné | la primogenitura ; el primogénito |
+| kilomètres ; un mille (ancien) | kilómetros ; una milla |
+| Josèphe, *Antiquités juives*, *Guerre des Juifs* | Josefo, *Antigüedades judías*, *La guerra de los judíos* |
+| midi, septentrion, orient, occident | voir le guide |
+| « Il est possible que… », « peut-être » | es posible que, quizá |

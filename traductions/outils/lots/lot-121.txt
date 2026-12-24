@@ -1,0 +1,1178 @@
+@@@ fiche : Togarmah
+@@ efaa973c
+Avec le frère d'[[ʾAshkenaz|ʾAshkənaz]] et de [[Rifat|Řīfath]] (*Togařmāh* / תֹּגַרְמָה), on monte vers le nord, ==dans les montagnes de l'Anatolie==. On ne sait pas ce que le nom veut dire.
+@@ 300e4ecd
+On sait mieux où le chercher. Les rois d'Assyrie connaissaient là-haut une ville, *Til-garimmu*. Sargon y poursuit un roi vaincu ; Sennachérib y envoie ses archers et ses chars en 695 avant notre ère. ==Beaucoup y reconnaissent Togařmāh==, sans que ce soit prouvé.
+@@ 9ce39efd
+## Un marché de chevaux
+@@ e8fd16a9
+Yəḥèzqéʾl décrit le port de Tsoř au temps de sa richesse. Chaque peuple y apporte ce qu'il a de meilleur : de l'argent, de l'ivoire, du blé. Et puis on entend des sabots : « *de la maison de Togařmāh, des chevaux, des chevaux de guerre et des mulets* » (*Ézéchiel* 27:14).
+@@ fba3898d
+Plus loin, le même **nāvīʾ** revoit cette maison, et elle ne vend plus rien. Elle descend « *du fond du septentrion* » avec toutes ses troupes, dans l'armée de Gōg (*Ézéchiel* 38:6). ==Les chevaux qu'on achetait au port arrivent maintenant avec leurs cavaliers.==
+@@ 6a150beb
+## Ceux qui s'en réclament
+@@ 838abd96
+Josèphe, au premier siècle, dit que les Grecs appelaient ce peuple les Phrygiens. Plus tard, les Arméniens l'ont pris pour ancêtre : leur historien Jean Catholicos, au dixième siècle, l'appelle « notre premier chef Thorgoma ». ==La Torah avait donné un nom ; un peuple est venu s'y asseoir.==
+@@ 8b14ea20
+Où le corpus le reprend : *Yəḥèzqéʾl* 27 pour le marché, 38 pour l'armée de Gōg — avec [[Gomèř]] et [[Māgōg]].
+@@ 377a4497
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatre fois : *Genèse* 10:3, *1 Chroniques* 1:6, *Ézéchiel* 27:14 et 38:6.
+@@ 33f1084e
+- [Daniel David Luckenbill, *The Annals of Sennacherib*](https://archive.org/details/annalsofsennache00senn), 1924. Il traduit le récit de la campagne de 695 contre Til-garimmu, « sur la frontière de Tabal », et identifie la ville à la Togarmah de la Bible.
+@@ 56dc62aa
+- [« Togarmah », *Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Togarmah), qui rapproche aussi le nom hittite *Tegarama*, et garde la question ouverte.
+@@ f28829da
+- [Josèphe, *Antiquités juives*, I, 126](https://lexundria.com/j_aj/1.126/wst), pour les Phrygiens ; et [Jean Catholicos, *Histoire d'Arménie*](https://bkv.unifr.ch/works/x-59/versions/histoire-darmenie/divisions/7), dixième siècle, traduction française, pour les Arméniens.
+@@@ fiche : Tolaʿ-fils-de-Puʾah
+@@ 65947292
+(*Tōlāʿ* / תּוֹלָע). Le nom veut dire « ver ». On appelait du même mot un petit insecte dont on tirait une teinture rouge.
+@@ 0f423de6
+## Vingt-trois ans en deux versets
+@@ fc4b321e
+Après le règne sanglant d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], Tōlāʿ « *se leva pour sauver Yisřāʾél* » (*Juges* 10:1). Le texte ne dit pas de quel ennemi. Il est de la tribu de Yissākhāř, mais il habite Shāmīř, dans la montagne d'ʾÈfřayim.
+@@ dc99671e
+==Il juge Yisřāʾél vingt-trois ans== : il tranche les affaires et conduit le peuple. Il meurt et on l'enterre à Shāmīř (*Juges* 10:2). Aucune bataille, aucune parole n'est racontée.
+@@@ fiche : Tolaʿ-fils-de-Yissakhar
+@@ 2a8c3422
+(*Tōlāʿ* / תּוֹלָע). Le nom veut dire « ver ». Le même mot désigne une couleur, le rouge vif, parce qu'on tirait cette teinture d'un tout petit insecte. Il est employé ainsi chez *Ésaïe* 1:18.
+@@ f387d946
+## Le premier des quatre
+@@ 56205ebf
+Tōlāʿ est l'aîné des fils de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Il part pour Mitsřayim avec ses trois frères (*Genèse* 46:13). Au bord du Yařdén, le peuple est compté, et sa famille forme « *le clan du Tōlāʿī* » (*Nombres* 26:23).
+@@ 41b3777b
+## Six chefs de famille
+@@ eab0ea17
+*1 Chroniques* 7:2 lui donne six fils, dont [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] est le premier. Tous sont chefs de maison. Le verset les appelle des **gibbōřīm**, des hommes solides au combat.
+@@ a9c7ac7d
+==Au temps de [[Dawid|Dāwid]], on compte vingt-deux mille six cents hommes issus de Tōlāʿ.== Des siècles le séparent de Dāwid : ses « fils » sont ici tous ceux qui se réclament de lui.
+@@ 082d1fc9
+Un autre [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], de la même tribu, a dirigé Yisřāʾél pendant vingt-trois ans (*Juges* 10:1-2).
+@@@ fiche : Toma
+@@ 06fb44d0
+Ce n'est pas un nom : c'est un surnom, et il dit ce qu'il est. En araméen, *Tōmāʾ* veut dire ==le jumeau==. *Jean* le traduit lui-même, chaque fois qu'il le présente : « *Toma, qu'on appelle Didumos* » (*Jean* 11:16 ; 20:24 ; 21:2) — et *didumos*, en grec, c'est encore « jumeau ». Le texte double le nom dans les deux langues, comme on explique un sobriquet à qui ne parle pas celle du village.
+@@ b6c3d45e
+L'hébreu a le même mot, *təʾōm* (תְּאוֹם), et le texte hébreu ne l'emploie que quatre fois. Les deux premières sont des naissances. Dans le ventre de [[Řivqāh]], « *voici, des jumeaux* » (*Genèse* 25:24) : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et ʿÉsāw, dont l'un tient le talon de l'autre. Puis ceux de Tāmāř (*Genèse* 38:27).
+@@ d04e3e97
+Les textes ne disent jamais ==de qui il est le jumeau==. Le nom désigne un lien dont l'autre bout manque.
+@@ 556a6151
+Il paraît dans les quatre listes des Douze (*Matthieu* 10:3 ; *Marc* 3:18 ; *Luc* 6:15 ; *Actes des apôtres* 1:13), et dans les trois premières, juste à côté de [[Mattityahu|Mattithyāhū]]. Pour le reste, c'est *Jean* seul qui le fait parler — trois fois, et chaque fois ==pour dire une chose simple, tout haut==.
+@@ ce9fa6f3
+La première fois, Yéshūaʿ décide de retourner en Yəhūdāh, là où l'on a voulu le lapider peu avant. Les autres lui rappellent le danger. Toma dit : « *allons-y nous aussi, pour mourir avec lui* » (*Jean* 11:16).
+@@ 6a035f06
+La deuxième fois, Yéshūaʿ parle du lieu où il va, comme si chacun le connaissait. Toma l'interrompt : « *nous ne savons pas où tu vas ; comment saurions-nous le chemin ?* » (*Jean* 14:5). Il pose la question concrète, celle d'un homme qui veut savoir où mettre les pieds.
+@@ 25565af4
+La troisième fois, il n'était pas là. Après la mort de Yéshūaʿ, les autres lui disent l'avoir vu. Il répond qu'il n'en tiendra rien pour sûr tant qu'il n'aura pas vu dans ses mains la marque des clous, et mis le doigt dedans (*Jean* 20:25).
+@@ 64b16cfa
+Huit jours plus tard, Yéshūaʿ est là, et lui dit d'avancer son doigt et sa main (*Jean* 20:27). ==Le texte ne dit pas qu'il le fait.== Il dit seulement qu'il répond, et le récit s'arrête sur sa réponse.
+@@ 66b16686
+On le retrouve une dernière fois au bord du lac, parmi ceux qui sont retournés pêcher avec [[Kéfāʾ]] et les fils de Zavday (*Jean* 21:2).
+@@ 36562d98
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et [[Řivqāh]], pour les premiers jumeaux du corpus. [[Mattityahu|Mattithyāhū]], avec qui les listes l'apparient. [[Kéfāʾ]], avec qui il retourne à la pêche. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+@@ 27bb4640
+- ==Le grec de la Bəřīth Ḥădāshāh==, dans l'édition de la Society of Biblical Literature, 2010. Le nom y paraît onze fois : sept chez *Jean*, et une dans chacune des quatre listes.
+@@ 9acf372a
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Təʾōm* : *Genèse* 25:24 et 38:27 ; *Cantique* 4:5 et 7:4 (7:3), pour les petits jumeaux d'une gazelle.
+@@ 15e433a7
+- ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à l'entrée תְּאוֹם : le nom Thomas, venu par le grec de l'araméen *tāʾmā*, « jumeau » ; et le même mot en akkadien et en arabe.
+@@ 2e59bc9c
+Tōmāʾ
+@@ c275d738
+Le nom ne nous vient que du grec des *Bəsōřōth*, Θωμᾶς, qui transcrit un mot araméen — et *Jean* le traduit aussitôt en grec, Δίδυμος. ==Aucun numéro de Strong ne peut lui être attribué==, et la voyelle exacte de l'araméen ne peut pas être donnée sans l'inventer.
+@@ 07b05ee6
+Racine : 8380 · *təʾōm*, le jumeau, que le texte hébreu porte quatre fois : deux en *Genèse* (25:24 ; 38:27), deux dans le *Cantique*, pour les petits jumeaux d'une gazelle.
+@@@ fiche : Tov-ʾAdoniyyah
+@@ f1a86317
+*TOV ʾa-do-niy-YA* — on appuie sur les syllabes en majuscules.
+@@ 86501b41
+(*Tōv ʾĂdoniyyāh* / טוֹב אֲדֹנִיָּה) veut dire « il est bon, mon Seigneur **YHWH** ». C'est un nom en deux mots, ce qui est rare.
+@@ efad6b49
+## Deux voisins dans un seul nom
+@@ 1049f2ae
+Il est le dernier des neuf Ləwiyyim que le **mèlèkh** Yəhōshāfāt envoie enseigner en Yəhūdāh (*2 Chroniques* 17:8). Juste avant lui, la liste donne [[ʾAdoniyyahu-de-la-tribu-de-Lewi|ʾĂdoniyyāhū]], puis [[Toviyyahu|Tōviyyāhū]]. Son nom à lui ressemble aux deux autres mis bout à bout.
+@@ 8a9c219d
+Certains se demandent donc si un copiste n'a pas écrit deux fois les mêmes noms. Le texte que nous avons compte bien un homme de plus, et on ne peut pas en dire davantage.
+@@@ fiche : Toviyyah-ancêtre-d-une-famille-d-origine-incertaine
+@@ 67b6173e
+(*Tōviyyāh* / טוֹבִיָּה) veut dire « Yāh est mon bien ». On y entend le mot **tōv**, bon. Yāh est une forme courte de **YHWH**.
+@@ b5bbc515
+## Un nom de Yisřāʾél, une origine sans preuve
+@@ aff677e4
+Le nom de Tōviyyāh parle de **YHWH**. Pourtant ses descendants, revenus de Bāvèl, ne peuvent pas montrer que leur famille est de Yisřāʾél (*Esdras* 2:59-60 ; *Néhémie* 7:62). Un autre [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], lié au peuple de ʿAmmōn, s'opposera plus tard à Nəḥèmyāh (*Néhémie* 2:10). On s'est demandé s'il venait de cette famille. Le texte ne le dit pas.
+@@@ fiche : Toviyyah-l-ʿAmmoni
+@@ 3d82f75d
+(*Tōviyyāh* / טוֹבִיָּה) veut dire « Yāh est mon bien ». On y entend le mot **tōv**, bon. Yāh est une forme courte de **YHWH**. ==Cet adversaire de Yəřūshālayim porte donc le nom de **YHWH** dans le sien.==
+@@ e401db50
+## Le renard sur le mur
+@@ 709eeca3
+Tōviyyāh est de ʿAmmōn, un peuple voisin, à l'orient du Yařdén. Le livre l'appelle aussi « *le serviteur* », sans expliquer de qui (*Néhémie* 2:10). Avec [[Sanvallat]], il voit d'un mauvais œil l'arrivée de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], qui veut relever la muraille.
+@@ 134cfaaa
+Quand le travail avance, il plaisante : « *Même ce qu'ils bâtissent, si un renard y monte, il fera une brèche dans leur mur de pierres* » (*Néhémie* 3:35 (4:3)). Puis les brèches se ferment, et il ne rit plus. Il se joint à ceux qui veulent attaquer la ville (*Néhémie* 4:1-2 (4:7-8)).
+@@ ce299b79
+## Des amis dans la ville
+@@ ae5ed7bc
+Tōviyyāh a un avantage sur les autres : il est de la famille de gens importants. Il est le gendre de [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]], fils d'ʾĀřaḥ. Son fils [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] a épousé la fille de Məshullām, un homme qui travaille lui-même à la muraille (*Néhémie* 3:4 et 6:18).
+@@ 8180f88c
+Beaucoup de gens de Yəhūdāh lui sont liés par serment. Les grands du pays lui écrivent, et il leur répond. Ils vantent ses bonnes actions devant Nəḥèmyāh, puis ils rapportent à Tōviyyāh ce que Nəḥèmyāh a dit. Lui envoie des lettres pour l'effrayer (*Néhémie* 6:17-19). Il a aussi payé un homme pour le pousser à se cacher dans le Temple (*Néhémie* 6:12). Nəḥèmyāh ne cède pas. Il demande à son Dieu de se souvenir de ce que Tōviyyāh a fait (*Néhémie* 6:14).
+@@ 85e93075
+## Ses meubles jetés dehors
+@@ 3b0d45f4
+Nəḥèmyāh repart un temps auprès du **mèlèkh**, le roi. Pendant son absence, le **kohén** [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv]], proche de Tōviyyāh, lui donne une grande salle dans les cours du Temple. On y gardait avant cela les offrandes, l'encens, et la part de blé, de vin et d'huile des serviteurs du Temple (*Néhémie* 13:4-5).
+@@ 3248ca60
+Nəḥèmyāh revient et découvre la chose. Il raconte : « *J'ai jeté tous les meubles de la maison de Tōviyyāh hors de la salle* » (*Néhémie* 13:8). Il fait nettoyer les pièces, et il y remet les objets du Temple, les offrandes et l'encens. La Bible ne parle plus de Tōviyyāh ensuite.
+@@@ fiche : Toviyyah-venu-de-Bavel-avec-Ḥelday
+@@ e09464e4
+(*Tōviyyāh* / טוֹבִיָּה). Le nom veut dire « Yāh est mon bien ». On y entend le mot **tōv**, bon. *Yāh* est une forme courte de **YHWH**.
+@@ 9396cb17
+## De l'or pour une couronne
+@@ a96d9264
+Tōviyyāh est l'un des trois hommes dont Zəkhařyāh doit recevoir de l'argent et de l'or, chez [[Yoʾshiyyah|Yoʾshiyyāh]] (*Zacharie* 6:10). Ils arrivent de Bāvèl. Le temple est encore en chantier.
+@@ 1548f25e
+Quand les couronnes sont posées sur la tête de Yəhōshuaʿ, une parole les accompagne : un homme appelé « Germe » va bâtir le temple de **YHWH** (*Zacharie* 6:12). Les couronnes y resteront ensuite, et Tōviyyāh est de ceux dont elles garderont le nom (*Zacharie* 6:14).
+@@@ fiche : Toviyyahu
+@@ 4f432747
+(*Tōviyyāhū* / טוֹבִיָּהוּ) veut dire « Yāhū est mon bien ». Yāhū est une forme courte de **YHWH**. Le début du nom vient de **tōv**, ce qui est bon.
+@@ 5408ddc8
+## Avec un livre sur la route
+@@ 34918950
+La troisième année de son règne, Yəhōshāfāt veut que son peuple soit instruit. Il fait partir seize hommes. Tōviyyāhū est l'avant-dernier des neuf Ləwiyyim du groupe (*2 Chroniques* 17:8).
+@@ 982dd70a
+Ces hommes ne restent pas à Yəřūshālayim. Ils vont chez les gens, d'une ville à l'autre, avec le livre de la *tōřāh*, l'enseignement de **YHWH**. Le récit passe ensuite aux royaumes voisins : ils ont peur, et aucun ne fait la guerre à Yəhōshāfāt (*2 Chroniques* 17:10).
+@@@ fiche : Toʿi
+@@ 6978eea3
+(*Toʿī* / תֹּעִי). On ne sait pas ce que ce nom veut dire. *1 Chroniques* l'écrit Toʿū.
+@@ 7a0251e7
+## L'ennemi de son ennemi
+@@ 84981669
+Toʿī est **mèlèkh** de Ḥămāth, une ville au septentrion de Yisřāʾél. Il a pour voisin [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** de Tsōvāh, avec qui il est sans cesse en guerre. Un jour, il apprend que [[Dawid|Dāwid]] a écrasé toute l'armée de ce voisin (*2 Samuel* 8:9).
+@@ a8923c50
+Dāwid lui a rendu service sans le savoir. Toʿī réagit aussitôt.
+@@ fe505e6d
+## Des cadeaux par son fils
+@@ ca09ae9b
+Il n'envoie pas un simple messager. Il envoie [[Yoram-fils-de-Toʿi|Yōřām]], son propre fils. Yōřām doit saluer Dāwid, lui demander s'il est en **shālōm**, et le féliciter de sa victoire. Il apporte des objets d'argent, d'or et de bronze (*2 Samuel* 8:10).
+@@ 1cddda25
+Dāwid ne les garde pas pour lui. Il les met à part pour **YHWH**, avec l'argent et l'or pris aux peuples qu'il a soumis (*2 Samuel* 8:11). Le texte ne dit pas si Toʿī est devenu son allié ou son sujet.
+@@@ fiche : Toḥu
+@@ 63bfd94a
+(*Toḥū* / תֹּחוּ). On ne sait pas ce que ce nom veut dire.
+@@ 7d6120fa
+## Dans la famille de Shəmūʾél
+@@ 3f9aa102
+Toḥū est l'un des ancêtres de Shəmūʾél. Le récit présente d'abord cette famille, qui vit dans la montagne d'ʾÈfřayim. Il remonte de père en fils jusqu'à Tsūf. Toḥū est le fils de [[Tsuf|Tsūf]] et le père d'[[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ]] (*1 Samuel* 1:1). Shəmūʾél naîtra quatre générations après lui.
+@@ 77845754
+Deux listes des *Chroniques* donnent la même famille. À la place de Toḥū, la première écrit Naḥath (*1 Chroniques* 6:11 (6:26)). La seconde écrit Tōaḥ (*1 Chroniques* 6:19 (6:34)).
+@@ ca438b5d
+En hébreu, Toḥū et Tōaḥ ont les mêmes lettres, dans un ordre différent. Naḥath s'en éloigne davantage. On pense qu'il s'agit toujours du même homme, car il a la même place entre les mêmes voisins. Les textes ne disent pas d'où viennent ces écarts.
+@@@ fiche : Trofimos
+@@ ddef0291
+(*Trofimos* / Τρόφιμος) est un nom grec. Il vient de *trofē*, la nourriture.
+@@ 622f9068
+## Vu en ville avec Shāʾūl
+@@ fb8b82d7
+Trofimos est d'Efesos, dans la province d'Asia. Il n'est pas du peuple de Yisřāʾél. Avec six autres, il accompagne [[Shaʾul-de-Tarsos|Shāʾūl]] jusqu'à Yəřūshālayim (*Actes* 20:4).
+@@ 5397c1e3
+Là-bas, des gens venus d'Asia l'aperçoivent en ville, à côté de Shāʾūl. Quelques jours plus tard, ils voient Shāʾūl dans le Temple. Ils crient qu'il y a fait entrer des Grecs, ce qui est interdit. Le texte explique leur erreur : ils avaient vu Trofimos « *dans la ville* », et « *ils pensaient que Shāʾūl l'avait fait entrer dans le sanctuaire* » (*Actes* 21:29).
+@@ 956f1859
+==Toute la ville s'agite pour une chose que personne n'a vue.== On traîne Shāʾūl dehors, on ferme les portes, on cherche à le tuer. Des soldats l'arrêtent. Il restera prisonnier des années. Le livre ne dit pas ce que Trofimos est devenu ce jour-là.
+@@ 7326999c
+## Laissé malade à Milētos
+@@ 89cb8fd3
+On le retrouve dans une lettre. Shāʾūl donne des nouvelles de ses compagnons, dispersés un peu partout : « *Trofimos, je l'ai laissé malade à Milētos* » (*2 Timothée* 4:20). C'est un port, au midi d'Efesos. Trofimos était donc presque chez lui. La lettre ne dit pas s'il a guéri.
+@@ f149ff3c
+Ce nom ne nous vient que du grec du Nouveau Testament : Τρόφιμος.
+@@@ fiche : Trufaina
+@@ a277e978
+(*Trufaina* / Τρύφαινα). Le nom est grec. Il vient de *trufē*, la vie douce, le luxe.
+@@ 04254f88
+## Un nom de douceur, une vie de travail
+@@ bba3f044
+Une femme dont le nom évoque la vie facile est saluée pour sa peine : « *Saluez Trufaina et Trufōsa, qui peinent dans le Seigneur* » (*Romains* 16:12). Le verbe grec parle d'un travail qui fatigue.
+@@ ec21accc
+Elle est nommée avec [[Trufosa|Trufōsa]], dont le nom vient du même mot. Étaient-elles sœurs ? On l'a souvent pensé, à cause de ces deux noms si proches. Shāʾūl ne le dit pas.
+@@ 1a1eae8b
+Ce nom ne nous vient que du grec du Nouveau Testament : Τρύφαινα.
+@@@ fiche : Trufosa
+@@ 3af05936
+(*Trufōsa* / Τρυφῶσα). Le nom est grec : « celle qui vit dans la douceur ».
+@@ f028f912
+## La seconde des deux
+@@ 39994c20
+Quand Shāʾūl salue ceux de Rōmē, il nomme souvent les gens deux par deux. Trufōsa vient avec [[Trufaina]]. Elles sont « *celles qui peinent dans le Seigneur* » (*Romains* 16:12) : elles travaillent dur, encore au moment où il écrit, pour ceux qui s'attachent à Yéshūaʿ.
+@@ 74cfaee2
+La même phrase continue avec [[Persis]], une troisième femme, saluée pour la même raison. On ne sait rien de plus de Trufōsa.
+@@ a37a9a0f
+Ce nom ne nous vient que du grec du Nouveau Testament : Τρυφῶσα.
+@@@ fiche : Tsadoq-chef-du-peuple-sous-Neḥemyah
+@@ bdde4a05
+(*Tsādōq* / צָדוֹק) veut dire « juste ». Il est de la même famille que **tsədāqāh**, ce qui est droit.
+@@ 330968fe
+## À la même place que sur la muraille ?
+@@ 07fe60ac
+Tsādōq est le vingt-cinquième des chefs du peuple. Son voisin est [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] (*Néhémie* 10:22 (10:21)).
+@@ 70f2b391
+Sur la muraille, un [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], fils de Baʿănāʾ, travaillait juste à côté du petit-fils d'un Məshézavʾél (*Néhémie* 3:4). Les deux familles étaient donc peut-être voisines, et ce serait le même Tsādōq. Mais un autre a réparé le mur devant sa maison, et un troisième est scribe (*Néhémie* 3:29 et 13:13). On ne peut pas trancher.
+@@@ fiche : Tsadoq-fils-d-Azor
+@@ d73f98bf
+(*Tsādōq* / צָדוֹק | *Sadōk* / Σαδώκ). C'est un nom hébreu passé en lettres grecques. Il veut dire « juste », celui qui est droit.
+@@ ccb027de
+## Un nom de kohén chez les fils de Dāwid
+@@ 99c2926b
+Le [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] le plus connu était le **kohén** de Dāwid : il servait au sanctuaire. Celui-ci n'est pas de sa famille. *Matthieu* le compte parmi les descendants de Dāwid lui-même, donc dans la tribu de Yəhūdāh.
+@@ 10f9026f
+Il est le fils d'[[Azor|Azōr]] et le père d'[[Akheim]] (*Matthieu* 1:14). Le texte ne dit rien d'autre de lui.
+@@ a8e1d542
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Σαδώκ. L'hébreu donné ici est le nom qui se tient derrière.
+@@@ fiche : Tsadoq-fils-de-Baʿanaʾ
+@@ ba1f7571
+(*Tsādōq* / צָדוֹק) veut dire « juste », celui qui est droit.
+@@ 4909624d
+## Le voisin des gens de Təqōaʿ
+@@ 61e203ce
+Tsādōq répare un morceau de la muraille, à la suite de [[Meshullam-fils-de-Berekhyah|Məshullām]] (*Néhémie* 3:4). De l'autre côté de lui, ce sont les gens de Təqōaʿ, une petite ville. Leurs chefs ont refusé de baisser la nuque et de travailler (*Néhémie* 3:5). Tsādōq, lui, a fait sa part.
+@@ 160ca1e1
+Plus tard, un [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] signe l'engagement du peuple, juste après un Məshézavʾél (*Néhémie* 10:22 (10:21)). C'est aussi le nom du grand-père de Məshullām. Est-ce la même famille de voisins ? On ne peut pas le savoir.
+@@@ fiche : Tsadoq-fils-de-ʾImmer
+@@ 5b4b5cfe
+## Le long des maisons
+@@ ee8c274d
+Du côté de l'orient, près de la porte des Chevaux, les maisons sont proches de la muraille. Chacun relève ce qu'il voit de chez lui. Tsādōq répare « *en face de sa maison* » (*Néhémie* 3:29). Il vient après les **kohănīm** et avant [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], le gardien d'une porte. Il est donc probablement **kohén** lui-même. Un autre [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], fils de Baʿănāʾ, bâtit près de la porte des Poissons (*Néhémie* 3:4).
+@@@ fiche : Tsadoq-le-kohen-de-Dawid
+@@ f8e8216e
+(*Tsādōq* / צָדוֹק). Le nom veut dire « juste ». Il est de la même famille que **tsədāqāh**, ce qui est droit, ce qui est conforme à l'ordre.
+@@ 04d8efdb
+## Deux kohănīm pour un mèlèkh
+@@ b800efc8
+Tsādōq, fils d'[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], sert au sanctuaire sous [[Dawid|Dāwid]]. Il partage cette charge avec [[ʾEvyatar|ʾÈvyāthāř]]. Quand l'arche, le grand coffre de la **bəřīth**, monte à Yəřūshālayim, Dāwid les appelle tous les deux (*1 Chroniques* 15:11). Tsādōq est ensuite placé à Givʿōn, devant la demeure de **YHWH** (*1 Chroniques* 16:39).
+@@ a8825219
+Était-il déjà là plus tôt ? Parmi les combattants qui rejoignent Dāwid à Ḥèvřōn se trouve un « *Tsādōq, jeune homme, **gibbōř** vaillant* », avec vingt-deux chefs de sa famille (*1 Chroniques* 12:29 (12:28)). C'est peut-être lui. Le texte ne le précise pas.
+@@ f1fac45e
+## L'arche fait demi-tour
+@@ a72e88e3
+[[ʾAvshalom|ʾAvshālōm]], un fils de Dāwid, se soulève contre son père. Dāwid quitte Yəřūshālayim à pied. Tsādōq le suit avec les fils de Léwī, qui portent l'arche.
+@@ c37fb86d
+Dāwid refuse de l'emmener : « *Ramène l'arche d'**ʾĔlohīm** dans la ville* » (*2 Samuel* 15:25). Si **YHWH** le veut, il reviendra la voir. Sinon, que **YHWH** fasse ce qui lui semble **tōv**. Tsādōq obéit et rentre avec ʾÈvyāthāř.
+@@ b2f04efa
+## Des oreilles dans la ville
+@@ ff44d613
+Ce retour sert aussi Dāwid. [[Ḥushay|Ḥūshay]], son ami, fait semblant de se rallier à ʾAvshālōm. Tout ce qu'il entend au palais, il le répète à Tsādōq et à ʾÈvyāthāř. Leurs deux fils, [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] et [[Yonatan|Yəhōnāthān]], courent porter les nouvelles (*2 Samuel* 15:35-36).
+@@ 6e3d62bd
+Une nuit, le message est urgent : Dāwid doit passer le Yařdén tout de suite (*2 Samuel* 17:16). Il le reçoit à temps. Au lever du jour, tout son monde est sur l'autre rive.
+@@ e1ecfebb
+## La corne d'huile
+@@ 9cdaaa4e
+Dāwid est vieux. Son fils [[ʾAdoniyyah|ʾĂdoniyyāhū]] se voit déjà **mèlèkh** et donne un grand repas. ʾÈvyāthāř est de son côté. Tsādōq, non, et il n'est pas invité (*1 Rois* 1:8 ; *1 Rois* 1:26).
+@@ be1a25e0
+Dāwid lui donne alors un ordre. Avec Nāthān, le **nāvīʾ**, et [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], il fait monter Shəlomoh sur la mule de son père. Ils descendent à la source de Giḥōn. ==Tsādōq prend la corne d'huile dans la tente et la verse sur Shəlomoh== (*1 Rois* 1:39). On sonne du cor, le peuple crie si fort que la terre semble se fendre.
+@@ 603c262e
+Une fois sur le trône, Shəlomoh renvoie ʾÈvyāthāř et met Tsādōq à sa place (*1 Rois* 2:35).
+@@ e42810e0
+## « Les fils de Tsādōq »
+@@ 5f088477
+Son nom devient celui d'une famille entière. Sous Ḥizqiyyāhū, le premier des **kohănīm** est encore « *de la maison de Tsādōq* » (*2 Chroniques* 31:10).
+@@ 6e3fbc47
+Dans le livre d'*Ézéchiel*, une nouvelle maison pour **YHWH** est décrite. Seuls « *les fils de Tsādōq* » pourront s'approcher de lui pour le servir. Ils avaient gardé leur poste quand les fils de Yisřāʾél s'étaient égarés (*Ézéchiel* 44:15).
+@@@ fiche : Tsadoq-le-scribe
+@@ 0ffb6a4b
+(*Tsādōq* / צָדוֹק). Le nom veut dire « juste », celui qui est droit.
+@@ febb23b9
+## Celui qui sait compter et écrire
+@@ 6f6a25a1
+Dans les réserves de la maison de Dieu arrivent du blé, du vin nouveau et de l'huile. Il faut les ranger, puis en donner à chacun sa part. Nəḥèmyāh met trois hommes à la tête de ce travail : un **kohén**, un scribe et un Léwī (*Néhémie* 13:13).
+@@ 873b12d0
+Tsādōq est le scribe, l'homme de l'écriture. Le verset ne détaille pas sa tâche. Il dit seulement que tous ces gardiens étaient jugés dignes de confiance. Plusieurs autres Tsādōq vivent à la même époque. Rien ne dit s'il est l'un d'eux.
+@@@ fiche : Tsadoq-pere-de-Shallum
+@@ c90ebef7
+(*Tsādōq* / צָדוֹק). Le nom veut dire « juste ». Il est de la même famille que **tsədāqāh**, l'ordre juste, ce qui est droit.
+@@ 4a198a84
+## Le nom d'un ancêtre célèbre
+@@ 32671f0e
+Ce Tsādōq est de la famille des **kohănīm**, au temps des rois de Yəhūdāh. Il a pour père [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]] et pour fils [[Shallum-fils-de-Tsadoq|Shallūm]] (*1 Chroniques* 5:38 (6:12)).
+@@ 837253e4
+Un autre [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], plus ancien, servait sous Dāwid et a versé l'huile sur la tête de Shəlomoh. Son père s'appelait aussi ʾĂḥītūv. Les deux hommes ont donc le même nom et un père du même nom. Sept générations les séparent dans la liste.
+@@ 8d1f7dc4
+## Trois listes qui ne s'accordent pas tout à fait
+@@ e3aa98c7
+Le livre d'*Esdras* reprend la même suite de père en fils : ʾĂḥītūv, Tsādōq, Shallūm (*Esdras* 7:2). Mais deux registres de Yəřūshālayim placent un homme de plus au-dessus de lui : « *Tsādōq, fils de Məřāyōth, fils d'ʾĂḥītūv* » (*1 Chroniques* 9:11 ; *Néhémie* 11:11).
+@@ 6ca2022e
+Ces listes ne disent pas toujours tous les noms. « Fils » peut y vouloir dire « descendant ». Il est difficile de savoir laquelle est la plus complète. De la vie de Tsādōq, aucune ne raconte rien.
+@@@ fiche : Tsadoq-pere-de-Yerushaʾ
+@@ 6da7d7d0
+## Le beau-père d'un roi
+@@ 84ebf6ed
+Tsādōq a une fille, [[Yerushaʾ|Yəřūshāʾ]]. Elle épouse le **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], et leur fils [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] règne seize ans à Yəřūshālayim (*2 Rois* 15:33 ; *2 Chroniques* 27:1).
+@@ 9f177146
+Un **kohén** célèbre, au temps de Dāwid, s'appelait aussi Tsādōq, et ce nom est resté dans sa famille. Le père de Yəřūshāʾ en venait peut-être. Le texte ne le dit pas : il donne son nom, sans métier et sans ancêtre.
+@@@ fiche : Tsalaf
+@@ 56cd7839
+(*Tsālāf* / צָלָף). Dans l'hébreu parlé après la Bible, ce mot désigne le câprier, un arbuste épineux qui pousse entre les pierres. Le nom vient peut-être de là.
+@@ a612ba7f
+## Un père de six fils
+@@ ce350ea4
+Son fils [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] répare la muraille de Yəřūshālayim. Le verset précise que Ḥānūn est « *le sixième* » (*Néhémie* 3:30). Tsālāf a donc eu au moins six garçons. Seul celui-là est nommé. On ne sait pas où la famille habitait. Le nom de Tsālāf ne revient dans aucun autre livre de la Bible.
+@@@ fiche : Tsalmon
+@@ 75635fad
+(*Tsalmōn* / צַלְמוֹן). On ne sait pas avec certitude ce que ce nom veut dire. C'est aussi celui d'une montagne couverte d'arbres, près de Shəkhèm (*Juges* 9:48).
+@@ 000637c6
+## L'ʾĂḥōḥī
+@@ a425dfe1
+Tsalmōn est un des Trente, la troupe d'élite de Dāwid (*2 Samuel* 23:28). Il descend d'[[ʾAḥoaḥ|ʾĂḥōaḥ]], comme [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], l'un des trois premiers combattants.
+@@ 81c56cc6
+L'autre liste donne à la même place « *ʿĪlay l'ʾĂḥōḥī* » (*1 Chroniques* 11:29). Le clan est le même, le nom est différent. C'est sans doute le même homme, et l'un des deux noms a pu être mal copié.
+@@@ fiche : Tsalmunnaʿ
+@@ 854841fe
+(*Tsalmunnāʿ* / צַלְמֻנָּע). Une oreille hébraïque peut y entendre « ombre refusée ». Mais cet homme est de Midyān, et on ne sait pas si c'est le vrai sens de son nom.
+@@ 2cce1d9c
+## Celui qu'on ne croit pas battu
+@@ 037b9396
+Tsalmunnāʿ et [[Zevaḥ|Zèvaḥ]] sont les **məlākhīm**, les rois, de Midyān. Leur armée est en déroute. [[Gidʿon|Gidʿōn]] a passé le fleuve Yařdén pour les prendre, avec trois cents hommes épuisés.
+@@ 15b641b9
+À Sukkōth, il demande du pain. Les **sāřīm** de la ville se moquent : « *La main de Zèvaḥ et de Tsalmunnāʿ est-elle déjà dans la tienne, pour que nous donnions du pain à ton armée ?* » (*Juges* 8:6). Ils ont peur de miser sur le mauvais camp. Gidʿōn promet de revenir les punir.
+@@ 5f530ab7
+## La capture
+@@ e69b5c0e
+Il leur reste quinze mille hommes, à Qařqoř. Le camp se croit en sécurité quand Gidʿōn attaque. Les deux **məlākhīm** s'enfuient. Il les poursuit et les prend vivants (*Juges* 8:12). Puis il repasse à Sukkōth et les montre à ceux qui avaient ri.
+@@ d17605c7
+## Des lunes au cou des chameaux
+@@ f5260449
+Gidʿōn les interroge sur des hommes qu'ils ont tués à Tāvōř. C'étaient ses frères. Il aurait épargné les deux prisonniers, dit-il, s'ils les avaient laissés vivre.
+@@ a987afb0
+Son fils n'ose pas frapper. Les prisonniers disent alors à Gidʿōn : « *Lève-toi, toi, et frappe-nous, car tel est l'homme, telle est sa force* » (*Juges* 8:21). ==Il les tue, et prend les ornements en forme de lune pendus au cou de leurs chameaux.==
+@@@ fiche : Tsefanyah-fils-de-Maʿaseyah
+@@ 10ba77ca
+(*Tsəfanyāh* / צְפַנְיָה). Le nom veut dire « Yāh a mis à l'abri », comme on cache un trésor. *Yāh* est une forme courte de **YHWH**.
+@@ 6f747f0e
+## Messager du mèlèkh
+@@ 1ae9a555
+Tsəfanyāh est le **kohén** en second, au temple de Yəřūshālayim. Bāvèl fait la guerre à la ville. Deux fois, le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] l'envoie avec un autre homme chez [[Yirmeyahu|Yiřməyāhū]].
+@@ 72becea8
+La première fois, il demande si **YHWH** fera un prodige (*Jérémie* 21:1-2). La seconde, il dit : « *Prie donc pour nous **YHWH**, notre **ʾĔlohīm*** » (*Jérémie* 37:3). Les réponses sont mauvaises : la ville sera prise et brûlée.
+@@ e57e7026
+## Une lettre qu'il lit à voix haute
+@@ deefb415
+Il est aussi chargé de l'ordre dans le temple. De Bāvèl, un certain Shəmaʿyāhū lui écrit : pourquoi n'as-tu pas fait taire Yiřməyāhū ? Il fallait le mettre aux fers (*Jérémie* 29:26-27).
+@@ e465d754
+Tsəfanyāh ne l'arrête pas. Il lit la lettre devant Yiřməyāhū lui-même (*Jérémie* 29:29). Le texte ne dit pas si c'était pour l'avertir ou pour lui faire peur.
+@@ 00641ed3
+## À Řivlāh
+@@ b33b2947
+La ville tombe. [[Nevuzarʾadan|Nəvūzařʾădān]] le prend avec [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], le premier **kohén**. Ils sont mis à mort à Řivlāh, sur l'ordre du **mèlèkh** de Bāvèl (*2 Rois* 25:18-21).
+@@@ fiche : Tsefanyah-pere-de-Yoʾshiyyah
+@@ 206a80eb
+(*Tsəfanyāh* / צְפַנְיָה). Le nom veut dire « YHWH a mis en réserve », comme on cache un trésor. *Yāh* est une forme courte de **YHWH**.
+@@ 37cea31a
+## Un père et deux noms de fils
+@@ ba587291
+Tsəfanyāh n'est là que pour dire de qui l'on parle. La première fois, il est le père de [[Yoʾshiyyah|Yoʾshiyyāh]], chez qui l'on reçoit l'or venu de Bāvèl (*Zacharie* 6:10). La seconde fois, il est le père de Ḥén, l'un des quatre dont le temple gardera le souvenir (*Zacharie* 6:14).
+@@ 31250733
+Yoʾshiyyāh et Ḥén sont peut-être le même homme. Sinon, Tsəfanyāh avait deux fils à Yəřūshālayim. Rien ne dit s'il vivait encore.
+@@@ fiche : Tsefanyah
+@@ 2fa2f768
+(*Tsəfanyāh* / צְפַנְיָה) — *tsāfan* (צָפַן) et *Yāh*. *Tsāfan*, c'est ==cacher ce qu'on veut garder== : mettre en réserve, mettre à l'abri. La mère de [[Moshèh]] *tsāfan* son fils trois mois pour le soustraire à la mort (*Exode* 2:2). Et le psaume dit : « *dans mon* **lév** *j'ai mis ta parole en réserve* » (*Psaumes* 119:11). Le nom dit donc ==**YHWH** a mis à l'abri==.
+@@ 3baf51ee
+Les dictionnaires rangent sous la même racine *tsāfōn*, le septentrion, peut-être ==le côté caché==, le côté sombre. Le même nom s'est retrouvé sur d'anciens sceaux hébreux, et le phénicien en a un tout pareil, avec [[Baʿal]] à la place de *Yāh* : « Baʿal a mis à l'abri ».
+@@ ff429303
+Il parle ==au temps du roi [[Yoʾshiyyāhū]]==, et il est, de tous les **nəvīʾīm** qui ont un livre, celui dont le premier verset donne ==la plus longue généalogie== — quatre générations : fils de Kūshī, fils de Gədalyāh, fils d'ʾĂmařyāh, fils de Ḥizqiyyāh (*Sophonie* 1:1). Ce dernier nom est celui d'un roi. ==Le texte ne dit pas que c'est lui.== Que la généalogie remonte si haut le laisse penser, car les autres s'arrêtent au père, ou au grand-père. Contre cela, il y a un silence : le même verset écrit « *roi de Yəhūdāh* » pour [[Yoʾshiyyāhū]], et rien pour Ḥizqiyyāh.
+@@ b82e9bf9
+### Le jour de YHWH
+@@ 68a19b1a
+Son livre s'ouvre sur une parole d'effacement : ==tout ôter de la face de l'**ʾădāmāh**==, l'**ʾĀdām** et la bête, l'oiseau et le poisson (*Sophonie* 1:2-3). L'ordre de *Genèse* 1, nommé à rebours. Puis vient ==le jour de **YHWH**==, proche, qui se hâte : jour de colère, jour de détresse et d'angoisse, jour de ténèbres et d'obscurité (*Sophonie* 1:14-15).
+@@ a749c65f
+### L'abri dans le jour
+@@ 35d45abb
+Et au milieu, une issue. « *Cherchez* **YHWH**, *vous tous les* **ʿănāwīm** de l'**ʾèřèts**… *cherchez le* **tsèdèq**, *cherchez* l'**ʿănāwāh** : *peut-être serez-vous mis à couvert au jour de la colère de* **YHWH** » (*Sophonie* 2:3).
+@@ fb0fe4d1
+Le verbe est *tissāthəřū* — celui du **séthèř**, ==la position d'où l'on n'est pas vu==. Ce n'est pas la racine de son nom, et le texte ne fait pas le rapprochement. Les deux verbes disent pourtant presque la même chose : un homme qui s'appelle ==**YHWH** a mis à l'abri== annonce un abri ==à ceux qui sont courbés==.
+@@ a26a8fe7
+### Une langue rendue claire
+@@ 8957c4db
+Puis un renversement qui répond à [[Bāvèl]]. Là, **YHWH** avait brouillé la *sāfāh*, la lèvre commune, pour disperser les hommes. Ici : « *je changerai pour les peuples une* sāfāh *claire, pour qu'ils appellent tous le* **shém** *de* **YHWH** *et le servent d'une seule épaule* » (*Sophonie* 3:9). ==Le même mot, dans l'autre sens.==
+@@ 7d06039b
+Et il laisse au milieu de la ville ==un peuple **ʿānī** et pauvre==, qui s'abritera dans le **shém** de **YHWH** (*Sophonie* 3:12).
+@@ 92fa9d50
+Le livre finit sur **YHWH** qui chante. « **YHWH** *ton* **ʾĔlohīm** *est au milieu de toi, un* **gibbōř** *qui dégage. Il se réjouira de toi avec joie, il se taira dans son amour, il exultera sur toi avec des cris* » (*Sophonie* 3:17). ==Entre la joie et les cris, un silence.==
+@@ c6ed639b
+## Un autre porteur
+@@ 5e823cbb
+Tsəfanyāh fils de Maʿăséyāh, ==le **kohén** second== sous le roi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. C'est par lui que le roi interroge [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 21:1 ; 37:3), et c'est lui qui lit à [[Yirmeyahu|Yiřməyāhū]] la lettre écrite contre lui de [[Bāvèl]] (*Jérémie* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] le fait mettre à mort à Řivlāh, après la chute (*Jérémie* 52:24-27). ==Un autre homme, sous le dernier roi de Yəřūshālayim.==
+@@ 9a04c2a3
+*Tsəfanyāh*, dans les **Nəvīʾīm**, parmi les Douze.
+@@ df152364
+Le roi de son temps : [[Yoʾshiyyāhū]].
+@@ 59a6bdba
+Ce qu'il annonce aux courbés : **ʿănāwāh**, **ʿānāw**, **ʿānī**, et le **séthèř**.
+@@ cbd405e1
+Ce qu'il renverse : [[Bāvèl]] et sa *sāfāh*.
+@@ f46f3f77
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix fois : une fois pour le **nāvīʾ**, et surtout pour le **kohén** du temps de Yiřməyāhū. Les premiers versets des autres livres des **nəvīʾīm** y ont été comparés.
+@@ 5583e314
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צְפַנְיָה : « **YHWH** a mis en réserve », les sceaux hébreux et le nom phénicien. À la racine צפן : cacher, mettre en réserve, et *tsāfōn*, le septentrion.
+@@ 4a43b71f
+Tsefanyahu
+@@@ fiche : Tsefo
+@@ 8496f2ca
+(*Tsəfō* / צְפוֹ). Le nom veut dire peut-être « regard », celui de quelqu'un qui guette au loin.
+@@ 1bdb1da5
+## Troisième fils, troisième chef
+@@ 437068ad
+Tsəfō est l'un des fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], l'aîné de [[ʾEdom|ʿÉsāw]]. Dans la liste des naissances, il vient en troisième, après [[Teman|Témān]] et [[ʾOmar|ʾŌmāř]] (*Genèse* 36:11).
+@@ 87c2b20a
+La liste des chefs suit le même ordre. Tsəfō y est *ʾallūf*, à la tête d'un clan, au pays d'ʾĔdōm (*Genèse* 36:15). On n'apprend ni le nom de ses fils, ni celui de son village.
+@@ ab336b87
+Bien plus tard, *1 Chroniques* reprend toutes ces familles depuis le premier homme. Tsəfō s'y appelle Tsəfī (*1 Chroniques* 1:36).
+@@ 4f215366
+En hébreu, la différence tient à la dernière lettre : un *wāw* dans un livre, un *yōd* dans l'autre. Les deux lettres se ressemblent beaucoup, et un copiste peut les confondre. C'est le même homme : même père, même place entre les mêmes frères.
+@@@ fiche : Tseleq
+@@ 17830145
+(*Tsèlèq* / צֶלֶק). On ne sait pas avec certitude ce que ce nom veut dire.
+@@ 44e6f327
+## Un étranger dans la troupe
+@@ 351ed889
+Tsèlèq est un des Trente, la troupe d'élite de Dāwid, et il est « *l'ʿAmmōnī* » (*2 Samuel* 23:37 ; *1 Chroniques* 11:39). ʿAmmōn est le peuple voisin, à l'orient du Yařdén. Dāwid lui a fait une longue guerre et a pris sa capitale.
+@@ f7803bec
+Comment cet homme est-il arrivé là ? Le texte ne l'explique pas. Il n'est pas le seul étranger de la troupe : la première liste se termine par [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] le Ḥittī (*2 Samuel* 23:39).
+@@@ fiche : Tselofḥad
+@@ 0f6cd12f
+(*Tsəlofḥād* / צְלׇפְחָד). On ne sait pas ce que ce nom veut dire.
+@@ 820110c9
+## Un homme connu par ses filles
+@@ 7e87c9aa
+Tsəlofḥād est de la tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. La Bible ne raconte rien de sa vie. Elle répète une seule chose : il « *n'avait pas de fils, mais des filles* » (*Nombres* 26:33). Elles sont cinq.
+@@ 6e13f032
+Ce qu'on sait d'autre, ce sont elles qui le disent. Il est mort au désert. Il n'était pas avec les gens de Qořaḥ, qui s'étaient dressés contre **YHWH** ; il est mort de sa propre faute (*Nombres* 27:3). Laquelle ? Elles ne le précisent pas.
+@@ 9c0e49fe
+## Sa terre passe à elles
+@@ 0d757fd0
+La terre se transmet de père en fils. Sans fils, le **shém** de Tsəlofḥād va s'effacer du partage. Ses filles demandent sa part, et **YHWH** la leur accorde : « *Tu feras passer à elles la part de leur père* » (*Nombres* 27:7). ==La règle s'étend ensuite à tout le peuple.==
+@@ d4df3a7b
+Elles se marient ensuite dans leur tribu, comme on le leur demande, pour que cette terre y reste (*Nombres* 36:10-11).
+@@ 00adb58c
+*1 Chroniques* 7:15 nomme Tsəlofḥād auprès de [[Makhir-fils-de-Menashsheh|Mākhīř]] et l'appelle « *le second* », sans dire le second de quoi. La phrase est obscure. Elle finit sur le même souvenir : il eut des filles.
+@@ 01f06d6a
+Ses filles : [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]], [[Noʿah|Noʿāh]], [[Ḥoglah|Ḥoglāh]], [[Milkah-fille-de-Tselofḥad|Milkāh]] et [[Tirtsah|Tiřtsāh]].
+@@@ fiche : Tsemari
+@@ 2fea93d0
+(*Tsəmāřī* / צְמָרִי) nomme ==les gens d'une ville==. On pense à celle que les Assyriens appellent *Ṣimirra* et que les tablettes d'Amarna, plus anciennes, appellent *Ṣumura* : une ville de la côte, au septentrion du Liban. On la situe à Tell Kazel, en Syrie.
+@@ 01366e3d
+Au quatorzième siècle avant notre ère, elle était le principal siège du pouvoir égyptien dans la région. Les rois voisins se la disputaient.
+@@ c616d984
+Il ne paraît que dans la liste des fils de [[Kenaʿan|Kənaʿan]] (Genèse 10:18), que les *Chroniques* recopient (1 Chroniques 1:16). Rien d'autre n'est dit de lui.
+@@ 2a05631a
+Regarde pourtant où la liste le met : entre [[ʾAřwādī]], les gens d'une ville bâtie en mer, et [[Ḥamati|Ḥămāthī]], ceux d'une ville de l'intérieur. ==Le chapitre ne dit pas « les gens du septentrion ». Il nomme chaque ville.==
+@@ c079c3f6
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît deux fois, toujours avec l'article.
+@@ 819c4c8a
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צְמָרִי : les habitants de la ville que l'assyrien nomme *Ṣimirra*.
+@@ cef54b95
+- [Luigi Turri, *The Rediscovery of Amioun, Ancient Ammiya*, *Rivista di Studi Fenici*](https://open.rstfen.cnr.it/index.php/rsf/article/view/97) 49, 2021, pages 33 à 52. Il identifie Ṣumura à Tell Kazel et décrit son rôle au temps des lettres d'Amarna.
+@@ b68664a4
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַצְּמָרִי, en *Genèse* 10:18 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@@ fiche : Tseret
+@@ f154bdb4
+(*Tsèřèth* / צֶרֶת). On ne sait pas ce que ce nom veut dire.
+@@ c3e421d3
+## L'aîné de Ḥèlʾāh
+@@ ec90f738
+La liste donne à [[ʾAshḥur|ʾAshḥūř]] deux femmes et sépare leurs enfants avec soin. Les quatre de [[Naʿarah|Naʿăřāh]] viennent d'abord. Tsèřèth ouvre ensuite le groupe de [[Ḥelʾah|Ḥèlʾāh]] (*1 Chroniques* 4:7). Sa famille est celle de Təqōaʿ, le bourg où Yōʾāv enverra chercher une femme sage pour parler au roi Dāwid (*2 Samuel* 14:2). Lui-même ne paraît que dans ce verset.
+@@@ fiche : Tseri
+@@ 2639535f
+(*Tsəřī* / צְרִי) s'écrit comme un mot hébreu qui veut dire « baume », la résine parfumée qu'on met sur les blessures.
+@@ b18fce83
+## Tsəřī ou Yitsřī ?
+@@ a0ecda90
+Il est le deuxième fils de [[Yedutun|Yədūthūn]], le joueur de lyre (*1 Chroniques* 25:3). Son nom n'a que trois lettres en hébreu. Huit versets plus loin, il en a une de plus. Le quatrième tour de chant tombe en effet sur Yitsřī, avec ses fils et ses frères, douze en tout (*1 Chroniques* 25:11). Il s'agit sans doute du même homme : aucun autre fils de Yədūthūn ne correspond. Le texte ne dit pas laquelle des deux formes est la bonne.
+@@@ fiche : Tseror
+@@ 9f49845c
+(*Tsəřōř* / צְרוֹר). C'est aussi un mot de l'hébreu : une bourse nouée, un petit paquet. Le même mot peut désigner un caillou.
+@@ 6f07811a
+## Trois générations avant Shāʾūl
+@@ 42336cc2
+Tsəřōř est le père d'[[ʾAviʾel|ʾĂvīʾél]], qui est le grand-père de Shāʾūl. Il est de la tribu de Binyāmin.
+@@ 667ff36b
+Le verset qui le nomme présente Qīsh, le père de Shāʾūl. Il se termine par deux mots, *gibbōř ḥāyil* : un homme fort, ou un homme qui a du bien et du poids chez lui (*1 Samuel* 9:1). L'éloge vise sans doute Qīsh. Le verset suivant peut commencer : des ânesses se sont perdues.
+@@@ fiche : Tseruyah
+@@ 0ef94b76
+(*Tsəřūyāh* / צְרוּיָה). On ne sait pas ce que ce nom veut dire.
+@@ 567914b8
+## Une mère à la place du père
+@@ df2ee914
+D'ordinaire, un homme est présenté par son père. Les trois fils de Tsəřūyāh sont toujours présentés par leur mère : « *Yōʾāv, fils de Tsəřūyāh* ». Leur père n'est nommé nulle part. On sait seulement qu'il avait une tombe à Béth Lèḥèm, où ʿĂsāhʾél a été enterré (*2 Samuel* 2:32).
+@@ 3a3a4ae0
+La raison est peut-être dans la famille : Tsəřūyāh est comptée comme la sœur de [[Dawid|Dāwid]] (*1 Chroniques* 2:16). Ses fils sont donc les neveux du **mèlèkh**. Un autre verset complique les choses. Il dit que sa sœur ʾĂvīgal est « *fille de Nāḥāsh* », et non de Yishay (*2 Samuel* 17:25). Les deux femmes étaient peut-être nées d'un premier mariage de leur mère, mais le texte ne l'explique pas.
+@@ 2591240b
+## Trois soldats
+@@ c06e15fb
+Ses fils sont Yōʾāv, ʾĂvīshay et [[ʿAsahʾel|ʿĂsāhʾél]], le plus rapide à la course (*2 Samuel* 2:18). ==Tous les trois se battent pour Dāwid, et le premier commande son armée.==
+@@ 28c1f614
+ʿĂsāhʾél meurt jeune, tué par ʾAvnéř. Ses frères vengent sa mort. ʾĂvīshay sauve la vie de Dāwid au combat. [[Yoʾav|Yōʾāv]] sert le **mèlèkh** jusqu'à sa vieillesse.
+@@ 0acfdcbb
+## « Fils de Tsəřūyāh »
+@@ 1575057c
+Dans la bouche de Dāwid, ce nom devient un reproche. Après le meurtre d'ʾAvnéř, il se plaint : « *Ces hommes, les fils de Tsəřūyāh, sont plus durs que moi* » (*2 Samuel* 3:39).
+@@ fb9c8307
+Quand ʾĂvīshay veut couper la tête d'un homme qui insulte le **mèlèkh**, Dāwid dit : « *Qu'ai-je à faire avec vous, fils de Tsəřūyāh ?* » (*2 Samuel* 16:10). Il répète la même phrase au retour, quand ʾĂvīshay demande encore la mort de cet homme.
+@@ 442da6f3
+Sur la fin de sa vie, Dāwid parle à Shəlomoh de « *ce que m'a fait Yōʾāv, fils de Tsəřūyāh* » (*1 Rois* 2:5). Yōʾāv avait tué deux chefs en temps de paix.
+@@ 7819a3ce
+De Tsəřūyāh elle-même, le récit ne montre rien : ni une parole, ni un geste, ni sa réaction à la mort de son fils.
+@@@ fiche : Tseruʿah
+@@ 0e2e38a1
+(*Tsəřūʿāh* / צְרוּעָה). Le mot désigne une femme atteinte d'une maladie de la peau. Le texte ne dit pas si elle était malade, ni pourquoi on l'appelait ainsi.
+@@ f5198376
+## La mère de Yāřovʿām
+@@ 189288e7
+Tsəřūʿāh est veuve de [[Nevat|Nəvāt]]. Son fils [[Yarovʿam|Yāřovʿām]] est au service de [[Shelomoh|Shəlomoh]], puis il « *leva la main contre le **mèlèkh*** » (*1 Rois* 11:26).
+@@ ea799d4b
+Le livre des *Rois* donne souvent le nom de la mère quand il s'agit des **məlākhīm** de Yəhūdāh. Pour ceux des autres tribus, c'est très rare. Tsəřūʿāh est donc une exception.
+@@@ fiche : Tsevoyim
+@@ 85cbd396
+(*Tsəvoyīm* / צְבֹיִים), c'est l'une des cinq villes de la plaine. Son roi s'appelle [[Shèmʾévèř]] (*Genèse* 14:2). Personne n'a retrouvé la ville, et le texte n'explique pas son nom.
+@@ 4d219bc0
+Les scribes l'écrivent de trois façons. ==C'est pourtant une seule ville== :
+@@ 5af734b3
+- וּצְבֹיִם, en *Genèse* 10:19 ;
+@@ b7a3bc0a
+- צביים, en *Genèse* 14:2 et 14:8, et en *Deutéronome* 29:22 (29:23) ;
+@@ 88decbfc
+- כִּצְבֹאיִם, avec un *ʾālèf* de plus, en *Osée* 11:8.
+@@ 1ec6c0d7
+Il existe aussi une vallée de Tsəvoʿīm, qui regarde vers le désert (*1 Samuel* 13:18). Elle s'écrit avec un *ʿayin*. ==C'est un autre lieu.==
+@@ 1950f2ec
+## Une guerre, puis une ruine
+@@ a3773ab4
+La ville paraît d'abord sur une frontière. *Genèse* 10:19 dit jusqu'où vont les Kənaʿănīm, et elle sert de repère.
+@@ e4304b9a
+Puis elle entre en guerre. Les cinq rois de la plaine ont servi [[Kedorlaʿomer|Kədořlāʿomèř]] douze ans, et la treizième année ils se révoltent (*Genèse* 14:4). Ils perdent la bataille.
+@@ 7c7db273
+Sa destruction est une autre histoire. En *Genèse* 19, le récit ne nomme que [[Sedom|Sədom]] et [[ʿĂmořāh]] sous le feu. C'est *Deutéronome* 29:22 (29:23) qui aligne les quatre villes : [[Sedom|Sədom]] et [[ʿĂmořāh]], [[ʾAdmāh]] et Tsəvoyīm.
+@@ d22de9cd
+## Celle qu'on n'abandonne pas
+@@ 8c102f86
+Le nom vient cinq fois dans le texte hébreu. ==Les cinq fois, [[ʾAdmāh]] est à côté.== Les deux villes vont ensemble, comme deux sœurs dont on ne dit jamais l'une sans l'autre.
+@@ 5c834e5f
+La dernière fois, c'est **YHWH** qui parle à son peuple : « *comment te rendrais-je semblable à [[ʾAdmāh]], te traiterais-je comme Tsəvoyīm ? Mon **lév** se retourne en moi* » (*Osée* 11:8).
+@@ e5e7a0ee
+Il prononce le nom de la ville détruite pour dire ==ce qu'il refuse de faire==. Une ruine devient ainsi le mot d'une tendresse.
+@@ ccd1c99f
+Son roi : [[Shèmʾévèř]]. Les autres villes : [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Bèlaʿ]].
+@@ ee41c711
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les cinq emplois du nom, ses trois graphies, et [[ʾAdmāh]] chaque fois à côté.
+@@ 40f95d64
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צְבֹיִים : une ville proche de [[Sedom|Sədom]], et les différentes manières de l'écrire et de la lire.
+@@ de59ad58
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 257-258 : *Genèse* 19 ne nomme que deux villes détruites, et *Osée* nomme les deux autres seules.
+@@ c7195ad0
+- [« Zeboiim », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/Z/zeboiim.html), sous la direction de James Orr : le lieu n'est pas retrouvé, et il ne faut pas le confondre avec la vallée de *1 Samuel* 13:18.
+@@ ae2cef51
+Tsevoʾyim
+@@ ed456f2c
+Le nom n'est écrit avec ses voyelles qu'une fois dans la *Genèse*, en 10:19 : וּצְבֹיִם. En 14:2 et 14:8, on n'en a que les consonnes, צביים. *Osée* 11:8 l'écrit avec un *ʾālèf* de plus : כִּצְבֹאיִם.
+@@@ fiche : Tsidon
+@@ a45b49df
+(*Tsīdon* / צִידֹן), c'est ==Sidon==, le vieux port de la côte, au nord de Tsoř, dans le Liban d'aujourd'hui.
+@@ 2a96eed4
+Son nom fait penser à *tsūd*, chasser, prendre du gibier ou du poisson. Un auteur latin, Justin, raconte que les Phéniciens l'avaient nommée ainsi à cause de ses poissons. D'autres pensent au nom d'un dieu. ==Rien n'est sûr.==
+@@ 16cd329d
+## L'aîné de Kənaʿan
+@@ cc947417
+« *Kənaʿan engendra Tsīdon, son premier-né* » (*Tsīdon bəkhořō* / צִידֹן בְּכֹרוֹ), *Genèse* 10:15. Une ville qui est un fils, et un fils aîné : c'est la façon dont la table dit ==le rang d'une cité==. Quelques versets plus loin, elle sert de borne : le pays de [[Kenaʿan|Kənaʿan]] commence à Tsīdon (*Genèse* 10:19).
+@@ a55a239e
+On disait même « les Tsīdonīm » pour tous les gens de cette côte. Ainsi le père de ʾĪzèvèl est appelé *mèlèkh* des Tsīdonīm (*1 Rois* 16:31).
+@@ f427bd7b
+## Leurs mains
+@@ 46bd189d
+On les connaît d'abord par leur travail. Homère, chez les Grecs, parle de robes richement brodées, l'ouvrage des femmes de Tsīdon, et d'une coupe d'argent faite par « *les Sidoniens, habiles artisans* », la plus belle du monde.
+@@ 8189dd61
+Shəlomoh dit la même chose à Ḥīřām, qui règne à Tsoř : « *personne chez nous ne sait couper le bois comme les Tsīdonīm* », *1 Rois* 5:20 (5:6). ==Le cèdre de la maison de **YHWH** est passé par leurs haches.== Il en va de même quand on la rebâtit, après l'exil (*Esdras* 3:7).
+@@ 5d2f6f4b
+## Leurs dieux
+@@ d116692b
+De la même côte vient autre chose. Shəlomoh, vieux, marche derrière ʿAshtořèth, l'**ʾĕlohīm** des Tsīdonīm (*1 Rois* 11:5). ʾAḥʾāv épouse ʾĪzèvèl et sert le Baʿal (*1 Rois* 16:31). *Ézéchiel* 28:22 reçoit une parole contre la ville : « *me voici contre toi, Tsīdon* ».
+@@ c536a8a3
+Et pourtant, quand la faim couvre le pays, c'est là que **YHWH** envoie [[ʾEliyyahu|ʾÉliyyāhū]], chez une veuve de Tsāřəfath, « *qui est à Tsīdon* » (*1 Rois* 17:9). C'est elle qui le nourrit.
+@@ 978c1f2f
+==Le texte garde tout cela ensemble== : le bois du Temple, les dieux qu'on y fait entrer, et le pain de la veuve.
+@@ c643c884
+Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père, [[Ḥet|Ḥéth]] son frère. Les autres peuples sortis de Kənaʿan : [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Giřgāshī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
+@@ 2e0de0bf
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. La ville y paraît vingt-deux fois, ses habitants seize fois.
+@@ d1e0c7ff
+- [Homère, *Iliade*, chant 6](https://www.theoi.com/Text/HomerIliad6.html), vers 289-291, et [chant 23](https://www.theoi.com/Text/HomerIliad23.html), vers 740-745, traduction anglaise d'A. T. Murray : les robes et la coupe.
+@@ c651c92b
+- [Justin, *Abrégé des Histoires philippiques*, XVIII, 3](https://www.tertullian.org/fathers/justinus_04_books11to20.htm) : la ville nommée d'après le poisson.
+@@ 00c24eaa
+- [« Sidon », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sidon) : le verbe « chasser, pêcher », l'autre explication par un nom de dieu, et « Sidonien » dit pour tout Phénicien.
+@@@ fiche : Tsidqiyyah-de-la-maison-de-Yehoyaqim
+@@ d0af8524
+(*Tsidqiyyāh* / צִדְקִיָּה) veut dire « **YHWH** est justice » : ce qui est droit vient de lui.
+@@ 01b30676
+## « Son fils », mais de qui ?
+@@ 288958e7
+Le verset est très court : « *Les fils de Yəhōyāqīm : Yəkhonyāh son fils, Tsidqiyyāh son fils* » (*1 Chroniques* 3:16). Le second « son » peut renvoyer à [[Yehoyaqim|Yəhōyāqīm]], ou à Yəkhonyāh, qui est un autre nom du roi [[Yehoyakhin|Yəhōyākhīn]].
+@@ ebbd328a
+Le dernier roi de Yəhūdāh s'appelle aussi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Un livre en fait l'oncle de Yəhōyākhīn (*2 Rois* 24:17), un autre son frère (*2 Chroniques* 36:10). Si « frère » est exact, ce pourrait être lui. Sinon, c'est un prince dont on ne sait rien.
+@@@ fiche : Tsidqiyyah-nomme-apres-Neḥemyah
+@@ 3e12f9d8
+(*Tsidqiyyāh* / צִדְקִיָּה) veut dire « **YHWH** est justice ». Le mot hébreu, *tsèdèq*, dit ce qui est droit, à sa place. Yāh, à la fin, est une forme courte de **YHWH**.
+@@ ea429d6b
+## Le deuxième sceau
+@@ 88f6421d
+Le peuple de Yəřūshālayim écrit ce qu'il s'engage à faire. Plus de quatre-vingts noms sont sous le sceau. Le premier est [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur. ==Le deuxième est Tsidqiyyāh== (*Néhémie* 10:2 (10:1)).
+@@ 10061b3e
+Il devait donc compter dans la ville. Pourtant le texte ne donne ni son père, ni sa fonction. La liste continue avec des **kohănīm**, ceux qui servent au sanctuaire. Peut-être en était-il un. Le dernier **mèlèkh** de Yəhūdāh avait porté le même nom.
+@@@ fiche : Tsidqiyyahu-fils-de-Kenaʿanah
+@@ ce2843cb
+(*Tsidqiyyāhū* / צִדְקִיָּהוּ) — de **tsèdèq**, l'ordre juste, et de *-yahu*, **YHWH** : ==Yāh est mon **tsèdèq**==. Le nom est une déclaration : ce qui est droit, pour moi, c'est **YHWH**.
+@@ 9d65767e
+Le texte le nomme toujours par son père : *bén Kənaʿănāh* (*bèn Kənaʿănāh* / בֶּן כְּנַעֲנָה), ==quatre fois sur quatre==. Le livre des *Rois* l'écrit sous la forme courte, *Tsidqiyyāh* (צִדְקִיָּה), au premier verset où il paraît, et sous la forme longue au second — ==le même homme, dans le même chapitre== (*1 Rois* 22:11 et 22:24).
+@@ c870b833
+## Les cornes de fer
+@@ f78ddf04
+À la porte de [[Shomron|Shoməřōn]], sur l'aire, deux rois sont assis chacun sur son trône, vêtus de leurs habits : [[ʾAḥʾāv]] de Yisřāʾél et [[Yehoshafat|Yəhōshāfāt]] de Yəhūdāh. Quatre cents **nəvīʾīm** prophétisent devant eux : monte à Řāmoth [[Gilʿād]], **ʾĂdonāy** la livrera dans la main du roi (*1 Rois* 22:6, 10).
+@@ 7ecf116e
+Tsidqiyyāhū, fils de Kənaʿănāh, s'est fait ==des cornes de fer==. Et il dit : « *Ainsi parle **YHWH** : avec celles-ci tu encorneras ʾĂřām jusqu'à en finir* » (22:11). *Encorner* : le verbe est *naggāḥ* (*tənaggaḥ* / תְּנַגַּח). C'est, sous une autre forme, le verbe du bœuf qui frappe de la corne, dans le droit de la Torah (*Exode* 21:28). *En finir* : **kālāh**, mener à son terme. Le geste est un signe, et la phrase porte le nom de **YHWH**.
+@@ 7d6da504
+Juste après, les autres changent de mot. Les quatre cents disaient **ʾĂdonāy** (22:6) ; après ses cornes, ==tous disent **YHWH**== : monte, et réussis, **YHWH** la livrera (22:12).
+@@ 8e18f0a1
+## La joue de Mīkhāyhū
+@@ 01919229
+[[Yehoshafat|Yəhōshāfāt]] demande s'il n'y a pas ici encore un **nāvīʾ** de **YHWH**. On va chercher [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. Il a vu **YHWH** assis sur son trône, toute l'armée des **shāmayim** debout à sa droite et à sa gauche (22:19) ; une **řūaḥ** s'est avancée pour être ==une **řūaḥ** de mensonge dans la bouche de tous ses **nəvīʾīm**== (22:21-22).
+@@ 98720f9c
+Alors Tsidqiyyāhū s'approche et le frappe sur la joue : « *Par où la* **Řūaḥ** *de* **YHWH** *est-elle passée de moi pour te parler ?* » (22:24). Sa question suppose qu'il croit l'avoir reçue. ==Le texte ne dit pas s'il mentait.== Il lui laisse la réponse de Mīkhāyhū : tu le verras, le jour où tu iras de chambre en chambre pour te cacher (22:25).
+@@ e46c6365
+Le combat a lieu, et [[ʾAḥʾāv]] y meurt, frappé d'une flèche tirée sans viser (22:34-37). De Tsidqiyyāhū, ==plus un mot==. On ne sait pas s'il a dû se cacher de chambre en chambre : la parole de Mīkhāyhū sur lui reste sans accomplissement raconté, et l'ONT ne le comble pas.
+@@ 8e663607
+Le même **shém**, porté par un autre : [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] — le dernier roi de [[Yehudah|Yəhūdāh]], deux siècles et demi plus tard, qui interroge [[Yirmeyahu|Yiřməyāhū]] à couvert.
+@@ aa69fc6a
+Un autre encore : Tsidqiyyāhū fils de Maʿăséyāh, qui prophétise ==du mensonge au nom de **YHWH**== parmi les exilés de [[Bāvèl]]. Le roi de Bāvèl le fait rôtir au feu, et son nom devient une malédiction qu'on se dit entre exilés : « *que **YHWH** te rende comme Tsidqiyyāhū et comme ʾAḥʾāv* ». Le verbe, *qālām*, « il les a rôtis », y sonne comme *qəlālāh*, la malédiction (*Jérémie* 29:21-22). Ce compagnon s'appelle ʾAḥʾāv, fils de Qōlāyāh : ==les deux noms de *1 Rois* 22 reviennent ensemble==, et le texte ne le relève pas.
+@@ c927bfeb
+À la cour d'ʾAḥʾāv : [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], [[ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]]. L'ennemi annoncé : [[ʾĂřām]].
+@@ 5556e370
+Ce que le nom déclare : **tsèdèq**. Ce qu'il promet aux cornes : **kālāh**.
+@@ e70b4986
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *1 Rois* 22:1-37 et *2 Chroniques* 18, qui raconte la même scène. *Jérémie* 29:21-23 pour l'autre Tsidqiyyāhū.
+@@ 059655f0
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צִדְקִיָּהוּ : le sens du nom, et la liste de ceux qui l'ont porté.
+@@ f6e3a08a
+Les dictionnaires rangent ce nom sous le numéro 6667, celui de Tsidqiyyāhū fils de Yoʾshiyyāhū : le roi y paraît plus de cinquante fois, le fils de Kənaʿănāh quatre. La forme longue est retenue ici ; elle porte trois de ses quatre emplois.
+@@@ fiche : Tsidqiyyahu-fils-de-Maʿaseyah
+@@ 3577078a
+(*Tsidqiyyāhū* / צִדְקִיָּהוּ) veut dire « ma justice est **YHWH** ». Le mot hébreu, *tsèdèq*, dit ce qui est droit, ce qui est à sa place.
+@@ 1d625e4c
+## Ce qu'il fait à Bāvèl
+@@ 49952511
+Les exilés sont loin de chez eux et cherchent des paroles qui rassurent. Tsidqiyyāhū leur en donne, avec [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]]. Il dit parler au nom de **YHWH**.
+@@ 8a21504d
+La lettre de [[Yirmeyahu|Yiřməyāhū]] les démasque tous les deux. **YHWH** dit d'eux : ils ont parlé en mon nom sans que je leur aie rien commandé, et ils ont pris les femmes des autres. « *C'est moi qui le sais, et j'en suis témoin* » (*Jérémie* 29:23).
+@@ b9973de9
+Le **mèlèkh** de Bāvèl les fera rôtir au feu. La lettre annonce que leur mort deviendra un dicton chez les exilés. Quand on voudra souhaiter un malheur, on dira : que **YHWH** te traite comme Tsidqiyyāhū et ʾAḥʾāv (*Jérémie* 29:22).
+@@@ fiche : Tsidqiyyahu-fils-de-Yoʾshiyyahu
+@@ 6e6537c4
+==Ce n'est pas le nom de sa naissance.== Il s'appelait Mattanyāh (*Mattanyāh* / מַתַּנְיָה), ==don de Yāh==. Le roi de [[Bāvèl]] le fait roi à la place de son neveu Yəhōyākhīn, ==et change son nom== en Tsidqiyyāhū (*2 Rois* 24:17). *2 Chroniques* 36:10 le dit « frère » de Yəhōyākhīn, là où le livre des Rois le dit son oncle. C'est le vainqueur qui lui donne un nom disant *Yāh est mon tsèdèq*.
+@@ f5961888
+Son frère avait reçu le sien de la même main étrangère : [[Pařʿoh]] avait fait d'ʾÈlyāqīm [[Yehoyaqim|Yəhōyāqīm]] (*2 Rois* 23:34). Deux fils de [[Yoʾshiyyāhū]], ==deux noms posés par un maître==.
+@@ d65a68c5
+Le texte l'écrit parfois sous la forme courte, *Tsidqiyyāh* (צִדְקִיָּה) — ainsi en *Jérémie* 28:1.
+@@ c89535d7
+## Le dernier roi de Yəhūdāh
+@@ cd915d84
+Il a vingt et un ans quand il commence à régner, et il règne onze ans à [[Yerushalayim|Yəřūshālayim]] (*2 Rois* 24:18). Il est le dernier fils de [[Yoʾshiyyāhū]] à porter la couronne, et le dernier roi de [[Yehudah|Yəhūdāh]].
+@@ 5426dd80
+Il fait une **bəřīth** avec tout le peuple de Yəřūshālayim : chacun renverra libre son serviteur et sa **shifḥāh**, l'hébreu et l'hébreue. Ils renvoient — ==puis ils reviennent, et reprennent== ceux qu'ils avaient libérés (*Jérémie* 34:8-11).
+@@ 89a286b4
+Le verbe est *kāřath*, couper, et le rite le dit : on a coupé un veau en deux, ==et l'on est passé entre ses morceaux== (34:18-19). C'est le geste de *Bə-řéʾshīth* 15, où **YHWH** seul passait entre les morceaux pendant qu'[[ʾAvřām]] dormait. Ici ce sont les hommes qui y passent — ==et ce sont eux qui défont la **bəřīth**==.
+@@ 43b2afed
+## Le roi qui demande à couvert
+@@ 5002c391
+Quatre fois il fait demander [[Yirmeyahu|Yiřməyāhū]]. Deux fois par des envoyés, dont le **kohén** [[Tsefanyah|Tsəfanyāh]] : *peut-être **YHWH** fera-t-il pour nous selon tous ses prodiges* (*Jérémie* 21:1-2) ; *prie pour nous* (37:3).
+@@ 718e5be2
+Puis il le fait chercher dans la maison-citerne où on l'a jeté, et l'interroge chez lui, ==dans le **séthèř**==, à couvert : « *Y a-t-il un* **Dāvāř** *de la part de* **YHWH** *?* » — « *Il y en a un : tu seras livré dans la main du roi de Bāvèl* » (37:17). Il le fait garder dans la cour de la garde, et lui donne chaque jour ==un pain de la rue des boulangers==, tant qu'il reste du pain dans la ville (37:21).
+@@ 0e775953
+Quand les *sāřīm* réclament la mort du **nāvīʾ**, il répond : « *Le voici entre vos mains, car le roi ne peut rien contre vous* » (38:5). On descend Yiřməyāhū dans une citerne sans eau, et il s'enfonce dans la boue.
+@@ 0646e41c
+La dernière fois, il le fait venir à la troisième entrée de la maison de **YHWH**, et lui jure ==dans le **séthèř**== de ne pas le livrer. Yiřməyāhū lui dit : sors vers les chefs du roi de Bāvèl, et tu vivras, et la ville ne sera pas brûlée. Le roi répond par une phrase que le texte lui laisse entière : « *J'ai peur des Yəhūdīm qui sont passés aux Kasdīm : qu'on ne me livre entre leurs mains* » (38:17-19). Et il conclut : « *Que personne ne sache rien de ces paroles* » (38:24).
+@@ 0cf827fa
+*2 Chroniques* dit la même chose d'un trait : ==il ne s'est pas courbé devant Yiřməyāhū le **nāvīʾ**== (*2 Chroniques* 36:12).
+@@ f4f6dc35
+## La dernière chose qu'il voit
+@@ 0fd6edee
+La neuvième année, l'armée de Bāvèl campe devant [[Yerushalayim|Yəřūshālayim]]. La onzième, la faim tient la ville, et le mur est percé (*2 Rois* 25:1-4). Il fuit de nuit, par la porte entre les deux murs, près du jardin du roi. On le rattrape dans les plaines de [[Yeriḥo|Yəřīḥō]], et son armée se disperse loin de lui. On l'amène au roi de Bāvèl, à Řivlāh, ==et l'on prononce sur lui le **mishpāt**== (25:4-6).
+@@ 4ed07c0b
+On égorge ses fils sous ses yeux, puis on lui crève les yeux ; on l'emmène à Bāvèl lié de chaînes de bronze (25:7). ==La dernière chose qu'il voit est la fin de sa maison.== On le met dans une maison de garde jusqu'au jour de sa mort (*Jérémie* 52:11).
+@@ 0bc38625
+## Le nom retourné
+@@ 5d415615
+Yiřməyāhū annonce un roi à venir, un germe juste suscité à [[Dāwid]], qui exercera ==le **mishpāt** et la **tsədāqāh**== dans l'**ʾèřèts** ; et voici le nom dont on l'appellera : ==**YHWH** *tsidqénū* — **YHWH** notre **tsèdèq**== (*Jérémie* 23:5-6). Ce sont les deux mots de son nom, dans l'autre ordre. Beaucoup de lecteurs y entendent ce roi-là, retourné ; ==le texte ne le dit pas==.
+@@ 07a3bc05
+Le même **shém**, porté par un autre : [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] — le **nāvīʾ** des cornes de fer, à la cour d'[[ʾAḥʾāv]], deux siècles et demi plus tôt. D'autres le portent encore : un fils de Maʿăséyāh, que Yiřməyāhū accuse de parler faussement au nom de **YHWH**, et que le roi de Bāvèl fait brûler (*Jérémie* 29:21-22) ; un des *sāřīm*, fils de Ḥănanyāhū (36:12) ; un descendant de Yəhōyāqīm (*1 Chroniques* 3:16) ; et un signataire du pacte du retour (*Néhémie* 10:2 (10:1)).
+@@ d1224a20
+Sa maison : [[Yoʾshiyyāhū]] son père, [[Yehoyaqim|Yəhōyāqīm]] son frère, [[Dāwid]] son ancêtre.
+@@ 7862a65b
+Au temps de son règne : [[Yirmeyahu|Yiřməyāhū]], qu'il interroge à couvert ; [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], qui brise le joug la quatrième année ; [[Tsefanyah|Tsəfanyāh]], par qui il fait demander ; [[Nevukhadnettsar|Nəvūkhadnètstsař]], qui le nomme et qui l'aveugle.
+@@ b645674c
+Un autre nom posé par Bāvèl : celui de [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]]. À l'un, Bāvèl donne un nom qui dit *Yāh* ; à l'autre, elle en retire un. Le texte ne rapproche pas les deux.
+@@ 90a46f4e
+Ce que le nom déclare : **tsèdèq**.
+@@ 9eb7ea60
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 63 fois, sous ses deux formes et pour tous ses porteurs. Le roi en a plus de cinquante, presque toutes dans Jérémie.
+@@ ab7114cf
+- [La chronique de Nabuchodonosor](https://en.wikipedia.org/wiki/Nebuchadnezzar_Chronicle), tablette babylonienne du British Museum (BM 21946), citée en traduction. En 597, le roi de Babylone prend « la ville de Juda », capture son roi, et y installe « un roi de son choix ». La tablette ne dit pas son nom ; c'est ce roi-ci. [La présentation de Livius](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/) donne la date et les éditions.
+@@ a20967b3
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zedekiah), 2e éd., 2007, à l'article « Zedekiah », pour la suite du règne : l'alliance avec l'Égypte, le siège, la prise de la ville en 587 ou 586.
+@@ 8d143469
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צִדְקִיָּהוּ. Ils séparent cinq porteurs du nom, et jugent que celui de 1 Chroniques 3:16 est sans doute une note ajoutée.
+@@ 65745eec
+Le même numéro porte la forme courte, *Tsidqiyyāh* (צִדְקִיָּה), et tous les hommes de ce nom. Le roi y paraît plus de cinquante fois.
+@@@ fiche : Tsidqiyyahu-fils-de-Ḥananyahu
+@@ 9ac5ebb0
+(*Tsidqiyyāhū* / צִדְקִיָּהוּ) veut dire « ma justice est **YHWH** ».
+@@ 8538a4ba
+Un jour de jeûne, Tsidqiyyāhū siège au palais avec les autres **sāřīm**, les hauts responsables. [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] entre et leur répète ce que [[Barukh|Bāřūkh]] vient de lire (*Jérémie* 36:12).
+@@ e6839393
+Ils font venir le lecteur et son rouleau, et ils prennent peur. Ensuite, trois d'entre eux supplient le **mèlèkh** de ne pas le brûler. Le nom de Tsidqiyyāhū n'est pas dans cette liste. Le futur **mèlèkh** de Yəhūdāh portera le même nom, mais c'est un autre homme.
+@@@ fiche : Tsifyon
+@@ a399333d
+(*Tsifyōn* / צִפְיוֹן). Le nom veut peut-être dire « regard », celui du guetteur qui observe au loin.
+@@ d45ad905
+## L'aîné de Gād
+@@ 9c148a9f
+Tsifyōn est nommé le premier des sept fils de [[Gad-fils-de-Yaʿaqov|Gād]], dans la liste de la famille qui descend à Mitsřayim (*Genèse* 46:16).
+@@ f5896ca7
+Au bord du Yařdén, le premier clan de Gād s'appelle « *le clan du Tsəfōnī* », et son ancêtre Tsəfōn (*Nombres* 26:15). C'est sans doute le même homme. En hébreu, une seule petite lettre sépare Tsifyōn de Tsəfōn.
+@@@ fiche : Tsillah
+@@ 0d8e35ae
+*Tsillāh* (*Tsillāh* / צִלָּה) fait entendre *tsél* (*tsél* / צֵל), ==l'ombre==.
+@@ 55595525
+Pense à midi, en plein été, sans un arbre. L'ombre, dans ce pays, ce n'est pas la tristesse. ==C'est l'abri.== Quand [[Lōt]] défend ses hôtes, il dit qu'ils sont venus « *à l'ombre de mon toit* » (*Genèse* 19:8). Et un psaume dit au voyageur : « **YHWH** *est ton ombre* » (*Psaumes* 121:5).
+@@ 0f341fa8
+## La seconde ʾishshāh
+@@ 0339b66c
+[[Lamekh-fils-de-Metoushael|Lèmèkh]] a deux **nāshīm**, [[ʿĀdāh]] et Tsillāh. La première est la mère de ceux qui vivent sous la tente et de ceux qui font de la musique. Voici les enfants de la seconde :
+@@ e09b91eb
+> « *Tsillāh, elle aussi, enfanta : [[Tūval-Qayin]], qui forge tout outil de bronze et de fer. Et la sœur de [[Tūval-Qayin]] était [[Naʿămāh]].* » (*Genèse* 4:22)
+@@ ef725253
+==Celle dont le nom dit l'abri est la mère du premier forgeron.== C'est l'ONT qui rapproche les deux. Le texte ne le fait pas, mais les deux mots sont là, dans la même phrase.
+@@ 9ffb1bac
+## Ce qu'elle entend
+@@ f7d506a5
+Le verset suivant, leur mari prend la parole, et il s'adresse à elles :
+@@ d40556c9
+> « [[ʿĀdāh]] *et Tsillāh, écoutez ma voix.* » (*Genèse* 4:23)
+@@ f3b56da7
+Il a tué un homme pour une blessure, un jeune pour une meurtrissure. C'est à deux femmes qu'il le dit, celle dont le nom évoque la parure et celle dont le nom évoque l'abri. On ne sait rien d'elles après ce chant.
+@@ 15403546
+Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]], [[ʿĀdāh]], et ses enfants [[Tūval-Qayin]] et [[Naʿămāh]].
+@@ fc4ae5de
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trois fois, *Genèse* 4:19, 4:22 et 4:23.
+@@ a10570c3
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, page 118, qui rattache le nom à *tsél*, l'ombre, et le met en face de celui d'ʿĀdāh.
+@@ 6534e3d1
+- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2), où un sage l'explique déjà par l'ombre : elle se tenait à l'ombre de son mari.
+@@@ fiche : Tsilletay-chef-de-mille-de-Menashsheh
+@@ 6735bbcc
+(*Tsilləthay* / צִלְּתַי) se rattache peut-être à *tsél*, l'ombre, celle où l'on s'abrite du soleil.
+@@ adda3bf1
+## Changer de camp
+@@ dde73162
+Tsilləthay ferme la liste des sept chefs de Mənashshèh qui passent à [[Dawid|Dāwid]] (*1 Chroniques* 12:21 (12:20)). Le moment compte. Shāʾūl est encore **mèlèkh**, roi, et il va livrer bataille aux Pəlishtīm. Tsilləthay commande mille hommes, et il choisit l'autre camp. Le livre dit de ces chefs qu'ils étaient « *tous des **gibbōřīm** vaillants* », des combattants puissants (*1 Chroniques* 12:22 (12:21)). D'autres arrivent ensuite chaque jour, jusqu'à former un grand camp.
+@@@ fiche : Tsilletay-fils-de-Shimʿi
+@@ 59d51879
+(*Tsilləthay* / צִלְּתַי). Le nom vient de *tsél*, « l'ombre ». Dans un pays de grand soleil, l'ombre protège.
+@@ 8aabee2e
+## Le cinquième de neuf frères
+@@ 012e6e5a
+Tsilləthay est un fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]], de la tribu de Binyāmin (*1 Chroniques* 8:20). Sa famille est une de celles qui habitent Yəřūshālayim (*1 Chroniques* 8:28).
+@@ 02666224
+[[Tsilletay-chef-de-mille-de-Menashsheh|L'autre Tsilləthay]] est de la tribu de Mənashshèh. C'est un chef de mille hommes. Il quitte les siens pour rejoindre Dāwid, quand celui-ci retourne à Tsīqəlag (*1 Chroniques* 12:21 (12:20)).
+@@@ fiche : Tsippor
+@@ bfa5d9c5
+(*Tsippōř* / צִפּוֹר). Le nom veut dire « oiseau », peut-être « moineau ». C'est le même mot que dans le nom de Tsippořāh, la **ʾishshāh** de Moshèh.
+@@ d092e6e1
+## Le père d'un homme qui a peur
+@@ fc4c5081
+Son fils [[Balaq|Bālāq]] est **mèlèkh** de Mōʾāv : il règne sur ce pays. Il voit le peuple de Yisřāʾél camper près de chez lui, et il a peur. Cette foule, dit-on à Mōʾāv, va tout brouter autour de nous, « *comme le bœuf broute l'herbe des champs* » (*Nombres* 22:4).
+@@ 24c5d0d8
+Bālāq fait alors chercher au loin [[Bilʿam|Bilʿām]], pour qu'il maudisse ce peuple. Ses messagers parlent au nom de « *Bālāq, fils de Tsippōř* » (*Nombres* 22:16).
+@@ 0a69db89
+De Tsippōř lui-même, on ne sait rien. Le texte ne dit pas s'il avait régné avant son fils.
+@@ 12ee95c5
+## Un nom pour s'adresser au fils
+@@ 42551d6d
+Bilʿām vient, mais il ne peut que bénir. Il commence l'un de ses poèmes ainsi : « *Lève-toi, Bālāq, et écoute ; prête-moi l'oreille, fils de Tsippōř* » (*Nombres* 23:18).
+@@ e3d1d62d
+Le nom revient encore deux fois, longtemps après. Yəhōshuaʿ rappelle au peuple ce que Bālāq a voulu lui faire (*Josué* 24:9). Yiftāḥ demande à un **mèlèkh** ennemi s'il vaut mieux que Bālāq, fils de Tsippōř (*Juges* 11:25).
+@@@ fiche : Tsipporah
+@@ 092eae72
+(*Tsippořāh* / צִפֹּרָה). Le nom veut dire « oiseau ».
+@@ 15d698ad
+## Au puits de Midyān
+@@ 49770e41
+Le **kohén** de Midyān a sept filles. Elles puisent de l'eau pour leur troupeau quand des bergers les chassent. Un étranger prend leur défense et fait boire les bêtes : c'est [[Mosheh|Moshèh]], en fuite. Leur père l'invite à manger, puis lui donne Tsippořāh, l'une de ses filles (*Exode* 2:21). Un fils naît, [[Gereshom-fils-de-Mosheh|Géřəshom]].
+@@ 4f97281f
+## La nuit sur la route
+@@ b2094454
+Moshèh repart pour Mitsřayim avec elle et leurs fils, montés sur l'âne. À l'étape de la nuit, « *et **YHWH** le rencontra et chercha à le faire mourir* » (*Exode* 4:24). Le texte ne dit ni pourquoi, ni s'il parle de Moshèh ou de l'enfant.
+@@ 1d3e7bca
+==Tsippořāh prend un silex et coupe le prépuce de son fils.== Elle en touche des pieds, sans qu'on sache lesquels, et elle dit : « *Tu es pour moi un époux de sang* » (*Exode* 4:25). Alors **YHWH** le laisse. Personne n'explique cette parole, sinon qu'elle parle de la circoncision.
+@@ 8cce7fe1
+Plus tard, on apprend que Moshèh l'avait renvoyée. Quand ? Le récit ne le raconte pas. Après la sortie de Mitsřayim, son père [[Yitro|Yithřō]] la ramène au désert avec ses deux fils (*Exode* 18:2-5).
+@@@ fiche : Tsivaʾ
+@@ 8cbe030f
+(*Tsīvāʾ* / צִיבָא). On ne sait pas ce que ce nom veut dire.
+@@ a1c08436
+## « Es-tu Tsīvāʾ ? »
+@@ c1f671a8
+[[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh**, est mort avec ses fils. [[Dawid|Dāwid]] règne à sa place. Il cherche s'il reste quelqu'un de cette famille. Il veut lui montrer du **ḥèsèd**, une bonté fidèle, à cause de son ami Yəhōnāthān.
+@@ 3860917c
+On lui amène Tsīvāʾ, un ancien serviteur de la maison. « *Es-tu Tsīvāʾ ?* » demande Dāwid. « *Ton serviteur* », répond-il (*2 Samuel* 9:2). Oui, dit-il, Yəhōnāthān a encore un fils, blessé aux deux pieds. Il sait même où il habite.
+@@ af0b80a0
+## Un domaine à cultiver
+@@ 6b163657
+Ce fils s'appelle [[Mefivoshet|Məfīvoshèth]]. Dāwid lui rend toutes les terres de Shāʾūl et l'invite à manger chaque jour à sa table.
+@@ d48b12c2
+Tsīvāʾ reçoit l'ordre de cultiver ces terres pour lui, avec ses quinze fils et ses vingt serviteurs (*2 Samuel* 9:10). Il accepte. Il avait une grande maison et ses propres hommes ; le voilà, avec tous les siens, au service de Məfīvoshèth.
+@@ fc6461db
+## Deux ânes sur la route
+@@ 809d496c
+Des années passent. ʾAvshālōm se soulève contre Dāwid, son père, qui doit fuir Yəřūshālayim. Un peu après le sommet de la colline, Tsīvāʾ l'attend. Il amène deux ânes sellés, deux cents pains, cent gâteaux de raisins secs, cent fruits d'été et une outre de vin (*2 Samuel* 16:1).
+@@ 6ab1b29b
+Dāwid demande où est son maître. Resté en ville, répond Tsīvāʾ : il espère qu'on lui rendra « *la royauté de mon père* » (*2 Samuel* 16:3). Dāwid le croit. Sur-le-champ, il lui donne tout ce qui appartenait à Məfīvoshèth.
+@@ 7ece81e6
+## L'autre version
+@@ 6a2f252d
+La révolte échoue et Dāwid revient. Tsīvāʾ se précipite au Yařdén avec ses fils et ses serviteurs pour aider au passage (*2 Samuel* 19:18 (19:17)).
+@@ 33e0705c
+Puis Məfīvoshèth se présente. Il n'a lavé ni ses pieds ni ses vêtements depuis le départ de Dāwid. « *Mon serviteur m'a trompé* », dit-il (*2 Samuel* 19:27 (19:26)). Il voulait seller un âne et partir, car il ne peut pas marcher. Tsīvāʾ l'aurait laissé là et calomnié.
+@@ 4387cdb5
+==Qui dit vrai ? Le récit ne le tranche pas, et Dāwid non plus.== Il coupe court : « *toi et Tsīvāʾ, vous partagerez les champs* » (*2 Samuel* 19:30 (19:29)). « *Qu'il prenne même tout* », répond Məfīvoshèth, puisque le **mèlèkh** est rentré en **shālōm** (*2 Samuel* 19:31 (19:30)). On n'entend plus parler de Tsīvāʾ.
+@@@ fiche : Tsivyah
+@@ 9f75bb51
+(*Tsivyāh* / צִבְיָה). Le nom veut dire « gazelle ».
+@@ 5e232653
+## La mère de l'enfant roi
+@@ 81e805b3
+Tsivyāh vient de Bəʾéř Shèvaʿ, la ville du désert, tout au midi de Yəhūdāh. Elle est la mère de [[Yoʾash|Yōʾāsh]], qui devient **mèlèkh** à sept ans (*2 Rois* 12:1-2 (11:21-12:1)). Son règne dure quarante ans.
+@@ f61fb759
+Avant cela, l'enfant a passé six années caché. Sa grand-mère faisait tuer toute la famille royale, et c'est sa tante qui l'a sauvé, avec sa nourrice. Pendant cette fuite, le texte ne parle pas de Tsivyāh. On ne sait pas si elle vivait encore. Son nom n'apparaît qu'au début du règne, ici et en *2 Chroniques* 24:1.
+@@@ fiche : Tsivyaʾ
+@@ 5f277c58
+(*Tsivyāʾ* / צִבְיָא). Le nom ressemble à *tsəviyyāh*, « la gazelle ».
+@@ 06f92817
+## Un nom de gazelle pour un homme
+@@ 6979a299
+Une femme de Bəʾéř Shèvaʿ porte presque le même nom, Tsivyāh. Elle est la mère du roi Yəhōʾāsh (*2 Rois* 12:2 (12:1)). Ici, c'est un homme. Il est le deuxième fils de [[Ḥodesh|Ḥodèsh]], après [[Yovav-fils-de-Shaḥarayim|Yōvāv]], et il naît dans la campagne de Mōʾāv (*1 Chroniques* 8:9). Avec ses frères, il est compté parmi les chefs de famille de la tribu de Binyāmin. C'est tout ce qu'on sait de lui.
+@@@ fiche : Tsivʿon
+@@ 77ea48c6
+(*Tsivʿōn* / צִבְעוֹן). « Hyène ».
+@@ 9e32251f
+## Le grand-père d'une épouse
+@@ 18267534
+Tsivʿōn est nommé parce que sa petite-fille [[ʾOholivamah|ʾOhŏlīvāmāh]] épouse [[ʾEdom|ʿÉsāw]] (*Genèse* 36:2). Il a des ânes, que son fils [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]] mène paître au désert (*Genèse* 36:24).
+@@ ead33a38
+De quel peuple est-il ? Un verset l'appelle [[Ḥiwwi|Ḥiwwī]] (*Genèse* 36:2). Un peu plus loin, Tsivʿōn est un fils de [[Seʿir|Séʿīř]], un Ḥořī, et l'un des chefs de la montagne (*Genèse* 36:20 ; 36:29). Les deux mots se ressemblent beaucoup en hébreu. Le texte garde les deux.
+@@@ fiche : Tsiyyon
+@@ 744ff402
+(*Tsiyyōn* / צִיּוֹן), que le français appelle Sion. Le sens du nom est ==incertain==, et l'ONT ne tranche pas. On le rapproche de *tsiyyāh* (צִיָּה), la terre sèche ; ou de *tsiyyūn* (צִיּוּן), ==le repère dressé sur une route== (*Jérémie* 31:21) ; ou d'une racine qui dirait la forteresse. Aucune lecture ne s'impose.
+@@ ecb9cb58
+Au commencement, c'est ==une forteresse et rien de plus==. *2 Samuel* 5:7 : « [[Dāwid]] *prit la* mətsūdāh *de Tsiyyōn, c'est la ville de Dāwid* ». Un éperon de roche, au midi de la hauteur où se dressera le Bayith, tenu par les [[Yevousi|Yəvūsī]] jusqu'à ce jour-là.
+@@ df7f1a8f
+Quand le Bayith est bâti, le nom ne va pas encore jusqu'à lui : on fait ==monter== l'arche « *de la ville de Dāwid, c'est Tsiyyōn* » (*1 Rois* 8:1).
+@@ 8da137fd
+Puis le nom ==monte et s'élargit==. Il passe de l'éperon à la colline du Bayith, puis à la ville entière, puis à ses habitants : *bath Tsiyyōn*, ==la fille de Tsiyyōn==, c'est la ville quand on lui parle comme à quelqu'un.
+@@ 57734d06
+Le texte dit pourquoi ce lieu compte : « **YHWH** *a choisi Tsiyyōn, il l'a désirée pour y siéger* » (*Psaumes* 132:13). Et ce qui en sort : « *de Tsiyyōn sortira la* tōřāh, *et le* **dāvāř** *de* **YHWH** *de* [[Yerushalayim|Yəřūshālayim]] » (*Ésaïe* 2:3, repris mot pour mot en *Michée* 4:2).
+@@ 4187922c
+### Une montagne au septentrion qui n'y est pas
+@@ 6dc26cb8
+*Psaumes* 48:3 (48:2) appelle Tsiyyōn *yařkəthé tsāfōn*, « *les confins du septentrion* ». Or Tsiyyōn n'est pas aux confins du septentrion : c'est une colline de [[Yehudah|Yəhūdāh]].
+@@ 89940707
+À Ougarit, sur la côte de Syrie, *Tsāfōn* est le nom d'une montagne. C'est là que siège [[Baʿal]]. *Ésaïe* 14:13 connaît ce sens : un **mèlèkh** qui veut s'asseoir plus haut que les étoiles y nomme la montagne de l'assemblée, « *aux confins du* tsāfōn ». Ce sont les mots du psaume.
+@@ 3521db01
+Le psaume prend donc ==le nom de la montagne du dieu voisin==, et il le donne au lieu où siège **YHWH**. Il ne le commente pas.
+@@ ad46d81c
+### Le nom qu'on chante loin d'elle
+@@ e1bbdef1
+Le nom n'est ==pas une seule fois dans la Torah==. Il vit dans les psaumes, chez les **nəvīʾīm** — quarante-six fois chez [[Yeshaʿyahu|Yəshaʿyāhū]] — et dans les *Lamentations*, où il revient quinze fois sur une ville en ruine.
+@@ 57f5c96b
+Et il survit à l'exil comme un chant qu'on refuse : « *au bord des fleuves de* [[Bāvèl]]… *nous pleurions en nous souvenant de Tsiyyōn* ». Les vainqueurs demandent : « *chantez-nous un des chants de Tsiyyōn* » (*Psaumes* 137:1-3).
+@@ a2856486
+Les Bəsōřōth reprennent *Zacharie* 9:9 quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre dans la ville monté sur un ânon : « *ne crains pas, fille de Tsiyyōn, voici ton* **mèlèkh** » (*Jean* 12:15). Et le *Maḥăzéh Yōḥānān* montre l'agneau ==debout sur le mont Tsiyyōn== (*Apocalypse* 14:1).
+@@ 7929acc6
+La ville dont elle est le cœur : [[Yerushalayim|Yəřūshālayim]]. L'autre hauteur de la ville : [[Mořiyyāh]].
+@@ 9d0c0c60
+Celui qui la prend : [[Dāwid]]. Ceux qui la tenaient : les [[Yevousi|Yəvūsī]].
+@@ ee5099b7
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y est écrit 153 fois, dont 46 dans *Ésaïe*, 38 dans les *Psaumes* et 15 dans les *Lamentations*, et jamais dans la Torah.
+@@ c7e48733
+- [« Zion », *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zion) : la forteresse des Yəvūsī, puis le nom étendu à la colline, à la ville et au Bayith ; le sens reste incertain.
+@@ 586acb49
+- [Mark S. Smith, « Ancient Syria and the Bible »](https://eupt.uni-goettingen.de/assets/images-content/Smith_Ancient-Syria-and-the-Bible_Handout.pdf), université de Göttingen, pages 2 et 3 : la montagne *Tsāfōn* d'Ougarit, *Psaumes* 48:3 et *Ésaïe* 14:13.
+@@ aed93a06
+- [« Baal », *Encyclopedia of Religion*](https://www.encyclopedia.com/philosophy-and-religion/ancient-religions/ancient-religion/baal) : la demeure de Baʿal sur le mont Tsāfōn, aujourd'hui le Djebel el-Aqra.
+@@ 69438480
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010. *Jean* 12:15 et *Apocalypse* 14:1.
+@@@ fiche : Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour
+@@ 9d7d14fc
+(*Tsīḥāʾ* / צִיחָא) : on ne sait pas ce que ce nom veut dire.
+@@ 09be2586
+## En tête des serviteurs du temple
+@@ fa7d6e70
+Les *nəthīnīm*, les « donnés », sont attachés au temple pour aider les Ləwiyyim. Quand on compte ceux qui rentrent de Bāvèl, la famille de Tsīḥāʾ est la première nommée (*Esdras* 2:43 ; *Néhémie* 7:46). Plus tard, à Yəřūshālayim, ces serviteurs habitent la colline du ʿOfèl. Deux hommes sont à leur tête, et l'un s'appelle aussi [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] (*Néhémie* 11:21). Il est peut-être de la même famille, ou il en porte seulement le nom.
+@@@ fiche : Tsiḥaʾ-responsable-des-netinim
+@@ 929bb4df
+(*Tsīḥāʾ* / צִיחָא). On ne sait pas ce que ce nom veut dire.
+@@ 7e7fd712
+## À la tête des serviteurs du sanctuaire
+@@ daf87f76
+Les *nəthīnīm*, « les donnés », aident les Ləwiyyim dans la maison de Dieu. Au temps de Nəḥèmyāh, ils habitent ʿOfèl, tout près de la porte de l'Eau (*Néhémie* 3:26). Tsīḥāʾ et [[Gishpaʾ|Gishpāʾ]] les dirigent (*Néhémie* 11:21).
+@@ 9e965400
+Dans la liste des *nəthīnīm* revenus de Bāvèl, la première famille est celle des [[Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour|fils de Tsīḥāʾ]] (*Esdras* 2:43). Il en est peut-être le chef, désigné par le nom de sa famille. Le texte ne le précise pas.
+@@@ fiche : Tsofar
+@@ 5c92a80a
+(*Tsofař* / צֹפַר). On ne sait pas ce que ce nom veut dire. Il est Naʿămāthī, d'un lieu nommé Naʿămāh qu'on ne sait pas situer.
+@@ 223daef1
+## Le plus dur des trois
+@@ 9661c370
+Tsofař est le dernier nommé des trois amis qui viennent pleurer avec [[ʾIyyov|ʾIyyōv]] (*Job* 2:11). Il parle aussi le dernier, et sans douceur. ʾIyyōv se dit innocent ? Tsofař le traite de bavard. Il souhaite que Dieu lui réponde en personne. Et il ajoute : sache que Dieu « *oublie une part de ta faute* » (*Job* 11:6). Autrement dit, tu devrais souffrir davantage.
+@@ d005320f
+## Un discours qui manque
+@@ e4b9f6bc
+Sa seconde réponse est un tableau du méchant. Il monte jusqu'aux nuages, puis « *il s'envole comme un rêve, et on ne le trouve plus* » (*Job* 20:8).
+@@ 6e5e1504
+Les deux autres amis parlent trois fois. Tsofař ne parle que deux fois. Le texte n'explique pas ce silence : n'avait-il plus rien à dire, ou une page s'est-elle perdue ? Il revient seulement à la fin, avec [[ʾElifaz-le-Temani|ʾĔlīfaz]] et [[Bildad]], pour offrir ce que **YHWH** demande (*Job* 42:9).
+@@@ fiche : Tsofaḥ
+@@ b71a5d6d
+(*Tsōfaḥ* / צוֹפַח). On ne sait pas bien ce que ce nom veut dire.
+@@ 4657c786
+Tsōfaḥ est le premier fils de [[Ḥotam-fils-de-Ḥever|Ḥōthām]], que le verset appelle ici Hélèm (*1 Chroniques* 7:35). Il est de la tribu d'ʾĀshéř.
+@@ 2509e39e
+==Il a onze fils, plus que tous les autres pères de cette liste.== Il faut deux versets pour les écrire (*1 Chroniques* 7:36-37). Grâce à deux d'entre eux, [[Shuʿal|Shūʿāl]] et [[Yitran-fils-de-Tsofaḥ|Yithřān]], la famille semble continuer encore une génération.
+@@ ab4ac913
+Ses enfants : [[Suaḥ|Sūaḥ]], [[Ḥarnefer|Ḥařnèfèř]], [[Shuʿal|Shūʿāl]], [[Beri|Béřī]], [[Yimrah|Yimřāh]], [[Betser|Bètsèř]], [[Hod|Hōd]], [[Shammaʾ-fils-de-Tsofaḥ|Shammāʾ]], [[Shilshah|Shilshāh]], [[Yitran-fils-de-Tsofaḥ|Yithřān]] et [[Beʾeraʾ|Bəʾéřāʾ]].
+@@@ fiche : Tsor
+@@ 2d94e7ff
+*TSOŘ* — une seule syllabe.
+@@ 57ff085d
+(*Tsoř* / צֹר) — on y entend ==le rocher== : *tsoř* dit la pierre dure, et *tsūř* (צוּר), un mot tout proche, le roc. Le nom convient à la ville : une île de roche, à sept cents pas du rivage, un petit kilomètre, au midi de [[Tsīdon]]. Une ville de marchands et de marins, posée sur la mer. Alexandre dut bâtir une chaussée dans l'eau pour la prendre, et l'île tient depuis à la côte. *Josué* 19:29 l'appelle déjà « *la ville forte de Tsoř* ».
+@@ b4d33d1f
+## Les mains qui ont bâti la maison
+@@ 8927157b
+Le corpus la connaît d'abord comme ==alliée==. Ḥīřām, roi de Tsoř, envoie à [[Dāwid]] du cèdre, des charpentiers et des tailleurs de pierre (*2 Samuel* 5:11). Puis à [[Shelomoh|Shəlomoh]] les bois du [[Levanon|Ləvānōn]] pour la maison de **YHWH**, et les deux rois concluent une **bəřīth** (*1 Rois* 5:26 (5:12)).
+@@ 850a06bf
+Un autre Ḥīřām, fils d'une veuve et d'un père de Tsoř, coule le bronze des colonnes de la maison (*1 Rois* 7:13-14). ==La maison de **YHWH** porte le travail de Tsoř.==
+@@ fbcdf92a
+Ḥīřām appelle Shəlomoh « *mon frère* » (*1 Rois* 9:13). Bien plus tard, *Amos* 1:9 reprochera à Tsoř de ne pas s'être souvenue de « *la* **bəřīth** *des frères* ».
+@@ e050395b
+## La ville qui se disait achevée
+@@ 3a192424
+Puis vient le jugement, et il est long : *Ésaïe* 23, et trois chapitres d'*Ézéchiel*. [[Yeḥezqeʾl|Yəḥèzqéʾl]] la peint en navire : un bordage de cyprès, un mât de cèdre du Ləvānōn, une voile de lin brodé venu de [[Mitsřayim]], des rameurs des villes voisines. Elle se dit : « *je suis* **kālīl** *de beauté* » — ==achevée==. Le navire sombre au cœur des mers (*Ézéchiel* 27).
+@@ d0108c9f
+La ville qui s'appelle « rocher » sera raclée jusqu'à n'être plus ==qu'un roc nu==, une place où l'on étend les filets (*Ézéchiel* 26:4-5). Et *Zacharie* 9:3 fait sonner son nom : Tsoř s'est bâti un *mātsōř*, ==un rempart==.
+@@ d6fec02a
+## Le prince de Tsoř
+@@ 77b691c4
+*Ézéchiel* 28 s'adresse à celui qui la gouverne. Son **lév** s'est élevé, et il a dit : « *je suis* **ʾÉl** *; je siège au siège de* **ʾĔlohīm** *au cœur des mers* ». La réponse tient en une ligne : « *et toi, tu es* **ʾĀdām** *et non* **ʾÉl** » (*Ézéchiel* 28:2).
+@@ 1a087bd5
+Puis la complainte sur le roi de Tsoř lui dit des choses qu'on ne dit pas d'un homme : qu'il était en [[ʿÉdèn]], le jardin d'**ʾĔlohīm**, et « *tu étais un* **kəřūv** » (*Ézéchiel* 28:13-14). Les consonnes de ce dernier verset peuvent aussi se lire « *avec le* **kəřūv** », et la Septante l'a lu ainsi : « *je t'ai placé avec le keroub* ».
+@@ 790f05d2
+Le texte parle au roi d'une ville réelle, et lui prête une histoire qui remonte au Jardin. Il ne dit pas comment les deux tiennent ensemble. ==L'ONT ne le dit pas davantage.==
+@@ 6979ee3c
+## Au temps des Bəsōřōth
+@@ 3d3eae15
+La ville est toujours là au temps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des gens viennent de la région de Tsoř et de Tsīdon pour l'entendre (*Marc* 3:8). Il passe lui-même sur ce territoire, où une femme qui n'est pas de [[Yisřāʾél]] lui demande les miettes qui tombent de la table (*Marc* 7:24-30). Plus tard, un bateau décharge sa cargaison à Tsoř ; on y trouve des disciples, on reste sept jours, puis tous, ==femmes et enfants compris==, accompagnent les voyageurs hors de la ville et s'agenouillent sur le rivage pour prier (*Actes des apôtres* 21:3-6).
+@@ a7d5773a
+Sa voisine : [[Tsīdon]]. Ce qu'elle a fourni : les cèdres du [[Levanon|Ləvānōn]]. Celui qui l'a assiégée : [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Ses soldats venus de loin : [[Pāřas]]. Ce qu'elle se disait : **kālīl**.
+@@ 3978dbc0
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quarante-deux fois, dont quatorze dans *Ézéchiel* 26-29.
+@@ d2c08cf2
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צֹר. Le nom s'écrit de même en phénicien, et *Ṣurru* en assyrien, dès les lettres d'Amarna. Klein donne au mot commun *tsoř* le sens de « *rocher, silex* ».
+@@ 6d629755
+- [Pline l'Ancien, *Histoire naturelle*, V, 76](https://en.wikisource.org/wiki/Natural_History_%28Rackham,_Jones,_%26_Eichholz%29/Book_5) : l'île était séparée de la terre par un bras de mer très profond, large de sept cents pas. [Strabon, *Géographie*, XVI, 2, 23](https://www.gutenberg.org/ebooks/44886), raconte la chaussée d'Alexandre et les deux ports.
+@@ 8e413f52
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/EZK28.htm), *Ézéchiel* 28:14 : « *avec le keroub, je t'ai placé sur la montagne sainte de Dieu* ».
+@@@ fiche : Tsovevah
+@@ 5479e874
+(*Tsovévāh* / צֹבֵבָה). On ne sait pas ce que ce nom veut dire.
+@@ 96802d18
+## « *La Tsovévāh* »
+@@ 783596fd
+[[Qots|Qōts]], de la tribu de Yəhūdāh, a deux enfants : « *ʿĀnūv et la Tsovévāh* » (*1 Chroniques* 4:8). Le second nom porte un article, et il a une fin de nom féminin. Est-ce une fille, un homme, ou le nom d'une famille ? Le verset ne tranche pas. Son voisin [[ʿAnuv|ʿĀnūv]] a un nom sans article, comme en ont les hommes.
+@@@ fiche : Tsoʿar
+@@ 1064e791
+(*Tsoʿař* / צֹעַר), ==la petite==. On y entend *tsāʿař*, être peu de chose, et le texte joue sur le mot. « *Elle est petite* », dit [[Lōt]] en la montrant : *mitsʿāř*, de la même racine. « *C'est pourquoi on appela la ville Tsoʿař* » (*Genèse* 19:22).
+@@ 595ee709
+L'hébreu l'écrit de deux façons, צֹעַר et צוֹעַר, avec ou sans la lettre qui soutient la voyelle *o*. C'est le même nom. Avant cela, la ville s'appelait [[Bèlaʿ]] (*Genèse* 14:2).
+@@ 3fa4cd22
+## Une ville obtenue en discutant
+@@ 27c97051
+C'est l'aube, et le temps presse. On vient de tirer [[Lōt]] hors de [[Sedom|Sədom]]. Un ordre : « *sauve-toi vers la montagne !* » (*Genèse* 19:17).
+@@ ca74a134
+[[Lōt]] discute. La montagne est trop loin, dit-il, le malheur m'attrapera. Mais cette ville, là, est toute proche. Et il insiste : « *n'est-elle pas petite ?* » (*Genèse* 19:20). ==Il plaide pour une ville en disant qu'elle est presque rien.==
+@@ 4da4de08
+On la lui accorde. La ville ne sera pas renversée. On lui dit même : dépêche-toi, je ne peux rien faire tant que tu n'es pas arrivé (*Genèse* 19:22). Le soleil se lève quand il y entre.
+@@ 7c420b79
+Et puis il n'y reste pas. « *Il eut peur d'habiter à Tsoʿař* ». Il monte dans la montagne avec ses filles et s'installe dans une grotte (*Genèse* 19:30). ==Il finit là où on lui avait dit d'aller.==
+@@ 739a249b
+## Une borne pour ceux qui regardent
+@@ abdd847b
+La petite ville a duré. Du haut du mont Nəvō, Moshèh regarde le pays où il n'entrera pas, et sa vue s'arrête à elle : « *jusqu'à Tsoʿař* » (*Deutéronome* 34:3). Les réfugiés de [[Moʾav|Mōʾāv]] y courent (*Ésaïe* 15:5).
+@@ 41688016
+Au premier siècle, Flavius Josèphe dit qu'elle porte encore ce nom, « *car c'est ainsi que les Hébreux disent une petite chose* ». Au Moyen Âge, les géographes arabes appelaient la mer Morte ==la mer de Zugar==. On la place d'ordinaire au midi-orient de cette mer, à Ghor es-Safi, en Jordanie.
+@@ 12c627bb
+Celui qui la demande : [[Lōt]]. Son ancien nom : [[Bèlaʿ]].
+@@ c808477b
+Les villes qui n'ont pas été épargnées : [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]].
+@@ 3decf757
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix fois, dans ses deux graphies.
+@@ 112f4491
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צֹעַר : une ville au midi-orient de la mer Morte.
+@@ 87d29642
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 308-309 : la ville au temps des Croisades et chez les géographes arabes, et son emplacement à Ghor es-Safi.
+@@ 01163fe2
+- [Flavius Josèphe, *Antiquités judaïques*, I, 11](https://www.gutenberg.org/ebooks/2848), dans la traduction anglaise de William Whiston : le nom encore en usage, et son explication.
+@@@ fiche : Tsoḥar
+@@ 933c05f5
+(*Tsoḥař* / צֹחַר). On ne sait pas ce que ce nom veut dire.
+@@ 1c6c1c4b
+## Le père du vendeur
+@@ d4531166
+Tsoḥař n'agit jamais dans le récit. Son nom sert à désigner son fils avec exactitude. [[ʾAvraham|ʾAvřāhām]], qui cherche une tombe pour Sāřāh, demande qu'on parle pour lui à « *ʿÈfřōn, fils de Tsoḥař* » (*Genèse* 23:8).
+@@ 07db1ee7
+Le nom revient quand on enterre ʾAvřāhām dans le champ acheté à [[ʿEfron|ʿÈfřōn]] (*Genèse* 25:9). La famille est de Ḥéth, dans la région de Ḥèvřōn. Un fils de Shimʿōn s'appelle aussi Tsoḥař ; c'est un autre homme.
+@@@ fiche : Tsuf
+@@ 2806c737
+*TSOUF* — une seule syllabe.
+@@ d067b173
+(*Tsūf* / צוּף). Le nom veut dire « rayon de miel », la cire des abeilles pleine de miel.
+@@ 1288b6f6
+Quand le récit présente la famille de Shəmūʾél, il remonte jusqu'à Tsūf et s'arrête là. Il l'appelle « *ʾÈfřāthī* » (*1 Samuel* 1:1). Le mot peut désigner quelqu'un de la tribu d'ʾÈfřayim, ou quelqu'un d'ʾÈfřāth, près de Béth Lèḥèm. On ne sait pas non plus s'il porte sur Tsūf ou sur son descendant.
+@@ aabfb890
+Les *Chroniques* remontent plus haut et rangent la famille parmi les fils de Léwī. Elles donnent à Tsūf un père, [[ʾElqanah-fils-d-ʾAḥimot|ʾÈlqānāh]]. Elles écrivent son nom Tsōfay dans une liste (*1 Chroniques* 6:11 (6:26)), et Tsīf ou Tsūf dans l'autre (*1 Chroniques* 6:20 (6:35)).
+@@ 48f345f5
+## Un pays du même nom
+@@ 0b167982
+Des années plus tard, le jeune Shāʾūl cherche les ânesses perdues de son père. Il arrive « *au pays de Tsūf* », et c'est là qu'il rencontre Shəmūʾél (*1 Samuel* 9:5). Ce pays tient peut-être son nom de cet ancêtre. Le texte ne le dit pas.
+@@@ fiche : Tsur-fils-de-Maʿakhah
+@@ 4708f899
+Tsūř vient juste après l'aîné, [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], chez les enfants de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Chroniques* 8:30 et 9:36). Leur père est appelé « le père de Givʿōn », une ville bâtie sur une hauteur.
+@@ 959f91b3
+[[Tsur-pere-de-Kozbi|Un autre Tsūř]] vivait au temps de Moshèh. C'était un chef du peuple de Midyān. Sa fille Kozbī fut tuée avec un homme de Yisřāʾél (*Nombres* 25:15).
+@@@ fiche : Tsur-melekh-de-Midyan
+@@ e786fe59
+## Le troisième des cinq
+@@ 07ae8877
+Tsūř est l'un des cinq **məlākhīm** de Midyān, des rois, tués par l'armée de [[Mosheh|Moshèh]] (*Nombres* 31:8 ; *Josué* 13:21).
+@@ bb112d5a
+Peu avant, un chef de Midyān du même nom, [[Tsur-pere-de-Kozbi|Tsūř]], avait perdu sa fille Kozbī, transpercée par Pīnəḥās (*Nombres* 25:15). La guerre vient justement de cette affaire. Il s'agit peut-être du même homme : le nom, le peuple et le rang s'accordent. Le texte, lui, ne fait pas le lien.
+@@@ fiche : Tsur-pere-de-Kozbi
+@@ 2d1b2f21
+## Un chef de Midyān
+@@ 59b82f2a
+Tsūř est à la tête de plusieurs clans de Midyān. Sa fille [[Kozbi|Kozbī]] est tuée au camp de Yisřāʾél, en même temps que Zimřī (*Nombres* 25:15).
+@@ ab68a6a8
+Peu après, la guerre éclate. Cinq **məlākhīm** de Midyān, des hommes qui y règnent, meurent au combat, et l'un d'eux s'appelle [[Tsur-melekh-de-Midyan|Tsūř]] (*Nombres* 31:8). Est-ce le père de Kozbī ? C'est bien possible, car le pays, le nom et le moment sont les mêmes. Mais le texte ne fait pas le lien.
+@@@ fiche : Tsurishadday
+@@ 2b6d72bc
+(*Tsūřīshaddāy* / צוּרִישַׁדָּי). Le nom veut dire « mon rocher est Shadday ». Shadday est l'un des noms de Dieu.
+@@ 18e9b10f
+## Un mot ou deux
+@@ f4c67d92
+La Bible le nomme cinq fois, toujours de la même façon : « *Shəlumīʾél, fils de Tsūřīshaddāy* ». Ces cinq phrases parlent de son fils. De lui, on ne sait ni l'âge ni le métier, ni même s'il était encore en vie.
+@@ 1dc1ee40
+Son nom a pourtant une petite histoire dans le texte hébreu. Trois fois, il est écrit en un seul mot (*Nombres* 1:6 ; 7:36 ; 7:41). Deux fois, il est coupé en deux : *Tsūřī Shaddāy* (*Nombres* 2:12 ; 10:19). On voit alors très bien de quoi il est fait : « mon rocher », puis « Shadday ».
+@@ f938ee01
+Son fils [[Shelumiʾel|Shəlumīʾél]] est choisi dans la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] pour aider Moshèh à compter les hommes du camp. Il est ensuite à la tête de sa tribu pendant la marche dans le désert.
+@@ 742c02be
+Aucun autre homme de la Bible ne s'appelle Tsūřīshaddāy.
+@@@ fiche : Tsuriʾel
+@@ b5ca091f
+(*Tsūřīʾél* / צוּרִיאֵל). Le nom veut dire « mon rocher est **ʾÉl** ».
+@@ 9835722f
+## La charpente de la tente
+@@ 46ffbbe2
+Tsūřīʾél est le chef des familles de [[Merari|Məřāřī]], dans la tribu de Léwī. Elles campent au septentrion de la tente de **YHWH** (*Nombres* 3:35).
+@@ 95f86435
+Leur charge est lourde : ce sont les planches, les barres, les colonnes et leurs socles, avec les piquets et les cordes de la cour (*Nombres* 3:36-37). Quand on range les chariots offerts par les chefs, Moshèh leur en donne quatre, avec huit bœufs : deux fois plus qu'aux gens de Géřəshōn, qui portent les toiles (*Nombres* 7:7-8).
+@@@ fiche : Tsuʿar
+@@ f8fa0dc3
+(*Tsūʿāř* / צוּעָר). Le nom veut dire « petit ».
+@@ 000318a8
+## Petit comme une ville
+@@ d9f60682
+Il y a dans la *Genèse* une ville dont le nom s'écrit avec les mêmes lettres : Tsoʿař. Lōt s'y réfugie quand Sədom va être détruite. Il demande qu'on épargne cette ville parce qu'elle est toute petite, et c'est de là qu'elle tient son nom (*Genèse* 19:20-22).
+@@ 6880d959
+Pour Tsūʿāř, la Bible ne donne aucune explication.
+@@ 30b59351
+## Cité avec son fils
+@@ 80821a17
+Il est de la tribu de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Son nom revient cinq fois dans les *Nombres*, et chaque fois derrière celui de [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]], son fils : quand on compte les hommes, quand on range le camp, deux fois le jour de l'offrande, puis au départ du Sīnay.
+@@ 8406c608
+Une dizaine d'hommes de la Bible s'appellent Nəthanʾél. « *Fils de Tsūʿāř* » suffit à dire duquel on parle.
+@@@ fiche : Tukhikos
+@@ c372a82b
+(*Tukhikos* / Τυχικός) est un nom grec. Il vient de *tukhē*, la chance : « celui qui a de la chance ».
+@@ 099b0340
+## Un homme d'Asia sur la route
+@@ 4e17e95c
+Tukhikos est de la province d'Asia, celle d'Efesos. Le texte le nomme avec [[Trofimos]], à la fin de la liste des sept hommes qui accompagnent [[Shaʾul-de-Tarsos|Shāʾūl]] vers Yəřūshālayim (*Actes* 20:4).
+@@ 46960281
+## Celui qui dit le reste de vive voix
+@@ 288f7ede
+Shāʾūl est en prison. Il envoie Tukhikos à Kolossai et le présente ainsi : « *le frère aimé, le serviteur fidèle* » (*Colossiens* 4:7). La lettre ne raconte presque rien de la vie du prisonnier. ==Elle annonce que Tukhikos le racontera lui-même.== Il doit aussi encourager ceux qui écoutent.
+@@ 5adbe516
+Il ne part pas seul. [[Onesimos|Onēsimos]], un homme de Kolossai, fait la route avec lui (*Colossiens* 4:9).
+@@ 7bd3c5f8
+La lettre aux Éphésiens finit presque avec les mêmes mots : Tukhikos fera tout savoir, « *pour que vous sachiez, vous aussi, ce qui me concerne* » (*Éphésiens* 6:21). Il a donc sans doute porté ces lettres, même si aucune ne le dit.
+@@ d1504096
+## Encore deux voyages
+@@ 6177047b
+Dans la lettre à Tite, Shāʾūl pense envoyer en Krētē [[Artemas]] « *ou Tukhikos* ». Tite pourra alors le rejoindre pour l'hiver (*Tite* 3:12). On ne sait pas lequel des deux est parti.
+@@ cb2483db
+Ailleurs, la décision est prise : « *Tukhikos, je l'ai envoyé à Efesos* » (*2 Timothée* 4:12). Shāʾūl est alors presque seul. Il n'a plus que Loukas auprès de lui.
+@@ 32b7fe57
+Ce nom ne nous vient que du grec du Nouveau Testament : Τυχικός.
+@@@ fiche : Turannos
+@@ 1f28bb80
+(*Turannos* / Τύραννος) est un mot grec, celui qui a donné « tyran » : un maître qui gouverne seul.
+@@ e5a17f4a
+## Deux ans dans son école
+@@ 67427334
+À Efesos, Shāʾūl parle trois mois dans la synagogue. Certains refusent de l'écouter et disent du mal de la Voie devant tout le monde. Il s'en va avec les disciples, et parle désormais chaque jour « *dans l'école de Turannos* » (*Actes* 19:9).
+@@ 5deb9d25
+Le mot grec, *skholē*, désigne une salle où l'on enseigne. Turannos y donnait peut-être ses leçons, ou bien elle était à lui. Le texte ne le précise pas, et ne dit pas non plus s'il était disciple. Shāʾūl y reste deux ans (*Actes* 19:10).
+@@ 51ca0b99
+Ce nom ne nous vient que du grec du Nouveau Testament : Τύραννος.
+@@@ fiche : Tuval-Qayin
+@@ 5558f2eb
+*TOU-val QA-yin* — on appuie sur les syllabes en majuscules.
+@@ b34f2a16
+Le nom a deux parties. La seconde est claire : *Qayin* (*Qayin* / קַיִן) est ==le nom de l'ancêtre==, celui qui a tué son frère. C'est aussi un mot qui, en arabe et en araméen, veut dire « forgeron ». Pour l'homme qui travaille le métal, le nom convient deux fois.
+@@ b795a9f1
+La première partie, *Tūval*, est moins sûre. Elle rime avec les noms de ses demi-frères, [[Yāvāl]] et [[Youval|Yūvāl]]. Elle est aussi ==le nom d'un peuple==, [[Tūval]], qui vendait des objets de bronze (*Ézéchiel* 27:13). Beaucoup ont rapproché les deux. Le lien n'est pas prouvé.
+@@ 646e981d
+## Celui qui forge
+@@ 7f7397db
+> « [[Tsillāh]]*, elle aussi, enfanta : Tūval-Qayin, qui forge tout outil de bronze et de fer.* » (*Genèse* 4:22)
+@@ 73eff627
+Le verbe est *lātash* (*lātash* / לָטַשׁ), marteler ou aiguiser. On l'emploie pour le paysan qui fait aiguiser son soc et sa hache (*1 Samuel* 13:20), et aussi pour l'épée. ==Le même geste sert au champ et à la guerre.==
+@@ 9317135d
+Le texte ne dit pas ce qu'il fabriquait. Des sages juifs ont pensé aux armes : [[Qayin]] avait tué sans outil fait pour cela, disent-ils, et son descendant en donne un. C'est leur lecture. Le verset, lui, parle seulement de métal.
+@@ 68732420
+## Juste avant le chant
+@@ 6bb9dc0a
+Le verset d'après, son père [[Lamekh-fils-de-Metoushael|Lèmèkh]] prend la parole : « *j'ai tué un **ʾīsh** pour ma blessure* » (*Genèse* 4:23). Le texte pose la forge et le chant côte à côte. Il ne dit pas que l'une explique l'autre.
+@@ a1fa21a7
+==La tente, la musique, le métal== : ces trois commencements viennent de la maison de [[Qayin]]. Le texte ne les condamne pas. Il les raconte, et il raconte aussi le sang.
+@@ 645f84b2
+Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]] et [[Tsillāh]] ses parents, [[Naʿămāh]] sa sœur, [[Yāvāl]] et [[Youval|Yūvāl]] ses demi-frères.
+@@ 3ba7d498
+L'ancêtre dont il porte le nom : [[Qayin]]. Le peuple au nom voisin : [[Tūval]].
+@@ 29897bc9
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois, dans le seul verset *Genèse* 4:22.
+@@ 15077172
+- [*Encyclopaedia Judaica*, « Tubal-Cain »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/tubal-cain), pour le mot arabe et araméen « forgeron ». L'article propose aussi que *Tūval* ait eu le même sens.
+@@ 49aa0efa
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 119 à 120, pour le peuple de Tūval, un rapprochement qu'il juge douteux, et pour la phrase, difficile en hébreu.
+@@ 661479c8
+- [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), pour la lecture sur les armes.
+@@ cf109617
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN04.htm), *Genèse* 4:22, où il s'appelle seulement *Thobel*.

@@ -1,0 +1,69 @@
+# ʾŪřiyyāh, el Ḥittī
+
+## Pronunciación
+
+*ʾu-řiy-YA* — el acento va en *YA*.
+
+- *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
+- *u*: como en «luna».
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+- *h*: al final de la palabra, no se oye.
+- *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
+
+## El shém
+
+(*ʾŪřiyyāh* / אוּרִיָּה). El nombre significa «llama de **YHWH**», o «mi luz es **YHWH**». Termina en *Yāh*, una forma corta de **YHWH**. Sin embargo, al que lo lleva lo llaman «el Ḥittī», por el nombre de otro pueblo.
+
+## Llamado de vuelta desde el asedio
+
+El ejército de [[Dawid|Dāwid]] asedia Řabbāh, la ciudad de los hijos de ʿAmmōn. ʾŪřiyyāh está en el combate. Dāwid, en cambio, se ha quedado en Yəřūshālayim. Se ha acostado con [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** de ʾŪřiyyāh, y ella espera un hijo.
+
+Dāwid hace volver a ʾŪřiyyāh. Le pide noticias de la guerra, y luego le dice que baje a su casa y se lave los pies. Si duerme en su casa, creerán que el niño es de él.
+
+## Duerme delante de la puerta
+
+ʾŪřiyyāh no va a su casa. Se acuesta a la entrada del palacio, con los servidores (*2 Samuel* 11:9). Dāwid se sorprende. ʾŪřiyyāh le responde que el arca, el cofre de la **bəřīth**, está bajo un abrigo, igual que Yisřāʾél y Yəhūdāh, y que sus compañeros acampan en pleno campo.
+
+«*¿Y yo iría a mi casa para comer, para beber y para acostarme con mi **ʾishshāh**?*» (*2 Samuel* 11:11). Jura que no lo hará.
+
+Al día siguiente, Dāwid lo invita a su mesa y le hace beber hasta la embriaguez. Incluso ebrio, ʾŪřiyyāh vuelve a dormir con los servidores (*2 Samuel* 11:13). El texto no dice si sospechaba algo.
+
+## La carta
+
+Por la mañana, Dāwid escribe a [[Yoʾav|Yōʾāv]], el comandante del ejército. ==Es ʾŪřiyyāh quien lleva la carta, y ella ordena su muerte.== «*Pongan a ʾŪřiyyāh enfrente, en lo más duro del combate, y retírense de detrás de él: que sea herido y que muera*» (*2 Samuel* 11:15).
+
+Yōʾāv lo envía allí donde los defensores son los mejores. Los hombres de la ciudad salen. Caen soldados de Dāwid, «*y ʾŪřiyyāh el Ḥittī murió también*» (*2 Samuel* 11:17).
+
+Un mensajero trae la noticia. Dāwid manda decir a Yōʾāv que no se inquiete, porque la espada devora unas veces a uno y otras veces a otro. Bath-Shèvaʿ llora a su marido. Terminado el duelo, Dāwid la toma en su casa.
+
+## Su nombre queda
+
+**YHWH** envía a [[Natan-le-naviʾ|Nāthān]], su **nāvīʾ**, a hablar con Dāwid. Le dice la cosa a la cara: «*A ʾŪřiyyāh el Ḥittī, tú lo has herido a espada*» (*2 Samuel* 12:9). En adelante, la espada ya no se apartará de su casa.
+
+ʾŪřiyyāh formaba parte de los treinta **gibbōřīm** de Dāwid, sus combatientes de élite. Su nombre cierra la lista (*2 Samuel* 23:39). *1 Reyes* 15:5 dice que Dāwid hizo lo que es recto toda su vida, «*salvo en el asunto de ʾŪřiyyāh el Ḥittī*».
+
+Mucho más tarde, el libro de *Mateo* enumera a los antepasados de Yéshūaʿ. No nombra a la madre de Shəlomoh. La llama «*la de ʾŪřiyyāh*» (*Mateo* 1:6).
+
+## Ver también
+
+Su **ʾishshāh**: [[Bat-Shevaʿ|Bath-Shèvaʿ]].
+
+## El mismo nombre
+
+Otras tres personas lo llevan.
+
+- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiyyāh, de pie a la derecha de ʿÈzřāʾ]]
+- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh, hijo de ha-Qōts]]
+- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh, kohén en tiempos de ʾĀḥāz]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí 26 veces.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אוּרִיָּה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · אוּרִיָּה
+
+Varias personas llevan este nombre; el número 223 es el de todas ellas.

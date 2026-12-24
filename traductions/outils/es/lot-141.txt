@@ -1,0 +1,1210 @@
+@@ a721f5b8
+## «Tú, tú eres ese hombre»
+@@ bb1df5fe
+Un rey escucha una historia. Un rico le quitó a un pobre su única oveja. El rey se enciende: ¡ese hombre merece la muerte!
+@@ f4998f73
+Nāthān responde: *ʾattāh hā-ʾīsh*.
+@@ dc57dbb9
+> «*Tú, tú eres ese hombre.*»
+@@ b6c49829
+Es *2 Samuel* 12:7. En hebreo bastan dos palabras. La primera es *ʾattāh* (*ʾattāh* / אַתָּה), ==«tú», cuando se le habla a un hombre==. Y todo se da la vuelta.
+@@ fa2f3504
+## Una palabrita de la que se podría prescindir
+@@ fbf74d38
+En hebreo, el verbo ya dice a quién se le habla. *Tishmoř* significa «guardarás»: la *t* del principio es «tú». El español hace lo mismo: *hablas* ya dice «tú», sin que haga falta añadirlo.
+@@ 75e8e0ad
+Así que, cuando *ʾattāh* se añade a un verbo, ==no es por la gramática. Es para mirar a alguien.==
+@@ d20baef5
+*Genèse* 17 lo muestra bien. **ʾĔlohīm** le habla a [[ʾAvřāhām]]. Empieza por sí mismo: «*yo, aquí está mi **bəřīth** contigo*» (17:4). Dice lo que él hará. Luego se vuelve: «*y tú, tú guardarás mi **bəřīth**, tú y tu semilla después de ti*» (17:9). Yo. Y tú.
+@@ 61d49d85
+## Abrir una lista
+@@ ab77abc8
+A veces la palabra está ahí por una razón más sencilla. Se quiere decir a alguien que entre con los suyos. El verbo solo dice «tú». Hay que volver a decir «tú», para enganchar ahí a los demás.
+@@ 88175fd6
+> «*Entrarás en el arca, tú, y tus hijos, y tu **ʾishshāh**, y las **nəshé** de tus hijos contigo.*»
+@@ 3f19f2b6
+Es *Genèse* 6:18. Lo mismo ocurre en la llamada (7:1) y en la salida (8:16). [[Noaḥ]] es el primero de la fila.
+@@ 3f7c24d6
+## Cuando no hay verbo
+@@ 534accbc
+El hebreo no necesita el verbo «ser» en presente. Pone dos palabras una junto a otra, y la frase está hecha.
+@@ 0a43a88a
+- *ʿāfāř ʾattāh*, «eres polvo», al **ʾādām** (*Genèse* 3:19).
+@@ b7324793
+- *ʾāřūř ʾattāh*, «estás herido», al *nāḥāsh* (3:14); luego a [[Qayin]] (4:11).
+@@ 9e0d514c
+- *bənī ʾattāh*, «eres mi hijo» (*Psaumes* 2:7).
+@@ 88218d4e
+- *lī ʾāttāh*, «eres mío» (*Ésaïe* 43:1).
+@@ 2dcf3ba0
+==Las palabras más duras y las más dulces caben en el mismo molde.==
+@@ 0f438bc7
+## Lo que dijo una sirvienta
+@@ 768f4584
+[[Hāgāř]] ha huido. Está embarazada, sola, cerca de una fuente, en el camino del desierto. Alguien la ha encontrado y la ha llamado por su nombre.
+@@ 1813f42c
+Entonces ella le da un nombre a él.
+@@ 61e83fba
+> «*ʾattāh **ʾÉl Řŏʾī***»: «*tú eres el **ʾÉl** que me ve*».
+@@ fa312324
+Es *Genèse* 16:13. No habla *de* él. ==Le dice «tú».==
+@@ b60a8f7a
+## Cuando «él» se vuelve «tú»
+@@ aa967a0f
+Escucha un salmo que muchos saben de memoria. Al principio el pastor está lejos, se habla de él: *él* me hace acostar en la hierba, *él* me lleva junto a las aguas, *él* hace volver mi **nèfèsh**. Luego el camino baja al valle oscuro.
+@@ 1b6d107d
+> «*No temo ningún **řaʿ**, porque tú, tú estás conmigo.*»
+@@ d7a6612d
+Es *Psaumes* 23:4, *kī ʾattāh ʿimmādī*. ==En la oscuridad ya no se dice «él».==
+@@ 77854597
+## A una mujer, a varios
+@@ c8e0c032
+A una mujer se le dice *ʾatt* (אַתְּ). Así [[ʾAvřām]] a [[Sarai|Sāřay]]: «*eres una **ʾishshāh** hermosa de ver*» (*Genèse* 12:11). A varios se les dice *ʾattèm* (אַתֶּם). El español dice «tú» tanto a un hombre como a una mujer; el hebreo los distingue.
+@@ ad4be875
+También se encuentra *ʾāttāh*, con una *a* larga. Es la misma palabra, cuando la voz se detiene en ella.
+@@ e5a651da
+*Hūʾ*, «él», y sus frases sin verbo. *nātan*, dar. **bəřīth**. **ʾÉl Řŏʾī**.
+@@ 71b3c29d
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *ʾattāh* aparece allí 740 veces, 54 de ellas con la *a* larga.
+@@ bd9d303e
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אַתָּה: la palabra añadida a un verbo para insistir; sus dos pronunciaciones.
+@@ 88121bd7
+- [Gesenius, Kautzsch y Cowley, *Hebrew Grammar*, 1909](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/135._The_Personal_Pronoun): el pronombre separado sirve, por regla general, para poner de relieve al sujeto; [otro capítulo](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/141._The_Noun-clause) describe la frase sin verbo; [un tercero](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/32._The_Personal_Pronoun._The_Separate_Pronoun) da la forma larga, en la pausa.
+@@ d346ee13
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada אַתָּה: la misma palabra en arameo, en árabe (*ʾanta*), en etiópico y en acadio (*atta*).
+@@ ee4757e0
+ʾattah · we-ʾattah
+@@ 5144dade
+*ʾAV* — una sola sílaba.
+@@ d2811ce6
+## Aquel a partir de quien algo comienza
+@@ af6f37e0
+Dos hermanos, en el capítulo cuarto del *Génesis*. [[Yāvāl]] es *ʾăvī* de los que habitan en la tienda y tienen rebaños (4:20). [[Youval|Yūvāl]] es *ʾăvī* de todos los que tocan la cítara y la flauta (4:21).
+@@ fca1e47b
+*ʾĂvī* significa «padre de». Pero nadie nace tocador de cítara. ==Estos dos hombres comenzaron algo==, y todos los que lo hacen después de ellos se remontan a ellos. Los diccionarios ponen aquí un sentido aparte: *ʾāv*, aquel de quien parte un oficio o un arte.
+@@ 10ff0f3d
+## El padre, y todos los que se llaman así
+@@ 70c08c50
+El sentido de todos los días es el que se espera: el hombre de quien se nace. Se remonta tan lejos como se quiera, hasta el abuelo y el antepasado. La palabra es muy antigua, y las lenguas vecinas la tienen casi igual: *abu* en acadio, *ab* en árabe, *ʾabbā* en arameo.
+@@ e64a241e
+También se le da a hombres que no engendraron a nadie de la casa:
+@@ 1f3e4840
+- al que protege: «*Yo era un* ʾāv *para los pobres*» (Job 29:16);
+@@ 683efa9b
+- al que se consulta: un hombre contrata a un joven de Léwī y le dice: «*Sé para mí un* ʾāv *y un* **kohén**» (Juges 17:10). El versículo siguiente añade que a ese «padre» lo trataban como a un hijo de la casa;
+@@ c339b81b
+- al que conduce: Yōséf dice a sus hermanos que Dios ha hecho de él «*un* ʾāv *para* [[Parʿoh|Pařʿoh]]» (Genèse 45:8).
+@@ 98aa36e5
+## Padre de una multitud
+@@ 355961d1
+**YHWH** cambia el **shém** de [[ʾAvřām]] y da la razón: «*Hago de ti el padre de una multitud de* **gōyim**» (Genèse 17:5). En hebreo, *ʾav hămōn gōyim*. El oído escucha *ʾav-hăm* en [[ʾAvřāhām]].
+@@ 7d710c65
+En ese momento, el hombre tiene noventa y nueve años y un solo hijo, el de [[Hagar|Hāgāř]]. De él saldrán **gōyim** y reyes, dice el versículo siguiente. Así que la palabra sí habla de descendencia. Pero hace algo más: ==da un lugar antes de que nadie haya nacido==.
+@@ 6d862217
+Dos capítulos más adelante, un recién nacido recibe el mismo lugar. La hija menor de [[Lōt]] llama a su hijo [[Ben-ʿAmmi|Bèn-ʿAmmī]], y el relato añade: «*Él es el padre de los hijos de ʿAmmōn, hasta este día*» (Genèse 19:38).
+@@ b1a3aa89
+## Ir hacia sus padres
+@@ b684dbb7
+**YHWH** dice a [[ʾAvřām]]: «*Tú irás hacia tus padres en* **shālōm**; *serás enterrado después de una hermosa vejez*» (Genèse 15:15).
+@@ 2fb6f9ec
+Para nosotros, los padres están detrás, en el pasado. Aquí, ==se va hacia ellos==. La Biblia tiene otros giros para decirlo: [[ʾAvřāhām]] es «*recogido hacia los suyos*» (Genèse 25:8), y toda una generación es «*recogida hacia sus padres*» (Juges 2:10). El texto no describe el lugar. Solo dice con quién se está.
+@@ 97393823
+## Cuando a YHWH se lo llama padre
+@@ a3fbfd9a
+Algunos versículos lo hacen. La palabra lleva allí varias cosas juntas.
+@@ 56bd02b7
+El origen: «*¿No es él tu padre? Él es quien te hizo*» (Deutéronome 32:6). El amparo: «*Eres tú,* **YHWH**, *nuestro padre*» (Ésaïe 63:16). Y lo que se le debe a un padre: «*Si soy padre, ¿dónde está mi* **kāvōd**?» (Malachie 1:6).
+@@ 98b67dec
+*bén* y *bath*, el hijo y la hija, el otro extremo del vínculo. *tōlədoth*, los engendramientos.
+@@ d5dfa1b9
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 1213 veces, 208 de ellas en el *Génesis*, contadas una por una.
+@@ 11486c33
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אָב. Ahí se encuentran el padre, el antepasado, el protector, el título de honor, y «el que está en el origen de un oficio o de un arte».
+@@ 37c4acbe
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen A/1, página 67, en la entrada *abu*. El acadio llama «padre» a un antepasado, a un jefe de clan o a un patrón.
+@@ 0538d37c
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, para las palabras del árabe y del arameo.
+@@ a579ccc9
+ʾav · ʾavi · ʾavot · ʾavotekha · ʾav hamon goyim
+@@ 6d623f0f
+*ʾAḤ* — una sola sílaba.
+@@ b33b8c4b
+## Un tío llama «hermano» a su sobrino
+@@ df124b0c
+[[ʾAvřām]] y [[Lōt]] tienen demasiados animales para el mismo país. Sus pastores se pelean. [[ʾAvřām]] va a buscar a [[Lōt]] y le dice: «*Que no haya pelea entre tú y yo. Somos hombres hermanos*» (Genèse 13:8).
+@@ 6c850e9c
+[[Lōt]] no es su hermano. Es el hijo de su hermano, y el texto sabe decirlo muy bien: *bèn ʾăḥī ʾAvřām*, «el hijo del hermano de ʾAvřām» (14:12). Pero cuando [[ʾAvřām]] se entera de su captura, el relato escribe: «*Su* ʾāḥ *había sido llevado cautivo*» (14:14). Y parte con trescientos dieciocho hombres.
+@@ 2d578206
+==*ʾĀḥ* es, pues, el hijo de los mismos padres, y más ampliamente el de la misma parentela.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] también se dice «hermano» del padre de Řāḥél, que es su tío (29:12).
+@@ c0baf92a
+## Hermano por alianza
+@@ a7b2c6ea
+La palabra va más allá de la familia. El rey de Tsoř llama a Shəlomoh «*mi* ʾāḥ» (1 Rois 9:13). Un rey vencido manda pedir que le dejen la vida; el vencedor responde: «*¿Vive todavía? Es mi* ʾāḥ» (1 Rois 20:32). Los mensajeros atrapan la palabra al vuelo: ==vale una promesa==.
+@@ 7d1a85c9
+Los reyes del Oriente antiguo se escribían así. Tenemos sus cartas en arcilla. Un rey de [[Bavel|Bāvèl]] escribe al «*rey de* [[Mitsřayim]], *mi hermano*». Y cuando Tsoř entrega cautivos, ʿĀmōs la acusa de haber olvidado «*la* **bəřīth** *de los hermanos*» (Amos 1:9).
+@@ 142dcd08
+## Lo que uno le debe a su ʾāḥ
+@@ 9b99785d
+La ley emplea esta palabra para cualquier hombre del pueblo, sobre todo cuando cae. «*Si tu* ʾāḥ *se vuelve pobre…*»: la frase abre varias leyes del mismo capítulo.
+@@ 7a01dd68
+- Si ha vendido su tierra, su pariente cercano viene a rescatarla (Lévitique 25:25).
+@@ 56a57eae
+- Si se ha vendido a sí mismo, uno de sus hermanos lo rescata (25:48).
+@@ 692d1d5a
+- Y en otro libro: si muere sin hijos, su hermano le da un hijo a su nombre (Deutéronome 25:5-6).
+@@ 7c7e74fc
+==Decir «tu hermano» ya es decir lo que le debes.==
+@@ c17d921b
+## La pregunta de Qayin
+@@ c4c5fc60
+«*¿Dónde está* [[Hevel|Hèvèl]], *tu* ʾāḥ?», pregunta **YHWH**. [[Qayin]] responde: «*No lo sé. ¿Soy yo acaso el guardián de mi* ʾāḥ?» (Genèse 4:9).
+@@ 17a7b95d
+En dieciséis versículos, del nacimiento al destierro, el relato escribe siete veces *hermano* para esos dos. No deja olvidar el vínculo. [[Qayin]] hace su pregunta con la palabra que la responde.
+@@ 9b0ed43b
+Después de las aguas, la respuesta se vuelve una regla para todos: la vida del **ʾĀdām** será reclamada «*de la mano del hombre, su* ʾāḥ» (9:5). El giro significa «los unos de los otros». Pero conserva la palabra, y se oye: ==todo asesinato toca a un hermano==.
+@@ 407a4d1d
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אָח: el hermano, el pariente, el hombre del mismo pueblo, el aliado, el amigo.
+@@ 85fc6267
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen A/1, páginas 195 a 201, en la entrada *aḫu*. La palabra acadia es la misma. Las páginas 200 y 201 citan las cartas en que unos reyes se llaman «mi hermano».
+@@ fa517965
+ʾaḥ · ʾaḥiw · ʾaḥi · ʾaḥikha · ʾaḥim · ʾanshei ʾaḥim · ʾanshé ʾaḥīm
+@@ e41d3d50
+## Una sola palabra para «después» y «detrás»
+@@ f0c363a6
+La ciudad va a arder. Apremian a [[Lōt]]: «*No mires* ʾaḥăřèkhā» (Genèse 19:17). ==No mires detrás de ti.==
+@@ aabead69
+Dos capítulos antes, **ʾĔlohīm** le hablaba a [[ʾAvřāhām]]: «*tu semilla* ʾaḥăřèkhā» (17:7). ==Tu semilla después de ti.==
+@@ a28679fa
+Es la misma palabra, letra por letra. El español suele tomar dos. El hebreo no lo necesita: lo que viene después, lo dice como lo que está detrás.
+@@ 0ce6316d
+## La espalda de las cosas
+@@ 4deb23e4
+En su origen era probablemente un nombre: la parte de atrás. Todavía se ve en un combate. ʾAvnéř golpea al que lo persigue «*con la parte de atrás de la lanza*», *ʾaḥăřé ha-ḥănīth* (2 Samuel 2:23): el extremo del mango, y no la punta.
+@@ 7f1f017e
+De ahí vienen las dos formas:
+@@ d0893e51
+- *ʾaḥař*, la más corta;
+@@ 0af4874e
+- *ʾaḥăřé*, que se parece a un plural, «las partes de atrás de». Es la que toma las pequeñas terminaciones: *ʾaḥăřāw*, detrás de él; *ʾaḥăřékhèm*, después de ustedes.
+@@ d068cce8
+## Tu semilla detrás de ti
+@@ 91247c5f
+En la **bəřīth**, la fórmula vuelve. A [[Noaḥ]]: «*la semilla de ustedes después de ustedes*» (Genèse 9:9). A [[ʾAvřāhām]], cinco veces en cuatro versículos (17:7-10). Luego para [[Yitsḥāq]]: «*su semilla después de él*» (17:19).
+@@ 48e2e7cb
+Nosotros diríamos que nuestros hijos están delante de nosotros. ==El hebreo los pone detrás==, como los que siguen a alguien por un camino. El texto no lo explica. Es simplemente su manera de hablar.
+@@ ec6a3a2c
+## Contar las vidas
+@@ 2d182f02
+«[[Shet|Shéth]] *vivió, después de haber engendrado a* [[ʾEnosh|ʾĔnōsh]], *ochocientos siete años*» (Genèse 5:7). *ʾAḥăřé hōlīdō*, «después de que engendró»: las listas del *Génesis* repiten estas palabras ==diecisiete veces==, nueve en el capítulo 5, ocho en el capítulo 11.
+@@ 8fa2a6e6
+La palabra corta cada vida en dos: antes del hijo, después del hijo. Los dos números se suman. Así el lector puede contar los años del mundo.
+@@ f99d27e4
+Cuatro veces, el *Génesis* fecha un acontecimiento con estas palabras: *ʾaḥař ha-**mabbūl***, «después del **mabbūl**».
+@@ 161fa5d7
+[[Noaḥ]] vive todavía trescientos cincuenta años (9:28). A sus hijos les nacen hijos (10:1). Los **gōyim** se reparten (10:32). [[Shem-fils-de-Noaḥ|Shém]] tiene un hijo, dos años más tarde (11:10). No hay año uno, no hay calendario: uno se orienta por lo que tiene detrás.
+@@ b2d1b58d
+## «Después de estas cosas»
+@@ 5205c376
+*ʾAḥař ha-dəvāřīm hā-ʾéllèh*: después de estos **dəvāřīm**, estas palabras, estas cosas. La fórmula abre el capítulo 15 del *Génesis*, luego el relato de [[Yitsḥāq]] atado (22:1), luego varios episodios de la vida de Yōséf (39:7; 40:1; 48:1). No dice cuánto tiempo ha pasado. Ata una historia a la anterior.
+@@ b26dff9e
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 714 veces. Las fórmulas se han contado una por una.
+@@ f53a9185
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אַחַר. Ven en ella un antiguo nombre, «la parte que está detrás», empleado para el lugar y para el tiempo, y citan 2 Samuel 2:23.
+@@ 75f7c720
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada אַחַר.
+@@ e783181e
+ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw · ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
+@@ 936b2200
+*ʾEL řo-ʾI* — el acento va en las sílabas en mayúsculas.
+@@ d0242b18
+## Una mujer al borde de una fuente
+@@ 34f1e7dc
+Una sirvienta venida de [[Mitsrayim|Mitsřayim]], embarazada, en fuga. Su señora la ha maltratado (Genèse 16:6). Ha tomado el camino de [[Shur|Shūř]], el que baja de vuelta hacia su país, y se detiene cerca de una fuente en el desierto.
+@@ 28ec5a57
+Mira lo que ella es en este relato. La llaman **shifḥāh**, sirvienta de [[Sarai|Sāřay]]. A las sirvientas, un poco más arriba, se las cuenta entre los asnos y las asnas, entre los bienes de [[ʾAvram|ʾAvřām]] (Genèse 12:16).
+@@ 513c32fd
+Es a ella a quien encuentra el **malʾākh** de **YHWH**. La llama por su nombre: «*[[Hagar|Hāgāř]], ¿de dónde vienes?*» (Genèse 16:8). Le promete una descendencia que no se podrá contar, y un hijo, [[Yishmaʿeʾl|Yishmāʿéʾl]]: «**ʾÉl** *oye*».
+@@ 12f5636a
+## Ella da un nombre
+@@ fcd3ea97
+Entonces ella responde, y lo que hace es raro: «*llamó el* **shém** *de* **YHWH** *que le hablaba: tú eres* **ʾÉl Řŏʾī**» (Genèse 16:13).
+@@ f89bc953
+Otros darán nombre a ==un lugar== por él, o a ==un altar==: ʾAvřāhām en la montaña (Genèse 22:14), Moshèh después de una batalla (Exode 17:15), Gidʿōn (Juges 6:24). Ella le da nombre ==a él==, de frente, en segunda persona. En todo el texto hebreo, este giro no se lee de nadie más.
+@@ 23b4d006
+Y quien lo hace es una sirvienta extranjera. El texto no lo comenta. Lo registra.
+@@ 3b161c8e
+*Řŏʾī* (*řŏʾī* / רֳאִי) viene de *řāʾāh*, «ver». Con los puntos que lleva el texto, es un nombre: ==**ʾÉl** de la vista==. ¿El que ve? ¿El que se deja ver? La palabra deja las dos cosas abiertas.
+@@ 4fb1c28e
+Los traductores griegos eligieron: «*tú eres el Dios que me ha mirado*». La traducción latina también. Así se lee casi siempre, ==el que me ve==, y la historia invita a ello: nadie, hasta entonces, había mirado a esta mujer.
+@@ 138f2bbe
+La frase que sigue es difícil. Palabra por palabra: «*¿he visto, pues, también aquí, después del que me ve?*» No se sabe con exactitud qué dice. Se oye al menos el asombro.
+@@ ae2e8118
+## El pozo
+@@ d75a080d
+El pozo toma el nombre de [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay Řoʾī]], «el pozo del Viviente que me ve» (Genèse 16:14). El nombre se queda en el lugar. Años más tarde, es junto a él donde viene a vivir [[Yitsḥaq|Yitsḥāq]], el hijo de la otra mujer (Genèse 25:11).
+@@ 2807e1b6
+- ==El texto hebreo== del códice de Leningrado, hacia 1008. **ʾÉl Řŏʾī** solo aparece aquí. Se han buscado en él todos los versículos donde alguien «llama el **shém** de **YHWH**».
+@@ 48d98dbc
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בְּאֵר לַחַי רֹאִי. Traducen el nombre del pozo por «pozo del Viviente que me ve», y se preguntan si no será más antiguo que el relato.
+@@ 1677c085
+- [La Septuaginta, texto griego de la edición Brenton](https://ebible.org/grcbrent/GEN16.htm), *Genèse* 16:13, *ho Theos ho epidōn me*.
+@@ e2c3ac1b
+- [La Vulgata](https://ebible.org/latVUC/GEN16.htm), *Genèse* 16:13, *Tu Deus qui vidisti me*, «tú, el Dios que me has visto».
+@@ 6ac4bd3d
+*ʾEL shad-DAI* — el acento va en las sílabas en mayúsculas.
+@@ 831eee89
+Un hombre de noventa y nueve años, sin hijo de su **ʾishshāh**, a quien le prometieron una descendencia innumerable veinticuatro años antes. Es en ese preciso momento — no antes — cuando se pronuncia un nombre nuevo: ==Yo soy **ʾÉl Shadday**== (*Genèse* 17:1).
+@@ 98708244
+Quédate con el momento más que con la etimología, porque el momento es seguro y la etimología no lo es. Los estudiosos dudan desde hace mucho, y estas son las pistas más seguidas.
+@@ 0052fcfe
+- *Shādad*, un verbo que dice la violencia que devasta. Los **nəvīʾīm** juegan con ese parecido: el día de **YHWH** viene «*como una devastación de Shadday*», *shod mi-Shadday* (*Joël* 1:15, y lo mismo *Ésaïe* 13:6). Pero un juego de sonidos no es un origen.
+@@ 0c243bbe
+- El acadio *šadû*, la montaña, lo que domina y no se mueve.
+@@ 6716efe6
+- Una lectura de los rabinos, *shè-day*: ==el que basta==, o el que dice «basta». El Talmud cuenta que el mundo se extendía sin fin cuando fue creado, hasta que él le dijo *day*, «basta».
+@@ 073f5f4c
+Se han propuesto otras más. Ninguna se impone, y el corpus no decide.
+@@ 1c304810
+Lo que es seguro es ==dónde aparece el nombre==. Acompaña los momentos en que se cumple lo imposible para los humanos: una descendencia dada a cuerpos que ya no pueden más, una promesa reanudada cuando todos los plazos han pasado, una bendición transmitida a un hijo que parte sin nada (*Genèse* 28:3). De las cinco veces en que el *Génesis* dice **ʾÉl Shadday**, cuatro hablan de una descendencia que se multiplica. La quinta es un padre que deja partir a su último hijo, y que ya solo tiene este nombre que invocar (*Genèse* 43:14). Cada vez, la situación está bloqueada del lado de los hombres, y el nombre entra.
+@@ 70d2998c
+Y el propio **YHWH** se lo dice a Moshèh: fue bajo ese nombre como se dejó ver por ʾAvřāhām, por Yitsḥāq y por Yaʿăqov (*Exode* 6:3). ==Es el nombre del tiempo de los padres.== En otros lugares se encuentra sobre todo *Shadday* a secas, y el libro de *ʾIyyōv* es el que más lo emplea: treinta y una veces de cuarenta y ocho.
+@@ 1ef24d7a
+Eso da valor a la lectura de los rabinos, aunque sea incierta: ==el que basta==. No el que lo puede todo en abstracto — sino aquel ==junto al cual no hace falta nada más== cuando ya nada de lo disponible basta.
+@@ afdea38a
+El nombre funciona como los demás compuestos con *El*. **ʾÉl ʿÈlyōn**, el que está por encima, cuando está en juego la soberanía. **ʾÉl Řŏʾī**, el que me ve, cuando es visto alguien a quien nadie cuenta. ==**ʾÉl Shadday**== (*ʾÉl Shadday* / אֵל שַׁדַּי), cuando lo imposible cede. No son dioses distintos ni atributos amontonados: son ==los rostros bajo los cuales se lo encuentra==, y cada uno recibe su nombre allí donde se lo encuentra.
+@@ 0b3d4a5a
+## Un nombre que otros conocían
+@@ dd1a486b
+En Deir ʿAlla, al oriente del Yařdén, se encontró un texto pintado sobre revoque, de hacia el año 800 antes de nuestra era. Cuenta la visión de Bilʿām, el vidente del libro de los *Números*. En él se ve a unos «dioses Shadday» reunirse en consejo y querer cerrar el cielo. Y también en boca de Bilʿām pone la *Tōřāh* el nombre *Shadday* solo (*Nombres* 24:4 y 16). ==La palabra vivía, pues, también fuera del corpus==, y en plural. El corpus, en cambio, se la da a uno solo.
+@@ 1b51eb0d
+## Por qué se queda en hebreo
+@@ b1d4f4cc
+«El Todopoderoso» viene del griego *pantokratōr* y del latín *omnipotens*. Es elegir una pista y cerrar las demás. Y la propia Septuaginta no traduce así en el *Génesis*: dice simplemente «tu Dios» o «mi Dios». La ONT conserva el nombre tal como fue oído.
+@@ 893fc9fc
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *Shadday* aparece allí 48 veces, 31 de ellas en *Job*.
+@@ b1a066c0
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שַׁדַּי. Consideran dudosa la etimología, pasan revista a las propuestas y señalan lo que hacen el griego y el latín.
+@@ b58153a6
+- [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen 17, Š, parte 1, páginas 49 y siguientes, para *šadû*, «montaña».
+@@ 38021b07
+- [Talmud de Babilonia, *Ḥagigah* 12a](https://www.sefaria.org/Chagigah.12a). Resh Laqish explica allí el nombre por «basta».
+@@ 74feac49
+- [«Deir ʿAlla Inscription», *Livius*](https://www.livius.org/sources/content/deir-alla-inscription/), con la traducción inglesa de Baruch A. Levine, 2003.
+@@ 051d0061
+ʾÉl Shadday
+@@ 47d6f01c
+*ʾEL ʿel-YON* — el acento va en las sílabas en mayúsculas.
+@@ f3c23533
+[[ʾAvraham|ʾAvřām]] vuelve de una batalla con botín y prisioneros liberados. Un rey sale a su encuentro, el de [[Shalem|Shālém]], con pan y vino. Se llama [[Malki-tsedeq|Malkī-Tsèdèq]]. El texto no dice nada de su familia. Dice que es **kohén** de ==**ʾÉl ʿÈlyōn**== (*ʾÉl ʿÈlyōn* / אֵל עֶלְיוֹן), y es con ese nombre como bendice a ʾAvřām: «*bendito sea ʾAvřām por* **ʾÉl ʿÈlyōn**, *fundador y dueño de los Cielos y de la Tierra*» (Genèse 14:19).
+@@ f28b3fd6
+El nombre está hecho de dos palabras sencillas. **ʾÉl** significa «dios», y es también el nombre del padre de los dioses en Ugarit, en la costa de Siria. *ʿÈlyōn* viene de *ʿālāh*, subir: ==lo que está por encima==. El hebreo lo dice también de una cesta puesta sobre otras dos (Genèse 40:17), de una puerta o de un estanque.
+@@ 1ac196c8
+*Fundador y dueño* traduce una sola palabra, *qonéh*. Dice al que adquiere y posee, y a veces al que hace existir. La fórmula no es exclusiva de la Biblia: en Karatepe, en el siglo VIII antes de nuestra era, una inscripción fenicia invoca a «*ʾÉl, creador de la tierra*» con el mismo verbo.
+@@ 19c04e3a
+## Un nombre delante de un nombre
+@@ faaad37b
+[[ʾAvraham|ʾAvřām]] no se sorprende. Responde, y jura a su vez: «*he alzado la mano hacia* **YHWH**, **ʾÉl ʿÈlyōn**, *fundador y dueño de los Cielos y de la Tierra*» (Genèse 14:22). Es la fórmula del **kohén**, palabra por palabra, con ==un nombre delante==: el suyo.
+@@ 03b547cb
+No dice que Malkī-Tsèdèq se equivoque de dios. Dice que ==al que el otro llama así, él lo llama **YHWH**==. El título se queda, y el nombre propio dice de quién se habla.
+@@ 7bdf0995
+## Dónde vuelve
+@@ 4701f465
+Las dos palabras juntas aparecen solo cinco veces: cuatro en esta escena, una en un salmo (Psaumes 78:35). *ʿÈlyōn* solo es más frecuente. Le gustan la poesía y los lugares desde donde se mira de lo alto. Es *ʿÈlyōn* quien da su parte a los **gōyim** (Deutéronome 32:8). Y es a *ʿÈlyōn* a quien el rey de Bāvèl sueña con parecerse, antes de su caída (Ésaïe 14:14).
+@@ 9b428a2c
+La ONT conserva el nombre en hebreo. «El Altísimo» lo convierte en un cumplido. En la escena, es ==un nombre que dos hombres de dos países reconocen==.
+@@ c2217eb4
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *ʿÈlyōn* se cuenta allí 53 veces, 23 de ellas como simple adjetivo.
+@@ c78c6c90
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas עֶלְיוֹן y קָנָה.
+@@ 265b1dbf
+- [Neal H. Walls, *El*, *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/el), 2005. Para **ʾÉl** en Ugarit, y para la relación entre Karatepe y la bendición de Malkī-Tsèdèq.
+@@ 5de3fe51
+- [La inscripción de Karatepe, texto y traducción](https://deaps.osu.edu/text_objects/11466), en la base de textos fenicios de la Universidad Estatal de Ohio.
+@@ cc56273d
+## «Estos son»
+@@ fc6f5cde
+*ʾÉllèh* significa «estos», «estas». Señala varias cosas a la vez. Pero en el *Génesis* hace un trabajo más: ==abre las puertas del libro==.
+@@ 40ef8bf2
+## La frase que pasa la página
+@@ a953ded0
+*ʾÉllèh tōlədoth*… «Estos son los engendramientos de…» Esta frase vuelve de un extremo a otro del *Génesis*, y cada vez comienza una parte:
+@@ ecb42b38
+- los **shāmayim** y la **ʾèřèts** (2:4);
+@@ fd7cf8af
+- [[Noaḥ]] (6:9), luego sus hijos (10:1);
+@@ f371c41e
+- [[Shem-fils-de-Noaḥ|Shém]] (11:10), luego [[Tèřaḥ]] (11:27);
+@@ c8f2f817
+- Yishmāʿéʾl (25:12), luego [[Yitsḥāq]] (25:19);
+@@ 76ccaa84
+- ʿÉsāw, dos veces (36:1 y 36:9);
+@@ 7fa0ceac
+Eso da diez encabezados. ==El primero no es el de un hombre==: son los cielos y la tierra los que tienen «engendramientos». El libro cuenta su historia como la de una familia.
+@@ 89e33146
+## El undécimo
+@@ 702fad27
+Un encabezado no empieza con esta palabra. En el capítulo 5, el texto dice: *zèh séfèř tōlədoth ʾādām*, «este es ==el escrito== de los engendramientos de **ʾĀdām**» (5:1). Señala un solo objeto, un escrito. Necesita, pues, el singular, *zèh*.
+@@ 2d08d36b
+## Delante o detrás
+@@ c9516cc3
+*ʾÉllèh* puede anunciar lo que viene, como en estos encabezados. También puede cerrar lo que precede: «*Estos son los hijos de* [[Ḥam|Ḥām]], *según sus familias*», dice el texto ==después== de haberlos nombrado (Genèse 10:20). Es la frase la que te dice hacia qué lado mirar.
+@@ ecc55801
+Lo mismo en la fórmula *ʾaḥař ha-dəvāřīm hā-ʾéllèh*, «después de estos **dəvāřīm**» (15:1): *hā-ʾéllèh* remite a lo que se acaba de leer.
+@@ b2041a6b
+## Una sola palabra para los dos géneros
+@@ 3a133bfe
+En singular, el hebreo distingue *zèh*, este, y *zoʾth*, esta. En plural, ya no distingue. *ʾÉllèh* vale para hijos, hijas, montañas o palabras.
+@@ 96804548
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 746 veces, 90 de ellas en el *Génesis*. Los trece usos de *tōlədoth* en el *Génesis* se han leído uno por uno: once son encabezados, dos están dentro de una lista (10:32 y 25:13).
+@@ 9a7d53a9
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֵלֶּה: la palabra sirve para los dos géneros, y anuncia o recuerda.
+@@ 7d9101fc
+- [*Gesenius' Hebrew Grammar*, capítulo 136](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/136), 1910, sobre los demostrativos *zèh*, *zoʾth*, *ʾéllèh*.
+@@ e34710c2
+Imagina que te enseñan un edificio vacío. Los muros están levantados, las salas repartidas, todo está limpio — y nada funciona: ninguna puerta tiene llave, nadie tiene despacho, no se sabe qué se decide en cada sitio. Está ahí, y todavía no sirve para nada. Empezará a existir de verdad el día en que cada sala tenga un oficio, y cada oficio alguien que lo ejerza.
+@@ cbb6d505
+Guarda esa imagen. Así lee la ONT la primera página, siguiendo a John Walton: para los pueblos del Próximo Oriente antiguo, una cosa existe cuando tiene su lugar y su papel en un conjunto ordenado.
+@@ a87f3750
+## Lo que hace ʾĔlohīm
+@@ 42412425
+La primera página no dice de qué está hecho el mundo. Dice lo que hace ==**ʾĔlohīm**== (*ʾĔlohīm* / אֱלֹהִים): ==separa==, ==nombra==, ==instala==, ==asigna==. El primer día separa la luz de la tiniebla, y luego las llama «día» y «noche» (Genèse 1:4-5). Lo que empieza ahí es ==el tiempo==.
+@@ 81c6be38
+Hay un verbo reservado para él, *bāřāʾ*. En todo el texto hebreo, en su forma simple, ningún hombre es nunca su sujeto, y el versículo nunca dice con qué. La ONT lo traduce por «orquestar»: ==hacer entrar una cosa en su oficio==, como se abre un edificio repartiendo sus llaves.
+@@ b04b0275
+Y la misma fórmula vuelve siete veces: ==**ʾĔlohīm**== examinó, y era **tōv**. No dice «era bonito». Dice: esto ==cumple su oficio==. El segundo día falta; el texto no dice por qué.
+@@ 7564e518
+## El séptimo día
+@@ e09279ca
+Los dominios están delimitados, las lumbreras regulan los tiempos, cada dominio tiene sus habitantes. Entonces ==**ʾĔlohīm**== ==cesa== (Genèse 2:2).
+@@ 669b3f95
+Entre los vecinos, un dios no descansa en cualquier sitio: descansa ==en su templo==. En el gran poema de [[Bāvèl]], los dioses dan las gracias a su rey construyéndole un santuario, y dicen: «*en él encontraremos el descanso*». El hebreo habla igual. **YHWH** dice de Tsiyyōn: «*este es mi lugar de descanso para siempre, aquí me sentaré*» (Psaumes 132:14).
+@@ a74542b6
+Descansar, para un rey, es entonces ==tomar asiento y gobernar==. Por eso muchos lectores ven en la primera página la entrada en servicio de un ==Templo==, que es el mundo entero. *Genèse* 1 no emplea la palabra. Pero Isaías casi lo dice: «*los **shāmayim** son mi trono, y la **ʾèřèts** el estrado de mis pies; ¿cuál es la casa que ustedes me construirían, y cuál es el lugar de mi descanso?*» (Ésaïe 66:1). La ONT sigue esta lectura.
+@@ 95d26d68
+## Un plural que actúa solo
+@@ 050374d4
+La forma de la palabra desconcierta. ==**ʾĔlohīm**== lleva la terminación del plural, *-īm*, la de *məlākhīm*, «reyes». Sin embargo, el verbo está en singular: *bāřāʾ ʾĔlohīm*, «orquestó», y no «orquestaron».
+@@ 9ac762ec
+Los gramáticos hablan de un plural ==de plenitud==: no cuenta, reúne en uno solo toda la potencia que la palabra designa. Algunos versículos ponen de todos modos el verbo en plural, como en Béth-ʾÉl: «*allí se le habían descubierto los* ʾĔlohīm» (Genèse 35:7). Todavía se discute.
+@@ 9c9c0419
+La misma palabra sirve, por cierto, para otros además de él. Son «*otros* ʾĕlohīm» los que prohíbe la primera Palabra (Exode 20:3). Y cuando la mujer de ʿÉn-Dōř ve subir a Shəmūʾél de entre los muertos, dice: «*veo unos* ʾĕlohīm *que suben de la tierra*» (1 Samuel 28:13). La palabra nombra casi siempre ==lo que sobrepasa la condición de los humanos==; el verbo y el relato dicen de quién se habla.
+@@ 9987763c
+## El lejano y el cercano
+@@ c553d0f5
+En el capítulo siguiente, un segundo nombre se pone delante del primero: **YHWH** ==**ʾĔlohīm**==. El que ordenaba el cosmos entero se pone a modelar al **ʾĀdām** con el polvo del suelo, a soplar en su nariz (Genèse 2:7), a plantar un jardín y a pasearse por él con la brisa del día (Genèse 3:8). Es un solo y mismo ==**ʾĔlohīm**==.
+@@ 9c40706b
+Una última cosa, y esta te concierne. El ser humano está hecho *tsèlèm* de ==**ʾĔlohīm**== (Genèse 1:27). Un *tsèlèm* es ante todo ==una estatua==. Unos reyes de Asiria dejaban una en los pueblos que sometían: uno de ellos cuenta que levantó «*una gran estatua de mi realeza*» en la capital del vencido.
+@@ 01360057
+La estatua decía, allí donde el rey no estaba: ==aquí es él quien reina==. Llevas, pues, un cargo. Eres su representante, en tu puesto, en el lugar que tienes a tu cuidado.
+@@ e806bf50
+- ==El texto hebreo== del códice de Leningrado, hacia 1008. La palabra aparece allí unas 2600 veces. Todos los usos de *bāřāʾ* se han mirado uno por uno.
+@@ d33900bc
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֱלֹהִים. Ponen ahí a los dioses de las naciones, a los seres celestes, a la sombra de Shəmūʾél y luego al Dios de Yisřāʾél.
+@@ 5e5548ab
+- [Gesenius, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124._The_Various_Uses_of_the_Plural-form), párrafo 124, sobre este plural. Considera muy improbable que sea un resto de politeísmo. El párrafo 145 trata de los pocos verbos en plural.
+@@ 2a82ce1e
+- John H. Walton, «Creation in Genesis 1:1–2:3 and the Ancient Near East», *Calvin Theological Journal* 43, 2008, páginas 48 a 63. Existir es tener una función: páginas 56-57. El descanso de los dioses en su templo: páginas 60-61.
+@@ 1751cfef
+- [*Enūma eliš*, el poema babilónico de la creación](https://www.ebl.lmu.de/corpus/L/1/2/SB/VI), tablilla VI, versos 51 a 54, en la edición de la Electronic Babylonian Library.
+@@ 4c14a70d
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen Ṣ, página 80, en la entrada *ṣalmu*, «estatua». Brown, Driver y Briggs reconocen en ella el *tsèlèm* hebreo. La frase citada es de Salmanasar III.
+@@ 9b575802
+## Las manos de Moshèh
+@@ 40119361
+La batalla dura desde la mañana. En lo alto de la colina, [[Moshèh]] mantiene los brazos levantados, y le pesan los brazos. Le ponen debajo una piedra para que se siente. ʾAhăřon se pone a un lado, Ḥūř al otro, y lo sostienen. «*Y sus manos fueron ==**ʾĕmūnāh**== hasta la puesta del sol*» (*Exode* 17:12).
+@@ d3ca589d
+Es la primera vez que la palabra aparece en la Biblia, y no habla de ninguna creencia. Habla de ==manos que no vuelven a caer==.
+@@ 2330015e
+## Lo que lleva la raíz
+@@ 8bab5c39
+Todo lo que viene de la misma raíz que ==**ʾĕmūnāh**== (*ʾĕmūnāh* / אֱמוּנָה) lleva o sostiene. La que cuida al hijo pequeño de Yəhōnāthān y se lo lleva en su huida es su *ʾomèneth*, su nodriza (*2 Samuel* 4:4). Los montantes de la puerta del Templo son *ʾomənōth* (*2 Rois* 18:16). Y la estaca que se clava en un lugar *nèʾĕmān* no se arrancará: se puede colgar de ella todo el peso de una casa (*Ésaïe* 22:23).
+@@ 11be4500
+De ahí viene también *ʾāmén*, la palabra que responde: ==es sólido, me apoyo en eso==.
+@@ 55b774a5
+## Creer, o apoyarse
+@@ d646cd33
+[[ʾAvřām]] no tiene hijos, es viejo, y le muestran las estrellas. El texto dice: *wə-hèʾĕmin ba-YHWH* (*Genèse* 15:6). Es el verbo de la misma raíz, y la ONT escribe que él ==**ʾĕmūnā**== en **YHWH**. Pone ahí su peso.
+@@ c2a3d62b
+El verbo puede significar creer a alguien, sin más. Cuando sus hijos anuncian a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] que Yōséf está vivo, su corazón se queda frío: «*no les creyó*» (*Genèse* 45:26). Pero incluso ahí la imagen se sostiene: lo que le dicen ==todavía no puede llevar su peso==.
+@@ 8ee6f4d6
+El nombre, en cambio, nunca designa una lista de cosas que creer. Dice ==la solidez de alguien==: se puede contar con él hoy, y se podrá mañana.
+@@ 83ba274e
+## De los dos lados
+@@ a62f745b
+La palabra aparece cuarenta y nueve veces. Casi una de cada dos, habla de **YHWH**: «**ʾÉl** *de ==**ʾĕmūnāh**==, sin torcedura*» (*Deutéronome* 32:4). El Psaume 89, él solo, lo dice de él siete veces.
+@@ e2a749d8
+La otra mitad habla sobre todo de hombres: el guardián de una puerta, el que maneja el dinero de las obras sin que le pidan cuentas, el testigo que no miente. La palabra es la misma de los dos lados, y eso es lo que se pierde con «fe». ==La fidelidad de uno responde a la fidelidad del otro.==
+@@ 9e71dfce
+«*El **tsaddīq** vivirá por su* ==**ʾĕmūnāh**==» (*Habacuc* 2:4). Vivirá porque se mantiene firme.
+@@ bea20f64
+Es de la misma familia de ideas que la **təshūvāh**, que es una media vuelta, y que la **yiřʾāh**, que es un lugar ocupado. Cada una se ve desde fuera, ==en la manera en que un hombre se sostiene==.
+@@ d3f79924
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los 49 usos se han leído allí uno por uno: 24 para **YHWH**, 23 para hombres, y dos aparte, uno de ellos las manos de [[Moshèh]].
+@@ 39ea349f
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la raíz אמן. El nombre: firmeza, constancia, fidelidad. El verbo: mantenerse firme, fiarse, creer. *Habacuc* 2:4 se traduce allí «por su fidelidad».
+@@ 58c0e2dc
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada אֱמוּנָה, para el parentesco con el árabe *ʾamāna*.
+@@ 91b0f570
+## El país y toda la tierra
+@@ fc734fb7
+Una sola palabra, y dos tamaños. *ʾÈřèts* es la tierra entera, bajo el cielo. Y *ʾèřèts* es también un país: el de [[Kenaʿan|Kənaʿan]], el de [[Mitsřayim]].
+@@ 0f869e30
+El texto pasa de uno a otro sin avisar. **YHWH** dice a [[ʾAvřām]]: «*Vete de tu* **ʾèřèts**… *hacia* la **ʾèřèts** *que te haré ver*» (Genèse 12:1). Dos países. Pero en el primer versículo de la Biblia, es el mundo.
+@@ 96296c15
+## Abajo, frente a los shāmayim
+@@ ddd0a801
+«*En el principio,* **ʾĔlohīm** *orquestó los* **shāmayim** *y* la **ʾèřèts**» (Genèse 1:1). Lo alto y lo bajo: entre los dos, lo dicen todo.
+@@ 4bb27813
+No pienses en un planeta. Piensa en lo que se tiene bajo los pies, con el cielo encima. Un salmo reparte los dos: «*Los* **shāmayim** *son de* **YHWH**, *y* la **ʾèřèts**, *se la ha dado a los hijos* de **ʾādām**» (Psaume 115:16).
+@@ caa37a72
+## Cuando el agua se retira
+@@ 372824ff
+El tercer día, abajo solo hay agua. «*Que las aguas se junten, y que aparezca lo seco*» (Genèse 1:9). Luego: «**ʾĔlohīm** *llamó a lo seco* **ʾèřèts**» (1:10).
+@@ 4d3f9a15
+==La **ʾèřèts** no se fabrica ese día. Aparece.== Estaba debajo. Es el lugar que deja el agua, y por fin se puede estar de pie en él.
+@@ aea6bff6
+Esto ayuda a entender el **mabbūl**. Se abren las fuentes de abajo, y las ventanas de arriba (7:11). El agua vuelve a tomar el lugar. La paloma regresa, «*porque había aguas sobre la faz de toda* la **ʾèřèts**» (8:9).
+@@ fa0270d3
+## Su vecina, la ʾădāmāh
+@@ 8f805a08
+La **ʾădāmāh** es el suelo que se trabaja. La **ʾèřèts** es más amplia: el país, la extensión. Pero ==la frontera no es un muro==. Cuando la tierra se abre bajo los hombres de Qořaḥ, el relato dice primero **ʾădāmāh**, luego **ʾèřèts** (Nombres 16:30-32). Y la palabra también puede decir el suelo, sin más: uno se postra *ʾařtsāh*, «a tierra» (Genèse 18:2).
+@@ 32c06b0e
+## Una tierra que baja muy hondo
+@@ 1c6fd1fa
+En acadio, la misma palabra es *erṣetu*. Dice la tierra, el país, el suelo. Dice también el mundo de abajo, el de los muertos. El hebreo conserva algunas huellas de ese sentido. Pero para ese lugar tiene sobre todo su propio nombre, **Shəʾōl**.
+@@ 8dc10c9b
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 2504 veces, contadas una por una.
+@@ 0652e442
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֶרֶץ: la tierra frente al cielo, un país, el suelo, y a veces el **Shəʾōl**.
+@@ 34694024
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen E, página 308, en la entrada *erṣetu*: la tierra, el mundo de abajo, el país, el suelo.
+@@ c682428b
+- ==La Septuaginta==, por el alineamiento hebreo-griego del proyecto MACULA: dice *gē*, la tierra, 2135 veces de 2269. El alineamiento es automático: uno puede fiarse de él para un recuento general, no para un versículo suelto.
+@@ 208463f3
+ʾeretz · ʾerets · ha-ʾarets · ha-ʾaretz · wa-ʾarets · ba-ʾarets · ʾeretz megureikha · ʾerets Kenaʿan · ʾeretz ḥawilah · niflegah ha-ʾarets · wa-tishshaḥet ha-ʾaretz · ʾèřèts ḥăwīlāh
+@@ 5a893d47
+*ʾETH* — una sola sílaba.
+@@ 21dbe0fd
+## Con
+@@ 1722b5c8
+*ʾÈth* pone a dos seres uno al lado del otro. Dice: juntos.
+@@ a612e495
+Cuando salen del arca, el texto cuenta así a la familia: «[[Noaḥ]] *salió, y sus hijos, y su* **ʾishshāh**, *y las mujeres de sus hijos ==con él==*» (Genèse 8:18). *ʾIttō*, con él.
+@@ f93ab757
+Este es el versículo donde esta palabrita lo sostiene todo: «[[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] *caminó ==con==* el **ʾĔlohīm**» (Genèse 5:22, luego 5:24).
+@@ fa6593a6
+El texto habría podido decir «delante». Lo dice para [[ʾAvřām]]: «*Camina ==delante== de mí*» (17:1). Habría podido decir «detrás», como se sigue a un maestro. ==Con==: dos que van al mismo paso.
+@@ 3ea4dfea
+La Biblia solo emplea este giro para [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] y para [[Noaḥ]] (6:9). Mucho más tarde, **YHWH** dirá casi lo mismo de Léwī: «*Iba conmigo, en* **shālōm**» (Malachie 2:6).
+@@ 3d223c51
+## Cuando alguien está contigo
+@@ 1bc956bf
+Es también la palabra de una promesa. **YHWH** dice a [[Yitsḥāq]], de noche: «*No tengas miedo, porque estoy ==contigo==*» (Genèse 26:24). El relato lo dice de un niño expulsado al desierto: «**ʾĔlohīm** *estuvo ==con== el muchacho, y creció*» (21:20). Y de Yōséf, vendido como esclavo: «**YHWH** *estuvo ==con== Yōséf*» (39:2).
+@@ 94aeb76a
+Sirve por último para la **bəřīth**: «*Haré que se tenga en pie mi* **bəřīth** *==contigo==*» (6:18).
+@@ 26ec17f4
+## Su gemelo
+@@ a9a79006
+Otra palabra se escribe exactamente igual. No se traduce: anuncia lo que el verbo alcanza. Es unas ==doce veces más frecuente==. Ante אֵת hay que leer, pues, la frase entera.
+@@ 7db2eaae
+Un versículo muestra lo delicado que es. Al nacer [[Qayin]], [[Ḥawwāh]] exclama: «*He adquirido un* **ʾīsh** ʾèth **YHWH**» (Genèse 4:1). Se entiende por lo común «con **YHWH**», con su ayuda. La frase es tan corta que los lectores todavía la discuten.
+@@ 86ef455b
+Cuando una persona se une a la palabra, se oye la diferencia: *ʾittō*, «con él»; *ʾothō*, «a él». Y aun así, no siempre es verdad. A partir de *Josué*, y a menudo en *Reyes*, *Jeremías* y *Ezequiel*, se encuentra *ʾothō* para «con él».
+@@ 359db843
+## ¿Y ʿim?
+@@ d9f83f83
+El hebreo tiene una segunda palabra para «con»: *ʿim*. Las dos se sustituyen a menudo. Un gran diccionario propone un matiz: ==*ʾèth* diría una compañía más cercana==. Lo ve sobre todo en *mé-ʾèth*, «de junto a», «de la mano misma de».
+@@ 5a0b29e5
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 888 veces, frente a 10 978 de su gemela y 1049 de *ʿim*, contadas una por una.
+@@ b0a84df9
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la segunda entrada אֵת. Es este diccionario el que ve *ʾèth* más cercano que *ʿim*.
+@@ fc5910bd
+- [*Gesenius' Hebrew Grammar*, capítulo 103](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/103), 1910, sobre *ʾittō* y *ʾothō*, y sobre los libros que los mezclan.
+@@ e9afd7b0
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen I/J, página 302, en la entrada *itti*, «con»: es la palabra emparentada.
+@@ b1af66e5
+ʾet-ha-ʾelohim · meʾet · ʾitto · ʾitti · ʾittam · ʾittanu · ʾittekhem
+@@ 783adf25
+## La palabra que no se traduce
+@@ 6362468c
+El primer versículo de la Biblia tiene siete palabras en hebreo. Dos de ellas no pasan a ninguna traducción: «*bə-řéʾshīth bāřāʾ ʾĔlohīm ==ʾèth== ha-shāmayim wə-==ʾèth== hā-ʾāřèts*» (Genèse 1:1).
+@@ 1baff56c
+*ʾÈth* no significa nada en español. ==Es una señal de tráfico.== Anuncia: lo que viene ahora es lo que el verbo alcanza. **ʾĔlohīm** orquestó… ¿qué? *ʾèth*: los **shāmayim**. *ʾèth*: la **ʾèřèts**.
+@@ 57ce9702
+## Para qué sirve
+@@ c82614b6
+En español hablan el lugar y una pequeña «a»: «el perro muerde al hombre» no es «el hombre muerde al perro». En hebreo las palabras se mueven con libertad, y nada en la forma del nombre dice si actúa o si recibe la acción.
+@@ 4f3ac4ec
+*ʾÈth* ayuda al lector. Mira este versículo, donde lo alcanzado viene primero: «==ʾèth== *tu voz he oído en el Jardín*» (Genèse 3:10). Sin la señal, uno dudaría un instante.
+@@ 640f11ae
+Pero no por eso es obligatoria. Los poemas antiguos prescinden de ella muy bien. El canto del mar (Exode 15:2-18) y el de Dəvōřāh (Juges 5) no tienen ni una sola.
+@@ 77c8592d
+## Solo ante lo que ya se conoce
+@@ 73c12187
+La señal no se pone ante cualquier palabra. Noventa y siete veces de cada cien, lo que sigue es ==algo preciso==: *el* cielo, *mi* hermano, un nombre propio. Para «un hijo» o «pan», el hebreo suele prescindir de ella.
+@@ a4a7d308
+Es una fineza que el español dice de otro modo, con sus artículos: *un* árbol, *el* árbol.
+@@ 71636336
+## Cuando se vuelve una palabra entera
+@@ 493a8015
+Puede llevar una persona en su final. Entonces se traduce:
+@@ dca8b9a4
+- *ʾothī*, a mí;
+@@ 1be0af5e
+- *ʾothō*, a él, y *ʾothāh*, a ella;
+@@ 0d665ef9
+- *ʾothām*, a ellos;
+@@ 121ace9c
+- *ʾèthkhèm*, a ustedes.
+@@ 4eceeb15
+«*Y los dotó*»: *wa-yəvāřèkh ʾothām* (Genèse 1:28). La Biblia la emplea así más de mil setecientas veces.
+@@ 442c63c3
+Otra palabra se escribe exactamente igual, y significa «con». En la noticia de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] están casi una junto a otra: él caminó «==ʾèth== el **ʾĔlohīm**, *después de haber engendrado* ==ʾèth== [[Metoushelaḥ|Məthūshèlaḥ]]» (Genèse 5:22). La primera es «con». La segunda es nuestra señal.
+@@ 94a72261
+Con una terminación, se las suele reconocer de oído: *ʾothō*, «a él», y *ʾittō*, «con él».
+@@ 5e185eac
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La marca aparece allí 10 978 veces, 1724 de ellas con una persona al final. Cada vez se ha anotado la palabra que la sigue.
+@@ 900d01ec
+- [*Gesenius' Hebrew Grammar*, capítulo 117](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/117), 1910: la marca se pone ante un objeto preciso, y es rara en los poemas antiguos.
+@@ 44ae6b80
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada אֵת. El fenicio y el arameo tienen la misma marca; su origen sigue discutiéndose.
+@@ 85358cd2
+ʾet · we-ʾet · ʾoto · ʾotah · ʾotam · ʾoti · ʾetkhem
+@@ e585fab6
+## Uno
+@@ b93620d7
+Es el número uno. El hebreo lo emplea 970 veces, y casi siempre sin misterio: un día, un hombre, una ciudad. La ley pide dos o tres testigos, y no «*la boca de un* ʾèḥād *testigo*» (Deutéronome 17:6). Un pobre no tiene más que «*una* ʾaḥath *ovejita*» (2 Samuel 12:3; *ʾaḥath* es el femenino).
+@@ 64748781
+Así que la palabra puede decir «uno solo». Pero tiene también un uso más sorprendente, y es por él por lo que la ONT la conserva en hebreo.
+@@ a08130b9
+## Cuando varios se vuelven uno
+@@ 147f7e4c
+En el desierto se tejen diez cortinas. Se las une con cincuenta broches de oro. «*Y la Morada será* **ʾèḥād**» (Exode 26:6). ==Ninguna cortina ha desaparecido. Y ya no hay más que una tienda.==
+@@ 29db2041
+Yəḥèzqéʾl toma dos maderos, uno por Yəhūdāh, otro por Yōséf, y los acerca. **YHWH** dice: «*Serán* **ʾèḥād** *en mi mano*» (Ézéchiel 37:16-19).
+@@ eecafd83
+Un hombre y una mujer se vuelven «*un* **bāsāř ʾèḥād**» (Genèse 2:24). Siguen siendo dos. Sin embargo, desde ahora son de la misma carne, de la misma casa. Y en el principio, una tarde y una mañana hacen *yōm ʾèḥād* (1:5): «día uno».
+@@ 3c634c07
+Mira lo que tienen en común las tres primeras frases. Primero cuentan: diez cortinas, dos maderos, un hombre y una mujer. Luego viene el verbo *hāyāh*, ser, llegar a ser: la Morada *será* una, ellos *serán* uno. ==Aquí, «uno» llega al final, cuando varios han sido reunidos.== La palabra, por sí sola, dice simplemente «uno»; es la frase la que muestra si ha habido varios.
+@@ b644b60a
+## Otra palabra: yāḥīd
+@@ 0b4c9d3a
+El hebreo tiene también *yāḥīd*, mucho más rara: doce veces. Dice el único que no se podría reemplazar. «*Toma a tu hijo, tu* yāḥīd, *el que amas*» (Genèse 22:2). Dice también el que está completamente solo: «*Estoy* yāḥīd *y doblegado*» (Psaume 25:16).
+@@ 6dcd5ae8
+La Biblia nunca dice *yāḥīd* de **YHWH**. Dice **ʾèḥād**.
+@@ e168d4ff
+## Escucha, Yisřāʾél
+@@ 8ff55c0b
+«*Escucha, Yisřāʾél:* **YHWH** *nuestro* **ʾĔlohīm**, **YHWH** **ʾèḥād**» (Deutéronome 6:4).
+@@ 801698a3
+La frase no tiene verbo. Se puede leer «**YHWH** es uno», o «**YHWH** solo». Las dos se sostienen. La frase siguiente dice qué se hace con ello: amar a **YHWH** con todo su **lév**, con toda su **nèfèsh**.
+@@ 4d85e8e8
+La elección de la palabra no prueba nada por sí sola, porque **ʾèḥād** es el «uno» corriente. El versículo dice que no hay otro. No explica ==cómo== es uno. Y Zəkhařyāh ve un día en que toda la tierra lo dirá: «*Ese día,* **YHWH** *será* **ʾèḥād**, *y su* **shém** **ʾèḥād**» (14:9).
+@@ 4d4e1961
+**bāsāř ʾèḥād**, la carne una.
+@@ f46b13b6
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. **ʾÈḥād** aparece allí 970 veces y *yāḥīd* 12 veces, contadas una por una.
+@@ 2f1e1afd
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֶחָד: uno, cada uno, cierto, uno solo, el primero. El diccionario no tiene un sentido aparte para «la unidad de varios»: esa viene de los versículos.
+@@ dd05aed7
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada אֶחָד. El árabe dice *ʾaḥad*. En ugarítico, la palabra emparentada significa «juntos».
+@@ 7a0cf515
+*ʾIM* — una sola sílaba.
+@@ 5775f329
+## Si
+@@ 80b556dc
+*ʾIm* abre una condición. Lo que sigue no está decidido todavía, y el resto depende de ello.
+@@ 61189ec0
+## Dos caminos ante Qayin
+@@ a0853a31
+El tributo de [[Qayin]] no fue mirado. Se le ha caído el rostro. **YHWH** le habla, y su frase se sostiene sobre dos *ʾim*: «*==Si== haces bien, ¿no levantarás la cabeza? Y ==si== no haces bien, a la puerta la* **ḥattāʾth** *está echada*» (Genèse 4:7).
+@@ 82ec9662
+Mira dónde se encuentra la **ḥattāʾth**. Está en la segunda frase, detrás del segundo «si». ==Espera a la puerta de un camino que él no ha tomado todavía.== En el momento en que **YHWH** habla, [[Qayin]] aún puede elegir el otro.
+@@ 27c1c3ed
+## El «si» que quiere decir no
+@@ bd48ce43
+Este es un uso que sorprende. [[ʾAvřām]] alza la mano hacia **YHWH** y jura ante el rey de [[Sedom|Sədom]]: «*==Si== de un hilo a una correa de sandalia, ==si== tomo algo de lo que es tuyo…*» (Genèse 14:22-23).
+@@ 73619440
+La frase se detiene ahí. Sin embargo, todo el mundo entiende: ==«no tomaré nada»==. En un juramento, *ʾim* significa «desde luego que no».
+@@ 2b54fa6a
+¿Por qué? Se suele explicar así: lo que sigue se calla. *Si hago eso… que venga sobre mí la desgracia.* A veces se ve a medias. ʿÉlī le dice al joven Shəmūʾél: «*Que así te haga* **ʾĔlohīm**, *y más todavía, ==si== me escondes una palabra*» (1 Samuel 3:17). Los gramáticos advierten, con todo, que la explicación no es segura.
+@@ f25eea03
+**YHWH** jura de la misma manera: «*==Si== entran en mi descanso…*» (Psaume 95:11). Dicho de otro modo: no entrarán en él.
+@@ e652aebf
+## Y el «si no» que quiere decir sí
+@@ 7036a558
+Añade *loʾ*, «no», y el juramento se da la vuelta. *ʾIm loʾ* significa «sí, con toda seguridad». El servidor de [[ʾAvřāhām]] cuenta la orden que le hicieron jurar: «ʾim loʾ *hacia la casa de mi padre irás*» (Genèse 24:38). ==Irás, sin falta.==
+@@ 5a84f74d
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 922 veces, contadas una por una. *Kī ʾim*, «salvo, sino», que viene de ella, no está en esta cuenta: se añade otras 148 veces.
+@@ a8cb3d31
+- [*Gesenius' Hebrew Grammar*, capítulo 149](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/149), 1910, sobre los juramentos. Allí se lee que *ʾim* significa «desde luego que no» y *ʾim loʾ* «desde luego», y que ninguna explicación es del todo segura.
+@@ ffbeace2
+ʾim · we-ʾim
+@@ 7d9fdbc7
+*ʾISH* — una sola sílaba.
+@@ 64e39de6
+## La palabra espera a alguien
+@@ f1159fad
+En el Jardín está primero el **ʾĀdām**. El relato no lo llama todavía **ʾīsh**. Está solo, y nada entre los vivientes está frente a él.
+@@ cf7350ae
+Luego se despierta ante alguien, y habla: «*Esta será llamada* **ʾishshāh**, *porque de un* **ʾīsh** *ha sido tomada*» (Genèse 2:23). ==Es la primera vez que la palabra aparece en la Biblia.== La dice de sí mismo en el momento en que la nombra a ella.
+@@ 7c8c15ac
+## Dos palabras que se responden
+@@ 93a0a8be
+*ʾĪsh*, *ʾishshāh*: al oído, una parece el femenino de la otra. El versículo juega con ese parecido, y la ONT conserva las dos palabras para que se oiga.
+@@ 1dc3a7d9
+Los especialistas dicen, sin embargo, que ==no son palabras de la misma familia==. *ʾIshshāh* tiene primas por todas partes: *aššatu* en acadio, *ʾittətā* en arameo, *ʾunthā* en árabe. *ʾĪsh*, en cambio, es de origen incierto; el fenicio y el moabita también la tenían.
+@@ 7c5b5181
+El vínculo no viene, pues, del diccionario. ==Es el versículo el que lo crea.==
+@@ e6a7363b
+## Un hombre, un marido, cada uno
+@@ dd2ce418
+La palabra está por todas partes: 2184 veces. Dice un hombre, y a menudo el marido: «*Le dio también a su* **ʾīsh**» (Genèse 3:6). En español también se dice a veces «mi hombre».
+@@ 8413e203
+Dice también «alguien», y «cada uno». Los hermanos de Yōséf vacían sus sacos: «**ʾīsh**, *su bolsa de plata en su saco*», cada uno la suya (42:35). Y sirve incluso para los animales del arca, «*un* **ʾīsh** *y su* **ʾishshāh**» (7:2): el macho con su hembra.
+@@ 915b9255
+El **ʾādām** es el ser humano sacado del suelo. El **ʾīsh** es ==alguien, con otros==.
+@@ cb3aa423
+## Él deja y él se une
+@@ da62659f
+«*Por eso un* **ʾīsh** *deja a su padre y a su madre y* **dāvaq** *a su* **ʾishshāh**» (Genèse 2:24). El versículo sigue enseguida al encuentro. Empieza por una separación: para entrar en un vínculo hay que aflojar otro.
+@@ e40197aa
+## Hombres: ʾănāshīm
+@@ d412eeaf
+En plural, la palabra cambia de cara: *ʾănāshīm*. Está tomada de otra raíz. Así es como [[ʾAvřāhām]] ve venir a «*tres* ʾănāshīm» (Genèse 18:2), y el texto no se apresura a decir quiénes son.
+@@ 44c545b6
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 2184 veces, contadas una por una; ninguna antes de Genèse 2:23.
+@@ 4b77cc53
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en las entradas אִישׁ y אִשָּׁה. Dice que el origen de *ʾīsh* es incierto, y que las dos palabras no tienen parentesco.
+@@ d67e3966
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אִישׁ: el hombre, el marido, el macho de un animal, cada uno. Derivan el plural de otra raíz.
+@@ 9423f029
+- ==La Septuaginta==, por el alineamiento hebreo-griego del proyecto MACULA. De 1899 usos alineados, dice *anēr*, el hombre, 1086 veces, *anthrōpos*, el ser humano, 452 veces, y *hekastos*, cada uno, 215 veces. El alineamiento es automático: uno puede fiarse de él para un recuento general.
+@@ 19b13be8
+ʾanshé
+@@ 42b51d7f
+## Hueso de mis huesos
+@@ eff98156
+El **ʾādām** duerme. Al despertar, alguien está ante él. Dice: «*Esta vez, es el hueso de mis huesos y el* **bāsāř** *de mi* **bāsāř**. *Esta será llamada* **ʾishshāh**, *porque de un* **ʾīsh** *ha sido tomada*» (Genèse 2:23).
+@@ 690c8452
+«Esta vez»: los animales habían desfilado ante él, y ninguno estaba frente a él. ==Son las primeras palabras que la Biblia pone en boca de un humano.==
+@@ 4b8f7261
+## Ella es construida
+@@ fc6c9df5
+El **ʾādām** fue *modelado*, como una vasija. Para ella, el verbo cambia: **YHWH** **ʾĔlohīm** «*construyó el costado que había tomado*» (2:22). *Bānāh* es el verbo de las ciudades, de las torres, de los altares. En el *Génesis*, Dios no «construye» a ningún otro ser vivo.
+@@ 06ac3b1b
+Dos mujeres lo retomarán. [[Sarai|Sāřay]] no tiene hijos y dice: «*Quizá seré construida por ella*» (16:2). Řāḥél dirá lo mismo (30:3). Tener un hijo es ser construida, como una casa.
+@@ 598e44b6
+## Un auxilio, enfrente
+@@ 0291e989
+Antes de ella, **YHWH** **ʾĔlohīm** había dicho: «*Le haré un* ʿézèř kə-nègdō» (2:18).
+@@ f65a5373
+*ʿÉzèř* es el auxilio. La palabra no tiene nada de papel secundario. En la Biblia, ==casi siempre es Dios mismo==: «*Nuestro auxilio y nuestro escudo es él*» (Psaume 33:20). Un auxilio es alguien sin quien uno no se sostiene.
+@@ 09fe2b4b
+*Kə-nègdō* significa «como enfrente de él». Ni detrás, ni por debajo. La expresión solo se encuentra en este relato, dos veces (2:18 y 2:20).
+@@ 25fb4af0
+## ʾĪsh, ʾishshāh
+@@ bc13978b
+El versículo juega con dos sonidos que se parecen. Se diría que una es el femenino de la otra. ==Los estudiosos dicen que no==: las dos palabras no tienen el mismo origen. *ʾIshshāh* tiene por primas *aššatu* en acadio, *ʾittətā* en arameo, *ʾunthā* en árabe.
+@@ 3fa5223f
+El juego es, pues, voluntario. El texto acerca dos palabras extrañas la una a la otra, como acerca a dos seres. «Hombre» y «mujer» no pueden decirlo; la ONT conserva las palabras hebreas.
+@@ 1a908ed7
+## Mujer, esposa, cada una
+@@ 57937aab
+**ʾIshshāh** dice la mujer, y la esposa: *ʾishtō*, «su **ʾishshāh**». En plural, la palabra cambia: *nāshīm*. Sirve también para decir «cada una»: en el desierto se unen las cortinas «**ʾishshāh** *a su hermana*», la una a la otra (Exode 26:6).
+@@ 3e39870c
+En francés, la ONT escribe «*sa* **ʾishshāh**», «*ma* **ʾishshāh**», con el «su» y el «mi» femeninos, nunca «son» ni «mon», incluso ante la vocal, donde el francés suele pedirlos. El oído tropieza un poco. Pero no se olvida quién está ahí.
+@@ d9884eec
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 781 veces, 152 de ellas en el *Génesis*. Los 21 usos de *ʿézèř* y los 16 usos de *bānāh* en el *Génesis* se han leído uno por uno.
+@@ 51dfb490
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada אִשָּׁה. Cita las palabras emparentadas y precisa que no tienen parentesco con *ʾīsh*.
+@@ b3ee41c4
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אִשָּׁה: la mujer, la esposa, la hembra, cada una.
+@@ be9c9546
+ʾishto · ʾeshet · neshei · nashim · nəshé · ʾéshèth
+@@ c9efff67
+*ʾOŘ* — una sola sílaba.
+@@ 0359e36b
+## La primera palabra
+@@ 27154391
+Todavía no hay más que el agua y el *ḥoshèkh*. **ʾĔlohīm** formula dos palabras: *yəhī ʾōř*, «que sea la luz». El texto responde con las mismas dos palabras: *wa-yəhī ʾōř*, «y la luz fue» (Genèse 1:3). ==Es la primera palabra dicha en la Biblia.==
+@@ 975ab6fd
+El lector de hoy se extraña. El sol, la luna y las estrellas no llegan hasta el cuarto día (1:14-16). ¿De dónde viene esta luz?
+@@ 5cab1513
+## Su nombre es «día»
+@@ ed7ed385
+Mira lo que hace el texto con ella. **ʾĔlohīm** ==separa== la luz y el *ḥoshèkh*. Luego le da un nombre, y ese nombre no es el de un resplandor: «*Llamó a la luz* día» (Genèse 1:5).
+@@ fce43df2
+Separar, y luego nombrar: ==aquí, *ʾōř* sirve para distinguir==. Con ella hay un día y una noche, una tarde y una mañana. El tiempo puede empezar. Un comentario judío antiguo hace decir a **ʾĔlohīm**, cuando le da su nombre: «*el día será tu dominio*». Y Job habla de un borde trazado sobre las aguas, «*hasta el límite de la luz y del* ḥoshèkh» (Job 26:10).
+@@ 0ce42f65
+Se ve también por su contrario. Cuando el *ḥoshèkh* cae sobre Mitsřayim, «*ya no se vieron el uno al otro*»; y entre los hijos de Yisřāʾél había *ʾōř* (Exode 10:23).
+@@ bd7f2896
+Hasta aquí la escena. La palabra en sí es muy sencilla.
+@@ 6796977c
+## La luz de todos los días
+@@ 8f7b7c23
+En hebreo, *ʾōř* es la luz que se ve. Es:
+@@ 6098e515
+- la madrugada: una mujer se queda tendida en el umbral «*hasta la luz*» (Juges 19:26);
+@@ f6e831a5
+- la claridad de la luna y la del sol (Ésaïe 30:26), y una vez el sol mismo (Job 31:26);
+@@ 3c956415
+- el relámpago, que Dios tiene en sus manos (Job 36:32).
+@@ 62ad6174
+Y **YHWH** le pregunta a Job: «*¿Dónde está el camino hacia la casa de la luz?*» (Job 38:19). Nadie sabe responder.
+@@ f7786779
+## Los que la llevan
+@@ 40ff5045
+El cuarto día, las lámparas del cielo se llaman *məʾořoth*. Se oye *ʾōř* dentro. Reciben un trabajo: gobernar el día y la noche, y «*separar la luz y el* ḥoshèkh» (Genèse 1:18). Es el gesto del primer día, confiado a otros.
+@@ 6993ffbe
+## Caminar en la luz
+@@ eaf03311
+«*Vengan, caminemos en la luz de* **YHWH**» (Ésaïe 2:5). El que camina en la luz ve dónde pone el pie.
+@@ ab6f198a
+El mismo libro dice de un servidor: «*Hago de ti la luz de los* **gōyim**» (49:6). Y los *Proverbios* lo dicen de la enseñanza: «*La* tōřāh *es una luz*» (6:23).
+@@ 9a1c1d55
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 121 veces, 32 de ellas en *Job* y 27 en *Isaías*, contadas una por una.
+@@ f31eddb5
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אוֹר. Distinguen la mañana, la claridad de los astros, el relámpago, la lámpara, la vida, la instrucción.
+@@ 396ffed9
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada אור. El acadio dice *urru*, «luz, día»: también allí caben las dos ideas en una sola palabra.
+@@ 81278fcb
+- [*Bereshit Rabbah* 3:6](https://www.sefaria.org/Bereishit_Rabbah.3.6), un comentario judío antiguo del *Génesis*: el día y la noche, cada uno con su dominio.
+@@ 2f01e60d
+ʾor · ha-ʾor
+@@ fed94feb
+(*ʿĀdāh* / עָדָה). El sentido no es seguro. El nombre se parece a la palabra hebrea para un adorno, una joya.
+@@ e1954f4b
+## Una hija de Ḥéth
+@@ fec10ada
+ʿĀdāh es hija de [[ʾElon-le-Ḥitti|ʾÉlon]], un hombre del pueblo de Ḥéth. [[ʾEdom|ʿÉsāw]] la toma por **ʾishshāh** entre las hijas de Kənaʿan (*Genèse* 36:2).
+@@ 0551ee69
+Otro pasaje cuenta este matrimonio: ʿÉsāw tiene cuarenta años, y sus mujeres son una amargura para sus padres (*Genèse* 26:34-35). Pero allí la hija de ʾÉlon se llama Bāsəmath. ¿Tuvo dos nombres, o eran dos hermanas? El texto no lo dice.
+@@ 9a0a6907
+## La madre del primogénito
+@@ e671a292
+Le da a ʿÉsāw su primer hijo, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:4). Por él, su familia llega a ser la más numerosa. Cuando la lista llega a los jefes del país de ʾĔdōm, cuenta siete de este lado, y termina con estas palabras: «*estos son los hijos de ʿĀdāh*» (*Genèse* 36:16).
+@@ 1fe2b29d
+Entre sus nietos está [[ʿAmaleq|ʿĂmāléq]]. Su nombre será el de un pueblo que atacará a Yisřāʾél en el desierto (*Exode* 17:8).
+@@ eb0ac951
+*ʿĀdāh* (*ʿĀdāh* / עָדָה) hace oír el verbo «adornarse». Es el de la novia que «*se adorna con sus joyas*» (*Ésaïe* 61:10). ==El adorno==: eso es lo que se oye en hebreo.
+@@ 753ece23
+Otra lectura parte del árabe, donde una palabra cercana significa «la mañana». Como la otra mujer de la casa se llama [[Tsillāh]], «la sombra», algunos han visto ahí una pareja: ==la aurora y la sombra==. Es bonito, pero no es seguro.
+@@ 20f7306e
+## Dos ʾishshāh en una casa
+@@ 5f91e25f
+> «[[Lamekh-fils-de-Metoushael|Lèmèkh]] *tomó para sí dos **nāshīm**. El **shém** de la primera era ʿĀdāh, y el **shém** de la segunda [[Tsillāh]].*» (*Genèse* 4:19)
+@@ fc51e022
+Es la primera vez que el texto habla de un hombre que tiene dos **nāshīm**. Lo dice sin censurar y sin alabar.
+@@ aa26ce22
+Fíjate también en esto: desde [[Ḥawwāh]], ninguna mujer había recibido nombre en el relato. La **ʾishshāh** de [[Qayin]] no lo tiene. ==ʿĀdāh, [[Tsillāh]] y [[Naʿămāh]] son nombradas las tres==, a pocas líneas de distancia: el adorno, la sombra, la dulzura.
+@@ 55e6c896
+## La tienda y la música
+@@ a0fde8f7
+ʿĀdāh da a luz dos hijos. [[Yāvāl]] es el padre de los que viven en tienda con los rebaños. [[Youval|Yūvāl]] es el padre de todos los que tocan la lira y la flauta.
+@@ 8551092f
+Es, pues, la madre de dos maneras de vivir. Luego la llaman una última vez, y no es para una fiesta. Su marido se vuelve hacia ella:
+@@ abd2933d
+> «*ʿĀdāh y [[Tsillāh]], escuchen mi voz.*» (*Genèse* 4:23)
+@@ 77a93fcd
+Les canta que ha matado a un hombre por una herida. El texto no dice qué respondieron ellas.
+@@ 1bda7e1e
+## Otra ʿĀdāh
+@@ 0f7bbecd
+Mucho después, ʿÉsāw, el hermano de Yaʿăqov, se casa con una mujer del mismo nombre, la hija de un hombre de [[Ḥet|Ḥéth]] (*Genèse* 36:2). Es otra persona.
+@@ abdd6e02
+Su casa: [[Lamekh-fils-de-Metoushael|Lèmèkh]], [[Tsillāh]], y sus hijos [[Yāvāl]] y [[Youval|Yūvāl]].
+@@ 27e16ee8
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí ocho veces: tres para la **ʾishshāh** de Lèmèkh, cinco para la de ʿÉsāw.
+@@ f7e8f45b
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עָדָה, para los dos sentidos, «adorno» o «mañana».
+@@ 1a396ac7
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, página 118, para la pareja de la aurora y la sombra.
+@@ 9b059879
+- [*Encyclopaedia Judaica*, «Adah»](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/adah), para las dos mujeres que llevan este nombre.
+@@ 1ccdfc0d
+## Dos familias de Bānī, dos ʿĂdāyāh
+@@ 6c765513
+La lista de los hombres casados con extranjeras nombra dos veces una familia de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]], a cinco versículos de distancia (*Esdras* 10:29 y 10:34). En cada una hay un ʿĂdāyāh. Este es de la primera, donde se cita a seis hombres. Es el tercero. El otro [[ʿAdayah-de-la-seconde-famille-de-Bani|ʿĂdāyāh]] viene diez versículos más adelante (*Esdras* 10:39). El libro no dice qué vínculo había entre las dos familias.
+@@ 49f2e709
+## El decimoctavo
+@@ fb52d6c8
+ʿĂdāyāh viene después de [[Natan-de-la-seconde-famille-de-Bani|Nāthān]], en la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:39). Diecisiete hombres de esta familia son nombrados antes que él, y nueve después. Todos se casaron con mujeres de otros pueblos. Otro [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh]] ya había sido anotado por la misma razón, también él entre hijos de Bānī (*Esdras* 10:29). El libro los cuenta por separado.
+@@ 4a22b25c
+(*ʿĂdāyāh* / עֲדָיָה). El nombre significa «Yāh se ha adornado», como quien se pone una joya. *Yāh* es una forma corta de **YHWH**.
+@@ 9d1b3968
+## Tres hermanos para terminar la lista
+@@ dc980b97
+[[Shimʿi-pere-de-Yaqim|Shimʿī]] tiene nueve hijos. Los tres últimos están en el mismo versículo: ʿĂdāyāh, [[Beraʾyah|Bəřāʾyāh]] y [[Shimrat|Shimřāth]] (*1 Chroniques* 8:21). Dos de estos tres nombres terminan en *Yāh*.
+@@ 82ffaf57
+[[ʿAdayah-pere-de-Yedidah|Otro ʿĂdāyāh]] es el abuelo de un rey de Yəhūdāh, Yoʾshiyyāhū. Vivía en una ciudad pequeña, Botsqath (*2 Rois* 22:1).
+@@ b76567d5
+(*ʿĂdāyāh* / עֲדָיָה) significa «Yāh se ha adornado», como quien se pone una joya. *Yāh* es una forma corta de **YHWH**.
+@@ 77853424
+## Un linaje corto y un linaje largo
+@@ 1d252e95
+ʿĂdāyāh es un **kohén**. Se instala en Yəřūshālayim después de la vuelta de Bāvèl. Dos listas dan sus antepasados. La primera nombra a tres: [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]], Pashḥūř y Malkiyyāh (*1 Chroniques* 9:12). La segunda desliza tres nombres más entre Yəřoḥām y Pashḥūř (*Néhémie* 11:12). En hebreo, «hijo de» también puede significar «descendiente de». ʿĂdāyāh no vino solo: sus hermanos, jefes de familias, son 242 (*Néhémie* 11:13).
+@@ b39c26ec
+## Un antepasado a medio camino
+@@ 6bdb2eb3
+[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], de la tribu de Yəhūdāh, es uno de los jefes que viven en Yəřūshālayim después de la vuelta de Bāvèl. El versículo remonta su familia a lo largo de siete nombres. ʿĂdāyāh es el cuarto partiendo de él (*Néhémie* 11:5). Un [[ʿAdayah-fils-de-Yeroḥam|kohén del mismo nombre]] vive en Yəřūshālayim en esa época y aparece en el mismo capítulo (*Néhémie* 11:12). No es ni la misma tribu ni la misma generación.
+@@ d064cf13
+## El hombre de Botsqath
+@@ cdf30d0b
+ʿĂdāyāh vive en Botsqath. Es una ciudad de Yəhūdāh, citada en otro lugar entre Lākhīsh y ʿÈglōn (*Josué* 15:39). Su hija [[Yedidah|Yədīdāh]] se casó con el **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
+@@ c271369a
+El hijo de ambos, [[Yoʾshiyyahu|Yoʾshiyyāhū]], llega a ser **mèlèkh** a los ocho años. ʿĂdāyāh es, pues, el abuelo de un rey niño. Solo se lo conoce por esta frase (*2 Rois* 22:1).
+@@ 9c597c59
+(*ʿĂdāyāhū* / עֲדָיָהוּ) significa «**YHWH** se ha adornado», como quien se pone una joya o un hermoso vestido.
+@@ b59404cf
+## El padre de uno de los cinco jefes
+@@ 818af170
+ʿĂthalyāhū ha tomado el poder en Yəřūshālayim y ha hecho matar a la familia real. Un niño pequeño, Yōʾāsh, fue salvado y escondido en el Templo durante seis años. El séptimo año, el **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] decide mostrárselo al pueblo.
+@@ e47ab11b
+Primero se pone de acuerdo con cinco jefes de cien soldados. Uno de ellos es [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū]], el hijo de ʿĂdāyāhū (*2 Chroniques* 23:1). El libro nombra a los cinco hombres con sus padres. El propio ʿĂdāyāhū no aparece en la acción.
+@@ 1f901572
+(*ʿĀdīn* / עָדִין) se parece a una palabra hebrea que significa «delicado, que ama la comodidad». Yəshaʿyāhū la emplea, en femenino, para la ciudad de Bāvèl (*Ésaïe* 47:8).
+@@ 71e5e044
+## Doscientos hombres de diferencia
+@@ ef877a65
+¿Cuántos hombres de ʿĀdīn volvieron con la primera caravana? 454, dice *Esdras* 2:15. 655, dice *Néhémie* 7:20. La misma lista fue copiada dos veces, y los números ya no son los mismos. Nada permite elegir.
+@@ c9e32d6e
+## El grupo de ʿÈvèd
+@@ a6b0ccf5
+No todos habían partido la primera vez. Cuando ʿÈzřāʾ deja a su vez Bāvèl, cincuenta hombres de la familia de ʿĀdīn lo acompañan. Su jefe es [[ʿEved-fils-de-Yonatan|ʿÈvèd]], hijo de Yōnāthān (*Esdras* 8:6). Más tarde, un [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] pone su sello en el compromiso escrito del pueblo, en tiempos de Nəḥèmyāh (*Néhémie* 10:17 (10:16)). Quizá sea el jefe de la misma familia, que firma con el nombre del antepasado.
+@@ 1f2b1799
+(*ʿĀdīn* / עָדִין) es una palabra hebrea: alguien que ama el placer, la vida cómoda.
+@@ 2aad853a
+## Su parte de siclo
+@@ a0327d64
+ʿĀdīn es el undécimo de los jefes del pueblo que sellan el compromiso, después de [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]] (*Néhémie* 10:17 (10:16)). Una familia [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] había seguido al mismo Bigway en la lista de la primera vuelta (*Esdras* 2:14-15).
+@@ cfdef812
+Estos jefes fijan un impuesto para el templo. Cada uno dará cada año un tercio de siclo, un pequeño peso de plata (*Néhémie* 10:33 (10:32)). Con eso se pagarán el pan, las ofrendas y el mantenimiento de la casa de Dios.
+@@ 3e3febfa
+(*ʿĂdīnāʾ* / עֲדִינָא) se relaciona quizá con una palabra que significa «delicado», acostumbrado a la buena vida. No es seguro.
+@@ 389087bf
+## Treinta hombres detrás de él
+@@ d1c3ff35
+ʿĂdīnāʾ no llega solo junto a Dāwid. Es «*jefe de los Řəʾūvénī, y treinta con él*» (*1 Chroniques* 11:42). Estos hombres vienen del otro lado del Yařdén, donde la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] apacienta sus animales. Para unirse a Dāwid hay que cruzar el río.
+@@ 54c82615
+Su nombre evoca la dulzura, su padre se llama [[Shizaʾ|Shīzāʾ]], y él conduce una tropa de guerra. El texto se detiene ahí.
+@@ e8b34620
+(*ʿĂdīnō* / עֲדִינוֹ). No se sabe qué significa este nombre, ni siquiera si es un nombre.
+@@ 9ff880b9
+La lista de los **gibbōřīm**, los mejores combatientes de [[Dawid|Dāwid]], empieza por su jefe. Habría abatido a ochocientos hombres de una sola vez (*2 Samuel* 23:8). En medio de la frase vienen dos palabras oscuras. Algunos leen en ellas un nombre: ʿĂdīnō.
+@@ b8315a12
+El otro libro que da esta lista tiene un texto más claro. El jefe se llama allí [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], y «*blande su lanza*» contra trescientos hombres (*1 Chroniques* 11:11). Quizá, pues, ʿĂdīnō no sea una persona.
+@@ b7ce7ebb
+(*ʿĂdīʾél* / עֲדִיאֵל). El nombre significa «**ʾÉl** es un adorno», como una joya que se lleva encima. **ʾÉl** es el nombre de Dios en singular.
+@@ a71804c0
+## Quinto en un versículo de siete nombres
+@@ ddc5cdbb
+Un versículo de las *Crónicas* solo contiene nombres: siete jefes de la tribu de Shimʿōn, uno detrás de otro (*1 Chroniques* 4:36). ʿĂdīʾél es el quinto, después de [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh]].
+@@ 81899f0f
+Lo que sigue los muestra a todos juntos. Sus familias han crecido mucho. A los animales les falta hierba. Parten, pues, hacia la entrada de Gədoř, al oriente del valle, «*para buscar pasto para su ganado menor*» (*1 Chroniques* 4:39).
+@@ f5ef9223
+(*ʿĂdīʾél* / עֲדִיאֵל) significa «**ʾÉl** es un adorno», una joya que se lleva puesta. **ʾÉl** es el nombre de Dios en singular.
+@@ a43d318f
+## Un nombre que cambia de una lista a otra
+@@ c1ec61c9
+Su hijo [[Maʿsay]] es uno de los **kohănīm** instalados en Yəřūshālayim después de la vuelta de Bāvèl. Es para presentar a este hijo por lo que *1 Chroniques* 9:12 nombra a ʿĂdīʾél.
+@@ 56eda1f6
+La lista de *Nehemías* da un linaje casi igual. Termina en el mismo antepasado, ʾImméř. Pero en lugar de ʿĂdīʾél escribe ʿĂzařʾél (*Néhémie* 11:13). Quizá sea el mismo hombre con dos nombres. El texto no lo explica.
+@@ 62a2b9e5
+(*ʿĂdīʾél* / עֲדִיאֵל) significa «**ʾÉl** es un adorno», una hermosa joya que se lleva puesta. **ʾÉl** es el nombre de Dios en singular.
+@@ 90139f2a
+## El padre del tesorero
+@@ a088a196
+Su hijo [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] guarda los tesoros del **mèlèkh** Dāwid (*1 Chroniques* 27:25). A ʿĂdīʾél solo se lo nombra para decir de quién es hijo este tesorero. No se sabe de qué tribu era. La lista donde aparece es la de los hombres que se ocupan de los bienes de Dāwid: el oro, los campos, las viñas, los olivos, los animales.
+@@ fdd55766
+(*ʿAdlāy* / עַדְלָי): no se sabe qué significa este nombre.
+@@ 0ad32bb9
+## Padre de un guardián de bueyes
+@@ 41465ece
+A ʿAdlāy se lo conoce por su hijo [[Shafat-fils-de-ʿAdlay|Shāfāt]], que guarda una parte de los bueyes del **mèlèkh** Dāwid (*1 Chroniques* 27:29). Su nombre solo se lee en este lugar de la Biblia, y no se parece a ninguna palabra hebrea conocida. El texto no da su tribu. La lista mezcla a gente de orígenes diversos: para los camellos, por ejemplo, Dāwid eligió a un Yishməʿéʾlī.
+@@ 853eed52
+(*ʿAdnāh* / עַדְנָה) viene quizá de una palabra hebrea que significa «placer».
+@@ e0f75243
+## Al frente de la tropa más grande
+@@ d3391319
+El **mèlèkh** Yəhōshāfāt ha reunido hombres de guerra en Yəřūshālayim. El libro da la lista de sus cinco jefes: tres de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], dos de Binyāmin.
+@@ 2fda9890
+ʿAdnāh viene primero. Lo llaman «*el **sař***», el jefe, y tiene con él trescientos mil combatientes (*2 Chroniques* 17:14). ==Ninguno de los otros cuatro tiene tantos.== El libro suma después tropas tan numerosas que el total pasa de un millón de hombres. No se sabe cómo hay que entender estos números tan grandes.
+@@ 35dbd74e
+(*ʿAdnāʾ* / עַדְנָא) significa «placer».
+@@ 03eca261
+## Una familia con el nombre de Mōʾāv
+@@ 609ae3a7
+ʿAdnāʾ es el primero de los ocho hombres de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] casados con extranjeras (*Esdras* 10:30). Mōʾāv es también el nombre de un pueblo vecino. Figura entre aquellos de los que Yisřāʾél, según dicen los jefes a ʿÈzřāʾ, no se ha separado (*Esdras* 9:1). Sin embargo, esta familia es de verdad de Yisřāʾél, y volvió de Bāvèl con las demás. El libro no explica de dónde le viene el nombre. El otro [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] de la Biblia es un **kohén** (*Néhémie* 12:15).
+@@ 6f8a6e66
+## Jefe de una gran casa
+@@ 470aa0e9
+La familia de Ḥāřim es una de las más numerosas entre los **kohănīm**. Mil diecisiete de sus hombres habían vuelto de Bāvèl (*Esdras* 2:39). ʿAdnāʾ la dirige en tiempos del gran **kohén** Yōyāqīm (*Néhémie* 12:15). En la lista de la vuelta, en el mismo lugar, se lee [[Reḥum-revenu-avec-Zerubbavel|Řəḥum]] en vez de Ḥāřim (*Néhémie* 12:3). Los dos nombres tienen las mismas tres letras principales, en un orden distinto. Un copista pudo cambiarlas de sitio.
+@@ f92a0d26
+(*ʿAdnaḥ* / עַדְנַח). No se sabe con exactitud qué significa este nombre.
+@@ c7d52eec
+## El día en que despiden a Dāwid
+@@ fa7d5b3d
+Los Pəlishtīm parten a la guerra contra Shāʾūl. Dāwid está con ellos, pero sus jefes no se fían de él y lo despiden (*1 Chroniques* 12:20 (12:19)). Él toma de nuevo el camino de Tsīqəlag.
+@@ e3d5a5b3
+Durante esa marcha, siete jefes de [[Menashsheh-fils-de-Yosef|Mənashshèh]] se pasan a su lado. ʿAdnaḥ es el primero nombrado (*1 Chroniques* 12:21 (12:20)). Cada uno manda a mil hombres. Dāwid va a necesitarlos: en Tsīqəlag, una banda ha quemado la ciudad y se ha llevado a las familias (*1 Samuel* 30:1-2).
+@@ 27ac53c3
+(*ʿAdřīʾél* / עַדְרִיאֵל). El final del nombre es **ʾÉl**. El principio se parece a la palabra *ʿédèř*, «rebaño»: el nombre querría decir «rebaño de **ʾÉl**». No es seguro.
+@@ 54b4fc8c
+## El marido de la hija prometida
+@@ e7091f76
+[[Shaʾul-fils-de-Qish|Shāʾūl]] había prometido su hija mayor, [[Merav|Méřav]], a Dāwid. En el momento de dársela, se la da a ʿAdřīʾél (*1 Samuel* 18:19). El texto no explica este cambio. Solo dice que el hombre es de Məḥolāh.
+@@ 6b4ce4bb
+Mucho más tarde, ʿAdřīʾél pierde a sus cinco hijos el mismo día. Dāwid los entrega a la gente de Givʿōn, que reclamaba justicia contra la casa de Shāʾūl (*2 Samuel* 21:8). No se sabe si él vivía todavía.
+@@ 2f8e6480
+*ʿAI* — una sola sílaba.
+@@ 53e05e85
+El texto escribe casi siempre el nombre con el artículo: *hā-ʿAy* (הָעַי), ==«la ʿAy»==, como quien dice «la Loma». Se parece a *ʿī* (עִי), ==el montón de ruinas==: Mikhāh emplea esta palabra para una capital que ve reducida a un montón de piedras en un campo (*Michée* 1:6).
+@@ b3daf883
+Por eso muchos entienden «la Ruina». El artículo va en ese sentido: el hebreo no lo pone ante un nombre propio, salvo cuando todavía se oye en él una palabra de todos los días. Sin embargo, ningún versículo lo explica: ==es probable, no es seguro==.
+@@ 6f1b2a83
+## Una tienda entre dos ciudades
+@@ 131d9776
+[[ʾAvřāhām]] acaba de llegar al país. Sube a la montaña y planta su tienda, «*[[Bet-ʾEl|Béth-ʾÉl]] al occidente y ʿAy al oriente*». Allí construye un *mizbéaḥ* y llama el **shém** de **YHWH** (*Genèse* 12:8). Más tarde, de vuelta del mediodía, regresa al mismo lugar (*Genèse* 13:3).
+@@ 49ee796f
+¿Qué veía del lado de la mañana? Los arqueólogos excavaron, muy cerca de allí, una loma que los árabes llaman *et-Tell*, ==el montículo==. Es ahí donde la mayoría de ellos sitúa ʿAy. Se había levantado allí una gran ciudad, luego fue destruida hacia el año 2400 antes de nuestra era, y nadie la había reconstruido. Si de verdad es el lugar, ==el campamento de [[ʾAvřāhām]] miraba ya unos muros derrumbados==.
+@@ 50d79b69
+## Yəhōshuaʿ
+@@ 85fa0a85
+Después de [[Yeriḥo|Yəřīḥō]], los exploradores vuelven confiados: es poca gente, no vale la pena cansar a todo el pueblo. Envían a tres mil hombres. Huyen, treinta y seis mueren, y el **lév** del pueblo «*se derritió y se volvió agua*» (*Josué* 7:3-5). Un hombre se había guardado una parte del botín de [[Yeriḥo|Yəřīḥō]].
+@@ cb9b9e9c
+En el segundo ataque, la ciudad cae. Yəhōshuaʿ la quema y hace de ella «*un* tél *de* ʿōlām, *una desolación, hasta este día*» (*Josué* 8:28). *Tél* es otra palabra distinta de *ʿī*, pero muestra lo mismo: ==una ciudad convertida en colina==.
+@@ 7bcfc972
+Aquí las excavaciones y el libro no concuerdan. En *et-Tell* no se ha encontrado ninguna ciudad entre la gran destrucción y una pequeña aldea sin murallas, asentada sobre las ruinas hacia 1220. ==Todavía se discute.==
+@@ 1ff296b3
+## Lo que queda
+@@ 080e2b98
+La loma no tuvo la última palabra. A la vuelta del exilio, todavía se cuenta gente «*de [[Bet-ʾEl|Béth-ʾÉl]] y de ʿAy*» (*Esdras* 2:28).
+@@ 534b1475
+Su posición: al oriente de [[Bet-ʾEl|Béth-ʾÉl]], donde [[ʾAvřāhām]] acampa y construye.
+@@ 58203c5e
+Dónde la retoma el corpus: la campaña de Yəhōshuaʿ, con [[Yeriḥo|Yəřīḥō]].
+@@ 4f3c5303
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 39 veces, 32 de ellas en *Josué*.
+@@ 08161767
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada עִי: «ruina, montón de ruinas».
+@@ 73fc2dc0
+- [Joseph A. Callaway, el excavador del sitio de 1964 a 1972](https://deadseaquake.info/EarthquakeCatalogOfTheDeadSea/Sites/Archaeo/EtTell.html), artículo de la *New Encyclopedia of Archaeological Excavations in the Holy Land*, 1993, vol. 1, citado en esta página. Una ciudad de 3310 a 2400, aproximadamente, un abandono, y luego una aldea hacia 1220.
+@@ 2bd03baa
+- [Gesenius, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/125._Determination_of_Nouns_in_general._Determination_of_Proper_Names), párrafo 125, sobre el artículo ante los nombres de lugares. *Hā-ʿAy* es uno de sus ejemplos: «*el montón*».
+@@ dfb01d08
+ʿAy
+@@ f60ce65b
+(*ʿĀkhān* / עָכָן) — ==no se conoce la etimología==, y la ONT no le atribuye ninguna.
+@@ 2a6f69fd
+Pero el nombre tiene ==una segunda forma==. *1 Chroniques* 2:7 no lo llama ʿĀkhān: lo llama *ʿĀkhāř* (*ʿĀkhāř* / עָכָר), *ʿokhéř Yisřāʾél*, ==el que turbó a [[Yisřāʾél]]==. De una forma a otra cambia una sola letra, y el **shém** dice lo que hizo el hombre.
+@@ 9eeefbf8
+¿Cuál de las dos es la primera? No se sabe. El griego de *Josué* ya lo llama *Akhar*, allí donde el hebreo escribe ʿĀkhān.
+@@ c0faf0aa
+[[Yeriḥo|Yəřīḥō]] acaba de caer. Todo lo que contenía era *ḥéřèm* (*ḥéřèm* / חֵרֶם): ==retirado de todo uso humano y entregado a **YHWH**==, la plata y el oro para el tesoro, el resto a la destrucción. Nada debía salir de allí para ir a una tienda.
+@@ 05c3f145
+El texto no empieza por el hombre. Empieza por ==el pueblo==: «los hijos de [[Yisřāʾél]] cometieron una infidelidad en el *ḥéřèm*». Luego nombra a aquel por quien ocurrió: ʿĀkhān, hijo de Kařmī, hijo de Zavdi, hijo de Zèřaḥ, de la tribu de Yəhūdāh — ==cuatro generaciones==, para que nadie dude de quién se trata.
+@@ 52298341
+El asalto siguiente, contra [[ʿAi|ʿAy]], fracasa. Caen treinta y seis hombres, y el **lév** del pueblo ==se derrite y se vuelve agua==.
+@@ 966298ae
+### Ver, desear, tomar
+@@ 4ecccd32
+Se echa a suertes, tribu por tribu, clan por clan, casa por casa, hombre por hombre. La suerte cae sobre él. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] le dice: «hijo mío, da **kāvōd** a **YHWH**».
+@@ 9d17a597
+Y ʿĀkhān confiesa, en tres verbos: *vi* en el botín un hermoso manto de [[Shinʿāř]], doscientos siclos de plata, una barra de oro — *y los deseé, y los tomé*. ==La mirada, el deseo, la toma==: es la secuencia de los verbos de *Genèse* 3:6, donde la **ʾishshāh** ve que el árbol es **tōv**, deseable, y toma. ==El corpus retoma la misma secuencia==, y no la comenta.
+@@ 50c11657
+Dice también: *ḥātāʾthī*, erré mi blanco — el verbo **ḥātāʾ**. Encuentran el objeto enterrado bajo su tienda.
+@@ 8d7e4e7c
+### El montón
+@@ e0ceeedb
+Lo lapidan en un valle, con lo que tomó y con toda su casa, y levantan sobre él ==un gran montón de piedras==. El lugar se llama desde entonces ==ʿÉmèq ʿĀkhōř, el valle de la turbación==: *¿por qué nos has turbado? **YHWH** te turbará hoy*.
+@@ 731fe1e2
+Luego el valle cambia de sentido, siglos más tarde. *Osée* 2:17 (2:15) lo promete como ==una puerta==: *el valle de ʿĀkhōř, para una abertura de esperanza*.
+@@ bc68f81c
+La ciudad de donde viene el botín: [[Yeriḥo|Yəřīḥō]]. La ciudad donde se fracasa: [[ʿAi|ʿAy]]. El que lo juzga: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
+@@ d1aeaf6d
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. ʿĀkhān aparece allí seis veces, todas en *Josué* (7:1, 18, 19, 20, 24 y 22:20); ʿĀkhāř una vez, en *1 Chroniques* 2:7.
+@@ bc99d639
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עָכָן. Dan el hombre, la otra forma y el nombre del valle, sin proponer ningún sentido.
+@@ dfa5e2a9
+- [La Septuaginta, texto griego de la edición Brenton](https://ebible.org/grcbrent/JOS07.htm), *Josué* 7:1, 18 y 24, *Akhar*.
+@@ df0484c6
+ʿAkhar
+@@ b0afd97e
+La otra forma, ʿĀkhāř, lleva el número 5917, y es el mismo hombre. El verbo *ʿākhāř*, turbar, es el 5916.
+@@ ac27044d
+(*ʿAkhbōř* / עַכְבּוֹר). El nombre significa «ratón».
+@@ 46115c9c
+## Uno de los cinco enviados
+@@ a47aac3f
+El **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] acaba de oír el libro encontrado en el templo, y tiene miedo. Elige a cinco hombres para que vayan a consultar a **YHWH**. ʿAkhbōř es uno de ellos, con un **kohén** y un escriba. Van a casa de [[Ḥuldah|Ḥuldāh]] (*2 Rois* 22:12-14).
+@@ 9e6cea02
+*2 Chroniques* 34:20 cuenta la misma escena, pero escribe «*ʿAvdōn, hijo de Mīkhāh*». Seguramente es el mismo hombre. No se sabe de dónde viene la diferencia.
+@@ cb71ef00
+## El padre de ʾÈlnāthān
+@@ 08dafdc6
+Unos años más tarde, [[Yehoyaqim|Yəhōyāqīm]] es **mèlèkh** a su vez. A su servicio se encuentra un hijo de ʿAkhbōř, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. Yəhōyāqīm lo envía a Mitsřayim a buscar a un **nāvīʾ** que se ha refugiado allí. Traen de vuelta al hombre y lo matan (*Jérémie* 26:22-23).
+@@ 5618e223
+Otra vez, el mismo ʾÈlnāthān suplica al **mèlèkh** que no queme el rollo de Yiřməyāhū (*Jérémie* 36:25). El rey no escucha.
+@@ 223c78e4
+(*ʿAkhbōř* / עַכְבּוֹר). El nombre significa «ratón». Los nombres de animales no son raros en esta región: un hijo de Tsivʿōn, en el mismo capítulo, se llama «halcón».
+@@ 0a36563b
+## Nombrado con su hijo
+@@ ff2d7af6
+ʿAkhbōř no reinó. Se lo conoce por [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]], el séptimo **mèlèkh** de ʾĔdōm (*Genèse* 36:38). Cuando muere un rey, la lista suele escribir solo su nombre. Para este, el *Génesis* repite también el del padre: «*Baʿal Ḥānān, hijo de ʿAkhbōř, murió*» (*Genèse* 36:39).
+@@ 1b0b1313
+La lista dice de dónde venían todos los demás reyes. Para ʿAkhbōř y su hijo, no da ni ciudad ni país.
+@@ 28b8a19b
+## Otro ʿAkhbōř
+@@ 1ef69f58
+*1 Chroniques* 1:49 lo nombra una última vez. Siglos después, un [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] servirá al **mèlèkh** Yoʾshiyyāhū en Yəřūshālayim (*2 Rois* 22:12). Es de Yəhūdāh y no tiene nada que ver con el padre de Baʿal Ḥānān.
+@@ 34e88992
+(*ʿAkhsāh* / עַכְסָה). El nombre significa «ajorca», el aro que las mujeres llevan en el tobillo.
+@@ 646fc61b
+## Prometida al que tome la ciudad
+@@ 6d620d6b
+[[Kalev|Kālév]] ha recibido Ḥèvřōn. Le queda por tomar Qiřyath Séfèř, una ciudad de las colinas. Hace una promesa: «*Al que ataque Qiřyath Séfèř y la tome, le daré por mujer a mi hija ʿAkhsāh*» (*Josué* 15:16).
+@@ e38d4d5a
+[[ʿOtniʾel|ʿOthnīʾél]] toma la ciudad. ʿAkhsāh pasa a ser su **ʾishshāh**, su mujer. Hasta ahí, ella no ha dicho nada.
+@@ 84fc7de6
+## Ella baja del asno
+@@ b7f784a8
+Al llegar, empuja a su marido a pedirle un campo a Kālév. Luego baja de su asno, y su padre le pregunta: «*¿Qué tienes?*»
+@@ 8b4a371b
+Ella responde: «*Hazme un regalo. Ya que me has dado una tierra del nègèv, dame fuentes de agua*» (*Josué* 15:19). El nègèv es el país seco del mediodía. Sin agua, el campo no vale gran cosa.
+@@ 00159588
+Kālév le da las fuentes de arriba y las fuentes de abajo. ==Pedía fuentes, y recibe dos grupos de ellas.== El libro de los *Jueces* cuenta la misma escena casi palabra por palabra (*Juges* 1:12-15).
+@@ 98e04b7f
+(*ʿAkhsāh* / עַכְסָה). El nombre viene de la palabra que designa un aro llevado en el tobillo. Esos aros tintineaban al caminar.
+@@ 7606b611
+## «La hija de Kālév»
+@@ e732975e
+La lista de los hijos de [[Kalev-fils-de-Ḥetsron|Kālév]], hijo de Ḥètsřōn, se cierra con estas palabras: «*La hija de Kālév es ʿAkhsāh*» (*1 Chroniques* 2:49).
+@@ 8137f1ab
+Ahora bien, el libro de *Josué* cuenta la historia de una [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], hija de Kālév el explorador. Ella baja de su asno y pide a su padre fuentes de agua (*Josué* 15:18-19). El mismo nombre, el mismo nombre de padre, la misma región. ¿Es la misma mujer? Los dos Kālév no tienen el mismo padre, y el texto no los reúne.
+@@ a8c7083a
+(*ʿĀlèmèth* / עָלֶמֶת). No se sabe qué significa este nombre. Es también el de una ciudad.
+@@ e32e0418
+## El hombre y la ciudad
+@@ 00c523a0
+ʿĀlèmèth es el último de los nueve hijos de [[Bekher-fils-de-Binyamin|Bèkhèř]], en la tribu de Binyāmin (*1 Chroniques* 7:8). Y una ciudad de Binyāmin lleva el mismo nombre. Es una de las que se dieron a los **kohănīm**, los que sirven en el santuario. La lista la nombra justo antes de ʿĂnāthōth (*1 Chroniques* 6:45 (6:60)).
+@@ 926ed0a6
+Y ʿĂnāthōth es justamente el nombre de su [[ʿAnatot-fils-de-Bekher|hermano]]. Las dos ciudades y los dos hermanos van, pues, juntos.
+@@ 1b6f2d47
+(*ʿĀlèmèth* / עָלֶמֶת). No se sabe con certeza qué significa este nombre. Es también el de una ciudad.
+@@ f890a0fa
+## Tres hermanos, tres nombres de la región
+@@ 67c774fd
+ʿĀlèmèth es el primer hijo de [[Yehoʿaddah|Yəhōʿaddāh]], un descendiente del rey Shāʾūl (*1 Chroniques* 8:36 y 9:42). En la tierra de Binyāmin, una ciudad se llama como él. Fue dada a los **kohănīm**, los que sirven en el santuario (*1 Chroniques* 6:45 (6:60)).
+@@ 0c648e3e
+Su hermano [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] lleva también el nombre de una aldea cercana a Yəřūshālayim. La familia vivía quizá en esos lugares. La lista, por su parte, sigue con el tercer hermano, [[Zimri-fils-de-Yehoʿaddah|Zimřī]].
+@@ b856419a
+(*ʿAlwāh* / עַלְוָה). No se sabe qué significa este nombre.
+@@ 6fbc5fc5
+## Segundo jefe de once
+@@ a28d3021
+*Genèse* 36 termina con once nombres de jefes, ordenados «*según sus familias, según sus lugares*» (*Genèse* 36:40). ʿAlwāh es el segundo, después de [[Timnaʿ|Timnāʿ]]. Es *ʾallūf*, jefe de clan en el país de ʾĔdōm.
+@@ 8ddd2632
+No le dan padre. En *1 Chroniques* 1:51, su nombre está escrito con las letras de ʿAlyāh. Un hijo de Shōvāl, [[ʿAlwan|ʿAlwān]], lleva un nombre cercano al suyo y conoce el mismo cambio.
+@@ 8f9baf4f
+(*ʿAlwān* / עַלְוָן). No se sabe qué significa este nombre.
+@@ 9fd5db7f
+## El primero de cinco hermanos
+@@ ec5d9696
+[[Shoval-fils-de-Seʿir|Shōvāl]], jefe entre los Ḥořī, tiene cinco hijos. ʿAlwān es nombrado en cabeza (*Genèse* 36:23). Probablemente es el mayor, pero el versículo no dice «primogénito».
+@@ 5382ed49
+En *1 Chroniques* 1:40 se llama ʿAlyān. Un jefe de ʾĔdōm lleva un nombre muy cercano, [[ʿAlwah|ʿAlwāh]] (*Genèse* 36:40). Ese figura en la lista de los jefes de ʿÉsāw, y no entre los antiguos habitantes del país.
+@@ 44ccfca9
+(*ʿĀmāl* / עָמָל). La misma palabra significa «fatiga», el trabajo que cansa.
+@@ 6a103f2e
+## Una palabra que le gusta a Qohèlèth
+@@ 56e5c9cc
+Curioso nombre para un niño. Se lo encuentra como palabra corriente en *Eclesiastés*: «*¿Qué provecho hay para el hombre en toda su fatiga?*» (*Ecclésiaste* 1:3). Ahí está *ʿāmāl*.
+@@ 8636ab9b
+El hombre es el último de los cuatro hijos de [[Ḥotam-fils-de-Ḥever|Ḥōthām]], en la tribu de ʾĀshéř (*1 Chroniques* 7:35). En ese versículo, a su padre lo llaman Hélèm. Nadie explica por qué el niño recibió ese nombre.
+@@ 7a34aef2
+(*ʿĂmāléq* / עֲמָלֵק) — ==nadie sabe qué significa este nombre==. El texto no lo explica, y los diccionarios no le dan origen.
+@@ 3be9ae5e
+El nombre designa primero a ==un hombre==, luego al ==pueblo que sale de él==: el texto dice «*ʿĂmāléq vino*» como se habla de una sola persona, y es todo un pueblo el que marcha.
+@@ b1d809c5
+## El hombre
+@@ 690825e0
+Es nieto de [[ʿÉsāw]]. Su padre es [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], el primogénito; su madre es Timnāʿ, una concubina (*Genèse* 36:12). Llega a ser uno de los jefes de clan de [[ʾĔdōm]] (36:16). Es todo lo que el texto dice de él.
+@@ a69ccee6
+## El pueblo, al primer paso fuera de Mitsřayim
+@@ 82d3f4d4
+Los hijos de [[Yisřāʾél]] acaban de cruzar el mar y acampan en Řəfīdīm, en el desierto. «*Y vino ʿĂmāléq, y combatió contra [[Yisřāʾél]]*» (*Exode* 17:8).
+@@ 79869aae
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] baja a combatir; [[Moshèh]] sube a la colina, con el bastón de **ʾĔlohīm** en la mano. «*Cuando [[Moshèh]] alzaba la mano, [[Yisřāʾél]] prevalecía; cuando la dejaba reposar, ʿĂmāléq prevalecía*» (17:11). El verbo es **gāvař**. Sus manos se vuelven pesadas; [[ʾAhăřon]] y [[Ḥur-de-Yehudah|Ḥūř]] las sostienen, uno a cada lado, hasta la puesta del sol.
+@@ a76b4301
+Luego **YHWH** manda escribir en un libro, para memoria: «*borrar, borraré de debajo de los **shāmayim** el recuerdo de ʿĂmāléq*» (17:14). [[Moshèh]] construye un altar (*mizbéaḥ*).
+@@ 0c05b844
+Y dice una frase difícil: *kī-yād ʿal-kés Yāh* — ==una mano sobre el *kés* de *Yāh*== (17:16). *Kés* solo aparece aquí. Se suele reconocer en él *kissēʾ*, el trono, sin su última letra. Rashi deduce que **YHWH** jura, con la mano sobre su trono, y que ni el trono ni el Nombre estarán enteros mientras no se haya borrado el nombre de ʿĂmāléq.
+@@ b78a0e11
+Otros leen *nés*, el estandarte: las dos letras iniciales, *k* y *n*, se parecen en hebreo, y [[Moshèh]] acaba de llamar a su altar «**YHWH** *es mi estandarte*» (17:15). La mano sería entonces la de [[Yisřāʾél]].
+@@ 9a2a8b11
+## Acordarse de borrar
+@@ fe6d0e1e
+*Deutéronome* 25:17-19 retoma la escena y dice lo que el *Éxodo* callaba: ʿĂmāléq golpeó ==por la cola==, «*a todos los rezagados detrás de ti, cuando estabas cansado y agotado*»; y ese no se mantenía en la **yiřʾāh** de **ʾĔlohīm** (*wə-loʾ yāřéʾ ʾĔlohīm*). El sujeto de esta última frase no está marcado. Se suele leer de ʿĂmāléq, sujeto del verbo principal: golpeó sin temer. La gramática permite también unirla al más cercano, *tú*, el agotado.
+@@ 3e32027a
+Y el mandamiento se cierra con dos órdenes que parecen contradecirse: «*borrarás el recuerdo de ʿĂmāléq de debajo de los **shāmayim** — no olvidarás*». ==Hay que acordarse de lo que se debe borrar.==
+@@ a0fdabcf
+## El primero de los gōyim, y el final
+@@ 19f4bd81
+[[Bilʿām]], desde lo alto de una colina, ve a ʿĂmāléq y dice: «*el primero de los **gōyim** es ʿĂmāléq; y su final, hasta la perdición*» (*Nombres* 24:20). *Řéʾshīth* y *ʾaḥăřīth*: el principio y el final en un solo versículo.
+@@ cc18d26b
+El primer rey, Shāʾūl, hijo de [[Qīsh]], recibe la orden de entregar a ʿĂmāléq a la destrucción. Perdona la vida al rey ʾĂgāg y a lo mejor del rebaño (*1 Samuel* 15:9) — y [[Shemuʾel|Shəmūʾél]] le anuncia que la realeza le es retirada.
+@@ 0d453e34
+Siglos más tarde, en la corte de Persia, el enemigo de los hijos de [[Yehudah|Yəhūdāh]] se llama [[Hāmān]], «*el ʾĂgāgī*» (*Esther* 3:1); y el que le hace frente, [[Mordekhai|Mořdŏkhay]], desciende de [[Qīsh]] (*Esther* 2:5). ==El libro no pronuncia el nombre de ʿĂmāléq.== Solo pone, cara a cara, el nombre de ʾĂgāg y la casa de [[Qīsh]]. Los lectores antiguos hicieron la relación: en el siglo I, Josefo escribe que [[Hāmān]] era ==amalecita de nacimiento==.
+@@ 02491a4e
+El pueblo en *Genèse* 14, [[ʿĂmāléqīm]], el nombre que llega antes que el hombre.
+@@ 116c0ac0
+Su casa: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], su padre; [[ʿÉsāw]], su abuelo; [[ʾĔdōm]], donde es jefe.
+@@ c66e5c2a
+Los que se enfrentan a él: [[Moshèh]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[ʾAhăřon]] y [[Ḥur-de-Yehudah|Ḥūř]]; más tarde [[Shemuʾel|Shəmūʾél]], y [[Mordekhai|Mořdŏkhay]] frente a [[Hāmān]].
+@@ 95e38a4d
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí treinta y nueve veces. *Genèse* 36:12-16; *Exode* 17:8-16; *Nombres* 24:20; *Deutéronome* 25:17-19; *1 Samuel* 15.
+@@ 3427b029
+- [Rashi sobre *Exode* 17:16](https://www.sefaria.org/Rashi_on_Exodus.17.16), y [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada כֵּס: probablemente una forma abreviada de *kissēʾ*. [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada כִּסֵּא, señala a los que leen *nés*.
+@@ 58e88908
+- [Flavio Josefo, *Antigüedades judías*, XI, 6, 5](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XI): Hāmān, «*by birth an Amalekite*», «amalecita de nacimiento»; y 6, 12, en la carta del rey.
+@@ 1c5b2c56
+- [«Amalekites», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/amalekites): el nombre no está atestiguado en ningún texto antiguo fuera de la Biblia.
+@@ 47382102
+No se sabe qué significa (*ʿĂmāléq* / עֲמָלֵק). La palabra no tiene una raíz hebrea segura, y la Biblia no explica este nombre.
+@@ cc6eb8eb
+Filón de Alejandría, en el siglo I, lo entendía como «el pueblo que lame». Cortaba, pues, el nombre en dos, con *ʿam*, el pueblo, al principio. Es ==una lectura antigua, no una etimología segura==.
+@@ 42935f71
+## El pueblo de lo seco
+@@ e8afbf07
+Lo que se sabe tiene que ver con el país. Los exploradores enviados por [[Mosheh]] lo dicen en Nombres 13:29, «*ʿĂmāléq habita en el país del mediodía*». Es ==el Néguev y el desierto que lo sigue==, entre [[Kenaʿan|Kənaʿan]] y [[Mitsřayim]].
+@@ 8e08e0ed
+Son sobre todo gente de rebaños y de golpes de mano. Suben con sus camellos y sus tiendas cuando las cosechas de Yisřāʾél están maduras, y no dejan nada tras de sí (Juges 6:3-5). Pero tienen también una ciudad, que el rey Shāʾūl viene a atacar (1 Samuel 15:5).
+@@ f3f21f75
+## Un nombre que llega demasiado pronto
+@@ 97bae18a
+En Genèse 14:7, [[Kedorlaʿomer|Kədořlāʿomèř]] golpea «*todo el campo de los ʿĂmāléqīm*». Ahora bien, ==a la hora del relato, este pueblo no existe todavía==.
+@@ c7979384
+ʿĂmāléq es nieto de ʿÉsāw (Genèse 36:12), que es a su vez nieto de [[ʾAvřām]]. Y ese día, [[ʾAvřām]] no tiene hijos.
+@@ 74947baa
+Los antiguos lectores lo habían visto. Rashi, en el siglo XI, lo escribe en una línea: ʿĂmāléq no había nacido todavía, ==se lo nombra por lo que vendrá==. El narrador habla a sus lectores con los nombres que conocen, como se diría de un viajero romano que «cruzó Andalucía».
+@@ d0c91761
+## En qué se convertirán
+@@ 176312f3
+En el Génesis son solo una etapa. Pero viven ==en el camino por donde se saldrá de Mitsřayim==.
+@@ 175b6910
+Cuando Yisřāʾél acaba de cruzar el mar, son los primeros en atacarlo, en Řəfīdīm (Exode 17:8). El Deuteronomio dice cómo: cortaron ==la cola de la columna==, a los rezagados, «*cuando estabas agotado y sin fuerzas*» (Deutéronome 25:18). El verbo está sacado de la palabra «cola».
+@@ 8b3928a9
+Su país y sus límites: [[Kenaʿan|Kənaʿan]] al septentrión, [[Mitsřayim]] al occidente, y [[Qādésh]], llamada [[ʿÉn Mishpāt]] en este mismo versículo.
+@@ 4bc2712d
+Otro nombre dado demasiado pronto: [[ʾŪř Kasdīm]]. Los [[Kasdīm]] no aparecen en los textos asirios hasta el siglo IX antes de nuestra era.
+@@ 26582ec7
+Los que los golpean: [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Tidʿāl]]. Los pueblos barridos en la misma bajada: **řəfāʾīm**, [[Zouzim|Zūzīm]], [[ʾÉmīm]], [[Ḥořīm]].
+@@ 164b10fc
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada עֲמָלֵק. Ven en ellos a beduinos belicosos del desierto, y no dan ningún sentido al nombre.
+@@ f7b45dbd
+- [Filón de Alejandría, *Alegorías de las leyes*, libro III](https://www.earlychristianwritings.com/yonge/book4.html), párrafo 186, en la traducción de Yonge, para «el pueblo que lame».
+@@ 7a3d988f
+- [Rashi sobre Genèse 14:7](https://www.sefaria.org/Rashi_on_Genesis.14.7), siglo XI, para el nombre dado de antemano.
+@@ 842b60dd
+Este nombre se lee en *Genèse* 14:7.

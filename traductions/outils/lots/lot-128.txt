@@ -1,0 +1,1284 @@
+@@@ fiche : Zekharyahu-fils-de-Yehoshafat
+@@ f21ae635
+## Le troisième des six frères
+@@ 5a2017d7
+Zəkhařyāhū est un fils de [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de Yəhūdāh. Il est le troisième sur la liste de ceux qui ne régneront pas (*2 Chroniques* 21:2). Son père lui donne, comme aux autres, des cadeaux et des villes entourées de murs.
+@@ 358f6441
+[[Yoram-fils-de-Yehoshafat|Yəhōřām]], l'aîné, a déjà le royaume. Il fait pourtant tuer Zəkhařyāhū et tous ses frères (*2 Chroniques* 21:4). Avait-il peur de ces frères qui tenaient des villes fortes ? Le texte ne donne aucune raison.
+@@@ fiche : Zekharyahu-fils-de-Yeverekhyahu
+@@ 73f434b7
+## Témoin d'une phrase de quatre mots
+@@ 688cd3fd
+[[Yeshaʿyahu|Yəshaʿyāhū]] écrit sur un grand panneau quatre mots qui annoncent un pillage. Il ne dit pas encore de qui il s'agit. Zəkhařyāhū est là, avec le **kohén** [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]]. Ce sont, dit le texte, « *des témoins sûrs* » (*Ésaïe* 8:2).
+@@ f4636bdd
+Leur rôle est simple : pouvoir dire plus tard que ces mots ont été écrits avant les événements, et non après. Un autre Zəkhařyāh, bien plus connu, a laissé un livre ; il a vécu longtemps après celui-ci.
+@@@ fiche : Zekharyahu-fils-de-Yishshiyyah
+@@ d1ec02fb
+(*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu ». Yāhū est une forme courte de **YHWH**.
+@@ f80cea96
+## Deux cousins à la suite
+@@ 601b0d2c
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] a dans sa descendance deux frères, Mīkhāh et [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]. Chacun a une maison. La première est représentée par [[Shamir|Shāmīř]], la seconde par Zəkhařyāhū (*1 Chroniques* 24:25). Ils tirent au sort avec les autres Ləwiyyim, devant [[Dawid|Dāwid]]. Zəkhařyāhū est l'un des noms les plus fréquents de la Bible. Plusieurs autres Ləwiyyim le portent à la même époque, dont un musicien et un portier.
+@@@ fiche : Zekharyahu-fils-de-Ḥosah
+@@ aaaabb22
+## Deux portiers du même nom
+@@ 3a7d94ce
+Le même chapitre nomme deux Zəkhařyāhū. [[Zekharyahu-fils-de-Meshelemyahu|Le premier]] est l'aîné de Məshèlèmyāhū. Le sort lui donne la porte du septentrion (*1 Chroniques* 26:14). Celui-ci est le quatrième et dernier fils de [[Ḥosah|Ḥosāh]], dont la maison garde l'occident (*1 Chroniques* 26:11). Les deux hommes ont donc servi à la même époque, chacun à sa porte. Le nom du père permet de ne pas les confondre.
+@@@ fiche : Zekharyahu-pere-de-Yiddo
+@@ ec7fab28
+## Un homme de Gilʿād
+@@ 9b8476d4
+Ce Zəkhařyāhū est de la tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]], dans la moitié qui vit en Gilʿād, à l'orient du Yařdén. Son fils [[Yiddo-fils-de-Zekharyahu|Yiddō]] en est le chef (*1 Chroniques* 27:21). Près de trente hommes portent ce nom dans la Bible. Beaucoup sont des gens de Léwī ou des **kohănīm**, qui servent au sanctuaire. Celui-ci n'est ni l'un ni l'autre.
+@@@ fiche : Zekher
+@@ fd879eaa
+(*Zèkhèř* / זֶכֶר). C'est un mot de l'hébreu : « le souvenir ».
+@@ cf354b11
+## Un nom court, un nom long
+@@ bcbee9e6
+Le même homme est nommé deux fois, de deux façons. Au chapitre 8, il est Zèkhèř, « souvenir » (*1 Chroniques* 8:31). Au chapitre 9, il est Zəkhařyāh, « Yāh s'est souvenu » (*1 Chroniques* 9:37). *Yāh* est une forme courte de **YHWH**. Le nom court est sans doute une abréviation, comme on en fait dans toutes les familles.
+@@ 646717e1
+Il est un des fils de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], à Givʿōn.
+@@@ fiche : Zemirah
+@@ 2561be09
+(*Zəmīřāh* / זְמִירָה). Le nom se rattache à un mot qui veut dire « chant ».
+@@ 226e8c4a
+Zəmīřāh est le premier nommé des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chroniques* 7:8). Tous sont de la tribu de Binyāmin. On les a inscrits avec leurs descendants, des combattants : 20 200 hommes en tout (*1 Chroniques* 7:9).
+@@ b6b28f24
+Personne d'autre ne s'appelle Zəmīřāh dans la Bible. Malgré son nom, on ne dit pas qu'il chantait.
+@@@ fiche : Zenas
+@@ c9ef2105
+(*Zēnas* / Ζηνᾶς). C'est sans doute la forme courte d'un nom grec, *Zēnodōros* : « don de Zeus », le plus grand dieu des Grecs.
+@@ fc555d94
+## Un homme de loi en voyage
+@@ 4b2d3189
+Zēnas et [[Apollos|Apollōs]] passent par l'île de Krētē. Ce sont peut-être eux qui apportent à Titos la lettre de Shāʾūl. Elle demande qu'on prépare avec soin la suite de leur route, « *pour que rien ne leur manque* » (*Tite* 3:13) : de quoi manger, de l'argent, un bateau.
+@@ cd384e3d
+Zēnas est appelé « *l'homme de loi* ». Connaissait-il la loi de Moshèh, ou celle de Rōmē ? Le mot grec se dit des deux, et le texte ne précise pas.
+@@ fac95cbf
+Ce nom ne nous vient que du grec du Nouveau Testament : Ζηνᾶς.
+@@@ fiche : Zeraḥ-de-Kush
+@@ 5a14de43
+(*Zèřaḥ* / זֶרַח). Le nom veut dire « lever », comme le lever du soleil.
+@@ d1eb2bca
+## Une armée immense
+@@ 20082f49
+Zèřaḥ est un Kūshī, un homme de Kūsh, le pays au midi de Mitsřayim. Il attaque Yəhūdāh avec « *mille milliers d'hommes et trois cents chars* », et il arrive jusqu'à Māřéshāh (*2 Chroniques* 14:8 (14:9)). Le **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] a bien moins de soldats. Il appelle **YHWH** à l'aide, et les Kūshīm s'enfuient (*2 Chroniques* 14:10-11 (14:11-12)). Le texte ne dit pas ce que Zèřaḥ est devenu. Il ne dit pas non plus qu'il était roi.
+@@@ fiche : Zeraḥ-fils-de-Reʿuʾel
+@@ e1ca23d3
+(*Zèřaḥ* / זֶרַח). Le nom veut dire « lever », comme on parle du lever du soleil. Le mot dit le moment où la lumière paraît.
+@@ 59e448df
+## Deux cousins du même nom
+@@ 99019eb9
+[[ʾEdom|ʿÉsāw]] et Yaʿăqov sont jumeaux. Des deux côtés, un petit-fils s'appelle Zèřaḥ. Chez Yaʿăqov, le plus connu est [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], le fils de Yəhūdāh. Chez ʿÉsāw, c'est celui-ci, le deuxième fils de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genèse* 36:13).
+@@ a70a75d4
+Il devient *ʾallūf*, chef de clan, dans le pays d'ʾĔdōm (*Genèse* 36:17). *1 Chroniques* 1:37 le nomme encore entre [[Naḥat-fils-de-Reʿuʾel|Naḥath]] et [[Shammah-fils-de-Reʿuʾel|Shammāh]].
+@@ 0472aac8
+## Le père d'un mèlèkh ?
+@@ c0623e7f
+Plus bas dans le même chapitre, un **mèlèkh**, un roi d'ʾĔdōm, s'appelle Yōvāv, « *fils de Zèřaḥ, de Botsřāh* » (*Genèse* 36:33). Ce [[Zeraḥ-pere-de-Yovav|Zèřaḥ]] est peut-être le même homme, ou quelqu'un de son clan. Le texte ne fait pas le lien.
+@@@ fiche : Zeraḥ-fils-de-Shimʿon
+@@ 75a8f97a
+(*Zèřaḥ* / זֶרַח). Le nom veut dire « lever », comme le lever du soleil. C'est le même mot en hébreu.
+@@ b78a98a4
+## Deux noms pour une même place
+@@ 4a30aafc
+Quand la famille de Yaʿăqov descend à Mitsřayim, la *Genèse* compte six fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Le cinquième s'appelle Tsoḥař (*Genèse* 46:10). *Exode* 6:15 dit la même chose.
+@@ f0b8e8c7
+Dans les listes plus tardives, Tsoḥař a disparu. À sa place, juste avant [[Shaʾul-fils-de-Shimʿon|Shāʾūl]], on lit Zèřaḥ (*Nombres* 26:13 ; *1 Chroniques* 4:24). On pense d'habitude que c'est le même homme sous deux noms. La Bible ne l'explique pas.
+@@ 18e9a167
+## Une famille qui diminue
+@@ 2ca7e3c8
+À la fin des années au désert, Moshèh fait compter les hommes de vingt ans et plus, famille par famille. Les descendants de Zèřaḥ sont là : on les appelle les Zařḥī.
+@@ 50a4ea71
+Mais leur tribu a fondu. Shimʿōn comptait cinquante-neuf mille trois cents hommes au premier compte (*Nombres* 1:23). ==Il n'en a plus que vingt-deux mille deux cents== (*Nombres* 26:14). Le texte donne les chiffres sans dire pourquoi. Plus tard, on dira encore de ces familles qu'elles n'ont pas eu autant d'enfants que celles de Yəhūdāh (*1 Chroniques* 4:27).
+@@@ fiche : Zeraḥ-fils-de-Yehudah
+@@ 1eb87dc4
+(*Zèřaḥ* / זֶרַח). Le nom veut dire « lumière qui se lève ». Le verbe *zāřaḥ*, se lever, se dit du soleil, le matin.
+@@ 6c693549
+## Un fil rouge à la main
+@@ d37a0fd7
+[[Tamar-belle-fille-de-Yehudah|Tāmāř]] attend des jumeaux. Leur père est [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Pendant l'accouchement, l'un des deux enfants sort une main. La sage-femme y attache un fil rouge, pour le reconnaître : « *Celui-ci est sorti le premier* » (*Genèse* 38:28).
+@@ 8a785b1e
+Mais l'enfant rentre sa main, et son frère passe devant. On appelle ce frère [[Perets-fils-de-Yehudah|Pèřèts]], « brèche », à cause du passage qu'il s'est ouvert. Zèřaḥ naît ensuite, le fil rouge encore à la main (*Genèse* 38:30).
+@@ 287b09f6
+==Sa main est sortie la première, et il est né le second.== Dans les listes de la famille, Pèřèts est nommé avant lui.
+@@ e091cd23
+## Le voleur de la famille
+@@ dea1d3b9
+Bien plus tard, la ville de Yəřīḥō est prise. Son butin est réservé à **YHWH** : personne ne doit rien garder. [[ʿAkhan|ʿĀkhān]], un descendant de Zèřaḥ, cache pourtant sous sa tente un beau manteau, de l'argent et un lingot d'or. Peu après, trente-six hommes meurent devant la ville de ʿAy.
+@@ 3402b8b4
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] fait avancer le peuple, tribu par tribu. Le choix tombe sur Yəhūdāh, puis sur le clan de Zèřaḥ, puis sur la maison de Zavdī. Enfin il tombe sur ʿĀkhān, « *fils de Kařmī, fils de Zavdī, fils de Zèřaḥ* » (*Josué* 7:18).
+@@ fee4b806
+Quand on l'emmène pour le mettre à mort, le texte l'appelle seulement « *ʿĀkhān, fils de Zèřaḥ* » (*Josué* 7:24). En hébreu, « fils » se dit aussi d'un descendant plus lointain.
+@@ 8077b662
+## Des noms de sages
+@@ ae5e2b58
+*1 Chroniques* 2:6 donne cinq fils à Zèřaḥ : Zimřī, ʾÉthān, Hémān, Kalkol et Dāřaʿ. Zimřī est peut-être le Zavdī du livre de *Josué* ; les deux noms se ressemblent, et le texte n'explique pas l'écart.
+@@ e0ada07f
+Les quatre autres noms font penser à des sages célèbres. Pour dire combien le **mèlèkh** Shəlomoh est sage, on le place au-dessus d'ʾÉthān, de Hémān, de Kalkol et de Dařdaʿ (*1 Rois* 5:11 (4:31)). Un psaume porte le nom de Hémān, un autre celui d'ʾÉthān (*Psaumes* 88:1 ; 89:1). Tous deux y sont appelés « *l'ʾÈzřāḥī* », ce qui veut peut-être dire « de la famille de Zèřaḥ ».
+@@ d38796a8
+Sont-ce les mêmes hommes ? *1 Rois* parle aussi de « *fils de Māḥōl* », et le texte ne tranche pas.
+@@ e230cb0e
+## Un clan qui se maintient
+@@ 4dcd2c22
+Au désert, les descendants de Zèřaḥ forment l'un des clans de Yəhūdāh (*Nombres* 26:20). Après le retour de Bāvèl, six cent quatre-vingt-dix d'entre eux habitent à Yəřūshālayim, avec [[Yeʿuʾel|Yəʿūʾél]] (*1 Chroniques* 9:6).
+@@ 5a390700
+Un autre, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], se tient « *à la main du **mèlèkh**, pour toute affaire du peuple* » (*Néhémie* 11:24). Il s'occupe auprès du roi de Perse de ce qui concerne les siens.
+@@@ fiche : Zeraḥ-fils-de-ʿIddo
+@@ 4c025ed8
+(*Zèřaḥ* / זֶרַח). Le nom vient du verbe *zāřaḥ*, se lever, briller. On le dit du soleil au matin.
+@@ 361d7dc8
+## Le nom qui ne change pas
+@@ ccb1d903
+Deux listes donnent la même famille de la tribu de Léwī, l'une en descendant, l'autre en remontant. Autour de Zèřaḥ, les noms diffèrent. Son père est [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]] dans la première, ʿĂdāyāh dans la seconde. Son fils est [[Yeʾotray|Yəʾothřay]], puis ʾÈthnī (*1 Chroniques* 6:6 (6:21) ; *1 Chroniques* 6:26 (6:41)).
+@@ 657cccd0
+Le sien est écrit pareil dans les deux. ==C'est lui qui permet de voir qu'on parle des mêmes gens.== Parmi ses descendants, il y a ʾĀsāf, le chanteur.
+@@@ fiche : Zeraḥ-pere-de-Yovav
+@@ f348a69e
+## Un homme de Botsřāh
+@@ 1e259ba1
+Zèřaḥ est le père de [[Yovav-fils-de-Zeraḥ|Yōvāv]], le deuxième **mèlèkh** d'ʾĔdōm. Le verset donne une ville à cette famille, Botsřāh (*Genèse* 36:33 ; *1 Chroniques* 1:44). Il ne dit pas si Zèřaḥ y tenait une charge.
+@@ feaa42cb
+Le petit-fils de ʿÉsāw qui s'appelle aussi [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] était chef de clan dans le même pays. C'est peut-être le même homme. Vingt versets séparent les deux mentions, et le texte ne les rapproche pas.
+@@@ fiche : Zeraḥyah-fils-de-ʿUzzi
+@@ a8b8f8e4
+(*Zəřaḥyāh* / זְרַחְיָה). Le nom veut dire « Yāh s'est levé », comme le soleil se lève et brille. *Yāh* est une forme courte de **YHWH**.
+@@ fa76d46e
+## Le septième
+@@ 77803619
+Zəřaḥyāh est de la famille des **kohănīm**, ceux qui servent au sanctuaire. En comptant depuis ʾAhăřon, il est le septième. Son père est [[ʿUzzi-fils-de-Buqqi|ʿUzzī]], son fils [[Merayot|Məřāyōth]] (*1 Chroniques* 5:32 (6:6)).
+@@ e6e037e1
+La liste est redonnée au chapitre suivant, juste après une phrase sur le travail de la famille : ʾAhăřon et ses fils font fumer les offrandes sur l'autel de la **ʿolāh** et sur celui du parfum (*1 Chroniques* 6:34-36 (6:49-51)). On sait donc quel était son métier, sans rien savoir de sa vie.
+@@ 663e8cb3
+## Dans la famille de ʿÈzřāʾ
+@@ daf26d06
+Le livre d'*Esdras* le cite parmi les ancêtres de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 7:4). Au chapitre d'après, on rencontre un second [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]]. Celui-là n'est pas nommé parmi les **kohănīm**. Son fils ramène deux cents hommes de Bāvèl (*Esdras* 8:4).
+@@@ fiche : Zeraḥyah-pere-d-ʾElyehoʿenay
+@@ c2d73523
+(*Zəřaḥyāh* / זְרַחְיָה) veut dire « Yāh s'est levé », comme se lève le soleil. Yāh est une forme courte de **YHWH**.
+@@ badaabf7
+Zəřaḥyāh est de la famille de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], exilée à Bāvèl. Son fils [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] en ramène deux cents hommes vers Yəřūshālayim (*Esdras* 8:4). De lui-même, on ne sait pas s'il a fait le voyage.
+@@ dc91b5ed
+Un [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] plus ancien est un ancêtre de ʿÈzřāʾ, le **kohén** qui dirige ce retour (*Esdras* 7:4).
+@@@ fiche : Zeresh
+@@ 4fd6893a
+(*Zèřèsh* / זֶרֶשׁ). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+@@ e941a311
+## Un poteau pour demain matin
+@@ 6c901e65
+[[Haman|Hāmān]] rentre chez lui furieux. Il a l'argent, les fils, les honneurs. Mais [[Mordekhai|Mořdŏkhay]] ne s'est pas levé devant lui. Il fait venir ses amis et Zèřèsh, sa **ʾishshāh**, et leur raconte tout (*Esther* 5:10-13).
+@@ 88bb65b7
+Zèřèsh est nommée la première à répondre : qu'on dresse un poteau de cinquante coudées, plus de vingt mètres. Au matin, demande au roi d'y pendre Mořdŏkhay, « *puis va joyeux avec le roi au festin* » (*Esther* 5:14). L'idée plaît à Hāmān. Le poteau est fait.
+@@ cd7ad7f2
+## « Tu tomberas »
+@@ b85de287
+Le lendemain, tout s'est retourné. Le roi a obligé Hāmān à conduire Mořdŏkhay à cheval par la ville, en criant ses honneurs. Hāmān revient la tête couverte.
+@@ 8086bf9f
+Zèřèsh et les conseillers changent alors de ton. Si Mořdŏkhay est de la descendance des Yəhūdīm, « *tu ne pourras rien contre lui, tu tomberas devant lui* » (*Esther* 6:13). Ils parlent encore quand les serviteurs du roi viennent chercher Hāmān. Il finit sur le poteau que Zèřèsh avait conseillé. Le livre ne dit pas ce qu'elle est devenue.
+@@@ fiche : Zerubbavel
+@@ e4ffa3fd
+(*Zəřubbāvèl* / זְרֻבָּבֶל) — un nom ==venu de la langue de [[Bāvèl]]==. En akkadien, *zēr Bābili* veut dire ==semence de Bāvèl==. Son nom dit où se trouvait sa famille quand il est né. Une oreille hébraïque y entend aussitôt *zèřaʿ*, la semence, et Bāvèl : la lignée de [[Dāwid]] continue, ==mais c'est là-bas qu'elle a germé==.
+@@ 7b722878
+## D'où il vient
+@@ 1ca36067
+Il est de la maison de [[Dāwid]] : petit-fils de Yəkhonyāh, le roi emmené en exil (*1 Chroniques* 3:17-19). Deux généalogies ne disent pas tout à fait la même chose. *Esdras* et *Aggée* le disent ==fils de Shəʾaltīʾél== (*Esdras* 3:2 ; *Aggée* 1:1) ; *1 Chroniques* 3:19 le dit ==fils de Pədāyāh==, frère de Shəʾaltīʾél. Le texte garde les deux, et ne les accorde pas.
+@@ 757ee799
+*Aggée* lui donne un titre : ==*paḥath Yəhūdāh*, gouverneur de Yəhūdāh== (1:1). Le mot *pèḥāh* vient de l'akkadien ; les livres de l'époque perse l'emploient pour les gouverneurs du roi.
+@@ 8f3af4d5
+Il rentre avec les premiers, après le décret de [[Kōřèsh]] (*Esdras* 1:1 ; 2:2). Avant les murs, avant la maison, il rebâtit ==l'autel==, avec Yéshūaʿ le **kohén**, pour y offrir les **ʿoloth** (3:2).
+@@ 2dd6afdc
+Puis on pose les fondations. Beaucoup crient de joie. Les vieux, ==ceux qui avaient vu la première maison==, pleurent à grande voix. ==Et le peuple ne pouvait distinguer le cri de joie du bruit des pleurs==, et le son s'entendait de loin (*Esdras* 3:12-13).
+@@ 67707c43
+Puis les travaux s'arrêtent, des années (4:24).
+@@ 88b723d2
+## Le jour des petites choses
+@@ d839bd69
+[[Ḥaggai|Ḥaggay]] vient poser la question que tout le monde évite : « *qui parmi vous a vu cette maison dans son premier* **kāvōd** *? Et comment la voyez-vous maintenant ? N'est-elle pas comme rien à vos yeux ?* » (*Aggée* 2:3). Et aussitôt : « *sois fort, Zəřubbāvèl… et travaillez, car je suis avec vous* » (2:4).
+@@ 15b2355c
+[[Zekharyah-le-naviʾ|Zəkhařyāh]] reçoit pour lui une parole : « *ni par la puissance, ni par la force, mais par ma* **Řūaḥ** » (*Zacharie* 4:6). Les mains de Zəřubbāvèl ont fondé cette maison, ==et ses mains l'achèveront== (4:9).
+@@ 79c549f4
+Puis une question : ==qui donc a méprisé le jour des petites choses ?== On se réjouira en voyant dans la main de Zəřubbāvèl *hā-ʾèvèn ha-bədīl*, mot à mot « la pierre d'étain ». On y voit d'ordinaire un fil à plomb ; et ces sept-là sont ==les yeux de **YHWH** qui parcourent toute l'**ʾèřèts**== (4:10) — presque la phrase que [[Ḥănānī]] avait dite au roi [[ʾĀsāʾ]] (*2 Chroniques* 16:9).
+@@ cd3ad90c
+## Le sceau
+@@ 36f2383a
+[[Ḥaggai|Ḥaggay]] finit sur lui : « *en ce jour-là, je te prendrai, Zəřubbāvèl… mon serviteur, et je ferai de toi comme un sceau, car je t'ai choisi* » (*Aggée* 2:23). *Je te prendrai* : le verbe est **lāqaḥ**.
+@@ 267e6365
+Le mot *sceau* a une histoire dans sa famille. À son grand-père Konyāhū, **YHWH** avait dit : « *quand tu serais le sceau de ma main droite, je t'en arracherais* » (*Jérémie* 22:24). Le sceau ôté au grand-père est posé sur le petit-fils. *Aggée* ne cite pas *Jérémie* ; c'est le même mot.
+@@ 5de06b1d
+Et puis le texte se tait. Quand la maison est achevée, la sixième année de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] (*Esdras* 6:15), ==son nom n'est plus là==. Le récit l'a nommé pour la dernière fois en *Esdras* 5:2. On ne sait pas ce qu'il devient.
+@@ 6d2df96b
+*Matthieu* 1:12-13 et *Luc* 3:27 le gardent dans la lignée de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+@@ 09312c94
+Ceux qui lui parlent : [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Ceux qui le laissent partir : [[Kōřèsh]], [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
+@@ 843e86d5
+Sa lignée : [[Dāwid]], et [[Yehoyaqim|Yəhōyāqīm]], l'arrière-grand-père. Ceux qui rentrent avec lui : [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh]], un homonyme du gouverneur (*Esdras* 2:2).
+@@ 52632f69
+Ce qu'on lui promet : **lāqaḥ**, **řūaḥ**.
+@@ fbd5b013
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît vingt et une fois : sept dans *Aggée*, cinq dans *Esdras*, quatre dans *Zacharie*, trois dans *Néhémie*, deux dans *1 Chroniques*.
+@@ 1de987be
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée זְרֻבָּבֶל. Sans doute le babylonien *Zēr-Bābili*, « *semence de Babylone* », un nom fréquent dans les inscriptions.
+@@ cf8a7c6c
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée פֶּחָה. Le titre de gouverneur vient de l'akkadien *paḫātu*.
+@@@ fiche : Zetam
+@@ 77d423c0
+(*Zéthām* / זֵתָם) : on ne sait pas ce que ce nom veut dire. Aucun autre homme ne le porte dans la Bible.
+@@ e531990c
+## Un trésor à surveiller
+@@ 22fa5b58
+Zéthām travaille avec son frère [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]]. Tous deux sont Ləwiyyim, de la famille de Géřəshōn. Ils ont la garde des trésors de la maison de **YHWH** (*1 Chroniques* 26:22). C'est là qu'on range ce que les gens ont donné : l'or, l'argent, et aussi des pierres précieuses, que reçoit [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] (*1 Chroniques* 29:8). Dans la liste des familles, Zéthām est le deuxième des trois fils de Laʿdān (*1 Chroniques* 23:8).
+@@@ fiche : Zetan
+@@ f256f230
+(*Zéthān* / זֵיתָן). Le nom vient peut-être de *zayith*, l'olivier.
+@@ 339ad32f
+## Un arbre dans la famille
+@@ 3c18fd37
+Zéthān est le cinquième des sept fils de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], dans la tribu de Binyāmin (*1 Chroniques* 7:10). Son père et ses frères appartiennent à une lignée de combattants. Le verset ne donne que leurs noms, sans dire où ils habitaient ni combien d'enfants a eus chacun. Le nom de Zéthān n'est écrit qu'une fois dans la Bible.
+@@@ fiche : Zetar
+@@ a8810676
+(*Zéthař* / זֵתַר). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+@@ 351446d3
+Zéthař est le sixième des sept hommes qui servent en personne le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], à Shūshan. Avec eux, il est envoyé vers la reine Washtī le dernier jour du festin (*Esther* 1:10).
+@@ 6ffb7bc9
+À ce moment-là, la reine reçoit de son côté : elle a invité les femmes. Les sept serviteurs entrent donc dans une autre fête, avec un ordre du roi. Zéthař et ses compagnons n'ont pas de paroles dans le récit.
+@@@ fiche : Zevadyah-fils-d-ʾElpaʿal
+@@ 15370343
+(*Zəvadyāh* / זְבַדְיָה). Le nom veut dire « Yāh a fait un cadeau ». *Yāh* est une forme courte de **YHWH**.
+@@ 38ee0097
+## En tête de sept frères
+@@ df3722a4
+Après les fils de Bəřiʿāh, la liste passe à ceux d'[[ʾElpaʿal|ʾÈlpaʿal]]. Zəvadyāh est nommé le premier, et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] le dernier (*1 Chroniques* 8:17-18). Deux versets plus haut, [[Zevadyah-fils-de-Beriʿah|un fils de Bəřiʿāh]] s'appelait déjà ainsi (*1 Chroniques* 8:15).
+@@ a7560751
+Un troisième homme de ce nom rejoint Dāwid à Tsīqəlag, quand celui-ci fuit le roi Shāʾūl. C'est [[Zevadyah-fils-de-Yeroḥam|le fils de Yəřoḥām]] (*1 Chroniques* 12:8 (12:7)).
+@@@ fiche : Zevadyah-fils-de-Beriʿah
+@@ cdf32b81
+## Deux cousins ou un oncle ?
+@@ cd82c67e
+Zəvadyāh est le quatrième fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] (*1 Chroniques* 8:15). Deux versets plus loin, on relit le même nom, chez les fils d'ʾÈlpaʿal (*1 Chroniques* 8:17). Les deux hommes sont de la même tribu, Binyāmin. Et si Bəřiʿāh est lui aussi un fils d'ʾÈlpaʿal, comme la liste le laisse penser, [[Zevadyah-fils-d-ʾElpaʿal|l'autre Zəvadyāh]] est l'oncle de celui-ci.
+@@@ fiche : Zevadyah-fils-de-Mikhaʾel
+@@ e870bc47
+(*Zəvadyāh* / זְבַדְיָה) veut dire « Yāh a fait un cadeau ». Yāh est une forme courte de **YHWH**.
+@@ 05a21391
+## Quatre-vingts hommes sur la route
+@@ ff1c4bac
+Zəvadyāh, fils de [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], mène quatre-vingts hommes de la famille de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], de Bāvèl à Yəřūshālayim (*Esdras* 8:8). La liste ne compte que les hommes. Mais des enfants font aussi le voyage, avec tous les biens des familles (*Esdras* 8:21).
+@@ 2f72fd73
+Avant de partir, ils ont campé trois jours au bord d'une rivière. Puis ils ont jeûné pour demander une route sûre.
+@@@ fiche : Zevadyah-fils-de-Yeroḥam
+@@ 7ba97fdf
+(*Zəvadyāh* / זְבַדְיָה) veut dire « Yāh a donné ». *Yāh* est une forme courte de **YHWH**.
+@@ 1431a6e0
+## Le même sens que Yōzāvād
+@@ 05872904
+Zəvadyāh et [[Yozavad-de-Gederah|Yōzāvād]] sont dans la même troupe. Leurs noms sont faits des deux mêmes morceaux, le nom de Dieu et le verbe *zāvad*, « faire un cadeau ». L'un met Dieu à la fin, l'autre au début.
+@@ 33d1a31c
+Zəvadyāh est venu à Tsīqəlag avec son frère [[Yoʿeʾlah|Yōʿéʾlāh]]. Ils sont fils de Yəřoḥām, « *de Gədōř* » (*1 Chroniques* 12:8 (12:7)). Après lui, le récit change de lieu : on passe au désert.
+@@@ fiche : Zevadyah-fils-de-ʿAsahʾel
+@@ 6de73a05
+(*Zəvadyāh* / זְבַדְיָה) veut dire « Yāh a fait un don ». *Yāh* est une forme courte de **YHWH**.
+@@ 0d7b624a
+## À la place de son père
+@@ 0d278dfe
+Son père [[ʿAsahʾel|ʿĂsāhʾél]] courait vite « *comme une gazelle dans les champs* » (*2 Samuel* 2:18). Il est mort jeune. Il poursuivait ʾAvnéř, le général ennemi, qui l'a frappé d'un coup de lance (*2 Samuel* 2:23). Le nom de ʿĂsāhʾél reste pourtant sur la liste des chefs de l'armée, pour le quatrième mois. Le texte ajoute : « *et Zəvadyāh, son fils, après lui* » (*1 Chroniques* 27:7). C'est donc le fils qui commande les 24 000 hommes.
+@@@ fiche : Zevadyah-kohen-de-la-famille-d-ʾImmer
+@@ 3d378e57
+## La ligne la plus courte
+@@ ca4bcac6
+Chez les **kohănīm**, la liste des hommes mariés à des étrangères va famille par famille. Celle d'[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] tient en une ligne. Elle ne porte que deux noms, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] et Zəvadyāh (*Esdras* 10:20).
+@@ 252a4b52
+Zəvadyāh n'est pas le [[Zevadyah-fils-de-Mikhaʾel|chef]] du même nom revenu de Bāvèl avec ʿÈzřāʾ. Celui-là appartient à une autre famille, qui n'est pas une famille de **kohănīm**.
+@@@ fiche : Zevadyahu-Lewi-envoye-par-Yehoshafat
+@@ a8ad71b4
+(*Zəvadyāhū* / זְבַדְיָהוּ) veut dire « **YHWH** a donné ».
+@@ 11f120a3
+## Le troisième des neuf
+@@ 141fc1e2
+Zəvadyāhū est un Léwī, un homme de la tribu qui sert au sanctuaire. Le **mèlèkh** Yəhōshāfāt l'envoie avec quinze autres enseigner le peuple dans les villes de Yəhūdāh. Il est nommé en troisième parmi les Ləwiyyim, après [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū]] et [[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū]] (*2 Chroniques* 17:8).
+@@ 9d3a7885
+Le même **mèlèkh** a aussi un haut responsable appelé [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]], fils de Yishmāʿéʾl, chargé des affaires du royaume (*2 Chroniques* 19:11). Rien n'indique qu'il s'agisse du même homme.
+@@@ fiche : Zevadyahu-fils-de-Meshelemyahu
+@@ fc322923
+(*Zəvadyāhū* / זְבַדְיָהוּ) veut dire « Yāhū a fait un don ». *Yāhū* est une forme courte de **YHWH**.
+@@ 37662d6e
+Un portier du sanctuaire dort tout près, la nuit. Il a la clé. Il ouvre chaque matin (*1 Chroniques* 9:27). C'est le métier de la famille de Qořaḥ, où Zəvadyāhū est né. Il est le troisième des sept fils de [[Meshelemyahu|Məshèlèmyāhū]] (*1 Chroniques* 26:2). Sa maison garde le côté de l'orient, là où le soleil se lève.
+@@@ fiche : Zevadyahu-fils-de-Yishmaʿeʾl
+@@ e6b4a012
+## Pour les affaires du mèlèkh
+@@ 149bd439
+Zəvadyāhū est le chef de la maison de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Quand Yəhōshāfāt ouvre un tribunal à Yəřūshālayim, il partage le travail entre deux hommes. Ce qui concerne **YHWH** revient à [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]], le **kohén** en chef. À Zəvadyāhū revient « *tout **dāvāř** du **mèlèkh*** » (*2 Chroniques* 19:11), c'est-à-dire les affaires du royaume.
+@@ aed5132a
+Des Ləwiyyim les aident comme officiers. Le **mèlèkh** a prévenu tous ses juges : **YHWH** n'accepte ni injustice, ni préférence, ni cadeau pour acheter une décision (*2 Chroniques* 19:7).
+@@@ fiche : Zevaḥ
+@@ b2a9149d
+(*Zèvaḥ* / זֶבַח). En hébreu, *zèvaḥ* est la bête qu'on tue pour l'offrir en sacrifice. Est-ce bien ce que ce nom disait dans la langue de Midyān ? On ne le sait pas.
+@@ 730e2104
+## Le reste d'une grande armée
+@@ 7216a8a0
+Zèvaḥ est **mèlèkh** de Midyān, avec [[Tsalmunnaʿ|Tsalmunnāʿ]]. On les nomme toujours ensemble, et lui le premier. Ils avaient avec eux les gens de l'orient. Cent vingt mille hommes sont tombés ; il en reste quinze mille (*Juges* 8:10).
+@@ d540199b
+[[Gidʿon|Gidʿōn]] les surprend en passant par la route de ceux qui vivent sous des tentes. Il fait les deux **məlākhīm** prisonniers.
+@@ c2222096
+## La question de Tāvōř
+@@ e5c66f38
+Gidʿōn a une question pour eux : « *Où sont les hommes que vous avez tués à Tāvōř ?* » Zèvaḥ et Tsalmunnāʿ répondent sans détour : « *Tels toi, tels eux : chacun avait l'allure des fils du **mèlèkh*** » (*Juges* 8:18).
+@@ 46c030ef
+==« *C'étaient mes frères, les fils de ma mère* », dit Gidʿōn.== S'ils les avaient laissés en vie, il ne les tuerait pas (*Juges* 8:19).
+@@ 82af8fcd
+## Mourir de la main d'un homme
+@@ d808696a
+Il ordonne à son fils aîné de les tuer. Le garçon a peur. Les deux prisonniers demandent que Gidʿōn le fasse lui-même, et il le fait (*Juges* 8:21).
+@@ db71add0
+Le butin montre leur richesse : des anneaux d'or, des pendants, des vêtements de pourpre (*Juges* 8:26). Un psaume se souvient d'eux et souhaite leur sort aux ennemis de Yisřāʾél (*Psaumes* 83:12 (83:11)).
+@@@ fiche : Zevinaʾ
+@@ 07b2c0af
+(*Zəvīnāʾ* / זְבִינָא) veut dire « acheté ».
+@@ a9f77f8b
+## Un nom sans explication
+@@ c867a164
+Pourquoi appeler un enfant « acheté » ? La Bible ne le dit pas, et ne cite cet homme qu'une fois. Zəvīnāʾ vient de Nəvō. Il est au milieu exact de sa ligne, quatrième sur sept, entre [[Zavad-de-la-famille-de-Nevo|Zāvād]] et [[Yiddo-de-la-famille-de-Nevo|Yiddō]] (*Esdras* 10:43). Comme les autres hommes de la liste, il avait épousé une étrangère. Aucun autre homme ne porte ce nom.
+@@@ fiche : Zevudah
+@@ 2c4ebd5f
+(*Zəvūdāh* / זְבוּדָה). Le nom vient sans doute du verbe *zāvad*, faire un cadeau. Léʾāh l'emploie à la naissance d'un fils : « *ʾĔlohīm m'a fait un beau cadeau* » (*Genèse* 30:20).
+@@ 4306a860
+## L'autre épouse de Yoʾshiyyāhū
+@@ 93ad5a45
+[[Yoʾshiyyahu|Yoʾshiyyāhū]] a eu des fils de deux femmes au moins. Zəvūdāh est la mère de [[Yehoyaqim|Yəhōyāqīm]] (*2 Rois* 23:36). L'autre femme, Ḥămūtal, est la mère de Yəhōʾāḥāz et de Tsidqiyyāhū.
+@@ 4a5229fc
+À la mort du père, le peuple choisit d'abord un fils de Ḥămūtal. Le roi de Mitsřayim l'écarte et installe celui de Zəvūdāh. Le texte ne dit rien de ce que les deux mères en ont pensé.
+@@@ fiche : Zevul
+@@ 4902d48e
+(*Zəvul* / זְבֻל). Le nom veut dire « demeure », la maison où l'on réside.
+@@ a401b6a9
+## Le gouverneur de Shəkhèm
+@@ 00e39f8f
+Zəvul est le **sař** de la ville de Shəkhèm, celui qui en a la charge. Il la tient au nom d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], le **mèlèkh**, qui demeure ailleurs.
+@@ f5bb7424
+Un étranger, [[Gaʿal]], excite les habitants contre le **mèlèkh**. Il se moque aussi de Zəvul, le simple employé d'ʾĂvīmèlèkh (*Juges* 9:28). Zəvul se met en colère, mais il n'en montre rien. Il envoie des messagers à son maître avec un plan : venir de nuit, se cacher dans les champs, attaquer au lever du soleil.
+@@ 532751f4
+## À la porte, au petit matin
+@@ 6c9a8b5c
+Quand la troupe descend des montagnes, il est là, à côté de Gaʿal. ==Il lui fait perdre du temps : ce ne sont que des ombres, dit-il== (*Juges* 9:36). Lorsqu'il n'est plus possible de nier, il lui renvoie ses propres vantardises et le pousse à sortir combattre.
+@@ 6dba7d1c
+Gaʿal est battu. Zəvul le chasse de la ville avec ses frères (*Juges* 9:41). Dès le lendemain, ʾĂvīmèlèkh revient pourtant attaquer Shəkhèm et la détruit. Le texte ne dit pas ce que son gouverneur est devenu.
+@@@ fiche : Zevulun
+@@ a09869e5
+(*Zəvūlun* / זְבוּלֻן). [[Leʾah|Léʾāh]] joue sur deux mots en le nommant. **ʾĔlohīm** lui a fait « *un beau cadeau* », *zévèd* ; et cette fois, dit-elle, son mari *yizbəlénī* (*Genèse* 30:20). Ce verbe est rare. Il veut dire « il habitera avec moi », ou « il m'honorera » : on hésite.
+@@ 3e15d6c9
+## Le sixième fils de Léʾāh
+@@ abf4f644
+Léʾāh n'est pas la préférée de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Elle compte ses garçons comme des raisons d'espérer : « *car je lui ai donné six fils* » (*Genèse* 30:20). Zəvūlun est le dernier. Après lui, elle aura encore une fille, [[Dinah|Dīnāh]].
+@@ dae23f83
+Il part pour Mitsřayim avec trois fils (*Genèse* 46:14). Le reste de ce qu'on sait touche ses descendants.
+@@ 18e7c601
+## Un regard vers la mer
+@@ d3dfca36
+Yaʿăqov lui annonce une vie tournée vers l'eau : « *Zəvūlun demeurera au rivage des mers, lui, au rivage des navires* » (*Genèse* 49:13). Moshèh dit à son tour qu'il tirera sa richesse des mers et des trésors cachés dans le sable (*Deutéronome* 33:19).
+@@ 2b4cd482
+Le partage du pays surprend un peu. La part de Zəvūlun, avec ses douze villes, se trouve dans les collines (*Josué* 19:10-16). Le livre de *Josué* ne lui donne pas de port. Peut-être vivait-il du commerce qui passait sur les routes vers la côte.
+@@ c1b74aca
+Une de ces villes s'appelle Béth Lāḥèm. C'est une autre que celle de Dāwid.
+@@ e765487b
+## Jusqu'à la mort
+@@ 2574c861
+Quand Bāřāq part se battre contre les chars de Sīsəřāʾ, il appelle deux tribus : Zəvūlun et [[Naftali|Naftālī]] (*Juges* 4:10). Dix mille hommes le suivent à pied. Le chant de victoire parle d'eux avec respect : « *Zəvūlun est un peuple qui a méprisé son **nèfèsh** jusqu'à mourir* » (*Juges* 5:18). Ici, le **nèfèsh**, c'est la vie même.
+@@ ffd0c78d
+Un homme de cette tribu, ʾÉlōn, a jugé Yisřāʾél pendant dix ans (*Juges* 12:11). Et cinquante mille viennent à Ḥèvřōn pour faire de Dāwid leur **mèlèkh**. L'hébreu dit joliment qu'ils viennent « *sans un **lév** et un **lév*** » (*1 Chroniques* 12:34 (12:33)) : le **lév** est l'endroit où l'on décide, et ces hommes n'en ont qu'un.
+@@ fe549f24
+## Humiliée, puis relevée
+@@ 9ee5c631
+Au temps d'ʾAshshūř, ce pays est l'un des premiers écrasés. Le livre d'*Ésaïe* le nomme avec Naftālī, et annonce que son abaissement ne durera pas (*Ésaïe* 8:23 (9:1)).
+@@ e61f7edb
+Un peu plus tard, les coureurs de Yəḥizqiyyāhū arrivent jusqu'à Zəvūlun pour inviter les gens à la fête de Pèsaḥ. On rit d'eux. Quelques-uns viennent tout de même à Yəřūshālayim (*2 Chroniques* 30:10-11).
+@@@ fiche : Zeʾev
+@@ ce747d01
+(*Zəʾév* / זְאֵב). Le nom veut dire « loup ».
+@@ ba3d041d
+## Tué dans un pressoir
+@@ 3fb156eb
+Zəʾév est un **sař** de Midyān, un de ses chefs. Il commande avec [[ʿOrev|ʿOřév]], « corbeau ». Pendant sept ans, les gens de Midyān ont pillé les récoltes de Yisřāʾél. Pour leur échapper, [[Gidʿon|Gidʿōn]] battait son blé caché dans un pressoir à raisin (*Juges* 6:11).
+@@ cbd437ec
+Après leur défaite, les hommes d'ʾÈfřayim rattrapent Zəʾév. ==Ils le tuent, lui aussi, dans un pressoir==, « *au pressoir de Zəʾév* » (*Juges* 7:25). Le lieu porte son nom. Sa tête est apportée à Gidʿōn.
+@@ 4f1b10c4
+## Toujours deux par deux
+@@ 6930d4b0
+La Bible ne le nomme jamais sans son compagnon. Gidʿōn les cite ensemble pour apaiser ʾÈfřayim (*Juges* 8:3). Un psaume les cite encore, avec les deux **məlākhīm** de Midyān, Zèvaḥ et Tsalmunnāʿ. Il demande à **ʾĔlohīm** de traiter de la même façon les peuples ligués contre Yisřāʾél (*Psaumes* 83:12 (83:11)).
+@@@ fiche : Ziaʿ
+@@ 73bb2a60
+(*Zīaʿ* / זִיעַ). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
+@@ fc7f4763
+## L'avant-dernier frère
+@@ af20121a
+Zīaʿ est le sixième des sept fils d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:13). Sa tribu, Gād, vit en Gilʿād et en Bāshān, avec ses villages et ses pâturages.
+@@ a859a025
+Des hommes de Gād, avec ceux de Řəʾūvén et la moitié de Mənashshèh, partent un jour en guerre contre les Hagřiʾīm. Ils savent porter le bouclier et tirer à l'arc (*1 Chroniques* 5:18-19). Le texte ne dit pas si Zīaʿ y était.
+@@@ fiche : Zif
+@@ 5930004f
+*ZIF* — une seule syllabe.
+@@ bdff7abf
+(*Zīf* / זִיף). On ne sait pas ce que ce nom veut dire.
+@@ 7f3a99ac
+## Une ville au bord du désert
+@@ 87b2f238
+Zīf est l'aîné, ou le premier nommé, des fils de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] (*1 Chroniques* 4:16). C'est aussi une ville de Yəhūdāh, au midi de Ḥèvřōn (*Josué* 15:55). Le fils et la ville sont peut-être une seule et même chose : une famille qui s'installe et donne son nom au lieu.
+@@ 83f92a16
+Plus tard, Dāwid se cache dans le désert de Zīf. Les gens de la ville vont le dire au roi Shāʾūl, qui le cherche pour le tuer (*1 Samuel* 23:14 et 23:19).
+@@@ fiche : Zifah
+@@ c4c41127
+(*Zīfāh* / זִיפָה). C'est le nom de son frère Zīf, avec une fin de mot féminine. On ne sait pas ce qu'il veut dire.
+@@ 2adfa55e
+« *Zīf et Zīfāh* » : la liste met les deux côte à côte, en tête des fils de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] (*1 Chroniques* 4:16). S'agit-il d'un frère, ou d'une sœur ? La ligne dit « *fils* », et ce mot peut parfois couvrir les deux. [[Zif|Zīf]] est aussi le nom d'une ville. Zīfāh pourrait être un hameau voisin. Le texte laisse tout cela ouvert.
+@@@ fiche : Zikhri-de-la-famille-d-ʾAviyyah
+@@ cc4871b5
+(*Zikhřī* / זִכְרִי) se rattache au verbe *zākhař*, se souvenir.
+@@ 7e26cac1
+## Une famille qui dure
+@@ 0a6bb6d3
+Zikhřī est à la tête de la famille d'[[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], au temps du grand **kohén** Yōyāqīm (*Néhémie* 12:17). Un groupe de **kohănīm** portait ce nom depuis Dāwid : il avait reçu le huitième tour de service (*1 Chroniques* 24:10).
+@@ bc6fdc94
+Le groupe d'ʾĂviyyāh sert encore des siècles plus tard. Le père de Yōḥānān, celui qui plongera les gens dans l'eau du Yařdén, en fait partie (*Luc* 1:5).
+@@@ fiche : Zikhri-de-la-tribu-de-Reʾuven
+@@ 0c34499a
+## Un nom courant, une tribu lointaine
+@@ cb1fedde
+Douze hommes s'appellent Zikhřī dans la Bible. Pour savoir lequel est celui-ci, il faut regarder sa tribu et son fils. Il est de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], à l'orient du Yařdén, et son fils [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]] en est le chef sous Dāwid (*1 Chroniques* 27:16). C'est tout ce que le texte nous dit de lui. Plusieurs des autres sont de Binyāmin ou de Léwī.
+@@@ fiche : Zikhri-fils-d-ʾAsaf
+@@ cee935dd
+## Zikhřī, Zavdī ou Zakkūř
+@@ eb627ee0
+Zikhřī est le grand-père de [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], le Léwī qui entonne la louange après le retour de Bāvèl. *1 Chroniques* 9:15 le nomme « *Zikhřī, fils d'ʾĀsāf* ». À la même place, *Néhémie* 11:17 écrit Zavdī. En hébreu, les deux noms se ressemblent beaucoup : זכרי et זבדי. Un copiste a pu les confondre.
+@@ 5b115735
+Une lignée très proche, dans *Néhémie* 12:35, porte Zakkūř. Ce nom-là vient aussi du verbe « se souvenir ».
+@@@ fiche : Zikhri-fils-de-Shashaq
+@@ f3ab1db5
+(*Zikhřī* / זִכְרִי). Le nom se rattache au verbe *zākhař*, « se souvenir ».
+@@ 8fe1d65a
+## Au milieu des onze
+@@ 93b3364b
+Zikhřī est le cinquième fils de [[Shashaq|Shāshāq]], entre [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]] et [[Ḥanan-fils-de-Shashaq|Ḥānān]] (*1 Chroniques* 8:23). Le nom est courant : douze hommes le portent dans la Bible. L'un d'eux, dans la tribu d'ʾÈfřayim, est [[Zikhri-gibbor-d-ʾEfrayim|un combattant]] qui tue le fils du roi ʾĀḥāz pendant une guerre (*2 Chroniques* 28:7). Le fils de Shāshāq, lui, n'est cité que pour sa famille.
+@@@ fiche : Zikhri-fils-de-Shimʿi
+@@ b513f4b0
+## Trois Zikhřī en neuf versets
+@@ 42bebfca
+Zikhřī est le deuxième fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]] (*1 Chroniques* 8:19). Quatre versets plus bas, [[Zikhri-fils-de-Shashaq|un fils de Shāshāq]] s'appelle comme lui. Encore quatre versets, et c'est [[Zikhri-fils-de-Yeroḥam|un fils de Yəřoḥām]]. Les trois sont de la tribu de Binyāmin, et leurs familles habitent Yəřūshālayim (*1 Chroniques* 8:28). Dans la même ville, il fallait donc le nom du père pour savoir de quel Zikhřī on parlait.
+@@@ fiche : Zikhri-fils-de-Yeroḥam
+@@ a638a50c
+## Le dernier nom avant la conclusion
+@@ f277e098
+Zikhřī est le sixième et dernier fils de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Chroniques* 8:27). Après lui, la liste s'arrête pour dire où vivent toutes ces familles de Binyāmin : « *ceux-là habitèrent à Yəřūshālayim* » (*1 Chroniques* 8:28). Puis elle change de ville et passe à Givʿōn. Deux autres Zikhřī sont nommés avant lui dans le chapitre, [[Zikhri-fils-de-Shimʿi|un fils de Shimʿī]] et [[Zikhri-fils-de-Shashaq|un fils de Shāshāq]].
+@@@ fiche : Zikhri-fils-de-Yitshar
+@@ 53129ab6
+## Le premier d'une série
+@@ 203fa167
+Douze hommes s'appellent Zikhřī dans la Bible. Celui-ci est le plus ancien. Il est le troisième fils de [[Yitshar|Yitshāř]], et le cousin de Moshèh et d'ʾAhăřon (*Exode* 6:21).
+@@ 0237b782
+Quand les livres des *Chroniques* reprennent la famille de Yitshāř, ils nomment un seul chef, [[Shelomit-fils-de-Yitshar|Shəlomīth]] (*1 Chroniques* 23:18). Zikhřī n'y paraît plus. Le texte ne dit pas s'il a eu des enfants.
+@@@ fiche : Zikhri-fils-de-Yoram
+@@ cd576179
+## Le père du gardien
+@@ 021b45c8
+Zikhřī descend de Moshèh par ʾĔlīʿèzèř. Il est le fils de [[Yoram-fils-de-Yeshaʿyahu|Yořām]] (*1 Chroniques* 26:25). La Bible ne raconte rien de lui, mais on connaît le travail de son fils [[Shelomot-fils-de-Zikhri|Shəlomōth]]. Avec ses frères, il garde tout ce que Dāwid et ses chefs ont offert à **YHWH** après leurs guerres (*1 Chroniques* 26:26). Ces frères sont peut-être d'autres fils de Zikhřī. Le mot peut aussi désigner des parents.
+@@@ fiche : Zikhri-gibbor-d-ʾEfrayim
+@@ 75889d06
+(*Zikhřī* / זִכְרִי) vient de *zākhař*, se souvenir. Le sens exact n'est pas sûr.
+@@ e29f1c36
+## Trois morts autour du trône
+@@ 15e900b8
+Zikhřī est un **gibbōř**, un combattant puissant, de la tribu d'ʾÈfřayim. Il se bat dans l'armée du septentrion contre Yəhūdāh. ==Il tue trois hommes de la cour d'ʾĀḥāz== : [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū]], fils du **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], chef du palais, et [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], le second du royaume (*2 Chroniques* 28:7). Le texte ne dit pas où, ni si c'était le même jour. Zikhřī ne revient plus ensuite dans le récit.
+@@@ fiche : Zikhri-pere-d-ʾElishafat
+@@ 1af5055b
+## À la fin du verset
+@@ d02045ae
+Le complot contre ʿĂthalyāhū tient en un verset rempli de noms : cinq officiers et leurs cinq pères. Zikhřī est le tout dernier. Son fils est [[ʾElishafat|ʾĔlīshāfāt]], chef de cent soldats, engagé aux côtés du **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chroniques* 23:1).
+@@ 8dc08860
+Ces noms ne sont pas dans l'autre récit du même jour, au livre des *Rois*. Là, on lit seulement que Yəhōyādāʿ fait venir « *les chefs de cent* » (*2 Rois* 11:4). Sans les *Chroniques*, on ne connaîtrait pas Zikhřī.
+@@@ fiche : Zikhri-pere-de-Yoʾel
+@@ 1f94615e
+## Nommé pour son fils
+@@ db1be52b
+Le fils de Zikhřī, [[Yoʾel-fils-de-Zikhri|Yōʾél]], est responsable des hommes de Binyāmin qui habitent Yəřūshālayim (*Néhémie* 11:9). Yōʾél est un nom répandu, et celui du père dit duquel on parle. Le livre des *Chroniques* cite trois Zikhřī dans la tribu de Binyāmin (*1 Chroniques* 8:19, 23 et 27). Le nom y était donc courant. Aucun d'eux n'est donné comme le père d'un Yōʾél.
+@@@ fiche : Zikhri-pere-de-ʿAmasyah
+@@ 1af128ae
+## Le seul père nommé
+@@ 36cc9408
+Le livre des *Chroniques* énumère les cinq chefs de l'armée de Yəhōshāfāt, **mèlèkh** de Yəhūdāh. Pour quatre d'entre eux, il ne dit pas de qui ils sont les fils. Le troisième fait exception : c'est [[ʿAmasyah|ʿĂmasyāh]], « *fils de Zikhřī* » (*2 Chroniques* 17:16).
+@@ dddef6c2
+Zikhřī n'est connu que par cette ligne. Une génération plus tard environ, un autre chef de troupe a lui aussi un père appelé [[Zikhri-pere-d-ʾElishafat|Zikhřī]] (*2 Chroniques* 23:1). Le texte ne fait aucun lien entre les deux.
+@@@ fiche : Zilpah
+@@ 0aa398f5
+(*Zilpāh* / זִלְפָּה). On ne sait pas ce que ce nom veut dire.
+@@ 59eb6c5e
+## Donnée le soir du mariage
+@@ eede64a9
+Zilpāh entre dans le récit comme un cadeau. [[Lavan|Lāvān]] marie sa fille [[Leʾah|Léʾāh]] et lui donne Zilpāh pour servante (*Genèse* 29:24). C'est la nuit où Yaʿăqov croit épouser Řāḥél. Au matin, « *voici, c'était Léʾāh* » (*Genèse* 29:25).
+@@ 3be1b844
+## Deux fils, nommés par une autre
+@@ c56b921e
+Quelques années plus tard, Léʾāh voit qu'elle n'a plus d'enfant. Elle prend Zilpāh et la donne à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] « *pour **ʾishshāh*** » (*Genèse* 30:9). Sa sœur vient de faire la même chose avec [[Bilhah|Bilhāh]]. Personne ne demande à Zilpāh ce qu'elle en pense.
+@@ ab2309d7
+Elle met au monde [[Gad-fils-de-Yaʿaqov|Gād]], puis [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Les deux fois, c'est Léʾāh qui choisit le nom et qui se réjouit (*Genèse* 30:11-13).
+@@ 933cbed5
+## Au premier rang du danger
+@@ 20964c2b
+Yaʿăqov revient au pays. Son frère ʿÉsāw arrive en face avec quatre cents hommes. Yaʿăqov a peur, et il range les siens : les deux servantes et leurs enfants devant, puis Léʾāh, puis Řāḥél tout au fond (*Genèse* 33:1-2). Zilpāh s'avance donc parmi les premières et se prosterne (*Genèse* 33:6). ʿÉsāw ne fait de mal à personne.
+@@ d85d6e05
+Quand la famille part pour Mitsřayim, on compte seize personnes nées d'elle (*Genèse* 46:18).
+@@@ fiche : Zimmah-fils-de-Shimʿi
+@@ a639d6ea
+(*Zimmāh* / זִמָּה). Un mot hébreu écrit pareil désigne un plan qu'on a en tête, souvent mauvais. On ne sait pas si le nom vient de là.
+@@ 5754a166
+## Un ancêtre du chanteur ʾĀsāf
+@@ 601e48f3
+[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] chante devant l'arche au temps de Dāwid. Le livre des *Chroniques* remonte ses ancêtres jusqu'à Léwī, et Zimmāh est du nombre : « *fils de Zimmāh, fils de Shimʿī* » (*1 Chroniques* 6:27 (6:42)).
+@@ 8982ed93
+Une autre liste, quelques versets plus haut, descend dans l'autre sens. Zimmāh y vient juste après Yaḥath, sans [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] entre les deux (*1 Chroniques* 6:5 (6:20)). Les deux listes ne s'accordent donc pas en tout point.
+@@@ fiche : Zimmah-pere-de-Yoʾaḥ
+@@ 86c1aeab
+(*Zimmāh* / זִמָּה). Un mot hébreu semblable veut dire « projet », souvent un mauvais projet. On ne sait pas si le nom avait ce sens.
+@@ 456dd96f
+## Un nom qui revient dans la famille
+@@ 4e12866d
+Zimmāh est le père de [[Yoʾaḥ-fils-de-Zimmah|Yōʾāḥ]], un Léwī de la branche de Géřəshōn qui aide à remettre le Temple en état (*2 Chroniques* 29:12). Dans une vieille liste de Géřəshōn, un [[Zimmah-fils-de-Shimʿi|Zimmāh]] a déjà un Yōʾāḥ juste après lui (*1 Chroniques* 6:5-6 (6:20-21)). Les deux noms se retrouvent donc ensemble à des époques éloignées. Mais la vieille liste pourrait aussi parler des mêmes hommes.
+@@@ fiche : Zimran
+@@ d5780072
+(*Zimřān* / זִמְרָן). On ne sait pas ce que ce nom veut dire. Il ressemble au verbe *zāmař*, jouer d'un instrument, mais le lien n'est pas sûr.
+@@ 3b1f1390
+## Le premier fils de Qətūřāh
+@@ e0a2479b
+[[ʾAvraham|ʾAvřāhām]] est déjà très vieux quand il prend [[Qeturah|Qətūřāh]] pour **ʾishshāh**. Zimřān est le premier enfant qu'elle lui donne (*Genèse* 25:2).
+@@ 2cffbe78
+Il n'est pas pour autant l'aîné de son père : [[Yishmaʿeʾl|Yishmāʿéʾl]] et [[Yitsḥaq|Yitsḥāq]] sont nés bien avant lui. *1 Chroniques* 1:32 recopie son nom, toujours en tête des six. La Bible n'ajoute rien, pas même le nom d'un enfant.
+@@@ fiche : Zimri-fils-de-Saluʾ
+@@ 99d2a310
+(*Zimřī* / זִמְרִי). Le nom vient sans doute du verbe *zāmař*, chanter en jouant d'un instrument.
+@@ 78ce504c
+## Devant tout le monde
+@@ 0e211fbf
+Au camp de Shittīm, des hommes de Yisřāʾél se sont attachés au dieu Baʿal Pəʿōř. Un fléau tue des milliers de gens. Le peuple pleure devant la tente de **YHWH**.
+@@ a0f4dfb3
+À ce moment-là, Zimřī, un chef de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], passe sous leurs yeux avec [[Kozbi|Kozbī]], une femme de Midyān. [[Pinḥas|Pīnəḥās]], le petit-fils d'ʾAhăřon, prend une lance, les suit et les tue tous les deux. ==Le fléau s'arrête== (*Nombres* 25:6-8).
+@@@ fiche : Zimri-fils-de-Yehoʿaddah
+@@ 9ad33f3a
+(*Zimřī* / זִמְרִי). Le nom semble venir de *zāmař*, jouer d'un instrument, chanter.
+@@ 04041bd1
+[[Yehoʿaddah|Yəhōʿaddāh]] a trois fils : [[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]], [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] et Zimřī. C'est par le dernier que la famille de Shāʾūl continue dans la liste, avec son fils [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]] (*1 Chroniques* 8:36 et 9:42).
+@@ fba783b5
+Un Zimřī plus célèbre a pris le trône de Yisřāʾél par la force. [[Zimri-melekh-pendant-sept-jours|Ce roi]] n'a régné que sept jours (*1 Rois* 16:15). Il n'est pas de cette famille.
+@@@ fiche : Zimri-melekh-pendant-sept-jours
+@@ 921cca59
+## Il tue son maître
+@@ 3ee1c10f
+Zimřī est un **sař**, un chef : il commande la moitié des chars de Yisřāʾél. Un jour, [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], son **mèlèkh**, s'enivre chez [[ʾArtsaʾ|ʾAřtsāʾ]], à Tiřtsāh. Zimřī entre et le tue (*1 Rois* 16:10).
+@@ 98631cd4
+À peine assis sur le trône, il fait mourir toute la maison de [[Baʿshaʾ|Baʿshāʾ]], le père d'ʾÉlāh, sans épargner les parents ni les amis.
+@@ c27e682f
+## Sept jours
+@@ 05908c33
+L'armée est au camp, devant Gibbəthōn. La nouvelle y arrive : « *Zimřī a comploté, il a même frappé le **mèlèkh*** » (*1 Rois* 16:16). Les soldats ne veulent pas de lui. Le jour même, ils proclament leur général, [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], et marchent sur Tiřtsāh.
+@@ d54079b3
+Zimřī voit que la ville est prise. Il se retire dans la partie fortifiée du palais, y met le feu, et meurt dans l'incendie (*1 Rois* 16:18). Il a régné sept jours.
+@@ 16534d11
+## Son nom devient une insulte
+@@ 98bc3725
+Une quarantaine d'années plus tard, un autre officier, [[Yehuʾ|Yéhūʾ]], vient de tuer son **mèlèkh**. Il entre à Yizřəʿèʾl. De sa fenêtre, la vieille reine [[ʾIzevel|ʾĪzèvèl]], les yeux maquillés, lui lance : « *Est-ce la paix, Zimřī, meurtrier de son maître ?* » (*2 Rois* 9:31). Lui aussi vient de tuer celui qu'il servait. Et Zimřī n'avait tenu que sept jours.
+@@@ fiche : Zizah
+@@ 191a87f7
+(*Zīzāh* / זִיזָה) : on ne sait pas ce que ce nom veut dire.
+@@ 3a680ee3
+Le deuxième fils de [[Shimʿi-fils-de-Gereshon|Shimʿī]] porte deux noms, à un verset d'écart. Le premier verset l'appelle Zīnāʾ (*1 Chroniques* 23:10). Le suivant l'appelle Zīzāh, et c'est bien le même homme : il est « *le second* », juste après [[Yaḥat-fils-de-Shimʿi|Yaḥath]] (*1 Chroniques* 23:11). Un copiste a peut-être confondu deux lettres. Zīzāh a eu assez de descendants pour former une maison à lui seul, parmi les Ləwiyyim que [[Dawid|Dāwid]] fait compter.
+@@@ fiche : Zizaʾ-fils-de-Reḥavʿam
+@@ 365c2e44
+(*Zīzāʾ* / זִיזָא) : on ne sait pas ce que ce nom veut dire.
+@@ 2b29a1bc
+## Arrière-petit-fils de Dāwid
+@@ a38e3855
+Zīzāʾ est le troisième enfant de [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] (*2 Chroniques* 11:20). Son père [[Reḥavʿam|Řəḥavʿām]] est le fils de Shəlomoh, et Shəlomoh est le fils de Dāwid. Quand Zīzāʾ grandit, le royaume est déjà coupé en deux. Son père ne règne plus que sur Yəhūdāh et Binyāmin. Une fois grands, les fils du roi reçoivent chacun de quoi vivre dans une ville fortifiée (*2 Chroniques* 11:23).
+@@@ fiche : Zizaʾ-fils-de-Shifʿi
+@@ 899b6864
+(*Zīzāʾ* / זִיזָא). On ne sait pas ce que ce nom veut dire. Un fils du **mèlèkh** Řəḥavʿām s'appelle aussi [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] (*2 Chroniques* 11:20).
+@@ a563a145
+## Le chef aux cinq ancêtres
+@@ 4801ddd4
+Zīzāʾ est le dernier des treize chefs de Shimʿōn. Il est aussi celui que le texte présente avec le plus de soin : on lit derrière son nom ceux de cinq ancêtres (*1 Chroniques* 4:37).
+@@ 5bed18a6
+Au temps du **mèlèkh** Ḥizqiyyāhū, ces treize hommes mènent leurs clans vers l'entrée de Gədoř. Ils y trouvent une herbe grasse, battent les habitants et restent sur place (*1 Chroniques* 4:39-41).
+@@@ fiche : Zouzim
+@@ 2ab57f1b
+## Un peuple qu'on frappe en passant
+@@ 7c443de6
+(*ha-zūzīm* / הַזּוּזִים). Des rois venus de l'est descendent vers le midi, à l'orient du Yařdén, et frappent tout ce qui se trouve sur leur route. Le texte compte les coups : les **řəfāʾīm** à [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==les Zūzīm à [[Ham|Hām]]==, les [[ʾEmim|ʾÉmīm]] à [[Shaweh-Qiryatayim|Shāwéh Qiřyāthāyim]], puis les [[Ḥorim|Ḥořīm]] dans la montagne (Genèse 14:5-6).
+@@ 3b85c5fc
+Ces quatre noms ont un point commun. Ce sont, dans le souvenir de Yisřāʾél, ==les habitants d'avant== : ceux qui tenaient ces terres quand ʿAmmōn, Moʾāv et ʾĔdōm n'y étaient pas encore. La guerre des rois traverse un monde plus vieux que celui des lecteurs.
+@@ 990f0245
+## Un seul verset, et peut-être un autre nom
+@@ c31acd77
+On ne lit ==Zūzīm== nulle part ailleurs. Mais un autre livre parle d'un peuple au nom presque semblable, au même endroit : les ==Zamzummīm==. C'est ainsi, dit-il, que les ʿAmmonīm appelaient les **řəfāʾīm** qui habitaient là avant eux, « *un peuple grand, nombreux, de haute taille* » (Deutéronome 2:20-21).
+@@ 77a55795
+Est-ce le même peuple ? On le pense depuis longtemps. Un rouleau trouvé à Qumrān, qui raconte la même guerre en araméen, écrit déjà « les Zumzamim, qui étaient en ʿAmmōn », là où *Genèse* 14 a ==Zūzīm==. Mais c'est peut-être une explication, et non un souvenir.
+@@ 5b3cf252
+## Ce que le nom veut dire
+@@ b8b77b52
+==On ne le sait pas.== Les traducteurs grecs ne l'ont pas pris pour un nom : ils ont écrit « des peuples forts ».
+@@ d98c7edf
+**Řəfāʾīm** et [[ʾEmim|ʾÉmīm]], qu'on frappe avec eux ; [[Ham|Hām]], où cela se passe ; [[Kedorlaʿomer|Kədořlāʿomèř]], qui mène la guerre.
+@@ 91d013ed
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le nom y paraît une fois, *Genèse* 14:5, avec l'article.
+@@ e06079b6
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées זוּזִים et זַמְזֻמִּים : « un ancien peuple d'au-delà du Yařdén, inconnu par ailleurs », qu'on tient d'ordinaire pour les Zamzummīm.
+@@ 313ed101
+- [L'*Apocryphe de la Genèse* de Qumrān](https://web.archive.org/web/20250114195302/http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), colonne 21, dans la traduction anglaise de John C. Reeves.
+@@ cdb6d902
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN14.htm), *Genèse* 14:5 : *ethnē ischura*.
+@@ 4e4113f3
+Zūzīm
+@@ 57b5c9f3
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַזּוּזִים, en *Genèse* 14:5 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@@ fiche : Zoḥet
+@@ 8ad01ae5
+(*Zōḥéth* / זוֹחֵת). On ne sait pas ce que ce nom veut dire.
+@@ b8f2a45b
+## Un nom écrit deux fois
+@@ 2964ecc2
+Zōḥéth est fils de [[Yishʿi-pere-de-Zoḥet|Yishʿī]], dans les listes de Yəhūdāh. Son nom paraît deux fois de suite : « *Zōḥéth et [[Ben-Zoḥet|Bèn-Zōḥéth]]* » (*1 Chroniques* 4:20). Comme *bèn* veut dire « fils », la seconde fois parle peut-être de son enfant à lui, dont le nom manque. Rien ne permet de trancher. Zōḥéth n'est nommé dans aucun autre passage de la Bible.
+@@@ fiche : Zucheus
+@@ 426a29de
+*zou-che-ous* — le texte ne dit pas sur quelle syllabe on appuie.
+@@ 24b2b21c
+- *ch* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais. Jamais le « ch » de « chat ».
+@@ b189a65f
+==Ce nom ne nous vient pas de l'hébreu, mais du slavon== : on prononce ici ce qu'il porte. La suite dit pourquoi.
+@@ 4787737b
+## Le dieu d'or, et pourquoi il gagne
+@@ 68279097
+Il appartient au frère d'[[ʾAvřāhām]], et il se tient dans le temple consacré. Quand l'enfant veut montrer à son père que son propre dieu ne vaut rien, c'est celui-ci qu'il met dans l'autre plateau.
+@@ 6f4f3ebb
+L'argument est celui d'un artisan. ==Zucheus== est fait d'or, « *que les gens estiment beaucoup* », et quand il vieillira ==on le refondra==. [[Merumath]], lui, est de pierre : abîmé ou brisé, il ne sera pas renouvelé.
+@@ 351974d6
+Ce qui décide de la dignité d'un dieu, dans cette maison, c'est donc ==qu'on puisse le réparer==. L'enfant vient de faire dire à l'échelle de son père qu'un dieu vaut exactement ce que vaut sa matière.
+@@ 66872472
+## L'échelle qu'il sert à monter, et qui casse
+@@ 1fda651b
+[[ʾAvřāhām]] ne conteste pas encore. ==Il se sert de l'échelle== : l'or passe avant la pierre, l'argent passe avant le bois. Il la monte jusqu'en haut, et elle casse là, parce que celui qui s'y trouve est seulement ==plus cher==.
+@@ 91c2bb03
+Alors il en change et passe aux éléments : le feu, l'eau, la terre, le soleil, la lune. Là non plus il ne trouve personne. Il finit par demander que celui qu'il cherche ==se laisse voir de lui-même==.
+@@ 88c8277b
+## À qui il était
+@@ 45527f33
+Les manuscrits ne sont pas d'accord. Le plus ancien nomme le maître de ce dieu *Oron*, et l'on y reconnaît [[Hāřān]]. D'autres disent *Naḥor*, l'autre frère. L'ONT suit le plus ancien.
+@@ 10cf2b87
+## Un nom venu de loin
+@@ c458d6b8
+Aucun manuscrit hébreu ne porte ce nom. Le *Ḥăzōn ʾAvřāhām* ne nous est parvenu qu'en ==slavon==, la vieille langue d'église des Slaves.
+@@ 3e8880c2
+- On pense qu'il a été écrit en hébreu ou en araméen, vers la fin du premier siècle.
+@@ 2f215ac8
+- Il a peut-être passé par le grec. On n'a retrouvé ni l'hébreu ni le grec.
+@@ c88879cf
+- Il a été traduit en slavon au onzième ou au douzième siècle. Le manuscrit le plus ancien est du quatorzième.
+@@ 989082b6
+Le nom lui-même bouge d'une copie à l'autre : *zukhe*, *zukhej*, *zukhij*. La finale en *-eus* que nous écrivons vient des traducteurs modernes, qui supposent un modèle grec.
+@@ dcda8987
+## Ce qu'il voulait peut-être dire
+@@ bb89b50a
+Personne ne le sait. Un éditeur du texte, Ryszard Rubinkiewicz, y voit sans doute le nom de *Kōřesh*, Cyrus, le roi des Perses. D'autres noms d'idoles, dans ce livre, ont l'air de cacher un pays ou une moquerie.
+@@ 401cbcf5
+C'est pourquoi le nom garde ici la forme que donnent les traductions du slavon. Lui rendre des lettres hébraïques serait les inventer.
+@@ db565ccc
+[[Joavon]], l'argent, qui se tient avec lui au-dessus des autres. [[Merumath]] la pierre et [[Barisat]] le bois, qu'il surpasse. [[Hāřān]], son propriétaire — que le livre nomme aussi *Ora* et *Oron*. Et **kāvōd**, le mot que l'enfant emploie pour peser.
+@@ cab20d0b
+- [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918. Le passage est aux pages 40 et 41, avec les variantes *Oron* et *Naḥor*. L'histoire du texte est dans l'introduction, à partir de la page X.
+@@ 2064f235
+- ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, dans J. H. Charlesworth, *The Old Testament Pseudepigrapha*, volume 1, 1983, pages 681 à 692. Pour les dates, les formes slavonnes du nom et la lecture « Cyrus ».
+@@ b564d3c9
+- [Alexander Kulik, traduction anglaise du même livre](https://www.marquette.edu/maqom/kuliktranslation.html). Il écrit le nom *Zoukh*, et donne ce dieu à Naḥor.
+@@ f8711103
+Le nom ne nous vient que du slavon d'église, une vieille langue de Russie et des Balkans, qui le tient d'un texte grec perdu. Aucun texte hébreu ne le porte : il n'a donc pas de numéro, et l'écrire en hébreu serait l'inventer.
+@@@ fiche : badal
+@@ 368a9d80
+## Une aile qu'on ne détache pas
+@@ cb9feb05
+Un homme apporte un oiseau pour l'autel. Le **kohén** le prend, l'ouvre par les ailes, « *mais il ne sépare pas* » (*loʾ yavdīl* / לֹא יַבְדִּיל), *Lévitique* 1:17. L'oiseau est ouvert, et il reste d'un seul tenant.
+@@ ebbad4bb
+Voilà ce que veut dire *bādal* (בָּדַל) : ==faire que deux choses ne se tiennent plus==. Désormais il y a celle-ci, et il y a celle-là.
+@@ e82b8c56
+## Cinq fois sur la première page
+@@ 457ecfa1
+Relis le début de la *Genèse*. Le verbe y revient cinq fois.
+@@ 60f57a42
+- La Lumière d'avec les Ténèbres (1:4).
+@@ 4c9756ab
+- Les eaux d'avec les eaux : la voûte est mise là pour cela (1:6), et cela se fait (1:7).
+@@ c67959db
+- Le jour d'avec la nuit, par les luminaires (1:14).
+@@ 4c9ea924
+- La Lumière d'avec les Ténèbres, encore, par les mêmes luminaires (1:18).
+@@ eeca679f
+« *Et **ʾĔlohīm** sépara la Lumière d'avec les Ténèbres* » (*wa-yavdél ʾĔlohīm bén hā-ʾōř ū-vén ha-ḥoshèkh*). Les Ténèbres ne sont pas détruites. Elles reçoivent un côté, puis un nom : la nuit.
+@@ 09fe94ed
+Il y a sur cette page d'autres verbes : orchestrer, mettre en place, nommer. Mais beaucoup de choses y commencent ainsi, ==par une limite qu'on trace==. Une fois la limite tracée, chacune a sa place.
+@@ 72d21c15
+## Séparer pour confier
+@@ ff4c956f
+Ailleurs, le verbe s'applique à des gens.
+@@ 642442d9
+> « *Est-ce trop peu pour vous que l'**ʾĔlohīm** de Yisřāʾél vous ait séparés de l'assemblée de Yisřāʾél, pour vous faire approcher de lui ?* »
+@@ 5b58aa9e
+[[Moshèh]] parle à des lévites (*Nombres* 16:9). On les a mis à part ==pour quelque chose== : le service de la demeure. Trois villes sont séparées de même, pour que celui qui a tué sans le vouloir puisse y courir (*Deutéronome* 19:2-7). Et le peuple entier l'est : « *je vous ai séparés des peuples, pour être à moi* » (*Lévitique* 20:26).
+@@ bfa2dce6
+C'est tout près du **qodèsh**, ce qui est réservé. Dans la tente, un voile pend devant l'arche. ==Le voile « sépare »==, c'est le même verbe : d'un côté le **qodèsh**, de l'autre le *qodèsh ha-qŏdāshīm*, le plus réservé (*Exode* 26:33). Et le métier des **kohănīm** est de savoir « *séparer le **qodèsh** de l'ordinaire* » (*Lévitique* 10:10).
+@@ e37d0f92
+## Quand la séparation fait mal
+@@ 2a7ef7b5
+Un étranger s'est attaché à **YHWH**, et il a peur.
+@@ 8ad32956
+> « *Qu'il ne dise pas, le fils de l'étranger : “ **YHWH** me séparera, oui, séparera de son peuple ”.* »
+@@ f1ee858c
+C'est *Ésaïe* 56:3. Le verbe est redoublé (*havdél yavdīlanī*), comme une chose qu'on se répète la nuit. La réponse vient quatre versets plus loin : ma maison sera appelée maison de prière « *pour tous les peuples* » (56:7).
+@@ e76138dc
+Trois chapitres après, la séparation vient de l'autre côté : « *ce sont vos fautes qui ont séparé, entre vous et votre **ʾĔlohīm*** » (*Ésaïe* 59:2). Séparer n'est donc ni bon ni mauvais. ==Tout dépend de ce qu'on sépare, et pour quoi.==
+@@ 5944b742
+## Le soir où l'on remercie pour la limite
+@@ 1248894a
+Le Shabbat finit. On allume une lampe, on sent des épices, et l'on dit une bénédiction, la *havdālāh* : la « séparation ». C'est un nom tiré de notre verbe. Les sages de la Mishna, vers l'an 200, discutaient déjà de l'ordre dans lequel faire ces gestes.
+@@ c5cd678f
+La formule nomme Dieu par ce verbe : ==« *celui qui sépare* »== (*ha-mavdīl*). On ne regrette pas la frontière entre le septième jour et les six autres. On remercie pour elle.
+@@ 54a80301
+Le récit du **mabbūl** montre ce qui arrive quand elle cède. En *Genèse* 7:11 s'ouvrent à la fois les sources d'en bas et les écluses d'en haut, c'est-à-dire ==les deux eaux que le deuxième jour avait séparées== (1:7). Le verbe n'y est pas. Mais Radaq, un commentateur du Moyen Âge, le comprenait bien ainsi : couverte par les eaux, la terre était redevenue *thohū wā-vohū*, comme avant toute séparation.
+@@ 9aa4e998
+*bén*, « entre », le mot qui suit presque toujours ce verbe dans la *Genèse*. **bīnāh**, le discernement. **qodèsh**, ce qui est réservé. **tāhōř**, ce qui peut approcher.
+@@ 62bc6b3f
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 42 emplois du verbe y sont lus un par un : 5 dans la *Genèse*, 8 dans le *Lévitique*.
+@@ b567628a
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בדל : diviser, séparer, mettre à part, distinguer. L'arabe *badala*, qui a les mêmes lettres, veut dire « échanger » : la racine y a pris un autre chemin.
+@@ 3852f2c1
+- La Mishna, vers l'an 200 : [*Berakhot* 8:5](https://www.sefaria.org/Mishnah_Berakhot.8.5) pour la lampe, les épices et la *havdālāh* ; [*Ḥullin* 1:7](https://www.sefaria.org/Mishnah_Chullin.1.7) pour la formule « celui qui sépare ».
+@@ a57e471c
+- [Radaq sur *Genèse* 9:1](https://www.sefaria.org/Radak_on_Genesis.9.1) : après les eaux, « *le monde a été renouvelé, après avoir été* thohū wā-vohū ».
+@@ 77b86ba9
+wa-yavdel · le-havdil · u-le-havdil · lə-havdīl · ū-lă-havdīl
+@@@ fiche : banah
+@@ 736b233b
+## Le verbe des maçons, au Jardin
+@@ 416c3ec2
+L'**ʾĀdām** dort. **YHWH** **ʾĔlohīm** a pris de lui un côté, et il a refermé la chair. Puis vient un verbe qu'on n'attendait pas.
+@@ 2a33da39
+> « *Et **YHWH** **ʾĔlohīm** bâtit le côté qu'il avait pris de l'**ʾĀdām** en une **ʾishshāh**.* »
+@@ 114e42a0
+*Wa-yivèn* (וַיִּבֶן), *Genèse* 2:22. C'est *bānāh* (בָּנָה) : ==bâtir==. On l'emploie pour une ville, un mur, une maison.
+@@ 3b26c7c1
+Pour l'**ʾĀdām**, le verbe était *yātsař*, façonner, celui du potier (2:7). Et c'est encore *yātsař* pour les bêtes (2:19). ==Elle est la seule, au Jardin, que le texte dise bâtie.==
+@@ ddc2d1ab
+Les langues voisines parlaient un peu ainsi. À Babylone, *banû*, le même verbe, veut dire bâtir une maison, et aussi, pour un dieu, créer les hommes. Mais en hébreu, cet emploi est rare, et l'oreille s'arrête.
+@@ b6247939
+## Bâtie en face
+@@ 5f999af9
+On bâtit toujours pour quelque chose. Le texte vient de dire quoi : « *il n'est pas **tōv** que l'**ʾĀdām** soit seul* » (2:18). Il lui faut « *un appui comme en face de lui* » (*ʿézèř kə-nègdō*).
+@@ d621d5dd
+Elle est tirée de lui, et elle se tient devant lui. Il parle alors pour la première fois : « *celle-ci, cette fois, os de mes os* » (2:23). ==Il a reconnu quelqu'un.==
+@@ e53a8518
+## Une ville, une tour, un autel
+@@ 1820981c
+Ce qu'on bâtit ensuite, dans la *Genèse*, raconte presque à soi seul l'histoire.
+@@ 93ccec94
+- [[Qayin]] bâtit une ville, et lui donne le nom de son fils (4:17).
+@@ 1caed1f4
+- [[Noaḥ]], à peine sorti de l'arche, bâtit un autel (8:20).
+@@ c3a1ce40
+- Dans la plaine, des hommes disent : « *allons, bâtissons-nous une ville, et une tour* » (11:4). Ils s'arrêtent de bâtir au verset 8.
+@@ 72dd92f2
+- [[ʾAvřām]] arrive au pays. Il ne bâtit pas de maison. Il bâtit un autel, puis un autre, puis un autre (12:7, 12:8, 13:18).
+@@ 8a8ef636
+Regarde les deux derniers côte à côte. Les uns bâtissent pour se faire un nom et rester. L'autre dresse quelques pierres, et repart sous sa tente. Il en bâtira encore un, le jour où il monte avec son fils (22:9).
+@@ c9be5c8c
+## « Peut-être serai-je bâtie »
+@@ 400c76cb
+[[Sarai|Sāřay]] n'a pas d'enfant. Elle dit à [[ʾAvřām]] d'aller vers sa **shifḥāh** : « *peut-être serai-je bâtie par elle* » (*ʾūlay ʾibbānèh mimmènnāh*, *Genèse* 16:2). Řāḥél dira le même mot, plus tard (30:3).
+@@ ba064840
+Les traductions écrivent « avoir des enfants ». Mais le mot est là : ==être bâtie==, comme un mur auquel il manque ses pierres.
+@@ 4e70d918
+L'hébreu y entend peut-être autre chose encore. *Bānāh*, bâtir ; *bén*, le fils ; *bath*, la fille ; *bayith*, la maison : les mots sonnent ensemble. Les savants ne sont pas sûrs qu'ils soient parents. Les gens de Béth Lèḥèm, eux, jouaient avec. À la porte de la ville, ils bénissent la femme qui arrive :
+@@ 63a9d61d
+> « *Que **YHWH** donne à la femme qui entre dans ta maison d'être comme Řāḥél et comme Léʾāh, qui à elles deux ont bâti la maison de Yisřāʾél.* »
+@@ f3e45ea1
+C'est *Ruth* 4:11. ==Deux femmes, deux sœurs rivales. Et on dit d'elles ce qu'on dit des grands bâtisseurs.==
+@@ 413b9e92
+*bayith*, la maison. *bath*, la fille. **ʾishshāh**. *mizbéaḥ*, l'autel. *yātsař*, façonner.
+@@ 25e2cb5e
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Environ 375 emplois, dont 16 dans la *Genèse*, lus un par un.
+@@ b09b7df5
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées בנה et בן : bâtir une ville, un autel, une maison ; et, au passif, « être bâtie » pour une femme qui obtient des enfants. Le lien entre *bén*, fils, et *bānāh*, bâtir, y est donné comme incertain ; [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987 le juge probable.
+@@ b6996edb
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), Chicago, volume B, p. 83-90, au mot *banû* : bâtir une maison, engendrer, créer, dit d'un dieu qui fait les hommes.
+@@ 6b9eb6e0
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 283 emplois : *oikodomeō*, « bâtir une maison », 259 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
+@@ 576f22e8
+wa-yiven · banah
+@@@ fiche : barakh
+@@ aab4943b
+## « N'as-tu qu'une seule bəřākhāh, mon père ? »
+@@ 723cef7a
+Yitsḥāq est vieux, et il ne voit plus. Il a senti le vêtement de son fils, et il a dit : « *l'odeur de mon fils est comme l'odeur d'un champ* » (*Genèse* 27:27). Il lui a souhaité la rosée, le blé, le vin nouveau.
+@@ 1cb66b8e
+Puis l'autre fils entre. Le vieil homme se met à trembler. Il s'est trompé de fils, et pourtant il dit : « *je l'ai* bāřakh ; *aussi* bāřūkh *sera-t-il* » (27:33).
+@@ 77ca5579
+ʿÉsāw crie. « *N'as-tu qu'une seule* bəřākhāh, *mon père ?* » Et il pleure (27:38).
+@@ 7c5f8536
+Voilà ce que pèse le mot. *Bāřakh* (בָּרַךְ), ==ce n'est pas souhaiter du bien et passer à autre chose==. Quelque chose a été donné. On ne le reprend pas.
+@@ d4a3ca29
+## Une parole qui rend capable
+@@ 1e7ca20b
+La première fois, ce sont des poissons qui la reçoivent. « *Et **ʾĔlohīm** les* bāřakh, *en disant : portez du fruit, soyez nombreux, remplissez les eaux* » (*Genèse* 1:22). Puis c'est l'**ʾādām** (1:28).
+@@ 45fc173a
+L'ONT traduit par « ==doter== ». Ce n'est ni une permission ni un compliment. La parole est dite, et ils peuvent le faire.
+@@ aea20975
+Puis vient le septième jour (2:3). Un jour ne fait pas de petits. Le voici pourtant doté, lui aussi, et mis à part. ==Le repos, sur cette page, n'est pas du temps perdu.==
+@@ 59ecca64
+À [[ʾAvřām]], il est dit davantage : « *je te doterai […], et sois une* bəřākhāh » (12:2). ==Celui qui reçoit devient ce qu'il a reçu==, pour « *toutes les familles de l'**ʾădāmāh*** » (12:3).
+@@ ba1977ca
+Le contraire est *ʾāřař*, frapper de dysfonctionnement. L'**ʾădāmāh** frappée donne encore du pain. Mais elle donne aussi des ronces, et le pain coûte la sueur (3:17-19).
+@@ b12cf262
+## Des mains croisées
+@@ 459f168e
+Un autre vieil homme, bien plus tard. On amène à Yaʿăqov ses deux petits-fils, l'aîné du côté droit. Il tend les mains, et il les croise. La droite va sur la tête du plus jeune (*Genèse* 48:14).
+@@ 29938909
+Yōséf veut corriger : pas ainsi, mon père. « *Je sais, mon fils, je sais* », dit le vieillard (48:19). Lui qui avait pris jadis la place de l'aîné, dans le noir, sait cette fois ce qu'il fait.
+@@ 5ad6d7f5
+Il y a eu aussi la nuit au bord de la rivière. Yaʿăqov tient un inconnu et ne lâche pas : « *je ne te laisserai pas aller que tu ne m'aies* bāřakh » (32:27 (32:26)). Il l'obtient. ==Au lever du soleil, il boite.==
+@@ 8bb00198
+## Trois phrases sur de l'argent
+@@ 6a11df90
+Aux fils d'ʾAhăřon, on a confié des mots précis.
+@@ 383dfd4e
+> « ***YHWH** te dote et te garde. **YHWH** fasse briller sa face vers toi, et te fasse grâce. **YHWH** lève sa face vers toi, et te donne **shālōm**.* »
+@@ e325294c
+C'est *Nombres* 6:24-26. Le verset suivant dit qui agit : « *et moi, je les doterai* » (6:27). Les **kohănīm** prononcent ; ==ce n'est pas eux qui donnent==.
+@@ 8f69948a
+En 1979, près de Yəřūshālayim, on a trouvé dans une tombe deux petits rouleaux d'argent. Une fois déroulés, on y a lu des mots de ces phrases. Ils ont environ 2 600 ans. Quelqu'un, sans doute, les avait portés sur lui.
+@@ f24e1920
+## Et quand c'est l'homme qui bāřakh Dieu ?
+@@ 8c8e8d6c
+Le même verbe va dans l'autre sens : « bāřakh ***YHWH**, ma **nèfèsh*** » (*Psaumes* 103:1). On ne dote pas Dieu de ce qui lui manque. ==On dit tout haut d'où l'on tient ce qu'on a.== Ainsi à la fin d'un repas : « *tu mangeras, tu seras rassasié, et tu* bāřakheras ***YHWH*** » (*Deutéronome* 8:10).
+@@ 334ec089
+C'est aussi un bonjour. Le maître du champ dit aux moissonneurs : « ***YHWH** soit avec vous* ». Ils répondent : « *que **YHWH** te* bāřakhe » (*Ruth* 2:4).
+@@ bea9a4d8
+Et parfois, au plus noir, il sert à ne pas écrire son contraire. La femme de ʾIyyōv lui crie : « bāřakh ***ʾĔlohīm**, et meurs* » (*Job* 2:9). Tout le monde comprend : maudis-le. ==Le texte n'a pas voulu écrire l'autre mot.==
+@@ 9be0d302
+## Le genou
+@@ 915364bf
+*Bèřèkh*, le genou, a les mêmes lettres. Et un verbe tout pareil veut dire « s'agenouiller » : le serviteur d'[[ʾAvřāhām]] fait plier les genoux à ses chameaux, près du puits (*Genèse* 24:11).
+@@ 715639bf
+L'image est belle, et l'on a souvent expliqué l'un par l'autre. L'étude la plus précise sur ce mot juge ce lien ==peu probable== : deux racines, qui se ressemblent.
+@@ 287129ec
+**ʾÉl ʿÈlyōn**, par qui Malkī-Tsèdèq dote [[ʾAvřām]]. **shālōm**, qui vient avec. **ḥèsèd**, la fidélité.
+@@ 476264ef
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. 330 emplois du verbe, dont 73 dans la *Genèse* et 75 dans les *Psaumes*.
+@@ fa2a9776
+- [James K. Aitken, « *Bērak* », *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/b-r-k_2/), 2024 : dire quelqu'un favorisé, et par là le rendre prospère, quand Dieu est le sujet ; « louer », quand l'homme s'adresse à Dieu ; la salutation ; l'euphémisme de *Job* ; et le lien avec le genou, « peu probable ».
+@@ 6eb305bf
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée ברך, qui rangeait encore les deux verbes ensemble.
+@@ 5f4eb26a
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux deux entrées ברך : il les sépare.
+@@ d45e0d63
+- [Les amulettes de Ketef Hinnom](https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/), présentées par le Center for Online Judaic Studies : vers 600 avant notre ère, trouvées par Gabriel Barkay en 1979, conservées au musée d'Israël.
+@@ 1d1d7680
+wa-yevarekh · u-verakhti · mevarakhekha · wa-yevarakhehu · wa-yəvāřèkh
+@@@ fiche : baraʾ
+@@ 53d27237
+Voici un verbe que les humains n'ont pas. On *fait*, on *façonne*, on *bâtit*, et **ʾĔlohīm** aussi. Mais quand le texte écrit *bāřāʾ* (*bāřāʾ* / בָּרָא) dans ce sens, ==c'est toujours lui qui agit==. Jamais un roi, jamais un artisan.
+@@ 7694613a
+Seconde surprise : le texte ne dit jamais ==avec quoi==. Le potier a son argile, le bâtisseur ses pierres. Avec *bāřāʾ*, aucune matière n'est nommée, ni au premier verset, ni ailleurs. Le verbe ne dit pas pour autant « à partir de rien ». Il n'en parle pas.
+@@ 2d058e4d
+### Ce qu'il fait venir
+@@ 6e533228
+Regardez ce qu'on lui donne pour objet. Les **shāmayim** et l'**ʾèřèts**, *Genèse* 1:1. L'obscurité, *Ésaïe* 45:7. Un peuple, *Ésaïe* 43:1. Un événement que personne n'a jamais vu : le sol qui s'ouvre sous des hommes, *Nombres* 16:30. Ou ceci, demandé par quelqu'un qui a tout gâché : « bāřāʾ *pour moi un **lév** **tāhōř**, **ʾĔlohīm*** », *Psaumes* 51:12 (51:10).
+@@ dd8b5772
+Ce ne sont pas des objets qu'on fabrique. ==C'est, chaque fois, quelque chose de neuf qui se met à être.== *Ésaïe* 65:17 le dit avec le mot même : « *voici que je* bōřéʾ *des **shāmayim** nouveaux et une **ʾèřèts** nouvelle* ».
+@@ 3c1f980a
+### Pourquoi « orchestrer »
+@@ fbb6e2f0
+L'ONT rend *bāřāʾ* par ==orchestrer==. C'est un choix, et il suit une lecture précise. John Walton, spécialiste du Proche-Orient ancien, propose que ce premier chapitre raconte moins la fabrication des choses que leur entrée en fonction : ce qui reçoit une place, un nom, un rôle, se met à exister. Un chef d'orchestre ne fabrique aucun son. Il donne à chacun son rang et son moment, et quelque chose commence.
+@@ be44ae45
+Tous les savants ne le suivent pas. On lui répond que les grands animaux des eaux, au verset 21, ne reçoivent aucun rôle, et que le verbe peut très bien y vouloir dire « faire exister ». Les deux idées ne s'excluent pas forcément. ==Le verset, lui, dit qui agit et ce qui paraît, et il s'arrête là.==
+@@ 8971c2bf
+### Dans la première page
+@@ 8e859e07
+Le verbe marque trois seuils. Les **shāmayim** et l'**ʾèřèts**, *Genèse* 1:1. Les premiers vivants, ceux des eaux et des airs, *Genèse* 1:21. L'**ʾādām**, *Genèse* 1:27, où il est écrit trois fois dans la même phrase.
+@@ 08e7bdef
+Entre ces moments, le texte préfère ʿāsāh, « faire », et d'autres verbes. Puis *bāřāʾ* revient pour fermer la page, au septième jour, *Genèse* 2:3.
+@@ 6ed98d7c
+Il paraît une dernière fois dans la Genèse au seuil des eaux, et c'est pour défaire : « *j'effacerai l'**ʾādām** que j'ai* bāřāʾ *de dessus la face de l'**ʾădāmāh*** », *Genèse* 6:7. Après le **mabbūl**, quand tout recommence, on l'attend. ==Le livre ne l'écrit plus.==
+@@ 22ab8309
+### Le même son, un autre geste
+@@ e93eda2b
+Sous une autre forme, les mêmes lettres disent ==couper, déboiser==, et là, le sujet est un humain : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] envoie une tribu trop nombreuse défricher la forêt, *Josué* 17:15. Est-ce le même verbe, parti de l'idée de tailler, ou un autre ? Les dictionnaires les rapprochent. Le texte ne le dit pas.
+@@ 1542023b
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 53 fois, dont 21 en *Ésaïe*. Cinq de ces emplois disent « couper » : *Josué* 17:15 et 17:18, *Ézéchiel* 21:24 (21:19), deux fois, et 23:47. Dans les 48 autres, aucun humain n'agit.
+@@ 3fa3fabf
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בָּרָא. Il note que ce sens est réservé à l'action divine, et rapproche le verbe d'un verbe arabe qui dit « façonner en taillant ».
+@@ 7660154d
+- [Peter Leithart, « Genesis 1 in Ancient Perspective? », *First Things*](https://firstthings.com/genesis-1-in-ancient-perspective/), 20 juin 2014. Il résume la lecture de John Walton dans *The Lost World of Genesis One*, avec ses pages, et la discute : c'est de lui que vient l'objection sur le verset 21.
+@@@ fiche : basar-ʾeḥad
+@@ b681f27f
+*ba-SAŘ ʾè-ḤAD* — on appuie sur les syllabes en majuscules.
+@@ 68aec472
+## Sortir de la maison de son père
+@@ 6db13421
+Un homme s'en va de chez son père. Dans ce monde-là, ce n'est pas changer de logement.
+@@ 4f81f3bd
+La maison porte son nom : il est « fils d'un tel ». La terre qu'il travaille vient de ses pères, et l'on ne s'en défait pas. « *Que **YHWH** me garde de te donner l'héritage de mes pères* », répond Nāvōth à un roi qui veut acheter sa vigne (*1 Rois* 21:3). Si on le tue, c'est à un proche de poursuivre le meurtrier (*Nombres* 35:19).
+@@ 332f1dc8
+Et voilà ce que dit *Genèse* 2:24 :
+@@ 38037ccf
+> « *C'est pourquoi un **ʾīsh** laisse son père et sa mère, il **dāvaq** à son **ʾishshāh**, et ils deviennent un **bāsāř ʾèḥād**.* »
+@@ a639f44b
+Le premier verbe est fort : *ʿāzav*, laisser, abandonner. ==Il s'en va vraiment.== C'est aussi le mot de Boʿaz devant Rūth, l'étrangère : « *tu as laissé ton père et ta mère et la terre où tu es née* » (*Ruth* 2:11).
+@@ 314e164b
+## « Tu es mon os et mon bāsāř »
+@@ 51b39abc
+Pour comprendre la fin du verset, écoute comment les gens parlent ailleurs.
+@@ a1d6fc22
+- Lāvān accueille le fils de sa sœur, qui arrive à pied, sans rien : « *oui, tu es mon os et mon **bāsāř*** » (*Genèse* 29:14).
+@@ 11327bea
+- Yəhūdāh retient ses frères au bord de la citerne : ne le tuons pas, « *c'est notre frère, notre **bāsāř*** » (37:27).
+@@ cd7d9545
+- Les tribus viennent à [[Ḥevron|Ḥèvřōn]] chercher Dāwid pour en faire leur roi : « *nous sommes ton os et ton **bāsāř*** » (*2 Samuel* 5:1).
+@@ b9b4a3b7
+Personne ici ne décrit un corps. Chacun dit : ==nous sommes de la même famille. Tu peux compter sur moi.==
+@@ e1f8db88
+La loi parle ainsi, elle aussi. Pour dire « un proche parent », elle dit *shəʾéř bəsāřō*, la chair de son **bāsāř** (*Lévitique* 18:6). C'est lui qui peut racheter celui des siens qui s'est vendu par misère (25:49).
+@@ 31916ecf
+## La phrase du Jardin
+@@ e9af25b6
+Maintenant, reviens à l'**ʾādām**. Il a dormi. Il ouvre les yeux, et elle est là.
+@@ 4ba639ba
+> « *Cette fois, celle-ci est os de mes os et **bāsāř** de mon **bāsāř** !* »
+@@ 45d11f1a
+C'est *Genèse* 2:23, et ==ce sont les premières paroles d'un être humain que la Bible rapporte==. Ce sont les mots de la famille. Il n'avait personne. Il reconnaît quelqu'un.
+@@ 6650e9f7
+Le verset suivant en tire la suite, « c'est pourquoi ». On quitte une maison, et il s'en fonde une autre. Deux personnes qui n'étaient rien l'une pour l'autre deviennent ==aussi proches que des gens du même sang==. Ramban, au treizième siècle, le lit ainsi, avec ce même verset du *Lévitique* : l'homme voit sa femme comme plus proche de lui que ses parents. Rashi, avant lui, pensait à l'enfant : ==c'est en lui que leurs deux chairs en font une==.
+@@ f160369d
+Le corps n'en est pas absent pour autant. Le verset d'après dit qu'ils étaient nus et n'avaient pas honte (2:25). Beaucoup y ont entendu l'union des corps, et le texte ne l'interdit pas.
+@@ 78c50179
+## « Une seule chair » ?
+@@ 8dac4645
+C'est la traduction habituelle. Elle est juste mot à mot. Mais en français, « chair » ne fait plus penser à la famille, et l'on n'entend que la moitié.
+@@ bc7142fd
+**ʾèḥād** est le nombre un, tout simplement. Il se dit aussi de plusieurs choses qu'on a jointes : cinquante tentures attachées ensemble, et « *la Demeure sera **ʾèḥād*** » (*Exode* 26:6). Aucune n'a fondu dans les autres.
+@@ 54e70dbb
+Regarde le verset : le verbe est au pluriel, « *ils deviennent* » (*wə-hāyū*), et la ligne d'après dit encore « *tous les deux* » (*shənéhèm*, 2:25). ==Ils sont un, et ils sont toujours deux.== D'ailleurs, dès la page suivante, chacun répond pour soi.
+@@ 8a4fe38d
+**bāsāř**, pour ce que le mot dit seul. **ʾèḥād**. **dāvaq**, le verbe du même verset. **ʾishshāh** et **ʾīsh**. *ʾāv*, le père qu'on laisse.
+@@ 86df0b3a
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les versets cités y sont lus un par un.
+@@ 7d2434d0
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בָּשָׂר : la parenté est un de ses sens, avec l'os ou sans lui ; et à l'entrée שְׁאֵר, le proche par le sang, *Lévitique* 18:6 et 25:49.
+@@ 00fb2e8b
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée בָּשָׂר : le mot parent en akkadien, *bishru*, désigne un parent par le sang.
+@@ 34ee0f1b
+- [Ramban, *Commentaire de la Genèse*, 2:24](https://www.sefaria.org/Ramban_on_Genesis.2.24), treizième siècle : la parenté. [Rashi, au même verset](https://www.sefaria.org/Rashi_on_Genesis.2.24), onzième siècle : l'enfant.
+@@ 7be9194a
+basar ʾeḥad · le-vasar ʾeḥad
+@@@ fiche : basar
+@@ c5497d75
+## Ce que « chair » a perdu en route
+@@ 5b627f3d
+Quand tu lis « la chair » dans une Bible française, tu entends presque sûrement l'une de ces deux choses : une partie basse de l'homme, opposée à son esprit, ou le siège du désir et de la faute.
+@@ 1cfb9485
+Le ==bāsāř== (*bāsāř* / בָּשָׂר) hébreu est plus simple et plus large. C'est d'abord ==la viande==, celle des bêtes et la nôtre. Puis c'est le corps entier, qu'on lave et qu'on habille. Puis c'est ==l'existence incarnée== : ce par quoi tu es un vivant parmi les vivants. Ce qui a faim, ce qui saigne, ce qui vieillit, ce qui meurt.
+@@ 7077b106
+## Toi, en tant que tu passes
+@@ 90683f01
+Le texte oppose bien le ==bāsāř== à quelque chose, mais ce n'est pas à ton âme. C'est à la force de ce qui ne meurt pas. Yəshaʿyāhū dit des armées de [[Mitsrayim|Mitsřayim]] : « *leurs chevaux sont* bāsāř *et non* **řūaḥ** » (Ésaïe 31:3). Il ne parle pas d'une faute des chevaux. Il dit qu'ils sont ==fragiles==, et qu'on ne s'appuie pas là-dessus.
+@@ d89d7ddf
+Un autre verset le dit de nous : **YHWH** « *se souvint qu'ils étaient* bāsāř, *un souffle qui s'en va et ne revient pas* » (Psaumes 78:39).
+@@ a383809a
+## Ce n'est pas un étage de toi
+@@ e59a9763
+Nous pensons volontiers l'homme en morceaux : un corps, et quelque chose dedans. Lis plutôt ce chant : « *ma* **nèfèsh** *a soif de toi, mon* bāsāř *languit après toi* » (Psaumes 63:2 (63:1)). Les deux ont soif de la même chose, en même temps.
+@@ 6e7319ea
+Le ==bāsāř==, c'est ==toi, en tant que tu es palpable et mortel==. La **nèfèsh**, c'est toi en tant que tu es vivant, et les bêtes en sont une aussi. Un autre chant fait pareil : « *ma* **nèfèsh** *languit après les parvis de* **YHWH**, *mon* **lév** *et mon* bāsāř *crient vers* **ʾÉl** *vivant* » (Psaumes 84:3 (84:2)). ==Le chanteur change de mot, et c'est toujours lui, tout entier.==
+@@ 83bbb89b
+## Mon os et mon bāsāř
+@@ fb6fabe8
+Voilà l'emploi que le français a perdu tout à fait. Quand Lāvān reconnaît le fils de sa sœur, il lui dit : « *oui, tu es mon os et mon* bāsāř » (Genèse 29:14). Les tribus le disent à Dāwid pour en faire leur roi (2 Samuel 5:1). Cela veut dire : ==nous sommes de la même maison==.
+@@ a9c52684
+L'**ʾādām** l'avait dit le premier, devant l'**ʾishshāh** : « *os de mes os et* bāsāř *de mon* bāsāř » (Genèse 2:23). Et quand le verset suivant annonce qu'ils seront ==un seul **bāsāř**==, il dit plus que deux corps qui se touchent : une parenté neuve, là où il y avait deux maisons.
+@@ e93bb2c8
+## Kol bāsāř, tout ce qui vit
+@@ 414ce641
+Une quarantaine de fois, le texte dit *kol bāsāř*, « tout bāsāř ». C'est l'ensemble de ce qui vit et meurt, humains et bêtes parfois, humains seuls à d'autres endroits. C'est le mot du récit du **mabbūl** : « *tout* bāsāř *avait corrompu son chemin sur la terre* » (Genèse 6:12).
+@@ 93ebf648
+## Ce qui n'en a pas
+@@ 301d3f9e
+Le texte ne dit jamais d'un **malʾākh** qu'il est ==bāsāř==. Celui qui parle à Mānōaḥ refuse de manger son pain, puis monte dans la flamme de l'autel (Juges 13:16-20). Et les sages de [[Bavel|Bāvèl]] le disent de leurs dieux : « *leur demeure n'est pas avec le* bāsāř » (Daniel 2:11).
+@@ 0fa47ac0
+La frontière n'est pourtant pas dessinée partout au même trait : les deux **malʾākhīm** reçus chez [[Lot|Lōt]] mangent son pain (Genèse 19:3). Le texte ne l'explique pas.
+@@ 1a564051
+La *Bəřīth Ḥădāshāh* en tire la suite. Ceux qui se relèvent d'entre les morts « *ne peuvent plus mourir, car ils sont égaux aux* **malʾākhīm** » (Luc 20:36) : un **malʾākh** ne meurt donc pas. Et de Yéshūaʿ il est écrit : « *puisque les enfants ont en commun le sang et la chair, lui aussi y a pris part, de la même façon, afin que par la mort il rende impuissant celui qui tient le pouvoir de la mort* » (Hébreux 2:14). ==Il fallait un bāsāř pour entrer dans la mort, et pour y changer quelque chose.==
+@@ 7887e396
+**Nèfèsh**, l'autre façon de dire l'être entier. **malʾākh**, pour ce qui n'a pas de ==bāsāř==. **ʾèḥād**, pour l'unité que deux **bāsāř** peuvent faire.
+@@ 89dd2c60
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 270 fois. Quatre versets le portent à côté de **malʾākh** : aucun ne le dit de lui.
+@@ 7e8502aa
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בָּשָׂר. Ils rangent les emplois ainsi : la viande, le corps, la parenté, l'homme fragile devant Dieu, tout ce qui vit.
+@@ 4d3eeabc
+- [Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary%2C_%D7%91%D6%B8%D6%BC%D7%A9%D6%B8%D7%82%D7%A8), 1987. Le même mot se retrouve en araméen et en ougaritique ; en arabe, *bashar* désigne la peau, puis l'être humain.
+@@ e9831d57
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, édition de la Society of Biblical Literature : Luc 20:36 et Hébreux 2:14.
+@@ ef120bce
+basar · kol-basar · u-vasar mi-bshari · basar ʿarlatkhem · bəsař ʿořlathkhèm · ū-vāsāř mi-bəsāřī
+@@@ fiche : bat
+@@ d57e5d2a
+*BATH* — une seule syllabe.
+@@ f53edfb1
+## « Elle était pour lui comme une bath »
+@@ 9c0b9d13
+Un pauvre n'a qu'une petite brebis. Il l'a achetée, il la nourrit. Elle grandit avec ses enfants. Elle mange de son pain, elle boit à sa coupe, elle dort contre lui.
+@@ edbbad3b
+> « *Et elle était pour lui comme une* bath. »
+@@ 32a567a2
+C'est *2 Samuel* 12:3. *Bath* (*bath* / בַּת), ==c'est la fille==. Nāthān raconte cette histoire à un roi, pour lui faire voir ce qu'il a volé. Il n'a pas trouvé d'image plus tendre.
+@@ 7ef67088
+## Fille de qui ?
+@@ eaddebb2
+« *Fille de qui es-tu ?* » C'est ce que le serviteur demande à Rivqāh, au bord du puits (*Genèse* 24:23). Elle répond par son père, puis par la mère de son père.
+@@ 4ce7361b
+*Bath* est le féminin de *bén*, le fils. Comme lui, le mot dit d'abord ==de qui l'on vient==. Puis il s'élargit, et il dit ==à quoi l'on appartient==.
+@@ b3266f9a
+- Les *bənōth Yəřūshālayim*, « filles de Yəřūshālayim », sont les femmes de la ville (*Cantique* 1:5).
+@@ 63e5b779
+- Les *bənōth* d'une ville, ce sont aussi les villages autour d'elle (*Nombres* 21:25).
+@@ f64855d2
+- *Bath-Tsiyyōn*, « la fille de Tsiyyōn », c'est la ville elle-même, quand on lui parle comme à quelqu'un : « *ta brisure est grande comme la mer. Qui te guérira ?* » (*Lamentations* 2:13).
+@@ ade22160
+- On l'emploie même pour l'âge. [[ʾAvřāhām]] rit, le visage contre terre : « *et Sāřāh, une fille de quatre-vingt-dix ans, enfanterait ?* » (*Genèse* 17:17).
+@@ 6350e51c
+Et il y a l'usage le plus simple. Boʿaz est plus âgé que Rūth, elle est étrangère, elle n'a plus de père ici. Il lui dit : « *ne crains pas,* bittī », ma fille (*Ruth* 3:11).
+@@ 73757731
+## Sans nom, dans la liste
+@@ 050d9e61
+Les générations de la *Genèse* reviennent sur une même phrase : « *et il engendra des fils et des filles* ». On la lit neuf fois au chapitre 5, huit fois au chapitre 11. ==Les filles sont comptées. Aucune n'y est nommée.==
+@@ 8d2aaf4b
+Un nom passe parfois. La dernière de la maison de Lèmèkh s'appelle [[Naʿămāh]], « *la sœur de* [[Tuval-Qayin|Tūval-Qayin]] » (4:22). Le texte ne dit rien d'autre d'elle.
+@@ d54bc875
+Une autre n'a pas de nom, et l'on n'oublie pas ce qui lui arrive. Yiftāḥ a fait un vœu trop vite. Elle sort de la maison à sa rencontre, avec des tambourins. « *Il n'avait qu'elle, ni fils ni* bath » (*Juges* 11:34). Chaque année, les filles de Yisřāʾél iront pleurer sur elle quatre jours (11:40).
+@@ 89ab02ef
+## Cinq sœurs
+@@ 78f5463c
+Maḥlāh, Noʿāh, Ḥoglāh, Milkāh et Thiřtsāh. Le texte donne leurs cinq noms.
+@@ 7d298532
+Leur père est mort au désert, sans fils. Elles se présentent devant Moshèh, devant le **kohén**, devant les chefs, devant tout le monde. « *Pourquoi le **shém** de notre père disparaîtrait-il ? […] Donne-nous un domaine* » (*Nombres* 27:4).
+@@ b8a6ba10
+Moshèh ne sait pas répondre. Il va demander à **YHWH**. Et la réponse commence ainsi : « *elles parlent juste, les* bənōth *de Tsəlofḥād* » (27:7).
+@@ cd54b677
+La loi change ce jour-là : quand un homme meurt sans fils, ==l'héritage passe à sa fille== (27:8).
+@@ 16e3072e
+## Filles de l'ʾādām
+@@ 51e23cfc
+Avant les eaux, « *les fils d'**ʾĔlohīm** virent que les filles de l'**ʾādām** étaient **tōv*** » (*Genèse* 6:2). Ils les prennent, « *toutes celles qu'ils choisirent* ». On ne nous dit pas ce qu'elles en pensaient.
+@@ 845140fb
+Le texte ne les accuse de rien. Il dit seulement de quel côté elles sont : ==du côté de l'**ʾādām**==. La même phrase met en face *les fils d'**ʾĔlohīm*** et *les filles de l'**ʾādām***, et le verset 4 le redit.
+@@ 17538b7c
+Un très vieux livre juif, *1 Hénoch*, parle là d'une frontière franchie. Il fait demander à ceux qui sont descendus : « *Pourquoi avez-vous quitté les cieux d'en haut, saints et éternels, et couché avec des femmes ?* » (*1 Hénoch* 15:3). ==Le reproche va à eux, pas à elles.==
+@@ 32df94db
+## Un mot tout pareil
+@@ b4b0e573
+Il existe un autre *bath*, une mesure pour les liquides, l'huile ou le vin (*Ésaïe* 5:10). Même écriture, même son. Rien à voir avec la fille : c'est un hasard de la langue.
+@@ 0b296a13
+*Bén*, le fils. *ʾāv*, le père. *shānāh*, l'année. *yèlèd*, l'enfant. **ʾishshāh**. *naḥălāh*, l'héritage.
+@@ 0cddcfd8
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 587 fois ; la mesure, 13 fois.
+@@ 9e65b3e6
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בַּת : la fille, la belle-fille, la façon affectueuse d'appeler une jeune femme, les femmes d'une ville ou d'un peuple, la ville elle-même.
+@@ 9f278a17
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées בַּת : le féminin de *bén*, avec un *n* qui s'est perdu, *bint* devenu *bath* ; et la mesure, mot distinct, d'origine incertaine.
+@@ 15540d7b
+- [*1 Hénoch* 15, traduction de R. H. Charles](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_15), pour la question posée à ceux qui ont quitté les cieux.
+@@ 77414997
+bat · banot · benot · bat-tishʿim shanah · benot ha-ʾadam
+@@@ fiche : bayit
+@@ 367a27dd
+Devant un autre mot, il se resserre en une seule syllabe : *béth*.
+@@ 2709c5bf
+## Quatre murs, et ceux qui sont dedans
+@@ b1c43964
+Des montants de porte et un linteau (*Exode* 12:7). Un toit plat, où l'on met du lin à sécher (*Josué* 2:6), et un rebord pour que personne ne tombe (*Deutéronome* 22:8). C'est une *bayith* (בַּיִת), une maison.
+@@ e79e7237
+Mais écoute **YHWH** parler à [[Noaḥ]] : « *entre, toi et toute ta* bayith, *dans l'arche* » (*Genèse* 7:1). On ne fait pas entrer des murs dans un bateau. ==La *bayith*, c'est aussi ceux qui vivent dedans.==
+@@ e47336c5
+Le mot est le même. Il y a plus de deux mille emplois, et l'hébreu ne sent pas le besoin d'en avoir deux.
+@@ e392833b
+## Qui est de la maison ?
+@@ abcd105d
+Pas seulement les enfants. Quand [[ʾAvřāhām]] reçoit la **mīlāh**, « *tous les **ʾanshé** de sa maison* » la reçoivent avec lui : ceux qui y sont nés, et ceux qu'on a acquis à prix d'argent chez l'étranger (*Genèse* 17:27).
+@@ 65aaa0aa
+Un jour où il faut poursuivre des ravisseurs, il compte les hommes nés dans sa maison et formés par lui : trois cent dix-huit (14:14).
+@@ 9c228216
+==Être d'une maison, c'est être sous la même protection et porter les mêmes conséquences.== Quand Pařʿoh prend [[Sarai|Sāřay]], les coups tombent « *sur lui et sur sa maison* » (12:17). Et quand Yəhōshuaʿ doit choisir, il ne choisit pas seul : « *moi et ma maison, nous servirons **YHWH*** » (*Josué* 24:15).
+@@ 5bf12241
+## Une maison pleine, et vide
+@@ fe32b9e4
+La nuit, [[ʾAvřām]] dit ce qui le tourmente. Il n'a pas d'enfant. « *Et voici : un fils de ma maison héritera de moi* » (*Genèse* 15:3).
+@@ 0ef34d62
+*Vèn béthī*, « fils de ma maison » : quelqu'un qui n'est pas son fils. Celui-là mange à sa table, le sert, et recevra tout. Rien ne lui manque, sauf une chose.
+@@ 796cfc01
+La réponse vient au verset suivant : « *celui qui sortira de tes entrailles, c'est lui qui héritera de toi* ». ==On peut avoir trois cents personnes chez soi et attendre quelqu'un.==
+@@ faddebbf
+## Qui bâtit une maison à qui ?
+@@ 448362ea
+Bien plus tard, un roi regarde autour de lui. Il habite une maison de cèdre, et l'arche est sous une tente. Dāwid veut bâtir une maison à **YHWH**. La réponse arrive la nuit même.
+@@ 05c83c55
+> « *Est-ce toi qui me bâtirais une maison pour que j'y habite ?* »
+@@ c278f024
+Et plus loin : « ***YHWH** t'annonce que c'est **YHWH** qui te fera une maison* » (*2 Samuel* 7:5, 11).
+@@ 194c12f7
+Le mot a glissé d'une phrase à l'autre. Dāwid pensait à du cèdre et à des pierres. **YHWH** parle ==de fils, et des fils de ces fils==. Le fils, ensuite, bâtira la maison de pierre (7:13).
+@@ 9cc12b18
+« Maison de Dāwid » est resté le nom de cette lignée. On le lit aussi hors de la Bible. Sur une pierre gravée par un roi araméen, au 9ᵉ siècle avant notre ère, et retrouvée à Dān, un vainqueur se vante d'avoir battu un roi de Yisřāʾél et un roi de *byt dwd*. ==Pour ses ennemis aussi, c'était une maison.==
+@@ 5ecb9803
+## La maison de quelqu'un
+@@ aa5c9c69
+Le temple n'a pas de nom compliqué. On dit *béth **YHWH***, la maison de **YHWH**.
+@@ 1ac68eb8
+Avant cela, il y eut une pierre. Un homme en fuite dort dehors, la tête posée dessus. Il se réveille et dit : « *ce n'est rien d'autre qu'une maison d'**ʾĔlohīm*** » (*Genèse* 28:17). Il n'y a ni mur ni toit. Le lieu en garde le nom, [[Bet-ʾEl|Béth-ʾÉl]].
+@@ 048487d7
+Et un psaume a vu quelqu'un d'autre s'y installer, sous le toit de la grande maison, près des autels : « *même l'oiseau a trouvé une maison* » (*Psaumes* 84:4 (84:3)).
+@@ ff5d15dc
+*bānāh*, bâtir. *bath*, la fille de la maison. *ʿīř*, la ville. **māqōm**, le lieu où l'on tient debout.
+@@ b2b47fdb
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Plus de 2 000 emplois, dont 109 dans la *Genèse*.
+@@ ccb92f72
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בית : la maison, la tente parfois, la maisonnée, la lignée, le temple. Ils disent que l'origine du mot est incertaine. Il est commun à presque toutes les langues voisines.
+@@ 7616781a
+- [La stèle de Tel Dan](https://cojs.org/tel_dan_stele-_c-_840_bce/), présentée par le Center for Online Judaic Studies : texte, traduction, et *byt dwd* à la ligne 9. C'est la plus ancienne mention connue de Dāwid hors de la Bible.
+@@ 24637035
+bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti · kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
+@@@ fiche : behemah
+@@ 10c6eed4
+## Ce qui marche avec nous
+@@ 06f969cf
+Le soir tombe, le troupeau rentre. Il y a des chèvres, un bœuf, un âne qu'on attache. C'est la *bəhémāh* (בְּהֵמָה) : ==les bêtes à quatre pattes==, et d'abord celles qui vivent avec les hommes.
+@@ 58d27f45
+Au sixième jour, l'**ʾèřèts** fait sortir trois sortes de vivants (*Genèse* 1:24).
+@@ e4b8ff13
+- La *bəhémāh*.
+@@ ee743a72
+- Le *řèmès*, ce qui se meut au ras du sol.
+@@ 5fb37a75
+- La *ḥayyāh* de l'**ʾèřèts**, les bêtes du dehors.
+@@ 46778ac3
+Comment sont-elles rangées ? Le verset ne le dit pas, et on l'explique de deux façons.
+@@ 14d850dd
+- ==Selon la place== : tout près de nous, sous nos pieds, au loin. Car la *bəhémāh* est ensuite, dans tant de versets, celle qu'on possède et qu'on mène : « *ta* bəhémāh ».
+@@ 96040040
+- ==Selon la nourriture==. C'est la réponse de Ramban, au treizième siècle : la *bəhémāh* mange l'herbe, la *ḥayyāh* mange de la chair. Et il est vrai que la *Tōřāh* compte aussi le cerf et la gazelle parmi la *bəhémāh* (*Deutéronome* 14:4-5).
+@@ e5238548
+Le mot peut s'élargir. Quand la bête sauvage n'est pas nommée à côté, il la comprend aussi : le lion est « *un **gibbōř** parmi la* bəhémāh » (*Proverbes* 30:30).
+@@ e570d0be
+## Une journée de repos pour l'âne
+@@ 015fd108
+Le septième jour, personne ne travaille. « *Ni toi, ni ton fils, ni ta fille, ton serviteur, ni ta servante, ni ta* bəhémāh, *ni ton étranger* » (*Exode* 20:10).
+@@ 4866e7de
+L'âne est dans la liste. Il ne sait pas quel jour on est. Mais ce jour-là, on ne lui met pas le bât. Un autre verset le dit encore plus simplement : « *afin que se reposent ton bœuf et ton âne* » (*Exode* 23:12).
+@@ 26401f4b
+Et un proverbe reconnaît quelqu'un à cela :
+@@ 1aec5603
+> « *Le **tsaddīq** connaît la **nèfèsh** de sa* bəhémāh. »
+@@ 410fa2c0
+C'est *Proverbes* 12:10. Le mot est *yōdéaʿ*, connaître. ==Il sait quand elle a soif.==
+@@ c1beea9d
+## Embarquées avec Noaḥ
+@@ 2e5069c0
+Avant les eaux, [[Noaḥ]] doit prendre des bêtes. De la *bəhémāh* qui est **tāhōř**, il en prend « *sept, sept* » ; de celle qui ne l'est pas, deux (*Genèse* 7:2). Sept, ou sept couples ? L'hébreu répète le chiffre et ne précise pas.
+@@ 51ef68db
+C'est la première fois que le mot **tāhōř** paraît dans la Bible. Aucune loi n'a encore été donnée, et [[Noaḥ]] ne demande pas ce que cela veut dire.
+@@ 216bdccc
+Puis l'eau couvre tout. Et voici la phrase qui retourne le récit :
+@@ b0499f88
+> « *Et **ʾĔlohīm** se souvint de [[Noaḥ]], et de toute* ḥayyāh, *et de toute la* bəhémāh *qui était avec lui dans l'arche.* »
+@@ 8ea3b59a
+C'est *Genèse* 8:1. ==Il s'est souvenu des bêtes aussi.== Et quand la **Bəřīth** est donnée, elles y sont, nommées une par une (9:10).
+@@ 5858672a
+## Le même souffle
+@@ df23919a
+Un sage regarde mourir les hommes et mourir les bêtes. Il écrit : « *comme meurt celui-ci, ainsi meurt celle-là, et une même **řūaḥ** est à tous* » (*Ecclésiaste* 3:19). Puis il demande qui sait si l'une monte et si l'autre descend (3:21). Il ne répond pas.
+@@ 9e72123d
+Il y a une bête que personne ne mène. *Job* 40:15 l'appelle *bəhémōth*, notre mot au pluriel, comme si une seule en valait plusieurs. « *Il mange de l'herbe comme le bœuf* », et nul ne le prendra au piège. On y reconnaît souvent l'hippopotame. Certains ont pensé à un nom venu d'Égypte ; l'hébreu suffit à l'expliquer.
+@@ 8733adcf
+## La dernière ligne de Jonas
+@@ 1bea4a2f
+À [[Ninweh|Nīnəwéh]], quand le roi a peur, il fait jeûner tout le monde, « *l'**ʾādām** et la* bəhémāh », et on leur met à tous le vêtement de deuil (*Jonas* 3:7-8). La ville est épargnée. Yōnāh, dehors, est en colère.
+@@ 2b4ebdc2
+Alors **YHWH** lui pose une question, et le livre finit dessus.
+@@ 78524862
+> « *Et moi, je n'aurais pas pitié de [[Ninweh|Nīnəwéh]], la grande ville, où il y a plus de cent vingt mille **ʾādām** qui ne savent pas distinguer leur droite de leur gauche, et une* bəhémāh *nombreuse ?* »
+@@ 82248af4
+Ce sont les derniers mots (*ū-vəhémāh řabbāh* / וּבְהֵמָה רַבָּה), *Jonas* 4:11. ==Il compte les gens, puis il pense aux bêtes.==
+@@ bb3a691e
+*ḥayyāh*, la bête du dehors. *řèmès*, ce qui rampe. **nèfèsh**, ce que la bête et l'homme ont ensemble. **tāhōř**, ce qui peut approcher.
+@@ 26a9dd16
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 190 fois, dont 31 dans le *Lévitique* et 21 dans la *Genèse*.
+@@ 84c1d765
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בהמה : tous les vivants autres que l'homme, ou les grands animaux face aux oiseaux et aux rampants ; et surtout le bétail, « possédé et employé par l'homme ». Rarement les bêtes sauvages. Leur liste donne les versets.
+@@ 91fc7cf3
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées בהמה et בהמות : l'ougaritique *bhmt*, « bétail » ; et *bəhémōth* comme pluriel du même mot. [Ben-Yehuda](https://www.sefaria.org/Ben_Yehuda_Dictionary) le conteste et rapporte l'explication par l'égyptien.
+@@ db4646e8
+- [Ramban, *Commentaire de la Genèse*, 1:24](https://www.sefaria.org/Ramban_on_Genesis.1.24), treizième siècle, pour les bêtes rangées selon ce qu'elles mangent.
+@@ e675549f
+bəhémāh
+@@@ fiche : bein
+@@ 0a09d4d4
+## Une ville entre deux villes
+@@ 1f86ac57
+Au pays d'[[ʾAssur|ʾAshshūř]], on bâtit. Il y a [[Ninweh|Nīnəwéh]], il y a [[Kèlaḥ|Kālaḥ]], et il y a Řèsèn, « *entre Nīnəwéh et entre Kālaḥ* » (*bén Nīnəwéh ū-vén Kālaḥ* / בֵּין נִינְוֵה וּבֵין כָּלַח), *Genèse* 10:12.
+@@ 9a726fee
+Regarde ce que cela suppose. Entre deux villes, il n'y a pas rien. Il y a une ville, avec des maisons et des gens. ==L'entre-deux est un endroit où l'on peut se tenir.==
+@@ a1823bc9
+*Bén* (בֵּין), « entre », a d'abord été un nom : l'intervalle, l'espace qui sépare. L'hébreu s'en souvient encore quand deux armées se font face, chacune sur sa colline. Un homme sort des rangs et descend dans la vallée. On l'appelle « ==l'homme de l'entre-deux== » (*ʾīsh ha-bénayim*). C'est Golyāth (*1 Samuel* 17:4).
+@@ 19ff036e
+## Deux piquets plutôt qu'un
+@@ 73c9bb5d
+Le français dit « entre A et B ». L'hébreu répète le mot devant chacun : ==entre A et entre B==, comme on planterait deux piquets.
+@@ b7169f6d
+Et s'il y a trois parties, il peut en planter trois. Après les eaux, **ʾĔlohīm** montre l'arc dans le nuage.
+@@ ddf9fb2e
+> « *Voici le signe de la **bəřīth** que je donne entre moi, et entre vous, et entre toute **nèfèsh** vivante qui est avec vous.* »
+@@ e31aa3e6
+C'est *Genèse* 9:12 : *bénī ū-vénékhèm ū-vén kol nèfèsh ḥayyāh*. Les bêtes ont leur piquet, elles aussi.
+@@ 5d3052c6
+## Ce qui s'ouvre au premier jour
+@@ 9b698b2b
+Le premier *bén* de la Bible est à son quatrième verset : « *et **ʾĔlohīm** sépara* bén *la Lumière et* bén *les Ténèbres* ». Le verbe est *bādal*, séparer. *Bén* dit ce que la séparation ouvre.
+@@ 87db0cc8
+Il accompagne ainsi les cinq séparations de la page. Les eaux et les eaux, le jour et la nuit : chaque fois, un entre-deux paraît, ==et l'on peut enfin dire « ceci » et « cela »==.
+@@ 238414e0
+Une capacité porte la trace de ce mot. La **bīnāh**, le discernement, vient de la même racine. Avoir de la **bīnāh**, c'est voir l'intervalle entre deux choses qui se ressemblent.
+@@ 8627d39f
+## Ce qui sépare est aussi ce qui relie
+@@ 3dcde828
+Le mot change alors d'emploi, sans changer de sens. Quand **ʾĔlohīm** s'engage envers [[ʾAvřāhām]], il dit : « *je ferai tenir debout ma **bəřīth** entre moi et entre toi* » (*Genèse* 17:7).
+@@ 5e97bda5
+Il faut être deux pour qu'il y ait un entre. La **bəřīth** ne fond pas l'un dans l'autre : ==elle met quelque chose au milieu==, et chacun reste de son côté pour le tenir.
+@@ 2fb0b7b0
+Un soir, on voit cet entre-deux de ses yeux. Des bêtes ont été fendues, les moitiés posées face à face. La nuit est tombée. « *Et voici : une fournaise fumante et une torche de feu, qui passa entre ces morceaux* » (*Genèse* 15:17). [[ʾAvřām]], lui, ne passe pas. Le verset suivant dit ce qui vient d'avoir lieu : ce jour-là, **YHWH** a conclu une **bəřīth**.
+@@ 060d8cae
+## On y met ce qu'on veut
+@@ 82e7e295
+L'entre-deux ne choisit pas ce qu'on y dépose.
+@@ 7533356f
+- Une inimitié : « *entre toi et entre l'**ʾishshāh*** » (*Genèse* 3:15).
+@@ 1556878e
+- Une querelle : celle des bergers d'[[ʾAvřām]] et des bergers de [[Lōt]] (13:7).
+@@ ec205c97
+- Un jugement : « *que **YHWH** juge entre moi et entre toi* », dit [[Sarai|Sāřay]] (16:5).
+@@ 695d1ae3
+[[ʾAvřām]], devant la querelle, demande qu'on n'y mette rien : « *qu'il n'y ait pas, je te prie, de dispute entre moi et entre toi, car nous sommes des frères* » (13:8). Puis il laisse l'autre choisir sa terre. ==Entre deux frères, il a préféré laisser de la place.==
+@@ e0e1421b
+*bādal*, le verbe qui ouvre l'entre-deux. **bīnāh**, qui sait le voir. **bəřīth**, ce qu'on y pose. **mishpāt**, le jugement qui s'y rend.
+@@ 324a8b44
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Bén* y paraît 408 fois, dont 76 dans la *Genèse*.
+@@ b7004399
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בין : d'abord un nom, « intervalle, espace entre », devenu préposition ; et *ʾīsh ha-bénayim*, « l'homme de l'espace entre deux armées ». Le verbe « discerner » y est rangé sous la même racine, à côté d'un verbe arabe qui veut dire « être séparé, être distinct ».
+@@ 6b37e229
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées בין : la même préposition existe en araméen, en arabe, en ougaritique et en sudarabique.
+@@ d9febf5f
+bein · beini · beinkha · u-veinekha · u-veineikhem · u-veineikha · bein ha-gezarim

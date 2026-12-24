@@ -1,0 +1,36 @@
+# Dēmas
+
+## Pronunciación
+
+*de-MAS* — el acento va en *MAS*.
+
+- *s*: siempre la de «sol», y se oye al final de la palabra.
+
+## El shém
+
+(*Dēmas* / Δημᾶς). Es quizá la forma corta del nombre griego *Dēmētrios*. No es seguro.
+
+## Entre los compañeros
+
+Cuando Shāʾūl escribe a Filēmōn, cuatro hombres unen su saludo al suyo: [[Markos]], [[Aristarkhos]], Dēmas y [[Loukas]]. Los llama «*mis compañeros de trabajo*» (*Filemón* 1:24).
+
+En la carta a los de Kolossai, vuelve a saludar, justo después de Loukas (*Colosenses* 4:14). Loukas es allí «*el médico, el amado*». Dēmas solo tiene su nombre: Shāʾūl no añade nada.
+
+## «Me ha abandonado»
+
+En otra carta, Shāʾūl espera la muerte en la cárcel. Llama a Timotheos a su lado, pronto, y explica por qué: «*Dēmas me ha abandonado, porque amó el tiempo presente, y se fue a Thessalonikē*» (*2 Timoteo* 4:10).
+
+==Unas líneas más arriba, Shāʾūl hablaba de los que aman la venida del Señor== (*2 Timoteo* 4:8). Dēmas, en cambio, amó el mundo tal como es ahora. Es el mismo verbo.
+
+[[Kreskes|Krēskēs]] y [[Titos]] se fueron también, pero Shāʾūl no les reprocha nada. No se sabe qué iba a hacer Dēmas en Thessalonikē, ni si volvió.
+
+## Cómo lo sabemos
+
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario griego, número 1214.
+
+## Source
+
+— · *(ningún testigo hebreo)*
+
+Este nombre solo nos llega por el griego del Nuevo Testamento: Δημᾶς.

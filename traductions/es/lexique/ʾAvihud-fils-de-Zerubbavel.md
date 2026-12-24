@@ -1,0 +1,47 @@
+# ʾĂvīhūd, hijo de Zəřubbāvèl
+
+## Pronunciación
+
+*ʾa-vi-HUD* — el acento va en *HUD*.
+
+- *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
+- *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
+- *h*: un soplo de verdad, como en el inglés *house*. No es muda.
+- *u*: como en «luna».
+- *d*: se oye, incluso al final de la palabra.
+
+## El shém
+
+(*ʾĂvīhūd* / אֲבִיהוּד | *Abioud* / Ἀβιούδ). El texto griego escribe aquí un nombre hebreo, con sus propias letras. Significa «mi padre es majestad».
+
+## Un hijo que la otra lista no conoce
+
+[[Zerubbavel|Zəřubbāvèl]] trajo de vuelta de Bāvèl a una parte del pueblo. *1 Crónicas* 3:19-20 da los nombres de sus hijos, y ʾĂvīhūd no está entre ellos.
+
+Sin embargo, *Mateo* lo nombra justo después de él, en la lista que va de ʾAvřāhām a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Zəřubbāvèl engendró a ʾĂvīhūd*» (*Mateo* 1:13). Nada explica la diferencia. En estas listas, «engendrar» puede también saltarse una o varias generaciones. A partir de él, hasta el padre de Yōséf, todos los nombres de la lista son de desconocidos.
+
+## Ver también
+
+Su casa: [[Zerubbavel|Zəřubbāvèl]], su padre.
+
+Sus hermanos y hermanas: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]] y [[Yushav-Ḥesed|Yūshav Ḥèsèd]].
+
+Su hijo: [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]].
+
+## El mismo nombre
+
+Otra persona lo lleva.
+
+- [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd, hijo de Bèlaʿ]]
+
+## Cómo lo sabemos
+
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario griego, número 10.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · אֲבִיהוּד
+
+El Nuevo Testamento está en griego y solo escribe este nombre así: Ἀβιούδ. El hebreo dado aquí es el nombre que está detrás.

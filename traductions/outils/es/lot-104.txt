@@ -1,0 +1,1132 @@
+@@ 7cb5d4dd
+(*Dəvōřāh* / דְּבוֹרָה) — ==la abeja==. La palabra está hecha ==con las tres letras de **dāvāř**== — ד ב ר, la palabra y la cosa. Que la abeja tome su nombre de esa raíz no está establecido. Ernest Klein ve en él más bien ==una palabra que imita el zumbido==; otros lo acercan al árabe *dibr*, el enjambre. El origen sigue siendo desconocido.
+@@ 68b96813
+Pero el texto, en cambio, sí juega con las dos palabras. Su canto la llama por su **shém** y le manda, en el mismo aliento, que hable — *ʿūřī ʿūřī Dəvōřāh, ʿūřī ʿūřī dabbəřī-shīř* (*dabbəřī-shīř* / דַּבְּרִי־שִׁיר), ==despierta, despierta, Dəvōřāh; despierta, despierta, di un canto==.
+@@ 892ad0b2
+## Dos mujeres, dos árboles
+@@ 1a813e00
+Dos mujeres llevan este **shém**.
+@@ 8206a20b
+La primera es ==la nodriza de [[Řivqāh]]==. Muere y la entierran bajo un roble, más abajo de [[Bet-ʾEl|Béth-ʾÉl]]; el lugar se llamará ʾAllōn Bākhūth, ==el roble de los llantos== (*Genèse* 35:8).
+@@ 0f52a2d1
+La segunda es la de *Jueces*. ==Se sienta bajo una palmera== — la palmera de Dəvōřāh, entre Řāmāh y [[Bet-ʾEl|Béth-ʾÉl]], en la montaña de [[ʾÈfřayim]] (*Juges* 4:5). Ningún versículo une a las dos mujeres. El texto las coloca, sin embargo, ==bajo un árbol y cerca del mismo lugar==.
+@@ d5006d4e
+El versículo que la presenta acumula sus títulos: *ʾishshāh nəvīʾāh*, una **ʾishshāh** que es **nāvīʾ** — la palabra lleva aquí su forma femenina; *ʾéshèth* [[Lappidot|Lappīdōth]]; ==ejerce la función de **shofét**== sobre [[Yisřāʾél]] en aquel tiempo. Y los hijos de [[Yisřāʾél]] ==suben a ella para el **mishpāt**== (*Juges* 4:4-5).
+@@ d5d877ae
+Ella no combate. ==Convoca==: manda llamar a Bāřāq y le transmite la orden de **YHWH**. Él responde: si vienes conmigo, iré. Ella va — y le anuncia que el honor del camino no será para él, ==porque **YHWH** venderá a Sisera en mano de una **ʾishshāh**== (*Juges* 4:8-9).
+@@ 23982e78
+Se creería que habla de sí misma. Será Yāʿél, bajo una tienda, con una estaca (4:21). ==La palabra de Dəvōřāh se cumple por medio de otra que no es ella.==
+@@ c5b9b511
+### El canto
+@@ 40b7eae7
+*Juges* 5 es el canto que ella canta con Bāřāq. Los reyes de [[Kenaʿan|Kənaʿan]] combaten allí en Taʿnakh, ==cerca de las aguas de [[Megiddo|Məgiddō]]==; las estrellas combaten desde sus caminos; el torrente de Qīshōn barre al enemigo.
+@@ 91f5800c
+El canto la nombra: *ʿad sha-qamtī Dəvōřāh, sha-qamtī ʾém bə-Yisřāʾél* — el verbo es **qūm**, levantarse, mantenerse en pie. La forma en *-tī* es de ordinario la primera persona: ==me levanté, yo, Dəvōřāh, madre en [[Yisřāʾél]]==. Rashi la lee así. Pero el hebreo conserva a veces un viejo *-tī* para decir «tú» a una mujer: ==te levantaste==, diría entonces el canto a la que acaba de llamar. La Septuaginta, por su parte, dice «ella se levantó». El versículo (5:7) se lee de las dos maneras.
+@@ b08c6854
+Luego el país permanece en reposo cuarenta años (*Juges* 5:31).
+@@ 901e434e
+El título que lleva, *ʾéshèth* [[Lappidot|Lappīdōth]], y lo que puede significar. El rey contra quien se levanta: Yavin, que reina en [[Ḥātsōř]]. El lugar del combate: [[Megiddo|Məgiddō]].
+@@ 32421c34
+La otra Dəvōřāh: la nodriza de [[Řivqāh]].
+@@ 826396b0
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí diez veces: una en *Genèse* 35:8, nueve en *Juges* 4 y 5.
+@@ 4aab0215
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada דְּבוֹרָה, y [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, para el árabe *dibr*.
+@@ 8f47b6d7
+- [Gesenius, *Hebrew Grammar*, párrafo 44 h](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/44._Flexion_of_the_Perfect_of_Qal): la segunda persona del femenino conserva a veces una *yod* final.
+@@ 03e6852e
+- Sobre *Juges* 5:7 — [Rashi](https://www.sefaria.org/Rashi_on_Judges.5.7), y [la Septuaginta](https://ebible.org/grcbrent/JDG05.htm).
+@@ 7bd95b85
+(*Dəʿūʾél* / דְּעוּאֵל). El nombre reúne el verbo *yādaʿ*, conocer, y **ʾÉl**, Dios. Quizá significa «conocido por **ʾÉl**».
+@@ d20c8965
+Cuatro veces, la Biblia llama a este hombre Dəʿūʾél (*Nombres* 1:14; 7:42; 7:47; 10:20). Una sola vez, en el capítulo del campamento, lo llama Řəʿūʾél (*Nombres* 2:14).
+@@ 2b3ba1d0
+Toda la diferencia está en la primera letra. En hebreo, la *d* y la *r* se dibujan casi igual: ד y ר. Solo las separa un pequeño ángulo, arriba a la derecha. Es posible, pues, que un copista tomara una por otra. También puede ser que al hombre se lo conociera por los dos nombres. El texto no decide.
+@@ 60e776f9
+## El padre de ʾÈlyāsāf
+@@ b4685c73
+Dəʿūʾél es de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Su hijo [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] es el jefe de ella en tiempos de Moshèh. La Biblia solo cita al padre para presentar al hijo, y no cuenta nada de él.
+@@ 1276f592
+(*Dīnāh* / דִּינָה). El nombre viene de *dīn*, el juicio, el derecho. [[Leʾah|Léʾāh]] explicó el nombre de cada uno de sus seis hijos. Para su hija, no dice nada (*Genèse* 30:21).
+@@ 976ac994
+## Una visita a las muchachas del país
+@@ b5191452
+Un día, Dīnāh sale «*a ver a las muchachas del país*» (*Genèse* 34:1). El joven [[Shekhem-fils-de-Ḥamor|Shəkhèm]], hijo del jefe del lugar, la ve. La toma, se acuesta con ella y la humilla (*Genèse* 34:2). El texto es duro y breve.
+@@ 76f36a72
+Luego se apega a ella. La ama, le habla a su **lév**, y dice a su padre [[Ḥamor|Ḥămōř]]: «*Tómame a esta muchacha por **ʾishshāh***» (*Genèse* 34:4). Durante toda la discusión, ella se queda en casa de él.
+@@ b8385f83
+## El engaño de los hermanos
+@@ 667f1f6b
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] calla hasta que vuelven sus hijos. Ellos responden con un engaño: que todos los hombres de la ciudad se hagan circuncidar. La ciudad acepta. Al tercer día, cuando todavía sufren, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] y [[Lewi-fils-de-Yaʿaqov|Léwī]] entran con sus espadas y matan a todos los hombres. Sacan a Dīnāh de la casa de Shəkhèm (*Genèse* 34:25-26).
+@@ 797a5383
+Su padre les reprocha que lo pongan en peligro. Ellos responden con una pregunta: «*¿Se tratará a nuestra hermana como a una prostituta?*» (*Genèse* 34:31). El capítulo se detiene ahí.
+@@ c6cf6e19
+## Lo que ella dijo
+@@ 240d0daa
+En esta historia se oye a todo el mundo, menos a ella. La Biblia no recoge ni una palabra de Dīnāh. Su nombre vuelve una última vez entre los de la familia que parte hacia Mitsřayim (*Genèse* 46:15).
+@@ 67d3041c
+(*Dīnāyéʾ* / דִּינָיֵא). No se sabe qué significa este nombre.
+@@ 5d9a8c18
+## Un grupo más que un hombre
+@@ 6ae7851e
+La palabra está en plural. Designa probablemente a la gente de un pueblo o de un país que ya no se sabe situar.
+@@ 3848dc0a
+Encabezan una larga lista, en una carta enviada al rey de Pāřas. [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]] y [[Shimshay]] enumeran en ella a todos los que se quejan con ellos de Yəřūshālayim: los Dīnāyéʾ, y luego gente de Bāvèl, de Shūshan, de ʿÉlām y de otros lugares (*Esdras* 4:9). El versículo siguiente explica su presencia: un rey los había desplazado e instalado en Shoməřōn.
+@@ a69abdbd
+(*Dionusios* / Διονύσιος). Es un nombre griego: «el de Dionusos». Dionusos es el dios del vino entre los griegos.
+@@ e65e81b9
+## Un miembro del Areópago
+@@ dd782930
+El Areópago es el viejo consejo de Athēnai. Toma su nombre de una colina, la del dios Ares. Dionusios forma parte de él.
+@@ 26d8e002
+Unos hombres curiosos de ideas nuevas llevan allí a Shāʾūl para que explique lo que enseña. Él habla de **ʾĔlohīm**, que hizo el mundo y que no habita en templos construidos a mano. Unos se burlan, otros dejan la continuación para más tarde. Dionusios, en cambio, se une a Shāʾūl y da su confianza (*Actes* 17:34). [[Damaris]] y él son los dos únicos que el texto nombra.
+@@ ef2ad140
+Este nombre solo nos llega por el griego del Nuevo Testamento: Διονύσιος.
+@@ fd078c16
+(*Diotrefēs* / Διοτρεφής). El nombre es griego y significa «criado por Zeus», el mayor dios de los griegos.
+@@ a80f87a4
+## El que quiere ser el primero
+@@ 2cf0c13b
+«*Escribí algo a la asamblea; pero Diotrefēs, a quien le gusta ser el primero entre ellos, no nos recibe*» (*3 Jean* 1:9). Quien se queja es un hombre que se llama a sí mismo «el anciano».
+@@ 05744bd0
+Cuenta lo que sigue. Diotrefēs habla mal de él. Se niega a alojar a los hermanos de paso. ==A los que quieren acogerlos, se lo impide y los echa de la asamblea== (*3 Jean* 1:10). El anciano piensa venir y hablar de ello delante de todos. No tenemos la versión de Diotrefēs.
+@@ 1d25b1e0
+Este nombre solo nos llega por el griego del Nuevo Testamento: Διοτρεφής.
+@@ 85095e2e
+(*Diqlāh* / דִּקְלָה). Se oye en él ==la palmera datilera==. El arameo la llama *diqlā*, y el árabe tiene una palabra cercana.
+@@ 5eba5427
+El hebreo de la Biblia, en cambio, nunca emplea esa palabra para el árbol. Dice *tāmāř* (תָּמָר). *Dèqèl* no entrará en el hebreo hasta más tarde, con los Sabios. ==El nombre tiene, pues, un color extranjero==, y es justamente lo que se espera de un hijo de Arabia.
+@@ dab6718c
+## Bajo las palmeras
+@@ d48fd9a2
+Piensa en un camino en la arena. Se camina, y luego se ven palmas: allí hay agua. Así es como Yisřāʾél llega a ʾÉlim, donde lo esperan doce fuentes y «*setenta palmeras*» (*Exode* 15:27).
+@@ 6850506f
+Un lugar llamado «palmera» es probablemente ==un oasis==. ¿Cuál? Se ha propuesto el del Jawf, al septentrión de Arabia. Otros son prudentes: el lugar es desconocido.
+@@ b9f93027
+El texto no dice nada más. Diqlāh es el séptimo de los hijos de [[Yoqtān]] (*Genèse* 10:27; *1 Chroniques* 1:21).
+@@ ef77d457
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí dos veces. El árbol se llama allí siempre *tāmāř*.
+@@ 92f5a8ca
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 221: la palabra árabe y aramea para la palmera datilera, un oasis famoso, y la propuesta del Jawf.
+@@ 6261fc03
+- [Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*](https://www.sefaria.org/Jastrow), 1903, en la palabra דֶּקֶל: la palmera, en el hebreo de los Sabios.
+@@ fc5f3a8d
+(*Dīshān* / דִּישָׁן). Es quizá otra forma de Dīshōn. Esa palabra designa también a un animal, una especie de antílope (*Deutéronome* 14:5).
+@@ fdb872ad
+## El séptimo hijo
+@@ 17c4d708
+[[Seʿir|Séʿīř]] el Ḥořī tiene siete hijos, y Dīshān es el último (*Genèse* 36:21). El quinto lleva casi el mismo nombre, [[Dishan-pere-de-Ḥemdan|Dīshōn]]. En hebreo, los separa una sola vocal.
+@@ 2b97769c
+Cada uno es *ʾallūf*, jefe de clan. La lista de los jefes nombra a los dos, con un lugar de diferencia: «*el ʾallūf Dīshōn, el ʾallūf ʾÉtsèř, el ʾallūf Dīshān*» (*Genèse* 36:30).
+@@ 4bf1ae8e
+## Unos hermanos fáciles de confundir
+@@ 0ddce386
+Dīshān tiene dos hijos, [[ʿUts-fils-de-Dishan|ʿŪts]] y [[ʾAran|ʾĂřān]] (*Genèse* 36:28). Cuando *1 Chroniques* 1:42 copia la lista, esos mismos dos hijos son los de «Dīshōn». El nombre se ha deslizado de un hermano al otro.
+@@ 1a94d38b
+Los hijos permiten orientarse: el padre de ʿŪts y de ʾĂřān es, en efecto, el séptimo hijo de Séʿīř.
+@@ cce7793b
+(*Dīshān* / דִּישָׁן). Así lo escribe *Genèse* 36:26. En todos los demás lugares, su nombre es Dīshōn. Esa palabra designa también a un animal, una especie de antílope (*Deutéronome* 14:5).
+@@ 01b17f0c
+## El quinto hijo de Séʿīř
+@@ d6761606
+Es uno de los siete hijos de [[Seʿir|Séʿīř]] el Ḥořī, y *ʾallūf*, jefe de clan (*Genèse* 36:21 y 36:30). Los Ḥořī son los habitantes de la montaña de Séʿīř antes de ʿÉsāw.
+@@ 1e230bad
+Su hermano menor se llama [[Dishan-pere-de-ʿUts|Dīshān]]. Los dos nombres se parecen tanto que las listas a veces los intercambian.
+@@ 48f39993
+## ¿Cuál tuvo esos cuatro hijos?
+@@ 37586e77
+*Genèse* 36:26 le da cuatro hijos: [[Ḥemdan|Ḥèmdān]], ʾÈshbān, Yithřān y Kəřān.
+@@ 03f75016
+Pero hay todavía otro [[Dishon|Dīshōn]], su sobrino nieto, hijo de [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]. El versículo justo anterior acaba de nombrarlo. En *1 Chroniques* 1:41, las dos frases van seguidas: «*Hijos de ʿĂnāh: Dīshōn. Hijos de Dīshōn: Ḥamřān…*». Se podría entender, pues, que esos cuatro muchachos son los hijos del sobrino nieto.
+@@ cbb8b162
+Como la lista sigue el orden de los siete hermanos, de ordinario se atribuyen al quinto. El texto no lo precisa.
+@@ 1e602e62
+(*Dīshōn* / דִּישׁוֹן). La misma palabra designa a un animal, una especie de antílope (*Deutéronome* 14:5).
+@@ 4b6814ac
+## El hermano de ʾOhŏlīvāmāh
+@@ b27770f3
+[[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]], que cuidaba los burros en el desierto, tiene un hijo y una hija. El hijo es Dīshōn. La hija, [[ʾOholivamah|ʾOhŏlīvāmāh]], llega a ser una de las mujeres de ʿÉsāw (*Genèse* 36:25). Dīshōn tiene, pues, a ʿÉsāw por cuñado.
+@@ 48da7622
+Su nombre es también el de un hermano de su abuelo. *1 Chroniques* 1:41 escribe: «*Hijos de ʿĂnāh: Dīshōn. Hijos de Dīshōn: Ḥamřān…*». No se sabe bien si los cuatro muchachos que siguen son los suyos, o los del otro [[Dishan-pere-de-Ḥemdan|Dīshōn]].
+@@ 24812855
+(*Divlayim* / דִּבְלַיִם). No se sabe qué significa este nombre. Se parece a la palabra *dəvélāh*, la torta de higos prensados, pero nada prueba que venga de ella.
+@@ e84a48c4
+## El padre de la novia
+@@ 98f42c26
+Divlayim es el padre de [[Gomer-fille-de-Divlayim|Gomèř]], la mujer con la que se casa [[Hosheaʿ|Hōshéaʿ]]. Su nombre solo está escrito una vez, en el momento del matrimonio: «*Fue y tomó a Gomèř, hija de Divlayim*» (*Osée* 1:3).
+@@ f47426e9
+Los hijos de ese matrimonio tendrán nombres cargados de sentido, que **YHWH** elige y explica. Para Gomèř y para su padre, el texto no explica nada.
+@@ d2335f71
+(*Divřī* / דִּבְרִי). El nombre se relaciona quizá con **dāvāř**, la palabra.
+@@ 0f12bd5c
+## El abuelo del condenado
+@@ fbec8564
+En el desierto, dos hombres pelean en el campamento. Uno de ellos, cuyo padre es de Mitsřayim, pronuncia el **shém** de **YHWH**, su nombre, y maldice. Lo llevan ante Moshèh.
+@@ 64393c8a
+El texto no dice cómo se llama. Nombra a su madre, [[Shelomit-fille-de-Divri|Shəlomīth]], «*hija de Divřī, de la tribu de Dān*» (*Lévitique* 24:11). A Divřī solo se lo conoce por este versículo. Sirve para situar a la familia, ya que el padre del culpable no tiene tribu en Yisřāʾél.
+@@ 70af81e7
+(*Dodānīm* / דֹּדָנִים), el cuarto hijo de [[Yawan|Yāwān]], lleva quizá ==un nombre mal copiado==.
+@@ 0e3b769d
+*Genèse* 10:4 escribe *Dodānīm*. Pero *1 Chroniques* 1:7, que copia la misma lista, escribe *Řōdānīm*. La primera letra ha cambiado: ד, la *d*, y ר, la *ř*, se parecen mucho. La traducción griega y el texto de los samaritanos leen la *ř* ya en el *Génesis*.
+@@ 110b6024
+Con una *ř*, todo se aclara. ==Los Řōdānīm son la gente de Rodas==, una gran isla griega. Eso le va bien a un hijo de [[Yawan|Yāwān]], Grecia. Es probablemente la buena lectura.
+@@ 22d5279a
+## La misma falta, una vez más
+@@ 7b3de521
+*Ézéchiel* 27:15 habla de mercaderes de marfil y de ébano, y el hebreo los llama «hijos de [[Dedan|Dədān]]», un oasis de Arabia. Pero el traductor griego leyó: «hijos de los rodios». Siempre las dos mismas letras.
+@@ 2a761493
+El texto hebreo conserva *Dodānīm* en el *Génesis*, y la ONT lo escribe como él. ==Pero había que decírtelo: el otro libro no dice lo mismo.==
+@@ 471d75ba
+Otro nombre donde se mezclaron las dos mismas letras: [[Rifat|Řīfath]].
+@@ 0a259642
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Escribe *Dodānīm* en *Genèse* 10:4 y *Řōdānīm* en *1 Chroniques* 1:7.
+@@ 6d418fc8
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/D/dodanim.html), ed. James Orr, 1939, en el artículo «Dodanim»: *Rodanim* es probablemente la verdadera lectura, con la traducción griega y el texto samaritano.
+@@ 0f99f845
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada דְּדָן: la lectura «hijos de los rodios» en *Ézéchiel* 27:15.
+@@ eaa7a339
+Este nombre se lee en *Genèse* 10:4.
+@@ cd5a02d9
+(*Dodāwāhū* / דֹּדָוָהוּ) quizá significa «amor de Yāhū», de una palabra hebrea que significa «amado». Yāhū es una forma corta de **YHWH**.
+@@ 8b2a76d1
+## Un hombre de Māřéshāh
+@@ 3ff3ec83
+Su hijo es [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]], un hombre que reprocha al **mèlèkh** Yəhōshāfāt que se haya aliado con [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de Yisřāʾél. El texto presenta a ese hijo por su padre y por su ciudad: «*hijo de Dodāwāhū, de Māřéshāh*» (*2 Chroniques* 20:37).
+@@ f6cf2505
+Māřéshāh es una ciudad de Yəhūdāh. Dodāwāhū quizá vivía allí también. Ningún otro hombre de la Biblia lleva este nombre.
+@@ 0dbceadc
+(*Dōdō* / דּוֹדוֹ). El nombre significa «su amado».
+@@ 4a22a37b
+## Dos generaciones más arriba
+@@ bec6717d
+Un hombre se levanta para salvar a Yisřāʾél después de la muerte de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]]. El libro de los *Jueces* lo presenta con su padre y su abuelo: «*Tōlāʿ, hijo de Pūʾāh, hijo de Dōdō*» (*Juges* 10:1).
+@@ 9524ebba
+Dōdō es ese abuelo. Es de la tribu de Yissākhāř. El versículo no dice nada más de él, y su nombre solo está escrito allí. Dos combatientes de tiempos de Dāwid tienen un padre que se llama también Dōdō.
+@@ 6c2a7319
+## El padre de uno de los tres
+@@ 632a5aa5
+Tres hombres están por encima de todos los demás combatientes de [[Dawid|Dāwid]]. El segundo es [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], «*hijo de Dōdō*» (*1 Chroniques* 11:12). La familia se remonta a [[ʾAḥoaḥ|ʾĂḥōaḥ]], probablemente un hombre de la tribu de Binyāmin.
+@@ 50646425
+## ¿Jefe de una tropa?
+@@ cc4da7f1
+Más adelante, una lista presenta las doce tropas del ejército, una por cada mes del año. La del segundo mes tiene por jefe a «*Dōday el ʾĂḥōḥī*», con [[Miqlot-chef-dans-l-armee-de-Dawid|Miqlōth]] a su lado. Cuenta con veinticuatro mil hombres (*1 Chroniques* 27:4).
+@@ 8d1fd812
+Dōday y Dōdō se parecen mucho, y el clan es el mismo. Es probablemente el mismo hombre. En ese caso, el padre seguía mandando mientras el hijo se distinguía. Pero también pudo caerse de la lista el nombre del hijo. El texto no permite estar seguro.
+@@ 40689d12
+(*Dodō* / דֹּדוֹ). El nombre significa «su amado».
+@@ a0932510
+## Un padre de Béth Lèḥèm
+@@ 33932285
+[[ʾElḥanan-fils-de-Dodo|ʾÈlḥānān]], «*hijo de Dodō, de Béth Lèḥèm*», forma parte de los Treinta, la tropa escogida de Dāwid (*2 Samuel* 23:24). A Dodō solo se lo conoce por él.
+@@ 028a2e21
+Béth Lèḥèm es la ciudad donde creció Dāwid. Dodō era, pues, quizá un vecino de su familia. En la misma lista, otro padre lleva este nombre: [[Dodo-pere-d-ʾElʿazar|el de ʾÈlʿāzāř]]. Los dos son de clanes distintos.
+@@ 87b3ca2d
+(*Dothān* / דֹּתָן) — ==el texto no lo explica==. El mismo versículo lo escribe una segunda vez de otra manera: *Dothāynāh* (דֹּתָיְנָה), ==hacia Dothāyin== — con la he que indica la dirección. Durante mucho tiempo se tomó ese final en *-ayin* por un dual, la forma que dice «dos». Otros nombres de ciudades tienen la misma doble forma, *-ān* y *-ayin*: es probablemente ==una vieja terminación de nombres de lugares==. La Septuaginta escribe *Dōthaeim*.
+@@ 5fd48523
+Una ciudad del septentrión, a una veintena de kilómetros más allá de [[Shekhem|Shəkhèm]], cerca de uno de los pasos que atraviesan las alturas del [[Kařmèl]]. En el siglo IV, Eusebio la sitúa todavía a doce millas al septentrión de Samaria. Se la reconoce en Tell Dothan, donde unas excavaciones han sacado a la luz grandes murallas mucho más antiguas que los reyes de [[Yisřāʾél]].
+@@ bbb312d0
+==Las caravanas pasan por allí== — y es eso lo que decide la primera escena.
+@@ d8b9fe18
+==El hermano al que ven venir.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] envía a Yōséf desde [[Ḥèvřōn]] a ver el **shālōm** de sus hermanos y del rebaño. No los encuentra en [[Shekhem|Shəkhèm]]. Un hombre lo encuentra errando por los campos: «*se han ido de aquí; les oí decir: vamos a Dothān*» (*Genèse* 37:17).
+@@ ebfef0bd
+Lo ven de lejos y, antes de que llegue, traman matarlo. [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] consigue que solo lo arrojen a una cisterna, vacía, sin agua. Luego se sientan a comer el pan. Alzan los ojos, y ven ==una caravana que viene del [[Gilʿād]]==, con camellos cargados de resina y de aromas, que baja hacia [[Mitsřayim]]. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] propone venderlo. Veinte piezas de plata (*Genèse* 37:18-28).
+@@ 1168a1d3
+==El servidor que no ve.== Siglos más tarde, el rey de [[ʾĂřām]] se entera de que el **nāvīʾ** [[ʾĔlīshāʿ]] está en Dothān. Envía de noche caballos y carros, que rodean la ciudad. Por la mañana, el servidor sale y ve el ejército: «*¡ay, señor mío! ¿qué haremos?*»
+@@ 4ea05e85
+[[ʾĔlīshāʿ]] responde: «*no temas: los que están con nosotros son más numerosos que los que están con ellos*». Y ora: «*abre sus ojos, **YHWH**, para que vea*». El texto: «*y he aquí que la montaña estaba llena de caballos y de carros de fuego, alrededor de [[ʾĔlīshāʿ]]*» (*2 Rois* 6:13-17).
+@@ 3e6e5128
+Ningún versículo une las dos escenas. Solo se puede observar que una y otra ==se juegan en lo que se ve==: unos hermanos que ven venir de lejos al suyo, un servidor a quien le abren los ojos.
+@@ 638c389f
+Los que se encuentran allí: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] y [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] entre los hermanos; [[ʾĔlīshāʿ]], siglos más tarde.
+@@ e16fdb4e
+La ruta: [[Shekhem|Shəkhèm]], de donde se viene, el [[Gilʿād]], de donde bajan las caravanas, [[Mitsřayim]], adonde van.
+@@ b5b7b5a9
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí tres veces: dos en *Genèse* 37:17, una en *2 Rois* 6:13.
+@@ 95e98e4c
+- [Eusebio de Cesarea y Jerónimo, *Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), siglo IV, traducción inglesa, en el nombre *Dōthaeim*.
+@@ 2ffe5d25
+- [«Dothan», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/dothan): el emplazamiento, las distancias, y las excavaciones de 1953 a 1960.
+@@ f551da41
+- [Gesenius, *Hebrew Grammar*, párrafo 88 c](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/88._Of_the_Dual), sobre los nombres de lugares en *-ayin* y en *-ān*, entre ellos Dothān.
+@@ c4d27d37
+Dotaynah
+@@ 9d3809c3
+(*Doʾég* / דֹּאֵג) No se sabe qué significa este nombre. Al hombre lo llaman «el ʾĂdomī»: viene de ʾĔdōm, el pueblo de ʿÉsāw.
+@@ 7c413078
+## El hombre que lo vio todo
+@@ f6cbdb18
+Doʾég sirve a Shāʾūl, el **mèlèkh** (el rey). El texto lo llama el más fuerte de sus pastores. Un día se encuentra en Nov, la ciudad de los **kohănīm**, los que sirven en el santuario. Está allí «*retenido delante de **YHWH***» (*1 Samuel* 21:8 (21:7)). El texto no dice por qué.
+@@ 3ff288c3
+Ese día, Dāwid llega huyendo. El **kohén** ʾĂḥīmèlèkh le da pan y la espada de Golyāth. Doʾég está allí. Más tarde, Shāʾūl reprocha a sus servidores que le oculten cosas. Doʾég toma la palabra y cuenta lo que ha visto (*1 Samuel* 22:9-10).
+@@ 0700f504
+## El día de Nov
+@@ f64abde5
+Shāʾūl hace venir a ʾĂḥīmèlèkh y a los suyos. Ordena a sus guardias que los maten. Los guardias se niegan a alzar la mano contra los **kohănīm** de **YHWH**. Entonces el **mèlèkh** se vuelve hacia Doʾég, y Doʾég obedece. ==Mata aquel día a ochenta y cinco hombres que llevan el efod de lino==, la vestidura de su servicio (*1 Samuel* 22:18).
+@@ 35a099b7
+Un hijo de ʾĂḥīmèlèkh escapa y avisa a Dāwid. Dāwid confiesa que se lo temía: al ver a Doʾég en Nov, había sabido que aquel hombre hablaría (*1 Samuel* 22:22).
+@@ 8ced1cac
+El título del *Psaume* 52 recuerda esa denuncia. El canto se dirige a un hombre poderoso cuya lengua corta «*como una navaja afilada*» (*Psaumes* 52:4).
+@@ 3332176b
+(*Drousilla* / Δρούσιλλα) es un nombre romano, el diminutivo femenino de Drusus. No se sabe qué significa.
+@@ 8d891975
+## Sentada al lado del gobernador
+@@ ae8876e5
+Drousilla es la **ʾishshāh** del gobernador [[Felix|Fēlix]]. Él es romano. Ella es Yəhūdīth, del pueblo de Yisřāʾél, y de la familia de los Hērōdēs. Viene con él a escuchar a [[Shaʾul-de-Tarsos|Shāʾūl]], el prisionero, hablar de la **ʾĕmūnāh** en el Ungido, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: cómo uno se apoya en él (*Actes* 24:24).
+@@ b2d7dc49
+Fēlix se asusta y corta en seco. De Drousilla, el texto no dice nada: ni una palabra, ni un gesto. Solo la nombra aquí.
+@@ 7421838e
+- Josefo, [*Antigüedades judías*, libro 20](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX), en la traducción inglesa de Whiston: su familia, y su matrimonio con Fēlix.
+@@ 7336cc25
+Este nombre solo nos llega por el griego del Nuevo Testamento: Δρούσιλλα.
+@@ dff4bfc7
+(*Dūmāh* / דּוּמָה). La misma palabra significa «silencio».
+@@ 68997d79
+## Una voz en la noche
+@@ fce0b276
+Dūmāh es el sexto hijo de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:14). Es el jefe de un pueblo de Arabia, del que no se cuenta nada.
+@@ 08718b35
+El nombre vuelve en Yəshaʿyāhū, a la cabeza de una palabra breve y oscura. Alguien llama desde Séʿīř: «*Centinela, ¿qué hay de la noche?*» (*Ésaïe* 21:11). Séʿīř es el país de ʾĔdōm. ¿Es la tierra de este hijo de Yishmāʿéʾl, u otro nombre dado a ʾĔdōm, «Silencio»? El texto no decide.
+@@ 6437e024
+(*Elmōdam* / Ἐλμωδάμ). No se sabe qué significa este nombre. No todas las copias griegas lo escriben de la misma manera: se encuentra también *Elmadam*.
+@@ 711dbeea
+## Un nombre que quizá cambió por el camino
+@@ af2d9310
+Se ha pensado en *ʾAlmōdād*, un descendiente de Shém nombrado en el *Génesis* (*Genèse* 10:26). Un nombre hebreo copiado en griego, siglo tras siglo, puede acabar siendo irreconocible. No es más que una suposición.
+@@ ac4e49c6
+En la lista, Elmōdam es el hijo de [[ʿEr-fils-de-Yeshuaʿ|ʿÉř]] y el padre de [[Kosam|Kōsam]] (*Luc* 3:28).
+@@ f1da6cba
+Este nombre solo nos llega por el griego del Nuevo Testamento: Ἐλμωδάμ.
+@@ 95d8b4a5
+(*Epafras* / Ἐπαφρᾶς). Es probablemente la forma corta del nombre griego *Epafroditos*, «consagrado a Afroditē», una diosa de los griegos. Un Epafroditos vive en Filippoi; Epafras, en cambio, es de Kolossai.
+@@ 888b27c6
+## El que les enseñó todo
+@@ d7ea5c70
+La gente de Kolossai nunca ha visto el rostro de Shāʾūl (*Colossiens* 2:1). El anuncio les llegó por un hombre de su tierra: «*Ustedes lo aprendieron de Epafras*» (*Colossiens* 1:7). Luego él fue a ver a Shāʾūl y le habló de ellos, y de su amor.
+@@ f29d46b7
+Shāʾūl lo llama «*nuestro amado compañero de servicio*». Los dos sirven a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], el Ungido.
+@@ a53ff244
+## Lucha orando
+@@ 9a3bdae0
+Epafras está lejos de su ciudad. ==Combate por ella de otra manera==: «*siempre luchando por ustedes en sus oraciones*» (*Colossiens* 4:12). Pide que se mantengan en pie, hasta el final, en lo que quiere **ʾĔlohīm**.
+@@ 55cfd698
+También tiene en el pensamiento dos ciudades vecinas, Laodikeia y Hierapolis. Shāʾūl sale fiador de ello: ese hombre se esfuerza mucho por ellas.
+@@ 73c437b1
+## En la cárcel
+@@ 4f8c6f7e
+En la carta a Filēmōn, Epafras saluda el primero. Shāʾūl lo llama entonces «*mi compañero de cautiverio*» (*Philémon* 1:23). No se sabe ni por qué está encerrado, ni por cuánto tiempo.
+@@ 661ea983
+Este nombre solo nos llega por el griego del Nuevo Testamento: Ἐπαφρᾶς.
+@@ 1ebc91f1
+(*Epafroditos* / Ἐπαφρόδιτος). El nombre es griego. Significa «consagrado a Afroditē», una diosa de los griegos.
+@@ d5dea01a
+## El enviado de Filippoi
+@@ 1d66fd47
+Shāʾūl está en la cárcel. Los de Filippoi quieren ayudarlo. Le envían a uno de los suyos, Epafroditos, con dones (*Philippiens* 4:18). Shāʾūl lo llama el **shālīaḥ** de ellos, aquel a quien uno envía en su lugar. Lo llama también «*mi hermano, mi compañero de trabajo y de combate*» (*Philippiens* 2:25).
+@@ aa6d22c8
+Al recibir esos dones, piensa en las ofrendas del Templo: es, dice, «*un perfume de buen olor*» que agrada a **ʾĔlohīm**.
+@@ 92a19b62
+## Muy cerca de morir
+@@ 56c09dc2
+Lejos de su casa, Epafroditos cae enfermo. «*Estuvo muy cerca de la muerte*» (*Philippiens* 2:27). Arriesgó su vida para terminar lo que le habían confiado.
+@@ f05d9047
+La noticia llega a Filippoi. ==Entonces es él quien se angustia, porque los suyos supieron que estaba enfermo== (*Philippiens* 2:26).
+@@ 0b47e7a2
+Se cura. Shāʾūl lo manda de vuelta a casa antes de lo previsto, para que sus amigos se alegren al volver a verlo. Les pide: «*Acójanlo con una alegría entera*» (*Philippiens* 2:29). Es quizá Epafroditos quien les llevó esa carta. El texto no lo dice.
+@@ 47aa194d
+Este nombre solo nos llega por el griego del Nuevo Testamento: Ἐπαφρόδιτος.
+@@ f8f1f3f6
+(*Epainetos* / Ἐπαίνετος) es un nombre griego: «aquel de quien se habla bien», de *epaineō*, alabar.
+@@ a35efe36
+## El primer fruto de Asia
+@@ 85835c70
+Shāʾūl saluda a Epainetos justo después de Priskilla y Akulas, que reúnen a discípulos en su casa. Lo llama «*mi amado*», y dice por qué cuenta tanto: es «*las primicias de Asia para el Ungido*» (*Romains* 16:5).
+@@ 3d982f04
+Las primicias son los primeros frutos de una cosecha. Asia es la provincia de Efesos. Epainetos es, pues, el primero que siguió allí a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ahora vive en Rōmē. Algunas ediciones del texto griego escriben aquí Akhaia, la provincia de Korinthos, en lugar de Asia.
+@@ 66579ab7
+Este nombre solo nos llega por el griego del Nuevo Testamento: Ἐπαίνετος.
+@@ 78b776da
+(*Erastos* / Ἔραστος) es un nombre griego. Viene del verbo amar: «amado».
+@@ 190a707d
+## Enviado por delante con Timotheos
+@@ 735b9281
+[[Shaʾul-de-Tarsos|Shāʾūl]] está en Efesos y quiere pasar a Makedonia, más al occidente. Envía primero a dos de los que lo sirven, [[Timoteos|Timotheos]] y Erastos. Él se queda todavía un tiempo en la provincia de Asia (*Actes* 19:22). Estalla entonces un motín en la ciudad. Erastos ya se ha ido.
+@@ a9c1f56d
+## El hombre que lleva las cuentas de la ciudad
+@@ 082d213d
+Al final de la carta enviada a Rōmē, varias personas saludan a los lectores. Una de ellas es «*Erastos, el administrador de la ciudad*» (*Romains* 16:23). Un administrador gestiona los bienes y el dinero de otro, aquí los de una ciudad entera. La carta no nombra esa ciudad.
+@@ 54282a46
+En otra carta, Shāʾūl da noticias de los suyos: «*Erastos se quedó en Korinthos*» (*2 Timothée* 4:20). La ciudad del administrador era, pues, quizá Korinthos.
+@@ 12cc9779
+¿Es un solo hombre en estos tres pasajes? El de *Hechos* viaja con Shāʾūl, el de *Romanos* tiene un cargo que lo retiene en su sitio. El nombre es el mismo, y el texto no dice más.
+@@ faee3b9f
+Este nombre solo nos llega por el griego del Nuevo Testamento: Ἔραστος.
+@@ 5e7e34d2
+(*Esli* / Ἐσλί). No se sabe qué significa este nombre. Es probablemente un nombre hebreo que el griego deformó.
+@@ d8d8f663
+## Una sola palabrita para decir «hijo de»
+@@ 493db6d2
+En la lista de *Lucas*, la palabra «hijo» solo está escrita una vez, al comienzo del todo. Después, cada nombre va precedido solamente de una palabrita griega, *tou*, «de»: de Naḥūm, de Esli, de Nangai (*Luc* 3:25).
+@@ 994bd479
+Es todo lo que se tiene sobre Esli. Es el hijo de [[Nangai]] y el padre de [[Naḥum-fils-d-Esli|Naḥūm]]. Ningún otro hombre de la Biblia se llama así.
+@@ 7fe4772b
+Este nombre solo nos llega por el griego del Nuevo Testamento: Ἐσλί.
+@@ a7fc8fc3
+(*Euboulos* / Εὔβουλος). El nombre es griego. Empieza por *eu*, bien, y el resto viene del verbo «querer, decidir». Significa «el que decide bien».
+@@ b01fbdbe
+## El primero en saludar
+@@ f347a3d4
+«*Date prisa en venir antes del invierno. Euboulos te saluda*» (*2 Timothée* 4:21). Shāʾūl apremia a Timotheos: en invierno, los barcos ya no se hacían a la mar.
+@@ aff4eaa5
+Un poco más arriba, escribía que [[Loukas]] era el único que estaba con él. Aquí hay, sin embargo, cuatro nombres, y «*todos los hermanos*». Euboulos vivía probablemente en la misma ciudad, sin estar junto al prisionero. El texto no explica esa diferencia.
+@@ 406ace70
+Este nombre solo nos llega por el griego del Nuevo Testamento: Εὔβουλος.
+@@ 7e9fe401
+(*Eunikē* / Εὐνίκη). El nombre es griego: *eu*, bien, y *nikē*, la victoria. Significa «hermosa victoria».
+@@ 49fc4181
+## De madre a hijo
+@@ 97b3cae2
+Shāʾūl piensa en Timotheos y en su **ʾĕmūnāh**, su manera de mantenerse firme apoyándose en **ʾĔlohīm**. Ella habitó primero, dice, «*en tu abuela [[Lois|Lōis]] y en tu madre Eunikē*» (*2 Timothée* 1:5).
+@@ 95a232a8
+El libro de los *Hechos* habla de esa madre sin nombrarla. Es una mujer de Yisřāʾél que se unió a Yéshūaʿ; su marido es griego (*Actes* 16:1). [[Timoteos|Timotheos]] conoce los escritos desde muy pequeño (*2 Timothée* 3:15). Alguien, en esa casa, se los enseñó, pues.
+@@ f4818e94
+Este nombre solo nos llega por el griego del Nuevo Testamento: Εὐνίκη.
+@@ 2eaa7cc8
+(*Euodia* / Εὐοδία). El nombre es griego: *eu*, bien, y *hodos*, el camino. Significa «buen viaje».
+@@ 0b53a5c9
+## Dos mujeres en desacuerdo
+@@ 4033820a
+En medio de una carta llena de alegría, Shāʾūl se detiene en una disputa: «*A Euodia la animo, y a Suntukhē la animo, a pensar lo mismo en el Señor*» (*Philippiens* 4:2). Repite el verbo, una vez para cada una. No da la razón ni a una ni a otra.
+@@ 16530beb
+No se sabe qué la enfrentaba a [[Suntukhe|Suntukhē]]. La carta debía leerse delante de todos, en Filippoi: todo el mundo oyó, pues, los nombres de las dos.
+@@ 7ec5c9ea
+Este nombre solo nos llega por el griego del Nuevo Testamento: Εὐοδία.
+@@ 230979db
+(*Eutukhos* / Εὔτυχος) es un nombre griego: *eu*, bien, y *tukhē*, la suerte. «El que tiene suerte».
+@@ 3707235c
+## Dormido al borde de la ventana
+@@ feb09dff
+En Trōas, una sala en el piso de arriba, muchas lámparas. [[Shaʾul-de-Tarsos|Shāʾūl]] se va al día siguiente, y habla hasta medianoche. El joven Eutukhos está sentado en la ventana. El sueño lo vence. ==Cae del tercer piso, y lo levantan muerto== (*Actes* 20:9).
+@@ 00eb423b
+Shāʾūl baja, se inclina sobre él y lo estrecha entre sus brazos: «*No se alarmen, porque su **nèfèsh** está en él*» (*Actes* 20:10). La **nèfèsh** es la vida que respira. Luego vuelve a subir, come, y habla hasta el alba. Al muchacho lo llevan vivo.
+@@ 0a4f514e
+Este nombre solo nos llega por el griego del Nuevo Testamento: Εὔτυχος.
+@@ b977c146
+*fan-da-na* — el texto no dice en qué sílaba va el acento.
+@@ ad21d28c
+## De dónde vienen los mercaderes
+@@ d30433d4
+Un hijo conduce un burro cargado con cinco dioses. Los talló su padre, y él debe venderlos en el camino grande.
+@@ e63e3711
+Se cruza con unos mercaderes que llegan de ==Fandana==, en [[ʾĂřām]], con sus camellos. Bajan a [[Mitsřayim]]. Se saludan, empiezan a hablar.
+@@ 041ed0b5
+Un camello berrea. El burro se asusta, se desboca, y los dioses caen. ==Tres están hechos pedazos, dos están enteros.== ¿Por qué no nos dijiste que vendías dioses?, preguntan los mercaderes. ¡Los habríamos comprado antes! Se llevan los dos que quedan, y pagan también por los otros tres.
+@@ 2149e3b6
+## Probablemente Paddan-ʾĂřām
+@@ 5c77a43b
+Ningún otro libro conoce un país llamado Fandana. Los traductores del libro piensan en *Paddan-ʾĂřām*, cuyo nombre se habría estropeado al pasar de una lengua a otra. ==Es probable, no está probado.==
+@@ d2d85037
+*Paddan-ʾĂřām* está en el *Génesis*, y la familia de [[ʾAvřāhām]] tiene un vínculo estrecho con él. De allí viene Rivqāh, la mujer de [[Yitsḥāq]] (*Genèse* 25:20). Allí irá [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a buscar esposa, y servirá allí veinte años (*Genèse* 28:2 y 31:41).
+@@ 3280af7f
+La ONT conserva, sin embargo, *Fandana*, porque es lo que escriben los manuscritos.
+@@ 6e737f1a
+## Un camino que el *Génesis* conoce
+@@ f37eb352
+Unos camellos cargados que bajan a [[Mitsřayim]]: el *Génesis* también los muestra. Son Yishməʿéʾlīm que vienen de Gilʿād, con gomas y bálsamos, y es a ellos a quienes unos hermanos venderán a su hermano (*Genèse* 37:25-28).
+@@ 19a0b73e
+El libro sitúa, pues, su historia ==en un camino corriente, en medio de los negocios==. Y lo que hace caer a los dioses no es ni un combate ni un milagro. Es un camello que berrea.
+@@ 7729c749
+[[ʾĂřām]], el país. [[Mitsřayim]], adonde van los mercaderes. [[Gūř]], el río donde acaban los restos. [[Tèřaḥ]], que talló los cinco dioses.
+@@ a7e3dfe8
+- [*Apocalipsis de Abraham*, traducción de Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), capítulo 2, para todo el relato. Kulik escribe directamente *Paddan Aram*.
+@@ faaf24d3
+- [G. H. Box y J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, página 37, nota: Fandana es «*probablemente*» *Paddan-ʾĂřām*.
+@@ f582beeb
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008, leído para *Genèse* 25:20, 28:2, 31:41 y 37:25-28.
+@@ 75a39457
+(*Fēlix* / Φῆλιξ) es un nombre latino escrito a la griega: *felix*, «feliz».
+@@ 72cfac92
+## El gobernador en Kaisareia
+@@ 2ae45007
+Fēlix gobierna Yəhūdāh en nombre de Rōmē, desde Kaisareia, a orillas del mar. Un día, unos jinetes le traen a un prisionero, [[Shaʾul-de-Tarsos|Shāʾūl]], con una carta del oficial [[Lusias]] (*Actes* 23:24-33).
+@@ fad305ff
+Cinco días después, llegan los acusadores. Su abogado empieza con cumplidos. Fēlix escucha a las dos partes, y luego deja el asunto para más tarde. Conoce bastante bien la Vía, el camino de los discípulos (*Actes* 24:22). Shāʾūl sigue bajo guardia, pero los suyos pueden ocuparse de él.
+@@ c77c83d4
+## «Por ahora, vete»
+@@ 3e6fd713
+Fēlix vuelve con [[Drousilla]], su **ʾishshāh**, que es Yəhūdīth, del pueblo de Yisřāʾél. Hace venir a Shāʾūl. Este habla de la **tsədāqāh**, la conducta recta, del dominio de sí y del juicio que viene. ==El juez se asusta ante su prisionero.== Lo interrumpe: «*Por ahora, vete*» (*Actes* 24:25).
+@@ 0eeb8a4b
+Sin embargo, lo vuelve a llamar a menudo. El texto da la razón: espera que Shāʾūl le dé dinero (*Actes* 24:26).
+@@ 7cb0b263
+## Dos años sin decisión
+@@ 0394e83d
+Pasan dos años. Otro gobernador, [[Festos|Fēstos]], ocupa su lugar. Fēlix se va sin haber juzgado. Quiere agradar a los Yəhūdīm, y deja a Shāʾūl encadenado (*Actes* 24:27).
+@@ 5144c720
+Este nombre solo nos llega por el griego del Nuevo Testamento: Φῆλιξ.
+@@ 8133e4c4
+(*Fēstos* / Φῆστος) es un nombre latino escrito a la griega: *festus*, «de fiesta». El nombre completo del gobernador es Porkios Fēstos.
+@@ 7bed47cf
+## Recién llegado
+@@ d5ebf65b
+Fēstos reemplaza a [[Felix|Fēlix]] como gobernador de Yəhūdāh. Encuentra en la cárcel de Kaisareia a un hombre al que el otro no juzgó, [[Shaʾul-de-Tarsos|Shāʾūl]], encadenado desde hace dos años.
+@@ 2b6a0ec4
+Tres días después de llegar al país, sube a Yəřūshālayim. Los jefes de los **kohănīm**, los que sirven en el Templo, le piden un favor: hacer venir a Shāʾūl a su ciudad. Preparan una emboscada para matarlo en el camino (*Actes* 25:3). Fēstos se niega, sin que el texto diga si sospecha algo. Shāʾūl se queda en Kaisareia. Que sus acusadores bajen con él.
+@@ 1eead6ce
+## «Irás ante el emperador»
+@@ e46f8b36
+El juicio se abre al día siguiente de su regreso. Las acusaciones son graves, y ninguna está probada. Fēstos quiere entonces agradar a los Yəhūdīm. Pregunta a Shāʾūl: «*¿Quieres subir a Yəřūshālayim y ser juzgado allí de esto delante de mí?*» (*Actes* 25:9).
+@@ afae12a2
+Shāʾūl comprende el peligro. Es ciudadano romano, y se sirve de su derecho: apela al emperador. Fēstos habla con sus consejeros, y luego responde: «*Al emperador has apelado, ante el emperador irás*» (*Actes* 25:12).
+@@ 1d919743
+## ¿Qué hay que escribir a Rōmē?
+@@ 4240c3f7
+Ahí lo tienes en un aprieto. Debe enviar a un prisionero sin saber de qué acusarlo. El rey [[Agrippas]] y [[Bernike|Bernikē]] vienen justamente a saludarlo. Él les cuenta el asunto a su manera. Se esperaba crímenes. Solo encontró disputas sobre su culto, y «*sobre un tal Yéshūaʿ, muerto, que Shāʾūl decía que estaba vivo*» (*Actes* 25:19).
+@@ 88ec07bf
+Agrippas quiere oír a ese hombre. Al día siguiente, la sala está llena de oficiales y de notables. Fēstos reconoce allí que Shāʾūl no ha hecho nada que merezca la muerte. Espera que el rey lo ayude a encontrar qué escribir (*Actes* 25:25-26).
+@@ 11b65568
+## «Estás loco, Shāʾūl»
+@@ 5070249a
+Shāʾūl cuenta su vida, y termina con el Ungido levantado de entre los muertos. Fēstos ya no aguanta más. ==Grita en medio del discurso: «*¡Estás loco, Shāʾūl! Tu gran saber te hace perder la cabeza*»== (*Actes* 26:24). Shāʾūl responde con cortesía. No está loco, dice palabras verdaderas y sensatas.
+@@ c68f6015
+La sesión termina. Todos están de acuerdo: ese hombre no merece ni la muerte ni las cadenas. Agrippas dice a Fēstos que habrían podido soltarlo, si no hubiera apelado al emperador (*Actes* 26:32). Fēstos lo hará, pues, partir hacia Rōmē.
+@@ f41faa83
+Este nombre solo nos llega por el griego del Nuevo Testamento: Φῆστος.
+@@ b6b113be
+(*Filēmōn* / Φιλήμων). El nombre es griego. Viene del verbo «amar»: «el que es afectuoso».
+@@ 715d09a2
+## Una carta para pedirle algo
+@@ 8db52950
+Una asamblea se reúne en la casa de Filēmōn (*Philémon* 1:2). [[Shaʾul-de-Tarsos|Shāʾūl]], prisionero, lo llama «*nuestro amado, que trabaja con nosotros*» (*Philémon* 1:1). Tiene algo delicado que decirle.
+@@ 6781b471
+El esclavo de Filēmōn, [[Onesimos|Onēsimos]], está con él. Shāʾūl lo manda de vuelta, y ruega a su amo que lo acoja como a un hermano: «*Recíbelo como si fuera yo*» (*Philémon* 1:17).
+@@ 560ac38b
+==Podría mandar; prefiere pedir.== Añade que Filēmōn le debe mucho: «*Tú mismo te me debes*» (*Philémon* 1:19). Anuncia también su visita: que le preparen una habitación. La respuesta de Filēmōn no está escrita en ninguna parte.
+@@ 70585314
+Este nombre solo nos llega por el griego del Nuevo Testamento: Φιλήμων.
+@@ 7958dbbb
+(*Filētos* / Φίλητος). El nombre es griego. Viene del verbo «amar» y significa «digno de ser amado».
+@@ 8368dce7
+## «Ya ha ocurrido»
+@@ 415e18bb
+Filētos enseña una cosa con [[Humenaios]]: el levantamiento de los muertos «*ya ha tenido lugar*» (*2 Timothée* 2:18). Ya no habría, pues, nada que esperar. Shāʾūl compara a esos dos hombres con tiradores: han «*errado el blanco*».
+@@ 31b9894c
+Su palabra se extiende como una llaga que corroe, dice, y hace caer a algunos. ¿Cómo entendían ese levantamiento ya llegado? La carta solo da esa frase.
+@@ 2e00e0db
+Este nombre solo nos llega por el griego del Nuevo Testamento: Φίλητος.
+@@ e42bac23
+(*Filippos* / Φίλιππος). Es un nombre griego: *filos*, el amigo, y *hippos*, el caballo. Significa «que ama los caballos».
+@@ 89afd771
+## «Ven y ve»
+@@ 43ccb75f
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] quiere partir hacia el Gālīl. Encuentra a Filippos y le dice solamente: «*Sígueme*» (*Jean* 1:43). Filippos es de Bēthsaida, la ciudad de [[Andreas]] y de Kéfāʾ.
+@@ 06b17aee
+Enseguida va a buscar a [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]: aquel de quien escribieron Moshèh y los **nəvīʾīm**, dice, lo hemos encontrado, es Yéshūaʿ, el hijo de Yōséf, de Nātsəřath. Nəthanʾél pregunta si de Nātsəřath puede venir algo bueno. Filippos no discute: «*Ven y ve*» (*Jean* 1:46).
+@@ 24e72b0d
+## El precio del pan
+@@ 0adc790b
+Llega una gran multitud. Yéshūaʿ pregunta a Filippos: «*¿Dónde compraremos panes para que coma esta gente?*» Ya sabe lo que va a hacer. Quiere poner a prueba a Filippos (*Jean* 6:5-6).
+@@ 239367ac
+Filippos hace la cuenta. «*Doscientos denarios de pan no les bastarían para que cada uno reciba un poquito*» (*Jean* 6:7). Un denario era más o menos la paga de un día de trabajo. Yéshūaʿ da de comer, sin embargo, a todo el mundo con cinco panes y dos peces.
+@@ b7a789a7
+## Los griegos que quieren ver
+@@ c0897209
+En Yəřūshālayim, durante la fiesta, unos griegos vienen a buscar a Filippos: «*Señor, queremos ver a Yéshūaʿ*» (*Jean* 12:21). El texto recuerda en ese punto que es de Bēthsaida. Lleva también un nombre griego, lo que pudo animarlos. Filippos se lo cuenta a Andreas, y van juntos a decírselo a Yéshūaʿ.
+@@ d2d79a17
+## «Muéstranos al Padre»
+@@ 4fb53138
+En la última comida, Yéshūaʿ habla de su Padre. Filippos pide: «*Muéstranos al Padre, y eso nos basta*» (*Jean* 14:8).
+@@ d675f40d
+La respuesta contiene un reproche: «*¿Hace tanto tiempo que estoy con ustedes, y no me conoces, Filippos?*» Luego viene esta palabra: ==«*El que me ha visto ha visto al Padre*» (*Jean* 14:9).==
+@@ 44ea0cd7
+## En la habitación de arriba
+@@ 50f6b56e
+Filippos es nombrado en las cuatro listas de los Doce, siempre en el quinto lugar. La última es la de los discípulos reunidos en Yəřūshālayim después de la partida de Yéshūaʿ (*Actes* 1:13).
+@@ be764d8e
+Otro [[Filippos-un-des-Sept|Filippos]] aparece más adelante en *Hechos*. Aquel es uno de los siete hombres elegidos para servir a las mesas. Los dos son fáciles de confundir.
+@@ be68a282
+## El hermano al que le quitan su mujer
+@@ ea8ac40a
+Filippos es el hermano de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], que gobierna el Gālīl. Estaba casado con [[Herodias|Hērōdias]]. Hērōdēs la tomó para sí. El relato no cuenta ni cómo ocurrió, ni lo que Filippos pensó de ello.
+@@ 417bf347
+Es [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] quien protesta. La ley de Moshèh prohíbe tomar a la **ʾishshāh** del propio hermano (*Lévitique* 20:21). Se lo dice a Hērōdēs, y lo meten en la cárcel (*Matthieu* 14:3-4). *Lucas* cuenta el mismo asunto, sin dar el nombre del hermano (*Luc* 3:19).
+@@ eca6ba5e
+## ¿Uno o dos Filippos?
+@@ cda7fcc3
+*Lucas* cita también a un [[Filippos-tetrarque-de-l-Itouraia|Filippos]], hermano de Hērōdēs, que gobierna unas regiones al oriente del Yařdén (*Luc* 3:1). ¿Es el mismo hombre? Nada lo dice en los relatos. A menudo se piensa que se trata de dos hermanos distintos.
+@@ b1da22a5
+(*Filippos* / Φίλιππος). Es un nombre griego: «que ama los caballos», de *filos*, amigo, y *hippos*, caballo.
+@@ 2cfcd7dd
+## El hermano de al lado
+@@ 0ecc4a4b
+El año quince de [[Tiberios]], el país está repartido. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] tiene el Gālīl. Su hermano Filippos es tetrarca, pequeño príncipe bajo la autoridad de Rōmē, «*del país de Itouraia y de Trakhōnitis*» (*Luc* 3:1). Esas tierras están al oriente del Yařdén, hacia el septentrión.
+@@ 99bd17c3
+Otro versículo habla de un [[Filippos-premier-mari-de-Herodias|Filippos]], hermano también él de Hērōdēs: Hērōdēs le quitó a Hērōdias, su **ʾishshāh** (*Matthieu* 14:3). El texto no dice si es este o un segundo hermano con el mismo nombre.
+@@ 79ff4f18
+(*Filippos* / Φίλιππος). Es un nombre griego, hecho de *filos*, el amigo, y de *hippos*, el caballo: «el que ama los caballos». Uno de los [[Filippos-l-un-des-Douze|Doce]] se llama también Filippos.
+@@ 688636c6
+## Elegido para el reparto
+@@ 30cd1f7b
+En Yəřūshālayim, eligen a siete hombres para que las viudas reciban su parte de comida. Filippos es nombrado el segundo, después de [[Stefanos]] (*Actes* 6:5).
+@@ ba14ee7a
+A Stefanos lo matan a pedradas. Ese mismo día, empiezan a perseguir a los discípulos, y estos se dispersan fuera de la ciudad.
+@@ fbd7336e
+## En Shoməřōn
+@@ 09fd99d5
+Filippos baja a Shoməřōn. La gente de esa región y la de Yəřūshālayim no se quieren. Él les anuncia, sin embargo, al Ungido, a quien todo Yisřāʾél espera. Las multitudes lo escuchan. Hombres paralizados y cojos quedan curados, y «*hubo una gran alegría en aquella ciudad*» (*Actes* 8:8).
+@@ e3ef7703
+Hombres y mujeres se hacen sumergir. Hasta [[Shimʿon-le-magicien|Shimʿōn]], un mago conocido de todos, recibe la **təvīlāh**, la inmersión, y ya no se separa de Filippos.
+@@ 98ae6f7e
+## Un carro en un camino desierto
+@@ 57fd1838
+Un **malʾākh** del Señor, un enviado, dice a Filippos que tome el camino que baja de Yəřūshālayim a ʿAzzāh. Está desierto. Un carro avanza por él. Dentro va sentado un hombre de Kūsh, un eunuco, que guarda el tesoro de la reina de su país. Lee en voz alta el libro de [[Yeshaʿyahu|Yəshaʿyāhū]].
+@@ 872d76d1
+Filippos corre hasta el carro y pregunta: «*¿Comprendes lo que lees?*» El hombre responde: «*¿Cómo podría, si nadie me guía?*» (*Actes* 8:30-31). Lo invita a subir y a sentarse a su lado.
+@@ 047a40c6
+El pasaje habla de un hombre llevado a la muerte como una oveja, sin abrir la boca. El eunuco quiere saber de quién se trata. Filippos parte de esas líneas y le anuncia a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+@@ 993919bf
+==Por el camino encuentran agua, y el hombre pregunta qué impide que lo sumerjan.== El carro se detiene. Los dos bajan al agua. Cuando vuelven a subir, la **Řūaḥ** del Señor se lleva a Filippos. El eunuco ya no lo ve y sigue su camino con alegría (*Actes* 8:39).
+@@ cba9b2a7
+## Una casa en Kaisareia
+@@ a75cdc2f
+Filippos aparece en ʾAshdōd, y luego va de ciudad en ciudad hasta Kaisareia, a orillas del mar.
+@@ eaef82a1
+Muchos años después, [[Shaʾul-de-Tarsos|Shāʾūl]] y sus compañeros se alojan en su casa. Lo llaman «*el que lleva el anuncio, uno de los Siete*» (*Actes* 21:8). Tiene cuatro hijas, no casadas, que hablan como **nəvīʾīm**: llevan la palabra de **ʾĔlohīm** (*Actes* 21:9).
+@@ 09c63c5d
+(*Filologos* / Φιλόλογος). El nombre es griego: *filos*, el que ama, y *logos*, la palabra. Significa «el que ama las palabras», y se decía de un hombre instruido.
+@@ d34041de
+## El primero de su grupo
+@@ 133cf859
+Filologos es nombrado a la cabeza de un grupo de Rōmē, con [[Ioulia]] (*Romains* 16:15). ¿Eran marido y mujer? Muchos lo han pensado. Shāʾūl los saluda juntos, sin explicar su vínculo.
+@@ 5898ea39
+Otras personas están con ellos. El versículo no dice si se reunían en su casa. Tampoco se da su oficio: solo el nombre hace pensar en los libros.
+@@ 3d1fdbd6
+Este nombre solo nos llega por el griego del Nuevo Testamento: Φιλόλογος.
+@@ 830d9c2b
+(*Flegōn* / Φλέγων). El nombre es griego y significa «el que arde», como una llama.
+@@ 61ee8931
+Flegōn viene en segundo lugar en un grupo de cinco, después de [[Asunkritos]] y antes de [[Hermes|Hermēs]] (*Romains* 16:14). Viven en Rōmē, y otros hermanos están con ellos.
+@@ a4963056
+Shāʾūl aún no ha ido nunca a esa ciudad cuando escribe: dice su deseo de venir por fin a ella (*Romains* 15:23). ¿Conoció a Flegōn en otro lugar, o solo oyó su nombre? La carta no lo precisa.
+@@ 3925b1d1
+Este nombre solo nos llega por el griego del Nuevo Testamento: Φλέγων.
+@@ 0a345608
+(*Foibē* / Φοίβη) es un nombre griego: «la brillante».
+@@ 9322743e
+## Recomendada en Rōmē
+@@ 88fa1624
+Foibē es la primera persona nombrada al final de la carta enviada a Rōmē. Shāʾūl la presenta: «*nuestra hermana*», la que sirve al **qāhāl**, la asamblea, de Kenkhreai (*Romains* 16:1). Es un puerto de Korinthos.
+@@ 60c7ba94
+Pide que la reciban y que la ayuden en todo lo que necesite. Ella misma ha protegido y sostenido a mucha gente, «*y también a mí*», dice él (*Romains* 16:2). Parte, pues, hacia Rōmē. ¿Llevó la carta en su equipaje? Es posible. El texto no lo dice.
+@@ 9a1d6c90
+Este nombre solo nos llega por el griego del Nuevo Testamento: Φοίβη.
+@@ 89528903
+(*Fortounatos* / Φορτουνᾶτος). Es un nombre latino escrito a la griega. Significa «el que tiene suerte».
+@@ 97029d82
+## El segundo de los tres
+@@ daee1460
+Primero había salido una carta de Korinthos: Shāʾūl la responde punto por punto (*1 Corinthiens* 7:1). También han venido unos hombres. Fortounatos es uno de ellos, entre [[Stefanas]] y [[Akhaikos]] (*1 Corinthiens* 16:17).
+@@ 9dede26b
+¿Trajeron esa carta? ¿Volvieron con la respuesta? Es posible, pero Shāʾūl no lo cuenta. Solo dice su alegría de verlos: por ellos, tiene un poco de Korinthos a su lado.
+@@ 8f93edea
+Este nombre solo nos llega por el griego del Nuevo Testamento: Φορτουνᾶτος.
+@@ 87820583
+(*Fugellos* / Φύγελλος). No se sabe bien qué significa este nombre. Se parece al verbo griego que significa «huir».
+@@ b3f38a33
+## Nombrado por su ausencia
+@@ b818d141
+Fugellos es un hombre de Asia, la región de Efesos. Todo lo que se sabe de él cabe en una frase: con [[Hermogenes|Hermogenēs]], se apartó de Shāʾūl prisionero (*2 Timothée* 1:15).
+@@ 94287515
+Shāʾūl no dice que haya dejado de estar unido a Yéshūaʿ. Dice: «*Se apartaron de mí.*» El versículo siguiente muestra lo contrario: Onēsiforos, en cambio, no se avergonzó de las cadenas.
+@@ 7effd1ac
+Este nombre solo nos llega por el griego del Nuevo Testamento: Φύγελλος.
+@@ 8ae130b0
+(*Gabbay* / גַּבַּי). No se sabe qué significa este nombre. Nadie más lo lleva en la Biblia.
+@@ 68b7ac3d
+## Un versículo difícil de leer
+@@ 1e0c2763
+La lista de los habitantes de Yəřūshālayim acaba de presentar a [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], de la tribu de Binyāmin. El versículo siguiente cabe en unas pocas palabras: «*Y después de él Gabbay, Sallāy, novecientos veintiocho*» (*Néhémie* 11:8). ¿Se habla de dos hombres, Gabbay y [[Sallay|Sallāy]], o de uno solo que lleva dos nombres? El hebreo no pone «y» entre los dos. El texto está quizá dañado en ese punto.
+@@ 92eb5c8e
+*GAD* — una sola sílaba.
+@@ e424bc8b
+(*Gād* / גָּד). Quizá «suerte». Cuando nace, [[Leʾah|Léʾāh]] exclama que la suerte está ahí, y lo llama Gād (*Genèse* 30:11). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], en cambio, juega con otra palabra que suena igual, *gədūd*, una banda armada: «*Gād, una banda lo ataca, y él ataca su talón*» (*Genèse* 49:19).
+@@ 93f8f677
+## El hijo de Zilpāh
+@@ 36fa7d72
+Gād es el séptimo hijo de Yaʿăqov. Nace de [[Zilpah|Zilpāh]], la sirvienta de Léʾāh. Tendrá siete hijos (*Genèse* 46:16). La Biblia no cuenta nada más de él: lo que sigue habla de sus descendientes.
+@@ 0eb8e0da
+## «¿Y ustedes se quedarán aquí?»
+@@ 8f25bdaa
+Cuando Yisřāʾél llega cerca del Yařdén, la gente de Gād y de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] tiene rebaños inmensos. Miran a su alrededor: es un país de hierba. Piden instalarse allí sin cruzar el río (*Nombres* 32:1-5).
+@@ ba9acb98
+Moshèh se enoja: «*Sus hermanos irán a la guerra, ¿y ustedes se quedarán aquí?*» (*Nombres* 32:6). Entonces prometen. Construirán cercados para los animales y ciudades para los niños, y luego pasarán armados, delante de todos los demás. «*No volveremos a nuestras casas*» hasta que cada uno tenga su parte (*Nombres* 32:18). Cumplen su palabra. Yəhōshuaʿ solo los manda de vuelta a casa cuando el país está repartido (*Josué* 22:1-4).
+@@ d195c79d
+## Un altar que da miedo
+@@ a7aaf3b6
+En el camino de vuelta, a orillas del Yařdén, levantan un altar enorme. Los demás ven en él una traición y se reúnen para hacerles la guerra (*Josué* 22:10-12). Primero envían a Pīnəḥās a preguntar.
+@@ 24d26df3
+Gād y sus vecinos responden que ellos también tuvieron miedo. Un día, los hijos de la otra orilla podrían decir a los suyos: el río nos separa, ustedes no tienen nada que ver con **YHWH**. El altar no servirá para ningún sacrificio. «*Es testigo entre nosotros y ustedes*» (*Josué* 22:28). La respuesta agrada, y la guerra no tiene lugar.
+@@ df0a91d0
+## Caras de león
+@@ b52b3d26
+Vivir en esa orilla es vivir expuesto. Moshèh compara a Gād con una leona en su guarida, que desgarra el brazo y el cráneo (*Deutéronome* 33:20).
+@@ 38ca4732
+Cuando Dāwid se esconde en el desierto, once jefes de Gād vienen a unirse a él. «*Sus caras eran caras de león*», y corrían como gacelas por las montañas (*1 Chroniques* 12:9 (12:8)). Habían cruzado el Yařdén en el primer mes, cuando se desborda (*1 Chroniques* 12:16 (12:15)).
+@@ 2faf4e29
+Más tarde, el **mèlèkh** de ʾAshshūř se lleva a Gād lejos (*1 Chroniques* 5:26). El libro de *Jeremías* muestra a la gente de ʿAmmōn instalada en sus ciudades, y pregunta: «*¿Acaso Yisřāʾél no tiene hijos? ¿No tiene heredero?*» (*Jérémie* 49:1).
+@@ af1182c6
+(*Gād* / גָּד) No se sabe con certeza qué significa este nombre. Se propone, con dudas, «el que tiene suerte». Es también el nombre de un hijo de Yaʿăqov.
+@@ 77b24e10
+## «No te quedes en la fortaleza»
+@@ 7c4d490c
+Gād es un **nāvīʾ**, un hombre que lleva la palabra de **YHWH**. Aparece cuando Dāwid no es todavía más que un fugitivo, jefe de cuatrocientos hombres en apuros. Dāwid se esconde en una fortaleza. Gād le dice que salga de ella y que vuelva al país de Yəhūdāh. Dāwid lo escucha y llega al bosque de Ḥāřèth (*1 Samuel* 22:5). El texto no cuenta de dónde viene Gād, ni cómo se conocieron los dos hombres.
+@@ ad2c6302
+## Tres desgracias a elegir
+@@ 0840fa70
+Mucho más tarde, Dāwid es **mèlèkh**, rey. Hace contar a los hombres de su pueblo, y luego se arrepiente. Por la mañana, Gād viene a verlo. Aquí lo llaman el *ḥozèh* de Dāwid, es decir, el que ve.
+@@ 84bdaeae
+==Trae tres desgracias, y Dāwid debe elegir una.== Será el hambre, tres meses de huida ante el enemigo, o tres días de peste. El hambre dura siete años en *2 Samuel* 24:13, y tres años en *1 Chroniques* 21:12. Gād espera una respuesta que llevar al que lo envía.
+@@ dd13a55c
+Dāwid se niega a caer en mano de los hombres. Prefiere la mano de **YHWH**, «*porque sus ternuras son numerosas*» (*2 Samuel* 24:14). Viene la peste, y mueren setenta mil hombres.
+@@ 7d108e50
+## La era donde se trilla el trigo
+@@ 4d5feec7
+El **malʾākh**, el enviado que hiere, extiende ya la mano hacia Yəřūshālayim. **YHWH** lo detiene cerca de una era, un suelo donde se trilla el trigo. Pertenece a un hombre del pueblo de Yəvūs, llamado ʾĂřawnāh en un libro y ʾOřnān en el otro.
+@@ a58bab8c
+Gād vuelve ese mismo día: Dāwid debe subir allí y construir un altar para **YHWH**. Dāwid sube, compra la era y construye el altar. La peste se detiene (*2 Samuel* 24:18-25).
+@@ dd78e524
+## Lo que dejó
+@@ 4553bd30
+*1 Chroniques* 29:29 dice dónde leer la historia de Dāwid. El versículo cita las palabras de Shəmūʾél, las de Nāthān y las de «Gād, el *ḥozèh*». Ya no tenemos ningún libro que lleve su nombre.
+@@ 30b79289
+Otra huella queda en la música. Cuando el **mèlèkh** Yəḥizqiyyāhū vuelve a poner en su sitio a los Ləwiyyim, con sus címbalos, sus arpas y sus liras, sigue una orden antigua. Esa orden venía de Dāwid, de Gād y de Nāthān (*2 Chroniques* 29:25).
+@@ f3db508d
+(*Gaddī* / גַּדִּי). El nombre significa «mi suerte».
+@@ df508a1e
+## Dos tribus en un versículo
+@@ 3185c2dc
+Para cada explorador, la lista dice simplemente: «*por la tribu de…*». Para Gaddī, lo hace en dos veces: «*por la tribu de Yōséf, por la tribu de Mənashshèh*» (*Nombres* 13:11). [[Menashsheh-fils-de-Yosef|Mənashshèh]] era, en efecto, uno de los dos hijos de [[Yosef-fils-de-Yaʿaqov|Yōséf]].
+@@ a6eea8c7
+El otro hijo, ʾÈfřayim, tiene también su tribu y su enviado, nombrado tres versículos más arriba. Gaddī hace el viaje con él. A la vuelta, no dan la misma opinión: el hombre de ʾÈfřayim, Yəhōshuaʿ, quiere entrar en el país.
+@@ 05beb08a
+(*Gaddīʾél* / גַּדִּיאֵל). El nombre significa «**ʾÉl** es mi suerte».
+@@ 8d79a74f
+## Un racimo llevado entre dos
+@@ 99fe08c8
+Gaddīʾél parte a ver Kənaʿan por la tribu de [[Zevulun|Zəvūlun]] (*Nombres* 13:10). Es la estación de las primeras uvas.
+@@ 8991d265
+En un valle cercano a Ḥèvřōn, los enviados cortan una rama con un solo racimo. ==La llevan entre dos, colgada de una vara.== Toman también granadas e higos (*Nombres* 13:23). El lugar conservará el nombre de valle de ʾÈshkōl, «el racimo». El texto no dice cuáles de los doce sostenían la vara.
+@@ 41b4c500
+(*Gādī* / גָּדִי). El nombre viene de *gad*, la suerte. Se parece también al nombre de la gente de la tribu de Gād. El texto no dice si este hombre formaba parte de ella.
+@@ 3405d2f5
+## El padre de un hombre violento
+@@ 24508055
+Gādī es el padre de [[Menaḥem-fils-de-Gadi|Mənaḥém]]. Este sale de Tiřtsāh, entra en Shoməřōn, mata al **mèlèkh** [[Shallum-fils-de-Yavesh|Shallūm]] y se instala en su lugar (*2 Rois* 15:14). Reina diez años (*2 Rois* 15:17).
+@@ 8619e18d
+El reinado empieza con una matanza, en una ciudad que se había negado a abrirle sus puertas. A Gādī, en cambio, solo se lo nombra. No se sabe si vivía todavía cuando su hijo tomó el poder. Tiřtsāh era quizá la ciudad de la familia.
+@@ 87224107
+(*Gaios* / Γάϊος) es un nombre latino, Gaius, escrito a la griega. No se sabe qué significa.
+@@ e0958a7d
+## El viajero de Derbē
+@@ 8ed07b74
+Derbē es una pequeña ciudad de Lukaonia, tierra adentro. Shāʾūl enseñó allí e hizo allí muchos discípulos (*Actes* 14:21). Gaios viene de allí. Es uno de los siete hombres que acompañan a Shāʾūl hacia Yəřūshālayim (*Actes* 20:4). El texto lo nombra justo antes de [[Timoteos|Timotheos]], que es de la misma región.
+@@ 336f42a4
+Los siete parten antes y esperan en Trōas, un puerto de la costa (*Actes* 20:5). Después de eso, no se lee nada más de este Gaios. [[Gaios-de-Makedonia|Aquel]] a quien la multitud agarró en Efesos venía de Makedonia.
+@@ 56e1e64c
+(*Gaios* / Γάϊος) es un nombre latino, Gaius, escrito a la griega. Era muy corriente. No se sabe qué significa.
+@@ 1002f1ad
+## Atrapado en lugar de Shāʾūl
+@@ e785c6da
+Los orfebres de Efesos han enfurecido a la ciudad. La multitud se lanza hacia el teatro y arrastra a dos hombres al pasar: Gaios y [[Aristarkhos]], unos macedonios, compañeros de viaje de [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 19:29). Shāʾūl quiere ir allí. Los discípulos lo retienen. La mayoría de los reunidos ni siquiera saben por qué están allí (*Actes* 19:32).
+@@ 8373b028
+[[Gaios-de-Derbe|Otro Gaios]] acompaña a Shāʾūl un poco más adelante, pero es de Derbē, en otro país.
+@@ 3aafdcef
+(*Gaios* / Γάϊος). Es un nombre latino muy corriente, escrito a la griega. No se sabe qué significa.
+@@ fae37536
+## Una casa abierta a todos
+@@ 5f76277b
+Shāʾūl se aloja en casa de un tal Gaios cuando escribe a los de Rōmē: «*Los saluda Gaios, que me hospeda a mí y a todo el* **qāhāl**» (*Romains* 16:23). El **qāhāl** es la asamblea. Su casa debía de ser grande, si todos podían ser recibidos en ella.
+@@ bb33e1e8
+En Korinthos, Shāʾūl sumergió con su propia mano a un Gaios, al mismo tiempo que a [[Krispos]] (*1 Corinthiens* 1:14). Es probablemente el mismo hombre, pero ninguno de los dos versículos lo dice. Aparecen todavía otros Gaios: un [[Gaios-de-Makedonia|compañero de camino]] atrapado en el motín de Efesos, y un [[Gaios-de-Derbe|hombre de Derbē]].
+@@ 3d00c9bd
+## Abre su puerta
+@@ 36f0b5b0
+Un hombre que solo firma «*el anciano*» escribe una breve carta «*a Gaios el amado, a quien amo en verdad*» (*3 Jean* 1:1). Le desea que esté bien.
+@@ c4a3d095
+Unos hermanos han pasado por casa de Gaios. Él los recibió, aunque para él eran extraños, y ellos lo contaron después ante la asamblea. El anciano le pide que continúe y que los ayude para el resto del viaje (*3 Jean* 1:5-6). Nada permite saber si es uno de los otros Gaios, como [[Gaios-hôte-de-Shaʾul|el que alojaba a Shāʾūl]].
+@@ 390ab26d
+(*Gālāl* / גָּלָל). No se sabe qué significa este nombre.
+@@ 848c74bb
+## Un antepasado seguro
+@@ 42b47ceb
+Las dos listas de habitantes de Yəřūshālayim, después de la vuelta de Bāvèl, nombran a un mismo Léwī con nombres un poco distintos. *1 Chroniques* 9:16 dice ʿOvadyāh, hijo de Shəmaʿyāh. *Néhémie* 11:17 dice ʿAvdāʾ, hijo de Shammūaʿ. Pero después coinciden palabra por palabra: «*hijo de Gālāl, hijo de Yədūthūn*». Gālāl es, pues, el primer nombre de ese linaje que las dos listas escriben igual. Es hijo de [[Yedutun-pere-de-Galal|Yədūthūn]], cuyo nombre es el de una familia de músicos.
+@@ 4422282a
+## Dos Gālāl en dos versículos
+@@ 721107a7
+Este Gālāl es un Léwī instalado en Yəřūshālayim después de la vuelta de Bāvèl. Se lo cita entre [[Ḥeresh|Ḥèřèsh]] y Mattanyāh, sin padre y sin función (*1 Chroniques* 9:15). En el versículo siguiente aparece otro [[Galal-fils-de-Yedutun|Gālāl]]: aquel es hijo de Yədūthūn, y se lo nombra como antepasado. Ningún otro hombre lleva este nombre en la Biblia, y los dos quedan así casi vecinos en la página.
+@@ 64b1444e
+(*Gālīl* / גָּלִיל), que el español llama Galilea. De *gālal* (גָּלַל) — ==rodar, hacer girar==. Un *gālīl* es lo que gira o da la vuelta: un anillo, un cilindro, ==un círculo==, y luego un distrito. El texto hebreo dice cinco veces de seis ==*ha-Gālīl*, con el artículo== — no un nombre propio al principio, sino «el círculo», «el distrito». Y una vez, la sexta, dice de qué está hecho ese círculo: *gəlīl ha-gōyim* — ==el círculo de los **gōyim**== (*Ésaïe* 8:23 (9:1)).
+@@ b02d82e0
+Es ==el país alto del septentrión==. Se extiende entre el lago de *Kinnèřèth* al oriente y la costa al occidente, desde el pie del [[Levanon|Ləvānōn]] hasta la llanura de Yizřəʿèʾl al mediodía. Colinas, fuentes, y un lago rico en peces más abajo.
+@@ 40767ad2
+En la Biblia hebrea, es ==una marca==, una tierra de frontera que se da y que se pierde:
+@@ b7a9df5f
+- *Josué* 20:7 coloca allí una ciudad de refugio, Qèdèsh «en Gālīl, en la montaña de Naftālī»;
+@@ 06d02ef6
+- [[Shelomoh|Shəlomoh]] cede veinte de sus ciudades a Ḥīřām de [[Tsoř]], que viene a verlas y no le gustan (*1 Rois* 9:11-13);
+@@ 0a7ba484
+- el **mèlèkh** de [[ʾAssur|ʾAshshūř]] la toma entera y deporta a sus habitantes (*2 Rois* 15:29).
+@@ def914c2
+### La luz sobre el círculo de los gōyim
+@@ 97ed9d40
+Un solo versículo hace de este distrito otra cosa que una frontera, y es de [[Yeshaʿyahu|Yəshaʿyāhū]]. Después de las deportaciones, dice de esa tierra humillada: ==«el pueblo que caminaba en las tinieblas ha visto una gran luz»== (*Ésaïe* 8:23 – 9:1 (9:1-2)). *Matthieu* 4:13-16 cita ese versículo cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] deja [[Natsrat|Nātsəřath]] para vivir en [[Kefar-Naḥum|Kəfař-Naḥūm]], ==a orillas del lago, en la tierra de Zəvūlun y de Naftālī==. El propio relato dice que se instala allí para que se cumpla ese versículo.
+@@ e211c37f
+El Gālīl se convierte entonces en ==el país de las Bəsōřōth==. Allí es donde [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crece, llama a unos pescadores en la orilla, y hace la mayor parte de lo que ellas cuentan. En [[Yerushalayim|Yəřūshālayim]] se sabe, y se dice sin benevolencia. Cuando [[Naqdīmōn]] pide que lo escuchen antes de juzgarlo, le responden: «examina, y ve: ==del Gālīl no se levanta ningún **nāvīʾ**==» (*Jean* 7:52).
+@@ 3cbaf7b1
+Sus ciudades en las Bəsōřōth: [[Natsrat|Nātsəřath]], [[Qanah-de-Galil|Qānāh]], [[Kefar-Naḥum|Kəfař-Naḥūm]], [[Beit-Tsaida|Béth-Tsaydāʾ]], [[Migdāl]].
+@@ 76e0095d
+Lo que lo bordea: el [[Levanon|Ləvānōn]] al septentrión, el [[Yařdén]] que sale de su lago, el [[Kařmèl]] al occidente.
+@@ 049e9ffc
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre del país aparece allí seis veces: *Josué* 20:7 y 21:32, *1 Rois* 9:11, *2 Rois* 15:29, *Ésaïe* 8:23 y *1 Chroniques* 6:61 (6:76).
+@@ c8e0ce4a
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada גָּלִיל: el cilindro, el circuito, el distrito. La raíz es *gālal*, rodar.
+@@ c366ac47
+- [Josefo, *La guerra de los judíos*, libro III, capítulo 3](https://en.wikisource.org/wiki/The_War_of_the_Jews/Book_III), hacia el año 75. Conoce dos Galileas, la alta y la baja, y da sus límites: Ptolemaida y el Carmelo al occidente, Samaria y Escitópolis al mediodía, el Yařdén al oriente, el país de Tiro al septentrión.
+@@ e8746677
+- [«Galilee», *Encyclopaedia Judaica*](https://www.encyclopedia.com/places/asia/israeli-political-geography/galilee), para la historia del país, y para la toma por el rey de ʾAshshūř en 732 antes de nuestra era.
+@@ 6cf41f3d
+- ==El texto griego== de la edición SBLGNT, 2010: *Galilaia* aparece allí 61 veces, 58 de ellas en los Evangelios.
+@@ a922c52c
+(*Galliōn* / Γαλλίων). Es un nombre latino, *Gallio*, escrito a la griega. No se sabe qué significa.
+@@ f5afbd8e
+## Un juicio que no tiene lugar
+@@ 05245de1
+Galliōn gobierna Akhaia, el mediodía de Grecia, en nombre de Rōmē. En Korinthos, unos Yəhūdīm llevan a [[Shaʾul-de-Tarsos|Shāʾūl]] ante su tribunal. Dicen que empuja a la gente a servir a **ʾĔlohīm** de una manera contraria a la *tōřāh* (*Actes* 18:12-13).
+@@ 62d0f331
+Shāʾūl va a abrir la boca, pero Galliōn habla antes que él. Si se tratara de un crimen, escucharía. Pero son disputas de palabras, de nombres, y de la *tōřāh* de ustedes: «*Yo no quiero ser juez de eso*» (*Actes* 18:15). Y los echa.
+@@ 7a43a195
+## Golpes ante el tribunal
+@@ f4dc5c92
+Entonces todos agarran a [[Sostenes|Sōsthenēs]], el jefe de la sinagoga, y lo golpean ante el tribunal. ==Galliōn los deja hacer== (*Actes* 18:17). El texto no dice con claridad quién golpea, ni por qué le tocó a él.
+@@ 10d80c4d
+Este nombre solo nos llega por el griego del Nuevo Testamento: Γαλλίων.
+@@ 1727e8a0
+(*Gamlīʾél* / גַּמְלִיאֵל). El nombre significa «recompensa de **ʾÉl**».
+@@ 6b193418
+## La tribu más pequeña
+@@ b8cbe902
+Gamlīʾél es el jefe de [[Menashsheh-fils-de-Yosef|Mənashshèh]], una de las dos tribus salidas de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Nombres* 1:10). Cuando se cuenta a los hombres del campamento, la suya queda la última en número: 32 200. En el recuento siguiente, al final de los años de desierto, tendrá 52 700 (*Nombres* 26:34).
+@@ 6da0551a
+## Una pequeña copa de oro
+@@ f1f72193
+El octavo día de las ofrendas es su turno (*Nombres* 7:54). Pone delante del altar vajilla de plata llena de harina y de aceite. Añade una copa de oro de diez siclos, llena de incienso (*Nombres* 7:56).
+@@ 7c1d983b
+## Su lugar en la marcha
+@@ 746004f8
+Mənashshèh acampa al occidente, al lado de ʾÈfřayim, la tribu hermana (*Nombres* 2:20). En camino, Gamlīʾél sigue, pues, a [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]], el jefe de ʾÈfřayim (*Nombres* 10:23). Después de esa partida, la Biblia no habla más de él.
+@@ 8d9af94e
+(*Gamlīʾél* / גַּמְלִיאֵל | *Gamaliēl* / Γαμαλιήλ). El texto griego escribe este nombre hebreo a la griega. Significa «recompensa de **ʾÉl**». [[Gamliʾel-fils-de-Pedah-Tsur|Otro Gamlīʾél]] vive en tiempos del desierto.
+@@ 3ca0f2b9
+## «Déjenlos»
+@@ aecdff6a
+Los enviados de Yéshūaʿ comparecen ante el gran consejo de Yəřūshālayim. Los jueces están furiosos y quieren matarlos. Gamlīʾél se levanta. Es un fariseo, un maestro de la *tōřāh*, respetado por todo el pueblo. Hace salir a los acusados un momento (*Actes* 5:34).
+@@ 1203167b
+Recuerda a dos hombres que habían arrastrado multitudes, y que luego murieron, y su gente se dispersó. Si este asunto viene de los hombres, dice, caerá por sí solo. «*Si viene de **ʾĔlohīm**, ustedes no podrán derribarlos*» (*Actes* 5:39). El consejo lo escucha: los hace golpear, y luego los suelta.
+@@ 6113667f
+## A sus pies
+@@ 9113e946
+Más tarde, Shāʾūl dice que fue criado en Yəřūshālayim e instruido «*a los pies de Gamlīʾél*» (*Actes* 22:3). El alumno estaba sentado en el suelo, delante del maestro.
+@@ 2aa3d20c
+El Nuevo Testamento está en griego y solo escribe este nombre así: Γαμαλιήλ. El hebreo que se da aquí es el nombre que está detrás.
+@@ 6f260d14
+(*Gāmūl* / גָּמוּל) significa «destetado». Es el niño que ya no mama. ʾAvřāhām da un gran banquete el día en que Yitsḥāq es destetado (*Genèse* 21:8).
+@@ afcec4ef
+## El turno vigésimo segundo
+@@ f04ccfa7
+Gāmūl es **kohén**, un hombre que sirve en el altar. En el sorteo le toca el turno vigésimo segundo, detrás de [[Yakhin-kohen-du-vingt-et-unieme-tour|Yākhīn]] (*1 Chroniques* 24:17). Solo dos familias pasan después de la suya. Es el único hombre de la Biblia que se llama así. En esa larga lista de hombres graves, su nombre hace pensar en un niño pequeño.
+@@ 8acaf759
+(*Gāřév* / גָּרֵב). El nombre se parece a una palabra hebrea que designa una enfermedad de la piel. El vínculo no es seguro.
+@@ 0f824506
+## Dos hombres del mismo clan
+@@ fdb8b725
+Gāřév es uno de los Treinta, lo más escogido de los combatientes de Dāwid. Es Yithřī, como [[ʿIraʾ-le-Yitri|ʿĪřāʾ]], nombrado justo antes que él (*2 Samuel* 23:38). Los Yithřī son una de las familias de Qiřyath Yəʿāřīm (*1 Chroniques* 2:53). Es la ciudad donde el arca de **YHWH** había quedado antes de que Dāwid fuera a buscarla.
+@@ b2ace172
+Una colina cercana a Yəřūshālayim se llama también Gāřév (*Jérémie* 31:39). Ningún versículo la relaciona con este hombre.
+@@ cb66cbe9
+*GATH she-ma-NIM* — el acento va en las sílabas en mayúsculas.
+@@ 5cad56cf
+(*Gath-Shəmānīm*), que el español llama Getsemaní. La lectura más corriente, y la ONT la retiene sin darla por segura: *gath* (גַּת) — ==el lagar== — y *shəmānīm* (שְׁמָנִים), ==los aceites==. ==El lagar de aceite.==
+@@ ee1f0099
+## El lagar
+@@ 28c495df
+El hebreo conoce el *gath* como ==un lugar donde se pisa==: sus cinco empleos hablan de la cuba de uvas. Es en un *gath* donde [[Gidʿōn]] trilla su trigo a escondidas (*Juges* 6:11), y es el *gath* que *Ésaïe* 63:2-3 hace pisar a uno solo, «*y de los pueblos, nadie estaba conmigo*». Es la segunda palabra, *shəmānīm*, la que hace de él un lagar de aceitunas. La aceituna se aplasta primero con el mazo o bajo una muela; luego se apila la pasta, se la carga con una gruesa viga, y el aceite corre.
+@@ 3edf69d5
+Una finca ==en el monte de los Olivos==, al oriente de [[Yerushalayim|Yəřūshālayim]], al otro lado del torrente del Qidřōn. *Mateo* y *Marcos* dicen *khōrion*, una tierra, una finca; *Juan* dice *kēpos*, un jardín, y añade que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se reunía allí a menudo con los suyos (*Jean* 18:1-2).
+@@ d587c2be
+Es de noche, después de la comida de Pèsaḥ. Lleva a tres de ellos un poco más lejos — [[Kéfāʾ]], y los dos hijos de Zavday, [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] —, y les dice: «*mi* **nèfèsh** *está abrumada hasta la muerte; quédense aquí, y velen.*» Se adelanta, cae a tierra, y ora para que, si es posible, la hora pase lejos de él. Vuelve: duermen. Tres veces. Luego llega una tropa con espadas y palos, y el que lo entrega está con ella (*Marc* 14:32-46).
+@@ 2f378364
+==Las Bəsōřōth no comentan el nombre del lugar.== *Mateo* y *Marcos* lo dan, *Lucas* dice solamente «el monte de los Olivos», *Juan* «un jardín».
+@@ a2087d31
+## El mismo camino, mil años antes
+@@ 955eca8d
+El *Segundo libro de Samuel* cuenta de un rey que ==ya hizo ese trayecto==. Expulsado de su ciudad por su propio hijo, [[Dāwid]] cruza el torrente del Qidřōn, y luego sube la cuesta de los Olivos ==llorando, con la cabeza cubierta, descalzo== (*2 Samuel* 15:23-30).
+@@ c1fb3dc5
+Las Bəsōřōth no lo recuerdan. El camino, en cambio, es el mismo.
+@@ 2f54fea0
+La ciudad de enfrente: [[Yerushalayim|Yəřūshālayim]]. La aldea en la otra ladera del mismo monte: [[Beit-Anyah|Béth-ʿAnyāh]].
+@@ 76976cf4
+El rey que pasó por allí antes que él: [[Dāwid]], huyendo de [[ʾAvshālōm]].
+@@ 0b7640ac
+- ==El texto griego== de la *Bəřīth Ḥădāshāh*, leído en [la edición de la SBL](https://sblgnt.com/), 2010, y en el texto bizantino de Robinson y Pierpont. El nombre aparece allí dos veces, en *Matthieu* 26:36 y en *Marc* 14:32; el final varía, *Gethsēmani* en una, *Gethsēmanē* en el otro.
+@@ 03e83d8d
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *Gath*, el lagar, aparece allí cinco veces, siempre para la viña o en una cuba de vino: *Juges* 6:11, *Ésaïe* 63:2, *Joël* 4:13 (3:13), *Lamentations* 1:15, *Néhémie* 13:15.
+@@ 767e7de5
+- [«Gethsemani», *Catholic Encyclopedia*](https://www.newadvent.org/cathen/06540a.htm), 1909: *gath*, el lagar, y *shèmèn*, el aceite.
+@@ 15170a6b
+- [«Gethsemane», Wikipedia en inglés](https://en.wikipedia.org/wiki/Gethsemane): en 1956, Virgilio Corbo excavó la gruta de Getsemaní y encontró en ella una instalación donde se hacía aceite de oliva a finales del Segundo Templo. El emplazamiento exacto del jardín sigue siendo desconocido.
+@@ a26a03b4
+- [«Oil», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/O/oil.html), 1915, para el trabajo del lagar.
+@@ cd2b27cb
+El nombre solo nos llega por el griego de las *Bəsōřōth*, Γεθσημανί. Sus dos palabras son hebreas y están atestiguadas cada una por separado, pero ==el nombre compuesto no está escrito en ningún libro de la Biblia hebrea==: dar su forma con puntos sería reconstruirla.
+@@ 13037857
+*GATH* — una sola sílaba.
+@@ 07fb873d
+(*Gath* / גַּת) — Gat en nuestras Biblias. La palabra es un nombre común antes de ser un lugar: ==el lagar==, la cuba de piedra donde se pisa la uva. La ciudad se llama *el Lagar*. Es la misma palabra que vive en [[Gat-Shemanim|Gath-Shəmānīm]], el lagar de aceite.
+@@ c0701c7a
+Es una de las cinco ciudades de los [[Pelishtim|Pəlishtīm]], con [[ʿAzzāh]], [[ʾAshdōd]], ʾAshqəlōn y [[ʿÈqřōn]] (*1 Samuel* 6:17). Se la sitúa al borde de la llanura, allí donde empiezan las colinas de [[Yehudah|Yəhūdāh]]: ==una ciudad de frontera==, y el relato se sirve de ella como tal.
+@@ b6625651
+Cuando los Pəlishtīm capturan el arca, la hacen pasar de ciudad en ciudad. En Gath, «*la mano de **YHWH** estuvo sobre la ciudad*»: un pánico muy grande, y tumores, desde el más pequeño hasta el más grande (*1 Samuel* 5:8-9). La mandan más lejos.
+@@ 1b6c237d
+[[Golyat|Golyāth]] es de Gath (*1 Samuel* 17:4).
+@@ 4ee095b3
+Y es a Gath adonde huye [[Dāwid]] cuando [[Shaʾul-fils-de-Qish|Shāʾūl]] lo acosa — con la espada de Golyāth en la mano (*1 Samuel* 21:10-11 (21:9-10)). Los servidores del **mèlèkh** ʾĀkhīsh lo reconocen: ¿no es aquel a quien cantan? Tiene miedo. Se hace el loco: araña las hojas de la puerta, deja correr su saliva por la barba. ʾĀkhīsh dice: «*¿Acaso me faltan locos?*» (*1 Samuel* 21:13-16 (21:12-15)).
+@@ 2a56f3ad
+Más tarde, vuelve allí con seiscientos hombres, y ʾĀkhīsh le da Tsīqəlag (*1 Samuel* 27:2-6). ==El fugitivo de Yisřāʾél vive en casa del **mèlèkh** de la ciudad de Golyāth.==
+@@ 65d07bdb
+Cuando [[ʾAvshālōm]] se rebela y Dāwid huye de [[Yerushalayim|Yəřūshālayim]], seiscientos hombres venidos de Gath pasan delante de él. Su jefe, ʾIttay, se niega a volverse: «*Allí donde esté mi señor el **mèlèkh**, para la muerte o para la vida, allí estará tu servidor*» (*2 Samuel* 15:18-21). Un hombre de Gath dice al **mèlèkh** de Yisřāʾél lo que [[Rut|Řūth]] la Mōʾăviyyāh había dicho a [[Naʿomi|Noʿŏmī]] (*Ruth* 1:16-17).
+@@ 7e66dd49
+Otro hombre llamado «el Gitti», ʿOvéd-ʾĔdōm, guarda el arca tres meses en su casa, y **YHWH** lo dota, a él y a toda su casa (*2 Samuel* 6:10-11). El arca había sembrado el pánico en Gath; en casa de un Gitti, es una fuente de vida. El texto no dice si es de esta Gath o de otra: Gath-Řimmōn, ciudad de los *ləwiyyīm*, lleva también la palabra (*Josué* 21:24-25).
+@@ aa59bb4d
+La ciudad entra en una frase que se volvió proverbio. Cuando Shāʾūl y [[Yehonatan|Yəhōnāthān]] caen, Dāwid canta: «*No lo anuncien en Gath*» — *ʾal taggīdū və-Gath* (*2 Samuel* 1:20). [[Mīkhāh]] retoma la frase dándole la vuelta: *bə-Gath ʾal taggīdū* (*Michée* 1:10). ==El nombre de la ciudad suena en el verbo==: la *g* y la *t* de *Gath* vuelven en *taggīdū*. Lo que sigue muestra que es a propósito, porque en [[Mīkhāh]] varias ciudades reciben una palabra que se les parece: *Béth Ləʿafřāh* se revuelca en el polvo, *ʿāfāř* (1:10), y *ʾAkhzīv* se convierte en *ʾakhzāv*, lo que engaña (1:14).
+@@ b9795960
+## El fin de la ciudad
+@@ e36d11c8
+El libro de los Reyes lo cuenta en media frase: Ḥăzāʾél, **mèlèkh** de [[ʾĂřām]], subió, «*combatió contra Gath y la tomó*» (*2 Rois* 12:18 (12:17)). El suelo dice más. En Tell es-Safi, donde hoy se reconoce a Gath, las excavaciones encontraron una ciudad incendiada, muertos bajo las casas, y un largo foso cavado todo alrededor por los que la sitiaban. Todo ello data de alrededor de 830 antes de nuestra era, en tiempos de Ḥăzāʾél.
+@@ 0209e36f
+Más tarde todavía, [[ʿUzziyyāhū]] derriba la muralla de Gath (*2 Chroniques* 26:6), y ʿĀmōs invita a bajar a «*Gath de los Pəlishtīm*» para compararla con Yisřāʾél (*Amos* 6:2), junto con [[Kalnéh]].
+@@ 7678af1d
+Las cinco ciudades: [[ʿAzzāh]], [[ʾAshdōd]], [[ʿÈqřōn]], y Gath con ʾAshqəlōn. El que sale de ella: [[Golyat|Golyāth]]. El que se refugia en ella: [[Dāwid]]. La misma palabra: [[Gat-Shemanim|Gath-Shəmānīm]].
+@@ 08cf4367
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 33 veces, doce de ellas en el primer libro de Samuel.
+@@ cd380846
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada גַּת: el lagar, y luego la ciudad. En 1906, su emplazamiento exacto era todavía desconocido.
+@@ 6fe27aec
+- [Aren Maeir, en *In Search for Aram and Israel*](https://lisa.biu.ac.il/sites/lisa/files/shared/maeir_arameans_in_the_levant_in_sergi_et_al_in_search_of_aram_and_israel_ora_2016.pdf), Mohr Siebeck, 2016: la ciudad destruida y el foso de asedio, atribuidos a Hazael, hacia 830. Él mismo señala que David Ussishkin discute que ese foso sea una obra de asedio.
+@@ 612a6f73
+- [Nathan Steinmeyer, *The Destruction of Philistine Gath*](https://www.biblicalarchaeology.org/daily/the-destruction-of-philistine-gath/), *Bible History Daily*, 2021: el incendio, los restos humanos, y la identificación con Tell es-Safi.
+@@ 11fe4f09
+- [Rashi sobre *Michée* 1:10](https://www.sefaria.org/Rashi_on_Micah.1.10), comentarista del siglo XI: el lamento está compuesto según el nombre de cada ciudad. Lo muestra con las ciudades que siguen a Gath, no con la propia Gath.
+@@ 006204e5
+## A orillas del ʾŪlāy
+@@ 47b2cd65
+Dāniyyéʾl acaba de ver una visión, y no la comprende. Está a orillas del ʾŪlāy, un curso de agua del país de ʿÉlām. Delante de él se alza alguien que tiene *como el aspecto de un hombre fuerte* (*kə-mařʾéh gāvèř* / כְּמַרְאֵה גָבֶר). Luego sube una voz entre las orillas: «==Gavřīʾél==, *haz comprender a este la visión*» (Daniel 8:15-16).
+@@ 94a79c46
+Es la primera vez que aparece este nombre. Y el texto ya juega con él: ha dicho *gāvèř* justo antes de decir *Gavřīʾél*.
+@@ 1dd2c6b8
+## Lo que dice el nombre
+@@ ce046d46
+Gavřīʾél (*Gavřīʾél* / גַּבְרִיאֵל) une dos palabras. La primera es de la familia de *gāvař* (גָּבַר), imponerse, prevalecer: la de la **gəvūřāh**, del **gibbōř** y del **gèvèř**, el hombre en cuanto es fuerte. La segunda es **ʾÉl**.
+@@ 279c8dc3
+El vínculo entre las dos no está escrito, y los estudiosos lo entienden de dos maneras. Unos leen *el hombre de* **ʾÉl**: es el sentido que hace oír el juego de palabras de Daniel. Otros leen *la fuerza de* **ʾÉl**. El texto no decide.
+@@ f4b27ffe
+En las dos lecturas, el nombre mira hacia otro lugar que su portador. Es también el caso de sus dos compañeros: [[Mikhaʾel|Mīkhāʾél]], «¿quién es como **ʾÉl**?», y [[Rafaʾel|Řāfāʾél]], «**ʾÉl** sana». ==Los tres nombres terminan en **ʾÉl**.==
+@@ ce8e516d
+«Gabriel» es la forma que pasó por el griego, *Gabriēl*: el griego conserva en ella una *b*, allí donde el hebreo escribe una *bet* sin su punto, que se lee *v*.
+@@ a45d1e5c
+## Lo que viene a hacer
+@@ fb4b07bb
+En Daniel tiene una sola tarea, y vuelve con el mismo verbo: ==hacer comprender==. La voz le dice *hāvén*, «haz comprender» (8:16). Él se lo dice a su vez a Dāniyyéʾl: «*comprende, hijo de hombre*» (8:17). Y cuando vuelve: «*he salido ahora para darte la inteligencia de la* **bīnāh**» (9:22).
+@@ 553ed331
+Lo que explica es cada vez un tiempo que se acaba: el *tiempo del fin* en el capítulo 8, las setenta semanas en el capítulo 9. Dāniyyéʾl no lo llama **malʾākh**. Dice «*el hombre Gavřīʾél*» (9:21).
+@@ e59dc449
+Lucas lo nombra dos veces. En el Templo, él mismo se presenta a Zəkhařyāh: «*Soy Gavřīʾél, el que está de pie delante de* **ʾĔlohīm**» (Luc 1:19). Luego es enviado a Nazaret, a casa de Miřyām (Luc 1:26). También allí viene a decir a alguien que se abre un tiempo.
+@@ 941889ee
+Fuera de estos libros, 1 Henoc lo cuenta entre los santos que velan. Tiene allí a su cargo el jardín y los **kəřuvīm**, y es enviado contra los hijos de los **ʿīřīn** (20:7; 10:9).
+@@ 9739097f
+## Un cargo más que una persona
+@@ 4281f70b
+Cuando lees [[ʾAvraham|ʾAvřāhām]], hay un hombre detrás del nombre: tuvo miedo, rio, envejeció. De Gavřīʾél, ninguno de estos textos cuenta nada parecido. Está ahí cuando lo envían, habla, y el relato no lo sigue después.
+@@ 95e2413c
+Los antiguos lectores judíos lo dijeron de los **malʾākhīm**: «*no tenemos nombre fijo; nuestros nombres cambian, todo sigue el servicio para el que nos envían*». Es Rashi quien hace hablar así a aquel a quien Yaʿăqov interroga (Genèse 32:30 (32:29)). Su **shém** sería, pues, ==el nombre de un cargo==. Un **nāvīʾ** lleva también un **dāvāř**, pero tiene una vida entre dos palabras, y su **bāsāř** envejece. Del **malʾākh**, el texto solo muestra la misión.
+@@ 63b63f01
+Otro relato va en ese sentido. Mānōaḥ pregunta su nombre al **malʾākh** de **YHWH**, y oye que le responde: «*¿Por qué preguntas mi* **shém**? *Es* pèlīʾ», fuera de lo que se puede captar (Juges 13:17-18). Aquel se guarda su nombre. Gavřīʾél, en cambio, lleva el mismo en Daniel y en Lucas; dice el suyo, y ==ese nombre habla de **ʾÉl**==.
+@@ 422b9944
+- ==El texto hebreo== del códice de Leningrado. El nombre aparece allí dos veces, en Daniel 8:16 y 9:21. En el griego de la *Bəřīth Ḥădāshāh* (edición SBL), aparece también dos veces, en Luc 1:19 y 1:26.
+@@ 74cff06a
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada *Gavřīʾél*. De ahí viene «el hombre de **ʾÉl**».
+@@ 6ec817a6
+- Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, en la misma entrada. De ahí viene «fuerza divina».
+@@ 35449d71
+- [R. H. Charles, *The Book of Enoch*, capítulo 20](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_20) y [capítulo 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). Es la traducción leída aquí para el cargo de Gavřīʾél en 1 Henoc.
+@@ 65470085
+- [Rashi, *Comentario del Génesis*, 32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30), siglo XI, para los nombres que cambian con el servicio. [*Bəřéʾshīth Rabbāh*, 78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4), una colección rabínica más antigua, ya lo decía, citando Juges 13:18.
+@@ ec878cdd
+(*Gāzéz* / גָּזֵז). El nombre viene del verbo *gāzaz*, esquilar. Es el que corta la lana de las ovejas.
+@@ f5bc9830
+## El tío
+@@ 07508503
+Gāzéz es el último de los tres hijos que [[ʿEfah-concubine-de-Kalev|ʿÉfāh]] da a [[Kalev-fils-de-Ḥetsron|Kālév]] (*1 Chroniques* 2:46). Su hermano [[Ḥaran|Ḥāřān]] pone a su propio hijo el mismo nombre.
+@@ 7f4f45d2
+El tío y el sobrino van, pues, seguidos en un solo versículo. El país de Kālév era un país de rebaños: es cerca de allí donde Nāvāl esquilaba sus tres mil ovejas (*1 Samuel* 25:2). El texto no dice si los dos hombres tenían ese oficio.
+@@ 97049525
+(*Gāzéz* / גָּזֵז). El nombre viene del verbo *gāzaz*, esquilar la lana.
+@@ 3b5f702d
+## El sobrino
+@@ 9f9aa4b5
+«*Y Ḥāřān engendró a Gāzéz*» (*1 Chroniques* 2:46). La frase viene justo después de la lista de los tres hijos de ʿÉfāh, donde figura ya un [[Gazez-fils-de-Kalev|Gāzéz]].
+@@ 7f660300
+Por eso algunos lectores han pensado en una repetición: un solo Gāzéz, dado una vez como hermano de [[Ḥaran|Ḥāřān]] y otra vez como su hijo. Tal como está escrito, el versículo habla de dos hombres. Dar a un niño el nombre de un pariente no tenía nada de extraño.
+@@ 6815689d
+(*Gazzām* / גַּזָּם) se parece a *gāzām*, el nombre de una langosta que devora las plantas (*Joël* 1:4). No se sabe si el nombre viene de ahí.
+@@ 9a8a03f0
+## Una familia del templo
+@@ 9ee280d1
+Los hijos de Gazzām sirven en el templo. Vuelven de Bāvèl con las otras familias de servidores, justo después de los hijos de [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]] (*Esdras* 2:48; *Néhémie* 7:51). Otros nombres de la misma lista hacen pensar en animales: Ḥăgāvāh y Ḥāgāv significan «langosta». A Gazzām no se lo nombra en ningún otro lugar.
+@@ a4e10ee2
+(*Gaʿal* / גַּעַל). No se sabe qué significa este nombre. Se parece al verbo *gāʿal*, rechazar con asco.
+@@ 349f7f1b
+## Una fiesta y palabras al viento
+@@ dfd6d547
+Gaʿal llega a Shəkhèm con sus hermanos. La ciudad está enojada con su **mèlèkh**, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], que no vive allí. La gente se fía del recién llegado.
+@@ 63ff4d31
+Es el tiempo de la vendimia. Se pisa la uva, se hace fiesta en la casa del dios de la ciudad, se come, se bebe y se maldice a ʾĂvīmèlèkh. Gaʿal habla más alto que los demás: «*¿Quién es ʾĂvīmèlèkh, y quién es Shəkhèm, para que lo sirvamos?*» (*Juges* 9:28). Si ese pueblo fuera suyo, echaría a ese **mèlèkh**.
+@@ a94e958c
+[[Zevul|Zəvul]], el gobernador de la ciudad, lo oye todo. En secreto, avisa a su señor.
+@@ 4f7456bb
+## La sombra de las montañas
+@@ b93e60c3
+Por la mañana, Gaʿal está a la puerta de la ciudad, con Zəvul a su lado. Ve moverse algo: «*Hay gente que baja de lo alto de las montañas*». Zəvul responde: «*Es la sombra de las montañas lo que tomas por hombres*» (*Juges* 9:36). Gaʿal vuelve a mirar. Sí que son hombres, y otra tropa llega por el camino del gran árbol.
+@@ 2dfcf882
+==Zəvul deja caer entonces la máscara: «*¿Dónde está, pues, tu boca, tú que decías: Quién es ʾĂvīmèlèkh?*»== El pueblo que despreciabas, ahí lo tienes; sal y combate (*Juges* 9:38).
+@@ 39b0ee66
+## Expulsado
+@@ ecc19674
+Gaʿal sale y pelea. Tiene que huir, y muchos caen hasta la puerta de la ciudad. Zəvul lo expulsa de Shəkhèm con sus hermanos (*Juges* 9:41). No se vuelve a oír hablar de él. La ciudad, en cambio, es destruida poco después por ʾĂvīmèlèkh.
+@@ 1bcd4054
+(*Gaʿtām* / גַּעְתָּם). No se sabe qué significa este nombre.
+@@ 35857423
+## Un nieto de ʿÉsāw
+@@ e3b21dbc
+Gaʿtām es el cuarto de los cinco hijos de [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] nombrados juntos (*Genèse* 36:11). Su abuela es [[ʿAdah-fille-d-ʾElon|ʿĀdāh]], la mujer de ʿÉsāw venida del pueblo de Ḥéth.
+@@ 315ff404
+A la lista se añade un medio hermano: [[ʿAmaleq|ʿĂmāléq]], el hijo de una concubina (*Genèse* 36:12).
+@@ 66a01151
+## Un jefe en el país de ʾĔdōm
+@@ 7e2c069a
+Gaʿtām llega a ser jefe, como los demás. Su nombre viene entre el de [[Qoraḥ-fils-d-ʾElifaz|Qořaḥ]] y el de ʿĂmāléq (*Genèse* 36:16). Un jefe, en esta lista, conduce a un grupo de familias en la montaña.
+@@ 91b8fab7
+ʿĂmāléq dejará su nombre a todo un pueblo, y [[Teman|Témān]] a una región. Gaʿtām, en cambio, solo vuelve una vez, en la copia de la lista (*1 Chroniques* 1:36).
+@@ 11253aa2
+(*Gaḥam* / גַּחַם). No se sabe qué significa este nombre. Algunos han buscado en él la palabra «llama», sin certeza.
+@@ 01fe9ef0
+## Hijo de la segunda mujer
+@@ 8d7491ba
+[[Naḥor-fils-de-Teraḥ|Nāḥōř]] tiene ocho hijos de [[Milkah|Milkāh]]. Tiene también cuatro hijos de [[Reʾumah|Řəʾūmāh]], su concubina, es decir, una mujer de rango inferior en la casa. Gaḥam es el segundo de esos cuatro (*Genèse* 22:24). No se lo nombra en ningún otro lugar.
+@@ 659467be
+(*Gaḥař* / גַּחַר): no se sabe qué significa este nombre.
+@@ 7e06dfe6
+## Entre Giddél y Řəʾāyāh
+@@ 7177d22a
+Gaḥař es el antepasado de una familia de servidores del templo, vuelta de Bāvèl. Su nombre sigue al de [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] y precede al de [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh]] (*Esdras* 2:47; *Néhémie* 7:49-50). Esas familias tendrán más tarde su barrio en Yəřūshālayim, en la colina del ʿOfèl, frente a la Puerta de las Aguas (*Néhémie* 3:26). De Gaḥař, nadie ha escrito nada más.
+@@ 26ac646e
+(*Gədalyāh* / גְּדַלְיָה). El nombre significa «Yāh es grande». *Yāh* es una forma corta de **YHWH**.
+@@ 1339d1c1
+Gədalyāh es el abuelo de [[Tsefanyah|Tsəfanyāh]]. Se lo nombra una sola vez, en la primera línea del libro, entre su hijo [[Kushi-fils-de-Gedalyah|Kūshī]] y su padre ʾĂmařyāh (*Sophonie* 1:1).
+@@ fc0e830c
+Tsəfanyāh habla bajo Yoʾshiyyāhū. Su abuelo vivió, pues, probablemente bajo el largo reinado de Mənashshèh, dos reyes antes. Es un cálculo: el texto no da para él ni fecha, ni ciudad, ni oficio.
+@@ 6e8a3689
+(*Gədalyāh* / גְּדַלְיָה) significa «Yāh es grande». Yāh es una forma corta de **YHWH**.
+@@ 61cee624
+## El cuarto de la casa
+@@ 196ed612
+Gədalyāh es un **kohén** de tiempos de ʿÈzřāʾ, en la familia de [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]]. Se casó con una mujer extranjera. La investigación encuentra a cuatro hombres en esa casa, y a él se lo nombra el último, después de [[Yariv-kohen-de-la-famille-de-Yeshuaʿ|Yāřīv]] (*Esdras* 10:18).
+@@ 0ad2f40c
+Prometen despedir a sus mujeres y dan un carnero de su rebaño. Otro Gədalyāh, mucho más conocido, había gobernado el país justo después de la caída de Yəřūshālayim, y fue asesinado (*2 Rois* 25:22-25).
+@@ 0b29a2df
+(*Gədalyāhū* / גְּדַלְיָהוּ). El nombre significa «Yāh es grande». *Yāhū*, al final, es una forma de **YHWH**.
+@@ 5dbe84b1
+## Gobernar lo que queda
+@@ 26c19f71
+Yəřūshālayim está quemada, el **mèlèkh** está prisionero, mucha gente ha partido hacia Bāvèl. Quedan pobres, campesinos, pequeñas tropas escondidas en el campo. [[Nevukhadnettsar|Nəvūkhadnètstsař]] les da un responsable: Gədalyāhū (*2 Rois* 25:22).
+@@ cfbecad6
+Se instala en Mitspāh. [[Yirmeyahu|Yiřməyāhū]], el **nāvīʾ**, viene a vivir junto a él. Su padre [[ʾAḥiqam|ʾĂḥīqām]] había salvado en otro tiempo la vida de Yiřməyāhū (*Jérémie* 26:24).
+@@ 712e694d
+## Un verano de cosechas
+@@ ed9ca10a
+Los jefes de las tropas vienen a verlo con sus hombres. Gədalyāhū les hace un juramento: «*Habiten el país, sirvan al **mèlèkh** de Bāvèl, y todo les irá bien*» (*Jérémie* 40:9). Él hablará con la gente de Bāvèl. Ellos solo tienen que cosechar.
+@@ ed302a62
+La noticia pasa las fronteras. Gente de Yəhūdāh refugiada en Mōʾāv, entre los hijos de ʿAmmōn y en ʾĔdōm vuelve a casa. «*Cosecharon vino y frutos de verano en muy gran cantidad*» (*Jérémie* 40:12).
+@@ 82cf99fa
+## Se niega a creer
+@@ 18930b33
+[[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]], uno de los jefes, viene a avisarle. El **mèlèkh** de los hijos de ʿAmmōn ha enviado a [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] para matarlo. Gədalyāhū no le cree.
+@@ d80e42f1
+Yōḥānān vuelve a hablarle en secreto. Que lo deje actuar: matará a Yishmāʿéʾl, y nadie lo sabrá. Si no, todos los que se han reunido serán dispersados. Gədalyāhū responde: «*No hagas eso, porque dices una mentira sobre Yishmāʿéʾl*» (*Jérémie* 40:16).
+@@ dc005098
+## La comida de Mitspāh
+@@ 1cb64176
+En el séptimo mes, Yishmāʿéʾl llega con diez hombres. Es de la familia real. Comen juntos, en casa de Gədalyāhū. ==Durante esa comida, los invitados se levantan y hieren a espada a su anfitrión== (*Jérémie* 41:1-2). Matan también a la gente de Yəhūdāh y a los soldados de Bāvèl que están con él.
+@@ acaf8c99
+Al día siguiente, nadie sabe nada todavía. Pasan ochenta peregrinos, con ofrendas. Yishmāʿéʾl va hacia ellos llorando: «*Vengan a casa de Gədalyāhū, hijo de ʾĂḥīqām*» (*Jérémie* 41:6). Degüella a la mayoría y arroja los cuerpos a una cisterna.
+@@ c4c981e5
+## El país se vacía
+@@ 38409e3b
+Yōḥānān recupera a los prisioneros que Yishmāʿéʾl se llevaba, pero el asesino escapa. Los que quedan tienen miedo: Bāvèl va a vengar a su gobernador. Parten hacia Mitsřayim y se llevan a Yiřməyāhū con ellos (*Jérémie* 43:5-7). Yōḥānān había avisado a Gədalyāhū, y ocurrió como él lo había dicho.
+@@ fd60c5f6
+(*Gədalyāhū* / גְּדַלְיָהוּ) significa «Yāhū es grande». *Yāhū* es una forma corta de **YHWH**.
+@@ 987ead1f
+## Quiere la muerte del nāvīʾ
+@@ b5a1fe02
+Yiřməyāhū repite a la multitud que la ciudad será tomada, y que solo vivirán los que se rindan. Cuatro hombres lo oyen. Gədalyāhū, hijo de [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], es el segundo (*Jérémie* 38:1).
+@@ 51589c40
+Van a ver al **mèlèkh** a pedir su muerte, y luego arrojan a Yiřməyāhū a una cisterna. No hay que confundir a este hombre con otro Gədalyāhū, aquel a quien Bāvèl nombrará gobernador y en cuya casa irá a vivir Yiřməyāhū.
+@@ 01622b74
+## El segundo turno
+@@ 5615e7c2
+Su padre [[Yedutun|Yədūthūn]] toca la lira para dar gracias y para alabar a **YHWH**. Seis hijos tocan bajo su dirección, y a Gədalyāhū se lo nombra el primero (*1 Chroniques* 25:3). Cuando se echa a suertes el orden de los cantores, sale el segundo, justo después de [[Yosef-fils-d-ʾAsaf|Yōséf]], de la familia de ʾĀsāf. El texto precisa: «*él, sus hermanos y sus hijos, doce*» (*1 Chroniques* 25:9). Es la primera vez que aparece ese número. Será el mismo para todos los grupos siguientes.
+@@ bc3856fc
+(*Gədōř* / גְּדוֹר). El nombre viene de una palabra que significa «muro», «cerca».
+@@ 6cbbe253
+## También el nombre de una ciudad
+@@ a1ce0763
+Una ciudad de Yəhūdāh se llama Gədōř, en la montaña (*Josué* 15:58). Un hombre de Givʿōn lleva el mismo nombre. Es hijo de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] y del fundador de Givʿōn, nombrado después de [[Nadav-fils-de-Maʿakhah|Nādāv]] (*1 Chroniques* 8:31 y 9:37). Nada une al hombre y a la ciudad. En tiempos de Dāwid, un tal Yəřoḥām de Gədōř tendrá dos hijos entre sus combatientes (*1 Chroniques* 12:8 (12:7)).
+@@ 698c3625
+(*Gəmallī* / גְּמַלִּי). No se sabe con certeza qué significa este nombre. Se parece a *gāmāl*, el camello.
+@@ 171c49eb
+## En el versículo doce
+@@ 642095cf
+Gəmallī es de la tribu de Dān. La Biblia lo nombra una sola vez, en el momento en que Moshèh elige a doce hombres para explorar Kənaʿan. Su hijo [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél]] es uno de ellos (*Nombres* 13:12).
+@@ bfea0bc6
+Dān es entonces la tribu más numerosa después de la de Yəhūdāh. Ser el padre del hombre que envía es pertenecer a una de sus familias importantes: cada uno de los doce debía ser un jefe (*Nombres* 13:2).
+@@ 9c555fb4
+(*Gəmařyāh* / גְּמַרְיָה) significa «Yāh ha llevado a término». *Yāh* es una forma corta de **YHWH**.
+@@ e94b748d
+## Dos enviados a Bāvèl
+@@ ab0af52e
+Gəmařyāh viaja con [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]. Su **mèlèkh**, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], los envía ante Nəvūkhadnètstsař. Llevan al mismo tiempo una carta de [[Yirmeyahu|Yiřməyāhū]] a los exiliados (*Jérémie* 29:3). Dice que el exilio durará setenta años, y que hay que instalarse.
+@@ d596a754
+Su padre se llama Ḥilqiyyāh. Era el nombre del **kohén gādōl**, el primero de los **kohănīm**, que había encontrado el libro en la casa de **YHWH** unos treinta años antes. Es también el nombre del padre de Yiřməyāhū. El texto no dice de qué Ḥilqiyyāh se trata.
+@@ 5f80072a
+(*Gəmařyāhū* / גְּמַרְיָהוּ) significa «Yāhū ha llevado a término». *Yāhū* es una forma corta de **YHWH**.
+@@ 29db3b7b
+## Se lee en su sala
+@@ f4e125df
+Gəmařyāhū es hijo del escriba [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]. Tiene una sala en el patio de arriba, a la entrada de la Puerta Nueva de la casa de **YHWH**.
+@@ 3ee2a29f
+Un día de ayuno, la multitud ha venido de todas las ciudades de Yəhūdāh. [[Barukh|Bāřūkh]] se instala en esa sala y lee en voz alta el rollo de las palabras de [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 36:10). Gəmařyāhū no está allí: está en sesión en el palacio con los otros **sāřīm**, los altos responsables.
+@@ e6eab069
+## Su hijo corre al palacio
+@@ 378b484d
+[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], el hijo de Gəmařyāhū, lo ha oído todo. Baja al palacio y repite a su padre y a los demás lo que se acaba de leer. Hacen venir a Bāřūkh, escuchan a su vez, y se miran, asustados.
+@@ 30095bcb
+## No lo quemes
+@@ cdcf193a
+El rollo llega ante el **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]], sentado cerca de un brasero. A medida que se lee, las columnas son cortadas y arrojadas al fuego. Gəmařyāhū le suplica que se detenga, con otros dos (*Jérémie* 36:25). El **mèlèkh** no escucha, y todo el rollo acaba allí.

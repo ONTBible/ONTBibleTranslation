@@ -1,0 +1,51 @@
+# Mīkhāʾél, hijo de Baʿăséyāh
+
+## Pronunciación
+
+*mi-kha-ʾEL* — el acento va en *ʾEL*.
+
+- *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
+- *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
+
+## El shém
+
+(*Mīkhāʾél* / מִיכָאֵל) es una pregunta: «¿Quién es como **ʾÉl**?», es decir, como Dios.
+
+## El bisabuelo del cantor
+
+Once personas llevan este nombre en la Biblia. Este es de la tribu de Léwī. Su padre es [[Baʿaseyah|Baʿăséyāh]], su hijo [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1 Crónicas* 6:25 (6:40)).
+
+Tres generaciones después de él nace ʾĀsāf, a quien Dāwid encarga cantar ante el arca. Es por ʾĀsāf por lo que se conservó el nombre de Mīkhāʾél: el libro quería decir de quién descendía el cantor.
+
+## Ver también
+
+Su casa: [[Baʿaseyah|Baʿăséyāh]], su padre.
+
+Su hijo: [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]].
+
+## El mismo nombre
+
+Otras diez personas lo llevan.
+
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, jefe de mil de Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, hijo de ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, hijo de Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, hijo de Yizřaḥyāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, hijo de Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, hijo de Yəshīshay]]
+- [[Mikhaʾel|Mīkhāʾél, el malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, padre de Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, padre de Zəvadyāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, padre de ʿOmřī]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מִיכָאֵל.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · מִיכָאֵל
+
+Varias personas llevan este nombre; el número 4317 es el de todas ellas.

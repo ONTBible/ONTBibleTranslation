@@ -124,6 +124,12 @@ def verifier(lang,p):
         if k not in src: e.append((k,'clé inconnue'))
     return e
 LIVRE_SEUL=re.compile(r'\*((?:[1-3] )?(?:'+'|'.join(LIVRES)+r'))\*')
+def livres_seuls(l,lang):
+    """Titres de livres cités sans numéro de chapitre."""
+    def t(m):
+        try: return '*'+livre(m[1],lang)+'*'
+        except KeyError: return m[0]
+    return LIVRE_SEUL.sub(t,l)
 def finir_en(l):
     """Ponctuation anglaise, et titres de livres cités sans numéro."""
     if '](http' not in l or True:
@@ -163,7 +169,7 @@ def batir(lang,out,cles):
                 x=TS[k]
             x=re.sub(r'(\[\[[^\]|]+\|)([^\]]+)(\]\])',lambda m:m[1]+traduit_nom(m[2],TD,m[1][2:-1])+m[3],x)
             x=x if g=='syll' else REF.sub(lambda m:ref(m[0],lang),x)
-            r.append(finir_en(x) if lang=='en' else x)
+            r.append(finir_en(x) if lang=='en' else livres_seuls(x,lang))
         if ok: open(out+'/'+f+'.md','w').write('\n'.join(r)); n+=1
         else: manque+=1
     print(lang,n,'fiches bâties,',manque,'incomplètes')

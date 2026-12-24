@@ -1,0 +1,59 @@
+# Yəhōyākhīn
+
+## Pronunciación
+
+*ye-ho-ya-KHIN* — el acento va en *KHIN*.
+
+- *ye*: una *e* brevísima, casi comida. La *y*, suave, como la *i* de «bien».
+- *h*: un soplo de verdad, como en el inglés *house*. No es muda.
+- *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
+- *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
+
+## El shém
+
+(*Yəhōyākhīn* / יְהוֹיָכִין). El nombre significa «**YHWH** establece, hace sólido». También lo llaman Yəkhonyāh, o Konyāhū. Son los mismos elementos, en otro orden.
+
+## Sale de la ciudad
+
+Yəhōyākhīn tiene dieciocho años cuando su padre [[Yehoyaqim|Yəhōyāqīm]] muere y él se convierte en **mèlèkh** (*2 Reyes* 24:8). *2 Crónicas* 36:9 escribe «ocho años». Los dos libros están de acuerdo en lo que sigue: reina tres meses.
+
+El ejército de Bāvèl rodea Yəřūshālayim, y [[Nevukhadnettsar|Nəvūkhadnètstsař]] llega en persona. Yəhōyākhīn sale y se rinde, con su madre, sus servidores y sus **sāřīm**, los hombres que tienen un cargo (*2 Reyes* 24:12).
+
+Esa vez la ciudad no es quemada. Pero el vencedor toma los tesoros del templo y del palacio. Se lleva a Bāvèl al joven **mèlèkh**, a los soldados y a los artesanos. Solo se quedan los pobres.
+
+## El anillo arrancado
+
+[[Yirmeyahu|Yiřməyāhū]], el **nāvīʾ**, había anunciado ese final. Un rey lleva en la mano un anillo grabado que le sirve de firma. **YHWH** declara: aunque Konyāhū fuera «*un sello en mi mano derecha*», te arrancaría de ahí (*Jeremías* 22:24). Morirá en una tierra donde no nació.
+
+En Yəřūshālayim, algunos todavía esperan. Un hombre llamado Ḥănanyāh promete su vuelta antes de dos años (*Jeremías* 28:3-4). Yiřməyāhū dice que es falso. Yəhōyākhīn no vuelve.
+
+## Los años se cuentan a partir de él
+
+La gente de Yəhūdāh llevada a Bāvèl toma su partida como punto de referencia. Yəḥèzqéʾl fecha su primera visión en «*el quinto año del exilio del **mèlèkh** Yōyākhīn*» (*Ezequiel* 1:2). En *Ester* 2:6, todavía se recuerda a los que partieron con él.
+
+## La puerta se abre
+
+Treinta y siete años después de su partida, un nuevo **mèlèkh** reina en Bāvèl: [[ʾEwil-Merodakh|ʾĔwīl Məřodakh]]. Saca a Yəhōyākhīn de la prisión y le habla con bondad (*2 Reyes* 25:27-28).
+
+==El hombre que entró en prisión a los dieciocho años tiene cincuenta y cinco.== Se quita su ropa de prisionero. Come cada día a la mesa del rey, hasta su muerte. El libro de los *Reyes* se detiene en esa comida.
+
+## Su descendencia
+
+Su hijo [[Sheʾaltiʾel|Shəʾaltīʾél]] nació en esa familia en el exilio (*1 Crónicas* 3:17). Más tarde, Zəřubbāvèl, hijo de Shəʾaltīʾél, gobierna Yəhūdāh a la vuelta. **YHWH** le dice: «*Haré de ti como un sello*» (*Ageo* 2:23). Es la misma palabra que se había dicho contra Yəhōyākhīn.
+
+El Evangelio de *Mateo* nombra a Yəkhonyāh entre los antepasados de Yéshūaʿ (*Mateo* 1:11-12).
+
+## Ver también
+
+Sus padres: [[Yehoyaqim|Yəhōyāqīm]], su padre, y [[Neḥushtaʾ|Nəḥushtāʾ]], su madre.
+
+Sus hijos: [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh]] y [[Sheʾaltiʾel|Shəʾaltīʾél]].
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí 22 veces.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יְהוֹיָכִין.
+
+## Source
+
+3078 · יְהוֹיָכִין

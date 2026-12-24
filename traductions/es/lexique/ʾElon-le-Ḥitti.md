@@ -1,0 +1,42 @@
+# ʾÉlon, el Ḥittī
+
+## Pronunciación
+
+*ʾe-LON* — el acento va en *LON*.
+
+- *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
+- *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
+
+## El shém
+
+(*ʾÉlon* / אֵילֹן). El nombre designa un árbol grande, quizá un roble.
+
+## ¿El padre de qué hija?
+
+ʾÉlon es un Ḥittī, un hombre de Kənaʿan. Una de sus hijas se casa con [[ʾEdom|ʿÉsāw]]. Pero la Biblia le da a ella dos nombres.
+
+Primero es Bāsəmath, «*hija de ʾÉlon el Ḥittī*» (*Génesis* 26:34). Diez capítulos más adelante, la hija de ʾÉlon se llama [[ʿAdah-fille-d-ʾElon|ʿĀdāh]], y Bāsəmath es una hija de Yishmāʿéʾl (*Génesis* 36:2-3). ¿Es una sola mujer con dos nombres, o son dos hermanas? El texto no lo explica.
+
+## Ver también
+
+Su hija: [[ʿAdah-fille-d-ʾElon|ʿĀdāh]].
+
+## El mismo nombre
+
+Otras dos personas lo llevan.
+
+- [[ʾElon-fils-de-Zevulun|ʾÉlōn, hijo de Zəvūlun]]
+- [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn, que juzga a Yisřāʾél]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí dos veces.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֵילֹן.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 356.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · אֵילֹן
+
+Varias personas llevan este nombre; el número 356 es el de todas ellas.

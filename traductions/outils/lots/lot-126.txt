@@ -1,0 +1,1149 @@
+@@@ fiche : Yitshar
+@@ ce501abf
+(*Yitshāř* / יִצְהָר). En hébreu, le même mot veut dire « huile fraîche », celle qui sort des olives de l'année. On la nomme souvent avec le blé et le vin nouveau (*Deutéronome* 7:13).
+@@ ee02de9f
+## Le père de Qořaḥ
+@@ 21f838c9
+Yitshāř est le deuxième des quatre fils de [[Qehat|Qəhāth]]. Il est donc l'oncle de Moshèh et d'ʾAhăřon. L'*Exode* lui donne trois fils (*Exode* 6:21).
+@@ 761e14c9
+L'aîné, [[Qoraḥ|Qořaḥ]], est resté célèbre. Au désert, il se dresse contre ses deux cousins avec 250 hommes : pourquoi seraient-ils au-dessus des autres ? La terre s'ouvre et l'avale. Le récit commence en le présentant avec toute sa lignée : « *Qořaḥ, fils de Yitshāř, fils de Qəhāth, fils de Léwī* » (*Nombres* 16:1). De Yitshāř lui-même, il ne raconte rien.
+@@ cabe71cc
+## Un nom à la place d'un autre
+@@ 739d10a5
+Une liste des *Chroniques* pose une question. Là où l'on attend Yitshāř, entre Qəhāth et Qořaḥ, elle écrit ʿAmmīnādāv (*1 Chroniques* 6:7 (6:22)). Était-ce un second nom de Yitshāř ? Une erreur de copie ? Le texte ne le dit pas.
+@@ ce5e3a9c
+Quelques lignes plus loin, le même chapitre remet bien Yitshāř à sa place. Il remonte la lignée d'un chanteur du temps de Dāwid, Hémān, petit-fils de Shəmūʾél. ==Le grand Shəmūʾél descend donc de Yitshāř, par Qořaḥ== (*1 Chroniques* 6:18-23 (6:33-38)).
+@@ c4500a6d
+## Ses descendants au temps de Dāwid
+@@ 3a2b40c3
+Quand Dāwid organise le service de la maison de **YHWH**, la famille de Yitshāř a pour chef [[Shelomit-fils-de-Yitshar|Shəlomīth]] (*1 Chroniques* 23:18).
+@@ 282daf77
+D'autres travaillent au-dehors. [[Kenanyahu|Kənanyāhū]] et ses fils sont envoyés dans le pays comme responsables et comme **shofətīm** : ils écoutent les gens qui se disputent, et ils décident (*1 Chroniques* 26:29).
+@@@ fiche : Yitsḥar
+@@ e26dc298
+(*Yitsḥař* / יִצְחַר). Le nom vient peut-être d'un mot qui dit la blancheur, l'éclat.
+@@ 0d353135
+## Un nom qui s'écrit et se lit autrement
+@@ ce0dc8d4
+Dans ce verset, les copistes ont gardé deux formes. Les lettres écrites donnent Yitsḥař. La tradition de lecture, elle, dit « *et Tsoḥař* » (*1 Chroniques* 4:7). La différence tient à un petit trait au début du mot. Tsoḥař est un nom connu : un fils de Shimʿōn le porte (*Genèse* 46:10).
+@@ 4c4fb3db
+Quel que soit son nom exact, il est le deuxième fils de [[Ḥelʾah|Ḥèlʾāh]] et de [[ʾAshḥur|ʾAshḥūř]], dans la tribu de Yəhūdāh.
+@@@ fiche : Yivneyah
+@@ 8ed37340
+(*Yivnəyāh* / יִבְנְיָה). Le nom veut dire « Yāh bâtit ». *Yāh* est une forme courte de **YHWH**.
+@@ 06d30dac
+## Un nom qui convient au moment
+@@ 1a596976
+Yivnəyāh habite Yəřūshālayim après le retour de Bāvèl. C'est le temps où l'on relève les murs et les maisons. Le hasard veut que son nom parle de bâtir. Il est chef de famille dans la tribu de Binyāmin, et son père est [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām]] (*1 Chroniques* 9:8).
+@@ 855c3904
+À la fin du même verset, un nom presque pareil, [[Yivniyyah|Yivniyyāh]], est celui d'un ancêtre d'une autre famille.
+@@@ fiche : Yivniyyah
+@@ 56616af9
+(*Yivniyyāh* / יִבְנִיָּה). Le nom veut dire « Yāh bâtit ». *Yāh* est une forme courte de **YHWH**.
+@@ 1fffce92
+## Le bout de la chaîne
+@@ 8064f482
+Un habitant de Yəřūshālayim, [[Meshullam-fils-de-Shefatyah|Məshullām]], est présenté avec trois ancêtres : son père [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], son grand-père [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], et Yivniyyāh, son arrière-grand-père (*1 Chroniques* 9:8). Celui-ci a sans doute vécu avant le retour, peut-être à Bāvèl. Le texte ne le précise pas. Il le nomme pour montrer que la famille est bien de Binyāmin.
+@@@ fiche : Yivsam
+@@ e0401d94
+(*Yivsām* / יִבְשָׂם). Le nom vient peut-être de *bosèm*, le parfum tiré des plantes.
+@@ d421e4d2
+## Dans la tribu de Yissākhāř
+@@ 7315f0e7
+Yivsām est le cinquième des six fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], qui était lui-même le premier fils de Yissākhāř. Tous les six sont des chefs de famille, et leurs gens sont des **gibbōřīm**, de solides combattants. Au temps de [[Dawid|Dāwid]], on en compte 22 600 pour la seule famille de Tōlāʿ (*1 Chroniques* 7:2). Le nom de Yivsām ne se lit que là.
+@@@ fiche : Yivḥar
+@@ 2358abdd
+(*Yivḥāř* / יִבְחָר). Le nom veut dire « il choisit ». Celui qui choisit est sans doute **ʾÉl**, ou **YHWH**.
+@@ 8dd26b11
+## Après les fils de Bath-Shèvaʿ
+@@ 542eeff3
+Une fois à Yəřūshālayim, [[Dawid|Dāwid]] prend encore des femmes et des concubines (*2 Samuel* 5:13). Ses nouveaux fils sont rangés dans une liste. Les quatre premiers sont ceux de [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Yivḥāř vient aussitôt après, dans les trois listes que nous avons.
+@@ a82c10bf
+Le nom de sa mère n'est pas donné. Lui-même ne paraît nulle part ailleurs, et l'on ne sait pas s'il a eu des enfants.
+@@@ fiche : Yizliʾah
+@@ 3388755c
+(*Yizlīʾāh* / יִזְלִיאָה). On ne sait pas ce que ce nom veut dire.
+@@ 28be9c8e
+Dans cette liste, beaucoup de noms servent plusieurs fois. Celui-ci ne sert qu'une fois. Yizlīʾāh est le sixième des fils d'[[ʾElpaʿal|ʾÈlpaʿal]] nommés à la suite, juste avant le dernier, [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] (*1 Chroniques* 8:18). Il est de la tribu de Binyāmin. Si l'on suit la liste, une de ses grands-mères est [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], la femme que Shaḥăřayim avait renvoyée.
+@@@ fiche : Yizraḥyah-chef-des-chanteurs
+@@ 497c2320
+(*Yizřaḥyāh* / יִזְרַחְיָה) veut dire « Yāh brillera ». Le verbe *zāřaḥ* se dit du soleil qui se lève. *Yāh* est une forme courte de **YHWH**.
+@@ 5d6968d1
+## Celui qui dirige les voix
+@@ fe599e6f
+Les trompettes sont en place. Alors « *les chanteurs se firent entendre, et Yizřaḥyāh, le responsable* » (*Néhémie* 12:42). Ces chanteurs venaient de villages bâtis autour de Yəřūshālayim (*Néhémie* 12:29). Il fallait quelqu'un pour les conduire, et c'est lui.
+@@ e44c3123
+Ce qu'il dirige s'entend au-delà des murs qu'on vient de fêter : la joie de la ville porte très loin (*Néhémie* 12:43). Yizřaḥyāh n'est nommé que ce jour-là.
+@@@ fiche : Yizraḥyah-fils-de-ʿUzzi
+@@ 218bb50a
+(*Yizřaḥyāh* / יִזְרַחְיָה). Le nom veut dire « Yāh se lèvera » ou « Yāh brillera », avec le verbe qui sert pour le lever du soleil. Yāh est une forme courte de **YHWH**.
+@@ 1bb3c400
+## Le seul fils nommé de ʿUzzī
+@@ 0cffc7da
+Le verset commence par « *les fils de ʿUzzī* », au pluriel, et ne donne qu'un nom : Yizřaḥyāh (*1 Chroniques* 7:3). C'est par lui que la famille continue. Il a quatre fils, et le texte parle de cinq chefs. Yizřaḥyāh est sans doute le cinquième, compté avec ses enfants. Ils sont de la tribu de Yissākhāř.
+@@@ fiche : Yizreʿeʾl-de-ʿEtam
+@@ d1715c5d
+(*Yizřəʿèʾl* / יִזְרְעֶאל). Le nom veut dire « **ʾÉl** sème ». **ʾÉl** est le nom de Dieu au singulier.
+@@ 97ef0ef6
+## Le nom d'une ville et de deux hommes
+@@ cb3f23ec
+Deux villes s'appellent aussi Yizřəʿèʾl. L'une est au septentrion. L'autre est dans les montagnes de Yəhūdāh (*Josué* 15:56), la tribu de cet homme.
+@@ 1535457c
+Il est le premier des trois frères liés à la ville de ʿÉtām (*1 Chroniques* 4:3). L'autre homme de ce nom est [[Yizreʿeʾl-fils-de-Hosheaʿ|un fils]] du **nāvīʾ** Hōshéaʿ. **YHWH** lui-même choisit ce nom pour l'enfant (*Osée* 1:4). Ici, personne n'explique le choix.
+@@@ fiche : Yizreʿeʾl-fils-de-Hosheaʿ
+@@ 94ad77a5
+(*Yizřəʿèʾl* / יִזְרְעֶאל). Le nom veut dire « ʾÉl sème ». C'est aussi celui d'une ville et de sa vallée.
+@@ 34a5c595
+## Un nom taché de sang, puis de blé
+@@ d5468e82
+[[Hosheaʿ|Hōshéaʿ]] a un premier fils, et **YHWH** choisit son nom. À Yizřəʿèʾl, le chef de guerre [[Yehuʾ|Yéhūʾ]] avait tué toute la maison du **mèlèkh** ʾAḥʾāv (*2 Rois* 10:11). Ce sang sera réclamé à ses descendants, qui règnent encore (*Osée* 1:4). L'enfant porte le nom du lieu.
+@@ 4a486354
+Plus loin, le même nom retrouve son sens de semailles. La terre répondra au blé, au vin et à l'huile, « *et eux répondront à Yizřəʿèʾl* ». Puis **YHWH** promet : « *Je la sèmerai pour moi dans le pays* » (*Osée* 2:24-25, soit 2:22-23 dans les Bibles françaises).
+@@@ fiche : Yizziyyah
+@@ e838f052
+(*Yizziyyāh* / יִזִּיָּה) veut dire « que **YHWH** asperge » : qu'il jette l'eau en gouttes, comme on arrose de la main.
+@@ 1d12d60c
+## Seul à porter ce nom
+@@ c02ce1d8
+Yizziyyāh appartient à la famille de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], une des familles rentrées de Bāvèl. Il a épousé une femme d'un autre peuple. ʿÈzřāʾ, un **kohén** venu lui aussi de Bāvèl, fait chercher tous les hommes dans ce cas. L'enquête dure trois mois (*Esdras* 10:16-17). Le livre donne ensuite les noms, famille par famille. Yizziyyāh est le deuxième des sept hommes de Pařʿosh (*Esdras* 10:25). Son nom ne se lit nulle part ailleurs dans la Bible.
+@@@ fiche : Yogli
+@@ 1867f1cd
+(*Yoglī* / יׇגְלִי). Le nom veut dire peut-être « emmené au loin », comme un exilé.
+@@ 7b95a183
+## Un nom de père
+@@ 50aabcd6
+Yoglī est de la tribu de Dān. On le connaît par une seule phrase, celle qui désigne son fils : « *pour la tribu des fils de Dān, un chef : [[Buqqi-fils-de-Yogli|Buqqī]], fils de Yoglī* » (*Nombres* 34:22).
+@@ f564e23b
+Ce fils doit prendre part au partage de Kənaʿan. Dans une telle liste, le nom du père sert à savoir de quel homme on parle : un autre [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] vit dans la famille des **kohănīm**.
+@@@ fiche : Yohday
+@@ 712ef019
+(*Yohday* / יָהְדָּי). On ne sait pas ce que ce nom veut dire.
+@@ a3b6534c
+## Homme ou femme ?
+@@ 884c1031
+Le livre énumère les enfants que [[Kalev-fils-de-Ḥetsron|Kālév]] a eus de ses concubines. Au milieu surgit une phrase sans attache : « *Et les fils de Yohday* », suivis de six noms (*1 Chroniques* 2:47).
+@@ 8f3a397b
+Qui est Yohday ? Peut-être une autre femme de Kālév, puisque le verset d'avant et celui d'après en nomment chacun une. Peut-être un homme de la famille, dont le lien s'est perdu quand on a recopié la liste. ==L'hébreu n'indique ni l'un ni l'autre.==
+@@@ fiche : Yokheved
+@@ 56495395
+(*Yōkhèvèd* / יוֹכֶבֶד). Le nom veut dire « **YHWH** est **kāvōd** » : il a du poids, il compte. *Yō* est une forme courte de **YHWH**.
+@@ 53b3441c
+## La mère qui cache son fils
+@@ aab82359
+Yōkhèvèd est née à Mitsřayim. Elle est la fille de [[Lewi-fils-de-Yaʿaqov|Léwī]], et la mère de Miřyām, d'ʾAhăřon et de [[Mosheh|Moshèh]] (*Nombres* 26:59).
+@@ 12fa327c
+Pařʿoh a ordonné de jeter les garçons au fleuve. Elle cache le sien trois mois. Puis elle enduit de bitume une caisse de papyrus, y couche l'enfant et la pose dans les roseaux (*Exode* 2:3). La fille de Pařʿoh le trouve et cherche une nourrice. On lui amène Yōkhèvèd. ==Elle est payée pour nourrir son propre fils.==
+@@ 71347ca3
+Ce récit l'appelle seulement « la femme » et « la mère de l'enfant ». Son nom ne paraît que dans deux listes.
+@@@ fiche : Yonadav
+@@ f84311ce
+(*Yōnādāv* / יוֹנָדָב). Le nom veut dire « **YHWH** est généreux ». *Yō* est une forme courte de **YHWH**. Le texte écrit aussi Yəhōnādāv.
+@@ 3f96f9aa
+## Un ami très habile
+@@ 1f6f9948
+Yōnādāv est le fils de [[Shimʿah-fils-de-Yishay|Shimʿāh]], un frère de Dāwid. Il est donc le cousin des fils du **mèlèkh**, et l'ami de l'aîné, [[ʾAmnon-fils-de-Dawid|ʾAmnōn]]. Le récit le présente comme « *un homme très habile* » (*2 Samuel* 13:3).
+@@ 99b84009
+Il voit ʾAmnōn maigrir de jour en jour et lui demande pourquoi. ʾAmnōn avoue qu'il désire [[Tamar-fille-de-Dawid|Tāmāř]], la sœur d'ʾAvshālōm. Yōnādāv a tout de suite un plan : se coucher, faire le malade, et demander à leur père d'envoyer Tāmāř préparer un repas (*2 Samuel* 13:5). ʾAmnōn suit ce conseil, et il viole sa sœur.
+@@ e1b46403
+## Celui qui savait
+@@ 93c7caa8
+Deux ans plus tard, ʾAvshālōm fait tuer ʾAmnōn. Une rumeur court plus vite que les survivants : tous les fils de Dāwid seraient morts. Dāwid déchire ses vêtements et se couche par terre.
+@@ 3ecbe62a
+Yōnādāv le détrompe : « *ʾAmnōn seul est mort* » (*2 Samuel* 13:32). ʾAvshālōm, explique-t-il, y pensait depuis le jour du viol. Bientôt les autres fils arrivent sur la route, et Yōnādāv fait remarquer qu'il avait raison (*2 Samuel* 13:35). Le texte ne dit pas s'il a reconnu sa propre part dans cette histoire.
+@@ 7069385e
+## Un frère, ou un autre nom ?
+@@ 76ee1ebf
+Un fils de Shimʿāh, appelé Yəhōnāthān, tue à Gath un géant qui avait six doigts à chaque main et à chaque pied (*2 Samuel* 21:20-21 ; *1 Chroniques* 20:6-7). C'est sans doute un frère de Yōnādāv. Comme les deux noms se ressemblent, c'est peut-être aussi le même homme.
+@@@ fiche : Yonah
+@@ 58df9a0e
+(*Yōnāh* / יוֹנָה) — ==la colombe==. Le même mot que l'oiseau que [[Noaḥ]] envoie hors de la **tévāh** pour voir si les eaux ont baissé (*Genèse* 8:8).
+@@ 3f9a8353
+Son père s'appelle *ʾĂmittay* (אֲמִתַּי), de *ʾĕmèth* (אֱמֶת) — ==la fermeté, ce qui tient==, la famille de l'**ʾĕmūnāh**. ==La colombe, fils de ce qui tient.== Le livre ne joue jamais sur ces deux noms.
+@@ 14f65859
+Le reste de la Bible, lui, fait de la colombe ==l'oiseau qui fuit et qui gémit== : « *qui me donnera des ailes comme la colombe ? je m'envolerais* » (*Psaumes* 55:7 (55:6)) ; [[ʾÈfřayim]] est « *comme une colombe naïve, sans* **lév** » (*Osée* 7:11). Le rapprochement est au lecteur. ==Le texte ne le fait pas.==
+@@ 9f7c1840
+## Une phrase dans les annales
+@@ 0ea2b820
+Il paraît d'abord ==en une seule phrase==, dans les annales d'un roi. Yāřovʿām, fils de Yōʾāsh, roi de [[Yisřāʾél]], rétablit la frontière du royaume « *selon la parole de* **YHWH**… *par la main de son serviteur Yōnāh fils d'ʾĂmittay, le* **nāvīʾ**, *de Gath-ha-Ḥéfèř* » (*2 Rois* 14:25).
+@@ 1c1442df
+Un **nāvīʾ** du septentrion, d'un bourg de Zəvūlun, en [[Gālīl]], qu'on situe à quelques kilomètres de [[Natsrat|Nātsəřath]] (*Josué* 19:13). ==Un **nāvīʾ** dont la parole s'est accomplie==, et pour le bien de son pays.
+@@ 4d9dfc5e
+### La fuite
+@@ f9ff2b87
+C'est à lui que vient l'ordre : « *lève-toi, va à* [[Ninweh|Nīnəwéh]], *la grande ville* » (*Jonas* 1:2) — au cœur d'[[ʾAssur|ʾAshshūř]], l'empire qui écrasera ce même pays (*2 Rois* 17:6). Il se lève. Mais ==pour fuir== : il descend à [[Yāfō]], paie son passage, et descend dans le navire vers [[Tařshīsh]], très loin sur la mer, à l'opposé de [[Ninweh|Nīnəwéh]], « *loin de la face de* **YHWH** » (*Jonas* 1:3). Le premier chapitre le fait ==descendre trois fois== — à [[Yāfō]], dans le navire, au fond de la cale. Là, il s'endort : *wa-yéřādam*, le verbe voisin de la **tařdémāh** (*Jonas* 1:5).
+@@ 918ba7df
+La tempête le trouve endormi. Les marins tirent au sort, le sort tombe sur lui, et il leur dit de le jeter à la mer. **YHWH** désigne un grand poisson — *dāg gādōl* (דָּג גָּדוֹל), non une baleine —, et Yōnāh demeure ==trois jours et trois nuits== dans ses entrailles (*Jonas* 2:1 (1:17)).
+@@ 3fd57b25
+### La colère d'un nāvīʾ exaucé
+@@ 80ab1fd6
+Il proclame enfin, en cinq mots hébreux : ==encore quarante jours, et [[Ninweh|Nīnəwéh]] est renversée== (*Jonas* 3:4). La ville jeûne, du roi au bétail. Et **ʾĔlohīm** ==**nāḥam** sur le **řaʿ**== qu'il avait dit.
+@@ 9e39c4fb
+Alors Yōnāh se met en colère. Et il dit pourquoi il avait fui : « *je savais que tu es un* **ʾÉl** *qui se penche, pris aux entrailles, lent à la colère, grand en* **ḥèsèd**, *et qui* **nāḥam** *sur le* **řaʿ** » (*Jonas* 4:2). C'est ==la formule même que **YHWH** avait dite de lui-même à [[Moshèh]]== (*Exode* 34:6), et Yōnāh la lui rend comme un reproche. À un mot près : où *Exode* 34:6 finit sur *ʾĕmèth* — le mot du nom de son père —, Yōnāh dit *et qui* **nāḥam** *sur le* **řaʿ**. Le texte ne commente pas.
+@@ fb832cf5
+Le livre finit sur une question de **YHWH**, à propos d'une plante qui a poussé en une nuit et séché en une nuit : « *et moi, je n'aurais pas pitié de* [[Ninweh|Nīnəwéh]], *la grande ville, où il y a plus de douze myriades* d'**ʾĀdām** *qui ne savent pas distinguer leur droite de leur gauche ?* » (*Jonas* 4:10-11). ==La réponse de Yōnāh n'est pas écrite.==
+@@ 30e85fb9
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] refuse un signe à ceux qui en demandent, ==sauf le signe de Yōnāh== : trois jours et trois nuits dans le ventre du poisson, trois jours et trois nuits dans le cœur de la terre (*Matthieu* 12:39-41). Et les gens de [[Ninweh|Nīnəwéh]] se lèveront au jugement contre cette génération, parce qu'eux ont fait **təshūvāh**.
+@@ 8dd37e5f
+Un autre porteur, peut-être : [[Kéfāʾ]] est appelé *Shimʿōn bař Yōnāh* (*Matthieu* 16:17). Mais ==les éditions grecques divergent== sur son père en *Jean* 1:42 : l'une écrit *fils de Yōḥānān*, l'autre *fils de Yōnāh*. L'ONT ne tranche pas.
+@@ a6b40584
+*Yōnāh*, que l'ONT range dans les **Nəvīʾīm**, parmi les Douze. ==Le seul livre de **nāvīʾ** qui soit presque tout entier un récit==, et dont l'oracle tient en une ligne.
+@@ 6bdeec62
+Où il va, où il fuit : [[Ninweh|Nīnəwéh]], [[Tařshīsh]], [[Yāfō]].
+@@ 26dc2626
+Le livre qui porte la même formule, presque mot pour mot : [[Yōʾél]].
+@@ a93ef6bd
+L'oiseau de son nom : [[Noaḥ]] et la **tévāh**.
+@@ 9dfb123f
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le **nāvīʾ** y est nommé dix-neuf fois : une en *2 Rois* 14:25, dix-huit dans son livre. La colombe y paraît trente-trois fois.
+@@ 2e25838d
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יונה. Il range l'oiseau et le nom de l'homme sous le même mot.
+@@ dc8013b1
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. *Matthieu* 12:39-41 et 16:17. En *Jean* 1:42, la première écrit *Iōannou*, la seconde *Iōna*.
+@@@ fiche : Yonatan-de-la-famille-de-Mallukh
+@@ 7794d00f
+## Un nom de famille mal copié ?
+@@ 80f2b04e
+Yōnāthān est chef d'une famille de **kohănīm**, au temps du grand **kohén** Yōyāqīm (*Néhémie* 12:14). Laquelle ? Les lettres hébraïques donnent *Məlūkhī*, un nom qu'on ne trouve nulle part ailleurs. Dans la liste du retour, à cette place, il y avait [[Mallukh-kohen-chef-de-famille|Mallūkh]] (*Néhémie* 12:2). C'est donc sans doute de sa maison qu'il s'agit. Le nom qui suivait, Ḥattūsh, n'est pas repris dans la nouvelle liste.
+@@@ fiche : Yonatan-fils-de-Qareaḥ
+@@ 2ada471c
+## Un frère vite oublié
+@@ e18e0204
+Yōnāthān et son frère [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] viennent à Mitspāh avec leurs hommes. Ils veulent savoir ce que le nouveau gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], attend d'eux. Il leur demande de rester et de faire la récolte (*Jérémie* 40:8-10).
+@@ 4d95de3d
+Ensuite, on ne parle plus que de Yōḥānān. *2 Rois* 25:23, qui donne la même liste, ne connaît pas Yōnāthān. Les deux noms se ressemblent beaucoup en hébreu, et l'un a pu être copié deux fois, ou sauté une fois.
+@@@ fiche : Yonatan-fils-de-Shemaʿyah
+@@ 5b1d12fd
+## Le père du joueur de trompette
+@@ 463e3085
+Le jour où l'on fête le mur de Yəřūshālayim, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], fils de Yōnāthān, souffle dans une trompette. Pour le présenter, le texte remonte six ancêtres, jusqu'à [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le grand chanteur du temps de Dāwid (*Néhémie* 12:35). Yōnāthān est le premier.
+@@ 48ce0b6c
+Le verset suivant nomme huit musiciens, « *ses frères* » (*Néhémie* 12:36). Si on prend le mot au sens strict, ce sont aussi des fils de Yōnāthān. Mais « frères » peut vouloir dire ici compagnons de service.
+@@@ fiche : Yonatan-fils-de-Yadaʿ
+@@ 9d783d4a
+## Le frère qui a des enfants
+@@ ff4082d5
+Son frère [[Yeter-fils-de-Yadaʿ|Yèthèř]] meurt sans fils. Yōnāthān, lui, en a deux : [[Pelet-fils-de-Yonatan|Pèlèth]] et [[Zazaʾ|Zāzāʾ]] (*1 Chroniques* 2:32-33).
+@@ 735c0b98
+Après ces deux noms, le livre écrit une phrase de conclusion : « *Ceux-là furent les fils de Yəřaḥməʾél* ». On croit la liste finie. Elle reprend pourtant au verset suivant, avec l'histoire de Shéshān et de son serviteur.
+@@@ fiche : Yonatan-fils-de-ʿAsahʾel
+@@ f6f1f9c6
+## Une seule phrase sur lui
+@@ 891ea575
+Tous les hommes de Yəhūdāh et de Binyāmin sont réunis devant la maison de Dieu. D'une voix forte, ils promettent de se séparer de leurs femmes étrangères. Le récit nomme alors Yōnāthān, fils de [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél]], et [[Yaḥzeyah|Yaḥzəyāh]] (*Esdras* 10:15).
+@@ 03af9c64
+S'opposent-ils au renvoi des femmes, ou dirigent-ils l'enquête ? Les mots hébreux permettent les deux. S'ils ont dit non, ils sont presque les seuls. Leurs raisons ne sont pas rapportées.
+@@@ fiche : Yonatan-le-Harari
+@@ 5ed630af
+(*Yōnāthān* / יוֹנָתָן) veut dire « **YHWH** a donné ». *Yō* est une forme courte de **YHWH**. Il s'écrit aussi en plus long : Yəhōnāthān.
+@@ 524e0b4f
+## Fils de Shāgéh ou de Shammāh ?
+@@ 2bf94c48
+Yōnāthān est un des hommes forts de Dāwid. Deux livres recopient cette liste, et son père n'y a pas le même nom. *1 Chroniques* 11:34 dit : « *Yōnāthān, fils de Shāgéh, le Hăřāřī* ». *2 Samuel* 23:32-33 dit seulement « *Yəhōnāthān* », puis « *Shammāh, le Hăřāřī* ». Le petit mot « fils de » a peut-être disparu entre les deux.
+@@ 89ff955f
+Un autre homme de la liste, [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]], Hăřāřī lui aussi, est resté seul debout dans un champ de lentilles, face aux Pəlishtīm (*2 Samuel* 23:11-12). Était-ce son père ? Le texte ne le dit pas.
+@@@ fiche : Yonatan-pere-de-ʿEved
+@@ 37811618
+## De la famille de ʿĀdīn
+@@ caaf99df
+Yōnāthān appartient à la famille de [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]], exilée à Bāvèl. Quand ʿÈzřāʾ, un **kohén**, ramène un groupe à Yəřūshālayim, c'est son fils [[ʿEved-fils-de-Yonatan|ʿÈvèd]] qui prend la tête des cinquante hommes de la famille (*Esdras* 8:6).
+@@ 81dec4f3
+Yōnāthān n'est nommé que pour dire de qui ʿÈvèd est le fils. On ne sait pas s'il a fait la route avec lui.
+@@@ fiche : Yonatan
+@@ b42cf965
+(*Yōnāthān* / יוֹנָתָן) — Jonathan dans nos Bibles. *Yo-*, forme courte du **shém** de **YHWH**, et *nāthān*, donner : ==**YHWH** a donné==. C'est la forme brève de [[Yehonatan|Yəhōnāthān]] — le même nom, une lettre de moins.
+@@ 047b5d38
+Une quinzaine d'hommes portent ce nom dans le texte hébreu, et la forme courte s'y mêle à la longue ==pour le même homme==.
+@@ 9d684fb6
+- Le fils de [[Shaʾul-fils-de-Qish|Shāʾūl]] s'appelle presque toujours *Yōnāthān* dans *1 Samuel* 13-14, et presque toujours *Yəhōnāthān* à partir du chapitre 18. Le passage n'est pas net : *1 Samuel* 14:6 a déjà la forme longue, et 19:1 porte les deux dans le même verset. Son histoire se lit sous [[Yehonatan|Yəhōnāthān]].
+@@ 7a828542
+- Le fils du **kohén** ʾÈvyāthāř, coureur au service de [[Dāwid]], est *Yəhōnāthān* en *2 Samuel* 15:27 et *Yōnāthān* en *1 Rois* 1:42.
+@@ 6f842c55
+- Un fils de Géřəshom, nommé là sous la forme longue, devient **kohén** de l'image taillée de Dān (*Juges* 18:30). Son grand-père y est [[Moshèh]] — ou Mənashshèh : un *nūn* écrit au-dessus de la ligne change l'un en l'autre. Le Talmud tient qu'il s'agit bien de Moshèh. Le verset l'aurait rattaché à Mənashshèh, le roi qui servait les idoles, parce qu'il agissait comme lui.
+@@ 1f8733bf
+Mais celui qu'on nomme le plus souvent ainsi, quand on parle des sages, ==n'est pas dans le texte hébreu==. C'est Yōnāthān ben ʿUzzīʾél, auquel la tradition attribue un *targum* — une traduction araméenne de l'Écriture.
+@@ 0830d24f
+Il faut voir ce qu'était un *targum*. À la synagogue, on lisait l'hébreu, verset par verset, et un autre homme le redisait aussitôt en araméen, la langue que le peuple parlait. ==Le texte saint restait en hébreu ; le *targum* le faisait entendre.== Avec le temps, ces paroles se sont fixées par écrit.
+@@ fa9c4df2
+Ce qu'on sait de Yōnāthān ben ʿUzzīʾél tient tout entier dans le Talmud, écrit des siècles après lui. Le Talmud en fait le plus grand des quatre-vingts disciples de Hillel. Quand il s'asseyait pour étudier la Torah, dit-il, l'oiseau qui passait au-dessus de lui était brûlé (*Sukkāh* 28a).
+@@ 3b19e36d
+Le même Talmud raconte qu'il traduisit les **Nəvīʾīm** « *de la bouche de [[Ḥaggai|Ḥaggay]], de [[Zekharyah-le-naviʾ|Zəkhařyāh]] et de [[Malʾākhī]]* ». La terre de [[Yisřāʾél]] trembla, et une voix demanda : « *Qui a dévoilé mes secrets aux fils d'**ʾĀdām** ?* » Il se leva et répondit que c'était lui — non pour sa propre **kāvōd**, mais pour que les disputes ne se multiplient pas. Quand il voulut traduire aussi les Kəthūvīm, la voix l'arrêta (*Məgillāh* 3a).
+@@ 106f98b9
+==Le *targum* de la Torah qui porte son nom n'est pas de lui.== On le lui a attribué à partir du quatorzième siècle, et les savants l'appellent pour cela « Pseudo-Yonatan ». On explique d'ordinaire l'erreur par une abréviation, ת״י, lue *Targum Yōnāthān* là où elle voulait dire *Targum Yerushalmi*. Sa forme finale n'est pas antérieure au septième siècle : il donne à [[Yishmāʿéʾl]] deux épouses nommées ʿAdishah et Fatimah, qui sont les noms d'une épouse et d'une fille du prophète de l'islam (en *Genèse* 21:21). Il porte pourtant des traditions bien plus anciennes que sa rédaction.
+@@ e3dc3415
+La forme longue, et le fils de Shāʾūl : [[Yehonatan|Yəhōnāthān]]. Les trois **nəvīʾīm** dont la tradition fait ses garants : [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]], [[Malʾākhī]].
+@@ a25fb984
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. La forme courte y paraît quarante-quatre fois, la longue quatre-vingts. Dans *1 Samuel*, on compte trente fois la courte et quarante-trois fois la longue.
+@@ 7f89b016
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יוֹנָתָן. « **YHWH** *a donné* », et la liste de ceux qui portent le nom.
+@@ 1cc7dcb1
+- Le ==Talmud de Babylone==, [*Sukkāh* 28a](https://www.sefaria.org/Sukkah.28a) pour le disciple de Hillel, [*Məgillāh* 3a](https://www.sefaria.org/Megillah.3a) pour le *targum* des **Nəvīʾīm**, [*Bāvāʾ Bathřāʾ* 109b](https://www.sefaria.org/Bava_Batra.109b) pour le petit-fils de Moshèh. Ce sont des récits des sages, écrits bien après les faits.
+@@ 33f5463a
+- [« Targum », *The Jewish Encyclopedia*](https://www.jewishencyclopedia.com/articles/14248-targum), 1906 : l'erreur d'attribution, l'abréviation mal lue, et la date tardive. Le verset lui-même se lit dans le [Targum dit de Yonatan, *Genèse* 21:21](https://www.sefaria.org/Targum_Jonathan_on_Genesis.21.21).
+@@ 4f3ac77d
+Yōnāthān ben ʿUzzīʾél n'est pas dans le texte hébreu : le numéro identifie le nom, non cet homme.
+@@@ fiche : Yoqim
+@@ b2ea5eff
+(*Yōqīm* / יוֹקִים). Le nom veut dire « **YHWH** relève », il met debout.
+@@ 92ea3f3a
+## Dans une maison de gens de métier
+@@ 2f32476a
+Yōqīm est rangé parmi les fils de [[Shelah|Shélāh]]. Il ouvre un verset où se suivent des hommes, un village, Kozévāʾ, et un souvenir de Mōʾāv (*1 Chroniques* 4:22). Autour de lui, la famille travaille de ses mains. Les uns tissent le lin fin. D'autres « *sont les potiers* », et ils habitent près du **mèlèkh**, le roi, pour son ouvrage (*1 Chroniques* 4:21-23). Le métier de Yōqīm, lui, n'est pas indiqué.
+@@@ fiche : Yoqshan
+@@ 2fd70313
+(*Yoqshān* / יׇקְשָׁן). On ne sait pas ce que ce nom veut dire.
+@@ 8f8120f4
+## Fils d'un second mariage
+@@ 00f5c80d
+Après la mort de Sāřāh, [[ʾAvraham|ʾAvřāhām]] prend une autre **ʾishshāh**, [[Qeturah|Qətūřāh]]. Elle lui donne six fils. Yoqshān est le deuxième (*Genèse* 25:2).
+@@ 36d93534
+ʾAvřāhām laisse tous ses biens à [[Yitsḥaq|Yitsḥāq]]. Aux fils de ses concubines, il fait des cadeaux. Puis, de son vivant, il les envoie loin de Yitsḥāq, « *vers l'orient, au pays de l'orient* » (*Genèse* 25:6).
+@@ 37408d11
+## Des fils qui deviennent des peuples
+@@ 69290a1d
+Seuls deux des six frères ont des enfants nommés dans la liste : Yoqshān et [[Midyan|Midyān]]. Les deux fils de Yoqshān s'appellent [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]] et [[Dedan-fils-de-Yoqshan|Dədān]] (*Genèse* 25:3).
+@@ 7c4c36fc
+Ces deux noms sont aussi ceux de peuples marchands d'Arabie. Dans une autre liste, plus ancienne dans le récit, un Shəvāʾ et un Dədān sont frères aussi, mais fils de Řaʿmāh (*Genèse* 10:7). La Bible donne les deux familles sans expliquer comment elles vont ensemble.
+@@@ fiche : Yoqtan
+@@ 7b6720f7
+(*Yoqtān* / יָקְטָן). On y entend *qātān* (קָטָן), ==petit==. Et il est bien nommé en second, après son frère [[Pèlèg]].
+@@ 89fe7908
+L'origine du nom reste pourtant incertaine. On l'a aussi tiré d'un verbe arabe qui veut dire ==s'établir==.
+@@ 7179e3a5
+## Le petit aux treize fils
+@@ 3565fd42
+Écoute la liste : ʾAlmōdād, Shālèf, Ḥătsařmāwèth, Yèřaḥ, et neuf autres encore (*Genèse* 10:26-29). ==Treize noms.== Aucun homme de ce chapitre n'a autant de fils. Le plus proche est [[Kenaʿan|Kənaʿan]], avec onze.
+@@ 23dd7c15
+C'est pourtant le frère dont on ne reparlera plus. Au chapitre suivant, la ligne passe par [[Pèlèg]], et elle mène à [[ʾAvřām]]. Avant de prendre ce chemin, le texte s'arrête et compte l'autre maison, nom après nom.
+@@ 4df2c293
+==Ne pas porter la suite de l'histoire n'empêche pas d'être compté.==
+@@ b2cfe01c
+## Une maison d'Arabie
+@@ e45923b4
+Plusieurs de ces noms se retrouvent dans le midi de l'Arabie. Ḥătsařmāwèth est le Hadramaout. [[Shevaʾ|Shəvāʾ]] est le royaume de Saba. Shālèf est aussi un nom de tribu au Yémen. Pour d'autres, on ne sait rien.
+@@ 4a6f081e
+Bien plus tard, les savants arabes ont reconnu en Yoqtān leur propre Qaḥtān, l'ancêtre des Arabes du Yémen. C'est leur tradition, et elle est postérieure de beaucoup au texte.
+@@ 424bce56
+Sa maison : [[ʿÉvèř]] son père, [[Pèlèg]] son frère.
+@@ 074de87a
+Ses fils : [[ʾAlmōdād]], [[Shelef|Shālèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yèřaḥ]], [[Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlāh]], [[ʿŌvāl]], [[ʾĂvīmāʾél]], [[Shevaʾ|Shəvāʾ]], [[ʾŌfīř]], [[Ḥăwīlāh]], [[Yōvāv]].
+@@ 4c9f7e8d
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les treize fils, et le compte des autres maisons du chapitre.
+@@ 44d0e9c3
+- [« Joktan », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joktan) : une origine du nom incertaine, et des fils dont la plupart rappellent des tribus ou des lieux d'Arabie.
+@@ 30d85fea
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 220-221 : le verbe arabe « s'établir », l'ancêtre Qaḥtān, et les noms qu'on peut situer avec assurance.
+@@@ fiche : Yorah
+@@ 074848b9
+(*Yōřāh* / יוֹרָה) ressemble à *yōřèh*, le mot hébreu pour la première pluie, celle qui tombe à l'automne (*Deutéronome* 11:14).
+@@ e5bc2549
+## Deux noms pour une famille
+@@ 744b0a0c
+Cent douze hommes de cette famille rentrent de Bāvèl. *Esdras* les appelle « *les fils de Yōřāh* » (*Esdras* 2:18). *Néhémie* recopie la liste, garde le nombre, et change le nom : « *les fils de Ḥāřīf* » (*Néhémie* 7:24). Or Ḥāřīf ressemble à *ḥořèf*, la saison froide, celle où viennent les pluies. Les deux noms parlent peut-être de la même chose. Ḥāřīf est aussi le nom qu'on lit plus tard sur l'engagement signé par les chefs du peuple (*Néhémie* 10:20 (10:19)).
+@@@ fiche : Yoram-fils-de-Toʿi
+@@ 58fa278a
+(*Yōřām* / יוֹרָם). Le nom veut dire « **YHWH** est élevé ». *Yō* est une forme courte de **YHWH**.
+@@ 27c62f7e
+## En visite chez le vainqueur
+@@ 80b8a0c4
+Yōřām est le fils de [[Toʿi|Toʿī]], **mèlèkh** de Ḥămāth. Son père l'envoie féliciter [[Dawid|Dāwid]], qui vient de battre leur ennemi commun, [[Hadadʿezer|Hădadʿèzèř]]. Il arrive les mains pleines d'objets d'argent, d'or et de bronze (*2 Samuel* 8:10).
+@@ c1b833bb
+*1 Chroniques* raconte la même visite, mais appelle ce fils Hădōřām (*1 Chroniques* 18:10). Le texte n'explique ni cette différence, ni pourquoi un étranger porte ici un nom qui contient celui de **YHWH**.
+@@@ fiche : Yoram-fils-de-Yehoshafat
+@@ b6cef3ef
+(*Yōřām* / יוֹרָם) — la forme brève de *Yəhōřām* (יְהוֹרָם). En tête, *Yəhō-*, la forme que prend **YHWH** au début des noms ; puis *řūm* (רוּם), ==être élevé== : ==**YHWH** est élevé==. Le texte le nomme des deux façons : quinze fois *Yəhōřām*, cinq fois *Yōřām*. ==C'est un seul nom==, et un seul homme.
+@@ d8f34aaf
+## Deux rois en même temps
+@@ bcd1f5e1
+Il est roi de [[Yehudah|Yəhūdāh]], à [[Yerushalayim|Yəřūshālayim]] : fils de [[Yehoshafat|Yəhōshāfāt]], huit ans sur le trône. Et ==pendant ce temps, un autre Yōřām règne à Shoməřōn== : [[Yoram-fils-de-ʾAḥʾav|Yōřām]], roi de [[Yisřāʾél]]. Ils sont beaux-frères : le roi de Yəhūdāh a épousé [[ʿAtalyah|ʿĂthalyāh]], une fille de la maison d'ʾAḥʾāv — « *fille d'ʾAḥʾāv* » en *2 Rois* 8:18, « *fille d'ʿOmřī* », le père d'ʾAḥʾāv, en 8:26. Le texte les nomme ==dans le même verset== : la cinquième année de Yōřām fils d'ʾAḥʾāv, roi de Yisřāʾél, Yəhōřām fils de Yəhōshāfāt devient roi de Yəhūdāh (*2 Rois* 8:16). Le lecteur n'a que les pères pour les tenir séparés.
+@@ b2bf5361
+## Le roi de Yəřūshālayim
+@@ 2bbcf47f
+Quand il s'affermit sur la **mamlākhāh** de son père, il tue ==tous ses frères== par l'épée, et quelques chefs de Yisřāʾél avec eux (*2 Chroniques* 21:4). Il marche dans la voie des rois de Yisřāʾél, ==comme la maison d'ʾAḥʾāv==, « *car la fille d'ʾAḥʾāv était sa femme* ». Et pourtant **YHWH** ne veut pas détruire la maison de [[Dāwid]], ==à cause de la **bəřīth**== : il a promis de lui laisser une lampe, à lui et à ses fils, pour toujours (21:7).
+@@ 189b8d7f
+Puis lui arrive un écrit — ==un écrit d'[[ʾÉliyyāhū]] le **nāvīʾ**==. Tu as tué tes frères, la maison de ton père, ==qui valaient mieux que toi== ; ton peuple sera frappé, et toi d'un mal d'entrailles, ==jusqu'à ce que tes entrailles sortent==. Dans les *Məlākhīm*, le récit de l'enlèvement d'ʾÉliyyāhū vient ==avant== celui de ce règne (*2 Rois* 2 ; 8:16). Le texte ne dit pas quand l'écrit fut tracé, ni comment il vint, et l'ONT ne comble pas ce silence.
+@@ cc13cc19
+**YHWH** éveille contre lui la **řūaḥ** des [[Pelishtim|Pəlishtīm]] et des Arabes (21:16). Ils montent, pillent la maison du roi, emmènent ses fils et ses femmes ; il ne lui reste que le plus petit, que le texte nomme ici Yəhōʾāḥāz : c'est [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], sous une autre forme de son nom. Puis **YHWH** le frappe aux entrailles, d'un mal sans remède. Au bout de deux ans, elles sortent, et il meurt dans des souffrances que le texte dit **řāʿīm**.
+@@ feced876
+On ne fait pas de feu pour lui, comme on en avait fait pour ses pères. ==Il s'en va sans être regretté== — *bə-loʾ ḥèmdāh* (בְּלֹא חֶמְדָּה). *2 Chroniques* 21:20 l'enterre dans la ville de Dāwid, mais pas dans les tombeaux des rois ; *2 Rois* 8:24 dit qu'il fut enseveli « *avec ses pères, dans la ville de Dāwid* ». Les deux récits sont gardés.
+@@ d9d38a18
+Sa maison : [[Yehoshafat|Yəhōshāfāt]] son père, [[ʿAtalyah|ʿĂthalyāh]] sa femme, [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] son fils. Celui qui lui écrit : [[ʾÉliyyāhū]].
+@@ 338c854e
+Le même **shém**, porté par un autre, et dans les mêmes années : [[Yoram-fils-de-ʾAḥʾav|Yōřām]], roi de Yisřāʾél, son beau-frère.
+@@ c47b545f
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les deux formes du nom y paraissent quarante-neuf fois pour tous leurs porteurs, et vingt fois pour ce roi : *Yəhōřām* quinze fois, *Yōřām* cinq fois.
+@@ d90b4ee4
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְהוֹרָם : « **YHWH** est élevé ».
+@@ 30e6f614
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jehoram), 2e éd., 2007, à l'article « Jehoram », sur l'autre Yōřām : les dates des deux règnes ne s'accordent pas d'un verset à l'autre, et l'on suppose que ce roi-ci a d'abord régné avec son père.
+@@ 93c66cff
+Yehoram
+@@ ecdabbcc
+C'est sous cette forme longue que le texte le nomme le plus, quinze fois. La forme brève, *Yōřām*, désigne plus souvent l'autre roi, le fils d'ʾAḥʾāv : treize fois contre cinq pour celui-ci.
+@@@ fiche : Yoram-fils-de-Yeshaʿyahu
+@@ a30658fe
+(*Yořām* / יֹרָם) veut dire « **YHWH** est élevé ».
+@@ 14358cbc
+## Un descendant de Moshèh
+@@ f0a9cf75
+Moshèh a eu deux fils. Du second, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], part une ligne de cinq noms : Řəḥavyāhū, Yəshaʿyāhū, Yořām, Zikhřī, Shəlomōth (*1 Chroniques* 26:25). Yořām est au milieu. Son père Yəshaʿyāhū est sans doute celui qu'un autre chapitre appelle [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] (*1 Chroniques* 24:21). Le livre remonte cette ligne pour présenter le dernier, Shəlomōth, petit-fils de Yořām. C'est lui qui garde les trésors de **YHWH** au temps de Dāwid.
+@@@ fiche : Yoram-fils-de-ʾAḥʾav
+@@ 85a8a9be
+(*Yōřām* / יוֹרָם) — la forme brève de *Yəhōřām* (יְהוֹרָם). En tête, *Yəhō-*, la forme que prend **YHWH** au début des noms ; puis *řūm* (רוּם), ==être élevé== : ==**YHWH** est élevé==. Le texte hébreu le nomme des deux façons, parfois à quelques versets d'écart : treize fois *Yōřām*, treize fois *Yəhōřām*. ==C'est un seul nom==, et un seul homme.
+@@ 6b059bf3
+Il est roi de [[Yisřāʾél]], à [[Shomron|Shoməřōn]] : fils d'[[ʾAḥʾāv]], frère d'[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], à qui il succède parce que celui-ci n'a pas de fils (*2 Rois* 1:17). Il règne douze ans. Et ==pendant ce temps, un autre Yōřām règne à Yəřūshālayim== : [[Yoram-fils-de-Yehoshafat|Yōřām]], roi de [[Yehudah|Yəhūdāh]], marié à une fille de la maison d'ʾAḥʾāv. Le texte les nomme ==dans le même verset== : la cinquième année de Yōřām fils d'ʾAḥʾāv, roi de Yisřāʾél, Yəhōřām fils de Yəhōshāfāt devient roi de Yəhūdāh (*2 Rois* 8:16). Le lecteur n'a que les pères pour les tenir séparés.
+@@ 2391b146
+Il fait le **řaʿ**, « *mais non comme son père et sa mère* » : il ôte la stèle de [[Baʿal]] que son père avait dressée (*2 Rois* 3:2). Et pourtant il reste ==collé aux manquements de [[Yarovʿam|Yāřovʿām]]== : le mot est *ḥattoʾth*, de la famille de **ḥātāʾ**, et le verbe est **dāvaq** (3:3).
+@@ 3b4ede35
+Il marche avec [[Yehoshafat|Yəhōshāfāt]] contre [[Mōʾāv]]. Dans le désert, l'eau manque, et l'on va trouver [[ʾĔlīshāʿ]]. Le **nāvīʾ** lui dit : « *qu'y a-t-il entre toi et moi ? va vers les **nəvīʾīm** de ton père et vers ceux de ta mère* » — et il ajoute que, ==sans la face de Yəhōshāfāt==, il ne le regarderait même pas (*2 Rois* 3:13-14).
+@@ 68d204ee
+## Est-ce le shālōm ?
+@@ 7f7da5f6
+Blessé par les Araméens, il revient se soigner à Yizřəʿèʾl, et son neveu [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], roi de Yəhūdāh, descend le voir. C'est là que [[Yéhūʾ]] arrive. Il fait atteler, sort au-devant de lui, et le rencontre ==dans le champ de [[Navot|Nāvōth]]==. Il lui pose la question qu'on pose à qui revient : « *est-ce le* **shālōm**, *Yéhūʾ ?* » Et Yéhūʾ répond : « *quel* **shālōm**, *tant que durent les prostitutions d'[[ʾĪzèvèl]] ta mère, et ses sortilèges sans nombre ?* » (*2 Rois* 9:22).
+@@ 9213c26c
+Il tourne bride en criant à ʾĂḥazyāh : *trahison !* La flèche de Yéhūʾ le frappe entre les bras et sort ==par son **lév**== (9:24). Et Yéhūʾ fait jeter son corps dans le champ de Nāvōth, ==selon le **dāvāř** de **YHWH**== : le sang de Nāvōth et de ses fils lui est rendu sur cette parcelle même (9:25-26). Le verbe de ce « rendre » est *shillém*, ==de la racine de **shālōm**==. Il demandait si tout était entier ; on lui règle le compte de sa maison.
+@@ b19d4f63
+## Une pierre qui le nomme peut-être
+@@ 680f9269
+À Dān, on a trouvé en 1993 et 1994 les morceaux d'une stèle en araméen. Un roi s'y vante d'avoir tué un roi de Yisřāʾél, « *…řam, fils de…* », et un roi de la maison de [[Dāwid]]. Le début du premier nom et celui du père sont perdus. Beaucoup complètent : « *Yəhōřām, fils d'ʾAḥʾāv* ». Si c'est juste, la stèle dit autre chose que *2 Rois* : là, le roi d'ʾĂřām a la victoire ; ici, c'est la main de Yéhūʾ.
+@@ 42bde78d
+Sa maison : [[ʾAḥʾāv]] son père, [[ʾĪzèvèl]] sa mère, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]] son frère. Celui qui l'abat : [[Yéhūʾ]]. Le champ où il tombe : [[Navot|Nāvōth]]. Le **nāvīʾ** qui ne le regarde pas : [[ʾĔlīshāʿ]].
+@@ 2e5bf94c
+Le même **shém**, porté par un autre, et dans les mêmes années : [[Yoram-fils-de-Yehoshafat|Yōřām]], roi de Yəhūdāh.
+@@ ecb3b534
+D'autres le portent, que le corpus nomme sans les faire paraître : un fils de Toʿī, roi de Ḥămāth (*2 Samuel* 8:10, que *1 Chroniques* 18:10 appelle Hădōřām), un Léwī (*1 Chroniques* 26:25), un **kohén** (*2 Chroniques* 17:8).
+@@ ca0ce9f4
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *2 Rois* 1:17, 3, 8 et 9, *2 Chroniques* 22:5-7. Les deux formes du nom y ont été comptées homme par homme.
+@@ 9ef09d91
+- [« Tel Dan stele », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Tel_Dan_stele) : la découverte, la traduction, et les parties restituées, que certains savants contestent.
+@@ e5672b36
+Le texte hébreu l'appelle aussi Yəhōřām, un nom que les dictionnaires numérotent à part, 3088. Cette forme longue désigne plus souvent l'autre roi, [[Yoram-fils-de-Yehoshafat|Yōřām, fils de Yəhōshāfāt]] : quinze fois contre treize.
+@@@ fiche : Yoray
+@@ 9277f5ca
+(*Yōřay* / יוֹרַי). Le nom veut dire « celui que Yāh instruit ». *Yāh* est une forme courte de **YHWH**.
+@@ f49c9e88
+## Inscrit au registre de Gād
+@@ 9d5f25b8
+Yōřay est le quatrième des sept fils d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], dans la tribu de Gād (*1 Chroniques* 5:13).
+@@ 7c598002
+Son nom vient d'un registre. « *Tous furent inscrits* », dit le texte, au temps de deux rois : Yōthām, qui règne sur Yəhūdāh, et Yāřovʿām, qui règne sur Yisřāʾél (*1 Chroniques* 5:17). Gād appartient alors au royaume de Yisřāʾél, celui du septentrion.
+@@@ fiche : Yorqoʿam
+@@ 9fa5f4c0
+(*Yořqŏʿām* / יָרְקֳעָם). On ne sait pas ce que ce nom veut dire.
+@@ cbab0b5f
+## Une personne, ou un village
+@@ f1ba57d7
+[[Raḥam|Řaḥam]] est appelé « *père de Yořqŏʿām* » (*1 Chroniques* 2:44). Dans ce chapitre, la même tournure sert souvent pour un lieu : père de Zīf, père de Béth Tsūř, père de Béth Lèḥèm.
+@@ 2661301f
+Yořqŏʿām peut donc être un fils, ou un village que Řaḥam aurait fondé. Le nom ne se lit qu'ici. Aucune liste de villes ne le contient sous cette forme, et on ne peut pas décider.
+@@@ fiche : Yose-frere-de-Yaʿaqov-le-petit
+@@ 1a384753
+(*Yōsé* / יוֹסֵי | *Iōsēs* / Ἰωσῆς). Le grec transcrit un nom hébreu, sans doute une forme courte de *Yōséf*, « il ajoute ». D'ailleurs, là où *Marc* écrit Iōsēs, *Matthieu* 27:56 écrit Iōsēf.
+@@ a2a54136
+## Connu par sa mère
+@@ e855d1da
+Beaucoup de femmes suivaient Yéshūaʿ depuis le Gālīl, et plusieurs s'appelaient Miřyām. Il fallait les distinguer. L'une d'elles est « *la mère de Yaʿăqov le petit et de Yōsé* » (*Marc* 15:40).
+@@ 2d2a3a44
+Yōsé ne sert qu'à cela : dire de [[Miryam-mere-de-Yaʿaqov-et-de-Yose|quelle Miřyām]] on parle. Quelques versets plus loin, son nom suffit : « *Miřyām, celle de Yōsé* », regarde où l'on dépose le corps (*Marc* 15:47). Lui n'est jamais montré. Le texte ne dit pas s'il était à Yəřūshālayim ce jour-là.
+@@ de3062f2
+## Un autre Yōsé
+@@ 5628f3be
+Yéshūaʿ avait lui aussi un frère nommé [[Yose-frere-de-Yeshuaʿ|Yōsé]], et un autre nommé Yaʿăqov (*Marc* 6:3). La mère de ceux-là s'appelait également Miřyām. Ces trois noms étaient très courants. Le texte ne dit nulle part qu'il s'agirait de la même famille.
+@@ ded6f095
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰωσῆς. L'hébreu donné ici est le nom qui se tient derrière.
+@@@ fiche : Yose-frere-de-Yeshuaʿ
+@@ e1703d53
+(*Yōsé* / יוֹסֵי | *Iōsēs* / Ἰωσῆς). C'est une forme courte de Yōséf, « il ajoute ».
+@@ 650d8b70
+## Un nom, deux formes
+@@ 4a9c1513
+Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à la synagogue de sa ville, les habitants énumèrent ses frères. *Marc* écrit Yōsé, en deuxième place : « *frère de Yaʿăqov, de Yōsé, de Yəhūdāh et de Shimʿōn* » (*Marc* 6:3). *Matthieu* donne au même frère la forme entière, Yōséf (*Matthieu* 13:55). C'était aussi le nom de l'époux de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], leur mère.
+@@ 11c6af04
+Un autre [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] est cité près de la croix, comme fils d'une autre Miřyām. On s'est demandé si c'était le même. Le texte ne le dit pas.
+@@@ fiche : Yosef-appele-Barsabbas
+@@ cec5db8c
+(*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). Le grec écrit un nom hébreu, « il ajoute ». L'homme a deux autres noms : Barsabbas, en araméen, et Ioustos, du latin *Justus*, « le juste ».
+@@ 68dcc6d8
+## Celui que le sort n'a pas désigné
+@@ 343b1476
+Il manque un homme aux Douze, car Yəhūdāh l'Iskariōtēs est mort. Kéfāʾ propose de le remplacer. Il faut quelqu'un qui ait suivi Yéshūaʿ depuis la **təvīlāh** de Yōḥānān, l'immersion dans l'eau, jusqu'au dernier jour.
+@@ 3a8e0a80
+Deux hommes conviennent : Yōséf et [[Mattityah-choisi-par-le-sort|Mattithyāh]] (*Actes* 1:23). On prie, puis on tire au sort. Le sort tombe sur l'autre. Yōséf avait donc tout vu depuis le début. Aucun livre ne parle de lui avant ce jour, ni après.
+@@@ fiche : Yosef-de-Harimataia
+@@ d1c1f352
+(*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). C'est un nom hébreu écrit à la grecque. Il veut dire « il ajoute ».
+@@ 3926d76c
+## Un membre du conseil
+@@ 4f8223af
+Yōséf est riche. Il vient de Harimathaia, une ville de Yəhūdāh, et il siège au conseil, à Yəřūshālayim. Ce conseil a livré [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au gouverneur. Lui n'était pas d'accord. *Luc* le dit bon et **tsaddīq**, un homme droit (*Luc* 23:50-51).
+@@ a3a313a8
+*Jean* ajoute qu'il était disciple de Yéshūaʿ, « *mais en secret, par peur des Yəhūdīm* » (*Jean* 19:38).
+@@ 2c09b415
+## Il ose
+@@ 27b90a3a
+Yéshūaʿ est mort, et le soir tombe. Le sabbat va commencer. ==Yōséf « *osa entrer chez [[Pilatos]], et demanda le corps de Yéshūaʿ* »== (*Marc* 15:43). Celui qui se cachait se montre donc devant le gouverneur. Pilatos vérifie que Yéshūaʿ est bien mort, puis lui donne le corps.
+@@ bade65b8
+## Son propre tombeau
+@@ 8e6b469b
+Yōséf achète un drap de lin et y enveloppe le corps. [[Naqdimon|Nikodēmos]] apporte de la myrrhe et de l'aloès (*Jean* 19:39). Ils le déposent dans un tombeau taillé dans le rocher, où personne n'avait encore été mis.
+@@ 943642a4
+*Matthieu* précise que c'était le tombeau neuf de Yōséf lui-même. Il roule une grande pierre devant l'entrée, « *et il s'en alla* » (*Matthieu* 27:60). Des femmes ont regardé où le corps était posé.
+@@@ fiche : Yosef-de-la-famille-de-Shevanyah
+@@ 6969bb0f
+(*Yōséf* / יוֹסֵף) veut dire « il ajoute ».
+@@ 98d3b9ad
+## Un Yōséf parmi les kohănīm
+@@ 7b62397d
+Le plus connu des Yōséf est le [[Yosef-fils-de-Yaʿaqov|fils de Yaʿăqov]], vendu par ses frères et devenu puissant à Mitsřayim. Celui-ci vit plus de mille ans après. Il sert au sanctuaire de Yəřūshālayim, et il est le chef de sa famille, celle de [[Shevanyah-kohen-chef-de-famille|Shəvanyāh]] (*Néhémie* 12:14). La liste des chefs rentrés de Bāvèl écrit plutôt Shəkhanyāh à cet endroit (*Néhémie* 12:3). En hébreu, une seule lettre change, et les deux se ressemblent beaucoup.
+@@@ fiche : Yosef-de-la-seconde-famille-de-Bani
+@@ 4430359a
+(*Yōséf* / יוֹסֵף) veut dire « il ajoute ». Řāḥél donne ce nom à son premier fils, en demandant que **YHWH** lui en ajoute un autre (*Genèse* 30:24).
+@@ 5c5c7106
+## Le dernier des vingt-sept
+@@ 2c449276
+Avec Yōséf finit la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). Comme les vingt-six autres, il a une femme étrangère. Le [[Yosef-fils-de-Yaʿaqov|premier Yōséf]], le fils de Řāḥél, avait lui aussi épousé une femme d'un autre peuple : ʾĀsənath, de Mitsřayim (*Genèse* 41:45). Personne alors ne lui en fait reproche. Au temps de ʿÈzřāʾ, ces mariages sont comptés comme une faute.
+@@@ fiche : Yosef-epoux-de-Miryam
+@@ cf9a3a54
+(*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). C'est un nom hébreu écrit à la grecque. Il veut dire « il ajoute ». Le premier à le porter est un [[Yosef-fils-de-Yaʿaqov|fils de Yaʿăqov]], celui qui racontait ses rêves à ses frères.
+@@ 0a10c92d
+## Une décision, puis un rêve
+@@ 49d22f80
+Yōséf est promis à [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. Ils n'habitent pas encore ensemble, et elle est enceinte. L'enfant vient de **Řūaḥ ha-Qodèsh**, le souffle de Dieu, mais Yōséf ne le sait pas encore.
+@@ 1a90cfd3
+Le texte dit qu'il est **tsaddīq**, un homme droit. Il ne veut pas exposer Miřyām devant tout le monde. Il décide de la renvoyer « *en secret* » (*Matthieu* 1:19).
+@@ 031e451a
+Il y pense encore quand un **malʾākh**, un envoyé de **YHWH**, lui apparaît en rêve : « *Yōséf, fils de Dāwid, ne crains pas de prendre chez toi Miřyām, ta **ʾishshāh*** » (*Matthieu* 1:20). Il devra appeler l'enfant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Au réveil, il fait ce qui lui a été dit.
+@@ 860107da
+## De Nātsəřath à Béth Lèḥèm
+@@ dc6ab127
+*Luc* raconte la naissance autrement. L'empereur Augoustos fait compter les habitants, et chacun doit s'inscrire dans sa ville. Yōséf monte de Nātsəřath, en Gālīl, à Béth Lèḥèm, « *parce qu'il était de la maison et de la famille de Dāwid* » (*Luc* 2:4).
+@@ d6bc17bd
+Miřyām accouche là-bas. Des bergers accourent et trouvent « *Miřyām et Yōséf, et le nouveau-né couché dans la mangeoire* » (*Luc* 2:16).
+@@ 5af50869
+## La fuite de nuit
+@@ 671967c8
+Trois autres rêves suivent. Dans l'un, le **malʾākh** lui dit de fuir en Mitsřayim, parce que [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] va chercher l'enfant pour le tuer. Yōséf se lève et part de nuit, avec l'enfant et sa mère (*Matthieu* 2:13-14).
+@@ 4b5f35fd
+Quand Hērōdēs est mort, un rêve lui dit de rentrer. Un dernier rêve l'avertit d'éviter Yəhūdāh. Il s'installe donc à Nātsəřath (*Matthieu* 2:19-23).
+@@ be7eff74
+## Trois jours à chercher un enfant
+@@ ee16bcb4
+Chaque année, Yōséf et Miřyām montent à Yəřūshālayim pour la Pâque. Quand Yéshūaʿ a douze ans, ils repartent sans s'apercevoir qu'il est resté. Ils marchent une journée, puis font demi-tour. Après trois jours, ils le trouvent au Temple, assis au milieu des maîtres.
+@@ d3ba24a8
+Miřyām parle pour deux : « *Ton père et moi, nous te cherchions, tout angoissés* » (*Luc* 2:48). C'est la dernière fois qu'on voit Yōséf. ==Aucun livre ne rapporte un seul mot de lui.==
+@@ 94c96f42
+## « N'est-ce pas le fils de Yōséf ? »
+@@ 3b41ca7e
+Plus tard, son nom sert surtout à dire d'où vient Yéshūaʿ. À la synagogue de Nātsəřath, les gens s'étonnent : « *N'est-ce pas là le fils de Yōséf ?* » (*Luc* 4:22). D'autres disent : « *Nous connaissons son père et sa mère* » (*Jean* 6:42).
+@@ 790f43be
+*Luc* écrit que Yéshūaʿ était fils de Yōséf « *à ce qu'on pensait* » (*Luc* 3:23).
+@@@ fiche : Yosef-fils-d-ʾAsaf
+@@ c5a55bc4
+## Le premier sort
+@@ 93076cea
+Il y a vingt-quatre groupes de chanteurs, et chacun aura son tour. Pour fixer l'ordre, on tire au sort. On ne regarde ni l'âge ni le savoir : « *le petit comme le grand, le maître avec l'élève* » (*1 Chroniques* 25:8). ==Le premier sort sort pour Yōséf==, fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 25:9). Il n'était pourtant que le deuxième sur la liste de ses frères. Pour tous les groupes suivants, le texte dit qu'ils sont douze. Pour le sien, il ne donne pas de nombre.
+@@@ fiche : Yosef-fils-de-Ionan
+@@ ed7e81a5
+(*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). Nom hébreu que le grec ne modifie presque pas : « il ajoute ».
+@@ 159a1055
+## Le premier Yōséf de la lignée
+@@ 7f1b8f09
+Trois hommes de cette liste s'appellent Yōséf. Celui-ci est le plus ancien : il vient sept générations après Dāwid (*Luc* 3:30). Le dernier est [[Yosef-epoux-de-Miryam|l'époux de Miřyām]].
+@@ 990cf3d8
+Il est le fils d'[[Ionan|Iōnan]], et il appelle son fils [[Yehudah-fils-de-Yosef|Yəhūdāh]]. Dans la *Genèse*, Yōséf et Yəhūdāh sont deux frères. L'un avait proposé de vendre l'autre (*Genèse* 37:26-27).
+@@@ fiche : Yosef-fils-de-Mattityah
+@@ f83d607f
+(*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). C'est un nom hébreu passé en grec. Il veut dire « il ajoute ».
+@@ e37ad2be
+## Trois Yōséf dans la même liste
+@@ 9174b114
+La liste de *Luc* 3 en contient trois. Le premier est [[Yosef-epoux-de-Miryam|l'époux de Miřyām]]. Celui-ci vient six noms plus haut : c'est donc un ancêtre du premier, qui portait déjà son nom (*Luc* 3:24). Le [[Yosef-fils-de-Ionan|troisième]] est bien plus loin, quelques générations après Dāwid.
+@@ f300acf6
+Dans les familles, on reprenait volontiers les noms des anciens. Celui-ci est le fils de [[Mattityah-fils-de-ʿAmos|Mattithyāh]] et le père d'[[Ianna]]. On ne sait rien de plus sur lui.
+@@@ fiche : Yosef-fils-de-Yaʿaqov
+@@ 85e789d0
+(*Yōséf* / יוֹסֵף). « Il ajoute ». [[Raḥel|Řāḥél]] a attendu cet enfant pendant des années. À peine est-il né qu'elle en demande un autre : « *Que **YHWH** m'ajoute un autre fils* » (*Genèse* 30:24).
+@@ ab4598f9
+## Le maître des rêves
+@@ 18dd32a3
+Yōséf a dix-sept ans et garde le troupeau avec ses frères. Son père [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] l'aime plus que tous les autres, et il le montre : il lui fait une tunique à part. Ses frères ne peuvent plus lui parler en paix (*Genèse* 37:2-4).
+@@ de6b6d89
+Et Yōséf rêve. Des gerbes se prosternent devant la sienne. Puis c'est le soleil, la lune et onze étoiles. Il raconte tout, et on le déteste encore plus.
+@@ 1fda0bf9
+Un jour, il part les retrouver loin de la maison. Ils le voient venir : « *Voici le maître des rêves qui arrive* » (*Genèse* 37:19). Ils lui arrachent sa tunique et le jettent dans une citerne vide. Puis ils s'assoient pour manger. Une caravane passe, et [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] propose de le vendre. Il part pour Mitsřayim, contre vingt pièces d'argent (*Genèse* 37:23-28).
+@@ 64084ada
+Au père, on apporte la tunique trempée dans le sang d'un bouc. Yaʿăqov la reconnaît, et refuse qu'on le console (*Genèse* 37:31-35).
+@@ baa8c4ad
+## Esclave et prisonnier
+@@ 06bbe436
+À Mitsřayim, un officier du nom de Pōtīfař achète le garçon et finit par lui confier toute sa maison. Sa femme veut coucher avec Yōséf. Il refuse, jour après jour. Elle l'attrape par son vêtement ; il s'enfuit en le lui laissant dans la main. Elle l'accuse, et on l'enferme (*Genèse* 39:7-20).
+@@ 8a91b304
+En prison, il explique leurs rêves à deux serviteurs de Pařʿoh. Tout arrive comme il l'a dit. Il demande à l'un d'eux de parler de lui dehors. L'homme sort et l'oublie, pendant deux ans (*Genèse* 40:23 ; 41:1).
+@@ 69dac0a5
+## Le grenier de Mitsřayim
+@@ a44de89c
+Alors Pařʿoh rêve à son tour : sept vaches grasses, mangées par sept vaches maigres. Personne ne comprend. On se souvient du prisonnier. On le sort en hâte, il se rase, change de vêtements et entre. Il annonce sept années d'abondance, puis sept années de faim, et il dit quoi faire : mettre du grain de côté.
+@@ 5736de1f
+Pařʿoh lui donne son anneau et tout le pays à gouverner. Yōséf a trente ans (*Genèse* 41:42-46). Il épouse [[ʾAsenat|ʾĀsənath]]. Il appelle leur premier fils [[Menashsheh-fils-de-Yosef|Mənashshèh]], « *car **ʾĔlohīm** m'a fait oublier toute ma peine* » (*Genèse* 41:51).
+@@ 7c8f1cd6
+## « Je suis Yōséf »
+@@ ec5b9e8c
+La faim touche aussi Kənaʿan. Dix frères arrivent pour acheter du grain, et se prosternent devant le maître du pays. Il les reconnaît. Eux, non (*Genèse* 42:6-8). Il leur parle durement, il les met à l'épreuve, et il sort de la pièce pour pleurer.
+@@ 6ada1be6
+La dernière épreuve touche [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], l'autre fils de Řāḥél. On cache une coupe dans son sac et on l'accuse de vol. Yəhūdāh, celui qui avait eu l'idée de la vente, s'avance et s'offre comme esclave à sa place (*Genèse* 44:33).
+@@ c896ea45
+Yōséf ne tient plus. « *Je suis Yōséf. Mon père vit-il encore ?* » (*Genèse* 45:3). Ses frères sont trop bouleversés pour répondre. Plus tard, il leur dira : « *Vous aviez pensé contre moi du mal ; **ʾĔlohīm** l'a pensé en bien* » (*Genèse* 50:20).
+@@ 2b61e8b1
+## Des os qui voyagent
+@@ b72f25aa
+Il meurt à cent dix ans. Il a fait jurer aux siens d'emporter ses os le jour où ils partiraient (*Genèse* 50:25-26). Des générations passent. La nuit du départ, Moshèh les prend avec lui (*Exode* 13:19). On les enterre à Shəkhèm, dans le champ que son père avait acheté (*Josué* 24:32).
+@@@ fiche : Yosef-pere-de-Yigʾal
+@@ 3b3e90ad
+(*Yōséf* / יוֹסֵף). Le nom veut dire « il ajoute ».
+@@ 56e1612d
+## Deux Yōséf à une ligne d'écart
+@@ 05d4a4b4
+Ce Yōséf est de la tribu de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Il porte le nom du plus célèbre des fils de Yaʿăqov, celui qui a gouverné Mitsřayim.
+@@ 5b4eaf51
+Son fils [[Yigʾal-fils-de-Yosef|Yigʾāl]] est envoyé explorer Kənaʿan (*Nombres* 13:7). Au verset suivant vient l'homme d'ʾÈfřayim, une tribu née de l'autre [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Il ne faut pas les confondre : plusieurs siècles les séparent. Du père de Yigʾāl, la Bible ne donne que le nom.
+@@@ fiche : Yoshafat-kohen-à-la-trompette
+@@ d75017fe
+(*Yōshāfāt* / יוֹשָׁפָט) veut dire « **YHWH** a jugé ». C'est la forme courte de Yəhōshāfāt, le nom d'un **mèlèkh**, un roi, de Yəhūdāh.
+@@ 22d716b8
+## Dans le bruit de la fête
+@@ 011c1e41
+Yōshāfāt est **kohén** : il sert au sanctuaire. Le jour où [[Dawid|Dāwid]] fait monter le coffre de **ʾĔlohīm**, il est la deuxième des sept trompettes, entre [[Shevanyahu|Shəvanyāhū]] et [[Netanʾel-kohen-à-la-trompette|Nəthanʾél]] (*1 Chroniques* 15:24). Il n'est pas seul à faire du bruit. Il y a aussi les cris du peuple, le cor, les cymbales, les harpes et les lyres (*1 Chroniques* 15:28). C'est la seule journée de sa vie que l'on connaisse.
+@@@ fiche : Yoshafat-le-Mitni
+@@ b2a7579f
+(*Yōshāfāt* / יוֹשָׁפָט) veut dire « **YHWH** a jugé ». *Yō* est une forme courte de **YHWH**.
+@@ 7d2dec02
+## D'où vient le Mithnī ?
+@@ a7ee341f
+Dans la liste des hommes de Dāwid, Yōshāfāt suit [[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]. Il est « *le Mithnī* » (*1 Chroniques* 11:43). Le mot indique un lieu ou un clan, mais il n'apparaît nulle part ailleurs. Aucune carte ne peut le situer.
+@@ a669d26d
+Plus tard, un **mèlèkh**, un roi de Yəhūdāh, portera presque le même nom, avec une syllabe de plus : [[Yehoshafat|Yəhōshāfāt]]. Le combattant, lui, n'a que ce demi-verset.
+@@@ fiche : Yoshah
+@@ dc27c755
+(*Yōshāh* / יוֹשָׁה). On ne sait pas au juste ce que ce nom veut dire.
+@@ 81b7c6ae
+## Inscrit par son nom
+@@ da08954c
+Yōshāh, fils de [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]], est de ceux que le texte appelle « *ceux qui sont venus par leurs noms, des chefs dans leurs familles* » (*1 Chroniques* 4:34 et 4:38). Il y avait donc un registre, et Yōshāh y était écrit.
+@@ ee7773a4
+Ces chefs de Shimʿōn cherchaient de l'herbe pour leurs troupeaux. Ils ont pris de force une vallée près de Gədoř et s'y sont installés, « *car il y avait là un pâturage pour leur troupeau* » (*1 Chroniques* 4:41).
+@@@ fiche : Yoshawyah
+@@ 5f13ac9d
+(*Yōshawyāh* / יוֹשַׁוְיָה). On ne sait pas ce que ce nom veut dire. Il finit par *Yāh*, une forme courte de **YHWH**.
+@@ 60f1e391
+## Le second fils d'ʾÈlnāʿam
+@@ 0bb8c63d
+Yōshawyāh est venu se battre pour Dāwid avec son frère [[Yerivay|Yəřīvay]]. Leur père s'appelle [[ʾElnaʿam|ʾÈlnāʿam]]. La liste des hommes forts les range entre un ʾĔlīʾél au surnom étrange et un homme de Mōʾāv (*1 Chroniques* 11:46).
+@@ 445626fd
+Le nom de Yōshawyāh n'existe nulle part ailleurs. Son sens s'est perdu. Son village aussi : pour les deux frères, le verset ne donne que le père.
+@@@ fiche : Yoshbeqashah
+@@ ba26cfda
+(*Yoshbəqāshāh* / יׇשְׁבְּקָשָׁה) : on ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte.
+@@ 9d8aa1c0
+## Le dix-septième tour
+@@ c61af096
+Yoshbəqāshāh est le onzième des quatorze fils de [[Heman-le-chanteur|Hémān]], un chef de chant au temps de Dāwid (*1 Chroniques* 25:4). Comme ses frères, il est formé pour chanter à **YHWH**. En tout, 288 hommes connaissent ce métier (*1 Chroniques* 25:7). On les partage en vingt-quatre groupes de douze. Le sien passe en dix-septième (*1 Chroniques* 25:24).
+@@@ fiche : Yoshivyah
+@@ d2277fd1
+(*Yōshivyāh* / יוֹשִׁבְיָה). Le nom veut dire « Yāh fait habiter », Yāh installe quelqu'un quelque part. *Yāh* est une forme courte de **YHWH**.
+@@ bad55bfa
+## Le père d'un chef de Shimʿōn
+@@ 278e8d50
+Treize chefs de la tribu de Shimʿōn sont nommés à la suite, au temps du **mèlèkh** Ḥizqiyyāhū. Pour presque tous, le texte ne cite aucun parent. [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] est une des exceptions : on remonte avec lui jusqu'à son arrière-grand-père. Yōshivyāh est son père (*1 Chroniques* 4:35).
+@@ fb762d30
+Ces chefs cherchaient de l'herbe pour leurs troupeaux. Ils se sont installés dans une vallée large et calme (*1 Chroniques* 4:39-41). Pour la famille de Yōshivyāh, le nom tombe bien.
+@@@ fiche : Yosifyah
+@@ 59c193b0
+(*Yōsifyāh* / יוֹסִפְיָה) veut dire « Yāh ajoute ». Yāh est une forme courte de **YHWH**. C'est le même verbe que dans Yōséf, le fils de Řāḥél : « *Que **YHWH** m'ajoute un autre fils* », dit sa mère en le nommant (*Genèse* 30:24).
+@@ 633e10a6
+Aucun autre homme de la Bible ne s'appelle Yōsifyāh. Il est cité comme père, dans la famille de [[Shelomit-fils-de-Yosifyah|Shəlōmīth]]. Cent soixante hommes de cette famille reviennent de Bāvèl avec ʿÈzřāʾ (*Esdras* 8:10).
+@@ 1a8f7c72
+Est-il le père de Shəlōmīth, ou celui du chef du groupe, dont le nom manquerait ? La phrase laisse les deux possibles.
+@@@ fiche : Yotam-fils-de-Gidʿon
+@@ 33571ddc
+(*Yōthām* / יוֹתָם). Le nom veut dire « **YHWH** est intègre », sans défaut. *Yō* est une forme courte de **YHWH**.
+@@ 57a22fc2
+## Celui qui s'est caché
+@@ ac6e0b7b
+[[Gidʿon|Gidʿōn]], qu'on appelle aussi Yəřubbaʿal, laisse soixante-dix fils. Il en a un autre, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], né d'une femme de Shəkhèm. Celui-ci veut régner seul. Il paie des hommes sans scrupule, va à ʿOfřāh et tue ses frères sur une même pierre. ==Yōthām, le plus jeune, en réchappe parce qu'il s'est caché== (*Juges* 9:5).
+@@ 34cf477b
+## Les arbres cherchent un roi
+@@ bdaee643
+Les gens de Shəkhèm font d'ʾĂvīmèlèkh leur **mèlèkh**. Yōthām monte sur la montagne de Gəřizīm et leur crie une histoire.
+@@ 4c3a127d
+Les arbres voulaient un **mèlèkh**. L'olivier refuse : il ne va pas laisser son huile. Le figuier garde ses fruits, la vigne son vin. Seul le buisson d'épines accepte : « *Venez vous abriter sous mon ombre* ». Sinon, qu'un feu sorte de lui et brûle les cèdres du Ləvānōn (*Juges* 9:15).
+@@ 8b7edd78
+Avez-vous agi droitement envers mon père, demande Yōthām ? Si ce n'est pas le cas, qu'un feu sorte d'ʾĂvīmèlèkh et vous dévore, et qu'un feu sorte de vous et le dévore.
+@@ c5f884f5
+## Le feu vient
+@@ 790c1558
+Yōthām s'enfuit à Bəʾéř et y reste, par peur de son frère. Trois ans plus tard, Shəkhèm et ʾĂvīmèlèkh se détruisent l'un l'autre. ʾĂvīmèlèkh brûle même la tour de la ville avec ceux qui s'y cachent. Le récit conclut : « *la malédiction de Yōthām, fils de Yəřubbaʿal, vint sur eux* » (*Juges* 9:57).
+@@@ fiche : Yotam-fils-de-Yohday
+@@ ddb69e5a
+(*Yōthām* / יוֹתָם) veut dire « **YHWH** est parfait », sans défaut. *Yō* est une forme courte de **YHWH**.
+@@ d89aac59
+## Un nom de roi, sans royaume
+@@ 3e822108
+Deux autres Yōthām ont une histoire. [[Yotam-fils-de-Gidʿon|Le plus jeune fils de Gidʿōn]] échappe seul au massacre de ses frères. [[Yotam-fils-de-ʿUzziyyahu|Un roi de Yəhūdāh]] gouverne à la place de son père malade.
+@@ fd45d9e7
+Celui-ci est le deuxième des six fils de [[Yohday]] (*1 Chroniques* 2:47). Il est le seul des six dont le nom parle de **YHWH**.
+@@@ fiche : Yotam-fils-de-ʿUzziyyahu
+@@ 1946a4d5
+(*Yōthām* / יוֹתָם). Le nom veut dire « **YHWH** est parfait », entier, sans défaut. Un fils de Gidʿōn le portait déjà, bien avant lui (*Juges* 9:5).
+@@ 3db15dc2
+## Le fils qui remplace son père
+@@ cafec975
+Le père de Yōthām, [[ʿUzziyyahu|ʿUzziyyāhū]], est un **mèlèkh** puissant. Un jour, il entre dans la maison de **YHWH** pour brûler lui-même de l'encens. Ce geste est réservé aux **kohănīm**. Une maladie de peau apparaît sur son front (*2 Chroniques* 26:19).
+@@ db18bcc8
+Il doit vivre à l'écart, dans une maison séparée, jusqu'à sa mort. ==Yōthām dirige alors le palais et rend la justice à sa place== (*2 Rois* 15:5). Son père est toujours **mèlèkh**, mais c'est le fils qu'on vient trouver.
+@@ 8462996a
+## Un bâtisseur
+@@ a60579d4
+À la mort de ʿUzziyyāhū, il a vingt-cinq ans. Il règne seize ans à Yəřūshālayim. Sa mère s'appelle [[Yerushaʾ|Yəřūshāʾ]].
+@@ 838743cd
+Yōthām construit beaucoup. Il refait la porte haute de la maison de **YHWH**. Il travaille à la muraille de l'ʿOfèl, une hauteur de Yəřūshālayim. Il bâtit des villes dans la montagne de Yəhūdāh, et dans les bois des forteresses et des tours (*2 Chroniques* 27:3-4).
+@@ c9eca902
+Il gagne aussi une guerre contre les gens de ʿAmmōn. Pendant trois ans, ils lui versent chaque année cent talents d'argent, dix mille mesures de blé et autant d'orge.
+@@ 7f118ba1
+## Ce que le livre dit de lui
+@@ 8ecf73cd
+Le jugement est bon. Il fait « *ce qui est droit aux yeux de **YHWH*** », comme son père (*2 Rois* 15:34). *2 Chroniques* 27:2 précise une différence : lui n'entre pas dans le temple.
+@@ e3c337fc
+Le peuple, lui, ne change pas. Il continue d'offrir et de brûler de l'encens sur les hauteurs.
+@@ d20b0de4
+## La menace arrive
+@@ 492cbdc4
+Sous son règne, deux voisins commencent à attaquer Yəhūdāh : [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** d'ʾĂřām, et [[Peqaḥ|Pèqaḥ]], **mèlèkh** de Yisřāʾél (*2 Rois* 15:37). C'est son fils [[ʾAḥaz|ʾĀḥāz]] qui devra leur faire face.
+@@ fe2d9534
+Yōthām est enterré dans la ville de Dāwid. *2 Rois* 15:30 parle d'une vingtième année de Yōthām, alors que son règne en compte seize. On a peut-être ajouté les années où il remplaçait son père.
+@@ a569bbc1
+Trois **nəvīʾīm** parlent de son vivant : Yəshaʿyāhū, Hōshéaʿ et Mīkhāh. Et son nom figure dans la liste des ancêtres de Yéshūaʿ (*Matthieu* 1:9).
+@@@ fiche : Youval
+@@ 3517ce36
+*Yūvāl* (*Yūvāl* / יוּבָל) se dit presque comme *yōvél* (*yōvél* / יוֹבֵל), ==le bélier==. Avec la corne du bélier, on fait un instrument. C'est elle qui sonne au mont Sīnay (*Exode* 19:13), et c'est elle qu'on entend devant Yəřīḥō (*Josué* 6:5). Pour le père des musiciens, le nom tombe juste.
+@@ 84090cd5
+Il existe aussi un mot *yūval*, ==« le courant »== : l'arbre de *Jérémie* 17:8 « *étend ses racines vers le courant* ». Le texte n'explique pas le nom, et les deux échos sont possibles.
+@@ 26ab6f54
+## Le père des musiciens
+@@ a3ee9ae0
+> « *Le **shém** de son frère était Yūvāl : c'est lui qui fut le père de tous ceux qui jouent de la lyre et de la flûte.* » (*Genèse* 4:21)
+@@ 346a36e7
+La lyre, *kinnōř* (*kinnōř* / כִּנּוֹר), est un instrument à cordes. C'est elle que Dāwid prend pour apaiser le roi Shāʾūl (*1 Samuel* 16:23). La flûte, *ʿūgāv* (*ʿūgāv* / עוּגָב), est un instrument à vent. On ne sait pas exactement à quoi elle ressemblait : le mot n'est écrit que quatre fois dans la Bible hébraïque.
+@@ b349dffb
+==Des cordes et du souffle== : avec les deux, on tient presque toute la musique. C'est peut-être pour cela que le texte nomme ces deux-là.
+@@ 29061557
+## Entre la tente et la forge
+@@ f32f4a58
+Regarde qui l'entoure. Avant lui, [[Yāvāl]], la tente et le troupeau. Après lui, [[Tūval-Qayin]], le bronze et le fer. ==La musique est placée entre les deux==, comme une chose dont on a besoin pour vivre.
+@@ 14331cfc
+Et le chapitre qui donne la musique au monde se termine par un chant. C'est celui de leur père, [[Lamekh-fils-de-Metoushael|Lèmèkh]], et il parle d'un homme tué.
+@@ aecb886b
+Sa maison : [[Lamekh-fils-de-Metoushael|Lèmèkh]] et [[ʿĀdāh]] ses parents, [[Yāvāl]] son frère.
+@@ 1ae0aa76
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom n'y paraît qu'une fois, *Genèse* 4:21. Le mot *ʿūgāv* y est quatre fois : ici, *Job* 21:12 et 30:31, *Psaumes* 150:4.
+@@ de48cac0
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יוֹבֵל, pour le bélier et sa corne, et à l'entrée יבל pour le courant.
+@@ 4c22322c
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 119 à 120, pour le lien entre le nom et *yōvél*, et pour les deux instruments.
+@@ 59ce516c
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN04.htm), *Genèse* 4:21, qui comprend deux instruments à cordes : « le psaltérion et la cithare ».
+@@ f313b1ff
+Yūvāl
+@@@ fiche : Yovav-fils-d-ʾElpaʿal
+@@ 79cc1803
+## Le nom de l'oncle
+@@ 41b64860
+[[ʾElpaʿal|ʾÈlpaʿal]] avait un demi-frère appelé [[Yovav-fils-de-Shaḥarayim|Yōvāv]], né au pays de Mōʾāv (*1 Chroniques* 8:9). Un de ses fils porte le même nom. Il est nommé en dernier, juste avant les mots « *fils d'ʾÈlpaʿal* » (*1 Chroniques* 8:18). Le texte ne dit pas si l'enfant a été appelé ainsi à cause de son oncle. Tous deux sont comptés dans la tribu de Binyāmin.
+@@@ fiche : Yovav-fils-de-Shaḥarayim
+@@ 781f5ab7
+## L'aîné de Ḥodèsh
+@@ ad41bbbf
+Yōvāv est nommé le premier des sept fils de [[Ḥodesh|Ḥodèsh]], dans la campagne de Mōʾāv (*1 Chroniques* 8:9). Il est le chef d'une des familles de Binyāmin.
+@@ 92424d90
+Deux rois ont porté ce nom avant lui : [[Yovav-fils-de-Zeraḥ|l'un]] régnait en ʾĔdōm, le pays voisin de Mōʾāv (*Genèse* 36:33), [[Yovav-melekh-de-Madon|l'autre]] à Mādōn (*Josué* 11:1). Neuf versets plus loin, la même liste nomme encore [[Yovav-fils-d-ʾElpaʿal|un Yōvāv]], fils d'ʾÈlpaʿal. Celui-là est le neveu de notre homme.
+@@@ fiche : Yovav-fils-de-Zeraḥ
+@@ a65f720b
+## De Botsřāh
+@@ 20a9c5f5
+Yōvāv est le deuxième **mèlèkh**, le deuxième roi d'ʾĔdōm. Il prend la place de [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], qui vient de mourir (*Genèse* 36:33).
+@@ 8c458162
+Il est « *fils de Zèřaḥ, de Botsřāh* ». Cette ville restera l'une des grandes places du pays. Quand ʿĀmōs annonce le feu sur ʾĔdōm, c'est elle qu'il nomme : le feu mangera « *les palais de Botsřāh* » (*Amos* 1:12).
+@@ d80e36bb
+## Un petit-fils de Řəʿūʾél ?
+@@ 205e0645
+Un peu plus haut dans le même chapitre, un [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] est fils de Řəʿūʾél et petit-fils de ʿÉsāw. Il est chef de clan. Si c'est lui le père de Yōvāv, ce roi est de la famille directe de ʿÉsāw. Le texte ne fait pas le lien, et le nom est assez courant.
+@@ 602d7c77
+Yōvāv meurt à son tour. [[Ḥusham|Ḥushām]], venu du pays de Témān, règne à sa place (*Genèse* 36:34). Le récit ne garde aucune guerre, aucune construction de Yōvāv. *1 Chroniques* 1:44-45 n'en sait pas plus.
+@@@ fiche : Yovav-melekh-de-Madon
+@@ ad0ec06f
+(*Yōvāv* / יוֹבָב). On n'est pas sûr du sens de ce nom.
+@@ 16ccb20a
+## Il répond à l'appel
+@@ 325a6b8b
+Yōvāv règne à Mādōn, une ville du septentrion de Kənaʿan. [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], le **mèlèkh** de Ḥātsōř, lui envoie un message pour s'unir contre Yisřāʾél (*Josué* 11:1). C'est le seul des rois invités dont on donne le nom.
+@@ b4d09daf
+Ils campent ensemble aux eaux de Méřōm. Yəhōshuaʿ arrive tout à coup et les met en fuite. Il fait couper les jarrets des chevaux et brûler les chars (*Josué* 11:9). Le **mèlèkh** de Mādōn est compté parmi les rois vaincus, sans son nom (*Josué* 12:19).
+@@@ fiche : Yovav
+@@ 57c1f3db
+(*Yōvāv* / יוֹבָב). Le texte ne l'explique pas. On y a entendu un verbe très rare, *yāvav*, ==pousser un cri aigu==. Il ne vient qu'une fois, en *Juges* 5:28 : la mère de Sīsəřāʾ regarde par la fenêtre, son fils ne rentre pas de la guerre, et elle crie.
+@@ 728ced1d
+Le rapprochement n'est qu'une ressemblance. On a aussi comparé Yōvāv à un nom d'Arabie, lu dans une inscription de Saba.
+@@ 807e4d2a
+Yōvāv ferme la liste des fils de [[Yoqtān]] : « *tous ceux-là, fils de Yoqtān* » (*Genèse* 10:29). On ne sait pas quel peuple il désigne.
+@@ bbd7124b
+D'autres hommes portent ce nom dans le texte hébreu :
+@@ 63a46279
+- un roi d'ʾĔdōm, Yōvāv fils de Zèřaḥ (*Genèse* 36:33) ;
+@@ 7dbba582
+- un roi de Mādōn, qui se bat contre Yəhōshuaʿ (*Josué* 11:1) ;
+@@ f833421e
+- deux hommes de Binyāmin (*1 Chroniques* 8:9 et 8:18).
+@@ 80f6cf13
+## Yōvāv, ou ʾIyyōv ?
+@@ fca9b418
+La vieille traduction grecque de *Job* se termine par une note que l'hébreu n'a pas. Elle dit que ʾIyyōv « *s'appelait auparavant Iōbab* », et qu'il régna sur ʾĔdōm. ==Elle parle donc du roi d'ʾĔdōm, pas du fils de [[Yoqtān]].==
+@@ 15665f16
+En hébreu, les deux noms ne s'écrivent pas pareil : יוֹבָב et אִיּוֹב. C'est en grec qu'ils se ressemblent, *Iōbab* et *Iōb*. L'ONT signale cette tradition, et ne la suit pas.
+@@ 81d49b2f
+Sa maison : [[Yoqtān]] son père, [[ʿÉvèř]] son grand-père ; ses voisins [[ʾŌfīř]] et [[Ḥăwīlāh]].
+@@ 23c97da5
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît neuf fois, pour cinq hommes. Le verbe, une seule fois.
+@@ 7ab69cdf
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées יוֹבָב et יבב : les cinq hommes, le nom de Saba, et le cri aigu.
+@@ 86b9b99b
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 222 : un peuple inconnu.
+@@ f5025e5a
+- [*Job* 42:17, dans la traduction anglaise de la Septante par Lancelot Brenton](https://ebible.org/eng-Brenton/JOB42.htm), 1851 : la note qui fait de *Jobab*, roi d'ʾĔdōm, le premier nom de Job.
+@@@ fiche : Yoyadaʿ-fils-d-ʾElyashiv
+@@ 40482ff8
+(*Yōyādāʿ* / יוֹיָדָע) veut dire « **YHWH** connaît ». *Yō* est une forme courte de **YHWH**.
+@@ bb98e50a
+## Quatrième depuis le retour
+@@ dcdb77a2
+Yéshūaʿ était grand **kohén** quand les exilés sont rentrés de Bāvèl. Il dirigeait tous ceux qui servent au sanctuaire. Après lui viennent [[Yoyaqim|Yōyāqīm]], puis [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], puis Yōyādāʿ (*Néhémie* 12:10). Son propre fils est appelé Yōnāthān dans un verset (*Néhémie* 12:11). Dans un autre, à la même place, on lit [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] (*Néhémie* 12:22).
+@@ f00799d8
+## Le fils renvoyé
+@@ bdf243b6
+Un autre de ses fils se marie dans la famille de [[Sanvallat]] le Ḥořonī. Cet homme avait tout fait pour arrêter les travaux du mur. Nəḥèmyāh, le gouverneur, chasse le jeune marié (*Néhémie* 13:28).
+@@ 64caf3e2
+Pour lui, c'est grave, parce que la famille du grand **kohén** n'est pas une famille comme les autres. La *tōřāh* lui demande de choisir une épouse dans son peuple (*Lévitique* 21:14). Le texte ne garde aucune parole de Yōyādāʿ.
+@@@ fiche : Yoyadaʿ-fils-de-Paseaḥ
+@@ 7b3d87b3
+(*Yōyādāʿ* / יוֹיָדָע) veut dire « **YHWH** connaît ».
+@@ 36929b82
+## Refaire une porte
+@@ b375f6aa
+Yōyādāʿ et [[Meshullam-fils-de-Besodeyah|Məshullām]] s'occupent de la porte de la Yəshānāh, « la vieille ». Le verset suit leur travail dans l'ordre : ils posent les poutres, dressent les battants, puis mettent les verrous et les barres (*Néhémie* 3:6). Toutes les portes de la ville avaient brûlé (*Néhémie* 1:3). Un autre [[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ]] vit à la même époque. Il est le fils du **kohén gādōl**, le chef des **kohănīm**.
+@@@ fiche : Yoyaqim
+@@ ec6935e3
+(*Yōyāqīm* / יוֹיָקִים) veut dire « **YHWH** relève », il met debout. *Yō* est une forme courte de **YHWH**.
+@@ 106c67ec
+## Le fils de Yéshūaʿ
+@@ 250d6cf5
+[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] avait ramené les **kohănīm** de Bāvèl et relevé l'autel avec Zəřubbāvèl. Son fils Yōyāqīm vient après lui (*Néhémie* 12:10). La maison de Dieu a été rebâtie du vivant de son père, ou à peu près. Le livre ne raconte rien de ce qu'il a fait.
+@@ 3ad2ceee
+## Un temps qui porte son nom
+@@ db08c741
+On date pourtant toute une liste par lui. « *Aux jours de Yōyāqīm* », chaque famille de **kohănīm** a un nouveau chef, et le livre les nomme l'un après l'autre (*Néhémie* 12:12). [[Merayah|Məřāyāh]] et [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]] sont les premiers. Les pères étaient revenus de Bāvèl, et ce sont maintenant les fils qui servent.
+@@ 91c374e8
+Plus bas, le livre rapproche ses jours de ceux de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] le gouverneur et d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] le scribe (*Néhémie* 12:26). Son fils, [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], lui succède.
+@@@ fiche : Yoyariv-chef-de-famille-de-kohanim
+@@ fbf5d35f
+(*Yōyāřīv* / יוֹיָרִיב) veut dire « **YHWH** plaide » : il prend la défense de quelqu'un, comme dans un procès. Le nom s'écrit aussi en plus long, *Yəhōyāřīv*.
+@@ af54dc93
+## Revenu avec Zəřubbāvèl
+@@ bdc2327d
+Quand les premiers exilés rentrent de Bāvèl, des **kohănīm** font la route avec eux. Ce sont les hommes qui servent au sanctuaire. Le livre nomme leurs chefs, et Yōyāřīv en est un (*Néhémie* 12:6). Il est entre [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] et [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]].
+@@ 3266d2cb
+Une génération passe. Chaque famille a un nouveau chef, et l'on dit alors : « *pour Yōyāřīv, Mattənay* » (*Néhémie* 12:19). ==Le nom de l'homme est devenu celui de sa famille.==
+@@ c3150a11
+## Père ou voisin de Yədaʿyāh ?
+@@ 51eacd83
+Deux listes donnent les **kohănīm** installés à Yəřūshālayim. Dans la première, on lit « *Yədaʿyāh, fils de Yōyāřīv, Yākhīn* » (*Néhémie* 11:10). Dans la seconde, ce sont trois noms côte à côte : « *Yədaʿyāh, et Yəhōyāřīv, et Yākhīn* » (*1 Chroniques* 9:10). Yōyāřīv est-il le père de Yədaʿyāh, ou le chef d'une autre famille ? Les deux textes ne s'accordent pas.
+@@ 30f7a2c0
+Ces noms allaient déjà ensemble au temps de Dāwid. On avait tiré au sort l'ordre de service de vingt-quatre familles : [[Yehoyariv|Yəhōyāřīv]] était sorti le premier, Yədaʿyāh le deuxième (*1 Chroniques* 24:7).
+@@@ fiche : Yoyariv-envoye-vers-ʾIddo
+@@ 36da4eee
+(*Yōyāřīv* / יוֹיָרִיב) veut dire « **YHWH** plaide » : il défend la cause de quelqu'un. *Yō* est une forme courte de **YHWH**.
+@@ 734c0bc5
+## Celui qui fait comprendre
+@@ 82084373
+Neuf des onze envoyés de ʿÈzřāʾ sont appelés chefs. Yōyāřīv, le dixième, reçoit un autre titre, avec [[ʾElnatan-envoye-pour-son-discernement|ʾÈlnāthān]] : *mévīn*, celui qui comprend et qui fait comprendre (*Esdras* 8:16).
+@@ d7921564
+La mission demandait de savoir parler. Il fallait obtenir de ʾIddō, chef d'un lieu nommé Kāsifyāʾ, qu'il laisse partir des hommes pour servir la maison de Dieu, à des mois de marche.
+@@@ fiche : Yoyariv-fils-de-Zekharyah
+@@ 9e23ae24
+(*Yōyāřīv* / יוֹיָרִיב) veut dire « **YHWH** plaide » : il prend la défense de quelqu'un, comme dans un procès. *Yō* est une forme courte de **YHWH**.
+@@ 2c89c9f9
+## Deux Yōyāřīv, deux tribus
+@@ 660e9272
+Ce Yōyāřīv est de la tribu de Yəhūdāh. Son descendant [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]] est un des chefs qui vivent à Yəřūshālayim (*Néhémie* 11:5). Cinq versets plus loin, le même nom revient chez les **kohănīm**, ceux qui servent au sanctuaire (*Néhémie* 11:10). [[Yoyariv-chef-de-famille-de-kohanim|Celui-là]] est à la tête d'une famille connue. De celui-ci, on ne sait que le nom de son père et celui de son fils.
+@@@ fiche : Yozavad-Lewi-marie-à-une-etrangere
+@@ e26709ff
+## En tête des Ləwiyyim
+@@ 6664d659
+Yōzāvād est le premier des six hommes de [[Lewi-fils-de-Yaʿaqov|Léwī]] que l'enquête de ʿÈzřāʾ trouve mariés à des étrangères (*Esdras* 10:23).
+@@ e09bbc6f
+Quelques mois plus tôt, un [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] de Léwī surveillait la pesée de l'or apporté de Bāvèl (*Esdras* 8:33). Et un [[Yozavad-qui-explique-la-torah|Yōzāvād]] explique plus tard au peuple les instructions de Moshèh (*Néhémie* 8:7). Si c'est chaque fois le même homme, il a gardé sa place après l'enquête. Mais le nom est courant.
+@@@ fiche : Yozavad-charge-des-travaux-du-dehors
+@@ 24a7770c
+(*Yōzāvād* / יוֹזָבָד) commence par *Yō*, une forme courte de **YHWH**. La suite se rattache au verbe *zāvad*, faire un cadeau : « **YHWH** a donné ».
+@@ e88810e8
+## Le travail à l'extérieur
+@@ e5345ae0
+Yōzāvād est un des chefs des Ləwiyyim, les hommes de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Avec [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay]], il est chargé « *du travail extérieur de la maison de Dieu* » (*Néhémie* 11:16). Le texte ne précise pas lequel. Ce n'est pas le chant ni le service de l'intérieur, confiés à d'autres dans la même liste.
+@@ de4af9cb
+Un [[Yozavad-qui-explique-la-torah|Yōzāvād]] et un Shabbəthay aident aussi à expliquer la *tōřāh* au peuple rassemblé (*Néhémie* 8:7). Ce sont peut-être les deux mêmes hommes.
+@@@ fiche : Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu
+@@ dc66ac5d
+## Le sixième donateur
+@@ 80254446
+Yōzāvād ferme la liste des chefs qui donnent des bêtes aux Ləwiyyim pour *pèsaḥ*, la dix-huitième année de Yoʾshiyyāhū (*2 Chroniques* 35:9). Un [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] et un [[Konanyahu|Kōnanyāhū]] se trouvaient déjà ensemble dans une liste du Temple, environ cent ans plus tôt (*2 Chroniques* 31:13). Ce sont donc d'autres hommes. Les mêmes noms servaient de nouveau chez les Ləwiyyim.
+@@@ fiche : Yozavad-de-Gederah
+@@ 5037f7f9
+## Le Gədéřāthī
+@@ ff868820
+Le nom était courant. Dans le même chapitre, deux chefs de Mənashshèh s'appellent aussi Yōzāvād, et ils sont nommés dans une seule phrase. Notre homme se reconnaît à sa ville : c'est « *le Gədéřāthī* », l'homme de Gədéřāh (*1 Chroniques* 12:5 (12:4)).
+@@ 73ca7e78
+Une Gədéřāh se trouve dans les collines de Yəhūdāh (*Josué* 15:36). Mais la troupe où il est compté vient de Binyāmin. Il y avait donc peut-être une autre Gədéřāh, dont l'emplacement est perdu. [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]] est cité juste avant lui.
+@@@ fiche : Yozavad-fils-de-Shimʿat
+@@ 8a6042cd
+(*Yōzāvād* / יוֹזָבָד). Le nom veut dire « **YHWH** a donné ». Son complice s'appelle Yəhōzāvād : c'est le même nom, un peu plus long. *2 Chroniques* 24:26 l'écrit simplement *Zāvād*.
+@@ 7215c8fa
+## Deux serviteurs contre leur roi
+@@ 2095484e
+Yōzāvād sert le **mèlèkh** [[Yoʾash|Yōʾāsh]] à Yəřūshālayim. Un jour, il se met d'accord avec [[Yehozavad-fils-de-Shomer|Yəhōzāvād]] pour le tuer. *2 Rois* 12:21-22 (12:20-21) situe la scène à Béth Milloʾ, un bâtiment de la ville. *2 Chroniques* 24:25 dit que le **mèlèkh** était couché, blessé par la guerre, et qu'ils l'ont tué sur son lit.
+@@ 58583439
+C'était, dit ce livre, à cause du sang des fils de Yəhōyādāʿ, le **kohén**. *2 Chroniques* précise aussi que la mère de Yōzāvād, [[Shimʿat|Shimʿāth]], était du peuple de ʿAmmōn. Le **mèlèkh** suivant le fait exécuter.
+@@@ fiche : Yozavad-fils-de-Yeshuaʿ
+@@ 7b2b8f2d
+## Près de la balance
+@@ a5995619
+L'or et l'argent de Bāvèl ont été confiés, au départ, à des **kohănīm** et à des Ləwiyyim. À l'arrivée, c'est pareil. Le **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] et ʾÈlʿāzāř reçoivent la charge, et deux Ləwiyyim sont avec eux : Yōzāvād, fils de [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], et [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]] (*Esdras* 8:33).
+@@ afd8404f
+Un [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] de Léwī est nommé peu après parmi les hommes mariés à des étrangères (*Esdras* 10:23). C'est peut-être le même.
+@@@ fiche : Yozavad-kohen-de-la-famille-de-Pashḥur
+@@ 022c9f87
+## Deux versets, deux Yōzāvād
+@@ 4b97447d
+Yōzāvād est un **kohén** de la famille de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. L'enquête sur les mariages avec des étrangères relève son nom, le cinquième sur six, après [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél]] (*Esdras* 10:22).
+@@ 7eca1f12
+Au verset suivant commence la liste des Ləwiyyim, les hommes de Léwī qui aident les **kohănīm**. Elle s'ouvre sur un autre [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] (*Esdras* 10:23). Le texte les range bien dans deux groupes différents.
+@@@ fiche : Yozavad-premier-du-nom-chez-Menashsheh
+@@ 2692bb15
+## Deux Yōzāvād dans la même troupe
+@@ e3e0f469
+[[Dawid|Dāwid]] vit chez les Pəlishtīm, loin de Shāʾūl. Leurs chefs refusent qu'il combatte avec eux et le renvoient. Il reprend donc la route de Tsīqəlag, la ville où il habite. En chemin, sept hommes de la tribu de Mənashshèh passent de son côté. Chacun commande mille hommes. Yōzāvād est le deuxième nommé, après [[ʿAdnaḥ]]. Trois noms plus loin, un [[Yozavad-second-du-nom-chez-Menashsheh|autre Yōzāvād]] est cité dans la même phrase (*1 Chroniques* 12:21 (12:20)). Rien ne permet de les distinguer, sauf leur place.
+@@@ fiche : Yozavad-qui-explique-la-torah
+@@ 6780b293
+(*Yōzāvād* / יוֹזָבָד) veut dire « **YHWH** a donné ». *Yō*, au début, est une forme courte de **YHWH**.
+@@ 7e1a1823
+## Trois Yōzāvād chez les Ləwiyyim
+@@ fd870b93
+Yōzāvād est le onzième de ceux qui font comprendre la *tōřāh* au peuple (*Néhémie* 8:7). À la même époque, on connaît d'autres Ləwiyyim de ce nom. [[Yozavad-fils-de-Yeshuaʿ|L'un]], fils de Yéshūaʿ, assiste à la pesée de l'argent et de l'or rapportés de Bāvèl (*Esdras* 8:33). [[Yozavad-charge-des-travaux-du-dehors|L'autre]] s'occupe des travaux extérieurs du temple, avec un Shabbəthay (*Néhémie* 11:16).
+@@ 7a5e86c4
+Or un [[Shabbetay-qui-explique-la-torah|Shabbəthay]] explique aussi la *tōřāh*. Ce sont donc peut-être les deux mêmes hommes. Le texte ne l'affirme pas.
+@@@ fiche : Yozavad-second-du-nom-chez-Menashsheh
+@@ 2a784066
+## Le cinquième des sept
+@@ ab9f593a
+Sept chefs de Mənashshèh rejoignent [[Dawid|Dāwid]] sur la route de Tsīqəlag. Ce Yōzāvād est le cinquième, entre [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél]] et [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]] (*1 Chroniques* 12:21 (12:20)). Le [[Yozavad-premier-du-nom-chez-Menashsheh|premier Yōzāvād]] a déjà été nommé en deuxième place. On pourrait croire à une erreur de copiste, qui aurait écrit le nom deux fois. Mais le texte hébreu les compte bien tous les deux, et il les appelle tous « *têtes de milliers* » : chacun a mille hommes sous ses ordres.
+@@@ fiche : Yozavad-surveillant-sous-Ḥizqiyyahu
+@@ b303e8c8
+## Gardien des dons
+@@ c48be5a3
+Le nom de Yōzāvād parle de don, et ce sont des dons qu'il surveille : le grain, le vin et l'huile que le peuple a apportés au Temple. Il est le sixième des dix hommes choisis pour cela sous [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Chroniques* 31:13). Il rend ses comptes à [[Konanyahu|Kōnanyāhū]], le chef des réserves. Environ cent ans plus tard, un autre [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]] sera chef des Ləwiyyim (*2 Chroniques* 35:9).
+@@@ fiche : Yoʾash-fils-d-ʾAḥʾav
+@@ 7994fe92
+(*Yōʾāsh* / יוֹאָשׁ). Le nom veut dire « **YHWH** est fort ». *Yō* est une forme courte de **YHWH**.
+@@ 38261bcb
+## Le fils resté en ville
+@@ e3788cf8
+Son père [[ʾAḥʾav|ʾAḥʾāv]] part à la guerre contre ʾĂřām. Yōʾāsh, lui, ne semble pas l'accompagner : c'est à lui et à [[ʾAmon-chef-de-la-ville-de-Shomeron|ʾĀmon]], le chef de la ville, qu'on doit remettre Mīkhāyhū, le **nāvīʾ** que le **mèlèkh** fait emprisonner (*1 Rois* 22:26).
+@@ 7ceab488
+Le verset l'appelle seulement « *fils du **mèlèkh*** », sans nommer le père. Yōʾāsh ne règne pas. Après ʾAḥʾāv, c'est un autre fils, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], qui prend sa place. *2 Chroniques* 18:25 recopie cette scène, et le nom ne revient plus.
+@@@ fiche : Yoʾash-fils-de-Shelah
+@@ 14dc75d1
+(*Yōʾāsh* / יוֹאָשׁ). Le nom veut dire « **YHWH** est fort ».
+@@ 750e3701
+## Du côté de Mōʾāv
+@@ 62aeab54
+Yōʾāsh est de la maison de [[Shelah|Shélāh]]. Avec [[Saraf-fils-de-Shelah|Sāřāf]], il a eu affaire à Mōʾāv, le pays à l'orient de la mer Salée. Mais le verbe hébreu a deux sens. Les deux hommes ont « dominé » Mōʾāv, ou bien ils y ont « pris femme » (*1 Chroniques* 4:22).
+@@ 5d07928b
+L'auteur de la liste ajoute une note rare : « *et ces choses sont anciennes* ». Il savait déjà qu'il recopiait de vieux souvenirs.
+@@@ fiche : Yoʾash-fils-de-Shemaʿah
+@@ 0d9c11b2
+(*Yōʾāsh* / יוֹאָשׁ) veut dire « **YHWH** est fort ». *Yō* est une forme courte de **YHWH**.
+@@ 0253a77e
+## Quitter la ville de Shāʾūl
+@@ db20ba06
+Yōʾāsh est de Givʿāh. C'est là que Shāʾūl a sa maison (*1 Samuel* 10:26). Il connaît donc le roi, au moins de vue. Et le roi cherche Dāwid pour le tuer.
+@@ d7d147b3
+Avec son frère aîné [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], Yōʾāsh part quand même pour Tsīqəlag, où Dāwid s'abrite (*1 Chroniques* 12:3). Le texte les appelle « *frères de Shāʾūl* », gens de sa tribu (*1 Chroniques* 12:2). Il ne dit pas ce que leur départ leur a coûté.
+@@@ fiche : Yoʾash-fils-de-Yehoʾaḥaz
+@@ dbf9ec13
+(*Yōʾāsh* / יוֹאָשׁ). Le nom veut dire « **YHWH** est fort ». On trouve aussi la forme longue, *Yəhōʾāsh*. Au même moment, un autre Yōʾāsh règne à Yəřūshālayim, et *2 Rois* 13:10 les nomme tous les deux dans la même phrase.
+@@ a9e7fade
+## Les flèches
+@@ 9b6736f8
+Yōʾāsh est **mèlèkh** de Yisřāʾél, à Shoməřōn, pendant seize ans. [[ʾElishaʿ|ʾĔlīshāʿ]], le vieux **nāvīʾ**, va mourir. Le **mèlèkh** descend chez lui et pleure sur son visage : « *Mon père, mon père ! Char de Yisřāʾél et ses cavaliers !* » (*2 Rois* 13:14).
+@@ f20d640c
+ʾĔlīshāʿ lui fait prendre un arc. Il pose ses mains sur les mains du **mèlèkh**. La fenêtre s'ouvre vers l'orient, du côté d'ʾĂřām, et la flèche part. C'est, dit ʾĔlīshāʿ, une flèche de victoire.
+@@ bbc0cab4
+Puis il lui demande de frapper la terre avec les autres flèches. ==Yōʾāsh frappe trois fois et s'arrête.== ʾĔlīshāʿ se fâche : il fallait frapper cinq ou six fois. Yōʾāsh ne battra donc ʾĂřām que trois fois (*2 Rois* 13:19).
+@@ 457c6247
+## Trois victoires
+@@ 0e69bb85
+C'est ce qui arrive. Yōʾāsh bat trois fois [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad]] et rend à Yisřāʾél les villes que son père [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]] avait perdues (*2 Rois* 13:25).
+@@ 556e9b90
+## L'épine et le cèdre
+@@ f99e3a55
+[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], **mèlèkh** de Yəhūdāh, vient de gagner une guerre contre ʾĔdōm. Il fait dire à Yōʾāsh : viens, qu'on se voie en face. C'est une provocation.
+@@ 4d41fa75
+Yōʾāsh répond par une petite histoire. Une épine du Ləvānōn demande au cèdre sa fille en mariage pour son fils. Une bête sauvage passe et piétine l'épine (*2 Rois* 14:9). Reste chez toi, conclut-il, pourquoi chercher le malheur ?
+@@ a33f50a7
+ʾĂmatsyāhū n'écoute pas. Les deux armées se rencontrent à Béth Shèmèsh, et celle de Yəhūdāh s'enfuit. Yōʾāsh capture ʾĂmatsyāhū, marche sur Yəřūshālayim et abat quatre cents coudées de sa muraille, à peu près deux cents mètres. Il emporte l'or, l'argent et des otages, puis rentre à Shoməřōn (*2 Rois* 14:13-14).
+@@ 78967c13
+Le livre dit pourtant de lui qu'il fit « *ce qui est **řaʿ** aux yeux de **YHWH*** » (*2 Rois* 13:11). On l'enterre à Shoməřōn, avec les rois de Yisřāʾél. Son fils [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] lui succède. C'est le nom de Yōʾāsh qui aide à dater deux livres de **nəvīʾīm** : ils ont parlé sous « *Yāřovʿām, fils de Yōʾāsh* » (*Osée* 1:1 ; *Amos* 1:1).
+@@@ fiche : Yoʾash-pere-de-Gidʿon
+@@ 279d57ae
+## Un autel pour Baʿal
+@@ 59c6d731
+Yōʾāsh habite ʿOfřāh. Il est du clan d'ʾĂvīʿèzèř. Un grand arbre lui appartient, et c'est là que le **malʾākh** de **YHWH**, son envoyé, vient s'asseoir pour parler à son fils [[Gidʿon|Gidʿōn]] (*Juges* 6:11).
+@@ 066cc519
+Yōʾāsh a aussi chez lui un autel du dieu Baʿal, et à côté un poteau de bois dressé pour la déesse ʾĂshéřāh. La nuit, sur l'ordre de **YHWH**, Gidʿōn renverse l'autel de son père et coupe le poteau.
+@@ 4c3a6440
+## « S'il est un dieu, qu'il se défende »
+@@ 06a176d3
+Au matin, les gens de la ville cherchent le coupable. Ils viennent trouver Yōʾāsh : « *Fais sortir ton fils, et qu'il meure* » (*Juges* 6:30).
+@@ 0ca88162
+L'autel était à lui, et pourtant il prend le parti de son fils. Est-ce à vous de défendre Baʿal, leur demande-t-il ? ==« *S'il est un **ʾĕlohīm**, qu'il se défende lui-même, puisqu'on a renversé son autel* »== (*Juges* 6:31). C'est de là que Gidʿōn reçoit son autre nom, Yəřubbaʿal : « que Baʿal lui fasse un procès ».
+@@ 8627aaf9
+## La tombe du père
+@@ b84f7a57
+On ne revoit plus Yōʾāsh, mais on continue d'appeler Gidʿōn par son nom. Même un soldat ennemi, qui explique un rêve à son camarade, parle de « *l'épée de Gidʿōn, fils de Yōʾāsh* » (*Juges* 7:14). À la fin de sa vie, Gidʿōn est enterré à ʿOfřāh, dans la tombe de son père (*Juges* 8:32).
+@@@ fiche : Yoʾash
+@@ 68399b5f
+(*Yōʾāsh* / יוֹאָשׁ) — *Yo-*, **YHWH**, et un second élément ==qu'on ne lit pas avec sûreté==. Les uns y entendent la force : ==Yāh est fort==. D'autres un verbe arabe qui veut dire donner : ==Yāh a donné==. Le texte n'explique pas le nom. Il écrit aussi la forme longue, *Yəhōʾāsh* (יְהוֹאָשׁ), parfois pour le même homme dans le même chapitre.
+@@ 9ca48863
+## Plusieurs hommes sous ce nom
+@@ a03d354f
+- ==l'enfant caché==, roi de Yəhūdāh, fils d'ʾĂḥazyāhū (*2 Rois* 11-12 ; *2 Chroniques* 22-24) — c'est de lui qu'on parle ici ;
+@@ 1ae13317
+- un roi de [[Yisřāʾél]], fils de Yəhōʾāḥāz, qui pleure au chevet d'[[ʾĔlīshāʿ]] mourant et ne frappe le sol que trois fois avec ses flèches, quand il fallait cinq ou six (*2 Rois* 13:14-19) ;
+@@ 1ac5e895
+- le père de [[Gidʿōn]], qui garde un autel de [[Baʿal]] et répond à ceux qui veulent tuer son fils : ==si c'est un dieu, qu'il plaide pour lui-même== (*Juges* 6:31) ;
+@@ d1b4d532
+- un fils de roi à qui l'on confie [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] prisonnier (*1 Rois* 22:26) ;
+@@ 4c1e4db6
+- deux autres encore, nommés dans les listes des *Chroniques* (*1 Chroniques* 4:22 ; 12:3).
+@@ 7790dbfd
+## L'enfant caché
+@@ 3bcabafb
+[[ʿAtalyah|ʿĂthalyāh]] voit que son fils le roi est mort. Elle se lève et ==fait périr toute la semence de la **mamlākhāh**== (*2 Rois* 11:1).
+@@ e96b66e5
+Une femme, Yəhōshèvaʿ, fille du roi Yōřām et sœur du mort, ==vole== un enfant au milieu des fils du roi qu'on égorge. Elle le cache avec sa nourrice dans la chambre des lits (11:2). Il reste six ans ==caché dans la maison de **YHWH**==, pendant qu'ʿĂthalyāh règne sur le pays (11:3). Le verbe de *2 Chroniques* 22:11 est celui du **séthèř** : elle l'a mis à couvert.
+@@ 1009616e
+La septième année, le **kohén** Yəhōyādāʿ réunit les chefs de la garde dans la maison de **YHWH**, leur fait jurer, et ==leur montre le fils du roi== (*2 Rois* 11:4). Il fait sortir l'enfant, pose sur lui le diadème et le témoignage ; on le fait roi, on l'oint, on bat des mains : ==vive le roi !== (11:12). ʿĂthalyāh entend le bruit, entre, voit l'enfant debout près de la colonne selon la coutume, déchire ses vêtements et crie : ==complot, complot !== (11:14).
+@@ ecbebd59
+Yəhōyādāʿ conclut ==la **bəřīth** entre **YHWH**, le roi et le peuple== (11:17). Le roi a sept ans.
+@@ 2481ab30
+## Ce que l'enfant devient
+@@ c699c98d
+Tant que vit Yəhōyādāʿ, il fait ce qui est droit, et il fait réparer la maison qui l'avait caché. Yəhōyādāʿ meurt à cent trente ans (*2 Chroniques* 24:15). Les chefs de Yəhūdāh viennent se prosterner devant le roi, ==et le roi les écoute== (24:17). On abandonne la maison de **YHWH**.
+@@ beb46563
+La **řūaḥ** d'**ʾĔlohīm** ==revêt== Zəkhařyāh, le fils de Yəhōyādāʿ. Il se tient au-dessus du peuple : pourquoi transgressez-vous ? Vous avez abandonné **YHWH**, il vous abandonne (24:20). On le lapide ==sur l'ordre du roi, dans le parvis de la maison de **YHWH**== (24:21).
+@@ 75713080
+Le texte dit alors : ==le roi Yōʾāsh ne se souvint pas du **ḥèsèd** que Yəhōyādāʿ lui avait fait==, et il tua son fils. En mourant, Zəkhařyāh dit : ==que **YHWH** voie, et qu'il demande compte== (24:22).
+@@ b97bde4e
+L'enfant qu'on avait caché six ans dans la maison de **YHWH** fait tuer, dans la cour de cette maison, le fils de celui qui l'avait sauvé. Ses serviteurs le tuent sur son lit ; on l'enterre dans la ville de [[Dāwid]], ==mais pas dans les tombeaux des rois== (24:25).
+@@ ef460e89
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle du sang de Zəkhařyāh, ==versé entre l'autel et la maison== (*Luc* 11:51). Beaucoup de lecteurs y reconnaissent celui-ci ; *Matthieu* 23:35 le dit fils de Barakhyāh, et la question reste ouverte.
+@@ 95d8fe11
+Autour de l'enfant : [[ʿAtalyah|ʿĂthalyāh]], et la lignée de [[Dāwid]] qu'elle voulait éteindre ; son fils [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] après lui.
+@@ 7b82ed17
+Les autres porteurs du nom : [[ʾĔlīshāʿ]], [[Gidʿōn]], [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]].
+@@ 8f316a02
+Ce qu'il a oublié : **ḥèsèd**.
+@@ c75a5d62
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. La forme courte y paraît quarante-sept fois, la longue dix-sept.
+@@ 7fab899d
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְהוֹאָשׁ : « est fort », ou « a donné » ; et la liste des hommes qui portent le nom.
+@@ 55456889
+- ==Le texte grec== de *Luc* 11:51 et de *Matthieu* 23:35, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/).
+@@ 376a2673
+La forme longue, *Yəhōʾāsh* (יְהוֹאָשׁ), paraît dix-sept fois, toutes en *2 Rois*, pour les deux rois de ce nom.
+@@@ fiche : Yoʾav-ancêtre-de-ʿOvadyah
+@@ 053a1c01
+(*Yōʾāv* / יוֹאָב) veut dire « **YHWH** est père ». *Yō* est une forme courte de **YHWH**.
+@@ fbc6e375
+## Une famille comptée à part
+@@ e5a7e2f9
+Yōʾāv est l'ancêtre qui donne son nom à une famille. Deux cent dix-huit de ses hommes reviennent de Bāvèl avec ʿÈzřāʾ, sous la conduite de [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] (*Esdras* 8:9). C'est le deuxième groupe du voyage par le nombre.
+@@ 0a7a3af6
+Au premier retour, une famille [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]] était comptée avec une plus grande, celle de Paḥath Mōʾāv (*Esdras* 2:6). C'est sans doute la même. Cette fois, elle a sa propre ligne.
+@@@ fiche : Yoʾav-de-la-famille-de-Paḥat-Moʾav
+@@ 67cb8a12
+(*Yōʾāv* / יוֹאָב) veut dire « **YHWH** est père ».
+@@ b0673298
+## Le nom du chef d'armée de Dāwid
+@@ 3d406c88
+Yōʾāv est l'ancêtre d'une des deux branches de la famille de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], rentrée de Bāvèl (*Esdras* 2:6 ; *Néhémie* 7:11). Il porte le nom de [[Yoʾav|l'homme]] qui commandait l'armée de Dāwid, mais aucun lien n'est dit entre eux. Au retour suivant, avec ʿÈzřāʾ, des « *fils de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]* » forment un groupe à part de ceux de Paḥath Mōʾāv : 218 hommes (*Esdras* 8:9). C'est peut-être la même branche, assez grande pour voyager sous son propre nom.
+@@@ fiche : Yoʾav-fils-de-Serayah
+@@ ac800937
+(*Yōʾāv* / יוֹאָב). Le nom veut dire « **YHWH** est père ».
+@@ b40ac42b
+## La vallée des Artisans
+@@ 60eb7cb6
+Ce Yōʾāv n'est pas [[Yoʾav|le chef d'armée]] de Dāwid. Il est plus ancien. Son père est [[Serayah-fils-de-Qenaz|Səřāyāh]], de la famille de Qənaz.
+@@ b345b581
+Il est appelé « *père de Gé Ḥăřāshīm* », la vallée des Artisans, et le texte explique aussitôt ce nom : « *car ils étaient artisans* » (*1 Chroniques* 4:14). Le mot désigne ceux qui travaillent le bois, la pierre ou le métal. Une vallée du même nom est encore citée après le retour de Bāvèl, près de Lod et de ʾŌnō (*Néhémie* 11:35).
+@@@ fiche : Yoʾav
+@@ c42411a7
+(*Yōʾāv* / יוֹאָב) — Joab dans nos Bibles. *Yo-*, forme courte du **shém** de **YHWH**, et *ʾāv*, le père : ==**YHWH** est père==.
+@@ 509fc876
+Il est le fils de Tsəřūyāh, sœur de [[Dāwid]] (1 Chroniques 2:16), et le frère d'ʾĂvīshay et d'[[ʿĂsāhʾél]]. Le texte nomme presque toujours les trois ==par leur mère== : « les fils de Tsəřūyāh ».
+@@ 51e01225
+Il devient chef de l'armée en montant le premier à l'assaut de [[Yerushalayim|Yəřūshālayim]] (1 Chroniques 11:6). Il le reste presque jusqu'à la fin de Dāwid, et ==le récit le montre toujours un pas devant le **mèlèkh**== — pour le servir, ou pour faire ce que le **mèlèkh** ne fera pas.
+@@ f3ab7861
+À [[Ḥèvřōn]], il prend ʾAvnéř à part au milieu de la porte, « *pour lui parler tranquillement* » (*ba-shèlī* / בַּשֶּׁלִי), et le frappe au ventre, pour le sang d'ʿĂsāhʾél son frère (2 Samuel 3:27). Dāwid dit alors : « *Ces hommes, les fils de Tsəřūyāh, sont plus durs que moi* » (2 Samuel 3:39).
+@@ bcb5f983
+C'est à lui que Dāwid envoie la lettre qui doit faire mourir ʾŪřiyyāh, et c'est ʾŪřiyyāh qui la porte (2 Samuel 11:14-17). Yōʾāv exécute.
+@@ 1c6c40b0
+C'est lui qui fait revenir [[ʾAvshālōm]], par une femme de [[Teqoaʿ|Təqōaʿ]] (2 Samuel 14). Et c'est lui qui le tue, pendu dans un grand térébinthe, contre l'ordre du **mèlèkh** (2 Samuel 18:14). Quand Dāwid pleure son fils, Yōʾāv entre et lui dit de se lever et de parler à ses hommes, sinon aucun ne passera la nuit avec lui (2 Samuel 19:6-8 (19:5-7)). Dāwid se lève.
+@@ 6fa87d28
+Près de la grande pierre de [[Givʿōn]], il rejoint [[ʿĂmāsāʾ]], que Dāwid a mis à sa place. « *Ha-**shālōm** ʾattāh, ʾăḥī ?* » — « *Es-tu en **shālōm**, mon frère ?* » Sa main droite prend la barbe d'ʿĂmāsāʾ pour l'embrasser ; l'épée est dans l'autre (2 Samuel 20:9-10). ==La question d'inventaire précède le coup.==
+@@ 879a17eb
+Il s'oppose au dénombrement du peuple, puis il le fait (2 Samuel 24:3-4).
+@@ ed6d5cab
+Sur son lit de mort, Dāwid le confie à [[Shelomoh|Shəlomoh]] : Yōʾāv a tué deux chefs de l'armée de Yisřāʾél, « *et il a mis le sang de la guerre en **shālōm*** » (1 Rois 2:5). Le mot est le même. ==Il a versé en temps de **shālōm** le sang qu'on verse en temps de guerre.==
+@@ 02641775
+Il s'est rangé derrière [[ʾĂdoniyyāh]]. Quand la nouvelle arrive, il fuit à la tente de **YHWH** et saisit les cornes de l'autel. Bənāyāhū lui ordonne de sortir. « *Non. C'est ici que je mourrai* » (1 Rois 2:28-30). Il y meurt.
+@@ d228729a
+Le texte ne le résume jamais d'un mot. Il le laisse à la sentence de Dāwid, qui parle en **mèlèkh** à son fils.
+@@ b308c0b4
+Ses frères : [[ʿĂsāhʾél]], et ʾĂvīshay. Ceux qu'il tue : [[ʾAvshālōm]], [[ʿĂmāsāʾ]]. Le lieu de ce dernier meurtre : [[Givʿōn]]. Son oncle et son **mèlèkh** : [[Dāwid]].
+@@ 665e9ca3
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 145 fois, dont 101 dans 2 Samuel. Les chapitres 2-3, 11, 14, 18-20 et 24 de 2 Samuel, 1 Rois 1-2, 1 Chroniques 2:16 et 11:6.
+@@ 5d8fd421
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יוֹאָב. « **YHWH** est père ».
+@@@ fiche : Yoʾaḥ-fils-d-ʾAsaf
+@@ 2ae6d5f7
+(*Yōʾāḥ* / יוֹאָח). Le nom veut dire « **YHWH** est un frère ». Le début, *Yō*, est une forme courte de **YHWH** ; *ʾāḥ* veut dire « frère ».
+@@ ee02f61c
+## Celui qui garde trace
+@@ 818b6a07
+Yōʾāḥ est le *mazkīř* du **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] : l'homme chargé de rappeler les faits et d'en garder trace. Le mot vient du verbe « se souvenir ».
+@@ bdeb6265
+L'armée d'ʾAshshūř est devant Yəřūshālayim. Trois hommes sortent pour l'entendre : le chef du palais, le scribe, et Yōʾāḥ (*2 Rois* 18:18). Il est toujours nommé le troisième.
+@@ 1fe8d49f
+## Une demande, puis le silence
+@@ fca7544b
+Avec les deux autres, il prie [[Ravshaqeh|Řavshāqéh]] de parler araméen, pour que le peuple assis sur le rempart ne comprenne pas (*2 Rois* 18:26). La demande tourne mal : Řavshāqéh crie plus fort, dans la langue de Yəhūdāh.
+@@ 3844d58f
+Le **mèlèkh** a défendu de répondre. Les trois hommes rentrent donc sans un mot, « *les vêtements déchirés* », et lui rapportent tout (*2 Rois* 18:37). Déchirer son vêtement est un geste de deuil et d'effroi.
+@@ 6a697acf
+*Ésaïe* 36 raconte la même scène, presque mot pour mot. Yōʾāḥ n'apparaît nulle part ailleurs.

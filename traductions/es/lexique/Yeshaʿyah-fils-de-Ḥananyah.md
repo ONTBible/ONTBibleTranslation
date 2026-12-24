@@ -1,0 +1,44 @@
+# Yəshaʿyāh, hijo de Ḥănanyāh
+
+## Pronunciación
+
+*ye-shaʿ-YA* — el acento va en *YA*.
+
+- *ye*: una *e* brevísima, casi comida. La *y*, suave, como la *i* de «bien».
+- *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
+- *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
+- *h*: al final de la palabra, no se oye.
+
+## El shém
+
+(*Yəshaʿyāh* / יְשַׁעְיָה). El nombre significa «la liberación de Yāh». *Yāh* es una forma corta de **YHWH**.
+
+## El nieto del jefe de la vuelta
+
+Yəshaʿyāh lleva, más corto, el nombre del gran **nāvīʾ** Yəshaʿyāhū, que hablaba a los reyes de Yəhūdāh mucho antes del cautiverio. Él viene después. Su abuelo [[Zerubbavel|Zəřubbāvèl]] trajo de vuelta a unos cautivos de Bāvèl. Su padre es [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], y a su hermano Pəlatyāh se lo cita justo antes que a él (*1 Crónicas* 3:21). Es todo lo que se sabe de su vida.
+
+## Ver también
+
+Su casa: [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], su padre.
+
+Sus hermanos: [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], [[ʾArnan|ʾAřnān]], [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] y [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]].
+
+## El mismo nombre
+
+Otras tres personas lo llevan.
+
+- [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh de la familia de Məřāřī]]
+- [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh, hijo de ʿĂthalyāh]]
+- [[Yeshaʿyah-pere-d-ʾItiʾel|Yəshaʿyāh, padre de ʾĪthīʾél]]
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יְשַׁעְיָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · יְשַׁעְיָה
+
+Varias personas llevan este nombre; el número 3470 es el de todas ellas.

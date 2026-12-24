@@ -1,0 +1,37 @@
+# Yətūř
+
+## Pronunciación
+
+*ye-TUŘ* — el acento va en *TUŘ*.
+
+- *ye*: una *e* brevísima, casi comida. La *y*, suave, como la *i* de «bien».
+- *u*: como en «luna».
+- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+
+## El shém
+
+(*Yətūř* / יְטוּר). No se sabe qué significa este nombre.
+
+## Vencido al oriente del Gilʿād
+
+Yətūř es el décimo hijo de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 25:15). Su nombre pasa a ser el de un pueblo.
+
+Ese pueblo pierde una guerra. Las tribus de Yisřāʾél instaladas al oriente del Yařdén, Řəʾūvén, Gād y la mitad de Mənashshèh, atacan a los Hagřīʾīm, a Yətūř, a [[Nafish|Nāfīsh]] y a Nōdāv (*1 Crónicas* 5:19). Se llevan cincuenta mil camellos y muchos prisioneros, y luego se establecen en las tierras de los vencidos.
+
+## Ver también
+
+Su casa: [[Yishmaʿeʾl|Yishmāʿéʾl]], su padre.
+
+Sus hermanos y hermanas: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Nafish|Nāfīsh]], [[Qedmah|Qédmāh]] y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]].
+
+## Cómo lo sabemos
+
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí dos veces.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יְטוּר.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario hebreo, número 3195.
+
+## Source
+
+— · יְטוּר
+
+El número 3195 sirve también para otros usos de la misma palabra, por ejemplo una ciudad o un pueblo: no es solo de esta persona.

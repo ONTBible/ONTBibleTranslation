@@ -1,0 +1,47 @@
+# Mattithyāh, hijo de ʿĀmōs
+
+## Pronunciación
+
+*mat-tith-YA* — el acento va en *YA*.
+
+- *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
+- *h*: al final de la palabra, no se oye.
+- *tt*: uno se detiene un instante en la letra.
+
+## El shém
+
+(*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας). El griego alarga un poco este nombre hebreo, que significa «don de Yāh». Yāh es una forma corta de **YHWH**.
+
+## El nombre vuelve seis puestos más arriba
+
+Mattithyāh es el hijo de [[ʿAmos-fils-de-Naḥum|ʿĀmōs]] y el padre del segundo [[Yosef-fils-de-Mattityah|Yōséf]] de la lista (*Lucas* 3:24-25). Ocupa el octavo lugar cuando se sube a partir de [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de Miřyām.
+
+Un [[Mattityah-fils-de-Shimʿi|segundo Mattithyāh]] se encuentra en el versículo siguiente. Es un antepasado de este. Solo su padre permite distinguirlos.
+
+## Ver también
+
+Su casa: [[ʿAmos-fils-de-Naḥum|ʿĀmōs]], su padre.
+
+Su hijo: [[Yosef-fils-de-Mattityah|Yōséf]].
+
+## El mismo nombre
+
+Otras cinco personas lo llevan.
+
+- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh de la familia de Nəvō]]
+- [[Mattityah-choisi-par-le-sort|Mattithyāh, elegido por la suerte]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh, de pie a la derecha de ʿÈzřāʾ]]
+- [[Mattityah-fils-de-Shallum|Mattithyāh, hijo de Shallūm]]
+- [[Mattityah-fils-de-Shimʿi|Mattithyāh, hijo de Shimʿī]]
+
+## Cómo lo sabemos
+
+- ==El texto griego== del Nuevo Testamento, en [la edición de la Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, diccionario griego, número 3161.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Esta lista separa a las personas que llevan el mismo nombre.
+
+## Source
+
+— · מַתִּתְיָה
+
+El Nuevo Testamento está en griego y solo escribe este nombre así: Ματταθίας. El hebreo que se da aquí es el nombre que está detrás.
