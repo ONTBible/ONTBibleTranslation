@@ -12,7 +12,7 @@ Le roi tend la main pour le faire arrêter. Sa main se dessèche, et il ne peut 
 
 Le roi l'invite à manger. Il refuse : « *Même si tu me donnais la moitié de ta maison, je n'irais pas avec toi* » (*1 Rois* 13:8). **YHWH** lui a donné trois ordres : ne pas manger de pain, ne pas boire d'eau, ne pas rentrer par le même chemin. Il repart donc par une autre route.
 
-[[Le-vieux-naviʾ-de-Bet-ʾEl|Un vieux **nāvīʾ**]] de la ville le rattrape, assis sous un grand arbre, et l'invite à son tour. Il répond la même chose. Mais le vieil homme lui dit qu'un **malʾākh**, un envoyé, lui a parlé de la part de **YHWH** et a dit le contraire. Le narrateur prévient le lecteur : « *Il lui mentait* » (*1 Rois* 13:18). L'homme, lui, n'est pas prévenu. Il fait demi-tour, il mange et il boit.
+[[Le-vieux-naviʾ-de-Bet-ʾEl|Un vieux nāvīʾ]] de la ville le rattrape, assis sous un grand arbre, et l'invite à son tour. Il répond la même chose. Mais le vieil homme lui dit qu'un **malʾākh**, un envoyé, lui a parlé de la part de **YHWH** et a dit le contraire. Le narrateur prévient le lecteur : « *Il lui mentait* » (*1 Rois* 13:18). L'homme, lui, n'est pas prévenu. Il fait demi-tour, il mange et il boit.
 
 ## Le lion et l'âne
 

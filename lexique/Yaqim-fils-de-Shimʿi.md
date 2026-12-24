@@ -15,7 +15,7 @@
 
 La liste de [[Binyamin|Binyāmin]] arrive aux fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]]. Ils sont neuf, sur trois versets. Yāqīm est le premier (*1 Chroniques* 8:19).
 
-Le seul autre [[Yaqim-kohen-du-douzieme-tour|Yāqīm]] de la Bible est [[Yaqim-kohen-du-douzieme-tour|un **kohén**]]. Du temps de [[Dawid|Dāwid]], on tire au sort l'ordre dans lequel les familles de **kohănīm** viendront servir au sanctuaire. La sienne tombe en douzième place (*1 Chroniques* 24:12).
+Le seul autre [[Yaqim-kohen-du-douzieme-tour|Yāqīm]] de la Bible est [[Yaqim-kohen-du-douzieme-tour|un kohén]]. Du temps de [[Dawid|Dāwid]], on tire au sort l'ordre dans lequel les familles de **kohănīm** viendront servir au sanctuaire. La sienne tombe en douzième place (*1 Chroniques* 24:12).
 
 ## Voir aussi
 

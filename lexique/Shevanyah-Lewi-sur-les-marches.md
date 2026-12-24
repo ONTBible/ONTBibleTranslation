@@ -24,7 +24,7 @@ Aussitôt après, huit [[Lewi|Ləwiyyim]] disent à la foule de se lever pour b�
 
 À la fin de la prière, on écrit un engagement. Des chefs, des [[Lewi|Ləwiyyim]] et des **kohănīm** y mettent leur sceau, qui vaut signature. Le nom de Shəvanyāh vient juste après les trois [[Lewi|Ləwiyyim]] du début, devant [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Néhémie* 10:11 (10:10)).
 
-Trois hommes appelés Shəvanyāh scellent ce document : celui-ci, [[Shevanyah-Lewi-nomme-apres-Shereveyah|un autre Léwī]] et [[Shevanyah-kohen-chef-de-famille|un **kohén**]].
+Trois hommes appelés Shəvanyāh scellent ce document : celui-ci, [[Shevanyah-Lewi-nomme-apres-Shereveyah|un autre Léwī]] et [[Shevanyah-kohen-chef-de-famille|un kohén]].
 
 ## Le même nom
 

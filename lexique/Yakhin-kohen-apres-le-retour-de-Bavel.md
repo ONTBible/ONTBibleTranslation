@@ -15,7 +15,7 @@
 
 Un **kohén** sert au sanctuaire, entre le peuple et Dieu. Parmi les premiers **kohănīm** installés à [[Yerushalayim|Yəřūshālayim]], trois noms ouvrent la liste : [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]], [[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]] et Yākhīn (*1 Chroniques* 9:10 et *Néhémie* 11:10).
 
-Au temps de [[Dawid|Dāwid]], [[Yakhin-kohen-du-vingt-et-unieme-tour|un groupe de **kohănīm**]] portait déjà ce nom (*1 Chroniques* 24:17). Yākhīn est donc peut-être ici un homme, peut-être toute une famille appelée comme son ancêtre.
+Au temps de [[Dawid|Dāwid]], [[Yakhin-kohen-du-vingt-et-unieme-tour|un groupe de kohănīm]] portait déjà ce nom (*1 Chroniques* 24:17). Yākhīn est donc peut-être ici un homme, peut-être toute une famille appelée comme son ancêtre.
 
 ## Le même nom
 
