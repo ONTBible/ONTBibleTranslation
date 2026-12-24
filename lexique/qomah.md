@@ -13,7 +13,7 @@ L'artisan a devant lui une caisse d'acacia. On lui dicte : deux coudées et demi
 
 La table, l'autel, la cour sont dictés ainsi. Et plus tard, la Maison que bâtit Shəlomoh, avec ses colonnes et ses bases. ==Trente-deux des quarante-cinq emplois du mot== sont une hauteur comptée en coudées.
 
-La toute première fois, c'est une caisse qui va flotter. « *Trois cents coudées la longueur de la* tévāh, *cinquante coudées sa largeur, et trente coudées sa **qōmāh*** » (*Genèse* 6:15). [[Noaḥ]] reçoit ses mesures dans l'ordre où [[Mosheh|Moshèh]] recevra celles de l'arche.
+La toute première fois, c'est une caisse qui va flotter. « *Trois cents coudées la longueur de la* tévāh, *cinquante coudées sa largeur, et trente coudées sa **qōmāh*** » (*Genèse* 6:15). [[Noaḥ]] reçoit ses mesures dans l'ordre où [[Mosheh|Moshèh]] recevra celles du coffre de **YHWH**.
 
 ## Ce qu'on atteint quand on se tient debout
 

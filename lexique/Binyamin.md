@@ -55,4 +55,4 @@ Ceux qui en sortent : [[Shaʾul-fils-de-Qish|Shāʾūl, fils de Qīsh]], le prem
 
 1144 · בִּנְיָמִין
 
-Le texte hébreu range aussi sous ce numéro l'homme, une vingtaine de fois, et la porte de Binyāmīn à Yəřūshālayim ; le texte hébreu y nomme la tribu et son territoire bien plus souvent, plus de cent trente fois.
+Les dictionnaires rangent sous ce numéro trois emplois du nom. Le plus souvent, plus de cent trente fois, il désigne la tribu et son territoire ; une vingtaine de fois, l'homme ; parfois, la porte de Binyāmīn à Yəřūshālayim.

@@ -21,7 +21,7 @@ Le mot paraît 69 fois, et 43 fois c'est avec le verbe « trouver ».
 - « *Ton serviteur a trouvé du ḥén à tes yeux* », dit [[Lot|Lōt]] à ceux qui l'ont tiré de la ville (Genèse 19:19).
 - En prison, c'est **YHWH** qui agit pour Yōséf : il « *mit son ḥén aux yeux du chef de la prison* » (Genèse 39:21).
 
-Le verbe de la même racine, *ḥānan*, veut dire ==faire bon accueil, prendre en pitié==. **YHWH** s'en sert pour parler de lui-même : « *je fais grâce à qui je fais grâce* » (Exode 33:19).
+Le verbe de la même racine, *ḥānan*, veut dire ==faire bon accueil, prendre en pitié==. **YHWH** s'en sert pour parler de lui-même : « *je montre ma faveur à qui je montre ma faveur* » (Exode 33:19).
 
 ## Ce que le mot ne dit pas
 

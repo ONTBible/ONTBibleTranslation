@@ -13,7 +13,7 @@
 
 ## Du côté gauche
 
-Au temps de Dāwid, trois familles de Léwī chantent devant l'arche. Celle de [[Merari|Məřāřī]] est rangée « *à gauche* » (*1 Chroniques* 6:29 (6:44)). Son chanteur est [[Yedutun|ʾÉthān]], et ʿAvdī est son grand-père.
+Au temps de Dāwid, trois familles de Léwī chantent devant le coffre de **YHWH**. Celle de [[Merari|Məřāřī]] est rangée « *à gauche* » (*1 Chroniques* 6:29 (6:44)). Son chanteur est [[Yedutun|ʾÉthān]], et ʿAvdī est son grand-père.
 
 Un autre [[ʿAvdi-pere-de-Qish|ʿAvdī]], lui aussi de la famille de Məřāřī, vit bien plus tard (*2 Chroniques* 29:12). On redonnait volontiers les mêmes noms d'un siècle à l'autre.
 

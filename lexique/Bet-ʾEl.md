@@ -31,7 +31,7 @@ Au temps d'[[ʾAvřām]], la ville s'appelait donc encore Lūz. Le récit emploi
 
 ## Ce que la maison est devenue
 
-Des siècles plus tard, le royaume se déchire. Le roi Yāřovʿām installe ==un veau d'or à Béth-ʾÉl==, et un autre à Dān (*1 Rois* 12:28-29). La maison d'**ʾÉl** devient « *un sanctuaire de roi* ». C'est ce que le prêtre du lieu répond à ʿĀmōs, en le chassant (*Amos* 7:13).
+Des siècles plus tard, le royaume se déchire. Le roi Yāřovʿām installe ==un veau d'or à Béth-ʾÉl==, et un autre à Dān (*1 Rois* 12:28-29). La maison d'**ʾÉl** devient « *un sanctuaire de roi* ». C'est ce que le **kohén** du lieu répond à ʿĀmōs, en le chassant (*Amos* 7:13).
 
 Même nom, même colline. ==Un lieu ne garde pas tout seul ce que son nom promet.==
 

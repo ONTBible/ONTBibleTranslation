@@ -35,7 +35,7 @@ Et sur-le-champ, au même endroit : « *là, il lui fixa une ordonnance et un* 
 
 Le verset suivant les mène à ʾÉlim, ==douze sources et soixante-dix palmiers== (15:27). Le corpus les pose l'une après l'autre, l'amère et l'abondante, sans commentaire.
 
-*Nombres* 33:8-9 garde Māřāh dans la liste des étapes : elle se trouvait à trois jours de marche après la mer, dans le désert qu'*Exode* appelle Shūř et *Nombres* ʾÉthām, à l'orient de [[Mitsřayim]]. Depuis le voyage d'Edward Robinson, au XIXe siècle, on propose la source d'ʿAin Hawwâra, dans l'ouest du Sinaï. ==Rien ne le prouve.==
+*Nombres* 33:8-9 garde Māřāh dans la liste des étapes : elle se trouvait à trois jours de marche après la mer, dans le désert qu'*Exode* appelle Shūř et *Nombres* ʾÉthām, à l'orient de [[Mitsřayim]]. Depuis le voyage d'Edward Robinson, au XIXe siècle, on propose la source d'ʿAin Hawwâra, dans l'occident du Sinaï. ==Rien ne le prouve.==
 
 ## Un nom qu'une femme se donnera
 

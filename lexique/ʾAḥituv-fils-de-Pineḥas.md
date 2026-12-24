@@ -15,7 +15,7 @@
 
 ## Le frère d'ʾĪ-Khāvōd
 
-ʾĂḥitūv est le petit-fils de [[ʿEli-kohen-à-Shiloh|ʿÉlī]], le vieux **kohén** de Shiloh. Son père [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] est mort le jour où les Pəlishtīm ont pris l'arche, le coffre de **YHWH**. Sa mère est morte en donnant naissance à son frère [[ʾI-Khavod|ʾĪ-Khāvōd]], si du moins ils ont la même mère.
+ʾĂḥitūv est le petit-fils de [[ʿEli-kohen-à-Shiloh|ʿÉlī]], le vieux **kohén** de Shiloh. Son père [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] est mort le jour où les Pəlishtīm ont pris le coffre de **YHWH**. Sa mère est morte en donnant naissance à son frère [[ʾI-Khavod|ʾĪ-Khāvōd]], si du moins ils ont la même mère.
 
 ## Des fils kohănīm
 

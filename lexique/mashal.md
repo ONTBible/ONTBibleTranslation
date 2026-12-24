@@ -10,7 +10,7 @@
 
 Au quatrième jour, **ʾĔlohīm** installe les luminaires, et le texte dit pourquoi : « *pour gouverner le jour et la nuit, et pour séparer la lumière et la ténèbre* » (*li-mshol ba-yōm ū-va-laylāh* / לִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה, *Genèse* 1:18). ==*Māshal*, c'est gouverner== : avoir la main sur un domaine.
 
-Mesure ce que cette phrase fait, dans le monde où elle est écrite. Les peuples voisins se prosternent devant le soleil et la lune, et la Torah met en garde contre cela (*Deutéronome* 4:19). Ici, le texte ne les nomme même pas. Il dit *le grand luminaire* et *le petit luminaire*, comme on dirait la grande lampe et la petite.
+Mesure ce que cette phrase fait, dans le monde où elle est écrite. Les peuples voisins se prosternent devant le soleil et la lune, et la *Tōřāh* met en garde contre cela (*Deutéronome* 4:19). Ici, le texte ne les nomme même pas. Il dit *le grand luminaire* et *le petit luminaire*, comme on dirait la grande lampe et la petite.
 
 Et il leur donne un travail : éclairer, séparer, marquer les *mōʿădīm*, les temps fixés. ==Ils gouvernent, mais sur un domaine qu'on leur a remis.== L'homme aussi reçoit le sien, avec un autre verbe, *řādāh* (*Genèse* 1:28).
 

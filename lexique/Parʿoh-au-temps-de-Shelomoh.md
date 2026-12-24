@@ -16,7 +16,7 @@
 
 [[Shelomoh|Shəlomoh]] vient de prendre le pouvoir. Il devient le gendre de Pařʿoh et amène sa fille dans la ville de [[Dawid|Dāwid]] (*1 Rois* 3:1). Il n'a pas encore fini sa propre maison, ni celle de **YHWH**, ni le mur de la ville.
 
-Plus tard, il lui bâtit une maison à part (*1 Rois* 7:8). Le livre des *Chroniques* en donne une raison. L'arche de **YHWH** était entrée dans la maison de Dāwid, et Shəlomoh ne voulait pas que sa **ʾishshāh**, son épouse, y habite (*2 Chroniques* 8:11).
+Plus tard, il lui bâtit une maison à part (*1 Rois* 7:8). Le livre des *Chroniques* en donne une raison. Le coffre de **YHWH** était entré dans la maison de Dāwid, et Shəlomoh ne voulait pas que sa **ʾishshāh**, son épouse, y habite (*2 Chroniques* 8:11).
 
 ## Une ville en cadeau
 

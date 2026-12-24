@@ -16,7 +16,7 @@
 
 ʾŪřīʾél est de la tribu de Léwī, fils de [[Taḥat-fils-d-ʾAssir|Taḥath]] (*1 Chroniques* 6:9 (6:24)). Sa famille, celle de Qəhāth, portait sur l'épaule les objets du sanctuaire pendant la marche au désert.
 
-Au temps de Dāwid, le chef de cette même famille s'appelle aussi [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél]]. Il fait monter l'arche à Yəřūshālayim (*1 Chroniques* 15:5). Dans la seconde liste, le fils de Taḥath s'appelle Tsəfanyāh (*1 Chroniques* 6:21 (6:36)).
+Au temps de Dāwid, le chef de cette même famille s'appelle aussi [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél]]. Il fait monter le coffre de **YHWH** à Yəřūshālayim (*1 Chroniques* 15:5). Dans la seconde liste, le fils de Taḥath s'appelle Tsəfanyāh (*1 Chroniques* 6:21 (6:36)).
 
 ## Voir aussi
 

@@ -39,7 +39,7 @@ Son maître : [[ʾÉliyyāhū]]. Son serviteur : [[Géḥăzī]]. Celui qu'il fa
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 58 fois : trois en *1 Rois*, 55 en *2 Rois*.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֱלִישָׁע : « Dieu est délivrance » ; il cite aussi un nom de même forme dans les inscriptions du sud de l'Arabie.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֱלִישָׁע : « Dieu est délivrance » ; il cite aussi un nom de même forme dans les inscriptions du midi de l'Arabie.
 - *Deutéronome* 21:17, pour la part du fils aîné. La même formule veut dire « deux tiers » en *Zacharie* 13:8 ; c'est la scène, un disciple qui parle à son « père », qui fait entendre ici l'héritage.
 
 ## Source

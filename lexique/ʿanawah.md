@@ -32,13 +32,13 @@ Le quatrième et dernier emploi est un appel. Avant le jour de la colère, Tsəf
 
 ## Un mot rare
 
-Quatre emplois, et pas un dans la Torah. Le verbe **ʿānāh** y est pourtant courant, et l'on y trouve aussi **ʿānī** et **ʿānāw**. La Torah parle ==de gens courbés, et de ceux qui les courbent==. Le nom de la chose, lui, se lit chez un maître de sagesse et chez un **nāvīʾ**.
+Quatre emplois, et pas un dans la *Tōřāh*. Le verbe **ʿānāh** y est pourtant courant, et l'on y trouve aussi **ʿānī** et **ʿānāw**. La *Tōřāh* parle ==de gens courbés, et de ceux qui les courbent==. Le nom de la chose, lui, se lit chez un maître de sagesse et chez un **nāvīʾ**.
 
 ## Quand le mot est dit à **YHWH**
 
 Un chant de Dāwid remercie : « *tu m'as donné le bouclier de ton salut, ta droite me soutient, et ta ʿanwāh me fait grandir* » (*Psaumes* 18:36 (18:35)). *ʿAnwāh* est une forme sœur, un peu différente. Si elle veut dire la même chose, alors ==**YHWH** aussi se penche==, et c'est ce qui relève quelqu'un.
 
-Le conditionnel est nécessaire. Le même chant est copié dans le livre de *Samuel*, et le mot y est écrit autrement : *ʿănothəkhā*, qu'on peut comprendre « ta réponse » (*2 Samuel* 22:36). ==Les savants ne sont pas sûrs du mot d'origine.==
+Le « si » est nécessaire. Le même chant est copié dans le livre de *Samuel*, et le mot y est écrit autrement : *ʿănothəkhā*, qu'on peut comprendre « ta réponse » (*2 Samuel* 22:36). ==Les savants ne sont pas sûrs du mot d'origine.==
 
 ## Voir aussi
 

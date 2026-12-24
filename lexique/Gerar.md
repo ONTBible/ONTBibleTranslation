@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Gəřāř* / גְּרָר) est une ville du midi de [[Kenaʿan|Kənaʿan]], près de [[ʿAzzah|ʿAzzāh]], sur le chemin de l'Égypte. Autour d'elle, il y a une vallée, des troupeaux, et des puits que l'on se dispute.
+(*Gəřāř* / גְּרָר) est une ville du midi de [[Kenaʿan|Kənaʿan]], près de [[ʿAzzah|ʿAzzāh]], sur le chemin de Mitsřayim. Autour d'elle, il y a une vallée, des troupeaux, et des puits que l'on se dispute.
 
 On n'est pas certain de son emplacement. Un archéologue a proposé la plus grande colline de ruines de la région, Tell Haror, au nord-occident de Bəʾéř-Shèvaʿ.
 
@@ -18,7 +18,7 @@ La table des peuples s'en sert pour dire où finit le pays du [[Kenaʿani|Kəna�
 
 ## La même peur, deux fois
 
-[[ʾAvraham|ʾAvřāhām]] vient y vivre en étranger. *Genèse* 20:1 le dit en jouant sur les sons : *wa-yāgoř bi-Gřāř*, « *il séjourna à Gəřāř* ». Il a peur qu'on le tue pour lui prendre sa **ʾishshāh**. Alors il dit de [[Sarah|Sāřāh]] : c'est ma sœur. Il l'avait déjà fait en Égypte.
+[[ʾAvraham|ʾAvřāhām]] vient y vivre en étranger. *Genèse* 20:1 le dit en jouant sur les sons : *wa-yāgoř bi-Gřāř*, « *il séjourna à Gəřāř* ». Il a peur qu'on le tue pour lui prendre sa **ʾishshāh**. Alors il dit de [[Sarah|Sāřāh]] : c'est ma sœur. Il l'avait déjà fait en Mitsřayim.
 
 Une génération plus tard, son fils [[Yitsḥaq|Yitsḥāq]] s'installe au même endroit. Il a la même peur, et il dit la même chose de Řivqāh (26:7). ==Le fils refait le geste du père, mot pour mot.== Le texte ne le lui reproche pas. Il raconte les deux scènes, et nous laisse voir.
 

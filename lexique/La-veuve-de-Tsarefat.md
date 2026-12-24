@@ -20,7 +20,7 @@ Puis [[Le-fils-de-la-veuve-de-Tsarefat|son fils]] tombe malade, et il n'a plus d
 
 Il prend l'enfant de ses bras et monte dans la chambre haute. Quand il redescend, il le lui rend : « *Vois, ton fils est vivant* » (*1 Rois* 17:23).
 
-« *Maintenant je sais que tu es un homme d'**ʾĔlohīm**, et que la **dāvāř** de **YHWH** dans ta bouche est vraie* » (*1 Rois* 17:24). Une **dāvāř**, c'est à la fois une parole et la chose qui arrive.
+« *Maintenant je sais que tu es un homme d'**ʾĔlohīm**, et que le **dāvāř** de **YHWH** dans ta bouche est vrai* » (*1 Rois* 17:24). Un **dāvāř**, c'est à la fois une parole et la chose qui arrive.
 
 ## Une étrangère
 

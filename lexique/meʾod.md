@@ -40,7 +40,7 @@ Quand *məʾod* ne suffit pas, on le dit deux fois. Cela arrive douze fois dans 
 
 - Les eaux du **mabbūl** montent *məʾod məʾod*, et les hautes montagnes disparaissent (Genèse 7:19).
 - **ʾÉl Shadday** promet à [[ʾAvram|ʾAvřām]] de le multiplier *bi-mʾod məʾod* (Genèse 17:2).
-- En Égypte, les fils de Yisřāʾél deviennent si nombreux que le pays en est rempli (Exode 1:7).
+- En Mitsřayim, les fils de Yisřāʾél deviennent si nombreux que le pays en est rempli (Exode 1:7).
 
 Le mot n'est donc ni bon ni mauvais. Il mesure.
 

@@ -30,7 +30,7 @@ Le roi de [[Mitsřayim]], non. Dans *Genèse* et dans *Exode*, ==aucun Pařʿoh 
 
 Plus tard, deux en auront un : Pařʿoh Nəkhoh, qui monte vers l'Euphrate (*2 Rois* 23:29), et Pařʿoh Ḥofřaʿ (*Jérémie* 44:30).
 
-Le silence des premiers livres peut n'être que ==l'usage égyptien==. En Égypte aussi, on a longtemps dit « Pharaon » tout court : le nom propre ne s'ajoute au titre qu'à partir du dixième siècle environ. Les deux rois nommés viennent après. Le texte, lui, ne dit pas pourquoi il se tait.
+Le silence des premiers livres peut n'être que ==l'usage égyptien==. En Mitsřayim aussi, on a longtemps dit « Pharaon » tout court : le nom propre ne s'ajoute au titre qu'à partir du dixième siècle environ. Les deux rois nommés viennent après. Le texte, lui, ne dit pas pourquoi il se tait.
 
 Mais ce silence a un effet, et on peut le lire. Celui qui demande « *qui est **YHWH**, pour que j'écoute sa voix ?* » (*Exode* 5:2) n'a pas de nom lui-même. Il est ==sa maison==. Et le nom qu'il dit ne pas connaître, lui, est écrit.
 

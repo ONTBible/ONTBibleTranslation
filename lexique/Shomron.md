@@ -17,11 +17,11 @@ Sous le nom de l'homme, il y a une racine : *shāmař* (שָׁמַר), ==garder,
 
 ## Une ville, puis un pays
 
-Le nom désigne d'abord ==une ville==, la capitale du royaume du septentrion depuis ʿOmřī jusqu'à sa chute. Puis, par extension, ==le pays autour== : le livre des Rois parle des « villes de Shoməřōn » (*1 Rois* 13:32), et dans les *Bəsōřōth*, Shoməřōn est ==la région== qu'on traverse entre la [[Gālīl]] et [[Yehudah|Yəhūdāh]].
+Le nom désigne d'abord ==une ville==, la capitale du royaume du septentrion depuis ʿOmřī jusqu'à sa chute. Puis, par extension, ==le pays autour== : le livre des Rois parle des « villes de Shoməřōn » (*1 Rois* 13:32), et dans les *Bəsōřōth*, Shoməřōn est ==la région== qu'on traverse entre le [[Gālīl]] et [[Yehudah|Yəhūdāh]].
 
 ## Ce que le corpus en fait
 
-Une colline de roche, haute et bonne à défendre. [[ʾAḥʾāv]] y bâtit ==une maison pour [[Baʿal]]==, et une autre ==toute d'ivoire== (*1 Rois* 22:39). Amos le dira : ==les maisons d'ivoire périront== (*Amos* 3:15). Les fouilles ont trouvé près du palais ==des milliers de morceaux d'ivoire sculpté==, surtout des décors de meubles.
+Une colline de roche, haute et bonne à défendre. [[ʾAḥʾāv]] y bâtit ==une maison pour [[Baʿal]]==, et une autre ==toute d'ivoire== (*1 Rois* 22:39). ʿĀmōs le dira : ==les maisons d'ivoire périront== (*Amos* 3:15). Les fouilles ont trouvé près du palais ==des milliers de morceaux d'ivoire sculpté==, surtout des décors de meubles.
 
 Les **nəvīʾīm** y voient l'assurance d'un peuple qui ne craint rien. ==Les vaches du [[Bāshān]] sur la montagne de Shoməřōn==, qui écrasent les pauvres (*Amos* 4:1) ; ==ceux qui se croient en sûreté sur la montagne de Shoməřōn== (*Amos* 6:1). [[Hōshéaʿ]] lui parle en face : ==ton veau, Shoməřōn, est rejeté== (*Osée* 8:5).
 

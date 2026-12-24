@@ -74,7 +74,7 @@ Trois autres personnes le portent.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 63 fois, sous ses deux formes et pour tous ses porteurs. Le roi en a plus de cinquante, presque toutes dans Jérémie.
 - [La chronique de Nabuchodonosor](https://en.wikipedia.org/wiki/Nebuchadnezzar_Chronicle), tablette babylonienne du British Museum (BM 21946), citée en traduction. En 597, le roi de Babylone prend « la ville de Juda », capture son roi, et y installe « un roi de son choix ». La tablette ne dit pas son nom ; c'est ce roi-ci. [La présentation de Livius](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/) donne la date et les éditions.
-- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zedekiah), 2e éd., 2007, à l'article « Zedekiah », pour la suite du règne : l'alliance avec l'Égypte, le siège, la prise de la ville en 587 ou 586.
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zedekiah), 2e éd., 2007, à l'article « Zedekiah », pour la suite du règne : l'alliance avec Mitsřayim, le siège, la prise de la ville en 587 ou 586.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צִדְקִיָּהוּ. Ils séparent cinq porteurs du nom, et jugent que celui de 1 Chroniques 3:16 est sans doute une note ajoutée.
 
 ## Source

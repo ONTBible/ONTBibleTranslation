@@ -11,7 +11,7 @@
 
 (*Dāniyyéʾl* / דָּנִיֵּאל) — *dīn* (דִּין), ==juger, rendre le droit==, et **ʾÉl**. Deux lectures, et l'hébreu ne départage pas. Le *-i-* du milieu peut être un possessif : ==**ʾÉl** est mon juge==. Il peut n'être qu'une voyelle de liaison : ==**ʾÉl** a jugé==.
 
-C'est la racine de [[Dan-fils-de-Yaʿaqov|Dān]], que [[Řāḥél]] nomme en disant *dānannī ʾĔlohīm* — « **ʾĔlohīm** m'a rendu droit » (*Genèse* 30:6). Le même verbe, ==avec le nom de celui qui juge== au bout.
+C'est la racine de [[Dan-fils-de-Yaʿaqov|Dān]], que [[Řāḥél]] nomme en disant *dānannī ʾĔlohīm* — « **ʾĔlohīm** m'a rendu justice » (*Genèse* 30:6). Le même verbe, ==avec le nom de celui qui juge== au bout.
 
 ## Un nom qu'on lui retire
 

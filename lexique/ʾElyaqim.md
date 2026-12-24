@@ -30,7 +30,7 @@ La scène est une investiture, faite de gestes : « *je le revêtirai de ta tun
 
 ## Le piquet
 
-==Je l'enfoncerai comme un piquet en un **māqōm** sûr==, et il sera un trône de **kāvōd** pour la maison de son père (22:23). *Enfoncer* traduit *tāqaʿ*, le geste qui plante un piquet de tente — la racine du nom de [[Teqoaʿ|Təqōaʿ]]. *Sûr* traduit *nèʾĕmān*, de la racine de **ʾĕmūnāh** : un lieu où l'on peut poser son poids. Et on le pose. On suspend à lui ==tout le **kāvōd** de la maison de son père==, les rejetons et les pousses, tous les petits **kélīm**, des coupes jusqu'aux jarres (22:24).
+==Je l'enfoncerai comme un piquet en un **māqōm** sûr==, et il sera un trône de **kāvōd** pour la maison de son père (22:23). *Enfoncer* traduit *tāqaʿ*, le geste qui plante un piquet de tente — la racine du nom de [[Teqoaʿ|Təqōaʿ]]. *Sûr* traduit *nèʾĕmān*, de la racine de **ʾĕmūnāh** : un lieu où l'on peut poser son poids. Et on le pose. On suspend à lui ==toute la **kāvōd** de la maison de son père==, les rejetons et les pousses, tous les petits **kélīm**, des coupes jusqu'aux jarres (22:24).
 
 Alors le dernier verset : « *en ce jour-là, le piquet enfoncé en un lieu sûr cédera ; il sera coupé, il tombera, et la charge qui y pendait sera retranchée* » (22:25). Le texte ne dit pas si ce verset vise ʾÈlyāqīm ou revient à Shèvnāʾ. ==Il laisse le piquet tomber==, et la question au lecteur.
 

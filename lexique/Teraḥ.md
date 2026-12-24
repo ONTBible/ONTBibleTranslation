@@ -17,7 +17,7 @@ Un autre fait est plus solide. Les Assyriens connaissaient une ville nommée *Ti
 
 ## Ce que le corpus en fait
 
-Ur, dans le sud de la Mésopotamie, était ==la ville du dieu-lune==, que l'on appelait Nanna ou Sîn. Sa tour à étages, bâtie vers 2100 avant notre ère, se voit encore. Et Ḥāřān, où la famille s'arrête, avait elle aussi un grand sanctuaire de la lune.
+Ur, dans le midi de la Mésopotamie, était ==la ville du dieu-lune==, que l'on appelait Nanna ou Sîn. Sa tour à étages, bâtie vers 2100 avant notre ère, se voit encore. Et Ḥāřān, où la famille s'arrête, avait elle aussi un grand sanctuaire de la lune.
 
 Le corpus ne parle pas de la lune. Il dit pourtant l'essentiel, bien plus tard, par la bouche de Yəhōshuaʿ : « *vos pères ont habité au-delà du Fleuve, Tèřaḥ, père d'ʾAvřāhām et père de Nāḥōř, et ils ont servi d'autres **ʾĕlohīm*** » (*Josué* 24:2). Lesquels, il ne le dit pas. ==Celui à qui **YHWH** parlera vient d'une maison qui servait d'autres que lui.==
 

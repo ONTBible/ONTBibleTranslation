@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*Yaʾăzanyāhū* / יַאֲזַנְיָהוּ). Le nom veut dire « YHWH entend ». *Yāhū* est une forme courte de **YHWH**.
+(*Yaʾăzanyāhū* / יַאֲזַנְיָהוּ). Le nom veut dire « Yāhū entend ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Dans la chambre noire
 

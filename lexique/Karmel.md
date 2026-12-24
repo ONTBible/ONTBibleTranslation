@@ -20,7 +20,7 @@ Le nom désigne deux lieux.
 
 Le premier est ==la montagne== : une longue crête qui court depuis l'intérieur du pays et ==finit dans la mer==, en promontoire au-dessus de la baie, à la frontière d'ʾĂshèř. On la voit de loin, et les **nəvīʾīm** en font une mesure : sa splendeur, *hădař ha-Kařmèl* (*Ésaïe* 35:2) ; sa stature, ==comme le Kařmèl au bord de la mer== (*Jérémie* 46:18) ; et sa chute, quand **YHWH** rugit depuis [[Tsiyyōn]] ==et que le sommet du Kařmèl se dessèche== (*Amos* 1:2).
 
-Le second est ==une petite ville des hauteurs de [[Yehudah|Yəhūdāh]]== (*Josué* 15:55), au sud de [[Ḥèvřōn]]. Le roi Shāʾūl y dresse ==un monument pour lui-même== après sa campagne contre [[ʿĂmāléq]] ; et c'est là que Nāvāl fait tondre ses trois mille brebis, au temps du **gāzaz**, quand [[Dāwid]] lui envoie demander sa part (*1 Samuel* 15:12 ; 25).
+Le second est ==une petite ville des hauteurs de [[Yehudah|Yəhūdāh]]== (*Josué* 15:55), au midi de [[Ḥèvřōn]]. Le roi Shāʾūl y dresse ==un monument pour lui-même== après sa campagne contre [[ʿĂmāléq]] ; et c'est là que Nāvāl fait tondre ses trois mille brebis, au temps du **gāzaz**, quand [[Dāwid]] lui envoie demander sa part (*1 Samuel* 15:12 ; 25).
 
 ## Ce que le corpus en fait
 
@@ -49,7 +49,7 @@ Où ʾÉliyyāhū fuit ensuite : [[Ḥořév]].
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom propre y paraît 24 fois, pour la montagne et pour la ville. Le récit du feu est en *1 Rois* 18:19-46.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כַּרְמֶל : la terre plantée, les épis frais, la formation sur *kèřèm*, et la ville, aujourd'hui Kurmul, au sud d'Hébron. Il range *Jérémie* 4:26 sous le mot commun.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כַּרְמֶל : la terre plantée, les épis frais, la formation sur *kèřèm*, et la ville, aujourd'hui Kurmul, au midi d'Hébron. Il range *Jérémie* 4:26 sous le mot commun.
 - ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à la même entrée : la même dérivation, qu'il donne comme probable.
 - ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à la même entrée : il la juge peu naturelle.
 

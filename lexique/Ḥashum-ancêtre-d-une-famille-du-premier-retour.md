@@ -15,7 +15,7 @@
 
 ## Une famille du retour
 
-Les fils de Ḥāshum quittent Bāvèl avec le premier convoi, celui de Zəřubbāvèl. *Esdras* compte 223 hommes (*Esdras* 2:19), *Néhémie* 328 (*Néhémie* 7:22). La famille n'est pas nommée parmi celles qui montent plus tard avec ʿÈzřāʾ. Elle était peut-être rentrée tout entière la première fois.
+Les fils de Ḥāshum quittent Bāvèl avec le premier convoi, celui de Zəřubbāvèl. *Esdras* compte 223 hommes (*Esdras* 2:19), *Néhémie* en compte 328 (*Néhémie* 7:22). La famille n'est pas nommée parmi celles qui montent plus tard avec ʿÈzřāʾ. Elle était peut-être rentrée tout entière la première fois.
 
 ## Sept noms sur la liste des mariages
 

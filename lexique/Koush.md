@@ -9,9 +9,9 @@
 
 ## Le shém
 
-Remonte le Nil au-delà de [[Mitsřayim]], passe Səwénéh, la dernière ville : là commence Kūsh (*Kūsh* / כּוּשׁ). C'est ==la Nubie==, aujourd'hui le nord du Soudan. Les Grecs l'appelaient Éthiopie ; ce n'est pas le pays qui porte ce nom maintenant.
+Remonte le Nil au-delà de [[Mitsřayim]], passe Səwénéh, la dernière ville : là commence Kūsh (*Kūsh* / כּוּשׁ). C'est ==la Nubie==, aujourd'hui le septentrion du Soudan. Les Grecs l'appelaient Éthiopie ; ce n'est pas le pays qui porte ce nom maintenant.
 
-Le corpus n'explique pas le nom. Il était en usage chez les voisins aussi : les Égyptiens et les Assyriens disaient Kush.
+Le corpus n'explique pas le nom. Il était en usage chez les voisins aussi : les Mitsřīm et les Assyriens disaient Kush.
 
 ## Un pays que l'on envie
 
@@ -25,11 +25,11 @@ La femme de [[Moshèh]] est dite *kūshīth* (*Nombres* 12:1). Miřyām en parle
 
 Il est le premier fils de [[Ḥām]], avant [[Mitsřayim]], [[Put|Pūt]] et [[Kenaʿan|Kənaʿan]] (*Genèse* 10:6).
 
-Puis vient une surprise. « *Kūsh engendra [[Nimrod|Nimřod]] ; celui-ci commença d'être un **gibbōř** sur la terre* » (*Genèse* 10:8). Or le royaume de [[Nimrod|Nimřod]] n'est pas au bord du Nil. Il commence à [[Bāvèl]], entre les deux fleuves de l'est, et de là sortent les villes de l'Assyrie (*Genèse* 10:10-11).
+Puis vient une surprise. « *Kūsh engendra [[Nimrod|Nimřod]] ; celui-ci commença d'être un **gibbōř** sur la terre* » (*Genèse* 10:8). Or le royaume de [[Nimrod|Nimřod]] n'est pas au bord du Nil. Il commence à [[Bāvèl]], entre les deux fleuves de l'orient, et de là sortent les villes de l'Assyrie (*Genèse* 10:10-11).
 
 Des savants pensent qu'il y a là ==deux Kūsh== : celui du Nil, et les Kassites, un peuple de Babylonie dont le nom sonnait presque pareil. Le texte, lui, n'en écrit qu'un. ==L'ONT garde le nom et la question.==
 
-## Ce que les prophètes en disent
+## Ce que les **nəvīʾīm** en disent
 
 Le corpus ne parle pas de Kūsh comme d'un ennemi perdu. « *Kūsh tendra vite ses mains vers* **ʾĔlohīm** » (*Psaumes* 68:32 (68:31)). Et *Amos* rabat l'orgueil des siens avec lui : « *n'êtes-vous pas pour moi comme les fils des Kūshiyyīm, fils de Yisřāʾél ?* » (*Amos* 9:7).
 
@@ -48,7 +48,7 @@ Un homme le porte aussi.
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 29 fois, comptées une par une.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כּוּשׁ : la vallée du Nil au sud de Syène, que les Grecs appellent Éthiopie. Il donne aussi, pour *Genèse* 10:8, l'hypothèse des Kassites (*Kaššu*).
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כּוּשׁ : la vallée du Nil au midi de Syène, que les Grecs appellent Éthiopie. Il donne aussi, pour *Genèse* 10:8, l'hypothèse des Kassites (*Kaššu*).
 - [Timothy Kendall, *Jebel Barkal and Ancient Napata: An Historical Overview*](https://sites.lsa.umich.edu/jbap/wp-content/uploads/sites/934/2021/08/1-Jebel-Barkal-and-Ancient-Napata.pdf), sur le royaume de Kush au Soudan, le roi Taharqa et sa pyramide de Nuri.
 - [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, II](https://archive.org/details/LuckenbillAncientRecordsAssyria02), 1927, où les rois d'Assyrie nomment Taharqa « roi d'Égypte et de Kush ».
 

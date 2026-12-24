@@ -25,7 +25,7 @@ Le premier crie : **shālōm** ! Le second annonce la victoire. Le roi leur pose
 
 Le garçon est mort. ==La même course portait la victoire et le deuil.== Un chef avait prévenu le coureur : ce jour-ci, tu n'es pas un homme de bonne nouvelle, « *car le fils du roi est mort* » (18:20).
 
-Le verbe, *bissař*, veut presque toujours dire ==annoncer du bon==. Presque. Un jour, le **məvasséř** arrive au sanctuaire de Shiloh, et il dit : Yisřāʾél a fui, tes deux fils sont morts, et l'arche est prise (*1 Samuel* 4:17). C'est bien le même mot.
+Le verbe, *bissař*, veut presque toujours dire ==annoncer du bon==. Presque. Un jour, le **məvasséř** arrive au sanctuaire de Shiloh, et il dit : Yisřāʾél a fui, tes deux fils sont morts, et le coffre de **ʾĔlohīm** est pris (*1 Samuel* 4:17). C'est bien le même mot.
 
 ## Des pieds sur les montagnes
 

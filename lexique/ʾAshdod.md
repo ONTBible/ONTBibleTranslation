@@ -16,13 +16,13 @@ La ville est ==plus ancienne que les [[Pelishtim|Pəlishtīm]]== : des tablettes
 
 ## Ce que le corpus en fait
 
-Elle est l'une des cinq villes des [[Pelishtim|Pəlishtīm]], dans la plaine, près de la mer (*Josué* 13:3). C'est là que commence l'histoire de l'arche captive. Les Pəlishtīm l'ont prise dans la bataille, et ils la font entrer dans la maison de Dāgōn, leur dieu, à côté de lui (*1 Samuel* 5:1-2).
+Elle est l'une des cinq villes des [[Pelishtim|Pəlishtīm]], dans la plaine, près de la mer (*Josué* 13:3). C'est là que commence l'histoire du coffre de **YHWH** captif. Les Pəlishtīm l'ont pris dans la bataille, et ils le font entrer dans la maison de Dāgōn, leur dieu, à côté de lui (*1 Samuel* 5:1-2).
 
-Au matin, Dāgōn est ==tombé sur sa face, contre terre, devant l'arche de **YHWH**==. On le relève, on le remet à sa place. Le lendemain, il est tombé de nouveau — et sa tête et ses deux mains sont tranchées, posées sur le seuil. Il ne reste de lui que le tronc (*1 Samuel* 5:3-4).
+Au matin, Dāgōn est ==tombé sur sa face, contre terre, devant le coffre de **YHWH**==. On le relève, on le remet à sa place. Le lendemain, il est tombé de nouveau — et sa tête et ses deux mains sont tranchées, posées sur le seuil. Il ne reste de lui que le tronc (*1 Samuel* 5:3-4).
 
 Le texte ajoute une remarque d'apparence anodine : « *C'est pourquoi les **kohănīm** de Dāgōn et tous ceux qui entrent dans sa maison ne marchent pas sur le seuil de Dāgōn à ʾAshdōd, jusqu'à ce jour* » (*1 Samuel* 5:5). ==Le rite même du dieu garde la trace de sa chute.== Le récit ne se moque pas : il raconte, et laisse le seuil parler.
 
-Puis « *la main de **YHWH** fut lourde* » sur la ville (*1 Samuel* 5:6), et l'arche part pour [[Gat|Gath]].
+Puis « *la main de **YHWH** fut lourde* » sur la ville (*1 Samuel* 5:6), et le coffre part pour [[Gat|Gath]].
 
 La ville reste dans la parole des **nəvīʾīm**. Quand le général de Sařgōn, **mèlèkh** d'[[ʾAssur|ʾAshshūř]], vient la prendre, [[Yeshaʿyahu|Yəshaʿyāhū]] marche trois ans nu et pieds nus, comme un captif, ==signe vivant== de ce qui attend [[Mitsřayim]] et [[Koush|Kūsh]], en qui l'on mettait sa confiance (*Ésaïe* 20:1-6). Les inscriptions de Sařgōn racontent la même campagne. Azuru, le roi de la ville, avait cessé de payer le tribut. Sařgōn assiégea ʾAshdōd, la prit, et ==y mit un gouverneur==. C'était vers 712 avant notre ère. Plus tôt, [[ʿUzziyyāhū]] avait abattu sa muraille (*2 Chroniques* 26:6). [[Tsefanyah|Tsəfanyāh]] annonce qu'on la chassera en plein midi (*Sophonie* 2:4).
 

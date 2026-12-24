@@ -26,7 +26,7 @@ Ce n'est pas seulement une peine privée. Sans enfant, dit [[ʾAvřām]] lui-mê
 
 Elle donne sa **shifḥāh** [[Hāgāř]] à son **ʾīsh**, et elle dit pourquoi : « *peut-être serai-je bâtie à partir d'elle* » (*ʾūlay ʾibbānèh mimmènnāh* / אוּלַי אִבָּנֶה מִמֶּנָּה), *Genèse* 16:2. Le verbe est *bānāh*, bâtir, celui par lequel l'**ʾishshāh** est formée en *Genèse* 2:22. L'oreille y entend aussi *bén*, « fils ».
 
-==Le geste nous étonne. Il était connu de son monde.== À Nuzi, au nord de la Mésopotamie, un contrat de mariage prévoit que l'épouse sans enfant procurera elle-même une autre femme à son mari. Et les lois de [[Bāvèl]], au temps de Hammourabi, parlent d'une épouse qui a donné sa servante à son mari.
+==Le geste nous étonne. Il était connu de son monde.== À Nuzi, au septentrion de la Mésopotamie, un contrat de mariage prévoit que l'épouse sans enfant procurera elle-même une autre femme à son mari. Et les lois de [[Bāvèl]], au temps de Hammourabi, parlent d'une épouse qui a donné sa servante à son mari.
 
 Ces lois prévoient même la suite : la servante qui a enfanté, et qui se met au rang de sa maîtresse. C'est ce qui arrive. [[Hāgāř]] conçoit, et sa maîtresse « *devint légère à ses yeux* », *Genèse* 16:4.
 

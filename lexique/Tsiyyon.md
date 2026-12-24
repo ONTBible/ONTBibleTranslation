@@ -16,7 +16,7 @@
 
 Au commencement, c'est ==une forteresse et rien de plus==. *2 Samuel* 5:7 : « [[Dāwid]] *prit la* mətsūdāh *de Tsiyyōn, c'est la ville de Dāwid* ». Un éperon de roche, au midi de la hauteur où se dressera le Bayith, tenu par les [[Yevousi|Yəvūsī]] jusqu'à ce jour-là.
 
-Quand le Bayith est bâti, le nom ne va pas encore jusqu'à lui : on fait ==monter== l'arche « *de la ville de Dāwid, c'est Tsiyyōn* » (*1 Rois* 8:1).
+Quand le Bayith est bâti, le nom ne va pas encore jusqu'à lui : on fait ==monter== le coffre de **YHWH** « *de la ville de Dāwid, c'est Tsiyyōn* » (*1 Rois* 8:1).
 
 Puis le nom ==monte et s'élargit==. Il passe de l'éperon à la colline du Bayith, puis à la ville entière, puis à ses habitants : *bath Tsiyyōn*, ==la fille de Tsiyyōn==, c'est la ville quand on lui parle comme à quelqu'un.
 
@@ -32,7 +32,7 @@ Le psaume prend donc ==le nom de la montagne du dieu voisin==, et il le donne au
 
 ### Le nom qu'on chante loin d'elle
 
-Le nom n'est ==pas une seule fois dans la Torah==. Il vit dans les psaumes, chez les **nəvīʾīm** — quarante-six fois chez [[Yeshaʿyahu|Yəshaʿyāhū]] — et dans les *Lamentations*, où il revient quinze fois sur une ville en ruine.
+Le nom n'est ==pas une seule fois dans la *Tōřāh*==. Il vit dans les psaumes, chez les **nəvīʾīm** — quarante-six fois chez [[Yeshaʿyahu|Yəshaʿyāhū]] — et dans les *Lamentations*, où il revient quinze fois sur une ville en ruine.
 
 Et il survit à l'exil comme un chant qu'on refuse : « *au bord des fleuves de* [[Bāvèl]]… *nous pleurions en nous souvenant de Tsiyyōn* ». Les vainqueurs demandent : « *chantez-nous un des chants de Tsiyyōn* » (*Psaumes* 137:1-3).
 
@@ -46,7 +46,7 @@ Celui qui la prend : [[Dāwid]]. Ceux qui la tenaient : les [[Yevousi|Yəvūsī]
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y est écrit 153 fois, dont 46 dans *Ésaïe*, 38 dans les *Psaumes* et 15 dans les *Lamentations*, et jamais dans la Torah.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y est écrit 153 fois, dont 46 dans *Ésaïe*, 38 dans les *Psaumes* et 15 dans les *Lamentations*, et jamais dans la *Tōřāh*.
 - [« Zion », *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zion) : la forteresse des Yəvūsī, puis le nom étendu à la colline, à la ville et au Bayith ; le sens reste incertain.
 - [Mark S. Smith, « Ancient Syria and the Bible »](https://eupt.uni-goettingen.de/assets/images-content/Smith_Ancient-Syria-and-the-Bible_Handout.pdf), université de Göttingen, pages 2 et 3 : la montagne *Tsāfōn* d'Ougarit, *Psaumes* 48:3 et *Ésaïe* 14:13.
 - [« Baal », *Encyclopedia of Religion*](https://www.encyclopedia.com/philosophy-and-religion/ancient-religions/ancient-religion/baal) : la demeure de Baʿal sur le mont Tsāfōn, aujourd'hui le Djebel el-Aqra.

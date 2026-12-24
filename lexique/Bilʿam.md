@@ -43,7 +43,7 @@ Le texte hébreu ==ne l'appelle jamais **nāvīʾ**==. *Josué* 13:22 l'appelle 
 
 Et ce qu'il n'a pas pu faire par la parole, il l'obtient autrement. *Nombres* 31:16 dit que les femmes de Midyān ont fait tomber Yisřāʾél à Pəʿōř « *sur le* **dāvāř** *de Bilʿām* ». Il meurt par l'épée avec les **məlākhīm** de Midyān, dont [[Ḥur-melekh-de-Midyan|Ḥūř]] (*Nombres* 31:8).
 
-On s'en souvient longtemps : « **YHWH** *ton* **ʾĔlohīm** *a changé pour toi la* qəlālāh *en dotation, parce que* **YHWH** *ton* **ʾĔlohīm** *t'aime* » (*Deutéronome* 23:6 (23:5)). La *qəlālāh* vient de *qālal*, être léger : c'est la parole qui ==allège==, qui retire à quelqu'un de son **kāvōd**. Puis *Michée* 6:5 ; *Néhémie* 13:2 ; et, dans la Bəřīth Ḥădāshāh, *2 Pierre* 2:15-16 et *Jude* 11, qui font de lui ==l'homme qui a aimé le salaire==.
+On s'en souvient longtemps : « **YHWH** *ton* **ʾĔlohīm** *a changé pour toi la* qəlālāh *en dotation, parce que* **YHWH** *ton* **ʾĔlohīm** *t'aime* » (*Deutéronome* 23:6 (23:5)). La *qəlālāh* vient de *qālal*, être léger : c'est la parole qui ==allège==, qui retire à quelqu'un de sa **kāvōd**. Puis *Michée* 6:5 ; *Néhémie* 13:2 ; et, dans la Bəřīth Ḥădāshāh, *2 Pierre* 2:15-16 et *Jude* 11, qui font de lui ==l'homme qui a aimé le salaire==.
 
 ## Hors de la Bible
 

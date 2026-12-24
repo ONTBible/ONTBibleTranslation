@@ -32,7 +32,7 @@ Il rassemble enfin les serviteurs de [[Baʿal]] par une ruse : « *ʾAḥʾāv 
 
 ### Ce que le texte garde des deux côtés
 
-Il a détruit Baʿal de Yisřāʾél. Il n'a pas touché aux veaux d'or de [[Yarovʿam|Yāřovʿām]], à [[Bet-ʾEl|Béth-ʾÉl]] et à [[Dān]], et il ==n'a pas pris garde de marcher dans la Torah de **YHWH** de tout son **lév**==.
+Il a détruit Baʿal de Yisřāʾél. Il n'a pas touché aux veaux d'or de [[Yarovʿam|Yāřovʿām]], à [[Bet-ʾEl|Béth-ʾÉl]] et à [[Dān]], et il ==n'a pas pris garde de marcher dans la *tōřāh* de **YHWH** de tout son **lév**==.
 
 **YHWH** lui promet quatre générations sur le trône, ==parce qu'il a bien fait== ce qui était droit à ses yeux (*2 Rois* 10:30). Et un siècle plus tard, par [[Hōshéaʿ]] : ==je ferai rendre compte du sang de Yizřəʿèʾl à la maison de Yéhūʾ== (*Osée* 1:4). Les deux paroles portent sur le même sang. Le texte ne les accorde pas, et l'ONT ne les accorde pas à sa place.
 

@@ -17,7 +17,7 @@ La mémoire de Yisřāʾél le distingue par ce qu'il était : *Shimʿōn ha-tsa
 
 ## Le kohén gādōl dont on se souvient
 
-La *Mishnah* ouvre presque par lui la chaîne de ceux qui ont transmis la Torah. Il était, dit-elle, ==l'un des derniers de la Grande Assemblée==, et elle lui prête une seule phrase : le monde tient debout sur trois choses — ==la Torah, le service du Temple, et les actes de **ḥèsèd**== (*Avot* 1:2). Après lui, la chaîne passe à *Antigonos* de Sokho (*Avot* 1:3).
+La *Mishnah* ouvre presque par lui la chaîne de ceux qui ont transmis la *tōřāh*. Il était, dit-elle, ==l'un des derniers de la Grande Assemblée==, et elle lui prête une seule phrase : le monde tient debout sur trois choses — ==la *tōřāh*, le service du Temple, et les actes de **ḥèsèd**== (*Avot* 1:2). Après lui, la chaîne passe à *Antigonos* de Sokho (*Avot* 1:3).
 
 Le Talmud garde de son service un signe : pendant les quarante ans où il fut **kohén gādōl**, au jour des expiations, le sort qui désigne le bouc « pour **YHWH** » montait toujours dans sa main droite (*Yoma* 39a). Après lui, dit le Talmud, il monta tantôt à droite, tantôt à gauche.
 

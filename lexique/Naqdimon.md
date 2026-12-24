@@ -21,7 +21,7 @@ Seul *Jean* le connaît, et il le fait paraître trois fois. La première scène
 
 ==La nuit.== Un pharisien, un des notables, vient trouver Yéshūaʿ de nuit, et l'appelle *rabbi* (*Jean* 3:1-2). Naqdimon prend au pied de la lettre ce qui lui est dit, et demande comment ce serait possible (*Jean* 3:4, 9). Le texte ne dit pas comment il repart.
 
-==Le conseil.== Plus tard, ceux de son rang veulent faire arrêter Yéshūaʿ. Naqdimon pose une seule question, et c'est une question de droit : « *notre Torah juge-t-elle un homme sans l'avoir d'abord entendu, et sans savoir ce qu'il fait ?* » (*Jean* 7:51). C'est le **mishpāt** que la Torah demande — entendre avant de trancher. On lui répond par une moquerie : « *serais-tu de Gālīl, toi aussi ?* » (*Jean* 7:52).
+==Le conseil.== Plus tard, ceux de son rang veulent faire arrêter Yéshūaʿ. Naqdimon pose une seule question, et c'est une question de droit : « *notre tōřāh juge-t-elle un homme sans l'avoir d'abord entendu, et sans savoir ce qu'il fait ?* » (*Jean* 7:51). C'est le **mishpāt** que la *tōřāh* demande — entendre avant de trancher. On lui répond par une moquerie : « *serais-tu de Gālīl, toi aussi ?* » (*Jean* 7:52).
 
 ==La tombe.== Après la mort de Yéshūaʿ, il vient, « *lui qui était d'abord venu de nuit* », et il apporte un mélange de myrrhe et d'aloès d'environ cent livres (*Jean* 19:39). Une trentaine de kilos d'aromates. C'est beaucoup. Pour un roi, la Bible hébraïque raconte qu'on coucha [[ʾĀsāʾ]] « *sur un lit rempli d'aromates* » (*2 Chroniques* 16:14). Et cette fois, le texte ne dit pas « de nuit ».
 

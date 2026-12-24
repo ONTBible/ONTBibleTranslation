@@ -17,7 +17,7 @@
 
 ## Pour qui on l'emploie
 
-Le mot est rare : ==vingt-deux emplois==, presque tous dans la Torah.
+Le mot est rare : ==vingt-deux emplois==, presque tous dans la *Tōřāh*.
 
 - Dans la *tévāh*, les bêtes montent par couples : « *un* zākhāř *et une nəqévāh* » (*Genèse* 6:19).
 - Pour une offrande, on précise : « *qu'elle soit* zākhāř *ou nəqévāh, sans défaut* » (*Lévitique* 3:1).
@@ -33,7 +33,7 @@ Regarde les deux petits mots qui désignent l'humain. La phrase dit d'abord « 
 
 ## Une phrase étrange de Yiřməyāhū
 
-Hors de la Torah, le mot ne paraît qu'une fois, et personne n'est sûr de bien le comprendre. Yiřməyāhū annonce au peuple son retour, et il ajoute : « **YHWH** *a orchestré du nouveau sur l'**ʾèřèts** : une nəqévāh entourera un **gèvèř*** » (*Jérémie* 31:22).
+Hors de la *Tōřāh*, le mot ne paraît qu'une fois, et personne n'est sûr de bien le comprendre. Yiřməyāhū annonce au peuple son retour, et il ajoute : « **YHWH** *a orchestré du nouveau sur l'**ʾèřèts** : une nəqévāh entourera un **gèvèř*** » (*Jérémie* 31:22).
 
 Le verbe est *bāřāʾ*, celui du premier chapitre. En face d'elle, le texte ne met pas *zākhāř*, le mâle, mais **gèvèř**, l'homme fort. ==C'est elle qui entoure, et lui qui est entouré.== Le texte n'en dit pas plus.
 
@@ -43,7 +43,7 @@ Le verbe est *bāřāʾ*, celui du premier chapitre. En face d'elle, le texte ne
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 22 emplois, dont 21 dans la Torah.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 22 emplois, dont 21 dans la *Tōřāh*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées נְקֵבָה et נָקַב. Ils tiennent le mot pour « la percée », et citent le percement du tunnel de Siloé, *hnqbh*.
 - [L'inscription de Siloé](https://en.wikipedia.org/wiki/Siloam_inscription), trouvée dans le tunnel et datée du huitième siècle avant notre ère d'après la forme des lettres.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée נְקֵבָה : la même origine, et le même mot en araméen et en syriaque.

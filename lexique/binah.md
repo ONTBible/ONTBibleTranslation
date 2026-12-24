@@ -28,7 +28,7 @@ C'est *1 Rois* 3:21, et le verbe est encore de la même racine (*wā-ʾèthbōn�
 
 On traduit souvent par « intelligence ». Ce n'est pas faux. On a besoin de **bīnāh** pour comprendre des paroles (*Proverbes* 1:2) ; un peuple dont on n'entend pas la langue est « sans **bīnāh** » pour celui qui l'écoute (*Ésaïe* 33:19) ; Dāniyyéʾl la cherche devant une vision qu'il ne comprend pas (*Daniel* 8:15).
 
-Mais elle n'est pas réservée aux savants. Elle est donnée à un artisan qui travaille l'or et le bronze (*2 Chroniques* 2:12-13 (2:13-14)). Elle est donnée aux fils de Yissāshkhāř, qui savent reconnaître les moments, « *pour savoir ce que Yisřāʾél doit faire* » (*1 Chroniques* 12:33 (12:32)). Et le faucon qui déploie ses ailes vers le sud, est-ce par ta **bīnāh** à toi qu'il vole (*Job* 39:26) ?
+Mais elle n'est pas réservée aux savants. Elle est donnée à un artisan qui travaille l'or et le bronze (*2 Chroniques* 2:12-13 (2:13-14)). Elle est donnée aux fils de Yissāshkhāř, qui savent reconnaître les moments, « *pour savoir ce que Yisřāʾél doit faire* » (*1 Chroniques* 12:33 (12:32)). Et le faucon qui déploie ses ailes vers le midi, est-ce par ta **bīnāh** à toi qu'il vole (*Job* 39:26) ?
 
 Les Grecs, pour traduire ce mot, ont pris le plus souvent *sunesis*. Chez Homère, ce mot dit la rencontre de deux fleuves : comprendre, en grec, c'est ==mettre ensemble==. L'hébreu part de l'autre bord : ==il comprend en séparant==.
 
@@ -52,7 +52,7 @@ L'ONT reconnaît ce geste dès la première page de la *Genèse*, avant que le m
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 38 fois, dont 14 dans les *Proverbes* et 9 dans *Job*. Il n'est qu'une fois dans la Torah, en *Deutéronome* 4:6.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 38 fois, dont 14 dans les *Proverbes* et 9 dans *Job*. Il n'est qu'une fois dans la *Tōřāh*, en *Deutéronome* 4:6.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בין : le verbe veut dire percevoir, comprendre, distinguer ; un verbe arabe de même racine veut dire « être séparé, être distinct ».
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée בין : « séparer, distinguer, comprendre ». La **bīnāh** en est tirée.
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 14 emplois : *sunesis* 9 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.

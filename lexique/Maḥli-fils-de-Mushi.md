@@ -24,7 +24,7 @@ Puis on tire au sort, devant Dāwid, devant Tsādōq et ʾĂḥīmèlèkh. La ma
 
 ## L'ancêtre d'un chanteur
 
-De ce Maḥlī descend aussi ʾÉthān, qui chante devant l'arche au temps de Dāwid. Quand on remonte sa famille depuis lui jusqu'à Léwī, Maḥlī est le dixième nom (*1 Chroniques* 6:32 (6:47)).
+De ce Maḥlī descend aussi ʾÉthān, qui chante devant le coffre de **YHWH** au temps de Dāwid. Quand on remonte sa famille depuis lui jusqu'à Léwī, Maḥlī est le dixième nom (*1 Chroniques* 6:32 (6:47)).
 
 ## Voir aussi
 

@@ -20,7 +20,7 @@ Et le **nāvīʾ** le surprend à un travail précis : ==qu'as-tu ici, et qui as
 
 ### La chute
 
-**YHWH** le roulera ==comme une boule== vers une **ʾèřèts** large ; ==là tu mourras, et là seront les chars de ton **kāvōd**, ô honte de la maison de ton maître== (22:18). *Honte* traduit *qālōn*, d'un verbe qui veut dire ==être tenu pour peu==. C'est le contraire du **kāvōd**, ce qui pèse. Le verset met les deux mots côte à côte : les chars de son poids, et le peu qu'il est.
+**YHWH** le roulera ==comme une boule== vers une **ʾèřèts** large ; ==là tu mourras, et là seront les chars de ta **kāvōd**, ô honte de la maison de ton maître== (22:18). *Honte* traduit *qālōn*, d'un verbe qui veut dire ==être tenu pour peu==. C'est le contraire de la **kāvōd**, ce qui pèse. Le verset met les deux mots côte à côte : les chars de son poids, et le peu qu'il est.
 
 ==Je te chasserai de ton poste, et l'on t'arrachera de ta place== (22:19). Puis vient l'autre nom : [[ʾÈlyāqīm]], fils de Ḥilqiyyāhū, qui recevra sa tunique, sa ceinture et sa charge (22:20-21).
 

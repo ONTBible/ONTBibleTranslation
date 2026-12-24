@@ -20,7 +20,7 @@ Peut-être de ses falaises claires. Peut-être de sa neige : « *la neige du L�
 
 L'olivier et le figuier donnent de l'huile, des fruits, de l'ombre. Pour une longue poutre, il faut un autre arbre. Sur les pentes du Ləvānōn, les cèdres peuvent monter à quarante mètres. Leur bois est solide et il sent bon : l'aimé du *Cantique* dit que les vêtements de sa fiancée ont « *l'odeur du Ləvānōn* » (*Cantique* 4:11).
 
-Tout l'Orient en voulait. Des bateaux en portaient en Égypte. Des rois d'Assyrie racontent qu'ils sont montés eux-mêmes en couper pour leurs temples.
+Tout l'Orient en voulait. Des bateaux en portaient en Mitsřayim. Des rois d'Assyrie racontent qu'ils sont montés eux-mêmes en couper pour leurs temples.
 
 Shəlomoh, lui, envoie un message au roi de Tsoř : « *personne chez nous ne sait couper les arbres comme les gens de [[Tsīdon]]* » (*1 Rois* 5:20 (5:6)). La réponse décrit la route. On descend les troncs jusqu'à la mer, on en fait des radeaux, on les défait à l'arrivée, et tu me paieras en vivres (*1 Rois* 5:23 (5:9)). Puis les murs de la maison de **YHWH** se couvrent de cèdre, du sol au plafond (*1 Rois* 6:15).
 
@@ -52,7 +52,7 @@ Au *Sefar Gibbaraya*, un des **gibbarayaʾ** rêve d'arbres qui montent, et se r
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 71 fois, en 64 versets.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לְבָנוֹן : le nom vient « probablement » de la blancheur des falaises.
-- [« Lebanon cedar », *Livius*](https://www.livius.org/articles/misc/cedar/), sur l'arbre, sa taille, son parfum, et les temples et palais couverts de son bois ; et [« Cedrus libani », *Trees of Stanford*](https://trees.stanford.edu/ENCYC/CEDli.htm), sur les cargaisons parties de Byblos vers l'Égypte.
+- [« Lebanon cedar », *Livius*](https://www.livius.org/articles/misc/cedar/), sur l'arbre, sa taille, son parfum, et les temples et palais couverts de son bois ; et [« Cedrus libani », *Trees of Stanford*](https://trees.stanford.edu/ENCYC/CEDli.htm), sur les cargaisons parties de Byblos vers Mitsřayim.
 - [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, I](https://archive.org/details/ancient-records-of-assyria-and-babylonia-volume-1), 1926, paragraphes 302 et 538 : Téglath-Phalasar I et Assurnasirpal II coupent des cèdres au Liban pour leurs temples.
 
 ## Source

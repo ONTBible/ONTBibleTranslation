@@ -18,7 +18,7 @@ Voilà le mot. **Kālīl** (*kālīl* / כָּלִיל) ne dit pas « beaucoup�
 
 Il accompagne l'**ʿolāh**, l'offrande qui monte. Shəmūʾél prend un agneau de lait et le fait monter en **ʿolāh** **kālīl** pour **YHWH** (1 Samuel 7:9). La bénédiction de Léwī le nomme à côté de l'encens (Deutéronome 33:10), et un psaume met les deux mots côte à côte, « **ʿolāh** *et* **kālīl** » (Psaume 51:21 (51:19)).
 
-Il sert aussi pour les étoffes. Le manteau du grand **kohén** est **kālīl** de bleu violet (Exode 28:31) : aucune autre couleur n'y entre. Le drap qui couvre l'arche en voyage aussi (Nombres 4:6).
+Il sert aussi pour les étoffes. Le manteau du grand **kohén** est **kālīl** de bleu violet (Exode 28:31) : aucune autre couleur n'y entre. Le drap qui couvre le coffre de **YHWH** en voyage aussi (Nombres 4:6).
 
 ## La beauté entière
 
@@ -40,7 +40,7 @@ Le mot ne dit donc pas si l'on offre ou si l'on détruit. Il dit seulement qu'il
 
 **Kālīl** vient d'une racine qui veut dire « être complet », celle de *kol*, « tout ». Elle ressemble beaucoup à celle de **kālāh**, mener à son terme, et les dictionnaires les disent proches ; mais ce sont deux racines.
 
-Les voisins du nord avaient le même mot. À Marseille et à Carthage, des tarifs gravés dans la pierre fixent le prix des sacrifices en phénicien, et l'un de ces sacrifices s'appelle *kll*.
+Les voisins du septentrion avaient le même mot. À Marseille et à Carthage, des tarifs gravés dans la pierre fixent le prix des sacrifices en phénicien, et l'un de ces sacrifices s'appelle *kll*.
 
 ## Ce qu'il ne faut pas y lire
 

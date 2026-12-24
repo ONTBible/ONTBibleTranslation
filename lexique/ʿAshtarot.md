@@ -36,7 +36,7 @@ Son roi : [[ʿŌg]] ; sa ville jumelle : [[ʾÈdřèʿī]] ; sa région : [[Bās
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : *Deutéronome* 1:4 ; *Josué* 9:10, 12:4, 13:12 et 13:31 ; *1 Chroniques* 6:56 (6:71) et 11:44.
-- Brown, Driver et Briggs, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906 : le nom viendrait du culte de ʿAshtart ; la ville est déjà dans une liste d'Égypte et dans les lettres d'Amarna ; sans doute Tel ʿAshtara.
+- Brown, Driver et Briggs, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906 : le nom viendrait du culte de ʿAshtart ; la ville est déjà dans une liste de Mitsřayim et dans les lettres d'Amarna ; sans doute Tel ʿAshtara.
 - Mark S. Smith, [*Ancient Syria and the Bible*](https://eupt.uni-goettingen.de/assets/images-content/Smith_Ancient-Syria-and-the-Bible_Handout.pdf), page 2 : *Rapaʾu*, dans la tablette KTU 1.108, et les deux villes de ʿŌg.
 - Eusèbe de Césarée, [*Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), début du IVᵉ siècle : *Astarōth*, vieille ville de ʿŌg, à six milles d'Adraa.
 

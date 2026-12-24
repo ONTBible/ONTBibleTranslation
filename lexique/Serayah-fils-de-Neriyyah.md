@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Səřāyāh* / שְׂרָיָה). Le nom veut dire « YHWH persiste ». *Yāh* est une forme courte de **YHWH**. [[Barukh|Bāřūkh]], qui écrit sous la dictée de Yiřməyāhū, est son frère.
+(*Səřāyāh* / שְׂרָיָה). Le nom veut dire « Yāh persiste ». *Yāh* est une forme courte de **YHWH**. [[Barukh|Bāřūkh]], qui écrit sous la dictée de Yiřməyāhū, est son frère.
 
 ## Une pierre dans le Pəřāth
 

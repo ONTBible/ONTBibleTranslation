@@ -9,7 +9,7 @@
 
 ## Le shém
 
-Avec le frère d'[[ʾAshkenaz|ʾAshkənaz]] et de [[Rifat|Řīfath]] (*Togařmāh* / תֹּגַרְמָה), on monte vers le nord, ==dans les montagnes de l'Anatolie==. On ne sait pas ce que le nom veut dire.
+Avec le frère d'[[ʾAshkenaz|ʾAshkənaz]] et de [[Rifat|Řīfath]] (*Togařmāh* / תֹּגַרְמָה), on monte vers le septentrion, ==dans les montagnes de l'Anatolie==. On ne sait pas ce que le nom veut dire.
 
 On sait mieux où le chercher. Les rois d'Assyrie connaissaient là-haut une ville, *Til-garimmu*. Sargon y poursuit un roi vaincu ; Sennachérib y envoie ses archers et ses chars en 695 avant notre ère. ==Beaucoup y reconnaissent Togařmāh==, sans que ce soit prouvé.
 
@@ -21,7 +21,7 @@ Plus loin, le même **nāvīʾ** revoit cette maison, et elle ne vend plus rien.
 
 ## Ceux qui s'en réclament
 
-Josèphe, au premier siècle, dit que les Grecs appelaient ce peuple les Phrygiens. Plus tard, les Arméniens l'ont pris pour ancêtre : leur historien Jean Catholicos, au dixième siècle, l'appelle « notre premier chef Thorgoma ». ==La Torah avait donné un nom ; un peuple est venu s'y asseoir.==
+Josèphe, au premier siècle, dit que les Grecs appelaient ce peuple les Phrygiens. Plus tard, les Arméniens l'ont pris pour ancêtre : leur historien Jean Catholicos, au dixième siècle, l'appelle « notre premier chef Thorgoma ». ==La *Tōřāh* avait donné un nom ; un peuple est venu s'y asseoir.==
 
 ## Voir aussi
 

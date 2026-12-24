@@ -23,8 +23,9 @@ Ses enfants : [[ʾAḥumay|ʾĂḥūmay]] et [[Lahad|Lāhad]].
 
 ## Le même nom
 
-Trois autres personnes le portent.
+Quatre autres personnes le portent.
 
+- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, ancêtre d'ʾĀsāf]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, fils de Shimʿī]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath, fils de Shəlomīth]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath, surveillant du chantier du Temple]]

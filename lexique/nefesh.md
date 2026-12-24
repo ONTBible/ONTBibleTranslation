@@ -24,7 +24,7 @@ Voilà pourquoi l'hébreu compte les gens en **nèfèsh**. [[ʾAvřām]] part de
 
 ## Dans le sang
 
-Si la **nèfèsh** est la vie concrète, où est-elle ? La Torah répond : « *la **nèfèsh** de la chair est dans le sang* » (*Lévitique* 17:11). Elle l'avait déjà dit à [[Noaḥ]], en lui donnant la viande : « *mais la chair avec sa **nèfèsh**, son sang, vous ne la mangerez pas* » (*Genèse* 9:4).
+Si la **nèfèsh** est la vie concrète, où est-elle ? La *Tōřāh* répond : « *la **nèfèsh** de la chair est dans le sang* » (*Lévitique* 17:11). Elle l'avait déjà dit à [[Noaḥ]], en lui donnant la viande : « *mais la chair avec sa **nèfèsh**, son sang, vous ne la mangerez pas* » (*Genèse* 9:4).
 
 L'interdit devient clair. ==On peut manger la chair d'une bête ; on ne mange pas sa vie.== Le sang va sur l'autel, ou sur la terre.
 

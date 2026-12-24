@@ -27,7 +27,7 @@ La formule nomme le soir d'abord, *ʿèřèv*, puis le matin, *boqèř*. Un sava
 
 L'image va bien à ce chapitre, où tout se sépare peu à peu. Mais les dictionnaires modernes expliquent le mot autrement : *ʿèřèv* serait plutôt l'heure où le soleil ==entre==, c'est-à-dire se couche.
 
-Plus loin, la Torah fait aller certains jours saints « *d'un soir à l'autre soir* » (Lévitique 23:32). C'est l'usage que les Juifs suivent encore : le shabbat commence le vendredi soir.
+Plus loin, la *Tōřāh* fait aller certains jours saints « *d'un soir à l'autre soir* » (Lévitique 23:32). C'est l'usage que les Juifs suivent encore : le shabbat commence le vendredi soir.
 
 ## Le Jour Un
 

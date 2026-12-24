@@ -22,7 +22,7 @@ L'ONT ne tranche pas.
 
 ## La sœur de Moshèh et d'ʾAhăřon
 
-Un enfant est posé sur le fleuve. Sa sœur se tient à distance, « *pour savoir ce qu'on lui ferait* » (*Exode* 2:4). ==Le texte ne la nomme pas.== Josèphe et la tradition y voient Miřyām, et c'est vraisemblable — *Nombres* 26:59 ne donne à Moshèh et ʾAhăřon qu'une sœur, elle. Mais la Torah ne fait pas le lien.
+Un enfant est posé sur le fleuve. Sa sœur se tient à distance, « *pour savoir ce qu'on lui ferait* » (*Exode* 2:4). ==Le texte ne la nomme pas.== Josèphe et la tradition y voient Miřyām, et c'est vraisemblable — *Nombres* 26:59 ne donne à Moshèh et ʾAhăřon qu'une sœur, elle. Mais la *Tōřāh* ne fait pas le lien.
 
 Son nom paraît pour la première fois de l'autre côté de la mer. Les eaux sont retombées. « *Miřyām la nəvīʾāh, sœur d'ʾAhăřon, prit le tambourin dans sa main, et toutes les femmes sortirent derrière elle, avec des tambourins et des danses* » (*Exode* 15:20).
 

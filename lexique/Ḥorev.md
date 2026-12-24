@@ -16,7 +16,7 @@
 
 ## Ḥořév et Sīnay
 
-La Torah nomme la montagne de deux façons. L'*Exode* dit surtout [[Sinai|Sīnay]], le *Lévitique* et les *Nombres* ne disent que lui ; le *Deutéronome* dit Ḥořév ==neuf fois, et Sīnay une seule==. On y lit d'ordinaire deux noms pour une seule montagne ; d'autres font de Ḥořév le massif entier, ou la région, et de Sīnay son sommet. Le texte ne le dit pas, et l'ONT ne tranche pas.
+La *Tōřāh* nomme la montagne de deux façons. L'*Exode* dit surtout [[Sinai|Sīnay]], le *Lévitique* et les *Nombres* ne disent que lui ; le *Deutéronome* dit Ḥořév ==neuf fois, et Sīnay une seule==. On y lit d'ordinaire deux noms pour une seule montagne ; d'autres font de Ḥořév le massif entier, ou la région, et de Sīnay son sommet. Le texte ne le dit pas, et l'ONT ne tranche pas.
 
 Ce qui est sûr, c'est que le texte l'appelle déjà ==la montagne de l'**ʾĔlohīm**== avant que rien ne s'y soit passé (*Exode* 3:1).
 
@@ -26,7 +26,7 @@ Ce qui est sûr, c'est que le texte l'appelle déjà ==la montagne de l'**ʾĔlo
 
 Plus tard, le peuple a soif. **YHWH** dit à Moshèh : « *je me tiendrai devant toi, là, sur le rocher, à Ḥořév* » ; frappe le rocher, et l'eau sortira (*Exode* 17:6). ==La sèche donne à boire.==
 
-Puis vient le jour que le *Deutéronome* appelle ==le jour du **qāhāl**== : le peuple se tient au pied de la montagne, et **YHWH** parle du milieu du feu. « *Vous entendiez une voix de paroles, et de forme, vous n'en voyiez aucune : seulement une voix* » (*Deutéronome* 4:12). La **bəřīth** y est conclue (5:2). C'est là aussi qu'on fait le veau, et qu'au retour de la faute les fils de Yisřāʾél se dépouillent de leurs parures, « *depuis la montagne de Ḥořév* » (*Exode* 33:6). Les tables de pierre qu'on y reçoit sont, des siècles plus tard, ==la seule chose== que contient l'arche (*1 Rois* 8:9).
+Puis vient le jour que le *Deutéronome* appelle ==le jour du **qāhāl**== : le peuple se tient au pied de la montagne, et **YHWH** parle du milieu du feu. « *Vous entendiez une voix de paroles, et de forme, vous n'en voyiez aucune : seulement une voix* » (*Deutéronome* 4:12). La **bəřīth** y est conclue (5:2). C'est là aussi qu'on fait le veau, et qu'au retour de la faute les fils de Yisřāʾél se dépouillent de leurs parures, « *depuis la montagne de Ḥořév* » (*Exode* 33:6). Les tables de pierre qu'on y reçoit sont, des siècles plus tard, ==la seule chose== que contient le coffre de la **bəřīth** (*1 Rois* 8:9).
 
 ### L'homme qui y revient
 
@@ -38,7 +38,7 @@ Au même lieu, le peuple avait entendu **YHWH** parler du milieu du feu. ==Ici, 
 
 Puis *qōl dəmāmāh daqqāh* — mot à mot, ==une voix de silence fin==. Les trois mots s'assemblent mal, et les traductions choisissent : un murmure, un silence, ou, dans la Septante, « *la voix d'une brise légère* ». L'ONT laisse les trois ensemble. ʾÉliyyāhū se couvre le visage de son manteau, sort se tenir à l'entrée de la grotte, et la même question revient, mot pour mot.
 
-Le livre de [[Malʾākhī]] se referme sur ce lieu : « *souvenez-vous de la Torah de Moshèh, mon serviteur, que je lui ai prescrite à Ḥořév* », et voici que je vous envoie ʾÉliyyāh, le **nāvīʾ** (*Malachie* 3:22-23 (4:4-5)). Les deux hommes de la montagne, côte à côte, ==dans ses derniers versets==.
+Le livre de [[Malʾākhī]] se referme sur ce lieu : « *souvenez-vous de la tōřāh de Moshèh, mon serviteur, que je lui ai prescrite à Ḥořév* », et voici que je vous envoie ʾÉliyyāh, le **nāvīʾ** (*Malachie* 3:22-23 (4:4-5)). Les deux hommes de la montagne, côte à côte, ==dans ses derniers versets==.
 
 ## Voir aussi
 

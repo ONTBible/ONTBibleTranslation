@@ -14,7 +14,7 @@
 
 ## Un homme de plus ou de moins
 
-Les fils d'ʾĂdonīqām sont l'une des familles rentrées de Bāvèl avec le premier convoi. *Esdras* en compte 666 (*Esdras* 2:13), *Néhémie* 667 (*Néhémie* 7:18). Les deux livres recopient la même liste. Il s'y est donc glissé une petite erreur, dans l'un ou dans l'autre.
+Les fils d'ʾĂdonīqām sont l'une des familles rentrées de Bāvèl avec le premier convoi. *Esdras* en compte 666 (*Esdras* 2:13), *Néhémie* en compte 667 (*Néhémie* 7:18). Les deux livres recopient la même liste. Il s'y est donc glissé une petite erreur, dans l'un ou dans l'autre.
 
 ## « Les derniers »
 

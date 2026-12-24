@@ -13,7 +13,7 @@
 
 ## Trois hommes portent ce nom
 
-Tous deux sont **kohănīm**, et ils font de la même charge deux usages opposés.
+Les deux plus connus sont **kohănīm**, et ils font de la même charge deux usages opposés.
 
 ## Le fils d'ʾÈlʿāzāř
 
@@ -37,7 +37,7 @@ Et le verset suivant : « *et cela lui fut compté comme* **tsədāqāh** *de g
 
 Le même Pīnəḥās conduit plus tard une délégation vers les tribus qui ont bâti un autel au bord du [[Yařdén]]. On s'attend à la guerre. Il écoute leur explication, et ==cela est bon à ses yeux et aux yeux des chefs== (*wa-yītav*, de la famille de **tōv**, *Josué* 22:30). Il n'y a pas de guerre.
 
-On le trouve encore debout devant l'arche, à [[Bet-ʾEl|Béth-ʾÉl]], au temps des **shofətīm** (*Juges* 20:28). Et *1 Chroniques* 9:20 se souvient de lui comme du chef des portiers d'autrefois, et ajoute : « **YHWH** *était avec lui* ».
+On le trouve encore debout devant le coffre de la **bəřīth**, à [[Bet-ʾEl|Béth-ʾÉl]], au temps des **shofətīm** (*Juges* 20:28). Et *1 Chroniques* 9:20 se souvient de lui comme du chef des portiers d'autrefois, et ajoute : « **YHWH** *était avec lui* ».
 
 Un troisième Pīnəḥās paraît au retour d'exil, dans une liste (*Esdras* 8:33).
 
@@ -45,9 +45,9 @@ Un troisième Pīnəḥās paraît au retour d'exil, dans une liste (*Esdras* 8:
 
 L'autre Pīnəḥās sert à [[Shiloh]], avec son frère Ḥofnī. Le texte les juge en une ligne : « *les fils d'ʿÉlī étaient des fils de vaurien, ils ne connaissaient pas* **YHWH** » (*1 Samuel* 2:12).
 
-Ils emportent l'arche au combat contre les [[Pelishtim|Pəlishtīm]]. L'arche est prise, et ils meurent tous les deux (*1 Samuel* 4:11). La femme de Pīnəḥās accouche à la nouvelle et nomme l'enfant *ʾĪ-Khāvōd* — « *où est le* **kāvōd** *?* », ou « *plus de* **kāvōd** » : le petit mot *ʾi* peut dire l'un ou l'autre. Car, dit-elle, ==le **kāvōd** est exilé de Yisřāʾél== (4:21).
+Ils emportent le coffre au combat contre les [[Pelishtim|Pəlishtīm]]. Le coffre est pris, et ils meurent tous les deux (*1 Samuel* 4:11). La femme de Pīnəḥās accouche à la nouvelle et nomme l'enfant *ʾĪ-Khāvōd* — « *où est la* **kāvōd** *?* », ou « *plus de* **kāvōd** » : le petit mot *ʾi* peut dire l'un ou l'autre. Car, dit-elle, ==la **kāvōd** est exilée de Yisřāʾél== (4:21).
 
-Deux hommes, un seul nom, une seule charge. ==L'un arrête la plaie ; l'autre perd l'arche.==
+Deux hommes, un seul nom, une seule charge. ==L'un arrête la plaie ; l'autre perd le coffre.==
 
 ## Voir aussi
 
@@ -68,7 +68,7 @@ Deux autres personnes le portent.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît vingt-cinq fois, pour trois hommes. *Nombres* 25 et 31, *Josué* 22, *Juges* 20:28, *1 Samuel* 1 à 4, *Psaumes* 106:30-31. Les versets où « compter » rencontre **tsədāqāh** y ont été cherchés un par un.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée פִּינְחָס : l'explication par l'égyptien *Pe-neḥasi*, « le Noir ». À l'entrée פלל : s'interposer, juger, prier.
-- [« Phinehas », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Phinehas) : la forme égyptienne *pꜣ-nḥsj*, et *nḥsj*, le nom que les Égyptiens donnaient à leurs voisins du midi.
+- [« Phinehas », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Phinehas) : la forme égyptienne *pꜣ-nḥsj*, et *nḥsj*, le nom que les Mitsřīm donnaient à leurs voisins du midi.
 - ==La Septante== des [*Psaumes*](https://ebible.org/grcbrent/PSA105.htm), où le psaume porte le numéro 105 : *exilasato*, « il apaisa ». Et [Ibn Ezra sur le même verset](https://www.sefaria.org/Ibn_Ezra_on_Psalms.106.30), au douzième siècle : « il fit justice ».
 
 ## Formes

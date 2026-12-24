@@ -29,7 +29,7 @@ Dans *Daniel*, quelqu'un vient expliquer la vision à celui qui l'a reçue. Ici,
 
 ## Voir aussi
 
-Son frère : [[Hahyah]] — ou [[Ahyah]], selon la vocalisation.
+Son frère : [[Hahyah]], dont le nom se lit aussi [[Ahyah]].
 
 Ceux dont ils sortent : les **ʿīřīn**, dont [[Shemiḥazah]].
 

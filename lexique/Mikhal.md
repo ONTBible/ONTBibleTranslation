@@ -20,7 +20,7 @@ La première fenêtre. Les hommes de Shāʾūl gardent la maison pour tuer Dāwi
 
 Shāʾūl la donne alors à un autre homme, Palti, fils de Layish (*1 Samuel* 25:44). Des années plus tard, Dāwid exige qu'on la lui rende. Son mari la suit en pleurant jusqu'à Baḥūřīm, et il faut qu'ʾAvnéř lui dise : « *Va, retourne* » (*2 Samuel* 3:16). Le texte donne ses larmes à lui. Il ne dit rien de ce qu'elle éprouve.
 
-La seconde fenêtre. L'arche entre dans la ville de Dāwid, et Dāwid saute et tournoie devant **YHWH**. « *Mīkhal, fille de Shāʾūl, regardait par la fenêtre* » — le texte ne dit pas « femme de Dāwid » — « *et elle le méprisa dans son **lév*** » (*2 Samuel* 6:16).
+La seconde fenêtre. Le coffre de **YHWH** entre dans la ville de Dāwid, et Dāwid saute et tournoie devant **YHWH**. « *Mīkhal, fille de Shāʾūl, regardait par la fenêtre* » — le texte ne dit pas « femme de Dāwid » — « *et elle le méprisa dans son **lév*** » (*2 Samuel* 6:16).
 
 Elle sort à sa rencontre, et sa parole porte sur la **kāvōd** : « *Quelle **kāvōd** il s'est donnée aujourd'hui, le **mèlèkh** de [[Yisřāʾél]], en se découvrant devant les servantes de ses serviteurs !* » Dāwid lui répond avec le même mot : auprès de ces servantes-là, ==c'est là qu'il aura du poids== (*2 Samuel* 6:20-22). La querelle porte sur ce qui pèse.
 

@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Shūř* / שׁוּר). Un nom commun *shūř* veut dire ==le mur==. On a donc pensé à une ligne de forts qui fermait l'Égypte du côté du désert.
+(*Shūř* / שׁוּר). Un nom commun *shūř* veut dire ==le mur==. On a donc pensé à une ligne de forts qui fermait Mitsřayim du côté du désert.
 
 Une telle ligne a existé. Dans un vieux conte égyptien, Sinouhé s'enfuit et arrive aux « *Murs du Prince* », bâtis pour arrêter les gens du désert. Il se cache dans un buisson, de peur que le garde ne le voie. ==Était-ce Shūř ?== Peut-être. Rien ne le prouve.
 

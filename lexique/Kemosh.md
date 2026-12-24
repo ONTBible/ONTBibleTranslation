@@ -13,9 +13,9 @@
 
 ## Ce que le corpus en fait
 
-[[Mōʾāv]] est ==le peuple de Kəmōsh== : *ʿam Kəmōsh* (עַם כְּמוֹשׁ), dit un chant que la Torah cite (*Nombres* 21:29). Et ce chant raconte un dieu qui ==livre ses propres fils en fugitifs et ses filles en captivité== à Sīḥōn, roi des [[ʾĔmořī]].
+[[Mōʾāv]] est ==le peuple de Kəmōsh== : *ʿam Kəmōsh* (עַם כְּמוֹשׁ), dit un chant que la *Tōřāh* cite (*Nombres* 21:29). Et ce chant raconte un dieu qui ==livre ses propres fils en fugitifs et ses filles en captivité== à Sīḥōn, roi des [[ʾĔmořī]].
 
-Yiftāḥ, qui juge [[Yisřāʾél]], parle au roi des fils d'[[ʿAmmōn]] dans la langue de la frontière : « Ce que Kəmōsh ton **ʾĕlohīm** te donne en possession, ne le possèdes-tu pas ? Et tout ce que **YHWH** notre **ʾĔlohīm** a dépossédé devant nous, nous le possédons » (*Juges* 11:24). L'étrange est que Kəmōsh est le dieu de Mōʾāv, et non d'ʿAmmōn ; plusieurs savants y voient une erreur de copie ou de récit. Le texte ne s'en explique pas. Le texte laisse un homme argumenter avec les mots de l'autre, sans l'en reprendre.
+Yiftāḥ, qui juge [[Yisřāʾél]], parle au roi des fils d'[[ʿAmmōn]] dans la langue de la frontière : « Ce que Kəmōsh ton **ʾĕlohīm** te donne en possession, ne le possèdes-tu pas ? Et tout ce que **YHWH** notre **ʾĔlohīm** a dépossédé devant nous, nous le possédons » (*Juges* 11:24). L'étrange est que Kəmōsh est le dieu de Mōʾāv, et non d'ʿAmmōn ; plusieurs savants y voient une erreur de copie ou de récit. Le texte ne s'en explique pas. Il laisse un homme argumenter avec les mots de l'autre, sans l'en reprendre.
 
 Puis [[Yirmeyahu|Yiřməyāhū]] prononce sa fin : Kəmōsh ==partira en exil, avec ses **kohănīm** et ses chefs== (*Jérémie* 48:7). Le dieu qui devait porter son peuple est emporté avec lui. Et [[Mōʾāv]] aura honte de Kəmōsh ==comme la maison de [[Yisřāʾél]] a eu honte de [[Bet-ʾEl|Béth-ʾÉl]]==, sa confiance (48:13) — le texte met le dieu du voisin et le sanctuaire d'[[Yisřāʾél]] sur la même ligne.
 

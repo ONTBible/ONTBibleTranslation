@@ -30,7 +30,7 @@ Dans l'assemblée de Yəřūshālayim, c'est lui qui parle le dernier (Actes des
 
 ## Sa mort, et le nom qu'on lui donne
 
-Josèphe, un historien juif de la fin du siècle, raconte sa mort. Vers l'an 62, entre la mort d'un gouverneur romain et l'arrivée du suivant, le **kohén gādōl** Ḥānan fils de Ḥānan fait comparaître « *le frère de Yéshūaʿ qu'on appelle Khristos — Yaʿăqov était son nom* », et le fait lapider. Des habitants de la ville, attachés à la Torah, s'en indignent, et le **kohén gādōl** perd sa charge.
+Josèphe, un historien juif de la fin du siècle, raconte sa mort. Vers l'an 62, entre la mort d'un gouverneur romain et l'arrivée du suivant, le **kohén gādōl** Ḥānan fils de Ḥānan fait comparaître « *le frère de Yéshūaʿ qu'on appelle Khristos — Yaʿăqov était son nom* », et le fait lapider. Des habitants de la ville, attachés à la *tōřāh*, s'en indignent, et le **kohén gādōl** perd sa charge.
 
 La mémoire des premières générations l'a appelé ==le Juste== ; en grec, *ho dikaios*. C'est le mot par lequel la Septante rend presque toujours **tsaddīq**, celui qui est ajusté à l'ordre : ainsi pour [[Noaḥ]] (Genèse 6:9). Et Hégésippe lit sa mort dans un verset d'[[Yeshaʿyahu|Yəshaʿyāhū]] où l'hébreu porte **tsaddīq** (Ésaïe 3:10). Ce même Hégésippe, au deuxième siècle, le montre si souvent à genoux dans le temple, à demander pardon pour le peuple, que ses genoux avaient durci « *comme ceux d'un chameau* ». Il raconte aussi une autre mort : jeté du haut du temple, puis achevé à coups de bâton.
 

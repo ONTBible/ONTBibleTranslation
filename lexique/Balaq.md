@@ -20,7 +20,7 @@ Bālāq ne lève pas d'abord une armée. ==Il cherche une parole.==
 
 ## Acheter une parole
 
-Il envoie chercher [[Bilʿām]] au loin, et il compte le payer — « *il a loué contre toi Bilʿām* », dira *Deutéronome* 23:5 (23:4). Son message est court : « *viens, frappe-moi ce peuple, car il est plus fort que moi* » (22:6). Et quand Bilʿām tarde, il s'étonne : « *ne puis-je donc pas t'honorer ?* » (22:37). Le verbe est *kabbéd* — ==donner du poids==, de la racine du **kāvōd**.
+Il envoie chercher [[Bilʿām]] au loin, et il compte le payer — « *il a loué contre toi Bilʿām* », dira *Deutéronome* 23:5 (23:4). Son message est court : « *viens, frappe-moi ce peuple, car il est plus fort que moi* » (22:6). Et quand Bilʿām tarde, il s'étonne : « *ne puis-je donc pas t'honorer ?* » (22:37). Le verbe est *kabbéd* — ==donner du poids==, de la racine de la **kāvōd**.
 
 Il le conduit sur trois hauteurs, d'où l'on voit le camp : Bamot-[[Baʿal]], puis le champ des guetteurs ==au sommet du Pisgah==, puis le sommet du Pəʿōř. Sur chacune, sept autels, un taureau et un bélier sur chaque autel (*Nombres* 22:41 ; 23:14, 28). *Deutéronome* 34:1 nomme le même sommet : le [[Nevo|Nəvō]], « *au sommet du Pisgah* ». ==C'est de là, d'où Bālāq voulait faire défaire Yisřāʾél, que Moshèh verra le pays donné à Yisřāʾél.==
 
@@ -28,7 +28,7 @@ Il le conduit sur trois hauteurs, d'où l'on voit le camp : Bamot-[[Baʿal]], pu
 
 Trois fois, Bilʿām dote au lieu de frapper. Bālāq s'emporte : « *que m'as-tu fait ? Je t'ai pris pour frapper mes ennemis, et voici : doter, tu les as dotés !* » (*Nombres* 23:11) — l'hébreu double le verbe. À la troisième, il frappe ses mains l'une contre l'autre et le chasse : « *fuis vers ton lieu ! J'avais dit : honorer, je t'honorerai ; et voici,* **YHWH** *t'a privé de* **kāvōd** » (24:11).
 
-==Il voulait payer en poids ; il renvoie l'homme sans poids.== Le **kāvōd** qu'il promettait est exactement ce que le texte dit retiré.
+==Il voulait payer en poids ; il renvoie l'homme sans poids.== La **kāvōd** qu'il promettait est exactement ce que le texte dit retiré.
 
 ## Comment le corpus s'en souvient
 

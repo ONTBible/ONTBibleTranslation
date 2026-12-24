@@ -31,9 +31,9 @@ Le livre s'en explique tout de suite : « ***YHWH** fit lever des **shofətīm*
 
 Autre surprise : passé ce chapitre, aucun de ces hommes n'est plus appelé *shofét*. Le livre dit seulement de tel ou tel qu'« *il jugea Yisřāʾél* ». Le titre lui-même n'y revient qu'une fois, et il est pour un autre : « *que **YHWH**, le **shofét**, juge aujourd'hui* » (*Juges* 11:27).
 
-## Le **shofét** de tout l'**ʾèřèts**
+## Le **shofét** de toute l'**ʾèřèts**
 
-C'est ainsi qu'[[ʾAvraham|ʾAvřāhām]] l'appelle, quand il plaide pour [[Sedom|Sədom]]. Il craint que le **tsaddīq** soit emporté avec le **řāshāʿ**, et il dit : « *Le **shofét** de tout l'**ʾèřèts** ne ferait pas **mishpāt** ?* » (*Genèse* 18:25).
+C'est ainsi qu'[[ʾAvraham|ʾAvřāhām]] l'appelle, quand il plaide pour [[Sedom|Sədom]]. Il craint que le **tsaddīq** soit emporté avec le **řāshāʿ**, et il dit : « *Le **shofét** de toute l'**ʾèřèts** ne ferait pas **mishpāt** ?* » (*Genèse* 18:25).
 
 Regarde comment la question est faite. Il ne demande pas une faveur. Il nomme la charge de celui à qui il parle, et il lui demande ==de la tenir==.
 

@@ -14,7 +14,7 @@
 
 ## De la tribu d'ʾÈfřayim
 
-[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] est une des grandes tribus du pays. Son chef, sous Dāwid, est [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], « *fils de ʿĂzazyāhū* » (*1 Chroniques* 27:20). Le père ne paraît que là. À la même époque, un autre [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] joue de la lyre devant l'arche, le coffre sacré de **YHWH**, le jour où Dāwid la fait monter à Yəřūshālayim (*1 Chroniques* 15:21).
+[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] est une des grandes tribus du pays. Son chef, sous Dāwid, est [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], « *fils de ʿĂzazyāhū* » (*1 Chroniques* 27:20). Le père ne paraît que là. À la même époque, un autre [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] joue de la lyre devant le coffre sacré de **YHWH**, le jour où Dāwid le fait monter à Yəřūshālayim (*1 Chroniques* 15:21).
 
 ## Voir aussi
 

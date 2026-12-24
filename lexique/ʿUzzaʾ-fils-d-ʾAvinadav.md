@@ -15,19 +15,19 @@
 
 ## La main tendue
 
-[[Dawid|Dāwid]] fait monter l'arche, le grand coffre de la **bəřīth**, l'engagement de **YHWH**. Elle quitte la maison d'[[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]] sur un chariot neuf. Ses fils ʿUzzāʾ et [[ʾAḥyo-fils-d-ʾAvinadav|ʾAḥyō]] le conduisent. Tout le peuple joue de la musique.
+[[Dawid|Dāwid]] fait monter le grand coffre de la **bəřīth**, l'engagement de **YHWH**. Il quitte la maison d'[[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]] sur un chariot neuf. Ses fils ʿUzzāʾ et [[ʾAḥyo-fils-d-ʾAvinadav|ʾAḥyō]] le conduisent. Tout le peuple joue de la musique.
 
-Près de l'aire de [[Nakhon|Nākhōn]], un sol plat où l'on bat le blé, les bœufs trébuchent. ʿUzzāʾ étend la main et saisit l'arche. **YHWH** s'enflamme contre lui. ==Il meurt là, à côté de l'arche== (*2 Samuel* 6:7).
+Près de l'aire de [[Nakhon|Nākhōn]], un sol plat où l'on bat le blé, les bœufs trébuchent. ʿUzzāʾ étend la main et saisit le coffre. **YHWH** s'enflamme contre lui. ==Il meurt là, à côté du coffre== (*2 Samuel* 6:7).
 
 ## Pourquoi ?
 
-*2 Samuel* 6:7 donne la raison d'un mot dont le sens n'est pas sûr. *1 Chroniques* est plus clair : c'est « *parce qu'il avait étendu sa main sur l'arche* » (*1 Chroniques* 13:10). La règle disait en effet que même ses porteurs ne devaient pas toucher les objets du sanctuaire, sous peine de mort (*Nombres* 4:15).
+*2 Samuel* 6:7 donne la raison d'un mot dont le sens n'est pas sûr. *1 Chroniques* est plus clair : c'est « *parce qu'il avait étendu sa main sur le coffre* » (*1 Chroniques* 13:10). La règle disait en effet que même ses porteurs ne devaient pas toucher les objets du sanctuaire, sous peine de mort (*Nombres* 4:15).
 
-Plus tard, Dāwid reconnaît une erreur dès le départ. L'arche devait être portée sur les épaules des fils de Léwī, avec des barres. On ne l'avait pas fait « *selon le **mishpāt*** », selon la règle (*1 Chroniques* 15:13).
+Plus tard, Dāwid reconnaît une erreur dès le départ. Le coffre devait être porté sur les épaules des fils de Léwī, avec des barres. On ne l'avait pas fait « *selon le **mishpāt*** », selon la règle (*1 Chroniques* 15:13).
 
 ## Le nom d'un lieu
 
-Sur le moment, Dāwid se fâche, puis il a peur. L'arche n'ira pas plus loin ce jour-là. L'endroit reçoit un nom, Pèřèts ʿUzzāh, « la brèche d'ʿUzzāh », parce que **YHWH** y a ouvert une brèche (*2 Samuel* 6:8).
+Sur le moment, Dāwid se fâche, puis il a peur. Le coffre n'ira pas plus loin ce jour-là. L'endroit reçoit un nom, Pèřèts ʿUzzāh, « la brèche d'ʿUzzāh », parce que **YHWH** y a ouvert une brèche (*2 Samuel* 6:8).
 
 ## Voir aussi
 

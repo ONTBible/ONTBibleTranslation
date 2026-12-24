@@ -28,7 +28,7 @@ Alors elle donne un nom à **YHWH** : « *Tu es* **ʾÉl Řŏʾī** » (*Genè
 
 En hébreu, celui qui voit agit souvent. [[ʾAvraham|ʾAvřāhām]] monte avec son fils et le bois. « *Où est l'agneau ?* » Il répond : « **ʾĔlohīm** *verra pour lui l'agneau, mon fils* » (*Genèse* 22:8). Il y pourvoira. Et le lieu en garde le nom : « **YHWH** *verra* » (22:14).
 
-Au buisson, [[Mosheh|Moshèh]] entend la même chose : « *Voir, j'ai vu la **ʿŏnī** de mon peuple* » (*Exode* 3:7). La phrase suivante est : je descends.
+Au buisson, [[Mosheh|Moshèh]] entend la même chose : « *Voir, j'ai vu le **ʿŏnī** de mon peuple* » (*Exode* 3:7). La phrase suivante est : je descends.
 
 ## Se laisser voir
 

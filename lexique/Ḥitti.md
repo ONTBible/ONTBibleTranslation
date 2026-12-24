@@ -44,7 +44,7 @@ Le lieu où on les rencontrera : [[Ḥèvřōn]], premier ancrage durable d'[[ʾ
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 48 fois, dont 5 au pluriel, *ha-ḥittīm*.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חִתִּי. Il donne le nom égyptien *Ḫeta* et l'assyrien *Ḫatti*, place le siège du peuple au nord, et note que le nom a fini par s'étendre aux habitants de [[Kenaʿan|Kənaʿan]].
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חִתִּי. Il donne le nom égyptien *Ḫeta* et l'assyrien *Ḫatti*, place le siège du peuple au septentrion, et note que le nom a fini par s'étendre aux habitants de [[Kenaʿan|Kənaʿan]].
 - [*Encyclopædia Britannica*, « Hittites »](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hittites), 1911. Elle sépare les deux emplois bibliques, et dit que leur lien n'est pas pleinement expliqué.
 - [La notice du traité de Qadesh](https://artsandculture.google.com/asset/the-kadesh-treaty/twHd3aD_Ds-YYA), aux Musées archéologiques d'Istanbul, pour la tablette de Hattusa ; et [celle de la chaîne PBS](https://www.pbs.org/empires/egypt/special/virtual_library/ramesses_hittite.html), pour la copie de Karnak et la date, l'an 21 de Ramsès II.
 

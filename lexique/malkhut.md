@@ -52,7 +52,7 @@ Mais il y a aussi une affaire d'époque. ==Près de neuf emplois de **malkhūth*
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 91 emplois, dont 16 dans *Daniel*, 26 dans *Esther* et 28 dans les *Chroniques*. La Torah n'en a qu'un, *Nombres* 24:7.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 91 emplois, dont 16 dans *Daniel*, 26 dans *Esther* et 28 dans les *Chroniques*. La *Tōřāh* n'en a qu'un, *Nombres* 24:7.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מַלְכוּת : « pouvoir royal, règne, royaume », un mot « surtout tardif ».
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *basileia*, 60 fois sur 75. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 

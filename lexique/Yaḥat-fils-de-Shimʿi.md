@@ -23,8 +23,9 @@ Ses frères : [[Zizah|Zīzāh]], [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] et [[Beri
 
 ## Le même nom
 
-Trois autres personnes le portent.
+Quatre autres personnes le portent.
 
+- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, ancêtre d'ʾĀsāf]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath, fils de Shəlomīth]]
 - [[Yaḥat-fils-de-Reʾayah|Yaḥath, fils de Řəʾāyāh]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath, surveillant du chantier du Temple]]

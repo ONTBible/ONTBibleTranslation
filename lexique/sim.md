@@ -46,7 +46,7 @@ Dans une langue voisine, l'akkadien, le verbe parent *šâmu* veut dire ==fixer 
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le verbe y paraît 582 fois.
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le verbe y paraît 581 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שׂוּם : mettre, placer, établir, nommer à une charge ; rapproché de l'akkadien *šâmu*, fixer, déterminer.
 - [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Š, première partie, 1989, page 358, à l'entrée *šâmu* B : attribuer un pouvoir, un rôle, un sort ; décréter un destin.
 

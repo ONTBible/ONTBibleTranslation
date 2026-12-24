@@ -30,7 +30,7 @@ Le nom fonctionne comme les autres composés avec *El*. **ʾÉl ʿÈlyōn**, cel
 
 ## Un nom que d'autres connaissaient
 
-À Deir ʿAlla, à l'orient du Yařdén, on a retrouvé un texte peint sur de l'enduit, vers 800 avant notre ère. Il raconte la vision de Bilʿām, le voyant du livre des *Nombres*. On y voit des « dieux Shaddaï » tenir conseil et vouloir fermer le ciel. Or c'est aussi dans la bouche de Bilʿām que la *Tōřāh* met le nom *Shadday* seul (*Nombres* 24:4 et 16). ==Le mot vivait donc aussi hors du corpus==, et au pluriel. Le corpus, lui, le donne à un seul.
+À Deir ʿAlla, à l'orient du Yařdén, on a retrouvé un texte peint sur de l'enduit, vers 800 avant notre ère. Il raconte la vision de Bilʿām, le voyant du livre des *Nombres*. On y voit des « dieux Shadday » tenir conseil et vouloir fermer le ciel. Or c'est aussi dans la bouche de Bilʿām que la *Tōřāh* met le nom *Shadday* seul (*Nombres* 24:4 et 16). ==Le mot vivait donc aussi hors du corpus==, et au pluriel. Le corpus, lui, le donne à un seul.
 
 ## Pourquoi il reste en hébreu
 

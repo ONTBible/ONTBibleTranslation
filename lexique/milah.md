@@ -10,7 +10,7 @@
 
 Un homme de quatre-vingt-dix-neuf ans (*Genèse* 17). Une promesse qui ne s'est pas réalisée depuis vingt-quatre ans qu'elle a été faite. Et un signe qui lui est demandé — non pas un serment, non pas un autel, non pas un monument : une incision, dans sa propre chair, à l'endroit par où la descendance passe. C'est cela, la ==mīlāh== (*mīlāh* / מִילָה). Le verbe *mūl* veut dire « circoncire », et le mot désigne ==l'acte== — le geste d'incision par lequel le signe de la **Bəřīth** entre dans le corps.
 
-Le choix de l'endroit n'est pas une pudeur du texte : c'est tout le sens. Ce qui est promis à ==ʾAvřāhām==, c'est une descendance. Le signe est donc posé ==là où la descendance passe== — sur l'organe de la transmission, et non sur le front, la main ou l'oreille. L'alliance ne se range pas dans un coffre ; elle est marquée sur ce qui va la porter plus loin que celui qui la reçoit.
+Le texte ne dit pas pourquoi cet endroit-là. Mais regarde ce qui est promis à ==ʾAvřāhām== : une descendance. Et le signe est posé ==là où la descendance passe== — sur l'organe de la transmission, et non sur le front, la main ou l'oreille. L'alliance ne se range pas dans un coffre ; elle est marquée sur ce qui va la porter plus loin que celui qui la reçoit.
 
 Voilà pourquoi « circoncision » ne suffit pas. Le mot latin décrit une opération — *circum-cidere*, couper autour — et un lecteur français y entend une pratique, éventuellement médicale, éventuellement ethnique. Toute la dimension d'alliance disparaît. Il reste un geste sur un corps, sans ce qui le rend nécessaire.
 
@@ -20,7 +20,7 @@ Le texte y mène lui-même. Moshèh demande au peuple de circoncire l'**ʿořlā
 
 ## Yisřāʾél n'était pas seul
 
-Le geste existait chez les voisins. *Yiřməyāhū* en donne la liste : Mitsřayim, ʾĔdōm, les fils de ʿAmmōn, Mōʾāv, et ceux du désert (*Jérémie* 9:24-25 (9:25-26)). Le Grec Hérodote le dit aussi des Égyptiens, au Vᵉ siècle avant notre ère, et il ajoute que les Phéniciens et les Syriens de Palestine reconnaissent l'avoir appris d'eux.
+Le geste existait chez les voisins. *Yiřməyāhū* en donne la liste : Mitsřayim, ʾĔdōm, les fils de ʿAmmōn, Mōʾāv, et ceux du désert (*Jérémie* 9:24-25 (9:25-26)). Le Grec Hérodote le dit aussi des Mitsřīm, au Vᵉ siècle avant notre ère, et il ajoute que les Phéniciens et les Syriens de Palestine reconnaissent l'avoir appris d'eux.
 
 ==Ce qui est neuf dans *Genèse* 17 n'est donc pas le geste. C'est ce qu'il signifie== : « *il sera le signe de la **bəřīth** entre moi et vous* » (17:11). Et l'âge aussi étonne : huit jours (17:12). L'enfant reçoit le signe avant d'avoir rien pu promettre.
 

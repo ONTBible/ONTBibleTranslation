@@ -26,7 +26,7 @@ Un verset laisse pourtant sentir une nuance. ʾĂvīgayil se jette à terre deva
 
 Parce qu'elle appartient, elle peut être ==donnée==. Lāvān donne la sienne à sa fille le jour où il la marie, *Genèse* 29:24. Et une maîtresse sans enfant peut donner la sienne à son **ʾīsh**, pour avoir un enfant par elle.
 
-C'est ce que fait [[Sarai|Sāřay]] : elle donne [[Hāgāř]] à [[ʾAvřām]] « *pour **ʾishshāh*** », *Genèse* 16:3. Řāḥél et Léʾāh feront de même. Le geste n'était pas une invention de ces femmes. Une tablette de Nuzi, au nord de la Mésopotamie, le met dans un contrat de mariage. Les lois de Hammourabi, à [[Bāvèl]], en parlent comme d'une chose courante.
+C'est ce que fait [[Sarai|Sāřay]] : elle donne [[Hāgāř]] à [[ʾAvřām]] « *pour **ʾishshāh*** », *Genèse* 16:3. Řāḥél et Léʾāh feront de même. Le geste n'était pas une invention de ces femmes. Une tablette de Nuzi, au septentrion de la Mésopotamie, le met dans un contrat de mariage. Les lois de Hammourabi, à [[Bāvèl]], en parlent comme d'une chose courante.
 
 Ces lois disent aussi le revers. Si la servante a enfanté et se met au rang de sa maîtresse, on ne peut plus la vendre, mais on peut la remettre au nombre des servantes.
 

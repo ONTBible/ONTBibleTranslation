@@ -14,7 +14,7 @@
 
 Elle est l'une des cinq villes des [[Pelishtim|Pəlishtīm]], avec [[ʿAzzāh]], [[ʾAshdōd]], ʾAshqəlōn et [[ʿÈqřōn]] (*1 Samuel* 6:17). On la situe au bord de la plaine, là où commencent les collines de [[Yehudah|Yəhūdāh]] : ==une ville de frontière==, et le récit la fait servir à ce titre.
 
-Quand les Pəlishtīm capturent l'arche, ils la font passer de ville en ville. À Gath, « *la main de **YHWH** fut sur la ville* » : une panique très grande, et des tumeurs, du plus petit au plus grand (*1 Samuel* 5:8-9). On l'envoie plus loin.
+Quand les Pəlishtīm capturent le coffre de **YHWH**, ils le font passer de ville en ville. À Gath, « *la main de **YHWH** fut sur la ville* » : une panique très grande, et des tumeurs, du plus petit au plus grand (*1 Samuel* 5:8-9). On l'envoie plus loin.
 
 [[Golyat|Golyāth]] est de Gath (*1 Samuel* 17:4).
 
@@ -24,7 +24,7 @@ Plus tard, il y revient avec six cents hommes, et ʾĀkhīsh lui donne Tsīqəla
 
 Quand [[ʾAvshālōm]] se révolte et que Dāwid fuit [[Yerushalayim|Yəřūshālayim]], six cents hommes venus de Gath passent devant lui. Leur chef, ʾIttay, refuse de s'en retourner : « *Là où sera mon seigneur le **mèlèkh**, pour la mort ou pour la vie, là sera ton serviteur* » (*2 Samuel* 15:18-21). Un homme de Gath dit au **mèlèkh** de Yisřāʾél ce que [[Rut|Řūth]] la Mōʾăviyyāh avait dit à [[Naʿomi|Noʿŏmī]] (*Ruth* 1:16-17).
 
-Un autre homme dit « le Gitti », ʿOvéd-ʾĔdōm, garde l'arche trois mois dans sa maison, et **YHWH** le dote, lui et toute sa maison (*2 Samuel* 6:10-11). L'arche avait semé la panique à Gath ; chez un Gitti, elle est une source de vie. Le texte ne dit pas s'il est de cette Gath-là ou d'une autre : Gath-Řimmōn, ville des *ləwiyyīm*, porte aussi le mot (*Josué* 21:24-25).
+Un autre homme dit « le Gitti », ʿOvéd-ʾĔdōm, garde le coffre trois mois dans sa maison, et **YHWH** le dote, lui et toute sa maison (*2 Samuel* 6:10-11). Le coffre avait semé la panique à Gath ; chez un Gitti, il est une source de vie. Le texte ne dit pas s'il est de cette Gath-là ou d'une autre : Gath-Řimmōn, ville des *ləwiyyīm*, porte aussi le mot (*Josué* 21:24-25).
 
 La ville entre dans une phrase devenue proverbe. Quand Shāʾūl et [[Yehonatan|Yəhōnāthān]] tombent, Dāwid chante : « *Ne l'annoncez pas à Gath* » — *ʾal taggīdū və-Gath* (*2 Samuel* 1:20). [[Mīkhāh]] reprend la phrase en la retournant : *bə-Gath ʾal taggīdū* (*Michée* 1:10). ==Le nom de la ville sonne dans le verbe== : le *g* et le *t* de *Gath* reviennent dans *taggīdū*. La suite montre que c'est voulu, car chez [[Mīkhāh]] plusieurs villes reçoivent un mot qui leur ressemble : *Béth Ləʿafřāh* se roule dans la poussière, *ʿāfāř* (1:10), et *ʾAkhzīv* devient *ʾakhzāv*, ce qui trompe (1:14).
 

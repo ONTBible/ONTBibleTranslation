@@ -20,7 +20,7 @@ Ainsi pour l'**ʾèřèts**, à qui il est demandé de « *faire sortir du viva
 
 Ce n'est pas un mot de savant. Le texte ne classe pas, il ne se demande pas qui descend de qui. Il dit que le vivant arrive en ordre, chacun reconnaissable.
 
-On pense aux jours d'avant, quand **ʾĔlohīm** sépare la lumière de l'obscurité et les eaux des eaux. Le verbe *bādal*, séparer, n'est pas dans ces versets-là. Mais la Torah le joint plus tard au même refrain. Après une longue liste d'animaux « *selon leur sorte* », elle conclut que cette loi est faite « *pour séparer* » (*lə-havdīl*) ce qui est **tāhōř** de ce qui ne l'est pas (Lévitique 11:46-47).
+On pense aux jours d'avant, quand **ʾĔlohīm** sépare la lumière de l'obscurité et les eaux des eaux. Le verbe *bādal*, séparer, n'est pas dans ces versets-là. Mais la *Tōřāh* le joint plus tard au même refrain. Après une longue liste d'animaux « *selon leur sorte* », elle conclut que cette loi est faite « *pour séparer* » (*lə-havdīl*) ce qui est **tāhōř** de ce qui ne l'est pas (Lévitique 11:46-47).
 
 ## Dans l'arche aussi
 

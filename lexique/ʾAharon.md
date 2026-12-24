@@ -15,7 +15,7 @@
 
 - ==un nom venu de [[Mitsřayim]]==, comme on le propose pour Moshèh et pour [[Pinḥas|Pīnəḥās]], son petit-fils. C'est ce qu'on suppose le plus souvent, mais aucun mot égyptien ne s'est imposé ;
 - *hař* (הַר), ==la montagne== — « le montagnard », « l'élevé ». Le nom porte des lettres que ce mot n'explique pas ;
-- *ʾăřōn* (אֲרוֹן), ==le coffre==, celui de l'arche. Le mot n'a pas le *hè* du nom : c'est un jeu d'oreille, non une racine.
+- *ʾăřōn* (אֲרוֹן), ==le coffre==, celui de la **bəřīth**. Le mot n'a pas le *hè* du nom : c'est un jeu d'oreille, non une racine.
 
 ## La bouche de son frère
 
@@ -43,7 +43,7 @@ Puis il se défend devant son frère : « *je l'ai jeté au feu, et il en est s
 
 Le geste lui-même est discuté. *Wa-yātsař ba-ḥèřèt* : on comprend le plus souvent ==il le façonna au burin==. Mais le même verbe, *tsūř*, peut dire enserrer, et le *ḥèřèt* peut avoir été un sac : on lit alors ==il l'enferma dans une bourse==. D'autres pensent à un moule, où l'or fut coulé. L'ONT ne tranche pas.
 
-Quand ses deux fils aînés meurent devant **YHWH**, Moshèh lui rapporte une parole : « *par ceux qui m'approchent je serai mis à part, et devant tout le peuple je serai rendu lourd* » — *ʾèkkāvéd*, de la racine du **kāvōd**. Et le texte dit seulement : « *et ʾAhăřon se tut* » (*wa-yiddom ʾAhăřon*, *Lévitique* 10:3).
+Quand ses deux fils aînés meurent devant **YHWH**, Moshèh lui rapporte une parole : « *par ceux qui m'approchent je serai mis à part, et devant tout le peuple je serai rendu lourd* » — *ʾèkkāvéd*, de la racine de la **kāvōd**. Et le texte dit seulement : « *et ʾAhăřon se tut* » (*wa-yiddom ʾAhăřon*, *Lévitique* 10:3).
 
 Il parle avec [[Miryam-sœur-de-Mosheh|Miřyām]] contre Moshèh (*Nombres* 12). Il est avec lui à Məřīvāh, quand le rocher est frappé, et la sentence tombe sur les deux : « *parce que vous ne vous êtes pas appuyés sur moi* » — *hèʾĕmantèm*, le verbe de l'**ʾĕmūnāh** —, ils ne feront pas entrer ce **qāhāl** dans le pays (*Nombres* 20:12).
 
@@ -57,7 +57,7 @@ Il laisse aussi une parole, celle que lui et ses fils prononcent sur le peuple (
 
 ## Dans la Bəřīth Ḥădāshāh
 
-*Luc* 1:5 compte [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], la mère de Yōḥānān, ==parmi les filles d'ʾAhăřon== — et elle porte le nom même de la femme d'ʾAhăřon (*Exode* 6:23). *Hébreux* 5:4 et 7:11 mettent son ordre en regard de celui de [[Malkī-Tsèdèq]], le **kohén** sans lignée de *Genèse* 14. *Hébreux* 9:4 se souvient du bâton qui a fleuri, gardé dans l'arche.
+*Luc* 1:5 compte [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], la mère de Yōḥānān, ==parmi les filles d'ʾAhăřon== — et elle porte le nom même de la femme d'ʾAhăřon (*Exode* 6:23). *Hébreux* 5:4 et 7:11 mettent son ordre en regard de celui de [[Malkī-Tsèdèq]], le **kohén** sans lignée de *Genèse* 14. *Hébreux* 9:4 se souvient du bâton qui a fleuri, gardé dans le coffre de la **bəřīth**.
 
 ## Voir aussi
 

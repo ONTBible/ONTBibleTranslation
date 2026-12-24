@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*Tsəfanyāh* / צְפַנְיָה) — *tsāfan* (צָפַן) et *Yāh*. *Tsāfan*, c'est ==cacher ce qu'on veut garder== : mettre en réserve, mettre à l'abri. La mère de [[Moshèh]] *tsāfan* son fils trois mois pour le soustraire à la mort (*Exode* 2:2). Et le psaume dit : « *dans mon* **lév** *j'ai mis ta parole en réserve* » (*Psaumes* 119:11). Le nom dit donc ==**YHWH** a mis à l'abri==.
+(*Tsəfanyāh* / צְפַנְיָה) — *tsāfan* (צָפַן) et *Yāh*. *Tsāfan*, c'est ==cacher ce qu'on veut garder==, le mettre à l'abri. La mère de [[Moshèh]] *tsāfan* son fils trois mois pour le soustraire à la mort (*Exode* 2:2). Et le psaume dit : « *dans mon* **lév** *j'ai mis ta parole à l'abri* » (*Psaumes* 119:11). Le nom dit donc ==**YHWH** a mis à l'abri==.
 
 Les dictionnaires rangent sous la même racine *tsāfōn*, le septentrion, peut-être ==le côté caché==, le côté sombre. Le même nom s'est retrouvé sur d'anciens sceaux hébreux, et le phénicien en a un tout pareil, avec [[Baʿal]] à la place de *Yāh* : « Baʿal a mis à l'abri ».
 

@@ -16,7 +16,7 @@ Le sens du nom, lui, n'est pas connu, et le corpus ne le commente pas. On l'a ra
 
 Voici ce qu'il faut tenir pour lire les trois versets de la *Genèse* où il paraît (11:28, 11:31 et 15:7).
 
-Les Kasdīm comme puissance historique sont ==tardifs==. Les textes assyriens les nomment à partir du IXᵉ siècle avant notre ère, comme des tribus du sud de la Babylonie. En 626, un de leurs chefs, Nabopolassar, se soulève contre l'Assyrie et fonde la dynastie de Babylone. L'époque où le récit place [[Tèřaḥ]] et sa maison à Ur est ==bien plus ancienne== : un millénaire environ, si l'on suit les années que le texte compte.
+Les Kasdīm comme puissance historique sont ==tardifs==. Les textes assyriens les nomment à partir du IXᵉ siècle avant notre ère, comme des tribus du midi de la Babylonie. En 626, un de leurs chefs, Nabopolassar, se soulève contre l'Assyrie et fonde la dynastie de Babylone. L'époque où le récit place [[Tèřaḥ]] et sa maison à Ur est ==bien plus ancienne== : un millénaire environ, si l'on suit les années que le texte compte.
 
 Le narrateur emploie donc, selon toute apparence, un nom que ses personnages n'auraient pas connu, pour situer un lieu à l'usage de qui l'écoute. Il fait exactement pareil avec les [[ʿĂmāléqīm]], nommés d'après un ancêtre qui n'est pas né. ==Le texte nomme les lieux dans la langue de son auditeur, non dans celle de ses personnages== — et le voir n'affaiblit rien : cela montre depuis quand on parle.
 

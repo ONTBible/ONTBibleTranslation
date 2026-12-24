@@ -47,11 +47,11 @@ Il sort par la porte de la Vallée, passe la source du Dragon, la porte du Fumie
 
 On bâtit sous la menace ; ==d'une main on travaille, et de l'autre on tient l'arme== (4:11 (4:17)). Le mur est achevé ==en cinquante-deux jours== (6:15).
 
-Il est gouverneur douze ans, et ne mange pas le pain du gouverneur. Ceux d'avant lui ==avaient fait peser leur poids sur le peuple== — le verbe est celui du **kāvōd**, être lourd. ==Et moi, je n'ai pas fait ainsi, à cause de la **yiřʾāh** d'**ʾĔlohīm**== (5:14-15).
+Il est gouverneur douze ans, et ne mange pas le pain du gouverneur. Ceux d'avant lui ==avaient fait peser leur poids sur le peuple== — le verbe est celui de la **kāvōd**, être lourd. ==Et moi, je n'ai pas fait ainsi, à cause de la **yiřʾāh** d'**ʾĔlohīm**== (5:14-15).
 
 ## La joie
 
-On lit la Torah devant tout le peuple, et le peuple pleure en l'entendant. Nəḥèmyāh, le gouverneur, avec ʿÈzřāʾ le **kohén** et scribe : ==ce jour est consacré à **YHWH** ; ne soyez pas en deuil, ne pleurez pas==. Allez manger, buvez, envoyez des parts à qui n'a rien de prêt, ==car la joie de **YHWH** est votre force== (8:9-10).
+On lit la *tōřāh* devant tout le peuple, et le peuple pleure en l'entendant. Nəḥèmyāh, le gouverneur, avec ʿÈzřāʾ le **kohén** et scribe : ==ce jour est consacré à **YHWH** ; ne soyez pas en deuil, ne pleurez pas==. Allez manger, buvez, envoyez des parts à qui n'a rien de prêt, ==car la joie de **YHWH** est votre force== (8:9-10).
 
 L'homme qui avait pleuré des jours à Shūshan arrête les pleurs de tout un peuple.
 

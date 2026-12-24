@@ -12,7 +12,7 @@
 
 ## Le shém
 
-(*Yəřūshālayim* / יְרוּשָׁלַיִם), que le français appelle Jérusalem. Le nom est ==plus ancien que Yisřāʾél==. On le reconnaît déjà, vers le XIXe siècle avant notre ère, dans des textes d'Égypte qui maudissent des villes et des rois étrangers. Au XIVe, son prince écrit au pharaon, et ses tablettes disent *Urusalim*.
+(*Yəřūshālayim* / יְרוּשָׁלַיִם), que le français appelle Jérusalem. Le nom est ==plus ancien que Yisřāʾél==. On le reconnaît déjà, vers le XIXe siècle avant notre ère, dans des textes de Mitsřayim qui maudissent des villes et des rois étrangers. Au XIVe, son prince écrit au pharaon, et ses tablettes disent *Urusalim*.
 
 Son sens est débattu, et l'ONT ne tranche pas. On y lit le plus souvent *yāřāh* — ==poser une fondation== — et *shālém*. Mais *shālém* peut être deux choses : le mot de l'entier, celui de **shālōm**, ou le nom d'un dieu, Shalem, dont les tablettes d'Ougarit racontent la naissance. ==La fondation de Shālém==, ou ==la fondation de l'entier== : la première lecture a la faveur des savants, et le nom peut laisser entendre les deux.
 
@@ -28,9 +28,9 @@ Avant d'être à Yisřāʾél, elle est à d'autres. *Juges* 19:10 l'appelle enc
 
 Et la première fois que le texte la nomme, son roi s'appelle ʾĂdonī-Tsèdèq — ==« mon seigneur est **tsèdèq** »== (Josué 10:1). La Genèse avait déjà rencontré, à [[Shālém]], un roi nommé [[Malkī-Tsèdèq]]. ==Le texte ne relie pas les deux noms.== Il les laisse se répondre.
 
-### Le lieu que la Torah ne nomme pas
+### Le lieu que la *Tōřāh* ne nomme pas
 
-==Le nom n'est pas une seule fois dans la Torah.== Le Deutéronome parle pourtant sans cesse d'un lieu à venir : « *le **māqōm** que **YHWH** votre **ʾĔlohīm** choisira pour y mettre son **Shém*** » (Deutéronome 12:5). La formule revient, et ==le lieu n'est jamais nommé==. C'est la suite du récit qui le reconnaîtra en elle.
+==Le nom n'est pas une seule fois dans la *Tōřāh*.== Le Deutéronome parle pourtant sans cesse d'un lieu à venir : « *le **māqōm** que **YHWH** votre **ʾĔlohīm** choisira pour y mettre son **Shém*** » (Deutéronome 12:5). La formule revient, et ==le lieu n'est jamais nommé==. C'est la suite du récit qui le reconnaîtra en elle.
 
 C'est [[Dāwid]] qui la prend aux [[Yevousi|Yəvūsī]] et en fait sa ville (2 Samuel 5:6-9). C'est [[Shelomoh|Shəlomoh]] qui y bâtit le Bayith de **YHWH**, sur le mont [[Mořiyyāh]]. C'est [[Nevukhadnettsar|Nəvūkhadnètstsař]] qui le brûle, et [[Kōřèsh]] qui permet d'y remonter.
 
@@ -56,7 +56,7 @@ Ce qui l'entoure dans les Bəsōřōth : [[Beit-Anyah|Béth-ʿAnyāh]], [[Gat-Sh
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 643 fois en hébreu, jamais dans la Torah, et 26 fois en araméen, dans Esdras et Daniel. La première est Josué 10:1.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 643 fois en hébreu, jamais dans la *Tōřāh*, et 26 fois en araméen, dans Esdras et Daniel. La première est Josué 10:1.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/places/asia/israeli-political-geography/jerusalem), à l'article « Jerusalem » : les textes d'exécration égyptiens, dont l'écriture se lit sans doute *rushalimum* ; les lettres d'Amarna ; et le sens le plus probable, « fondation de Shalem ».
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְרוּשָׁלַםִ. Il dit la racine et le sens douteux, donne les lectures en présence, et relève les cinq versets où le *yod* est écrit.
 

@@ -31,7 +31,7 @@ Ailleurs, le verbe s'applique à des gens.
 
 [[Moshèh]] parle à des lévites (*Nombres* 16:9). On les a mis à part ==pour quelque chose== : le service de la demeure. Trois villes sont séparées de même, pour que celui qui a tué sans le vouloir puisse y courir (*Deutéronome* 19:2-7). Et le peuple entier l'est : « *je vous ai séparés des peuples, pour être à moi* » (*Lévitique* 20:26).
 
-C'est tout près du **qodèsh**, ce qui est réservé. Dans la tente, un voile pend devant l'arche. ==Le voile « sépare »==, c'est le même verbe : d'un côté le **qodèsh**, de l'autre le *qodèsh ha-qŏdāshīm*, le plus réservé (*Exode* 26:33). Et le métier des **kohănīm** est de savoir « *séparer le **qodèsh** de l'ordinaire* » (*Lévitique* 10:10).
+C'est tout près du **qodèsh**, ce qui est réservé. Dans la tente, un voile pend devant le coffre de **YHWH**. ==Le voile « sépare »==, c'est le même verbe : d'un côté le **qodèsh**, de l'autre le *qodèsh ha-qŏdāshīm*, le plus réservé (*Exode* 26:33). Et le métier des **kohănīm** est de savoir « *séparer le **qodèsh** de l'ordinaire* » (*Lévitique* 10:10).
 
 ## Quand la séparation fait mal
 

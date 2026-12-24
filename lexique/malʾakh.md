@@ -30,7 +30,7 @@ C'est aussi ce qui donne son poids à la scène la plus dénuée du corpus. Une 
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y est compté 213 fois.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מַלְאָךְ. Ils commencent par le messager humain, puis le prophète et le prêtre, et finissent par l'envoyé du ciel.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מַלְאָךְ. Ils commencent par le messager humain, puis le **nāvīʾ** et le **kohén**, et finissent par l'envoyé du ciel.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מַלְאָךְ, pour la racine qui veut dire « envoyer » et le même mot en phénicien et en ougaritique.
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *angelos* pour 191 des 197 emplois alignés. Il est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul. Pour le latin, la [Vulgate de *Genèse* 32](https://biblehub.com/vul/genesis/32.htm).
 - [Talmud de Jérusalem, *Rosh Hashanah* 1:2](https://www.sefaria.org/Jerusalem_Talmud_Rosh_Hashanah.1.2), pour les noms venus de Babylonie.

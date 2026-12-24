@@ -13,7 +13,7 @@
 
 (*Shinʿāř* / שִׁנְעָר) est le nom hébreu de ==la plaine de Mésopotamie méridionale== — le pays des grands fleuves, celui que nous appelons la Babylonie. La *Genèse* y range Bāvèl, ʾÈřèkh et ʾAkkad (*Genèse* 10:10).
 
-Le sens du nom n'est pas connu, et le corpus n'en propose aucun. On a cru longtemps y reconnaître « Sumer » ; les savants l'ont abandonné. Mais le nom n'est pas une invention du texte. Au IIᵉ millénaire avant notre ère, les scribes d'Égypte écrivent *Sngr* et les Hittites *Shanḫara*, et l'on y voit aujourd'hui ==le même mot==. L'hébreu a gardé un très vieux nom du pays.
+Le sens du nom n'est pas connu, et le corpus n'en propose aucun. On a cru longtemps y reconnaître « Sumer » ; les savants l'ont abandonné. Mais le nom n'est pas une invention du texte. Au IIᵉ millénaire avant notre ère, les scribes de Mitsřayim écrivent *Sngr* et les Hittites *Shanḫara*, et l'on y voit aujourd'hui ==le même mot==. L'hébreu a gardé un très vieux nom du pays.
 
 ## La plaine où l'on s'arrête
 

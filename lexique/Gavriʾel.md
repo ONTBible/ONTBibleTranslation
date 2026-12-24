@@ -30,7 +30,7 @@ Dans Daniel, il a une seule tâche, et elle revient avec le même verbe : ==fair
 
 Ce qu'il explique est chaque fois un temps qui s'achève : le *temps de la fin* au chapitre 8, les soixante-dix semaines au chapitre 9. Dāniyyéʾl ne l'appelle pas **malʾākh**. Il dit « *l'homme Gavřīʾél* » (9:21).
 
-Luc le nomme deux fois. Dans le Temple, il se présente lui-même à Zəkhařyāh : « *Je suis Gavřīʾél, celui qui se tient devant* **ʾĔlohīm** » (Luc 1:19). Puis il est envoyé à Nazareth, chez Miřyām (Luc 1:26). Là encore, il vient dire à quelqu'un qu'un temps s'ouvre.
+Luc le nomme deux fois. Dans le Temple, il se présente lui-même à Zəkhařyāh : « *Je suis Gavřīʾél, celui qui se tient devant* **ʾĔlohīm** » (Luc 1:19). Puis il est envoyé à Nātsəřath, chez Miřyām (Luc 1:26). Là encore, il vient dire à quelqu'un qu'un temps s'ouvre.
 
 Hors de ces livres, 1 Hénoch le compte parmi les veilleurs saints. Il y a la charge du jardin et des **kəřuvīm**, et il est envoyé contre les enfants des **ʿīřīn** (20:7 ; 10:9).
 

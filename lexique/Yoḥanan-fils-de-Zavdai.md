@@ -9,7 +9,7 @@
 
 ## Le shém
 
-(*Yōḥānān* / יוֹחָנָן) — *Yo-*, la forme brève du Nom divin, et *ḥānan* (חָנַן), ==se pencher vers== quelqu'un, lui faire faveur : ==**YHWH** s'est penché==. ==C'est le même **shém**== que celui de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān qui immerge]], et que celui que le texte hébreu donne à des **kohănīm** et à un chef de troupe du temps de [[Yirmeyahu|Yiřməyāhū]]. Les traductions françaises en ont fait des noms différents ; l'hébreu n'en a qu'un. Les textes doivent donc dire de quel Yōḥānān ils parlent — et pour celui-ci, ils le font par son père et par son frère.
+(*Yōḥānān* / יוֹחָנָן) — *Yo-*, la forme brève du Nom divin, et *ḥānan* (חָנַן), ==se pencher vers== quelqu'un, lui montrer sa faveur : ==**YHWH** s'est penché==. ==C'est le même **shém**== que celui de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān qui immerge]], et que celui que le texte hébreu donne à des **kohănīm** et à un chef de troupe du temps de [[Yirmeyahu|Yiřməyāhū]]. Les traductions françaises en ont fait des noms différents ; l'hébreu n'en a qu'un. Les textes doivent donc dire de quel Yōḥānān ils parlent — et pour celui-ci, ils le font par son père et par son frère.
 
 Le père, Zavday, Ζεβεδαῖος en grec, porte un nom de la famille de *zāvad* (זָבַד), ==doter==. C'est aussi le père de [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]].
 
@@ -66,7 +66,7 @@ Onze autres personnes le portent.
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition [SBLGNT](https://sblgnt.com/), 2010 : *Marc* 1:19-20 ; 3:17 ; 10:35-40 ; *Luc* 9:54, sans les mots sur ʾÉliyyāhū ; *Actes des apôtres* 4:13 ; *Galates* 2:9 ; *Jean* 21:24 ; *Apocalypse* 1:1, 9.
 - Irénée de Lyon, [*Contre les hérésies*](https://www.newadvent.org/fathers/0103301.htm) III, 1, 1, vers 180 : Yōḥānān, « qui s'était penché sur sa poitrine », publie la quatrième *bəsōřāh* à Éphèse.
 - Eusèbe de Césarée, [*Histoire ecclésiastique*](https://www.newadvent.org/fathers/250103.htm) III, 39, 4-6, IVᵉ siècle : les mots de Papias, et la lecture en deux hommes, avec deux tombeaux à Éphèse.
-- Francis Brown et autres, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, au mot יְהוֹחָנָן : le sens du nom, « **YHWH** a fait faveur ».
+- Francis Brown et autres, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, au mot יְהוֹחָנָן : le sens du nom, « **YHWH** a montré sa faveur ».
 
 ## Source
 

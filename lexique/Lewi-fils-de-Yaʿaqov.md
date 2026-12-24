@@ -43,7 +43,7 @@ Deux autres personnes le portent.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 64 fois, et la tribu y tient plus de place que l'homme. En Genèse 29:32-35, trois verbes « elle appela » sont au féminin ; celui de Léwī est au masculin.
 - [*Livre des Jubilés*, traduction de R. H. Charles](https://www.pseudepigrapha.com/jubilees/30.htm), chapitre 30 ; de même les chapitres [32](https://www.pseudepigrapha.com/jubilees/32.htm) et [45](https://www.pseudepigrapha.com/jubilees/45.htm). On y lit le choix de sa descendance, son rêve à [[Bet-ʾEl|Béth-ʾÉl]] et le don des livres.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לֵוִי. Pour eux, la racine et le sens du nom restent douteux : le lien avec « s'attacher » est celui que donne le verset. D'autres rapprochent le nom de Léʾāh, ou d'un mot d'Arabie du Sud pour un prêtre.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לֵוִי. Pour eux, la racine et le sens du nom restent douteux : le lien avec « s'attacher » est celui que donne le verset. D'autres rapprochent le nom de Léʾāh, ou d'un mot d'Arabie méridionale pour un prêtre.
 
 ## Source
 

@@ -41,7 +41,7 @@ Il y a eu aussi la nuit au bord de la rivière. Yaʿăqov tient un inconnu et ne
 
 Aux fils d'ʾAhăřon, on a confié des mots précis.
 
-> « ***YHWH** te dote et te garde. **YHWH** fasse briller sa face vers toi, et te fasse grâce. **YHWH** lève sa face vers toi, et te donne **shālōm**.* »
+> « ***YHWH** te dote et te garde. **YHWH** fasse briller sa face vers toi, et te donne sa faveur. **YHWH** lève sa face vers toi, et te donne **shālōm**.* »
 
 C'est *Nombres* 6:24-26. Le verset suivant dit qui agit : « *et moi, je les doterai* » (6:27). Les **kohănīm** prononcent ; ==ce n'est pas eux qui donnent==.
 

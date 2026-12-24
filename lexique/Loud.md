@@ -25,7 +25,7 @@ Ailleurs, Lūd a toujours ==une arme à la main==.
 - *Ézéchiel* 30:5 : il tombe par l'épée, avec ceux qui soutenaient [[Mitsřayim]].
 - *Ésaïe* 66:19 : il est « *tireur d'arc* », parmi les peuples lointains à qui l'on ira raconter la **kāvōd** de **YHWH**.
 
-Un autre peuple a presque le même nom : les [[Loudim|Lūdīm]], fils de [[Mitsřayim]] (*Genèse* 10:13). La table les range dans une autre maison. ==Ce sont deux peuples.== On ne sait pas toujours duquel les prophètes parlent.
+Un autre peuple a presque le même nom : les [[Loudim|Lūdīm]], fils de [[Mitsřayim]] (*Genèse* 10:13). La table les range dans une autre maison. ==Ce sont deux peuples.== On ne sait pas toujours duquel les **nəvīʾīm** parlent.
 
 ## Voir aussi
 

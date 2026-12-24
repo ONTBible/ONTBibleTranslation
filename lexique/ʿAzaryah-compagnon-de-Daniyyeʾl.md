@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « YHWH a aidé ». *Yāh* est une forme courte de **YHWH**. À Bāvèl, on l'appellera ʿĂvéd Nəgō. On entend dans le premier mot « serviteur ».
+(*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « Yāh a aidé ». *Yāh* est une forme courte de **YHWH**. À Bāvèl, on l'appellera ʿĂvéd Nəgō. On entend dans le premier mot « serviteur ».
 
 ## Un nom changé
 

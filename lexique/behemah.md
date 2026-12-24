@@ -52,7 +52,7 @@ C'est *Genèse* 8:1. ==Il s'est souvenu des bêtes aussi.== Et quand la **Bəř�
 
 Un sage regarde mourir les hommes et mourir les bêtes. Il écrit : « *comme meurt celui-ci, ainsi meurt celle-là, et une même **řūaḥ** est à tous* » (*Ecclésiaste* 3:19). Puis il demande qui sait si l'une monte et si l'autre descend (3:21). Il ne répond pas.
 
-Il y a une bête que personne ne mène. *Job* 40:15 l'appelle *bəhémōth*, notre mot au pluriel, comme si une seule en valait plusieurs. « *Il mange de l'herbe comme le bœuf* », et nul ne le prendra au piège. On y reconnaît souvent l'hippopotame. Certains ont pensé à un nom venu d'Égypte ; l'hébreu suffit à l'expliquer.
+Il y a une bête que personne ne mène. *Job* 40:15 l'appelle *bəhémōth*, notre mot au pluriel, comme si une seule en valait plusieurs. « *Il mange de l'herbe comme le bœuf* », et nul ne le prendra au piège. On y reconnaît souvent l'hippopotame. Certains ont pensé à un nom venu de Mitsřayim ; l'hébreu suffit à l'expliquer.
 
 ## La dernière ligne de Jonas
 

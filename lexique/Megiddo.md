@@ -14,7 +14,7 @@
 
 ## Le lieu
 
-Une ville sur une butte, au bord d'une grande plaine ouverte, ==là où la route de la côte franchit la montagne== pour descendre vers l'intérieur. C'était la grande route de l'Égypte vers la Mésopotamie. Au XVᵉ siècle avant notre ère, le roi d'Égypte Thoutmosis III assiège la ville, et ses annales lui font dire : « *prendre Məgiddō, c'est prendre mille villes* ».
+Une ville sur une butte, au bord d'une grande plaine ouverte, ==là où la route de la côte franchit la montagne== pour descendre vers l'intérieur. C'était la grande route de Mitsřayim vers la Mésopotamie. Au XVᵉ siècle avant notre ère, le roi de Mitsřayim Thoutmosis III assiège la ville, et ses annales lui font dire : « *prendre Məgiddō, c'est prendre mille villes* ».
 
 D'où ce que le corpus en fait : ==un lieu de batailles==.
 

@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Pəlishtīm* / פְּלִשְׁתִּים) : ce sont ==les Philistins==, le peuple de la plaine côtière, au sud-ouest de [[Kenaʿan|Kənaʿan]]. Le texte n'explique pas leur nom.
+(*Pəlishtīm* / פְּלִשְׁתִּים) : ce sont ==les Philistins==, le peuple de la plaine côtière, au midi-occident de [[Kenaʿan|Kənaʿan]]. Le texte n'explique pas leur nom.
 
 Ils ont cinq villes, chacune avec son chef, un *séřèn* : ʿAzzāh, ʾAshdōd, ʾAshqəlōn, Gath et ʿÈqřōn (Josué 13:3).
 
@@ -18,7 +18,7 @@ Ils ont cinq villes, chacune avec son chef, un *séřèn* : ʿAzzāh, ʾAshdōd,
 
 La table des nations les rattache à la maison de [[Mitsřayim]] : elle nomme les [[Kasluḥim|Kasluḥīm]], « *d'où sont sortis les Pəlishtīm* », puis les [[Kaftorim|Kaftořīm]] (Genèse 10:14). D'autres versets les disent venus de Kaftōř, une île ou une côte (Amos 9:7 ; Jérémie 47:4). On la cherche souvent du côté de la Crète.
 
-L'Égypte aussi se souvient d'eux. Sur les murs du temple de Médinet Habou, Ramsès III raconte, en l'an 8 de son règne, une alliance de peuples venus des îles : les ==Peleset== y sont nommés les premiers. La plupart des savants y reconnaissent les Pəlishtīm.
+Mitsřayim aussi se souvient d'eux. Sur les murs du temple de Médinet Habou, Ramsès III raconte, en l'an 8 de son règne, une alliance de peuples venus des îles : les ==Peleset== y sont nommés les premiers. La plupart des savants y reconnaissent les Pəlishtīm.
 
 ## Des voisins qu'on n'évite pas
 
@@ -26,7 +26,7 @@ Ils traversent tout le récit, de Shimshōn à Shāʾūl et à Dāwid. Plus de l
 
 On les croit toujours ennemis, et ce n'est pas exact. Leur roi ʾĂvīmèlèkh conclut une **bəřīth** avec ʾAvřāhām, puis avec Yitsḥāq (Genèse 21:32 ; 26:28). Et quand Dāwid fuit Shāʾūl, c'est chez ʾĀkhīsh, roi de Gath, qu'il trouve refuge avec ses six cents hommes (1 Samuel 27:2).
 
-## La phrase d'Amos
+## La phrase d'ʿĀmōs
 
 « *N'ai-je pas fait monter Yisřāʾél de la terre de [[Mitsřayim]], et les Pəlishtīm de Kaftōř, et ʾĂřām de Qīř ?* » (Amos 9:7).
 

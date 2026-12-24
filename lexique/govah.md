@@ -53,7 +53,7 @@ Et les montagnes ? La Bible ne donne ni **qōmāh** ni **govah** à aucune d'ell
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 17 emplois y sont lus un par un, et comparés aux 45 de **qōmāh**. Aucun n'est dans la Torah.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 17 emplois y sont lus un par un, et comparés aux 45 de **qōmāh**. Aucun n'est dans la *Tōřāh*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גֹּבַהּ : hauteur, grandeur, orgueil. Ils y signalent l'emploi du mot pour le rocher, à la ligne 6 de l'inscription de Siloé.
 - [L'inscription de Siloé](http://www.kchanson.com/ANCDOCS/westsem/siloam.html), présentée par K. C. Hanson, avec sa date (vers 701), la traduction de sa ligne 6 et la liste des études.
 - [La Septante, *1 Samuel* 17:4](https://ebible.org/eng-Brenton/1SA17.htm), dans la traduction anglaise de Brenton, et [Flavius Josèphe, *Antiquités juives*, livre VI](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_VI), chapitre 9 : quatre coudées et un empan.

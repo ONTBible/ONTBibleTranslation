@@ -20,7 +20,7 @@ Regarde ces deux mots.
 
 Ce sont ==les deux mêmes lettres==, shin et mem. Seule la voyelle les sépare, un *a* d'un côté, un *é* de l'autre. Or l'écriture ancienne ne notait pas ces voyelles : les points sont venus des siècles plus tard. Dans un vieux rouleau, « là » et « nom » ont exactement le même visage.
 
-Et ils se croisent parfois dans un même verset. « *C'est pourquoi on appela son **shém** [[Bavel|Bāvèl]], car là,* shām, *la langue de tout l'**ʾèřèts** fut mêlée par **YHWH*** » (*Genèse* 11:9). ==C'est la phrase qui te dit lequel tu lis.==
+Et ils se croisent parfois dans un même verset. « *C'est pourquoi on appela son **shém** [[Bavel|Bāvèl]], car là,* shām, *la langue de toute l'**ʾèřèts** fut mêlée par **YHWH*** » (*Genèse* 11:9). ==C'est la phrase qui te dit lequel tu lis.==
 
 ### Il termine ce que le mot « que » a commencé
 

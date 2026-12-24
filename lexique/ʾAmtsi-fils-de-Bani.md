@@ -14,7 +14,7 @@
 
 ## Sept générations avant ʾÉthān
 
-Pour présenter ʾÉthān, le chanteur placé à gauche devant l'arche, le livre remonte treize noms, jusqu'à Léwī. ʾAmtsī est le septième, juste au milieu. Il est le fils de [[Bani-fils-de-Shemer|Bānī]] et le petit-fils de [[Shemer-fils-de-Maḥli|Shèmèř]] (*1 Chroniques* 6:31 (6:46)).
+Pour présenter ʾÉthān, le chanteur placé à gauche devant le coffre de **YHWH**, le livre remonte treize noms, jusqu'à Léwī. ʾAmtsī est le septième, juste au milieu. Il est le fils de [[Bani-fils-de-Shemer|Bānī]] et le petit-fils de [[Shemer-fils-de-Maḥli|Shèmèř]] (*1 Chroniques* 6:31 (6:46)).
 
 Un seul autre homme porte ce nom : [[ʾAmtsi-fils-de-Zekharyah|un ʾAmtsī]] plus tardif, dans une famille de **kohănīm**, ceux qui servent au sanctuaire (*Néhémie* 11:12).
 

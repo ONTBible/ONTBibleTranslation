@@ -75,7 +75,7 @@ Quinze autres personnes le portent.
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cet homme y paraît cinq fois : quatre en hébreu (*Daniel* 1:6, 1:7, 1:11 et 1:19), une en araméen (2:17). Le récit de la fournaise, au chapitre 3, est tout entier en araméen, et ne l'appelle que Shadřakh.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֲנַנְיָה, « Yāh a fait grâce », où ils séparent une douzaine d'hommes ; et à l'entrée שַׁדְרַךְ : forme et sens incertains, avec les explications proposées.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֲנַנְיָה, « Yāh a montré sa faveur », où ils séparent une douzaine d'hommes ; et à l'entrée שַׁדְרַךְ : forme et sens incertains, avec les explications proposées.
 
 ## Source
 

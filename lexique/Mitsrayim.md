@@ -10,11 +10,11 @@
 
 ## Le shém
 
-(*Mitsřayim* / מִצְרַיִם) finit en *-ayim*, comme les mots qui vont par deux, les mains ou les yeux. On y a donc souvent lu ==les deux pays==, la Haute et la Basse vallée du fleuve. Les Égyptiens eux-mêmes disaient « les Deux Terres ».
+(*Mitsřayim* / מִצְרַיִם) finit en *-ayim*, comme les mots qui vont par deux, les mains ou les yeux. On y a donc souvent lu ==les deux pays==, la Haute et la Basse vallée du fleuve. Les Mitsřīm eux-mêmes disaient « les Deux Terres ».
 
 Mais ce n'est pas sûr. D'autres savants n'y voient ==qu'une terminaison de nom de lieu==. Les voisins, eux, disaient le mot sans cette finale : *Muṣur* ou *Miṣir* en Assyrie, et *Miṣr* aujourd'hui encore en arabe. Ce que veut dire la racine, on ne le sait pas.
 
-Les Égyptiens, eux, appelaient leur pays *Kemet*, ==la terre noire==, celle que le Nil dépose en se retirant.
+Les Mitsřīm, eux, appelaient leur pays *Kemet*, ==la terre noire==, celle que le Nil dépose en se retirant.
 
 ## Le fils de Ḥām
 

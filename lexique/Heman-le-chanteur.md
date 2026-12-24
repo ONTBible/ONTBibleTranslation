@@ -19,13 +19,13 @@ Un ancêtre plus lointain est Qořaḥ, avalé par la terre pour s'être dressé
 
 ## Des cymbales de bronze
 
-[[Dawid|Dāwid]] veut faire venir l'arche à Yəřūshālayim avec de la musique et de la joie. Les Ləwiyyim choisissent trois hommes pour conduire les chanteurs : Hémān, [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] et ʾÉthān. Tous les trois font sonner des cymbales de bronze (*1 Chroniques* 15:17-19).
+[[Dawid|Dāwid]] veut faire venir le coffre de **YHWH** à Yəřūshālayim avec de la musique et de la joie. Les Ləwiyyim choisissent trois hommes pour conduire les chanteurs : Hémān, [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] et ʾÉthān. Tous les trois font sonner des cymbales de bronze (*1 Chroniques* 15:17-19).
 
-Une fois l'arche en place, ils ont chacun leur poste. Hémān est nommé le premier. ʾĀsāf se tient à sa droite, et ʾÉthān à gauche (*1 Chroniques* 6:24 (6:39) ; *1 Chroniques* 6:29 (6:44)).
+Une fois le coffre en place, ils ont chacun leur poste. Hémān est nommé le premier. ʾĀsāf se tient à sa droite, et ʾÉthān à gauche (*1 Chroniques* 6:24 (6:39) ; *1 Chroniques* 6:29 (6:44)).
 
 ## À Givʿōn
 
-L'arche est à Yəřūshālayim, mais l'autel des offrandes est resté à Givʿōn, sur une hauteur. Hémān y sert avec [[Yedutun|Yədūthūn]]. Il y a des trompettes, des cymbales, des instruments pour les chants d'**ʾĔlohīm**. Leur travail tient en une phrase : louer **YHWH**, « *car son **ḥèsèd** est pour **ʿōlām*** » (*1 Chroniques* 16:41-42). Sa fidélité n'a pas de fin que l'on puisse voir.
+Le coffre est à Yəřūshālayim, mais l'autel des offrandes est resté à Givʿōn, sur une hauteur. Hémān y sert avec [[Yedutun|Yədūthūn]]. Il y a des trompettes, des cymbales, des instruments pour les chants d'**ʾĔlohīm**. Leur travail tient en une phrase : louer **YHWH**, « *car son **ḥèsèd** est pour **ʿōlām*** » (*1 Chroniques* 16:41-42). Sa fidélité n'a pas de fin que l'on puisse voir.
 
 ## Quatorze fils et trois filles
 

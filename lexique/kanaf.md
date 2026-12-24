@@ -14,11 +14,11 @@ Or Boʿaz lui avait dit, un chapitre plus tôt : que **YHWH** te récompense, lu
 
 ## L'aile qui porte et qui couvre
 
-« *Je vous ai portés sur des* kanfé *d'aigles* », dit **YHWH** après la sortie d'Égypte (Exode 19:4). Et les psaumes cherchent refuge à l'ombre de ses *kənāfayim* (Psaume 17:8 ; 57:2 (57:1)). C'est l'image du petit sous l'oiseau.
+« *Je vous ai portés sur des* kanfé *d'aigles* », dit **YHWH** après la sortie de Mitsřayim (Exode 19:4). Et les psaumes cherchent refuge à l'ombre de ses *kənāfayim* (Psaume 17:8 ; 57:2 (57:1)). C'est l'image du petit sous l'oiseau.
 
 Les êtres d'en haut en ont aussi, et le nombre change selon les visions.
 
-- Les **kəřuvīm** de l'arche étendent leurs ailes et couvrent le couvercle (Exode 25:20).
+- Les **kəřuvīm** du coffre de **YHWH** étendent leurs ailes et couvrent le couvercle (Exode 25:20).
 - Les *səřāfīm* en ont six : deux pour cacher leur face, deux pour cacher leurs pieds, deux pour voler (Ésaïe 6:2).
 - Les vivants que voit Yəḥèzqéʾl en ont quatre (Ézéchiel 1:6).
 

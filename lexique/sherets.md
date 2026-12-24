@@ -28,7 +28,7 @@ Dès le récit du **mabbūl**, on trouve « *le* shèřèts *qui grouille sur l
 
 Une souris, un criquet, des bêtes d'eau : en zoologie, rien ne les réunit. Pour l'œil, si : ==on les voit en masse, on ne les compte pas une par une==.
 
-« Reptiles », qu'on lit parfois, vient du grec. La Septante a choisi *herpeton*, « ce qui rampe ». Le mot hébreu ne parle pas de ramper, il parle de fourmiller.
+« Reptiles », qu'on lit parfois, est un mot venu du latin. Il suit le choix de la Septante, qui a écrit en grec *herpeton*, « ce qui rampe ». Le mot hébreu ne parle pas de ramper, il parle de fourmiller.
 
 ## Des grenouilles, et des enfants
 

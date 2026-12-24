@@ -22,7 +22,7 @@ Au temps de Dāwid, on tire les portes au sort. Son père reçoit l'orient, lui 
 
 ## Le même homme, avec une harpe ?
 
-Dāwid fait monter l'arche de Dieu à Yəřūshālayim. Dans la fête, un Zəkhařyāhū est nommé parmi les frères « *du second rang* » (*1 Chroniques* 15:18). Il joue d'un instrument à cordes (*1 Chroniques* 15:20). Ensuite, devant l'arche, il est le second, juste après le chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5).
+Dāwid fait monter le coffre de Dieu à Yəřūshālayim. Dans la fête, un Zəkhařyāhū est nommé parmi les frères « *du second rang* » (*1 Chroniques* 15:18). Il joue d'un instrument à cordes (*1 Chroniques* 15:20). Ensuite, devant le coffre, il est le second, juste après le chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5).
 
 Un Zəkhařyāhū souffle aussi dans une trompette ce jour-là, mais il est **kohén**, il sert au sanctuaire (*1 Chroniques* 15:24). C'est sans doute quelqu'un d'autre. Le nom était très courant. Et rien ne prouve que le portier et le musicien soient un seul homme.
 

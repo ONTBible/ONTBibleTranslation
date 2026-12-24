@@ -35,7 +35,7 @@ Il sera oint ==trois fois== : par Shəmūʾél à Béth Lèḥèm, par les homme
 
 ## La maison promise
 
-Il danse devant l'arche ==de toute sa force==, ceint d'un simple éphod de lin (*2 Samuel* 6:14). Puis, installé, il regarde autour de lui : « *Moi, j'habite une maison de cèdre, et l'arche de **ʾĔlohīm** habite sous une toile* » (7:2).
+Il danse devant le coffre de **YHWH** ==de toute sa force==, ceint d'un simple éphod de lin (*2 Samuel* 6:14). Puis, installé, il regarde autour de lui : « *Moi, j'habite une maison de cèdre, et le coffre de **ʾĔlohīm** habite sous une toile* » (7:2).
 
 Il veut bâtir. La nuit même, le **dāvāř** de **YHWH** vient à [[Natan-le-naviʾ|Nāthān]] : « *Est-ce toi qui me bâtiras une maison ?* » (7:5). Et il rappelle d'où il l'a pris : ==du pâturage, de derrière les brebis== (7:8).
 

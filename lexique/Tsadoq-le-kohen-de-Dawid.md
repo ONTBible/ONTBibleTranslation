@@ -13,15 +13,15 @@
 
 ## Deux kohănīm pour un mèlèkh
 
-Tsādōq, fils d'[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], sert au sanctuaire sous [[Dawid|Dāwid]]. Il partage cette charge avec [[ʾEvyatar|ʾÈvyāthāř]]. Quand l'arche, le grand coffre de la **bəřīth**, monte à Yəřūshālayim, Dāwid les appelle tous les deux (*1 Chroniques* 15:11). Tsādōq est ensuite placé à Givʿōn, devant la demeure de **YHWH** (*1 Chroniques* 16:39).
+Tsādōq, fils d'[[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], sert au sanctuaire sous [[Dawid|Dāwid]]. Il partage cette charge avec [[ʾEvyatar|ʾÈvyāthāř]]. Quand le grand coffre de la **bəřīth** monte à Yəřūshālayim, Dāwid les appelle tous les deux (*1 Chroniques* 15:11). Tsādōq est ensuite placé à Givʿōn, devant la demeure de **YHWH** (*1 Chroniques* 16:39).
 
 Était-il déjà là plus tôt ? Parmi les combattants qui rejoignent Dāwid à Ḥèvřōn se trouve un « *Tsādōq, jeune homme, **gibbōř** vaillant* », avec vingt-deux chefs de sa famille (*1 Chroniques* 12:29 (12:28)). C'est peut-être lui. Le texte ne le précise pas.
 
-## L'arche fait demi-tour
+## Le coffre fait demi-tour
 
-[[ʾAvshalom|ʾAvshālōm]], un fils de Dāwid, se soulève contre son père. Dāwid quitte Yəřūshālayim à pied. Tsādōq le suit avec les fils de Léwī, qui portent l'arche.
+[[ʾAvshalom|ʾAvshālōm]], un fils de Dāwid, se soulève contre son père. Dāwid quitte Yəřūshālayim à pied. Tsādōq le suit avec les fils de Léwī, qui portent le coffre.
 
-Dāwid refuse de l'emmener : « *Ramène l'arche d'**ʾĔlohīm** dans la ville* » (*2 Samuel* 15:25). Si **YHWH** le veut, il reviendra la voir. Sinon, que **YHWH** fasse ce qui lui semble **tōv**. Tsādōq obéit et rentre avec ʾÈvyāthāř.
+Dāwid refuse de l'emmener : « *Ramène le coffre d'**ʾĔlohīm** dans la ville* » (*2 Samuel* 15:25). Si **YHWH** le veut, il reviendra le voir. Sinon, que **YHWH** fasse ce qui lui semble **tōv**. Tsādōq obéit et rentre avec ʾÈvyāthāř.
 
 ## Des oreilles dans la ville
 

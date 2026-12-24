@@ -23,11 +23,11 @@ Mais celui qu'on nomme le plus souvent ainsi, quand on parle des sages, ==n'est 
 
 Il faut voir ce qu'était un *targum*. À la synagogue, on lisait l'hébreu, verset par verset, et un autre homme le redisait aussitôt en araméen, la langue que le peuple parlait. ==Le texte saint restait en hébreu ; le *targum* le faisait entendre.== Avec le temps, ces paroles se sont fixées par écrit.
 
-Ce qu'on sait de Yōnāthān ben ʿUzzīʾél tient tout entier dans le Talmud, écrit des siècles après lui. Le Talmud en fait le plus grand des quatre-vingts disciples de Hillel. Quand il s'asseyait pour étudier la Torah, dit-il, l'oiseau qui passait au-dessus de lui était brûlé (*Sukkāh* 28a).
+Ce qu'on sait de Yōnāthān ben ʿUzzīʾél tient tout entier dans le Talmud, écrit des siècles après lui. Le Talmud en fait le plus grand des quatre-vingts disciples de Hillel. Quand il s'asseyait pour étudier la *tōřāh*, dit-il, l'oiseau qui passait au-dessus de lui était brûlé (*Sukkāh* 28a).
 
 Le même Talmud raconte qu'il traduisit les **Nəvīʾīm** « *de la bouche de [[Ḥaggai|Ḥaggay]], de [[Zekharyah-le-naviʾ|Zəkhařyāh]] et de [[Malʾākhī]]* ». La terre de [[Yisřāʾél]] trembla, et une voix demanda : « *Qui a dévoilé mes secrets aux fils d'**ʾĀdām** ?* » Il se leva et répondit que c'était lui — non pour sa propre **kāvōd**, mais pour que les disputes ne se multiplient pas. Quand il voulut traduire aussi les Kəthūvīm, la voix l'arrêta (*Məgillāh* 3a).
 
-==Le *targum* de la Torah qui porte son nom n'est pas de lui.== On le lui a attribué à partir du quatorzième siècle, et les savants l'appellent pour cela « Pseudo-Yonatan ». On explique d'ordinaire l'erreur par une abréviation, ת״י, lue *Targum Yōnāthān* là où elle voulait dire *Targum Yerushalmi*. Sa forme finale n'est pas antérieure au septième siècle : il donne à [[Yishmāʿéʾl]] deux épouses nommées ʿAdishah et Fatimah, qui sont les noms d'une épouse et d'une fille du prophète de l'islam (en *Genèse* 21:21). Il porte pourtant des traditions bien plus anciennes que sa rédaction.
+==Le *targum* de la *Tōřāh* qui porte son nom n'est pas de lui.== On le lui a attribué à partir du quatorzième siècle, et les savants l'appellent pour cela « Pseudo-Yonatan ». On explique d'ordinaire l'erreur par une abréviation, ת״י, lue *Targum Yōnāthān* là où elle voulait dire *Targum Yerushalmi*. Sa forme finale n'est pas antérieure au septième siècle : il donne à [[Yishmāʿéʾl]] deux épouses nommées ʿAdishah et Fatimah, qui sont les noms d'une épouse et d'une fille du prophète de l'islam (en *Genèse* 21:21). Il porte pourtant des traditions bien plus anciennes que sa rédaction.
 
 ## Voir aussi
 

@@ -12,7 +12,7 @@
 
 Le soleil descend. Hors de la ville, près du puits, un voyageur fait agenouiller ses chameaux. « *C'était l'heure du soir, l'heure où sortent celles qui puisent* » (*Genèse* 24:11). La chaleur tombe, et les femmes viennent chercher l'eau.
 
-Ce moment s'appelle *ʿèřèv* (עֶרֶב). ==Le mot dit le coucher du soleil.== L'akkadien, la langue de Babylone, a le même verbe : *erēbu*, entrer. Le soir, le soleil « entre », et l'expression *ereb šamši*, l'entrée du soleil, veut dire à la fois le couchant et l'ouest. En arabe, *gharb* est l'occident.
+Ce moment s'appelle *ʿèřèv* (עֶרֶב). ==Le mot dit le coucher du soleil.== L'akkadien, la langue de Babylone, a le même verbe : *erēbu*, entrer. Le soir, le soleil « entre », et l'expression *ereb šamši*, l'entrée du soleil, veut dire à la fois le coucher du soleil et l'occident. En arabe, *gharb* dit aussi l'occident.
 
 On lit parfois que *ʿèřèv* veut dire « mélange », parce que tout se confond quand la nuit vient. L'image est belle. Il existe bien un mot écrit pareil qui veut dire un mélange : la foule de toutes origines qui sort de [[Mitsrayim|Mitsřayim]] (*Exode* 12:38). Mais les dictionnaires y voient ==une autre racine==.
 
@@ -43,7 +43,7 @@ L'agneau de la Pâque est égorgé *bén hā-ʿařbāyim*, « *entre les deux s
 - ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le mot y paraît 134 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֶרֶב : le soir, à l'origine le coucher du soleil. Le mot du mélange y a une autre entrée. « Entre les deux soirs » : sans doute entre le coucher du soleil et la nuit.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la racine ערב I, se coucher : l'akkadien *erēbu*, entrer, et l'arabe *gharb*, l'occident.
-- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume E, 1958, pages 258-259, aux entrées *erbu* et *erēbu* : le coucher du soleil, l'ouest ; entrer.
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume E, 1958, pages 258-259, aux entrées *erbu* et *erēbu* : le coucher du soleil, l'occident ; entrer.
 
 ## Formes
 

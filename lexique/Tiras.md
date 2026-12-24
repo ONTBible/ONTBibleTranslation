@@ -10,7 +10,7 @@
 
 (*Tīřās* / תִּירָס) est le septième et dernier fils de [[Yafet|Yèfèth]]. ==On ne sait pas quel peuple il désigne.==
 
-Au premier siècle, Flavius Josèphe répondait : les Thraces, au septentrion de la Grèce. Le nom grec ressemble un peu, mais seulement un peu. D'autres pensent aux *Turusha*. Une inscription égyptienne du treizième siècle avant notre ère les nomme parmi les peuples venus de la mer attaquer l'Égypte. D'autres encore pensent aux Étrusques d'Italie.
+Au premier siècle, Flavius Josèphe répondait : les Thraces, au septentrion de la Grèce. Le nom grec ressemble un peu, mais seulement un peu. D'autres pensent aux *Turusha*. Une inscription égyptienne du treizième siècle avant notre ère les nomme parmi les peuples venus de la mer attaquer Mitsřayim. D'autres encore pensent aux Étrusques d'Italie.
 
 ## Ce que le texte lui donne
 

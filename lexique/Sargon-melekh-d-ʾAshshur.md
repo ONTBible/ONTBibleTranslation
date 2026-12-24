@@ -13,7 +13,7 @@
 
 ## Une seule ligne
 
-Il règne sur ʾAshshūř, l'empire du nord. Le livre d'*Ésaïe* ne le nomme qu'une fois, pour donner une date : « *l'année où le tařtān vint à ʾAshdōd, quand Sařgōn, **mèlèkh** d'ʾAshshūř, l'envoya* » (*Ésaïe* 20:1). Le *tařtān* est le chef de son armée. ʾAshdōd, une ville au bord de la mer, est attaquée et prise.
+Il règne sur ʾAshshūř, l'empire du septentrion. Le livre d'*Ésaïe* ne le nomme qu'une fois, pour donner une date : « *l'année où le tařtān vint à ʾAshdōd, quand Sařgōn, **mèlèkh** d'ʾAshshūř, l'envoya* » (*Ésaïe* 20:1). Le *tařtān* est le chef de son armée. ʾAshdōd, une ville au bord de la mer, est attaquée et prise.
 
 C'est alors que [[Yeshaʿyahu|Yəshaʿyāhū]] marche nu et pieds nus, pendant trois ans. Il montre ainsi comment d'autres peuples seront emmenés à leur tour (*Ésaïe* 20:2-4).
 

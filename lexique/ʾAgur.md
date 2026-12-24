@@ -14,7 +14,7 @@
 
 Il a la forme d'un participe passif de *ʾāgař*, ==amasser== — le verbe de la fourmi qui amasse sa nourriture au temps de la moisson (*Proverbes* 6:8). ʾĀgūř serait « celui qui est amassé », ou « recueilli ». D'autres pensent à un mot arabe et araméen qui dit ==l'homme à gages==. Le texte ne l'explique pas.
 
-Les commentateurs rabbiniques, plus tard, y verront un autre nom de [[Shelomoh|Shəlomoh]], celui qui a amassé la Torah, puis l'a rejetée. Le chapitre, lui, ne nomme pas Shəlomoh.
+Les commentateurs rabbiniques, plus tard, y verront un autre nom de [[Shelomoh|Shəlomoh]], celui qui a amassé la *tōřāh*, puis l'a rejetée. Le chapitre, lui, ne nomme pas Shəlomoh.
 
 ## Un verset qui se lit de deux façons
 
@@ -48,7 +48,7 @@ Ce qu'il avoue ne pas avoir : **ḥokhmāh**. Celui que la tradition y reconnaî
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom n'y paraît qu'une fois, en *Proverbes* 30:1.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָגוּר. « *Peut-être l'homme à gages* » ; d'autres : « *celui qui amasse* ».
-- [*Shəmōth Rabbāh* 6:1](https://www.sefaria.org/Shemot_Rabbah.6.1) et [Rashi sur *Proverbes* 30:1](https://www.sefaria.org/Rashi_on_Proverbs.30.1) : ʾĀgūř est Shəlomoh, qui amassa les paroles de la Torah et les rejeta. Les deux textes sont bien postérieurs au livre.
+- [*Shəmōth Rabbāh* 6:1](https://www.sefaria.org/Shemot_Rabbah.6.1) et [Rashi sur *Proverbes* 30:1](https://www.sefaria.org/Rashi_on_Proverbs.30.1) : ʾĀgūř est Shəlomoh, qui amassa les paroles de la *tōřāh* et les rejeta. Les deux textes sont bien postérieurs au livre.
 
 ## Source
 

@@ -56,7 +56,7 @@ Au bord du golfe d'Aqaba se trouvait *ʿÈtsyōn Gèvèř* (עֶצְיוֹן ג�
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 65 emplois y sont comptés un par un, dont 15 dans Job et 6 dans la Torah ; le port est compté à part.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 65 emplois y sont comptés un par un, dont 15 dans Job et 6 dans la *Tōřāh* ; le port est compté à part.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גֶּבֶר : l'homme en tant que fort, distinct des femmes, des enfants et de ceux qu'il doit défendre, surtout en poésie. L'entrée donne aussi le sens « chacun » et le pluriel *gbrn*, « hommes », sur la stèle du roi Mésha de Moab.
 - ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée גֶּבֶר, pour Exode 10:11 et 12:37, où le mot exclut les femmes et les enfants.
 

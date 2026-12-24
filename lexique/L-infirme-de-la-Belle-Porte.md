@@ -8,7 +8,7 @@ Il ne marche pas depuis sa naissance. Il a plus de quarante ans (*Actes* 4:22). 
 
 Vers trois heures de l'après-midi, à l'heure de la prière, [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] montent au Temple. Il leur demande une pièce, comme aux autres. Kéfāʾ le fixe : « *Regarde-nous* » (*Actes* 3:4). Il les regarde. Il pense qu'il va recevoir quelque chose.
 
-« *De l'argent et de l'or, je n'en ai pas. Mais ce que j'ai, je te le donne : au nom de Yéshūaʿ l'Oint, le Nazaréen, marche !* » (*Actes* 3:6). Kéfāʾ lui prend la main droite et le lève. Ses pieds et ses chevilles deviennent solides.
+« *De l'argent et de l'or, je n'en ai pas. Mais ce que j'ai, je te le donne : au nom de Yéshūaʿ l'Oint, de Nātsəřath, marche !* » (*Actes* 3:6). Kéfāʾ lui prend la main droite et le lève. Ses pieds et ses chevilles deviennent solides.
 
 ## Il saute
 

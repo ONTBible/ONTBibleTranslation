@@ -13,7 +13,7 @@
 
 ## L'allié
 
-[[ʾAvřām]] habite aux chênes de [[Mamřéʾ]], près de [[Ḥèvřōn]]. Il y a des voisins : [[Mamřéʾ]] l'[[ʾĔmořī]], et ses deux frères, [[ʾÈshkol]] et [[ʿĀnéř]]. Tous trois sont liés à lui par une **bəřīth** (*Genèse* 14:13). Quand [[Lōt]] est enlevé, ils partent avec lui, et au retour il veille à ce qu'ils aient leur part (14:24).
+[[ʾAvřām]] habite aux chênes de [[Mamřéʾ]], près de [[Ḥèvřōn]]. Il y a des voisins : [[Mamřéʾ]] l'[[ʾĔmořī]], et ses deux frères, ʾÈshkol et [[ʿĀnéř]]. Tous trois sont liés à lui par une **bəřīth** (*Genèse* 14:13). Quand [[Lōt]] est enlevé, ils partent avec lui, et au retour il veille à ce qu'ils aient leur part (14:24).
 
 ## La grappe
 

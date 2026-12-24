@@ -32,7 +32,7 @@ Le mot peut même se retourner. Quand Yisřāʾél s'égare, *Yəshaʿyāhū* l'
 
 « Les nations » fait une foule sans visage. « Les gentils » vient du latin *gentiles*, « ceux des nations », que les chrétiens ont employé pour les païens. Aucun des deux ne laisse voir que [[ʾAvřām]] et ceux d'en face ==portent le même mot==.
 
-Plus tard, dans l'hébreu des rabbins, **gōy** désignera un seul homme : un non-juif. Cet emploi vient après le corpus. Dans la Torah, un **gōy** est d'ordinaire un groupe.
+Plus tard, dans l'hébreu des rabbins, **gōy** désignera un seul homme : un non-juif. Cet emploi vient après le corpus. Dans la *Tōřāh*, un **gōy** est d'ordinaire un groupe.
 
 ## Ce que les gōyim élèvent
 

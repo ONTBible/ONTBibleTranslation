@@ -62,7 +62,7 @@ Quinze autres personnes le portent.
 
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition [SBLGNT](https://sblgnt.com/), 2010 : *Actes* 4:36 — 5:11 ; et l'édition byzantine de Robinson et Pierpont pour les différences.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : *Daniel* 4:9 (4:12), en araméen, pour l'adjectif *shappīř*.
-- Brown, Driver et Briggs, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906 : *Ḥănanyāhū*, « Yāh a fait grâce », et un sceau qui porte le nom. Marcus Jastrow, [*Dictionary of the Targumim*](https://www.sefaria.org/Jastrow), 1903 : *shappīř*, beau, plaisant, bon.
+- Brown, Driver et Briggs, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906 : *Ḥănanyāhū*, « Yāh a montré sa faveur », et un sceau qui porte le nom. Marcus Jastrow, [*Dictionary of the Targumim*](https://www.sefaria.org/Jastrow), 1903 : *shappīř*, beau, plaisant, bon.
 
 ## Source
 

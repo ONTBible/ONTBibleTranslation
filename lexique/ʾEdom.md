@@ -17,7 +17,7 @@ Ce sont aussi ==les consonnes d'**ʾădāmāh**== et d'**ʾĀdām** (אדם). Le
 
 Il se tient ==au midi-orient de la mer du Sel==, sur la montagne de [[Séʿīř]] et au-delà : un massif coupé de gorges profondes, que longe la route des caravanes, de la mer Rouge à [[Dammeseq|Dammèsèq]]. Autour de Pétra, les falaises sont roses. Le texte ne parle pas de la couleur des pierres ; le pays la montre.
 
-Le nom est ancien. Un papyrus d'Égypte, à la fin du XIIIe siècle avant notre ère, parle déjà des *Shasou* d'ʾĔdōm, des nomades qu'on laisse passer la frontière.
+Le nom est ancien. Un papyrus de Mitsřayim, à la fin du XIIIe siècle avant notre ère, parle déjà des *Shasou* d'ʾĔdōm, des nomades qu'on laisse passer la frontière.
 
 ## Ce que le corpus en fait
 

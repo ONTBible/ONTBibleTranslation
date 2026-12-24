@@ -55,7 +55,7 @@ Le lendemain, Moshèh juge le peuple du matin au soir. Yithřō regarde, et il d
 
 Il conseille de chercher des hommes capables, qui ont la **yiřʾāh** d'**ʾĔlohīm**, des hommes de vérité, et de partager la charge. ==Moshèh l'écoute, et fait tout ce qu'il a dit== (18:24). Puis Yithřō repart vers son pays.
 
-Le récit place tout cela ==avant la parole du [[Sinai|Sīnay]]==, qui vient au chapitre suivant. Mais il dit aussi que Moshèh campe déjà « *à la montagne d'**ʾĔlohīm*** » (*Exode* 18:5). Les maîtres du Talmud en discutaient : Yithřō est-il venu avant le don de la Torah, ou après ? ==Le texte ne le dit pas.==
+Le récit place tout cela ==avant la parole du [[Sinai|Sīnay]]==, qui vient au chapitre suivant. Mais il dit aussi que Moshèh campe déjà « *à la montagne d'**ʾĔlohīm*** » (*Exode* 18:5). Les maîtres du Talmud en discutaient : Yithřō est-il venu avant le don de la *tōřāh*, ou après ? ==Le texte ne le dit pas.==
 
 ## Ce qui reste de sa maison
 

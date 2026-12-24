@@ -35,7 +35,7 @@ C'est ==par le fils de Yəhōtsādāq que la liste repart==. *Néhémie* la repr
 
 Il rentre de [[Bāvèl]] avec les premiers, aux côtés de [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2), après le décret de [[Kōřèsh]]. Le pays a un Temple en ruine, et des voisins qu'il craint.
 
-Avant qu'on pose une seule fondation, « *Yéshūaʿ fils de Yōtsādāq se leva, avec ses frères les* **kohănīm** », et Zəřubbāvèl avec les siens, et ils bâtirent l'autel de l'**ʾĔlohīm** de Yisřāʾél, pour y faire monter les **ʿoloth** « *comme il est écrit dans la Torah de Moshèh* » (*Esdras* 3:2). Ils le dressent sur ses anciennes assises, ==parce que la terreur des peuples du pays est sur eux==, et les **ʿoloth** montent matin et soir (3:3).
+Avant qu'on pose une seule fondation, « *Yéshūaʿ fils de Yōtsādāq se leva, avec ses frères les* **kohănīm** », et Zəřubbāvèl avec les siens, et ils bâtirent l'autel de l'**ʾĔlohīm** de Yisřāʾél, pour y faire monter les **ʿoloth** « *comme il est écrit dans la tōřāh de Moshèh* » (*Esdras* 3:2). Ils le dressent sur ses anciennes assises, ==parce que la terreur des peuples du pays est sur eux==, et les **ʿoloth** montent matin et soir (3:3).
 
 Quand d'autres viennent offrir de bâtir avec eux, c'est encore lui qui répond, avec Zəřubbāvèl : « *ce n'est pas à vous et à nous de bâtir une maison à notre* **ʾĔlohīm** » (4:3). Et quand le chantier, longtemps arrêté, reprend, le récit araméen le dit de nouveau debout : Zəřubbāvèl *bař* Shəʾaltīʾél et Yéshūaʿ *bař* Yōtsādāq ==se levèrent== et commencèrent à bâtir, et les **nəvīʾīm** étaient avec eux pour les soutenir (5:2).
 

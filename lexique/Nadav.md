@@ -12,7 +12,7 @@ De *nādav* (נָדַב) — ==donner de soi-même, sans y être tenu==. *Nādā
 
 ## Plusieurs hommes portent ce nom
 
-La Torah en connaît un, les livres des Rois un autre, les Chroniques deux encore.
+La *Tōřāh* en connaît un, les livres des Rois un autre, les Chroniques deux encore.
 
 ## Le fils aîné d'ʾAhăřon
 
@@ -30,7 +30,7 @@ La scène change aussitôt. Nādāv et ʾĂvīhūʾ prennent chacun son encensoi
 
 ## Ce que le texte ne dit pas
 
-==Il ne dit pas en quoi le feu était étranger==, au-delà de cette phrase. Les anciens maîtres ont cherché, et le texte n'en confirme aucun :
+==Le texte ne dit pas en quoi le feu était étranger==, au-delà de cette phrase. Les anciens maîtres ont cherché, et rien ne confirme leurs réponses :
 
 - un feu pris ailleurs que sur l'autel, dans un simple fourneau ; une entrée jusqu'au fond du sanctuaire ; une offrande que personne n'avait demandée (*Wa-yiqřāʾ Řabbāh* 20:8) ;
 - l'ivresse, parce que la loi sur le vin vient quelques versets plus loin (*Lévitique* 10:9) : c'est ce que disait Rabbi Yishmāʿéʾl, que Rachi rapporte.

@@ -13,9 +13,9 @@
 
 (*ʿUzzāʾ* / עֻזָּא) vient de *ʿoz*, « la force ».
 
-## Le même nom que l'homme de l'arche
+## Le même nom que l'homme du coffre
 
-Du temps de Dāwid, un [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] conduit le chariot qui porte l'arche, le coffre sacré. Il la retient de la main et il meurt (*2 Samuel* 6:6-7). L'ʿUzzāʾ de cette fiche est l'ancêtre d'une famille de serviteurs du temple. Elle rentre de Bāvèl entre celles de [[Gazzam|Gazzām]] et de [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esdras* 2:48-49 ; *Néhémie* 7:51). Seul le nom rapproche les deux hommes.
+Du temps de Dāwid, un [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] conduit le chariot qui porte le coffre sacré de **YHWH**. Il le retient de la main et il meurt (*2 Samuel* 6:6-7). L'ʿUzzāʾ de cette fiche est l'ancêtre d'une famille de serviteurs du temple. Elle rentre de Bāvèl entre celles de [[Gazzam|Gazzām]] et de [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esdras* 2:48-49 ; *Néhémie* 7:51). Seul le nom rapproche les deux hommes.
 
 ## Le même nom
 

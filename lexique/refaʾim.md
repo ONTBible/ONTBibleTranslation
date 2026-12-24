@@ -23,7 +23,7 @@ Et voici le même mot, ailleurs, pour tout autre chose.
 
 « *Seul* ʿŌg, *roi du Bāshān, restait du reste des **řəfāʾīm**. Son lit est un lit de fer. N'est-il pas à Rabbāh, chez les fils de ʿAmmōn ? Neuf coudées de long, quatre de large* » (*Deutéronome* 3:11). ==Environ quatre mètres.==
 
-Ici, les **řəfāʾīm** sont ==un peuple ancien==, à l'est du [[Yarden|Yařdén]], que l'on disait très grand. Leurs voisins leur donnaient d'autres noms : [[ʾEmim|ʾÉmīm]] chez ceux de [[Moʾav|Mōʾāv]], *Zamzummīm* chez les fils de ʿAmmōn (*Deutéronome* 2:10-11, 20). Dans la *Genèse*, des rois venus de l'orient les battent en chemin (*Genèse* 14:5).
+Ici, les **řəfāʾīm** sont ==un peuple ancien==, à l'orient du [[Yarden|Yařdén]], que l'on disait très grand. Leurs voisins leur donnaient d'autres noms : [[ʾEmim|ʾÉmīm]] chez ceux de [[Moʾav|Mōʾāv]], *Zamzummīm* chez les fils de ʿAmmōn (*Deutéronome* 2:10-11, 20). Dans la *Genèse*, des rois venus de l'orient les battent en chemin (*Genèse* 14:5).
 
 Une vallée près de Yəřūshālayim a gardé leur nom (*Josué* 15:8).
 

@@ -18,7 +18,7 @@ On le traduit « Livre des Géants », et ce n'est qu'un pont. Le mot vient d'un
 
 ## Une énigme devenue une scène
 
-La Torah avait tenu tout cela en quatre versets. Genèse 6:1-4 nomme les **nəfīlīm**, puis les **gibbořīm**, et passe à autre chose.
+La *Tōřāh* avait tenu tout cela en quatre versets. Genèse 6:1-4 nomme les **nəfīlīm**, puis les **gibbořīm**, et passe à autre chose.
 
 Le livre araméen ouvre la porte. Il leur donne des noms : [[ʾOhyah]], [[Hahyah]], [[Mahaway]]. Il leur donne une faim que rien ne rassasie, et des songes : un jardin plein d'arbres, que l'eau et le feu détruisent. Ils tiennent conseil, ils ont peur, et ils envoient Mahaway chez [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], le scribe, pour qu'il explique. La réponse revient sur une tablette, et c'est une sentence.
 

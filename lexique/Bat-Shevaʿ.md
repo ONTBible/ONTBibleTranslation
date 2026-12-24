@@ -21,7 +21,7 @@ C'est le soir. [[Dāwid]] est resté à [[Yerushalayim|Yəřūshālayim]] pendan
 
 Dāwid envoie des messagers, et « *il la prit* » — le verbe est **lāqaḥ**, ==la saisie qui ne se négocie pas==. Dans tout ce chapitre, elle n'a que deux mots, qu'elle fait porter au **mèlèkh** : *hāřāh ʾānokhī* — « enceinte, moi » (2 Samuel 11:5).
 
-Son mari, ʾŪřiyyāh le [[Ḥittī]], refuse de rentrer chez lui tant que l'arche et Yisřāʾél campent sous des huttes (2 Samuel 11:11). Il porte lui-même à Yōʾāv la lettre qui ordonne sa mort. Elle le pleure, puis Dāwid la fait venir dans sa maison.
+Son mari, ʾŪřiyyāh le [[Ḥittī]], refuse de rentrer chez lui tant que le coffre de **YHWH** et Yisřāʾél campent sous des huttes (2 Samuel 11:11). Il porte lui-même à Yōʾāv la lettre qui ordonne sa mort. Elle le pleure, puis Dāwid la fait venir dans sa maison.
 
 Alors [[Natan-le-naviʾ|Nāthān]] raconte au **mèlèkh** l'histoire d'un pauvre qui n'avait qu'une petite brebis. Elle mangeait de son pain, buvait de sa coupe, dormait contre lui, « *et elle était pour lui comme une fille* » — *kə-vath* (2 Samuel 12:3). La parabole ne la nomme pas. Elle dit seulement ==la première moitié de son nom==.
 

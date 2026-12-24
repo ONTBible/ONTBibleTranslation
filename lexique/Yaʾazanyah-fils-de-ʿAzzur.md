@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Yaʾăzanyāh* / יַאֲזַנְיָה). Le nom veut dire « YHWH entend ». *Yāh* est une forme courte de **YHWH**.
+(*Yaʾăzanyāh* / יַאֲזַנְיָה). Le nom veut dire « Yāh entend ». *Yāh* est une forme courte de **YHWH**.
 
 ## La marmite et la viande
 

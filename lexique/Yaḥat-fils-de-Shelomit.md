@@ -21,8 +21,9 @@ Sa maison : [[Shelomit-fils-de-Yitshar|Shəlomīth]] son père.
 
 ## Le même nom
 
-Trois autres personnes le portent.
+Quatre autres personnes le portent.
 
+- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, ancêtre d'ʾĀsāf]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, fils de Shimʿī]]
 - [[Yaḥat-fils-de-Reʾayah|Yaḥath, fils de Řəʾāyāh]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath, surveillant du chantier du Temple]]

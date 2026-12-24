@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*ʾÈřèkh* / אֶרֶךְ) est ==Uruk==, une ville du sud de la plaine de [[Shinʿāř]]. Ses ruines s'appellent aujourd'hui Warka.
+(*ʾÈřèkh* / אֶרֶךְ) est ==Uruk==, une ville du midi de la plaine de [[Shinʿāř]]. Ses ruines s'appellent aujourd'hui Warka.
 
 L'archéologie la connaît bien. Vers 3200 avant notre ère, c'était la plus grande ville de la région, peut-être du monde. On y a trouvé des tablettes d'argile où l'on notait des rations et des biens avec de petits dessins : ce sont ==parmi les plus anciens écrits connus==, et l'écriture cunéiforme en est sortie.
 

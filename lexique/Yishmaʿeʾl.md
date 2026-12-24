@@ -10,7 +10,7 @@
 
 ## Le shém
 
-De *shāmaʿ* (*shāmaʿ* / שָׁמַע) — ==entendre== — et d'**ʾÉl**. ==**ʾÉl** entend==. C'est un **shém** théophore, c'est-à-dire un nom qui porte celui de Dieu. On l'a retrouvé aussi dans des inscriptions d'Arabie du sud. Et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
+De *shāmaʿ* (*shāmaʿ* / שָׁמַע) — ==entendre== — et d'**ʾÉl**. ==**ʾÉl** entend==. C'est un **shém** théophore, c'est-à-dire un nom qui porte celui de Dieu. On l'a retrouvé aussi dans des inscriptions d'Arabie méridionale. Et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
 
 ## Ce que le corpus en fait
 

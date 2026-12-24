@@ -14,7 +14,7 @@
 
 En hébreu, on entend deux fois presque le même son : *yaft ʾĔlohīm lə-Yèfèth* (*yaft ʾĔlohīm lə-Yèfèth* / יַפְתְּ אֱלֹהִים לְיֶפֶת). Le verbe, *pāthāh*, veut dire ici ==élargir, donner de l'espace==. C'est le seul endroit où l'hébreu l'emploie de cette façon.
 
-Ce jeu de mots n'est pas forcément l'origine du nom. Elle reste inconnue. On a pensé à *Iapetos*, un Titan des récits grecs, ou au nom que les Égyptiens donnaient aux Crétois.
+Ce jeu de mots n'est pas forcément l'origine du nom. Elle reste inconnue. On a pensé à *Iapetos*, un Titan des récits grecs, ou au nom que les Mitsřīm donnaient aux Crétois.
 
 ## Marcher à reculons
 

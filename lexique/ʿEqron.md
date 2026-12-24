@@ -17,7 +17,7 @@
 
 Elle est la plus septentrionale des cinq villes des [[Pelishtim|Pəlishtīm]], au bord de la frontière de [[Yehudah|Yəhūdāh]] (*Josué* 13:3 ; 15:11).
 
-Quand l'arche prise à Yisřāʾél arrive à ʿÈqřōn, après [[ʾAshdōd]] et [[Gat|Gath]], la ville crie : « *Ils ont fait venir chez moi l'arche du **ʾĔlohīm** d'[[Yisřāʾél]], pour me faire mourir, moi et mon peuple !* » (*1 Samuel* 5:10).
+Quand le coffre de **YHWH**, pris à Yisřāʾél, arrive à ʿÈqřōn, après [[ʾAshdōd]] et [[Gat|Gath]], la ville crie : « *Ils ont fait venir chez moi le coffre du **ʾĔlohīm** d'[[Yisřāʾél]], pour me faire mourir, moi et mon peuple !* » (*1 Samuel* 5:10).
 
 Les chefs des Pəlishtīm la renvoient alors sur un chariot neuf, tiré par deux vaches qui allaitent, leurs veaux enfermés derrière elles. Les vaches prennent tout droit la route de Béth-Shèmèsh, ==en mugissant tout le long du chemin==, sans s'écarter ni à droite ni à gauche. Les chefs les suivent jusqu'à la frontière, regardent, et rentrent à ʿÈqřōn le jour même (*1 Samuel* 6:12, 16).
 

@@ -16,7 +16,7 @@
 
 Fugellos est un homme d'Asia, la région d'Efesos. Tout ce qu'on sait de lui tient en une phrase : avec [[Hermogenes|Hermogenēs]], il s'est détourné de Shāʾūl prisonnier (*2 Timothée* 1:15).
 
-Shāʾūl ne dit pas qu'il a cessé de s'attacher à Yéshūaʿ. Il dit : « *Ils se sont détournés de moi.* » Le verset suivant montre l'inverse : Onēsiforos, lui, n'a pas eu honte des chaînes.
+Shāʾūl ne dit pas qu'il a cessé de s'attacher à Yéshūaʿ. Il dit : « *Ils se sont détournés de moi.* » Le verset suivant nomme un homme qui a fait le contraire : Onēsiforos n'a pas eu honte des chaînes de Shāʾūl.
 
 ## D'où nous le savons
 

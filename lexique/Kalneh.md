@@ -18,9 +18,9 @@ Certains se demandent même si c'est une ville. Avec les mêmes consonnes et d'a
 
 ## L'autre Kalnéh
 
-Amos nomme aussi une Kalnéh. Il lance aux gens tranquilles de Yisřāʾél : « *Passez à* Kalnéh *et voyez* » (Amos 6:2). ==Ce n'est probablement pas la même ville.== Il l'aligne avec Ḥămāth, loin au septentrion, en Syrie.
+ʿĀmōs nomme aussi une Kalnéh. Il lance aux gens tranquilles de Yisřāʾél : « *Passez à* Kalnéh *et voyez* » (Amos 6:2). ==Ce n'est probablement pas la même ville.== Il l'aligne avec Ḥămāth, loin au septentrion, en Syrie.
 
-Ésaïe l'appelle *Kalnō*, à côté d'ʾAřpad et de Ḥămāth (Ésaïe 10:9). Les textes assyriens connaissent là une *Kullani*, prise par le roi Téglath-Phalasar III en 738 avant notre ère. ==Une ville puissante, tombée d'un coup== : Amos n'a qu'à la montrer du doigt.
+Ésaïe l'appelle *Kalnō*, à côté d'ʾAřpad et de Ḥămāth (Ésaïe 10:9). Les textes assyriens connaissent là une *Kullani*, prise par le roi Téglath-Phalasar III en 738 avant notre ère. ==Une ville puissante, tombée d'un coup== : ʿĀmōs n'a qu'à la montrer du doigt.
 
 ## Voir aussi
 

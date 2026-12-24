@@ -18,7 +18,7 @@ Cette femme s'appelle [[Sarai|Sāřay]] (*Sāřay* / שָׂרַי). Pose les deu
 
 ### Une charge qu'on pose
 
-Regarde le verbe qui fait le **sař** dans ces quatre versets de la Torah. C'est chaque fois *sīm* (שִׂים) : ==poser, placer==, le geste du dépôt. On ne naît pas **sař** ; on y est posé.
+Regarde le verbe qui fait le **sař** dans ces quatre versets de la *Tōřāh*. C'est chaque fois *sīm* (שִׂים) : ==poser, placer==, le geste du dépôt. On ne naît pas **sař** ; on y est posé.
 
 - [[Pařʿoh]] dit à Yōséf, au sujet de ses frères : « *s'il y a parmi eux des hommes de valeur, pose-les **sāřīm** du bétail, sur ce qui est à moi* » (*wə-samtām sāřé miqnèh* / וְשַׂמְתָּם שָׂרֵי מִקְנֶה), *Genèse* 47:6.
 

@@ -15,15 +15,15 @@
 
 ## Le père d'un chanteur
 
-Dāwid a fait venir l'arche, le coffre de l'engagement avec **ʾĔlohīm**, à Yəřūshālayim. Elle a trouvé un lieu où se reposer. Il faut maintenant des hommes pour chanter devant elle.
+Dāwid a fait venir le coffre de l'engagement avec **ʾĔlohīm** à Yəřūshālayim. Il a trouvé un lieu où se reposer. Il faut maintenant des hommes pour chanter devant lui.
 
 Trois chanteurs sont placés en tête. [[Heman-le-chanteur|Hémān]] est au milieu. À sa droite se tient [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le fils de Bèřèkhyāhū (*1 Chroniques* 6:24 (6:39)). Le texte remonte ensuite de père en fils, depuis Bèřèkhyāhū jusqu'à Léwī, pour dire de quelle famille vient ʾĀsāf.
 
-## Le jour où l'arche monte
+## Le jour où le coffre monte
 
-Le nom revient le jour du transport de l'arche. Les Ləwiyyim, les hommes de la tribu de Léwī, choisissent leurs musiciens : ʾĀsāf, « *fils de Bèřèkhyāhū* », en fait partie (*1 Chroniques* 15:17). Il jouera des cymbales de bronze.
+Le nom revient le jour du transport du coffre. Les Ləwiyyim, les hommes de la tribu de Léwī, choisissent leurs musiciens : ʾĀsāf, « *fils de Bèřèkhyāhū* », en fait partie (*1 Chroniques* 15:17). Il jouera des cymbales de bronze.
 
-Quelques lignes plus loin, un Bèřèkhyāh garde l'entrée auprès de l'arche avec [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh]] : ils sont « *portiers pour l'arche* » (*1 Chroniques* 15:23). C'est le même nom, un peu plus court. Est-ce le père d'ʾĀsāf, ou un autre homme ? Le texte ne le dit pas.
+Quelques lignes plus loin, un Bèřèkhyāh garde l'entrée auprès du coffre avec [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh]] : ils sont « *portiers pour le coffre* » (*1 Chroniques* 15:23). C'est le même nom, un peu plus court. Est-ce le père d'ʾĀsāf, ou un autre homme ? Le texte ne le dit pas.
 
 ## Voir aussi
 

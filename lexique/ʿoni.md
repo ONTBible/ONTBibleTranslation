@@ -34,7 +34,7 @@ Puis une voix appelle [[Mosheh|Moshèh]] depuis un buisson qui brûle : « *voi
 
 C'est le mot de la source. ==La charge d'une esclave en fuite et celle d'un peuple entier portent le même nom==, et **YHWH** les perçoit toutes les deux. La sortie de [[Mitsřayim]] commence par ce regard : « *je vous ferai monter hors du **ʿŏnī** de [[Mitsřayim]]* » (3:17).
 
-De là vient aussi le pain de la Pâque. La Torah l'appelle « *lèḥèm ʿonī* », ==le pain de la misère== (*Deutéronome* 16:3). On le mange pour se souvenir du jour de la sortie.
+De là vient aussi le pain de la Pâque. La *Tōřāh* l'appelle « *lèḥèm ʿonī* », ==le pain de la misère== (*Deutéronome* 16:3). On le mange pour se souvenir du jour de la sortie.
 
 ## Une prière
 

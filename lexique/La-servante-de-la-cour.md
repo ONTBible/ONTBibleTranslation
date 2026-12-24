@@ -2,7 +2,7 @@
 
 ## Au bord du feu
 
-C'est la nuit. On interroge [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans la maison du **kohén gādōl**, le premier des **kohănīm**. En bas, dans la cour, [[Kefaʾ|Kéfāʾ]] se chauffe avec les gardes. Une servante de la maison passe. Elle le voit à la lumière du feu et le regarde bien. Puis elle dit : « *Toi aussi, tu étais avec le Nazaréen, Yéshūaʿ* » (*Marc* 14:67).
+C'est la nuit. On interroge [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans la maison du **kohén gādōl**, le premier des **kohănīm**. En bas, dans la cour, [[Kefaʾ|Kéfāʾ]] se chauffe avec les gardes. Une servante de la maison passe. Elle le voit à la lumière du feu et le regarde bien. Puis elle dit : « *Toi aussi, tu étais avec Yéshūaʿ de Nātsəřath* » (*Marc* 14:67).
 
 Kéfāʾ répond qu'il ne sait pas de quoi elle parle, et il sort vers l'entrée de la cour.
 

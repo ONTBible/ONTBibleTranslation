@@ -25,7 +25,7 @@ Le texte hébreu l'emploie 378 fois. Tantôt c'est le vent, tantôt le souffle d
 
 ==Ce ne sont pas trois sens entre lesquels choisir.== L'hébreu dit une seule chose, à trois endroits : dehors, dans la gorge, au fond de l'homme.
 
-Les premiers traducteurs grecs l'ont senti les premiers, parce qu'ils ont dû couper. Leur langue avait *pneuma* pour le souffle et *anemos* pour le vent. Sur 321 emplois que nous avons comparés, ils ont écrit *pneuma* 259 fois et *anemos* 44 fois. L'arabe a coupé au même endroit : *rīḥ*, le vent, *rūḥ*, le souffle de vie.
+Les traducteurs grecs l'ont senti les premiers, parce qu'ils ont dû couper. Leur langue avait *pneuma* pour le souffle et *anemos* pour le vent. Sur 321 emplois que nous avons comparés, ils ont écrit *pneuma* 259 fois et *anemos* 44 fois. L'arabe a coupé au même endroit : *rīḥ*, le vent, *rūḥ*, le souffle de vie.
 
 ## La vallée où les trois se rejoignent
 

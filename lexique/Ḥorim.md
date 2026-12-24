@@ -14,7 +14,7 @@
 
 La plus ancienne part de l'hébreu. *Ḥoř* (חֹר) est ==un trou, un creux dans la roche==. Les Ḥořīm seraient les gens des grottes.
 
-L'autre part de l'histoire. Les Égyptiens appelaient *Haru* une région du sud de [[Kenaʿan|Kənaʿan]], et le nom ressemble aussi à celui des Hourrites, un peuple connu par les tablettes cunéiformes. Mais les Ḥořīm de la montagne de [[Séʿīř]] portent des noms qui ne sont pas hourrites. ==Un même nom peut cacher deux peuples.==
+L'autre part de l'histoire. Les Mitsřīm appelaient *Haru* une région du midi de [[Kenaʿan|Kənaʿan]], et le nom ressemble aussi à celui des Hourrites, un peuple connu par les tablettes cunéiformes. Mais les Ḥořīm de la montagne de [[Séʿīř]] portent des noms qui ne sont pas hourrites. ==Un même nom peut cacher deux peuples.==
 
 ## Dans leur montagne
 

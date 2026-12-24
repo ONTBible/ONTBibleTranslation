@@ -15,7 +15,7 @@ Les *Bəsōřōth* ne lui donnent ni père ni ville. Elles le désignent par ce 
 
 ## Ce que le texte en fait
 
-Les *Bəsōřōth* l'appellent Ἰάϊρος. Il est l'un des chefs de synagogue de la rive où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient d'accoster — ==un homme qui a une place== : le chef de synagogue choisit ceux qui lisent et qui enseignent, et veille au bon ordre de l'assemblée. Il vient pourtant tomber à ses pieds : sa petite fille est ==à la dernière extrémité== (*Marc* 5:22-23). *Luc* précise qu'elle est sa fille unique, et qu'elle a environ douze ans (*Luc* 8:42).
+*Marc* et *Luc* l'appellent Ἰάϊρος. Il est l'un des chefs de synagogue de la rive où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient d'accoster — ==un homme qui a une place== : le chef de synagogue choisit ceux qui lisent et qui enseignent, et veille au bon ordre de l'assemblée. Il vient pourtant tomber à ses pieds : sa petite fille est ==à la dernière extrémité== (*Marc* 5:22-23). *Luc* précise qu'elle est sa fille unique, et qu'elle a environ douze ans (*Luc* 8:42).
 
 En chemin, une femme qui perd son sang depuis ==douze ans== touche le vêtement de Yéshūaʿ, et tout s'arrête pour elle. Pendant ce temps, on vient de la maison : « *ta fille est morte ; pourquoi déranger encore le maître ?* » (*Marc* 5:35). Yéshūaʿ entend, et lui dit : « *ne crains pas ; seulement, tiens ferme* » (*Marc* 5:36) — le verbe que l'hébreu dit *hèʾĕmin*, s'appuyer sur ce qui tient, d'où vient l'**ʾĕmūnāh**.
 

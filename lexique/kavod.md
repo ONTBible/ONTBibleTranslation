@@ -13,7 +13,7 @@ Prends une pierre dans la main. Avant sa couleur, avant sa forme, tu sens qu'ell
 
 La même racine dit donc des choses très concrètes et des choses très hautes :
 
-- ʿÉlī, vieux prêtre, tombe de son siège et se brise la nuque, « *car l'homme était vieux et lourd* » (1 Samuel 4:18).
+- ʿÉlī, vieux **kohén**, tombe de son siège et se brise la nuque, « *car l'homme était vieux et lourd* » (1 Samuel 4:18).
 - [[ʾAvram|ʾAvřām]] était « *très lourd en troupeaux, en argent et en or* » (Genèse 13:2) : il était riche.
 - « *Vous raconterez à mon père toute ma kāvōd en* [[Mitsrayim|Mitsřayim]] », dit Yōséf à ses frères (Genèse 45:13) : tout le poids que j'ai ici.
 

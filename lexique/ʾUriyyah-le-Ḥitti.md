@@ -22,7 +22,7 @@ Dāwid fait revenir ʾŪřiyyāh. Il lui demande des nouvelles de la guerre, pui
 
 ## Il dort devant la porte
 
-ʾŪřiyyāh ne rentre pas chez lui. Il se couche à l'entrée du palais, avec les serviteurs (*2 Samuel* 11:9). Dāwid s'étonne. ʾŪřiyyāh lui répond que l'arche, le coffre de la **bəřīth**, est sous un abri, comme Yisřāʾél et Yəhūdāh, et que ses compagnons campent en plein champ.
+ʾŪřiyyāh ne rentre pas chez lui. Il se couche à l'entrée du palais, avec les serviteurs (*2 Samuel* 11:9). Dāwid s'étonne. ʾŪřiyyāh lui répond que le coffre de la **bəřīth** est sous un abri, comme Yisřāʾél et Yəhūdāh, et que ses compagnons campent en plein champ.
 
 « *Et moi, j'irais dans ma maison pour manger, pour boire et pour coucher avec ma **ʾishshāh** ?* » (*2 Samuel* 11:11). Il jure qu'il ne le fera pas.
 

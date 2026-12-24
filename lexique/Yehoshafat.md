@@ -17,7 +17,7 @@ Le nom a plusieurs porteurs : le *mazkīř* de [[Dāwid]] et de [[Shelomoh|Shəl
 
 ## Ce que le texte en fait
 
-Il commence par ==faire enseigner==. Il envoie dans les villes de Yəhūdāh des chefs, des Lévites et des **kohănīm**, avec le livre de la Torah de **YHWH**, et ils font le tour des villes, et ils enseignent le peuple (*2 Chroniques* 17:7-9).
+Il commence par ==faire enseigner==. Il envoie dans les villes de Yəhūdāh des chefs, des Lévites et des **kohănīm**, avec le livre de la *tōřāh* de **YHWH**, et ils font le tour des villes, et ils enseignent le peuple (*2 Chroniques* 17:7-9).
 
 Puis il fait ==ce que son nom dit==. Il parcourt le pays depuis Bəʾéř-Shèvaʿ jusqu'à la montagne d'[[ʾÈfřayim]], et il établit des **shofətīm** dans chaque ville forte. Il leur parle : « *Voyez ce que vous faites. Ce n'est pas pour* l'**ʾādām** *que vous jugez, c'est pour* **YHWH**, *et il est avec vous quand vous rendez le* **mishpāt** » (19:4-6).
 

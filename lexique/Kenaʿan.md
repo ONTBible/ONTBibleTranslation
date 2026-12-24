@@ -14,7 +14,7 @@
 
 Une oreille hébraïque entend autre chose : le verbe *kānaʿ* (*kānaʿ* / כָּנַע), ==plier, être soumis==. *Juges* 4:23 fait se suivre les deux mots : **ʾĔlohīm** « *fit plier Yāvīn, le roi de Kənaʿan* ». C'est un écho, pas l'origine du nom.
 
-Le nom est ancien. On le lit dans des lettres envoyées au roi d'Égypte plus de mille trois cents ans avant notre ère, sous la forme *Kinaḫḫi*.
+Le nom est ancien. On le lit dans des lettres envoyées au roi de Mitsřayim plus de mille trois cents ans avant notre ère, sous la forme *Kinaḫḫi*.
 
 ## Celui qui porte la parole
 

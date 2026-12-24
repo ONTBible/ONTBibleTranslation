@@ -6,7 +6,7 @@
 
 ## Le shém
 
-(*Sīnī* / הַסִּינִי) désigne un peuple du nord de [[Kenaʿan|Kənaʿan]]. La Bible ne le nomme que ==dans deux listes==, qui sont la même : Genèse 10:17 et 1 Chroniques 1:15. Elle n'en raconte rien.
+(*Sīnī* / הַסִּינִי) désigne un peuple du septentrion de [[Kenaʿan|Kənaʿan]]. La Bible ne le nomme que ==dans deux listes==, qui sont la même : Genèse 10:17 et 1 Chroniques 1:15. Elle n'en raconte rien.
 
 ## Où le chercher
 
@@ -27,7 +27,7 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥām]] son grand-père ; ses f
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : deux emplois.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סִינִי : un peuple du nord, à comparer à la ville assyrienne de *Siânu* et à la *Sinna* de Strabon.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סִינִי : un peuple du septentrion, à comparer à la ville assyrienne de *Siânu* et à la *Sinna* de Strabon.
 - [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-1), 1926, volume I : n° 611 pour les douze rois, n° 770 et 772 pour *Siannu* au bord de la mer.
 - [Strabon, *Géographie*, livre XVI, chapitre 2, 18](https://www.gutenberg.org/ebooks/44886), pour *Sinna*. Pour la ville de Jérôme, [*International Standard Bible Encyclopedia*, « Sinites »](https://www.internationalstandardbible.com/S/sinites.html).
 

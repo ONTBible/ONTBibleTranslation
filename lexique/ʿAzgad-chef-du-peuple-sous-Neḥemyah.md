@@ -11,7 +11,7 @@
 
 (*ʿAzgād* / עַזְגָּד). On croit y entendre deux mots hébreux, *ʿaz*, fort, et *gad*, la chance. Le sens de l'ensemble n'est pas sûr.
 
-## Mille hommes d'écart
+## Onze cents hommes d'écart
 
 ʿAzgād est le septième des chefs du peuple qui scellent l'engagement (*Néhémie* 10:16 (10:15)). Une famille [[ʿAzgad-ancêtre-d-une-famille-du-premier-retour|ʿAzgād]] était rentrée de Bāvèl au premier retour.
 

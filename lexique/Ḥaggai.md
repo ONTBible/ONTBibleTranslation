@@ -31,7 +31,7 @@ Le mot le permet, parce qu'il dit d'abord ==une mission==. Mais l'ONT distingue 
 
 ### La seconde maison
 
-Ceux qui ont vu la première maison ne voient rien dans la seconde (Aggée 2:3). Il leur répond : « *grand sera le* **kāvōd** *de cette maison-ci, la dernière, plus que de la première… et en ce* **māqōm** *je donnerai le* **shālōm** » (Aggée 2:9).
+Ceux qui ont vu la première maison ne voient rien dans la seconde (Aggée 2:3). Il leur répond : « *grande sera la* **kāvōd** *de cette maison-ci, la dernière, plus que de la première… et en ce* **māqōm** *je donnerai le* **shālōm** » (Aggée 2:9).
 
 Et il dit à [[Zerubbavel|Zəřubbāvèl]], petit-fils du roi déporté : « *je te prendrai, et je te poserai comme un sceau* » (Aggée 2:23). Le sceau, c'est l'image par laquelle [[Yirmeyahu|Yiřməyāhū]] avait rejeté le grand-père, le roi Konyāhū : « *même s'il était un sceau à ma main droite, je l'arracherais* » (Jérémie 22:24). Le texte ne cite pas l'oracle de [[Yirmeyahu|Yiřməyāhū]]. ==Le mot est le même.==
 

@@ -10,9 +10,9 @@
 
 ## Le shém
 
-(*Dammèsèq* / דַּמֶּשֶׂק), ==Damas==. Quand le mot tombe à un arrêt de la phrase, sa voyelle s'allonge et l'on dit *Dammèsèq*. D'où vient le nom ? On l'ignore : il est plus vieux que les textes qui le portent.
+(*Dammèsèq* / דַּמֶּשֶׂק), ==Damas==. Quand le mot tombe à un arrêt de la phrase, sa voyelle s'allonge et l'on dit *Dammāsèq*. D'où vient le nom ? On l'ignore : il est plus vieux que les textes qui le portent.
 
-La ville est bâtie dans une oasis, au bord du désert. Deux rivières la font vivre, et un général araméen en est si fier qu'il les préfère à toutes les eaux de Yisřāʾél (*2 Rois* 5:12). Un roi d'Égypte, Thoutmosis III, la nomme déjà au quinzième siècle avant notre ère.
+La ville est bâtie dans une oasis, au bord du désert. Deux rivières la font vivre, et un général araméen en est si fier qu'il les préfère à toutes les eaux de Yisřāʾél (*2 Rois* 5:12). Un roi de Mitsřayim, Thoutmosis III, la nomme déjà au quinzième siècle avant notre ère.
 
 ## Deux fois dans la Genèse
 

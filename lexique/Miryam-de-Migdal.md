@@ -15,7 +15,7 @@ Le grec l'appelle Μαρία ἡ Μαγδαληνή, *Maria hē Magdalēnē* —
 
 ## Celles qui suivent
 
-*Luc* 8:1-3 la nomme parmi les femmes qui suivent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec les Douze, de ville en village, et qui les soutiennent de leurs biens : Miřyām, « *de qui sept démons étaient sortis* » ; puis Yoḥanah, femme de l'intendant du roi *Hērōdēs*, et Shoshannah. Le texte ne dit rien de plus de sa vie.
+*Luc* 8:1-3 la nomme parmi les femmes qui suivent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec les Douze, de ville en village, et qui les soutiennent de leurs biens : Miřyām, « *de qui sept démons étaient sortis* » ; puis Yoḥanah, femme de l'intendant d'*Hērōdēs*, et Shoshannah. Le texte ne dit rien de plus de sa vie.
 
 ## Là, jusqu'au bout
 
@@ -33,7 +33,7 @@ Chez *Jean*, elle est ==la première à le voir==, et la première envoyée dire
 
 ## Ce que le texte ne dit pas
 
-==Il ne dit pas ce qu'une tradition plus tardive lui a prêté.== À Rome, vers l'an 591, une homélie du pape Grégoire l'a fondue avec la pécheresse anonyme de *Luc* 7:36-50 et avec [[Miryam-de-Beit-Anyah|Miřyām]], et l'Occident l'a lue ainsi pendant près de quatorze siècles. C'est de là que vient la prostituée repentie des tableaux. Les textes, eux, donnent à chacune son nom, son lieu et sa scène.
+==Le texte ne dit pas ce qu'une tradition plus tardive lui a prêté.== À Rome, vers l'an 591, une homélie du pape Grégoire l'a fondue avec la pécheresse anonyme de *Luc* 7:36-50 et avec [[Miryam-de-Beit-Anyah|Miřyām]], et l'Occident l'a lue ainsi pendant près de quatorze siècles. C'est de là que vient la prostituée repentie des tableaux. Les textes, eux, donnent à chacune son nom, son lieu et sa scène.
 
 ## Voir aussi
 

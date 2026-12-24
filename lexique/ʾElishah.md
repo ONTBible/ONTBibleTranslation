@@ -16,7 +16,7 @@ Ce n'est pas l'avis de tous. Flavius Josèphe pensait aux Éoliens, des Grecs. D
 
 ## La couleur du bateau
 
-*Yəḥèzqéʾl* chante la ville de Tsoř comme un navire magnifique, juste avant de la faire couler. Chaque peuple a fourni une pièce. La voile est en lin d'Égypte. Et le tissu tendu au-dessus du pont ? « *Le violet et la pourpre des îles d'ʾĔlīshāh te couvraient* » (*Ézéchiel* 27:7).
+*Yəḥèzqéʾl* chante la ville de Tsoř comme un navire magnifique, juste avant de la faire couler. Chaque peuple a fourni une pièce. La voile est en lin de Mitsřayim. Et le tissu tendu au-dessus du pont ? « *Le violet et la pourpre des îles d'ʾĔlīshāh te couvraient* » (*Ézéchiel* 27:7).
 
 Les deux mots sont *təkhélèth*, un bleu violet, et *ʾařgāmān*, un rouge pourpre. ==Yisřāʾél emploie les deux mêmes teintes pour la demeure qu'il bâtit au désert== (*Exode* 26:1). Elles habillaient donc un sanctuaire, et ici un bateau de marchands.
 

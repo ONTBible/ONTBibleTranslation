@@ -30,7 +30,7 @@ C'est cela, le *o* de *Yəhō-* et le *ou* de *-yahu* : ==ce n'est pas une voyel
 
 Tu es devant un buisson qui brûle sans se consumer, dans un désert où tu gardes les bêtes d'un autre. Une voix t'envoie devant un roi. Tu poses la question que poseront ceux vers qui l'on t'envoie : « *et ils me diront : quel est son nom ? Que leur dirai-je ?* » (Exode 3:13). On ne vient pas parler au nom de quelqu'un qu'on ne sait pas nommer.
 
-La réponse que tu reçois n'est pas une définition. C'est ==ʾÈhyèh ʾăshèř ʾÈhyèh==. On la traduit « Je suis celui qui suis », et l'on croit entendre l'Être qui se fonde lui-même. Le verbe *hāyāh* ne dit pas cela : il dit ce qui arrive, ce qui se tient là. Entends plutôt : ==Je serai là comme je serai là==. Deux versets plus haut, la même voix a déjà dit « *je serai avec toi* » (Exode 3:12), avec la même forme, *ʾèhyèh*. La réponse ressemble à une promesse d'accompagnement plus qu'à une définition.
+La réponse que tu reçois n'est pas une définition. C'est ==ʾÈhyèh ʾăshèř ʾÈhyèh==. On la traduit « Je suis celui qui suis », et l'on croit entendre l'Être qui se fonde lui-même. Le verbe *hāyāh* dit d'abord ce qui arrive, ce qui se tient là. L'hébreu laisse deux lectures ouvertes, « je suis qui je suis » et « je serai qui je serai ». Le récit penche vers une présence : ==je serai là comme je serai là==. Deux versets plus haut, la même voix a déjà dit « *je serai avec toi* » (Exode 3:12), avec la même forme, *ʾèhyèh*. La réponse ressemble à une promesse d'accompagnement plus qu'à une définition.
 
 Le verset suivant donne les quatre lettres, יהוה, et le récit les rattache à ce verbe. Ce que la forme voulait dire au juste reste discuté. Mais c'est un ==nom propre==, et c'est la différence qui compte : *ʾĔlohīm* peut se dire d'autres puissances, ==YHWH== ne désigne que lui.
 
@@ -69,7 +69,7 @@ Ce verbe est ==presque éteint en hébreu et bien vivant en araméen==, où la B
 
 Et voilà exactement où la mesure s'arrête. Le texte hébreu donne *yəhō-*, *-yāhū*, *-yāh*. ==Il ne donne pas la voyelle de la fin.==
 
-Le morceau de queue s'arrête à *-yahu* — il est déjà tronqué, et il ne dira jamais ce qui venait après. Ni « Yahvé » ni aucune autre reconstruction ne se lit dans le texte hébreu. Elles se tirent d'ailleurs, surtout d'auteurs grecs des premiers siècles. Les Juifs d'Éléphantine, en Égypte, au cinquième siècle avant notre ère, écrivaient le Nom avec trois lettres seulement, יהו : là non plus, la fin ne se voit pas.
+Le morceau de queue s'arrête à *-yahu* — il est déjà tronqué, et il ne dira jamais ce qui venait après. Ni « Yahvé » ni aucune autre reconstruction ne se lit dans le texte hébreu. Elles se tirent d'ailleurs, surtout d'auteurs grecs des premiers siècles. Les Juifs d'Éléphantine, en Mitsřayim, au cinquième siècle avant notre ère, écrivaient le Nom avec trois lettres seulement, יהו : là non plus, la fin ne se voit pas.
 
 L'ONT ne rend pas ==YHWH== par « le Seigneur ». Le procédé est ancien : c'est celui des lecteurs qui disaient **ʾĂdonāy**. Mais il a un coût que le lecteur ne peut pas voir : il ==efface la différence entre un nom propre et un titre==, et rend illisibles les pages qui jouent précisément sur cet écart, où le texte dit **ʾĔlohīm** à un verset et ==YHWH== au suivant parce que la relation vient de changer de registre.
 

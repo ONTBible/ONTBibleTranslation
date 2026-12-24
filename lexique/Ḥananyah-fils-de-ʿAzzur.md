@@ -28,7 +28,7 @@ Plus tard, le **Dāvāř** de **YHWH** vient : « *Tu as brisé des jougs de bo
 
 Puis [[Yirmeyahu|Yiřməyāhū]] dit en face : « *Écoute donc, Ḥănanyāh :* **YHWH** *ne t'a pas envoyé* » — *loʾ shəlāḥăkhā*, le verbe du **shālīaḥ**. « *Et toi, tu as fait se fier ce peuple au mensonge* » (28:15). ==C'est toute la définition== : un **nāvīʾ** que personne n'a envoyé.
 
-La sentence reprend le même verbe, et le retourne : « *Voici, je t'envoie, de dessus la face de* l'**ʾădāmāh** ; *cette année tu mourras, car tu as dit la révolte contre* **YHWH** » (28:16). *Məshalléḥăkhā* : ==celui que **YHWH** n'avait pas envoyé, **YHWH** l'envoie== — loin de la face de l'**ʾădāmāh**. Et la fin de la phrase reprend presque les mots que la Torah emploie pour le **nāvīʾ** qui détourne (*Deutéronome* 13:6 (13:5)).
+La sentence reprend le même verbe, et le retourne : « *Voici, je t'envoie, de dessus la face de* l'**ʾădāmāh** ; *cette année tu mourras, car tu as dit la révolte contre* **YHWH** » (28:16). *Məshalléḥăkhā* : ==celui que **YHWH** n'avait pas envoyé, **YHWH** l'envoie== — loin de la face de l'**ʾădāmāh**. Et la fin de la phrase reprend presque les mots que la *Tōřāh* emploie pour le **nāvīʾ** qui détourne (*Deutéronome* 13:6 (13:5)).
 
 ==Ḥănanyāh meurt cette année-là, au septième mois== (28:17). Deux mois après le joug brisé.
 
@@ -65,7 +65,7 @@ Quinze autres personnes le portent.
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 29 fois, et neuf fois pour cet homme, toutes en *Jérémie* 28.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֲנַנְיָה : « **YHWH** a fait grâce », et la liste de ceux qui portent le nom.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֲנַנְיָה : « **YHWH** a montré sa faveur », et la liste de ceux qui portent le nom.
 
 ## Source
 

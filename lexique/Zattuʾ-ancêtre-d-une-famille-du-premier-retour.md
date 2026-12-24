@@ -14,7 +14,7 @@
 
 ## Cent hommes d'écart
 
-Les fils de Zattūʾ rentrent de Bāvèl avec le premier convoi. *Esdras* en compte 945 (*Esdras* 2:8), *Néhémie* 845 (*Néhémie* 7:13). La différence est de cent tout juste. Une copie a dû écrire « neuf cents » là où l'autre écrit « huit cents ». Plus tard, six hommes de la famille sont relevés parce qu'ils ont épousé des étrangères. [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] est le premier (*Esdras* 10:27).
+Les fils de Zattūʾ rentrent de Bāvèl avec le premier convoi. *Esdras* en compte 945 (*Esdras* 2:8), *Néhémie* en compte 845 (*Néhémie* 7:13). La différence est de cent tout juste. Une copie a dû écrire « neuf cents » là où l'autre écrit « huit cents ». Plus tard, six hommes de la famille sont relevés parce qu'ils ont épousé des étrangères. [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] est le premier (*Esdras* 10:27).
 
 ## Un nom peut-être tombé
 

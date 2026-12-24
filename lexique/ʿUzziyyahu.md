@@ -27,7 +27,7 @@ Son nom va loin, ==car il fut merveilleusement aidé jusqu'à devenir fort== (26
 
 Un **kohén** entre derrière lui, avec quatre-vingts **kohănīm**. Il s'appelle *ʿĂzařyāhū* — ==l'autre nom du roi==. Le texte ne le souligne pas.
 
-Ils se dressent devant lui : « *Ce n'est pas à toi, ʿUzziyyāhū, de brûler l'encens — c'est aux **kohănīm**, les fils d'[[ʾAhăřon]], mis à part pour cela. Sors du lieu saint* » ; ce ne sera pas pour toi un **kāvōd** (26:18).
+Ils se dressent devant lui : « *Ce n'est pas à toi, ʿUzziyyāhū, de brûler l'encens — c'est aux **kohănīm**, les fils d'[[ʾAhăřon]], mis à part pour cela. Sors du lieu saint* » ; ce ne sera pas pour toi une **kāvōd** (26:18).
 
 Il se met en colère, l'encensoir à la main. Et pendant qu'il s'emporte contre eux, ==la *tsāřaʿath* éclate sur son front== — ce que les Bibles françaises appellent la lèpre —, devant les **kohănīm**, dans la maison de **YHWH**, à côté de l'autel des parfums (26:19). On le presse de sortir, et ==il se hâte lui-même==, parce que **YHWH** l'a frappé (26:20).
 
@@ -43,7 +43,7 @@ Le sol en a peut-être gardé la trace. À Ḥātsōř, à Lākhīsh, à Gèzè�
 
 ### Le même jour, selon Josèphe
 
-La Bible raconte l'encensoir d'un côté, le tremblement de terre de l'autre. L'historien Flavius Josèphe, au Ier siècle, ==les réunit en une seule scène== : le roi menace les prêtres, la terre tremble, le Temple se fend, et un rayon de soleil tombe sur son visage. C'est sa version ; ni les *Rois* ni les *Chroniques* ne la donnent.
+La Bible raconte l'encensoir d'un côté, le tremblement de terre de l'autre. L'historien Flavius Josèphe, au Ier siècle, ==les réunit en une seule scène== : le roi menace les **kohănīm**, la terre tremble, le Temple se fend, et un rayon de soleil tombe sur son visage. C'est sa version ; ni les *Rois* ni les *Chroniques* ne la donnent.
 
 ## Des traces dans la pierre
 

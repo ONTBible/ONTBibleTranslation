@@ -27,7 +27,7 @@ Et elle s'enfuit.
 
 ## Celle qui nomme YHWH
 
-Le **malʾākh** de **YHWH** la trouve près d'une source, sur la route de Shūř (16:7). C'est la première fois que la Torah montre un **malʾākh**. Il ne vient pas auprès d'ʾAvřām, qui a la promesse, ni auprès de [[Sarai|Sāřay]], qui a la maison. ==Il vient auprès d'elle, qui n'a rien==.
+Le **malʾākh** de **YHWH** la trouve près d'une source, sur la route de Shūř (16:7). C'est la première fois que la *Tōřāh* montre un **malʾākh**. Il ne vient pas auprès d'ʾAvřām, qui a la promesse, ni auprès de [[Sarai|Sāřay]], qui a la maison. ==Il vient auprès d'elle, qui n'a rien==.
 
 Il l'appelle par son nom et par son statut, **shifḥāh** de [[Sarai|Sāřay]], et lui demande d'où elle vient et où elle va. Elle répond qu'elle fuit.
 

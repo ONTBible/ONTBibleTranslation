@@ -13,7 +13,7 @@ Au désert, Miřyām et ʾAhăřon parlent contre leur frère [[Mosheh|Moshèh]]
 
 Il glisse à la place une phrase sur lui : « *or l'**ʾīsh** [[Mosheh|Moshèh]] était très **ʿānāw**, plus que tout l'**ʾādām** qui est sur la face de l'**ʾădāmāh*** » (*wə-hā-ʾīsh Moshèh ʿānāw məʾod* / וְהָאִישׁ מֹשֶׁה עָנָו מְאֹד, 12:3).
 
-==C'est la seule fois que la Torah emploie ce mot.== Et regarde pour qui : celui qui est entré chez Pařʿoh et lui a tenu tête. Ce n'est pas un timide. Attaqué par les siens, il se tait, et c'est **YHWH** qui répond pour lui.
+==C'est la seule fois que la *Tōřāh* emploie ce mot.== Et regarde pour qui : celui qui est entré chez Pařʿoh et lui a tenu tête. Ce n'est pas un timide. Attaqué par les siens, il se tait, et c'est **YHWH** qui répond pour lui.
 
 ## Un dos courbé
 

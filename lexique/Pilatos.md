@@ -24,7 +24,7 @@ Chez *Jean*, ils se parlent plus longuement. Yéshūaʿ dit qu'il est venu pour 
 
 ## Il cherche une issue
 
-Trois fois, chez *Luc*, il déclare qu'il ne trouve rien qui mérite la mort. Il envoie Yéshūaʿ à [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], qui gouverne la Gālīl, et Hērōdēs le lui renvoie.
+Trois fois, chez *Luc*, il déclare qu'il ne trouve rien qui mérite la mort. Il envoie Yéshūaʿ à [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], qui gouverne le Gālīl, et Hērōdēs le lui renvoie.
 
 Il y a une coutume : à la fête, le gouverneur relâche un prisonnier. Il propose Yéshūaʿ. La foule réclame [[Bar-ʾAbbaʾ|Bař-ʾAbbāʾ]]. Pendant qu'il siège, sa propre **ʾishshāh** lui fait dire de ne pas se mêler de l'affaire de ce **tsaddīq** : elle a souffert en rêve à cause de lui (*Matthieu* 27:19).
 

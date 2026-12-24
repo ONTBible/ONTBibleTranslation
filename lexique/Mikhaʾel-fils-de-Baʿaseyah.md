@@ -15,7 +15,7 @@
 
 Onze personnes portent ce nom dans la Bible. Celui-ci est de la tribu de Léwī. Son père est [[Baʿaseyah|Baʿăséyāh]], son fils [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1 Chroniques* 6:25 (6:40)).
 
-Trois générations après lui naît ʾĀsāf, que Dāwid charge de chanter devant l'arche. C'est à cause d'ʾĀsāf qu'on a gardé le nom de Mīkhāʾél : le livre voulait dire de qui descendait le chanteur.
+Trois générations après lui naît ʾĀsāf, que Dāwid charge de chanter devant le coffre de **YHWH**. C'est à cause d'ʾĀsāf qu'on a gardé le nom de Mīkhāʾél : le livre voulait dire de qui descendait le chanteur.
 
 ## Voir aussi
 

@@ -23,7 +23,7 @@ Il peut encore servir pour un choix qui demande du discernement : Yithřō dit �
 
 À la fin de la vie de Dāwid, le chroniqueur renvoie à ses sources, et il donne à chacun son titre : « *les paroles de Shəmūʾél le **řoʾèh**, les paroles de Nāthān le **nāvīʾ**, les paroles de Gād le **ḥozèh*** » (*1 Chroniques* 29:29).
 
-Les trois mots y sont, côte à côte, et le texte ne dit pas ce qui les sépare. Un même homme peut en porter deux : Gād est « *le **nāvīʾ**, le **ḥozèh** de Dāwid* » (*2 Samuel* 24:11). Et ʿĀmōs est appelé **ḥozèh** par le prêtre qui veut le chasser (*Amos* 7:12).
+Les trois mots y sont, côte à côte, et le texte ne dit pas ce qui les sépare. Un même homme peut en porter deux : Gād est « *le **nāvīʾ**, le **ḥozèh** de Dāwid* » (*2 Samuel* 24:11). Et ʿĀmōs est appelé **ḥozèh** par le **kohén** qui veut le chasser (*Amos* 7:12).
 
 ## Ce qui le sépare du řoʾèh
 

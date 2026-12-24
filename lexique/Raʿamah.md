@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Řaʿmāh* / רַעְמָה) est le nom d'un ==peuple d'Arabie==. Où vivait-il ? On hésite. Les uns pensent à une ville du golfe Persique que les Grecs appelaient *Rhegma*. Les autres pensent au sud-ouest de l'Arabie, où une inscription porte un nom presque pareil. Son voisinage avec [[Shevaʾ|Shəvāʾ]] ne suffit pas à trancher.
+(*Řaʿmāh* / רַעְמָה) est le nom d'un ==peuple d'Arabie==. Où vivait-il ? On hésite. Les uns pensent à une ville du golfe Persique que les Grecs appelaient *Rhegma*. Les autres pensent au midi-occident de l'Arabie, où une inscription porte un nom presque pareil. Son voisinage avec [[Shevaʾ|Shəvāʾ]] ne suffit pas à trancher.
 
 Le mot *řaʿmāh* existe aussi dans *Job* 39:19, pour le cou du cheval, la crinière peut-être. Rien ne relie les deux.
 

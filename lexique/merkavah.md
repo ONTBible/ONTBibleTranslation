@@ -18,7 +18,7 @@ Voilà ce que le mot nomme : ==un char==, attelé à des chevaux, celui du roi e
 
 Les **nəvīʾīm** lui en donnent aussi. « *Voici, **YHWH** vient dans le feu, et ses **mèřkāvāh** sont comme l'ouragan* » (*Ésaïe* 66:15). Zəkhařyāh voit quatre **mèřkāvāh** sortir d'entre deux montagnes, avec leurs chevaux de quatre couleurs (*Zacharie* 6:1-3).
 
-Et il y en a une dans la Maison de **YHWH**. Quand Dāwid remet à Shəlomoh les plans de la Maison, il y a l'or « *pour le modèle de la **mèřkāvāh**, les **kəřuvīm*** » qui étendent leurs ailes sur l'arche (*1 Chroniques* 28:18). ==Les **kəřuvīm** d'or sont un char== : ce qui porte **YHWH**.
+Et il y en a une dans la Maison de **YHWH**. Quand Dāwid remet à Shəlomoh les plans de la Maison, il y a l'or « *pour le modèle de la **mèřkāvāh**, les **kəřuvīm*** » qui étendent leurs ailes sur le coffre de la **bəřīth** (*1 Chroniques* 28:18). ==Les **kəřuvīm** d'or sont un char== : ce qui porte **YHWH**.
 
 ## Ce que Yəḥèzqéʾl a vu
 

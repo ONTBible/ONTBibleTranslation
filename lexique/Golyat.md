@@ -22,7 +22,7 @@ Celui qui vient n'est pas un soldat. C'est le plus jeune fils de [[Yishai|Yishay
 
 « *Tu viens à moi avec l'épée, la lance et le javelot. Moi, je viens à toi au **shém** de **YHWH** des armées* » (*1 Samuel* 17:45). Une pierre ; elle s'enfonce dans le front, et il ==tombe sur sa face, contre terre== (*1 Samuel* 17:49). [[Dāwid]] lui coupe la tête avec sa propre épée. « *Les Pəlishtīm virent que leur **gibbōř** était mort, et ils s'enfuirent* » (*1 Samuel* 17:51).
 
-Le récit l'a déjà dit d'un autre. À [[ʾAshdōd]], Dāgōn, le dieu des Pəlishtīm, est retrouvé « *tombé sur sa face, contre terre* », devant l'arche, la tête tranchée (*1 Samuel* 5:4). Presque les mêmes mots pour le dieu et pour le champion. Le texte ne souligne pas l'écho.
+Le récit l'a déjà dit d'un autre. À [[ʾAshdōd]], Dāgōn, le dieu des Pəlishtīm, est retrouvé « *tombé sur sa face, contre terre* », devant le coffre de **YHWH**, la tête tranchée (*1 Samuel* 5:4). Presque les mêmes mots pour le dieu et pour le champion. Le texte ne souligne pas l'écho.
 
 L'épée de Golyāth reste gardée au sanctuaire de Nov, enveloppée dans un manteau derrière l'*ʾéfōd*. Quand Dāwid fuit Shāʾūl, le **kohén** la lui propose, et Dāwid répond : « *Il n'y en a pas de pareille, donne-la-moi* » (*1 Samuel* 21:10 (21:9)). Et Dāwid, avec cette épée, part chez le **mèlèkh** de Gath — ==la ville même de Golyāth==.
 

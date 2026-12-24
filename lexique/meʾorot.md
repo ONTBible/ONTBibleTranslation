@@ -33,7 +33,7 @@ Chez les voisins, le soleil et la lune étaient des dieux. En Babylonie, Shamash
 
 Yisřāʾél connaissait la tentation. La loi prévient : « *de peur que tu lèves les yeux vers les* **shāmayim**, *que tu voies le soleil, la lune et les étoiles, […] et que tu te prosternes devant eux* » (Deutéronome 4:19). Et sous les derniers rois de Yəhūdāh, on brûlait bel et bien des parfums pour eux (2 Rois 23:5).
 
-Beaucoup de lecteurs pensent donc que le silence de Genèse 1 est voulu : pas de noms qui soient aussi des noms de dieux, seulement une tâche. Le texte, lui, ne l'explique pas. Et il ne faut pas forcer cette lecture : « lampe » n'est pas une moquerie. En Égypte, on appelait le dieu-soleil « la lampe vivante », et un chant de Dāwid dit à **YHWH** : « *c'est toi ma lampe* » (2 Samuel 22:29).
+Beaucoup de lecteurs pensent donc que le silence de Genèse 1 est voulu : pas de noms qui soient aussi des noms de dieux, seulement une tâche. Le texte, lui, ne l'explique pas. Et il ne faut pas forcer cette lecture : « lampe » n'est pas une moquerie. En Mitsřayim, on appelait le dieu-soleil « la lampe vivante », et un chant de Dāwid dit à **YHWH** : « *c'est toi ma lampe* » (2 Samuel 22:29).
 
 ## La lumière était là avant
 
@@ -50,7 +50,7 @@ Le mot passe aussi sur les visages. « *La lumière des yeux réjouit le* **lé
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 19 fois : cinq dans Genèse 1, dix pour la lumière de la tente (Exode, Lévitique, Nombres), et une fois en Ézéchiel 32:8, Psaumes 74:16 et 90:8, Proverbes 15:30.
-- [Raymond de Hoop et Cornelis Houtman, « *māʾōr* – light (source) »](https://sahd-online.com/words/ma2or/), *Semantics of Ancient Hebrew Database* : le mot dit la lumière plutôt qu'un objet ; les noms tus parce qu'ils sont des noms de dieux ; l'objection tirée de l'Égypte, et « la lampe vivante ».
+- [Raymond de Hoop et Cornelis Houtman, « *māʾōr* – light (source) »](https://sahd-online.com/words/ma2or/), *Semantics of Ancient Hebrew Database* : le mot dit la lumière plutôt qu'un objet ; les noms tus parce qu'ils sont des noms de dieux ; l'objection tirée de Mitsřayim, et « la lampe vivante ».
 - [« Shamash »](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Shamash) et [« Sin (moon-god) »](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sin_%28moon-god%29), *Encyclopædia Britannica*, 1911 : leurs villes et leurs temples.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מָאוֹר : « lumière, ce qui porte la lumière, lampe », de la racine אור.
 - [*Midrash Tanḥuma*, *Pəqūdé* 2](https://www.sefaria.org/Midrash_Tanchuma,_Pekudei.2), pour les *məʾořoth* du quatrième jour mis en face du chandelier d'or.

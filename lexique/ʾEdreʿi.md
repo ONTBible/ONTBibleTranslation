@@ -26,7 +26,7 @@ Le texte dit pourquoi ce roi pesait : « *seul* [[ʿŌg]]*, roi du* [[Bāshān]
 
 ## Une tablette d'Ougarit
 
-À Ougarit, sur la côte, au septentrion du pays, une tablette nomme un dieu, Rapiʾu, dont le nom vient de la même racine que les **řəfāʾīm**. Elle l'associe à deux noms, *ʿṯtrt* et *hdrʿy*. Beaucoup y lisent ʿAshtāřōth et ʾÈdřèʿī ; d'autres en doutent. Si la lecture tient, les voisins attachaient déjà ces deux villes aux **řəfāʾīm**, comme la Torah y attache [[ʿŌg]]. L'ONT le signale, et n'en tire rien de plus.
+À Ougarit, sur la côte, au septentrion du pays, une tablette nomme un dieu, Rapiʾu, dont le nom vient de la même racine que les **řəfāʾīm**. Elle l'associe à deux noms, *ʿṯtrt* et *hdrʿy*. Beaucoup y lisent ʿAshtāřōth et ʾÈdřèʿī ; d'autres en doutent. Si la lecture tient, les voisins attachaient déjà ces deux villes aux **řəfāʾīm**, comme la *Tōřāh* y attache [[ʿŌg]]. L'ONT le signale, et n'en tire rien de plus.
 
 ## Voir aussi
 

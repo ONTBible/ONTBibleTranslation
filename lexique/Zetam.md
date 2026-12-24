@@ -17,7 +17,7 @@ Zéthām travaille avec son frère [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾ
 
 ## Voir aussi
 
-Sa maison : [[Livni-fils-de-Gereshon|Livnī]] son père.
+Sa maison : Laʿdān son père. Laʿdān est peut-être un autre nom de [[Livni-fils-de-Gereshon|Livnī]].
 
 Ses frères : [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] et [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]].
 

@@ -34,7 +34,7 @@ La réponse vient au verset suivant : « *celui qui sortira de tes entrailles, 
 
 ## Qui bâtit une maison à qui ?
 
-Bien plus tard, un roi regarde autour de lui. Il habite une maison de cèdre, et l'arche est sous une tente. Dāwid veut bâtir une maison à **YHWH**. La réponse arrive la nuit même.
+Bien plus tard, un roi regarde autour de lui. Il habite une maison de cèdre, et le coffre de **ʾĔlohīm** est sous une tente. Dāwid veut bâtir une maison à **YHWH**. La réponse arrive la nuit même.
 
 > « *Est-ce toi qui me bâtirais une maison pour que j'y habite ?* »
 

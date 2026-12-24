@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*Ḥizqiyyāh* / חִזְקִיָּה). Le nom veut dire « YHWH a fortifié ». *Yāh* est une forme courte de **YHWH**.
+(*Ḥizqiyyāh* / חִזְקִיָּה). Le nom veut dire « Yāh a fortifié ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le roi, ou un autre ?
 

@@ -9,7 +9,7 @@
 
 ## Le shém
 
-(*Tsīdon* / צִידֹן), c'est ==Sidon==, le vieux port de la côte, au nord de Tsoř, dans le Liban d'aujourd'hui.
+(*Tsīdon* / צִידֹן), c'est ==Sidon==, le vieux port de la côte, au septentrion de Tsoř, dans le Liban d'aujourd'hui.
 
 Son nom fait penser à *tsūd*, chasser, prendre du gibier ou du poisson. Un auteur latin, Justin, raconte que les Phéniciens l'avaient nommée ainsi à cause de ses poissons. D'autres pensent au nom d'un dieu. ==Rien n'est sûr.==
 

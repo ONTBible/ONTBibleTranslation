@@ -29,7 +29,7 @@ Faut-il lire « celui qui possède », ou « celui qui a fait » ? Les savan
 - Mais dans quelques vers de poésie, avec Dieu pour sujet, il semble dire ==créer==. « *C'est toi qui as* qānāh *mes reins, tu m'as tissé dans le ventre de ma mère* » (*Psaumes* 139:13). Et *Deutéronome* 32:6 : « *N'est-ce pas lui, ton père, ton* qonéh ? *C'est lui qui t'a fait.* »
 - À Ougarit, vieille ville de la côte syrienne, le verbe voisin *qny* veut dire créer, produire.
 
-Le titre lui-même était connu des voisins. À Karatepe, dans le sud de la Turquie, un chef a fait graver en phénicien une malédiction contre qui arracherait sa porte. Elle invoque *ʾl qn ʾrṣ*, « ==El, qui a fait la terre== ». Ce sont presque les mots de [[Malki-tsedeq|Malkī-Tsèdèq]].
+Le titre lui-même était connu des voisins. À Karatepe, dans le midi de la Turquie, un chef a fait graver en phénicien une malédiction contre qui arracherait sa porte. Elle invoque *ʾl qn ʾrṣ*, « ==El, qui a fait la terre== ». Ce sont presque les mots de [[Malki-tsedeq|Malkī-Tsèdèq]].
 
 L'ONT garde les deux sens. ==Celui qui a fait une chose, et à qui elle est.==
 

@@ -37,12 +37,12 @@ Une forme du verbe mérite qu'on s'y arrête : *hōtséʾthīkhā* (הוֹצֵא
 
 ## Sortir libre
 
-La Torah donne au plus petit sa part de cette sortie. L'esclave hébreu sert six ans, « *et la septième année, il sortira libre, sans rien payer* » (Exode 21:2). C'est le verbe du départ de [[Mitsrayim|Mitsřayim]] : « *toutes les troupes de **YHWH** sortirent* » (Exode 12:41).
+La *Tōřāh* donne au plus petit sa part de cette sortie. L'esclave hébreu sert six ans, « *et la septième année, il sortira libre, sans rien payer* » (Exode 21:2). C'est le verbe du départ de [[Mitsrayim|Mitsřayim]] : « *toutes les troupes de **YHWH** sortirent* » (Exode 12:41).
 
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y paraît 1 068 fois. Les neuf emplois de Genèse 19 et les trois *hōtséʾthīkhā* y ont été cherchés un par un, avec leurs voyelles.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָצָא. Ils relèvent le lever du soleil, l'eau et les plantes qui sortent, le départ libre de l'esclave, et la sortie d'Égypte. L'akkadien et l'éthiopien ont le même verbe.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָצָא. Ils relèvent le lever du soleil, l'eau et les plantes qui sortent, le départ libre de l'esclave, et la sortie de Mitsřayim. L'akkadien et l'éthiopien ont le même verbe.
 
 ## Formes
 

@@ -24,7 +24,7 @@ Le récit ne reparle plus de ce nom pendant près de trois cents ans. Puis l'enf
 
 ## Le livre retrouvé
 
-Il est roi à huit ans (*2 Rois* 22:1). À vingt-six, on répare la maison de **YHWH**, et le **kohén gādōl** Ḥilqiyyāhū dit au scribe Shāfān : ==j'ai trouvé le livre de la Torah dans la maison de **YHWH**== (22:8).
+Il est roi à huit ans (*2 Rois* 22:1). À vingt-six, on répare la maison de **YHWH**, et le **kohén gādōl** Ḥilqiyyāhū dit au scribe Shāfān : ==j'ai trouvé le livre de la *tōřāh* dans la maison de **YHWH**== (22:8).
 
 Shāfān le lit devant le roi. ==Et le roi déchire ses vêtements== (22:11).
 
@@ -36,7 +36,7 @@ Il réunit tout le peuple, lit le livre de la **bəřīth**, et se tient debout 
 
 Il vide la maison de **YHWH** de ce qu'on y avait fait pour [[Baʿal]] et pour [[ʾĂshéřāh]]. Il souille le [[Tofet|Tofèth]], dans la vallée de [[Hinnom|Bèn-Hinnom]], ==pour que personne n'y fasse plus passer son fils ou sa fille par le feu pour [[Molèkh]]== (23:10). Et il célèbre un Pèsaḥ comme on n'en avait pas fait depuis les jours des **shofətīm** (23:22) ; les chantres s'y tiennent à leur poste, selon l'ordre de [[Dāwid]], d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], de Hémān et de [[Yedutun|Yədūthūn]] (*2 Chroniques* 35:15).
 
-Le texte dit alors de lui une phrase qu'il ne dit d'aucun autre : ==il revint vers **YHWH** de tout son **lévāv**, de tout sa **nèfèsh** et de toute sa force== (*2 Rois* 23:25). Ce sont les trois mots de *Deutéronome* 6:5. Le verbe est *shāv*, celui de **təshūvāh**. Le même livre avait dit de [[Ḥizqiyyāhū]] qu'aucun roi ne lui fut semblable — pour sa confiance. Il le dit de Yoʾshiyyāhū pour son retour.
+Le texte dit alors de lui une phrase qu'il ne dit d'aucun autre : ==il revint vers **YHWH** de tout son **lévāv**, de toute sa **nèfèsh** et de toute sa force== (*2 Rois* 23:25). Ce sont les trois mots de *Deutéronome* 6:5. Le verbe est *shāv*, celui de **təshūvāh**. Le même livre avait dit de [[Ḥizqiyyāhū]] qu'aucun roi ne lui fut semblable — pour sa confiance. Il le dit de Yoʾshiyyāhū pour son retour.
 
 ## La mort
 
@@ -64,7 +64,7 @@ Ses lieux : [[Bet-ʾEl|Béth-ʾÉl]], [[Tofet|Tofèth]], [[Megiddo|Məgiddō]].
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. L'homme y paraît cinquante-deux fois : dix-huit dans *Jérémie*, dix-sept dans *2 Chroniques*, treize dans *2 Rois*. Un autre Yoʾshiyyāh, revenu d'exil, est nommé en *Zacharie* 6:10. *Matthieu* 1:10-11 garde le roi dans la lignée de [[Dāwid]].
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יֹאשִׁיָּהוּ. « **YHWH** *soutient* ».
-- [La chronique babylonienne de la chute de Ninive](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/), traduite sur le site *Livius*. En 609 avant notre ère, une grande armée venue d'Égypte passe l'Euphrate pour secourir le roi d'Assyrie. C'est la marche de Nəkhō vers le Pəřāth ; la tablette ne parle pas de Yəhūdāh.
+- [La chronique babylonienne de la chute de Ninive](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/), traduite sur le site *Livius*. En 609 avant notre ère, une grande armée venue de Mitsřayim passe l'Euphrate pour secourir le roi d'Assyrie. C'est la marche de Nəkhō vers le Pəřāth ; la tablette ne parle pas de Yəhūdāh.
 
 ## Source
 

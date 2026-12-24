@@ -27,7 +27,7 @@ En fuyant, ʾÈvyāthāř a emporté un éphod, un objet du sanctuaire. Dāwid l
 
 ## Les oreilles du mèlèkh
 
-Dāwid devenu **mèlèkh**, roi, ʾÈvyāthāř est **kohén** à Yəřūshālayim avec Tsādōq. Quand ʾAvshālōm se révolte contre son père, tous deux sortent de la ville avec l'arche, le coffre de la **bəřīth**, l'engagement de **ʾĔlohīm**. Dāwid les renvoie : ils lui seront plus utiles sur place.
+Dāwid devenu **mèlèkh**, roi, ʾÈvyāthāř est **kohén** à Yəřūshālayim avec Tsādōq. Quand ʾAvshālōm se révolte contre son père, tous deux sortent de la ville avec le coffre de la **bəřīth**, l'engagement de **ʾĔlohīm**. Dāwid les renvoie : ils lui seront plus utiles sur place.
 
 Ils écoutent ce qui se dit au palais. Leurs fils, ʾĂḥīmaʿats et [[Yonatan|Hōnāthān]], portent les nouvelles (*2 Samuel* 15:35-36). Grâce à eux, Dāwid passe le Yařdén avant l'attaque.
 
@@ -35,7 +35,7 @@ Ils écoutent ce qui se dit au palais. Leurs fils, ʾĂḥīmaʿats et [[Yonatan
 
 Dāwid est vieux. Son fils ʾĂdoniyyāh veut régner et prépare un grand repas. ʾÈvyāthāř le soutient, avec Yōʾāv, le chef de l'armée. Tsādōq reste de l'autre côté (*1 Rois* 1:7-8). C'est Shəlomoh qui devient **mèlèkh**.
 
-Shəlomoh dit à ʾÈvyāthāř qu'il mérite la mort. Il le laisse pourtant en vie, parce qu'il a porté l'arche devant Dāwid et partagé toutes ses peines. Il l'envoie sur ses champs, à ʿĂnāthōth, et donne sa place à Tsādōq. Le récit y voit s'accomplir une parole de **YHWH** contre la maison de ʿÉlī (*1 Rois* 2:26-27).
+Shəlomoh dit à ʾÈvyāthāř qu'il mérite la mort. Il le laisse pourtant en vie, parce qu'il a porté le coffre devant Dāwid et partagé toutes ses peines. Il l'envoie sur ses champs, à ʿĂnāthōth, et donne sa place à Tsādōq. Le récit y voit s'accomplir une parole de **YHWH** contre la maison de ʿÉlī (*1 Rois* 2:26-27).
 
 ## Des listes difficiles à accorder
 

@@ -20,7 +20,7 @@ Ce verset est *Psaumes* 72:10. Il parle d'un roi juste, qui sauve le pauvre : «
 
 *Ésaïe* les nomme deux fois. En 43:3, **YHWH** dit à Yisřāʾél : « *j'ai donné Mitsřayim pour ta rançon, Kūsh et Səvāʾ à ta place* ». En 45:14, on les voit enfin : « *les Səvāʾīm, hommes de haute taille* ».
 
-==Chez *Ésaïe*, les deux fois, l'Égypte et [[Koush|Kūsh]] sont nommés avec lui.== C'est une bonne raison de chercher ce peuple en Afrique.
+==Chez *Ésaïe*, les deux fois, Mitsřayim et [[Koush|Kūsh]] sont nommés avec lui.== C'est une bonne raison de chercher ce peuple en Afrique.
 
 ## Voir aussi
 

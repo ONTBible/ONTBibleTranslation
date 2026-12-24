@@ -21,11 +21,11 @@ Le texte nomme Ḥūř dans deux sortes de textes. ==Un récit==, où il monte s
 
 ### Celui qui tient les mains
 
-Au désert, [[ʿĂmāléq]] attaque. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] descend combattre dans la plaine. Moshèh, ʾAhăřon et Ḥūř montent au sommet de la colline (*Exode* 17:10). Tant que Moshèh tient les mains levées, Yisřāʾél l'emporte ; quand il les baisse, ʿĂmāléq l'emporte. Et ses mains deviennent ==lourdes== — *kəvédīm*, de la racine du **kāvōd**.
+Au désert, [[ʿĂmāléq]] attaque. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] descend combattre dans la plaine. Moshèh, ʾAhăřon et Ḥūř montent au sommet de la colline (*Exode* 17:10). Tant que Moshèh tient les mains levées, Yisřāʾél l'emporte ; quand il les baisse, ʿĂmāléq l'emporte. Et ses mains deviennent ==lourdes== — *kəvédīm*, de la racine de la **kāvōd**.
 
 On prend une pierre, on la met sous lui, il s'assoit. « *Et ʾAhăřon et Ḥūř soutenaient ses mains, l'un d'un côté, l'autre de l'autre ; et ses mains furent* **ʾĕmūnāh** *jusqu'au coucher du soleil* » (*wa-yəhī yādāw ʾĕmūnāh ʿad boʾ ha-shāmèsh* / וַיְהִי יָדָיו אֱמוּנָה עַד בֹּא הַשָּׁמֶשׁ), *Exode* 17:12.
 
-==C'est le premier emploi du nom **ʾĕmūnāh** dans la Torah.== Il ne dit pas une croyance : il dit des mains ==qui tiennent==, sur lesquelles on peut compter jusqu'au soir. Et elles tiennent parce que ==deux autres les portent==.
+==C'est le premier emploi du nom **ʾĕmūnāh** dans la *Tōřāh*.== Il ne dit pas une croyance : il dit des mains ==qui tiennent==, sur lesquelles on peut compter jusqu'au soir. Et elles tiennent parce que ==deux autres les portent==.
 
 ### Celui qu'on laisse en charge
 
@@ -37,7 +37,7 @@ Quand Moshèh monte sur la montagne avec Yəhōshuaʿ, il dit aux anciens : « 
 
 Quand **YHWH** désigne le bâtisseur du *Mishkān*, il l'appelle par son **shém**, et remonte jusqu'à son grand-père : « *vois, j'ai appelé par le* **shém** *Bətsalʾél, fils d'ʾŪřī, fils de Ḥūř, de la tribu de Yəhūdāh* » (*Exode* 31:2). La formule revient deux fois encore (35:30 ; 38:22), et *2 Chroniques* 1:5 la reprend pour l'autel de bronze. Son fils est [[ʾUri-fils-de-Ḥur|ʾŪřī]].
 
-Les *Chroniques* lui donnent une ascendance. *1 Chroniques* 2:19-20 le fait naître d'un Kālév, fils de Ḥètsřōn, et d'ʾÈfřāth — on ne sait pas si ce [[Kālév]] est aussi le fils de Yəfunnèh, l'un des douze envoyés. *1 Chroniques* 4:1 le compte parmi les fils de Yəhūdāh. Et ses fils, à lui, ==premier-né d'ʾÈfřāthāh==, sont les pères de Qiřyath Yəʿāřīm et de [[Beit-Leḥem|Béth Lèḥèm]] (*1 Chroniques* 2:50-51 ; 4:4).
+Les *Chroniques* lui donnent une ascendance. *1 Chroniques* 2:19-20 le fait naître d'un Kālév, fils de Ḥètsřōn, et d'ʾÈfřāth — on ne sait pas si ce [[Kālév]] est aussi le fils de Yəfunnèh, l'un des douze envoyés. *1 Chroniques* 4:1 le compte parmi les fils de Yəhūdāh. Et les fils de ce Ḥūř, ==premier-né d'ʾÈfřāthāh==, sont les pères de Qiřyath Yəʿāřīm et de [[Beit-Leḥem|Béth Lèḥèm]] (*1 Chroniques* 2:50-51 ; 4:4).
 
 ### La question qui reste ouverte
 

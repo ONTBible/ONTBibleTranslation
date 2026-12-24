@@ -30,7 +30,7 @@ Puis les travaux s'arrêtent, des années (4:24).
 
 ## Le jour des petites choses
 
-[[Ḥaggai|Ḥaggay]] vient poser la question que tout le monde évite : « *qui parmi vous a vu cette maison dans son premier* **kāvōd** *? Et comment la voyez-vous maintenant ? N'est-elle pas comme rien à vos yeux ?* » (*Aggée* 2:3). Et aussitôt : « *sois fort, Zəřubbāvèl… et travaillez, car je suis avec vous* » (2:4).
+[[Ḥaggai|Ḥaggay]] vient poser la question que tout le monde évite : « *qui parmi vous a vu cette maison dans sa première* **kāvōd** *? Et comment la voyez-vous maintenant ? N'est-elle pas comme rien à vos yeux ?* » (*Aggée* 2:3). Et aussitôt : « *sois fort, Zəřubbāvèl… et travaillez, car je suis avec vous* » (2:4).
 
 [[Zekharyah-le-naviʾ|Zəkhařyāh]] reçoit pour lui une parole : « *ni par la puissance, ni par la force, mais par ma* **Řūaḥ** » (*Zacharie* 4:6). Les mains de Zəřubbāvèl ont fondé cette maison, ==et ses mains l'achèveront== (4:9).
 

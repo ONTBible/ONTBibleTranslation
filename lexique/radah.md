@@ -19,7 +19,7 @@ C'est un mot fort. Il ne faut pas l'adoucir. Shəlomoh *řādāh* sur tous les r
 
 Le mot dit donc ==une autorité réelle, qui se fait obéir==. Il ne dit pas encore si elle est bonne.
 
-## Ce que la Torah lui interdit
+## Ce que la *Tōřāh* lui interdit
 
 C'est la phrase autour du verbe qui le juge. Un frère tombé dans la misère se vend à toi. Il travaillera sous tes ordres. Mais : « *tu ne le ==řādāh== pas avec brutalité, tu craindras ton* **ʾĔlohīm** » (*Lévitique* 25:43). La même défense revient trois fois dans le chapitre.
 
@@ -41,7 +41,7 @@ Deux versets plus loin vient *kāvash* : « *remplissez l'**ʾèřèts** et kā
 
 Mais juste après, l'homme ne reçoit pour nourriture que des plantes et des fruits (*Genèse* 1:29). ==Il gouverne des bêtes qu'on ne lui donne pas à manger.==
 
-Et au chapitre suivant, la charge change de mots. Il est placé dans le Jardin pour le *ʿāvad* et le *shāmař*, le servir et le garder (*Genèse* 2:15). Ce sont les deux verbes que la Torah réunit pour les lévites, qui gardent la tente et y servent (*Nombres* 3:7). ==Le palais et le sanctuaire disent le même office.==
+Et au chapitre suivant, la charge change de mots. Il est placé dans le Jardin pour le *ʿāvad* et le *shāmař*, le servir et le garder (*Genèse* 2:15). Ce sont les deux verbes que la *Tōřāh* réunit pour les lévites, qui gardent la tente et y servent (*Nombres* 3:7). ==Le palais et le sanctuaire disent le même office.==
 
 ## D'où nous le savons
 

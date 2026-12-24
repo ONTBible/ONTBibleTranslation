@@ -16,7 +16,7 @@
 
 ʿĂsāyāh est le dernier d'une liste de sept hommes de la famille de Məřāřī, dans la tribu de Léwī (*1 Chroniques* 6:15 (6:30)). Son père est [[Ḥaggiyyah|Ḥaggiyyāh]].
 
-Quand Dāwid fait monter l'arche à Yəřūshālayim, le chef de la famille de Məřāřī s'appelle justement [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Deux cent vingt parents l'accompagnent (*1 Chroniques* 15:6). La liste s'arrête peut-être à lui parce que c'est le même homme. Le texte ne le dit pas.
+Quand Dāwid fait monter le coffre de **YHWH** à Yəřūshālayim, le chef de la famille de Məřāřī s'appelle justement [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Deux cent vingt parents l'accompagnent (*1 Chroniques* 15:6). La liste s'arrête peut-être à lui parce que c'est le même homme. Le texte ne le dit pas.
 
 ## Voir aussi
 

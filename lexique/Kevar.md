@@ -18,11 +18,11 @@ C'est ==là que les **shāmayim** s'ouvrent==.
 
 « *J'étais au milieu des exilés, au bord du fleuve Kəvāř ; les* **shāmayim** *s'ouvrirent, et je vis des visions de* **ʾĔlohīm** » (*Ézéchiel* 1:1). Le **dāvāř** de **YHWH** vient à [[Yeḥezqeʾl|Yəḥèzqéʾl]], fils de Būzī, le **kohén** — la phrase peut donner le titre au père comme au fils —, et ==la main de **YHWH** fut sur lui, là== (*Ézéchiel* 1:3).
 
-Il faut mesurer où l'on est. Un homme d'une famille de **kohănīm**, sans maison où servir, loin de [[Yerushalayim|Yəřūshālayim]], dans un pays plat, au bord d'un canal, parmi des déportés. ==Et c'est là, hors de la terre, que le **kāvōd** se montre== — les vivants aux quatre faces, les roues, le trône au-dessus de la voûte.
+Il faut mesurer où l'on est. Un homme d'une famille de **kohănīm**, sans maison où servir, loin de [[Yerushalayim|Yəřūshālayim]], dans un pays plat, au bord d'un canal, parmi des déportés. ==Et c'est là, hors de la terre, que la **kāvōd** se montre== — les vivants aux quatre faces, les roues, le trône au-dessus de la voûte.
 
 ### Le lieu qui devient une mesure
 
-Après cette vision, Kəvāř ne quitte plus le livre. Il devient ==le point de comparaison== de tout ce que Yəḥèzqéʾl verra ensuite. Dans la plaine, il voit le **kāvōd** « *comme le* **kāvōd** *que j'avais vu au fleuve Kəvāř* » (*Ézéchiel* 3:23). Transporté en vision dans la maison de Yəřūshālayim, il y reconnaît les **kəřuvīm** : « *c'est le vivant que j'avais vu au fleuve Kəvāř* » (*Ézéchiel* 10:15, 20, 22). Et quand le **kāvōd** revient à la maison rebâtie, ==la vision est encore « *comme celle que j'avais vue au fleuve Kəvāř* »== (*Ézéchiel* 43:3).
+Après cette vision, Kəvāř ne quitte plus le livre. Il devient ==le point de comparaison== de tout ce que Yəḥèzqéʾl verra ensuite. Dans la plaine, il voit la **kāvōd** « *comme la* **kāvōd** *que j'avais vu au fleuve Kəvāř* » (*Ézéchiel* 3:23). Transporté en vision dans la maison de Yəřūshālayim, il y reconnaît les **kəřuvīm** : « *c'est le vivant que j'avais vu au fleuve Kəvāř* » (*Ézéchiel* 10:15, 20, 22). Et quand la **kāvōd** revient à la maison rebâtie, ==la vision est encore « *comme celle que j'avais vue au fleuve Kəvāř* »== (*Ézéchiel* 43:3).
 
 Le lieu de l'exil est devenu l'étalon : ==on mesure la maison à ce qu'on a vu au bord d'un canal==.
 

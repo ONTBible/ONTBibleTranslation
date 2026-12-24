@@ -23,7 +23,7 @@ Mais le texte a glissé une petite phrase : c'était ==« *avant que **YHWH** n
 
 ## L'eau que l'on traverse
 
-Pour entrer dans le pays quand on vient de l'orient, il faut le passer. Yəhōshuaʿ arrive au temps des moissons, et c'est le pire moment : le fleuve déborde sur toutes ses rives. Les **kohănīm** y posent les pieds avec l'arche, ==l'eau s'arrête==, et le peuple passe à sec (*Josué* 3:15-17).
+Pour entrer dans le pays quand on vient de l'orient, il faut le passer. Yəhōshuaʿ arrive au temps des moissons, et c'est le pire moment : le fleuve déborde sur toutes ses rives. Les **kohănīm** y posent les pieds avec le coffre de la **bəřīth**, ==l'eau s'arrête==, et le peuple passe à sec (*Josué* 3:15-17).
 
 Le texte dit lui-même à quoi cela ressemble : **YHWH** a fait ici ==ce qu'il avait fait à la mer de Sūf== (*Josué* 4:23).
 

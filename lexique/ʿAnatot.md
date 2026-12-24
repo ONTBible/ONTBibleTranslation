@@ -21,7 +21,7 @@ Dans le territoire de [[Binyāmīn]], à trois milles romains, un peu plus de qu
 
 ==C'est le village où l'on renvoie un **kohén** qu'on écarte, et d'où vient un **nāvīʾ** qu'on ne veut pas entendre.==
 
-Quand [[Shelomoh|Shəlomoh]] monte sur le trône, il écarte le **kohén** ʾÈvyāthāř, qui avait soutenu [[ʾĂdoniyyāh]] : ==va à ʿĂnāthōth, à tes champs==. Tu mériterais la mort, mais je ne te tuerai pas aujourd'hui, ==parce que tu as porté l'arche d'**ʾĂdonāy YHWH** devant [[Dāwid]] mon père, et que tu as souffert de tout ce qu'il a souffert== (*1 Rois* 2:26).
+Quand [[Shelomoh|Shəlomoh]] monte sur le trône, il écarte le **kohén** ʾÈvyāthāř, qui avait soutenu [[ʾĂdoniyyāh]] : ==va à ʿĂnāthōth, à tes champs==. Tu mériterais la mort, mais je ne te tuerai pas aujourd'hui, ==parce que tu as porté le coffre d'**ʾĂdonāy YHWH** devant [[Dāwid]] mon père, et que tu as souffert de tout ce qu'il a souffert== (*1 Rois* 2:26).
 
 Trois siècles plus tard, un fils de **kohén** de ce village se lève : ==paroles de [[Yirmeyahu|Yiřməyāhū]], fils de Ḥilqiyyāhū, des **kohănīm** qui étaient à ʿĂnāthōth, au pays de Binyāmin== (*Jérémie* 1:1). Le texte ne dit pas s'il descend d'ʾÈvyāthāř. Il dit qu'il est de la même ville. Et ce sont les siens qui veulent le faire taire : les hommes d'ʿĂnāthōth cherchent sa **nèfèsh**, et ils disent : ==ne prophétise pas au nom de **YHWH**, et tu ne mourras pas de notre main== (*Jérémie* 11:21).
 

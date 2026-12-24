@@ -20,11 +20,11 @@ Moshèh appelle deux de leurs parents, ʾĔlītsāfān et son frère [[Mishaʾel
 
 ## Les objets les plus précieux
 
-ʾĔlītsāfān devient le chef des familles de [[Qehat|Qəhāth]] (*Nombres* 3:30). Elles campent au midi de la tente de **YHWH**. Elles veillent sur l'Arche, la table, le chandelier et les autels, et les portent sur l'épaule pendant la marche.
+ʾĔlītsāfān devient le chef des familles de [[Qehat|Qəhāth]] (*Nombres* 3:30). Elles campent au midi de la tente de **YHWH**. Elles veillent sur le coffre de **YHWH**, la table, le chandelier et les autels, et les portent sur l'épaule pendant la marche.
 
 ## Sa famille, des siècles après
 
-Ses descendants servent toujours. Quand Dāwid fait monter l'Arche à Yəřūshālayim, ils sont deux cents, conduits par [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh]] (*1 Chroniques* 15:8). Plus tard encore, au temps du **mèlèkh** Yəḥizqiyyāhū, deux d'entre eux aident à nettoyer le Temple (*2 Chroniques* 29:13).
+Ses descendants servent toujours. Quand Dāwid fait monter le coffre à Yəřūshālayim, ils sont deux cents, conduits par [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh]] (*1 Chroniques* 15:8). Plus tard encore, au temps du **mèlèkh** Yəḥizqiyyāhū, deux d'entre eux aident à nettoyer le Temple (*2 Chroniques* 29:13).
 
 ## Voir aussi
 

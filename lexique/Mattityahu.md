@@ -21,7 +21,7 @@ La Bible hébraïque en nomme au moins quatre, et deux sont des lévites du sanc
 
 - un lévite qui joue de la lyre quand on fait monter le coffre de la **bəřīth** vers [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 15:18, 21 ; 16:5) ;
 - un lévite chargé des pains qu'on cuit sur la plaque (*1 Chroniques* 9:31) ;
-- un homme qui se tient ==à la droite d'ʿÈzřāʾ==, debout sur l'estrade de bois, le jour où le scribe lit la Torah devant tout le **qāhāl** rassemblé (*Néhémie* 8:4) ;
+- un homme qui se tient ==à la droite d'ʿÈzřāʾ==, debout sur l'estrade de bois, le jour où le scribe lit la *tōřāh* devant tout le **qāhāl** rassemblé (*Néhémie* 8:4) ;
 - un des fils de Nəvō, qui avait pris une femme étrangère et qui accepte de s'en séparer (*Esdras* 10:43).
 
 Plus tard, le nom paraît dans des familles de **kohănīm**. *Mattithyāhū* de Modiʿin, un **kohén**, refuse en 167 avant notre ère le culte que le roi grec impose, et ses fils mènent la révolte (*1 Maccabées* 2). Deux siècles plus tard, l'historien Josèphe, **kohén** lui aussi, nomme Mattithyāhū son père, son frère et deux de ses ancêtres.

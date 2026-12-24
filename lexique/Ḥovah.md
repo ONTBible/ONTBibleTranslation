@@ -32,7 +32,7 @@ La grande ville voisine : [[Dammeseq|Dammèsèq]].
 
 - ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît une seule fois.
 - [Eusèbe de Césarée et Jérôme, *Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), quatrième siècle, traduction anglaise, au nom *Choba* : un village près de Damas.
-- [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonne 22 : *Helbon*, au nord de Damas.
+- [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonne 22 : *Helbon*, au septentrion de Damas.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 267 : le village de Hoba, et le pays d'*Ube* des tablettes d'Amarna.
 
 ## Source

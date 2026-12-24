@@ -20,7 +20,7 @@ Oublie les enfants joufflus et leurs petites ailes. Quand l'**ʾādām** est cha
 Suis-les dans le texte : ils sont presque toujours ==à la limite== entre le lieu de **YHWH** et le nôtre.
 
 - Ils sont figurés sur le voile du Mishkān, celui qu'on ne passe pas (Exode 26:31).
-- Deux ==kəřuvīm== d'or se font face au-dessus de l'arche. Leurs ailes la couvrent. C'est « *d'entre les deux* kəřuvīm » que **YHWH** parle à Moshèh (Exode 25:20-22).
+- Deux ==kəřuvīm== d'or se font face au-dessus du coffre de la **bəřīth**. Leurs ailes le couvrent. C'est « *d'entre les deux* kəřuvīm » que **YHWH** parle à Moshèh (Exode 25:20-22).
 - Dans la maison bâtie par Shəlomoh, deux autres, hauts de dix coudées, touchent les murs de leurs ailes (1 Rois 6:23-27). On en a sculpté aussi tout autour, entre des palmiers et des fleurs (1 Rois 6:29).
 
 ## Un siège, et un char

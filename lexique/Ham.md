@@ -23,7 +23,7 @@ L'armée descend vers le midi : ʿAshtəřoth Qařnayim, Hām, Shāwéh Qiřyāt
 
 ## Où c'était
 
-On ne le sait pas avec certitude. Dans le nord de la Jordanie, une butte ancienne porte le nom de Tell Hām, et beaucoup d'atlas y placent la ville. C'est une proposition, fondée surtout sur le nom.
+On ne le sait pas avec certitude. Dans le septentrion de la Jordanie, une butte ancienne porte le nom de Tell Hām, et beaucoup d'atlas y placent la ville. C'est une proposition, fondée surtout sur le nom.
 
 Les traducteurs grecs, eux, n'ont pas lu un lieu. Le mot *bə-Hām* a les mêmes consonnes que « avec eux », et c'est ce qu'ils ont compris.
 

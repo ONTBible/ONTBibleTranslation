@@ -22,7 +22,7 @@ Le texte hébreu, lui, parle du pays, du peuple et de l'ancêtre. Il ne parle pa
 
 ʾAshshūř paraît tôt, au jardin déjà : le troisième fleuve, [[Ḥiddeqel|Ḥiddèqèl]], coule « *à l'orient d'ʾAshshūř* » (*Genèse* 2:14). C'est notre Tigre.
 
-Il revient deux fois dans la table des nations. La première est difficile : *min hā-ʾāřèts ha-hīʾ yātsāʾ ʾAshshūř* (מִן הָאָרֶץ הַהִוא יָצָא אַשּׁוּר), *Genèse* 10:11. ==L'hébreu se lit de deux façons.== Ou bien « de ce pays-là sortit ʾAshshūř », et c'est lui qui bâtit. Ou bien « de ce pays-là il sortit vers ʾAshshūř », et c'est [[Nimřod]], dont on parlait juste avant, qui remonte de [[Shinʿāř]] et bâtit au nord. La Bible grecque a choisi la première. D'autres lecteurs suivent la seconde. Le verset ne tranche pas.
+Il revient deux fois dans la table des nations. La première est difficile : *min hā-ʾāřèts ha-hīʾ yātsāʾ ʾAshshūř* (מִן הָאָרֶץ הַהִוא יָצָא אַשּׁוּר), *Genèse* 10:11. ==L'hébreu se lit de deux façons.== Ou bien « de ce pays-là sortit ʾAshshūř », et c'est lui qui bâtit. Ou bien « de ce pays-là il sortit vers ʾAshshūř », et c'est [[Nimřod]], dont on parlait juste avant, qui remonte de [[Shinʿāř]] et bâtit au septentrion. La Bible grecque a choisi la première. D'autres lecteurs suivent la seconde. Le verset ne tranche pas.
 
 Ce qui est bâti, en tout cas, est nommé : [[Ninweh|Nīnəwéh]], [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[Kèlaḥ]], et Řèsèn entre les deux.
 

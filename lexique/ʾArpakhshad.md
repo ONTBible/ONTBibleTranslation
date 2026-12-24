@@ -14,7 +14,7 @@
 
 (*ʾAřpakhshad* / אַרְפַּכְשַׁד) — on ne sait pas ce que ce nom veut dire, et le texte n'en propose aucune explication.
 
-Les savants y cherchent plutôt ==un pays== qu'un mot. Beaucoup ont pensé à une région au nord-est de Nīnəwéh, l'Arrapachitis des Grecs, mais la forme assyrienne du nom s'accorde mal. D'autres entendent dans la fin du nom, *-kshad*, l'écho de [[Kasdim|Kasdīm]], les gens de Chaldée. Josèphe, au premier siècle, disait déjà que les Chaldéens viennent de lui.
+Les savants y cherchent plutôt ==un pays== qu'un mot. Beaucoup ont pensé à une région au nord-orient de Nīnəwéh, l'Arrapachitis des Grecs, mais la forme assyrienne du nom s'accorde mal. D'autres entendent dans la fin du nom, *-kshad*, l'écho de [[Kasdim|Kasdīm]], les gens de Chaldée. Josèphe, au premier siècle, disait déjà que les Chaldéens viennent de lui.
 
 ## Ce que le corpus en fait
 

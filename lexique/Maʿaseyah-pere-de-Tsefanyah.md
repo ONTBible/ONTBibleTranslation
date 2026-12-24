@@ -20,7 +20,7 @@ Deux fois, le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] l'
 
 ## Une lettre venue de Bāvèl
 
-Entre les deux, une lettre arrive de Bāvèl au nom du « *fils de Maʿăséyāh, le **kohén*** » (*Jérémie* 29:25). On lui reproche de laisser Yiřməyāhū parler. Tsəfanyāh ne punit pas le **nāvīʾ** : il lui lit la lettre.
+Entre les deux, une lettre arrive de Bāvèl. Elle est adressée à « *Tsəfanyāh, fils de Maʿăséyāh, le **kohén*** » (*Jérémie* 29:25). On lui reproche de laisser Yiřməyāhū parler. Tsəfanyāh ne punit pas le **nāvīʾ** : il lui lit la lettre.
 
 Le père était-il **kohén** lui aussi ? Son fils l'était, et cette charge passe de père en fils. Mais aucun verset ne parle de Maʿăséyāh pour lui-même.
 

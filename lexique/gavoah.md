@@ -52,7 +52,7 @@ Un dernier verset retourne le regard. « *Oui, **YHWH** est élevé, et il voit
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 37 fois, dont trois dans la Torah : *Genèse* 7:19, *Deutéronome* 3:5 et 28:52. Il faut y ajouter quatre emplois de la forme courte *gəvah*, que l'on compte à part ; trois disent l'orgueil, celui du **lév**, de la **řūaḥ** ou des yeux, et le quatrième un cèdre.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 37 fois, dont trois dans la *Tōřāh* : *Genèse* 7:19, *Deutéronome* 3:5 et 28:52. Il faut y ajouter quatre emplois de la forme courte *gəvah*, que l'on compte à part ; trois disent l'orgueil, celui du **lév**, de la **řūaḥ** ou des yeux, et le quatrième un cèdre.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גָּבֹהַּ : haut, haut placé, hautain.
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *hupsēlos*, « élevé », 25 fois sur 27. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 

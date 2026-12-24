@@ -55,7 +55,7 @@ C'est *Proverbes* 18:12. L'ordre surprend, et il est voulu. ==Celui qui monte de
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 34 emplois du verbe y sont lus un par un. Aucun n'est dans la Torah, et dix sont dans *Ézéchiel*.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 34 emplois du verbe y sont lus un par un. Aucun n'est dans la *Tōřāh*, et dix sont dans *Ézéchiel*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גָּבַהּ. Ils séparent la hauteur des arbres et du ciel, l'honneur, puis l'orgueil, avec ou sans le mot **lév**. Ils rangent *2 Chroniques* 17:6 à part, « en bonne part ».
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 17 emplois. Elle dit *hupsoō*, « élever », 14 fois : le grec aussi garde un seul mot pour la muraille et pour l'orgueil. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 

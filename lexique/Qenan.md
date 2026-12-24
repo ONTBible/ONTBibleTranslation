@@ -9,7 +9,7 @@
 
 ## Le shém
 
-*Qénān* (*Qénān* / קֵינָן) ressemble beaucoup à [[Qayin]] : ==c'est presque le même nom, un peu allongé==. S'ils ont la même origine, il voudrait peut-être dire lui aussi « forgeron ». On n'en est pas sûr. En Arabie du sud, le même nom est celui d'une divinité.
+*Qénān* (*Qénān* / קֵינָן) ressemble beaucoup à [[Qayin]] : ==c'est presque le même nom, un peu allongé==. S'ils ont la même origine, il voudrait peut-être dire lui aussi « forgeron ». On n'en est pas sûr. En Arabie méridionale, le même nom est celui d'une divinité.
 
 ## Deux listes qui se répondent
 
@@ -50,7 +50,7 @@ Une autre personne le porte.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît six fois : cinq dans *Genèse* 5, une dans *1 Chroniques* 1:2.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 131 à 138, pour le lien avec Qayin et pour la comparaison des deux listes.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קֵינָן, pour la divinité d'Arabie du sud.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קֵינָן, pour la divinité d'Arabie méridionale.
 - [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), le grand recueil des anciens maîtres sur la Genèse : Naʿămāh, femme de Noaḥ selon l'un, une autre Naʿămāh selon ses collègues.
 
 ## Source

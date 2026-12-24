@@ -45,7 +45,7 @@ Le mot sert aussi à désigner quelqu'un par qui une chose a commencé.
 
 ## Un seul dessin pour lui et pour elle
 
-Voici une curiosité que l'on ne voit qu'en ouvrant le texte hébreu. Dans la Torah, « elle » est presque toujours écrit avec les lettres de « lui » : הוא. Le codex de Leningrad l'écrit ainsi 191 fois, et seulement 18 fois avec la lettre attendue, היא. Partout ailleurs dans la Bible hébraïque, c'est l'inverse : 275 fois היא, et une seule fois הוא.
+Voici une curiosité que l'on ne voit qu'en ouvrant le texte hébreu. Dans la *Tōřāh*, « elle » est presque toujours écrit avec les lettres de « lui » : הוא. Le codex de Leningrad l'écrit ainsi 191 fois, et seulement 18 fois avec la lettre attendue, היא. Partout ailleurs dans la Bible hébraïque, c'est l'inverse : 275 fois היא, et une seule fois הוא.
 
 Les savants qui ont ajouté les voyelles, des siècles plus tard, ont noté qu'il fallait lire *hīʾ*. Dans Genèse 14, la même phrase, « Bèlaʿ, c'est Tsoʿař », est écrite d'une façon au verset 2 et de l'autre au verset 8.
 
@@ -57,7 +57,7 @@ Pourquoi ? On ne le sait pas vraiment. On suppose qu'on écrivait d'abord הא p
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les deux orthographes du féminin y sont comptées une par une, dans la Torah et au-dehors. Le compte change un peu d'un manuscrit et d'une édition à l'autre : la grammaire de Gesenius ne donne que onze היא dans la Torah.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les deux orthographes du féminin y sont comptées une par une, dans la *Tōřāh* et au-dehors. Le compte change un peu d'un manuscrit et d'une édition à l'autre : la grammaire de Gesenius ne donne que onze היא dans la *Tōřāh*.
 - [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/32), éditée par Kautzsch et traduite par Cowley, paragraphe 32, lettre *l*, pour l'écriture הוא et l'explication par un ancien הא ; l'idée d'une forme très ancienne commune aux deux genres y est rejetée.
 - [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/141), éditée par Kautzsch et traduite par Cowley, paragraphe 141, lettres *f* à *h*, pour la phrase sans verbe et pour le pronom qui reprend le sujet et le renforce.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée הוּא, pour les inscriptions phéniciennes et la stèle de Mésha.

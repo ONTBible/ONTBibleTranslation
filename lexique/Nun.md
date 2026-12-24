@@ -28,7 +28,7 @@ Il est là quand Moshèh change le nom de son fils : « *Moshèh appela Hōshé
 
 Il est là quand le jeune homme ne quitte pas la tente : « *son serviteur, Yəhōshuaʿ fils de Nūn, un jeune homme, ne s'éloignait pas du milieu de la tente* » (*Exode* 33:11).
 
-Et il est là dans les derniers versets de la Torah, quand la charge passe : « *Yəhōshuaʿ fils de Nūn était rempli de* **řūaḥ** *de* **ḥokhmāh** » (*Deutéronome* 34:9).
+Et il est là dans les derniers versets de la *Tōřāh*, quand la charge passe : « *Yəhōshuaʿ fils de Nūn était rempli de* **řūaḥ** *de* **ḥokhmāh** » (*Deutéronome* 34:9).
 
 ## Ce qu'en a fait le grec
 

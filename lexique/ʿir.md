@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-*ʿĪř* (עִיר) nomme la ville. D'où vient le mot ? On ne le sait pas. On le rapproche d'un mot du sud de l'Arabie qui dit une hauteur fortifiée, et d'un mot d'Ougarit, un port de l'ancienne Syrie. Certains pensent au sumérien *uru*, « ville ». Aucune de ces pistes n'est sûre.
+*ʿĪř* (עִיר) nomme la ville. D'où vient le mot ? On ne le sait pas. On le rapproche d'un mot du midi de l'Arabie qui dit une hauteur fortifiée, et d'un mot d'Ougarit, un port de l'ancienne Syrie. Certains pensent au sumérien *uru*, « ville ». Aucune de ces pistes n'est sûre.
 
 En revanche le texte montre ==ce qu'une ville a==, et c'est là qu'il faut regarder.
 
@@ -56,7 +56,7 @@ Deux façons d'être quelque part. L'une se replie ; l'autre reste.
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 1 093 fois. La loi des maisons est en *Lévitique* 25:29-31, les villes ouvertes en *Deutéronome* 3:5.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עִיר. Il dit la racine inconnue, cite le mot du sud de l'Arabie, et précise que le mot vaut pour un lieu de toute taille.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עִיר. Il dit la racine inconnue, cite le mot du midi de l'Arabie, et précise que le mot vaut pour un lieu de toute taille.
 - Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à l'entrée עִיר, pour le mot d'Ougarit et le lien possible avec le sumérien.
 - [*Israel's Tel Lachish Gate Uncovered*, *Archaeology Magazine*](https://archaeology.org/news/2016/09/29/160929-tel-lachish-gate/), 29 septembre 2016. C'est le compte rendu de la fouille conduite par Sa'ar Ganor : les six salles, les bancs, la date.
 

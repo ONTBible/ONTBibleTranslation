@@ -18,7 +18,7 @@ Tous deux acceptent de l'argent pour fausser leurs décisions (*1 Samuel* 8:3). 
 
 ## Le père d'un chanteur
 
-Les *Chroniques* donnent de lui une autre image. Son fils [[Heman-le-chanteur|Hémān]] est un chanteur que Dāwid établit pour le service de la maison de **YHWH** : « *Hémān le chanteur, fils de Yōʾél, fils de Shəmūʾél* » (*1 Chroniques* 6:18 (6:33)). Le petit-fils de Shəmūʾél chante là où l'arche a trouvé sa place.
+Les *Chroniques* donnent de lui une autre image. Son fils [[Heman-le-chanteur|Hémān]] est un chanteur que Dāwid établit pour le service de la maison de **YHWH** : « *Hémān le chanteur, fils de Yōʾél, fils de Shəmūʾél* » (*1 Chroniques* 6:18 (6:33)). Le petit-fils de Shəmūʾél chante là où le coffre de **YHWH** a trouvé sa place.
 
 ## Un nom tombé du texte
 

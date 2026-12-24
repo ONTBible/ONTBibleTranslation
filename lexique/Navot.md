@@ -15,11 +15,11 @@
 
 Il a une vigne à Yizřəʿèʾl, ==à côté du palais du roi==. C'est tout ce qu'on sait de lui avant qu'il parle. [[ʾAḥʾāv]] la veut. Il offre une meilleure vigne, ou de l'argent, au prix qu'elle vaut. Il veut en faire ==un jardin de légumes==, *gan yāřāq* (גַּן יָרָק), parce qu'elle touche sa maison.
 
-L'expression n'a qu'un autre emploi dans tout le texte hébreu : *Deutéronome* 11:10, où elle décrit [[Mitsřayim]], ==le pays qu'on arrose du pied comme un jardin de légumes==, par opposition à la terre qui boit la pluie des **shāmayim**. Le texte ne relie pas les deux passages. Mais dans la bouche du roi, l'héritage deviendrait un jardin de légumes : le mot même que la Torah réserve au pays d'où l'on est sorti.
+L'expression n'a qu'un autre emploi dans tout le texte hébreu : *Deutéronome* 11:10, où elle décrit [[Mitsřayim]], ==le pays qu'on arrose du pied comme un jardin de légumes==, par opposition à la terre qui boit la pluie des **shāmayim**. Le texte ne relie pas les deux passages. Mais dans la bouche du roi, l'héritage deviendrait un jardin de légumes : le mot même que la *Tōřāh* réserve au pays d'où l'on est sorti.
 
 Nāvōth répond par un serment : « Que **YHWH** me garde ==de te donner l'héritage de mes pères== ! »
 
-Ce n'est pas de l'entêtement. La Torah dit la même chose que lui. La terre n'est pas à vendre pour toujours, dit **YHWH**, ==car la terre est à moi== (*Lévitique* 25:23). Et chaque fils de Yisřāʾél ==reste attaché== à l'héritage de la tribu de ses pères — le verbe est **dāvaq**, l'adhérence qu'on ne défait pas (*Nombres* 36:7). Une vigne de famille n'est pas un bien qu'on échange : c'est ==la part qu'une maison a reçue==.
+Ce n'est pas de l'entêtement. La *Tōřāh* dit la même chose que lui. La terre n'est pas à vendre pour toujours, dit **YHWH**, ==car la terre est à moi== (*Lévitique* 25:23). Et chaque fils de Yisřāʾél ==reste attaché== à l'héritage de la tribu de ses pères — le verbe est **dāvaq**, l'adhérence qu'on ne défait pas (*Nombres* 36:7). Une vigne de famille n'est pas un bien qu'on échange : c'est ==la part qu'une maison a reçue==.
 
 Alors [[ʾĪzèvèl]] écrit des lettres au nom du roi. On proclame un jeûne, on fait asseoir Nāvōth ==à la tête du peuple==, et deux hommes de rien témoignent contre lui. On l'emmène hors de la ville, et on le lapide. Trois versets plus tard, le roi descend à la vigne ==pour en prendre possession== (*1 Rois* 21:13-16).
 

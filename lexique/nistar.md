@@ -8,7 +8,7 @@
 
 ## La phrase qui referme
 
-Fin de la Torah. [[Mosheh|Moshèh]] a cent vingt ans et parle devant tout le peuple rassemblé. Il vient d'étendre devant eux, sans rien épargner, ce qui attend celui qui lâche : le ciel de bronze, la terre de fer, le nom effacé de dessous les **shāmayim**.
+Fin de la *Tōřāh*. [[Mosheh|Moshèh]] a cent vingt ans et parle devant tout le peuple rassemblé. Il vient d'étendre devant eux, sans rien épargner, ce qui attend celui qui lâche : le ciel de bronze, la terre de fer, le nom effacé de dessous les **shāmayim**.
 
 Puis il s'arrête, et dit une phrase qui ==referme ce qu'il vient d'ouvrir== : *ha-nistāřoth la-YHWH ʾĔlohénū* (הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ), « *ce qui est voilé est à **YHWH** notre **ʾĔlohīm*** » ; *wə-ha-nigloth lānū ū-lə-vānénū* (וְהַנִּגְלֹת לָׄנׄוּׄ וּׄלְׄבָׄנֵׄיׄנׄוּׄ), « *et ce qui est découvert est à nous et à nos fils* » (Deutéronome 29:28 (29:29)).
 

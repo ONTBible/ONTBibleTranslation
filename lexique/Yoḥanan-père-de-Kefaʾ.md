@@ -50,7 +50,7 @@ Onze autres personnes le portent.
 ## D'où nous le savons
 
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition SBLGNT. Son nom n'est donné qu'en *Jean* 1:42 et 21:15-17, et sous l'autre forme en *Matthieu* 16:17. L'apparat de la même édition compare les leçons : *Iōannou* chez Westcott-Hort, Tregelles et Nestle-Aland, *Iōna* chez Robinson-Pierpont.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְהוֹחָנָן. « **YHWH** *a fait grâce* », et les formes grecques de *1 Chroniques* 26:3, *Iōnas* et *Iōnathan*.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְהוֹחָנָן. « **YHWH** *a montré sa faveur* », et les formes grecques de *1 Chroniques* 26:3, *Iōnas* et *Iōnathan*.
 
 ## Source
 

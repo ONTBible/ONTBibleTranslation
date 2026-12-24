@@ -53,7 +53,7 @@ Et le désert lui-même est dit avec ce mot. **YHWH** a mené son peuple quarant
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 80 emplois, dont 27 dans la Torah. « Répondre » en compte 314.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 80 emplois, dont 27 dans la *Tōřāh*. « Répondre » en compte 314.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à la troisième entrée עָנָה : « être courbé, affligé ». Ils séparent quatre verbes écrits de la même façon, et citent la stèle de Méshaʿ.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à la quatrième entrée ענה. Il compare l'arabe *ʿanā*, « être abaissé, soumis ».
 - [La stèle de Méshaʿ](https://en.wikipedia.org/wiki/Mesha_Stele), lignes 5 et 6, conservée au Louvre : texte moabite et traduction.

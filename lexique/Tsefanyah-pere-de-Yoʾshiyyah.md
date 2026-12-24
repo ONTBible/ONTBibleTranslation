@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*Tsəfanyāh* / צְפַנְיָה). Le nom veut dire « YHWH a mis en réserve », comme on cache un trésor. *Yāh* est une forme courte de **YHWH**.
+(*Tsəfanyāh* / צְפַנְיָה). Le nom veut dire « Yāh a mis à l'abri », de *tsāfan*, cacher, mettre à l'abri. *Yāh* est une forme courte de **YHWH**.
 
 ## Un père et deux noms de fils
 

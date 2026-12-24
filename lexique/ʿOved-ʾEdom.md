@@ -16,21 +16,21 @@
 
 ## Le coffre dont on a peur
 
-[[Dawid|Dāwid]] conduit l'arche vers Yəřūshālayim. C'est le grand coffre de la **bəřīth**, l'engagement de **YHWH**. En route, un homme la touche et meurt. Dāwid prend peur : « *Comment l'arche de **YHWH** viendrait-elle chez moi ?* » (*2 Samuel* 6:9).
+[[Dawid|Dāwid]] conduit vers Yəřūshālayim le grand coffre de la **bəřīth**, l'engagement de **YHWH**. En route, un homme le touche et meurt. Dāwid prend peur : « *Comment le coffre de **YHWH** viendrait-il chez moi ?* » (*2 Samuel* 6:9).
 
 Il refuse de la garder près de lui. Il la fait déposer dans la maison d'ʿOvéd ʾĔdōm, « *le Gittī* », l'homme de Gath (*2 Samuel* 6:10). Le texte ne dit pas si on lui a demandé son avis.
 
 ## Trois mois sous son toit
 
-L'arche reste trois mois dans cette maison. Rien de mauvais n'arrive. Au contraire, **YHWH** dote ʿOvéd ʾĔdōm et tous les siens : il leur donne de prospérer (*2 Samuel* 6:11).
+Le coffre reste trois mois dans cette maison. Rien de mauvais n'arrive. Au contraire, **YHWH** dote ʿOvéd ʾĔdōm et tous les siens : il leur donne de prospérer (*2 Samuel* 6:11).
 
-La nouvelle arrive jusqu'au **mèlèkh**. ==Ce que Dāwid voit chez ʿOvéd ʾĔdōm lui rend courage.== Il revient chercher l'arche et la fait monter dans sa ville, avec joie (*2 Samuel* 6:12).
+La nouvelle arrive jusqu'au **mèlèkh**. ==Ce que Dāwid voit chez ʿOvéd ʾĔdōm lui rend courage.== Il revient chercher le coffre et le fait monter dans sa ville, avec joie (*2 Samuel* 6:12).
 
 ## Des lyres et des portes
 
-Un ʿOvéd ʾĔdōm participe à cette seconde montée. Il est parmi ceux qui jouent de la lyre (*1 Chroniques* 15:21). Il est aussi nommé avec Yəḥiyyāh comme portier de l'arche (*1 Chroniques* 15:24).
+Un ʿOvéd ʾĔdōm participe à cette seconde montée. Il est parmi ceux qui jouent de la lyre (*1 Chroniques* 15:21). Il est aussi nommé avec Yəḥiyyāh comme portier du coffre (*1 Chroniques* 15:24).
 
-Une fois l'arche installée, il reste à son service. On le trouve parmi les musiciens d'ʾĀsāf (*1 Chroniques* 16:5). On le trouve encore aux portes, avec soixante-huit parents (*1 Chroniques* 16:38).
+Une fois le coffre installé, il reste à son service. On le trouve parmi les musiciens d'ʾĀsāf (*1 Chroniques* 16:5). On le trouve encore aux portes, avec soixante-huit parents (*1 Chroniques* 16:38).
 
 ## Huit fils
 
@@ -40,7 +40,7 @@ Avec leurs fils et leurs frères, ils sont soixante-deux, tous solides à la tâ
 
 ## Un seul homme ?
 
-Rien n'assure que toutes ces lignes parlent de la même personne. L'hôte de l'arche est un homme de Gath. Gath est une ville des Pəlishtīm, mais une ville de la tribu de Léwī s'appelle aussi Gath-Řimmōn (*Josué* 21:24). Le portier, lui, est rangé parmi les fils de Léwī.
+Rien n'assure que toutes ces lignes parlent de la même personne. L'hôte du coffre est un homme de Gath. Gath est une ville des Pəlishtīm, mais une ville de la tribu de Léwī s'appelle aussi Gath-Řimmōn (*Josué* 21:24). Le portier, lui, est rangé parmi les fils de Léwī.
 
 Un seul verset cite deux fois ce nom, la seconde fois avec un père : « *ʿOvéd ʾĔdōm, fils de Yədīthūn* » (*1 Chroniques* 16:38). S'agit-il de l'hôte, d'un autre, ou de deux hommes ? Le texte ne tranche pas.
 

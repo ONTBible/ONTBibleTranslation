@@ -42,7 +42,7 @@ Au retour d'exil, deux listes nomment des hommes « de Nəvō » en Yəhūdāh
 
 ## Ce qui reste de la montagne
 
-Une tradition du Second Temple, écrite en grec, raconte qu'au moment de la chute de [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|Yiřməyāhū]] cacha la tente, l'arche et l'autel de l'encens dans une grotte de la montagne où Moshèh était monté (*2 Maccabées* 2:4-8). La Bible hébraïque n'en dit rien.
+Une tradition du Second Temple, écrite en grec, raconte qu'au moment de la chute de [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|Yiřməyāhū]] cacha la tente, le coffre de la **bəřīth** et l'autel de l'encens dans une grotte de la montagne où Moshèh était monté (*2 Maccabées* 2:4-8). La Bible hébraïque n'en dit rien.
 
 ## Voir aussi
 

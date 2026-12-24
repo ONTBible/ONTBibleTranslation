@@ -10,7 +10,7 @@
 
 Les gens de la ville lisaient son nom *Bāb-ili*, ==la porte du dieu==. C'était une revendication : ici passe ce qui vient d'en haut. Le nom est peut-être plus vieux que cette lecture, et l'on ne sait pas alors ce qu'il voulait dire au départ.
 
-L'hébreu l'entend autrement. Il y fait sonner *bālal* (*bālal* / בָּלַל), ==mêler, brouiller== : « *c'est pourquoi on appela son* **shém** *Bāvèl, car là* **YHWH** *brouilla la langue de toute la terre* » (Genèse 11:9). Ce n'est pas l'origine du mot, c'est une réplique. ==Là où la ville dit « porte du dieu », la Torah répond « brouillage ».==
+L'hébreu l'entend autrement. Il y fait sonner *bālal* (*bālal* / בָּלַל), ==mêler, brouiller== : « *c'est pourquoi on appela son* **shém** *Bāvèl, car là* **YHWH** *brouilla la langue de toute la terre* » (Genèse 11:9). Ce n'est pas l'origine du mot, c'est une réplique. ==Là où la ville dit « porte du dieu », la *Tōřāh* répond « brouillage ».==
 
 ## Deux apparitions, et l'écart entre elles
 

@@ -25,7 +25,7 @@ Le texte dit lui-même pourquoi elle s'appelle ainsi, en reprenant le verbe : «
 
 « *Les* mōʿădīm *de* **YHWH**, *que vous appellerez convocations de* **qodèsh** » (Lévitique 23:2). Suit la liste : le septième jour d'abord, puis la Pèsaḥ, les pains sans levain, les jours du septième mois.
 
-Nous disons « fêtes ». On s'y réjouit, et l'on s'y souvient aussi, de la sortie d'Égypte par exemple (Exode 13:3). Mais le mot regarde autre chose : la date est prise, et quelqu'un attend.
+Nous disons « fêtes ». On s'y réjouit, et l'on s'y souvient aussi, de la sortie de Mitsřayim par exemple (Exode 13:3). Mais le mot regarde autre chose : la date est prise, et quelqu'un attend.
 
 ## Qui tient le calendrier ?
 

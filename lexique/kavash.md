@@ -13,7 +13,7 @@
 
 ==C'est un mot fort, et il ne faut pas l'adoucir.== Il paraît quatorze fois. On *kāvash* un pays qu'on prend, et des peuples qu'on a battus (2 Samuel 8:11).
 
-On *kāvash* aussi des gens dont on fait des esclaves, et les prophètes le reprochent durement (Jérémie 34:16). Le roi de Perse emploie ce verbe pour accuser Hāmān de forcer la reine (Esther 7:8).
+On *kāvash* aussi des gens dont on fait des esclaves, et les **nəvīʾīm** le reprochent durement (Jérémie 34:16). Le roi de Perse emploie ce verbe pour accuser Hāmān de forcer la reine (Esther 7:8).
 
 ## Dans la phrase de Genèse 1:28
 
@@ -33,7 +33,7 @@ Le second récit dit la charge avec deux autres verbes. L'homme est placé dans 
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Sur 14 emplois, cinq ont pour objet un pays, un des peuples vaincus, et cinq des hommes ou des femmes réduits en esclavage.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Sur 14 emplois, cinq ont pour objet un pays, un des peuples vaincus, et cinq des hommes ou des femmes réduits en esclavage. Les trois autres : une femme (*Esther* 7:8), des fautes (*Michée* 7:19), des pierres de fronde (*Zacharie* 9:15).
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כָּבַשׁ : « soumettre, mettre en servitude ».
 - [*The Assyrian Dictionary* de Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume K, à partir de la page 5, à l'entrée *kabāsu* : marcher sur, piétiner, écraser, vaincre un ennemi.
 - ==Klein==, *Etymological Dictionary*, à l'entrée כבשׁ, rapproche le mot hébreu de cet akkadien *kabāsu*.

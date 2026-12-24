@@ -15,7 +15,7 @@
 
 ## Ce que le corpus en fait
 
-Quatre hommes portent ce nom dans la Bible hébraïque : un *léwī* envoyé par le **mèlèkh** Yəhōshāfāt enseigner la Torah dans les villes de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 17:8), un intendant des offrandes au temps de [[Ḥizqiyyāhū]] (*2 Chroniques* 31:13), le père d'un Yōnāthān au temps d'ʿÈzřāʾ (*Esdras* 10:15) — et le plus connu, le neveu de [[Dāwid]].
+Quatre hommes portent ce nom dans la Bible hébraïque : un *léwī* envoyé par le **mèlèkh** Yəhōshāfāt enseigner la *tōřāh* dans les villes de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 17:8), un intendant des offrandes au temps de [[Ḥizqiyyāhū]] (*2 Chroniques* 31:13), le père d'un Yōnāthān au temps d'ʿÈzřāʾ (*Esdras* 10:15) — et le plus connu, le neveu de [[Dāwid]].
 
 Il est le dernier nommé des trois fils de Tsəřūyāh, avec [[Yōʾāv]] et ʾĂvīshay. Tsəřūyāh est leur mère, et la sœur de Dāwid (*1 Chroniques* 2:16). Le texte le présente d'un seul trait : « *léger de ses pieds comme une des gazelles qui sont dans les champs* » (*2 Samuel* 2:18).
 

@@ -17,17 +17,17 @@
 
 ## Ce que le corpus en fait
 
-Il est l'un des ==trois chefs du chant== que [[Dāwid]] installe devant **YHWH**, avec [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] et Hémān. Quand l'arche est à Yəřūshālayim, Hémān et Yədūthūn sont avec les trompettes et les cymbales, ==pour célébrer **YHWH**, car son **ḥèsèd** est pour l'**ʿōlām**== (1 Chroniques 16:41-42).
+Il est l'un des ==trois chefs du chant== que [[Dāwid]] installe devant **YHWH**, avec [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] et Hémān. Quand le coffre de **YHWH** est à Yəřūshālayim, Hémān et Yədūthūn sont avec les trompettes et les cymbales, ==pour célébrer **YHWH**, car son **ḥèsèd** est pour l'**ʿōlām**== (1 Chroniques 16:41-42).
 
 Ses six fils jouent sous sa main, et le texte dit de lui qu'il ==prophétise avec la lyre, pour célébrer et louer **YHWH**== (1 Chroniques 25:3). Comme pour ʾĀsāf, le chant est rangé parmi les manières de prophétiser.
 
-Quand l'arche monte vers la ville, une autre liste donne pour le troisième chef un autre nom, ʾÉthān (1 Chroniques 15:17 et 15:19). Beaucoup de lecteurs pensent que c'est le même homme sous deux noms ; le texte ne le dit pas.
+Quand le coffre monte vers la ville, une autre liste donne pour le troisième chef un autre nom, ʾÉthān (1 Chroniques 15:17 et 15:19). Beaucoup de lecteurs pensent que c'est le même homme sous deux noms ; le texte ne le dit pas.
 
 ### La maison remplie
 
 Le jour où [[Shelomoh|Shəlomoh]] consacre la maison, les Ləwiyyim chantres sont là, ceux d'ʾĀsāf, de Hémān et de Yədūthūn, vêtus de lin, avec les cymbales, les harpes et les lyres, debout à l'orient de l'autel ; avec eux, cent vingt **kohănīm** qui sonnent de la trompette (2 Chroniques 5:12).
 
-==Et ils furent comme un seul, pour faire entendre une seule voix==, pour louer et célébrer **YHWH** : car il est **tōv**, car son **ḥèsèd** est pour l'**ʿōlām** (5:13). Alors la maison se remplit d'une nuée, ==et les **kohănīm** ne pouvaient plus se tenir debout pour servir==, car le **kāvōd** de **YHWH** remplissait la maison (5:14).
+==Et ils furent comme un seul, pour faire entendre une seule voix==, pour louer et célébrer **YHWH** : car il est **tōv**, car son **ḥèsèd** est pour l'**ʿōlām** (5:13). Alors la maison se remplit d'une nuée, ==et les **kohănīm** ne pouvaient plus se tenir debout pour servir==, car la **kāvōd** de **YHWH** remplissait la maison (5:14).
 
 ### Le ḥozèh du roi
 

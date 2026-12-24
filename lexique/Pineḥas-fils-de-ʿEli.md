@@ -15,11 +15,11 @@
 
 Pīnəḥās sert dans la maison de **YHWH** avec son frère [[Ḥofni|Ḥofnī]]. Tous deux prennent la viande des sacrifices avant l'heure et de force. Leur père leur fait des reproches. Ils ne l'écoutent pas (*1 Samuel* 2:25).
 
-Quand Yisřāʾél se bat contre les Pəlishtīm, le peuple de la côte, ils suivent l'arche, le coffre de **YHWH**, jusque sur le champ de bataille. Ils y meurent le même jour.
+Quand Yisřāʾél se bat contre les Pəlishtīm, le peuple de la côte, ils suivent le coffre de **YHWH** jusque sur le champ de bataille. Ils y meurent le même jour.
 
 ## La naissance d'un fils
 
-La **ʾishshāh** de Pīnəḥās est enceinte et près d'accoucher. On lui apprend que l'arche est prise, que son beau-père est mort, que son mari est mort. Les douleurs la saisissent, et elle met au monde un garçon.
+La **ʾishshāh** de Pīnəḥās est enceinte et près d'accoucher. On lui apprend que le coffre est pris, que son beau-père est mort, que son mari est mort. Les douleurs la saisissent, et elle met au monde un garçon.
 
 Elle meurt après l'avoir appelé [[ʾI-Khavod|ʾĪ-Khāvōd]], « sans gloire » (*1 Samuel* 4:19-22). ==Le père et la mère sont morts le jour de la naissance.==
 

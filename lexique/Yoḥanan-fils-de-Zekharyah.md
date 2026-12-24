@@ -9,7 +9,7 @@
 
 ## Le shém
 
-(*Yōḥānān* / יוֹחָנָן) se découpe en deux : *Yo-*, la forme brève du Nom divin qui ouvre tant de noms, et *ḥānan* (חָנַן), ==se pencher vers== quelqu'un, lui faire faveur. Soit une phrase : ==**YHWH** s'est penché==.
+(*Yōḥānān* / יוֹחָנָן) se découpe en deux : *Yo-*, la forme brève du Nom divin qui ouvre tant de noms, et *ḥānan* (חָנַן), ==se pencher vers== quelqu'un, lui montrer sa faveur. Soit une phrase : ==**YHWH** s'est penché==.
 
 *Luc* raconte le jour où ce nom est posé, et la scène dit ce qu'il a d'inattendu (*Luc* 1:59-63).
 
@@ -29,11 +29,11 @@ Les *Bəsōřōth* le disent, et ne le disent pas d'une seule voix. Chez *Luc*, 
 
 *Luc* le présente avec la formule même des **nəvīʾīm** : la parole vint sur Yōḥānān fils de Zəkhařyāh, au désert. Et il la date par les grands **kohănīm** de l'année, Ḥānan et [[Qayafa|Qayyāfāʾ]] (*Luc* 3:2). C'est le verset qui lui donne son nom entier.
 
-Il immerge pour la **təshūvāh** (*Marc* 1:4) : la **təvīlāh**. Se laver le corps dans l'eau est un geste que la Torah demande déjà après l'impureté (*Lévitique* 15) ; il l'applique au demi-tour de tout un peuple. Yéshūaʿ vient de [[Natsrat|Nātsəřath]] et se fait immerger par lui (*Marc* 1:9). *Jean* place ce lieu à une Béth-ʿAnyāh « *au-delà du Yařdén* », qui n'est pas le village de Marta (*Jean* 1:28).
+Il immerge pour la **təshūvāh** (*Marc* 1:4) : la **təvīlāh**. Se laver le corps dans l'eau est un geste que la *Tōřāh* demande déjà après l'impureté (*Lévitique* 15) ; il l'applique au demi-tour de tout un peuple. Yéshūaʿ vient de [[Natsrat|Nātsəřath]] et se fait immerger par lui (*Marc* 1:9). *Jean* place ce lieu à une Béth-ʿAnyāh « *au-delà du Yařdén* », qui n'est pas le village de Marta (*Jean* 1:28).
 
 ## Sa mort
 
-*Hērōdēs* Antipas (Hérode Antipas), qui tient la [[Gālīl]], le fait enfermer : Yōḥānān lui disait qu'il ne lui était pas permis d'avoir la femme de son frère (*Marc* 6:17-18). Puis il le fait décapiter, au soir d'un banquet, et ses disciples viennent prendre le corps et le mettent dans un tombeau (*Marc* 6:21-29). 
+*Hērōdēs* Antipas (Hérode Antipas), qui tient le [[Gālīl]], le fait enfermer : Yōḥānān lui disait qu'il ne lui était pas permis d'avoir la femme de son frère (*Marc* 6:17-18). Puis il le fait décapiter, au soir d'un banquet, et ses disciples viennent prendre le corps et le mettent dans un tombeau (*Marc* 6:21-29). 
 
 *Yōséf bén Mattithyāhū* (Josèphe) raconte aussi sa mort, et il en donne une autre raison. Yōḥānān, écrit-il, était un homme de bien, qui appelait les siens à la justice entre eux et à la piété, et à venir à l'immersion. La foule l'écoutait. Hérode a craint un soulèvement, et l'a fait mettre à mort dans la forteresse de *Makhairous*.
 
@@ -69,7 +69,7 @@ Onze autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom, dans sa forme courte, y paraît vingt-deux fois. *2 Rois* 1:8 et *Malachie* 3:23-24 (4:5-6) pour la figure d'ʾÉliyyāhū.
 - ==La Septante== de [*2 Rois* 1](https://ebible.org/grcbrent/2KI01.htm) : *zōnēn dermatinēn*, « ceinture de cuir », les mots de *Marc* 1:6.
 - [Josèphe, *Antiquités judaïques*](https://www.gutenberg.org/ebooks/2848), dans la traduction de Whiston, XVIII, 5, 2 : l'homme, son immersion, la crainte d'Hérode et la mort à Makhairous.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יוֹחָנָן : « **YHWH** a fait faveur ».
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יוֹחָנָן : « **YHWH** a montré sa faveur ».
 
 ## Source
 

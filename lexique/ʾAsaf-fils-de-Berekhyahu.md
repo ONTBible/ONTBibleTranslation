@@ -17,7 +17,7 @@ Il est un Léwī, de la maison de Géřəshom. Quand les chantres se tiennent de
 
 ## Le chantre
 
-Le jour où l'arche entre à [[Yerushalayim|Yəřūshālayim]], [[Dāwid]] installe des Ləwiyyim pour servir devant elle. ʾĀsāf est ==le chef==, et c'est lui qui frappe les cymbales de bronze (*1 Chroniques* 15:19 ; 16:5). ==Ce jour-là, pour la première fois, Dāwid confia à ʾĀsāf et à ses frères de célébrer **YHWH**== (16:7).
+Le jour où le coffre de **YHWH** entre à [[Yerushalayim|Yəřūshālayim]], [[Dāwid]] installe des Ləwiyyim pour servir devant lui. ʾĀsāf est ==le chef==, et c'est lui qui frappe les cymbales de bronze (*1 Chroniques* 15:19 ; 16:5). ==Ce jour-là, pour la première fois, Dāwid confia à ʾĀsāf et à ses frères de célébrer **YHWH**== (16:7).
 
 Le texte dit plus qu'un musicien. Dāwid met à part les fils d'ʾĀsāf, de Hémān et de [[Yedutun|Yədūthūn]], ==qui prophétisent== avec les lyres, les harpes et les cymbales (*1 Chroniques* 25:1) ; et ʾĀsāf lui-même ==prophétise sous la main du roi== (25:2). Le texte range le chant parmi les manières de prophétiser, et le mot est celui du **nāvīʾ**. Bien plus tard, [[Ḥizqiyyāhū]] fait encore chanter ==les paroles de Dāwid et d'ʾĀsāf le **ḥozèh**== (*2 Chroniques* 29:30).
 

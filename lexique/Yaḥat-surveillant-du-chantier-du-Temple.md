@@ -17,8 +17,9 @@ Sous Yoʾshiyyāhū, le Temple est en mauvais état et des ouvriers le réparent
 
 ## Le même nom
 
-Trois autres personnes le portent.
+Quatre autres personnes le portent.
 
+- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, ancêtre d'ʾĀsāf]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, fils de Shimʿī]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath, fils de Shəlomīth]]
 - [[Yaḥat-fils-de-Reʾayah|Yaḥath, fils de Řəʾāyāh]]

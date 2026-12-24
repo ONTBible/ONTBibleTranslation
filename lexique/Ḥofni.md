@@ -20,7 +20,7 @@ Quand quelqu'un offre une bête, leur serviteur arrive avec une fourchette à tr
 
 Un homme de **ʾĔlohīm** avertit ʿÉlī : ses deux fils mourront « *en un seul jour* », et ce sera le signe que le reste arrivera aussi (*1 Samuel* 2:34).
 
-Yisřāʾél est en guerre contre les Pəlishtīm, le peuple de la côte. Le peuple fait venir l'arche, le coffre de **YHWH**, au milieu du camp. Ḥofnī et Pīnəḥās l'accompagnent. ==L'armée est écrasée, l'arche est prise, et les deux frères meurent== (*1 Samuel* 4:11).
+Yisřāʾél est en guerre contre les Pəlishtīm, le peuple de la côte. Le peuple fait venir le coffre de **YHWH** au milieu du camp. Ḥofnī et Pīnəḥās l'accompagnent. ==L'armée est écrasée, le coffre est pris, et les deux frères meurent== (*1 Samuel* 4:11).
 
 ## Voir aussi
 

@@ -23,7 +23,7 @@ Au bord du Yařdén, le fils de Dān s'appelle Shūḥām. Les lettres sont pres
 
 ==Ce clan unique compte soixante-quatre mille quatre cents hommes== en âge de se battre (*Nombres* 26:43). Seule la tribu de Yəhūdāh en a davantage.
 
-*1 Chroniques* 7:12 nomme encore un Ḥushim, « *fils d'ʾAḥéř* », au milieu des gens de Binyāmin. *ʾAḥéř* veut dire « un autre ». On s'est demandé si le mot ne cachait pas Dān, que ce chapitre oublie de nommer.
+*1 Chroniques* 7:12 nomme encore un Ḥushim, « *les fils d'ʾAḥéř* », au milieu des gens de Binyāmin. *ʾAḥéř* veut dire « un autre ». On s'est demandé si le mot ne cachait pas Dān, que ce chapitre oublie de nommer.
 
 ## Voir aussi
 

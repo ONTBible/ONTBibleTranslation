@@ -24,15 +24,13 @@ Dāwid demande au peuple de donner pour la maison de **YHWH**. Les chefs apporte
 
 ## Un ancêtre à la même place
 
-Une autre liste des fils de Géřəshōn donne d'autres noms : [[Livni-fils-de-Gereshon|Livnī]], puis Yaḥath (*1 Chroniques* 6:5 (6:20)). Ce Yaḥath tient la même place que Yəḥīʾél. Il s'agit peut-être du même homme. Mais les noms sont différents, et rien ne le confirme.
+Une autre liste des fils de Géřəshōn donne d'autres noms : [[Livni-fils-de-Gereshon|Livnī]], puis [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]] (*1 Chroniques* 6:5 (6:20)). Ce Yaḥath tient la même place que Yəḥīʾél. Il s'agit peut-être du même homme. Mais les noms sont différents, et rien ne le confirme.
 
 ## Voir aussi
 
-Sa maison : [[Livni-fils-de-Gereshon|Livnī]] son père.
+Sa maison : Laʿdān son père. Laʿdān est peut-être un autre nom de [[Livni-fils-de-Gereshon|Livnī]].
 
 Ses frères : [[Zetam|Zéthām]] et [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]].
-
-Son fils : [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]].
 
 ## Le même nom
 
@@ -51,7 +49,7 @@ Dix autres personnes le portent.
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît six fois.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît quatre fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְחִיאֵל.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
 

@@ -37,7 +37,7 @@ Regarde maintenant ce que la pluie fait. ==Elle est lancée d'en haut vers en ba
 
 Les savants en discutent. Les uns voient un seul verbe derrière la flèche, la pluie et l'enseignement ; d'autres comptent trois racines qui se sont mises à sonner pareil.
 
-Le rapprochement, en tout cas, est ancien. Le Talmud explique le nom de la pluie par celui de l'enseignement : *yōřèh*, parce qu'elle *mōřèh*, parce qu'elle apprend aux gens à réparer leurs toits et à rentrer leurs récoltes. Et *Hōshéaʿ* emploie le verbe au milieu d'un vers de semailles et de moisson : **YHWH** viendra, « *et il* yořèh *la **tsèdèq** pour vous* » (*Osée* 10:12). La fera-t-il pleuvoir ? L'enseignera-t-il ? Le verset laisse entendre les deux.
+Le rapprochement, en tout cas, est ancien. Le Talmud explique le nom de la pluie par celui de l'enseignement : *yōřèh*, parce qu'elle *mōřèh*, parce qu'elle apprend aux gens à réparer leurs toits et à rentrer leurs récoltes. Et *Hōshéaʿ* emploie le verbe au milieu d'un vers de semailles et de moisson : **YHWH** viendra, « *et il* yořèh *le **tsèdèq** pour vous* » (*Osée* 10:12). Le fera-t-il pleuvoir ? L'enseignera-t-il ? Le verset laisse entendre les deux.
 
 > ==Quelque chose part de là-haut et arrive précisément ici. La pluie fait cela,
 > et celui qui montre la direction aussi.==

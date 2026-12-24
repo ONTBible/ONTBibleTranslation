@@ -16,7 +16,7 @@
 - *ravav*, ==être nombreux== : ==que le peuple se multiplie== ;
 - *řīv* (רִיב), ==plaider, contester== : ==le peuple plaide==, ou celui qui plaide pour lui.
 
-Deux rois l'ont porté en [[Yisřāʾél]]. Le premier est ==fils de Nəvāt== : c'est son histoire qui suit. Le second, fils de Yōʾāsh, règne quarante et un ans à [[Shomron|Shoməřōn]] un siècle et demi plus tard, au temps d'Amos et de [[Hōshéaʿ]] ; il rend au pays ses frontières, ==selon la parole de [[Yōnāh]]== (*2 Rois* 14:23-29).
+Deux rois l'ont porté en [[Yisřāʾél]]. Le premier est ==fils de Nəvāt== : c'est son histoire qui suit. Le second, fils de Yōʾāsh, règne quarante et un ans à [[Shomron|Shoməřōn]] un siècle et demi plus tard, au temps d'ʿĀmōs et de [[Hōshéaʿ]] ; il rend au pays ses frontières, ==selon la parole de [[Yōnāh]]== (*2 Rois* 14:23-29).
 
 ## Ce que le corpus en fait
 

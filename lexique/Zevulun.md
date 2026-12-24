@@ -29,7 +29,7 @@ Une de ces villes s'appelle Béth Lāḥèm. C'est une autre que celle de Dāwid
 
 ## Jusqu'à la mort
 
-Quand Bāřāq part se battre contre les chars de Sīsəřāʾ, il appelle deux tribus : Zəvūlun et [[Naftali|Naftālī]] (*Juges* 4:10). Dix mille hommes le suivent à pied. Le chant de victoire parle d'eux avec respect : « *Zəvūlun est un peuple qui a méprisé son **nèfèsh** jusqu'à mourir* » (*Juges* 5:18). Ici, le **nèfèsh**, c'est la vie même.
+Quand Bāřāq part se battre contre les chars de Sīsəřāʾ, il appelle deux tribus : Zəvūlun et [[Naftali|Naftālī]] (*Juges* 4:10). Dix mille hommes le suivent à pied. Le chant de victoire parle d'eux avec respect : « *Zəvūlun est un peuple qui a méprisé sa **nèfèsh** jusqu'à mourir* » (*Juges* 5:18). Ici, la **nèfèsh**, c'est la vie même.
 
 Un homme de cette tribu, ʾÉlōn, a jugé Yisřāʾél pendant dix ans (*Juges* 12:11). Et cinquante mille viennent à Ḥèvřōn pour faire de Dāwid leur **mèlèkh**. L'hébreu dit joliment qu'ils viennent « *sans un **lév** et un **lév*** » (*1 Chroniques* 12:34 (12:33)) : le **lév** est l'endroit où l'on décide, et ces hommes n'en ont qu'un.
 

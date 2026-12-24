@@ -14,13 +14,13 @@
 
 ## Onze générations avant le chanteur
 
-En remontant la famille d'ʾĀsāf, le chanteur de Dāwid, on arrive à Shimʿī, père de [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Chroniques* 6:27 (6:42)). Son père est [[Yeḥiʾel-le-gardien-du-tresor|Yaḥath]], et l'on touche déjà à Géřəshom, l'un des fils de Léwī (*1 Chroniques* 6:28 (6:43)).
+En remontant la famille d'ʾĀsāf, le chanteur de Dāwid, on arrive à Shimʿī, père de [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Chroniques* 6:27 (6:42)). Son père est [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]], et l'on touche déjà à Géřəshom, l'un des fils de Léwī (*1 Chroniques* 6:28 (6:43)).
 
 Un Shimʿī paraît aussi quand Dāwid répartit le travail des Ləwiyyim, les hommes de Léwī. Il a trois fils, comptés parmi les chefs de la maison de Laʿdān (*1 Chroniques* 23:9). Le texte ne dit pas si c'est le même homme. Au verset suivant, un Shimʿī a d'autres fils encore : le nom était fréquent dans cette famille.
 
 ## Voir aussi
 
-Sa maison : [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] son père.
+Sa maison : [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]] son père.
 
 Ses enfants : [[Zimmah-fils-de-Shimʿi|Zimmāh]], [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|Ḥăzīʾél]] et [[Haran-fils-de-Shimʿi|Hāřān]].
 

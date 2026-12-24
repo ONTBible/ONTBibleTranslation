@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Yəzanyāh* / יְזַנְיָה). Le nom veut dire « YHWH entend ». *Yāh*, à la fin, est une forme courte de **YHWH**. On l'écrit aussi *Yaʾăzanyāhū*.
+(*Yəzanyāh* / יְזַנְיָה). Le nom veut dire « Yāh entend ». *Yāh*, à la fin, est une forme courte de **YHWH**. On l'écrit aussi *Yaʾăzanyāhū*.
 
 ## Les hommes armés de Mitspāh
 

@@ -14,7 +14,7 @@ Ce que ce nom désigne est ==débattu==. Trois lectures ont chacune leur appui :
 
 - ==un dieu appelé « le Roi »==, à qui les scribes qui ont noté les voyelles auraient donné celles de *boshèth* (בֹּשֶׁת), la honte. Abraham Geiger l'a proposé en 1857. L'appui : des noms propres faits avec [[Baʿal]] s'écrivent ailleurs avec *boshèth*. Mais aucun texte ne décrit ce changement de voyelles, et des savants le jugent forcé ;
 - ==un dieu du monde d'en bas==. Les tablettes d'Ougarit connaissent un dieu *Mlk*, et la Mésopotamie un *Malik*, deux fois assimilé à Nergal, qui règne sur les morts ;
-- ==un sacrifice, non un dieu==. Dans les inscriptions puniques d'Afrique du Nord, *mlk* désigne une sorte d'offrande, et *la-Molèkh* voudrait dire « en offrande *mlk* ». Otto Eissfeldt l'a proposé en 1935. Une difficulté : *Lévitique* 20:5 parle de courir « *après le Molèkh* », et l'on ne court pas après une offrande.
+- ==un sacrifice, non un dieu==. Dans les inscriptions puniques du septentrion de l'Afrique, *mlk* désigne une sorte d'offrande, et *la-Molèkh* voudrait dire « en offrande *mlk* ». Otto Eissfeldt l'a proposé en 1935. Une difficulté : *Lévitique* 20:5 parle de courir « *après le Molèkh* », et l'on ne court pas après une offrande.
 
 La Septante y lit un titre : en *Lévitique* 18:21, elle traduit *arkhōn* (ἄρχων), ==le chef==. En *2 Rois* 23:10, elle garde le nom : *Molokh*.
 
@@ -24,7 +24,7 @@ Aucun verset ne décrit le Molèkh. On ne lui donne ni récit, ni statue, ni par
 
 Le geste a un lieu : le [[Tofet|Tofèth]], dans la vallée de [[Hinnom|Bèn-Hinnom]], au pied de [[Yerushalayim|Yəřūshālayim]]. [[Yoʾshiyyāhū]] le rend impur ==pour que personne n'y fasse plus passer son enfant== (*2 Rois* 23:10).
 
-La Torah l'interdit en le liant au **Shém** : donner de sa semence pour la faire passer au Molèkh, c'est ==profaner le **Shém**== de son **ʾĔlohīm** (*Lévitique* 18:21). Et [[Yirmeyahu|Yiřməyāhū]] fait dire à **YHWH** une phrase très dure : ce geste, ==« je ne l'ai pas ordonné, et il n'est pas monté sur mon **lév** »== (*Jérémie* 32:35).
+La *Tōřāh* l'interdit en le liant au **Shém** : donner de sa semence pour la faire passer au Molèkh, c'est ==profaner le **Shém**== de son **ʾĔlohīm** (*Lévitique* 18:21). Et [[Yirmeyahu|Yiřməyāhū]] fait dire à **YHWH** une phrase très dure : ce geste, ==« je ne l'ai pas ordonné, et il n'est pas monté sur mon **lév** »== (*Jérémie* 32:35).
 
 En *1 Rois* 11:7, le Molèkh est ==l'horreur des fils d'[[ʿAmmōn]]== — là où les versets voisins nomment [[Milkom]]. Un dieu sous deux noms, ou deux dieux : le texte ne le dit pas.
 

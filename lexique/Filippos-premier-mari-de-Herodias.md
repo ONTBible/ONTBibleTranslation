@@ -12,7 +12,7 @@
 
 ## Le frère à qui l'on prend sa femme
 
-Filippos est le frère de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], qui gouverne la Gālīl. Il était marié à [[Herodias|Hērōdias]]. Hērōdēs l'a prise pour lui. Le récit ne raconte ni comment cela s'est fait, ni ce que Filippos en a pensé.
+Filippos est le frère de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], qui gouverne le Gālīl. Il était marié à [[Herodias|Hērōdias]]. Hērōdēs l'a prise pour lui. Le récit ne raconte ni comment cela s'est fait, ni ce que Filippos en a pensé.
 
 C'est [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] qui proteste. La loi de Moshèh interdit de prendre la **ʾishshāh** de son frère (*Lévitique* 20:21). Il le dit à Hērōdēs, et il est mis en prison (*Matthieu* 14:3-4). *Luc* rapporte la même affaire, sans donner le nom du frère (*Luc* 3:19).
 

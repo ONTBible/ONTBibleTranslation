@@ -16,7 +16,7 @@
 
 Son père [[Yōʾāsh]] meurt sous les coups de deux de ses serviteurs (*2 Rois* 12:21-22 (12:20-21)). ʾĂmatsyāh règne à sa place ; il a vingt-cinq ans, et il règne vingt-neuf ans à [[Yerushalayim|Yəřūshālayim]] (14:2).
 
-Quand la **mamlākhāh** est affermie dans sa main, il frappe les serviteurs qui avaient tué son père. ==Mais il ne fait pas mourir leurs fils==, « *selon ce qui est écrit dans le livre de la Torah de* [[Moshèh]] » : les pères ne mourront pas pour les fils, ni les fils pour les pères ; chacun mourra pour son propre manquement (14:5-6). La phrase est celle de *Deutéronome* 24:16, et le mot du manquement est *ḥétʾ*, de la racine de **ḥātāʾ**.
+Quand la **mamlākhāh** est affermie dans sa main, il frappe les serviteurs qui avaient tué son père. ==Mais il ne fait pas mourir leurs fils==, « *selon ce qui est écrit dans le livre de la tōřāh de* [[Moshèh]] » : les pères ne mourront pas pour les fils, ni les fils pour les pères ; chacun mourra pour son propre manquement (14:5-6). La phrase est celle de *Deutéronome* 24:16, et le mot du manquement est *ḥétʾ*, de la racine de **ḥātāʾ**.
 
 *2 Chroniques* juge le règne en une ligne : il fait ce qui est droit aux yeux de **YHWH**, ==mais pas d'un **lévāv** entier== (*bə-lévāv shālém* / בְּלֵבָב שָׁלֵם) (*2 Chroniques* 25:2).
 

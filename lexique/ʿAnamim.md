@@ -9,7 +9,7 @@
 
 ## Le shém
 
-(*ʿĂnāmīm* / עֲנָמִים) est un peuple que la table range parmi les fils de [[Mitsrayim|Mitsřayim]]. Il vivait donc en Égypte, ou tout près. ==C'est tout ce que l'on sait.==
+(*ʿĂnāmīm* / עֲנָמִים) est un peuple que la table range parmi les fils de [[Mitsrayim|Mitsřayim]]. Il vivait donc en Mitsřayim, ou tout près. ==C'est tout ce que l'on sait.==
 
 On a proposé une grande oasis du désert, ou la côte de Libye. Aucune preuve ne soutient l'une ou l'autre. Même la forme du nom est incertaine.
 

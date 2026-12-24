@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*Yoʾshiyyāh* / יֹאשִׁיָּה). Le nom veut dire « YHWH soutient ». *Yāh* est une forme courte de **YHWH**.
+(*Yoʾshiyyāh* / יֹאשִׁיָּה). Le nom veut dire « Yāh soutient ». *Yāh* est une forme courte de **YHWH**.
 
 ## La maison où l'on se retrouve
 

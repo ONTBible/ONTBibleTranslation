@@ -22,7 +22,7 @@ La ville est très ancienne. Le roi Sennachérib en a fait la capitale de l'Assy
 
 Il finit par y aller, et il annonce la ruine. Alors le roi descend de son trône, quitte son manteau et s'assoit dans la cendre (*Jonas* 3:6). ==Tout le monde change de chemin, et **YHWH** fait **nāḥam**== : le mal annoncé, il ne le fait pas (3:10).
 
-Yōnāh est furieux. Il savait que cela finirait ainsi : « *tu es un **ʾÉl** qui fait grâce et qui a compassion, lent à la colère et grand en* **ḥèsèd** » (4:2). C'était pour cela qu'il avait fui.
+Yōnāh est furieux. Il savait que cela finirait ainsi : « *tu es un **ʾÉl** qui montre sa faveur et qui a compassion, lent à la colère et grand en* **ḥèsèd** » (4:2). C'était pour cela qu'il avait fui.
 
 Le livre se ferme sur une question que **YHWH** lui pose, sans réponse : « *et moi, je n'aurais pas pitié de Nīnəwéh, la grande ville ?* » Il y a là plus de cent vingt mille **ʾādām** « *qui ne savent pas distinguer leur droite de leur gauche, et des bêtes en grand nombre* » (4:11).
 

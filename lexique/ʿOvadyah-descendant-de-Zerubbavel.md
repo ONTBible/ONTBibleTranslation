@@ -14,7 +14,7 @@
 
 ## Une maison, pas un récit
 
-Neuf hommes au moins s'appellent ainsi dans la Bible. L'un d'eux est un **nāvīʾ**, et un petit livre porte son nom, *Abdias*. Celui-ci appartient à la maison de Dāwid, après le retour de Bāvèl. Le verset ne parle même pas de lui directement : il dit « *les fils de ʿOvadyāh* », sans les nommer (*1 Chroniques* 3:21). Il se place dans la branche de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], comme son fils ou comme un parent plus éloigné.
+Une douzaine d'hommes s'appellent ainsi dans la Bible. L'un d'eux est un **nāvīʾ**, et un petit livre porte son nom, *Abdias*. Celui-ci appartient à la maison de Dāwid, après le retour de Bāvèl. Le verset ne parle même pas de lui directement : il dit « *les fils de ʿOvadyāh* », sans les nommer (*1 Chroniques* 3:21). Il se place dans la branche de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], comme son fils ou comme un parent plus éloigné.
 
 ## Voir aussi
 

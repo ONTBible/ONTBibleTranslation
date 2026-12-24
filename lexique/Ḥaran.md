@@ -36,7 +36,7 @@ Puis la parole vient, et la route reprend. [[ʾAvřām]] a soixante-quinze ans q
 
 Près d'un puits, il demande à des bergers d'où ils sont. « *De Ḥāřān, nous* » (*Genèse* 29:4). Et Řāḥél arrive avec le troupeau.
 
-La ville reparaît ensuite chez les prophètes et dans les *Rois*. Un roi d'[[ʾAssur|ʾAshshūř]] se vante que ses pères l'ont détruite (*2 Rois* 19:12). Et ses marchands vendent à Tsoř (*Ézéchiel* 27:23) : le carrefour travaille toujours.
+La ville reparaît ensuite chez les **nəvīʾīm** et dans les *Rois*. Un roi d'[[ʾAssur|ʾAshshūř]] se vante que ses pères l'ont détruite (*2 Rois* 19:12). Et ses marchands vendent à Tsoř (*Ézéchiel* 27:23) : le carrefour travaille toujours.
 
 ## Voir aussi
 

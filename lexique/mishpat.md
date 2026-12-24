@@ -11,7 +11,7 @@
 
 Le matin, dans la ville de Béth Lèḥèm. Boʿaz monte à la porte et s'assoit. Un parent passe : « *détourne-toi, assieds-toi ici* ». Puis il prend dix hommes parmi les anciens : « *asseyez-vous ici* » (*Ruth* 4:1-2). Il s'agit d'un champ et d'une veuve. ==L'affaire se règle là, devant tout le monde==, dans le passage par où l'on entre et sort.
 
-C'est à la porte que se rend le **mishpāt** (*mishpāt* / מִשְׁפָּט) : la décision qui tranche une affaire et remet chacun à sa place. La Torah veut des **shofətīm** « *dans toutes tes portes* » (*Deutéronome* 16:18). Et ʿĀmōs crie : « *établissez le **mishpāt** à la porte* » (*Amos* 5:15).
+C'est à la porte que se rend le **mishpāt** (*mishpāt* / מִשְׁפָּט) : la décision qui tranche une affaire et remet chacun à sa place. La *Tōřāh* veut des **shofətīm** « *dans toutes tes portes* » (*Deutéronome* 16:18). Et ʿĀmōs crie : « *établissez le **mishpāt** à la porte* » (*Amos* 5:15).
 
 ## Une décision, non une idée
 

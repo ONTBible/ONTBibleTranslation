@@ -28,7 +28,7 @@ La **řūaḥ** d'**ʾĔlohīm** remplit ici un homme ==pour qu'il sache travail
 
 Il reçoit pour compagnon ʾOhŏlīʾāv, de la tribu de [[Dān]]. Et il reçoit un don de plus : ==celui d'enseigner== (*ū-le-hōřoth*, *Exode* 35:34), de la racine qui donne *Tōřāh*. Il ne bâtit pas seul ; il ==fait bâtir==.
 
-Il fait de ses mains le coffre de l'arche, en bois d'acacia, deux coudées et demie (*Exode* 37:1). Et le texte résume tout son travail d'une phrase : « *il fit tout ce que* **YHWH** *avait ordonné à Moshèh* » (*Exode* 38:22). ==L'ordre a été donné à un autre ; c'est lui qui l'a fait tenir debout.==
+Il fait de ses mains le coffre de la **bəřīth**, en bois d'acacia, deux coudées et demie (*Exode* 37:1). Et le texte résume tout son travail d'une phrase : « *il fit tout ce que* **YHWH** *avait ordonné à Moshèh* » (*Exode* 38:22). ==L'ordre a été donné à un autre ; c'est lui qui l'a fait tenir debout.==
 
 ## Ce qui reste de lui
 

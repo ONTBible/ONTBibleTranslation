@@ -26,7 +26,7 @@ Pendant qu'on sort l'argent, Ḥilqiyyāhū tombe sur un livre (*2 Chroniques* 3
 
 Le texte ne dit pas où était ce livre, ni depuis combien de temps on l'avait perdu de vue. Shāfān le lit au **mèlèkh**, qui déchire ses vêtements.
 
-Ḥilqiyyāhū part alors à la tête de cinq hommes pour consulter [[Ḥuldah|Ḥuldāh]], qui porte la parole de **YHWH** (*2 Rois* 22:14). C'est donc une femme de la ville qui dit au grand **kohén** ce que **YHWH** pense de tout cela.
+Ḥilqiyyāhū part alors avec quatre hommes pour consulter [[Ḥuldah|Ḥuldāh]], qui porte la parole de **YHWH** (*2 Rois* 22:14). C'est donc une femme de la ville qui dit au grand **kohén** ce que **YHWH** pense de tout cela.
 
 ## Il vide le temple
 

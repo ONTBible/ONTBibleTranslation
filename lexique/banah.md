@@ -54,7 +54,7 @@ C'est *Ruth* 4:11. ==Deux femmes, deux sœurs rivales. Et on dit d'elles ce qu'o
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Environ 375 emplois, dont 16 dans la *Genèse*, lus un par un.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées בנה et בן : bâtir une ville, un autel, une maison ; et, au passif, « être bâtie » pour une femme qui obtient des enfants. Le lien entre *bén*, fils, et *bānāh*, bâtir, y est donné comme incertain ; [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987 le juge probable.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées בנה et בן : bâtir une ville, un autel, une maison ; et, au passif, « être bâtie » pour une femme qui obtient des enfants. Le lien entre *bén*, fils, et *bānāh*, bâtir, y est donné comme incertain ; [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, le juge probable.
 - [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), Chicago, volume B, p. 83-90, au mot *banû* : bâtir une maison, engendrer, créer, dit d'un dieu qui fait les hommes.
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 283 emplois : *oikodomeō*, « bâtir une maison », 259 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 

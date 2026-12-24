@@ -16,7 +16,7 @@ Yōʾél est un Léwī de la famille de Géřəshōn. Quand [[Dawid|Dāwid]] com
 
 ## Voir aussi
 
-Sa maison : [[Livni-fils-de-Gereshon|Livnī]] son père.
+Sa maison : Laʿdān son père. Laʿdān est peut-être un autre nom de [[Livni-fils-de-Gereshon|Livnī]].
 
 Ses frères : [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] et [[Zetam|Zéthām]].
 

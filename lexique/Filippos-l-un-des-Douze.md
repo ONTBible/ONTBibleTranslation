@@ -12,7 +12,7 @@
 
 ## « Viens et vois »
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] veut partir pour la Gālīl. Il trouve Filippos et lui dit seulement : « *Suis-moi* » (*Jean* 1:43). Filippos est de Bēthsaida, la ville d'[[Andreas]] et de Kéfāʾ.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] veut partir pour le Gālīl. Il trouve Filippos et lui dit seulement : « *Suis-moi* » (*Jean* 1:43). Filippos est de Bēthsaida, la ville d'[[Andreas]] et de Kéfāʾ.
 
 Il va aussitôt chercher [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] : celui dont Moshèh et les **nəvīʾīm** ont écrit, dit-il, nous l'avons trouvé, c'est Yéshūaʿ, le fils de Yōséf, de Nātsəřath. Nəthanʾél demande si quelque chose de bon peut venir de Nātsəřath. Filippos ne discute pas : « *Viens et vois* » (*Jean* 1:46).
 

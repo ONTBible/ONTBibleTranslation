@@ -23,7 +23,7 @@ Notre mot « sainteté » fait penser à une grande qualité morale. Dans la B
 
 ## « Ôte tes sandales »
 
-La première fois que ce mot paraît, un berger marche derrière ses moutons. Un buisson brûle. Une voix l'arrête : « *Ôte tes sandales de tes pieds, car le **māqōm** où tu te tiens est un **ʾădāmāh** de* **qodèsh** » (*Exode* 3:5).
+La première fois que ce mot paraît, un berger marche derrière ses moutons. Un buisson brûle. Une voix l'arrête : « *Ôte tes sandales de tes pieds, car le **māqōm** où tu te tiens est une **ʾădāmāh** de* **qodèsh** » (*Exode* 3:5).
 
 C'est de la terre du désert, comme celle d'à côté. Personne ne l'a consacrée. ==Quelqu'un est là, et le sol n'est plus le même.==
 

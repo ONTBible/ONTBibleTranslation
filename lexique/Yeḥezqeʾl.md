@@ -23,7 +23,7 @@ Il est ==**kohén**==, fils de Būzī, déporté en [[Kasdīm]] avec le roi Yəh
 
 « *La trentième année* » : peut-être la sienne — l'âge où les Ləwiyyim entraient en service (*Nombres* 4:3). Le texte ne le précise pas. Ce jour-là, ==les **shāmayim** s'ouvrent== (*Ézéchiel* 1:1).
 
-Ce qu'il voit, il ne le nomme jamais en face. Tout est *comme*, *l'apparence de*, *la ressemblance de*. Et quand il arrive au sommet, la phrase s'empile : « *c'était l'apparence de la ressemblance du* **kāvōd** *de* **YHWH** » (*Ézéchiel* 1:28). ==Trois écrans avant la chose.== Puis il tombe sur sa face.
+Ce qu'il voit, il ne le nomme jamais en face. Tout est *comme*, *l'apparence de*, *la ressemblance de*. Et quand il arrive au sommet, la phrase s'empile : « *c'était l'apparence de la ressemblance de la* **kāvōd** *de* **YHWH** » (*Ézéchiel* 1:28). ==Trois écrans avant la chose.== Puis il tombe sur sa face.
 
 ## Un homme fait signe
 
@@ -35,7 +35,7 @@ Et le jour où sa femme meurt — ==la joie de ses yeux== —, il lui est interd
 
 ## Ce qu'il voit partir, et revenir
 
-Il voit le **kāvōd** de **YHWH** ==quitter la maison==, s'arrêter au seuil, puis s'éloigner vers la montagne à l'orient de la ville (*Ézéchiel* 10-11). Il le voit revenir par l'orient, dans la maison mesurée de la fin (*Ézéchiel* 43:2).
+Il voit la **kāvōd** de **YHWH** ==quitter la maison==, s'arrêter au seuil, puis s'éloigner vers la montagne à l'orient de la ville (*Ézéchiel* 10-11). Il la voit revenir par l'orient, dans la maison mesurée de la fin (*Ézéchiel* 43:2).
 
 Entre les deux, une vallée d'os secs. « *Hinnāvéʾ vers la* **řūaḥ** » — le verbe même du **nāvīʾ**, adressé au souffle. Et la **řūaḥ** entre (*Ézéchiel* 37:9).
 

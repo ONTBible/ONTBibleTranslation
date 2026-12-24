@@ -14,7 +14,7 @@ Le cinquième jour s'ouvre sur un verbe et un nom qui se répondent : « *et qu
 
 Nous rangeons les bêtes d'après leur corps : des plumes, un bec, c'est un oiseau. L'hébreu regarde ==ce qu'elles font, et où==. Tout ce qui se tient dans l'air est du *ʿōf*.
 
-La liste du *Lévitique* le montre. Elle énumère le *ʿōf* qu'on ne mange pas, depuis l'aigle, et elle finit par la chauve-souris (*Lévitique* 11:13-19). Aussitôt après vient « *tout ce qui grouille parmi le ʿōf* », les insectes ailés, dont certaines sauterelles qu'on peut manger (11:20-22). ==Un naturaliste ferait trois listes. La Torah n'en fait qu'une.==
+La liste du *Lévitique* le montre. Elle énumère le *ʿōf* qu'on ne mange pas, depuis l'aigle, et elle finit par la chauve-souris (*Lévitique* 11:13-19). Aussitôt après vient « *tout ce qui grouille parmi le ʿōf* », les insectes ailés, dont certaines sauterelles qu'on peut manger (11:20-22). ==Un naturaliste ferait trois listes. La *Tōřāh* n'en fait qu'une.==
 
 Pour l'oiseau tout court, il y a *tsippōř*. Et pour l'aile, *kānāf* : le *ʿōf* de l'air est « *tout ʿōf ailé* » (*Genèse* 1:21).
 

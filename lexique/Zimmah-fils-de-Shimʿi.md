@@ -13,9 +13,9 @@
 
 ## Un ancêtre du chanteur ʾĀsāf
 
-[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] chante devant l'arche au temps de Dāwid. Le livre des *Chroniques* remonte ses ancêtres jusqu'à Léwī, et Zimmāh est du nombre : « *fils de Zimmāh, fils de Shimʿī* » (*1 Chroniques* 6:27 (6:42)).
+[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] chante devant le coffre de **YHWH** au temps de Dāwid. Le livre des *Chroniques* remonte ses ancêtres jusqu'à Léwī, et Zimmāh est du nombre : « *fils de Zimmāh, fils de Shimʿī* » (*1 Chroniques* 6:27 (6:42)).
 
-Une autre liste, quelques versets plus haut, descend dans l'autre sens. Zimmāh y vient juste après Yaḥath, sans [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] entre les deux (*1 Chroniques* 6:5 (6:20)). Les deux listes ne s'accordent donc pas en tout point.
+Une autre liste, quelques versets plus haut, descend dans l'autre sens. Zimmāh y vient juste après [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]], sans [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] entre les deux (*1 Chroniques* 6:5 (6:20)). Les deux listes ne s'accordent donc pas en tout point.
 
 ## Voir aussi
 

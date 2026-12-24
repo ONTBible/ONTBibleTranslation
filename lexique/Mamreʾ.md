@@ -32,7 +32,7 @@ Plus tard, le lieu devient une adresse. Le champ et la grotte où il enterre Sā
 
 On a longtemps montré cet arbre. Au premier siècle, l'historien Josèphe parle d'un térébinthe énorme, à six stades de Ḥèvřōn : on le disait là depuis la création du monde.
 
-Vers 325, l'empereur Constantin apprend que des gens de plusieurs cultes y sacrifient. Il fait détruire l'autel et bâtir une église. Le lieu s'appelle aujourd'hui Ramat al-Khalil, au nord de la ville, et on le fouille encore.
+Vers 325, l'empereur Constantin apprend que des gens de plusieurs cultes y sacrifient. Il fait détruire l'autel et bâtir une église. Le lieu s'appelle aujourd'hui Ramat al-Khalil, au septentrion de la ville, et on le fouille encore.
 
 ## Voir aussi
 

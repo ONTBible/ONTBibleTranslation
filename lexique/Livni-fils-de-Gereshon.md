@@ -28,7 +28,9 @@ Sa maison : [[Gereshon|Géřəshōn]] son père.
 
 Son frère : [[Shimʿi-fils-de-Gereshon|Shimʿī]].
 
-Ses enfants : [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]], [[Zetam|Zéthām]] et [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]].
+Son fils : [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]].
+
+Et, si Laʿdān est bien lui : [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]], [[Zetam|Zéthām]] et [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]].
 
 ## Le même nom
 
