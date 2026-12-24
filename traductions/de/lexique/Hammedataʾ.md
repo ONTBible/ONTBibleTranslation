@@ -12,7 +12,7 @@
 
 ## Der **Shém**
 
-(*Hammədāthāʾ* / הַמְּדָתָא). Das ist ein Name aus Persien. Man weiß nicht, was er bedeutet.
+(*Hammədāthāʾ* / הַמְּדָתָא). Das ist ein Name aus [[Paras|Pāřas]]. Man weiß nicht, was er bedeutet.
 
 ## Immer hinter seinem Sohn
 

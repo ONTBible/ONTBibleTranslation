@@ -10,7 +10,7 @@
 
 ## El **Shém**
 
-(*Pōřāthāʾ* / פּוֹרָתָא). Es un nombre de Persia. No se sabe qué significa.
+(*Pōřāthāʾ* / פּוֹרָתָא). Es un nombre de [[Paras|Pāřas]]. No se sabe qué significa.
 
 ## Colgado al día siguiente
 

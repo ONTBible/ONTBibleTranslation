@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-(*ʾĂřīsay* / אֲרִיסַי). It is a name from Persia. We do not know what it means.
+(*ʾĂřīsay* / אֲרִיסַי). It is a name from [[Paras|Pāřas]]. We do not know what it means.
 
 ## A family at the summit
 

@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*ʾAdmāthāʾ* / אַדְמָתָא). Das ist ein Name aus Persien. Er ähnelt einem persischen Wort, das „ungehindert“ bedeutet, aber das ist nicht sicher.
+(*ʾAdmāthāʾ* / אַדְמָתָא). Das ist ein Name aus [[Paras|Pāřas]]. Er ähnelt einem persischen Wort, das „ungehindert“ bedeutet, aber das ist nicht sicher.
 
 ## Ein Mann, der den König sieht
 

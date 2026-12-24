@@ -8,7 +8,7 @@
 
 ## Der **Shém**
 
-(*Kařkas* / כַּרְכַּס). Das ist ein Name aus Persien. Man weiß nicht, was er bedeutet.
+(*Kařkas* / כַּרְכַּס). Das ist ein Name aus [[Paras|Pāřas]]. Man weiß nicht, was er bedeutet.
 
 ## Der Letzte der sieben
 

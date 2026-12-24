@@ -22,7 +22,7 @@ This visitor rules. All eight times she appears, the name of her country follows
 
 ## Queen of a palace
 
-Now open the book of Esther, at the court of Persia. The word comes back in it twenty-five times, and always with the article: “*the* **malkāh**”. No country follows it. She is the king's wife.
+Now open the book of Esther, at the court of [[Paras|Pāřas]]. The word comes back in it twenty-five times, and always with the article: “*the* **malkāh**”. No country follows it. She is the king's wife.
 
 At a feast, the king is drinking with the men, and [[Washti|Washtī]], “*the* **malkāh**”, is receiving the women in the royal house. He sends for her, “*with the royal crown, to show her beauty to the peoples*”. She refuses to come (Esther 1:9-12). She loses her place, and [[ʾEster|ʾÈstéř]] receives it.
 

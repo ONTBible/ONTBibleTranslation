@@ -8,7 +8,7 @@
 
 ## El **Shém**
 
-(*ʾĂdalyāʾ* / אֲדַלְיָא). Es quizá un nombre de Persia. No se sabe qué significa.
+(*ʾĂdalyāʾ* / אֲדַלְיָא). Es quizá un nombre de [[Paras|Pāřas]]. No se sabe qué significa.
 
 ## Los matan, pero no los saquean
 

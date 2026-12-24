@@ -28,7 +28,7 @@ Look at three things in it.
 
 Many people call this place Paradise. Dictionaries still give “the garden of Eden” among the meanings of the word.
 
-It began well. The Greek translators wrote *paradeisos* here, a word that had come from Persia: ==the enclosed park of kings and nobles==, full of trees and of animals to hunt. It goes back to an old Iranian word made of two pieces, “around” and “wall”. So the wall of the *gan* was still in it.
+It began well. The Greek translators wrote *paradeisos* here, a word that had come from [[Paras|Pāřas]]: ==the enclosed park of kings and nobles==, full of trees and of animals to hunt. It goes back to an old Iranian word made of two pieces, “around” and “wall”. So the wall of the *gan* was still in it.
 
 Then the word travelled. In the *Bəřīth Ḥădāshāh* it already names ==the place where the blessed live==. In English today it can be heaven after death, or a beach with palm trees. The wall is gone, and so is the work. The *gan* of Genesis is ==a place in this world==, with rivers that have names and ground that someone has to work.
 

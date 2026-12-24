@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Zéthař* / זֵתַר). It is a name from Persia. We do not know what it means.
+(*Zéthař* / זֵתַר). It is a name from [[Paras|Pāřas]]. We do not know what it means.
 
 ## Next to last
 

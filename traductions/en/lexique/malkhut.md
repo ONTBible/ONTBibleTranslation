@@ -20,7 +20,7 @@ The border between the two is not sealed. An edict may run “*through all his *
 
 Look at the end of the word. ==Forty-four times out of ninety-one, it carries a possessive==: *his* **malkhūth**, *your* **malkhūth**, *their* **malkhūth**. Twenty-five more times, a proper name follows it: the **malkhūth** of so-and-so. So three uses out of four tie the thing to a person.
 
-The seat says so too. The king of Persia is sitting “*on the throne of his **malkhūth***” (*kisséʾ malkhūthō* / כִּסֵּא מַלְכוּתוֹ, *Esther* 1:2). The throne is not the **malkhūth**. It is ==the chair he exercises it from==.
+The seat says so too. The king of [[Paras|Pāřas]] is sitting “*on the throne of his **malkhūth***” (*kisséʾ malkhūthō* / כִּסֵּא מַלְכוּתוֹ, *Esther* 1:2). The throne is not the **malkhūth**. It is ==the chair he exercises it from==.
 
 ## A diadem, and half of a kingdom
 

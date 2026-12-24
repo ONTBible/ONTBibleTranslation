@@ -14,7 +14,7 @@
 
 ## Un nombre corriente en Binyāmin
 
-Shimʿī es el abuelo de [[Mordekhai|Mořdŏkhay]], que vive en [[Shushan|Shūshan]], en la corte de Persia. El texto lo coloca entre [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], su hijo, y [[Qish-ancêtre-de-Mordokhay|Qīsh]], su padre (*Ester* 2:5).
+Shimʿī es el abuelo de [[Mordekhai|Mořdŏkhay]], que vive en [[Shushan|Shūshan]], en la corte de [[Paras|Pāřas]]. El texto lo coloca entre [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], su hijo, y [[Qish-ancêtre-de-Mordokhay|Qīsh]], su padre (*Ester* 2:5).
 
 Otro [[Shimʿi-fils-de-Geraʾ|Shimʿī]] de la misma tribu quedó célebre: pariente de [[Shaʾul-fils-de-Qish|Shāʾūl]], había lanzado piedras a [[Dawid|Dāwid]] maldiciéndolo (*2 Samuel* 16:5-6). Algunos piensan que la lista se remonta hasta él saltando generaciones. El versículo no lo dice.
 

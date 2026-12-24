@@ -24,7 +24,7 @@ Drei Dinge fallen dort auf.
 
 ## Warum „Paradies“ in die Irre führt
 
-Für diesen Garten haben die griechischen Übersetzer *paradeisos* geschrieben. Das Wort kam aus Persien: ==der umschlossene Park der Könige und der Vornehmen==, voller Bäume und Jagdtiere. Schlecht gewählt war es nicht, denn die Einfassung ist da.
+Für diesen Garten haben die griechischen Übersetzer *paradeisos* geschrieben. Das Wort kam aus [[Paras|Pāřas]]: ==der umschlossene Park der Könige und der Vornehmen==, voller Bäume und Jagdtiere. Schlecht gewählt war es nicht, denn die Einfassung ist da.
 
 Aber das Wort ist weitergewandert. In der *Bəřīth Ḥădāshāh* meint es schon ==den Ort der Seligen==. Heute denkst du bei „Paradies“ vielleicht an das Leben nach dem Tod, vielleicht an einen Strand mit Palmen. Der *gan* der Genesis ist weder das eine noch das andere. Er ist ==ein Ort dieser Welt==, mit Flüssen, die Namen haben, und mit Erde, die Arbeit macht.
 

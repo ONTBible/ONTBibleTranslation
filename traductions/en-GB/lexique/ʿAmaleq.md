@@ -41,7 +41,7 @@ And the commandment closes on two orders that seem to contradict each other: “
 
 The first king, [[Shaʾul-fils-de-Qish|Shāʾūl]], son of [[Qīsh]], is ordered to devote ʿĂmāléq to destruction. He spares king [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] and the best of the flock (*1 Samuel* 15:9) — and [[Shemuʾel|Shəmūʾél]] announces to him that the kingship is taken away from him.
 
-Centuries later, at the court of Persia, the enemy of the sons of [[Yehudah|Yəhūdāh]] is called [[Hāmān]], “*the ʾĂgāgī*” (*Esther* 3:1); and the one who stands up to him, [[Mordekhai|Mořdŏkhay]], descends from [[Qīsh]] (*Esther* 2:5). ==The book does not speak the name of ʿĂmāléq.== It only sets, face to face, the name of [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] and the house of [[Qīsh]]. The ancient readers made the connection: in the first century, Josephus writes that [[Hāmān]] was ==an Amalekite by birth==.
+Centuries later, at the court of [[Paras|Pāřas]], the enemy of the sons of [[Yehudah|Yəhūdāh]] is called [[Hāmān]], “*the ʾĂgāgī*” (*Esther* 3:1); and the one who stands up to him, [[Mordekhai|Mořdŏkhay]], descends from [[Qīsh]] (*Esther* 2:5). ==The book does not speak the name of ʿĂmāléq.== It only sets, face to face, the name of [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] and the house of [[Qīsh]]. The ancient readers made the connection: in the first century, Josephus writes that [[Hāmān]] was ==an Amalekite by birth==.
 
 ## See also
 

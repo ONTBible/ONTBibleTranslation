@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*ʾAspāthāʾ* / אַסְפָּתָא). It is a name from Persia. We do not know what it means.
+(*ʾAspāthāʾ* / אַסְפָּתָא). It is a name from [[Paras|Pāřas]]. We do not know what it means.
 
 ## The day that turned around
 

@@ -15,7 +15,7 @@
 
 ## The father of a man of the king
 
-His son [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] handles, before the king of Persia, everything that concerns the people (*Nehemiah* 11:24). The family is from the tribe of [[Yehudah|Yəhūdāh]], in the branch of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Two other men bear this name at the same time. One is the grandfather of a [[Meshezavʾel-grand-pere-de-Meshullam|worker on the wall]] (*Nehemiah* 3:4). The other [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|signs the pledge]] of the people (*Nehemiah* 10:22 (10:21)). In some of these places it may be the same man.
+His son [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] handles, before the king of [[Paras|Pāřas]], everything that concerns the people (*Nehemiah* 11:24). The family is from the tribe of [[Yehudah|Yəhūdāh]], in the branch of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Two other men bear this name at the same time. One is the grandfather of a [[Meshezavʾel-grand-pere-de-Meshullam|worker on the wall]] (*Nehemiah* 3:4). The other [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|signs the pledge]] of the people (*Nehemiah* 10:22 (10:21)). In some of these places it may be the same man.
 
 ## See also
 

@@ -11,7 +11,7 @@
 
 (*Tūvāl* / תּוּבָל) ist ein Volk aus den Bergen Anatoliens, in der heutigen Türkei. Die assyrischen Könige nennen es *Tabal* und führen jahrhundertelang Krieg gegen es, in den Höhen des Taurus. Im Jahr 705 vor unserer Zeitrechnung verliert König Sargon II. dort sein Leben.
 
-Später kennt der griechische Geschichtsschreiber Herodot *Tibarener*, die dem König von Persien Steuern zahlen. Es ist wohl derselbe Name.
+Später kennt der griechische Geschichtsschreiber Herodot *Tibarener*, die dem König von [[Paras|Pāřas]] Steuern zahlen. Es ist wohl derselbe Name.
 
 ## Zwei Namen, die zusammen gehen
 

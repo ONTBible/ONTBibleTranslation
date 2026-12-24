@@ -16,7 +16,7 @@
 
 Mařsənāʾ is the sixth of the seven nobles of [[Paras|Pāřas]] and [[Madai|Māday]] (*Esther* 1:14). He is one of those the king consults when Queen [[Washti|Washtī]] refuses to appear.
 
-*Ezra* 7:14 also speaks of a king of Persia and of “*his seven counsellors*”. So this group of seven did exist at the court. Mařsənāʾ belongs to it, and the book of *Esther* says nothing else about him.
+*Ezra* 7:14 also speaks of a king of [[Paras|Pāřas]] and of “*his seven counsellors*”. So this group of seven did exist at the court. Mařsənāʾ belongs to it, and the book of *Esther* says nothing else about him.
 
 ## How we know this
 

@@ -19,7 +19,7 @@ Man bringt ihnen bei, **YHWH** zu ehren, den **ʾĔlohīm** des Landes. Sie tun 
 
 ## Was man nicht weiß
 
-==Das ist alles, was von ihm bleibt: ein Name und die, die an ihm hingen.== Man weiß nicht, wie er aussah, und auch nicht, worum seine Leute ihn baten. Man wollte ihn in Göttern aus Persien, aus [[Bavel|Bāvèl]] oder aus [[Mitsrayim|Mitsřayim]] wiedererkennen. Nichts beweist es.
+==Das ist alles, was von ihm bleibt: ein Name und die, die an ihm hingen.== Man weiß nicht, wie er aussah, und auch nicht, worum seine Leute ihn baten. Man wollte ihn in Göttern aus [[Paras|Pāřas]], aus [[Bavel|Bāvèl]] oder aus [[Mitsrayim|Mitsřayim]] wiedererkennen. Nichts beweist es.
 
 ## Siehe auch
 

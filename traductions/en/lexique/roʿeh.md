@@ -26,7 +26,7 @@ Further on, the **řoʿīm** of [[ʾAvram|ʾAvřām]] and those of [[Lot|Lōt]] 
 
 ## A king's title
 
-The word does not stay in the fields. In the ancient Near East, ==a king called himself the shepherd of his people== — “*I am Hammurabi, the shepherd*”, says the king of Babylon at the beginning of his laws —, and the corpus uses the same title. **YHWH** even gives it to a foreign king: he calls [[Koresh|Kōřèsh]], the king of Persia, “*my shepherd*” (*Isaiah* 44:28).
+The word does not stay in the fields. In the ancient Near East, ==a king called himself the shepherd of his people== — “*I am Hammurabi, the shepherd*”, says the king of Babylon at the beginning of his laws —, and the corpus uses the same title. **YHWH** even gives it to a foreign king: he calls [[Koresh|Kōřèsh]], the king of [[Paras|Pāřas]], “*my shepherd*” (*Isaiah* 44:28).
 
 And **YHWH** takes it for himself. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], near the end of his life, names ==**ʾĔlohīm** who has been my shepherd for as long as I have lived== (*hā-ʾĔlohīm hā-řoʿèh ʾothī* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Genesis* 48:15. This is the man who could not sleep. He knows what he is saying.
 

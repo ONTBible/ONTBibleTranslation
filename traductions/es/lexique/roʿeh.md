@@ -26,7 +26,7 @@ Más adelante se pelean los **řoʿīm** de [[ʾAvram|ʾAvřām]] y los de [[Lot
 
 ## Un título de rey
 
-La palabra no se queda en el campo. En el Próximo Oriente antiguo, ==un rey se llamaba a sí mismo el pastor de su pueblo==. «*Yo soy Hammurabi, el pastor*», dice el rey de Babilonia al principio de sus leyes. El corpus emplea el mismo título, y **YHWH** se lo da incluso a un rey extranjero: a [[Koresh|Kōřèsh]], el rey de Persia, lo llama «*mi pastor*» (*Isaías* 44:28).
+La palabra no se queda en el campo. En el Próximo Oriente antiguo, ==un rey se llamaba a sí mismo el pastor de su pueblo==. «*Yo soy Hammurabi, el pastor*», dice el rey de Babilonia al principio de sus leyes. El corpus emplea el mismo título, y **YHWH** se lo da incluso a un rey extranjero: a [[Koresh|Kōřèsh]], el rey de [[Paras|Pāřas]], lo llama «*mi pastor*» (*Isaías* 44:28).
 
 Y **YHWH** lo toma para sí. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], ya viejo, nombra a ==**ʾĔlohīm** que ha sido mi pastor desde que existo== (*hā-ʾĔlohīm hā-řoʿèh ʾothī* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Génesis* 48:15. Es el hombre que pasó veinte años velando el ganado de otro. Sabe lo que dice. Y el salmo que tantos conocen de memoria lo dice en dos palabras: **YHWH** *řoʿī* (יְהוָה רֹעִי), ==**YHWH** es mi pastor== (*Salmos* 23:1).
 

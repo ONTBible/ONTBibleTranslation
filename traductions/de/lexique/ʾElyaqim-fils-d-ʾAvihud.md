@@ -16,7 +16,7 @@
 
 Ein einziger Vers trägt drei Generationen: [[Zerubbavel|Zəřubbāvèl]], dann [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], dann ʾÈlyāqīm, der seinerseits [[Azor|Azōr]] zeugt (*Matthäus* 1:13).
 
-Sein Großvater war Statthalter von [[Yehudah|Yəhūdāh]] unter den Königen von Persien. Von ihm selbst kennt man weder das Amt noch die Stadt noch die genaue Zeit. Ein viel bekannterer [[ʾElyaqim|ʾÈlyāqīm]] war zur Zeit des **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] für den Palast zuständig.
+Sein Großvater war Statthalter von [[Yehudah|Yəhūdāh]] unter den Königen von [[Paras|Pāřas]]. Von ihm selbst kennt man weder das Amt noch die Stadt noch die genaue Zeit. Ein viel bekannterer [[ʾElyaqim|ʾÈlyāqīm]] war zur Zeit des **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] für den Palast zuständig.
 
 ## Siehe auch
 

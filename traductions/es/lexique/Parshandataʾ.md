@@ -12,7 +12,7 @@
 
 ## El **Shém**
 
-(*Pařshandāthāʾ* / פַּרְשַׁנְדָּתָא). Es un nombre de Persia. No se sabe qué significa.
+(*Pařshandāthāʾ* / פַּרְשַׁנְדָּתָא). Es un nombre de [[Paras|Pāřas]]. No se sabe qué significa.
 
 ## El primero de la lista
 

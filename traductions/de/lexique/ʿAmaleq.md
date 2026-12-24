@@ -41,7 +41,7 @@ Und das Gebot schließt mit zwei Befehlen, die einander zu widersprechen scheine
 
 Der erste König, [[Shaʾul-fils-de-Qish|Shāʾūl]], Sohn von [[Qīsh]], bekommt den Befehl, ʿĂmāléq der Vernichtung zu weihen. Er verschont den König [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] und das Beste der Herde (*1. Samuel* 15:9) — und [[Shemuʾel|Shəmūʾél]] kündigt ihm an, dass ihm das Königtum genommen wird.
 
-Jahrhunderte später heißt am Hof von Persien der Feind der Söhne von [[Yehudah|Yəhūdāh]] [[Hāmān]], „*der ʾĂgāgī*“ (*Ester* 3:1); und der, der ihm die Stirn bietet, [[Mordekhai|Mořdŏkhay]], stammt von [[Qīsh]] ab (*Ester* 2:5). ==Das Buch spricht den Namen von ʿĂmāléq nicht aus.== Es stellt nur den Namen von [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] und das Haus von [[Qīsh]] einander gegenüber. Die alten Leser haben die Verbindung hergestellt: Im ersten Jahrhundert schreibt Josephus, dass [[Hāmān]] ==von Geburt Amalekiter== war.
+Jahrhunderte später heißt am Hof von [[Paras|Pāřas]] der Feind der Söhne von [[Yehudah|Yəhūdāh]] [[Hāmān]], „*der ʾĂgāgī*“ (*Ester* 3:1); und der, der ihm die Stirn bietet, [[Mordekhai|Mořdŏkhay]], stammt von [[Qīsh]] ab (*Ester* 2:5). ==Das Buch spricht den Namen von ʿĂmāléq nicht aus.== Es stellt nur den Namen von [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] und das Haus von [[Qīsh]] einander gegenüber. Die alten Leser haben die Verbindung hergestellt: Im ersten Jahrhundert schreibt Josephus, dass [[Hāmān]] ==von Geburt Amalekiter== war.
 
 ## Siehe auch
 

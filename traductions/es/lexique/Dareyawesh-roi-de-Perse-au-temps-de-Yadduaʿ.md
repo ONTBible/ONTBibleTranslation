@@ -17,7 +17,7 @@
 
 Se escriben los nombres de los jefes de familia, entre los [[Lewi|Ləwiyyim]] y entre los **kohănīm**. El libro dice hasta cuándo: los [[Lewi|Ləwiyyim]] hasta el gran **kohén** [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]], los **kohănīm** hasta el «*reinado de Dāřəyāwèsh el Persa*» (*Nehemías* 12:22).
 
-¿Cuál? Tres reyes de Persia llevaron este nombre. El [[Dareyawesh-melekh-de-Paras|primero]] reinaba cuando se reconstruyó la casa de Dios. Este es más reciente: es el segundo o el tercero. El texto no permite elegir.
+¿Cuál? Tres reyes de [[Paras|Pāřas]] llevaron este nombre. El [[Dareyawesh-melekh-de-Paras|primero]] reinaba cuando se reconstruyó la casa de Dios. Este es más reciente: es el segundo o el tercero. El texto no permite elegir.
 
 ## El mismo nombre
 

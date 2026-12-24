@@ -12,7 +12,7 @@
 
 With Iōda, the list comes very close to the return from [[Bavel|Bāvèl]]. His father is [[Yoḥanan-fils-de-Resa|Yōḥānān]], his grandfather [[Resa|Rēsa]], and [[Resa|Rēsa]]'s father is [[Zerubbavel|Zəřubbāvèl]] (*Luke* 3:26-27).
 
-So he would have lived under the kings of Persia. *Luke* gives only his name.
+So he would have lived under the kings of [[Paras|Pāřas]]. *Luke* gives only his name.
 
 ## See also
 

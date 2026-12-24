@@ -15,7 +15,7 @@
 
 ## El padre de un hombre del rey
 
-Su hijo [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] se ocupa, ante el rey de Persia, de todo lo que atañe al pueblo (*Nehemías* 11:24). La familia es de la tribu de [[Yehudah|Yəhūdāh]], en la rama de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Otros dos hombres llevan este nombre en el mismo momento. Uno es el abuelo de un [[Meshezavʾel-grand-pere-de-Meshullam|obrero del muro]] (*Nehemías* 3:4). El otro [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|firma el compromiso]] del pueblo (*Nehemías* 10:22 (10:21)). Quizá sea a veces el mismo hombre.
+Su hijo [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] se ocupa, ante el rey de [[Paras|Pāřas]], de todo lo que atañe al pueblo (*Nehemías* 11:24). La familia es de la tribu de [[Yehudah|Yəhūdāh]], en la rama de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Otros dos hombres llevan este nombre en el mismo momento. Uno es el abuelo de un [[Meshezavʾel-grand-pere-de-Meshullam|obrero del muro]] (*Nehemías* 3:4). El otro [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|firma el compromiso]] del pueblo (*Nehemías* 10:22 (10:21)). Quizá sea a veces el mismo hombre.
 
 ## Ver también
 

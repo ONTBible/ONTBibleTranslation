@@ -11,7 +11,7 @@
 
 ## El **Shém**
 
-(*Ḥařvōnāʾ* / חַרְבוֹנָא). Es un nombre de Persia. No se sabe qué significa.
+(*Ḥařvōnāʾ* / חַרְבוֹנָא). Es un nombre de [[Paras|Pāřas]]. No se sabe qué significa.
 
 ## El que señala el poste
 

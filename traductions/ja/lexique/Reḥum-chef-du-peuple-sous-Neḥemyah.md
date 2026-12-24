@@ -18,7 +18,7 @@
 
 Řəḥūmは民の長たちの三十六番目で、[[Ḥashavnah|Ḥăshavnāh]]の前にいます（*ネヘミヤ記* 10:26 (10:25)）。
 
-ほかの三人も、同じ大きな時代、ペルシアの王たちの時代の人です。[[Reḥum-revenu-avec-Zerubbavel|一人]]は、[[Zerubbavel|Zəřubbāvèl]]とともに[[Bavel|Bāvèl]]から帰って来ます（*エズラ記* 2:2）。[[Reḥum-fils-de-Bani|もう一人]]は[[Lewi|Léwī]]の人で、城壁を直します（*ネヘミヤ記* 3:17）。[[Reḥum-qui-ecrit-contre-Yerushalayim|最後の一人]]は**mèlèkh**の役人で、[[Yerushalayim|Yəřūshālayim]]を訴える手紙を書きます（*エズラ記* 4:8）。誓約に名を連ねる長は、この人々の誰とも結びつけられていません。
+ほかの三人も、同じ大きな時代、[[Paras|Pāřas]]の王たちの時代の人です。[[Reḥum-revenu-avec-Zerubbavel|一人]]は、[[Zerubbavel|Zəřubbāvèl]]とともに[[Bavel|Bāvèl]]から帰って来ます（*エズラ記* 2:2）。[[Reḥum-fils-de-Bani|もう一人]]は[[Lewi|Léwī]]の人で、城壁を直します（*ネヘミヤ記* 3:17）。[[Reḥum-qui-ecrit-contre-Yerushalayim|最後の一人]]は**mèlèkh**の役人で、[[Yerushalayim|Yəřūshālayim]]を訴える手紙を書きます（*エズラ記* 4:8）。誓約に名を連ねる長は、この人々の誰とも結びつけられていません。
 
 ## 同じ名の人
 

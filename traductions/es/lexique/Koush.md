@@ -15,7 +15,7 @@ El corpus no explica el nombre. Lo usaban también los vecinos: los [[Mitsrayim|
 
 ## Un país que se envidia
 
-Es ==un extremo del mundo==: el imperio de Persia va «*de la India hasta Kūsh*» (*Ester* 1:1). De allí se trae una piedra preciosa tan bella que [[ʾIyyov|ʾIyyōv]] se sirve de ella para decir lo que vale la sabiduría (*Job* 28:19). [[Yeshaʿyahu|Yəshaʿyāhū]] habla de sus barcas de papiro, y de gente esbelta, de piel lisa, «*un pueblo temido cerca y lejos*» (*Isaías* 18:2).
+Es ==un extremo del mundo==: el imperio de [[Paras|Pāřas]] va «*de la India hasta Kūsh*» (*Ester* 1:1). De allí se trae una piedra preciosa tan bella que [[ʾIyyov|ʾIyyōv]] se sirve de ella para decir lo que vale la sabiduría (*Job* 28:19). [[Yeshaʿyahu|Yəshaʿyāhū]] habla de sus barcas de papiro, y de gente esbelta, de piel lisa, «*un pueblo temido cerca y lejos*» (*Isaías* 18:2).
 
 Y no es solo un país lejano. En el siglo VII antes de nuestra era, un rey de Kūsh reina también sobre [[Mitsřayim]]. El corpus lo nombra: cuando los asirios asedian el reino de [[Yehudah|Yəhūdāh]], corre el rumor de que «[[Tirhaqah|Tiřhāqāh]]*, rey de Kūsh, ha salido para combatirte*» (*2 Reyes* 19:9). Es el faraón Taharqa. ==Se ha encontrado su pirámide.==
 

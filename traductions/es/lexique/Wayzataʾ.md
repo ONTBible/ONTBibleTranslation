@@ -10,7 +10,7 @@
 
 ## El **Shém**
 
-(*Wayzāthāʾ* / וַיְזָתָא). Es un nombre extranjero, probablemente de Persia. No se sabe qué significa.
+(*Wayzāthāʾ* / וַיְזָתָא). Es un nombre extranjero, probablemente de [[Paras|Pāřas]]. No se sabe qué significa.
 
 ## El décimo y último
 

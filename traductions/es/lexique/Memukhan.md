@@ -11,7 +11,7 @@
 
 ## El **Shém**
 
-(*Məmūkhān* / מְמוּכָן). Es un nombre de Persia. No se sabe qué significa.
+(*Məmūkhān* / מְמוּכָן). Es un nombre de [[Paras|Pāřas]]. No se sabe qué significa.
 
 ## El último en ser nombrado habla el primero
 

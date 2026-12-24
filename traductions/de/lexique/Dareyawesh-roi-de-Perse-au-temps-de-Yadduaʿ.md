@@ -17,7 +17,7 @@
 
 Man schreibt die Namen der Familienoberhäupter auf, bei den [[Lewi|Ləwiyyim]] und bei den **kohănīm**. Das Buch sagt, bis wann: die [[Lewi|Ləwiyyim]] bis zum Hohen **kohén** [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]], die **kohănīm** bis zur „*Herrschaft von Dāřəyāwèsh dem Perser*“ (*Nehemia* 12:22).
 
-Welcher? Drei Könige von Persien haben diesen Namen getragen. Der [[Dareyawesh-melekh-de-Paras|erste]] herrschte, als man das Haus Gottes wieder aufbaute. Dieser hier ist jünger: Es ist der zweite oder der dritte. Der Text erlaubt es nicht, zu wählen.
+Welcher? Drei Könige von [[Paras|Pāřas]] haben diesen Namen getragen. Der [[Dareyawesh-melekh-de-Paras|erste]] herrschte, als man das Haus Gottes wieder aufbaute. Dieser hier ist jünger: Es ist der zweite oder der dritte. Der Text erlaubt es nicht, zu wählen.
 
 ## Derselbe Name
 

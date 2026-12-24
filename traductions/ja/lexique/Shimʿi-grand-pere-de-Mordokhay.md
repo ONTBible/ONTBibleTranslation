@@ -14,7 +14,7 @@
 
 ## Binyāminではよくある名
 
-Shimʿīは、ペルシアの宮廷のある[[Shushan|Shūshan]]に住む[[Mordekhai|Mořdŏkhay]]の祖父です。本文は彼を、息子の[[Yaʾir-pere-de-Mordokhay|Yāʾīř]]と、父の[[Qish-ancêtre-de-Mordokhay|Qīsh]]の間に置いています（*エステル記* 2:5）。
+Shimʿīは、[[Paras|Pāřas]]の宮廷のある[[Shushan|Shūshan]]に住む[[Mordekhai|Mořdŏkhay]]の祖父です。本文は彼を、息子の[[Yaʾir-pere-de-Mordokhay|Yāʾīř]]と、父の[[Qish-ancêtre-de-Mordokhay|Qīsh]]の間に置いています（*エステル記* 2:5）。
 
 同じ部族に、名の知れわたった[[Shimʿi-fils-de-Geraʾ|Shimʿī]]がもう一人います。[[Shaʾul-fils-de-Qish|Shāʾūl]]の身内で、[[Dawid|Dāwid]]を呪いながら石を投げつけた人です（*サムエル記下* 16:5-6）。この一覧は代を飛ばして彼までさかのぼっている、と考える人もいます。節はそう言っていません。
 

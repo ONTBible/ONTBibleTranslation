@@ -30,7 +30,7 @@
 
 ## The byname of Hāmān
 
-The name appears again in the book of *Esther*, in the time of the empire of Persia. [[Haman|Hāmān]], the man who wants to destroy all the [[Yehudah|Yəhūdīm]], is called there “*the ʾĂgāgī*” (*Esther* 3:1).
+The name appears again in the book of *Esther*, in the time of the empire of [[Paras|Pāřas]]. [[Haman|Hāmān]], the man who wants to destroy all the [[Yehudah|Yəhūdīm]], is called there “*the ʾĂgāgī*” (*Esther* 3:1).
 
 This byname means “the one of ʾĂgāg”. Does [[Haman|Hāmān]] descend from the **mèlèkh** killed at the [[Gilgal|Gilgāl]]? The book does not say. But a reader who knows the story of [[Shaʾul-fils-de-Qish|Shāʾūl]] recognizes the name of an old enemy.
 

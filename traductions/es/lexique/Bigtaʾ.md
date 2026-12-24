@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Bigthāʾ* / בִּגְתָא). Es un nombre de Persia. No se sabe qué significa.
+(*Bigthāʾ* / בִּגְתָא). Es un nombre de [[Paras|Pāřas]]. No se sabe qué significa.
 
 ## Un mensaje que llevar
 

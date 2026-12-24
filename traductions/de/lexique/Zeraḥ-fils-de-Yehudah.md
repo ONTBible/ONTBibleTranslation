@@ -39,7 +39,7 @@ Sind es dieselben Männer? *1. Könige* spricht auch von „*Söhnen von [[Maḥ
 
 In der Wüste bilden die Nachkommen von Zèřaḥ eine der Sippen von [[Yehudah|Yəhūdāh]] (*Numeri* 26:20). Nach der Rückkehr aus [[Bavel|Bāvèl]] wohnen sechshundertneunzig von ihnen in [[Yerushalayim|Yəřūshālayim]], zusammen mit [[Yeʿuʾel|Yəʿūʾél]] (*1. Chronik* 9:6).
 
-Ein anderer, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], steht „*dem **mèlèkh** zur Hand, für jede Sache des Volkes*“ (*Nehemia* 11:24). Er kümmert sich beim König von Persien um das, was die Seinen betrifft.
+Ein anderer, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], steht „*dem **mèlèkh** zur Hand, für jede Sache des Volkes*“ (*Nehemia* 11:24). Er kümmert sich beim König von [[Paras|Pāřas]] um das, was die Seinen betrifft.
 
 ## Siehe auch
 

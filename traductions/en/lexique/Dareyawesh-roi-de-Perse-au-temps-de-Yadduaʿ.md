@@ -17,7 +17,7 @@
 
 The names of the heads of families are written down, among the [[Lewi|Ləwiyyim]] and among the **kohănīm**. The book says up to when: the [[Lewi|Ləwiyyim]] up to the high **kohén** [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]], the **kohănīm** up to the “*reign of Dāřəyāwèsh the Persian*” (*Nehemiah* 12:22).
 
-Which one? Three kings of Persia bore this name. The [[Dareyawesh-melekh-de-Paras|first]] was reigning when the house of God was rebuilt. This one is more recent: he is the second or the third. The text does not allow us to choose.
+Which one? Three kings of [[Paras|Pāřas]] bore this name. The [[Dareyawesh-melekh-de-Paras|first]] was reigning when the house of God was rebuilt. This one is more recent: he is the second or the third. The text does not allow us to choose.
 
 ## The same name
 

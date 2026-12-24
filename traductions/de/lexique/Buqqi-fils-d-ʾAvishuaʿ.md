@@ -20,7 +20,7 @@ Sein Sohn ist [[ʿUzzi-fils-de-Buqqi|ʿUzzī]]. Der Text erzählt nichts aus sei
 
 ## Jahrhunderte später
 
-Der Name Buqqī kehrt im Buch *Esra* wieder. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] kommt aus [[Bavel|Bāvèl]] mit einem Brief des **mèlèkh** von Persien. Das Buch sagt, woher er stammt: fünfzehn Vorfahren, einer nach dem anderen, bis zu [[ʾAharon|ʾAhăřon]]. Buqqī ist einer von ihnen (*Esra* 7:4).
+Der Name Buqqī kehrt im Buch *Esra* wieder. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] kommt aus [[Bavel|Bāvèl]] mit einem Brief des **mèlèkh** von [[Paras|Pāřas]]. Das Buch sagt, woher er stammt: fünfzehn Vorfahren, einer nach dem anderen, bis zu [[ʾAharon|ʾAhăřon]]. Buqqī ist einer von ihnen (*Esra* 7:4).
 
 Ein anderer [[Buqqi-fils-de-Yogli|Buqqī]], aus dem Stamm [[Dan|Dān]], bekommt zur Zeit von [[Mosheh|Moshèh]] die Aufgabe, das Land zu verteilen (*Numeri* 34:22).
 

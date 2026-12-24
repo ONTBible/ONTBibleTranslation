@@ -15,7 +15,7 @@
 
 ## שלוש פעמים בכמה עמודים
 
-השם נקרא רק בספר *נחמיה*. [[Meshezavʾel-grand-pere-de-Meshullam|משיזבאל אחד]] הוא סבו של אחד מבוני החומה (*נחמיה* 3:4). [[Meshezavʾel-pere-de-Petaḥyah|אחר]] הוא אביו של [[Petaḥyah-fils-de-Meshezavʾel|פתחיה]], שמטפל בענייני העם אצל ה־**mèlèkh** של פרס (*נחמיה* 11:24).
+השם נקרא רק בספר *נחמיה*. [[Meshezavʾel-grand-pere-de-Meshullam|משיזבאל אחד]] הוא סבו של אחד מבוני החומה (*נחמיה* 3:4). [[Meshezavʾel-pere-de-Petaḥyah|אחר]] הוא אביו של [[Petaḥyah-fils-de-Meshezavʾel|פתחיה]], שמטפל בענייני העם אצל ה־**mèlèkh** של [[Paras|פרס]] (*נחמיה* 11:24).
 
 האיש שלנו הוא העשרים וארבעה מן הראשים שחותמים על האמנה, לפני [[Tsadoq-chef-du-peuple-sous-Neḥemyah|צדוק]] (*נחמיה* 10:22 (10:21)). ייתכן שהוא אביו של [[Petaḥyah-fils-de-Meshezavʾel|פתחיה]]. הכתוב אינו מפרט.
 

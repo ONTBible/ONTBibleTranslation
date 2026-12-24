@@ -15,7 +15,7 @@
 
 ## 王に仕える人の父
 
-息子の[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]は、ペルシアの王のもとで、民にかかわることをすべて扱います（*ネヘミヤ記* 11:24）。家族は[[Yehudah|Yəhūdāh]]の部族で、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]の枝の人々です。同じころ、ほかに二人の男がこの名を持っています。一人は[[Meshezavʾel-grand-pere-de-Meshullam|城壁の働き手]]の祖父です（*ネヘミヤ記* 3:4）。もう一人は、民の[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|誓約に名を連ねます]]（*ネヘミヤ記* 10:22 (10:21)）。このうちの何人かは、同じ人かもしれません。
+息子の[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]は、[[Paras|Pāřas]]の王のもとで、民にかかわることをすべて扱います（*ネヘミヤ記* 11:24）。家族は[[Yehudah|Yəhūdāh]]の部族で、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]の枝の人々です。同じころ、ほかに二人の男がこの名を持っています。一人は[[Meshezavʾel-grand-pere-de-Meshullam|城壁の働き手]]の祖父です（*ネヘミヤ記* 3:4）。もう一人は、民の[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|誓約に名を連ねます]]（*ネヘミヤ記* 10:22 (10:21)）。このうちの何人かは、同じ人かもしれません。
 
 ## あわせて読む
 

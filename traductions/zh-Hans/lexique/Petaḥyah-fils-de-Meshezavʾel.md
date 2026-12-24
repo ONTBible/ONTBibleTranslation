@@ -15,7 +15,7 @@
 
 ## 百姓在王面前的声音
 
-从 [[Bavel|Bāvèl]] 回来以后，[[Yerushalayim|Yəřūshālayim]] 不再有王。这地方归波斯的 **mèlèkh** 管，而他住得很远。Pəthaḥyāh 就在中间传话。他“*在 **mèlèkh** 手边，办理百姓的一切事务*”（*尼希米记* 11:24）。希伯来文说“在手边”，意思是在他身旁，为他办事。他住在宫廷里还是住在 [[Yerushalayim|Yəřūshālayim]]，文本没有说。
+从 [[Bavel|Bāvèl]] 回来以后，[[Yerushalayim|Yəřūshālayim]] 不再有王。这地方归 [[Paras|Pāřas]] 的 **mèlèkh** 管，而他住得很远。Pəthaḥyāh 就在中间传话。他“*在 **mèlèkh** 手边，办理百姓的一切事务*”（*尼希米记* 11:24）。希伯来文说“在手边”，意思是在他身旁，为他办事。他住在宫廷里还是住在 [[Yerushalayim|Yəřūshālayim]]，文本没有说。
 
 他属于 [[Yehudah|Yəhūdāh]] 支派，是 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] 那一支的。
 

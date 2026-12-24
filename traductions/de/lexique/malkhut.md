@@ -22,7 +22,7 @@ Scharf ist die Grenze nicht. Ein Erlass kann „*in seiner ganzen **malkhūth***
 
 Achte auf das Ende des Wortes. ==Vierundvierzigmal von einundneunzig hängt dort ein „mein“, „dein“ oder „sein“==: *seine* **malkhūth**, *deine* **malkhūth**, *ihre* **malkhūth**. Weitere fünfundzwanzig Mal folgt ein Name: die **malkhūth** von dem und dem. An drei von vier Stellen gehört sie also zu einer bestimmten Person.
 
-Auch der Thron zeigt es. Der König von Persien sitzt „*auf dem Thron seiner **malkhūth***“ (*kisséʾ malkhūthō* / כִּסֵּא מַלְכוּתוֹ, *Ester* 1:2). Der Thron selbst ist nicht die **malkhūth**. Er ist ==das Möbelstück, von dem aus sie ausgeübt wird==.
+Auch der Thron zeigt es. Der König von [[Paras|Pāřas]] sitzt „*auf dem Thron seiner **malkhūth***“ (*kisséʾ malkhūthō* / כִּסֵּא מַלְכוּתוֹ, *Ester* 1:2). Der Thron selbst ist nicht die **malkhūth**. Er ist ==das Möbelstück, von dem aus sie ausgeübt wird==.
 
 ## Ein Diadem und das halbe Königreich
 

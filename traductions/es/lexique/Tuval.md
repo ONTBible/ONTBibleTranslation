@@ -11,7 +11,7 @@
 
 (*Tūvāl* / תּוּבָל) es un pueblo de las montañas de Anatolia, en la Turquía de hoy. Los reyes asirios lo llaman *Tabal* y le hacen la guerra durante siglos, en las alturas del Tauro. En 705 antes de nuestra era, el rey Sargón II pierde allí la vida.
 
-Más tarde, el historiador griego Heródoto conoce a unos *Tibarenos*, que pagan el impuesto al rey de Persia. Probablemente es el mismo nombre.
+Más tarde, el historiador griego Heródoto conoce a unos *Tibarenos*, que pagan el impuesto al rey de [[Paras|Pāřas]]. Probablemente es el mismo nombre.
 
 ## Dos nombres que andan juntos
 

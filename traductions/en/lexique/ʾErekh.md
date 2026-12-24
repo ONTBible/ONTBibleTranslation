@@ -20,7 +20,7 @@ Genesis names it only once, in the kingdom of [[Nimřod]]: “*The beginning of 
 
 The text does not say why it chooses these cities. But it gives the first kingdom it tells about ==a very ancient ground==. A tradition of the city, moreover, credited its wall to king [[Gilgamesh]].
 
-It may appear once more, much later. A letter written to the king of Persia names ==people of ʾÈřèkh== among the peoples moved to Samaria (Ezra 4:9). The manuscript writes the word in one way and asks for it to be read in another: it is this second word that the lexicons understand this way.
+It may appear once more, much later. A letter written to the king of [[Paras|Pāřas]] names ==people of ʾÈřèkh== among the peoples moved to Samaria (Ezra 4:9). The manuscript writes the word in one way and asks for it to be read in another: it is this second word that the lexicons understand this way.
 
 ## See also
 

@@ -16,7 +16,7 @@
 
 Mařsənāʾ es el sexto de los siete grandes de [[Paras|Pāřas]] y de [[Madai|Māday]] (*Ester* 1:14). Forma parte de aquellos a quienes el rey consulta cuando la reina [[Washti|Washtī]] se niega a presentarse.
 
-*Esdras* 7:14 habla también de un rey de Persia y de «*sus siete consejeros*». Ese grupo de siete existía, pues, en la corte. Mařsənāʾ es uno de ellos, y el libro de *Ester* no dice nada más de él.
+*Esdras* 7:14 habla también de un rey de [[Paras|Pāřas]] y de «*sus siete consejeros*». Ese grupo de siete existía, pues, en la corte. Mařsənāʾ es uno de ellos, y el libro de *Ester* no dice nada más de él.
 
 ## Cómo lo sabemos
 

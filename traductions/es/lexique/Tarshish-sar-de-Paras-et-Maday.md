@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Tařshīsh* / תַּרְשִׁישׁ). La misma palabra designa una piedra preciosa y un puerto lejano, adonde van los grandes barcos. Aquí es un hombre de la corte de Persia. No se sabe si su nombre tiene un lazo con esa palabra hebrea.
+(*Tařshīsh* / תַּרְשִׁישׁ). La misma palabra designa una piedra preciosa y un puerto lejano, adonde van los grandes barcos. Aquí es un hombre de la corte de [[Paras|Pāřas]]. No se sabe si su nombre tiene un lazo con esa palabra hebrea.
 
 ## El cuarto de los siete
 

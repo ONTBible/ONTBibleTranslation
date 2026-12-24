@@ -15,7 +15,7 @@ The corpus does not explain the name. It was in use among the neighbors too: the
 
 ## A country people envy
 
-It is ==an end of the world==: the empire of Persia goes “*from India to Kūsh*” (*Esther* 1:1). A precious stone is brought back from there, so beautiful that [[ʾIyyov|ʾIyyōv]] uses it to say what wisdom is worth (*Job* 28:19). [[Yeshaʿyahu|Yəshaʿyāhū]] speaks of its papyrus boats, and of tall, slender people with smooth skin, “*a people feared near and far*” (*Isaiah* 18:2).
+It is ==an end of the world==: the empire of [[Paras|Pāřas]] goes “*from India to Kūsh*” (*Esther* 1:1). A precious stone is brought back from there, so beautiful that [[ʾIyyov|ʾIyyōv]] uses it to say what wisdom is worth (*Job* 28:19). [[Yeshaʿyahu|Yəshaʿyāhū]] speaks of its papyrus boats, and of tall, slender people with smooth skin, “*a people feared near and far*” (*Isaiah* 18:2).
 
 And it is not only a distant country. In the seventh century BCE, a king of Kūsh also reigns over [[Mitsřayim]]. The corpus names him: when the Assyrians are besieging the kingdom of [[Yehudah|Yəhūdāh]], word goes around that “[[Tirhaqah|Tiřhāqāh]]*, king of Kūsh, has come out to fight you*” (*2 Kings* 19:9). He is the pharaoh Taharqa. ==His pyramid has been found.==
 

@@ -16,7 +16,7 @@
 
 一节经文里就有好几代人：[[Zerubbavel|Zəřubbāvèl]]，然后是 [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]]，然后是 ʾÈlyāqīm，他又生了 [[Azor|Azōr]]（*马太福音* 1:13）。
 
-他的祖父在波斯诸王手下作 [[Yehudah|Yəhūdāh]] 的总督。至于他自己，担任什么职务，住在哪座城，究竟在什么年代，我们都不知道。另有一个 [[ʾElyaqim|ʾÈlyāqīm]] 出名得多，他在 **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] 的时代掌管王宫。
+他的祖父在 [[Paras|Pāřas]] 诸王手下作 [[Yehudah|Yəhūdāh]] 的总督。至于他自己，担任什么职务，住在哪座城，究竟在什么年代，我们都不知道。另有一个 [[ʾElyaqim|ʾÈlyāqīm]] 出名得多，他在 **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] 的时代掌管王宫。
 
 ## 另见
 

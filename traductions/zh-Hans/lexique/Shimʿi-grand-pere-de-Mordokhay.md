@@ -14,7 +14,7 @@
 
 ## Binyāmin 支派常见的名字
 
-Shimʿī 是 [[Mordekhai|Mořdŏkhay]] 的祖父；[[Mordekhai|Mořdŏkhay]] 住在 [[Shushan|Shūshan]]，在波斯的王宫那里。文本把他放在儿子 [[Yaʾir-pere-de-Mordokhay|Yāʾīř]] 和父亲 [[Qish-ancêtre-de-Mordokhay|Qīsh]] 中间（*以斯帖记* 2:5）。
+Shimʿī 是 [[Mordekhai|Mořdŏkhay]] 的祖父；[[Mordekhai|Mořdŏkhay]] 住在 [[Shushan|Shūshan]]，在 [[Paras|Pāřas]] 的王宫那里。文本把他放在儿子 [[Yaʾir-pere-de-Mordokhay|Yāʾīř]] 和父亲 [[Qish-ancêtre-de-Mordokhay|Qīsh]] 中间（*以斯帖记* 2:5）。
 
 同一个支派里还有一个 [[Shimʿi-fils-de-Geraʾ|Shimʿī]] 很出名：他是 [[Shaʾul-fils-de-Qish|Shāʾūl]] 的亲族，曾经一边咒骂 [[Dawid|Dāwid]]，一边朝他扔石头（*撒母耳记下* 16:5-6）。有人认为，这份名单跳过了几代，一直追溯到他。这一节没有这样说。
 

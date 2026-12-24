@@ -10,7 +10,7 @@
 
 ## Der **Shém**
 
-(*ʾĂřīsay* / אֲרִיסַי). Das ist ein Name aus Persien. Man weiß nicht, was er bedeutet.
+(*ʾĂřīsay* / אֲרִיסַי). Das ist ein Name aus [[Paras|Pāřas]]. Man weiß nicht, was er bedeutet.
 
 ## Eine Familie ganz oben
 

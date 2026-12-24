@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Bigthān* / בִּגְתָן). Das ist ein Name aus Persien. Er bedeutet vielleicht „Gabe Gottes“. Man schreibt ihn auch *Bigthānāʾ* (*Ester* 6:2).
+(*Bigthān* / בִּגְתָן). Das ist ein Name aus [[Paras|Pāřas]]. Er bedeutet vielleicht „Gabe Gottes“. Man schreibt ihn auch *Bigthānāʾ* (*Ester* 6:2).
 
 ## Der Wächter, der töten will
 

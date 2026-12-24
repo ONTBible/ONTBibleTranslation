@@ -20,7 +20,7 @@ Tiene por hijo a [[ʿUzzi-fils-de-Buqqi|ʿUzzī]]. El texto no cuenta nada de su
 
 ## Siglos más tarde
 
-El nombre de Buqqī vuelve en el libro de *Esdras*. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] llega de [[Bavel|Bāvèl]] con una carta del **mèlèkh** de Persia. El libro dice de dónde viene: quince antepasados, uno por uno, hasta [[ʾAharon|ʾAhăřon]]. Buqqī es uno de ellos (*Esdras* 7:4).
+El nombre de Buqqī vuelve en el libro de *Esdras*. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] llega de [[Bavel|Bāvèl]] con una carta del **mèlèkh** de [[Paras|Pāřas]]. El libro dice de dónde viene: quince antepasados, uno por uno, hasta [[ʾAharon|ʾAhăřon]]. Buqqī es uno de ellos (*Esdras* 7:4).
 
 Otro [[Buqqi-fils-de-Yogli|Buqqī]], de la tribu de [[Dan|Dān]], recibe el encargo de repartir el país en tiempos de [[Mosheh|Moshèh]] (*Números* 34:22).
 

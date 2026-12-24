@@ -10,7 +10,7 @@
 
 ## Was das Wort sagt
 
-In den Höhlen von ==Qumran== hat man Stücke eines Buches gefunden, das ganz von diesen Wesen handelt. Es ist nicht auf Hebräisch geschrieben, sondern auf ==Aramäisch==. In dieser Sprache schickt man im Buch Esra auch die Briefe an den König von Persien (4:7).
+In den Höhlen von ==Qumran== hat man Stücke eines Buches gefunden, das ganz von diesen Wesen handelt. Es ist nicht auf Hebräisch geschrieben, sondern auf ==Aramäisch==. In dieser Sprache schickt man im Buch Esra auch die Briefe an den König von [[Paras|Pāřas]] (4:7).
 
 ==Gibbarayaʾ== (*gibbarayaʾ* / גבריא) ist ein aramäischer Plural. Auf Hebräisch heißen sie **gibbořīm**: die Mächtigen, die, die die Oberhand gewinnen. Daher hat das Buch seinen Namen, *Sefar Gibbarayaʾ*.
 

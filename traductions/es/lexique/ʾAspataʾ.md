@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*ʾAspāthāʾ* / אַסְפָּתָא). Es un nombre de Persia. No se sabe qué significa.
+(*ʾAspāthāʾ* / אַסְפָּתָא). Es un nombre de [[Paras|Pāřas]]. No se sabe qué significa.
 
 ## El día que se dio vuelta
 

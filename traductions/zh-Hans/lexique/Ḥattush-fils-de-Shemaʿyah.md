@@ -17,7 +17,7 @@
 
 Ḥattūsh 是 [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] 的头一个儿子，[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] 的孙子（*历代志上* 3:22）。他们家是 [[Dawid|Dāwid]] 的后代。
 
-在波斯王 [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] 的时候，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 和一些家族首领一起离开 [[Bavel|Bāvèl]]。其中一位是这样记的：“[[Dawid|Dāwid]] *的子孙：[[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*”。接下来的几个字是：“[[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] *的子孙*”（*以斯拉记* 8:2-3）。名字相同，家族相同，如果最后这几个字说的还是他，那么连祖先也相同。也许是同一个人。
+在 [[Paras|Pāřas]] 王 [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] 的时候，[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 和一些家族首领一起离开 [[Bavel|Bāvèl]]。其中一位是这样记的：“[[Dawid|Dāwid]] *的子孙：[[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*”。接下来的几个字是：“[[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] *的子孙*”（*以斯拉记* 8:2-3）。名字相同，家族相同，如果最后这几个字说的还是他，那么连祖先也相同。也许是同一个人。
 
 ## 另见
 

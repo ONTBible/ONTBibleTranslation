@@ -19,7 +19,7 @@ They are taught to honor **YHWH**, the **ʾĔlohīm** of the land. They do so. B
 
 ## What we do not know
 
-==That is all that is left of him: a name, and those who held to it.== We do not know what he looked like, or what his people asked of him. Some have wanted to recognize him in gods of Persia, of [[Bavel|Bāvèl]] or of [[Mitsrayim|Mitsřayim]]. Nothing proves it.
+==That is all that is left of him: a name, and those who held to it.== We do not know what he looked like, or what his people asked of him. Some have wanted to recognize him in gods of [[Paras|Pāřas]], of [[Bavel|Bāvèl]] or of [[Mitsrayim|Mitsřayim]]. Nothing proves it.
 
 ## See also
 

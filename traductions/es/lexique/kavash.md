@@ -15,7 +15,7 @@ El español sabe hasta dónde llega eso. *No te dejes pisar*, se le dice a quien
 
 ==Es una palabra fuerte, y no hay que suavizarla.== Aparece catorce veces. Se *kāvash* un país que se toma, y unos pueblos a los que se ha derrotado (2 Samuel 8:11).
 
-Se *kāvash* también a personas, para hacerlas esclavas, y los **nəvīʾīm** lo reprochan con dureza (Jeremías 34:16). El rey de Persia emplea este verbo para acusar a [[Haman|Hāmān]] de forzar a la reina (Ester 7:8).
+Se *kāvash* también a personas, para hacerlas esclavas, y los **nəvīʾīm** lo reprochan con dureza (Jeremías 34:16). El rey de [[Paras|Pāřas]] emplea este verbo para acusar a [[Haman|Hāmān]] de forzar a la reina (Ester 7:8).
 
 ## En la frase de Génesis 1:28
 

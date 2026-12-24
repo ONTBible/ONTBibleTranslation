@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*ʾĂřiday* / אֲרִדַי). It is a name from Persia. We do not know what it means.
+(*ʾĂřiday* / אֲרִדַי). It is a name from [[Paras|Pāřas]]. We do not know what it means.
 
 ## Next to last
 

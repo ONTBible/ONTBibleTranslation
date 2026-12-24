@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Zèřèsh* / זֶרֶשׁ). Es un nombre de Persia. No se sabe qué significa.
+(*Zèřèsh* / זֶרֶשׁ). Es un nombre de [[Paras|Pāřas]]. No se sabe qué significa.
 
 ## Un poste para mañana por la mañana
 

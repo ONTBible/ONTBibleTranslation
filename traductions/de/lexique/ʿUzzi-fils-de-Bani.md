@@ -16,7 +16,7 @@
 
 Zweihundertvierundachtzig [[Lewi|Ləwiyyim]] leben in [[Yerushalayim|Yəřūshālayim]] (*Nehemia* 11:18). ʿUzzī ist für sie verantwortlich. Er kommt aus einer Musikerfamilie, „*von den Söhnen von [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], den Sängern*“ (*Nehemia* 11:22).
 
-Diese Sänger haben eine besondere Stellung: Ein Befehl des **mèlèkh**, des Königs, sichert ihnen jeden Tag, was sie brauchen (*Nehemia* 11:23). Das Land untersteht damals dem König von Persien. Wohl er ist gemeint. ʿUzzī leitet also Männer, die singen können, ohne nach ihrem Brot suchen zu müssen.
+Diese Sänger haben eine besondere Stellung: Ein Befehl des **mèlèkh**, des Königs, sichert ihnen jeden Tag, was sie brauchen (*Nehemia* 11:23). Das Land untersteht damals dem König von [[Paras|Pāřas]]. Wohl er ist gemeint. ʿUzzī leitet also Männer, die singen können, ohne nach ihrem Brot suchen zu müssen.
 
 ## Siehe auch
 

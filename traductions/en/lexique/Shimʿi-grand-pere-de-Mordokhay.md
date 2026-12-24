@@ -14,7 +14,7 @@
 
 ## A common name in Binyāmin
 
-Shimʿī is the grandfather of [[Mordekhai|Mořdŏkhay]], who lives in [[Shushan|Shūshan]], at the court of Persia. The text places him between [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], his son, and [[Qish-ancêtre-de-Mordokhay|Qīsh]], his father (*Esther* 2:5).
+Shimʿī is the grandfather of [[Mordekhai|Mořdŏkhay]], who lives in [[Shushan|Shūshan]], at the court of [[Paras|Pāřas]]. The text places him between [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], his son, and [[Qish-ancêtre-de-Mordokhay|Qīsh]], his father (*Esther* 2:5).
 
 Another [[Shimʿi-fils-de-Geraʾ|Shimʿī]] of the same tribe is still famous: a relative of [[Shaʾul-fils-de-Qish|Shāʾūl]], he had thrown stones at [[Dawid|Dāwid]] while cursing him (*2 Samuel* 16:5-6). Some think that the list goes back to him, skipping generations. The verse does not say so.
 

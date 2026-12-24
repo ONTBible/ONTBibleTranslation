@@ -10,7 +10,7 @@
 
 ## Der **Shém**
 
-(*Pōřāthāʾ* / פּוֹרָתָא). Das ist ein Name aus Persien. Man weiß nicht, was er bedeutet.
+(*Pōřāthāʾ* / פּוֹרָתָא). Das ist ein Name aus [[Paras|Pāřas]]. Man weiß nicht, was er bedeutet.
 
 ## Am Tag danach aufgehängt
 

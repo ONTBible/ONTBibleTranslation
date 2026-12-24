@@ -14,7 +14,7 @@
 
 ## 没有了王位的家
 
-[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] 有七个儿子，ʾÈlyāshīv 是第二个（*历代志上* 3:24）。他的祖先在 [[Yerushalayim|Yəřūshālayim]] 作王，一直到百姓被掳走。他出生的时候，管事的是波斯诸王。那个时代的人喜欢这个名字。当时的大 **kohén**，就是在圣所供职的人里居首位的，也叫 [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]。重修城墙是他起的头，从羊门开始（*尼希米记* 3:1）。
+[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] 有七个儿子，ʾÈlyāshīv 是第二个（*历代志上* 3:24）。他的祖先在 [[Yerushalayim|Yəřūshālayim]] 作王，一直到百姓被掳走。他出生的时候，管事的是 [[Paras|Pāřas]] 诸王。那个时代的人喜欢这个名字。当时的大 **kohén**，就是在圣所供职的人里居首位的，也叫 [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]。重修城墙是他起的头，从羊门开始（*尼希米记* 3:1）。
 
 ## 另见
 

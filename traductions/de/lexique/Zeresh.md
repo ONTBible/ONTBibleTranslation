@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Zèřèsh* / זֶרֶשׁ). Das ist ein Name aus Persien. Man weiß nicht, was er bedeutet.
+(*Zèřèsh* / זֶרֶשׁ). Das ist ein Name aus [[Paras|Pāřas]]. Man weiß nicht, was er bedeutet.
 
 ## Ein Pfahl für morgen früh
 

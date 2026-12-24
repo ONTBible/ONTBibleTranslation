@@ -11,7 +11,7 @@
 
 (*Tūvāl* / תּוּבָל) is a people of the mountains of Anatolia, in today's Turkey. The Assyrian kings call it *Tabal* and make war on it for centuries, in the heights of the Taurus. In 705 BCE, king Sargon II loses his life there.
 
-Later, the Greek historian Herodotus knows of *Tibarenians*, who pay tax to the king of Persia. It is probably the same name.
+Later, the Greek historian Herodotus knows of *Tibarenians*, who pay tax to the king of [[Paras|Pāřas]]. It is probably the same name.
 
 ## Two names that go together
 

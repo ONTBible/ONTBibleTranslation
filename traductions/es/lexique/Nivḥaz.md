@@ -19,7 +19,7 @@ Les enseñan a honrar a **YHWH**, el **ʾĔlohīm** del país. Lo hacen. Pero no
 
 ## Lo que no se sabe
 
-==Es todo lo que queda de él: un nombre, y los que se aferraban a él.== No se sabe qué aspecto tenía, ni qué le pedía su gente. Se ha querido reconocerlo en dioses de Persia, de [[Bavel|Bāvèl]] o de [[Mitsrayim|Mitsřayim]]. Nada lo demuestra.
+==Es todo lo que queda de él: un nombre, y los que se aferraban a él.== No se sabe qué aspecto tenía, ni qué le pedía su gente. Se ha querido reconocerlo en dioses de [[Paras|Pāřas]], de [[Bavel|Bāvèl]] o de [[Mitsrayim|Mitsřayim]]. Nada lo demuestra.
 
 ## Ver también
 

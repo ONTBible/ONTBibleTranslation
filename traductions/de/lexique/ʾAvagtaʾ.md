@@ -10,7 +10,7 @@
 
 ## Der **Shém**
 
-(*ʾĂvagthāʾ* / אֲבַגְתָא). Das ist ein Name aus Persien, und man weiß nicht, was er bedeutet. Er ähnelt sehr dem, der in der Liste vor ihm steht, [[Bigtaʾ|Bigthāʾ]].
+(*ʾĂvagthāʾ* / אֲבַגְתָא). Das ist ein Name aus [[Paras|Pāřas]], und man weiß nicht, was er bedeutet. Er ähnelt sehr dem, der in der Liste vor ihm steht, [[Bigtaʾ|Bigthāʾ]].
 
 ## Der fünfte der sieben
 

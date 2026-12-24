@@ -10,7 +10,7 @@
 
 ## What the word says
 
-This word is not Hebrew. It is ==Aramaic==, the language of the letters sent to the king of Persia in the book of Ezra (4:7). A whole book was written in it about these beings, and pieces of that book turned up in the caves of ==Qumrân==.
+This word is not Hebrew. It is ==Aramaic==, the language of the letters sent to the king of [[Paras|Pāřas]] in the book of Ezra (4:7). A whole book was written in it about these beings, and pieces of that book turned up in the caves of ==Qumrân==.
 
 ==Gibbarayaʾ== (*gibbarayaʾ* / גבריא) is the Aramaic plural of what Hebrew calls **gibbořīm**: the powerful, those who prevail. It gives the book its name, *Sefar Gibbarayaʾ*.
 

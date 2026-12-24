@@ -17,7 +17,7 @@
 
 [[Lewi|Ləwiyyim]] 和 **kohănīm** 的族长，名字都登记在册。书上说登记到什么时候为止：[[Lewi|Ləwiyyim]] 登记到大 **kohén** [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]]，**kohănīm** 登记到“*波斯人 Dāřəyāwèsh 作王的时候*”（*尼希米记* 12:22）。
 
-是哪一位？波斯有三个王叫这个名字。重建上帝的殿时在位的，是[[Dareyawesh-melekh-de-Paras|第一位]]。这一位更晚：是第二位或第三位。单凭文本，选不出来。
+是哪一位？[[Paras|Pāřas]] 有三个王叫这个名字。重建上帝的殿时在位的，是[[Dareyawesh-melekh-de-Paras|第一位]]。这一位更晚：是第二位或第三位。单凭文本，选不出来。
 
 ## 同名的人
 

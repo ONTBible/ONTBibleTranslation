@@ -39,7 +39,7 @@ Los otros cuatro nombres hacen pensar en sabios célebres. Para decir cuán sabi
 
 En el desierto, los descendientes de Zèřaḥ forman uno de los clanes de [[Yehudah|Yəhūdāh]] (*Números* 26:20). Después de la vuelta de [[Bavel|Bāvèl]], seiscientos noventa de ellos habitan en [[Yerushalayim|Yəřūshālayim]], con [[Yeʿuʾel|Yəʿūʾél]] (*1 Crónicas* 9:6).
 
-Otro, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], está «*a la mano del **mèlèkh**, para todo asunto del pueblo*» (*Nehemías* 11:24). Se ocupa, junto al rey de Persia, de lo que concierne a los suyos.
+Otro, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], está «*a la mano del **mèlèkh**, para todo asunto del pueblo*» (*Nehemías* 11:24). Se ocupa, junto al rey de [[Paras|Pāřas]], de lo que concierne a los suyos.
 
 ## Ver también
 

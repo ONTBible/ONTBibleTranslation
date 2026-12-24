@@ -22,7 +22,7 @@ La visitante lo es de un país. Las ocho veces que aparece, sigue el nombre del 
 
 ## La de un palacio
 
-Abre ahora el libro de Ester, en la corte de Persia. Ahí la palabra vuelve veinticinco veces, y siempre con el artículo: «*la* **malkāh**». No la sigue ningún país. Es la mujer del rey.
+Abre ahora el libro de Ester, en la corte de [[Paras|Pāřas]]. Ahí la palabra vuelve veinticinco veces, y siempre con el artículo: «*la* **malkāh**». No la sigue ningún país. Es la mujer del rey.
 
 Un día de fiesta, el rey bebe con los hombres, y [[Washti|Washtī]], «*la* **malkāh**», recibe a las mujeres en la casa real. Él la manda buscar, «*con la corona real, para mostrar su belleza a los pueblos*». Ella se niega a ir (Ester 1:9-12). Pierde su lugar, y lo recibe [[ʾEster|ʾÈstéř]].
 

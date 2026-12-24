@@ -16,7 +16,7 @@
 
 Mařsənāʾ ist der sechste der sieben Großen von [[Paras|Pāřas]] und [[Madai|Māday]] (*Ester* 1:14). Er gehört zu denen, die der König um Rat fragt, als die Königin [[Washti|Washtī]] sich weigert zu erscheinen.
 
-Auch *Esra* 7:14 spricht von einem König von Persien und „*seinen sieben Ratgebern*“. Diese Siebenergruppe gab es am Hof also wirklich. Mařsənāʾ gehört dazu, und das Buch *Ester* sagt sonst nichts über ihn.
+Auch *Esra* 7:14 spricht von einem König von [[Paras|Pāřas]] und „*seinen sieben Ratgebern*“. Diese Siebenergruppe gab es am Hof also wirklich. Mařsənāʾ gehört dazu, und das Buch *Ester* sagt sonst nichts über ihn.
 
 ## Woher wir das wissen
 

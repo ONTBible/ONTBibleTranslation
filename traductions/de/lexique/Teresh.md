@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Tèřèsh* / תֶּרֶשׁ). Das ist ein fremder Name, wohl aus Persien. Man weiß nicht, was er bedeutet.
+(*Tèřèsh* / תֶּרֶשׁ). Das ist ein fremder Name, wohl aus [[Paras|Pāřas]]. Man weiß nicht, was er bedeutet.
 
 ## Zwei Männer am Tor
 

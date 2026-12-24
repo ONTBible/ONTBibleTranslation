@@ -28,7 +28,7 @@ Später streiten sich die **řoʿīm** von [[ʾAvram|ʾAvřām]] und die von [[L
 
 ## Ein Königstitel
 
-Das Wort bleibt nicht auf der Weide. Im alten Vorderen Orient ==nannte sich ein König den Hirten seines Volkes== — „*Ich bin Hammurabi, der Hirte*“, sagt der König von Babylon am Anfang seiner Gesetze —, und das Korpus verwendet denselben Titel. **YHWH** gibt ihn sogar einem fremden König: [[Koresh|Kōřèsh]], den König von Persien, nennt er „*mein Hirte*“ (*Jesaja* 44:28).
+Das Wort bleibt nicht auf der Weide. Im alten Vorderen Orient ==nannte sich ein König den Hirten seines Volkes== — „*Ich bin Hammurabi, der Hirte*“, sagt der König von Babylon am Anfang seiner Gesetze —, und das Korpus verwendet denselben Titel. **YHWH** gibt ihn sogar einem fremden König: [[Koresh|Kōřèsh]], den König von [[Paras|Pāřas]], nennt er „*mein Hirte*“ (*Jesaja* 44:28).
 
 Und **YHWH** trägt ihn selbst. Am Abend seines Lebens spricht [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] von ==**ʾĔlohīm**, der mein Hirte war, seit es mich gibt== (*hā-ʾĔlohīm hā-řoʿèh ʾothī* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Genesis* 48:15. Der Psalm braucht dafür zwei Wörter: **YHWH** *řoʿī* (יְהוָה רֹעִי), ==**YHWH** ist mein Hirte== (*Psalmen* 23:1).
 

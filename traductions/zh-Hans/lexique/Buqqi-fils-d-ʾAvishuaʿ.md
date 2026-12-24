@@ -20,7 +20,7 @@
 
 ## 几百年以后
 
-Buqqī 的名字又出现在 *以斯拉记* 里。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 带着波斯 **mèlèkh** 的信从 [[Bavel|Bāvèl]] 来。书上说明他的出身：十五代祖先，一个一个往上数，直到 [[ʾAharon|ʾAhăřon]]。Buqqī 就在其中（*以斯拉记* 7:4）。
+Buqqī 的名字又出现在 *以斯拉记* 里。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] 带着 [[Paras|Pāřas]] **mèlèkh** 的信从 [[Bavel|Bāvèl]] 来。书上说明他的出身：十五代祖先，一个一个往上数，直到 [[ʾAharon|ʾAhăřon]]。Buqqī 就在其中（*以斯拉记* 7:4）。
 
 另一个 [[Buqqi-fils-de-Yogli|Buqqī]] 属于 [[Dan|Dān]] 支派，在 [[Mosheh|Moshèh]] 的时代负责分地（*民数记* 34:22）。
 

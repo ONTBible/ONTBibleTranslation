@@ -17,7 +17,7 @@
 
 Ḥattūsh ist der erste der Söhne von [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] und der Enkel von [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1. Chronik* 3:22). Seine Familie stammt von [[Dawid|Dāwid]] ab.
 
-Unter dem König von Persien [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] verlässt [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] mit Familienoberhäuptern [[Bavel|Bāvèl]]. Einer von ihnen ist so eingetragen: „*von den Söhnen von [[Dawid|Dāwid]]: [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*“. Die nächsten Wörter lauten: „*von den Söhnen von [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]*“ (*Esra* 8:2-3). Der Name und das Haus sind dieselben, und der Vorfahr auch, wenn diese letzten Wörter noch von ihm sprechen. Vielleicht ist es derselbe Mann.
+Unter dem König von [[Paras|Pāřas]] [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] verlässt [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] mit Familienoberhäuptern [[Bavel|Bāvèl]]. Einer von ihnen ist so eingetragen: „*von den Söhnen von [[Dawid|Dāwid]]: [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*“. Die nächsten Wörter lauten: „*von den Söhnen von [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]*“ (*Esra* 8:2-3). Der Name und das Haus sind dieselben, und der Vorfahr auch, wenn diese letzten Wörter noch von ihm sprechen. Vielleicht ist es derselbe Mann.
 
 ## Siehe auch
 

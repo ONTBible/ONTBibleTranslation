@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Tèřèsh* / תֶּרֶשׁ). It is a foreign name, probably from Persia. We do not know what it means.
+(*Tèřèsh* / תֶּרֶשׁ). It is a foreign name, probably from [[Paras|Pāřas]]. We do not know what it means.
 
 ## Two men at the door
 

@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-(*ʾĂřīdāthāʾ* / אֲרִידָתָא). It is a name from Persia. We do not know what it means. One of his brothers has a very similar name, [[ʾAriday|ʾĂřiday]].
+(*ʾĂřīdāthāʾ* / אֲרִידָתָא). It is a name from [[Paras|Pāřas]]. We do not know what it means. One of his brothers has a very similar name, [[ʾAriday|ʾĂřiday]].
 
 ## The sixth son
 

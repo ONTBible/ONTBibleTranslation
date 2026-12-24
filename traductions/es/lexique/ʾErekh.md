@@ -20,7 +20,7 @@ El Génesis la nombra una sola vez, en el reino de [[Nimřod]]: «*El comienzo d
 
 El texto no dice por qué elige esas ciudades. Pero da al primer reino que cuenta ==un suelo muy antiguo==. Una tradición de la ciudad atribuía, además, su muralla al rey [[Gilgamesh]].
 
-Quizá reaparece una vez, mucho más tarde. Una carta escrita al rey de Persia nombra a ==gente de ʾÈřèkh== entre los pueblos desplazados a Samaria (Esdras 4:9). El manuscrito escribe la palabra de una manera y pide leerla de otra: es esa segunda palabra la que los léxicos entienden así.
+Quizá reaparece una vez, mucho más tarde. Una carta escrita al rey de [[Paras|Pāřas]] nombra a ==gente de ʾÈřèkh== entre los pueblos desplazados a Samaria (Esdras 4:9). El manuscrito escribe la palabra de una manera y pide leerla de otra: es esa segunda palabra la que los léxicos entienden así.
 
 ## Ver también
 

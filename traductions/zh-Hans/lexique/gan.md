@@ -27,7 +27,7 @@
 
 ## “乐园”会让人想歪
 
-这座园子，希腊文译者叫它 *paradeisos*。这个词是从波斯来的，==王公贵族圈起来的猎苑==，里面有树，有供人打猎的野兽。这个词选得不算差，围墙还在。
+这座园子，希腊文译者叫它 *paradeisos*。这个词是从 [[Paras|Pāřas]] 来的，==王公贵族圈起来的猎苑==，里面有树，有供人打猎的野兽。这个词选得不算差，围墙还在。
 
 可是词会走远。到了 *Bəřīth Ḥădāshāh* 里，它已经用来叫==有福的人死后住的地方==。中文的“乐园”就是照着它译的，所以一个词两头跑：既指伊甸园，又指天堂。创世记的 *gan* 却是==这个世上的一个地方==，有名有姓的河从那里流过，地里还要干活。
 
@@ -35,7 +35,7 @@
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年：42 处用例，其中 14 处在创世记，8 处在雅歌。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 גַּן 条，“围起来的地，园子”，和 גנן 条，“遮盖，围住，保卫”。
-- [Liddell、Scott、Jones，*A Greek-English Lexicon*](https://lsj.gr/wiki/%CF%80%CE%B1%CF%81%CE%AC%CE%B4%CE%B5%CE%B9%CF%83%CE%BF%CF%82)，见 παράδεισος 条：波斯词，最早由色诺芬用来说王的猎苑，后来七十士译本用在创世记 2:8，再后来指有福的人住的地方。
+- [Liddell、Scott、Jones，*A Greek-English Lexicon*](https://lsj.gr/wiki/%CF%80%CE%B1%CF%81%CE%AC%CE%B4%CE%B5%CE%B9%CF%83%CE%BF%CF%82)，见 παράδεισος 条：Pāřas 词，最早由色诺芬用来说王的猎苑，后来七十士译本用在创世记 2:8，再后来指有福的人住的地方。
 - [汉典“园”](https://www.zdic.net/hans/%E5%9B%AD)：字的外框表示范围；所引的古注说“樊圃谓之园”，樊就是篱笆。
 - [《重编国语辞典修订本》“乐园”](https://www.moedict.tw/%E6%A8%82%E5%9C%92)，萌典网络版：希腊文 *Paradeisos* 的意译，指天堂，也指伊甸园。
 

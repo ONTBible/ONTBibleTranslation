@@ -16,7 +16,7 @@
 
 A single verse carries three generations: [[Zerubbavel|Zəřubbāvèl]], then [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], then ʾÈlyāqīm, who in turn fathers [[Azor|Azōr]] (*Matthew* 1:13).
 
-His grandfather was governor of [[Yehudah|Yəhūdāh]] under the kings of Persia. Of him, we know neither the office, nor the city, nor the exact period. A much better-known [[ʾElyaqim|ʾÈlyāqīm]] was in charge of the palace in the time of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+His grandfather was governor of [[Yehudah|Yəhūdāh]] under the kings of [[Paras|Pāřas]]. Of him, we know neither the office, nor the city, nor the exact period. A much better-known [[ʾElyaqim|ʾÈlyāqīm]] was in charge of the palace in the time of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
 ## See also
 

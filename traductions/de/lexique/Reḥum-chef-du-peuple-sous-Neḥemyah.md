@@ -18,7 +18,7 @@
 
 Řəḥūm ist der sechsunddreißigste der Oberhäupter des Volkes, vor [[Ḥashavnah|Ḥăshavnāh]] (*Nehemia* 10:26 (10:25)).
 
-Die drei anderen sind aus demselben großen Zeitabschnitt, dem der Könige von Persien. [[Reḥum-revenu-avec-Zerubbavel|Der eine]] kehrt mit [[Zerubbavel|Zəřubbāvèl]] aus [[Bavel|Bāvèl]] zurück (*Esra* 2:2). [[Reḥum-fils-de-Bani|Ein anderer]], ein Mann aus [[Lewi|Léwī]], bessert die Mauer aus (*Nehemia* 3:17). [[Reḥum-qui-ecrit-contre-Yerushalayim|Der letzte]] ist ein Beamter des **mèlèkh**: Er schreibt einen Brief gegen [[Yerushalayim|Yəřūshālayim]] (*Esra* 4:8). Das Oberhaupt aus der Verpflichtung wird mit keinem von ihnen verbunden.
+Die drei anderen sind aus demselben großen Zeitabschnitt, dem der Könige von [[Paras|Pāřas]]. [[Reḥum-revenu-avec-Zerubbavel|Der eine]] kehrt mit [[Zerubbavel|Zəřubbāvèl]] aus [[Bavel|Bāvèl]] zurück (*Esra* 2:2). [[Reḥum-fils-de-Bani|Ein anderer]], ein Mann aus [[Lewi|Léwī]], bessert die Mauer aus (*Nehemia* 3:17). [[Reḥum-qui-ecrit-contre-Yerushalayim|Der letzte]] ist ein Beamter des **mèlèkh**: Er schreibt einen Brief gegen [[Yerushalayim|Yəřūshālayim]] (*Esra* 4:8). Das Oberhaupt aus der Verpflichtung wird mit keinem von ihnen verbunden.
 
 ## Derselbe Name
 

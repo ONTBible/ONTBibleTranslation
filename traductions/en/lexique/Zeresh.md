@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Zèřèsh* / זֶרֶשׁ). It is a name from Persia. We do not know what it means.
+(*Zèřèsh* / זֶרֶשׁ). It is a name from [[Paras|Pāřas]]. We do not know what it means.
 
 ## A pole for tomorrow morning
 

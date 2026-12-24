@@ -41,7 +41,7 @@ Y el mandamiento se cierra con dos órdenes que parecen contradecirse: «*borrar
 
 El primer rey, [[Shaʾul-fils-de-Qish|Shāʾūl]], hijo de [[Qīsh]], recibe la orden de entregar a ʿĂmāléq a la destrucción. Perdona la vida al rey [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] y a lo mejor del rebaño (*1 Samuel* 15:9) — y [[Shemuʾel|Shəmūʾél]] le anuncia que la realeza le es retirada.
 
-Siglos más tarde, en la corte de Persia, el enemigo de los hijos de [[Yehudah|Yəhūdāh]] se llama [[Hāmān]], «*el ʾĂgāgī*» (*Ester* 3:1); y el que le hace frente, [[Mordekhai|Mořdŏkhay]], desciende de [[Qīsh]] (*Ester* 2:5). ==El libro no pronuncia el nombre de ʿĂmāléq.== Solo pone, cara a cara, el nombre de [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] y la casa de [[Qīsh]]. Los lectores antiguos hicieron la relación: en el siglo I, Josefo escribe que [[Hāmān]] era ==amalecita de nacimiento==.
+Siglos más tarde, en la corte de [[Paras|Pāřas]], el enemigo de los hijos de [[Yehudah|Yəhūdāh]] se llama [[Hāmān]], «*el ʾĂgāgī*» (*Ester* 3:1); y el que le hace frente, [[Mordekhai|Mořdŏkhay]], desciende de [[Qīsh]] (*Ester* 2:5). ==El libro no pronuncia el nombre de ʿĂmāléq.== Solo pone, cara a cara, el nombre de [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] y la casa de [[Qīsh]]. Los lectores antiguos hicieron la relación: en el siglo I, Josefo escribe que [[Hāmān]] era ==amalecita de nacimiento==.
 
 ## Ver también
 

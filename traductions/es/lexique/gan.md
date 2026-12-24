@@ -28,7 +28,7 @@ La ONT lo llama Jardín, y en él se ven tres cosas.
 
 «Esto es un paraíso», dice alguien delante de una playa vacía. Quiere decir que ahí no hay nada que hacer. En el *gan* había mucho que hacer.
 
-La palabra tiene su historia. Para este Jardín, los traductores griegos dijeron *paradeisos*, que venía de Persia: ==el parque cercado de los reyes y los nobles==, lleno de árboles y de animales para cazar. No era mala elección, porque la cerca está.
+La palabra tiene su historia. Para este Jardín, los traductores griegos dijeron *paradeisos*, que venía de [[Paras|Pāřas]]: ==el parque cercado de los reyes y los nobles==, lleno de árboles y de animales para cazar. No era mala elección, porque la cerca está.
 
 Pero la palabra viajó. En la *Bəřīth Ḥădāshāh* ya nombra ==el lugar de los bienaventurados==, y eso es lo que muchos oyen hoy en «el Paraíso». El *gan* del Génesis es ==un lugar de este mundo==, con ríos que tienen nombre y un suelo que se trabaja.
 

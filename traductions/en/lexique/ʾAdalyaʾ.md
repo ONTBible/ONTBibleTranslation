@@ -8,7 +8,7 @@
 
 ## The **Shém**
 
-(*ʾĂdalyāʾ* / אֲדַלְיָא). It may be a name from Persia. We do not know what it means.
+(*ʾĂdalyāʾ* / אֲדַלְיָא). It may be a name from [[Paras|Pāřas]]. We do not know what it means.
 
 ## Killed, but not plundered
 

@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Tařshīsh* / תַּרְשִׁישׁ). Dasselbe Wort bezeichnet einen Edelstein und einen fernen Hafen, zu dem die großen Schiffe fahren. Hier ist es ein Mann vom Hof Persiens. Man weiß nicht, ob sein Name mit diesem hebräischen Wort zusammenhängt.
+(*Tařshīsh* / תַּרְשִׁישׁ). Dasselbe Wort bezeichnet einen Edelstein und einen fernen Hafen, zu dem die großen Schiffe fahren. Hier ist es ein Mann vom Hof von [[Paras|Pāřas]]. Man weiß nicht, ob sein Name mit diesem hebräischen Wort zusammenhängt.
 
 ## Der vierte der sieben
 

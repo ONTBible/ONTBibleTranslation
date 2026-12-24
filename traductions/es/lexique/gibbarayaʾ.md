@@ -12,7 +12,7 @@
 
 Comen todo lo que los hombres producen. Cuando los hombres ya no consiguen alimentarlos, se vuelven contra ellos. Así los cuenta el libro de *Ḥănōkh* (7:2-4).
 
-==Gibbarayaʾ== (*gibbarayaʾ* / גבריא) es una palabra ==aramea==: el plural de lo que el hebreo llama **gibbořīm**, los poderosos, los que prevalecen. El arameo es la lengua de las cartas que se envían al rey de Persia en el libro de Esdras (4:7). En esa lengua se escribió un libro entero sobre estos seres, y en las cuevas de ==Qumrán== se han encontrado pedazos. Su nombre, *Sefar Gibbarayaʾ*, viene de ahí.
+==Gibbarayaʾ== (*gibbarayaʾ* / גבריא) es una palabra ==aramea==: el plural de lo que el hebreo llama **gibbořīm**, los poderosos, los que prevalecen. El arameo es la lengua de las cartas que se envían al rey de [[Paras|Pāřas]] en el libro de Esdras (4:7). En esa lengua se escribió un libro entero sobre estos seres, y en las cuevas de ==Qumrán== se han encontrado pedazos. Su nombre, *Sefar Gibbarayaʾ*, viene de ahí.
 
 Se traduce «Libro de los Gigantes», pero ese título solo sirve para orientarse. Con *gigantes* uno piensa en Goliat y en los cuentos: en la estatura. La raíz de esta palabra dice la fuerza. El libro de *Ḥănōkh* les da, sí, un tamaño inmenso, pero se detiene sobre todo en ==lo que su fuerza les hace a los demás==.
 

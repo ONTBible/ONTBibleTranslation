@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*ʾĂřiday* / אֲרִדַי). Es un nombre de Persia. No se sabe qué significa.
+(*ʾĂřiday* / אֲרִדַי). Es un nombre de [[Paras|Pāřas]]. No se sabe qué significa.
 
 ## El penúltimo
 

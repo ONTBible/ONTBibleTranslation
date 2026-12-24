@@ -14,7 +14,7 @@
 
 ## En una familia sin trono
 
-ʾÈlyāshīv es el segundo de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Crónicas* 3:24). Sus antepasados reinaron en [[Yerushalayim|Yəřūshālayim]] hasta la cautividad. Él nace bajo los reyes de Persia. El nombre gustaba en aquel tiempo. Otro [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] es entonces el gran **kohén**, el primero de los que sirven en el santuario. Es él quien empieza a levantar de nuevo la muralla, en la Puerta de las Ovejas (*Nehemías* 3:1).
+ʾÈlyāshīv es el segundo de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Crónicas* 3:24). Sus antepasados reinaron en [[Yerushalayim|Yəřūshālayim]] hasta la cautividad. Él nace bajo los reyes de [[Paras|Pāřas]]. El nombre gustaba en aquel tiempo. Otro [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] es entonces el gran **kohén**, el primero de los que sirven en el santuario. Es él quien empieza a levantar de nuevo la muralla, en la Puerta de las Ovejas (*Nehemías* 3:1).
 
 ## Ver también
 

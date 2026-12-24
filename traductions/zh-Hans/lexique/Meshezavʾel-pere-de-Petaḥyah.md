@@ -15,7 +15,7 @@
 
 ## 王身边那个人的父亲
 
-他的儿子 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] 在波斯王身边，处理一切和民众有关的事（*尼希米记* 11:24）。这一家属于 [[Yehudah|Yəhūdāh]] 支派，[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] 那一支。同一时期还有两个人叫这个名字。一个是[[Meshezavʾel-grand-pere-de-Meshullam|一个修城墙的人]]的祖父（*尼希米记* 3:4）。另一个[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|签了民众的誓约]]（*尼希米记* 10:22 (10:21)）。其中也许有的就是同一个人。
+他的儿子 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] 在 [[Paras|Pāřas]] 王身边，处理一切和民众有关的事（*尼希米记* 11:24）。这一家属于 [[Yehudah|Yəhūdāh]] 支派，[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] 那一支。同一时期还有两个人叫这个名字。一个是[[Meshezavʾel-grand-pere-de-Meshullam|一个修城墙的人]]的祖父（*尼希米记* 3:4）。另一个[[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|签了民众的誓约]]（*尼希米记* 10:22 (10:21)）。其中也许有的就是同一个人。
 
 ## 另见
 

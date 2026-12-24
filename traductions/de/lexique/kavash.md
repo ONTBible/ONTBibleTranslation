@@ -15,7 +15,7 @@ Am Anfang des Wortes steht ein Fuß. *Kāvash* heißt zuerst ==den Fuß daraufse
 
 ==Es ist ein starkes Wort, und man darf es nicht abmildern.== Vierzehnmal steht es im Text. Man *kāvash* ein Land, das man einnimmt, und Völker, die man geschlagen hat (2. Samuel 8:11).
 
-Man *kāvash* auch Menschen, die man zu Sklaven macht, und die **nəvīʾīm** machen das ihren Leuten hart zum Vorwurf (Jeremia 34:16). Der König von Persien benutzt dieses Verb, als er [[Haman|Hāmān]] beschuldigt, der Königin Gewalt anzutun (Ester 7:8).
+Man *kāvash* auch Menschen, die man zu Sklaven macht, und die **nəvīʾīm** machen das ihren Leuten hart zum Vorwurf (Jeremia 34:16). Der König von [[Paras|Pāřas]] benutzt dieses Verb, als er [[Haman|Hāmān]] beschuldigt, der Königin Gewalt anzutun (Ester 7:8).
 
 ## Im Satz von Genesis 1:28
 

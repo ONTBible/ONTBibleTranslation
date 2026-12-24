@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-(*Pařmashtāʾ* / פַּרְמַשְׁתָּא). It is a name from Persia. We do not know what it means.
+(*Pařmashtāʾ* / פַּרְמַשְׁתָּא). It is a name from [[Paras|Pāřas]]. We do not know what it means.
 
 ## The seventh out of ten
 

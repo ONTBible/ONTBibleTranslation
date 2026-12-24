@@ -20,7 +20,7 @@ His son is [[ʿUzzi-fils-de-Buqqi|ʿUzzī]]. The text tells nothing of his life 
 
 ## Centuries later
 
-The name of Buqqī comes back in the book of *Ezra*. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] arrives from [[Bavel|Bāvèl]] with a letter from the **mèlèkh** of Persia. The book says where he comes from: fifteen ancestors, one by one, back to [[ʾAharon|ʾAhăřon]]. Buqqī is one of them (*Ezra* 7:4).
+The name of Buqqī comes back in the book of *Ezra*. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] arrives from [[Bavel|Bāvèl]] with a letter from the **mèlèkh** of [[Paras|Pāřas]]. The book says where he comes from: fifteen ancestors, one by one, back to [[ʾAharon|ʾAhăřon]]. Buqqī is one of them (*Ezra* 7:4).
 
 Another [[Buqqi-fils-de-Yogli|Buqqī]], of the tribe of [[Dan|Dān]], is given the task of dividing the land in the time of [[Mosheh|Moshèh]] (*Numbers* 34:22).
 

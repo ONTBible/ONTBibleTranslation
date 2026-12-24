@@ -15,7 +15,7 @@
 
 ## The voice of the people before the king
 
-After the return from [[Bavel|Bāvèl]], there is no longer a king in [[Yerushalayim|Yəřūshālayim]]. The land obeys the **mèlèkh** of Persia, who lives very far away. Pəthaḥyāh is the link. He is “*at the hand of the **mèlèkh**, for every matter of the people*” (*Nehemiah* 11:24). “At the hand”, in Hebrew, means at his side, in his service. The text does not say if he lived at the court or in [[Yerushalayim|Yəřūshālayim]].
+After the return from [[Bavel|Bāvèl]], there is no longer a king in [[Yerushalayim|Yəřūshālayim]]. The land obeys the **mèlèkh** of [[Paras|Pāřas]], who lives very far away. Pəthaḥyāh is the link. He is “*at the hand of the **mèlèkh**, for every matter of the people*” (*Nehemiah* 11:24). “At the hand”, in Hebrew, means at his side, in his service. The text does not say if he lived at the court or in [[Yerushalayim|Yəřūshālayim]].
 
 He is of the tribe of [[Yehudah|Yəhūdāh]], through [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 

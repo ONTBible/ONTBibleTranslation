@@ -17,7 +17,7 @@
 
 Ḥattūshは、[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]の息子の一番目で、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]の孫です（*歴代誌上* 3:22）。一家は[[Dawid|Dāwid]]の子孫です。
 
-ペルシアの王[[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]のとき、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]は家族の長たちとともに[[Bavel|Bāvèl]]を発ちます。その一人は、こう記されています。「[[Dawid|Dāwid]]*の子らのうち、[[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*」。次に来ることばは「[[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]*の子らのうち*」です（*エズラ記* 8:2-3）。名も家も同じです。この最後のことばがまだ彼のことを言っているのなら、先祖も同じです。同じ人なのかもしれません。
+[[Paras|Pāřas]]の王[[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]のとき、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]は家族の長たちとともに[[Bavel|Bāvèl]]を発ちます。その一人は、こう記されています。「[[Dawid|Dāwid]]*の子らのうち、[[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*」。次に来ることばは「[[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]*の子らのうち*」です（*エズラ記* 8:2-3）。名も家も同じです。この最後のことばがまだ彼のことを言っているのなら、先祖も同じです。同じ人なのかもしれません。
 
 ## あわせて読む
 

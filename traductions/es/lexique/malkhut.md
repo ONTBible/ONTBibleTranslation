@@ -20,7 +20,7 @@ La frontera no es cerrada. Un edicto puede correr «*por toda su **malkhūth***�
 
 Mira el final de la palabra. ==Cuarenta y cuatro veces de noventa y una, lleva pegado un posesivo==: *mi* **malkhūth**, *tu* **malkhūth**, *su* **malkhūth**. Y otras veinticinco veces la sigue un nombre propio: la **malkhūth** de Fulano. Tres usos de cada cuatro atan la cosa a una persona.
 
-El asiento también lo dice. El rey de Persia está sentado «*en el trono de su **malkhūth***» (*kisséʾ malkhūthō* / כִּסֵּא מַלְכוּתוֹ, *Ester* 1:2). El trono no es la **malkhūth**: es ==el mueble desde donde se ejerce==.
+El asiento también lo dice. El rey de [[Paras|Pāřas]] está sentado «*en el trono de su **malkhūth***» (*kisséʾ malkhūthō* / כִּסֵּא מַלְכוּתוֹ, *Ester* 1:2). El trono no es la **malkhūth**: es ==el mueble desde donde se ejerce==.
 
 ## Una diadema, y la mitad de un reino
 

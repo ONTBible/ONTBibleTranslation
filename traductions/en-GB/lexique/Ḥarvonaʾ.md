@@ -11,7 +11,7 @@
 
 ## The **Shém**
 
-(*Ḥařvōnāʾ* / חַרְבוֹנָא). It is a name from Persia. We do not know what it means.
+(*Ḥařvōnāʾ* / חַרְבוֹנָא). It is a name from [[Paras|Pāřas]]. We do not know what it means.
 
 ## The one who points to the pole
 

@@ -15,7 +15,7 @@
 
 ## Three times in a few pages
 
-The name is found only in the book of *Nehemiah*. [[Meshezavʾel-grand-pere-de-Meshullam|One Məshézavʾél]] is the grandfather of a builder of the wall (*Nehemiah* 3:4). [[Meshezavʾel-pere-de-Petaḥyah|Another]] is the father of [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], who handles the people's affairs before the **mèlèkh** of Persia (*Nehemiah* 11:24).
+The name is found only in the book of *Nehemiah*. [[Meshezavʾel-grand-pere-de-Meshullam|One Məshézavʾél]] is the grandfather of a builder of the wall (*Nehemiah* 3:4). [[Meshezavʾel-pere-de-Petaḥyah|Another]] is the father of [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], who handles the people's affairs before the **mèlèkh** of [[Paras|Pāřas]] (*Nehemiah* 11:24).
 
 This one is the twenty-fourth of the chiefs who seal the pledge, just before [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] (*Nehemiah* 10:22 (10:21)). He could be the father of [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]. The text does not say.
 

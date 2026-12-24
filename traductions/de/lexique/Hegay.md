@@ -8,7 +8,7 @@
 
 ## Der **Shém**
 
-(*Hégay* / הֵגַי). Es ist wohl ein persischer Name. Man weiß nicht, was er bedeutet. Er wird auch *Hégèʾ* geschrieben (*Ester* 2:3).
+(*Hégay* / הֵגַי). Es ist wohl ein Name aus [[Paras|Pāřas]]. Man weiß nicht, was er bedeutet. Er wird auch *Hégèʾ* geschrieben (*Ester* 2:3).
 
 ## Das Haus der Frauen
 

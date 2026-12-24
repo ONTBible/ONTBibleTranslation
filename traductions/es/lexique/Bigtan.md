@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Bigthān* / בִּגְתָן). Es un nombre de Persia. Quizá significa «don de Dios». Se escribe también *Bigthānāʾ* (*Ester* 6:2).
+(*Bigthān* / בִּגְתָן). Es un nombre de [[Paras|Pāřas]]. Quizá significa «don de Dios». Se escribe también *Bigthānāʾ* (*Ester* 6:2).
 
 ## El guardián que quiere matar
 

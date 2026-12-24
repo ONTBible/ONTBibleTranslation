@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Shaʿăshgaz* / שַׁעֲשְׁגַז). Es un nombre de Persia. No se sabe qué significa.
+(*Shaʿăshgaz* / שַׁעֲשְׁגַז). Es un nombre de [[Paras|Pāřas]]. No se sabe qué significa.
 
 ## La segunda casa
 

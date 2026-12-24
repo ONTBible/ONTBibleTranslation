@@ -39,7 +39,7 @@ Are they the same men? *1 Kings* also speaks of “*sons of [[Maḥol|Māḥōl]
 
 In the desert, the descendants of Zèřaḥ form one of the clans of [[Yehudah|Yəhūdāh]] (*Numbers* 26:20). After the return from [[Bavel|Bāvèl]], six hundred and ninety of them live in [[Yerushalayim|Yəřūshālayim]], with [[Yeʿuʾel|Yəʿūʾél]] (*1 Chronicles* 9:6).
 
-Another, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], stands “*at the hand of the **mèlèkh**, for every matter of the people*” (*Nehemiah* 11:24). He deals with the king of Persia in what concerns his own people.
+Another, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], stands “*at the hand of the **mèlèkh**, for every matter of the people*” (*Nehemiah* 11:24). He deals with the king of [[Paras|Pāřas]] in what concerns his own people.
 
 ## See also
 

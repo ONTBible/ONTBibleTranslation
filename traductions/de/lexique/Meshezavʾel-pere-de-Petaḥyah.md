@@ -15,7 +15,7 @@
 
 ## Der Vater eines Mannes des Königs
 
-Sein Sohn [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] kümmert sich beim König von Persien um alles, was das Volk betrifft (*Nehemia* 11:24). Die Familie gehört zum Stamm [[Yehudah|Yəhūdāh]], zum Zweig von [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Zwei andere Männer tragen zur selben Zeit diesen Namen. Der eine ist der Großvater eines [[Meshezavʾel-grand-pere-de-Meshullam|Arbeiters an der Mauer]] (*Nehemia* 3:4). Der andere [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|unterschreibt die Verpflichtung]] des Volkes (*Nehemia* 10:22 (10:21)). Vielleicht ist es manchmal derselbe Mann.
+Sein Sohn [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] kümmert sich beim König von [[Paras|Pāřas]] um alles, was das Volk betrifft (*Nehemia* 11:24). Die Familie gehört zum Stamm [[Yehudah|Yəhūdāh]], zum Zweig von [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Zwei andere Männer tragen zur selben Zeit diesen Namen. Der eine ist der Großvater eines [[Meshezavʾel-grand-pere-de-Meshullam|Arbeiters an der Mauer]] (*Nehemia* 3:4). Der andere [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|unterschreibt die Verpflichtung]] des Volkes (*Nehemia* 10:22 (10:21)). Vielleicht ist es manchmal derselbe Mann.
 
 ## Siehe auch
 

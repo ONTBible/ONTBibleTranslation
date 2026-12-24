@@ -16,7 +16,7 @@
 
 ## 第一个写到的
 
-[[Zerubbavel|Zəřubbāvèl]] 的孩子里，Məshullām 排在最前面（*历代志上* 3:19）。这个位置一般是长子的。经文没有这样说，也没有说他有孩子。名单往下，是从他的兄弟 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] 接下去的。他父亲替波斯王治理 [[Yehudah|Yəhūdāh]]，但是没有作过王。所以 Məshullām 是列王的后代，却不是王的儿子。
+[[Zerubbavel|Zəřubbāvèl]] 的孩子里，Məshullām 排在最前面（*历代志上* 3:19）。这个位置一般是长子的。经文没有这样说，也没有说他有孩子。名单往下，是从他的兄弟 [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] 接下去的。他父亲替 [[Paras|Pāřas]] 王治理 [[Yehudah|Yəhūdāh]]，但是没有作过王。所以 Məshullām 是列王的后代，却不是王的儿子。
 
 ## 另见
 

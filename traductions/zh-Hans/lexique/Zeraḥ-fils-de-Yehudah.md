@@ -39,7 +39,7 @@
 
 在荒漠里，Zèřaḥ 的后代是 [[Yehudah|Yəhūdāh]] 的一个宗族（*民数记* 26:20）。从 [[Bavel|Bāvèl]] 归来以后，他们有六百九十个人和 [[Yeʿuʾel|Yəʿūʾél]] 一起住在 [[Yerushalayim|Yəřūshālayim]]（*历代志上* 9:6）。
 
-还有一个 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]，“*在 **mèlèkh** 手边，办理百姓的一切事务*”（*尼希米记* 11:24）。他在波斯王那里，照管和自己同胞有关的事。
+还有一个 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]，“*在 **mèlèkh** 手边，办理百姓的一切事务*”（*尼希米记* 11:24）。他在 [[Paras|Pāřas]] 王那里，照管和自己同胞有关的事。
 
 ## 另见
 

@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*ʾAdmāthāʾ* / אַדְמָתָא). Es un nombre de Persia. Se parece a una palabra persa que significa «sin traba», pero no es seguro.
+(*ʾAdmāthāʾ* / אַדְמָתָא). Es un nombre de [[Paras|Pāřas]]. Se parece a una palabra persa que significa «sin traba», pero no es seguro.
 
 ## Un hombre que ve al rey
 

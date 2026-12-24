@@ -11,7 +11,7 @@
 
 ## Der **Shém**
 
-(*Ḥařvōnāʾ* / חַרְבוֹנָא). Das ist ein Name aus Persien. Man weiß nicht, was er bedeutet.
+(*Ḥařvōnāʾ* / חַרְבוֹנָא). Das ist ein Name aus [[Paras|Pāřas]]. Man weiß nicht, was er bedeutet.
 
 ## Der auf den Pfahl zeigt
 

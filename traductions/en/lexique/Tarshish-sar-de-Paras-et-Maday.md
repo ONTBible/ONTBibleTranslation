@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Tařshīsh* / תַּרְשִׁישׁ). The same word names a precious stone and a distant port, where the great ships go. Here, it is a man of the court of Persia. We do not know whether his name is linked to this Hebrew word.
+(*Tařshīsh* / תַּרְשִׁישׁ). The same word names a precious stone and a distant port, where the great ships go. Here, it is a man of the court of [[Paras|Pāřas]]. We do not know whether his name is linked to this Hebrew word.
 
 ## The fourth of the seven
 

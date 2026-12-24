@@ -18,7 +18,7 @@
 
 在百姓的首领里，Řəḥūm 是第三十六个，排在 [[Ḥashavnah|Ḥăshavnāh]] 前面（*尼希米记* 10:26 (10:25)）。
 
-另外三个也都在那个大时代，波斯诸王的时代。[[Reḥum-revenu-avec-Zerubbavel|一个]]和 [[Zerubbavel|Zəřubbāvèl]] 一起从 [[Bavel|Bāvèl]] 回来（*以斯拉记* 2:2）。[[Reḥum-fils-de-Bani|另一个]]是 [[Lewi|Léwī]] 族的人，修城墙（*尼希米记* 3:17）。[[Reḥum-qui-ecrit-contre-Yerushalayim|最后一个]]是 **mèlèkh** 的官员，写信控告 [[Yerushalayim|Yəřūshālayim]]（*以斯拉记* 4:8）。立誓约的这位首领，没有和其中哪一个连在一起。
+另外三个也都在那个大时代，[[Paras|Pāřas]] 诸王的时代。[[Reḥum-revenu-avec-Zerubbavel|一个]]和 [[Zerubbavel|Zəřubbāvèl]] 一起从 [[Bavel|Bāvèl]] 回来（*以斯拉记* 2:2）。[[Reḥum-fils-de-Bani|另一个]]是 [[Lewi|Léwī]] 族的人，修城墙（*尼希米记* 3:17）。[[Reḥum-qui-ecrit-contre-Yerushalayim|最后一个]]是 **mèlèkh** 的官员，写信控告 [[Yerushalayim|Yəřūshālayim]]（*以斯拉记* 4:8）。立誓约的这位首领，没有和其中哪一个连在一起。
 
 ## 同名的人
 

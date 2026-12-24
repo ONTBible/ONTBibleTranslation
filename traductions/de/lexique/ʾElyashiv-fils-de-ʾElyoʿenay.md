@@ -14,7 +14,7 @@
 
 ## In einer Familie ohne Thron
 
-ʾÈlyāshīv ist der zweite der sieben Söhne von [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1. Chronik* 3:24). Seine Vorfahren haben bis zur Gefangenschaft in [[Yerushalayim|Yəřūshālayim]] regiert. Er selbst wird unter den Königen von Persien geboren. Der Name war damals beliebt. Ein anderer [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] ist zu dieser Zeit der Hohe **kohén**, der erste von denen, die im Heiligtum dienen. Er ist es, der anfängt, die Stadtmauer wieder aufzurichten, am Schaftor (*Nehemia* 3:1).
+ʾÈlyāshīv ist der zweite der sieben Söhne von [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1. Chronik* 3:24). Seine Vorfahren haben bis zur Gefangenschaft in [[Yerushalayim|Yəřūshālayim]] regiert. Er selbst wird unter den Königen von [[Paras|Pāřas]] geboren. Der Name war damals beliebt. Ein anderer [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] ist zu dieser Zeit der Hohe **kohén**, der erste von denen, die im Heiligtum dienen. Er ist es, der anfängt, die Stadtmauer wieder aufzurichten, am Schaftor (*Nehemia* 3:1).
 
 ## Siehe auch
 

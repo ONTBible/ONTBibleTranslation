@@ -12,7 +12,7 @@
 
 Most English Bibles say “subdue”. That word has grown quiet with age: you subdue your excitement, and a subdued voice is a soft one. ==The Hebrew word is a strong one, and it must not be softened.==
 
-It appears fourteen times. A country is *kāvash* when it is taken, and so are peoples who have been beaten (2 Samuel 8:11). People are *kāvash* when they are forced into slavery, and the **nəvīʾīm** condemn it harshly (Jeremiah 34:16). The king of Persia uses this verb when he accuses [[Haman|Hāmān]] of forcing the queen (Esther 7:8).
+It appears fourteen times. A country is *kāvash* when it is taken, and so are peoples who have been beaten (2 Samuel 8:11). People are *kāvash* when they are forced into slavery, and the **nəvīʾīm** condemn it harshly (Jeremiah 34:16). The king of [[Paras|Pāřas]] uses this verb when he accuses [[Haman|Hāmān]] of forcing the queen (Esther 7:8).
 
 ## In the sentence of Genesis 1:28
 

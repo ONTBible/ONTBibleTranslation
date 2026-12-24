@@ -11,7 +11,7 @@
 
 ## Der **Shém**
 
-(*Məhūmān* / מְהוּמָן). Es ist wohl ein persischer Name. Man weiß nicht, was er bedeutet.
+(*Məhūmān* / מְהוּמָן). Es ist wohl ein Name aus [[Paras|Pāřas]]. Man weiß nicht, was er bedeutet.
 
 ## Als Erster gerufen
 

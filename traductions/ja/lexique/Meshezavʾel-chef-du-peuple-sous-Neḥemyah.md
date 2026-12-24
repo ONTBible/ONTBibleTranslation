@@ -15,7 +15,7 @@
 
 ## 数ページの中に三度
 
-この名は、*ネヘミヤ記*にしか出てきません。[[Meshezavʾel-grand-pere-de-Meshullam|一人のMəshézavʾél]]は、城壁を築いた人の祖父です（*ネヘミヤ記* 3:4）。[[Meshezavʾel-pere-de-Petaḥyah|もう一人]]は、ペルシアの**mèlèkh**のもとで民のことを扱う[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]の父です（*ネヘミヤ記* 11:24）。
+この名は、*ネヘミヤ記*にしか出てきません。[[Meshezavʾel-grand-pere-de-Meshullam|一人のMəshézavʾél]]は、城壁を築いた人の祖父です（*ネヘミヤ記* 3:4）。[[Meshezavʾel-pere-de-Petaḥyah|もう一人]]は、[[Paras|Pāřas]]の**mèlèkh**のもとで民のことを扱う[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]の父です（*ネヘミヤ記* 11:24）。
 
 ここにいるのは、誓約に印を押す長の二十四番目で、[[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]]の前に挙げられます（*ネヘミヤ記* 10:22 (10:21)）。[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]]の父かもしれません。本文ははっきり言っていません。
 

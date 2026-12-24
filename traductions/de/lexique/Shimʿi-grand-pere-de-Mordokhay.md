@@ -14,7 +14,7 @@
 
 ## Ein üblicher Name in Binyāmin
 
-Shimʿī ist der Großvater von [[Mordekhai|Mořdŏkhay]], der in [[Shushan|Shūshan]] lebt, am Hof von Persien. Der Text stellt ihn zwischen [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], seinen Sohn, und [[Qish-ancêtre-de-Mordokhay|Qīsh]], seinen Vater (*Ester* 2:5).
+Shimʿī ist der Großvater von [[Mordekhai|Mořdŏkhay]], der in [[Shushan|Shūshan]] lebt, am Hof von [[Paras|Pāřas]]. Der Text stellt ihn zwischen [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], seinen Sohn, und [[Qish-ancêtre-de-Mordokhay|Qīsh]], seinen Vater (*Ester* 2:5).
 
 Ein anderer [[Shimʿi-fils-de-Geraʾ|Shimʿī]] aus demselben Stamm ist berühmt geblieben: ein Verwandter von [[Shaʾul-fils-de-Qish|Shāʾūl]], der Steine nach [[Dawid|Dāwid]] geworfen und ihn dabei verflucht hatte (*2. Samuel* 16:5-6). Manche meinen, dass die Liste bis zu ihm zurückgeht und dabei Generationen überspringt. Der Vers sagt es nicht.
 

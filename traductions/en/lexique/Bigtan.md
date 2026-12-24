@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Bigthān* / בִּגְתָן). It is a name from Persia. It may mean “gift of God”. It is also written *Bigthānāʾ* (*Esther* 6:2).
+(*Bigthān* / בִּגְתָן). It is a name from [[Paras|Pāřas]]. It may mean “gift of God”. It is also written *Bigthānāʾ* (*Esther* 6:2).
 
 ## The guard who wants to kill
 

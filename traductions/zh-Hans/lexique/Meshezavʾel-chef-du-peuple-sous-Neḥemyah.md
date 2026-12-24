@@ -15,7 +15,7 @@
 
 ## 短短几页里出现三次
 
-这个名字只在 *尼希米记* 里读得到。[[Meshezavʾel-grand-pere-de-Meshullam|一个 Məshézavʾél]] 是一个修城墙的人的祖父（*尼希米记* 3:4）。[[Meshezavʾel-pere-de-Petaḥyah|另一个]]是 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] 的父亲，[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] 在波斯的 **mèlèkh** 身边处理民众的事务（*尼希米记* 11:24）。
+这个名字只在 *尼希米记* 里读得到。[[Meshezavʾel-grand-pere-de-Meshullam|一个 Məshézavʾél]] 是一个修城墙的人的祖父（*尼希米记* 3:4）。[[Meshezavʾel-pere-de-Petaḥyah|另一个]]是 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] 的父亲，[[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] 在 [[Paras|Pāřas]] 的 **mèlèkh** 身边处理民众的事务（*尼希米记* 11:24）。
 
 这一个是在誓约上盖印的第二十四个首领，排在 [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] 前面（*尼希米记* 10:22 (10:21)）。他可能就是 [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] 的父亲。文本没有说明。
 

@@ -20,7 +20,7 @@ Die Genesis nennt sie ein einziges Mal, im Reich von [[Nimřod]]: „*Der Anfang
 
 Der Text sagt nicht, warum er diese Städte wählt. Aber er gibt dem ersten Königreich, von dem er erzählt, ==einen sehr alten Boden==. Eine Überlieferung der Stadt schrieb ihre Mauer übrigens dem König [[Gilgamesh]] zu.
 
-Vielleicht taucht sie noch einmal auf, viel später. Ein Brief an den König von Persien nennt ==Leute aus ʾÈřèkh== unter den Völkern, die nach Samaria umgesiedelt wurden (Esra 4:9). Die Handschrift schreibt das Wort auf eine Weise und verlangt, es auf eine andere zu lesen: Dieses zweite Wort verstehen die Wörterbücher so.
+Vielleicht taucht sie noch einmal auf, viel später. Ein Brief an den König von [[Paras|Pāřas]] nennt ==Leute aus ʾÈřèkh== unter den Völkern, die nach Samaria umgesiedelt wurden (Esra 4:9). Die Handschrift schreibt das Wort auf eine Weise und verlangt, es auf eine andere zu lesen: Dieses zweite Wort verstehen die Wörterbücher so.
 
 ## Siehe auch
 

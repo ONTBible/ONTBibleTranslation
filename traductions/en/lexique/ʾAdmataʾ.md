@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*ʾAdmāthāʾ* / אַדְמָתָא). It is a name from Persia. It resembles a Persian word that means “unrestrained”, but this is not certain.
+(*ʾAdmāthāʾ* / אַדְמָתָא). It is a name from [[Paras|Pāřas]]. It resembles a Persian word that means “unrestrained”, but this is not certain.
 
 ## A man who sees the king
 

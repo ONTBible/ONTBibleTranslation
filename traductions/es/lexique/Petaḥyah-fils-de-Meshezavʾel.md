@@ -15,7 +15,7 @@
 
 ## La voz del pueblo ante el rey
 
-Después de la vuelta de [[Bavel|Bāvèl]], ya no hay rey en [[Yerushalayim|Yəřūshālayim]]. El país obedece al **mèlèkh** de Persia, que vive muy lejos. Pəthaḥyāh hace de enlace. Está «*a la mano del **mèlèkh**, para todo asunto del pueblo*» (*Nehemías* 11:24). «A la mano», en hebreo, quiere decir a su lado, a su servicio. El texto no dice si vivía en la corte o en [[Yerushalayim|Yəřūshālayim]].
+Después de la vuelta de [[Bavel|Bāvèl]], ya no hay rey en [[Yerushalayim|Yəřūshālayim]]. El país obedece al **mèlèkh** de [[Paras|Pāřas]], que vive muy lejos. Pəthaḥyāh hace de enlace. Está «*a la mano del **mèlèkh**, para todo asunto del pueblo*» (*Nehemías* 11:24). «A la mano», en hebreo, quiere decir a su lado, a su servicio. El texto no dice si vivía en la corte o en [[Yerushalayim|Yəřūshālayim]].
 
 Es de la tribu de [[Yehudah|Yəhūdāh]], por [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 

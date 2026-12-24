@@ -16,7 +16,7 @@
 
 Un solo versículo contiene tres generaciones: [[Zerubbavel|Zəřubbāvèl]], luego [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], luego ʾÈlyāqīm, que engendra a su vez a [[Azor|Azōr]] (*Mateo* 1:13).
 
-Su abuelo era gobernador de [[Yehudah|Yəhūdāh]] bajo los reyes de Persia. De él no se conoce ni el cargo, ni la ciudad, ni la época exacta. Un [[ʾElyaqim|ʾÈlyāqīm]] mucho más conocido tenía a su cargo el palacio en tiempos del **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Su abuelo era gobernador de [[Yehudah|Yəhūdāh]] bajo los reyes de [[Paras|Pāřas]]. De él no se conoce ni el cargo, ni la ciudad, ni la época exacta. Un [[ʾElyaqim|ʾÈlyāqīm]] mucho más conocido tenía a su cargo el palacio en tiempos del **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
 ## Ver también
 

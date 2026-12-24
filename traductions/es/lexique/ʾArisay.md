@@ -10,7 +10,7 @@
 
 ## El **Shém**
 
-(*ʾĂřīsay* / אֲרִיסַי). Es un nombre de Persia. No se sabe qué significa.
+(*ʾĂřīsay* / אֲרִיסַי). Es un nombre de [[Paras|Pāřas]]. No se sabe qué significa.
 
 ## Una familia en la cumbre
 

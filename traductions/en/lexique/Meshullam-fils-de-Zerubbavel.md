@@ -16,7 +16,7 @@
 
 ## The first one named
 
-Məshullām comes first among the children of [[Zerubbavel|Zəřubbāvèl]] (*1 Chronicles* 3:19). Usually, that place belongs to the eldest. The verse does not say so, and it gives him no children. The rest of the list goes through his brother [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]. His father led [[Yehudah|Yəhūdāh]] for the king of Persia, but he did not reign. So Məshullām, a descendant of kings, is not a king's son.
+Məshullām comes first among the children of [[Zerubbavel|Zəřubbāvèl]] (*1 Chronicles* 3:19). Usually, that place belongs to the eldest. The verse does not say so, and it gives him no children. The rest of the list goes through his brother [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]. His father led [[Yehudah|Yəhūdāh]] for the king of [[Paras|Pāřas]], but he did not reign. So Məshullām, a descendant of kings, is not a king's son.
 
 ## See also
 
