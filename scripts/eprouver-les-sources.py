@@ -46,6 +46,7 @@ CHAMPS = {
     # reste fermée — un champ inattendu resterait une fuite.
     "gez-dillmann": ({"t"}, None, set()),
     "lat-vulgata": ({"t"}, None, set()),
+    "syr-ocp": ({"t"}, None, set()),
 }
 
 

@@ -735,6 +735,52 @@
           "chapitres": 12
         }
       }
+    },
+    "syr-ocp": {
+      "nom": "Ḥazon Barukh — le syriaque de l'Ambrosianus",
+      "langue": "syr",
+      "temoin": "second degré : le syriaque traduit un grec perdu, qui traduisait vraisemblablement un hébreu perdu. Le manuscrit le dit lui-même dans sa suscription.",
+      "texte": {
+        "oeuvre": "Codex Ambrosianus B 21 inf. (Milan, VIᵉ-VIIᵉ s.), sigle 7a1 — le seul témoin complet",
+        "licence": "domaine public"
+      },
+      "saisie": {
+        "oeuvre": "Online Critical Pseudepigrapha, 2Bar-Syr.xml — texte établi avec apparat (Ceriani, Dedering, Charles, Violet…)",
+        "url": "https://github.com/OnlineCriticalPseudepigrapha/Online-Critical-Pseudepigrapha/blob/95da2588e0bf9caaf3dce924ecd55d187c139f49/static/docs/2Bar-Syr.xml",
+        "commit": "95da2588e0bf9caaf3dce924ecd55d187c139f49",
+        "sha256": "dfe78f7281d807c4a174881c63e71ad538bde3853bb2959cfd5dfd1545b4f340",
+        "licence": "CC BY 4.0",
+        "permission": "accordée par Ken Penner le 2 septembre 2026, pour l'app et le site de l'ONT (issue #34 de leur dépôt)"
+      },
+      "analyse": {
+        "champ": null,
+        "oeuvre": null,
+        "licence": "aucune — ce témoin ne porte pas de morphologie",
+        "copyleft": false
+      },
+      "attribution": "Texte syriaque de 2 Baruch, Online Critical Pseudepigrapha (dir. Ken Penner), CC BY 4.0, employé avec sa permission ; d'après le Codex Ambrosianus.",
+      "perimetre": "chapitres 1-77, l'apocalypse. La Lettre de Baruch (78-87), transmise à part, n'est pas dans le fichier amont.",
+      "lecon": "le texte établi par l'éditeur (option 0 de chaque unité) ; l'apparat n'est pas importé.",
+      "suscription": "ܟܬܒܐ ܕܓܠܝܢܗ ܕܒܪܘܟ ܒܪ ܢܪܝܐ ܀ ܕܡܦܩ ܡܢ ܝܘܢܝܐ ܠܣܘܪܝܝܐ.",
+      "decoupage": "les versets de l'édition, tels quels ; les signes d'édition ([.], <…>, †…†, _) tombent au découpage en mots, les mots d'une rubrique restent.",
+      "versets_sans_texte": {
+        "27:8": "le manuscrit n'y porte que des blancs, et l'édition les garde"
+      },
+      "totaux": {
+        "livres": 1,
+        "versets": 611,
+        "mots": 8838,
+        "chapitres": 77
+      },
+      "livres": {
+        "ChazonBarukh": {
+          "ont": 43,
+          "slug": "chazon-barukh",
+          "versets": 611,
+          "mots": 8838,
+          "chapitres": 77
+        }
+      }
     }
   }
 }

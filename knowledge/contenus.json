@@ -2859,17 +2859,20 @@
         "SBLGNT",
         "Robinson",
         "Dillmann",
-        "Vulgate"
+        "Vulgate",
+        "syriaque",
+        "Ambrosianus",
+        "Baruch"
       ],
       "statut": "renvoi_au_document",
       "texte": null,
       "sources": [
         {
           "fichier": "sources/README.md",
-          "ancre": "Les cinq témoins",
-          "empreinte": "fed90020faedf8a9",
-          "empreinte_le": "2026-09-18",
-          "commit": "68c78491f357"
+          "ancre": "Les six témoins",
+          "empreinte": "a878ba8df1a92c55",
+          "empreinte_le": "2026-12-24",
+          "commit": "bd57dadcd319"
         }
       ],
       "relations": []
