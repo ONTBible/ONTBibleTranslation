@@ -13,7 +13,7 @@
 
 ## Trois familles, trois Zāvād
 
-Sur la liste des hommes mariés à des étrangères, le nom revient trois fois : chez [[Zavad-de-la-famille-de-Zattuʾ|Zattūʾ]], chez [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], puis chez [[Zavad-de-la-famille-de-Nevo|Nəvō]] (*Esdras* 10:27, 33 et 43). Celui-ci est le troisième des sept hommes de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], entre [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh]] et [[ʾElifelet-de-la-famille-de-Ḥashum|ʾĔlīfèlèt]]. La liste ne donne ni son père, ni sa ville, ni le peuple de sa femme.
+Sur la liste des hommes mariés à des étrangères, le nom revient trois fois : chez [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], chez [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], puis chez [[Nevo|Nəvō]] (*Esdras* 10:27, 33 et 43). Celui-ci est le troisième des sept hommes de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], entre [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh]] et [[ʾElifelet-de-la-famille-de-Ḥashum|ʾĔlīfèlèt]]. La liste ne donne ni son père, ni sa ville, ni le peuple de sa femme.
 
 ## Le même nom
 

@@ -14,7 +14,7 @@
 
 ## Un autre ʾÈlyāshīv au même chapitre
 
-Avant l'enquête, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se retire dans la salle de [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān]], fils d'un [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]]. Il n'y mange pas et n'y boit pas, tant il est en deuil (*Esdras* 10:6). L'ʾÈlyāshīv de cette fiche est un autre homme. Il est de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], le neuvième de ceux qui ont épousé des étrangères (*Esdras* 10:36). Deux autres du même nom sont relevés comme lui : un [[ʾElyashiv-chanteur-marie-à-une-etrangere|chanteur]], et un homme de [[ʾElyashiv-de-la-famille-de-Zattuʾ|Zattūʾ]].
+Avant l'enquête, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se retire dans la salle de [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān]], fils d'un [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]]. Il n'y mange pas et n'y boit pas, tant il est en deuil (*Esdras* 10:6). L'ʾÈlyāshīv de cette fiche est un autre homme. Il est de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], le neuvième de ceux qui ont épousé des étrangères (*Esdras* 10:36). Deux autres du même nom sont relevés comme lui : un [[ʾElyashiv-chanteur-marie-à-une-etrangere|chanteur]], et un homme de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]].
 
 ## Le même nom
 

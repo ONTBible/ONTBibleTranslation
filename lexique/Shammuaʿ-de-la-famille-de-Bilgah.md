@@ -16,7 +16,7 @@
 
 ## Quand vient le tour de Bilgāh
 
-Les familles de **kohănīm** ne servent pas toutes en même temps au sanctuaire. Chacune a son tour, et l'ordre avait été tiré au sort au temps de [[Dawid|Dāwid]] (*1 Chroniques* 24:5). Celle de [[Bilgah-revenu-avec-Zerubbavel|Bilgāh]] avait eu le quinzième rang. Après le retour de [[Bavel|Bāvèl]], sous le grand **kohén** [[Yoyaqim|Yōyāqīm]], c'est Shammūaʿ qui la dirige (*Néhémie* 12:18). Un fils de [[Shammuaʿ-fils-de-Dawid|Dāwid]] portait le même nom.
+Les familles de **kohănīm** ne servent pas toutes en même temps au sanctuaire. Chacune a son tour, et l'ordre avait été tiré au sort au temps de [[Dawid|Dāwid]] (*1 Chroniques* 24:5). Celle de [[Bilgah-revenu-avec-Zerubbavel|Bilgāh]] avait eu le quinzième rang. Après le retour de [[Bavel|Bāvèl]], sous le grand **kohén** [[Yoyaqim|Yōyāqīm]], c'est Shammūaʿ qui la dirige (*Néhémie* 12:18). Un fils de [[Dawid|Dāwid]] portait le même nom.
 
 ## Le même nom
 
