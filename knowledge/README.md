@@ -198,6 +198,16 @@ la tradition tibérienne, dont viennent les points du témoin, des couches plus
 anciennes et de la tradition babylonienne. KB-0076 fait de même pour le resh,
 d’après Meloni (2021) et Khan (2020).
 
+Les notices du domaine `monde_du_lecteur`, à partir de KB-0077, ne parlent pas
+de l’hébreu. Elles disent ce qu’un lecteur d’aujourd’hui apporte avec lui quand
+il ouvre une fiche : ce que « exister », le nom, la parole, le cœur ou les morts
+évoquent dans sa langue et dans son pays, avec les désaccords entre auteurs.
+Elles servent à écrire les fiches dans les autres langues. Chacune finit par une
+« Application ONT », qui est un choix d’écriture et non un fait. Elles ne
+décrivent jamais « la mentalité » d’un peuple, et une ressemblance avec l’hébreu
+n’y prouve aucun lien. Un dossier ne les montre que si la tâche nomme un
+lecteur, une langue ou un pays.
+
 Ajouter une notice au domaine concerné, avec un nouvel identifiant. Quand le
 fait existe déjà, déclarer son ancre. Pour un apport extérieur, rédiger une
 synthèse attribuée après consultation du passage pertinent ; ne pas recopier

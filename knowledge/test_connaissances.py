@@ -167,6 +167,14 @@ class BaseDeConnaissances(unittest.TestCase):
         enorme = kb.dossier(self.vault, " ".join(str(i) + "x" * 60 for i in range(35)), budget=2000)
         self.assertLessEqual(len(json.dumps(enorme, ensure_ascii=False)), 2000)
 
+    def test_monde_du_lecteur_seulement_si_un_lecteur_est_nomme(self):
+        self.data["notices"].append({**copy.deepcopy(self.data["notices"][1]), "id": "KB-0003",
+                                     "domaine": "monde_du_lecteur", "titre": "Qahal chez un lecteur chinois", "relations": []})
+        self.enregistrer()
+        ids = lambda q: [n["id"] for n in kb.notices_pertinentes(self.vault, q)]
+        self.assertNotIn("KB-0003", ids("Traduire qahal"))
+        self.assertIn("KB-0003", ids("Écrire qahal pour un lecteur chinois"))
+
     def test_source_manquante_signalee_sans_synthese_inventee(self):
         (self.vault / "CLAUDE.md").write_text("# Disparu\n")
         r = kb.dossier(self.vault, "qahal")
