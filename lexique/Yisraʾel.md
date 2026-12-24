@@ -49,7 +49,7 @@ C'est le même geste qu'en *Juges* 13:18, où un **malʾākh** refuse son nom à
 
 ## Un nom donné deux fois, et qui ne remplace pas
 
-Il est redonné à [[Bet-ʾEl|Béth-ʾÉl]] (*Genèse* 35:10), par **ʾĔlohīm** lui-même cette fois, et ==sans explication==. Et il ne chasse pas l'ancien. Quand [[ʾAvřām]] devient [[ʾAvřāhām]], le récit ne dit plus [[ʾAvram|ʾAvřām]]. Ici, les deux noms ==alternent jusqu'à la fin== : en *Genèse* 46:2, **ʾĔlohīm** parle « *à Yisřāʾél* » dans une vision de la nuit, et c'est « [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » qu'il appelle.
+Il est redonné à [[Bet-ʾEl|Béth-ʾÉl]] (*Genèse* 35:10), par **ʾĔlohīm** lui-même cette fois, et ==sans explication==. Et il ne chasse pas l'ancien. Quand [[ʾAvřām]] devient [[ʾAvřāhām]], le récit ne dit plus [[ʾAvram|ʾAvřām]]. Ici, les deux noms ==alternent jusqu'à la fin== : en *Genèse* 46:2, **ʾĔlohīm** parle « *à Yisřāʾél* » dans une vision de la nuit, et c'est « [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] » qu'il appelle.
 
 Le talon et la lutte ==restent ensemble dans le même homme==. Le récit ne fait pas oublier d'où il vient.
 
