@@ -39,7 +39,9 @@ l'édition critique de 2009 est sous copyright. La permission de Penner couvre l
 fichier tel qu'il est publié ; c'est lui l'autorité éditoriale.
 
 **Importé le 24 décembre 2026** pour `2Bar-Syr.xml`, sur décision de l'auteur :
-`sources/syr-ocp/`, par `scripts/importer-le-syriaque-de-chazon-barukh.py`.
+`sources/syr-ocp/`, par `scripts/importer-le-syriaque-de-l-ambrosianus.py`.
+Le même jour, le syriaque de 4 Esdras (`4Ezra.xml`, même dépôt, CC BY 4.0) y
+est entré comme second témoin du *Ḥazon Ezra*, sur décision de l'auteur.
 `AdamEve.xml` ne l'est pas : la ligne 36 de `corpus-order.md` dit au lecteur
 qu'aucun manuscrit antique ne porte *Tōlədōth*, et c'est l'auteur qui la
 changerait.

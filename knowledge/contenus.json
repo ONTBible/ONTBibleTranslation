@@ -2944,7 +2944,9 @@
         "7:36",
         "7:105",
         "7:106",
-        "Clémentine"
+        "Clémentine",
+        "syriaque",
+        "5:56"
       ],
       "statut": "renvoi_au_document",
       "texte": null,
@@ -2952,9 +2954,9 @@
         {
           "fichier": "sources/README.md",
           "ancre": "Le latin, et une censure médiévale qu'on ne masque pas",
-          "empreinte": "6ee45ee82f6a2731",
+          "empreinte": "6391810fd6e713d0",
           "empreinte_le": "2026-12-24",
-          "commit": "ce49f13715c2"
+          "commit": "7dc8e311f391"
         }
       ],
       "relations": [

@@ -36,8 +36,9 @@ qui avait échappé au couteau. Son édition est dans le domaine public — mais
 n'existe qu'en fac-similé, et son OCR est illisible.
 
 **Le syriaque, lui, a gardé le passage.** Il n'a jamais subi cette censure.
-C'est la voie pour combler la lacune, et elle dépend d'une question de licence
-posée à l'Online Critical Pseudepigrapha.
+Depuis le 24 décembre 2026, il est le second témoin de ce livre : `syr-ocp/`,
+par `importer-le-syriaque-de-l-ambrosianus.py`, en numérotation moderne comme
+ce fichier.
 
 En attendant, ==la lacune est déclarée, pas masquée== : le lecteur qui touche un
 verset de cette zone doit savoir qu'il manque, et pourquoi.
@@ -73,6 +74,7 @@ D'où la correspondance appliquée :
     clémentine 7:1-35    →  7:1-35      inchangé
     clémentine 7:36-68   →  7:106-138   décalé de +70
     clémentine 7:69      →  7:139 + 7:140   défusionné
+    clémentine 5:55      →  5:55 + 5:56     défusionné à « Et dixi »
 
 Les versets 36 à 105 ==n'existent donc pas dans ce fichier==, et c'est la
 vérité : ils manquent au témoin latin.
@@ -105,6 +107,10 @@ LACUNE = (7, 36, 105)             # chapitre, premier et dernier verset absents
 DECALAGE_CH7 = 70                 # clémentine 36-68 → moderne 106-138
 DERNIER_CLEMENTIN = 69            # qu'il faut défusionner en 139 + 140
 COUPURE_139_140 = "non fortassis"  # l'ancre, prise dans le texte lui-même
+# La Clémentine fusionne aussi 5:55 et 5:56 : la réponse d'Ezra, « Et dixi :
+# Rogo Domine… », ouvre le verset 56 des éditions modernes. Relevé le
+# 24 décembre 2026 en alignant le syriaque, qui porte bien un 5:56.
+COUPURE_55_56 = "Et dixi"
 ATTENDU = {3: 36, 4: 52, 5: 55, 6: 59, 7: 69, 8: 63,
            9: 47, 10: 60, 11: 46, 12: 51, 13: 58, 14: 47}
 
@@ -177,6 +183,15 @@ def lire():
                             f"la défusion des versets 139/140 n'est plus sûre.")
                     versets.append((n, 139, texte[:i].strip()))
                     versets.append((n, 140, texte[i:].strip()))
+            elif (n, v) == (5, 55):
+                if texte.count(COUPURE_55_56) != 1:
+                    raise ValueError(
+                        f"5:55 : l'ancre « {COUPURE_55_56} » n'y est plus une "
+                        f"seule fois — la défusion des versets 55/56 n'est "
+                        f"plus sûre.")
+                i = texte.find(COUPURE_55_56)
+                versets.append((n, 55, texte[:i].strip()))
+                versets.append((n, 56, texte[i:].strip()))
             else:
                 versets.append((n, v, texte))
         vus[n] = len(bornes)
@@ -243,6 +258,8 @@ def main() -> int:
                         "139+140 — il portait deux propositions et faisait 171 "
                         "signes contre 96 de moyenne. Décalage contrôlé sur "
                         "quatre ancres (36, 44, 50, 68 → 106, 114, 120, 138). "
+                        "Le ch. 5 aussi : la Clémentine fusionne 5:55 et 5:56, "
+                        "défusionnés à « Et dixi ». "
                         "Les versets 36-105 n'existent pas dans ce fichier : "
                         "ils manquent au témoin latin.",
         "lacune": f"Le fragment de {d} à {fin} en numérotation moderne, soit "
@@ -252,7 +269,8 @@ def main() -> int:
                   f"retrouvé en 1875 dans un manuscrit du IXᵉ siècle d'Amiens "
                   f"qui avait échappé au couteau, mais son édition n'existe "
                   f"qu'en fac-similé et son OCR est illisible. Le syriaque, "
-                  f"lui, n'a jamais subi cette censure.",
+                  f"lui, n'a jamais subi cette censure : le passage se lit "
+                  f"dans syr-ocp/, le second témoin de ce livre.",
         "totaux": {"livres": 1, "versets": len(versets), "mots": total_m,
                    "chapitres": len(PERIMETRE)},
         "livres": {"ChazonEzra": {"ont": 42, "slug": "chazon-ezra",
