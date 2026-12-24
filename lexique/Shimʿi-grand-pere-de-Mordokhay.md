@@ -14,7 +14,7 @@
 
 ## Un nom courant en Binyāmin
 
-Shimʿī est le grand-père de [[Mordekhai|Mořdŏkhay]], qui vit à [[Shushan|Shūshan]], à la cour de Perse. Le texte le place entre [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], son fils, et [[Qish-ancêtre-de-Mordokhay|Qīsh]], son père (*Esther* 2:5).
+Shimʿī est le grand-père de [[Mordekhai|Mořdŏkhay]], qui vit à [[Shushan|Shūshan]], à la cour de [[Paras|Pāřas]]. Le texte le place entre [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], son fils, et [[Qish-ancêtre-de-Mordokhay|Qīsh]], son père (*Esther* 2:5).
 
 Un autre [[Shimʿi-fils-de-Geraʾ|Shimʿī]] de la même tribu est resté célèbre : parent de [[Shaʾul-fils-de-Qish|Shāʾūl]], il avait lancé des pierres à [[Dawid|Dāwid]] en le maudissant (*2 Samuel* 16:5-6). Certains pensent que la liste remonte jusqu'à lui en sautant des générations. Le verset ne le dit pas.
 

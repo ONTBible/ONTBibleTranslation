@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*ʾĂřīsay* / אֲרִיסַי). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+(*ʾĂřīsay* / אֲרִיסַי). C'est un nom de [[Paras|Pāřas]]. On ne sait pas ce qu'il veut dire.
 
 ## Une famille au sommet
 

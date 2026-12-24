@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Ḥařvōnāʾ* / חַרְבוֹנָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+(*Ḥařvōnāʾ* / חַרְבוֹנָא). C'est un nom de [[Paras|Pāřas]]. On ne sait pas ce qu'il veut dire.
 
 ## Celui qui montre le poteau
 

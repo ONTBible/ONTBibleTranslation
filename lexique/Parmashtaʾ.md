@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Pařmashtāʾ* / פַּרְמַשְׁתָּא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+(*Pařmashtāʾ* / פַּרְמַשְׁתָּא). C'est un nom de [[Paras|Pāřas]]. On ne sait pas ce qu'il veut dire.
 
 ## Le septième sur dix
 

@@ -16,7 +16,7 @@
 
 ## Le premier nommé
 
-Məshullām vient en tête des enfants de [[Zerubbavel|Zəřubbāvèl]] (*1 Chroniques* 3:19). D'ordinaire, cette place est celle de l'aîné. Le verset ne le dit pas, et il ne lui donne aucun enfant. La suite de la liste passe par son frère [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]. Son père a dirigé [[Yehudah|Yəhūdāh]] pour le roi de Perse, mais il n'a pas régné. Məshullām, descendant de rois, n'est donc pas fils de roi.
+Məshullām vient en tête des enfants de [[Zerubbavel|Zəřubbāvèl]] (*1 Chroniques* 3:19). D'ordinaire, cette place est celle de l'aîné. Le verset ne le dit pas, et il ne lui donne aucun enfant. La suite de la liste passe par son frère [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]. Son père a dirigé [[Yehudah|Yəhūdāh]] pour le roi de [[Paras|Pāřas]], mais il n'a pas régné. Məshullām, descendant de rois, n'est donc pas fils de roi.
 
 ## Voir aussi
 

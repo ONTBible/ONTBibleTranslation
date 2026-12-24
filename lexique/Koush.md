@@ -15,7 +15,7 @@ Le corpus n'explique pas le nom. Il était en usage chez les voisins aussi : les
 
 ## Un pays que l'on envie
 
-C'est ==un bout du monde== : l'empire de Perse va « *de l'Inde jusqu'à Kūsh* » (*Esther* 1:1). On en rapporte une pierre précieuse si belle que [[ʾIyyov|ʾIyyōv]] s'en sert pour dire ce que vaut la sagesse (*Job* 28:19). [[Yeshaʿyahu|Yəshaʿyāhū]] parle de ses barques de papyrus, et de gens élancés, à la peau lisse, « *un peuple redouté au près et au loin* » (*Ésaïe* 18:2).
+C'est ==un bout du monde== : l'empire de [[Paras|Pāřas]] va « *de l'Inde jusqu'à Kūsh* » (*Esther* 1:1). On en rapporte une pierre précieuse si belle que [[ʾIyyov|ʾIyyōv]] s'en sert pour dire ce que vaut la sagesse (*Job* 28:19). [[Yeshaʿyahu|Yəshaʿyāhū]] parle de ses barques de papyrus, et de gens élancés, à la peau lisse, « *un peuple redouté au près et au loin* » (*Ésaïe* 18:2).
 
 Et ce n'est pas seulement un pays lointain. Au septième siècle avant notre ère, un roi de Kūsh règne aussi sur [[Mitsřayim]]. Le corpus le nomme : quand les Assyriens assiègent le royaume de [[Yehudah|Yəhūdāh]], le bruit court que « [[Tirhaqah|Tiřhāqāh]]*, roi de Kūsh, est sorti pour te combattre* » (*2 Rois* 19:9). C'est le pharaon Taharqa. ==On a retrouvé sa pyramide.==
 

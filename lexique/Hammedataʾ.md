@@ -12,7 +12,7 @@
 
 ## Le **Shém**
 
-(*Hammədāthāʾ* / הַמְּדָתָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+(*Hammədāthāʾ* / הַמְּדָתָא). C'est un nom de [[Paras|Pāřas]]. On ne sait pas ce qu'il veut dire.
 
 ## Toujours derrière son fils
 

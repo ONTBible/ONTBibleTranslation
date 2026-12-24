@@ -19,7 +19,7 @@ On leur apprend à honorer **YHWH**, l'**ʾĔlohīm** du pays. Ils le font. Mais
 
 ## Ce qu'on ne sait pas
 
-==C'est tout ce qui reste de lui : un nom, et ceux qui y tenaient.== On ne sait pas à quoi il ressemblait, ni ce que ses gens lui demandaient. On a voulu le reconnaître dans des dieux de Perse, de [[Bavel|Bāvèl]] ou de [[Mitsrayim|Mitsřayim]]. Rien ne le prouve.
+==C'est tout ce qui reste de lui : un nom, et ceux qui y tenaient.== On ne sait pas à quoi il ressemblait, ni ce que ses gens lui demandaient. On a voulu le reconnaître dans des dieux de [[Paras|Pāřas]], de [[Bavel|Bāvèl]] ou de [[Mitsrayim|Mitsřayim]]. Rien ne le prouve.
 
 ## Voir aussi
 

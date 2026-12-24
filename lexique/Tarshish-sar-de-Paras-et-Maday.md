@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Tařshīsh* / תַּרְשִׁישׁ). Le même mot désigne une pierre précieuse et un port lointain, où vont les grands bateaux. Ici, c'est un homme de la cour de Perse. On ne sait pas si son nom a un lien avec ce mot hébreu.
+(*Tařshīsh* / תַּרְשִׁישׁ). Le même mot désigne une pierre précieuse et un port lointain, où vont les grands bateaux. Ici, c'est un homme de la cour de [[Paras|Pāřas]]. On ne sait pas si son nom a un lien avec ce mot hébreu.
 
 ## Le quatrième des sept
 

@@ -22,7 +22,7 @@ La visiteuse l'est d'un pays. Les huit fois où elle paraît, le nom du pays sui
 
 ## Celle d'un palais
 
-Ouvre maintenant le livre d'Esther, à la cour de Perse. Le mot y revient vingt-cinq fois, et toujours avec l'article : « *la* **malkāh** ». Aucun pays ne le suit. C'est la femme du roi.
+Ouvre maintenant le livre d'Esther, à la cour de [[Paras|Pāřas]]. Le mot y revient vingt-cinq fois, et toujours avec l'article : « *la* **malkāh** ». Aucun pays ne le suit. C'est la femme du roi.
 
 Un jour de fête, le roi boit avec les hommes, et [[Washti|Washtī]], « *la* **malkāh** », reçoit les femmes dans la maison royale. Il l'envoie chercher, « *avec la couronne royale, pour montrer sa beauté aux peuples* ». Elle refuse de venir (Esther 1:9-12). Elle perd sa place, et [[ʾEster|ʾÈstéř]] la reçoit.
 

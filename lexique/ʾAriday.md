@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*ʾĂřiday* / אֲרִדַי). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+(*ʾĂřiday* / אֲרִדַי). C'est un nom de [[Paras|Pāřas]]. On ne sait pas ce qu'il veut dire.
 
 ## L'avant-dernier
 

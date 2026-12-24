@@ -24,7 +24,7 @@ Trois choses s'y voient.
 
 ## Pourquoi « paradis » trompe
 
-Pour ce Jardin, les traducteurs grecs ont dit *paradeisos*. C'est un mot venu de Perse : ==le parc clos des rois et des nobles==, plein d'arbres et de bêtes à chasser. Ce n'était pas un mauvais choix, car l'enclos y est.
+Pour ce Jardin, les traducteurs grecs ont dit *paradeisos*. C'est un mot venu de [[Paras|Pāřas]] : ==le parc clos des rois et des nobles==, plein d'arbres et de bêtes à chasser. Ce n'était pas un mauvais choix, car l'enclos y est.
 
 Mais le mot a voyagé. Dans la *Bəřīth Ḥădāshāh* il nomme déjà ==le séjour des bienheureux==, et c'est ce que « paradis » nous fait entendre. Le *gan* de la Genèse est ==un lieu de ce monde==, avec des fleuves qui ont un nom et un sol qu'on travaille.
 

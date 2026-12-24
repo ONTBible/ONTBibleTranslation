@@ -24,7 +24,7 @@ C'est un frère cadet. ==[[Hèvèl]] fut **řoʿèh** de petit bétail== (*řoʿ
 
 ## Un titre de roi
 
-Le mot ne reste pas dans les champs. Au Proche-Orient ancien, ==un roi se disait le berger de son peuple== — « *je suis Hammurabi, le berger* », dit le roi de Babylone au début de ses lois —, et le corpus emploie le même titre. **YHWH** le donne même à un roi étranger : il dit de [[Koresh|Kōřèsh]], le roi de Perse, « *mon berger* » (*Ésaïe* 44:28).
+Le mot ne reste pas dans les champs. Au Proche-Orient ancien, ==un roi se disait le berger de son peuple== — « *je suis Hammurabi, le berger* », dit le roi de Babylone au début de ses lois —, et le corpus emploie le même titre. **YHWH** le donne même à un roi étranger : il dit de [[Koresh|Kōřèsh]], le roi de [[Paras|Pāřas]], « *mon berger* » (*Ésaïe* 44:28).
 
 Et **YHWH** le prend pour lui. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], au soir de sa vie, nomme ==**ʾĔlohīm** qui a été mon berger depuis que j'existe== (*hā-ʾĔlohīm hā-řoʿèh ʾothī* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Genèse* 48:15. Et le psaume le dit en deux mots : **YHWH** *řoʿī* (יְהוָה רֹעִי), ==**YHWH** est mon berger== (*Psaumes* 23:1).
 

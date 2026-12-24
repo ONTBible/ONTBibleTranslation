@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Zèřèsh* / זֶרֶשׁ). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+(*Zèřèsh* / זֶרֶשׁ). C'est un nom de [[Paras|Pāřas]]. On ne sait pas ce qu'il veut dire.
 
 ## Un poteau pour demain matin
 
