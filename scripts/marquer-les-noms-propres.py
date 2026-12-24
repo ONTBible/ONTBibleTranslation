@@ -42,9 +42,11 @@ import pathlib
 import re
 import sys
 
+from vault_trees import DRAFTS, IN_WRITING, LOCKED
+
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 GLOSSAIRE = RACINE.parent / "ONTBibleApp" / "dist" / "glossary.json"
-DOSSIERS = ("locked", "brouillons", "in-writing")
+DOSSIERS = LOCKED + DRAFTS + IN_WRITING
 
 # Les noms de livres ne sont pas des personnages : dans une glose, « en
 # Bereshit 3 » est une référence bibliographique, pas une entrée en scène.

@@ -33,6 +33,8 @@ import re
 import sys
 from pathlib import Path
 
+from vault_trees import DRAFTS, IN_WRITING, LOCKED, is_under
+
 # Les homonymes, et le porteur que chaque occurrence désigne dans ce fichier.
 # Rien ici n'est déduit : la table est écrite à la main, unité par unité.
 HOMONYMES = {
@@ -157,7 +159,7 @@ def main() -> int:
         return 2
     for arg in sys.argv[1:]:
         for chemin in Path(".").rglob(arg if arg.endswith(".md") else f"{arg}.md"):
-            if chemin.parts[0] not in ("locked", "brouillons", "in-writing"):
+            if not is_under(chemin, LOCKED + DRAFTS + IN_WRITING):
                 continue
             print(f"  {chemin.name:<32} {porter(chemin):>4} conversions")
     return 0
