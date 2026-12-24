@@ -14,7 +14,7 @@
 
 Blastos est chargé de la chambre du **mèlèkh** [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]]. Il le voit donc de près, chaque jour.
 
-Hērōdēs est furieux contre deux villes de la côte, Tsoř et Tsīdōn. Or elles tirent leur nourriture de son pays. Leurs envoyés gagnent d'abord Blastos à leur cause, puis demandent la paix au roi (*Actes* 12:20). Le texte ne dit pas comment ils l'ont convaincu, ni ce que Blastos a dit à son maître.
+Hērōdēs est furieux contre deux villes de la côte, Tsoř et Tsīdon. Or elles tirent leur nourriture de son pays. Leurs envoyés gagnent d'abord Blastos à leur cause, puis demandent la paix au roi (*Actes* 12:20). Le texte ne dit pas comment ils l'ont convaincu, ni ce que Blastos a dit à son maître.
 
 ## D'où nous le savons
 

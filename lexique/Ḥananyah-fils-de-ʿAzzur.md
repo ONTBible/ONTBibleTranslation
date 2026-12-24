@@ -36,7 +36,7 @@ La sentence reprend le même verbe, et le retourne : « *Voici, je t'envoie, de
 
 Le même **shém**, porté par d'autres : [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compagnon de Dāniyyéʾl]], emmené à [[Bāvèl]] et renommé Shadřakh ; [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]], à [[Yerushalayim|Yəřūshālayim]], qui ment sur le prix d'un champ. ==Trois hommes, et un même nom qui dit un **YHWH** qui se penche.==
 
-D'autres le portent encore : le disciple de [[Dammeseq|Dammāsèq]] envoyé à [[Shaʾul-de-Tarsos|Shāʾūl]] aveugle (*Actes des apôtres* 9:10-17), le **kohén gādōl** qui fait frapper Shāʾūl sur la bouche (*Actes des apôtres* 23:2), le chef de la citadelle à qui [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] confie la ville, ==un homme de vérité, qui craignait **ʾĔlohīm** plus que beaucoup== (*Néhémie* 7:2).
+D'autres le portent encore : le disciple de [[Dammeseq|Dammèsèq]] envoyé à [[Shaʾul-de-Tarsos|Shāʾūl]] aveugle (*Actes des apôtres* 9:10-17), le **kohén gādōl** qui fait frapper Shāʾūl sur la bouche (*Actes des apôtres* 23:2), le chef de la citadelle à qui [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] confie la ville, ==un homme de vérité, qui craignait **ʾĔlohīm** plus que beaucoup== (*Néhémie* 7:2).
 
 Son nom court : [[Ḥănānī]]. Celui qu'il contredit : [[Yirmeyahu|Yiřməyāhū]]. Le roi de cette année-là : [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Sa ville : [[Givʿōn]].
 
@@ -46,7 +46,7 @@ Ce qui lui manquait : d'être **shālīaḥ**.
 
 Quinze autres personnes le portent.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammāsèq]]
+- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
 - [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la famille de Bévay]]
 - [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la famille de Yiřməyāh]]
 - [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, chef du peuple sous Nəḥèmyāh]]

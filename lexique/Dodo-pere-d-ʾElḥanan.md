@@ -8,11 +8,11 @@
 
 (*Dodō* / דֹּדוֹ). Le nom veut dire « son bien-aimé ».
 
-## Un père de Béth-Lèḥèm
+## Un père de Béth Lèḥèm
 
-[[ʾElḥanan-fils-de-Dodo|ʾÈlḥānān]], « *fils de Dodō, de Béth-Lèḥèm* », fait partie des Trente, la troupe d'élite de Dāwid (*2 Samuel* 23:24). Dodō n'est connu que par lui.
+[[ʾElḥanan-fils-de-Dodo|ʾÈlḥānān]], « *fils de Dodō, de Béth Lèḥèm* », fait partie des Trente, la troupe d'élite de Dāwid (*2 Samuel* 23:24). Dodō n'est connu que par lui.
 
-Béth-Lèḥèm est la ville où Dāwid a grandi. Dodō était donc peut-être un voisin de sa famille. Dans la même liste, un autre père porte ce nom : [[Dodo-pere-d-ʾElʿazar|celui d'ʾÈlʿāzāř]]. Les deux sont de clans différents.
+Béth Lèḥèm est la ville où Dāwid a grandi. Dodō était donc peut-être un voisin de sa famille. Dans la même liste, un autre père porte ce nom : [[Dodo-pere-d-ʾElʿazar|celui d'ʾÈlʿāzāř]]. Les deux sont de clans différents.
 
 ## Voir aussi
 

@@ -14,7 +14,7 @@
 
 ## Deux Maʿăséyāh à deux versets d'écart
 
-Dans la liste des habitants de Yəřūshālayim, un [[Maʿaseyah-fils-de-Barukh|premier Maʿăséyāh]] représente la tribu de Yəhūdāh (*Néhémie* 11:5). Il est vivant, et il habite la ville. Le second est de la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. C'est un ancêtre de [[Salluʾ-descendant-de-Yoʿed|Salluʾ]], cinq générations plus haut (*Néhémie* 11:7). Beaucoup d'hommes portent ce nom après le retour de Bāvèl. Celui-ci est plus ancien.
+Dans la liste des habitants de Yəřūshālayim, un [[Maʿaseyah-fils-de-Barukh|premier Maʿăséyāh]] représente la tribu de Yəhūdāh (*Néhémie* 11:5). Il est vivant, et il habite la ville. Le second est de la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. C'est un ancêtre de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], cinq générations plus haut (*Néhémie* 11:7). Beaucoup d'hommes portent ce nom après le retour de Bāvèl. Celui-ci est plus ancien.
 
 ## Voir aussi
 

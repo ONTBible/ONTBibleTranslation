@@ -55,7 +55,7 @@ Celui qui écrit pour lui : [[Bāřūkh]], fils de [[Néřiyyāhū]] (*Jérémie
 
 Ceux qui le contredisent : [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], et le roi [[Yehoyaqim|Yəhōyāqīm]] qui brûle son rouleau.
 
-Les rois de son temps : [[Yoʾshiyyāhū]], [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] — et [[Nevukhadnettsar|Nəvūkhadnèʾttsař]], que **YHWH** appelle par sa bouche *mon serviteur* (*Jérémie* 27:6).
+Les rois de son temps : [[Yoʾshiyyāhū]], [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] — et [[Nevukhadnettsar|Nəvūkhadnètstsař]], que **YHWH** appelle par sa bouche *mon serviteur* (*Jérémie* 27:6).
 
 Celui dont le souvenir le protège, un jour où l'on veut sa mort : [[Mīkhāh]] (*Jérémie* 26:18).
 

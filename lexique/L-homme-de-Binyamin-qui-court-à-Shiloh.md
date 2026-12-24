@@ -14,7 +14,7 @@ L'homme se dépêche alors de venir à lui. Il se présente : « *C'est moi qui
 
 ʿÉlī demande : « *Quelle a été la chose, mon fils ?* » L'homme dit tout d'un trait. Yisřāʾél a fui. Le peuple a subi un grand massacre. « *Tes deux fils aussi sont morts, [[Ḥofni|Ḥofnī]] et Pīnəḥās, et le coffre d'**ʾĔlohīm** a été pris* » (*1 Samuel* 4:17).
 
-Le vieil homme écoute jusqu'au bout. ==C'est au mot « coffre » qu'il tombe de son siège==, à la renverse, et se brise la nuque (*1 Samuel* 4:18). Le texte appelle le coureur *məvassér*, « celui qui apporte l'annonce ». D'habitude, ce mot sert plutôt pour une bonne nouvelle. On ne sait pas ce que l'homme devient ensuite.
+Le vieil homme écoute jusqu'au bout. ==C'est au mot « coffre » qu'il tombe de son siège==, à la renverse, et se brise la nuque (*1 Samuel* 4:18). Le texte appelle le coureur *məvasséř*, « celui qui apporte l'annonce ». D'habitude, ce mot sert plutôt pour une bonne nouvelle. On ne sait pas ce que l'homme devient ensuite.
 
 ## D'où nous le savons
 

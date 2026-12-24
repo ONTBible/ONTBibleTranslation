@@ -32,7 +32,7 @@ Une bouche, une oreille, un **lév** : chaque fois, ==quelque chose est là, ent
 
 ## Une honte, et un retournement
 
-Le mot peut blesser. Les fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] disent que donner leur sœur à un homme qui a son ==**ʿořlāh**== serait pour eux « *une honte* » (*Genèse* 34:14). Et quand Dāwīd parle de Golyāth, il dit : « *ce Philistin, cet* **ʿāřél** » (*1 Samuel* 17:26). ==C'est bien une frontière entre des peuples.==
+Le mot peut blesser. Les fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] disent que donner leur sœur à un homme qui a son ==**ʿořlāh**== serait pour eux « *une honte* » (*Genèse* 34:14). Et quand Dāwid parle de Golyāth, il dit : « *ce Pəlishtī, ce* **ʿāřél** » (*1 Samuel* 17:26). ==C'est bien une frontière entre des peuples.==
 
 Mais Yiřməyāhū retourne l'insulte contre les siens. Il nomme [[Mitsřayim]], Yəhūdāh, ʾĔdōm, ʿAmmōn et Mōʾāv, tous dans la même phrase, et conclut : « *toute la maison de Yisřāʾél est **ʿāřél** de* **lév** » (*Jérémie* 9:25 (9:26)). Porter le signe sur la chair ne suffit pas. ==La marque attend encore plus loin, là où l'on décide.==
 

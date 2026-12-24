@@ -1,4 +1,4 @@
-# Dammāsèq
+# Dammèsèq
 
 ## Prononciation
 
@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Dammèsèq* / דַּמֶּשֶׂק), ==Damas==. Quand le mot tombe à un arrêt de la phrase, sa voyelle s'allonge et l'on dit *Dammāsèq*. D'où vient le nom ? On l'ignore : il est plus vieux que les textes qui le portent.
+(*Dammèsèq* / דַּמֶּשֶׂק), ==Damas==. Quand le mot tombe à un arrêt de la phrase, sa voyelle s'allonge et l'on dit *Dammèsèq*. D'où vient le nom ? On l'ignore : il est plus vieux que les textes qui le portent.
 
 La ville est bâtie dans une oasis, au bord du désert. Deux rivières la font vivre, et un général araméen en est si fier qu'il les préfère à toutes les eaux de Yisřāʾél (*2 Rois* 5:12). Un roi d'Égypte, Thoutmosis III, la nomme déjà au quinzième siècle avant notre ère.
 
@@ -18,7 +18,7 @@ La ville est bâtie dans une oasis, au bord du désert. Deux rivières la font v
 
 Elle ne paraît que deux fois dans ce livre, et toujours de loin.
 
-La première, c'est une distance : [[ʾAvřām]] poursuit les rois jusqu'à [[Ḥōvāh]], au septentrion de Dammāsèq (*Genèse* 14:15). La seconde, c'est un nom dans une plainte : celui qui pourrait hériter de lui est « *Dammèsèq [[ʾĔlīʿèzèř]]* » (15:2).
+La première, c'est une distance : [[ʾAvřām]] poursuit les rois jusqu'à [[Ḥōvāh]], au septentrion de Dammèsèq (*Genèse* 14:15). La seconde, c'est un nom dans une plainte : celui qui pourrait hériter de lui est « *Dammèsèq [[ʾĔlīʿèzèř]]* » (15:2).
 
 Plus tard, elle devient la tête d'un royaume. « *La tête d'[[ʾĂřām]], c'est Dammèsèq* » (*Ésaïe* 7:8). Ses rois font la guerre à Yisřāʾél, puis des traités avec lui, et l'on voit même un marché de Yisřāʾél dans ses rues (*1 Rois* 20:34).
 

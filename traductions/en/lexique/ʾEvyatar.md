@@ -1,0 +1,59 @@
+# ʾÈvyāthāř
+
+## Pronunciation
+
+*ʾehv-yah-THAHŘ* — the stress is on *THAHŘ*.
+
+- *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
+- *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
+- *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+
+## The shém
+
+(*ʾÈvyāthāř* / אֶבְיָתָר) We do not know for certain what this name means. A suggestion, made with some doubt, is “the Great One is father”.
+
+## The only one who escapes
+
+ʾÈvyāthāř is from Nov, the town of the **kohănīm**, those who serve at the sanctuary. His father, [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], gave bread and a sword to [[Dawid|Dāwid]] when he was fleeing. Shāʾūl has him killed for it, with his whole house.
+
+==Only one son escapes: it is he== (*1 Samuel* 22:20). He runs to join Dāwid and tells him of the massacre. Dāwid says that he is responsible for these deaths. He answers him: “*Stay with me, do not be afraid. The one who seeks my **nèfèsh** seeks your **nèfèsh***” (*1 Samuel* 22:23). The **nèfèsh**, here, is life.
+
+## The ephod in his hand
+
+As he fled, ʾÈvyāthāř carried away an ephod, an object from the sanctuary. Dāwid has it brought when he wants to question **YHWH**.
+
+At Qəʿīlāh, Dāwid asks if the inhabitants are going to hand him over to Shāʾūl. The answer is yes, and he leaves in time (*1 Samuel* 23:9-13). At Tsīqəlag, raiders have burned the town and taken the families away. Dāwid asks if he should pursue them. The answer is yes again, and all the captives are recovered (*1 Samuel* 30:7-19).
+
+## The ears of the mèlèkh
+
+Once Dāwid has become **mèlèkh**, king, ʾÈvyāthāř is **kohén** in Yəřūshālayim with Tsādōq. When ʾAvshālōm rebels against his father, both of them leave the city with the ark of the **bəřīth**, the commitment of **ʾĔlohīm**. Dāwid sends them back: they will be more useful to him inside the city.
+
+They listen to what is said in the palace. Their sons, ʾĂḥīmaʿats and [[Yonatan|Hōnāthān]], carry the news (*2 Samuel* 15:35-36). Thanks to them, Dāwid crosses the Yařdén before the attack.
+
+## The wrong choice
+
+Dāwid is old. His son ʾĂdoniyyāh wants to reign and prepares a great meal. ʾÈvyāthāř supports him, with Yōʾāv, the commander of the army. Tsādōq stays on the other side (*1 Kings* 1:7-8). It is Shəlomoh who becomes **mèlèkh**.
+
+Shəlomoh tells ʾÈvyāthāř that he deserves death. Yet he lets him live, because he carried the ark before Dāwid and shared all his hardships. He sends him to his fields, at ʿĂnāthōth, and gives his place to Tsādōq. The story sees here the fulfillment of a word of **YHWH** against the house of ʿÉlī (*1 Kings* 2:26-27).
+
+## Lists that are hard to reconcile
+
+*1 Kings* 4:4 still counts him among the **kohănīm** of Shəlomoh, without explanation. Two other passages name “[[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]], son of ʾÈvyāthāř” (*2 Samuel* 8:17 and *1 Chronicles* 24:6). This son would then bear his grandfather's name.
+
+Finally, *Mark* 2:26 places the episode of the bread in the time of ʾÈvyāthāř, **kohén gādōl**, the first of the **kohănīm**. In *1 Samuel* 21, it is his father who gives the bread.
+
+## See also
+
+House: [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], the father.
+
+Children: [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]] and [[Yonatan|Yəhōnāthān]].
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 30 times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֶבְיָתָר.
+
+## Source
+
+54 · אֶבְיָתָר

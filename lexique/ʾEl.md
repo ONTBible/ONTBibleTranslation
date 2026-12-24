@@ -36,11 +36,7 @@ Ils ne vivent pas aux mêmes endroits. *ʾÉl* paraît 245 fois. Il aime la poé
 
 *ʾÉl* vit surtout dans les **shémōth**. Un nom qui porte celui d'un dieu est souvent une phrase courte :
 
-[[Mīkhāʾél]] — ==qui est comme **ʾÉl**== ? Une question, pas une affirmation, et elle attend qu'on réponde « personne ».
-[[Řāfāʾél]] — ==**ʾÉl** guérit==.
-[[Yishmāʿéʾl]] — ==**ʾÉl** entend==, et le récit de [[Hāgāř]] au désert le prouve avant même que l'enfant naisse.
-[[Bařaqel]] — ==éclair d'**ʾÉl**==, et c'est un père de **gibbarayaʾ** qui le porte.
-[[Bet-ʾEl|Béth-ʾÉl]] — ==maison d'**ʾÉl**==, un lieu et non une personne.
+[[Mīkhāʾél]] — ==qui est comme **ʾÉl**== ? Une question, pas une affirmation, et elle attend qu'on réponde « personne ». [[Řāfāʾél]] — ==**ʾÉl** guérit==. [[Yishmāʿéʾl]] — ==**ʾÉl** entend==, et le récit de [[Hāgāř]] au désert le prouve avant même que l'enfant naisse. [[Bařaqel]] — ==éclair d'**ʾÉl**==, et c'est un père de **gibbarayaʾ** qui le porte. [[Bet-ʾEl|Béth-ʾÉl]] — ==maison d'**ʾÉl**==, un lieu et non une personne.
 
 Chaque fois qu'on appelle quelqu'un par son nom dans ces récits, ==on énonce une phrase sur **ʾÉl** sans y penser==. Un peuple entier porte dans ses noms propres la mémoire de ce qu'il croit — et le porte assez bas dans la langue pour ne plus l'entendre, comme nous ne pensons pas à la lumière en disant Clara.
 

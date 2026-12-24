@@ -39,4 +39,4 @@ Bař-ʾAbbāʾ ne parle jamais dans ces récits. On ne le voit même pas sortir 
 
 — · בַּר־אַבָּא
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Βαραββᾶς. L'hébreu donné ici est le nom qui se tient derrière.
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Βαραββᾶς. Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.

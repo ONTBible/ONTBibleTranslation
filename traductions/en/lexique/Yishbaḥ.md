@@ -1,0 +1,38 @@
+# Yishbaḥ
+
+## Pronunciation
+
+*yeesh-BAHḤ* — the stress is on *BAHḤ*.
+
+- *sh*: as in “ship”.
+- *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
+
+## The shém
+
+(*Yishbaḥ* / יִשְׁבַּח). The name means “he will praise”, he will speak well of someone out loud.
+
+## The father of ʾÈshtəmoaʿ
+
+Yishbaḥ is “*father of ʾÈshtəmoaʿ*” (*1 Chronicles* 4:17). ʾÈshtəmoaʿ is a town in the mountains of Yəhūdāh. So he is its founder, or its ancestor. It was later given to the **kohănīm**, those who serve at the altar (*Joshua* 21:14). Dāwid sent it a share of his plunder (*1 Samuel* 30:28).
+
+The verse says “*she conceived*” without naming the mother. She is probably [[Bityah|Bithyāh]], the daughter of Pařʿoh, whom the next verse mentions.
+
+## See also
+
+Parents: [[Mered|Mèřèd]], the father, and [[Bityah|Bithyāh]], the mother.
+
+Brothers and sisters: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]], [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] and [[Yequtiʾel|Yəqūthīʾél]].
+
+**ʾishshāh**: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
+
+Son: Gařmī.
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יִשְׁבַּח.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 3431.
+
+## Source
+
+3431 · יִשְׁבַּח

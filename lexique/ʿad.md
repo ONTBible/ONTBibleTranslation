@@ -11,7 +11,7 @@
 
 *ʿAd* (*ʿad* / עַד) veut dire ==jusqu'à==. Le français dit exactement la même chose, et il n'y a rien à perdre en traduisant. Mais ce petit mot pose des bornes, et les bornes d'un récit valent d'être regardées.
 
-[[Teraḥ|Tèřaḥ]] quitte [[ʾUr Kasdim|ʾŪř Kasdīm]] avec les siens « *pour aller vers le pays de Kənaʿan, et ils vinrent ʿad [[Ḥaran|Ḥārān]], et ils s'installèrent là* » (*Genèse* 11:31). La phrase dit où l'on voulait aller, puis ==jusqu'où l'on est allé==. Tout est dans l'écart. Quelques versets plus loin, [[ʾAvřām]] repart et traverse le pays « *ʿad le lieu de Shəkhèm* » (12:6).
+[[Teraḥ|Tèřaḥ]] quitte [[ʾUr Kasdim|ʾŪř Kasdīm]] avec les siens « *pour aller vers le pays de Kənaʿan, et ils vinrent ʿad [[Ḥaran|Ḥāřān]], et ils s'installèrent là* » (*Genèse* 11:31). La phrase dit où l'on voulait aller, puis ==jusqu'où l'on est allé==. Tout est dans l'écart. Quelques versets plus loin, [[ʾAvřām]] repart et traverse le pays « *ʿad le lieu de Shəkhèm* » (12:6).
 
 ## « Jusqu'à ton retour »
 

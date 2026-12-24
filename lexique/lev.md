@@ -42,7 +42,7 @@ Aucun ne dit la cruauté. Un **lév** sert à peser ce qui arrive et à changer 
 
 Qui l'alourdit ainsi ? Le texte donne plusieurs réponses. Tantôt c'est Pařʿoh lui-même (Exode 8:11 (8:15)), tantôt c'est **YHWH** (Exode 9:12), tantôt le **lév** se raidit sans qu'on dise par qui (Exode 7:13). Le récit garde les trois.
 
-Le troisième mot du tableau est de la famille de la **kāvōd**, le poids qui donne à quelqu'un son importance. C'est la même racine, *kāvéd*, être lourd : le poids qui honore ailleurs, ici, immobilise.
+Le deuxième verbe du tableau est de la famille de la **kāvōd**, le poids qui donne à quelqu'un son importance. C'est la même racine, *kāvéd*, être lourd : le poids qui honore ailleurs, ici, immobilise.
 
 ## Lév ou lévāv
 

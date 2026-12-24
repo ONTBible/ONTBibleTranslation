@@ -25,7 +25,7 @@ Et le peuple se met au travail. ==Vingt-trois jours après la première parole==
 
 ### L'envoyé de YHWH
 
-Un verset l'appelle d'un titre qu'on n'attend pas : « *Ḥaggay,* **malʾakh** **YHWH**, *dans la mission de* **YHWH** » (Aggée 1:13). Un homme, ==nommé du mot de l'envoyé céleste==.
+Un verset l'appelle d'un titre qu'on n'attend pas : « *Ḥaggay,* **malʾākh** **YHWH**, *dans la mission de* **YHWH** » (Aggée 1:13). Un homme, ==nommé du mot de l'envoyé céleste==.
 
 Le mot le permet, parce qu'il dit d'abord ==une mission==. Mais l'ONT distingue : le **malʾākh** ==est== sa mission, le **nāvīʾ** ==l'excède== — il a une vie avant et après. Ailleurs, son livre l'appelle **nāvīʾ**. Ce verset-ci nomme ce qu'il fait ce jour-là.
 

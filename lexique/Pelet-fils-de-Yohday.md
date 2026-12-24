@@ -14,7 +14,7 @@
 
 Pèlèt est l'un des six fils de [[Yohday]] (*1 Chroniques* 2:47). La liste le nomme et passe au suivant.
 
-Un autre [[Pelet-fils-de-ʿAzmawet|Pèlèt]] a un peu plus d'histoire. Il est de la tribu de Binyāmin, comme le roi Shāʾūl. Il rejoint pourtant Dāwid à Tsiqlag, quand Dāwid se cache de ce roi (*1 Chroniques* 12:3).
+Un autre [[Pelet-fils-de-ʿAzmawet|Pèlèt]] a un peu plus d'histoire. Il est de la tribu de Binyāmin, comme le roi Shāʾūl. Il rejoint pourtant Dāwid à Tsīqəlag, quand Dāwid se cache de ce roi (*1 Chroniques* 12:3).
 
 ## Voir aussi
 

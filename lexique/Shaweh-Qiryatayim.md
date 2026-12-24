@@ -36,7 +36,7 @@ Les autres étapes : [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], [[Hām]], 
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, compté : le nom double y paraît une seule fois. Qiřyāthayim seule revient cinq fois pour cette ville, et une fois pour une autre, en Nephtali.
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom double y paraît une seule fois. Qiřyāthayim seule revient cinq fois pour cette ville, et une fois pour une autre, en Naftālī.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées שָׁוֵה et קִרְיָתַיִם : « *peut-être double ville* », en Moab.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 262 : la ville de Moab et de Ruben, le site proposé de Qurayyat, et le sens de « plaine », seulement supposé.
 
@@ -44,8 +44,4 @@ Les autres étapes : [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], [[Hām]], 
 
 7740 + 7156 · שָׁוֵה קִרְיָתַיִם
 
-==Deux mots, deux numéros== — un composé, comme **YHWH ʾĔlohīm** et
-**bāsāř ʾèḥād**. Le témoin ne les unit pas : chacun porte le sien, sans
-la marque `+` qui dirait qu'un nom se continue. *Bə-řéʾshīth 14:5* :
-
-    בְּשָׁוֵה[7740] קִרְיָתָיִם[7156]
+Le nom est fait de deux mots, et chacun a son numéro dans les dictionnaires : שָׁוֵה (7740), puis קִרְיָתַיִם (7156) (*Genèse* 14:5).

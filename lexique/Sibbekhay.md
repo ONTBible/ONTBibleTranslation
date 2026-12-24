@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Sibbəkhay* / סִבְּכַי). On ne sait pas avec certitude ce que ce nom veut dire. Il est Ḥushāthī, c'est-à-dire de Ḥūshāh, un lieu lié à Béth-Lèḥèm (*1 Chroniques* 4:4).
+(*Sibbəkhay* / סִבְּכַי). On ne sait pas avec certitude ce que ce nom veut dire. Il est Ḥushāthī, c'est-à-dire de Ḥūshāh, un lieu lié à Béth Lèḥèm (*1 Chroniques* 4:4).
 
 ## Un exploit
 

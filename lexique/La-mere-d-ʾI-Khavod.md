@@ -14,7 +14,7 @@ Elle est en train de mourir. Les femmes debout près d'elle lui disent ce qu'on 
 
 Elle parle pourtant, pour nommer l'enfant : [[ʾI-Khavod|ʾĪ-Khāvōd]], « pas de **kāvōd** », ou « où est la **kāvōd** ? ». La **kāvōd**, c'est le poids d'une présence, ce qui fait qu'elle compte.
 
-Elle explique : « *La **kāvōd** est partie en exil loin d'Yisřāʾél, car le coffre d'**ʾĔlohīm** a été pris* » (*1 Samuel* 4:22). Le narrateur dit qu'elle pensait aussi à son beau-père et à son mari. Dans sa dernière phrase à elle, il ne reste que le coffre.
+Elle explique : « *La **kāvōd** est partie en exil loin de Yisřāʾél, car le coffre d'**ʾĔlohīm** a été pris* » (*1 Samuel* 4:22). Le narrateur dit qu'elle pensait aussi à son beau-père et à son mari. Dans sa dernière phrase à elle, il ne reste que le coffre.
 
 ## D'où nous le savons
 

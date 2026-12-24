@@ -1,0 +1,38 @@
+# Māgōg
+
+## Pronunciation
+
+*mah-GOHG* — the stress is on *GOHG*.
+
+## The shém
+
+(*Māgōg* / מָגוֹג) is a people of the north. ==Which one? We do not know.==
+
+In the first century, Flavius Josephus saw in it the Scythians, horsemen of the steppes. Many scholars look instead toward Lydia, in the west of Anatolia. One of its kings was called Gyges, *Gugu* in Assyrian, and this name resembles that of Gōg. *Māgōg* would then be “the land of Gōg”. Neither of the two ideas is proven.
+
+## A son, then an army
+
+In the table of peoples, Māgōg is ==a name in a list==. He is the second son of [[Yafet|Yèfèth]] (*Genesis* 10:2), and nothing else is said of him, neither good nor bad.
+
+The name comes back in *Yəḥèzqéʾl*, and everything changes: “*turn your face toward Gōg, the land of the Māgōg*” (*Ezekiel* 38:2). Gōg is a leader. He comes up from the far north against a land that lives in peace, with [[Gomer|Gomèř]] and [[Togarmah|Togařmāh]] in his troops. Then the fire falls on Māgōg itself (*Ezekiel* 39:6).
+
+==Do not read the list through the vision.== When the table of peoples names Māgōg, it is not yet speaking of war. It is introducing a family.
+
+## See also
+
+House: [[Yafet|Yèfèth]], the father; the brothers [[Gomer|Gomèř]], [[Madai|Māday]], [[Yawan|Yāwān]], [[Tuval|Tūvāl]], [[Meshekh|Mèshèkh]] and [[Tiras|Tīřās]].
+
+With him in *Yəḥèzqéʾl*: [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Gomer|Gomèř]] and [[Togarmah|Togařmāh]].
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it four times: *Genesis* 10:2, *1 Chronicles* 1:5, *Ezekiel* 38:2 and 39:6.
+- [Flavius Josephus, *Jewish Antiquities*, I, 6](https://www.gutenberg.org/ebooks/2848), English translation by William Whiston: those whom Magog founded, the Greeks call Scythians.
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gog-and-magog), 2nd ed., 2007, in the article “Gog and Magog”: the comparison with Gyges, king of Lydia.
+- [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gog), 1911, volume 12, page 190, in the article “Gog”: the other names proposed, and the caution they call for.
+
+## Source
+
+4031 · מָגוֹג
+
+This name is found in *Genesis* 10:2.

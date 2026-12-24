@@ -38,7 +38,7 @@ Le même **shém**, porté par un autre : [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂ�
 
 Une autre personne le porte.
 
-- [[ʾAḥazyahu-fils-d-ʾAḥʾav|ʾĂḥazyāhū, fils d'ʾAḥʾāv]]
+- [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū, fils d'ʾAḥʾāv]]
 
 ## D'où nous le savons
 

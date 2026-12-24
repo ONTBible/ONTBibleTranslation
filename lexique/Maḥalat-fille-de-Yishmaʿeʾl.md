@@ -21,7 +21,7 @@ Il ne renvoie donc pas les deux autres. Et le texte ne dit pas si son père fut 
 
 Quand la Bible reprend la famille de ʿÉsāw, la fille de Yishmāʿéʾl s'appelle Bāsəmath. Elle est toujours « *sœur de Nəvāyōth* » (*Genèse* 36:3). C'est donc sans doute la même femme sous deux noms, mais le texte ne l'explique pas.
 
-Elle a un fils, [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genèse* 36:4). Quatre de ses petits-fils deviennent des chefs au pays d'ʾÈdōm (*Genèse* 36:17). Par elle, ils descendent à la fois de Yishmāʿéʾl et de Yitsḥāq, les deux fils d'ʾAvřāhām.
+Elle a un fils, [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genèse* 36:4). Quatre de ses petits-fils deviennent des chefs au pays d'ʾĔdōm (*Genèse* 36:17). Par elle, ils descendent à la fois de Yishmāʿéʾl et de Yitsḥāq, les deux fils d'ʾAvřāhām.
 
 ## Voir aussi
 

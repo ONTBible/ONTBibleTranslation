@@ -13,7 +13,7 @@
 
 ## Il tue son maître
 
-Zimřī est un **sař**, un chef : il commande la moitié des chars d'Yisřāʾél. Un jour, [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], son **mèlèkh**, s'enivre chez [[ʾArtsaʾ|ʾAřtsāʾ]], à Tiřtsāh. Zimřī entre et le tue (*1 Rois* 16:10).
+Zimřī est un **sař**, un chef : il commande la moitié des chars de Yisřāʾél. Un jour, [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]], son **mèlèkh**, s'enivre chez [[ʾArtsaʾ|ʾAřtsāʾ]], à Tiřtsāh. Zimřī entre et le tue (*1 Rois* 16:10).
 
 À peine assis sur le trône, il fait mourir toute la maison de [[Baʿshaʾ|Baʿshāʾ]], le père d'ʾÉlāh, sans épargner les parents ni les amis.
 

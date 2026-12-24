@@ -24,7 +24,7 @@ On y ==monte==, dit l'hébreu. La ville tient une crête des montagnes de [[Yehu
 
 ==La frontière entre deux tribus passe juste sous ses murs.== Josué 15:8 la fait courir au fond de la vallée de [[Hinnom]], « *jusqu'à l'épaule du* [[Yevousi|Yəvūsī]], *au midi — c'est Yəřūshālayim* ». La ville est comptée à [[Binyāmīn]] et touche [[Yehudah|Yəhūdāh]].
 
-Avant d'être à Yisřāʾél, elle est à d'autres. Juges 19:10 l'appelle encore Yəvūs, la ville du [[Yevousi|Yəvūsī]] ; un lévite passe devant le soir et refuse d'y dormir, ==parce qu'elle est étrangère==.
+Avant d'être à Yisřāʾél, elle est à d'autres. *Juges* 19:10 l'appelle encore Yəvūs, la ville du [[Yevousi|Yəvūsī]] ; un Léwī passe devant le soir et refuse d'y dormir, ==parce qu'elle est étrangère==.
 
 Et la première fois que le texte la nomme, son roi s'appelle ʾĂdonī-Tsèdèq — ==« mon seigneur est **tsèdèq** »== (Josué 10:1). La Genèse avait déjà rencontré, à [[Shālém]], un roi nommé [[Malkī-Tsèdèq]]. ==Le texte ne relie pas les deux noms.== Il les laisse se répondre.
 
@@ -32,7 +32,7 @@ Et la première fois que le texte la nomme, son roi s'appelle ʾĂdonī-Tsèdèq
 
 ==Le nom n'est pas une seule fois dans la Torah.== Le Deutéronome parle pourtant sans cesse d'un lieu à venir : « *le **māqōm** que **YHWH** votre **ʾĔlohīm** choisira pour y mettre son **Shém*** » (Deutéronome 12:5). La formule revient, et ==le lieu n'est jamais nommé==. C'est la suite du récit qui le reconnaîtra en elle.
 
-C'est [[Dāwid]] qui la prend aux [[Yevousi|Yəvūsī]] et en fait sa ville (2 Samuel 5:6-9). C'est [[Shelomoh|Shəlomoh]] qui y bâtit le Bayith de **YHWH**, sur le mont [[Mořiyyāh]]. C'est [[Nevukhadnettsar|Nəvūkhadnèʾttsař]] qui le brûle, et [[Kōřèsh]] qui permet d'y remonter.
+C'est [[Dāwid]] qui la prend aux [[Yevousi|Yəvūsī]] et en fait sa ville (2 Samuel 5:6-9). C'est [[Shelomoh|Shəlomoh]] qui y bâtit le Bayith de **YHWH**, sur le mont [[Mořiyyāh]]. C'est [[Nevukhadnettsar|Nəvūkhadnètstsař]] qui le brûle, et [[Kōřèsh]] qui permet d'y remonter.
 
 Et c'est l'objet d'un verbe qu'on n'attendait pas. Ésaïe 65:18 : « *je* bōřéʾ *Yəřūshālayim en allégresse* » — le *bāřāʾ* du premier verset du corpus, celui dont **ʾĔlohīm** seul est le sujet. ==La ville est orchestrée comme le furent les **shāmayim** et l'**ʾèřèts**.==
 

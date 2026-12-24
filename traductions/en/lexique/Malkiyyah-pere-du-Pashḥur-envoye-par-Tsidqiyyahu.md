@@ -1,0 +1,55 @@
+# Malkiyyāh, father of the Pashḥūř sent by Tsidqiyyāhū
+
+## Pronunciation
+
+*mahl-keey-YAH* — the stress is on *YAH*.
+
+- *h*: at the end of the word, it is silent.
+- *yy*: stay on the letter for a moment.
+
+## The shém
+
+(*Malkiyyāh* / מַלְכִּיָּה) means “Yāh is my king”. *Yāh* is a short form of **YHWH**.
+
+## The father of Pashḥūř
+
+Malkiyyāh is named after his son [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], one of the trusted men of the **mèlèkh** Tsidqiyyāhū. This son goes to question the **nāvīʾ** Yiřməyāhū while Bāvèl is attacking the city (*Jeremiah* 21:1). Later, he is among those who ask for his death (*Jeremiah* 38:1).
+
+## The cistern of Malkiyyāhū
+
+Then Yiřməyāhū is thrown “*into the cistern of Malkiyyāhū, son of the **mèlèkh***” (*Jeremiah* 38:6). It is in the courtyard of the guard. There is no water left at the bottom, only mud, and Yiřməyāhū sinks into it.
+
+Is this Malkiyyāhū the father of Pashḥūř? The name is the same, apart from a small difference in spelling, and the two appear five verses apart. The text does not say that it is the same man. “Son of the **mèlèkh**” may mean that he was of the royal family, or that he served at the palace.
+
+## See also
+
+Son: [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]].
+
+## The same name
+
+Twelve other people bear it.
+
+- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh, ancestor of ʾĀsāf]]
+- [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh, ancestor of ʿĂdāyāh]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh, standing to the left of ʿÈzřāʾ]]
+- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh, son of Řékhāv]]
+- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh, son of Ḥāřim]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh, kohén of the fifth division]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh, kohén who seals the pledge]]
+- [[Malkiyyah-l-orfevre|Malkiyyāh, the goldsmith]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh, husband of a foreign woman in the family of Ḥāřim]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh, first of the name in the family of Pařʿosh]]
+- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh, present at the celebration of the wall]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh, second of the name in the family of Pařʿosh]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it three times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מַלְכִּיָּה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · מַלְכִּיָּה
+
+Several people bear this name; the number 4441 belongs to all of them.

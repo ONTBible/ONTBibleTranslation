@@ -32,7 +32,7 @@ Dans la Bible, le nom ne paraît que deux fois, dans Esther, et il y désigne ==
 
 ## De vieux blancs
 
-Ces blancs sont anciens. Le grand rouleau d'Isaïe retrouvé à Qumrân, plus de mille ans avant nos manuscrits complets, marque déjà ses paragraphes ainsi.
+Ces blancs sont anciens. Le grand rouleau d'*Ésaïe* retrouvé à Qumrân, plus de mille ans avant nos manuscrits complets, marque déjà ses paragraphes ainsi.
 
 Les rabbins en ont fait une règle stricte. Un scribe ne doit pas fermer une **pāřāshāh** ouverte, ni ouvrir une fermée. ==Un rouleau où il s'est trompé ne sert plus à la lecture.== Pourtant les copies ne s'accordaient pas toutes : Maïmonide, au douzième siècle, dit avoir vu une grande confusion entre les rouleaux.
 
@@ -67,7 +67,4 @@ parashiyyot · pāřāshiyyōth
 
 6575 · פָּרָשָׁה
 
-Deux emplois seulement, tous deux dans *Esther*, où le mot dit
-==l'exposé exact== d'une somme ou d'une grandeur. L'ONT l'emploie pour la
-division native du texte — ==même lemme, autre emploi==, et le numéro
-identifie le mot sans trancher son sens.
+Le mot ne paraît que deux fois dans la Bible hébraïque, dans *Esther*, où il veut dire ==l'exposé exact== d'une somme ou d'une grandeur. L'ONT l'emploie dans l'autre sens qu'il a pris ensuite : une division du texte.

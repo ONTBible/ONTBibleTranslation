@@ -26,7 +26,7 @@ Trois autres personnes le portent.
 
 - [[ʿOmri-fils-d-ʾImri|ʿOmřī, fils d'ʾImřī]]
 - [[ʿOmri-fils-de-Bekher|ʿOmřī, fils de Bèkhèř]]
-- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī, mèlèkh d'Yisřāʾél]]
+- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī, mèlèkh de Yisřāʾél]]
 
 ## D'où nous le savons
 

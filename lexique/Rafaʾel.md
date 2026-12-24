@@ -38,5 +38,4 @@ Où il paraît : la lettre de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] �
 
 7501 · רָפָאֵל
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *1 Chroniques* 26:7.
+On lit ce nom en *1 Chroniques* 26:7.

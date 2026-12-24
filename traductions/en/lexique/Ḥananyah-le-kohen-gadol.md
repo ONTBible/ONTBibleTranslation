@@ -1,0 +1,51 @@
+# Ḥănanyāh, the kohén gādōl
+
+## Pronunciation
+
+*ḥah-nahn-YAH* — the stress is on *YAH*.
+
+- *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
+- *n*: clearly sounded: say *ah*, then *n*.
+- *h*: at the end of the word, it is silent.
+
+## The shém
+
+(*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). The Greek text writes this Hebrew name the Greek way. It means “Yāh has shown his favor”. *Yāh* is a short form of **YHWH**.
+
+## “Strike him on the mouth”
+
+Ḥănanyāh is **kohén gādōl**, the first among those who serve in the Temple. [[Shaʾul-de-Tarsos|Shāʾūl]] begins to speak before the council. Ḥănanyāh orders him to be struck on the mouth. Shāʾūl answers that **ʾĔlohīm** will strike him in turn, and calls him a “*whitewashed wall*” (*Acts of the Apostles* 23:3). People reproach him for insulting the **kohén gādōl**. He says he did not know that it was he.
+
+Five days later, Ḥănanyāh goes down to Kaisareia with some elders and a lawyer, [[Tertullos]]. He comes to accuse Shāʾūl before the governor (*Acts of the Apostles* 24:1).
+
+## The same name
+
+Fifteen other people bear it.
+
+- [[Ḥananyah-de-Dammaseq|Ḥănanyāh of Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh of the family of Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh of the family of Yiřməyāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, leader of the people under Nəḥèmyāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, companion of Dāniyyéʾl]]
+- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, son of Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, son of Shèlèmyāh]]
+- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, son of Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, son of Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, son of ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, grandfather of Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, trumpet player at the celebration]]
+- [[Ḥananyah-le-parfumeur|Ḥănanyāh, the perfumer]]
+- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař of the fortress]]
+- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh of Shappīřāʾ]]
+
+## How we know this
+
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Greek dictionary, number 367.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · חֲנַנְיָה
+
+The New Testament is in Greek and writes this name only this way: Ἀνανίας. The Hebrew given here is the name that stands behind it.

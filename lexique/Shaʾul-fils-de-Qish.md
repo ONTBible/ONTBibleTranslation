@@ -20,9 +20,9 @@ Une chose encore, qui touche la lecture. Les lettres שאול, ==sans leurs voye
 
 ## L'homme qu'on est allé chercher
 
-Le texte le présente d'une phrase : « *jeune et **tōv** ; il n'y avait pas d'**ʾīsh** parmi les fils d'Yisřāʾél plus **tōv** que lui, et de l'épaule et au-dessus il était plus **gāvoah** que tout le peuple* » (*1 Samuel* 9:2).
+Le texte le présente d'une phrase : « *jeune et **tōv** ; il n'y avait pas d'**ʾīsh** parmi les fils de Yisřāʾél plus **tōv** que lui, et de l'épaule et au-dessus il était plus **gāvoah** que tout le peuple* » (*1 Samuel* 9:2).
 
-Son père [[Qīsh]], un homme de [[Binyāmīn]], a perdu ses ânesses, et l'envoie les chercher (*1 Samuel* 9:3). Il ne trouve pas les ânesses. Il trouve [[Shemuʾel|Shəmūʾél]], qui l'attendait, et qui lui parle comme à celui vers qui va tout le désir d'[[Yisřāʾél]] (*1 Samuel* 9:20). Il répond par sa tribu : « *ne suis-je pas un* bèn-yəmīnī, *de la plus petite des tribus d'Yisřāʾél ?* » (*1 Samuel* 9:21).
+Son père [[Qīsh]], un homme de [[Binyāmīn]], a perdu ses ânesses, et l'envoie les chercher (*1 Samuel* 9:3). Il ne trouve pas les ânesses. Il trouve [[Shemuʾel|Shəmūʾél]], qui l'attendait, et qui lui parle comme à celui vers qui va tout le désir d'[[Yisřāʾél]] (*1 Samuel* 9:20). Il répond par sa tribu : « *ne suis-je pas un* bèn-yəmīnī, *de la plus petite des tribus de Yisřāʾél ?* » (*1 Samuel* 9:21).
 
 Shəmūʾél prend une fiole d'huile, la verse sur sa tête, et l'embrasse (*1 Samuel* 10:1). C'est le premier **mèlèkh** que le corpus appellera le *māshīaḥ* de **YHWH** : ==l'oint== (*1 Samuel* 12:3).
 
@@ -44,11 +44,11 @@ Le verbe de son nom revient une dernière fois, et c'est lui qui le porte. Les [
 
 Alors il va trouver, à ʿÉn-Dōř, une femme qui fait monter les morts (*baʿălath ʾōv* / בַּעֲלַת אוֹב), et lui demande Shəmūʾél. Elle voit monter « *un vieillard, enveloppé d'un* məʿīl » (*1 Samuel* 28:14), et la parole tombe : « *demain, toi et tes fils, vous serez avec moi* » (*1 Samuel* 28:19).
 
-Le lendemain, sur le mont Gilboaʿ, les hommes d'Yisřāʾél fuient devant les Pəlishtīm, et les archers l'atteignent (*1 Samuel* 31:1-3). Il demande à son porteur d'armes de le transpercer — en hébreu, celui qui porte ses **kélīm** (*noséʾ khélāw* / נֹשֵׂא כֵלָיו). L'homme n'ose pas. Shāʾūl prend l'épée et se jette dessus (*1 Samuel* 31:4). Ses trois fils tombent le même jour, et parmi eux [[Yehonatan|Yəhōnāthān]] (*1 Samuel* 31:6).
+Le lendemain, sur le mont Gilboaʿ, les hommes de Yisřāʾél fuient devant les Pəlishtīm, et les archers l'atteignent (*1 Samuel* 31:1-3). Il demande à son porteur d'armes de le transpercer — en hébreu, celui qui porte ses **kélīm** (*noséʾ khélāw* / נֹשֵׂא כֵלָיו). L'homme n'ose pas. Shāʾūl prend l'épée et se jette dessus (*1 Samuel* 31:4). Ses trois fils tombent le même jour, et parmi eux [[Yehonatan|Yəhōnāthān]] (*1 Samuel* 31:6).
 
-Les Pəlishtīm déposent ses **kélīm** dans la maison des ʿAshtāřōth, le pluriel d'[[ʿAshtoret|ʿAshtořèth]], et clouent son corps au mur de Beit-Shan (*1 Samuel* 31:10). Alors les hommes de Yāvésh, la ville qu'il avait délivrée au premier jour, se lèvent, marchent toute la nuit, décrochent son corps et ceux de ses fils, les brûlent à Yāvésh, et enterrent leurs os sous le tamaris (*1 Samuel* 31:11-13). [[Dāwid]] leur fait dire qu'ils sont dotés par **YHWH** pour ce **ḥèsèd** fait à leur seigneur (*2 Samuel* 2:5). ==Son règne s'ouvre et se ferme sur la même ville.==
+Les Pəlishtīm déposent ses **kélīm** dans la maison des ʿAshtāřōth, le pluriel d'[[ʿAshtoret|ʿAshtořèth]], et clouent son corps au mur de Béth Shəʾān (*1 Samuel* 31:10). Alors les hommes de Yāvésh, la ville qu'il avait délivrée au premier jour, se lèvent, marchent toute la nuit, décrochent son corps et ceux de ses fils, les brûlent à Yāvésh, et enterrent leurs os sous le tamaris (*1 Samuel* 31:11-13). [[Dāwid]] leur fait dire qu'ils sont dotés par **YHWH** pour ce **ḥèsèd** fait à leur seigneur (*2 Samuel* 2:5). ==Son règne s'ouvre et se ferme sur la même ville.==
 
-La complainte de Dāwid commence et finit par le même cri : « *comment sont tombés les* **gibbořīm** ! » — et la dernière ligne ajoute : « *et ont péri les* **kélīm** *de la guerre* » (*2 Samuel* 1:19, 27). Ses os reviennent enfin en Binyāmīn, dans le tombeau de [[Qīsh]] son père (*2 Samuel* 21:14).
+La complainte de Dāwid commence et finit par le même cri : « *comment sont tombés les* **gibbořīm** ! » — et la dernière ligne ajoute : « *et ont péri les* **kélīm** *de la guerre* » (*2 Samuel* 1:19, 27). Ses os reviennent enfin en Binyāmin, dans le tombeau de [[Qīsh]] son père (*2 Samuel* 21:14).
 
 Le mot **kəlī** est courant ; ce qui frappe, c'est où il tombe. Avant même que le roi soit choisi, Shəmūʾél prévient qu'il fera fabriquer les **kélīm** de sa guerre (*1 Samuel* 8:12). Shāʾūl entre caché parmi les **kélīm** (10:22). Dāwid entre chez lui comme porteur de ses **kélīm** (16:21). Il meurt en parlant à celui qui les porte, ils sont déposés chez ʿAshtořèth, et la complainte finit sur eux. ==Le mot est au premier et au dernier pas de son règne.== Le texte ne commente pas ; il emploie le mot.
 
@@ -58,7 +58,7 @@ Le même **shém**, dans la même tribu : [[Shaʾul-de-Tarsos|Shāʾūl]] — un
 
 Sa maison : [[Qīsh]] son père ; [[Yehonatan|Yəhōnāthān]] son fils, qui tombe avec lui ; [[Mīkhal]] sa fille ; [[Mefivoshet|Məfīvoshèth]], le fils de Yəhōnāthān. Celui qui l'oint : [[Shemuʾel|Shəmūʾél]]. Celui qui le remplace : [[Dāwid]], fils de [[Yishai|Yishay]]. Celle qui prononce son nom sur un autre enfant : [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]. Ceux qu'il combat : les [[Pelishtim|Pəlishtīm]], [[ʿĂmāléq]]. Le serment qu'il rompt : [[Givʿōn]].
 
-Le même nom est porté par trois hommes que le corpus ne fait pas reparaître : un **mèlèkh** d'[[ʾĔdōm]], « *Shāʾūl de Řəḥovōth-ha-Nāhāř* » (*Genèse* 36:37) ; un fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], « *fils de la Kenaʿanite* » (*Genèse* 46:10) ; un lévite des listes de familles (*1 Chroniques* 6:9 (6:24)).
+Le même nom est porté par trois hommes que le corpus ne fait pas reparaître : un **mèlèkh** d'[[ʾĔdōm]], « *Shāʾūl de Řəḥovōth-ha-Nāhāř* » (*Genèse* 36:37) ; un fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], « *fils de la Kənaʿănīth* » (*Genèse* 46:10) ; un Léwī des listes de familles (*1 Chroniques* 6:9 (6:24)).
 
 **Shəʾōl**, pour les mêmes lettres avec d'autres voyelles. **kəlī**, pour le mot qui encadre son règne.
 

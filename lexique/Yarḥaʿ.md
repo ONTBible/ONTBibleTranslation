@@ -16,7 +16,7 @@
 
 [[Sheshan|Shéshān]], un homme de Yəhūdāh, a un serviteur originaire de Mitsřayim : Yařḥāʿ. Il n'a pas de fils à qui laisser sa maison. Il donne alors sa fille à Yařḥāʿ pour **ʾishshāh**, pour femme (*1 Chroniques* 2:34-35).
 
-==Le peuple d'Yisřāʾél avait été esclave à Mitsřayim ; ici, c'est l'homme de Mitsřayim qui est au service d'un fils d'Yisřāʾél.== Il devient son gendre. Le fils qui naît, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], entre dans la liste de Yəhūdāh, et treize générations y sont inscrites à partir de lui.
+==Le peuple de Yisřāʾél avait été esclave à Mitsřayim ; ici, c'est l'homme de Mitsřayim qui est au service d'un fils de Yisřāʾél.== Il devient son gendre. Le fils qui naît, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], entre dans la liste de Yəhūdāh, et treize générations y sont inscrites à partir de lui.
 
 ## Voir aussi
 

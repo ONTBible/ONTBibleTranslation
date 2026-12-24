@@ -24,13 +24,13 @@ Il naît à *Tarsos* (Tarse), en *Kilikia* (Cilicie), et grandit à [[Yerushalay
 
 Le récit le fait entrer en silence. Des hommes lapident *Stefanos* (Étienne) hors de la ville, et les témoins déposent leurs vêtements « *aux pieds d'un jeune homme qu'on appelait* Saulos » (*Actes des apôtres* 7:58). Puis il entre dans les maisons et traîne au-dehors ceux du **qāhāl**, hommes et femmes (*Actes des apôtres* 8:3).
 
-## Sur la route de Dammāsèq
+## Sur la route de Dammèsèq
 
-Il demande au **kohén gādōl** des lettres pour les synagogues de [[Dammeseq|Dammāsèq]], et il part (*Actes des apôtres* 9:1-2). Près de la ville, une lumière venue des **shāmayim** l'enveloppe. Il tombe à terre, et il entend une voix. Il précisera plus tard qu'elle lui parlait ==en hébreu== — c'est le mot du grec, qui peut désigner l'araméen qu'on parlait alors : « *Shāʾūl, Shāʾūl, pourquoi me poursuis-tu ?* » (*Actes des apôtres* 26:14).
+Il demande au **kohén gādōl** des lettres pour les synagogues de [[Dammeseq|Dammèsèq]], et il part (*Actes des apôtres* 9:1-2). Près de la ville, une lumière venue des **shāmayim** l'enveloppe. Il tombe à terre, et il entend une voix. Il précisera plus tard qu'elle lui parlait ==en hébreu== — c'est le mot du grec, qui peut désigner l'araméen qu'on parlait alors : « *Shāʾūl, Shāʾūl, pourquoi me poursuis-tu ?* » (*Actes des apôtres* 26:14).
 
 Il se relève les yeux ouverts, et ne voit rien. On le conduit par la main jusqu'à la ville, où il reste trois jours sans voir, sans manger ni boire (*Actes des apôtres* 9:8-9).
 
-Dans la ville, un homme nommé Ḥănanyāh reçoit l'ordre d'aller le trouver. Il hésite : il sait ce que cet homme est venu faire. La voix répond : « *va, car il est pour moi un **kəlī** de choix* » (*Actes des apôtres* 9:15) — (*kəlī* / כְּלִי | *skeuos* / σκεῦος), le mot par lequel la Septante rend **kəlī** neuf fois sur dix. Il est choisi pour porter ce nom devant les **gōyim**, devant des rois, et devant les fils d'Yisřāʾél.
+Dans la ville, un homme nommé Ḥănanyāh reçoit l'ordre d'aller le trouver. Il hésite : il sait ce que cet homme est venu faire. La voix répond : « *va, car il est pour moi un **kəlī** de choix* » (*Actes des apôtres* 9:15) — (*kəlī* / כְּלִי | *skeuos* / σκεῦος), le mot par lequel la Septante rend **kəlī** neuf fois sur dix. Il est choisi pour porter ce nom devant les **gōyim**, devant des rois, et devant les fils de Yisřāʾél.
 
 Ḥănanyāh entre, pose les mains sur lui, et l'appelle lui aussi de la forme hébraïque : « *Shāʾūl, frère* » (*Actes des apôtres* 9:17). ==Les deux premières bouches qui lui parlent disent son nom en hébreu.==
 
@@ -50,7 +50,7 @@ Ces mots ne sont pas neufs. *Ek koilias mētros mou*, « dès le ventre de ma m
 
 Le récit raconte cet appel trois fois. À la troisième, la voix parle comme elle parlait aux **nəvīʾīm** (*Actes des apôtres* 26:16-18). « *Lève-toi, et tiens-toi sur tes pieds* » : c'est ce qu'entend [[Yeḥezqeʾl|Yəḥèzqéʾl]] (*Ézéchiel* 2:1). « *Je te délivrerai… vers eux je t'envoie* » : c'est la promesse faite à Yiřməyāhū (*Jérémie* 1:7-8). « *Pour ouvrir leurs yeux* » : c'est la tâche du serviteur (*Ésaïe* 42:7).
 
-Et la première scène que le récit raconte de son envoi est un **mishpāt**. À *Kupros*, rempli de la **Řūaḥ ha-Qodèsh**, il se tourne vers un magicien que le texte appelle (*pseudoprofētēs* / ψευδοπροφήτης), un faux **nāvīʾ**, et lui dit : « *la main du Seigneur est sur toi* ». L'homme devient aveugle, et cherche autour de lui qui le conduise par la main (*Actes des apôtres* 13:6-11). Le grec emploie le même mot que pour lui, sur la route de Dammāsèq (*Actes des apôtres* 9:8). Le texte ne commente pas.
+Et la première scène que le récit raconte de son envoi est un **mishpāt**. À *Kupros*, rempli de la **Řūaḥ ha-Qodèsh**, il se tourne vers un magicien que le texte appelle (*pseudoprofētēs* / ψευδοπροφήτης), un faux **nāvīʾ**, et lui dit : « *la main du Seigneur est sur toi* ». L'homme devient aveugle, et cherche autour de lui qui le conduise par la main (*Actes des apôtres* 13:6-11). Le grec emploie le même mot que pour lui, sur la route de Dammèsèq (*Actes des apôtres* 9:8). Le texte ne commente pas.
 
 Le récit lui donne aussi des visions de nuit (*Actes des apôtres* 16:9 ; 18:9), et dans l'une d'elles la voix lui dit ce qu'elle disait à Yiřməyāhū : « *ne crains pas… car je suis avec toi* » (*Actes des apôtres* 18:9-10 ; *Jérémie* 1:8). Il parle lui-même de « *visions et de dévoilements du Seigneur* » (*2 Corinthiens* 12:1).
 
@@ -58,7 +58,7 @@ Le récit lui donne aussi des visions de nuit (*Actes des apôtres* 16:9 ; 18:9)
 
 ## L'homme qui nomme le mèlèkh
 
-C'est dans sa bouche, et nulle part ailleurs dans le grec de la Bəřīth Ḥădāshāh, que l'autre Shāʾūl reparaît. Dans une synagogue d'*Antiokheia* de *Pisidia*, il raconte l'histoire d'[[Yisřāʾél]], arrive au temps où le peuple demanda un **mèlèkh**, et le nomme en entier : « *Shāʾūl, fils de Qīsh, un homme de la tribu de Binyāmīn* », quarante ans (*Actes des apôtres* 13:21).
+C'est dans sa bouche, et nulle part ailleurs dans le grec de la Bəřīth Ḥădāshāh, que l'autre Shāʾūl reparaît. Dans une synagogue d'*Antiokheia* de *Pisidia*, il raconte l'histoire d'[[Yisřāʾél]], arrive au temps où le peuple demanda un **mèlèkh**, et le nomme en entier : « *Shāʾūl, fils de Qīsh, un homme de la tribu de Binyāmin* », quarante ans (*Actes des apôtres* 13:21).
 
 ==L'homme qui porte le nom du **mèlèkh** nomme le **mèlèkh**.==
 
@@ -72,7 +72,7 @@ L'ONT range sous son nom dix *ʾIggəřōth* écrites avant le *Ḥurban*, la de
 
 Le même **shém**, dans la même tribu : [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** d'[[Yisřāʾél]], de [[Binyāmīn]] comme lui — celui qu'il nomme à *Antiokheia*.
 
-[[Dammeseq|Dammāsèq]], où il est arrêté. [[Yerushalayim|Yəřūshālayim]], où il a grandi. [[Kéfāʾ]] et [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], qu'il va voir à Yəřūshālayim. [[Shimʿon-appelé-Niger|Shimʿōn]] appelé Niger et [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], avec qui il est compté à *Antiokheia*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], dont la voix l'arrête.
+[[Dammeseq|Dammèsèq]], où il est arrêté. [[Yerushalayim|Yəřūshālayim]], où il a grandi. [[Kéfāʾ]] et [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], qu'il va voir à Yəřūshālayim. [[Shimʿon-appelé-Niger|Shimʿōn]] appelé Niger et [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], avec qui il est compté à *Antiokheia*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], dont la voix l'arrête.
 
 **nāvīʾ**, pour ce qu'il est. **shālīaḥ**, **ḥozèh**, **məvasséř** et **mōřèh**, pour les visages de la fonction qu'on lui voit. **kəlī**, pour le mot de la voix.
 

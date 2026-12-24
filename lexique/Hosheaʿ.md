@@ -15,7 +15,7 @@
 
 ## Le nom qu'on a complété
 
-C'était d'abord le nom du fils de [[Nūn]] — *Hōshéaʿ bin Nūn*, de la tribu d'[[ʾÈfřayim]] (*Nombres* 13:8). Puis [[Moshèh]] l'appelle autrement : *Yəhōshuaʿ* (*Nombres* 13:16). Il ne change pas la racine. ==Il ajoute le sujet== : *Yeho-*, **YHWH**.
+C'était d'abord le nom du fils de [[Nūn]] — *Hōshéaʿ bin Nūn*, de la tribu d'[[ʾÈfřayim]] (*Nombres* 13:8). Puis [[Moshèh]] l'appelle autrement : *Yəhōshuaʿ* (*Nombres* 13:16). Il ne change pas la racine. ==Il ajoute le sujet== : *Yəhō-*, **YHWH**.
 
 Le dégagement reçoit un auteur. Et le texte, une fois encore, l'appellera de l'ancien nom (*Deutéronome* 32:44).
 

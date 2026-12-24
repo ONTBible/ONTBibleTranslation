@@ -30,7 +30,7 @@ Trois autres personnes le portent.
 
 - [[ʿOmri-fils-d-ʾImri|ʿOmřī, fils d'ʾImřī]]
 - [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī, fils de Mīkhāʾél]]
-- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī, mèlèkh d'Yisřāʾél]]
+- [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī, mèlèkh de Yisřāʾél]]
 
 ## D'où nous le savons
 

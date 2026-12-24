@@ -25,7 +25,7 @@ C'est une belle histoire. ==La Torah ne la raconte pas== ; elle ne parle que d'u
 
 ## Un nom plus jeune que l'histoire
 
-Les [[Kasdīm]] paraissent dans les textes assyriens au neuvième siècle avant notre ère. Leur grand moment vient plus tard encore, avec Nebuchadnetstsar. C'est bien après le temps où le récit place [[Tèřaḥ]].
+Les [[Kasdīm]] paraissent dans les textes assyriens au neuvième siècle avant notre ère. Leur grand moment vient plus tard encore, avec Nəvūkhadnètstsař. C'est bien après le temps où le récit place [[Tèřaḥ]].
 
 Celui qui raconte nomme donc la ville ==comme ses auditeurs la nommaient==, pour qu'on sache de quelle ʾŪř il parle. La *Genèse* le fait ailleurs : elle parle du pays des [[ʿĂmāléqīm]] (*Genèse* 14:7) alors que ʿĂmāléq n'est pas encore né.
 

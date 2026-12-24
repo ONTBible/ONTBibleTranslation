@@ -16,7 +16,7 @@
 
 Pədahʾél, fils de [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]], est le dernier des dix chefs désignés. Il représente [[Naftali|Naftālī]] (*Nombres* 34:28).
 
-Le verset suivant résume leur tâche : « *Voilà ceux à qui **YHWH** a ordonné de partager l'héritage aux fils d'Yisřāʾél, dans la terre de Kənaʿan* » (*Nombres* 34:29). Au tirage, le lot de Naftālī sortira lui aussi vers la fin, l'avant-dernier (*Josué* 19:32).
+Le verset suivant résume leur tâche : « *Voilà ceux à qui **YHWH** a ordonné de partager l'héritage aux fils de Yisřāʾél, dans la terre de Kənaʿan* » (*Nombres* 34:29). Au tirage, le lot de Naftālī sortira lui aussi vers la fin, l'avant-dernier (*Josué* 19:32).
 
 ## Voir aussi
 

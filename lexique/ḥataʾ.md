@@ -9,7 +9,7 @@
 
 ## Le frondeur
 
-Sept cents hommes de Binyāmīn, tous gauchers. Chacun d'eux, dit le récit, « *lance la pierre sur un cheveu, et ne manque pas* » (Juges 20:16). Le verbe employé pour « manquer » est ==**ḥātāʾ**== (*ḥātāʾ* / חָטָא).
+Sept cents hommes de Binyāmin, tous gauchers. Chacun d'eux, dit le récit, « *lance la pierre sur un cheveu, et ne manque pas* » (Juges 20:16). Le verbe employé pour « manquer » est ==**ḥātāʾ**== (*ḥātāʾ* / חָטָא).
 
 C'est de là qu'il faut partir. Ailleurs, « *celui qui presse le pas* » ==**ḥātāʾ**== : il manque le chemin (Proverbes 19:2). Et l'homme en paix qui fait le tour de son troupeau ne ==**ḥātāʾ**== pas : il ne lui manque rien (Job 5:24).
 

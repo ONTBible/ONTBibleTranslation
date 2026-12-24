@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Tsoʿař* / צֹעַר), ==la petite==. On y entend *tsāʿař*, être peu de chose, et le texte joue sur le mot. « *Elle est petite* », dit [[Lōt]] en la montrant : *mitsʿāř*, de la même racine. « *C'est pourquoi on appela la ville Tsōʿař* » (*Genèse* 19:22).
+(*Tsoʿař* / צֹעַר), ==la petite==. On y entend *tsāʿař*, être peu de chose, et le texte joue sur le mot. « *Elle est petite* », dit [[Lōt]] en la montrant : *mitsʿāř*, de la même racine. « *C'est pourquoi on appela la ville Tsoʿař* » (*Genèse* 19:22).
 
 L'hébreu l'écrit de deux façons, צֹעַר et צוֹעַר, avec ou sans la lettre qui soutient la voyelle *o*. C'est le même nom. Avant cela, la ville s'appelait [[Bèlaʿ]] (*Genèse* 14:2).
 
@@ -22,7 +22,7 @@ C'est l'aube, et le temps presse. On vient de tirer [[Lōt]] hors de [[Sedom|Sə
 
 On la lui accorde. La ville ne sera pas renversée. On lui dit même : dépêche-toi, je ne peux rien faire tant que tu n'es pas arrivé (*Genèse* 19:22). Le soleil se lève quand il y entre.
 
-Et puis il n'y reste pas. « *Il eut peur d'habiter à Tsōʿař* ». Il monte dans la montagne avec ses filles et s'installe dans une grotte (*Genèse* 19:30). ==Il finit là où on lui avait dit d'aller.==
+Et puis il n'y reste pas. « *Il eut peur d'habiter à Tsoʿař* ». Il monte dans la montagne avec ses filles et s'installe dans une grotte (*Genèse* 19:30). ==Il finit là où on lui avait dit d'aller.==
 
 ## Une borne pour ceux qui regardent
 

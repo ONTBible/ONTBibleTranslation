@@ -1,0 +1,47 @@
+# ʾĂvīhūd, son of Zəřubbāvèl
+
+## Pronunciation
+
+*ʾah-vee-HOOD* — the stress is on *HOOD*.
+
+- *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
+- *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
+- *h*: a real breath, as in “house”.
+- *oo*: as in “moon”.
+- *d*: heard, even at the end of the word.
+
+## The shém
+
+(*ʾĂvīhūd* / אֲבִיהוּד | *Abioud* / Ἀβιούδ). The Greek text writes a Hebrew name here, with its own letters. It means “my father is majesty”.
+
+## A son the other list does not know
+
+[[Zerubbavel|Zəřubbāvèl]] brought part of the people back from Bāvèl. *1 Chronicles* 3:19-20 gives the names of his children, and ʾĂvīhūd is not there.
+
+Yet *Matthew* names him right after Zəřubbāvèl, in the list that goes from ʾAvřāhām to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*Zəřubbāvèl fathered ʾĂvīhūd*” (*Matthew* 1:13). Nothing explains the difference. In these lists, “fathered” can also skip one or several generations. From him on, as far as the father of Yōséf, all the names on the list are those of unknown men.
+
+## See also
+
+House: [[Zerubbavel|Zəřubbāvèl]], the father.
+
+Brothers and sisters: [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], [[Shelomit-fille-de-Zerubbavel|Shəlomīth]], [[Ḥashuvah|Ḥăshuvāh]], [[ʾOhel|ʾOhèl]], [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]], [[Ḥasadyah|Ḥăsadyāh]] and [[Yushav-Ḥesed|Yūshav Ḥèsèd]].
+
+Son: [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]].
+
+## The same name
+
+One other person bears it.
+
+- [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd, son of Bèlaʿ]]
+
+## How we know this
+
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Greek dictionary, number 10.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · אֲבִיהוּד
+
+The New Testament is in Greek and writes this name only in this way: Ἀβιούδ. The Hebrew given here is the name that stands behind it.

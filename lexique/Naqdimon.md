@@ -46,4 +46,4 @@ Nakdimon
 
 — · *(aucun témoin hébreu)*
 
-Le nom ne nous vient que du grec de *Jean*, Νικόδημος. Le Talmud l'écrit en lettres hébraïques, נקדימון, mais sans voyelles, et ce n'est pas le témoin : ==aucun numéro de Strong ne peut lui être attribué==.
+Le nom ne nous vient que du grec de *Jean*, Νικόδημος. Le Talmud l'écrit en lettres hébraïques, נקדימון, mais sans voyelles, et la Bible hébraïque ne le porte pas : ==il n'a donc pas de numéro==.

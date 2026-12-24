@@ -61,8 +61,7 @@ Elle frappe : « *la main de **YHWH** pesa sur les gens d'Ashdōd* » (1 Samue
 
 ## Formes
 
-yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha ·
-be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
+yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
 
 ## Source
 

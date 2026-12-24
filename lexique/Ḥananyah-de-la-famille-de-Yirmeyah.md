@@ -20,7 +20,7 @@ Au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]], chaque famille qui sert au 
 
 Quinze autres personnes le portent.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammāsèq]]
+- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
 - [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la famille de Bévay]]
 - [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, chef du peuple sous Nəḥèmyāh]]
 - [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compagnon de Dāniyyéʾl]]

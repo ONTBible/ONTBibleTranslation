@@ -22,7 +22,7 @@ C'est aussi ==la plus nombreuse== des tribus au recensement du désert : soixant
 
 Le pays partagé, son lot est le premier que *Josué* décrit à l'occident du Yařdén, et le plus détaillé : la frontière du midi au désert de Tsin, celle de l'occident à la grande mer, puis les villes, district par district (*Josué* 15). Ce sont les collines du midi. [[Yerushalayim|Yəřūshālayim]] est sur sa frontière, [[Beit-Leḥem|Béth Lèḥèm]] dans ses collines, et [[Dāwid]] en sort.
 
-*Hébreux* 7:14 en tire une conséquence : notre maître ==est sorti de Yəhūdāh==, « *une tribu dont Moshèh n'a rien dit au sujet des* **kohănīm** ». Des deux fils de Léʾāh, l'un donne les **kohănīm**, [[Lewi-fils-de-Yaʿaqov|Léwī]] ; l'autre donne les rois.
+*Hébreux* 7:14 en tire une conséquence : notre maître ==est sorti de Yəhūdāh==, « *une tribu dont Moshèh n'a rien dit au sujet des* **kohănīm** ». De ces deux fils de Léʾāh, l'un donne les **kohănīm**, [[Lewi-fils-de-Yaʿaqov|Léwī]] ; l'autre donne les rois.
 
 ## Le royaume du midi
 

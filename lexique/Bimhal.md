@@ -13,7 +13,7 @@
 
 ## Au milieu de trois frères
 
-Bimhāl est le deuxième fils de [[Yaflet|Yaflét]] (*1 Chroniques* 7:33). Il est nommé entre [[Pasakh|Pāsakh]] et ʿAshwāth. Leur tribu, ʾĀshéř, a reçu le bord de la mer au septentrion du pays, jusque vers la grande ville de Tsīdōn (*Josué* 19:28). Le texte ne dit pas où habitait Bimhāl lui-même.
+Bimhāl est le deuxième fils de [[Yaflet|Yaflét]] (*1 Chroniques* 7:33). Il est nommé entre [[Pasakh|Pāsakh]] et ʿAshwāth. Leur tribu, ʾĀshéř, a reçu le bord de la mer au septentrion du pays, jusque vers la grande ville de Tsīdon (*Josué* 19:28). Le texte ne dit pas où habitait Bimhāl lui-même.
 
 ## Voir aussi
 

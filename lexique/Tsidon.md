@@ -23,13 +23,13 @@ On disait même « les Tsīdonīm » pour tous les gens de cette côte. Ainsi 
 
 On les connaît d'abord par leur travail. Homère, chez les Grecs, parle de robes richement brodées, l'ouvrage des femmes de Tsīdon, et d'une coupe d'argent faite par « *les Sidoniens, habiles artisans* », la plus belle du monde.
 
-Shəlomoh dit la même chose à Ḥīřām, qui règne à Tsoř : « *personne chez nous ne sait couper le bois comme les Tsidonīm* », *1 Rois* 5:20 (5:6). ==Le cèdre de la maison de **YHWH** est passé par leurs haches.== Il en va de même quand on la rebâtit, après l'exil (*Esdras* 3:7).
+Shəlomoh dit la même chose à Ḥīřām, qui règne à Tsoř : « *personne chez nous ne sait couper le bois comme les Tsīdonīm* », *1 Rois* 5:20 (5:6). ==Le cèdre de la maison de **YHWH** est passé par leurs haches.== Il en va de même quand on la rebâtit, après l'exil (*Esdras* 3:7).
 
 ## Leurs dieux
 
-De la même côte vient autre chose. Shəlomoh, vieux, marche derrière ʿAshtořèth, l'**ʾĕlohīm** des Tsidonīm (*1 Rois* 11:5). ʾAḥʾāv épouse ʾĪzèvèl et sert le Baʿal (*1 Rois* 16:31). *Ézéchiel* 28:22 reçoit une parole contre la ville : « *me voici contre toi, Tsīdōn* ».
+De la même côte vient autre chose. Shəlomoh, vieux, marche derrière ʿAshtořèth, l'**ʾĕlohīm** des Tsīdonīm (*1 Rois* 11:5). ʾAḥʾāv épouse ʾĪzèvèl et sert le Baʿal (*1 Rois* 16:31). *Ézéchiel* 28:22 reçoit une parole contre la ville : « *me voici contre toi, Tsīdon* ».
 
-Et pourtant, quand la faim couvre le pays, c'est là que **YHWH** envoie [[ʾEliyyahu|ʾÉliyyāhū]], chez une veuve de Tsāřəfath, « *qui est à Tsīdōn* » (*1 Rois* 17:9). C'est elle qui le nourrit.
+Et pourtant, quand la faim couvre le pays, c'est là que **YHWH** envoie [[ʾEliyyahu|ʾÉliyyāhū]], chez une veuve de Tsāřəfath, « *qui est à Tsīdon* » (*1 Rois* 17:9). C'est elle qui le nourrit.
 
 ==Le texte garde tout cela ensemble== : le bois du Temple, les dieux qu'on y fait entrer, et le pain de la veuve.
 

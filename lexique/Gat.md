@@ -20,9 +20,9 @@ Quand les Pəlishtīm capturent l'arche, ils la font passer de ville en ville. �
 
 Et c'est à Gath que [[Dāwid]] s'enfuit quand [[Shaʾul-fils-de-Qish|Shāʾūl]] le traque — avec, dans la main, l'épée de Golyāth (*1 Samuel* 21:10-11 (21:9-10)). Les serviteurs du **mèlèkh** ʾĀkhīsh le reconnaissent : n'est-ce pas celui qu'on chante ? Il a peur. Il fait le fou : il griffe les battants de la porte, il laisse couler sa salive sur sa barbe. ʾĀkhīsh dit : « *Est-ce que je manque de fous ?* » (*1 Samuel* 21:13-16 (21:12-15)).
 
-Plus tard, il y revient avec six cents hommes, et ʾĀkhīsh lui donne Tsiqlag (*1 Samuel* 27:2-6). ==Le fugitif d'Yisřāʾél vit chez le **mèlèkh** de la ville de Golyāth.==
+Plus tard, il y revient avec six cents hommes, et ʾĀkhīsh lui donne Tsīqəlag (*1 Samuel* 27:2-6). ==Le fugitif de Yisřāʾél vit chez le **mèlèkh** de la ville de Golyāth.==
 
-Quand [[ʾAvshālōm]] se révolte et que Dāwid fuit [[Yerushalayim|Yəřūshālayim]], six cents hommes venus de Gath passent devant lui. Leur chef, ʾIttay, refuse de s'en retourner : « *Là où sera mon seigneur le **mèlèkh**, pour la mort ou pour la vie, là sera ton serviteur* » (*2 Samuel* 15:18-21). Un homme de Gath dit au **mèlèkh** d'Yisřāʾél ce que [[Rut|Řūth]] la Mōʾăviyyāh avait dit à [[Naʿomi|Noʿŏmī]] (*Ruth* 1:16-17).
+Quand [[ʾAvshālōm]] se révolte et que Dāwid fuit [[Yerushalayim|Yəřūshālayim]], six cents hommes venus de Gath passent devant lui. Leur chef, ʾIttay, refuse de s'en retourner : « *Là où sera mon seigneur le **mèlèkh**, pour la mort ou pour la vie, là sera ton serviteur* » (*2 Samuel* 15:18-21). Un homme de Gath dit au **mèlèkh** de Yisřāʾél ce que [[Rut|Řūth]] la Mōʾăviyyāh avait dit à [[Naʿomi|Noʿŏmī]] (*Ruth* 1:16-17).
 
 Un autre homme dit « le Gitti », ʿOvéd-ʾĔdōm, garde l'arche trois mois dans sa maison, et **YHWH** le dote, lui et toute sa maison (*2 Samuel* 6:10-11). L'arche avait semé la panique à Gath ; chez un Gitti, elle est une source de vie. Le texte ne dit pas s'il est de cette Gath-là ou d'une autre : Gath-Řimmōn, ville des *ləwiyyīm*, porte aussi le mot (*Josué* 21:24-25).
 

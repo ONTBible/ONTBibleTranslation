@@ -1,0 +1,38 @@
+# Yishshiyyāh of the family of Ḥāřim
+
+## Pronunciation
+
+*yeesh-sheey-YAH* — the stress is on *YAH*.
+
+- *sh*: as in “ship”.
+- *h*: at the end of the word, it is silent.
+- *shsh*: stay on the letter for a moment.
+
+## The shém
+
+(*Yishshiyyāh* / יִשִּׁיָּה) means “Yāh will lend”. Yāh is a short form of **YHWH**.
+
+## The second of Ḥāřim
+
+Yishshiyyāh follows [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]] in the family of Ḥāřim (*Ezra* 10:31). This family was small at the first return from Bāvèl: 320 men (*Ezra* 2:32). Yet eight of its men married foreign women, as many as in the large family of Paḥath Mōʾāv. Long before him, a man of the same name had joined Dāwid at Tsīqəlag, when Dāwid was fleeing from Shāʾūl (*1 Chronicles* 12:1-7).
+
+## The same name
+
+Three other people bear it.
+
+- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh, son of Yizřaḥyāh]]
+- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh, son of Řəḥavyāh]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh, son of ʿUzzīʾél]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יִשִּׁיָּה.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 3449.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · יִשִּׁיָּה
+
+Several people bear this name; the number 3449 belongs to all of them.

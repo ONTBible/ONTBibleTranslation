@@ -19,7 +19,7 @@ Après les sept fils de [[Yishai|Yishay]], *1 Chroniques* nomme « *leurs sœur
 
 ## Deux cousins face à face
 
-Son fils [[ʿAmasaʾ|ʿĂmāsāʾ]] a pour père [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]. Un livre le dit descendant de Yishmāʿéʾl, l'autre l'appelle un homme d'Yisřāʾél.
+Son fils [[ʿAmasaʾ|ʿĂmāsāʾ]] a pour père [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]. Un livre le dit descendant de Yishmāʿéʾl, l'autre l'appelle un homme de Yisřāʾél.
 
 Quand [[ʾAvshalom|ʾAvshālōm]] se révolte contre son père Dāwid, il met ʿĂmāsāʾ à la tête de son armée. En face, l'armée de Dāwid obéit à [[Yoʾav|Yōʾāv]], le fils de Tsəřūyāh. ==Les fils des deux sœurs commandent donc les deux camps.== Plus tard, Yōʾāv prend ʿĂmāsāʾ par la barbe comme pour l'embrasser, et le tue (*2 Samuel* 20:9-10).
 

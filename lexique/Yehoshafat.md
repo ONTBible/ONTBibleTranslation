@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*Yəhōshāfāt* / יְהוֹשָׁפָט) — *Yeho-*, la forme que prend **YHWH** en tête des noms, et *shāfat* (שָׁפַט), ==juger, rendre la décision qui remet chaque chose à sa place== : ==**YHWH** a jugé==. C'est la racine du **mishpāt** et du **shofét**. Le nom ne dit pas que le roi juge ; il dit ==qui juge==.
+(*Yəhōshāfāt* / יְהוֹשָׁפָט) — *Yəhō-*, la forme que prend **YHWH** en tête des noms, et *shāfat* (שָׁפַט), ==juger, rendre la décision qui remet chaque chose à sa place== : ==**YHWH** a jugé==. C'est la racine du **mishpāt** et du **shofét**. Le nom ne dit pas que le roi juge ; il dit ==qui juge==.
 
 Le nom a plusieurs porteurs : le *mazkīř* de [[Dāwid]] et de [[Shelomoh|Shəlomoh]], celui qui tient la mémoire du règne (*2 Samuel* 8:16) ; un intendant de Shəlomoh (*1 Rois* 4:17) ; le père de [[Yéhūʾ]] (*2 Rois* 9:2). Le plus connu est ==le roi de [[Yehudah|Yəhūdāh]]==, fils d'[[ʾĀsāʾ]], vingt-cinq ans sur le trône de [[Yerushalayim|Yəřūshālayim]] (*1 Rois* 22:42).
 

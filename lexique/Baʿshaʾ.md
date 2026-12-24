@@ -14,7 +14,7 @@
 
 ## Un trône pris pendant un siège
 
-Baʿshāʾ est fils d'[[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]], de la tribu d'Yissākhāř. L'armée d'Yisřāʾél encercle Gibbəthōn, une ville des Pəlishtīm. Son **mèlèkh**, [[Nadav-fils-de-Yarovʿam|Nādāv]], est avec elle. Baʿshāʾ complote, le tue sur place et règne à sa place (*1 Rois* 15:27-28).
+Baʿshāʾ est fils d'[[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh]], de la tribu d'Yissākhāř. L'armée de Yisřāʾél encercle Gibbəthōn, une ville des Pəlishtīm. Son **mèlèkh**, [[Nadav-fils-de-Yarovʿam|Nādāv]], est avec elle. Baʿshāʾ complote, le tue sur place et règne à sa place (*1 Rois* 15:27-28).
 
 Puis il fait mourir toute la famille de [[Yarovʿam|Yāřovʿām]], le père de Nādāv. Un **nāvīʾ** avait annoncé la fin de cette maison. Baʿshāʾ s'installe à Tiřtsāh et règne vingt-quatre ans.
 

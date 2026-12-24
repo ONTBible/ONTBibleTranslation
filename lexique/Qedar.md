@@ -25,7 +25,7 @@ Dans un psaume, un homme se plaint de vivre en étranger, « *près des tentes 
 
 ## Des troupeaux au marché
 
-Qédāř élève du petit bétail. Ses chefs font du commerce avec Tsōř, le grand port : ils lui vendent des agneaux, des béliers et des boucs (*Ézéchiel* 27:21).
+Qédāř élève du petit bétail. Ses chefs font du commerce avec Tsoř, le grand port : ils lui vendent des agneaux, des béliers et des boucs (*Ézéchiel* 27:21).
 
 Yəshaʿyāhū imagine ces troupeaux en route vers Yəřūshālayim : « *Tout le petit bétail de Qédāř se rassemblera chez toi* » (*Ésaïe* 60:7). Ailleurs, il invite les villages de Qédāř à élever la voix, avec le désert entier (*Ésaïe* 42:11).
 

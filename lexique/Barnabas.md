@@ -19,7 +19,7 @@ Barnabas est un *Léwī*, né dans une famille installée sur l'île de Kupros. 
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] a pourchassé les disciples. Puis il est devenu l'un d'eux. Quand il arrive à Yəřūshālayim, tous ont peur de lui. Personne ne croit qu'il soit disciple.
 
-==Barnabas le prend avec lui et l'amène aux **shəlīḥīm**.== Il raconte comment cet homme a vu le Seigneur sur la route, et comment il a parlé avec assurance à Dammāsèq (*Actes* 9:27).
+==Barnabas le prend avec lui et l'amène aux **shəlīḥīm**.== Il raconte comment cet homme a vu le Seigneur sur la route, et comment il a parlé avec assurance à Dammèsèq (*Actes* 9:27).
 
 Plus tard, le **qāhāl** de Yəřūshālayim, l'assemblée des disciples, envoie Barnabas à Antiokheia, où beaucoup de gens rejoignent les disciples. Il s'en réjouit. Il part ensuite jusqu'à Tarsos chercher Shāʾūl, et le ramène. Ils enseignent ensemble une année entière (*Actes* 11:25-26).
 

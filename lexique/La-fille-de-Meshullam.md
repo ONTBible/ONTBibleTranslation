@@ -6,7 +6,7 @@
 
 ## Son beau-père la combat
 
-Elle est mariée à [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] (*Néhémie* 6:18). Or le père de son mari est [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], un des hommes qui veulent arrêter les travaux. Il a même projeté d'attaquer la ville avec d'autres (*Néhémie* 4:1-2).
+Elle est mariée à [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] (*Néhémie* 6:18). Or le père de son mari est [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], un des hommes qui veulent arrêter les travaux. Il a même projeté d'attaquer la ville avec d'autres (*Néhémie* 4:1-2 (4:7-8)).
 
 Elle se trouve donc entre les deux familles. Le livre ne parle d'elle que pour cette raison. Il explique pourquoi tant de gens importants de Yəhūdāh écrivent à Tōviyyāh et reçoivent ses lettres : il est lié à eux par serment et par des mariages. Le sien en est un. Celui de [[La-fille-de-Shekhanyah|la fille de Shəkhanyāh]] en est un autre.
 

@@ -15,7 +15,7 @@
 
 Pařnākh est de la tribu de [[Zevulun|Zəvūlun]]. Son fils [[ʾElitsafan-fils-de-Parnakh|ʾĔlītsāfān]] est choisi comme chef pour le partage de Kənaʿan, et c'est ainsi que le père est nommé, une seule fois (*Nombres* 34:25).
 
-Le nom ne revient chez personne d'autre dans la Bible. Il vient peut-être d'une autre langue : les familles d'Yisřāʾél ont vécu longtemps à Mitsřayim, puis au désert. Le texte ne donne aucun indice.
+Le nom ne revient chez personne d'autre dans la Bible. Il vient peut-être d'une autre langue : les familles de Yisřāʾél ont vécu longtemps à Mitsřayim, puis au désert. Le texte ne donne aucun indice.
 
 ## Voir aussi
 

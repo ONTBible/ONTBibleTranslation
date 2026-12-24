@@ -1,4 +1,4 @@
-# Nəvūkhadnèʾttsař
+# Nəvūkhadnètstsař
 
 ## Prononciation
 
@@ -15,7 +15,7 @@
 
 ## Le shém
 
-(*Nəvūkhadnèʾttsař* / נְבוּכַדְנֶאצַּר) — un nom de [[Bāvèl]], non un nom hébreu. L'akkadien dit *Nabû-kudurri-uṣur* : « Nabû, protège… ». Le mot du milieu se discute — *kudurru* est ==l'héritier== pour les uns, ==la borne== qui marque un domaine pour les autres. Le même signe cunéiforme servait à écrire les deux mots. Le nom, en tout cas, est ==une prière adressée à un dieu==.
+(*Nəvūkhadnèʾtstsař* / נְבוּכַדְנֶאצַּר) — un nom de [[Bāvèl]], non un nom hébreu. L'akkadien dit *Nabû-kudurri-uṣur* : « Nabû, protège… ». Le mot du milieu se discute — *kudurru* est ==l'héritier== pour les uns, ==la borne== qui marque un domaine pour les autres. Le même signe cunéiforme servait à écrire les deux mots. Le nom, en tout cas, est ==une prière adressée à un dieu==.
 
 Nabû est le dieu de l'écriture, et l'hébreu le connaît sous le nom de *Nəvō*. Ésaïe 46:1 le montre courbé, porté sur le dos de bêtes fatiguées : ==le dieu que le nom appelle au secours est devenu une charge==.
 

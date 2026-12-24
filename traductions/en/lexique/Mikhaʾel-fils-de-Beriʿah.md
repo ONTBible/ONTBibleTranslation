@@ -1,0 +1,51 @@
+# Mīkhāʾél, son of Bəřiʿāh
+
+## Pronunciation
+
+*mee-khah-ʾAYL* — the stress is on *ʾAYL*.
+
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
+- *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
+
+## The shém
+
+(*Mīkhāʾél* / מִיכָאֵל). The name is a question: “Who is like God?”
+
+## The name of a chief of heaven
+
+Mīkhāʾél is the seventh son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], in the tribe of Binyāmin (*1 Chronicles* 8:16). Ten others bear this name in the Bible.
+
+[[Mikhaʾel|The best known]] is not a man. In the book of Dāniyyéʾl, he is a **sař**, a chief among those who stand before God, and he comes to the help of the one who is speaking to Dāniyyéʾl (*Daniel* 10:13). Our Mīkhāʾél, on the other hand, is a family man. We know only his father and his brothers.
+
+## See also
+
+House: [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], the father.
+
+Brothers: [[ʿArad|ʿĂřād]], [[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]], [[Shashaq|Shāshāq]], [[Yeremot-fils-de-Beriʿah|Yəřémōth]], [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]], [[ʿEder-fils-de-Beriʿah|ʿÈdèř]], [[Yishpah|Yishpāh]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]].
+
+## The same name
+
+Ten other people bear it.
+
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, leader of a thousand from Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, son of ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, son of Baʿăséyāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, son of Yizřaḥyāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, son of Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, son of Yəshīshay]]
+- [[Mikhaʾel|Mīkhāʾél, the malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, father of Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, father of Zəvadyāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, father of ʿOmřī]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִיכָאֵל.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · מִיכָאֵל
+
+Several people bear this name; the number 4317 belongs to all of them.

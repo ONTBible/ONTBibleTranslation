@@ -18,7 +18,7 @@ Et la *Genèse* dit de quoi il cesse : « *de toute son œuvre, qu'il avait fai
 
 ## Et le repos ?
 
-Il est là aussi, mais il est dit avec d'autres verbes. *Exode* 20:11 emploie *nūaḥ*, se poser : « *et il se posa le septième jour* » (*wa-yānaḥ* / וַיָּנַח). Et *Exode* 31:17 va plus loin : « *le septième jour, il* shāvath*, et il reprit souffle* » (*shāvath wa-yinnāfash* / שָׁבַת וַיִּנָּפַשׁ).
+Il est là aussi, mais il est dit avec d'autres verbes. *Exode* 20:11 emploie *nūaḥ*, se poser : « *et il se posa le septième jour* » (*wa-yānaḥ* / וַיָּנַח). Et *Exode* 31:17 va plus loin : « *le septième jour, il* shāvath, *et il reprit souffle* » (*shāvath wa-yinnāfash* / שָׁבַת וַיִּנָּפַשׁ).
 
 Ce dernier verbe est de la famille de **nèfèsh**. *Exode* 23:12 l'emploie pour le fils de la servante et pour l'étranger, qui reprennent souffle ce jour-là. ==Le texte ose donc le même mot pour **YHWH** et pour ceux qui peinent.== Il ne dit pas qu'il était épuisé. Il ne cache pas non plus l'image.
 

@@ -1,0 +1,69 @@
+# ʾŪřiyyāh, the Ḥittī
+
+## Pronunciation
+
+*ʾoo-řeey-YAH* — the stress is on *YAH*.
+
+- *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
+- *oo*: as in “moon”.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+- *h*: at the end of the word, it is silent.
+- *yy*: stay on the letter for a moment.
+
+## The shém
+
+(*ʾŪřiyyāh* / אוּרִיָּה). The name means “flame of **YHWH**”, or “my light is **YHWH**”. It ends with *Yāh*, a short form of **YHWH**. Yet the man who bears it is called “the Ḥittī”, from the name of another people.
+
+## Called back from the siege
+
+The army of [[Dawid|Dāwid]] is besieging Řabbāh, the city of the sons of ʿAmmōn. ʾŪřiyyāh is in the fighting. Dāwid, for his part, has stayed in Yəřūshālayim. He has slept with [[Bat-Shevaʿ|Bath-Shèvaʿ]], the **ʾishshāh** of ʾŪřiyyāh, and she is expecting a child.
+
+Dāwid has ʾŪřiyyāh brought back. He asks him for news of the war, then he tells him to go down to his house and wash his feet. If he sleeps in his own house, people will believe that the child is his.
+
+## He sleeps in front of the door
+
+ʾŪřiyyāh does not go home. He lies down at the entrance of the palace, with the servants (*2 Samuel* 11:9). Dāwid is surprised. ʾŪřiyyāh answers him that the ark, the ark of the **bəřīth**, is under a shelter, like Yisřāʾél and Yəhūdāh, and that his companions are camping in the open field.
+
+“*And I, should I go into my house to eat, to drink and to sleep with my **ʾishshāh**?*” (*2 Samuel* 11:11). He swears that he will not do it.
+
+The next day, Dāwid invites him to his table and makes him drink until he is drunk. Even drunk, ʾŪřiyyāh goes back to sleep with the servants (*2 Samuel* 11:13). The text does not say if he suspected something.
+
+## The letter
+
+In the morning, Dāwid writes to [[Yoʾav|Yōʾāv]], the commander of the army. ==It is ʾŪřiyyāh who carries the letter, and it orders his death.== “*Put ʾŪřiyyāh in front, where the fighting is fiercest, and draw back from behind him: let him be struck and let him die*” (*2 Samuel* 11:15).
+
+Yōʾāv sends him to the place where the defenders are the best. The men of the city come out. Some of Dāwid's soldiers fall, “*and ʾŪřiyyāh the Ḥittī died too*” (*2 Samuel* 11:17).
+
+A messenger brings the news. Dāwid sends word to Yōʾāv not to worry, because the sword devours now one, now another. Bath-Shèvaʿ weeps for her husband. When the mourning is over, Dāwid takes her into his house.
+
+## His name remains
+
+**YHWH** sends [[Natan-le-naviʾ|Nāthān]], his **nāvīʾ**, to speak to Dāwid. He tells him the thing to his face: “*ʾŪřiyyāh the Ḥittī, you struck him with the sword*” (*2 Samuel* 12:9). From now on, the sword will never leave his house.
+
+ʾŪřiyyāh was one of the thirty **gibbōřīm** of Dāwid, his elite fighters. His name closes the list (*2 Samuel* 23:39). *1 Kings* 15:5 says that Dāwid did what is right all his life, “*except in the matter of ʾŪřiyyāh the Ḥittī*”.
+
+Much later, the book of *Matthew* lists the ancestors of Yéshūaʿ. It does not name the mother of Shəlomoh. It calls her “*the one of ʾŪřiyyāh*” (*Matthew* 1:6).
+
+## See also
+
+**ʾishshāh**: [[Bat-Shevaʿ|Bath-Shèvaʿ]].
+
+## The same name
+
+Three other people bear it.
+
+- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiyyāh, standing to the right of ʿÈzřāʾ]]
+- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh, son of ha-Qōts]]
+- [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh, kohén in the time of ʾĀḥāz]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 26 times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אוּרִיָּה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · אוּרִיָּה
+
+Several people bear this name; the number 223 belongs to all of them.

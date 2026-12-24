@@ -24,9 +24,9 @@ He is born at *Tarsos* (Tarsus), in *Kilikia* (Cilicia), and grows up in [[Yerus
 
 The story brings him in silently. Men are stoning *Stefanos* (Stephen) outside the city, and the witnesses lay their clothes “*at the feet of a young man called* Saulos” (*Acts of the Apostles* 7:58). Then he goes into the houses and drags out those of the **qāhāl**, men and women (*Acts of the Apostles* 8:3).
 
-## On the road to Dammāsèq
+## On the road to Dammèsèq
 
-He asks the **kohén gādōl** for letters to the synagogues of [[Dammeseq|Dammāsèq]], and he sets out (*Acts of the Apostles* 9:1-2). Near the city, a light from the **shāmayim** surrounds him. He falls to the ground, and he hears a voice. He will later specify that it spoke to him ==in Hebrew== — that is the word in the Greek, which can mean the Aramaic spoken at the time: “*Shāʾūl, Shāʾūl, why are you pursuing me?*” (*Acts of the Apostles* 26:14).
+He asks the **kohén gādōl** for letters to the synagogues of [[Dammeseq|Dammèsèq]], and he sets out (*Acts of the Apostles* 9:1-2). Near the city, a light from the **shāmayim** surrounds him. He falls to the ground, and he hears a voice. He will later specify that it spoke to him ==in Hebrew== — that is the word in the Greek, which can mean the Aramaic spoken at the time: “*Shāʾūl, Shāʾūl, why are you pursuing me?*” (*Acts of the Apostles* 26:14).
 
 He gets up with his eyes open, and sees nothing. He is led by the hand to the city, where he stays three days without seeing, without eating or drinking (*Acts of the Apostles* 9:8-9).
 
@@ -50,7 +50,7 @@ These words are not new. *Ek koilias mētros mou*, “from my mother's womb”, 
 
 The story tells of this call three times. The third time, the voice speaks as it spoke to the **nəvīʾīm** (*Acts of the Apostles* 26:16-18). “*Get up, and stand on your feet*”: that is what [[Yeḥezqeʾl|Yəḥèzqéʾl]] hears (*Ezekiel* 2:1). “*I will deliver you… to them I send you*”: that is the promise made to Yiřməyāhū (*Jeremiah* 1:7-8). “*To open their eyes*”: that is the servant's task (*Isaiah* 42:7).
 
-And the first scene the story tells of his sending is a **mishpāt**. On *Kupros*, filled with the **Řūaḥ ha-Qodèsh**, he turns to a magician whom the text calls (*pseudoprofētēs* / ψευδοπροφήτης), a false **nāvīʾ**, and tells him: “*the hand of the Lord is upon you*”. The man goes blind, and looks around him for someone to lead him by the hand (*Acts of the Apostles* 13:6-11). The Greek uses the same word as for him, on the road to Dammāsèq (*Acts of the Apostles* 9:8). The text does not comment.
+And the first scene the story tells of his sending is a **mishpāt**. On *Kupros*, filled with the **Řūaḥ ha-Qodèsh**, he turns to a magician whom the text calls (*pseudoprofētēs* / ψευδοπροφήτης), a false **nāvīʾ**, and tells him: “*the hand of the Lord is upon you*”. The man goes blind, and looks around him for someone to lead him by the hand (*Acts of the Apostles* 13:6-11). The Greek uses the same word as for him, on the road to Dammèsèq (*Acts of the Apostles* 9:8). The text does not comment.
 
 The story also gives him visions at night (*Acts of the Apostles* 16:9; 18:9), and in one of them the voice tells him what it told Yiřməyāhū: “*do not be afraid… for I am with you*” (*Acts of the Apostles* 18:9-10; *Jeremiah* 1:8). He himself speaks of “*visions and unveilings of the Lord*” (*2 Corinthians* 12:1).
 
@@ -58,7 +58,7 @@ The story also gives him visions at night (*Acts of the Apostles* 16:9; 18:9), a
 
 ## The man who names the mèlèkh
 
-It is in his mouth, and nowhere else in the Greek of the Bəřīth Ḥădāshāh, that the other Shāʾūl reappears. In a synagogue at *Antiokheia* of *Pisidia*, he tells the history of [[Yisřāʾél]], comes to the time when the people asked for a **mèlèkh**, and names him in full: “*Shāʾūl, son of Qīsh, a man of the tribe of Binyāmīn*”, forty years (*Acts of the Apostles* 13:21).
+It is in his mouth, and nowhere else in the Greek of the Bəřīth Ḥădāshāh, that the other Shāʾūl reappears. In a synagogue at *Antiokheia* of *Pisidia*, he tells the history of [[Yisřāʾél]], comes to the time when the people asked for a **mèlèkh**, and names him in full: “*Shāʾūl, son of Qīsh, a man of the tribe of Binyāmin*”, forty years (*Acts of the Apostles* 13:21).
 
 ==The man who bears the name of the **mèlèkh** names the **mèlèkh**.==
 
@@ -72,7 +72,7 @@ The ONT places under his name ten *ʾIggəřōth* written before the *Ḥurban*,
 
 The same **shém**, in the same tribe: [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[Yisřāʾél]], from [[Binyāmīn]] like him — the one he names at *Antiokheia*.
 
-[[Dammeseq|Dammāsèq]], where he is stopped. [[Yerushalayim|Yəřūshālayim]], where he grew up. [[Kéfāʾ]] and [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], whom he goes to see in Yəřūshālayim. [[Shimʿon-appelé-Niger|Shimʿōn]] called Niger and [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], with whom he is counted at *Antiokheia*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], whose voice stops him.
+[[Dammeseq|Dammèsèq]], where he is stopped. [[Yerushalayim|Yəřūshālayim]], where he grew up. [[Kéfāʾ]] and [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], whom he goes to see in Yəřūshālayim. [[Shimʿon-appelé-Niger|Shimʿōn]] called Niger and [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], with whom he is counted at *Antiokheia*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], whose voice stops him.
 
 **nāvīʾ**, for what he is. **shālīaḥ**, **ḥozèh**, **məvasséř** and **mōřèh**, for the faces of the office that can be seen in him. **kəlī**, for the voice's word.
 

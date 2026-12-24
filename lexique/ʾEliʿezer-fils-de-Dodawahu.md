@@ -14,7 +14,7 @@
 
 ## Les bateaux brisés
 
-Yəhōshāfāt, **mèlèkh** de Yəhūdāh, s'associe avec [[ʾAḥazyahu-fils-d-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de Yisřāʾél. Ils font construire des bateaux au port de ʿÈtsyōn Gāvèř, pour aller jusqu'à Tařshīsh, très loin par la mer.
+Yəhōshāfāt, **mèlèkh** de Yəhūdāh, s'associe avec [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de Yisřāʾél. Ils font construire des bateaux au port de ʿÈtsyōn Gāvèř, pour aller jusqu'à Tařshīsh, très loin par la mer.
 
 ʾĔlīʿèzèř vient de la ville de Māřéshāh. Il porte à Yəhōshāfāt une parole de reproche : « *Parce que tu t'es lié avec ʾĂḥazyāhū, **YHWH** a brisé ce que tu as fait* » (*2 Chroniques* 20:37). ==Les bateaux se cassent, et aucun ne part pour Tařshīsh.== Le livre ne parle plus ensuite d'ʾĔlīʿèzèř.
 

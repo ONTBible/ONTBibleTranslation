@@ -1,0 +1,28 @@
+# Skeuas
+
+## Pronunciation
+
+*skayoo-AHS* — the stress is on *AHS*.
+
+- *s*: always as in “sun”, and it is heard at the end of the word.
+
+## The shém
+
+(*Skeuas* / Σκευᾶς). We do not know what this name means.
+
+## His seven sons flee naked
+
+Skeuas is a Yəhūdī, a man of the people of Yisřāʾél. The text gives him the title of *arkhiereus*, that of the highest **kohănīm**, those who serve in the sanctuary. No other book of the Bible speaks of him.
+
+His seven sons drive out evil **řūaḥ**, breaths that torment people. In Efesos, they try with the name of Yéshūaʿ. The **řūaḥ** answers: “*Yéshūaʿ, I know him, and Shāʾūl, I know who he is. But you, who are you?*” (*Acts of the Apostles* 19:15). The man it holds leaps on them. They come out of the house naked and wounded.
+
+## How we know this
+
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Greek dictionary, number 4630.
+
+## Source
+
+— · *(no Hebrew text has it)*
+
+This name comes to us only from the Greek of the New Testament: Σκευᾶς.

@@ -21,7 +21,7 @@ Quatre autres personnes le portent.
 - [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin, dans le premier cortège du mur]]
 - [[Binyamin-fils-de-Bilhan|Binyāmin, fils de Bilhān]]
 - [[Binyamin-voisin-de-Ḥashshuv|Binyāmin, voisin de Ḥashshūv]]
-- [[Binyamin-fils-de-Yaʿaqov|Binyāmīn, fils de Yaʿăqov]]
+- [[Binyamin-fils-de-Yaʿaqov|Binyāmin, fils de Yaʿăqov]]
 
 ## D'où nous le savons
 

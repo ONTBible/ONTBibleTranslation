@@ -1,0 +1,56 @@
+# kāvōd
+
+## Pronunciation
+
+*kah-VOHD* — the stress is on *VOHD*.
+
+- *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
+- *d*: heard, even at the end of the word.
+
+## What the word says
+
+Take a stone in your hand. Before its color, before its shape, you feel that it ==weighs==. In Hebrew, “heavy” is *kāvéd*. That is where ==kāvōd== comes from (*kāvōd* / כָּבוֹד).
+
+So the same root says very concrete things and very high things:
+
+- ʿÉlī, an old priest, falls from his seat and breaks his neck, “*for the man was old and heavy*” (1 Samuel 4:18).
+- [[ʾAvram|ʾAvřām]] was “*very heavy in livestock, in silver and in gold*” (Genesis 13:2): he was rich.
+- “*You will tell my father of all my kāvōd in* [[Mitsrayim|Mitsřayim]]”, says Yōséf to his brothers (Genesis 45:13): all the weight I have here.
+
+==Kāvōd is what makes a person or a thing count.==
+
+## Why “glory” is not enough
+
+Our word “glory” makes us think of fame, of what is said about someone. Kāvōd can include that. But it starts from somewhere else: ==from weight==. A man has kāvōd when he has to be taken into account.
+
+Its opposite shows this. *Qālal* means to be light, and its strong form, *qillél*, “to make light”, to treat someone as if he weighed nothing. It is one of the verbs we translate by “curse”. After the waters, **YHWH** promises not to “*make light*” the **ʾădāmāh** in this way again because of humankind (Genesis 8:21).
+
+## The Kāvōd of YHWH
+
+The same word is used for **YHWH**, and there, it can be ==seen==. At Sinai, it is “*like a devouring fire, at the top of the mountain*” (Exodus 24:17). In the vision of Yəḥèzqéʾl, “*the earth was lit up with his **Kāvōd***” (Ezekiel 43:2). Weight and brightness go together.
+
+[[Mosheh|Moshèh]] asks: “*let me see your **Kāvōd***”. **YHWH** half agrees. He puts him in a hollow of the rock and covers him with his hand while he passes by (Exodus 33:18-22). ==It is too much for a human being.==
+
+## When there is no more room
+
+The Temple is finished. The **kohănīm** set down the ark in it and come out again. Then a cloud fills the house, “*and the **kohănīm** could not stand there to serve, because of the cloud, for the **Kāvōd** of **YHWH** filled the house of **YHWH***” (1 Kings 8:10-11).
+
+Moshèh had known the same thing in front of the tent: he could no longer go in (Exodus 40:35). ==When it comes, it takes up all the room.==
+
+## And human beings?
+
+“*You have made him a little less than **ʾĔlohīm**, and with kāvōd and splendor you crown him*” (Psalms 8:6 (8:5)). In the whole universe that the psalm looks at, the human being seems tiny. ==He has been given weight.==
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 200 times: 51 in Psalms, 38 in Isaiah, 19 in Ezekiel.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כָּבוֹד. They place it under the root “to be heavy”, and distinguish wealth, honor, splendor and the glory of God.
+- ==The Septuagint==, the ancient Greek translation, through the Hebrew-Greek alignment of the MACULA project. Out of 175 uses compared, it writes *doxa* 168 times. That is the word Latin translated by *gloria*. The alignment is automatic: we rely on it for an overall count, not for a single verse.
+
+## Formes
+
+kavod · kevodi
+
+## Source
+
+3519 · כָּבוֹד

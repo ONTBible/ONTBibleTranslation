@@ -1,0 +1,43 @@
+# Yəʿīʾél, descendant of ʾĔlītsāfān
+
+## Pronunciation
+
+*yuh-ʿee-ʾAYL* — the stress is on *ʾAYL*.
+
+- *yuh*: a very short *uh*, almost swallowed.
+- *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
+- *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
+
+## The shém
+
+(*Yəʿīʾél* / יְעִיאֵל): we do not know what this name means. In this verse, the letters of the text read rather as *Yəʿūʾél*.
+
+## The sons of ʾĔlītsāfān
+
+Yəʿīʾél descends from [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], a leader of the Ləwiyyim of Qəhāth in the time of the desert. His family then had to guard the great ark of the sanctuary, the table and the lampstand (*Numbers* 3:30-31). Centuries later, it again sends two men to clean the Temple: [[Shimri-descendant-d-ʾElitsafan|Shimřī]] and Yəʿīʾél (*2 Chronicles* 29:13).
+
+## The same name
+
+Eight other people bear it.
+
+- [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél of the family of ʾĂdonīqām]]
+- [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél of the family of Nəvō]]
+- [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél, leader in the tribe of Řəʾūvén]]
+- [[Yeʿiʾel-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yəʿīʾél, leader of the Ləwiyyim under Yoʾshiyyāhū]]
+- [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél, son of Mattanyāh]]
+- [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél, son of Ḥōthām]]
+- [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəʿīʾél, gatekeeper and lyre player]]
+- [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél, scribe of ʿUzziyyāhū]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יְעִיאֵל.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 3273.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · יְעִיאֵל
+
+Several people bear this name; the number 3273 belongs to all of them.

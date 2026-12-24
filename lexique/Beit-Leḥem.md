@@ -18,7 +18,7 @@ Un autre nom l'accompagne : ==ʾÈfřāthāh==, ou ʾÈfřāth. *Genèse* 35:19 
 
 ## Ce que le corpus en fait
 
-Un bourg des collines de [[Yehudah|Yəhūdāh]], ==au midi de [[Yerushalayim|Yəřūshālayim]]==, à deux heures de marche, sur la route de [[Ḥèvřōn]]. On y moissonne l'orge, puis le blé (*Ruth* 2:23), et il y a un puits près de la porte. Il existe une autre Béth Lèḥèm, en Zevulun (*Josué* 19:15). Le texte dit souvent ==Béth Lèḥèm de [[Yehudah|Yəhūdāh]]==, et la précision n'est pas vaine : il y a deux maisons du pain.
+Un bourg des collines de [[Yehudah|Yəhūdāh]], ==au midi de [[Yerushalayim|Yəřūshālayim]]==, à deux heures de marche, sur la route de [[Ḥèvřōn]]. On y moissonne l'orge, puis le blé (*Ruth* 2:23), et il y a un puits près de la porte. Il existe une autre Béth Lèḥèm, en Zəvūlun (*Josué* 19:15). Le texte dit souvent ==Béth Lèḥèm de [[Yehudah|Yəhūdāh]]==, et la précision n'est pas vaine : il y a deux maisons du pain.
 
 Le récit y passe par des deuils et des naissances :
 

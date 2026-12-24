@@ -1,0 +1,45 @@
+# Midyān
+
+## Pronunciation
+
+*meed-YAHN* — the stress is on *YAHN*.
+
+- *n*: clearly sounded: say *ah*, then *n*.
+
+## The shém
+
+(*Midyān* / מִדְיָן). We do not know what this name means.
+
+## Sent toward the east
+
+Midyān is the fourth of the six sons of [[ʾAvraham|ʾAvřāhām]] and [[Qeturah|Qətūřāh]] (*Genesis* 25:2). He will himself have five sons, all of them named (*Genesis* 25:4). None of his brothers has as many in the list.
+
+He does not stay with [[Yitsḥaq|Yitsḥāq]], the heir. Their father gives gifts to the sons of his concubines and sends them “*to the land of the east*” (*Genesis* 25:6).
+
+## A people and a land
+
+The Bible tells no story about the man himself. His name, on the other hand, comes back very often: it is that of a people of Arabia and of the land where it lives.
+
+Merchants of Midyān pass by when Yōséf is at the bottom of the pit (*Genesis* 37:28). Later, Moshèh flees from Pařʿoh and stops “*in the land of Midyān*”, near a well (*Exodus* 2:15). The **kohén** of that land has seven daughters, and one of them becomes the **ʾishshāh** of Moshèh.
+
+In the time of Gidʿōn, this same people comes up against Yisřāʾél as soon as the fields are sown (*Judges* 6:3). ==All these people come, according to the list, from a son of ʾAvřāhām.==
+
+## See also
+
+Parents: [[ʾAvraham|ʾAvřāhām]], the father, and [[Qeturah|Qətūřāh]], the mother.
+
+Brothers: [[Yishmaʿeʾl|Yishmāʿéʾl]], [[Yitsḥaq|Yitsḥāq]], [[Zimran|Zimřān]], [[Yoqshan|Yoqshān]], [[Medan|Mədān]], [[Yishbaq|Yishbāq]] and [[Shuaḥ|Shūaḥ]].
+
+Children: [[ʿEfah-fils-de-Midyan|ʿÉfāh]], [[ʿEfer-fils-de-Midyan|ʿÉfèř]], [[Ḥanokh-fils-de-Midyan|Ḥănokh]], [[ʾAvidaʿ|ʾĂvīdāʿ]] and [[ʾEldaʿah|ʾÈldāʿāh]].
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it four times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִדְיָן.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 4080.
+
+## Source
+
+— · מִדְיָן
+
+The number 4080 also serves for other uses of the same word, a town or a people for example: it does not belong to this person alone.

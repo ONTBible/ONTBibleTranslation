@@ -12,7 +12,7 @@
 
 ## Le shém
 
-(*Yəshaʿyāhū* / יְשַׁעְיָהוּ) — *yèshaʿ* et *Yahu*. *Yèshaʿ*, c'est ==la délivrance== : un homme est acculé, serré de tous côtés, et quelqu'un le tire de là. Le nom dit donc : ==la délivrance est de **YHWH**==.
+(*Yəshaʿyāhū* / יְשַׁעְיָהוּ) — *yèshaʿ* et *Yāhū*. *Yèshaʿ*, c'est ==la délivrance== : un homme est acculé, serré de tous côtés, et quelqu'un le tire de là. Le nom dit donc : ==la délivrance est de **YHWH**==.
 
 On a souvent expliqué cette racine par l'image du large, de l'espace qui s'ouvre. L'image va bien au mot, mais les savants discutent aujourd'hui cette origine.
 

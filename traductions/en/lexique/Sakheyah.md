@@ -1,0 +1,33 @@
+# Sākhəyāh
+
+## Pronunciation
+
+*sah-khuh-YAH* — the stress is on *YAH*.
+
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
+- *khuh*: a very short *uh*, almost swallowed.
+- *h*: at the end of the word, it is silent.
+
+## The shém
+
+(*Sākhəyāh* / שָׂכְיָה). We do not know what this name means. It is written only once in the Bible.
+
+## Between two brothers
+
+Sākhəyāh is named between [[Yeʿuts|Yəʿūts]] and [[Mirmah|Miřmāh]] (*1 Chronicles* 8:10). Their father, of the tribe of Binyāmin, has settled in the countryside of Mōʾāv. That is where his sons grow up, far from the towns of their tribe. Yet the list counts them with Binyāmin: the family follows the father, wherever he lives.
+
+## See also
+
+Parents: [[Shaḥarayim|Shaḥăřayim]], the father, and [[Ḥodesh|Ḥodèsh]], the mother.
+
+Brothers: [[Yovav-fils-de-Shaḥarayim|Yōvāv]], [[Tsivyaʾ|Tsivyāʾ]], [[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]], [[Malkam|Malkām]], [[Yeʿuts|Yəʿūts]], [[Mirmah|Miřmāh]], [[ʾAvituv|ʾĂvītūv]] and [[ʾElpaʿal|ʾÈlpaʿal]].
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under שָׂכְיָה.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 7634.
+
+## Source
+
+7634 · שָׂכְיָה

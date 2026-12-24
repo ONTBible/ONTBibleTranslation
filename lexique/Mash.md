@@ -34,5 +34,4 @@ La forme voisine dans l'autre lignée : [[Mèshèkh]].
 
 4851 · מַשׁ
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:23*.
+On lit ce nom en *Genèse* 10:23.

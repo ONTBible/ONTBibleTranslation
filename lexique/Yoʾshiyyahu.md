@@ -24,13 +24,13 @@ Le récit ne reparle plus de ce nom pendant près de trois cents ans. Puis l'enf
 
 ## Le livre retrouvé
 
-Il est roi à huit ans (*2 Rois* 22:1). À vingt-six, on répare la maison de **YHWH**, et le **kohén gādōl** Ḥilqiyyāhū dit au scribe Shafan : ==j'ai trouvé le livre de la Torah dans la maison de **YHWH**== (22:8).
+Il est roi à huit ans (*2 Rois* 22:1). À vingt-six, on répare la maison de **YHWH**, et le **kohén gādōl** Ḥilqiyyāhū dit au scribe Shāfān : ==j'ai trouvé le livre de la Torah dans la maison de **YHWH**== (22:8).
 
-Shafan le lit devant le roi. ==Et le roi déchire ses vêtements== (22:11).
+Shāfān le lit devant le roi. ==Et le roi déchire ses vêtements== (22:11).
 
 Il envoie consulter **YHWH**, et ses hommes vont chez une femme, [[Ḥuldāh]], que le texte appelle *nəvīʾāh* — le féminin de **nāvīʾ**. Elle répond que le malheur viendra sur ce lieu ; mais lui, parce que son **lévāv** s'est attendri, sera recueilli dans son tombeau ==en **shālōm**==, et ses yeux ne verront pas le **řaʿ** qui vient (22:20).
 
-Il réunit tout le peuple, lit le livre de la **bəřīth**, et se tient debout près de la colonne. Il s'engage à marcher derrière **YHWH** de tout son **lév** et de tout sa **nèfèsh**, ==à faire tenir debout== les paroles de cette **bəřīth** — le verbe est **qūm**. ==Et tout le peuple se tint dans la **bəřīth**== (23:3).
+Il réunit tout le peuple, lit le livre de la **bəřīth**, et se tient debout près de la colonne. Il s'engage à marcher derrière **YHWH** de tout son **lév** et de toute sa **nèfèsh**, ==à faire tenir debout== les paroles de cette **bəřīth** — le verbe est **qūm**. ==Et tout le peuple se tint dans la **bəřīth**== (23:3).
 
 ## Ce qu'il défait
 

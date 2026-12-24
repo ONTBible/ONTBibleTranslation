@@ -1,0 +1,60 @@
+# Shəʾaltīʾél
+
+## Pronunciation
+
+*shuh-ʾahl-tee-ʾAYL* — the stress is on *ʾAYL*.
+
+- *sh*: as in “ship”.
+- *shuh*: a very short *uh*, almost swallowed.
+- *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
+
+## The shém
+
+(*Shəʾaltīʾél* / שְׁאַלְתִּיאֵל). The name means “I asked **ʾÉl** for him”, asked God. Ḥannāh uses the same verb when Shəmūʾél is born: “*I asked **YHWH** for him*” (*1 Samuel* 1:20). The book of *Haggai* sometimes writes the name shorter, *Shaltīʾél* (*Haggai* 1:12).
+
+## The son of a captive king
+
+[[Yehoyakhin|Yəhōyākhīn]] becomes **mèlèkh**, king of Yəhūdāh, at eighteen. Three months later, the army of Bāvèl surrounds Yəřūshālayim. He comes out of the city and surrenders, with his mother and his servants. He is taken to Bāvèl (*2 Kings* 24:8-15).
+
+The story names his mother and speaks of his wives. It speaks of no child. So Shəʾaltīʾél may have been born there, in the land of the victor.
+
+*1 Chronicles* 3:17 gives the king another name, Yəkhonyāh, and at once adds the word *ʾassiř*. This word can mean “the captive”. It can also be the name of a first son. The text does not decide. Then comes “*Shəʾaltīʾél, his son*”.
+
+## Who is the father of Zəřubbāvèl?
+
+We are told of nothing that Shəʾaltīʾél did. His name serves above all to introduce another: “*[[Zerubbavel|Zəřubbāvèl]], son of Shəʾaltīʾél*”. He is the leader who brings captives back from Bāvèl and rebuilds the house of **YHWH**. *Ezra*, *Nehemiah* and *Haggai* all call him son of Shəʾaltīʾél.
+
+Only one list says something else. In *1 Chronicles* 3:19, the father of Zəřubbāvèl is [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], listed just after Shəʾaltīʾél. The text does not explain this difference.
+
+One may think of a custom. When a man died without a son, his brother took the widow as **ʾishshāh**, and the first child bore the **shém** of the dead man (*Deuteronomy* 25:5-6). Zəřubbāvèl would then have two fathers: one by birth, the other by name. This is only a hypothesis.
+
+## His name on the building site
+
+On the return from Bāvèl, they begin with the altar, so that offerings can go up on it. The builders are [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] and Zəřubbāvèl, “*son of Shəʾaltīʾél*” (*Ezra* 3:2).
+
+Much later, the house of **YHWH** is still not standing. The **nāvīʾ** [[Ḥaggai|Ḥaggay]] comes to speak to Zəřubbāvèl. There again, the father's name is said (*Haggai* 1:1). **YHWH** awakens the **řūaḥ**, the breath, of the leader and of all the people. They come and set to work (*Haggai* 1:14).
+
+## The ring torn off, the ring taken back
+
+A seal was often a ring. It was pressed into clay to sign. **YHWH** had said of the captive king: even if he were a seal on my right hand, I would tear him off (*Jeremiah* 22:24).
+
+To Zəřubbāvèl, he says the opposite: “*I will take you, Zəřubbāvèl, son of Shəʾaltīʾél, my servant*”, and “*I will set you like a seal*” (*Haggai* 2:23). ==What had been taken from the captive king is promised to his grandson.==
+
+*Matthew* 1:12 lists the three men one after the other, the king, Shəʾaltīʾél and Zəřubbāvèl, among the ancestors of Yéshūaʿ.
+
+## See also
+
+House: [[Yehoyakhin|Yəhōyākhīn]], the father.
+
+Brother: [[Tsidqiyyah-de-la-maison-de-Yehoyaqim|Tsidqiyyāh]].
+
+Children: [[Malkiram|Malkīřām]], [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] and [[Nedavyah|Nədavyāh]].
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it ten times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under שְׁאַלְתִּיאֵל.
+
+## Source
+
+7597 · שְׁאַלְתִּיאֵל

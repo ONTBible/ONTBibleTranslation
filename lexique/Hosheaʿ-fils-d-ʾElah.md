@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*Hōshéaʿ* / הוֹשֵׁעַ). Le nom veut dire « délivrance ». Yəhōshuaʿ le portait avant que Mosheh change son nom (*Nombres* 13:16).
+(*Hōshéaʿ* / הוֹשֵׁעַ). Le nom veut dire « délivrance ». Yəhōshuaʿ le portait avant que Moshèh change son nom (*Nombres* 13:16).
 
 ## Entre deux grands royaumes
 

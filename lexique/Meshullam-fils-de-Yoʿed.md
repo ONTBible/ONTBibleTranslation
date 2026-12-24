@@ -14,15 +14,15 @@
 
 (*Məshullām* / מְשֻׁלָּם). On ne sait pas au juste ce que ce nom veut dire. Une vingtaine d'hommes le portent dans la Bible.
 
-## Le père de Salluʾ
+## Le père de Sallūʾ
 
-Le fils de Məshullām, [[Salluʾ-descendant-de-Yoʿed|Salluʾ]], est le premier habitant de Yəřūshālayim cité pour la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*Néhémie* 11:7). Le livre des *Chroniques* connaît aussi un Salluʾ fils de [[Meshullam-fils-de-Hodawyah|Məshullām]], à la même place d'une liste semblable (*1 Chroniques* 9:7). Mais le père de ce Məshullām-là est Hōdawyāh, et celui du nôtre est [[Yoʿed|Yōʿéd]]. On ne peut donc pas dire si c'est un seul homme.
+Le fils de Məshullām, [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], est le premier habitant de Yəřūshālayim cité pour la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*Néhémie* 11:7). Le livre des *Chroniques* connaît aussi un Sallūʾ fils de [[Meshullam-fils-de-Hodawyah|Məshullām]], à la même place d'une liste semblable (*1 Chroniques* 9:7). Mais le père de ce Məshullām-là est Hōdawyāh, et celui du nôtre est [[Yoʿed|Yōʿéd]]. On ne peut donc pas dire si c'est un seul homme.
 
 ## Voir aussi
 
 Sa maison : [[Yoʿed|Yōʿéd]] son père.
 
-Son fils : [[Salluʾ-descendant-de-Yoʿed|Salluʾ]].
+Son fils : [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]].
 
 ## Le même nom
 

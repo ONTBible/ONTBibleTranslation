@@ -1,0 +1,35 @@
+# The wise woman of Təqōaʿ
+
+## A part to play
+
+[[Yoʾav|Yōʾāv]], the commander of the army, sees that King Dāwid is thinking of his son [[ʾAvshalom|ʾAvshālōm]]. This son had his half-brother killed, and he fled. Yōʾāv wants to bring him back. He sends to Təqōaʿ for “*a wise woman*” (*2 Samuel* 14:2). The text does not give her name.
+
+“Wise” here means skillful, able to succeed in what she undertakes. He tells her to pass herself off as a woman who has long been in mourning: mourning clothes, no oil on her skin. And “*Yōʾāv put the words in her mouth*” (*2 Samuel* 14:3).
+
+## The last ember
+
+She falls with her face to the ground: “*Help, O king!*” She is a widow, she says. Her two sons fought in a field, with no one to separate them, and one killed the other. The family is demanding the survivor in order to put him to death.
+
+“*They would put out the ember that is left to me*” (*2 Samuel* 14:7). Her husband would no longer have either **shém** or descendants on the earth. The **shém** is the name, what remains of someone among the living.
+
+The king wants to send her away with a vague promise. She does not leave. She speaks again, twice, until he swears by **YHWH**: “*Not one hair of your son will fall to the ground*” (*2 Samuel* 14:11).
+
+## And now, you
+
+She has his oath. Then she asks: may I say one more word? “*In saying this, the king is like a guilty man, since he does not bring back the one he has banished*” (*2 Samuel* 14:13). The story of the two brothers was the king's own story.
+
+She goes on with an image: “*Die, we will die. We are like water poured out on the ground, which cannot be gathered up*” (*2 Samuel* 14:14). But **ʾĔlohīm**, she says, looks for a way not to leave the banished one far away.
+
+## Is it the hand of Yōʾāv?
+
+The king has understood. “*Is the hand of Yōʾāv with you in all this?*” She does not deny it: “*It is your servant Yōʾāv who gave me the order*” (*2 Samuel* 14:19). She adds that the king is wise like a **malʾākh** of **ʾĔlohīm**, one who is sent.
+
+The text does not say what came from Yōʾāv and what she found on the spot, face to face with the king. But she obtained what he wanted. Yōʾāv goes to get ʾAvshālōm and brings him back to Yəřūshālayim. The king, however, refuses to see his son (*2 Samuel* 14:24). Of her, we know nothing more.
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008.
+
+## Source
+
+— · *(the text does not give the name)*

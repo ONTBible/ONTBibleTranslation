@@ -12,7 +12,7 @@
 
 (*Ḥōvāh* / חוֹבָה). On ne sait ni ce que le nom veut dire, ni où était le lieu.
 
-Le texte donne un seul indice : Ḥōvāh est « *à gauche de [[Dammeseq|Dammāsèq]]* » (*Genèse* 14:15). À gauche ? Pour s'orienter, l'hébreu se met ==face au levant==. La gauche, c'est donc le septentrion.
+Le texte donne un seul indice : Ḥōvāh est « *à gauche de [[Dammeseq|Dammèsèq]]* » (*Genèse* 14:15). À gauche ? Pour s'orienter, l'hébreu se met ==face au levant==. La gauche, c'est donc le septentrion.
 
 On a proposé plusieurs endroits. Au quatrième siècle, Eusèbe connaît un village de ce nom près de Damas. Un rouleau de Qumrân remplace le nom par *Helbon*, une ville de la même région. D'autres pensent au pays d'*Ube*, nommé dans des tablettes égyptiennes. ==Aucune de ces réponses n'est sûre.==
 
@@ -20,13 +20,13 @@ On a proposé plusieurs endroits. Au quatrième siècle, Eusèbe connaît un vil
 
 [[ʾAvřām]] apprend que [[Lōt]] est prisonnier. Il part avec trois cent dix-huit hommes. À [[Dān]], il partage sa troupe et frappe de nuit. Les rois s'enfuient, « *et il les poursuivit jusqu'à Ḥōvāh* ».
 
-Regarde la distance. Il habitait près de [[Ḥèvřōn]], dans le midi du pays. Le voilà ==au-delà de [[Dammeseq|Dammāsèq]]==. Le lieu n'est nommé que là, et il suffit à dire jusqu'où un homme est allé chercher le fils de son frère.
+Regarde la distance. Il habitait près de [[Ḥèvřōn]], dans le midi du pays. Le voilà ==au-delà de [[Dammeseq|Dammèsèq]]==. Le lieu n'est nommé que là, et il suffit à dire jusqu'où un homme est allé chercher le fils de son frère.
 
 ## Voir aussi
 
 La poursuite : [[Dān]], puis Ḥōvāh. Celui qu'on délivre : [[Lōt]].
 
-La grande ville voisine : [[Dammeseq|Dammāsèq]].
+La grande ville voisine : [[Dammeseq|Dammèsèq]].
 
 ## D'où nous le savons
 

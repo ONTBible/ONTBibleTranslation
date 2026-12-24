@@ -74,15 +74,6 @@ ha-roʾeh · Roʾeh
 
 7203 a · רֹאֶה
 
-==Le numéro du Voyant, non celui du verbe voir.== Décision de l'auteur du 18 septembre 2026. La fiche déclarait d'abord `7200`, qui est le numéro de *řāʾāh* et celui de `lexique/raʾah.md` — ==deux fiches réclamaient donc la même clé==, et la liseuse, ne pouvant départager, n'en ouvrait aucune.
+Ce numéro est celui du voyant, un titre. Les cinq emplois sont dans *1 Samuel* 9 (9:9 deux fois, 9:11, 9:18 et 9:19), toujours avec l'article : הָרֹאֶה, « le voyant ». Le même mot sans article veut dire « voyant » au sens de « en train de voir ». C'est alors une forme du verbe *řāʾāh* (7200), comme en *Genèse* 13:15.
 
-Le témoin sépare, et il le fait ==par l'article== :
-
-    7203 a   הָרֹאֶה    1 Shəmūʾél 9:9 (×2), 9:11, 9:18, 9:19   Td/Vqrmsa
-    7200     רֹאֶה      Bə-řéʾshīth 13:15, 31:5, 31:43, 39:23…     Vqrmsa, nu
-
-Sous `7203`, le mot est ==une charge== : on se déplace pour trouver le Voyant, il a une maison, il se présente comme tel. Sous `7200`, quelqu'un ==est en train de voir==, et cela finira. ==La lettre augmentée compte, et dans les deux sens==. Une fiche qui déclarerait `7203` nu ==ne joindrait rien== : le témoin n'écrit jamais ce numéro sans lettre. Et `7203 b` ==n'est pas ce mot-ci== : *Yəshaʿyāhū* 28:7 écrit `בָּרֹאֶה`, rangé par la préposition `b/` dans la même série que *dans le vin* et *dans la boisson forte* — ==la chose vue, non celui qui voit==, et le **kohén** et le **nāvīʾ** y sont ceux qui chancellent. La revendiquer enverrait le lecteur du Voyant vers l'égarement des ivrognes.
-
-==Ce que cette Source n'atteint pas, et il faut le dire.== Cinq emplois portent le mot comme titre — *Hanani le **řoʾèh***, *Shəmūʾél le **řoʾèh*** — et le témoin les range sous `7200` en les étiquetant ==noms== (`1 Divrei Hayamim` 9:22, 26:28, 29:29 ; `2 Divrei Hayamim` 16:7, 16:10). ==L'étiquette morphologique y dit l'inverse du numéro.== Ils sont inatteignables aujourd'hui et le restent : les départager demanderait une règle morphologique que l'ONT s'interdit.
-
-Et `1 Divrei Hayamim` 2:52 porte la même graphie sous `7204` — ==Haroeh, un **shém**==, et ne doit jamais ouvrir cette fiche.
+Les dictionnaires rangent aussi sous le verbe cinq autres versets où le mot est pourtant un titre : Shəmūʾél le **řoʾèh** (*1 Chroniques* 9:22, 26:28 et 29:29) et Ḥănānī le **řoʾèh** (*2 Chroniques* 16:7 et 16:10).

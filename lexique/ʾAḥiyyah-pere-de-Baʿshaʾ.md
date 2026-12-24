@@ -15,7 +15,7 @@
 
 ## Le père d'un homme qui prend le trône
 
-ʾĂḥiyyāh est de la maison d'[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], une tribu du septentrion. La Bible ne raconte rien de sa vie. Elle le nomme parce que son fils [[Baʿshaʾ|Baʿshāʾ]] tue le **mèlèkh** d'Yisřāʾél et règne à sa place (*1 Rois* 15:27).
+ʾĂḥiyyāh est de la maison d'[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], une tribu du septentrion. La Bible ne raconte rien de sa vie. Elle le nomme parce que son fils [[Baʿshaʾ|Baʿshāʾ]] tue le **mèlèkh** de Yisřāʾél et règne à sa place (*1 Rois* 15:27).
 
 Aucun titre n'accompagne son nom. Une parole dite à Baʿshāʾ fait penser à une famille modeste : **YHWH** l'a relevé « *de la poussière* » (*1 Rois* 16:2).
 

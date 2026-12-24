@@ -11,7 +11,7 @@
 
 (*Yōḥānān* / יוֹחָנָן) — *Yo-*, la forme brève du Nom divin, et *ḥānan* (חָנַן), ==se pencher vers== quelqu'un, lui faire faveur : ==**YHWH** s'est penché==. ==C'est le même **shém**== que celui de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān qui immerge]], et que celui que le texte hébreu donne à des **kohănīm** et à un chef de troupe du temps de [[Yirmeyahu|Yiřməyāhū]]. Les traductions françaises en ont fait des noms différents ; l'hébreu n'en a qu'un. Les textes doivent donc dire de quel Yōḥānān ils parlent — et pour celui-ci, ils le font par son père et par son frère.
 
-Le père, Zavday, Ζεβεδαῖος en grec, porte un nom de la famille de *zāvad* (זָבַד), ==doter== . C'est aussi le père de [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]].
+Le père, Zavday, Ζεβεδαῖος en grec, porte un nom de la famille de *zāvad* (זָבַד), ==doter==. C'est aussi le père de [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]].
 
 ## Le porteur
 

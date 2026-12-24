@@ -13,7 +13,7 @@
 
 ## Le grand-père de cinq condamnés
 
-Cinq des sept hommes que [[Dawid|Dāwid]] livre aux gens de Givʿōn sont les fils de [[ʿAdriʾel|ʿAdřīʾél]], « *fils de Bařzillay le Məḥolāthī* », l'homme de Məḥōlāh (*2 Samuel* 21:8). Bařzillay est leur grand-père du côté du père. [[Shaʾul-fils-de-Qish|Shāʾūl]] est l'autre.
+Cinq des sept hommes que [[Dawid|Dāwid]] livre aux gens de Givʿōn sont les fils de [[ʿAdriʾel|ʿAdřīʾél]], « *fils de Bařzillay le Məḥolāthī* », l'homme de Məḥōlāh (*2 Samuel* 21:8). Bařzillay est leur grand-père du côté du père. Leur autre grand-père est [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
 Le verset donne Mīkhal pour leur mère. Or le récit disait plus tôt que ʿAdřīʾél avait épousé sa sœur [[Merav|Méřav]] (*1 Samuel* 18:19). De Bařzillay lui-même, on n'apprend rien d'autre.
 

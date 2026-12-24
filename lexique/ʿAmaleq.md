@@ -19,7 +19,7 @@ Il est le petit-fils d'[[ʿÉsāw]]. Son père est [[ʾElifaz-fils-de-ʿEsaw|ʾ�
 
 ## Le peuple, au premier pas hors de Mitsřayim
 
-Les fils de [[Yisřāʾél]] viennent de traverser la mer et campent à Refidim, au désert. « *Et ʿĂmāléq vint, et combattit [[Yisřāʾél]]* » (*Exode* 17:8).
+Les fils de [[Yisřāʾél]] viennent de traverser la mer et campent à Řəfīdīm, au désert. « *Et ʿĂmāléq vint, et combattit [[Yisřāʾél]]* » (*Exode* 17:8).
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] descend combattre ; [[Moshèh]] monte sur la colline, le bâton d'**ʾĔlohīm** à la main. « *Quand [[Moshèh]] élevait la main, [[Yisřāʾél]] l'emportait ; quand il la laissait reposer, ʿĂmāléq l'emportait* » (17:11). Le verbe est **gāvař**. Ses mains s'alourdissent ; [[ʾAhăřon]] et [[Ḥur-de-Yehudah|Ḥūř]] les soutiennent, chacun d'un côté, jusqu'au coucher du soleil.
 
@@ -39,9 +39,9 @@ Et le commandement se ferme sur deux ordres qui paraissent se contredire : « *
 
 [[Bilʿām]], du haut d'une colline, voit ʿĂmāléq et dit : « *le premier des **gōyim**, c'est ʿĂmāléq ; et sa fin, jusqu'à la perte* » (*Nombres* 24:20). *Řéʾshīth* et *ʾaḥăřīth* : le commencement et la fin dans un seul verset.
 
-Le premier roi, Shāʾūl, fils de [[Qīsh]], reçoit l'ordre de vouer ʿĂmāléq à la destruction. Il épargne le roi ʾĂgag et le meilleur du troupeau (*1 Samuel* 15:9) — et [[Shemuʾel|Shəmūʾél]] lui annonce que la royauté lui est retirée.
+Le premier roi, Shāʾūl, fils de [[Qīsh]], reçoit l'ordre de vouer ʿĂmāléq à la destruction. Il épargne le roi ʾĂgāg et le meilleur du troupeau (*1 Samuel* 15:9) — et [[Shemuʾel|Shəmūʾél]] lui annonce que la royauté lui est retirée.
 
-Des siècles plus tard, à la cour de Perse, l'ennemi des fils de [[Yehudah|Yəhūdāh]] s'appelle [[Hāmān]], « *l'ʾAgagi* » (*Esther* 3:1) ; et celui qui lui tient tête, [[Mordekhai|Mořdŏkhay]], descend de [[Qīsh]] (*Esther* 2:5). ==Le livre ne prononce pas le nom d'ʿĂmāléq.== Il pose seulement, face à face, le nom d'ʾĂgag et la maison de [[Qīsh]]. Les lecteurs anciens ont fait le lien : au premier siècle, Josèphe écrit que [[Hāmān]] était ==amalécite de naissance==.
+Des siècles plus tard, à la cour de Perse, l'ennemi des fils de [[Yehudah|Yəhūdāh]] s'appelle [[Hāmān]], « *l'ʾĂgāgī* » (*Esther* 3:1) ; et celui qui lui tient tête, [[Mordekhai|Mořdŏkhay]], descend de [[Qīsh]] (*Esther* 2:5). ==Le livre ne prononce pas le nom d'ʿĂmāléq.== Il pose seulement, face à face, le nom d'ʾĂgāg et la maison de [[Qīsh]]. Les lecteurs anciens ont fait le lien : au premier siècle, Josèphe écrit que [[Hāmān]] était ==amalécite de naissance==.
 
 ## Voir aussi
 

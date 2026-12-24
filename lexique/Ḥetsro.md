@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Ḥètsřō* / חֶצְרוֹ) ressemble au mot *ḥātsér*, une cour entourée d'un mur. On ne sait pas si le nom en vient. Il se lit aussi Ḥètsřay.
+(*Ḥètsřō* / חֶצְרוֹ) ressemble au mot *ḥātséř*, une cour entourée d'un mur. On ne sait pas si le nom en vient. Il se lit aussi Ḥètsřay.
 
 ## L'homme de Kařmèl
 

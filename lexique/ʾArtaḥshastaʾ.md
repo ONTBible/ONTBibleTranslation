@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*ʾAřtaḥshastāʾ* / אַרְתַּחְשַׁשְׂתָּא). Ce nom vient de Pāřās, le grand royaume de l'orient. La Bible n'en donne pas le sens. Plusieurs rois de Pāřās l'ont porté, et elle ne précise pas duquel elle parle.
+(*ʾAřtaḥshastāʾ* / אַרְתַּחְשַׁשְׂתָּא). Ce nom vient de Pāřas, le grand royaume de l'orient. La Bible n'en donne pas le sens. Plusieurs rois de Pāřas l'ont porté, et elle ne précise pas duquel elle parle.
 
 ## La lettre qui accuse
 

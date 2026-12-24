@@ -29,4 +29,4 @@ La quatrième liste vient après que Yéshūaʿ est monté au ciel. Les onze dis
 
 — · בַּר־תַּלְמַי
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Βαρθολομαῖος. L'hébreu donné ici est le nom qui se tient derrière.
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Βαρθολομαῖος. Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.

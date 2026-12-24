@@ -30,7 +30,7 @@ Alors elle parle. C'était donc vrai, dit-elle, ce que j'avais entendu dans mon 
 
 ## Ce qu'elle dit de YHWH
 
-Cette reine étrangère parle aussi de **YHWH**. Elle le bénit d'avoir mis Shəlomoh sur le trône d'Yisřāʾél. Elle dit même pourquoi il l'y a mis : « *pour faire **mishpāt** et **tsədāqāh*** », pour juger droit et agir avec justice (*1 Rois* 10:9).
+Cette reine étrangère parle aussi de **YHWH**. Elle le bénit d'avoir mis Shəlomoh sur le trône de Yisřāʾél. Elle dit même pourquoi il l'y a mis : « *pour faire **mishpāt** et **tsədāqāh*** », pour juger droit et agir avec justice (*1 Rois* 10:9).
 
 Le texte ne dit pas si elle s'est mise à servir **YHWH**. Elle l'appelle « *ton **ʾĔlohīm*** », en parlant à Shəlomoh.
 

@@ -1,0 +1,71 @@
+# Mīkhāʾél, the malʾākh
+
+## Pronunciation
+
+*mee-khah-ʾAYL* — the stress is on *ʾAYL*.
+
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
+- *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
+
+## The shém
+
+(*Mīkhāʾél* / מִיכָאֵל). Three small pieces: *mī*, “who”; *khā*, “like”; *ʾÉl*. ==Who is like **ʾÉl**?==
+
+This name is ==a question==. It does not say of the one who bears it that he is great. It makes you look elsewhere, and each time he is called, the question is asked again.
+
+In Assyria, people bore names built in the same way: “who is like the great god?” So it was a known way of naming a child.
+
+## First of all a man's name
+
+In the Hebrew text, the name appears thirteen times. ==Ten times, it is an ordinary man.== The first is the father of one of the twelve sent to see the land (*Numbers* 13:13).
+
+The other three are in *Daniel*, and there, everything changes.
+
+## The one who stands for a people
+
+*Daniel* has a vision. A messenger explains to him why he is late: he was stopped by the **sař** of the kingdom of Pāřas, Persia. And someone came to help him, “[[Mīkhāʾél]]*, one of the first* **sāřīm**” (*Daniel* 10:13).
+
+A little further on, he is “*your* **sař**” (10:21). Then comes the last scene, in the time of the great distress: “*in that time* [[Mīkhāʾél]] *will stand, the great* **sař***, the one who stands over the sons of your people*” (12:1).
+
+==He stands.== That is what he does. The text does not say that he reigns over this people. It says that he is on his feet.
+
+## In the other books
+
+The book of *Ḥănōkh* places him among the four who look at the earth from above and see the spilled blood, with ʾŪřīʾél, [[Řāfāʾél]] and [[Gavřīʾél]] (9:1).
+
+And in *Tōlədōth ʾĀdām wə-Ḥawwāh*, he is ==the first **malʾākh** whom the ONT calls by his name==. He comes to fetch **ʾĀdām** to lift him up in a vision, and he stands near his body when he dies.
+
+A **malʾākh** is someone sent: the word says his mission, not what he is made of. Mīkhāʾél is his name. ==One says the task, the other says who is being called.==
+
+## See also
+
+The other sent ones who are named: [[Řāfāʾél]], [[Gavřīʾél]], and [[Yahōʾél]] in the *Ḥăzōn ʾAvřāhām*.
+
+What he is: a **malʾākh**, and, in *Daniel*, a **sař**.
+
+## The same name
+
+Ten other people bear it.
+
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél, leader of a thousand from Mənashshèh]]
+- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, son of ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, son of Baʿăséyāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, son of Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, son of Yizřaḥyāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, son of Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, son of Yəshīshay]]
+- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, father of Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, father of Zəvadyāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, father of ʿOmřī]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name has been counted in it: thirteen uses, three of them in *Daniel*.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִיכָאֵל, for the meaning and for the similar Assyrian names.
+- [*The Book of Enoch*, translation by R. H. Charles, chapter 9](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_09), for the four who look at the earth.
+
+## Source
+
+— · מִיכָאֵל
+
+Several people bear this name; the number 4317 belongs to all of them.

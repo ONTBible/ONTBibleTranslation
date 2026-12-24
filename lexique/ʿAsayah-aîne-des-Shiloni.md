@@ -16,7 +16,7 @@
 
 Parmi les habitants de Yəřūshālayim, après le retour de Bāvèl, on trouve « *des Shīlōnī, ʿĂsāyāh, le premier-né, et ses fils* » (*1 Chroniques* 9:5).
 
-D'habitude, un Shīlōnī est un homme de la ville de Shīloh. Mais les noms qui entourent celui-ci sont ceux de familles de Yəhūdāh. Il s'agit donc peut-être des descendants de Shélāh, un fils de Yəhūdāh. En hébreu, les deux mots se ressemblent. *Néhémie* 11:5 nomme au même endroit un certain Maʿăséyāh, peut-être le même homme.
+D'habitude, un Shīlōnī est un homme de la ville de Shiloh. Mais les noms qui entourent celui-ci sont ceux de familles de Yəhūdāh. Il s'agit donc peut-être des descendants de Shélāh, un fils de Yəhūdāh. En hébreu, les deux mots se ressemblent. *Néhémie* 11:5 nomme au même endroit un certain Maʿăséyāh, peut-être le même homme.
 
 ## Le même nom
 

@@ -43,5 +43,4 @@ Ce qui s'y passe : la défaite des [[Zouzim|Zūzīm]].
 
 1990 · הָם
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 14:5*.
+On lit ce nom en *Genèse* 14:5.

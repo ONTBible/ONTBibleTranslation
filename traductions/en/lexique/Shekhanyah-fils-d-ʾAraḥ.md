@@ -1,0 +1,46 @@
+# Shəkhanyāh, son of ʾĀřaḥ
+
+## Pronunciation
+
+*shuh-khahn-YAH* — the stress is on *YAH*.
+
+- *sh*: as in “ship”.
+- *shuh*: a very short *uh*, almost swallowed.
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
+- *n*: clearly sounded: say *ah*, then *n*.
+- *h*: at the end of the word, it is silent.
+
+## The shém
+
+(*Shəkhanyāh* / שְׁכַנְיָה) means “**YHWH** has settled his dwelling”. Yāh, at the end, is a short form of **YHWH**.
+
+## The father-in-law of Tōviyyāh
+
+Letters go back and forth between the leading men of Yəhūdāh and [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], who does not want the wall. Why do they write to him? Nəḥèmyāh explains it: Tōviyyāh is “*the son-in-law of Shəkhanyāh, son of ʾĀřaḥ*” (*Nehemiah* 6:18).
+
+So Shəkhanyāh gave his daughter to this man. Many, in Yəhūdāh, are bound to Tōviyyāh by an oath. They praise his qualities in front of Nəḥèmyāh, then report to him what Nəḥèmyāh answered (*Nehemiah* 6:19).
+
+## See also
+
+House: [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]], the father.
+
+## The same name
+
+Four other people bear it.
+
+- [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh, descendant of Zəřubbāvèl]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh, son of Yaḥăzīʾél]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh, son of Yəḥīʾél]]
+- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, named with Pařʿosh]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under שְׁכַנְיָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · שְׁכַנְיָה
+
+Several people bear this name; the number 7935 belongs to all of them.

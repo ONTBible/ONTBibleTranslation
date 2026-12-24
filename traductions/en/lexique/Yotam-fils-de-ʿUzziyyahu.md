@@ -1,0 +1,65 @@
+# Yōthām, son of ʿUzziyyāhū
+
+## Pronunciation
+
+*yoh-THAHM* — the stress is on *THAHM*.
+
+- *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
+- *m*: clearly sounded: say *ah*, then *m*.
+
+## The shém
+
+(*Yōthām* / יוֹתָם). The name means “**YHWH** is perfect”, whole, without flaw. A son of Gidʿōn already bore it, long before him (*Judges* 9:5).
+
+## The son who takes his father's place
+
+Yōthām's father, [[ʿUzziyyahu|ʿUzziyyāhū]], is a powerful **mèlèkh**. One day, he goes into the house of **YHWH** to burn incense himself. That act is reserved for the **kohănīm**. A skin disease appears on his forehead (*2 Chronicles* 26:19).
+
+He has to live apart, in a separate house, until his death. ==Yōthām then runs the palace and gives judgment in his place== (*2 Kings* 15:5). His father is still **mèlèkh**, but it is the son people come to see.
+
+## A builder
+
+When ʿUzziyyāhū dies, he is twenty-five. He reigns sixteen years in Yəřūshālayim. His mother is called [[Yerushaʾ|Yəřūshāʾ]].
+
+Yōthām builds a great deal. He rebuilds the upper gate of the house of **YHWH**. He works on the wall of the ʿOfèl, a height in Yəřūshālayim. He builds towns in the hill country of Yəhūdāh, and in the woods fortresses and towers (*2 Chronicles* 27:3-4).
+
+He also wins a war against the people of ʿAmmōn. For three years, they pay him each year a hundred talents of silver, ten thousand measures of wheat and as much barley.
+
+## What the book says about him
+
+The judgment is good. He does “*what is right in the eyes of **YHWH***”, like his father (*2 Kings* 15:34). *2 Chronicles* 27:2 points out one difference: he does not enter the temple.
+
+The people, for their part, do not change. They go on making offerings and burning incense on the high places.
+
+## The threat arrives
+
+During his reign, two neighbors begin to attack Yəhūdāh: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of ʾĂřām, and [[Peqaḥ|Pèqaḥ]], **mèlèkh** of Yisřāʾél (*2 Kings* 15:37). It is his son [[ʾAḥaz|ʾĀḥāz]] who will have to face them.
+
+Yōthām is buried in the city of Dāwid. *2 Kings* 15:30 speaks of a twentieth year of Yōthām, although his reign counts sixteen. Perhaps the years when he stood in for his father were added.
+
+Three **nəvīʾīm** speak during his lifetime: Yəshaʿyāhū, Hōshéaʿ and Mīkhāh. And his name appears in the list of the ancestors of Yéshūaʿ (*Matthew* 1:9).
+
+## See also
+
+Parents: [[ʿUzziyyahu|ʿUzziyyāhū]], the father, and [[Yerushaʾ|Yəřūshāʾ]], the mother.
+
+Son: [[ʾAḥaz|ʾĀḥāz]].
+
+## The same name
+
+Two other people bear it.
+
+- [[Yotam-fils-de-Gidʿon|Yōthām, son of Gidʿōn]]
+- [[Yotam-fils-de-Yohday|Yōthām, son of Yohday]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 19 times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יוֹתָם.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · יוֹתָם
+
+Several people bear this name; the number 3147 belongs to all of them.

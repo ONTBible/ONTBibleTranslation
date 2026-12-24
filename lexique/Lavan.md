@@ -27,7 +27,7 @@
 
 ### La poursuite, et les seuls mots d'araméen de la Torah
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] s'enfuit avec ses filles et ses troupeaux. Lāvān le poursuit sept jours. La nuit, **ʾĔlohīm** vient à Lāvān « *l'ʾĂřammī* » en songe : « *garde-toi de parler avec [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » — *mi-tōv ʿad-řaʿ*, de **tōv** jusqu'à **řaʿ** (*Genèse* 31:24). Les deux bouts pour dire ==rien du tout==.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] s'enfuit avec les filles de Lāvān et ses propres troupeaux. Lāvān le poursuit sept jours. La nuit, **ʾĔlohīm** vient à Lāvān « *l'ʾĂřammī* » en songe : « *garde-toi de parler avec [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » — *mi-tōv ʿad-řaʿ*, de **tōv** jusqu'à **řaʿ** (*Genèse* 31:24). Les deux bouts pour dire ==rien du tout==.
 
 Il finit par la question qui le brûle : « *pourquoi as-tu volé mes **ʾĕlohīm** ?* » (31:30). Il fouille la tente de [[Řāḥél]], qui est assise dessus.
 

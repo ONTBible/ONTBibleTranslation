@@ -60,4 +60,4 @@ nakhar · hikkir · hakker · hakker naʾ · wa-yakkirem · wa-yitnakker · nokh
 
 5234 a + 5234 b · נָכַר
 
-==Deux numéros pour un mot==, et la lettre augmentée compte : le témoin écrit `5234 a` quarante-deux fois et `5234 b` sept fois, jamais `5234` nu. Une fiche qui déclarerait le numéro sans lettre ==ne joindrait rien==.
+Les dictionnaires partagent ce verbe en deux : 5234 a, quarante-deux emplois, et 5234 b, sept emplois.

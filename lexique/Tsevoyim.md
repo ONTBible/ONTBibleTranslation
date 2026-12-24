@@ -56,4 +56,4 @@ Tsevoʾyim
 
 6636 · צְבֹיִים
 
-Le témoin ne pointe ce nom qu'une fois en *Bə-řéʾshīth*, avec la conjonction (וּצְבֹיִם, 10:19) ; en 14:2 et 14:8 il n'en porte que les consonnes, צביים. La forme *Tsevoʾyim* rend l'alef de *Osée* 11:8 (כִּצְבֹאיִם).
+Le nom n'est écrit avec ses voyelles qu'une fois dans la *Genèse*, en 10:19 : וּצְבֹיִם. En 14:2 et 14:8, on n'en a que les consonnes, צביים. *Osée* 11:8 l'écrit avec un *ʾālèf* de plus : כִּצְבֹאיִם.

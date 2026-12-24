@@ -21,7 +21,7 @@ Il est ==de Mōřèshèth-Gath==, un bourg du Bas-Pays, au midi-occident de [[Ye
 
 ### Un oracle qui sauve un autre homme
 
-Un siècle plus tard, [[Yirmeyahu|Yiřməyāhū]] dit la même chose dans la cour de la maison de **YHWH**, et les **kohén** et les **nəvīʾīm** veulent sa mort. Alors des anciens se lèvent et rappellent Mīkhāh : ==il avait dit cela sous [[Ḥizqiyyāhū]], et le roi ne l'avait pas tué== : il avait imploré la face de **YHWH** (*Jérémie* 26:17-19).
+Un siècle plus tard, [[Yirmeyahu|Yiřməyāhū]] dit la même chose dans la cour de la maison de **YHWH**, et les **kohănīm** et les **nəvīʾīm** veulent sa mort. Alors des anciens se lèvent et rappellent Mīkhāh : ==il avait dit cela sous [[Ḥizqiyyāhū]], et le roi ne l'avait pas tué== : il avait imploré la face de **YHWH** (*Jérémie* 26:17-19).
 
 ==Un livre de **nāvīʾ** cite ici un autre **nāvīʾ** par son nom, et presque lettre pour lettre== : « ruines » s'écrit *ʿiyyīn* chez Mīkhāh, *ʿiyyīm* chez Yiřməyāhū, et le reste est identique. Et la citation sert à garder un homme en vie.
 

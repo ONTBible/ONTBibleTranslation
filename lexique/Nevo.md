@@ -36,7 +36,7 @@ Moshèh meurt là, « *sur la bouche de* **YHWH** » (*ʿal-pī YHWH*, 34:5) �
 
 Řəʾūvén bâtit Nəvō (*Nombres* 32:3, 38). Mais plus tard, ce sont les **nəvīʾīm** qui la pleurent ==comme une ville de Mōʾāv== : « *sur Nəvō, Mōʾāv hurle* » (*Ésaïe* 15:2) ; « *malheur à Nəvō, car elle est dévastée* » (*Jérémie* 48:1).
 
-Entre les deux, ce n'est pas le texte qui le dit, mais une pierre : la stèle de Méshāʿ, **mèlèkh** de Mōʾāv, au IXᵉ siècle avant notre ère. Méshāʿ y raconte que [[Kemosh|Kəmōsh]] lui a dit : « *va, prends Nəvō à Yisřāʾél* ». Il dit qu'il a pris la ville entre l'aube et midi, qu'il en a tué les sept mille habitants, et qu'il a porté devant Kəmōsh ==les objets de **YHWH**==. La pierre est abîmée à ce mot, et on le restitue.
+Entre les deux, ce n'est pas le texte qui le dit, mais une pierre : la stèle de Méshaʿ, **mèlèkh** de Mōʾāv, au IXᵉ siècle avant notre ère. Méshaʿ y raconte que [[Kemosh|Kəmōsh]] lui a dit : « *va, prends Nəvō à Yisřāʾél* ». Il dit qu'il a pris la ville entre l'aube et midi, qu'il en a tué les sept mille habitants, et qu'il a porté devant Kəmōsh ==les objets de **YHWH**==. La pierre est abîmée à ce mot, et on le restitue.
 
 Au retour d'exil, deux listes nomment des hommes « de Nəvō » en Yəhūdāh, et la seconde précise : « *de l'autre Nəvō* » (*Esdras* 2:29 ; *Néhémie* 7:33).
 
@@ -53,7 +53,7 @@ Le pays qu'on y voit : [[Kenaʿan|Kənaʿan]], et la ville d'en face, [[Yeriḥo
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. La montagne et les villes de ce nom y paraissent 12 fois, le dieu une fois.
-- [La stèle de Méshāʿ](https://www.kchanson.com/ANCDOCS/westsem/mesha.html), vers 830 avant notre ère, traduite d'après W. F. Albright. La pierre est au Louvre. C'est elle qui raconte la prise de Nəvō.
+- [La stèle de Méshaʿ](https://www.kchanson.com/ANCDOCS/westsem/mesha.html), vers 830 avant notre ère, traduite d'après W. F. Albright. La pierre est au Louvre. C'est elle qui raconte la prise de Nəvō.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נְבוֹ. Ils jugent probable un lien avec le dieu Nabû, sans le tenir pour certain, et citent le mot arabe pour la hauteur.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nebo), 2e éd., 2007, à l'article « Nebo ». La montagne s'identifie à un sommet de Jordanie, face à Jéricho, le djebel Shayḥān ; l'article cite aussi 2 Maccabées 2.
 - [Talmud de Babylone, *Bava Batra* 17a](https://halakhah.com/bababathra/bababathra_17.html), édition Soncino. Moshèh, ʾAhăřon et Miřyām y meurent « par un baiser », d'après les mots « sur la bouche de **YHWH** ».

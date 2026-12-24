@@ -14,13 +14,13 @@
 
 ## Plusieurs hommes portent ce nom
 
-Un fils d'[[ʿÉsāw]] et chef en [[ʾĔdōm]] (*Genèse* 36:5, 14, 18), et un chef du même nom dans la maison d'ʾĔlīfaz (36:16) ; un descendant de Kālév dans une généalogie de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 2:43). Le corpus garde la mémoire d'un troisième.
+Un fils d'[[ʿÉsāw]] et chef en [[ʾĔdōm]] (*Genèse* 36:5, 14, 18), et un chef du même nom dans la maison d'ʾĔlīfaz (36:16) ; un descendant de Kālév dans une généalogie de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 2:43). Le récit du désert garde la mémoire d'un quatrième.
 
 ## Le fils de Yitshāř, de la tribu de Léwī
 
 Il est le fils de Yitshāř, fils de Qəhāth, fils de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Nombres* 16:1) — ==le cousin germain de Moshèh et d'ʾAhăřon==. Il est de la tribu qui sert le *Mishkān*. Il n'est pas de la maison qui y entre.
 
-Il se lève avec Datan et ʾĂvīřām, de la tribu de [[Reʾuven|Řəʾūvén]], et deux cent cinquante chefs de la ʿédāh — des *ʾanshé shém*, ==des hommes du **shém**==, à un article près l'expression que *Genèse* 6:4 emploie pour les **gibbořīm**, *ʾanshé ha-shém*. Ils s'assemblent contre Moshèh et ʾAhăřon, et ce qu'ils disent est ==un argument, non une injure== :
+Il se lève avec Dāthān et ʾĂvīřām, de la tribu de [[Reʾuven|Řəʾūvén]], et deux cent cinquante chefs de la ʿédāh — des *ʾanshé shém*, ==des hommes du **shém**==, à un article près l'expression que *Genèse* 6:4 emploie pour les **gibbořīm**, *ʾanshé ha-shém*. Ils s'assemblent contre Moshèh et ʾAhăřon, et ce qu'ils disent est ==un argument, non une injure== :
 
 *řav lākhèm kī khol hā-ʿédāh kullām qədoshīm ū-vəthōkhām YHWH* / רַב לָכֶם כִּי כָל הָעֵדָה כֻּלָּם קְדֹשִׁים וּבְתוֹכָם יְהוָה
 

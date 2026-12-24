@@ -21,7 +21,7 @@ Le texte lui donne deux titres du gouvernement de [[Pāřas]] : *ha-tiřshāthā
 
 ## La nouvelle
 
-Il est à Shūshān, la citadelle du roi de Pāřas, au mois de Kisləw. Des hommes arrivent de [[Yehudah|Yəhūdāh]], et parmi eux [[Ḥănānī]], son frère. Il leur demande comment vont ceux qui sont restés, et comment va la ville.
+Il est à Shūshan, la citadelle du roi de Pāřas, au mois de Kisləw. Des hommes arrivent de [[Yehudah|Yəhūdāh]], et parmi eux [[Ḥănānī]], son frère. Il leur demande comment vont ceux qui sont restés, et comment va la ville.
 
 ==Le mur de Yəřūshālayim est ouvert, et ses portes sont brûlées au feu== (1:3).
 
@@ -53,7 +53,7 @@ Il est gouverneur douze ans, et ne mange pas le pain du gouverneur. Ceux d'avant
 
 On lit la Torah devant tout le peuple, et le peuple pleure en l'entendant. Nəḥèmyāh, le gouverneur, avec ʿÈzřāʾ le **kohén** et scribe : ==ce jour est consacré à **YHWH** ; ne soyez pas en deuil, ne pleurez pas==. Allez manger, buvez, envoyez des parts à qui n'a rien de prêt, ==car la joie de **YHWH** est votre force== (8:9-10).
 
-L'homme qui avait pleuré des jours à Shūshān arrête les pleurs de tout un peuple.
+L'homme qui avait pleuré des jours à Shūshan arrête les pleurs de tout un peuple.
 
 Le livre finit sur sa voix : ==souviens-toi de moi, mon **ʾĔlohīm**, pour le **tōv**== (13:31).
 

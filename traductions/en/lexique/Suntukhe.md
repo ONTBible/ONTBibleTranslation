@@ -1,0 +1,30 @@
+# Suntukhē
+
+## Pronunciation
+
+*sün-TÜ-kheh* — the stress is on *TÜ*.
+
+- *s*: always as in “sun”, and it is heard at the end of the word.
+- *ü*: a sound English does not have: say *ee*, and round your lips as if for *oo*.
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
+
+## The shém
+
+(*Suntukhē* / Συντύχη). The name is Greek. It comes from a verb that means “to meet”: it is what happens, the chance of a meeting.
+
+## She fought alongside Shāʾūl
+
+Suntukhē no longer gets along with [[Euodia]] (*Philippians* 4:2). Shāʾūl asks someone, whom he calls “*true companion*” without giving a name, to help them both.
+
+He also says why they matter: “*They fought alongside me for the announcement*” (*Philippians* 4:3). The Greek verb is that of athletes who struggle side by side. He adds that the names of those who work with him “*are in the book of life*”.
+
+## How we know this
+
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Greek dictionary, number 4941.
+
+## Source
+
+— · *(no Hebrew text has it)*
+
+This name comes to us only from the Greek of the New Testament: Συντύχη.

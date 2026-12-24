@@ -1,0 +1,58 @@
+# ʾĂḥazyāh, son of Yōřām
+
+## Pronunciation
+
+*ʾah-ḥahz-YAH* — the stress is on *YAH*.
+
+- *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
+- *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
+- *h*: at the end of the word, it is silent.
+
+## The shém
+
+(*ʾĂḥazyāh* / אֲחַזְיָה) — *ʾāḥaz* (אָחַז), ==to seize, to hold firmly==, and *Yāh*, the short form of **YHWH**: ==**YHWH** has seized==, or ==**YHWH** holds==. It is the name of [[ʾĀḥāz]], king of [[Yehudah|Yəhūdāh]], ==with the Name added==. The Hebrew text names this king thirty times: twenty-five in the long form, *ʾĂḥazyāhū*, and five in the short one. The Chronicler also gives him two other forms: Yəhōʾāḥāz (*2 Chronicles* 21:17) — ==the same two elements, in the reverse order== — and, once, ʿĂzařyāhū (22:6).
+
+The same name had been borne, one generation earlier, by a son of [[ʾAḥʾāv]], king of Yisřāʾél: [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]]. ==Two kings, one and the same house==: this one descends from it through his mother.
+
+## One year in Yəřūshālayim
+
+He is the youngest son of [[Yoram-fils-de-Yehoshafat|Yōřām]] of Yəhūdāh. A band that came with the Arabs has killed all his elder brothers, and ==the inhabitants of [[Yerushalayim|Yəřūshālayim]] make him king in their place== (*2 Chronicles* 22:1). He reigns one year.
+
+He walks in the ways of the house of ʾAḥʾāv, ==for his mother was his counselor in doing evil== — *lə-hařshīaʿ*, the verb of the **řāshāʿ** (*2 Chronicles* 22:3). His mother is [[ʿAtalyah|ʿĂthalyāh]], a daughter of this house; and *2 Kings* 8:27 says of him that he was ==son-in-law of the house of ʾAḥʾāv==.
+
+He goes down to Yizřəʿèʾl to visit his relative [[Yoram-fils-de-ʾAḥʾav|Yōřām]] of Yisřāʾél, who is wounded — and he is there on the day [[Yéhūʾ]] arrives. The two kings go out together, each on his chariot, and meet Yéhūʾ ==in the field of [[Navot|Nāvōth]]==. When Yōřām understands, he turns back and shouts: “*treachery, ʾĂḥazyāh!*” (*miřmāh ʾĂḥazyāh* / מִרְמָה אֲחַזְיָה), *2 Kings* 9:23.
+
+## Two accounts of one death
+
+The two accounts of his death do not match. In *2 Kings* 9:27, he flees, he is struck in his chariot and dies at [[Megiddo|Məgiddō]]. In *2 Chronicles* 22:9, he is found hidden in [[Shomron|Shoməřōn]] and brought to Yéhūʾ. ==The corpus keeps both.== It also gives his age in two ways, twenty-two years or forty-two (*2 Kings* 8:26; *2 Chronicles* 22:2). The Chronicler adds that his fall ==came from **ʾĔlohīm**== (*2 Chronicles* 22:7).
+
+He is buried ==for the sake of his grandfather==: “he is the son of Yəhōshāfāt, who sought **YHWH** with all his **lév**” (22:9). And his death opens the way for his mother: ʿĂthalyāh rises, and destroys all the royal seed.
+
+## See also
+
+His house: [[Yoram-fils-de-Yehoshafat|Yōřām]] his father, [[ʿAtalyah|ʿĂthalyāh]] his mother, [[Yehoshafat|Yəhōshāfāt]] his grandfather. The one he goes to visit: [[Yoram-fils-de-ʾAḥʾav|Yōřām]] of Yisřāʾél. The one who strikes him: [[Yéhūʾ]].
+
+The same **shém**, borne by another: [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], king of Yisřāʾél. The name without the Name: [[ʾĀḥāz]].
+
+## The same name
+
+One other person bears it.
+
+- [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū, son of ʾAḥʾāv]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it thirty-seven times: thirty for this king, seven for the son of ʾAḥʾāv. The two accounts of the death are in *2 Kings* 9:27-28 and *2 Chronicles* 22:7-9.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֲחַזְיָהוּ. “*Yah has seized*”, and the list of the three men who bear the name.
+
+## Formes
+
+ʾAḥazyahu
+
+## Source
+
+— · אֲחַזְיָה
+
+Several people bear this name; the number 274 belongs to all of them.
+
+The same number holds for the king of Yisřāʾél of the same name.

@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*ʾĂmatsyāh* / אֲמַצְיָה) — de *ʾāméts* (*ʾāméts* / אָמֵץ), ==être ferme, tenir bon==, et de *-yah*, **YHWH** : ==Yāh est ferme==, ou ==Yāh a affermi==. C'est le verbe de *ḥăzaq wè-ʾĕmāts*, ==sois fort et tiens bon==, dit à Yəhōshuaʿ avant le passage du [[Yařdén]] (*Josué* 1:6). Le texte ne lui donne ni père ni ville. ==Il le nomme par sa fonction et par son lieu== : *ʾĂmatsyāh kohén Béth-ʾÉl* (*Amos* 7:10). Le texte écrit son nom trois fois, toutes dans ce chapitre, et toujours sous la forme courte.
+(*ʾĂmatsyāh* / אֲמַצְיָה) — de *ʾāméts* (*ʾāméts* / אָמֵץ), ==être ferme, tenir bon==, et de *-yāh*, **YHWH** : ==Yāh est ferme==, ou ==Yāh a affermi==. C'est le verbe de *ḥăzaq wè-ʾĕmāts*, ==sois fort et tiens bon==, dit à Yəhōshuaʿ avant le passage du [[Yařdén]] (*Josué* 1:6). Le texte ne lui donne ni père ni ville. ==Il le nomme par sa fonction et par son lieu== : *ʾĂmatsyāh kohén Béth-ʾÉl* (*Amos* 7:10). Le texte écrit son nom trois fois, toutes dans ce chapitre, et toujours sous la forme courte.
 
 ## Le kohén de Béth-ʾÉl
 
@@ -30,9 +30,9 @@ Le texte s'arrête là. ==On ne sait pas ce que devient ʾĂmatsyāh.==
 
 ## Voir aussi
 
-Le même **shém**, porté par un autre : [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] — le roi de [[Yehudah|Yəhūdāh]], père de [[ʿUzziyyāhū]], sous le fils de qui ʿĀmōs date sa parole (*Amos* 1:1).
+Le même **shém**, porté par un autre : [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] — le roi de [[Yehudah|Yəhūdāh]], père de [[ʿUzziyyāhū]]. C'est sous le règne d'ʿUzziyyāhū que ʿĀmōs date sa parole (*Amos* 1:1).
 
-Le lieu : [[Bet-ʾEl|Béth-ʾÉl]]. Celui qui en a fait le sanctuaire du roi : [[Yarovʿam|Yāřovʿām]] fils de Nevat, qui y dresse un veau d'or (*1 Rois* 12:29). Le village de celui qu'il chasse : [[Teqoaʿ|Təqōaʿ]].
+Le lieu : [[Bet-ʾEl|Béth-ʾÉl]]. Celui qui en a fait le sanctuaire du roi : [[Yarovʿam|Yāřovʿām]] fils de Nəvāt, qui y dresse un veau d'or (*1 Rois* 12:29). Le village de celui qu'il chasse : [[Teqoaʿ|Təqōaʿ]].
 
 Ce qu'il nomme et ce qu'il refuse : **ḥozèh**, **nāvīʾ**, **lāqaḥ**. L'autre homme pris de derrière les brebis : [[Dāwid]].
 

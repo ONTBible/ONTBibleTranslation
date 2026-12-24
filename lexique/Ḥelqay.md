@@ -9,7 +9,7 @@
 
 ## Le shém
 
-(*Ḥèlqāy* / חֶלְקָי) se rattache peut-être à *ḥéleq*, la part, ce qui revient à quelqu'un dans un partage. Personne d'autre ne porte ce nom dans la Bible.
+(*Ḥèlqāy* / חֶלְקָי) se rattache peut-être à *ḥélèq*, la part, ce qui revient à quelqu'un dans un partage. Personne d'autre ne porte ce nom dans la Bible.
 
 ## Pour la maison de Məřāyōth
 

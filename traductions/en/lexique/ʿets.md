@@ -1,0 +1,58 @@
+# ʿéts
+
+## Pronunciation
+
+*ʿAYTS* — a single syllable.
+
+- *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
+- *ts*: in a single movement, as at the end of “cats”.
+
+## One word for the tree and for the wood
+
+A fig tree loaded with fruit. A beam in a roof. In English, these are two words: tree and wood. In Hebrew, it is the same one: *ʿéts* (עֵץ).
+
+The neighboring language did the same. In Akkadian, the language of Babylon, *iṣu* means the tree, then timber, then the wooden object.
+
+So the translator must choose at each sentence. ==And the reader no longer sees that it was one single word.==
+
+## From the Garden to the ark
+
+In the Garden, the text speaks of trees. **YHWH** **ʾĔlohīm** makes grow “*every* ʿéts *desirable to look at and **tōv** to eat*” (*Genesis* 2:9). In the middle stand *ʿéts ha-ḥayyīm*, the tree of Life, and the tree of the **daʿath** of **tōv** and **řaʿ**.
+
+Four chapters later, [[Noaḥ]] receives an order: “*Make yourself an ark of* ʿătsé gofèř” (*Genesis* 6:14). This time it is planks. No one knows which wood *gofèř* is: ==the word is found nowhere else in the Bible==.
+
+The tree one must not eat from and the wood of the ark that saves life bear the same name. The text does not point it out. The ONT mentions it only because English hides it.
+
+## Desirable to look at
+
+*Genesis* 2:9 says two things about the trees of the Garden: they are beautiful, and they feed. One chapter later, the **ʾishshāh** looks at the forbidden tree. She sees that it is “**tōv** *to eat*” and “*desirable*” (*Genesis* 3:6).
+
+These two words were already in the first verse, and they spoke of all the trees. To the eye, there is nothing repulsive about this one. ==Only a word had set it apart.==
+
+## The wood that is carried, the tree that is spared
+
+The word comes back in very different scenes.
+
+- [[ʾAvraham|ʾAvřāhām]] takes “*the wood of the* **ʿolāh**” and loads it on [[Yitsḥaq|Yitsḥāq]], his son (*Genesis* 22:6).
+- The baker of [[Parʿoh|Pařʿoh]] will be hanged on an *ʿéts* (*Genesis* 40:19). Here, we do not know whether it is a tree or a post.
+- An army is besieging a city. The law forbids it to cut down the fruit trees: you may eat from them, you shall not cut them (*Deuteronomy* 20:19).
+
+This last verse adds a curious sentence, which can be read as a question: is the tree of the field a man, that you should besiege it? ==War is made on a city, not on its trees.==
+
+## See also
+
+**daʿath**, whose name a tree bears. **tōv** and **řaʿ**, the two terms of that name. **kəřuvīm**, who close the way to the tree of Life. **ʿolāh**, the offering that this wood sends up.
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The word appears in it 329 times; *gofèř* only once, in *Genesis* 6:14.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֵץ: the standing tree, about 150 times, and wood, about 175 times.
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume I-J, 1960, page 214, under *iṣu*: tree; timber, wood, wooden object.
+
+## Formes
+
+ʿets · ʿetz · ʿetsim · ʿatsei · ʿets gofer · ʿets ha-ḥayyim · ʿets ha-daʿat
+
+## Source
+
+6086 · עֵץ

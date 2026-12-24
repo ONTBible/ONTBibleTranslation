@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*Mithřədāth* / מִתְרְדָת). C'est un nom de Pāřās, le grand royaume de l'orient. La Bible n'en donne pas le sens.
+(*Mithřədāth* / מִתְרְדָת). C'est un nom de Pāřas, le grand royaume de l'orient. La Bible n'en donne pas le sens.
 
 ## Le deuxième signataire
 

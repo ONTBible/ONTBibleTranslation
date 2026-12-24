@@ -18,7 +18,7 @@ Le *h* est un ==he== : un vrai souffle, comme le *h* de l'anglais *house*. ==Il 
 - 841 fois, il porte le son « ou » : *Yiřməyāhū*, *Yəshaʿyāhū*.
 - 586 fois, il porte le son « o » : *Yəhōshuaʿ*, *Yəhōnāthān*.
 
-C'est cela, le *o* de *Yeho-* et le *ou* de *-yahu* : ==ce n'est pas une voyelle ajoutée aux consonnes, c'est la troisième lettre elle-même==. Ce qu'on prend pour un squelette de quatre consonnes en compte en réalité ==deux qui sonnent==, le yod et le premier he ; ==une qui est devenue voyelle==, le waw ; et ==une qui se tait==, le he final.
+C'est cela, le *o* de *Yəhō-* et le *ou* de *-yahu* : ==ce n'est pas une voyelle ajoutée aux consonnes, c'est la troisième lettre elle-même==. Ce qu'on prend pour un squelette de quatre consonnes en compte en réalité ==deux qui sonnent==, le yod et le premier he ; ==une qui est devenue voyelle==, le waw ; et ==une qui se tait==, le he final.
 
 ==Voilà pourquoi le Nom résiste.== La moitié de ce qui est écrit est déjà de la voyelle déguisée, et les voyelles sont précisément ce que l'hébreu ancien n'écrivait pas.
 

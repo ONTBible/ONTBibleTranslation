@@ -1,4 +1,4 @@
-# Dan, fils de Yaʿăqov
+# Dān, fils de Yaʿăqov
 
 ## Prononciation
 
@@ -12,19 +12,19 @@
 
 [[Řāḥél]] n'a pas d'enfant, et elle le dit à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] avec violence : « *donne-moi des fils, sinon je meurs* ». Il se met en colère : « *suis-je à la place d'**ʾĔlohīm**, qui t'a refusé le fruit du ventre ?* » (*Genèse* 30:1-2).
 
-Alors elle lui donne Bilhāh, sa **shifḥāh** : « *qu'elle enfante sur mes genoux, et que je sois bâtie, moi aussi, par elle* » (30:3). Bilhāh conçoit, un fils naît, et c'est Řāḥél qui parle : « *ʾĔlohīm m'a rendu le droit, et il a aussi entendu ma voix, et il m'a donné un fils ; c'est pourquoi elle l'appela Dan* » (*dānannī ʾĔlohīm* / דָּנַנִּי אֱלֹהִים), *Genèse* 30:6.
+Alors elle lui donne Bilhāh, sa **shifḥāh** : « *qu'elle enfante sur mes genoux, et que je sois bâtie, moi aussi, par elle* » (30:3). Bilhāh conçoit, un fils naît, et c'est Řāḥél qui parle : « **ʾĔlohīm** *m'a rendu le droit, et il a aussi entendu ma voix, et il m'a donné un fils* ». Et le récit ajoute : « *c'est pourquoi elle l'appela Dān* » (*dānannī ʾĔlohīm* / דָּנַנִּי אֱלֹהִים), *Genèse* 30:6.
 
 ==Le premier fils de Řāḥél n'est pas né d'elle==, et son nom est un verdict : on lui a rendu son droit. Le verbe est celui du tribunal. Le texte ne dit pas contre qui ; il dit qui a jugé. Le verset suivant, pour le second fils de Bilhāh, parlera d'une lutte ==avec sa sœur== (30:8).
 
 ## Ce que son père dit de lui
 
-Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] reprend le verbe du nom : « *Dan jugera son peuple, comme l'une des tribus de Yisřāʾél* » (*Dān yādīn ʿammō* / דָּן יָדִין עַמּוֹ), *Genèse* 49:16. Puis l'image se retourne : « *que Dan soit un serpent sur la route, une vipère sur le sentier, qui mord les talons du cheval, et son cavalier tombe à la renverse* » (49:17). Le mot du serpent est *nāḥāsh* (נָחָשׁ), celui du Jardin.
+Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] reprend le verbe du nom : « *Dān jugera son peuple, comme l'une des tribus de Yisřāʾél* » (*Dān yādīn ʿammō* / דָּן יָדִין עַמּוֹ), *Genèse* 49:16. Puis l'image se retourne : « *que Dān soit un serpent sur la route, une vipère sur le sentier, qui mord les talons du cheval, et son cavalier tombe à la renverse* » (49:17). Le mot du serpent est *nāḥāsh* (נָחָשׁ), celui du Jardin.
 
-Et aussitôt après Dan, le vieil homme s'interrompt pour une prière : « *ta délivrance, je l'ai attendue,* **YHWH** » (49:18). C'est la seule fois que **YHWH** est nommé dans tout ce chapitre. Le texte ne dit pas ce qui la provoque.
+Et aussitôt après Dān, le vieil homme s'interrompt pour une prière : « *ta délivrance, je l'ai attendue,* **YHWH** » (49:18). C'est la seule fois que **YHWH** est nommé dans tout ce chapitre. Le texte ne dit pas ce qui la provoque.
 
 ## Ce que le corpus garde de lui
 
-Il descend en [[Mitsřayim]] avec un seul fils, Ḥushīm (*Genèse* 46:23). Et son nom lui survit dans une ville. Quand ses descendants prennent Layish, tout au septentrion, « *ils appelèrent la ville Dan, du nom de Dan leur père, qui était né à Yisřāʾél* » (*Juges* 18:29). Quand le corpus voudra dire « tout le pays », il dira « de [[Dān]] à Bəʾéř-Shèvaʿ » (*Juges* 20:1). ==Le nom d'un enfant reçu sur des genoux est devenu une borne.==
+Il descend en [[Mitsřayim]] avec un seul fils, Ḥushīm (*Genèse* 46:23). Et son nom lui survit dans une ville. Quand ses descendants prennent Layish, tout au septentrion, « *ils appelèrent la ville Dān, du nom de Dān leur père, qui était né à Yisřāʾél* » (*Juges* 18:29). Quand le corpus voudra dire « tout le pays », il dira « de [[Dān]] à Bəʾéř-Shèvaʿ » (*Juges* 20:1). ==Le nom d'un enfant reçu sur des genoux est devenu une borne.==
 
 ## Voir aussi
 

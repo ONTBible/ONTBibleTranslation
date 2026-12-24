@@ -1,0 +1,12 @@
+@@ 0cbb6050
+Entre les deux, ce n'est pas le texte qui le dit, mais une pierre : la stèle de Méshaʿ, **mèlèkh** de Mōʾāv, au IXᵉ siècle avant notre ère. Méshaʿ y raconte que [[Kemosh|Kəmōsh]] lui a dit : « *va, prends Nəvō à Yisřāʾél* ». Il dit qu'il a pris la ville entre l'aube et midi, qu'il en a tué les sept mille habitants, et qu'il a porté devant Kəmōsh ==les objets de **YHWH**==. La pierre est abîmée à ce mot, et on le restitue.
+@@ c8eba488
+- [La stèle de Méshaʿ](https://www.kchanson.com/ANCDOCS/westsem/mesha.html), vers 830 avant notre ère, traduite d'après W. F. Albright. La pierre est au Louvre. C'est elle qui raconte la prise de Nəvō.
+@@ ab241c33
+Le nom paraît sur une stèle de [[Mitsřayim]], celle du [[Pařʿoh]] Merneptah, vers 1208 avant notre ère. Il y est écrit avec le signe qui marque ==un peuple, et non un pays==. Au IXᵉ siècle avant notre ère, la stèle de Méshaʿ, **mèlèkh** de [[Mōʾāv]], nomme ʿOmřī, **mèlèkh** de Yisřāʾél.
+@@ 5fddbc6f
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יִשְׂרָאֵל : « **ʾÉl** tient bon », ou « lutte » ; le nom en égyptien, en assyrien et sur la stèle de Méshaʿ.
+@@ 3b7d2f4e
+- [« Merneptah Stele »](https://en.wikipedia.org/wiki/Merneptah_Stele) et [« Mesha Stele »](https://en.wikipedia.org/wiki/Mesha_Stele), *Wikipedia* : la stèle de Merneptah, vers 1208, et le signe du peuple ; la stèle de Méshaʿ, au Louvre, et « *ʿOmřī, roi de Yisřāʾél* ».
+@@ a29e2bd1
+On lit ce nom en *Lévitique* 16:8.

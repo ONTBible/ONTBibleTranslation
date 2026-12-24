@@ -19,7 +19,7 @@ C'est la première fois que la Bible emploie ce verbe, et ==la seule fois dans t
 
 Le verbe est fréquent, et chaque fois il y a quelque chose à faire.
 
-- Le peuple s'approche du [[Sinai|Sīnāy]]. Il faut laver ses vêtements (*Exode* 19:10). Et la montagne reçoit une limite, que l'on ne passe pas (19:12, 23).
+- Le peuple s'approche du [[Sinai|Sīnay]]. Il faut laver ses vêtements (*Exode* 19:10). Et la montagne reçoit une limite, que l'on ne passe pas (19:12, 23).
 - On dresse la Demeure dans le désert. On verse sur elle l'huile d'onction, sur elle et sur ses ustensiles, et tout devient **qodèsh** (*Exode* 40:9).
 - On choisit des villes où le meurtrier involontaire pourra se réfugier. Le texte dit qu'on les *qādash* (*Josué* 20:7).
 - Avant qu'un enfant naisse, **YHWH** le met à part : « *Avant que tu sortes du ventre, je t'ai mis à part, je t'ai donné comme **nāvīʾ** aux **gōyim*** » (*Jérémie* 1:5).
@@ -30,7 +30,7 @@ De l'eau, une limite, de l'huile, une parole. ==Ce qui change, c'est à qui la c
 
 L'akkadien a le même verbe. Il y veut dire ==nettoyer, purifier pour un rite==, et aussi ==consacrer à un dieu==. Les Babyloniens purifiaient ainsi un temple, une hache d'or, et même l'argile du potier.
 
-L'hébreu garde un peu des deux : au [[Sinai|Sīnāy]], on lave et on se tient à distance. Quel était le tout premier sens, être propre ou être séparé ? Les dictionnaires disent « séparer », avec un « peut-être ».
+L'hébreu garde un peu des deux : au [[Sinai|Sīnay]], on lave et on se tient à distance. Quel était le tout premier sens, être propre ou être séparé ? Les dictionnaires disent « séparer », avec un « peut-être ».
 
 ## Observer un jour
 

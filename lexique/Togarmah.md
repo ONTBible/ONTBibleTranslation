@@ -15,7 +15,7 @@ On sait mieux où le chercher. Les rois d'Assyrie connaissaient là-haut une vil
 
 ## Un marché de chevaux
 
-Yəḥèzqéʾl décrit le port de Tsōř au temps de sa richesse. Chaque peuple y apporte ce qu'il a de meilleur : de l'argent, de l'ivoire, du blé. Et puis on entend des sabots : « *de la maison de Togařmāh, des chevaux, des chevaux de guerre et des mulets* » (*Ézéchiel* 27:14).
+Yəḥèzqéʾl décrit le port de Tsoř au temps de sa richesse. Chaque peuple y apporte ce qu'il a de meilleur : de l'argent, de l'ivoire, du blé. Et puis on entend des sabots : « *de la maison de Togařmāh, des chevaux, des chevaux de guerre et des mulets* » (*Ézéchiel* 27:14).
 
 Plus loin, le même **nāvīʾ** revoit cette maison, et elle ne vend plus rien. Elle descend « *du fond du septentrion* » avec toutes ses troupes, dans l'armée de Gōg (*Ézéchiel* 38:6). ==Les chevaux qu'on achetait au port arrivent maintenant avec leurs cavaliers.==
 
@@ -40,5 +40,4 @@ Où le corpus le reprend : *Yəḥèzqéʾl* 27 pour le marché, 38 pour l'armé
 
 8425 · תֹּגַרְמָה
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:3*.
+On lit ce nom en *Genèse* 10:3.

@@ -1,0 +1,42 @@
+# Léwī, son of Malkī
+
+## Pronunciation
+
+*lay-WEE* — the stress is on *WEE*.
+
+- *w*: as in “week”, with rounded lips.
+
+## The shém
+
+(*Léwī* / לֵוִי | *Leui* / Λευΐ). The Greek transcribes this Hebrew name letter by letter. When Léʾāh gives it to her son, she is thinking of the verb “to attach oneself”: this time, she says, my husband will attach himself to me (*Genesis* 29:34).
+
+## A Léwī who is not from the tribe of Léwī
+
+Usually, this name brings to mind the tribe that serves at the Temple. But the list in *Luke* goes back to Dāwid, and Dāwid is from the tribe of Yəhūdāh. So this man bears the name of one tribe and belongs to another.
+
+He is the great-grandfather of [[Yosef-epoux-de-Miryam|Yōséf]], the husband of Miřyām, through [[Mattat-pere-de-ʿEli|Mattāth]] and [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Luke* 3:23-24).
+
+## See also
+
+House: [[Malki-fils-d-Ianna|Malkī]], the father.
+
+Son: [[Mattat-pere-de-ʿEli|Mattāth]].
+
+## The same name
+
+Two other people bear it.
+
+- [[Lewi-fils-de-Shimʿon|Léwī, son of Shimʿōn]]
+- [[Lewi-fils-de-Yaʿaqov|Léwī, son of Yaʿăqov]]
+
+## How we know this
+
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Greek dictionary, number 3017.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · לֵוִי
+
+The New Testament is in Greek and writes this name only this way: Λευΐ. The Hebrew given here is the name that stands behind it.

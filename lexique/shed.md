@@ -71,4 +71,4 @@ shed · shedim · la-shedim · Shed
 
 7700 · שֵׁד
 
-Le témoin ne porte que le pluriel, deux fois, sous la forme *la-shédīm*. Le singulier שֵׁד est la forme du dictionnaire, ==dérivée et non attestée== — le précédent est celui de **ḥuqqāh**.
+Le texte hébreu n'emploie que le pluriel, deux fois, sous la forme *la-shédīm*. Le singulier שֵׁד est la forme du dictionnaire. Aucun verset ne l'écrit.

@@ -47,7 +47,4 @@ Sa maison : [[Lōt]], et [[Mōʾāv]] son demi-frère. La ville d'où ils ont fu
 
 1151 · בֶּן־עַמִּי
 
-Dérivé du témoin, non tapé. ==Le témoin scinde le nom== — *Bə-řéʾshīth* 19:38
-écrit `בֶּן[1121 a] עַמִּי[1151]` — et `1151` est le numéro du **shém** entier,
-non de son second mot. La Source porte donc la forme de dictionnaire,
-comme partout dans l'ONT.
+Les dictionnaires comptent ce nom comme un seul, sous le numéro 1151, même s'il s'écrit en deux mots : בֶּן, « fils de », puis עַמִּי, « mon peuple » (*Genèse* 19:38).

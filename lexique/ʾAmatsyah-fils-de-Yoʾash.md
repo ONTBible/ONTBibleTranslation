@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*ʾĂmatsyāh* / אֲמַצְיָה) — de *ʾāméts* (*ʾāméts* / אָמֵץ), ==être ferme, tenir bon==, et de *-yah*, **YHWH** : ==Yāh est ferme==, ou ==Yāh a affermi==. C'est le verbe de *ḥăzaq wè-ʾĕmāts*, ==sois fort et tiens bon==, dit à Yəhōshuaʿ avant le passage du [[Yařdén]] (*Josué* 1:6). Le texte le nomme par son père et par son royaume : *ʾĂmatsyāhū bén Yōʾāsh mèlèkh Yəhūdāh* (*2 Rois* 14:1, 17).
+(*ʾĂmatsyāh* / אֲמַצְיָה) — de *ʾāméts* (*ʾāméts* / אָמֵץ), ==être ferme, tenir bon==, et de *-yāh*, **YHWH** : ==Yāh est ferme==, ou ==Yāh a affermi==. C'est le verbe de *ḥăzaq wè-ʾĕmāts*, ==sois fort et tiens bon==, dit à Yəhōshuaʿ avant le passage du [[Yařdén]] (*Josué* 1:6). Le texte le nomme par son père et par son royaume : *ʾĂmatsyāhū bén Yōʾāsh mèlèkh Yəhūdāh* (*2 Rois* 14:1, 17).
 
 ## Le fils d'un roi assassiné
 

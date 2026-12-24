@@ -20,7 +20,7 @@ On ne connaît Kənaʿănāh que par son fils, [[Tsidqiyyahu-fils-de-Kenaʿanah|
 
 Un autre **nāvīʾ**, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], annonce le contraire : ces hommes ont dans la bouche une **řūaḥ** de mensonge.
 
-Le fils de Kənaʿănāh s'approche alors et le frappe sur la joue. Il lui demande par où la **řūaḥ** de **YHWH** est passée pour aller de lui à Mīkhāyhū (*1 Rois* 22:24). *2 Chroniques* 18:10 et 18:23 racontent la même chose. Du père, on n'apprend rien d'autre. Un homme de la tribu de Binyāmīn porte aussi ce nom (*1 Chroniques* 7:10).
+Le fils de Kənaʿănāh s'approche alors et le frappe sur la joue. Il lui demande par où la **řūaḥ** de **YHWH** est passée pour aller de lui à Mīkhāyhū (*1 Rois* 22:24). *2 Chroniques* 18:10 et 18:23 racontent la même chose. Du père, on n'apprend rien d'autre. Un homme de la tribu de Binyāmin porte aussi ce nom (*1 Chroniques* 7:10).
 
 ## Voir aussi
 

@@ -18,7 +18,7 @@ Un homme qui s'appelle « l'autre côté ». Le texte ne dit pas pourquoi. Il 
 
 Il est l'arrière-petit-fils de [[Shem-fils-de-Noaḥ|Shém]], par [[ʾAřpakhshad]] et [[Shelaḥ|Shèlaḥ]]. Et la table fait pour lui une chose rare : elle le nomme en avance. Avant même de donner la liste de ses fils, elle appelle Shém « *le père de tous les fils de ʿÉvèř* » (*Genèse* 10:21). ==On sait déjà que c'est vers lui qu'on va.==
 
-Il a deux fils, et le récit se sépare là. [[Peleg|Pèlèg]] d'abord : « *car dans ses jours la terre fut partagée* » (*Genèse* 10:25). Par lui on arrive à [[Teraḥ|Tèřaḥ]], puis à [[ʾAvřāhām]] (*Genèse* 11:16-26). [[Yoqtān]] ensuite, qui a treize fils. L'un d'eux, [[Ḥatsarmawet|Ḥătsařmāwèth]], porte le nom d'un pays du sud de l'Arabie, le Hadramaout d'aujourd'hui.
+Il a deux fils, et le récit se sépare là. [[Peleg|Pèlèg]] d'abord : « *car dans ses jours la terre fut partagée* » (*Genèse* 10:25). Par lui on arrive à [[Teraḥ|Tèřaḥ]], puis à [[ʾAvřāhām]] (*Genèse* 11:16-26). [[Yoqtān]] ensuite, qui a treize fils. L'un d'eux, [[Ḥatsarmawet|Ḥătsařmāwèth]], porte le nom d'un pays du midi de l'Arabie, le Hadramaout d'aujourd'hui.
 
 La famille qui portera la **bəřīth** et des peuples d'Arabie ==sortent du même homme==. Le texte le pose, et continue.
 

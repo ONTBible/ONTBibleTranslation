@@ -1,0 +1,51 @@
+# Ḥilqiyyāhū, father of ʾÈlyāqīm
+
+## Pronunciation
+
+*ḥeel-qeey-YAH-hoo* — the stress is on *YAH*.
+
+- *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
+- *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
+- *h*: a real breath, as in “house”.
+- *oo*: as in “moon”.
+- *yy*: stay on the letter for a moment.
+
+## The shém
+
+(*Ḥilqiyyāhū* / חִלְקִיָּהוּ). The name means “my share is Yāh”. *Yāh* is a short form of **YHWH**. The share is what comes to someone when something is divided.
+
+## Known through a son
+
+About Ḥilqiyyāhū, the Bible tells nothing. His name serves to say who his son is: “*ʾÈlyāqīm, son of Ḥilqiyyāhū, who was over the house*” (*2 Kings* 18:18). To be over the house is to run the palace.
+
+[[ʾElyaqim|ʾÈlyāqīm]] goes out of Yəřūshālayim with two other men to hear the threats of ʾAshshūř. He comes back with his clothes torn (*2 Kings* 18:37). At every stage, or almost, the story says the father's name again.
+
+## In the mouth of YHWH
+
+The book of *Isaiah* names him once more, and this time it is **YHWH** who speaks: “*I will call my servant, ʾÈlyāqīm son of Ḥilqiyyāhū*” (*Isaiah* 22:20).
+
+==This son will receive on his shoulder the key of the house of Dāwid.== What he opens, no one will shut (*Isaiah* 22:22). Nothing is said of Ḥilqiyyāhū's trade, nor of his ancestors.
+
+## See also
+
+Son: [[ʾElyaqim|ʾÈlyāqīm]].
+
+## The same name
+
+Three other people bear it.
+
+- [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū, son of Shallūm]]
+- [[Ḥilqiyyahu-fils-de-Ḥosah|Ḥilqiyyāhū, son of Ḥosāh]]
+- [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū, father of Yiřməyāhū]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it six times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under חִלְקִיָּהוּ.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · חִלְקִיָּהוּ
+
+Several people bear this name; the number 2518 belongs to all of them.

@@ -1,0 +1,61 @@
+# Zəkhařyāh, son of Yōnāthān
+
+## Pronunciation
+
+*zuh-khahř-YAH* — the stress is on *YAH*.
+
+- *zuh*: a very short *uh*, almost swallowed.
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+- *h*: at the end of the word, it is silent.
+
+## The shém
+
+(*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. *Yāh* is a short form of **YHWH**.
+
+## A trumpet on the wall
+
+The first procession walks along the top of the wall. Sons of **kohănīm** follow it “*with trumpets*”, and Zəkhařyāh is the first name among them (*Nehemiah* 12:35). With him go eight musicians with the instruments of Dāwid.
+
+His ancestors are given over six generations, back to [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. It is surprising, for the sons of ʾĀsāf are singers and not **kohănīm**. Perhaps we should understand that he walked behind the trumpets, at the head of the musicians. In the house of God, a [[Zekharyah-joueur-de-trompette-à-la-fête|second Zəkhařyāh]] will sound the trumpet in his turn (*Nehemiah* 12:41).
+
+## See also
+
+House: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], the father.
+
+Brothers: [[Shemaʿyah-musicien-à-la-fête-du-mur|Shəmaʿyāh]], [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél]], [[Milalay|Milălay]], [[Gilalay|Gilălay]], [[Maʿay|Māʿay]], [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]], [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh]] and [[Ḥanani-musicien-à-la-fête-du-mur|Ḥănānī]].
+
+## The same name
+
+17 other people bear it.
+
+- [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh of the family of ʿIddōʾ]]
+- [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh of the family of Pařʿosh]]
+- [[Zekharyah-de-la-famille-de-ʿElam|Zəkhařyāh of the family of ʿÉlām]]
+- [[Zekharyah-chef-sous-Yehoshafat|Zəkhařyāh, leader under Yəhōshāfāt]]
+- [[Zekharyah-debout-à-gauche-de-ʿEzraʾ|Zəkhařyāh, standing to the left of ʿÈzřāʾ]]
+- [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh, sent to ʾIddō]]
+- [[Zekharyah-fils-d-ʾAmaryah|Zəkhařyāh, son of ʾĂmařyāh]]
+- [[Zekharyah-fils-de-Bevay|Zəkhařyāh, son of Bévay]]
+- [[Zekharyah-fils-de-Pashḥur|Zəkhařyāh, son of Pashḥūř]]
+- [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh, son of Yāřovʿām]]
+- [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, son of Yəhōyādāʿ]]
+- [[Zekharyah-fils-du-Shiloni|Zəkhařyāh, son of the Shilonī]]
+- [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh, trumpet player at the celebration]]
+- [[Zekharyah-le-naviʾ|Zəkhařyāh, the nāvīʾ]]
+- [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh, father of ʾĂvī]]
+- [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, father of Yōḥānān]]
+- [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh, overseer of the work on the Temple]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under זְכַרְיָה.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 2148.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · זְכַרְיָה
+
+Several people bear this name; the number 2148 belongs to all of them.

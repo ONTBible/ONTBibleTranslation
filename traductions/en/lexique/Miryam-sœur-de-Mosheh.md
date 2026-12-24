@@ -67,7 +67,7 @@ Seven other people bear it.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in thirteen verses, twelve of them for her.
 - [“Miriam”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/miriam): the name may mean “*gift*”; the feminine verb of *Numbers* 12:1; the stories of tradition.
 - [A. J. Maas, *The Name of Mary*, *Catholic Encyclopedia*](https://www.newadvent.org/cathen/15464a.htm), 1912: the explanations proposed, including the Egyptian one, “*only possible*”.
-- [*Exode Rabbah* 26:1](https://www.sefaria.org/Shemot_Rabbah.26.1), for the bitterness, and [the Babylonian Talmud, *Taanit* 9a](https://www.sefaria.org/Taanit.9a), for the well.
+- [*Exodus Rabbah* 26:1](https://www.sefaria.org/Shemot_Rabbah.26.1), for the bitterness, and [the Babylonian Talmud, *Taanit* 9a](https://www.sefaria.org/Taanit.9a), for the well.
 - [Josephus, *Antiquities of the Jews*](https://www.gutenberg.org/files/2848/2848-h/2848-h.htm), II, 9, 4, and III, 2, 4: the sister at the edge of the river, and Ḥūř her husband.
 
 ## Source

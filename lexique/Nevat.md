@@ -16,7 +16,7 @@
 
 Nəvāt est un homme d'ʾÈfřayim. Il est de la ville de Tsəřédāh, ou du moins son fils en vient. Quand le récit le nomme pour la première fois, sa femme [[Tseruʿah|Tsəřūʿāh]] est veuve (*1 Rois* 11:26). Il est donc déjà mort. La Bible ne raconte rien de lui : ni un geste, ni une parole.
 
-Son fils, [[Yarovʿam|Yāřovʿām]], travaille sur les chantiers de [[Shelomoh|Shəlomoh]]. Il se dresse contre lui, puis il devient **mèlèkh** de dix tribus d'Yisřāʾél.
+Son fils, [[Yarovʿam|Yāřovʿām]], travaille sur les chantiers de [[Shelomoh|Shəlomoh]]. Il se dresse contre lui, puis il devient **mèlèkh** de dix tribus de Yisřāʾél.
 
 ## Un nom dans une phrase qui revient
 

@@ -14,7 +14,7 @@
 
 Pèlèth est l'aîné des deux fils de [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], dans la famille de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Chroniques* 2:33).
 
-Un autre [[Pelet-pere-de-ʾOn|Pèlèth]] est cité dans les *Nombres*. Il est de la tribu de Řəʾūvén, et son fils ʾŌn se dresse contre Mosheh avec Qořaḥ (*Nombres* 16:1). Les deux hommes n'ont que le nom en commun. Pour celui-ci, la liste ne raconte rien.
+Un autre [[Pelet-pere-de-ʾOn|Pèlèth]] est cité dans les *Nombres*. Il est de la tribu de Řəʾūvén, et son fils ʾŌn se dresse contre Moshèh avec Qořaḥ (*Nombres* 16:1). Les deux hommes n'ont que le nom en commun. Pour celui-ci, la liste ne raconte rien.
 
 ## Voir aussi
 

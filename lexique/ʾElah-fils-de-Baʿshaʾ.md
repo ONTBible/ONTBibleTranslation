@@ -13,7 +13,7 @@
 
 ## Deux ans à Tiřtsāh
 
-[[Baʿshaʾ|Baʿshāʾ]] meurt, et on l'enterre à Tiřtsāh, la ville d'où il gouvernait. Son fils ʾÉlāh devient **mèlèkh** d'Yisřāʾél (*1 Rois* 16:6). Il règne deux ans, et le récit ne garde qu'une seule de ses journées : la dernière.
+[[Baʿshaʾ|Baʿshāʾ]] meurt, et on l'enterre à Tiřtsāh, la ville d'où il gouvernait. Son fils ʾÉlāh devient **mèlèkh** de Yisřāʾél (*1 Rois* 16:6). Il règne deux ans, et le récit ne garde qu'une seule de ses journées : la dernière.
 
 ## Ivre chez l'intendant
 

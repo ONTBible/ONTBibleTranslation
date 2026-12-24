@@ -10,7 +10,7 @@
 
 ## Le shém
 
-(*ʿOvadyāh* / עֹבַדְיָה) — *ʿōvéd*, ==celui qui sert==, et *Yāh*. ==Celui qui sert **YHWH**.== Le verbe est *ʿāvad* (עָבַד), celui du service du sanctuaire : ce que font les Lewites pour la tente, et l'**ʾĀdām** dans le Jardin. Un ==serviteur== au sens d'une charge, non d'une condition.
+(*ʿOvadyāh* / עֹבַדְיָה) — *ʿōvéd*, ==celui qui sert==, et *Yāh*. ==Celui qui sert **YHWH**.== Le verbe est *ʿāvad* (עָבַד), celui du service du sanctuaire : ce que font les Ləwiyyim pour la tente, et l'**ʾĀdām** dans le Jardin. Un ==serviteur== au sens d'une charge, non d'une condition.
 
 ## Deux hommes sous ce nom
 

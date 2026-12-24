@@ -25,7 +25,7 @@
 
 ### The tomb, located twice
 
-The text places it on the road to ʾÈfřāth, “*which is [[Beit-Leḥem|Béth Lèḥèm]]*” (*Genesis* 35:19; 48:7). *1 Samuel* 10:2 places it “*in the territory of [[Binyāmīn]]*”, at Tsèltsaḥ. ==The text gives both==, and each has its support. For the south, there are these two verses of *Genesis*, which name the town. For the north, there is [[Yirmeyahu|Yiřməyāhū]], who hears Řāḥél weeping at Řāmāh (*Jeremiah* 31:15); and Řāmāh is a town of Binyāmīn (*Joshua* 18:25).
+The text places it on the road to ʾÈfřāth, “*which is [[Beit-Leḥem|Béth Lèḥèm]]*” (*Genesis* 35:19; 48:7). *1 Samuel* 10:2 places it “*in the territory of [[Binyāmīn]]*”, at Tsèltsaḥ. ==The text gives both==, and each has its support. For the south, there are these two verses of *Genesis*, which name the town. For the north, there is [[Yirmeyahu|Yiřməyāhū]], who hears Řāḥél weeping at Řāmāh (*Jeremiah* 31:15); and Řāmāh is a town of Binyāmin (*Joshua* 18:25).
 
 ## The one who weeps for her sons
 
@@ -35,7 +35,7 @@ And when, at the gate of [[Beit-Leḥem|Béth Lèḥèm]], the elders make their
 
 ## See also
 
-Her house: [[Lāvān]] her father, [[Léʾāh]] her sister, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] her **ʾīsh**; Yōséf and [[Binyamin-fils-de-Yaʿaqov|Binyāmīn]] her sons.
+Her house: [[Lāvān]] her father, [[Léʾāh]] her sister, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] her **ʾīsh**; Yōséf and [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] her sons.
 
 The name she gives as she dies: [[Bèn-ʾŌnī]].
 

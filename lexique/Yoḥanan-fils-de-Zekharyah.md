@@ -68,7 +68,7 @@ Onze autres personnes le portent.
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans [l'édition de la Society of Biblical Literature](https://sblgnt.com/) (SBLGNT, 2010) : *Luc* 1 et 3, *Marc* 1 et 6, *Matthieu* 11:14, *Jean* 1.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom, dans sa forme courte, y paraît vingt-deux fois. *2 Rois* 1:8 et *Malachie* 3:23-24 (4:5-6) pour la figure d'ʾÉliyyāhū.
 - ==La Septante== de [*2 Rois* 1](https://ebible.org/grcbrent/2KI01.htm) : *zōnēn dermatinēn*, « ceinture de cuir », les mots de *Marc* 1:6.
-- [Josèphe, *Antiquités judaïques*](https://www.gutenberg.org/ebooks/2848), dans la traduction de Whiston, XVIII, 5, 2 : l'homme, son immersion, la crainte d'Hérode et la mort à Machéronte.
+- [Josèphe, *Antiquités judaïques*](https://www.gutenberg.org/ebooks/2848), dans la traduction de Whiston, XVIII, 5, 2 : l'homme, son immersion, la crainte d'Hérode et la mort à Makhairous.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יוֹחָנָן : « **YHWH** a fait faveur ».
 
 ## Source

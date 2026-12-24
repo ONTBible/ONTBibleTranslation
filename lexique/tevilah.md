@@ -44,9 +44,6 @@ təvīlāh
 
 — · טְבִילָה
 
-Le témoin porte le verbe — *tāval* (2881), seize emplois, tremper et
-plonger — et ==aucun nom==. טְבִילָה est du Second Temple : c'est le mot du
-mikveh, non celui du corpus.
+La Bible hébraïque n'emploie pas ce nom : il n'a donc pas de numéro. Elle emploie le verbe dont il vient, *tāval* (2881), tremper, plonger, seize fois. Le nom **təvīlāh** est apparu plus tard, pour parler du *miqwèh*, le bain où l'on s'immerge.
 
-Racine : 2881 · *tāval*. ==Le tiret n'est pas un oubli== : le témoin ne
-porte pas ce nom, et la fiche le déclare plutôt que de se taire.
+Racine : 2881 · *tāval*.

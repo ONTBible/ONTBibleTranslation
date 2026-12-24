@@ -33,7 +33,7 @@ Il leur chante qu'il a tué un homme pour une blessure. Le texte ne dit pas ce q
 
 ## Une autre ʿĀdāh
 
-Longtemps après, ʿĒsāw, le frère de Yaʿăqov, épouse une femme du même nom, la fille d'un homme de [[Ḥet|Ḥéth]] (*Genèse* 36:2). C'est une autre personne.
+Longtemps après, ʿÉsāw, le frère de Yaʿăqov, épouse une femme du même nom, la fille d'un homme de [[Ḥet|Ḥéth]] (*Genèse* 36:2). C'est une autre personne.
 
 ## Voir aussi
 
@@ -47,7 +47,7 @@ Une autre personne le porte.
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît huit fois : trois pour l'**ʾishshāh** de Lèmèkh, cinq pour celle de ʿĒsāw.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît huit fois : trois pour l'**ʾishshāh** de Lèmèkh, cinq pour celle de ʿÉsāw.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עָדָה, pour les deux sens, « parure » ou « matin ».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, page 118, pour le couple de l'aurore et de l'ombre.
 - [*Encyclopaedia Judaica*, « Adah »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/adah), pour les deux femmes qui portent ce nom.

@@ -23,7 +23,7 @@ And she does not say where she comes from. ==Mořdŏkhay has ordered her not to=
 
 When [[Hāmān]] obtains the decree that is meant to wipe out her people, Mořdŏkhay asks her to go to the king. She answers with the law: anyone who enters the inner court without being called dies, unless the king holds out his golden scepter. ==And she has not been called for thirty days== (*Esther* 4:11).
 
-Then she decides. “*Go, gather all the Yəhūdīm of Shūshān, and fast for me three days, night and day… and so I will go in to the king, which is not according to the law; and if I perish, I perish*” (*Esther* 4:16).
+Then she decides. “*Go, gather all the Yəhūdīm of Shūshan, and fast for me three days, night and day… and so I will go in to the king, which is not according to the law; and if I perish, I perish*” (*Esther* 4:16).
 
 On the third day, the text says: *wa-tilbash ʾÈstéř malkhūth* — “*ʾÈstéř put on the* **malkhūth**” (*Esther* 5:1). It does not say “robe”: ==she clothes herself in the office itself==, and goes in.
 

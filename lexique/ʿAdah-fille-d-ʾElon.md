@@ -19,7 +19,7 @@ Un autre passage raconte ce mariage : ʿÉsāw a quarante ans, et ses femmes son
 
 ## La mère de l'aîné
 
-Elle donne à ʿÉsāw son premier fils, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:4). Par lui, sa famille devient la plus nombreuse. Quand la liste arrive aux chefs du pays d'ʾÈdōm, elle en compte sept de ce côté, et termine par ces mots : « *ce sont les fils de ʿĀdāh* » (*Genèse* 36:16).
+Elle donne à ʿÉsāw son premier fils, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:4). Par lui, sa famille devient la plus nombreuse. Quand la liste arrive aux chefs du pays d'ʾĔdōm, elle en compte sept de ce côté, et termine par ces mots : « *ce sont les fils de ʿĀdāh* » (*Genèse* 36:16).
 
 Parmi ses petits-fils, il y a [[ʿAmaleq|ʿĂmāléq]]. Son nom sera celui d'un peuple qui attaquera Yisřāʾél au désert (*Exode* 17:8).
 

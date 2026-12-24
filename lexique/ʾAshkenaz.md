@@ -39,5 +39,4 @@ Ceux avec qui il monte : [[ʾĂřāřāt]], contre [[Bāvèl]].
 
 813 · אַשְׁכְּנַז
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:3*.
+On lit ce nom en *Genèse* 10:3.

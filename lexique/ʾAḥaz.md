@@ -35,7 +35,7 @@ Puis une phrase que le français ne peut pas rendre d'un seul tenant : *ʾim lo�
 
 Il fait autrement. Il envoie dire au roi d'[[ʾAssur|ʾAshshūř]] : ==je suis ton serviteur et ton fils ; monte, et sauve-moi== (*2 Rois* 16:7). Il paie avec l'argent et l'or de la maison de **YHWH** (16:8).
 
-Il va à [[Dammeseq|Dammāsèq]] rencontrer son nouveau maître. Il y voit un autel, et il en envoie au **kohén** ʾŪřiyyāh ==le modèle et le plan== — le mot est *tavnīth*, celui du plan du Mishkān montré à [[Moshèh]] (*Exode* 25:9). L'autel est bâti avant le retour du roi (*2 Rois* 16:10-11), et l'autel de bronze qui se tenait devant **YHWH** est poussé sur le côté, au septentrion (16:14).
+Il va à [[Dammeseq|Dammèsèq]] rencontrer son nouveau maître. Il y voit un autel, et il en envoie au **kohén** ʾŪřiyyāh ==le modèle et le plan== — le mot est *tavnīth*, celui du plan du Mishkān montré à [[Moshèh]] (*Exode* 25:9). L'autel est bâti avant le retour du roi (*2 Rois* 16:10-11), et l'autel de bronze qui se tenait devant **YHWH** est poussé sur le côté, au septentrion (16:14).
 
 Il fait passer son fils par le feu, selon les abominations des **gōyim** (16:3) — dans la vallée de [[Hinnom|Bèn-Hinnom]], précise *2 Chroniques* 28:3, qui dit « *ses fils* ».
 

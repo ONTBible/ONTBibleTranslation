@@ -34,7 +34,7 @@ Ceux qui en sortent, d'après ce verset : [[Pelishtim|Pəlishtīm]].
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois : *Genèse* 10:14 et *1 Chroniques* 1:12.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כַּסְלֻחִים : « non identifié ».
-- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/C/casluhim.html), éd. James Orr, 1939, à l'article « Casluhim » : la phrase devrait probablement suivre les Kaftōřīm.
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/C/casluhim.html), éd. James Orr, 1939, à l'article « Casluhim » : la phrase devrait probablement suivre les Kaftořīm.
 
 ## Source
 

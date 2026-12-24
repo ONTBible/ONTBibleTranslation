@@ -1,0 +1,40 @@
+# Yədīʿăʾél, leader of a thousand from Mənashshèh
+
+## Pronunciation
+
+*yuh-dee-ʿah-ʾAYL* — the stress is on *ʾAYL*.
+
+- *yuh*: a very short *uh*, almost swallowed.
+- *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
+- *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
+
+## The shém
+
+(*Yədīʿăʾél* / יְדִיעֲאֵל). We recognize in it the verb *yādaʿ*, “to know”, and **ʾÉl**, “God”. The name probably means “known by God”.
+
+## Every day, more men
+
+Yədīʿăʾél is the commander of a thousand men in the tribe of [[Menashsheh-fils-de-Yosef|Mənashshèh]]. He goes over to Dāwid's side with [[ʿAdnaḥ]] and five others (*1 Chronicles* 12:21 (12:20)). Shortly after, Shāʾūl dies in battle.
+
+The story shows the troop growing: “*day after day, people came to Dāwid to help him*”, until they formed a huge camp (*1 Chronicles* 12:23 (12:22)). One of Dāwid's strong men is also called [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. It may be he.
+
+## The same name
+
+Three other people bear it.
+
+- [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél, son of Binyāmin]]
+- [[Yediʿaʾel-fils-de-Meshelemyahu|Yədīʿăʾél, son of Məshèlèmyāhū]]
+- [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél, son of Shimřī]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יְדִיעֲאֵל.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 3043.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · יְדִיעֲאֵל
+
+Several people bear this name; the number 3043 belongs to all of them.

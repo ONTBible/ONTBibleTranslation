@@ -1,0 +1,40 @@
+# Tsippōř
+
+## Pronunciation
+
+*tseep-POHŘ* — the stress is on *POHŘ*.
+
+- *ts*: in a single movement, as at the end of “cats”.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+- *pp*: stay on the letter for a moment.
+
+## The shém
+
+(*Tsippōř* / צִפּוֹר). The name means “bird”, perhaps “sparrow”. It is the same word as in the name of Tsippořāh, the **ʾishshāh** of Moshèh.
+
+## The father of a man who is afraid
+
+His son [[Balaq|Bālāq]] is **mèlèkh** of Mōʾāv: he reigns over that country. He sees the people of Yisřāʾél camping close to his land, and he is afraid. This crowd, they say in Mōʾāv, is going to graze everything around us bare, “*as the ox grazes the grass of the fields*” (*Numbers* 22:4).
+
+Bālāq then sends far away for [[Bilʿam|Bilʿām]], to curse this people. His messengers speak in the name of “*Bālāq, son of Tsippōř*” (*Numbers* 22:16).
+
+Of Tsippōř himself, we know nothing. The text does not say whether he had reigned before his son.
+
+## A name for addressing the son
+
+Bilʿām comes, but he can only bless. He begins one of his poems this way: “*Get up, Bālāq, and listen; lend me your ear, son of Tsippōř*” (*Numbers* 23:18).
+
+The name comes back twice more, long afterward. Yəhōshuaʿ reminds the people of what Bālāq wanted to do to them (*Joshua* 24:9). Yiftāḥ asks an enemy **mèlèkh** if he is better than Bālāq, son of Tsippōř (*Judges* 11:25).
+
+## See also
+
+Son: [[Balaq|Bālāq]].
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it seven times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under צִפּוֹר.
+
+## Source
+
+6834 · צִפּוֹר

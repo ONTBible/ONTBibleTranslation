@@ -1,0 +1,38 @@
+# Yəzanyāh
+
+## Pronunciation
+
+*yuh-zahn-YAH* — the stress is on *YAH*.
+
+- *yuh*: a very short *uh*, almost swallowed.
+- *n*: clearly sounded: say *ah*, then *n*.
+- *h*: at the end of the word, it is silent.
+
+## The shém
+
+(*Yəzanyāh* / יְזַנְיָה). The name means “YHWH hears”. *Yāh*, at the end, is a short form of **YHWH**. It is also written *Yaʾăzanyāhū*.
+
+## The armed men of Mitspāh
+
+Yəřūshālayim has fallen. The **mèlèkh** of Bāvèl has put [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] at the head of those who remain in the land. Yəzanyāh is the commander of a troop still holding out in the open country. He arrives at Mitspāh with his men, and the text calls him “*the son of the Maʿăkhāthī*” (*Jeremiah* 40:8).
+
+Gədalyāhū swears to them that they have nothing to fear: serve Bāvèl, gather the wine, the fruit and the oil, live in your towns. In the seventh month, he is murdered at table by [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]].
+
+## “Whether it be tōv or řaʿ”
+
+A Yəzanyāh son of Hōshaʿyāh then comes, with the other commanders, to ask [[Yirmeyahu|Yiřməyāhū]] to pray for them (*Jeremiah* 42:1). They promise to listen to **YHWH** “*whether it be **tōv** or whether it be **řaʿ***”, pleasant or not (*Jeremiah* 42:6).
+
+==The answer is to stay in the land, and they leave for Mitsřayim.== The man who then cries out that it is a lie is called ʿĂzařyāh, also a son of Hōshaʿyāh (*Jeremiah* 43:2). Is he a brother, or the same man under another name? The text does not say. Nor does it say whether the son of the Maʿăkhāthī and the son of Hōshaʿyāh are one and the same person.
+
+## See also
+
+House: [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]], the father.
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it four times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יְזַנְיָה.
+
+## Source
+
+3153 · יְזַנְיָה

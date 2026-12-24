@@ -23,7 +23,7 @@ Le nom ne vit que ==le temps d'une phrase==.
 
 [[Řāḥél]] avait nommé son premier fils Yōséf, *qu'il ajoute* : « *que **YHWH** m'ajoute un autre fils* » (*Genèse* 30:24). Des années plus tard, sur la route d'Efrat, l'autre fils vient, et l'accouchement est dur. La sage-femme lui dit : « *ne crains pas, car celui-ci aussi est pour toi un fils* » — ==celui qu'elle avait demandé==.
 
-Et le texte continue : « *comme sa **nèfèsh** sortait — car elle mourait — elle appela son **shém** Bèn-ʾŌnī ; et son père l'appela [[Binyamin-fils-de-Yaʿaqov|Binyāmīn]]* » (*Genèse* 35:18). C'est ==le dernier acte de [[Řāḥél]]== : nommer. Elle donne au fils un nom qui tient sa propre force, ou sa propre douleur, au moment où l'une et l'autre la quittent.
+Et le texte continue : « *comme sa **nèfèsh** sortait — car elle mourait — elle appela son **shém** Bèn-ʾŌnī ; et son père l'appela [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]* » (*Genèse* 35:18). C'est ==le dernier acte de [[Řāḥél]]== : nommer. Elle donne au fils un nom qui tient sa propre force, ou sa propre douleur, au moment où l'une et l'autre la quittent.
 
 Le père le remplace aussitôt. ==Le texte ne dit pas pourquoi.== Il ne blâme ni la mère ni le père : il pose les deux noms côte à côte, et c'est le second qui reste. Bèn-ʾŌnī ne revient nulle part ailleurs.
 
@@ -33,7 +33,7 @@ Le corpus garde ainsi [[ʾAvřām]] à côté d'[[ʾAvřāhām]], et [[Sarai|Sā
 
 ## Voir aussi
 
-Le nom qui le remplace : [[Binyamin-fils-de-Yaʿaqov|Binyāmīn]].
+Le nom qui le remplace : [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
 Celle qui le donne : [[Řāḥél]] ; celui qui le change : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 

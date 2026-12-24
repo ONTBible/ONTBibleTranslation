@@ -55,7 +55,7 @@ The one who writes for him: [[Bāřūkh]], son of [[Néřiyyāhū]] (*Jeremiah* 
 
 Those who contradict him: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], and King [[Yehoyaqim|Yəhōyāqīm]], who burns his scroll.
 
-The kings of his time: [[Yoʾshiyyāhū]], [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] — and [[Nevukhadnettsar|Nəvūkhadnèʾttsař]], whom **YHWH** calls through his mouth *my servant* (*Jeremiah* 27:6).
+The kings of his time: [[Yoʾshiyyāhū]], [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] — and [[Nevukhadnettsar|Nəvūkhadnètstsař]], whom **YHWH** calls through his mouth *my servant* (*Jeremiah* 27:6).
 
 The one whose memory protects him, on a day when people want him dead: [[Mīkhāh]] (*Jeremiah* 26:18).
 

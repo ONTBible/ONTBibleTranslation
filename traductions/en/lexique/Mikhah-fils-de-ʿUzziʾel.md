@@ -1,0 +1,53 @@
+# Mīkhāh, son of ʿUzzīʾél
+
+## Pronunciation
+
+*mee-KHAH* — the stress is on *KHAH*.
+
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
+- *h*: at the end of the word, it is silent.
+
+## The shém
+
+(*Mīkhāh* / מִיכָה) is a short form of Mīkhāyāh: “Who is like Yāh?” Yāh is a short form of **YHWH**.
+
+## Sons that Exodus does not know
+
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] is a son of Qəhāth and a grandson of Léwī. *Exodus* gives him three sons: Mīshāʾél, ʾÈltsāfān and Sithřī (*Exodus* 6:22). Mīkhāh is not among them.
+
+He appears in the time of [[Dawid|Dāwid]], when the Ləwiyyim are counted. He is then “*the chief*” of the sons of ʿUzzīʾél, and [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]] is the second (*1 Chronicles* 23:20). Centuries have passed since ʿUzzīʾél. So Mīkhāh is probably a distant descendant, at the head of the family.
+
+## Drawn by lot
+
+In the next chapter, the order of service is drawn by lot. Each house is represented by one name. For that of Mīkhāh, it is [[Shamir|Shāmīř]] (*1 Chronicles* 24:24). For that of his brother, it is Zəkhařyāhū (*1 Chronicles* 24:25).
+
+The draw takes place before Dāwid, before Tsādōq and before the family chiefs of the **kohănīm** and the Ləwiyyim (*1 Chronicles* 24:31).
+
+## See also
+
+House: [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], the father.
+
+Brothers: [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], [[Sitri|Sithřī]] and [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]].
+
+Son: [[Shamir|Shāmīř]].
+
+## The same name
+
+Four other people bear it.
+
+- [[Mikhah|Mīkhāh of Mōřèshèth]]
+- [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh of the hill country of ʾÈfřayim]]
+- [[Mikhah-fils-de-Mefivoshet|Mīkhāh, son of Məfīvoshèth]]
+- [[Mikhah-fils-de-Shimʿi|Mīkhāh, son of Shimʿī]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it four times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִיכָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · מִיכָה
+
+Several people bear this name; the number 4318 belongs to all of them.

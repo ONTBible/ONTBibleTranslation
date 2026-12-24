@@ -25,7 +25,7 @@ Dans la ville, on tremble comme les arbres de la forêt sous le vent. Le **nāv�
 
 *2 Chroniques* 28:6 raconte pourtant un désastre pour Yəhūdāh : cent vingt mille soldats tués par Pèqaḥ en un seul jour. Son armée ramène aussi une foule de prisonniers, des femmes et des enfants.
 
-À l'entrée de Shoməřōn, un **nāvīʾ** nommé ʿOdéd arrête les soldats. Ces gens sont vos frères, leur dit-il, renvoyez-les. Des chefs d'ʾÈfřayim le soutiennent. On habille les prisonniers, on leur donne à manger et à boire, on met les plus faibles sur des ânes, et on les reconduit à Yəřéḥō (*2 Chroniques* 28:15). Pèqaḥ n'est pas nommé dans cette scène.
+À l'entrée de Shoməřōn, un **nāvīʾ** nommé ʿOdéd arrête les soldats. Ces gens sont vos frères, leur dit-il, renvoyez-les. Des chefs d'ʾÈfřayim le soutiennent. On habille les prisonniers, on leur donne à manger et à boire, on met les plus faibles sur des ânes, et on les reconduit à Yəřīḥō (*2 Chroniques* 28:15). Pèqaḥ n'est pas nommé dans cette scène.
 
 ## La fin
 

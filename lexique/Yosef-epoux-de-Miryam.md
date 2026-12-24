@@ -18,9 +18,9 @@ Le texte dit qu'il est **tsaddīq**, un homme droit. Il ne veut pas exposer Miř
 
 Il y pense encore quand un **malʾākh**, un envoyé de **YHWH**, lui apparaît en rêve : « *Yōséf, fils de Dāwid, ne crains pas de prendre chez toi Miřyām, ta **ʾishshāh*** » (*Matthieu* 1:20). Il devra appeler l'enfant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Au réveil, il fait ce qui lui a été dit.
 
-## De Nātsəřath à Béth-Lèḥèm
+## De Nātsəřath à Béth Lèḥèm
 
-*Luc* raconte la naissance autrement. L'empereur Augoustos fait compter les habitants, et chacun doit s'inscrire dans sa ville. Yōséf monte de Nātsəřath, en Gālīl, à Béth-Lèḥèm, « *parce qu'il était de la maison et de la famille de Dāwid* » (*Luc* 2:4).
+*Luc* raconte la naissance autrement. L'empereur Augoustos fait compter les habitants, et chacun doit s'inscrire dans sa ville. Yōséf monte de Nātsəřath, en Gālīl, à Béth Lèḥèm, « *parce qu'il était de la maison et de la famille de Dāwid* » (*Luc* 2:4).
 
 Miřyām accouche là-bas. Des bergers accourent et trouvent « *Miřyām et Yōséf, et le nouveau-né couché dans la mangeoire* » (*Luc* 2:16).
 

@@ -13,7 +13,7 @@
 
 ## Seul devant une armée
 
-L'armée du septentrion rentre à Shoməřōn, sa capitale. Elle ramène de Yəhūdāh deux cent mille prisonniers, des femmes et des enfants, et un grand butin. ʿOdéd est un **nāvīʾ** : il porte la parole de **YHWH**. Il sort au-devant des soldats. « *Vous avez tué avec une rage qui est montée jusqu'au ciel* », dit-il (*2 Chroniques* 28:9). ==Il leur demande de rendre les captifs, qui sont leurs frères== (*2 Chroniques* 28:11). Quatre chefs d'ʾÈfřayim le soutiennent, et les soldats lâchent tout. Les captifs sont habillés, nourris, puis reconduits jusqu'à Yəřéḥō (*2 Chroniques* 28:14-15).
+L'armée du septentrion rentre à Shoməřōn, sa capitale. Elle ramène de Yəhūdāh deux cent mille prisonniers, des femmes et des enfants, et un grand butin. ʿOdéd est un **nāvīʾ** : il porte la parole de **YHWH**. Il sort au-devant des soldats. « *Vous avez tué avec une rage qui est montée jusqu'au ciel* », dit-il (*2 Chroniques* 28:9). ==Il leur demande de rendre les captifs, qui sont leurs frères== (*2 Chroniques* 28:11). Quatre chefs d'ʾÈfřayim le soutiennent, et les soldats lâchent tout. Les captifs sont habillés, nourris, puis reconduits jusqu'à Yəřīḥō (*2 Chroniques* 28:14-15).
 
 ## Le même nom
 

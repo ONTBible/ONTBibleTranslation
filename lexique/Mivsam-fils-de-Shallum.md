@@ -13,7 +13,7 @@
 
 ## Deux noms venus du désert ?
 
-[[Mivsam-fils-de-Yishmaʿeʾl|Un fils]] de Yishmāʿéʾl s'appelle Mivsām, et le suivant ou presque s'appelle Mishmāʿ (*Genèse* 25:13-14). Or, dans la tribu de Shimʿōn, on retrouve ces deux noms ensemble : Mivsām, fils de [[Shallum-fils-de-Shaʾul|Shallum]], puis son fils [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chroniques* 4:25).
+[[Mivsam-fils-de-Yishmaʿeʾl|Un fils]] de Yishmāʿéʾl s'appelle Mivsām, et le suivant s'appelle Mishmāʿ (*Genèse* 25:13-14). Or, dans la tribu de Shimʿōn, on retrouve ces deux noms ensemble : Mivsām, fils de [[Shallum-fils-de-Shaʾul|Shallum]], puis son fils [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chroniques* 4:25).
 
 Shimʿōn vivait au midi, au bord du désert où passaient les gens de Yishmāʿéʾl. Des familles se sont peut-être mêlées. Le texte ne le dit pas.
 

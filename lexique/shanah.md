@@ -48,7 +48,7 @@ Sans la phrase, personne ne peut choisir. La forme veut dire « deux » 265 fo
 
 ## D'où vient le mot
 
-On n'en est pas sûr. Les dictionnaires le rapprochent d'un verbe *shānāh*, « changer » : l'année serait le tour des saisons qui changent. Ce qui est certain, c'est que le mot est très ancien. L'akkadien disait *shattu*, et l'arabe dit encore *sana*.
+Son origine n'est pas sûre. Les dictionnaires rapprochent le mot d'un verbe *shānāh*, « changer » : l'année serait le tour des saisons qui changent. Ce qui est certain, c'est que le mot est très ancien. L'akkadien disait *shattu*, et l'arabe dit encore *sana*.
 
 ## Voir aussi
 
@@ -63,8 +63,7 @@ On n'en est pas sûr. Les dictionnaires le rapprochent d'un verbe *shānāh*, «
 
 ## Formes
 
-shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · ben-meʾah shanah ·
-bat-tishʿim shanah · ben-shemonim shanah we-shesh shanim
+shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · ben-meʾah shanah · bat-tishʿim shanah · ben-shemonim shanah we-shesh shanim
 
 ## Source
 

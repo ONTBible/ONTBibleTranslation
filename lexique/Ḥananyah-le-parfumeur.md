@@ -20,7 +20,7 @@ Le livre l'appelle « *fils des parfumeurs* » : en hébreu, c'est une façon 
 
 Quinze autres personnes le portent.
 
-- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammāsèq]]
+- [[Ḥananyah-de-Dammaseq|Ḥănanyāh de Dammèsèq]]
 - [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh de la famille de Bévay]]
 - [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh de la famille de Yiřməyāh]]
 - [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, chef du peuple sous Nəḥèmyāh]]

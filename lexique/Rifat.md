@@ -33,5 +33,4 @@ Sa maison : [[Gomer|Gomèř]] son père, [[Yafet|Yèfèth]] son grand-père ; se
 
 7384 b · רִיפַת
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:3*.
+On lit ce nom en *Genèse* 10:3.

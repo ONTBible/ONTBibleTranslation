@@ -22,7 +22,7 @@ Un jour de jeûne, la foule est venue de toutes les villes de Yəhūdāh. [[Baru
 
 ## Son fils court au palais
 
-[[Mikhayehu-fils-de-Gemaryahu|Mikhāyhū]], le fils de Gəmařyāhū, a tout entendu. Il descend au palais et répète à son père et aux autres ce qu'on vient de lire. Ils font venir Bāřūkh, écoutent à leur tour, et se regardent, effrayés.
+[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], le fils de Gəmařyāhū, a tout entendu. Il descend au palais et répète à son père et aux autres ce qu'on vient de lire. Ils font venir Bāřūkh, écoutent à leur tour, et se regardent, effrayés.
 
 ## Ne le brûle pas
 
@@ -34,7 +34,7 @@ Sa maison : [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] son père.
 
 Ses frères : [[ʾAḥiqam|ʾĂḥīqām]] et [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]].
 
-Son fils : [[Mikhayehu-fils-de-Gemaryahu|Mikhāyhū]].
+Son fils : [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]].
 
 ## D'où nous le savons
 

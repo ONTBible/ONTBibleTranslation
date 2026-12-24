@@ -1,0 +1,45 @@
+# Bèřèkhyāh, son of ʿIddōʾ
+
+## Pronunciation
+
+*beh-řehkh-YAH* — the stress is on *YAH*.
+
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
+- *h*: at the end of the word, it is silent.
+
+## The shém
+
+(*Bèřèkhyāh* / בֶּרֶכְיָה). The name means “Yāh blesses”. *Yāh* is a short form of **YHWH**.
+
+## Sometimes named, sometimes skipped
+
+Bèřèkhyāh is the father of [[Zekharyah-le-naviʾ|Zəkhařyāh]]. The book of his son names him twice, in the second year of the reign of [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], when the exiles had come back from Bāvèl (*Zechariah* 1:1 and 1:7).
+
+*Ezra* 5:1 presents the same Zəkhařyāh differently: “*son of ʿIddōʾ*”. Bèřèkhyāh is not there. In Hebrew, “son” can mean grandson, and ʿIddōʾ is the grandfather. The text does not explain why the father is missing.
+
+## See also
+
+House: [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]], the father.
+
+Son: [[Zekharyah-le-naviʾ|Zəkhařyāh]].
+
+## The same name
+
+Three other people bear it.
+
+- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh, son of ʾĀsāʾ]]
+- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh, son of Məshézavʾél]]
+- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, son of Zəřubbāvèl]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it twice.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בֶּרֶכְיָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · בֶּרֶכְיָה
+
+Several people bear this name; the number 1296 belongs to all of them.

@@ -14,7 +14,7 @@
 
 ## Pas celui du désert
 
-Le Qořaḥ que tout le monde connaît est [[Qoraḥ|un Léwī]]. Dans le désert, il se dresse contre Mosheh, et la terre s'ouvre sous lui et les siens (*Nombres* 16:32).
+Le Qořaḥ que tout le monde connaît est [[Qoraḥ|un Léwī]]. Dans le désert, il se dresse contre Moshèh, et la terre s'ouvre sous lui et les siens (*Nombres* 16:32).
 
 Celui-ci n'a rien à voir avec cette histoire. Il est de la tribu de Yəhūdāh. La liste le donne comme premier fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], un nom qui est aussi celui d'une ville (*1 Chroniques* 2:43). Qořaḥ peut donc désigner une famille installée là-bas.
 

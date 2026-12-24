@@ -1,0 +1,43 @@
+# Yōséf, called Barsabbas
+
+## Pronunciation
+
+*yoh-SAYF* — the stress is on *SAYF*.
+
+- *s*: as in “sun”, even between two vowels.
+
+## The shém
+
+(*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). The Greek writes a Hebrew name, “he adds”. The man has two other names: Barsabbas, in Aramaic, and Ioustos, from the Latin *Justus*, “the just”.
+
+## The one whom the lot did not choose
+
+One man is missing from the Twelve, for Yəhūdāh the Iskariōtēs is dead. Kéfāʾ proposes to replace him. It must be someone who followed Yéshūaʿ from the **təvīlāh** of Yōḥānān, the immersion in water, until the last day.
+
+Two men are suitable: Yōséf and [[Mattityah-choisi-par-le-sort|Mattithyāh]] (*Acts of the Apostles* 1:23). They pray, then they cast lots. The lot falls on the other. So Yōséf had seen everything from the beginning. No book speaks of him before that day, or after.
+
+## The same name
+
+Nine other people bear it.
+
+- [[Yosef-de-Harimataia|Yōséf of Harimathaia]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf of the family of Shəvanyāh]]
+- [[Yosef-de-la-seconde-famille-de-Bani|Yōséf of the second family of Bānī]]
+- [[Yosef-fils-d-ʾAsaf|Yōséf, son of ʾĀsāf]]
+- [[Yosef-fils-de-Ionan|Yōséf, son of Iōnan]]
+- [[Yosef-fils-de-Mattityah|Yōséf, son of Mattithyāh]]
+- [[Yosef-fils-de-Yaʿaqov|Yōséf, son of Yaʿăqov]]
+- [[Yosef-pere-de-Yigʾal|Yōséf, father of Yigʾāl]]
+- [[Yosef-epoux-de-Miryam|Yōséf, husband of Miřyām]]
+
+## How we know this
+
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Greek dictionary, number 2501.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · יוֹסֵף
+
+The New Testament is in Greek and writes this name only this way: Ἰωσήφ. The Hebrew given here is the name that stands behind it.

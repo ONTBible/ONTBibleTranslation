@@ -21,7 +21,7 @@ Dāwid accepte. Il promet de faire pour Kimhām tout ce que Bařzillay jugera **
 
 Le texte n'indique pas qui il est pour Bařzillay. On pense à un fils : à la fin de sa vie, Dāwid demande que « *les fils de Bařzillay* » mangent à la table royale (*1 Rois* 2:7).
 
-Environ quatre siècles après, des gens qui fuient vers Mitsřayim s'arrêtent près de Béth-Lèḥèm, la ville de Dāwid, à un endroit appelé Géřūth Kimhām (*Jérémie* 41:17). Kimhām avait peut-être reçu là une terre. Le livre de *Jérémie* n'explique pas ce nom.
+Environ quatre siècles après, des gens qui fuient vers Mitsřayim s'arrêtent près de Béth Lèḥèm, la ville de Dāwid, à un endroit appelé Géřūth Kimhām (*Jérémie* 41:17). Kimhām avait peut-être reçu là une terre. Le livre de *Jérémie* n'explique pas ce nom.
 
 ## D'où nous le savons
 

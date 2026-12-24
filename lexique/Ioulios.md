@@ -13,7 +13,7 @@
 
 ## Le centurion du voyage
 
-Ioulios, un centurion, est chargé de conduire [[Shaʾul-de-Tarsos|Shāʾūl]] et d'autres prisonniers en Italie, par bateau (*Actes* 27:1). Dès la première escale, à Tsīdōn, il le laisse aller chez ses amis pour qu'on prenne soin de lui (*Actes* 27:3).
+Ioulios, un centurion, est chargé de conduire [[Shaʾul-de-Tarsos|Shāʾūl]] et d'autres prisonniers en Italie, par bateau (*Actes* 27:1). Dès la première escale, à Tsīdon, il le laisse aller chez ses amis pour qu'on prenne soin de lui (*Actes* 27:3).
 
 Plus tard, il croit le pilote plutôt que Shāʾūl, et la tempête les prend. Le bateau se brise près d'une île. Les soldats veulent tuer les prisonniers pour qu'aucun ne s'enfuie. ==Ioulios les en empêche, parce qu'il veut sauver Shāʾūl== (*Actes* 27:43). Tous arrivent vivants à terre.
 

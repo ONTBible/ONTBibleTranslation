@@ -44,10 +44,4 @@ Bəʾéř laḥay řoʾī
 
 883 · בְּאֵר לַחַי רֹאִי
 
-==Un seul numéro, pour un nom que le témoin écrit en plusieurs mots.== Il
-marque le premier segment d'un `+` et donne le numéro au dernier —
-*Bə-řéʾshīth 16:14* :
-
-    בְּאֵר[883+] לַחַי[883+] רֹאִי[883]
-
-Le `+` dit ==« ce mot continue »==, non un autre lemme.
+Le nom s'écrit en trois mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 16:14).

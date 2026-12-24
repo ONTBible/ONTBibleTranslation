@@ -26,7 +26,7 @@ Il n'avait pas approché d'elle. Et il répond par une question qui retourne la 
 
 Puis **ʾĔlohīm** ajoute : « *rends* l'**ʾishshāh** *de cet homme, car il est* **nāvīʾ**, *et il priera pour toi, et tu vivras* » (20:7). Le mot **nāvīʾ** paraît là pour la première fois dans toute la Bible hébraïque — ==et c'est à un **mèlèkh** des nations qu'on l'apprend==.
 
-Et s'il ne rend pas : *mot tāmūth*, ==mourir, tu mourras==.
+Et s'il ne rend pas : *mōth tāmūth*, ==mourir, tu mourras==.
 
 ʾĂvīmèlèkh se lève tôt, rend [[Sāřāh]], et ==demande des comptes== à [[ʾAvřāhām]] : « *qu'as-tu vu, pour faire cette chose ?* » C'est le **gōy** qui reproche, et l'homme de la promesse qui s'explique.
 

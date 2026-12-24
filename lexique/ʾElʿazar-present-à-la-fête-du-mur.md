@@ -12,9 +12,9 @@
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) veut dire « Dieu a aidé ».
 
-## Le nom d'un fils d'ʾAhărōn
+## Le nom d'un fils d'ʾAhăřon
 
-Le premier [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] de la Bible était le fils d'ʾAhărōn, et il est devenu grand **kohén** après lui. Le nom est resté aimé chez les **kohănīm**. Celui-ci est là quand on fête le mur de Yəřūshālayim. Après sept joueurs de trompette, le texte cite huit hommes de plus, et ʾÈlʿāzāř est le troisième (*Néhémie* 12:42). Le dernier s'appelle [[ʿAzer|ʿĀzèř]], un nom qui vient du même verbe, aider.
+Le premier [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] de la Bible était le fils d'ʾAhăřon, et il est devenu grand **kohén** après lui. Le nom est resté aimé chez les **kohănīm**. Celui-ci est là quand on fête le mur de Yəřūshālayim. Après sept joueurs de trompette, le texte cite huit hommes de plus, et ʾÈlʿāzāř est le troisième (*Néhémie* 12:42). Le dernier s'appelle [[ʿAzer|ʿĀzèř]], un nom qui vient du même verbe, aider.
 
 ## Le même nom
 

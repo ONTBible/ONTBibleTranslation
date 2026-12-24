@@ -12,9 +12,9 @@
 
 (*ʿĪřāʾ* / עִירָא). On ne sait pas avec certitude ce que ce nom veut dire.
 
-## De Qiřyath-Yəʿāřīm
+## De Qiřyath Yəʿāřīm
 
-ʿĪřāʾ sert parmi les Trente, l'élite de Dāwid. Son surnom, Yithřī, le rattache à une famille de Qiřyath-Yəʿāřīm, à l'occident de Yəřūshālayim (*1 Chroniques* 2:53). [[Garev|Gāřév]], du même clan, vient juste après lui (*2 Samuel* 23:38 ; *1 Chroniques* 11:40).
+ʿĪřāʾ sert parmi les Trente, l'élite de Dāwid. Son surnom, Yithřī, le rattache à une famille de Qiřyath Yəʿāřīm, à l'occident de Yəřūshālayim (*1 Chroniques* 2:53). [[Garev|Gāřév]], du même clan, vient juste après lui (*2 Samuel* 23:38 ; *1 Chroniques* 11:40).
 
 La troupe compte [[ʿIraʾ-fils-d-ʿIqqesh|un autre ʿĪřāʾ]], de Təqōaʿ, au midi. On les distingue par la ville. Aucun récit ne raconte ce que ces deux hommes ont fait.
 

@@ -1,0 +1,51 @@
+# ʾĂḥiyyāh, scribe of Shəlomoh
+
+## Pronunciation
+
+*ʾah-ḥeey-YAH* — the stress is on *YAH*.
+
+- *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
+- *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
+- *h*: at the end of the word, it is silent.
+- *yy*: stay on the letter for a moment.
+
+## The shém
+
+(*ʾĂḥiyyāh* / אֲחִיָּה). The name means “brother of *Yāh*”. *Yāh* is a short form of **YHWH**.
+
+## Two brothers who write
+
+In the list of the important men around Shəlomoh come two scribes: [[ʾEliḥoref|ʾĔlīḥořèf]] and ʾĂḥiyyāh, “*sons of Shīshāʾ*” (*1 Kings* 4:3). A scribe writes the king's letters and keeps his accounts.
+
+Their father probably did this work already. Dāwid's scribe is named [[Serayah-le-secretaire-de-Dawid|Səřāyāh]] in one list, and Shawshāʾ in another (*1 Chronicles* 18:16). Shīshāʾ is very probably another form of it. The king changed, and the family kept the office.
+
+## See also
+
+House: [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], the father.
+
+Brother: [[ʾEliḥoref|ʾĔlīḥořèf]].
+
+## The same name
+
+Eight other people bear it.
+
+- [[ʾAḥiyyah|ʾĂḥiyyāh of Shiloh]]
+- [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh, leader of the people under Nəḥèmyāh]]
+- [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh, son of ʾÉhūd]]
+- [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh, son of ʾĂḥitūv]]
+- [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|ʾĂḥiyyāh, son of Yəřaḥməʾél]]
+- [[ʾAḥiyyah-gardien-des-tresors|ʾĂḥiyyāh, keeper of the treasuries]]
+- [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh, the Pəlonī]]
+- [[ʾAḥiyyah-pere-de-Baʿshaʾ|ʾĂḥiyyāh, father of Baʿshāʾ]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֲחִיָּה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · אֲחִיָּה
+
+Several people bear this name; the number 281 belongs to all of them.

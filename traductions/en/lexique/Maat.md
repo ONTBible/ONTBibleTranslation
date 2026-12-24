@@ -1,0 +1,34 @@
+# Maath
+
+## Pronunciation
+
+*mah-AHTH* — the stress is on *AHTH*.
+
+- *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
+
+## The shém
+
+(*Maath* / Μαάθ). We do not know what this name means. It probably comes from Hebrew.
+
+## Between two unknown generations
+
+Maath is the thirteenth name going back from [[Yosef-epoux-de-Miryam|Yōséf]], the husband of Miřyām. His son is [[Nangai]] and his father is [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Luke* 3:25-26).
+
+He must have lived between the return from Bāvèl and the birth of Yéshūaʿ. For this period, *Matthew* gives an entirely different list. There is no Maath in it.
+
+## See also
+
+House: [[Mattityah-fils-de-Shimʿi|Mattithyāh]], the father.
+
+Son: [[Nangai]].
+
+## How we know this
+
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Greek dictionary, number 3092.
+
+## Source
+
+— · *(no Hebrew text has it)*
+
+This name comes to us only from the Greek of the New Testament: Μαάθ.

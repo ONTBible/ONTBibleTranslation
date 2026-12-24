@@ -1,0 +1,27 @@
+# Baʿălīs
+
+## Pronunciation
+
+*bah-ʿah-LEES* — the stress is on *LEES*.
+
+- *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
+
+## The shém
+
+(*Baʿălīs* / בַּעֲלִיס). We do not know what this name means.
+
+## A neighbor king behind a murder
+
+Baʿălīs is the **mèlèkh** of the sons of ʿAmmōn, east of the Yařdén. Troop commanders come to warn the governor [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]: “*Do you really know that Baʿălīs has sent [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] to kill you?*” (*Jeremiah* 40:14).
+
+Gədalyāhū does not believe them, and he is assassinated. The murderer then takes refuge with the sons of ʿAmmōn, which fits the accusation. The text does not say what Baʿălīs hoped to gain from it.
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בַּעֲלִיס.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 1185.
+
+## Source
+
+1185 · בַּעֲלִיס

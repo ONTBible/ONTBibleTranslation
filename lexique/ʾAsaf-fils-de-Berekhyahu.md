@@ -13,11 +13,11 @@
 
 ## Le Léwī qui se tient à droite
 
-Il est un Léwī, de la maison de Géřəshom. Quand les chantres se tiennent devant la tente, *1 Chroniques* 6:24 (6:39) le place ==à la droite de Hémān==, et remonte sa lignée de père en père jusqu'à [[Lewi-fils-de-Yaʿaqov|Léwī]] : *ʾĀsāf bén Bèřèkhyāhū bén Shimʿāʾ*. Le même nom de père revient quand les Ləwiyyīm l'installent : « *ʾĀsāf, fils de Bèřèkhyāhū* » (*1 Chroniques* 15:17).
+Il est un Léwī, de la maison de Géřəshom. Quand les chantres se tiennent devant la tente, *1 Chroniques* 6:24 (6:39) le place ==à la droite de Hémān==, et remonte sa lignée de père en père jusqu'à [[Lewi-fils-de-Yaʿaqov|Léwī]] : *ʾĀsāf bén Bèřèkhyāhū bén Shimʿāʾ*. Le même nom de père revient quand les Ləwiyyim l'installent : « *ʾĀsāf, fils de Bèřèkhyāhū* » (*1 Chroniques* 15:17).
 
 ## Le chantre
 
-Le jour où l'arche entre à [[Yerushalayim|Yəřūshālayim]], [[Dāwid]] installe des Ləwiyyīm pour servir devant elle. ʾĀsāf est ==le chef==, et c'est lui qui frappe les cymbales de bronze (*1 Chroniques* 15:19 ; 16:5). ==Ce jour-là, pour la première fois, Dāwid confia à ʾĀsāf et à ses frères de célébrer **YHWH**== (16:7).
+Le jour où l'arche entre à [[Yerushalayim|Yəřūshālayim]], [[Dāwid]] installe des Ləwiyyim pour servir devant elle. ʾĀsāf est ==le chef==, et c'est lui qui frappe les cymbales de bronze (*1 Chroniques* 15:19 ; 16:5). ==Ce jour-là, pour la première fois, Dāwid confia à ʾĀsāf et à ses frères de célébrer **YHWH**== (16:7).
 
 Le texte dit plus qu'un musicien. Dāwid met à part les fils d'ʾĀsāf, de Hémān et de [[Yedutun|Yədūthūn]], ==qui prophétisent== avec les lyres, les harpes et les cymbales (*1 Chroniques* 25:1) ; et ʾĀsāf lui-même ==prophétise sous la main du roi== (25:2). Le texte range le chant parmi les manières de prophétiser, et le mot est celui du **nāvīʾ**. Bien plus tard, [[Ḥizqiyyāhū]] fait encore chanter ==les paroles de Dāwid et d'ʾĀsāf le **ḥozèh**== (*2 Chroniques* 29:30).
 
@@ -33,7 +33,7 @@ Le *Psaume* 82 place la scène au milieu d'un conseil : ==**ʾĔlohīm** se tien
 
 ## Les fils d'ʾĀsāf
 
-Le nom devient celui d'une maison de chantres. Un fils d'ʾĀsāf, [[Yaḥăzīʾél]], reçoit la **řūaḥ** de **YHWH** ==au milieu du **qāhāl**== et annonce à [[Yehoshafat|Yəhōshāfāt]] la délivrance (*2 Chroniques* 20:14). Cent vingt-huit chantres, fils d'ʾĀsāf, rentrent d'exil selon *Esdras* 2:41 ; *Néhémie* 7:44, qui recopie la même liste, en compte cent quarante-huit. Quand on pose les fondations de la seconde maison, ce sont eux qui frappent les cymbales (3:10). Et *Néhémie* s'en souvient : ==aux jours de Dāwid et d'ʾĀsāf, autrefois, il y avait un chef des chantres== (*Néhémie* 12:46).
+Le nom devient celui d'une maison de chantres. Un fils d'ʾĀsāf, [[Yaḥăzīʾél]], reçoit la **řūaḥ** de **YHWH** ==au milieu du **qāhāl**== et annonce à [[Yehoshafat|Yəhōshāfāt]] la délivrance (*2 Chroniques* 20:14). Cent vingt-huit chantres, fils d'ʾĀsāf, rentrent d'exil selon *Esdras* 2:41 ; *Néhémie* 7:44, qui recopie la même liste, en compte cent quarante-huit. Quand on pose les fondations de la seconde maison, ce sont eux qui frappent les cymbales (*Esdras* 3:10). Et *Néhémie* s'en souvient : ==aux jours de Dāwid et d'ʾĀsāf, autrefois, il y avait un chef des chantres== (*Néhémie* 12:46).
 
 ## Voir aussi
 

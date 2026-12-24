@@ -15,7 +15,7 @@
 
 ## Le père d'un chef d'ʾÈfřayim
 
-Quatre hommes se lèvent à Shoməřōn pour défendre des captifs. L'un d'eux est [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]], « *fils de Məshillémōth* » (*2 Chroniques* 28:12). C'est tout ce qu'on sait du père. L'action du fils, elle, a une suite : les prisonniers retrouvent leurs frères à Yəřéḥō, « *la ville des palmiers* » (*2 Chroniques* 28:15).
+Quatre hommes se lèvent à Shoməřōn pour défendre des captifs. L'un d'eux est [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]], « *fils de Məshillémōth* » (*2 Chroniques* 28:12). C'est tout ce qu'on sait du père. L'action du fils, elle, a une suite : les prisonniers retrouvent leurs frères à Yəřīḥō, « *la ville des palmiers* » (*2 Chroniques* 28:15).
 
 ## Voir aussi
 

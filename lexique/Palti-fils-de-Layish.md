@@ -6,7 +6,7 @@
 
 ## Le shém
 
-(*Paltī* / פַּלְטִי) On ne sait pas ce que ce nom veut dire. *2 Samuel* 3:15 l'appelle Paltīʾél, une forme plus longue.
+(*Paltī* / פַּלְטִי). Le nom vient du verbe *pālat*, s'échapper, être mis hors de danger. *2 Samuel* 3:15 l'appelle Paltīʾél, une forme plus longue : « délivrance de **ʾÉl** ».
 
 ## Il la suit en pleurant
 

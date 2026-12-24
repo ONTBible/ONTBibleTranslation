@@ -1,0 +1,50 @@
+# Salmāʾ, father of Boʿaz
+
+## Pronunciation
+
+*sahl-MAH* — the stress is on *MAH*.
+
+- *ʾ*: written, but not heard here.
+
+## The shém
+
+(*Salmāʾ* / שַׂלְמָא). We do not know for certain what this name means. It resembles the word *salmāh*, the cloak.
+
+## One name, three spellings
+
+*1 Chronicles* 2:11 calls him Salmāʾ. The book of *Ruth* writes Salmāh in one verse, and Salmōn in the next (*Ruth* 4:20-21). He is indeed the same man: each time, he is the son of [[Naḥshon|Naḥshōn]] and the father of [[Boʿaz]].
+
+These verses form the list that leads to Dāwid. It closes the book of *Ruth*. Boʿaz married Řūth, a foreign woman, and their son [[ʿOved|ʿŌvéd]] will be the king's grandfather. So Salmāʾ is the father of Boʿaz, and the great-great-grandfather of Dāwid.
+
+## A woman named much later
+
+The lists in Hebrew do not say with whom Salmāʾ had this son. A text written in Greek, centuries later, gives a name: [[Raḥav|Řāḥāv]] (*Matthew* 1:5).
+
+One thinks at once of the woman of Yəřīḥō who hid the two men sent by Yəhōshuaʿ. *Matthew* gives no details. ==If it is she, Boʿaz would have had a foreign mother before marrying a foreign woman.==
+
+## See also
+
+House: [[Naḥshon|Naḥshōn]], the father.
+
+**ʾishshāh**: [[Raḥav|Řāḥāv]].
+
+Son: [[Boʿaz]].
+
+## The same name
+
+One other person bears it.
+
+- [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ, father of Béth Lèḥèm]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it four times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under שַׂלְמָא.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 8007.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · שַׂלְמָא
+
+Several people bear this name; the number 8007 belongs to all of them.

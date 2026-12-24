@@ -1,0 +1,42 @@
+# Léwī, son of Shimʿōn
+
+## Pronunciation
+
+*lay-WEE* — the stress is on *WEE*.
+
+- *w*: as in “week”, with rounded lips.
+
+## The shém
+
+(*Léwī* / לֵוִי | *Leui* / Λευΐ). A Hebrew name, transcribed in Greek. It brings to mind the verb “to attach oneself”. That is how Léʾāh explains it when she gives it to her son (*Genesis* 29:34).
+
+## Four brothers turned fathers and sons
+
+In *Genesis*, Shimʿōn, Léwī, Yəhūdāh and Yōséf are four sons of Yaʿăqov, so four brothers. Here, the same names follow each other, but from father to son: Yōséf, Yəhūdāh, [[Shimʿon-fils-de-Yehudah|Shimʿōn]], then Léwī (*Luke* 3:29-30).
+
+So this branch of Dāwid's family was taking up again, one after another, the names of the ancestors of the tribes. Léwī, the last of the four, calls his son [[Mattat-pere-de-Ioreim|Mattāth]].
+
+## See also
+
+House: [[Shimʿon-fils-de-Yehudah|Shimʿōn]], the father.
+
+Son: [[Mattat-pere-de-Ioreim|Mattāth]].
+
+## The same name
+
+Two other people bear it.
+
+- [[Lewi-fils-de-Malki|Léwī, son of Malkī]]
+- [[Lewi-fils-de-Yaʿaqov|Léwī, son of Yaʿăqov]]
+
+## How we know this
+
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Greek dictionary, number 3017.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · לֵוִי
+
+The New Testament is in Greek and writes this name only this way: Λευΐ. The Hebrew given here is the name that stands behind it.

@@ -11,9 +11,9 @@
 
 (*Qōlāyāh* / קוֹלָיָה) veut dire « voix de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
-## Le quatrième ancêtre de Salluʾ
+## Le quatrième ancêtre de Sallūʾ
 
-Neuf cent vingt-huit hommes de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] habitent Yəřūshālayim au temps de Nəḥèmyāh (*Néhémie* 11:8). Le premier nommé est [[Salluʾ-descendant-de-Yoʿed|Salluʾ]]. En remontant sa famille, on rencontre Qōlāyāh, à la quatrième place (*Néhémie* 11:7). Il a dû vivre avant l'exil à Bāvèl, ou pendant : aucune date n'est donnée. Un [[Qolayah-pere-d-ʾAḥʾav|autre Qōlāyāh]] est cité par Yiřməyāhū, comme père d'un homme exilé (*Jérémie* 29:21).
+Neuf cent vingt-huit hommes de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] habitent Yəřūshālayim au temps de Nəḥèmyāh (*Néhémie* 11:8). Le premier nommé est [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. En remontant sa famille, on rencontre Qōlāyāh, à la quatrième place (*Néhémie* 11:7). Il a dû vivre avant l'exil à Bāvèl, ou pendant : aucune date n'est donnée. Un [[Qolayah-pere-d-ʾAḥʾav|autre Qōlāyāh]] est cité par Yiřməyāhū, comme père d'un homme exilé (*Jérémie* 29:21).
 
 ## Voir aussi
 

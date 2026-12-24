@@ -23,7 +23,7 @@ Regarde quand ce nom arrive. **YHWH** **ʾĔlohīm** vient de dire à l'homme qu
 
 La forme *Ḥawwāh* n'est pas la forme ordinaire de « vivante » en hébreu. C'est peut-être un mot très ancien. Une autre piste existe : en araméen, un mot proche veut dire « serpent », et des chercheurs y ont vu l'origine du nom.
 
-Les sages juifs connaissaient déjà cette ressemblance, et ils en ont joué. Dans *Bereshit Rabbah*, l'un d'eux fait dire à l'homme : le serpent a été ton serpent, et toi, tu as été le mien. ==Le texte biblique, lui, ne donne qu'une explication : la vie.==
+Les sages juifs connaissaient déjà cette ressemblance, et ils en ont joué. Dans *Bereshit Rabbah*, l'un d'eux met ces mots dans la bouche de l'homme : le serpent a été ton serpent, et toi, tu as été le mien. ==Le texte biblique, lui, ne donne qu'une explication : la vie.==
 
 ## Elle parle, elle nomme
 

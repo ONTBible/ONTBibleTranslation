@@ -13,7 +13,7 @@
 
 ## Une lettre en araméen
 
-Au temps où [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] règne sur Pāřās, trois hommes et leurs compagnons lui envoient une lettre. Bishlām est nommé en premier, avant [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]] et [[Taveʾel|Tāvəʾél]]. Elle est écrite en araméen, la langue des bureaux du royaume (*Esdras* 4:7).
+Au temps où [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] règne sur Pāřas, trois hommes et leurs compagnons lui envoient une lettre. Bishlām est nommé en premier, avant [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]] et [[Taveʾel|Tāvəʾél]]. Elle est écrite en araméen, la langue des bureaux du royaume (*Esdras* 4:7).
 
 Le livre ne recopie pas cette lettre. Il la cite entre deux autres plaintes, toutes deux contre les gens de Yəřūshālayim. La sienne allait sans doute dans le même sens.
 

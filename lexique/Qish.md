@@ -23,17 +23,17 @@ Le nom du père revient alors comme une étiquette. Quand Shāʾūl se met à pa
 
 Les généalogies ne s'accordent pas tout à fait. *1 Samuel* 9:1 fait de Qīsh le fils d'ʾĂvīʾél ; *1 Chroniques* 8:33 écrit : « *Néř engendra Qīsh, et Qīsh engendra Shāʾūl* ». Entre les deux, *1 Samuel* 14:51 nomme « *Qīsh, père de Shāʾūl, et Néř, père d'ʾAvnéř, fils d'ʾĂvīʾél* » : Néř y paraît plutôt comme le frère de Qīsh. Le texte reçu garde les trois versets.
 
-À la fin, la lignée revient à lui. Les os de Shāʾūl et de [[Yehonatan|Yəhōnāthān]] sont enterrés en Binyāmīn, à Tsélāʿ, ==dans le tombeau de Qīsh son père== — « *et après cela, **ʾĔlohīm** se laissa fléchir envers le pays* » (*2 Samuel* 21:14).
+À la fin, la lignée revient à lui. Les os de Shāʾūl et de [[Yehonatan|Yəhōnāthān]] sont enterrés en Binyāmin, à Tsélāʿ, ==dans le tombeau de Qīsh son père== — « *et après cela, **ʾĔlohīm** se laissa fléchir envers le pays* » (*2 Samuel* 21:14).
 
-Le nom reparaît bien plus tard. [[Mordekhai|Mořdŏkhay]] est « *fils de Yāʾīř, fils de Shimʿī, fils de Qīsh, un Binyāmīnī* » (*Esther* 2:5), et il fait face à [[Hāmān]], « *l'ʾAgagi* » (*Esther* 3:1). Or ʾĂgag est le **mèlèkh** d'[[ʿĂmāléq]] que Shāʾūl avait épargné (*1 Samuel* 15). Que ce Qīsh soit le père de Shāʾūl, le texte ne le dit pas. Mais il est de la même tribu, et Josèphe comprenait déjà qu'[[Hāmān]] était de naissance ʿămāléqī. Les deux lignées sont à nouveau face à face.
+Le nom reparaît bien plus tard. [[Mordekhai|Mořdŏkhay]] est « *fils de Yāʾīř, fils de Shimʿī, fils de Qīsh, un Binyāmīnī* » (*Esther* 2:5), et il fait face à [[Hāmān]], « *l'ʾĂgāgī* » (*Esther* 3:1). Or ʾĂgāg est le **mèlèkh** d'[[ʿĂmāléq]] que Shāʾūl avait épargné (*1 Samuel* 15). Que ce Qīsh soit le père de Shāʾūl, le texte ne le dit pas. Mais il est de la même tribu, et Josèphe comprenait déjà qu'[[Hāmān]] était de naissance ʿămāléqī. Les deux lignées sont à nouveau face à face.
 
-Dans la *Bəřīth Ḥădāshāh*, un autre Shāʾūl, de la même tribu, rappelle à la synagogue d'Antioche que **ʾĔlohīm** donna au peuple « *Shāʾūl, fils de Qīsh, un homme de la tribu de Binyāmīn* » (*Actes des apôtres* 13:21).
+Dans la *Bəřīth Ḥădāshāh*, un autre Shāʾūl, de la même tribu, rappelle à la synagogue d'Antioche que **ʾĔlohīm** donna au peuple « *Shāʾūl, fils de Qīsh, un homme de la tribu de Binyāmin* » (*Actes des apôtres* 13:21).
 
 D'autres Qīsh, des *ləwiyyīm*, paraissent dans les listes des Chroniques (*1 Chroniques* 23:21 ; *2 Chroniques* 29:12).
 
 ## Voir aussi
 
-Son fils : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Son petit-fils : [[Yehonatan|Yəhōnāthān]]. Sa tribu : [[Binyāmīn]]. Le **řoʾèh** qui retrouve ses ânesses : [[Shemuʾel|Shəmūʾél]]. L'homme de Shūshān qui compte un Qīsh parmi ses pères : [[Mordekhai|Mořdŏkhay]].
+Son fils : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Son petit-fils : [[Yehonatan|Yəhōnāthān]]. Sa tribu : [[Binyāmīn]]. Le **řoʾèh** qui retrouve ses ânesses : [[Shemuʾel|Shəmūʾél]]. L'homme de Shūshan qui compte un Qīsh parmi ses pères : [[Mordekhai|Mořdŏkhay]].
 
 ## Le même nom
 

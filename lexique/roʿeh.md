@@ -69,4 +69,4 @@ roʿim · roʿeh tsoʾn · Roʿeh
 
 7462 b · רָעָה
 
-Le berger n'a pas de numéro à lui : le témoin le range sous le verbe *paître*, dont il est le participe. Sous ce numéro, ==91 emplois== disent le berger, 65 le verbe.
+Le berger n'a pas de numéro à lui. Les dictionnaires le rangent sous le verbe *řāʿāh*, « paître », dont il est une forme. Sous ce numéro, ==91 emplois== disent le berger, et 65 le verbe.

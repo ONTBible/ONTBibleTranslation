@@ -30,7 +30,7 @@ On en a fait un intendant, venu de Damas. ==C'est une bonne supposition, pas ce 
 
 ## Voir aussi
 
-Celui qu'il sert : [[ʾAvřāhām]]. La ville attachée à son nom : [[Dammeseq|Dammāsèq]].
+Celui qu'il sert : [[ʾAvřāhām]]. La ville attachée à son nom : [[Dammeseq|Dammèsèq]].
 
 Celui qui héritera : [[Yitsḥāq]].
 

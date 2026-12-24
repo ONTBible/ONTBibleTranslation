@@ -8,7 +8,7 @@
 
 ## Le shém
 
-(*ʾĂgāg* / אֲגָג). Le nom veut peut-être dire « violent ». Un ʾĂgag est déjà nommé bien plus tôt, dans les paroles de Bilʿām (*Nombres* 24:7). C'était peut-être un nom que plusieurs rois de ʿĂmāléq ont porté.
+(*ʾĂgāg* / אֲגָג). Le nom veut peut-être dire « violent ». Un ʾĂgāg est déjà nommé bien plus tôt, dans les paroles de Bilʿām (*Nombres* 24:7). C'était peut-être un nom que plusieurs rois de ʿĂmāléq ont porté.
 
 ## Le seul qu'on laisse vivre
 

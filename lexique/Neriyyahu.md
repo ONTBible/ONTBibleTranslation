@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*Néřiyyāhū* / נֵרִיָּהוּ) — *néř* (נֵר), ==la lampe==, et *Yahu*. ==Ma lampe est **YHWH**==, ou ==lampe de **YHWH**==.
+(*Néřiyyāhū* / נֵרִיָּהוּ) — *néř* (נֵר), ==la lampe==, et *Yāhū*. ==Ma lampe est **YHWH**==, ou ==lampe de **YHWH**==.
 
 La lampe, ici, n'est pas un ornement. C'est la petite lampe de terre d'une maison habitée. Quand **YHWH** veut dire qu'un pays sera vide, il dit qu'on n'y verra plus ==la lumière de la lampe== (*Jérémie* 25:10). Et quand il veut dire qu'une maison durera, il promet à [[Dāwid]] ==une lampe==, devant sa face, à [[Yerushalayim|Yəřūshālayim]] — *nīř*, sans doute le même mot sous une autre forme (*1 Rois* 11:36).
 

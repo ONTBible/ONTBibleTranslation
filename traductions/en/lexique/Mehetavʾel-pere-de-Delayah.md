@@ -1,0 +1,40 @@
+# Məhétavʾél, father of Dəlāyāh
+
+## Pronunciation
+
+*muh-hay-tahv-ʾAYL* — the stress is on *ʾAYL*.
+
+- *muh*: a very short *uh*, almost swallowed.
+- *h*: a real breath, as in “house”.
+- *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
+- *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
+
+## The shém
+
+(*Məhétavʾél* / מְהֵיטַבְאֵל) means “**ʾÉl** does good”. **ʾÉl** means God.
+
+## The grandfather
+
+When Nəḥèmyāh speaks of [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], the man paid to frighten him, he gives his father, [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]], and his grandfather, Məhétavʾél (*Nehemiah* 6:10). He points him out precisely in this way, because many men are called Shəmaʿyāh at that time. The name Məhétavʾél, on the other hand, is very rare. The only other person who bears it is [[Mehetavʾel-fille-de-Matred|a woman]], the wife of a king of ʾĔdōm (*Genesis* 36:39).
+
+## See also
+
+Son: [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]].
+
+## The same name
+
+One other person bears it.
+
+- [[Mehetavʾel-fille-de-Matred|Məhétavʾél, daughter of Matřéd]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מְהֵיטַבְאֵל.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · מְהֵיטַבְאֵל
+
+Several people bear this name; the number 4105 belongs to all of them.

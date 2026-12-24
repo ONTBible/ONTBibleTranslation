@@ -13,7 +13,7 @@
 
 ## Un nom que les Proverbes répètent
 
-ʾĪthīʾél est un ancêtre de [[Salluʾ-descendant-de-Yoʿed|Salluʾ]], un homme de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] qui vit à Yəřūshālayim après le retour de Bāvèl (*Néhémie* 11:7). Le nom ne se lit qu'à un seul autre endroit. Dans le livre des *Proverbes*, un certain ʾĀgūř adresse ses paroles « *à ʾĪthīʾél, à ʾĪthīʾél* » (*Proverbes* 30:1). Cet [[ʾItiʾel-à-qui-parle-ʾAgur|autre ʾĪthīʾél]] est tout aussi mal connu, et rien ne les relie.
+ʾĪthīʾél est un ancêtre de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], un homme de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] qui vit à Yəřūshālayim après le retour de Bāvèl (*Néhémie* 11:7). Le nom ne se lit qu'à un seul autre endroit. Dans le livre des *Proverbes*, un certain ʾĀgūř adresse ses paroles « *à ʾĪthīʾél, à ʾĪthīʾél* » (*Proverbes* 30:1). Cet [[ʾItiʾel-à-qui-parle-ʾAgur|autre ʾĪthīʾél]] est tout aussi mal connu, et rien ne les relie.
 
 ## Voir aussi
 

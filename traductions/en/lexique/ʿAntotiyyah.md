@@ -1,0 +1,35 @@
+# ʿAnthothiyyāh
+
+## Pronunciation
+
+*ʿahn-thoh-theey-YAH* — the stress is on *YAH*.
+
+- *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
+- *n*: clearly sounded: say *ah*, then *n*.
+- *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
+- *h*: at the end of the word, it is silent.
+- *yy*: stay on the letter for a moment.
+
+## The shém
+
+(*ʿAnthothiyyāh* / עַנְתֹתִיָּה). We do not know exactly what this name means. It resembles the name of a town, ʿĂnāthōth.
+
+## The name of a town in Binyāmin?
+
+ʿĂnāthōth is very near Yəřūshālayim, in the land of Binyāmin. It is from there that the **nāvīʾ** Yiřməyāhū will come, sent to carry the word of God (*Jeremiah* 1:1). ʿAnthothiyyāh is from the same tribe: he is the ninth son of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:24). His name perhaps keeps that of the town. The text does not say that his family lived there; it places the family in Yəřūshālayim.
+
+## See also
+
+House: [[Shashaq|Shāshāq]], the father.
+
+Brothers: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[Yifdeyah|Yifdəyāh]] and [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עַנְתֹתִיָּה.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 6070.
+
+## Source
+
+6070 · עַנְתֹתִיָּה

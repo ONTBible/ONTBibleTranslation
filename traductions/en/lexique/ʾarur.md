@@ -1,0 +1,48 @@
+# ʾāřūř
+
+## Pronunciation
+
+*ʾah-ŘOOŘ* — the stress is on *ŘOOŘ*.
+
+- *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+- *oo*: as in “moon”.
+
+## Three times at the beginning of Genesis
+
+“ʾĀřūř *be you among all the animals*”, says **YHWH** **ʾĔlohīm** to the serpent (Genesis 3:14). “ʾĂřūřāh *be* the **ʾădāmāh** *because of you*”, he says to the **ʾādām** (3:17). “ʾĀřūř *are you, from* the **ʾădāmāh**”, he says to [[Qayin]] (4:11).
+
+Translations say “cursed”, and that is indeed the meaning of the word. It is ==the opposite of *bāřūkh*==, “blessed” (Deuteronomy 28:3 and 28:16). But “cursed” makes us think of a spell cast in the dark. Look instead at what happens next.
+
+## Nothing stops, everything becomes hard
+
+The serpent still moves forward, but on its belly. The ground still gives, but with thorns, and the man eats his bread by the sweat of his face (3:18-19).
+
+[[Qayin]] loses more. The ground “*will no longer give you its strength*”, and he becomes a wanderer (4:12). Yet he lives, and **YHWH** protects him with a sign (4:15). He builds a town (4:17). His descendants play the lyre and work metal (4:21-22).
+
+So in these stories, what is *ʾāřūř* does not disappear. ==It works, but it works wrongly.== *Deuteronomy* shows it too: *ʾāřūř* your basket and your kneading trough, it says (28:17), and it explains how. You will carry much seed to the field, and you will harvest little; you will plant vineyards, and you will not drink their wine (28:38-39).
+
+Ramban, in the thirteenth century, understands the word spoken to [[Qayin]] in the same way: “*you will sow much and bring back little*”. The dictionaries, for their part, simply say “to curse”.
+
+## A word spoken before witnesses
+
+The Bible shows how this word is said. On Mount ʿÉvāl, the Levites cry out twelve sentences, one after the other. “ʾĀřūř *the one who leads a blind man astray on the road!*” “ʾĀřūř *the one who turns aside the right of the stranger, the orphan and the widow!*” To each one, all the people answer: *ʾāmén* (Deuteronomy 27:15-26).
+
+Such acts are often done in secret, against someone who cannot defend himself. ==Where no judge sees, the word has already been said.== It aims at no one by name. It says in advance where an act leads.
+
+## Blessed, cursed: who decides?
+
+A king pays a diviner to curse Yisřāʾél: “*The one you curse is cursed*” (Numbers 22:6). He is counting on the force of the word. **ʾĔlohīm** answers the diviner: “*You shall not curse this people, for it is blessed*” (22:12).
+
+The promise made to [[ʾAvřām]] already said it: “*I will bless those who bless you; the one who belittles you, I will curse him*” (Genesis 12:3). In this verse, there are two verbs. *Qallél*, which is also translated “to curse”, is to treat someone as light, to belittle him. *ʾĀřař* is the answer of **YHWH**.
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The verb *ʾāřař* appears in it 63 times, 40 of them in the form *ʾāřūř*, counted one by one.
+- [James K. Aitken, *ʾārar – to curse*, in the *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/2-r-r/), 2024. The word declares someone to be in a bad state, or serves to forbid and to threaten. It is frequent above all where covenant is the subject.
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under ארר, for the Akkadian *arāru*, “to curse”.
+- [Ramban on *Genesis* 4:11](https://www.sefaria.org/Ramban_on_Genesis.4.11), who explains the curse of Qayin by a ground that gives back little.
+
+## Source
+
+779 · אָרוּר

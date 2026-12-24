@@ -523,7 +523,7 @@
 "1Kgs.22.33": [null, null, null, null, null, null, null, "Yisraʾel", null, null, null],
 "1Kgs.22.34": [null, null, null, null, null, null, null, "Yisraʾel", null, null, null, null, null, null, null, null, null, null, null, null, null],
 "1Kgs.22.39": [null, null, "ʾAḥʾav", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, "Yisraʾel"],
-"1Kgs.22.40": [null, "ʾAḥʾav", null, null, null, "ʾAḥazyahu-fils-d-ʾAḥʾav", null, null],
+"1Kgs.22.40": [null, "ʾAḥʾav", null, null, null, "ʾAḥazyah-fils-de-ʾAḥʾav", null, null],
 "1Kgs.22.41": ["Yehoshafat", null, "ʾAsaʾ", null, null, "Yehudah-fils-de-Yaʿaqov", null, null, "ʾAḥʾav", null, "Yisraʾel"],
 "1Kgs.22.42": ["Yehoshafat", null, null, null, null, null, null, null, null, null, null, null, null, "ʿAzuvah-fille-de-Shilḥi", null, "Shilḥi"],
 "1Kgs.22.43": [null, null, null, "ʾAsaʾ", null, null, null, null, null, null, null, null],
@@ -531,9 +531,9 @@
 "1Kgs.22.46": [null, null, "Yehoshafat", null, null, null, null, null, null, null, null, null, null, null, null, null, "Yehudah-fils-de-Yaʿaqov"],
 "1Kgs.22.47": [null, null, null, null, null, "ʾAsaʾ", null, null, null, null],
 "1Kgs.22.49": ["Yehoshafat", null, null, null, null, null, null, null, null, null, null, null, null, null],
-"1Kgs.22.50": [null, null, "ʾAḥazyahu-fils-d-ʾAḥʾav", null, "ʾAḥʾav", null, "Yehoshafat", null, null, null, null, null, null, null, "Yehoshafat"],
+"1Kgs.22.50": [null, null, "ʾAḥazyah-fils-de-ʾAḥʾav", null, "ʾAḥʾav", null, "Yehoshafat", null, null, null, null, null, null, null, "Yehoshafat"],
 "1Kgs.22.51": [null, "Yehoshafat", null, null, null, null, null, null, "Dawid", null, null, "Yoram-fils-de-Yehoshafat", null, null],
-"1Kgs.22.52": ["ʾAḥazyahu-fils-d-ʾAḥʾav", null, "ʾAḥʾav", null, null, "Yisraʾel", null, null, null, null, "Yehoshafat", null, "Yehudah-fils-de-Yaʿaqov", null, null, "Yisraʾel", null],
+"1Kgs.22.52": ["ʾAḥazyah-fils-de-ʾAḥʾav", null, "ʾAḥʾav", null, null, "Yisraʾel", null, null, null, null, "Yehoshafat", null, "Yehudah-fils-de-Yaʿaqov", null, null, "Yisraʾel", null],
 "1Kgs.22.53": [null, null, null, null, null, null, null, null, null, null, "Yarovʿam", null, "Nevat", null, null, null, "Yisraʾel"],
 "1Kgs.22.54": [null, null, null, null, null, null, null, null, null, "Yisraʾel", null, null, null, null]
 }

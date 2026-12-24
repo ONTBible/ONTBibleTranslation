@@ -1,0 +1,49 @@
+# ʾŪřiyyāh, kohén in the time of ʾĀḥāz
+
+## Pronunciation
+
+*ʾoo-řeey-YAH* — the stress is on *YAH*.
+
+- *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
+- *oo*: as in “moon”.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+- *h*: at the end of the word, it is silent.
+- *yy*: stay on the letter for a moment.
+
+## The shém
+
+(*ʾŪřiyyāh* / אוּרִיָּה). The name means “flame of Yāh”, or else “my light is Yāh”. *Yāh* is a short form of **YHWH**.
+
+## The design of an altar
+
+ʾŪřiyyāh is **kohén** in Yəřūshālayim. His **mèlèkh**, [[ʾAḥaz|ʾĀḥāz]], has gone to Dammèsèq to greet [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], the conqueror of the city. There, he sees an altar that he likes. He sends its model to ʾŪřiyyāh, with all the measurements.
+
+==When ʾĀḥāz comes home, the altar is already built== (*2 Kings* 16:11). He goes up to it and offers his offerings there himself. The old bronze altar is pushed to the side, to the north of the new one.
+
+ʾĀḥāz then orders that everything be burned from now on upon the great altar. “*And ʾŪřiyyāh the **kohén** did all that the **mèlèkh** ʾĀḥāz had ordered*” (*2 Kings* 16:16). The text does not say what he thought of it.
+
+## A reliable witness
+
+In the same period, Yəshaʿyāhū, the **nāvīʾ**, has to write a strange name on a large tablet, *Mahéř Shālāl Ḥāsh Baz*, “quick to the spoil, in haste to the plunder”. He needs two witnesses who can be trusted. He takes ʾŪřiyyāh the **kohén** and [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]] (*Isaiah* 8:2).
+
+It is very probably the same man: same name, same charge, same reign.
+
+## The same name
+
+Three other people bear it.
+
+- [[ʾUriyyah-debout-à-droite-de-ʿEzraʾ|ʾŪřiyyāh, standing to the right of ʿÈzřāʾ]]
+- [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh, son of ha-Qōts]]
+- [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh, the Ḥittī]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it six times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אוּרִיָּה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · אוּרִיָּה
+
+Several people bear this name; the number 223 belongs to all of them.

@@ -29,7 +29,7 @@ Avant elle, **YHWH** **ʾĔlohīm** avait dit : « *Je lui ferai un* ʿézèř 
 
 *Kə-nègdō* veut dire « comme en face de lui ». Ni derrière, ni au-dessous. L'expression ne se trouve que dans ce récit, deux fois (2:18 et 2:20).
 
-## ʾÎsh, ʾishshāh
+## ʾĪsh, ʾishshāh
 
 Le verset joue avec deux sons qui se ressemblent. On croirait que l'un est le féminin de l'autre. ==Les savants disent que non== : les deux mots n'ont pas la même origine. *ʾIshshāh* a pour cousins *aššatu* en akkadien, *ʾittətā* en araméen, *ʾunthā* en arabe.
 

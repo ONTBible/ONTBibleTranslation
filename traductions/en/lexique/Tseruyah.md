@@ -1,0 +1,55 @@
+# Tsəřūyāh
+
+## Pronunciation
+
+*tsuh-řoo-YAH* — the stress is on *YAH*.
+
+- *ts*: in a single movement, as at the end of “cats”.
+- *tsuh*: a very short *uh*, almost swallowed.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+- *oo*: as in “moon”.
+- *h*: at the end of the word, it is silent.
+
+## The shém
+
+(*Tsəřūyāh* / צְרוּיָה). We do not know what this name means.
+
+## A mother in the father's place
+
+Usually, a man is introduced by his father. The three sons of Tsəřūyāh are always introduced by their mother: “*Yōʾāv, son of Tsəřūyāh*”. Their father is not named anywhere. We know only that he had a tomb at Béth Lèḥèm, where ʿĂsāhʾél was buried (*2 Samuel* 2:32).
+
+The reason is perhaps in the family: Tsəřūyāh is counted as the sister of [[Dawid|Dāwid]] (*1 Chronicles* 2:16). Her sons are therefore the nephews of the **mèlèkh**. Another verse makes things less simple. It says that her sister ʾĂvīgal is “*daughter of Nāḥāsh*”, and not of Yishay (*2 Samuel* 17:25). The two women were perhaps born from a first marriage of their mother, but the text does not explain it.
+
+## Three soldiers
+
+Her sons are Yōʾāv, ʾĂvīshay and [[ʿAsahʾel|ʿĂsāhʾél]], the fastest runner (*2 Samuel* 2:18). ==All three fight for Dāwid, and the first commands his army.==
+
+ʿĂsāhʾél dies young, killed by ʾAvnéř. His brothers avenge his death. ʾĂvīshay saves Dāwid's life in battle. [[Yoʾav|Yōʾāv]] serves the **mèlèkh** until his old age.
+
+## “Sons of Tsəřūyāh”
+
+In Dāwid's mouth, this name becomes a reproach. After the murder of ʾAvnéř, he complains: “*These men, the sons of Tsəřūyāh, are harder than I am*” (*2 Samuel* 3:39).
+
+When ʾĂvīshay wants to cut off the head of a man who is insulting the **mèlèkh**, Dāwid says: “*What have I to do with you, sons of Tsəřūyāh?*” (*2 Samuel* 16:10). He repeats the same sentence on the way back, when ʾĂvīshay again asks for this man's death.
+
+At the end of his life, Dāwid speaks to Shəlomoh of “*what Yōʾāv, son of Tsəřūyāh, did to me*” (*1 Kings* 2:5). Yōʾāv had killed two commanders in time of peace.
+
+Of Tsəřūyāh herself, the story shows nothing: not a word, not an action, not her reaction to the death of her son.
+
+## See also
+
+Parents: [[Yishai|Yishay]], the father, and [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]], the mother.
+
+Brothers and sisters: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Netanʾel-fils-de-Yishay|Nəthanʾél]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]], [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]] and [[Shimʿah-fils-de-Yishay|Shimʿāh]].
+
+Children: [[ʾAvishay|ʾĂvīshay]], [[Yoʾav|Yōʾāv]] and [[ʿAsahʾel|ʿĂsāhʾél]].
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 26 times.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under צְרוּיָה.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 6870.
+
+## Source
+
+6870 · צְרוּיָה

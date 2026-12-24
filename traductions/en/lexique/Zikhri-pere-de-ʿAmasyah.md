@@ -1,0 +1,51 @@
+# Zikhřī, father of ʿĂmasyāh
+
+## Pronunciation
+
+*zeekh-ŘEE* — the stress is on *ŘEE*.
+
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+
+## The shém
+
+(*Zikhřī* / זִכְרִי) comes from *zākhař*, to remember.
+
+## The only father named
+
+The book of *Chronicles* lists the five commanders of the army of Yəhōshāfāt, **mèlèkh** of Yəhūdāh. For four of them, it does not say whose sons they are. The third is the exception: he is [[ʿAmasyah|ʿĂmasyāh]], “*son of Zikhřī*” (*2 Chronicles* 17:16).
+
+Zikhřī is known only from this line. About a generation later, another commander of troops also has a father called [[Zikhri-pere-d-ʾElishafat|Zikhřī]] (*2 Chronicles* 23:1). The text makes no link between the two.
+
+## See also
+
+Son: [[ʿAmasyah|ʿĂmasyāh]].
+
+## The same name
+
+Eleven other people bear it.
+
+- [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī of the family of ʾĂviyyāh]]
+- [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī of the tribe of Řəʾūvén]]
+- [[Zikhri-fils-d-ʾAsaf|Zikhřī, son of ʾĀsāf]]
+- [[Zikhri-fils-de-Shimʿi|Zikhřī, son of Shimʿī]]
+- [[Zikhri-fils-de-Shashaq|Zikhřī, son of Shāshāq]]
+- [[Zikhri-fils-de-Yitshar|Zikhřī, son of Yitshāř]]
+- [[Zikhri-fils-de-Yoram|Zikhřī, son of Yořām]]
+- [[Zikhri-fils-de-Yeroḥam|Zikhřī, son of Yəřoḥām]]
+- [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī, gibbōř of ʾÈfřayim]]
+- [[Zikhri-pere-d-ʾElishafat|Zikhřī, father of ʾĔlīshāfāt]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī, father of Yōʾél]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under זִכְרִי.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 2147.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · זִכְרִי
+
+Several people bear this name; the number 2147 belongs to all of them.

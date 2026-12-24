@@ -39,7 +39,7 @@ La ville est toujours là au temps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des ge
 
 ## Voir aussi
 
-Sa voisine : [[Tsīdon]]. Ce qu'elle a fourni : les cèdres du [[Levanon|Ləvānōn]]. Celui qui l'a assiégée : [[Nevukhadnettsar|Nəvūkhadnèʾttsař]]. Ses soldats venus de loin : [[Pāřas]]. Ce qu'elle se disait : **kālīl**.
+Sa voisine : [[Tsīdon]]. Ce qu'elle a fourni : les cèdres du [[Levanon|Ləvānōn]]. Celui qui l'a assiégée : [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Ses soldats venus de loin : [[Pāřas]]. Ce qu'elle se disait : **kālīl**.
 
 ## D'où nous le savons
 

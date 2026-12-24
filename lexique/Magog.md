@@ -35,5 +35,4 @@ Avec lui chez *Yəḥèzqéʾl* : [[Meshekh|Mèshèkh]], [[Tuval|Tūvāl]], [[Go
 
 4031 · מָגוֹג
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:2*.
+On lit ce nom en *Genèse* 10:2.

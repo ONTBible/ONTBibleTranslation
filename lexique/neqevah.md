@@ -29,7 +29,7 @@ La même langue sert pour une chèvre et pour une fille. Ce n'est pas du mépris
 
 C'est pourtant ce mot de naissance et d'étable que le premier chapitre choisit : « *dans le* tsèlèm *d'**ʾĔlohīm** il l'orchestra,* zākhāř *et nəqévāh il les orchestra* » (*zākhāř ū-nəqévāh bāřāʾ ʾothām* / זָכָר וּנְקֵבָה בָּרָא אֹתָם, *Genèse* 1:27).
 
-Regarde les deux petits mots de la fin. La phrase dit d'abord « *l'* », puis « *les* ». L'**ʾĀdām** est un, et il est deux. ==Le *tsèlèm* n'est pas donné à l'un des deux seulement== : la phrase le dit des deux ensemble, et le verset suivant leur confie la Terre à tous les deux.
+Regarde les deux petits mots qui désignent l'humain. La phrase dit d'abord « *l'* », puis « *les* ». L'**ʾĀdām** est un, et il est deux. ==Le *tsèlèm* n'est pas donné à l'un des deux seulement== : la phrase le dit des deux ensemble, et le verset suivant leur confie la Terre à tous les deux.
 
 ## Une phrase étrange de Yiřməyāhū
 

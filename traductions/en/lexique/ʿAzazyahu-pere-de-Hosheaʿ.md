@@ -1,0 +1,40 @@
+# ʿĂzazyāhū, father of Hōshéaʿ
+
+## Pronunciation
+
+*ʿah-zahz-YAH-hoo* — the stress is on *YAH*.
+
+- *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
+- *h*: a real breath, as in “house”.
+- *oo*: as in “moon”.
+
+## The shém
+
+(*ʿĂzazyāhū* / עֲזַזְיָהוּ) means “**YHWH** is strong”.
+
+## From the tribe of ʾÈfřayim
+
+[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] is one of the great tribes of the land. Its leader, under Dāwid, is [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], “*son of ʿĂzazyāhū*” (*1 Chronicles* 27:20). The father appears only there. In the same period, another [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] plays the lyre before the sacred ark of **YHWH**, on the day when Dāwid brings it up to Yəřūshālayim (*1 Chronicles* 15:21).
+
+## See also
+
+Son: [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]].
+
+## The same name
+
+Two other people bear it.
+
+- [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū, lyre player under Dāwid]]
+- [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū, overseer under Ḥizqiyyāhū]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֲזַזְיָהוּ.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · עֲזַזְיָהוּ
+
+Several people bear this name; the number 5812 belongs to all of them.

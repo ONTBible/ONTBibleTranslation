@@ -40,10 +40,6 @@ Un détail qu'on ne remarque plus : ==ʾAvřāhām== l'accomplit sur lui-même, 
 
 — · מִילָה
 
-Le témoin porte la racine — *mūl* (4135 a), trente-quatre emplois, dont
-*himmōl* en *Genèse* 17:10 — et un nom, מוּלָה (4139), ==une seule fois==,
-en *Exode* 4:26. Mais מִילָה, la forme que l'ONT emploie, ==n'y est pas== :
-c'est le nom rabbinique de l'acte.
+La Bible hébraïque n'emploie pas ce nom sous cette forme : il n'a donc pas de numéro. Elle emploie le verbe dont il vient, *mūl* (4135 a), trente-quatre fois, dont *Genèse* 17:10. Elle a aussi un nom voisin, מוּלָה (4139), une seule fois, en *Exode* 4:26. La forme **mīlāh** vient des rabbins, qui nomment ainsi l'acte.
 
-Racine : 4135 a · *mūl*. ==Le tiret n'est pas un oubli== : le témoin ne
-porte pas ce nom, et la fiche le déclare plutôt que de se taire.
+Racine : 4135 a · *mūl*.

@@ -11,7 +11,7 @@
 
 (*Pīnəḥās* / פִּינְחָס) — ==le texte ne l'explique pas==. On y reconnaît le plus souvent ==un nom venu de [[Mitsřayim]]== : *pꜣ-nḥsy*, « le Nubien », l'homme du pays du midi. Sa mère est ==une des filles de Pūtīʾél== (*Exode* 6:25), et la liste qui le nomme se place avant la sortie de Mitsřayim. L'explication par l'égyptien est celle des dictionnaires ; le texte, lui, n'en dit rien.
 
-## Deux hommes portent ce nom
+## Trois hommes portent ce nom
 
 Tous deux sont **kohănīm**, et ils font de la même charge deux usages opposés.
 
@@ -45,7 +45,7 @@ Un troisième Pīnəḥās paraît au retour d'exil, dans une liste (*Esdras* 8:
 
 L'autre Pīnəḥās sert à [[Shiloh]], avec son frère Ḥofnī. Le texte les juge en une ligne : « *les fils d'ʿÉlī étaient des fils de vaurien, ils ne connaissaient pas* **YHWH** » (*1 Samuel* 2:12).
 
-Ils emportent l'arche au combat contre les [[Pelishtim|Pəlishtīm]]. L'arche est prise, et ils meurent tous les deux (*1 Samuel* 4:11). La femme de Pīnəḥās accouche à la nouvelle et nomme l'enfant *ʾĪkhāvōd* — « *où est le* **kāvōd** *?* », ou « *plus de* **kāvōd** » : le petit mot *ʾi* peut dire l'un ou l'autre. Car, dit-elle, ==le **kāvōd** est exilé de Yisřāʾél== (4:21).
+Ils emportent l'arche au combat contre les [[Pelishtim|Pəlishtīm]]. L'arche est prise, et ils meurent tous les deux (*1 Samuel* 4:11). La femme de Pīnəḥās accouche à la nouvelle et nomme l'enfant *ʾĪ-Khāvōd* — « *où est le* **kāvōd** *?* », ou « *plus de* **kāvōd** » : le petit mot *ʾi* peut dire l'un ou l'autre. Car, dit-elle, ==le **kāvōd** est exilé de Yisřāʾél== (4:21).
 
 Deux hommes, un seul nom, une seule charge. ==L'un arrête la plaie ; l'autre perd l'arche.==
 

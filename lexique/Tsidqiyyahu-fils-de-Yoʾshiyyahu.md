@@ -42,7 +42,7 @@ La dernière fois, il le fait venir à la troisième entrée de la maison de **Y
 
 ## La dernière chose qu'il voit
 
-La neuvième année, l'armée de Bāvèl campe devant [[Yerushalayim|Yəřūshālayim]]. La onzième, la faim tient la ville, et le mur est percé (*2 Rois* 25:1-4). Il fuit de nuit, par la porte entre les deux murs, près du jardin du roi. On le rattrape dans les plaines de [[Yeriḥo|Yəřīḥō]], et son armée se disperse loin de lui. On l'amène au roi de Bāvèl, à Rivlah, ==et l'on prononce sur lui le **mishpāt**== (25:4-6).
+La neuvième année, l'armée de Bāvèl campe devant [[Yerushalayim|Yəřūshālayim]]. La onzième, la faim tient la ville, et le mur est percé (*2 Rois* 25:1-4). Il fuit de nuit, par la porte entre les deux murs, près du jardin du roi. On le rattrape dans les plaines de [[Yeriḥo|Yəřīḥō]], et son armée se disperse loin de lui. On l'amène au roi de Bāvèl, à Řivlāh, ==et l'on prononce sur lui le **mishpāt**== (25:4-6).
 
 On égorge ses fils sous ses yeux, puis on lui crève les yeux ; on l'emmène à Bāvèl lié de chaînes de bronze (25:7). ==La dernière chose qu'il voit est la fin de sa maison.== On le met dans une maison de garde jusqu'au jour de sa mort (*Jérémie* 52:11).
 
@@ -56,7 +56,7 @@ Le même **shém**, porté par un autre : [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidq
 
 Sa maison : [[Yoʾshiyyāhū]] son père, [[Yehoyaqim|Yəhōyāqīm]] son frère, [[Dāwid]] son ancêtre.
 
-Au temps de son règne : [[Yirmeyahu|Yiřməyāhū]], qu'il interroge à couvert ; [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], qui brise le joug la quatrième année ; [[Tsefanyah|Tsəfanyāh]], par qui il fait demander ; [[Nevukhadnettsar|Nəvūkhadnèʾttsař]], qui le nomme et qui l'aveugle.
+Au temps de son règne : [[Yirmeyahu|Yiřməyāhū]], qu'il interroge à couvert ; [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], qui brise le joug la quatrième année ; [[Tsefanyah|Tsəfanyāh]], par qui il fait demander ; [[Nevukhadnettsar|Nəvūkhadnètstsař]], qui le nomme et qui l'aveugle.
 
 Un autre nom posé par Bāvèl : celui de [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]]. À l'un, Bāvèl donne un nom qui dit *Yāh* ; à l'autre, elle en retire un. Le texte ne rapproche pas les deux.
 

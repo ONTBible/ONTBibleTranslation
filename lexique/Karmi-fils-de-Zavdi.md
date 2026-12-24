@@ -8,7 +8,7 @@
 
 ## Le shém
 
-(*Kařmī* / כַּרְמִי). Le nom vient de *kèrèm*, la vigne : « ma vigne », ou « vigneron ».
+(*Kařmī* / כַּרְמִי). Le nom vient de *kèřèm*, la vigne : « ma vigne », ou « vigneron ».
 
 ## Son fils a pris ce qu'il ne fallait pas
 

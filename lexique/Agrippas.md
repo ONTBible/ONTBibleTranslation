@@ -22,7 +22,7 @@ Le séjour dure. Fēstos lui parle d'un prisonnier embarrassant, [[Shaʾul-de-Ta
 
 Agrippas et Bernikē entrent dans la salle en grand appareil, au milieu des officiers et des notables. On amène Shāʾūl, qui porte des chaînes. Le gouverneur présente l'affaire, mais c'est le roi qui donne la parole : « *Il t'est permis de parler pour toi-même* » (*Actes* 26:1).
 
-Shāʾūl tend la main et commence. Il se dit heureux de s'expliquer devant Agrippas, car celui-ci connaît bien les coutumes des Yəhūdīm et leurs débats (*Actes* 26:3). Il lui raconte sa vie. Il a poursuivi les disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Puis, sur la route de Dammāsèq, en plein midi, une lumière plus forte que le soleil l'a jeté à terre. Plusieurs fois, il s'arrête pour s'adresser à lui : « *roi Agrippas* ».
+Shāʾūl tend la main et commence. Il se dit heureux de s'expliquer devant Agrippas, car celui-ci connaît bien les coutumes des Yəhūdīm et leurs débats (*Actes* 26:3). Il lui raconte sa vie. Il a poursuivi les disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Puis, sur la route de Dammèsèq, en plein midi, une lumière plus forte que le soleil l'a jeté à terre. Plusieurs fois, il s'arrête pour s'adresser à lui : « *roi Agrippas* ».
 
 ## Une question à laquelle le roi ne répond pas
 

@@ -16,7 +16,7 @@ Le nom est commun, et le texte le donne à ==plusieurs lieux== : des villages de
 
 ## Le lieu
 
-Une ville immense pour son temps, au septentrion du pays, au-dessus de la vallée du [[Yařdén]] et du petit lac qu'il traverse avant la mer de Kinneret. Elle tient ==la route qui monte de [[Mitsřayim]] vers [[Dammeseq|Dammāsèq]]==, et au-delà vers le [[Prat|Pəřāth]]. Le livre de Josué le dit lui-même : « *Ḥātsōř était autrefois la tête de tous ces royaumes* » — *řoʾsh kol ha-mamlākhōth hā-ʾéllèh* (*Josué* 11:10). Une **mamlākhāh** se mesure en villes ; Ḥātsōř était ==la tête des autres==.
+Une ville immense pour son temps, au septentrion du pays, au-dessus de la vallée du [[Yařdén]] et du petit lac qu'il traverse avant la mer de Kinneret. Elle tient ==la route qui monte de [[Mitsřayim]] vers [[Dammeseq|Dammèsèq]]==, et au-delà vers le [[Prat|Pəřāth]]. Le livre de Josué le dit lui-même : « *Ḥātsōř était autrefois la tête de tous ces royaumes* » — *řoʾsh kol ha-mamlākhōth hā-ʾéllèh* (*Josué* 11:10). Une **mamlākhāh** se mesure en villes ; Ḥātsōř était ==la tête des autres==.
 
 ## Ce que le corpus en fait
 
@@ -44,7 +44,7 @@ Celui qui la prend et la brûle : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Celle
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 18 fois, pour plusieurs lieux. L'histoire de la grande ville se lit en Josué 11, Juges 4, 1 Samuel 12:9, 1 Rois 9:15 et 2 Rois 15:29 ; les « royaumes » du désert, en Jérémie 49:28-33.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hazor-0), 2e éd., 2007, à l'article « Hazor ». Il donne les textes de Mari et d'Amarna, les fouilles de Yigael Yadin (1955-1958 et 1968), l'étendue des deux parties de la ville, et la date de sa chute.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חָצוֹר. Ils séparent les lieux de ce nom : le nord, trois villages du midi, un de Binyāmīn, et le désert.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חָצוֹר. Ils séparent les lieux de ce nom : le nord, trois villages du midi, un de Binyāmin, et le désert.
 
 ## Source
 

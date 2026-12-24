@@ -13,7 +13,7 @@
 
 ## Une famille de Binyāmin
 
-Pədāyāh est le troisième ancêtre de [[Salluʾ-descendant-de-Yoʿed|Salluʾ]] (*Néhémie* 11:7). Sa tribu, [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], vit tout près de Yəřūshālayim, du côté du septentrion. Après le retour de Bāvèl, une partie de ses gens reste dans les villages, à Gèvaʿ, à Béth ʾÉl, à ʿĂnāthōth (*Néhémie* 11:31-32). D'autres viennent habiter la ville, comme Salluʾ. Le texte ne dit pas où Pədāyāh avait vécu.
+Pədāyāh est le troisième ancêtre de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]] (*Néhémie* 11:7). Sa tribu, [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], vit tout près de Yəřūshālayim, du côté du septentrion. Après le retour de Bāvèl, une partie de ses gens reste dans les villages, à Gèvaʿ, à Béth ʾÉl, à ʿĂnāthōth (*Néhémie* 11:31-32). D'autres viennent habiter la ville, comme Sallūʾ. Le texte ne dit pas où Pədāyāh avait vécu.
 
 ## Voir aussi
 

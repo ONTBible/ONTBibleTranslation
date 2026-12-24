@@ -34,7 +34,7 @@ Et jusqu'au bout. [[Yehoshafat|Yəhōshāfāt]] voit monter contre [[Yehudah|Yə
 
 ### Ce qui entre quand même
 
-Le corpus ==ne ferme pas tout à fait==. [[Shelomoh|Shəlomoh]] prend des femmes ʿAmmŏniyyōth, et avec elles leur dieu, [[Milkom]] — ce que le texte lui reproche (*1 Rois* 11:1-7). Mais l'une d'elles, Naʿămāh l'ʿAmmonit, ==est la mère de Řəḥavʿām== (*1 Rois* 14:21), et c'est par elle que passe toute la lignée des rois de [[Yehudah|Yəhūdāh]].
+Le corpus ==ne ferme pas tout à fait==. [[Shelomoh|Shəlomoh]] prend des femmes ʿAmmŏniyyōth, et avec elles leur dieu, [[Milkom]] — ce que le texte lui reproche (*1 Rois* 11:1-7). Mais l'une d'elles, Naʿămāh l'ʿAmmōnīth, ==est la mère de Řəḥavʿām== (*1 Rois* 14:21), et c'est par elle que passe toute la lignée des rois de [[Yehudah|Yəhūdāh]].
 
 La même histoire que [[Mōʾāv]], et le corpus la laisse dans le même état : ==une parenté refusée, et une parenté qui revient==.
 

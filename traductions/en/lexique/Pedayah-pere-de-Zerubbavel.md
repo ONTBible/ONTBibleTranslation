@@ -1,0 +1,48 @@
+# Pədāyāh, father of Zəřubbāvèl
+
+## Pronunciation
+
+*puh-dah-YAH* — the stress is on *YAH*.
+
+- *puh*: a very short *uh*, almost swallowed.
+- *h*: at the end of the word, it is silent.
+
+## The shém
+
+(*Pədāyāh* / פְּדָיָה). The name means “Yāh has redeemed”, as one pays to set someone free. *Yāh* is a short form of **YHWH**.
+
+## The father the other books do not name
+
+Pədāyāh is of the house of Dāwid, at the time when it is captive in Bāvèl. He has two sons: [[Zerubbavel|Zəřubbāvèl]] and [[Shimʿi-fils-de-Pedayah|Shimʿī]] (*1 Chronicles* 3:19).
+
+The first will become the leader of the return to Yəřūshālayim. Yet everywhere else, he is called “*son of [[Sheʾaltiʾel|Shəʾaltīʾél]]*” (*Ezra* 3:2). ==A single verse of the Bible gives him Pədāyāh as his father.== Pədāyāh may have had this child in the name of Shəʾaltīʾél, who died without a son, as custom allowed. The text does not say so.
+
+## See also
+
+House: [[Sheʾaltiʾel|Shəʾaltīʾél]], the father.
+
+Brothers: [[Malkiram|Malkīřām]], [[Shenʾatstsar|Shènʾatstsař]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] and [[Nedavyah|Nədavyāh]].
+
+Children: [[Zerubbavel|Zəřubbāvèl]] and [[Shimʿi-fils-de-Pedayah|Shimʿī]].
+
+## The same name
+
+Five other people bear it.
+
+- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh, Léwī, keeper of the storerooms]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh, standing to the left of ʿÈzřāʾ]]
+- [[Pedayah-fils-de-Parʿosh|Pədāyāh, son of Pařʿosh]]
+- [[Pedayah-fils-de-Qolayah|Pədāyāh, son of Qōlāyāh]]
+- [[Pedayah-pere-de-Zevudah|Pədāyāh, father of Zəvūdāh]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it twice.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under פְּדָיָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · פְּדָיָה
+
+Several people bear this name; the number 6305 belongs to all of them.

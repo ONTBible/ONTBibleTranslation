@@ -12,7 +12,7 @@
 
 (*ʿĂnāqīm* / עֲנָקִים) — ==ceux de l'ʿĂnāq==, le peuple qui porte le **shém** de son ancêtre, [[ʿĂnāq]]. Le mot *ʿănāq* désigne aussi le collier, ce qu'on porte au cou. Les dictionnaires comprennent donc ==« ceux au long cou »==, c'est-à-dire les hommes très grands. Les maîtres du Talmud expliquaient autrement : ils étaient si hauts qu'ils semblaient ==porter le soleil en collier==. L'ONT ne départage pas.
 
-Le texte hébreu ne l'écrit jamais qu'==au pluriel== : on ne rencontre pas un ʿAnaqi seul, on rencontre ==un peuple==.
+Le texte hébreu ne l'écrit jamais qu'==au pluriel== : on ne rencontre pas un ʿĂnāqī seul, on rencontre ==un peuple==.
 
 ## La mesure de la hauteur
 
@@ -36,7 +36,7 @@ Leur ancêtre : [[ʿĂnāq]]. Ceux à qui on les compare : [[ʾÉmīm]], [[Zamzu
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les neuf emplois du nom, tous au pluriel : *Deutéronome* 1:28, 2:10-11, 2:21 et 9:2, *Josué* 11:21-22 et 14:12-15.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée ענק : « ceux au long cou », les hommes de haute taille autour de [[Ḥevron|Ḥèvřōn]].
-- [Rashi, *Commentaire des Nombres*, 13:33](https://www.sefaria.org/Rashi_on_Numbers.13.33), onzième siècle, d'après le Talmud, *Sotah* 34b : le soleil en collier.
+- [Rashi, *Commentaire des Nombres*, 13:33](https://www.sefaria.org/Rashi_on_Numbers.13.33), onzième siècle, d'après le Talmud, *Sotāh* 34b : le soleil en collier.
 
 ## Source
 

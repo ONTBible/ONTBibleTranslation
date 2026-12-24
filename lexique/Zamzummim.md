@@ -49,4 +49,4 @@ Ceux qui les nomment : les fils d'[[ʿAmmōn]]. Ce qu'ils étaient : des **řəf
 
 2157 · זַמְזֻמִּים
 
-Un seul emploi dans tout le témoin, *Deutéronome* 2:20. Le gentilé n'y paraît qu'au pluriel, et la Source porte la forme du verset.
+Le nom ne paraît qu'une fois dans tout le texte hébreu, en *Deutéronome* 2:20, et au pluriel.

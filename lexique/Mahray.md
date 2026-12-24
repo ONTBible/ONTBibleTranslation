@@ -13,7 +13,7 @@
 
 ## De Nətofāh
 
-Mahřay est l'un des Trente, la troupe d'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:28). Il est de Nətofāh. Les listes citent souvent ce village avec Béth-Lèḥèm, la ville de Dāwid. Les deux ne devaient pas être loin l'un de l'autre.
+Mahřay est l'un des Trente, la troupe d'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:28). Il est de Nətofāh. Les listes citent souvent ce village avec Béth Lèḥèm, la ville de Dāwid. Les deux ne devaient pas être loin l'un de l'autre.
 
 Un autre homme de Nətofāh est nommé juste après lui, [[Ḥelev|Ḥélèv]], fils de [[Baʿanah-pere-de-Ḥelev|Baʿănāh]] (*1 Chroniques* 11:30). Ce petit village a donc donné deux hommes à la troupe.
 

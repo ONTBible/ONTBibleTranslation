@@ -1,0 +1,77 @@
+# Yōséf, husband of Miřyām
+
+## Pronunciation
+
+*yoh-SAYF* — the stress is on *SAYF*.
+
+- *s*: as in “sun”, even between two vowels.
+
+## The shém
+
+(*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). It is a Hebrew name written the Greek way. It means “he adds”. The first to bear it is a [[Yosef-fils-de-Yaʿaqov|son of Yaʿăqov]], the one who told his dreams to his brothers.
+
+## A decision, then a dream
+
+Yōséf is promised to [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. They do not live together yet, and she is pregnant. The child comes from **Řūaḥ ha-Qodèsh**, the breath of God, but Yōséf does not know it yet.
+
+The text says that he is **tsaddīq**, an upright man. He does not want to expose Miřyām in front of everyone. He decides to send her away “*in secret*” (*Matthew* 1:19).
+
+He is still thinking about it when a **malʾākh**, an envoy of **YHWH**, appears to him in a dream: “*Yōséf, son of Dāwid, do not be afraid to take Miřyām, your **ʾishshāh**, into your home*” (*Matthew* 1:20). He is to call the child [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. When he wakes up, he does what he was told.
+
+## From Nātsəřath to Béth Lèḥèm
+
+*Luke* tells of the birth in another way. The emperor Augoustos has the inhabitants counted, and everyone must register in his own town. Yōséf goes up from Nātsəřath, in Gālīl, to Béth Lèḥèm, “*because he was of the house and family of Dāwid*” (*Luke* 2:4).
+
+Miřyām gives birth there. Shepherds come running and find “*Miřyām and Yōséf, and the newborn lying in the manger*” (*Luke* 2:16).
+
+## The flight by night
+
+Three other dreams follow. In one of them, the **malʾākh** tells him to flee to Mitsřayim, because [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] is going to look for the child to kill him. Yōséf gets up and leaves by night, with the child and his mother (*Matthew* 2:13-14).
+
+When Hērōdēs is dead, a dream tells him to go back. A last dream warns him to avoid Yəhūdāh. So he settles in Nātsəřath (*Matthew* 2:19-23).
+
+## Three days looking for a child
+
+Every year, Yōséf and Miřyām go up to Yəřūshālayim for Passover. When Yéshūaʿ is twelve, they set off for home without noticing that he has stayed behind. They walk for a day, then turn back. After three days, they find him in the Temple, sitting among the teachers.
+
+Miřyām speaks for both of them: “*Your father and I were looking for you, full of anguish*” (*Luke* 2:48). It is the last time we see Yōséf. ==No book reports a single word of his.==
+
+## “Is this not the son of Yōséf?”
+
+Later, his name serves above all to say where Yéshūaʿ comes from. In the synagogue of Nātsəřath, the people are astonished: “*Is this not the son of Yōséf?*” (*Luke* 4:22). Others say: “*We know his father and his mother*” (*John* 6:42).
+
+*Luke* writes that Yéshūaʿ was the son of Yōséf “*as people thought*” (*Luke* 3:23).
+
+## See also
+
+House: [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]], the father.
+
+**ʾishshāh**: [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
+
+Son: [[Yeshuaʿ-de-Natsrat|ʿImmānūʾél]].
+
+## The same name
+
+Nine other people bear it.
+
+- [[Yosef-de-Harimataia|Yōséf of Harimathaia]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf of the family of Shəvanyāh]]
+- [[Yosef-de-la-seconde-famille-de-Bani|Yōséf of the second family of Bānī]]
+- [[Yosef-appele-Barsabbas|Yōséf, called Barsabbas]]
+- [[Yosef-fils-d-ʾAsaf|Yōséf, son of ʾĀsāf]]
+- [[Yosef-fils-de-Ionan|Yōséf, son of Iōnan]]
+- [[Yosef-fils-de-Mattityah|Yōséf, son of Mattithyāh]]
+- [[Yosef-fils-de-Yaʿaqov|Yōséf, son of Yaʿăqov]]
+- [[Yosef-pere-de-Yigʾal|Yōséf, father of Yigʾāl]]
+
+## How we know this
+
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Greek dictionary, number 2501.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · יוֹסֵף
+
+The New Testament is in Greek and writes this name only this way: Ἰωσήφ. The Hebrew given here is the name that stands behind it.

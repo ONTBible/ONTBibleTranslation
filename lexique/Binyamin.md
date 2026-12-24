@@ -1,4 +1,4 @@
-# Binyāmīn
+# Binyāmin
 
 ## Prononciation
 
@@ -8,13 +8,13 @@
 
 ## Le shém
 
-(*Binyāmīn* / בִּנְיָמִין) — *bén*, le fils, et *yāmīn* (*yāmīn* / יָמִין), ==la droite==, qui dit aussi ==le midi==. C'est d'abord le nom d'un homme, le dernier fils de [[Řāḥél]], que son père nomme ainsi le jour où elle meurt : la scène se lit à [[Binyamin-fils-de-Yaʿaqov|Binyāmīn, fils de Yaʿăqov]] (*Genèse* 35:18). Ici, on suit ce que le nom est devenu : ==une tribu, et le pays qu'elle tient==.
+(*Binyāmīn* / בִּנְיָמִין) — *bén*, le fils, et *yāmīn* (*yāmīn* / יָמִין), ==la droite==, qui dit aussi ==le midi==. C'est d'abord le nom d'un homme, le dernier fils de [[Řāḥél]], que son père nomme ainsi le jour où elle meurt : la scène se lit à [[Binyamin-fils-de-Yaʿaqov|Binyāmin, fils de Yaʿăqov]] (*Genèse* 35:18). Ici, on suit ce que le nom est devenu : ==une tribu, et le pays qu'elle tient==.
 
 Le nom a même donné un adjectif. Un homme de cette tribu est un *yəmīnī* — ==un homme de la droite== : *bèn ha-yəmīnī* (*Juges* 3:15), *ʾīsh yəmīnī* (*Esther* 2:5). Le texte l'emploie comme on dirait un nom de pays.
 
 ## Une petite tribu entre deux grandes
 
-Quand le sort tombe pour elle, son lot sort ==entre les fils de [[Yehudah|Yəhūdāh]] et les fils de Yōséf== (*Josué* 18:11) : coincée entre Yəhūdāh au midi et [[ʾÈfřayim]] au septentrion. C'est une bande de collines étroite. Et dans la liste de ses villes, le texte range « *le Yəvūsī, c'est* [[Yerushalayim|Yəřūshālayim]] » (*Josué* 18:28). *1 Samuel* 10:2 y place aussi le tombeau de [[Řāḥél]], « *dans le territoire de Binyāmīn* ». La mère morte en chemin est enterrée ==dans le pays de son fils==.
+Quand le sort tombe pour elle, son lot sort ==entre les fils de [[Yehudah|Yəhūdāh]] et les fils de Yōséf== (*Josué* 18:11) : coincée entre Yəhūdāh au midi et [[ʾÈfřayim]] au septentrion. C'est une bande de collines étroite. Et dans la liste de ses villes, le texte range « *le Yəvūsī, c'est* [[Yerushalayim|Yəřūshālayim]] » (*Josué* 18:28). *1 Samuel* 10:2 y place aussi le tombeau de [[Řāḥél]], « *dans le territoire de Binyāmin* ». La mère morte en chemin est enterrée ==dans le pays de son fils==.
 
 ## Les fils de la droite qui tirent de la gauche
 
@@ -26,19 +26,19 @@ Et quand la tribu entière se rassemble pour la guerre, le texte compte ==sept c
 
 ## Une tribu retranchée, puis le premier roi
 
-Cette guerre-là, celle des derniers chapitres de *Juges* (20-21), est menée contre elle par toutes les autres tribus. Il en reste six cents hommes, réfugiés quatre mois au rocher de Řimmōn (*Juges* 20:47). Puis le texte écrit que les fils de Yisřāʾél **nāḥam**èrent ==envers Binyāmīn leur frère== (*wa-yinnāḥămū* / וַיִּנָּחֲמוּ), et qu'ils dirent : « *une tribu est retranchée aujourd'hui de Yisřāʾél* » (*Juges* 21:6). Le verbe est celui qui saisit au fond et fait reconsidérer.
+Cette guerre-là, celle des derniers chapitres de *Juges* (20-21), est menée contre elle par toutes les autres tribus. Il en reste six cents hommes, réfugiés quatre mois au rocher de Řimmōn (*Juges* 20:47). Puis le texte écrit que les fils de Yisřāʾél **nāḥam**èrent ==envers Binyāmin leur frère== (*wa-yinnāḥămū* / וַיִּנָּחֲמוּ), et qu'ils dirent : « *une tribu est retranchée aujourd'hui de Yisřāʾél* » (*Juges* 21:6). Le verbe est celui qui saisit au fond et fait reconsidérer.
 
-Elle donne pourtant ==le premier roi== : [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qīsh]], un homme de Binyāmīn (*1 Samuel* 9:1-2). Et il le dit lui-même devant [[Shemuʾel|Shəmūʾél]] : « *ne suis-je pas un* bèn-yəmīnī, *des plus petites tribus de Yisřāʾél ?* » (*1 Samuel* 9:21).
+Elle donne pourtant ==le premier roi== : [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qīsh]], un homme de Binyāmin (*1 Samuel* 9:1-2). Et il le dit lui-même devant [[Shemuʾel|Shəmūʾél]] : « *ne suis-je pas un* bèn-yəmīnī, *des plus petites tribus de Yisřāʾél ?* » (*1 Samuel* 9:21).
 
 ## Avec Yəhūdāh, jusqu'après l'exil
 
-Quand le pays se coupe en deux, Binyāmīn reste avec [[Yehudah|Yəhūdāh]] : Řəḥavʿām rassemble ==toute la maison de Yəhūdāh et la tribu de Binyāmīn== (*1 Rois* 12:21). C'est sur son territoire que naît [[Yirmeyahu|Yiřməyāhū]], « *des* **kohănīm** *qui étaient à [[ʿAnatot|ʿĂnāthōth]], dans le pays de Binyāmīn* » (*Jérémie* 1:1) — et c'est à la porte qui porte son nom qu'il est arrêté (*Jérémie* 37:13). Et c'est ainsi qu'après l'exil, [[Mordekhai|Mořdŏkhay]] peut être dit à la fois *yəhūdī* et « *un **ʾīsh** yəmīnī* » — un homme de Binyāmīn (*Esther* 2:5).
+Quand le pays se coupe en deux, Binyāmin reste avec [[Yehudah|Yəhūdāh]] : Řəḥavʿām rassemble ==toute la maison de Yəhūdāh et la tribu de Binyāmin== (*1 Rois* 12:21). C'est sur son territoire que naît [[Yirmeyahu|Yiřməyāhū]], « *des* **kohănīm** *qui étaient à [[ʿAnatot|ʿĂnāthōth]], dans le pays de Binyāmin* » (*Jérémie* 1:1) — et c'est à la porte qui porte son nom qu'il est arrêté (*Jérémie* 37:13). Et c'est ainsi qu'après l'exil, [[Mordekhai|Mořdŏkhay]] peut être dit à la fois *yəhūdī* et « *un **ʾīsh** yəmīnī* » — un homme de Binyāmin (*Esther* 2:5).
 
-Un autre Shāʾūl portera le nom du roi et se dira de la même tribu : [[Shaʾul-de-Tarsos|Shāʾūl]], « *de la tribu de Binyāmīn* » (*Romains* 11:1 ; *Philippiens* 3:5).
+Un autre Shāʾūl portera le nom du roi et se dira de la même tribu : [[Shaʾul-de-Tarsos|Shāʾūl]], « *de la tribu de Binyāmin* » (*Romains* 11:1 ; *Philippiens* 3:5).
 
 ## Voir aussi
 
-L'homme dont la tribu porte le nom : [[Binyamin-fils-de-Yaʿaqov|Binyāmīn]], et sa mère [[Řāḥél]].
+L'homme dont la tribu porte le nom : [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], et sa mère [[Řāḥél]].
 
 Ses voisines : [[Yehudah|Yəhūdāh]] au midi, [[ʾÈfřayim]] au septentrion. La ville comptée dans son lot : [[Yerushalayim|Yəřūshālayim]].
 

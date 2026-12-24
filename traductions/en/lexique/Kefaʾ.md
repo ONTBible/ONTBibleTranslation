@@ -32,7 +32,7 @@ On the night of the arrest, he goes into the courtyard of the **kohén gādōl**
 
 ## The one people go to see
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] almost always calls him by his Aramaic name, even when he writes in Greek to the people of *Korinthos* or *Galatia*: *Kēfas* eight times, *Petros* twice. Three years after Dammāsèq, he goes up to [[Yerushalayim|Yəřūshālayim]] to get to know him, and stays with him for fifteen days (*Galatians* 1:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] almost always calls him by his Aramaic name, even when he writes in Greek to the people of *Korinthos* or *Galatia*: *Kēfas* eight times, *Petros* twice. Three years after Dammèsèq, he goes up to [[Yerushalayim|Yəřūshālayim]] to get to know him, and stays with him for fifteen days (*Galatians* 1:18).
 
 He counts him among the three who are held to be ==pillars==, with [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Galatians* 2:9). And he tells, without softening it, of the day he opposed him to his face, at *Antiokheia*: Kéfāʾ was eating with the **gōyim**, and withdrew from their table when some people came from Yaʿăqov (*Galatians* 2:11-12). ==The corpus tells of his retreats too.==
 

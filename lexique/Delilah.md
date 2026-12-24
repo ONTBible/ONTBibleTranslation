@@ -17,7 +17,7 @@
 
 L'hébreu a aussi *dallāh* (*dallāh* / דַּלָּה), ==la chevelure qui pend== : c'est le mot du *Cantique* 7:6 (7:5) pour les cheveux d'une femme. Dans un récit qui se joue sur des cheveux, le rapprochement tente. Rien ne le démontre.
 
-Et l'oreille hébraïque entend autre chose, qui ==n'est pas une étymologie== : *lilah* sonne comme *lāylāh* (*laylāh* / לַיְלָה), la nuit — face à un homme dont le **shém** porte le soleil. Le texte ne le souligne pas, et l'ONT ne le fait pas à sa place.
+Et l'oreille hébraïque entend autre chose, qui ==n'est pas une étymologie== : *lilah* sonne comme *laylāh* (לַיְלָה), la nuit — face à un homme dont le **shém** porte le soleil. Le texte ne le souligne pas, et l'ONT ne le fait pas à sa place.
 
 ## Ce que le corpus en fait
 

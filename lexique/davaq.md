@@ -72,9 +72,7 @@ C'est la même personne, dans la même strophe. Ce qui la tenait à terre et ce 
 
 ## Formes
 
-davaq · daveq · davequ · davqah · davaqti · we-davaq · wa-yidbaq · yidbaq ·
-yidbequ · tidbaq · tidbaqin · tidbaqani · wa-tidbaq · yedubbaqu · wa-yadbeq ·
-hidbaqti · hidbiqathu
+davaq · daveq · davequ · davqah · davaqti · we-davaq · wa-yidbaq · yidbaq · yidbequ · tidbaq · tidbaqin · tidbaqani · wa-tidbaq · yedubbaqu · wa-yadbeq · hidbaqti · hidbiqathu
 
 ## Source
 

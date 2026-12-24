@@ -21,7 +21,7 @@ Mais ici, **ʾĂdonāy** est déjà écrit juste à côté : אדני יהוה. 
 Le Nom porte ces voyelles-là 306 fois. Chaque fois, **ʾĂdonāy** est son voisin :
 
 - 301 fois devant : אֲדֹנָי יְהוִה ;
-- 5 fois derrière : יְהוִה אֲדֹנָי (Habacuc 3:19 ; Psaumes 68:21 (68:20) ; 109:21 ; 140:8 ; 141:8).
+- 5 fois derrière : יְהוִה אֲדֹנָי (Habacuc 3:19 ; Psaumes 68:21 (68:20) ; 109:21 ; 140:8 (140:7) ; 141:8).
 
 Il y a des versets où les deux mots se touchent sans former un seul nom. Là, rien ne change. « **YHWH** *m'a abandonnée*, dit Tsiyyōn, *et* **ʾĂdonāy** *m'a oubliée* » (Ésaïe 49:14) : le Nom garde ses voyelles habituelles.
 
@@ -37,7 +37,7 @@ La première fois, c'est la nuit d'une promesse. [[ʾAvřām]] n'a pas d'enfant.
 
 ## La voix de Yəḥèzqéʾl
 
-Plus des deux tiers des emplois sont dans un seul livre : 217 fois dans *Ézéchiel*. Le plus souvent, le prophète ouvre ainsi : *koh ʾāmař **ʾĂdonāy** **YHWH***, « ainsi parle **ʾĂdonāy** **YHWH** ». La formule y revient 122 fois.
+Plus des deux tiers des emplois sont dans un seul livre : 217 fois dans *Ézéchiel*. Le plus souvent, le **nāvīʾ** ouvre ainsi : *koh ʾāmař **ʾĂdonāy** **YHWH***, « ainsi parle **ʾĂdonāy** **YHWH** ». La formule y revient 122 fois.
 
 ## Voir aussi
 
@@ -57,4 +57,4 @@ Plus des deux tiers des emplois sont dans un seul livre : 217 fois dans *Ézéch
 
 136 + 3069 · אֲדֹנָי יְהוִה
 
-Deux mots, deux numéros, comme **YHWH ʾĔlohīm** et **bāsāř ʾèḥād** : c'est un composé, non un lemme.
+Ce sont deux mots, et chacun a son numéro.

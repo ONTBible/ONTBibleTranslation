@@ -15,7 +15,7 @@
 
 ## Tout en haut de la lignée
 
-[[Salluʾ-descendant-de-Yoʿed|Salluʾ]], de la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], est présenté avec sept ancêtres. Yəshaʿyāh est le septième, le plus lointain (*Néhémie* 11:7). La liste s'arrête sur lui. Son nom est une forme courte de celui du **nāvīʾ** Yəshaʿyāhū, qui portait la parole de **YHWH** au temps des rois de Yəhūdāh. Ce sont deux hommes différents : le **nāvīʾ** était fils d'ʾĀmōts (*Ésaïe* 1:1).
+[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], de la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], est présenté avec sept ancêtres. Yəshaʿyāh est le septième, le plus lointain (*Néhémie* 11:7). La liste s'arrête sur lui. Son nom est une forme courte de celui du **nāvīʾ** Yəshaʿyāhū, qui portait la parole de **YHWH** au temps des rois de Yəhūdāh. Ce sont deux hommes différents : le **nāvīʾ** était fils d'ʾĀmōts (*Ésaïe* 1:1).
 
 ## Voir aussi
 

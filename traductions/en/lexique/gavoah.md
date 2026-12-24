@@ -1,0 +1,65 @@
+# gāvoah
+
+## Pronunciation
+
+*gah-VOH-ahh* — the stress is on *VOH*.
+
+- *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
+- *h*: at the end of the word, it is heard: a light breath.
+- *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
+
+## Up above the mountains
+
+The waters of the **mabbūl** are rising. They carry the ark, they cover the ground, they rise still more. To say how far, the text names the highest thing there is: “*all the high mountains that are under all the **shāmayim***” (*Genesis* 7:19).
+
+*Hè-hāřīm ha-gəvohīm* (הֶהָרִים הַגְּבֹהִים), the high mountains. **Gāvoah** (*gāvoah* / גָּבֹהַּ) is ==high==. The word does not come back anywhere else in Genesis. It is there so that you look up, and understand that the water passed over the top.
+
+## What is high
+
+Look at what the word usually goes with. Walls, those of the cities of Bāshān (*Deuteronomy* 3:5). Gates, towers, hills. A post fifty cubits high, set up to hang a man (*Esther* 5:14). The wooden altar seen by Yəḥèzqéʾl, “*three cubits high*” (*Ezekiel* 41:22).
+
+And this verse, in a song that goes all around the world and gives each one its place:
+
+> “*The high mountains are for the ibexes, the rocks are the shelter of the hyraxes.*”
+
+This is *Psalms* 104:18. Height is not a throne there. ==It is the home of an animal that climbs.==
+
+## Those who hold themselves high
+
+The word is also used for people, and there it changes its tone. “*Do not multiply high, high words*”, sings Ḥannāh, who was humiliated for a long time (*1 Samuel* 2:3). She doubles the word, the way you imitate someone who talks down to others.
+
+*Ecclesiastes* 5:7 (5:8) looks at a poor man being crushed in a province, and explains how it holds together: “*above a high one a higher one keeps watch, and higher ones still above them*”. We say “high officials”.
+
+When the pride is on the inside, Hebrew adds the place: “*high of **lév***” (*gəvah lév* / גְּבַהּ לֵב), *Proverbs* 16:5. Or the eyes, or the **řūaḥ**: “*better a patient **řūaḥ** than a high **řūaḥ***” (*Ecclesiastes* 7:8).
+
+## Shəmūʾél's mistake
+
+Shəmūʾél comes to Yishay's house to choose a king. He sees the eldest son come in, tall, solid, and he tells himself that this is the one. **YHWH** stops him:
+
+> “*Do not look at his appearance, nor at his high **qōmāh**, for I have set him aside. The **ʾādām** sees what is before the eyes, and **YHWH** sees the **lévāv**.*”
+
+This is *1 Samuel* 16:7. The reader knows why the warning comes there. The king who must be replaced, Shāʾūl, had entered the story with this same word: “*higher than all the people, from the shoulder up*” (*1 Samuel* 9:2).
+
+They had chosen by height once before. ==The height told the truth: Shāʾūl was tall. It said nothing about his **lév**.==
+
+## Seen from higher up
+
+One last verse turns the gaze around. “*Yes, **YHWH** is raised high, and he sees the one who is low; and the high one, he knows him from far away*” (*Psalms* 138:6). We think that by going up we come closer to him. ==It is the man down below whom he sees from up close.==
+
+## See also
+
+**gāvah**, the verb: to rise. **govah**, height that is measured. **qōmāh**, the stature of what stands upright.
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 37 times, three of them in the Torah: *Genesis* 7:19, *Deuteronomy* 3:5 and 28:52. To these must be added four uses of the short form *gəvah*, which is counted separately; three express pride, that of the **lév**, of the **řūaḥ** or of the eyes, and the fourth a cedar.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under גָּבֹהַּ: high, of high rank, haughty.
+- ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project: *hupsēlos*, “lofty”, 25 times out of 27. The alignment is automatic: it holds for the whole, not for a single verse.
+
+## Formes
+
+gavoah · gevoah · gevohah · gevohim · gevohot · ha-gevohim · ha-gevohot · ha-gevohah · mi-gavoah
+
+## Source
+
+1364 · גָּבֹהַּ

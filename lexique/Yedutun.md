@@ -25,7 +25,7 @@ Quand l'arche monte vers la ville, une autre liste donne pour le troisième chef
 
 ### La maison remplie
 
-Le jour où [[Shelomoh|Shəlomoh]] consacre la maison, les Ləwiyyīm chantres sont là, ceux d'ʾĀsāf, de Hémān et de Yədūthūn, vêtus de lin, avec les cymbales, les harpes et les lyres, debout à l'orient de l'autel ; avec eux, cent vingt **kohănīm** qui sonnent de la trompette (2 Chroniques 5:12).
+Le jour où [[Shelomoh|Shəlomoh]] consacre la maison, les Ləwiyyim chantres sont là, ceux d'ʾĀsāf, de Hémān et de Yədūthūn, vêtus de lin, avec les cymbales, les harpes et les lyres, debout à l'orient de l'autel ; avec eux, cent vingt **kohănīm** qui sonnent de la trompette (2 Chroniques 5:12).
 
 ==Et ils furent comme un seul, pour faire entendre une seule voix==, pour louer et célébrer **YHWH** : car il est **tōv**, car son **ḥèsèd** est pour l'**ʿōlām** (5:13). Alors la maison se remplit d'une nuée, ==et les **kohănīm** ne pouvaient plus se tenir debout pour servir==, car le **kāvōd** de **YHWH** remplissait la maison (5:14).
 

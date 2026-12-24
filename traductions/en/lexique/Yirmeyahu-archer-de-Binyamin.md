@@ -1,0 +1,41 @@
+# Yiřməyāhū, archer of Binyāmin
+
+## Pronunciation
+
+*yeeř-muh-YAH-hoo* — the stress is on *YAH*.
+
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+- *muh*: a very short *uh*, almost swallowed.
+- *h*: a real breath, as in “house”.
+- *oo*: as in “moon”.
+
+## The shém
+
+(*Yiřməyāhū* / יִרְמְיָהוּ) perhaps means “Yāhū unties”. *Yāhū* is a short form of **YHWH**. The verse writes it in a shorter way: Yiřməyāh.
+
+## Three Yiřməyāh for Dāwid
+
+Three men of this name join Dāwid while he is on the run. The two others are leaders from the tribe of Gād, the fifth and the tenth on their list. This one is from Binyāmin (*1 Chronicles* 12:5 (12:4)).
+
+He arrives at Tsīqəlag with [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél]] and other archers. None of the three is the [[Yirmeyahu|Yiřməyāhū]] of the book of *Jeremiah*, who will live much later.
+
+## The same name
+
+Four other people bear it.
+
+- [[Yirmeyahu-de-Livnah|Yiřməyāhū of Livnāh]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū, tenth of the leaders of Gād]]
+- [[Yirmeyahu|Yiřməyāhū, son of Ḥilqiyyāhū]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū, son of Ḥăvatstsinyāh]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יִרְמְיָהוּ.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · יִרְמְיָהוּ
+
+Several people bear this name; the number 3414 belongs to all of them.

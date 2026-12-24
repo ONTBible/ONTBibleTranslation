@@ -9,7 +9,7 @@
 
 ## Le shém
 
-(*Yōḥānān* / יוֹחָנָן). Le nom veut dire « **YHWH** a fait grâce », il s'est penché vers nous.
+(*Yōḥānān* / יוֹחָנָן). Le nom veut dire « **YHWH** a montré sa faveur », il s'est penché vers nous.
 
 ## L'aîné qui n'a pas régné
 

@@ -13,7 +13,7 @@
 
 ## Celui qui ferme la liste
 
-Yōḥāʾ est le dernier des neuf fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Après lui, le texte donne enfin le nom du père : « *fils de Vəřīʿāh* » (*1 Chroniques* 8:16). Il faut donc arriver jusqu'à Yōḥāʾ pour savoir de qui les huit premiers sont les fils.
+Yōḥāʾ est le dernier des neuf fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Après lui, le texte donne enfin le nom du père : « *fils de Bəřīʿāh* » (*1 Chroniques* 8:16). Il faut donc arriver jusqu'à Yōḥāʾ pour savoir de qui les huit premiers sont les fils.
 
 Un seul autre homme porte ce nom. C'est [[Yoḥaʾ-fils-de-Shimri|un combattant de Dāwid]], nommé avec son frère Yədīʿăʾél (*1 Chroniques* 11:45).
 

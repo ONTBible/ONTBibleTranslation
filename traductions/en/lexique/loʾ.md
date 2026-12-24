@@ -1,0 +1,71 @@
+# loʾ
+
+## Pronunciation
+
+*LOH* — a single syllable.
+
+- *ʾ*: written, but not heard here.
+
+## Saying no to what is
+
+*Loʾ* (לֹא) denies ==a fact==. This is not so. This did not take place. This will not take place. The word is short, and Hebrew uses it more than five thousand times.
+
+The interesting part begins when it is set beside its neighbor.
+
+## Two ways of saying “not”
+
+Hebrew has several negations. Two are placed before a verb, and English renders them in the same way: *loʾ* and *ʾal* (אַל).
+
+| the word | what it denies | how it is heard |
+|---|---|---|
+| *loʾ* | what is | a fact, a rule that holds |
+| *ʾal* | what is not wanted | a request, an order of the moment |
+
+Listen to the first one in the garden: “loʾ thoʾkhal, *you shall not eat of it*” (Genesis 2:17). It is a rule, laid down before anyone has reached out a hand. The Ten Words speak in the same way: loʾ tiřtsāḥ, “*you shall not kill*” (Exodus 20:13).
+
+Now listen to the second. A city is about to burn, and [[Lot|Lōt]] is made to run: “ʾal tabbīt, *do not look behind you*” (Genesis 19:17). That is said to one man, at this very minute. And to a frightened [[ʾAvram|ʾAvřām]]: “ʾal tīřāʾ, *do not be afraid*” (Genesis 15:1).
+
+## A little test
+
+There is a word that makes a request more pressing, *nāʾ*, “please”. It readily takes its place after *ʾal*: “ʾal nāʾ, *please, let there be no quarrel between me and you*” (Genesis 13:8). *ʾal nāʾ* is found twenty times in the Hebrew Bible.
+
+After *loʾ*, it is found ==not even once==. You can press someone; you do not press a fact.
+
+## The serpent's answer
+
+In the garden, the word had been raised a notch, by doubling the verb: *mōth tāmūth*, “*die, you will die*” (Genesis 2:17). One chapter later, the *nāḥāsh* answers:
+
+> “loʾ mōth təmuthūn, *die, you will not die*” (Genesis 3:4)
+
+He does not argue. He takes up the same form, the verb twice, and he puts *loʾ* in front. His whole denial is held in that first word.
+
+## How to say “none”
+
+To say “none”, Hebrew denies the whole. After the **mabbūl**: “*and no more shall be cut off* kol bāsāř” (Genesis 9:11), word for word “*all flesh shall no more be cut off*”. English says: no flesh shall be cut off any more.
+
+## Two words that sound the same
+
+- *loʾ*, לֹא, with an *ʾālèf* at the end: the negation.
+- *lō*, לוֹ, with a *wāw*: “to him, for him”.
+
+To the ear, it is the same syllable. The second is in the scene where the **ʾādām** receives the living beings, “*to see what he would call it*”, *mah yiqřāʾ lō* (Genesis 2:19): there is no negation in it.
+
+The copyists themselves were caught by it. Their tradition counts fifteen places where the text writes “not” and where “to him” has to be read. The best known is in a psalm: “*it is he who made us, and not we ourselves*”, says the letter; “*and we are his*”, says the reading (Psalm 100:3). A single letter makes the difference.
+
+## See also
+
+*nāʾ*, which presses the request. *kol*, the whole, which *loʾ* denies in order to say “none”.
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Loʾ* appears in it 5,186 times and *ʾal* 724 times. *ʾal nāʾ*: twenty times; *loʾ nāʾ*: zero.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under לֹא and אַל: the first negation states a fact, the second expresses what one wishes to keep away; the comparison with the two negations of Greek, *ou* and *mē*.
+- [Gesenius, Kautzsch and Cowley, *Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/103), 1910, section 103: the fifteen *loʾ* that the copyists' tradition reads *lō*, with Psalm 100:3 and Isaiah 9:2 (9:3), and the reverse cases.
+
+## Formes
+
+loʾ · lloʾ
+
+## Source
+
+3808 · לֹא

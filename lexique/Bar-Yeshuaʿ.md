@@ -29,4 +29,4 @@ Quand le gouverneur veut entendre Barnabas et Shāʾūl, il fait tout pour l'en 
 
 — · בַּר־יֵשׁוּעַ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Βαριησοῦς. L'hébreu donné ici est le nom qui se tient derrière.
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Βαριησοῦς. Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.

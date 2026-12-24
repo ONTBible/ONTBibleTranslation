@@ -15,7 +15,7 @@ Ce que le corpus fait du lieu va dans l'autre sens : ==il ne dit pas un mot de l
 
 ## Où il se trouve
 
-Dans le territoire de [[Binyāmīn]], à trois milles romains, un peu plus de quatre kilomètres, au septentrion-orient de [[Yerushalayim|Yəřūshālayim]], au bord du désert. C'est l'une des quatre villes de Binyāmīn données aux **kohănīm** avec leurs pâturages (*Josué* 21:18).
+Dans le territoire de [[Binyāmīn]], à trois milles romains, un peu plus de quatre kilomètres, au septentrion-orient de [[Yerushalayim|Yəřūshālayim]], au bord du désert. C'est l'une des quatre villes de Binyāmin données aux **kohănīm** avec leurs pâturages (*Josué* 21:18).
 
 ## Ce que le corpus en fait
 
@@ -23,7 +23,7 @@ Dans le territoire de [[Binyāmīn]], à trois milles romains, un peu plus de qu
 
 Quand [[Shelomoh|Shəlomoh]] monte sur le trône, il écarte le **kohén** ʾÈvyāthāř, qui avait soutenu [[ʾĂdoniyyāh]] : ==va à ʿĂnāthōth, à tes champs==. Tu mériterais la mort, mais je ne te tuerai pas aujourd'hui, ==parce que tu as porté l'arche d'**ʾĂdonāy YHWH** devant [[Dāwid]] mon père, et que tu as souffert de tout ce qu'il a souffert== (*1 Rois* 2:26).
 
-Trois siècles plus tard, un fils de **kohén** de ce village se lève : ==paroles de [[Yirmeyahu|Yiřməyāhū]], fils de Ḥilqiyyāhū, des **kohănīm** qui étaient à ʿĂnāthōth, au pays de Binyāmīn== (*Jérémie* 1:1). Le texte ne dit pas s'il descend d'ʾÈvyāthāř. Il dit qu'il est de la même ville. Et ce sont les siens qui veulent le faire taire : les hommes d'ʿĂnāthōth cherchent sa **nèfèsh**, et ils disent : ==ne prophétise pas au nom de **YHWH**, et tu ne mourras pas de notre main== (*Jérémie* 11:21).
+Trois siècles plus tard, un fils de **kohén** de ce village se lève : ==paroles de [[Yirmeyahu|Yiřməyāhū]], fils de Ḥilqiyyāhū, des **kohănīm** qui étaient à ʿĂnāthōth, au pays de Binyāmin== (*Jérémie* 1:1). Le texte ne dit pas s'il descend d'ʾÈvyāthāř. Il dit qu'il est de la même ville. Et ce sont les siens qui veulent le faire taire : les hommes d'ʿĂnāthōth cherchent sa **nèfèsh**, et ils disent : ==ne prophétise pas au nom de **YHWH**, et tu ne mourras pas de notre main== (*Jérémie* 11:21).
 
 ### Le champ
 

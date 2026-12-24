@@ -35,5 +35,4 @@ Sa maison : [[Koush|Kūsh]] son père, [[Ḥam|Ḥām]] son grand-père ; ses fr
 
 5455 · סַבְתְּכָא
 
-Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie,
-retrouvé à *Bə-řéʾshīth 10:7*.
+On lit ce nom en *Genèse* 10:7.

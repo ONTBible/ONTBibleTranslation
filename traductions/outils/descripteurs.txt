@@ -80,14 +80,14 @@ autre ⟦1⟧
 ⟦1⟧, ⟦2⟧ au temps de ⟦3⟧
 @@ 6b746b04
 ⟦1⟧, revenu avec ⟦2⟧
+@@ 16a5942b
+⟦1⟧, mèlèkh de ⟦2⟧
 @@ 641cef19
 ⟦1⟧, ancêtre de serviteurs du temple
 @@ 81ade3a6
 ⟦1⟧, archer de ⟦2⟧
 @@ 15ce79b2
 ⟦1⟧, mère de ⟦2⟧
-@@ 16a5942b
-⟦1⟧, mèlèkh de ⟦2⟧
 @@ eba735bd
 ⟦1⟧, descendant d'⟦2⟧
 @@ db0b574f
@@ -192,8 +192,6 @@ ha-Molèkhèth
 ⟦1⟧, ⟦2⟧ nommé avec ⟦3⟧
 @@ e43e373f
 La femme de ⟦1⟧
-@@ edd57d8a
-⟦1⟧, mèlèkh d'⟦2⟧
 @@ 7d186eca
 ⟦1⟧, le Zélé
 @@ a085e469
@@ -312,6 +310,8 @@ L'autre
 ⟦1⟧, enfant de la famille de ⟦2⟧
 @@ 619bef63
 ⟦1⟧, mère de ⟦2⟧ et de ⟦3⟧
+@@ edd57d8a
+⟦1⟧, mèlèkh d'⟦2⟧
 @@ 88e6c73f
 un fils de ⟦1⟧
 @@ ca2559f6
@@ -354,6 +354,8 @@ second ⟦1⟧
 ⟦1⟧, fils de ⟦2⟧ le gardien du seuil
 @@ 68d7e9bb
 ⟦1⟧, officier de ⟦2⟧
+@@ 5a9c30f9
+Un roi de ⟦1⟧
 @@ ebab5ff2
 ⟦1⟧, roi de ⟦2⟧
 @@ 67ba00e6
@@ -376,8 +378,6 @@ second ⟦1⟧
 ⟦1⟧, adversaire de ⟦2⟧
 @@ 2b806485
 troisième
-@@ 5a9c30f9
-Un roi de ⟦1⟧
 @@ 6e639a90
 ⟦1⟧ de la montagne d'⟦2⟧
 @@ c5a715a4
@@ -1058,8 +1058,6 @@ Le mendiant
 un groupe de **⟦1⟧**
 @@ b2f2d97b
 Un troisième ⟦1⟧
-@@ 1c668a95
-Un roi d'⟦1⟧
 @@ e7c6bfd7
 Le ⟦1⟧
 @@ e5f59097

@@ -63,7 +63,7 @@ And Yéshūaʿ himself asks the question in the Temple: if Dāwid calls the *mā
 
 ## His name in stone
 
-In 1993, at Tél Dan, in the north of the country, people found the pieces of a basalt slab carved in Aramaic. On it an enemy king tells of his victories, and he names *byt dwd*: ==the house of Dāwid==.
+In 1993, at Tél Dān, in the north of the country, people found the pieces of a basalt slab carved in Aramaic. On it an enemy king tells of his victories, and he names *byt dwd*: ==the house of Dāwid==.
 
 The stone is from the ninth or eighth century BCE. A few scholars have proposed reading these letters differently; most recognize his name there. The word we read on it, ==the house==, is that of *2 Samuel* 7.
 

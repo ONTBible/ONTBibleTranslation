@@ -18,7 +18,7 @@ Le texte le nomme toujours par son père : *bén Kənaʿănāh* (*bèn Kənaʿă
 
 ## Les cornes de fer
 
-À la porte de [[Shomron|Shoməřōn]], sur l'aire, deux rois sont assis chacun sur son trône, vêtus de leurs habits : [[ʾAḥʾāv]] de Yisřāʾél et [[Yehoshafat|Yəhōshāfāt]] de Yəhūdāh. Quatre cents **nəvīʾīm** prophétisent devant eux : monte à Ramot-[[Gilʿād]], **ʾĂdonāy** la livrera dans la main du roi (*1 Rois* 22:6, 10).
+À la porte de [[Shomron|Shoməřōn]], sur l'aire, deux rois sont assis chacun sur son trône, vêtus de leurs habits : [[ʾAḥʾāv]] de Yisřāʾél et [[Yehoshafat|Yəhōshāfāt]] de Yəhūdāh. Quatre cents **nəvīʾīm** prophétisent devant eux : monte à Řāmoth [[Gilʿād]], **ʾĂdonāy** la livrera dans la main du roi (*1 Rois* 22:6, 10).
 
 Tsidqiyyāhū, fils de Kənaʿănāh, s'est fait ==des cornes de fer==. Et il dit : « *Ainsi parle **YHWH** : avec celles-ci tu encorneras ʾĂřām jusqu'à en finir* » (22:11). *Encorner* : le verbe est *naggāḥ* (*tənaggaḥ* / תְּנַגַּח). C'est, sous une autre forme, le verbe du bœuf qui frappe de la corne, dans le droit de la Torah (*Exode* 21:28). *En finir* : **kālāh**, mener à son terme. Le geste est un signe, et la phrase porte le nom de **YHWH**.
 

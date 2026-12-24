@@ -25,7 +25,7 @@ Le même tour change un nom : « *on n'appellera plus ton **shém** [[ʾAvřām
 
 Juste avant la promesse à [[Noaḥ]], **YHWH** se parle à lui-même. Il dit deux fois *loʾ… ʿōd* : je ne frapperai plus (8:21). Puis il retourne le mot :
 
-> « *ʿOd tous les jours de l'**ʾèřèts**, semailles et moisson, froid et chaleur, été et hiver, jour et nuit ne cesseront pas* » (*Genèse* 8:22).
+> « *ʿŌd tous les jours de l'**ʾèřèts**, semailles et moisson, froid et chaleur, été et hiver, jour et nuit ne cesseront pas* » (*Genèse* 8:22).
 
 ==Tant que dure la Terre.== D'un verset à l'autre, le petit mot a fermé la porte aux eaux et l'a ouverte aux saisons.
 

@@ -16,7 +16,7 @@
 
 « *Un décret sortit de Kaisar Augoustos* » : il faut inscrire toute la terre habitée (*Luc* 2:1). Kaisar est le nom que portaient les empereurs. Chacun part se faire inscrire dans sa ville.
 
-[[Yosef-epoux-de-Miryam|Yōséf]] quitte donc Nātsəřath, dans le Gālīl, et monte à Béth-Lèḥèm, la ville de Dāwid, avec Miřyām, qui attend un enfant. ==C'est là que naît Yéshūaʿ, à cause d'une décision prise à Rōmē.== *Luc* ne dit rien d'autre de l'empereur.
+[[Yosef-epoux-de-Miryam|Yōséf]] quitte donc Nātsəřath, dans le Gālīl, et monte à Béth Lèḥèm, la ville de Dāwid, avec Miřyām, qui attend un enfant. ==C'est là que naît Yéshūaʿ, à cause d'une décision prise à Rōmē.== *Luc* ne dit rien d'autre de l'empereur.
 
 ## Le même titre, un autre homme
 

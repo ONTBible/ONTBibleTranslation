@@ -1,0 +1,42 @@
+# ʾĂřām, son of Qəmūʾél
+
+## Pronunciation
+
+*ʾah-ŘAHM* — the stress is on *ŘAHM*.
+
+- *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
+- *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
+- *m*: clearly sounded: say *ah*, then *m*.
+
+## The shém
+
+(*ʾĂřām* / אֲרָם). We do not know what this name means. It is also the name of a people and its lands, north of Kənaʿan.
+
+## Named to introduce his father
+
+One day [[ʾAvraham|ʾAvřāhām]] is brought news of his brother [[Naḥor-fils-de-Teraḥ|Nāḥōř]]: he has sons. One of them is “*Qəmūʾél, father of ʾĂřām*” (*Genesis* 22:21). So ʾĂřām is a grandson of Nāḥōř.
+
+Another ʾĂřām is a son of Shém, the son of Noaḥ (*Genesis* 10:22). The text does not connect the two. In the family of Nāḥōř, [[Betuʾel|Bəthūʾél]], the uncle of this ʾĂřām, is called “*the ʾĂřammī*”, the man of ʾĂřām (*Genesis* 25:20).
+
+## See also
+
+House: [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]], the father.
+
+## The same name
+
+Two other people bear it.
+
+- [[ʾAram|ʾĂřām]]
+- [[ʾAram-fils-de-Shomer|ʾĂřām, son of Shōméř]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֲרָם.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · אֲרָם
+
+Several people bear this name; the number 758 belongs to all of them.

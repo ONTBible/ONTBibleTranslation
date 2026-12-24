@@ -1,0 +1,43 @@
+# Mīkhāʾél, leader of a thousand from Mənashshèh
+
+## Pronunciation
+
+*mee-khah-ʾAYL* — the stress is on *ʾAYL*.
+
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
+- *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
+
+## The shém
+
+(*Mīkhāʾél* / מִיכָאֵל) is a question: “Who is like **ʾÉl**?” **ʾÉl** is a name of God.
+
+## Against the band
+
+Mīkhāʾél commands a thousand men of the tribe of Mənashshèh. He joins [[Dawid|Dāwid]], who is going back to Tsīqəlag (*1 Chronicles* 12:21 (12:20)). He comes just in time. He and his six companions help Dāwid “*against the band*” (*1 Chronicles* 12:22 (12:21)). This probably means the ʿĂmāléqī raiders. They have just burned Tsīqəlag and carried off the women and children (*1 Samuel* 30:1-2). After that, the seven chiefs become **sāřīm**, commanders, in the army of Dāwid.
+
+## The same name
+
+Ten other people bear it.
+
+- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél, son of ʾĂvīḥayil]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél, son of Baʿăséyāh]]
+- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél, son of Bəřiʿāh]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél, son of Yizřaḥyāh]]
+- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél, son of Yəhōshāfāt]]
+- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél, son of Yəshīshay]]
+- [[Mikhaʾel|Mīkhāʾél, the malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél, father of Səthūř]]
+- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél, father of Zəvadyāh]]
+- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél, father of ʿOmřī]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִיכָאֵל.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · מִיכָאֵל
+
+Several people bear this name; the number 4317 belongs to all of them.

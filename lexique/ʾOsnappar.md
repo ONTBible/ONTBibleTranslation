@@ -16,7 +16,7 @@
 
 ʾOsnappař est un roi d'ʾAshshūř, un royaume de l'orient. Il ne paraît que dans une lettre, écrite longtemps après lui. Des habitants de Shoməřōn y racontent d'où ils viennent : « *le grand et illustre ʾOsnappař* » a exilé leurs peuples, et les a installés dans cette ville et dans la région (*Esdras* 4:10).
 
-Ils parlent avec respect du roi qui les a arrachés à leur pays. Ils écrivent au roi de Pāřās pour faire arrêter la reconstruction de Yəřūshālayim.
+Ils parlent avec respect du roi qui les a arrachés à leur pays. Ils écrivent au roi de Pāřas pour faire arrêter la reconstruction de Yəřūshālayim.
 
 ## D'où nous le savons
 

@@ -1,0 +1,50 @@
+# Shəkhanyāh, descendant of Zəřubbāvèl
+
+## Pronunciation
+
+*shuh-khahn-YAH* — the stress is on *YAH*.
+
+- *sh*: as in “ship”.
+- *shuh*: a very short *uh*, almost swallowed.
+- *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
+- *n*: clearly sounded: say *ah*, then *n*.
+- *h*: at the end of the word, it is silent.
+
+## The shém
+
+(*Shəkhanyāh* / שְׁכַנְיָה). The name means “**YHWH** has taken up his dwelling”, he has come to live there. It ends with *Yāh*, a short form of **YHWH**.
+
+## Through him, the list goes on
+
+The chapter has mentioned four families in a single verse. Three stop there. That of Shəkhanyāh is the only one that is followed: his son [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], then the sons of that son (*1 Chronicles* 3:21-22).
+
+When ʿÈzřāʾ goes up from Bāvèl, a [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]] of the house of Dāwid goes with him. The words “*of the sons of Shəkhanyāh*” come right after his name (*Ezra* 8:2-3). Now our Shəkhanyāh has a grandson called Ḥattūsh. It may be the same family.
+
+## See also
+
+House: [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], the father.
+
+Brothers: [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]], [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], [[ʾArnan|ʾAřnān]] and [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]].
+
+Son: [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]].
+
+## The same name
+
+Four other people bear it.
+
+- [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh, son of ʾĀřaḥ]]
+- [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh, son of Yaḥăzīʾél]]
+- [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh, son of Yəḥīʾél]]
+- [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh, named with Pařʿosh]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it twice.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under שְׁכַנְיָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · שְׁכַנְיָה
+
+Several people bear this name; the number 7935 belongs to all of them.

@@ -11,7 +11,7 @@
 
 ## Le shém
 
-(*Yəhōnāthān* / יְהוֹנָתָן) — Jonathan dans nos Bibles. *Yeho-*, le **shém** de **YHWH** en tête de nom, et *nāthān*, donner : ==**YHWH** a donné==.
+(*Yəhōnāthān* / יְהוֹנָתָן) — Jonathan dans nos Bibles. *Yəhō-*, le **shém** de **YHWH** en tête de nom, et *nāthān*, donner : ==**YHWH** a donné==.
 
 Le texte l'écrit aussi sous sa forme courte, *Yōnāthān*, et pour ce même homme : presque toujours *Yōnāthān* dans *1 Samuel* 13-14, presque toujours *Yəhōnāthān* à partir du chapitre 18. D'un verset au suivant, la graphie peut changer (*1 Samuel* 19:1-2). ==Deux graphies, un seul homme.== La forme courte sert aussi à en nommer un autre : [[Yonatan|Yōnāthān]].
 

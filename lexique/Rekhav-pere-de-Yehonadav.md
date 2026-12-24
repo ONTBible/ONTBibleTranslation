@@ -22,7 +22,7 @@ Ses descendants, eux, portent le nom de l'ancêtre. On les appelle « la maison
 
 Une liste de *1 Chroniques* remonte plus haut. Elle nomme des familles de scribes qui habitent à Yaʿbéts. Ce sont, dit-elle, « *les Qīnīm venus de Ḥammath, père de la maison de Řékhāv* » (*1 Chroniques* 2:55).
 
-Ḥammath peut être un ancêtre ou un lieu : le verset se lit des deux façons. Les Qīnīm sont un peuple à part, qui vit parmi les tribus. Le beau-père de Mosheh en était (*Juges* 1:16).
+Ḥammath peut être un ancêtre ou un lieu : le verset se lit des deux façons. Les Qīnīm sont un peuple à part, qui vit parmi les tribus. Le beau-père de Moshèh en était (*Juges* 1:16).
 
 ## Des coupes pleines sur la table
 

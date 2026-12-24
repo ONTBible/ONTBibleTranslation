@@ -17,7 +17,7 @@
 
 ## Le père d'un vainqueur
 
-On le connaît par son fils [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]], de Béth-Lèḥèm, qui abattit un géant de Gath (*2 Samuel* 21:19).
+On le connaît par son fils [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]], de Béth Lèḥèm, qui abattit un géant de Gath (*2 Samuel* 21:19).
 
 Le mot « tisserands » revient à la fin du même verset : le bois de la lance était « *comme un rouleau de tisserands* ». L'autre livre qui raconte ce combat donne au père un nom plus court, sans ce mot (*1 Chroniques* 20:5). Un copiste l'a peut-être écrit deux fois par erreur.
 

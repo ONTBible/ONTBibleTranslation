@@ -12,7 +12,7 @@
 (*ʾĪzèvèl* / אִיזֶבֶל) — un nom phénicien, et son sens est ==débattu==. Il y a trois lectures, et l'ONT n'en retient aucune contre les autres.
 
 - Dans les tablettes d'Ougarit, [[Baʿal]] est descendu chez les morts, les sillons se dessèchent, et l'on demande : *ʾiy zbl bʿl ʾarṣ* — ==où est le prince, Baʿal de la terre ?== Le nom serait ce cri, celui qu'on pousse en attendant que le dieu revienne.
-- *ʾi* peut aussi dire ==non, sans== — comme dans le nom d'ʾĪkhāvōd, ==sans **kāvōd**==, donné à un enfant en *1 Samuel* 4:21. Le nom dirait alors ==sans élévation==.
+- *ʾi* peut aussi dire ==non, sans== — comme dans le nom d'ʾĪ-Khāvōd, ==sans **kāvōd**==, donné à un enfant en *1 Samuel* 4:21. Le nom dirait alors ==sans élévation==.
 - Une troisième lecture tient la voyelle du texte hébreu pour ==une déformation voulue== du nom phénicien, par ceux qui le copiaient.
 
 Le mot *zəvul*, l'élévation, la demeure haute, est hébreu aussi : c'est celui de [[Shelomoh|Shəlomoh]] quand il bâtit à **YHWH** ==une maison de *zəvul*== (*1 Rois* 8:13). Et c'est lui qu'on retrouve dans [[Baʿal-Zevul|Baʿal-Zəvūl]].

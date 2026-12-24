@@ -16,7 +16,7 @@
 
 « *L'ʾallūf Qənaz, l'ʾallūf Témān, l'ʾallūf Mivtsāř* » : le verset entier tient dans ces trois noms (*Genèse* 36:42 ; *1 Chroniques* 1:53). Un *ʾallūf* est un chef de clan.
 
-[[Qenaz-fils-d-ʾElifaz|Qənaz]] et [[Teman|Témān]] sont connus comme petits-fils de ʿÉsāw. Mivtsāř ne paraît dans aucune liste de fils. Un psaume emploie ce mot pour une ville d'ʾĔdōm : « *Qui me mènera à la ville du mivtsāř ? Qui me conduira jusqu'en ʾĔdōm ?* » (*Psaumes* 108:11). Le chef tenait peut-être cette place.
+[[Qenaz-fils-d-ʾElifaz|Qənaz]] et [[Teman|Témān]] sont connus comme petits-fils de ʿÉsāw. Mivtsāř ne paraît dans aucune liste de fils. Un psaume emploie ce mot pour une ville d'ʾĔdōm : « *Qui me mènera à la ville du mivtsāř ? Qui me conduira jusqu'en ʾĔdōm ?* » (*Psaumes* 108:11 (108:10)). Le chef tenait peut-être cette place.
 
 ## D'où nous le savons
 

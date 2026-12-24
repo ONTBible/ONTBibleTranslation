@@ -1,0 +1,40 @@
+# Gamlīʾél, master of Shāʾūl
+
+## Pronunciation
+
+*gahm-lee-ʾAYL* — the stress is on *ʾAYL*.
+
+- *m*: clearly sounded: say *ah*, then *m*.
+- *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
+
+## The shém
+
+(*Gamlīʾél* / גַּמְלִיאֵל | *Gamaliēl* / Γαμαλιήλ). The Greek text writes this Hebrew name the Greek way. It means “reward of **ʾÉl**”. [[Gamliʾel-fils-de-Pedah-Tsur|Another Gamlīʾél]] lives in the time of the desert.
+
+## “Leave them alone”
+
+The envoys of Yéshūaʿ stand before the great council of Yəřūshālayim. The judges are furious and want to kill them. Gamlīʾél stands up. He is a Pharisee, a teacher of the *tōřāh*, respected by all the people. He has the accused taken outside for a moment (*Acts of the Apostles* 5:34).
+
+He recalls two men who had drawn crowds after them, then who died, and their people scattered. If this matter comes from men, he says, it will fall by itself. “*If it comes from **ʾĔlohīm**, you will not be able to bring them down*” (*Acts of the Apostles* 5:39). The council listens to him: it has them beaten, then it releases them.
+
+## At his feet
+
+Later, Shāʾūl says that he was raised in Yəřūshālayim and taught “*at the feet of Gamlīʾél*” (*Acts of the Apostles* 22:3). The student sat on the ground, in front of the teacher.
+
+## The same name
+
+One other person bears it.
+
+- [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél, son of Pədāh-Tsūř]]
+
+## How we know this
+
+- ==The Greek text== of the New Testament, in [the Society of Biblical Literature edition](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Greek dictionary, number 1059.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · גַּמְלִיאֵל
+
+The New Testament is in Greek and writes this name only in this way: Γαμαλιήλ. The Hebrew given here is the name that stands behind it.
