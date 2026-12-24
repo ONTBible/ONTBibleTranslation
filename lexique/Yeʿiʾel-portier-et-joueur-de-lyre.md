@@ -8,7 +8,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Il se termine par **ʾÉl**, un nom de Dieu.
 
@@ -20,7 +20,7 @@ Mais il a aussi une lyre, avec cinq autres hommes (*1 Chroniques* 15:21). Le mê
 
 ## Un compagnon fidèle
 
-Où l'on trouve ʿOvéd ʾĔdōm, Yəʿīʾél n'est pas loin. Dans le cortège, deux portiers veillent sur le coffre : ʿOvéd ʾĔdōm et un certain Yəḥiyyāh (*1 Chroniques* 15:24). C'est peut-être le même homme, avec un nom un peu différent. Le texte ne le dit pas.
+Où l'on trouve [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], Yəʿīʾél n'est pas loin. Dans le cortège, deux portiers veillent sur le coffre : [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] et un certain Yəḥiyyāh (*1 Chroniques* 15:24). C'est peut-être le même homme, avec un nom un peu différent. Le texte ne le dit pas.
 
 Quand le coffre est dans sa tente, les deux noms sont encore côte à côte, à la fin de la liste des musiciens (*1 Chroniques* 16:5). Un autre Yəʿīʾél est cité au début du même verset. Il s'agit sans doute de [[Yaʿaziʾel|Yaʿăzīʾél]], dont le nom aurait été mal copié.
 

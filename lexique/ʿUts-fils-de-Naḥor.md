@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *ts* : d'un seul geste, comme dans « tsar ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿŪts* / עוּץ). On ne sait pas ce que ce nom veut dire. C'est aussi le nom d'un pays, du côté de l'orient.
 
@@ -16,7 +16,7 @@
 
 [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et [[Milkah|Milkāh]] ont huit fils. ʿŪts est « *son premier-né* » (*Genèse* 22:21). Son oncle [[ʾAvraham|ʾAvřāhām]] apprend sa naissance de loin, avec celle de tous les autres.
 
-Son nom est aussi celui du pays où vit ʾIyyōv : « *Il y avait un homme au pays de ʿŪts* » (*Job* 1:1). Mais il y a deux autres ʿŪts dans la Bible, et rien ne dit duquel ce pays aurait reçu son nom.
+Son nom est aussi celui du pays où vit [[ʾIyyov|ʾIyyōv]] : « *Il y avait un homme au pays de ʿŪts* » (*Job* 1:1). Mais il y a deux autres ʿŪts dans la Bible, et rien ne dit duquel ce pays aurait reçu son nom.
 
 ## Voir aussi
 

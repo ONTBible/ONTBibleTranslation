@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAvdī* / עַבְדִּי) veut dire « serviteur de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Une famille de Məřāřī
 
-Son fils [[Qish-fils-de-ʿAvdi|Qīsh]] est un Léwī, un homme attaché au service du Temple, de la branche de Məřāřī. Il aide à nettoyer la maison de **YHWH** (*2 Chroniques* 29:12). Dans une liste plus ancienne de la même branche, on trouve déjà un [[ʿAvdi-fils-de-Mallukh|ʿAvdī]], dont le fils s'appelle Qīshī (*1 Chroniques* 6:29 (6:44)). Les mêmes noms revenaient peut-être de génération en génération.
+Son fils [[Qish-fils-de-ʿAvdi|Qīsh]] est un [[Lewi|Léwī]], un homme attaché au service du Temple, de la branche de [[Merari|Məřāřī]]. Il aide à nettoyer la maison de **YHWH** (*2 Chroniques* 29:12). Dans une liste plus ancienne de la même branche, on trouve déjà un [[ʿAvdi-fils-de-Mallukh|ʿAvdī]], dont le fils s'appelle [[Qishi|Qīshī]] (*1 Chroniques* 6:29 (6:44)). Les mêmes noms revenaient peut-être de génération en génération.
 
 ## Voir aussi
 

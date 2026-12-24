@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Zèřaḥ* / זֶרַח). Le nom veut dire « lever », comme le lever du soleil.
 
 ## Un homme de Botsřāh
 
-Zèřaḥ est le père de [[Yovav-fils-de-Zeraḥ|Yōvāv]], le deuxième **mèlèkh** d'ʾĔdōm. Le verset donne une ville à cette famille, Botsřāh (*Genèse* 36:33 ; *1 Chroniques* 1:44). Il ne dit pas si Zèřaḥ y tenait une charge.
+Zèřaḥ est le père de [[Yovav-fils-de-Zeraḥ|Yōvāv]], le deuxième **mèlèkh** d'[[ʾEdom|ʾĔdōm]]. Le verset donne une ville à cette famille, [[Botsrah|Botsřāh]] (*Genèse* 36:33 ; *1 Chroniques* 1:44). Il ne dit pas si Zèřaḥ y tenait une charge.
 
-Le petit-fils de ʿÉsāw qui s'appelle aussi [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] était chef de clan dans le même pays. C'est peut-être le même homme. Vingt versets séparent les deux mentions, et le texte ne les rapproche pas.
+Le petit-fils de [[ʿEsaw|ʿÉsāw]] qui s'appelle aussi [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] était chef de clan dans le même pays. C'est peut-être le même homme. Vingt versets séparent les deux mentions, et le texte ne les rapproche pas.
 
 ## Voir aussi
 

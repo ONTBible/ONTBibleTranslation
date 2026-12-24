@@ -11,7 +11,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *n* : il s'entend : on dit *é*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Řəʾūvén* / רְאוּבֵן) — *řəʾū bén* : ==voyez, un fils !== C'est [[Léʾāh]] qui le donne, à son premier enfant. Elle est l'épouse qu'on n'a pas choisie, et elle dit : « *car **YHWH** a vu mon **ʿŏnī** ; maintenant mon **ʾīsh** m'aimera* » (*kī-řāʾāh YHWH bə-ʿonyī, kī ʿattāh yèʾĕhāvanī ʾīshī* / כִּי־רָאָה יְהוָה בְּעָנְיִי כִּי עַתָּה יֶאֱהָבַנִי אִישִׁי), *Genèse* 29:32.
 
@@ -21,9 +21,9 @@ Le nom dit *voyez* ; la raison dit ==**YHWH** a vu==. Le regard qu'elle attend d
 
 ==Les mandragores.== Son premier geste est celui d'un enfant pour sa mère : au temps de la moisson du blé, il lui rapporte des champs des mandragores (*Genèse* 30:14). Tout ce qui suit entre les deux sœurs part de là — jusqu'à la naissance de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]].
 
-==La couche de son père.== Un verset très court dit qu'il alla coucher avec Bilhāh, la concubine de son père — celle qui avait été la **shifḥāh** de [[Řāḥél]] —, « *et Yisřāʾél l'apprit* » (*Genèse* 35:22). Le texte ne dit rien de plus — sur le moment.
+==La couche de son père.== Un verset très court dit qu'il alla coucher avec [[Bilhah|Bilhāh]], la concubine de son père — celle qui avait été la **shifḥāh** de [[Řāḥél]] —, « *et [[Yisraʾel|Yisřāʾél]] l'apprit* » (*Genèse* 35:22). Le texte ne dit rien de plus — sur le moment.
 
-==La citerne.== À [[Dotan|Dothān]], quand les frères veulent tuer Yōséf, c'est lui qui dit : pas de sang, jetez-le dans cette citerne — ==avec l'idée de revenir le sortir==. Il revient : la citerne est vide. Il déchire ses vêtements : « *l'enfant n'est plus ; et moi, où vais-je, moi ?* » (*ha-yèlèd ʾénènnū, wa-ʾănī ʾānāh ʾănī-vāʾ*, *Genèse* 37:29-30). Des années plus tard, en [[Mitsřayim]], quand le malheur tombe sur les frères, il le leur rappelle : « *ne vous avais-je pas dit : ne faites pas de **ḥātāʾ** contre l'enfant ? Et vous n'avez pas écouté* » (*Genèse* 42:22).
+==La citerne.== À [[Dotan|Dothān]], quand les frères veulent tuer [[Yosef-fils-de-Yaʿaqov|Yōséf]], c'est lui qui dit : pas de sang, jetez-le dans cette citerne — ==avec l'idée de revenir le sortir==. Il revient : la citerne est vide. Il déchire ses vêtements : « *l'enfant n'est plus ; et moi, où vais-je, moi ?* » (*ha-yèlèd ʾénènnū, wa-ʾănī ʾānāh ʾănī-vāʾ*, *Genèse* 37:29-30). Des années plus tard, en [[Mitsřayim]], quand le malheur tombe sur les frères, il le leur rappelle : « *ne vous avais-je pas dit : ne faites pas de **ḥātāʾ** contre l'enfant ? Et vous n'avez pas écouté* » (*Genèse* 42:22).
 
 ==La garantie refusée.== Pour que son père laisse partir [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], il offre ses deux propres fils : « *tu les feras mourir si je ne te le ramène pas* » (42:37). Le père refuse. Quelques versets plus loin, il accepte la garantie de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
 
@@ -31,7 +31,7 @@ Le nom dit *voyez* ; la raison dit ==**YHWH** a vu==. Le regard qu'elle attend d
 
 Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] commence par lui : « *Řəʾūvén, tu es mon premier-né, ma force et le commencement de mon* ʾōn *... bouillonnant comme l'eau, tu n'auras pas le surplus, car tu es monté sur la couche de ton père* » (*Genèse* 49:3-4). Le commencement de mon *ʾōn* : *řéʾshīth ʾōnī*. Le verset de *Genèse* 35 avait été bref ; celui-ci ne l'oublie pas.
 
-*1 Chroniques* 5:1 en tire la conséquence : le droit d'aînesse passe aux fils de Yōséf. Et le verset suivant ajoute que c'est [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] qui **gāvař** parmi ses frères (5:2).
+*1 Chroniques* 5:1 en tire la conséquence : le droit d'aînesse passe aux fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Et le verset suivant ajoute que c'est [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] qui **gāvař** parmi ses frères (5:2).
 
 Le mot *ʾōnī* de ce verset est celui de [[Bèn-ʾŌnī]], le dernier fils, nommé par [[Řāḥél]] mourante. L'oreille entend la même chose, et ce sont pourtant ==deux mots== : ici la vigueur, là-bas la peine. ==Le premier fils et le dernier portent les mêmes lettres.==
 

@@ -7,37 +7,37 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Mākhīř* / מָכִיר). Le nom se rattache au verbe *mākhař*, vendre.
 
 ## Des enfants sur les genoux de Yōséf
 
-Mākhīř est le fils aîné de [[Menashsheh-fils-de-Yosef|Mənashshèh]], et le petit-fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Sa mère était une femme d'ʾĂřām, une **ʾishshāh** de second rang (*1 Chroniques* 7:14).
+Mākhīř est le fils aîné de [[Menashsheh-fils-de-Yosef|Mənashshèh]], et le petit-fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Sa mère était une femme d'[[ʾAram|ʾĂřām]], une **ʾishshāh** de second rang (*1 Chroniques* 7:14).
 
-Yōséf vit assez vieux pour connaître les fils de Mākhīř, ses arrière-petits-enfants. Ils « *naquirent sur les genoux de Yōséf* » (*Genèse* 50:23). L'image est celle d'un vieil homme à qui l'on pose le nouveau-né sur les genoux.
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] vit assez vieux pour connaître les fils de Mākhīř, ses arrière-petits-enfants. Ils « *naquirent sur les genoux de [[Yosef-fils-de-Yaʿaqov|Yōséf]]* » (*Genèse* 50:23). L'image est celle d'un vieil homme à qui l'on pose le nouveau-né sur les genoux.
 
 ## Le pays de Gilʿād
 
-Yisřāʾél reste très longtemps à Mitsřayim. Quand le peuple en sort, le nom de Mākhīř désigne une grande famille, celle de ses descendants.
+[[Yisraʾel|Yisřāʾél]] reste très longtemps à [[Mitsrayim|Mitsřayim]]. Quand le peuple en sort, le nom de Mākhīř désigne une grande famille, celle de ses descendants.
 
-Elle marche vers les hauteurs de Gilʿād, à l'orient du Yařdén. Elle les prend et en chasse les [[ʾEmori|ʾĔmořī]]. ==Alors Moshèh donne Gilʿād « *à Mākhīř, fils de Mənashshèh* »== (*Nombres* 32:40). Le livre de *Josué* dit pourquoi : « *car il était homme de guerre* » (*Josué* 17:1).
+Elle marche vers les hauteurs de [[Gilʿad|Gilʿād]], à l'orient du [[Yarden|Yařdén]]. Elle les prend et en chasse les [[ʾEmori|ʾĔmořī]]. ==Alors [[Mosheh|Moshèh]] donne [[Gilʿad|Gilʿād]] « *à Mākhīř, fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]]* »== (*Nombres* 32:40). Le livre de *Josué* dit pourquoi : « *car il était homme de guerre* » (*Josué* 17:1).
 
 Mākhīř a justement un fils nommé [[Gilʿad-fils-de-Makhir|Gilʿād]]. Dans ces listes, le nom du fils et celui du pays se mêlent sans cesse.
 
 ## Cinq filles qui réclament
 
-[[Tselofḥad|Tsəlofḥād]], un descendant de Mākhīř, meurt sans fils. Ses cinq filles vont trouver Moshèh devant tout le peuple. Elles demandent la terre de leur père, et **YHWH** leur donne raison (*Nombres* 27:7).
+[[Tselofḥad|Tsəlofḥād]], un descendant de Mākhīř, meurt sans fils. Ses cinq filles vont trouver [[Mosheh|Moshèh]] devant tout le peuple. Elles demandent la terre de leur père, et **YHWH** leur donne raison (*Nombres* 27:7).
 
 Plus tard, les chefs de la famille s'inquiètent. Si elles épousent des hommes d'une autre tribu, cette terre s'en ira avec elles (*Nombres* 36:3).
 
 ## Ce qu'on raconte encore de lui
 
-Dəvōřāh chante les tribus venues se battre contre les Kənaʿănīm. Elle dit : « *De Mākhīř sont descendus des chefs* » (*Juges* 5:14).
+[[Devorah|Dəvōřāh]] chante les tribus venues se battre contre les [[Kenaʿani|Kənaʿănīm]]. Elle dit : « *De Mākhīř sont descendus des chefs* » (*Juges* 5:14).
 
-Une fille de Mākhīř épouse [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], de la tribu de Yəhūdāh. Il a soixante ans, et elle lui donne un fils (*1 Chroniques* 2:21).
+Une fille de Mākhīř épouse [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], de la tribu de [[Yehudah|Yəhūdāh]]. Il a soixante ans, et elle lui donne un fils (*1 Chroniques* 2:21).
 
-L'**ʾishshāh** de Mākhīř s'appelle Maʿăkhāh. Là, le texte est difficile à suivre : un verset nomme Maʿăkhāh « *sa sœur* », et le suivant « *la **ʾishshāh** de Mākhīř* » (*1 Chroniques* 7:15-16). Il ne dit pas s'il s'agit de deux femmes.
+L'**ʾishshāh** de Mākhīř s'appelle [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]. Là, le texte est difficile à suivre : un verset nomme [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]] « *sa sœur* », et le suivant « *la **ʾishshāh** de Mākhīř* » (*1 Chroniques* 7:15-16). Il ne dit pas s'il s'agit de deux femmes.
 
 ## Voir aussi
 

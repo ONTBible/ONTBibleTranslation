@@ -8,15 +8,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bèřèkhyāh* / בֶּרֶכְיָה) veut dire « Yāh bénit ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le village des chanteurs
 
-Bèřèkhyāh ferme la liste des Ləwiyyim, avant celle des portiers. Le verset finit par ces mots : « *qui habite dans les villages de Nətofāthī* » (*1 Chroniques* 9:16). Ils peuvent parler de lui, ou de son grand-père [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
+Bèřèkhyāh ferme la liste des [[Lewi|Ləwiyyim]], avant celle des portiers. Le verset finit par ces mots : « *qui habite dans les villages de [[Netofah|Nətofāthī]]* » (*1 Chroniques* 9:16). Ils peuvent parler de lui, ou de son grand-père [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
 
-Des chanteurs habitaient ces villages. Le jour où l'on fête la muraille de Yəřūshālayim enfin rebâtie, on va les chercher jusque-là (*Néhémie* 12:28). Le verset ne dit pas si Bèřèkhyāh chantait.
+Des chanteurs habitaient ces villages. Le jour où l'on fête la muraille de [[Yerushalayim|Yəřūshālayim]] enfin rebâtie, on va les chercher jusque-là (*Néhémie* 12:28). Le verset ne dit pas si Bèřèkhyāh chantait.
 
 ## Voir aussi
 

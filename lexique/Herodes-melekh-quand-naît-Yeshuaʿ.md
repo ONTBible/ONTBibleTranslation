@@ -8,35 +8,35 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Hērōdēs* / Ἡρώδης). C'est un nom grec. On y reconnaît *hērōs*, le héros. Trois hommes de la même famille le portent dans la Bible ; celui-ci est le premier.
 
 ## Une question qui trouble la ville
 
-Hērōdēs est **mèlèkh**, roi, de Yəhūdāh. Rōmē domine le pays, et il règne avec son accord. C'est sous son règne que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] naît à Béth Lèḥèm.
+Hērōdēs est **mèlèkh**, roi, de [[Yehudah|Yəhūdāh]]. [[Rome|Rōmē]] domine le pays, et il règne avec son accord. C'est sous son règne que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] naît à [[Beit-Leḥem|Béth Lèḥèm]].
 
-Des *magoi*, des savants qui observent les étoiles, arrivent de l'orient à Yəřūshālayim. Ils demandent : « *Où est le roi des Yəhūdīm qui vient de naître ?* » (*Matthieu* 2:2). Ils ont vu son étoile. Hērōdēs est troublé, et toute la ville avec lui.
+Des *magoi*, des savants qui observent les étoiles, arrivent de l'orient à [[Yerushalayim|Yəřūshālayim]]. Ils demandent : « *Où est le roi des [[Yehudah|Yəhūdīm]] qui vient de naître ?* » (*Matthieu* 2:2). Ils ont vu son étoile. Hērōdēs est troublé, et toute la ville avec lui.
 
-Il réunit les chefs des **kohănīm** et les scribes. Où l'Oint doit-il naître ? À Béth Lèḥèm, répondent-ils, car un **nāvīʾ** l'a écrit.
+Il réunit les chefs des **kohănīm** et les scribes. Où l'Oint doit-il naître ? À [[Beit-Leḥem|Béth Lèḥèm]], répondent-ils, car un **nāvīʾ** l'a écrit.
 
 ## Convoqués en secret
 
-Hērōdēs fait venir les *magoi* sans que cela se sache. Il leur demande à quel moment exact l'étoile est apparue. Puis il les envoie à Béth Lèḥèm chercher l'enfant : « *Quand vous l'aurez trouvé, prévenez-moi, pour que moi aussi j'aille me prosterner devant lui* » (*Matthieu* 2:8).
+Hērōdēs fait venir les *magoi* sans que cela se sache. Il leur demande à quel moment exact l'étoile est apparue. Puis il les envoie à [[Beit-Leḥem|Béth Lèḥèm]] chercher l'enfant : « *Quand vous l'aurez trouvé, prévenez-moi, pour que moi aussi j'aille me prosterner devant lui* » (*Matthieu* 2:8).
 
 Ils trouvent l'enfant et lui offrent de l'or, de l'encens et de la myrrhe. Mais un rêve les avertit de ne pas repasser chez Hērōdēs. Ils rentrent chez eux par un autre chemin.
 
 ## Les enfants de Béth Lèḥèm
 
-Hērōdēs comprend que les *magoi* se sont joués de lui. Il entre dans une grande colère. ==Il fait tuer tous les garçons de deux ans et moins, à Béth Lèḥèm et dans les environs== (*Matthieu* 2:16). L'âge est calculé sur le moment où l'étoile est apparue.
+Hērōdēs comprend que les *magoi* se sont joués de lui. Il entre dans une grande colère. ==Il fait tuer tous les garçons de deux ans et moins, à [[Beit-Leḥem|Béth Lèḥèm]] et dans les environs== (*Matthieu* 2:16). L'âge est calculé sur le moment où l'étoile est apparue.
 
-L'enfant qu'il visait n'est plus là. [[Yosef-epoux-de-Miryam|Yōséf]], averti en rêve, l'a emmené de nuit en Mitsřayim. Ils y restent jusqu'à la mort de Hērōdēs. Son fils [[Arkhelaos]] règne alors à sa place en Yəhūdāh (*Matthieu* 2:22).
+L'enfant qu'il visait n'est plus là. [[Yosef-epoux-de-Miryam|Yōséf]], averti en rêve, l'a emmené de nuit en [[Mitsrayim|Mitsřayim]]. Ils y restent jusqu'à la mort de Hērōdēs. Son fils [[Arkhelaos]] règne alors à sa place en [[Yehudah|Yəhūdāh]] (*Matthieu* 2:22).
 
 ## Un nom qui sert de date
 
-*Luc* aussi commence son récit « *aux jours de Hērōdēs, roi de Yəhūdāh* » (*Luc* 1:5). C'est le temps où [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], un **kohén**, sert au Temple.
+*Luc* aussi commence son récit « *aux jours de Hērōdēs, roi de [[Yehudah|Yəhūdāh]]* » (*Luc* 1:5). C'est le temps où [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], un **kohén**, sert au Temple.
 
-Une soixantaine d'années après sa mort, un bâtiment porte encore son nom : le prétoire de Hērōdēs, à Kaisareia, au bord de la mer. Shāʾūl y est gardé en attendant que le gouverneur l'écoute (*Actes* 23:35).
+Une soixantaine d'années après sa mort, un bâtiment porte encore son nom : le prétoire de Hērōdēs, à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], au bord de la mer. [[Shaʾul-de-Tarsos|Shāʾūl]] y est gardé en attendant que le gouverneur l'écoute (*Actes* 23:35).
 
 ## Voir aussi
 

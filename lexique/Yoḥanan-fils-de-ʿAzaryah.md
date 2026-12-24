@@ -7,7 +7,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yōḥānān* / יוֹחָנָן). Le nom veut dire « **YHWH** a montré sa faveur ». *Yō* est une forme courte de **YHWH**, et *ḥānan* veut dire se pencher vers quelqu'un avec bonté.
 
@@ -15,7 +15,7 @@
 
 Yōḥānān est de la famille des **kohănīm**. Son père s'appelle [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]]. Il donne le même nom à [[ʿAzaryah-fils-de-Yoḥanan|son fils]] (*1 Chroniques* 5:35-36 (6:9-10)). L'enfant porte donc le nom de son grand-père.
 
-Le temple de Shəlomoh est encore neuf : le verset dit que l'un de ces ʿĂzařyāh y a servi. De Yōḥānān lui-même, il ne dit rien.
+Le temple de [[Shelomoh|Shəlomoh]] est encore neuf : le verset dit que l'un de ces ʿĂzařyāh y a servi. De Yōḥānān lui-même, il ne dit rien.
 
 ## Voir aussi
 
@@ -25,13 +25,14 @@ Son fils : [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]].
 
 ## Le même nom
 
-Onze autres personnes le portent.
+Douze autres personnes le portent.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer de Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la famille du kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, fils de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, fils de Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, fils de Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, fils de ha-Qātān]]

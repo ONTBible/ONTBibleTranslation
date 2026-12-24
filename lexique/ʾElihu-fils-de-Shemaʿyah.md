@@ -8,13 +8,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīhū* / אֱלִיהוּ) veut dire « il est mon Dieu ».
 
 ## Frère ou fils ?
 
-Le verset donne d'abord quatre fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]. Il ajoute : « *ses frères, hommes de valeur, ʾĔlīhū et Səmakhyāhū* » (*1 Chroniques* 26:7). La phrase est serrée, et elle se comprend de deux façons. ʾĔlīhū peut être un autre fils de Shəmaʿyāh, frère des quatre premiers. Il peut aussi être un parent plus éloigné. Dans les deux cas, il est de la maison de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], et il garde les portes du sanctuaire.
+Le verset donne d'abord quatre fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]. Il ajoute : « *ses frères, hommes de valeur, ʾĔlīhū et [[Semakhyahu|Səmakhyāhū]]* » (*1 Chroniques* 26:7). La phrase est serrée, et elle se comprend de deux façons. ʾĔlīhū peut être un autre fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], frère des quatre premiers. Il peut aussi être un parent plus éloigné. Dans les deux cas, il est de la maison de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], et il garde les portes du sanctuaire.
 
 ## Voir aussi
 

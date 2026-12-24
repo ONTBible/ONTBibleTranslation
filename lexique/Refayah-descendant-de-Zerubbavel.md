@@ -8,13 +8,13 @@
 - *ře* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Řəfāyāh* / רְפָיָה). Le nom veut dire « Yāh a guéri ». *Yāh* est une forme courte de **YHWH**.
 
 ## « *Les fils de Řəfāyāh* »
 
-Dans la liste de la maison de Dāwid, après le retour de Bāvèl, Řəfāyāh ouvre une suite de quatre familles : la sienne, puis celles de ʾAřnān, de ʿOvadyāh et de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chroniques* 3:21). Ses fils sont annoncés, mais leurs noms manquent. Est-il un fils de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], cité au début du verset, ou un cousin ? La phrase laisse les deux lectures ouvertes.
+Dans la liste de la maison de [[Dawid|Dāwid]], après le retour de [[Bavel|Bāvèl]], Řəfāyāh ouvre une suite de quatre familles : la sienne, puis celles de [[ʾArnan|ʾAřnān]], de [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] et de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chroniques* 3:21). Ses fils sont annoncés, mais leurs noms manquent. Est-il un fils de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], cité au début du verset, ou un cousin ? La phrase laisse les deux lectures ouvertes.
 
 ## Voir aussi
 

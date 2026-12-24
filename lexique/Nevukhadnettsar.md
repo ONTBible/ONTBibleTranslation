@@ -13,11 +13,11 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Nəvūkhadnèʾtstsař* / נְבוּכַדְנֶאצַּר) — un nom de [[Bāvèl]], non un nom hébreu. L'akkadien dit *Nabû-kudurri-uṣur* : « Nabû, protège… ». Le mot du milieu se discute — *kudurru* est ==l'héritier== pour les uns, ==la borne== qui marque un domaine pour les autres. Le même signe cunéiforme servait à écrire les deux mots. Le nom, en tout cas, est ==une prière adressée à un dieu==.
+(*Nəvūkhadnèʾtstsař* / נְבוּכַדְנֶאצַּר) — un nom de [[Bāvèl]], non un nom hébreu. L'akkadien dit *Nabû-kudurri-uṣur* : « [[Nevo-dieu-de-Bavel|Nabû]], protège… ». Le mot du milieu se discute — *kudurru* est ==l'héritier== pour les uns, ==la borne== qui marque un domaine pour les autres. Le même signe cunéiforme servait à écrire les deux mots. Le nom, en tout cas, est ==une prière adressée à un dieu==.
 
-Nabû est le dieu de l'écriture, et l'hébreu le connaît sous le nom de *Nəvō*. Ésaïe 46:1 le montre courbé, porté sur le dos de bêtes fatiguées : ==le dieu que le nom appelle au secours est devenu une charge==.
+[[Nevo-dieu-de-Bavel|Nabû]] est le dieu de l'écriture, et l'hébreu le connaît sous le nom de [[Nevo-dieu-de-Bavel|Nəvō]]. Ésaïe 46:1 le montre courbé, porté sur le dos de bêtes fatiguées : ==le dieu que le nom appelle au secours est devenu une charge==.
 
 L'hébreu écrit le nom de deux façons. Ézéchiel met toujours un *ř* à la place du second *n* : *Nəvūkhadřèʾttsař*, plus proche de l'akkadien. Jérémie le fait vingt-neuf fois sur trente-sept, et passe au *n* dans quelques chapitres, de 27 à 29. Les autres livres disent toujours *n*.
 
@@ -35,7 +35,7 @@ Le corpus lui tient même ses comptes. Son armée s'use contre [[Tsoř]] — ==c
 
 Les premiers chapitres de Daniel le suivent. Il emporte les **kélīm** de la maison dans la maison de son dieu (Daniel 1:2). Il rêve d'une statue, puis en dresse une d'or, et jette dans la fournaise ceux qui ne s'inclinent pas.
 
-Puis le livre fait une chose étrange : il lui ==donne la parole==. Le chapitre 4 s'ouvre et se referme dans sa propre voix — une lettre du roi « *à tous les peuples* ». Il se promène sur son palais, regarde la ville et dit : « *n'est-ce pas là Bāvèl la grande, que j'ai bâtie ?* » La parole est encore dans sa bouche qu'il est chassé d'entre les hommes, et il mange l'herbe comme les bœufs, sept temps durant.
+Puis le livre fait une chose étrange : il lui ==donne la parole==. Le chapitre 4 s'ouvre et se referme dans sa propre voix — une lettre du roi « *à tous les peuples* ». Il se promène sur son palais, regarde la ville et dit : « *n'est-ce pas là [[Bavel|Bāvèl]] la grande, que j'ai bâtie ?* » La parole est encore dans sa bouche qu'il est chassé d'entre les hommes, et il mange l'herbe comme les bœufs, sept temps durant.
 
 Au bout du compte, ==il lève les yeux vers les **shāmayim**, et l'intelligence lui revient==. C'est lui qui le raconte (Daniel 4).
 

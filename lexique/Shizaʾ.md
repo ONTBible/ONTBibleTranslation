@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Shīzāʾ* / שִׁיזָא). On ne sait pas ce que ce nom veut dire.
 
 ## Le père du chef des Řəʾūvénī
 
-Shīzāʾ appartient à la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], qui vit à l'orient du Yařdén. Řəʾūvén était le fils aîné de Yaʿăqov.
+Shīzāʾ appartient à la tribu de [[Reʾuven|Řəʾūvén]], qui vit à l'orient du [[Yarden|Yařdén]]. [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] était le fils aîné de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
-On connaît Shīzāʾ par son fils [[ʿAdinaʾ|ʿĂdīnāʾ]], venu se battre aux côtés de Dāwid avec trente hommes (*1 Chroniques* 11:42). Le nom ne se retrouve nulle part ailleurs dans la Bible, et personne n'a pu l'expliquer. Il finit par la lettre alef, comme celui de son fils.
+On connaît Shīzāʾ par son fils [[ʿAdinaʾ|ʿĂdīnāʾ]], venu se battre aux côtés de [[Dawid|Dāwid]] avec trente hommes (*1 Chroniques* 11:42). Le nom ne se retrouve nulle part ailleurs dans la Bible, et personne n'a pu l'expliquer. Il finit par la lettre alef, comme celui de son fils.
 
 ## Voir aussi
 

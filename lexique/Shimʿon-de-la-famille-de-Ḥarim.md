@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿōn* / שִׁמְעוֹן) vient du verbe *shāmaʿ*, entendre. La mère du [[Shimʿon-fils-de-Yaʿaqov|premier Shimʿōn]] lui donne ce nom en disant que **YHWH** l'a entendue (*Genèse* 29:33).
 
 ## Le nom d'un ancêtre
 
-Le premier Shimʿōn est le deuxième fils de Yaʿăqov, et une tribu de Yisřāʾél porte son nom. Celui-ci vit bien plus tard, dans la famille de Ḥāřim. Il a épousé une étrangère après le retour de Bāvèl. Il vient après [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]], cinquième des huit hommes de sa famille (*Esdras* 10:31). Dans les livres hébreux de la Bible, seuls lui et l'ancêtre s'appellent ainsi.
+Le premier Shimʿōn est le deuxième fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], et une tribu de [[Yisraʾel|Yisřāʾél]] porte son nom. Celui-ci vit bien plus tard, dans la famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]. Il a épousé une étrangère après le retour de [[Bavel|Bāvèl]]. Il vient après [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]], cinquième des huit hommes de sa famille (*Esdras* 10:31). Dans les livres hébreux de la Bible, seuls lui et l'ancêtre s'appellent ainsi.
 
 ## Le même nom
 

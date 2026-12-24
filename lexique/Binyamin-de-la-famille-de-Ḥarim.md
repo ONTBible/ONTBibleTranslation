@@ -6,13 +6,13 @@
 
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Binyāmin* / בִּנְיָמִן) veut dire « fils de la main droite ».
 
 ## Un homme, une tribu
 
-Le plus connu des [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] est le dernier fils de Yaʿăqov, dont une tribu porte le nom. Quand ʿÈzřāʾ réunit le peuple au sujet des mariages, ce sont justement les hommes de Yəhūdāh et de cette tribu qui viennent (*Esdras* 10:9). Le Binyāmin de cette fiche est un homme de la famille de Ḥāřim. Il a épousé une étrangère. Il est le sixième des siens, et son nom ouvre un verset de trois mots (*Esdras* 10:32).
+Le plus connu des [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] est le dernier fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], dont une tribu porte le nom. Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] réunit le peuple au sujet des mariages, ce sont justement les hommes de [[Yehudah|Yəhūdāh]] et de cette tribu qui viennent (*Esdras* 10:9). Le Binyāmin de cette fiche est un homme de la famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]. Il a épousé une étrangère. Il est le sixième des siens, et son nom ouvre un verset de trois mots (*Esdras* 10:32).
 
 ## Le même nom
 

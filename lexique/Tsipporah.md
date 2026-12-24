@@ -9,23 +9,23 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *pp* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Tsippořāh* / צִפֹּרָה). Le nom veut dire « oiseau ».
 
 ## Au puits de Midyān
 
-Le **kohén** de Midyān a sept filles. Elles puisent de l'eau pour leur troupeau quand des bergers les chassent. Un étranger prend leur défense et fait boire les bêtes : c'est [[Mosheh|Moshèh]], en fuite. Leur père l'invite à manger, puis lui donne Tsippořāh, l'une de ses filles (*Exode* 2:21). Un fils naît, [[Gereshom-fils-de-Mosheh|Géřəshom]].
+Le **kohén** de [[Midyan|Midyān]] a sept filles. Elles puisent de l'eau pour leur troupeau quand des bergers les chassent. Un étranger prend leur défense et fait boire les bêtes : c'est [[Mosheh|Moshèh]], en fuite. Leur père l'invite à manger, puis lui donne Tsippořāh, l'une de ses filles (*Exode* 2:21). Un fils naît, [[Gereshom-fils-de-Mosheh|Géřəshom]].
 
 ## La nuit sur la route
 
-Moshèh repart pour Mitsřayim avec elle et leurs fils, montés sur l'âne. À l'étape de la nuit, « *et **YHWH** le rencontra et chercha à le faire mourir* » (*Exode* 4:24). Le texte ne dit ni pourquoi, ni s'il parle de Moshèh ou de l'enfant.
+[[Mosheh|Moshèh]] repart pour [[Mitsrayim|Mitsřayim]] avec elle et leurs fils, montés sur l'âne. À l'étape de la nuit, « *et **YHWH** le rencontra et chercha à le faire mourir* » (*Exode* 4:24). Le texte ne dit ni pourquoi, ni s'il parle de [[Mosheh|Moshèh]] ou de l'enfant.
 
 ==Tsippořāh prend un silex et coupe le prépuce de son fils.== Elle en touche des pieds, sans qu'on sache lesquels, et elle dit : « *Tu es pour moi un époux de sang* » (*Exode* 4:25). Alors **YHWH** le laisse. Personne n'explique cette parole, sinon qu'elle parle de la circoncision.
 
 ## Le retour
 
-Plus tard, on apprend que Moshèh l'avait renvoyée. Quand ? Le récit ne le raconte pas. Après la sortie de Mitsřayim, son père [[Yitro|Yithřō]] la ramène au désert avec ses deux fils (*Exode* 18:2-5).
+Plus tard, on apprend que [[Mosheh|Moshèh]] l'avait renvoyée. Quand ? Le récit ne le raconte pas. Après la sortie de [[Mitsrayim|Mitsřayim]], son père [[Yitro|Yithřō]] la ramène au désert avec ses deux fils (*Exode* 18:2-5).
 
 ## Voir aussi
 

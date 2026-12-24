@@ -38,7 +38,7 @@ Après les eaux, l'homme reçoit la viande, avec une limite : « *Mais la chair
 
 [[ʾAvřāhām]] sert du lait caillé, du lait et un veau. Il reste debout sous l'arbre près de ses trois visiteurs, « *et ils mangèrent* » (Genèse 18:8). Au chapitre suivant, [[Lōt]] cuit du pain sans levain pour ses deux visiteurs, « *et ils mangèrent* » (19:3). Le verbe a la même forme, dans deux maisons qui accueillent.
 
-Manger scelle aussi une paix. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et Lāvān se quittent sur un repas (31:54). Et sur la montagne, les anciens de Yisřāʾél virent **ʾĔlohīm**, « *et ils mangèrent et burent* » (Exode 24:11).
+Manger scelle aussi une paix. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] et [[Lavan|Lāvān]] se quittent sur un repas (31:54). Et sur la montagne, les anciens de [[Yisraʾel|Yisřāʾél]] virent **ʾĔlohīm**, « *et ils mangèrent et burent* » (Exode 24:11).
 
 ## D'où nous le savons
 

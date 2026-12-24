@@ -8,15 +8,15 @@
 - *sh* : le « ch » de « chat ».
 - *pe* : un *e* très bref, presque avalé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAshpənaz* / אַשְׁפְּנַז). C'est un nom étranger. On ne sait pas ce qu'il veut dire.
 
 ## Il choisit les garçons
 
-ʾAshpənaz dirige les serviteurs du palais de Bāvèl. Le roi Nəvūkhadnètstsař lui commande de trier, parmi les captifs de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], des garçons de familles nobles (*Daniel* 1:3). Il les faut beaux, sans défaut, doués pour apprendre. On leur enseignera pendant trois ans l'écriture et la langue des Kasdīm.
+ʾAshpənaz dirige les serviteurs du palais de [[Bavel|Bāvèl]]. Le roi [[Nevukhadnettsar|Nəvūkhadnètstsař]] lui commande de trier, parmi les captifs de [[Yisraʾel|Yisřāʾél]], des garçons de familles nobles (*Daniel* 1:3). Il les faut beaux, sans défaut, doués pour apprendre. On leur enseignera pendant trois ans l'écriture et la langue des [[Kasdim|Kasdīm]].
 
-Le chef des serviteurs leur donne aussi de nouveaux noms (*Daniel* 1:7). Dāniyyéʾl lui demande une autre nourriture. Il l'aime bien, mais il a peur : si vous maigrissez, dit-il, le roi me prendra la tête (*Daniel* 1:10).
+Le chef des serviteurs leur donne aussi de nouveaux noms (*Daniel* 1:7). [[Daniyyeʾl|Dāniyyéʾl]] lui demande une autre nourriture. Il l'aime bien, mais il a peur : si vous maigrissez, dit-il, le roi me prendra la tête (*Daniel* 1:10).
 
 ## D'où nous le savons
 

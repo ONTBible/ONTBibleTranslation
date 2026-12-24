@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת) : on ne sait pas ce que ce nom veut dire.
 

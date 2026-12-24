@@ -6,13 +6,13 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Bévay* / בֵּבַי) : on ne sait pas ce que ce nom veut dire. Il n'a pas l'air hébreu.
 
 ## Une famille de six cents hommes
 
-Les fils de Bévay rentrent de Bāvèl avec Zəřubbāvèl. Ils sont 623 selon *Esdras* 2:11, et 628 selon *Néhémie* 7:16. Cinq hommes séparent les deux copies de la liste. On ne sait pas laquelle a raison.
+Les fils de Bévay rentrent de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]]. Ils sont 623 selon *Esdras* 2:11, et 628 selon *Néhémie* 7:16. Cinq hommes séparent les deux copies de la liste. On ne sait pas laquelle a raison.
 
 ## Vingt-huit hommes avec ʿÈzřāʾ
 

@@ -8,13 +8,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattithyāh* / מַתִּתְיָה) veut dire « don de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Un autre se tient près de ʿÈzřāʾ
 
-Le jour où ʿÈzřāʾ lit la Tōřāh au peuple, debout sur une estrade de bois, un [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]] est à sa droite (*Néhémie* 8:4). On ignore si c'est le même homme. Celui de cette fiche vient de Nəvō. Il est le deuxième des sept hommes de ce lieu qui ont épousé des étrangères, après [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél]] (*Esdras* 10:43).
+Le jour où [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lit la Tōřāh au peuple, debout sur une estrade de bois, un [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]] est à sa droite (*Néhémie* 8:4). On ignore si c'est le même homme. Celui de cette fiche vient de [[Nevo|Nəvō]]. Il est le deuxième des sept hommes de ce lieu qui ont épousé des étrangères, après [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél]] (*Esdras* 10:43).
 
 ## Le même nom
 

@@ -8,13 +8,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
-(*ʿĂmāsāʾ* / עֲמָשָׂא) se rattache à *ʿāmas*, porter une charge. Il veut peut-être dire « fardeau ».
+(*ʿĂmāsāʾ* / עֲמָשָׂא) est souvent rapproché de *ʿāmas*, porter une charge. Il voudrait dire « fardeau ». Mais ce verbe s'écrit avec une autre lettre. Le sens n'est pas sûr.
 
 ## Le quatrième à se lever
 
-Des soldats arrivent à Shoməřōn avec une foule de prisonniers pris en Yəhūdāh. Quatre chefs d'ʾÈfřayim se mettent debout pour leur barrer la route. ʿĂmāsāʾ est nommé le dernier (*2 Chroniques* 28:12). Leur ordre est net : « *Vous ne ferez pas entrer ici les captifs* » (*2 Chroniques* 28:13). Les soldats obéissent. Un [[ʿAmasaʾ|autre ʿĂmāsāʾ]], bien plus tôt, a commandé l'armée révoltée contre Dāwid (*2 Samuel* 17:25).
+Des soldats arrivent à [[Shomron|Shoməřōn]] avec une foule de prisonniers pris en [[Yehudah|Yəhūdāh]]. Quatre chefs d'[[ʾEfrayim|ʾÈfřayim]] se mettent debout pour leur barrer la route. ʿĂmāsāʾ est nommé le dernier (*2 Chroniques* 28:12). Leur ordre est net : « *Vous ne ferez pas entrer ici les captifs* » (*2 Chroniques* 28:13). Les soldats obéissent. Un [[ʿAmasaʾ|autre ʿĂmāsāʾ]], bien plus tôt, a commandé l'armée révoltée contre [[Dawid|Dāwid]] (*2 Samuel* 17:25).
 
 ## Voir aussi
 

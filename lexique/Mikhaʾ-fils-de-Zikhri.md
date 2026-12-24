@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāʾ* / מִיכָא) est sans doute une forme courte de Mīkhāyāh, « qui est comme Yāh ? ». *Yāh* est une forme courte de **YHWH**.
 
 ## Trois façons d'écrire un nom
 
-Mīkhāʾ est le père de [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], le Léwī qui entonne la louange à Yəřūshālayim après le retour de Bāvèl. *1 Chroniques* 9:15 l'écrit Mīkhāʾ, *Néhémie* 11:17 l'écrit Mīkhāh : la dernière lettre change.
+Mīkhāʾ est le père de [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], le [[Lewi|Léwī]] qui entonne la louange à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. *1 Chroniques* 9:15 l'écrit Mīkhāʾ, *Néhémie* 11:17 l'écrit Mīkhāh : la dernière lettre change.
 
-Plus loin, un joueur de trompette a pour ancêtres « *Mattanyāh, fils de Mīkhāyāh, fils de Zakkūř, fils d'ʾĀsāf* » (*Néhémie* 12:35). C'est sans doute la même famille, avec le nom écrit en entier.
+Plus loin, un joueur de trompette a pour ancêtres « [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]*, fils de [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]], fils de [[Zakkur-fils-d-ʾAsaf|Zakkūř]], fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]* » (*Néhémie* 12:35). C'est sans doute la même famille, avec le nom écrit en entier.
 
 ## Voir aussi
 

@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yishpāh* / יִשְׁפָּה). On ne sait pas ce que ce nom veut dire. Il ne paraît qu'une fois dans la Bible.
 
 ## Le huitième fils
 
-[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], un chef de la tribu de Binyāmin, a neuf fils. Yishpāh est l'avant-dernier, entre [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]] et [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]] (*1 Chroniques* 8:16). Son nom ressemble à celui d'un de ses neveux, Yishpān, le premier fils de Shāshāq (*1 Chroniques* 8:22). Une seule lettre les sépare, à la fin.
+[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], un chef de la tribu de [[Binyamin|Binyāmin]], a neuf fils. Yishpāh est l'avant-dernier, entre [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]] et [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]] (*1 Chroniques* 8:16). Son nom ressemble à celui d'un de ses neveux, [[Yishpan|Yishpān]], le premier fils de [[Shashaq|Shāshāq]] (*1 Chroniques* 8:22). Une seule lettre les sépare, à la fin.
 
 ## Voir aussi
 

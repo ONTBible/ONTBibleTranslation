@@ -8,15 +8,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). On ne sait pas ce que ce nom veut dire. Des hommes et des femmes le portent dans la Bible.
 
 ## Sœur de qui ?
 
-[[Makhir-fils-de-Menashsheh|Mākhīř]] prend une **ʾishshāh**, une épouse, liée à Ḥuppīm et à Shuppīm. « *Le **shém** de sa sœur était Maʿăkhāh* », dit le texte (*1 Chroniques* 7:15). La sœur de qui ? De Mākhīř, ou des deux autres ? La phrase ne permet pas de le savoir.
+[[Makhir-fils-de-Menashsheh|Mākhīř]] prend une **ʾishshāh**, une épouse, liée à [[Ḥuppim-fils-de-ʿIr|Ḥuppīm]] et à [[Shuppim-fils-de-ʿIr|Shuppīm]]. « *Le **shém** de sa sœur était Maʿăkhāh* », dit le texte (*1 Chroniques* 7:15). La sœur de qui ? De [[Makhir-fils-de-Menashsheh|Mākhīř]], ou des deux autres ? La phrase ne permet pas de le savoir.
 
-Le verset suivant est plus clair : Maʿăkhāh est « *la **ʾishshāh** de Mākhīř* ». Elle met au monde un fils, et c'est elle qui choisit son nom : [[Peresh|Pèřèsh]] (*1 Chroniques* 7:16).
+Le verset suivant est plus clair : Maʿăkhāh est « *la **ʾishshāh** de [[Makhir-fils-de-Menashsheh|Mākhīř]]* ». Elle met au monde un fils, et c'est elle qui choisit son nom : [[Peresh|Pèřèsh]] (*1 Chroniques* 7:16).
 
 ## Voir aussi
 

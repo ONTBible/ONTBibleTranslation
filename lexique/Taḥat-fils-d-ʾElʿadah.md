@@ -7,15 +7,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Taḥath* / תַּחַת). Le même mot veut dire « dessous », ou « à la place de ». On ne sait pas ce qu'il voulait dire comme nom.
 
 ## Le nom du grand-père
 
-Ce Taḥath est le second du verset. Son père est [[ʾElʿadah|ʾÈlʿādāh]], et son grand-père s'appelait déjà [[Taḥat-fils-de-Bered|Taḥath]] (*1 Chroniques* 7:20). Sa famille descend d'ʾÈfřayim, fils de Yōséf.
+Ce Taḥath est le second du verset. Son père est [[ʾElʿadah|ʾÈlʿādāh]], et son grand-père s'appelait déjà [[Taḥat-fils-de-Bered|Taḥath]] (*1 Chroniques* 7:20). Sa famille descend d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 
-Un autre nom revient ensuite : le petit-fils de ce Taḥath s'appelle Shūthèlaḥ, comme le premier de la lignée (*1 Chroniques* 7:21).
+Un autre nom revient ensuite : le petit-fils de ce Taḥath s'appelle [[Shutelaḥ-fils-de-Zavad|Shūthèlaḥ]], comme le premier de la lignée (*1 Chroniques* 7:21).
 
 ## Voir aussi
 

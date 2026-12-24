@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ss* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Yissākhāř* / יִשָּׂשכָר). On y entend *sākhāř*, le salaire. À la naissance du premier [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], fils de Yaʿăqov, sa mère Léʾāh joue sur ce mot : « *Dieu a donné mon salaire* » (*Genèse* 30:18).
+(*Yissākhāř* / יִשָּׂשכָר). On y entend *sākhāř*, le salaire. À la naissance du premier [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], sa mère [[Leʾah|Léʾāh]] joue sur ce mot : « *Dieu a donné mon salaire* » (*Genèse* 30:18).
 
 ## Le nom d'une tribu, porté par un portier
 
-Le premier Yissākhāř a donné son nom à une des tribus de Yisřāʾél. Celui-ci n'est pas de cette tribu. Il est compté avec les gens de Léwī, qui servent au sanctuaire. Septième fils de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], il garde les portes avec son père et ses sept frères (*1 Chroniques* 26:5).
+Le premier Yissākhāř a donné son nom à une des tribus de [[Yisraʾel|Yisřāʾél]]. Celui-ci n'est pas de cette tribu. Il est compté avec les gens de [[Lewi|Léwī]], qui servent au sanctuaire. Septième fils de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], il garde les portes avec son père et ses sept frères (*1 Chroniques* 26:5).
 
 ## Voir aussi
 

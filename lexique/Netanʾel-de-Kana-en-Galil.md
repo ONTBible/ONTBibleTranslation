@@ -9,25 +9,25 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל | *Nathanaēl* / Ναθαναήλ). C'est un nom hébreu, que le grec suit de près : « **ʾÉl** a donné ». **ʾÉl** est un nom de Dieu.
 
 ## « De Nātsəřath ? »
 
-[[Filippos-l-un-des-Douze|Filippos]] vient de rencontrer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il court le dire à Nəthanʾél : celui dont parlent Moshèh et les **nəvīʾīm**, ceux qui portaient la parole de **YHWH**, nous l'avons trouvé. Il vient de Nātsəřath.
+[[Filippos-l-un-des-Douze|Filippos]] vient de rencontrer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il court le dire à Nəthanʾél : celui dont parlent [[Mosheh|Moshèh]] et les **nəvīʾīm**, ceux qui portaient la parole de **YHWH**, nous l'avons trouvé. Il vient de [[Natsrat|Nātsəřath]].
 
-Nəthanʾél n'est pas convaincu : « *De Nātsəřath, peut-il venir quelque chose de bon ?* » (*Jean* 1:46). Lui-même est de Kana, un village du même Gālīl (*Jean* 21:2). Filippos ne discute pas : « *Viens et vois* ».
+Nəthanʾél n'est pas convaincu : « *De [[Natsrat|Nātsəřath]], peut-il venir quelque chose de bon ?* » (*Jean* 1:46). Lui-même est de Kana, un village du même [[Galil|Gālīl]] (*Jean* 21:2). [[Filippos-l-un-des-Douze|Filippos]] ne discute pas : « *Viens et vois* ».
 
 ## Sous le figuier
 
-Yéshūaʿ le voit approcher et dit : « *Voici vraiment un homme de Yisřāʾél, en qui il n'y a pas de ruse* » (*Jean* 1:47). Nəthanʾél s'étonne : d'où me connais-tu ? « *Avant que Filippos t'appelle, quand tu étais sous le figuier, je t'ai vu* » (*Jean* 1:48).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le voit approcher et dit : « *Voici vraiment un homme de [[Yisraʾel|Yisřāʾél]], en qui il n'y a pas de ruse* » (*Jean* 1:47). Nəthanʾél s'étonne : d'où me connais-tu ? « *Avant que [[Filippos-l-un-des-Douze|Filippos]] t'appelle, quand tu étais sous le figuier, je t'ai vu* » (*Jean* 1:48).
 
-On ne sait pas ce qui s'était passé sous ce figuier. Mais ces mots suffisent à Nəthanʾél : « *Rabbi, tu es le fils de Dieu, tu es le **mèlèkh** de Yisřāʾél* », son roi (*Jean* 1:49). Yéshūaʿ lui promet qu'il verra plus grand encore.
+On ne sait pas ce qui s'était passé sous ce figuier. Mais ces mots suffisent à Nəthanʾél : « *Rabbi, tu es le fils de Dieu, tu es le **mèlèkh** de [[Yisraʾel|Yisřāʾél]]* », son roi (*Jean* 1:49). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui promet qu'il verra plus grand encore.
 
 ## Au bord du lac
 
-On le retrouve à la fin du livre. Yéshūaʿ est mort, puis il s'est montré vivant. Nəthanʾél passe une nuit à pêcher avec [[Kefaʾ|Kéfāʾ]], [[Toma|Tōmāʾ]] et quatre autres. Ils ne prennent rien. Au matin, Yéshūaʿ les attend sur la rive (*Jean* 21:2-4).
+On le retrouve à la fin du livre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est mort, puis il s'est montré vivant. Nəthanʾél passe une nuit à pêcher avec [[Kefaʾ|Kéfāʾ]], [[Toma|Toma]] et quatre autres. Ils ne prennent rien. Au matin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les attend sur la rive (*Jean* 21:2-4).
 
 Son nom n'est dans aucune liste des Douze. Seul *Jean* parle de lui.
 

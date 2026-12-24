@@ -7,15 +7,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Novaḥ* / נֹבַח). Le nom ressemble au verbe *nāvaḥ*, aboyer. On n'est pas sûr qu'il en vienne.
 
 ## Une ville renommée
 
-À l'orient du Yařdén, les gens de Mənashshèh prennent leurs terres par les armes. Novaḥ s'empare de Qənāth et des villages autour. « *Il l'appela, de son propre **shém**, Novaḥ* » (*Nombres* 32:42).
+À l'orient du [[Yarden|Yařdén]], les gens de [[Menashsheh|Mənashshèh]] prennent leurs terres par les armes. Novaḥ s'empare de [[Qenat|Qənāth]] et des villages autour. « *Il l'appela, de son propre **shém**, Novaḥ* » (*Nombres* 32:42).
 
-Le verset juste avant raconte le même geste pour [[Yaʾir-fils-de-Seguv|Yāʾīř]]. Des générations plus tard, Gidʿōn poursuit ses ennemis par une route qui passe près d'un lieu appelé Novaḥ (*Juges* 8:11). C'est peut-être cette ville.
+Le verset juste avant raconte le même geste pour [[Yaʾir-fils-de-Seguv|Yāʾīř]]. Des générations plus tard, [[Gidʿon|Gidʿōn]] poursuit ses ennemis par une route qui passe près d'un lieu appelé Novaḥ (*Juges* 8:11). C'est peut-être cette ville.
 
 ## D'où nous le savons
 

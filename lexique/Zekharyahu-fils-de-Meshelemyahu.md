@@ -10,7 +10,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu ». *Yāhū* est une forme courte de **YHWH**.
 
@@ -18,11 +18,11 @@
 
 Zəkhařyāhū est le fils aîné de [[Meshelemyahu|Məshèlèmyāhū]] (*1 Chroniques* 26:2). Son poste est à l'entrée de la tente de la rencontre, là où l'on vient vers Dieu (*1 Chroniques* 9:21).
 
-Au temps de Dāwid, on tire les portes au sort. Son père reçoit l'orient, lui le septentrion. Le texte ajoute un mot sur le fils, et sur lui seul : c'est un « *conseiller avisé* » (*1 Chroniques* 26:14). ==À cette porte, on trouvait donc quelqu'un à qui demander conseil.==
+Au temps de [[Dawid|Dāwid]], on tire les portes au sort. Son père reçoit l'orient, lui le septentrion. Le texte ajoute un mot sur le fils, et sur lui seul : c'est un « *conseiller avisé* » (*1 Chroniques* 26:14). ==À cette porte, on trouvait donc quelqu'un à qui demander conseil.==
 
 ## Le même homme, avec une harpe ?
 
-Dāwid fait monter l'arche de Dieu à Yəřūshālayim. Dans la fête, un Zəkhařyāhū est nommé parmi les frères « *du second rang* » (*1 Chroniques* 15:18). Il joue d'un instrument à cordes (*1 Chroniques* 15:20). Ensuite, devant l'arche, il est le second, juste après le chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5).
+[[Dawid|Dāwid]] fait monter le coffre de Dieu à [[Yerushalayim|Yəřūshālayim]]. Dans la fête, un Zəkhařyāhū est nommé parmi les frères « *du second rang* » (*1 Chroniques* 15:18). Il joue d'un instrument à cordes (*1 Chroniques* 15:20). Ensuite, devant le coffre, il est le second, juste après le chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 16:5).
 
 Un Zəkhařyāhū souffle aussi dans une trompette ce jour-là, mais il est **kohén**, il sert au sanctuaire (*1 Chroniques* 15:24). C'est sans doute quelqu'un d'autre. Le nom était très courant. Et rien ne prouve que le portier et le musicien soient un seul homme.
 

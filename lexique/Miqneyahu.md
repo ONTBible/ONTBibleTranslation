@@ -8,7 +8,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Miqnéyāhū* / מִקְנֵיָהוּ) veut dire « possession de Yāhū », ce qui lui appartient. Yāhū est une forme courte de **YHWH**. Personne d'autre ne porte ce nom dans la Bible.
 

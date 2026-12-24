@@ -38,7 +38,7 @@ Les luminaires marquent les temps. La terre porte ce qui nourrit. Chaque domaine
 
 ## Ailleurs dans la Bible
 
-L'expression n'est pas réservée à ce verset. Les deux envoyés qui reviennent de [[Kenaʿan|Kənaʿan]] disent du pays qu'il est « *tōv məʾod məʾod* », avec le mot doublé (Nombres 14:7). Et Yiřməyāhū voit dans un panier des figues *tōvōth məʾod* (Jérémie 24:2-3).
+L'expression n'est pas réservée à ce verset. Les deux envoyés qui reviennent de [[Kenaʿan|Kənaʿan]] disent du pays qu'il est « *tōv məʾod məʾod* », avec le mot doublé (Nombres 14:7). Et [[Yirmeyahu|Yiřməyāhū]] voit dans un panier des figues *tōvōth məʾod* (Jérémie 24:2-3).
 
 ==Mais une seule fois elle porte sur tout.== Et au chapitre suivant le contraste arrive, avec le premier *loʾ tōv* : « *il n'est pas **tōv** que l'**ʾĀdām** soit seul* » (Genèse 2:18).
 

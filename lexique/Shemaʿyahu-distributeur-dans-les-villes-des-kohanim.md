@@ -10,13 +10,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu », de *shāmaʿ*, entendre. Yāhū est une forme courte de **YHWH**.
 
 ## Le quatrième nom
 
-Sous Ḥizqiyyāhū, on organise le partage des dons ville par ville. Shəmaʿyāhū est le quatrième des six hommes qui en sont chargés, avec [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] et [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] avant lui (*2 Chroniques* 31:15). Ils donnent à des gens que le verset appelle « *leurs frères* ». Eux-mêmes sont donc sans doute des **kohănīm** ou des Ləwiyyim.
+Sous [[Ḥizqiyyahu|Ḥizqiyyāhū]], on organise le partage des dons ville par ville. Shəmaʿyāhū est le quatrième des six hommes qui en sont chargés, avec [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] et [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] avant lui (*2 Chroniques* 31:15). Ils donnent à des gens que le verset appelle « *leurs frères* ». Eux-mêmes sont donc sans doute des **kohănīm** ou des [[Lewi|Ləwiyyim]].
 
 ## Le même nom
 

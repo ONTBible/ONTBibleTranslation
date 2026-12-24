@@ -6,7 +6,7 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Māḥōl* / מָחוֹל). Le nom veut dire « danse », la danse en rond.
 
@@ -14,7 +14,7 @@
 
 La sagesse de [[Shelomoh|Shəlomoh]] dépassait celle de quatre hommes célèbres. Le texte les appelle « *fils de Māḥōl* » (*1 Rois* 5:11 (4:31)). Parle-t-il des quatre, ou seulement des deux derniers, [[Kalkol-fils-de-Maḥol|Kalkol]] et [[Dardaʿ|Dařdaʿ]] ? La phrase permet les deux.
 
-*1 Chroniques* 2:6 donne presque les mêmes noms à des fils de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. On suppose donc parfois que Māḥōl était de cette famille, entre Zèřaḥ et eux. Aucun verset ne le dit.
+*1 Chroniques* 2:6 donne presque les mêmes noms à des fils de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. On suppose donc parfois que Māḥōl était de cette famille, entre [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] et eux. Aucun verset ne le dit.
 
 ## Voir aussi
 

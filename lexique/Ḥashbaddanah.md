@@ -9,7 +9,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥashbaddānāh* / חַשְׁבַּדָּנָה). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 

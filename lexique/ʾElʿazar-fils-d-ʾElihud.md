@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר | *Eleazar* / Ἐλεάζαρ). Le grec garde le nom hébreu presque tel quel. Il veut dire « **ʾÉl** a secouru » : Dieu est venu en aide.
 
 ## L'arrière-grand-père de Yōséf
 
-En comptant depuis [[Yosef-epoux-de-Miryam|Yōséf]], l'époux de Miřyām, on remonte à Yaʿăqov, son père, puis à [[Mattan-fils-d-ʾElʿazar|Mattān]], son grand-père, puis à ʾÈlʿāzāř (*Matthieu* 1:15-16).
+En comptant depuis [[Yosef-epoux-de-Miryam|Yōséf]], l'époux de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], on remonte à [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]], son père, puis à [[Mattan-fils-d-ʾElʿazar|Mattān]], son grand-père, puis à ʾÈlʿāzāř (*Matthieu* 1:15-16).
 
-Son nom était très porté. Le premier à l'avoir est un fils d'ʾAhăřon, **kohén** après son père. Deux hommes que Yéshūaʿ nomme ou rencontre ont ce même nom sous une forme grecque plus courte, *Lazaros* : le [[ʾElʿazar-le-pauvre|pauvre]] d'un de ses récits, et le [[ʾElʿazar-de-Beit-Anyah|frère]] de Miřyām et de Marta.
+Son nom était très porté. Le premier à l'avoir est un fils d'[[ʾAharon|ʾAhăřon]], **kohén** après son père. Deux hommes que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nomme ou rencontre ont ce même nom sous une forme grecque plus courte, *Lazaros* : le [[ʾElʿazar-le-pauvre|pauvre]] d'un de ses récits, et le [[ʾElʿazar-de-Beit-Anyah|frère]] de [[Miryam-de-Beit-Anyah|Miřyām]] et de Marta.
 
 ## Voir aussi
 

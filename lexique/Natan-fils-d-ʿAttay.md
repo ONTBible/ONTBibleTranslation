@@ -7,15 +7,15 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Nāthān* / נָתָן). Le nom veut dire « il a donné ».
 
 ## Il a donné, et puis encore
 
-Nāthān est le petit-fils du serviteur Yařḥāʿ. Son père est [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], son fils [[Zavad-fils-de-Natan|Zāvād]] (*1 Chroniques* 2:36).
+Nāthān est le petit-fils du serviteur [[Yarḥaʿ|Yařḥāʿ]]. Son père est [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], son fils [[Zavad-fils-de-Natan|Zāvād]] (*1 Chroniques* 2:36).
 
-Les noms du père et du fils se répondent. Nāthān veut dire « il a donné ». Zāvād veut dire la même chose, avec un autre verbe. Dans une famille qui avait failli s'éteindre faute de garçon, on comprend qu'on remercie pour un enfant. Le texte, lui, ne commente pas ces noms.
+Les noms du père et du fils se répondent. Nāthān veut dire « il a donné ». [[Zavad-fils-de-Natan|Zāvād]] veut dire la même chose, avec un autre verbe. Dans une famille qui avait failli s'éteindre faute de garçon, on comprend qu'on remercie pour un enfant. Le texte, lui, ne commente pas ces noms.
 
 ## Voir aussi
 

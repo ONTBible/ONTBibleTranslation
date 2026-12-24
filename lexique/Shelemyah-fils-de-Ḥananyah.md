@@ -8,15 +8,15 @@
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) unit *Yāh*, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Le sens exact est discuté.
 
 ## Entre un grand-père et un garde
 
-Shèlèmyāh est nommé dans la présentation de son fils [[Yirʾiyyayh|Yiřʾiyyāyh]], l'officier de garde à la porte de Binyāmin (*Jérémie* 37:13). C'est ce fils qui prend Yiřməyāhū pour un traître et l'arrête.
+Shèlèmyāh est nommé dans la présentation de son fils [[Yirʾiyyayh|Yiřʾiyyāyh]], l'officier de garde à la porte de [[Binyamin|Binyāmin]] (*Jérémie* 37:13). C'est ce fils qui prend [[Yirmeyahu|Yiřməyāhū]] pour un traître et l'arrête.
 
-Yəřūshālayim comptait alors plusieurs hommes de ce nom. Le texte ajoute donc le grand-père, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], pour qu'on sache duquel il parle.
+[[Yerushalayim|Yəřūshālayim]] comptait alors plusieurs hommes de ce nom. Le texte ajoute donc le grand-père, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], pour qu'on sache duquel il parle.
 
 ## Voir aussi
 

@@ -8,19 +8,19 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) veut dire « que **ʾÉl** vive ». **ʾÉl** est un nom de Dieu.
 
 ## Choisi pour la joie
 
-[[Dawid|Dāwid]] donne un ordre aux chefs des Ləwiyyim : placer des musiciens, « *pour faire monter la voix, dans la joie* » (*1 Chroniques* 15:16). Trois maîtres sont nommés d'abord. Yəḥīʾél vient ensuite, parmi leurs frères du second rang (*1 Chroniques* 15:18).
+[[Dawid|Dāwid]] donne un ordre aux chefs des [[Lewi|Ləwiyyim]] : placer des musiciens, « *pour faire monter la voix, dans la joie* » (*1 Chroniques* 15:16). Trois maîtres sont nommés d'abord. Yəḥīʾél vient ensuite, parmi leurs frères du second rang (*1 Chroniques* 15:18).
 
-Il reçoit une harpe (*1 Chroniques* 15:20). Le jour venu, on entend des cris, le cor, les trompettes, les cymbales, les harpes et les lyres. Tout Yisřāʾél fait monter le coffre de **YHWH**.
+Il reçoit une harpe (*1 Chroniques* 15:20). Le jour venu, on entend des cris, le cor, les trompettes, les cymbales, les harpes et les lyres. Tout [[Yisraʾel|Yisřāʾél]] fait monter le coffre de **YHWH**.
 
 ## Devant la tente
 
-Une fois la fête finie, il faut que la musique continue. Dāwid désigne une dizaine d'hommes, avec [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] à leur tête. Yəḥīʾél en fait partie, juste après [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chroniques* 16:5). Ce jour-là, pour la première fois, Dāwid leur confie le soin de remercier **YHWH** (*1 Chroniques* 16:7).
+Une fois la fête finie, il faut que la musique continue. [[Dawid|Dāwid]] désigne une dizaine d'hommes, avec [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] à leur tête. Yəḥīʾél en fait partie, juste après [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chroniques* 16:5). Ce jour-là, pour la première fois, [[Dawid|Dāwid]] leur confie le soin de remercier **YHWH** (*1 Chroniques* 16:7).
 
 ## Le même nom
 

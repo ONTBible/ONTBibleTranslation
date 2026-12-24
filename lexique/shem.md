@@ -27,7 +27,7 @@ De là, d'autres pages s'éclairent. [[ʾAvraham|ʾAvřām]] devient [[ʾAvraham
 
 À l'inverse, Job parle de gens qu'on chasse du pays et les appelle *bəné vəlī shém*, « *des fils sans* **shém** » (Job 30:8). Ce ne sont pas des inconnus. Ce sont des gens à qui personne ne reconnaît une place.
 
-Les bâtisseurs de [[Bāvèl]] disent : « *faisons-nous un* **shém** » (Genèse 11:4). Quelques versets plus loin, **YHWH** dit à ʾAvřām : « *je rendrai grand ton* **shém** » (12:2). ==Les uns se le fabriquent, l'autre le reçoit==, et le récit met les deux phrases presque côte à côte.
+Les bâtisseurs de [[Bāvèl]] disent : « *faisons-nous un* **shém** » (Genèse 11:4). Quelques versets plus loin, **YHWH** dit à [[ʾAvram|ʾAvřām]] : « *je rendrai grand ton* **shém** » (12:2). ==Les uns se le fabriquent, l'autre le reçoit==, et le récit met les deux phrases presque côte à côte.
 
 ## Le renom
 

@@ -40,11 +40,11 @@ L'hébreu peut doubler un verbe pour appuyer : *hařbāh ʾařbèh*, « multipl
 - À [[Hagar|Hāgāř]], dans le désert : « *Je multiplierai ta descendance, on ne pourra pas la compter* » (16:10).
 - À [[ʾAvraham|ʾAvřāhām]], sur la montagne : ses descendants seront « *comme les étoiles des* **shāmayim** » (22:17).
 
-La première annonce une peine, les deux autres une promesse. ==La servante chassée reçoit les mêmes mots que le père du peuple.==
+La première annonce une peine, les deux autres une promesse. ==La servante en fuite reçoit les mêmes mots que le père du peuple.==
 
 ## Un roi a peur
 
-Au début de l'*Exode*, la formule est accomplie : les fils de Yisřāʾél « *portèrent du fruit, foisonnèrent, devinrent nombreux* » (*Exode* 1:7). [[Parʿoh|Pařʿoh]] les regarde et s'inquiète : il faut les arrêter, « *de peur qu'ils ne deviennent nombreux* » (1:10). Il les écrase de travail.
+Au début de l'*Exode*, la formule est accomplie : les fils de [[Yisraʾel|Yisřāʾél]] « *portèrent du fruit, foisonnèrent, devinrent nombreux* » (*Exode* 1:7). [[Parʿoh|Pařʿoh]] les regarde et s'inquiète : il faut les arrêter, « *de peur qu'ils ne deviennent nombreux* » (1:10). Il les écrase de travail.
 
 « *Plus on les courbait, plus ils devenaient nombreux* » (1:12). ==Le roi se bat contre un verbe.==
 

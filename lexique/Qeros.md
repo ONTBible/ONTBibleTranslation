@@ -7,13 +7,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Qéřos* / קֵרֹס) : on ne sait pas ce que ce nom veut dire.
 
 ## Un nom dans la liste des serviteurs
 
-La famille de Qéřos est la quatrième des *nəthīnīm*, les serviteurs « donnés » au temple, qui rentrent de Bāvèl (*Esdras* 2:44 ; *Néhémie* 7:47). Elle vient avant celle de [[Siʿahaʾ|Sīʿăhāʾ]]. Au retour, ces familles n'ont pas encore de temple où servir : il faut d'abord le rebâtir. De Qéřos lui-même, la Bible ne dit rien.
+La famille de Qéřos est la quatrième des [[Netinim|nəthīnīm]], les serviteurs « donnés » au temple, qui rentrent de [[Bavel|Bāvèl]] (*Esdras* 2:44 ; *Néhémie* 7:47). Elle vient avant celle de [[Siʿahaʾ|Sīʿăhāʾ]]. Au retour, ces familles n'ont pas encore de temple où servir : il faut d'abord le rebâtir. De Qéřos lui-même, la Bible ne dit rien.
 
 ## D'où nous le savons
 

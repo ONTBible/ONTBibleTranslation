@@ -8,15 +8,15 @@
 - *ge* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Gədalyāh* / גְּדַלְיָה). Le nom veut dire « Yāh est grand ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le grand-père
 
-Gədalyāh est le grand-père de [[Tsefanyah|Tsəfanyāh]]. Il est nommé une seule fois, dans la première ligne du livre, entre son fils [[Kushi-fils-de-Gedalyah|Kūshī]] et son père ʾĂmařyāh (*Sophonie* 1:1).
+Gədalyāh est le grand-père de [[Tsefanyah|Tsəfanyāh]]. Il est nommé une seule fois, dans la première ligne du livre, entre son fils [[Kushi-fils-de-Gedalyah|Kūshī]] et son père [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]] (*Sophonie* 1:1).
 
-Tsəfanyāh parle sous Yoʾshiyyāhū. Son grand-père a donc sans doute vécu sous le long règne de Mənashshèh, deux rois plus tôt. C'est un calcul : le texte ne donne pour lui ni date, ni ville, ni métier.
+[[Tsefanyah|Tsəfanyāh]] parle sous [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Son grand-père a donc sans doute vécu sous le long règne de [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], deux rois plus tôt. C'est un calcul : le texte ne donne pour lui ni date, ni ville, ni métier.
 
 ## Voir aussi
 

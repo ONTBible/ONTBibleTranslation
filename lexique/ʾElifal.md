@@ -6,13 +6,13 @@
 
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīfal* / אֱלִיפַל) veut dire « Dieu a jugé ».
 
 ## Un nom à moitié effacé
 
-Dans la liste des hommes forts de Dāwid, on lit « *ʾĔlīfal, fils d'ʾŪř* » (*1 Chroniques* 11:35). À la même place, *2 Samuel* 23:34 écrit « *ʾĔlīfèlèt, fils d'ʾĂḥasbay* ». Les deux noms commencent pareil : אליפל et אליפלט. Il manque une lettre au premier.
+Dans la liste des hommes forts de [[Dawid|Dāwid]], on lit « *ʾĔlīfal, fils d'[[ʾUr|ʾŪř]]* » (*1 Chroniques* 11:35). À la même place, *2 Samuel* 23:34 écrit « [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt]]*, fils d'[[ʾAḥasbay|ʾĂḥasbay]]* ». Les deux noms commencent pareil : אליפל et אליפלט. Il manque une lettre au premier.
 
 C'est sans doute le même homme. L'une des deux copies a été abîmée ou mal lue. Laquelle ? On ne peut pas le savoir. Son père aussi change de nom : ici, il s'appelle [[ʾUr|ʾŪř]].
 

@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾŌmāř* / אוֹמָר). Le nom veut dire peut-être « celui qui parle bien ». Il ressemble au verbe *ʾāmař*, dire.
 
 ## Un petit-fils de ʿÉsāw
 
-[[ʾEdom|ʿÉsāw]] est le frère jumeau de Yaʿăqov. Il a quitté Kənaʿan avec ses femmes, ses enfants et ses troupeaux, pour s'installer dans la montagne de Séʿīř (*Genèse* 36:8). On appelle ce pays ʾĔdōm.
+[[ʿEsaw|ʿÉsāw]] est le frère jumeau de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Il a quitté [[Kenaʿan|Kənaʿan]] avec ses femmes, ses enfants et ses troupeaux, pour s'installer dans la montagne de [[Seʿir|Séʿīř]] (*Genèse* 36:8). On appelle ce pays [[ʾEdom|ʾĔdōm]].
 
 *Genèse* 36 donne la liste de ceux qui sont nés de lui. ʾŌmāř est le deuxième fils de son aîné, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:11).
 
@@ -23,7 +23,7 @@ Quatre versets plus loin, les mêmes noms reviennent, avec un titre devant chacu
 
 Un *ʾallūf* est le chef d'un clan. Ce petit titre en dit beaucoup : ʾŌmāř a eu des gens à conduire, et sans doute des descendants qui portaient son nom. Le texte ne les compte pas. Il ne dit pas non plus où ils habitaient.
 
-*1 Chroniques* 1:36 recopie la liste des fils d'ʾĔlīfaz, sans les titres.
+*1 Chroniques* 1:36 recopie la liste des fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], sans les titres.
 
 ## Voir aussi
 

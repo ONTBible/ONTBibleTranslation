@@ -10,15 +10,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
-(*ʾĔwīl Məřodakh* / אֱוִיל מְרֹדַךְ) est un nom de Bāvèl. Il veut dire « homme de Məřodakh ». Məřodakh, ou Marduk, était le grand dieu de cette ville.
+(*ʾĔwīl Məřodakh* / אֱוִיל מְרֹדַךְ) est un nom de [[Bavel|Bāvèl]]. Il veut dire « homme de Məřodakh ». Məřodakh, ou [[Merodakh|Marduk]], était le grand dieu de cette ville.
 
 ## Le prisonnier qu'il fait sortir
 
-ʾĔwīl Məřodakh est le fils de Nəvūkhadnètstsař, et il règne après lui, un peu plus de deux ans. [[Yehoyakhin|Yəhōyākhīn]], **mèlèkh** de Yəhūdāh, est alors en prison à Bāvèl depuis trente-sept ans.
+ʾĔwīl Məřodakh est le fils de [[Nevukhadnettsar|Nəvūkhadnètstsař]], et il règne après lui, un peu plus de deux ans. [[Yehoyakhin|Yəhōyākhīn]], **mèlèkh** de [[Yehudah|Yəhūdāh]], est alors en prison à [[Bavel|Bāvèl]] depuis trente-sept ans.
 
-L'année où il devient **mèlèkh**, ʾĔwīl Məřodakh « *leva la tête* » de Yəhōyākhīn : il le tira de prison (*2 Rois* 25:27). ==Il lui parla avec bonté et plaça son siège au-dessus de celui des autres rois captifs.== Yəhōyākhīn quitta ses habits de prisonnier et mangea à sa table jusqu'à la fin de sa vie.
+L'année où il devient **mèlèkh**, ʾĔwīl Məřodakh « *leva la tête* » de [[Yehoyakhin|Yəhōyākhīn]] : il le tira de prison (*2 Rois* 25:27). ==Il lui parla avec bonté et plaça son siège au-dessus de celui des autres rois captifs.== [[Yehoyakhin|Yəhōyākhīn]] quitta ses habits de prisonnier et mangea à sa table jusqu'à la fin de sa vie.
 
 Le texte ne dit pas pourquoi. *Jérémie* 52:31 raconte la même scène, avec deux jours d'écart : le vingt-cinq du mois, au lieu du vingt-sept.
 

@@ -8,9 +8,9 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Mořiyyāh* / מֹרִיָּה), que le français appelle Moriah. Le texte hébreu l'écrit deux fois, et les deux fois avec l'article : ==*ha-Mōřiyyāh*==, « la Mořiyyāh ». Son sens est ==débattu==, et aucun des deux versets ne l'explique en toutes lettres. La finale *-yah* peut être le nom divin abrégé. Devant elle, on a lu :
+(*Mořiyyāh* / מֹרִיָּה), que le français appelle Moriah. Le texte hébreu l'écrit deux fois, et les deux fois avec l'article : ==*ha-Mořiyyāh*==, « la Mořiyyāh ». Son sens est ==débattu==, et aucun des deux versets ne l'explique en toutes lettres. La finale *-yah* peut être le nom divin abrégé. Devant elle, on a lu :
 
 - *řāʾāh* — ==voir== : « ce que *Yāh* voit », ou « là où *Yāh* se fait voir » ;
 - *yāřāh* — ==indiquer, pointer la direction==, la racine de *tōřāh* et de **mōřèh** ;
@@ -18,7 +18,7 @@
 
 Les rabbins proposaient les deux dernières, et une autre encore : la myrrhe qu'on brûlait au Temple. La version samaritaine, elle, comprenait « ==la vision== ».
 
-Le grec de la Septante, en *Genèse* 22:2, ne transcrit pas le nom : il écrit ==« la terre élevée »==. La tradition samaritaine, elle, place la scène sur sa propre montagne, près de [[Shekhem|Shəkhèm]], là où se trouvait le chêne de *Mōřèh* (*Genèse* 12:6). La version syriaque lit « la terre des Amorites ». ==Aucune ne s'impose.==
+Le grec de la Septante, en *Genèse* 22:2, ne transcrit pas le nom : il écrit ==« la terre élevée »==. La tradition samaritaine, elle, place la scène sur sa propre montagne, près de [[Shekhem|Shəkhèm]], là où se trouvait le chêne de [[Moreh|Mōřèh]] (*Genèse* 12:6). La version syriaque lit « la terre des Amorites ». ==Aucune ne s'impose.==
 
 ## Ce que le corpus en fait
 

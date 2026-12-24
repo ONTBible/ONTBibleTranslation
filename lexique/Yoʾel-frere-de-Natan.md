@@ -6,15 +6,15 @@
 
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾél* / יוֹאֵל) veut dire « **YHWH** est Dieu ». *Yō* est une forme courte de **YHWH**.
 
 ## Un homme présenté par son frère
 
-D'habitude, un combattant est nommé avec son père ou son village. Yōʾél, lui, est « *frère de Nāthān* » (*1 Chroniques* 11:38). [[Natan-de-Tsovah|Nāthān]] devait être plus connu que lui.
+D'habitude, un combattant est nommé avec son père ou son village. Yōʾél, lui, est « *frère de [[Natan-de-Tsovah|Nāthān]]* » (*1 Chroniques* 11:38). [[Natan-de-Tsovah|Nāthān]] devait être plus connu que lui.
 
-La liste de *2 Samuel* 23:36 dit autre chose à cet endroit : « *Yigʾāl, fils de Nāthān, de Tsovāh* ». Tsovāh est un pays étranger, au septentrion. Yōʾél et Yigʾāl se ressemblent en hébreu : יואל et יגאל. Frère ou fils, il est sans doute le même homme, un des hommes forts de Dāwid.
+La liste de *2 Samuel* 23:36 dit autre chose à cet endroit : « [[Yigʾal-fils-de-Natan|Yigʾāl]]*, fils de [[Natan-de-Tsovah|Nāthān]], de [[Tsovah|Tsovāh]]* ». [[Tsovah|Tsovāh]] est un pays étranger, au septentrion. Yōʾél et [[Yigʾal-fils-de-Natan|Yigʾāl]] se ressemblent en hébreu : יואל et יגאל. Frère ou fils, il est sans doute le même homme, un des hommes forts de [[Dawid|Dāwid]].
 
 ## Voir aussi
 

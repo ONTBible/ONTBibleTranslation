@@ -9,15 +9,15 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Nəthan-Mèlèkh* / נְתַן־מֶלֶךְ). Le nom veut dire « le roi a donné ». Il est fait du verbe *nāthan*, donner, et du mot *mèlèkh*, roi.
 
 ## Des chevaux pour le soleil
 
-Des rois de Yəhūdāh avaient offert des chevaux et des chars au soleil, comme à un dieu. Les chevaux se trouvaient à l'entrée même du temple de **YHWH**, près de la salle de Nəthan-Mèlèkh. Lui est un *sāřīs*, un homme au service du palais.
+Des rois de [[Yehudah|Yəhūdāh]] avaient offert des chevaux et des chars au soleil, comme à un dieu. Les chevaux se trouvaient à l'entrée même du temple de **YHWH**, près de la salle de Nəthan-Mèlèkh. Lui est un *sāřīs*, un homme au service du palais.
 
-Le **mèlèkh** Yoʾshiyyāhū fait enlever les chevaux. « *Les chars du soleil, il les brûla au feu* » (*2 Rois* 23:11). Nəthan-Mèlèkh s'occupait-il de ces chevaux ? Le verset ne le dit pas. Son nom sert seulement à situer l'endroit.
+Le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] fait enlever les chevaux. « *Les chars du soleil, il les brûla au feu* » (*2 Rois* 23:11). Nəthan-Mèlèkh s'occupait-il de ces chevaux ? Le verset ne le dit pas. Son nom sert seulement à situer l'endroit.
 
 ## D'où nous le savons
 

@@ -6,15 +6,15 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Epainetos* / Ἐπαίνετος) est un nom grec : « celui dont on dit du bien », de *epaineō*, louer.
 
 ## Le premier fruit d'Asia
 
-Shāʾūl salue Epainetos juste après Priskilla et Akulas, qui réunissent des disciples chez eux. Il l'appelle « *mon bien-aimé* », et il dit pourquoi il compte tant : il est « *les prémices de l'Asia pour l'Oint* » (*Romains* 16:5).
+[[Shaʾul-de-Tarsos|Shāʾūl]] salue Epainetos juste après [[Priskilla]] et [[Akulas]], qui réunissent des disciples chez eux. Il l'appelle « *mon bien-aimé* », et il dit pourquoi il compte tant : il est « *les prémices de l'[[Asia]] pour l'Oint* » (*Romains* 16:5).
 
-Les prémices sont les premiers fruits d'une récolte. L'Asia est la province d'Efesos. Epainetos est donc le premier, là-bas, à avoir suivi [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il vit maintenant à Rōmē. Certaines éditions du texte grec écrivent ici Akhaia, la province de Korinthos, au lieu d'Asia.
+Les prémices sont les premiers fruits d'une récolte. L'[[Asia]] est la province d'[[Efesos]]. Epainetos est donc le premier, là-bas, à avoir suivi [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il vit maintenant à [[Rome|Rōmē]]. Certaines éditions du texte grec écrivent ici [[Akhaia]], la province de [[Korinthos]], au lieu d'[[Asia]].
 
 ## D'où nous le savons
 

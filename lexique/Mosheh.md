@@ -25,7 +25,7 @@ Les deux peuvent tenir ensemble : un nom de là-bas, ==que l'hébreu a entendu �
 
 Devant le buisson qui brûle, **YHWH** l'appelle, et il cherche des excuses. Je ne suis pas un homme de paroles, dit-il, « *j'ai la bouche lourde et la langue lourde* » (*Exode* 4:10). Et pour finir : envoie qui tu voudras (4:13).
 
-==Il a quatre-vingts ans quand il parle à Pařʿoh== (7:7).
+==Il a quatre-vingts ans quand il parle à [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]== (7:7).
 
 *Nombres* dira qu'il était le plus **ʿānāw**, le plus courbé de tous les hommes (12:3). Et il a payé cher. Un jour, au désert, **YHWH** lui dit de ==parler== au rocher pour qu'il donne de l'eau. Il le ==frappe==, deux fois. L'eau sort, mais il n'entrera pas dans le pays (*Nombres* 20:8-12).
 
@@ -41,7 +41,7 @@ Le même livre dit pourtant que **YHWH** lui parlait « *face à face, comme un
 
 Il meurt au pays de [[Mōʾāv]], à cent vingt ans, l'œil encore clair. Il a vu le pays de loin. Il est enterré dans une vallée, et « *personne n'a connu son tombeau, jusqu'à ce jour* » (*Deutéronome* 34:6-7).
 
-« *Il ne s'est plus levé en Yisřāʾél de **nāvīʾ** comme Moshèh, que **YHWH** a connu face à face* » (34:10).
+« *Il ne s'est plus levé en [[Yisraʾel|Yisřāʾél]] de **nāvīʾ** comme Moshèh, que **YHWH** a connu face à face* » (34:10).
 
 ## Voir aussi
 

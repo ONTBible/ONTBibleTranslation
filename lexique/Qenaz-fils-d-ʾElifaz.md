@@ -7,21 +7,21 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *qe* : un *e* très bref, presque avalé.
 
-## Le shém
+## Le **Shém**
 
 (*Qənaz* / קְנַז). On ne sait pas ce que ce nom veut dire.
 
 ## Le cinquième fils
 
-Qənaz est un petit-fils de [[ʾEdom|ʿÉsāw]]. Il ferme la liste des cinq fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:11). Il devient l'un des chefs du pays d'ʾĔdōm, avec ses frères [[Teman|Témān]], ʾŌmāř et Tsəfō (*Genèse* 36:15).
+Qənaz est un petit-fils de [[ʿEsaw|ʿÉsāw]]. Il ferme la liste des cinq fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:11). Il devient l'un des chefs du pays d'[[ʾEdom|ʾĔdōm]], avec ses frères [[Teman|Témān]], [[ʾOmar|ʾŌmāř]] et [[Tsefo|Tsəfō]] (*Genèse* 36:15).
 
 ## Deux listes de chefs
 
-À la fin du chapitre, on trouve une deuxième liste de chefs, rangés « *selon leurs familles, selon leurs lieux* » (*Genèse* 36:40). Le nom de Qənaz y est encore, juste avant celui de Témān (*Genèse* 36:42). *1 Chroniques* 1:53 la recopie.
+À la fin du chapitre, on trouve une deuxième liste de chefs, rangés « *selon leurs familles, selon leurs lieux* » (*Genèse* 36:40). Le nom de Qənaz y est encore, juste avant celui de [[Teman|Témān]] (*Genèse* 36:42). *1 Chroniques* 1:53 la recopie.
 
 Est-ce le même homme ? Ou bien des gens et un endroit qui portaient son nom, longtemps après lui ? La liste ne le précise pas.
 
-Le nom a aussi voyagé hors d'ʾĔdōm. Dans la tribu de Yəhūdāh, ʿOthnīʾél, qui délivrera Yisřāʾél, est appelé « *fils de Qənaz* » (*Juges* 1:13). C'est un autre Qənaz.
+Le nom a aussi voyagé hors d'[[ʾEdom|ʾĔdōm]]. Dans la tribu de [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾél]], qui délivrera [[Yisraʾel|Yisřāʾél]], est appelé « *fils de Qənaz* » (*Juges* 1:13). C'est un autre [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
 
 ## Voir aussi
 

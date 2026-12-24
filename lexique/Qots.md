@@ -7,13 +7,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ts* : d'un seul geste, comme dans « tsar ».
 
-## Le shém
+## Le **Shém**
 
 (*Qōts* / קוֹץ). Le nom est un mot simple : « épine ».
 
 ## Un homme sans père nommé
 
-Le verset commence avec lui, sans le présenter : « *Et Qōts engendra ʿĀnūv et la Tsovévāh* », puis viennent des familles entières (*1 Chroniques* 4:8). Juste avant, on lisait les fils de [[Ḥelʾah|Ḥèlʾāh]]. Qōts est donc peut-être l'un d'eux, dont le nom aurait été sauté plus haut.
+Le verset commence avec lui, sans le présenter : « *Et Qōts engendra [[ʿAnuv|ʿĀnūv]] et la [[Tsovevah|Tsovévāh]]* », puis viennent des familles entières (*1 Chroniques* 4:8). Juste avant, on lisait les fils de [[Ḥelʾah|Ḥèlʾāh]]. Qōts est donc peut-être l'un d'eux, dont le nom aurait été sauté plus haut.
 
 Juste après vient l'histoire de [[Yaʿbets|Yaʿbéts]], « *plus honoré que ses frères* » (*1 Chroniques* 4:9). Ces frères ne sont pas nommés. Ce sont peut-être les enfants de Qōts.
 

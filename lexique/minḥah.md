@@ -10,11 +10,11 @@
 
 ## Ce que le mot dit
 
-Yisřāʾél est soumis au roi de [[Moʾav|Mōʾāv]]. Des hommes arrivent devant lui, chargés, avec ʾÉhūd à leur tête. Ils déposent ce qu'ils portent, puis on les renvoie (Juges 3:15-18). Le mot pour ce qu'ils portent est ==minḥāh== (*minḥāh* / מִנְחָה).
+[[Yisraʾel|Yisřāʾél]] est soumis au roi de [[Moʾav|Mōʾāv]]. Des hommes arrivent devant lui, chargés, avec [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] à leur tête. Ils déposent ce qu'ils portent, puis on les renvoie (Juges 3:15-18). Le mot pour ce qu'ils portent est ==minḥāh== (*minḥāh* / מִנְחָה).
 
-==Une minḥāh, c'est ce que le petit apporte au grand.== Elle dit : je reconnais ton rang. Yaʿăqov en envoie une à son frère, qu'il a trompé et dont il a peur (Genèse 32:14 (32:13)). Des vaincus en portent une à Dāwid (2 Samuel 8:2).
+==Une minḥāh, c'est ce que le petit apporte au grand.== Elle dit : je reconnais ton rang. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] en envoie une à son frère, qu'il a trompé et dont il a peur (Genèse 32:14 (32:13)). Des vaincus en portent une à [[Dawid|Dāwid]] (2 Samuel 8:2).
 
-Ne pas l'apporter parle aussi. Des hommes méprisent Shāʾūl, le nouveau roi : « *ils ne lui apportèrent pas de* minḥāh » (1 Samuel 10:27). *Hōshéaʿ*, roi à Shomřōn, cesse d'envoyer la sienne au roi d'ʾAshshūř. L'autre comprend tout de suite, et le jette en prison (2 Rois 17:4).
+Ne pas l'apporter parle aussi. Des hommes méprisent [[Shaʾul-fils-de-Qish|Shāʾūl]], le nouveau roi : « *ils ne lui apportèrent pas de* minḥāh » (1 Samuel 10:27). *Hōshéaʿ*, roi à [[Shomron|Shoməřōn]], cesse d'envoyer la sienne au roi d'[[ʾAssur|ʾAshshūř]]. L'autre comprend tout de suite, et le jette en prison (2 Rois 17:4).
 
 ## La première fois
 
@@ -22,7 +22,7 @@ Le mot paraît d'abord dans un champ. Il n'y a encore ni sanctuaire, ni **kohén
 
 « *Et* **YHWH** *tourna son regard vers* [[Hevel|Hèvèl]] *et vers sa* minḥāh ; *et vers* [[Qayin]] *et vers sa* minḥāh, *il ne tourna pas son regard* » (Genèse 4:4-5). Le verbe est *shāʿāh*, ==regarder avec attention==. Chaque fois, l'homme est nommé d'abord, et ce qu'il apporte ensuite.
 
-Pourquoi ce regard-là ? ==Le texte ne le dit pas.== On a cherché la raison dans les dons, puisque Hèvèl donne des premiers-nés et leur graisse. On l'a cherchée dans les hommes. Le récit laisse la question ouverte et passe à la suite : ce que Qayin fera de sa colère.
+Pourquoi ce regard-là ? ==Le texte ne le dit pas.== On a cherché la raison dans les dons, puisque [[Hevel|Hèvèl]] donne des premiers-nés et leur graisse. On l'a cherchée dans les hommes. Le récit laisse la question ouverte et passe à la suite : ce que [[Qayin]] fera de sa colère.
 
 ## Plus tard, la farine et l'huile
 

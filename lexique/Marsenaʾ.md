@@ -8,13 +8,13 @@
 - *se* : un *e* très bref, presque avalé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Mařsənāʾ* / מַרְסְנָא). C'est un nom étranger, sans doute perse. On ne sait pas ce qu'il veut dire. Il commence comme celui de son voisin, [[Meres|Mèřès]].
 
 ## Un conseil à sept
 
-Mařsənāʾ est le sixième des sept grands de Pāřas et de Māday (*Esther* 1:14). Il fait partie de ceux que le roi consulte quand la reine Washtī refuse de paraître.
+Mařsənāʾ est le sixième des sept grands de [[Paras|Pāřas]] et de [[Madai|Māday]] (*Esther* 1:14). Il fait partie de ceux que le roi consulte quand la reine [[Washti|Washtī]] refuse de paraître.
 
 *Esdras* 7:14 parle aussi d'un roi de Perse et de « *ses sept conseillers* ». Ce groupe de sept existait donc bien à la cour. Mařsənāʾ en est, et le livre d'*Esther* ne dit rien d'autre de lui.
 

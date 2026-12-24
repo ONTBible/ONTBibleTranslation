@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉlāh* / אֵלָה). Le nom est celui d'un arbre, le térébinthe, grand et large.
 
 ## Fils de l'homme qui n'a pas eu peur
 
-Son père [[Kalev|Kālév]] était un des douze envoyés explorer le pays. Presque tous avaient peur d'y entrer. Kālév fit taire le peuple : « *montons !* » (*Nombres* 13:30).
+Son père [[Kalev|Kālév]] était un des douze envoyés explorer le pays. Presque tous avaient peur d'y entrer. [[Kalev|Kālév]] fit taire le peuple : « *montons !* » (*Nombres* 13:30).
 
-ʾÉlāh est le deuxième de ses trois fils (*1 Chroniques* 4:15). En Yəhūdāh, une vallée porte le même nom, la vallée du Térébinthe. C'est là que Dāwid affrontera Golyāth (*1 Samuel* 17:2). Rien ne dit que la vallée tienne son nom de cet homme.
+ʾÉlāh est le deuxième de ses trois fils (*1 Chroniques* 4:15). En [[Yehudah|Yəhūdāh]], une vallée porte le même nom, la vallée du Térébinthe. C'est là que [[Dawid|Dāwid]] affrontera [[Golyat|Golyāth]] (*1 Samuel* 17:2). Rien ne dit que la vallée tienne son nom de cet homme.
 
 ## Voir aussi
 
@@ -23,7 +23,7 @@ Sa maison : [[Kalev|Kālév]] son père.
 
 Ses frères et sœurs : [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], [[ʿIru|ʿĪřū]] et [[Naʿam|Nāʿam]].
 
-Ses enfants : [[Qenaz-fils-de-ʾElah|Qənaz]] et [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]].
+Ses enfants : [[Qenaz-fils-de-ʾElah|Qənaz]] et peut-être [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]].
 
 ## Le même nom
 

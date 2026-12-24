@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉlāh* / אֵלָה). Le nom veut dire « térébinthe », un grand arbre dont l'ombre servait de repère.
 
 ## Entre deux noms
 
-Dans la liste des onze chefs de clan d'ʾĔdōm, ʾÉlāh est le cinquième (*Genèse* 36:41 ; *1 Chroniques* 1:52). Il suit « *l'ʾallūf ʾOhŏlīvāmāh* ». Ce nom-là est aussi celui de [[ʾOholivamah|ʾOhŏlīvāmāh]], l'une des femmes de ʿÉsāw.
+Dans la liste des onze chefs de clan d'[[ʾEdom|ʾĔdōm]], ʾÉlāh est le cinquième (*Genèse* 36:41 ; *1 Chroniques* 1:52). Il suit « *l'ʾallūf [[ʾOholivamah|ʾOhŏlīvāmāh]]* ». Ce nom-là est aussi celui de [[ʾOholivamah|ʾOhŏlīvāmāh]], l'une des femmes de [[ʿEsaw|ʿÉsāw]].
 
 Ces chefs sont rangés d'après les lieux qu'ils habitent (*Genèse* 36:43). Un clan installé près d'un arbre connu a pu en prendre le nom. C'est possible ; le texte ne le raconte pas.
 

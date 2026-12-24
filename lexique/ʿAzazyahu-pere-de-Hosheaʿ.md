@@ -8,13 +8,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzazyāhū* / עֲזַזְיָהוּ) veut dire « **YHWH** est fort ».
 
 ## De la tribu d'ʾÈfřayim
 
-[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] est une des grandes tribus du pays. Son chef, sous Dāwid, est [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], « *fils de ʿĂzazyāhū* » (*1 Chroniques* 27:20). Le père ne paraît que là. À la même époque, un autre [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] joue de la lyre devant l'arche, le coffre sacré de **YHWH**, le jour où Dāwid la fait monter à Yəřūshālayim (*1 Chroniques* 15:21).
+[[ʾEfrayim|ʾÈfřayim]] est une des grandes tribus du pays. Son chef, sous [[Dawid|Dāwid]], est [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], « *fils de ʿĂzazyāhū* » (*1 Chroniques* 27:20). Le père ne paraît que là. À la même époque, un autre [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] joue de la lyre devant le coffre sacré de **YHWH**, le jour où [[Dawid|Dāwid]] le fait monter à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 15:21).
 
 ## Voir aussi
 

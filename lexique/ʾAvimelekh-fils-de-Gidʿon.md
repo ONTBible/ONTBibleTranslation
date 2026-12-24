@@ -8,23 +8,23 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīmèlèkh* / אֲבִימֶלֶךְ). Le nom veut dire « mon père est **mèlèkh** », mon père est roi. Or son père, [[Gidʿon|Gidʿōn]], avait refusé de l'être (*Juges* 8:23).
 
 ## « Un seul homme »
 
-Gidʿōn a soixante-dix fils, nés de plusieurs femmes. ʾĂvīmèlèkh, lui, est né d'une concubine qui vit à Shəkhèm (*Juges* 8:31). Quand le père meurt, il va trouver la famille de sa mère et fait poser une question à toute la ville : vaut-il mieux que soixante-dix hommes vous gouvernent, ou un seul ? « *Souvenez-vous que je suis vos os et votre chair* » (*Juges* 9:2).
+[[Gidʿon|Gidʿōn]] a soixante-dix fils, nés de plusieurs femmes. ʾĂvīmèlèkh, lui, est né d'une concubine qui vit à [[Shekhem|Shəkhèm]] (*Juges* 8:31). Quand le père meurt, il va trouver la famille de sa mère et fait poser une question à toute la ville : vaut-il mieux que soixante-dix hommes vous gouvernent, ou un seul ? « *Souvenez-vous que je suis vos os et votre chair* » (*Juges* 9:2).
 
 ## Une seule pierre
 
-On lui donne soixante-dix pièces d'argent, prises dans la maison d'un dieu de la ville. Il paie des hommes prêts à tout. Il va à ʿOfřāh, chez son père, et tue ses soixante-dix frères « *sur une seule pierre* » (*Juges* 9:5). Un seul s'échappe parce qu'il s'est caché : [[Yotam-fils-de-Gidʿon|Yōthām]], le plus jeune.
+On lui donne soixante-dix pièces d'argent, prises dans la maison d'un dieu de la ville. Il paie des hommes prêts à tout. Il va à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], chez son père, et tue ses soixante-dix frères « *sur une seule pierre* » (*Juges* 9:5). Un seul s'échappe parce qu'il s'est caché : [[Yotam-fils-de-Gidʿon|Yōthām]], le plus jeune.
 
-Près d'un arbre, à Shəkhèm, on le fait **mèlèkh** (*Juges* 9:6). ==Il porte enfin le nom que son père lui a donné.==
+Près d'un arbre, à [[Shekhem|Shəkhèm]], on le fait **mèlèkh** (*Juges* 9:6). ==Il porte enfin le nom que son père lui a donné.==
 
 ## La ville se retourne
 
-Trois ans passent. Le récit dit que **ʾĔlohīm** envoie un mauvais souffle entre lui et les gens de Shəkhèm (*Juges* 9:22-23). [[Gaʿal]] pousse la ville à la révolte. [[Zevul|Zəvul]], qui la tient pour ʾĂvīmèlèkh, le prévient en secret. Il attaque à l'aube, prend la ville, tue ceux qui y sont, la rase et sème du sel sur ses ruines (*Juges* 9:45).
+Trois ans passent. Le récit dit que **ʾĔlohīm** envoie un mauvais souffle entre lui et les gens de [[Shekhem|Shəkhèm]] (*Juges* 9:22-23). [[Gaʿal]] pousse la ville à la révolte. [[Zevul|Zəvul]], qui la tient pour ʾĂvīmèlèkh, le prévient en secret. Il attaque à l'aube, prend la ville, tue ceux qui y sont, la rase et sème du sel sur ses ruines (*Juges* 9:45).
 
 ## La meule
 

@@ -7,7 +7,7 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *ss* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Massāʾ* / מַשָּׂא). Le même mot veut dire « charge, fardeau ». Il désigne aussi une parole grave qu'un **nāvīʾ** doit porter.
 
@@ -15,7 +15,7 @@
 
 Massāʾ est le septième fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:14). Il donne son nom à un peuple et à son pays.
 
-Une page des *Proverbes* vient peut-être de là. Elle s'ouvre sur Ləmūʾél, un **mèlèkh** à qui sa mère fait la leçon (*Proverbes* 31:1). Le mot *massāʾ* suit aussitôt. On peut lire « Ləmūʾél, **mèlèkh** de Massāʾ », ou bien « Ləmūʾél, **mèlèkh** : parole grave ». L'hébreu permet les deux.
+Une page des *Proverbes* vient peut-être de là. Elle s'ouvre sur [[Lemuʾel|Ləmūʾél]], un **mèlèkh** à qui sa mère fait la leçon (*Proverbes* 31:1). Le mot *massāʾ* suit aussitôt. On peut lire « [[Lemuʾel|Ləmūʾél]], **mèlèkh** de Massāʾ », ou bien « [[Lemuʾel|Ləmūʾél]], **mèlèkh** : parole grave ». L'hébreu permet les deux.
 
 ## Voir aussi
 

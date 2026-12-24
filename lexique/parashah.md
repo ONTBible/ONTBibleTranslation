@@ -22,7 +22,7 @@ La division n'est pas ==posée sur== le texte. Elle est ==dans== le texte, faite
 
 Ouvre le chapitre 5 de la Genèse, la liste des pères d'avant les eaux. Après chaque « *et il mourut* », le manuscrit laisse un blanc. Après [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], qui ne meurt pas, il en laisse un aussi. ==Une vie, un blanc.==
 
-Le scribe ne cherche donc pas un rythme régulier. La sentence de [[Ḥawwah|Ḥawwāh]] tient en un seul verset, entre deux blancs (Genèse 3:16). À l'autre bout, le séjour de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] chez Lāvān court de Genèse 28:10 à 32:3 sans une seule coupure. ==On ferme quand une chose est finie==, non quand la page est pleine.
+Le scribe ne cherche donc pas un rythme régulier. La sentence de [[Ḥawwah|Ḥawwāh]] tient en un seul verset, entre deux blancs (Genèse 3:16). À l'autre bout, le séjour de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] chez [[Lavan|Lāvān]] court de Genèse 28:10 à 32:3 sans une seule coupure. ==On ferme quand une chose est finie==, non quand la page est pleine.
 
 ## Ce que le mot dit
 

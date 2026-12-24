@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Nōʿadyāh* / נוֹעַדְיָה) veut dire « rencontre avec Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Une femme contre le gouverneur
 
-Nōʿadyāh est appelée *nəvīʾāh*. C'est le féminin de **nāvīʾ** : quelqu'un qui porte la parole de Dieu. Son nom se lit dans une prière de Nəḥèmyāh, qui rebâtit la muraille de Yəřūshālayim. Il demande à Dieu de se souvenir de ce qu'ont fait [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] et [[Sanvallat]]. Il ajoute Nōʿadyāh et « *le reste des **nəvīʾīm** qui me faisaient peur* » (*Néhémie* 6:14).
+Nōʿadyāh est appelée *nəvīʾāh*. C'est le féminin de **nāvīʾ** : quelqu'un qui porte la parole de Dieu. Son nom se lit dans une prière de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], qui rebâtit la muraille de [[Yerushalayim|Yəřūshālayim]]. Il demande à Dieu de se souvenir de ce qu'ont fait [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] et [[Sanvallat]]. Il ajoute Nōʿadyāh et « *le reste des **nəvīʾīm** qui me faisaient peur* » (*Néhémie* 6:14).
 
-On ne sait pas ce qu'elle a dit ou fait. De tout ce groupe, elle est la seule que Nəḥèmyāh nomme.
+On ne sait pas ce qu'elle a dit ou fait. De tout ce groupe, elle est la seule que [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] nomme.
 
 ## Le même nom
 

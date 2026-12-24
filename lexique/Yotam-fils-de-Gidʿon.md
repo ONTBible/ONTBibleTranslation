@@ -7,25 +7,25 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yōthām* / יוֹתָם). Le nom veut dire « **YHWH** est intègre », sans défaut. *Yō* est une forme courte de **YHWH**.
 
 ## Celui qui s'est caché
 
-[[Gidʿon|Gidʿōn]], qu'on appelle aussi Yəřubbaʿal, laisse soixante-dix fils. Il en a un autre, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], né d'une femme de Shəkhèm. Celui-ci veut régner seul. Il paie des hommes sans scrupule, va à ʿOfřāh et tue ses frères sur une même pierre. ==Yōthām, le plus jeune, en réchappe parce qu'il s'est caché== (*Juges* 9:5).
+[[Gidʿon|Gidʿōn]], qu'on appelle aussi [[Gidʿon|Yəřubbaʿal]], laisse soixante-dix fils. Il en a un autre, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], né d'une femme de [[Shekhem|Shəkhèm]]. Celui-ci veut régner seul. Il paie des hommes sans scrupule, va à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] et tue ses frères sur une même pierre. ==Yōthām, le plus jeune, en réchappe parce qu'il s'est caché== (*Juges* 9:5).
 
 ## Les arbres cherchent un roi
 
-Les gens de Shəkhèm font d'ʾĂvīmèlèkh leur **mèlèkh**. Yōthām monte sur la montagne de Gəřizīm et leur crie une histoire.
+Les gens de [[Shekhem|Shəkhèm]] font d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] leur **mèlèkh**. Yōthām monte sur la montagne de [[Gerizim|Gəřizīm]] et leur crie une histoire.
 
-Les arbres voulaient un **mèlèkh**. L'olivier refuse : il ne va pas laisser son huile. Le figuier garde ses fruits, la vigne son vin. Seul le buisson d'épines accepte : « *Venez vous abriter sous mon ombre* ». Sinon, qu'un feu sorte de lui et brûle les cèdres du Ləvānōn (*Juges* 9:15).
+Les arbres voulaient un **mèlèkh**. L'olivier refuse : il ne va pas laisser son huile. Le figuier garde ses fruits, la vigne son vin. Seul le buisson d'épines accepte : « *Venez vous abriter sous mon ombre* ». Sinon, qu'un feu sorte de lui et brûle les cèdres du [[Levanon|Ləvānōn]] (*Juges* 9:15).
 
-Avez-vous agi droitement envers mon père, demande Yōthām ? Si ce n'est pas le cas, qu'un feu sorte d'ʾĂvīmèlèkh et vous dévore, et qu'un feu sorte de vous et le dévore.
+Avez-vous agi droitement envers mon père, demande Yōthām ? Si ce n'est pas le cas, qu'un feu sorte d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] et vous dévore, et qu'un feu sorte de vous et le dévore.
 
 ## Le feu vient
 
-Yōthām s'enfuit à Bəʾéř et y reste, par peur de son frère. Trois ans plus tard, Shəkhèm et ʾĂvīmèlèkh se détruisent l'un l'autre. ʾĂvīmèlèkh brûle même la tour de la ville avec ceux qui s'y cachent. Le récit conclut : « *la malédiction de Yōthām, fils de Yəřubbaʿal, vint sur eux* » (*Juges* 9:57).
+Yōthām s'enfuit à [[Beʾer|Bəʾéř]] et y reste, par peur de son frère. Trois ans plus tard, [[Shekhem|Shəkhèm]] et [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] se détruisent l'un l'autre. [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] brûle même la tour de la ville avec ceux qui s'y cachent. Le récit conclut : « *la malédiction de Yōthām, fils de [[Gidʿon|Yəřubbaʿal]], vint sur eux* » (*Juges* 9:57).
 
 ## Voir aussi
 

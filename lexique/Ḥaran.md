@@ -8,11 +8,11 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥāřān* / חָרָן), c'est ==une ville==, au haut de la Mésopotamie, près de la frontière entre la Turquie et la Syrie d'aujourd'hui.
 
-Son nom dit ce qu'elle est. En akkadien, *ḫarrānu* veut dire ==la route==, et aussi la caravane qui marche dessus. Regarde une carte : ici, le chemin de Damas rejoint la grande route qui va de Ninive à Karkémish. La ville est posée sur le carrefour.
+Son nom dit ce qu'elle est. En akkadien, *ḫarrānu* veut dire ==la route==, et aussi la caravane qui marche dessus. Regarde une carte : ici, le chemin de [[Dammeseq|Dammèsèq]] rejoint la grande route qui va de Ninive à Karkémish. La ville est posée sur le carrefour.
 
 ==Attention au frère.== [[Hāřān]], le frère d'[[ʾAvřām]], commence par un *hé* (ה), et la ville par un *ḥét* (ח). Ce sont deux noms.
 
@@ -32,11 +32,11 @@ Puis la parole vient, et la route reprend. [[ʾAvřām]] a soixante-quinze ans q
 
 ## Deux générations plus tard
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a volé la bénédiction de son frère, et il doit fuir. Sa mère lui dit : va « *chez Lāvān mon frère, à Ḥāřān* » (*Genèse* 27:43). Il refait à l'envers la route de son grand-père.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a volé la bénédiction de son frère, et il doit fuir. Sa mère lui dit : va « *chez [[Lavan|Lāvān]] mon frère, à Ḥāřān* » (*Genèse* 27:43). Il refait à l'envers la route de son grand-père.
 
-Près d'un puits, il demande à des bergers d'où ils sont. « *De Ḥāřān, nous* » (*Genèse* 29:4). Et Řāḥél arrive avec le troupeau.
+Près d'un puits, il demande à des bergers d'où ils sont. « *De Ḥāřān, nous* » (*Genèse* 29:4). Et [[Raḥel|Řāḥél]] arrive avec le troupeau.
 
-La ville reparaît ensuite chez les prophètes et dans les *Rois*. Un roi d'[[ʾAssur|ʾAshshūř]] se vante que ses pères l'ont détruite (*2 Rois* 19:12). Et ses marchands vendent à Tsoř (*Ézéchiel* 27:23) : le carrefour travaille toujours.
+La ville reparaît ensuite chez les **nəvīʾīm** et dans les *Rois*. Un roi d'[[ʾAssur|ʾAshshūř]] se vante que ses pères l'ont détruite (*2 Rois* 19:12). Et ses marchands vendent à [[Tsor|Tsoř]] (*Ézéchiel* 27:23) : le carrefour travaille toujours.
 
 ## Voir aussi
 

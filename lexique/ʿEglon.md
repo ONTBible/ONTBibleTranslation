@@ -7,21 +7,21 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*ʿÈglōn* / עֶגְלוֹן). Le nom vient de *ʿégèl*, le veau. Une ville des collines de Yəhūdāh s'appelle pareil.
+(*ʿÈglōn* / עֶגְלוֹן). Le nom vient de *ʿégèl*, le veau. Une ville des collines de [[Yehudah|Yəhūdāh]] s'appelle pareil.
 
 ## Dix-huit ans de tribut
 
-ʿÈglōn est **mèlèkh**, roi, de Mōʾāv, à l'orient de la mer Salée. Yisřāʾél recommence à faire ce qui est **řaʿ**, mauvais, aux yeux de **YHWH**, et **YHWH** rend ce roi plus fort que lui. ʿÈglōn s'allie à ʿAmmōn et à ʿĂmāléq. Il prend « *la ville des palmiers* », près du Yařdén (*Juges* 3:13).
+ʿÈglōn est **mèlèkh**, roi, de [[Moʾav|Mōʾāv]], à l'orient de la mer de Sel. [[Yisraʾel|Yisřāʾél]] recommence à faire ce qui est **řaʿ**, mauvais, aux yeux de **YHWH**, et **YHWH** rend ce roi plus fort que lui. ʿÈglōn s'allie à [[ʿAmmon|ʿAmmōn]] et à [[ʿAmaleq|ʿĂmāléq]]. Il prend « *la ville des palmiers* », près du [[Yarden|Yařdén]] (*Juges* 3:13).
 
-Pendant dix-huit ans, Yisřāʾél lui apporte un tribut. Le texte note en passant qu'ʿÈglōn était un homme très gros (*Juges* 3:17).
+Pendant dix-huit ans, [[Yisraʾel|Yisřāʾél]] lui apporte un tribut. Le texte note en passant qu'ʿÈglōn était un homme très gros (*Juges* 3:17).
 
 ## La chambre fraîche
 
 [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], qui conduit les porteurs du tribut, revient seul. Il dit avoir une parole secrète. « *Silence !* », dit le roi, et tous ses gens sortent.
 
-ʿÈglōn est assis dans la pièce du haut, celle où il fait frais. ʾÉhūd s'approche : « *J'ai une parole d'**ʾĔlohīm** pour toi* » (*Juges* 3:20). Le roi se lève de son siège. L'autre le frappe au ventre, et la graisse se referme sur la lame.
+ʿÈglōn est assis dans la pièce du haut, celle où il fait frais. [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] s'approche : « *J'ai une parole d'**ʾĔlohīm** pour toi* » (*Juges* 3:20). Le roi se lève de son siège. L'autre le frappe au ventre, et la graisse se referme sur la lame.
 
 Les serviteurs trouvent les portes fermées. Ils croient que leur maître est aux toilettes, et attendent longtemps avant d'aller chercher la clé.
 

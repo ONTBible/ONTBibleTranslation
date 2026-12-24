@@ -6,13 +6,13 @@
 
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל). Le nom veut dire « mon Dieu est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Au pied du Ḥèřmōn
 
-La tribu de Mənashshèh est coupée en deux par le Yařdén. ʾĔlīʾél est un chef de la moitié qui habite à l'orient. Elle s'étend du pays de Bāshān jusqu'au mont Ḥèřmōn, la haute montagne du septentrion (*1 Chroniques* 5:23).
+La tribu de [[Menashsheh|Mənashshèh]] est coupée en deux par le [[Yarden|Yařdén]]. ʾĔlīʾél est un chef de la moitié qui habite à l'orient. Elle s'étend du pays de [[Bashan|Bāshān]] jusqu'au mont [[Ḥermon|Ḥèřmōn]], la haute montagne du septentrion (*1 Chroniques* 5:23).
 
 Il est le troisième des sept chefs. Le texte dit d'eux qu'ils sont « *des hommes de renom* » (*1 Chroniques* 5:24). Pourtant, il ne raconte aucun de leurs exploits.
 

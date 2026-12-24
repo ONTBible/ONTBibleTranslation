@@ -8,7 +8,7 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈshtōn* / אֶשְׁתּוֹן). On ne sait pas ce que ce nom veut dire.
 
@@ -16,7 +16,7 @@
 
 ʾÈshtōn est fils de [[Meḥir|Məḥīř]] et petit-fils de [[Keluv-pere-de-Meḥir|Kəlūv]] (*1 Chroniques* 4:11). Il a trois fils. Leurs noms, dits en français, seraient « maison de Řāfāʾ », « le boiteux » et « supplication ».
 
-La liste se termine ainsi : « *ce sont les hommes de Řékhāh* » (*1 Chroniques* 4:12). Řékhāh n'est nommé nulle part ailleurs. C'était sans doute un village de Yəhūdāh. On sait donc qui étaient ses premières familles, mais plus où il se trouvait.
+La liste se termine ainsi : « *ce sont les hommes de [[Rekhah|Řékhāh]]* » (*1 Chroniques* 4:12). [[Rekhah|Řékhāh]] n'est nommé nulle part ailleurs. C'était sans doute un village de [[Yehudah|Yəhūdāh]]. On sait donc qui étaient ses premières familles, mais plus où il se trouvait.
 
 ## Voir aussi
 

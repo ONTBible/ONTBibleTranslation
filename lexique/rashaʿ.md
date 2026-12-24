@@ -42,7 +42,7 @@ Un tribunal qui condamne tout le monde ensemble ne juge plus. ==Il faut que quel
 
 ## Il peut revenir
 
-Le mot n'est pas une nature que l'on porterait pour toujours. **YHWH** le dit à Yəḥèzqéʾl : « *Je ne prends pas plaisir à la mort du **řāshāʿ**, mais à ce que le **řāshāʿ** revienne de son chemin, et qu'il vive* » (*Ézéchiel* 33:11).
+Le mot n'est pas une nature que l'on porterait pour toujours. **YHWH** le dit à [[Yeḥezqeʾl|Yəḥèzqéʾl]] : « *Je ne prends pas plaisir à la mort du **řāshāʿ**, mais à ce que le **řāshāʿ** revienne de son chemin, et qu'il vive* » (*Ézéchiel* 33:11).
 
 L'ONT garde cette image du chemin. ==Le **řāshāʿ** est un homme qui marche de travers, et qui peut faire demi-tour.==
 

@@ -10,13 +10,13 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). On ne sait pas au juste ce que ce nom veut dire. Une vingtaine d'hommes le portent dans la Bible.
 
 ## Garder ce qu'on a mis de côté
 
-Près des portes, il y a des pièces où l'on range des réserves. Il faut quelqu'un pour les surveiller. Məshullām est l'un des six portiers qui montent la garde « *sur les réserves des portes* » (*Néhémie* 12:25). Il est nommé entre [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]] et [[Talmon|Talmōn]]. Dans une autre liste de portiers, avec Talmōn et [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]], on trouve un certain Shallūm (*1 Chroniques* 9:17). Les deux noms se ressemblent, et c'est peut-être le même homme.
+Près des portes, il y a des pièces où l'on range des réserves. Il faut quelqu'un pour les surveiller. Məshullām est l'un des six portiers qui montent la garde « *sur les réserves des portes* » (*Néhémie* 12:25). Il est nommé entre [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]] et [[Talmon|Talmōn]]. Dans une autre liste de portiers, avec [[Talmon|Talmōn]] et [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]], on trouve un certain [[Shallum-fils-de-Qoreʾ|Shallūm]] (*1 Chroniques* 9:17). Les deux noms se ressemblent, et c'est peut-être le même homme.
 
 ## Le même nom
 

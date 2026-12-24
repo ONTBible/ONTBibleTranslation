@@ -6,19 +6,19 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Filippos* / Φίλιππος). C'est un nom grec : *filos*, l'ami, et *hippos*, le cheval. Il veut dire « qui aime les chevaux ».
 
 ## Le frère à qui l'on prend sa femme
 
-Filippos est le frère de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], qui gouverne la Gālīl. Il était marié à [[Herodias|Hērōdias]]. Hērōdēs l'a prise pour lui. Le récit ne raconte ni comment cela s'est fait, ni ce que Filippos en a pensé.
+Filippos est le frère de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], qui gouverne le [[Galil|Gālīl]]. Il était marié à [[Herodias|Hērōdias]]. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] l'a prise pour lui. Le récit ne raconte ni comment cela s'est fait, ni ce que Filippos en a pensé.
 
-C'est [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] qui proteste. La loi de Moshèh interdit de prendre la **ʾishshāh** de son frère (*Lévitique* 20:21). Il le dit à Hērōdēs, et il est mis en prison (*Matthieu* 14:3-4). *Luc* rapporte la même affaire, sans donner le nom du frère (*Luc* 3:19).
+C'est [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] qui proteste. La loi de [[Mosheh|Moshèh]] interdit de prendre la **ʾishshāh** de son frère (*Lévitique* 20:21). Il le dit à [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], et il est mis en prison (*Matthieu* 14:3-4). *Luc* rapporte la même affaire, sans donner le nom du frère (*Luc* 3:19).
 
 ## Un ou deux Filippos ?
 
-*Luc* cite aussi un [[Filippos-tetrarque-de-l-Itouraia|Filippos]], frère de Hērōdēs, qui gouverne des régions à l'orient du Yařdén (*Luc* 3:1). Est-ce le même homme ? Rien ne le dit dans les récits. On pense souvent qu'il s'agit de deux frères différents.
+*Luc* cite aussi un [[Filippos-tetrarque-de-l-Itouraia|Filippos]], frère de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], qui gouverne des régions à l'orient du [[Yarden|Yařdén]] (*Luc* 3:1). Est-ce le même homme ? Rien ne le dit dans les récits. On pense souvent qu'il s'agit de deux frères différents.
 
 ## Voir aussi
 

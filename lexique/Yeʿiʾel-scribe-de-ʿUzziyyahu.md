@@ -8,7 +8,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל) : on ne sait pas ce que ce nom veut dire. Il finit par **ʾÉl**, Dieu.
 

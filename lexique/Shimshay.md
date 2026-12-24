@@ -7,7 +7,7 @@
 - *sh* : le « ch » de « chat ».
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shimshay* / שִׁמְשַׁי). Le nom est tiré du mot « soleil ».
 
@@ -19,9 +19,9 @@ Leur lettre au **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] est recopi
 
 ## « Cherche dans le livre »
 
-Le scribe sait ce que gardent les archives. La lettre propose au **mèlèkh** d'y faire chercher ce que ses pères ont noté sur Yəřūshālayim. Il y verra que cette ville s'est souvent révoltée, et que c'est pour cela qu'on l'a détruite (*Esdras* 4:15).
+Le scribe sait ce que gardent les archives. La lettre propose au **mèlèkh** d'y faire chercher ce que ses pères ont noté sur [[Yerushalayim|Yəřūshālayim]]. Il y verra que cette ville s'est souvent révoltée, et que c'est pour cela qu'on l'a détruite (*Esdras* 4:15).
 
-Le **mèlèkh** fait chercher, et on trouve. Sa réponse est lue devant Řəḥūm et Shimshay. Ils vont aussitôt à Yəřūshālayim faire arrêter le chantier (*Esdras* 4:23).
+Le **mèlèkh** fait chercher, et on trouve. Sa réponse est lue devant [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]] et Shimshay. Ils vont aussitôt à [[Yerushalayim|Yəřūshālayim]] faire arrêter le chantier (*Esdras* 4:23).
 
 ## D'où nous le savons
 

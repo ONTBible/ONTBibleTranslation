@@ -10,13 +10,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Nəthanyāhū* / נְתַנְיָהוּ) veut dire « **YHWH** a donné ».
 
 ## Deux noms pour un même sens
 
-Nəthanyāhū est le deuxième des neuf hommes de [[Lewi-fils-de-Yaʿaqov|Léwī]] que le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] envoie enseigner (*2 Chroniques* 17:8). Un de ses compagnons s'appelle [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān]]. Leurs noms veulent dire la même chose. Ils sont faits des deux mêmes morceaux, le nom de **YHWH** et le verbe « donner », mais dans l'ordre inverse. En hébreu, les deux façons de faire sont courantes.
+Nəthanyāhū est le deuxième des neuf hommes de [[Lewi|Léwī]] que le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] envoie enseigner (*2 Chroniques* 17:8). Un de ses compagnons s'appelle [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān]]. Leurs noms veulent dire la même chose. Ils sont faits des deux mêmes morceaux, le nom de **YHWH** et le verbe « donner », mais dans l'ordre inverse. En hébreu, les deux façons de faire sont courantes.
 
 ## Le même nom
 

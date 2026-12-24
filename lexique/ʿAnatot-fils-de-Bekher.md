@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
-(*ʿĂnāthōth* / עֲנָתוֹת). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'une ville, près de Yəřūshālayim.
+(*ʿĂnāthōth* / עֲנָתוֹת). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'une ville, près de [[Yerushalayim|Yəřūshālayim]].
 
 ## Le nom d'un village célèbre
 
-ʿĂnāthōth est le huitième des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chroniques* 7:8). La ville du même nom se trouve dans le pays de sa tribu, Binyāmin. C'est là que naîtra, des siècles après, le **nāvīʾ** Yiřməyāhū, qui portera la parole de **YHWH** (*Jérémie* 1:1).
+ʿĂnāthōth est le huitième des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chroniques* 7:8). La ville du même nom se trouve dans le pays de sa tribu, [[Binyamin|Binyāmin]]. C'est là que naîtra, des siècles après, le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], qui portera la parole de **YHWH** (*Jérémie* 1:1).
 
 La ville a-t-elle pris le nom de cet homme, ou sa famille celui de la ville ? Le texte ne l'explique pas.
 

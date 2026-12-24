@@ -6,7 +6,7 @@
 
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) veut dire « **ʾÉl** est Dieu », ou « mon Dieu est Dieu ». Le même mot y est deux fois.
 
@@ -14,7 +14,7 @@
 
 ʾĔlīʾél est appelé « *ha-Maḥăwīm* » (*1 Chroniques* 11:46). *Ha-*, c'est l'article, « le ». Mais *-īm* est la marque du pluriel. « Le » avec un pluriel : pour un seul homme, c'est curieux. Le mot a peut-être été mal recopié. On ne sait pas de quel lieu il s'agit.
 
-Il reste un des hommes forts de Dāwid. Un second [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél]] arrive au verset suivant, sans aucun surnom. C'est donc ce mot étrange qui permet de ne pas les confondre.
+Il reste un des hommes forts de [[Dawid|Dāwid]]. Un second [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél]] arrive au verset suivant, sans aucun surnom. C'est donc ce mot étrange qui permet de ne pas les confondre.
 
 ## Le même nom
 

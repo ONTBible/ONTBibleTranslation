@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĀřaḥ* / אָרַח) veut peut-être dire « voyageur ». En hébreu, *ʾořaḥ* est un chemin.
 
 ## Le grand-père d'une mariée
 
-ʾĀřaḥ est nommé pour dire de qui son fils [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] est le fils. La fille de Shəkhanyāh a épousé Tōviyyāh, l'homme qui cherche à arrêter la muraille de Yəřūshālayim (*Néhémie* 6:18).
+ʾĀřaḥ est nommé pour dire de qui son fils [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] est le fils. La fille de [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] a épousé [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], l'homme qui cherche à arrêter la muraille de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 6:18).
 
-Une grande famille rentrée de Bāvèl s'appelle aussi [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]. *Néhémie* 7:10 y compte 652 hommes, *Esdras* 2:5 en compte 775. Shəkhanyāh en faisait peut-être partie. « Fils d'ʾĀřaḥ » voudrait alors dire « de la famille d'ʾĀřaḥ ». Le texte ne tranche pas.
+Une grande famille rentrée de [[Bavel|Bāvèl]] s'appelle aussi [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]. *Néhémie* 7:10 y compte 652 hommes, *Esdras* 2:5 en compte 775. [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] en faisait peut-être partie. « Fils d'ʾĀřaḥ » voudrait alors dire « de la famille d'ʾĀřaḥ ». Le texte ne tranche pas.
 
 ## Voir aussi
 
@@ -27,7 +27,7 @@ Son fils : [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]].
 Deux autres personnes le portent.
 
 - [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ, ancêtre d'une famille du premier retour]]
-- [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, fils de Shūʿāl]]
+- [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, fils de ʿUllāʾ]]
 
 ## D'où nous le savons
 

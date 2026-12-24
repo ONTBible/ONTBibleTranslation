@@ -6,21 +6,21 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Nāvāl* / נָבָל) Le sens de ce nom n'est pas donné avec certitude. Mais dans le récit, sa propre femme joue dessus. Elle le rapproche du mot *nəvālāh*, une conduite folle et honteuse : « *Nāvāl est son **shém**, et la nəvālāh est avec lui* » (*1 Samuel* 25:25).
 
 ## Trois mille moutons
 
-Nāvāl habite Māʿōn et travaille à Kařmèl, dans le pays de Yəhūdāh. Il est de la maison de Kālév. Il possède trois mille moutons et mille chèvres. Le texte le présente avec sa **ʾishshāh**, sa femme, [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]. Elle a du jugement. Lui est dur, et ce qu'il fait est mauvais.
+Nāvāl habite [[Maʿon-fils-de-Shammay|Māʿōn]] et travaille à [[Karmel|Kařmèl]], dans le pays de [[Yehudah|Yəhūdāh]]. Il est de la maison de [[Kalev|Kālév]]. Il possède trois mille moutons et mille chèvres. Le texte le présente avec sa **ʾishshāh**, sa femme, [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]. Elle a du jugement. Lui est dur, et ce qu'il fait est mauvais.
 
-C'est la saison où l'on tond les bêtes, un jour de fête et de bons repas. Dāwid vit alors au désert avec ses hommes. Il lui envoie dix jeunes gens avec un salut de **shālōm** : que rien ne manque à lui ni à sa maison. Ses hommes ont gardé les bergers de Nāvāl sans rien leur prendre. Dāwid demande qu'on leur donne ce qu'on aura sous la main (*1 Samuel* 25:5-8).
+C'est la saison où l'on tond les bêtes, un jour de fête et de bons repas. [[Dawid|Dāwid]] vit alors au désert avec ses hommes. Il lui envoie dix jeunes gens avec un salut de **shālōm** : que rien ne manque à lui ni à sa maison. Ses hommes ont gardé les bergers de Nāvāl sans rien leur prendre. [[Dawid|Dāwid]] demande qu'on leur donne ce qu'on aura sous la main (*1 Samuel* 25:5-8).
 
 ## « Qui est Dāwid ? »
 
-Nāvāl répond : « *Qui est Dāwid ? Qui est le fils de Yishay ? Ils sont nombreux aujourd'hui, les serviteurs qui s'échappent de chez leur maître* » (*1 Samuel* 25:10). Il refuse de donner son pain, son eau et sa viande à des gens venus on ne sait d'où.
+Nāvāl répond : « *Qui est [[Dawid|Dāwid]] ? Qui est le fils de [[Yishai|Yishay]] ? Ils sont nombreux aujourd'hui, les serviteurs qui s'échappent de chez leur maître* » (*1 Samuel* 25:10). Il refuse de donner son pain, son eau et sa viande à des gens venus on ne sait d'où.
 
-Dāwid fait prendre les épées à quatre cents hommes. Chez Nāvāl, les serviteurs ont peur. L'un d'eux dit que les hommes de Dāwid étaient pour eux un mur, de nuit comme de jour. Il va trouver ʾĂvīgayil, car on ne peut pas parler à un tel maître. Elle part avec des vivres et arrête Dāwid en chemin. ==Nāvāl ne sait rien de tout cela.==
+[[Dawid|Dāwid]] fait prendre les épées à quatre cents hommes. Chez Nāvāl, les serviteurs ont peur. L'un d'eux dit que les hommes de [[Dawid|Dāwid]] étaient pour eux un mur, de nuit comme de jour. Il va trouver [[ʾAvigayil-de-Karmel|ʾĂvīgayil]], car on ne peut pas parler à un tel maître. Elle part avec des vivres et arrête [[Dawid|Dāwid]] en chemin. ==Nāvāl ne sait rien de tout cela.==
 
 ## Le matin après le festin
 
@@ -28,7 +28,7 @@ Quand elle revient, il donne un festin « *comme le festin du **mèlèkh*** »
 
 Une fois le vin passé, elle lui raconte. Alors « *son **lév** mourut au-dedans de lui, et il devint comme une pierre* » (*1 Samuel* 25:37). Le **lév** est le cœur, le lieu où l'on pense et décide. Le texte ne nomme pas de maladie. Une dizaine de jours plus tard, **YHWH** le frappe et il meurt.
 
-Dāwid apprend sa mort et remercie **YHWH** de l'avoir empêché de se venger lui-même. Il épouse ensuite ʾĂvīgayil. Dans les récits suivants, on l'appelle encore « la **ʾishshāh** de Nāvāl », même quand elle vit avec Dāwid (*2 Samuel* 2:2).
+[[Dawid|Dāwid]] apprend sa mort et remercie **YHWH** de l'avoir empêché de se venger lui-même. Il épouse ensuite [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]. Dans les récits suivants, on l'appelle encore « la **ʾishshāh** de Nāvāl », même quand elle vit avec [[Dawid|Dāwid]] (*2 Samuel* 2:2).
 
 ## Voir aussi
 

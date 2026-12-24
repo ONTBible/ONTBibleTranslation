@@ -9,13 +9,13 @@
 - *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Hāřūm* / הָרוּם). On ne sait pas au juste ce que ce nom veut dire.
 
 ## Connu par son fils
 
-Hāřūm n'est cité que pour dire qui est un autre : « *ʾĂḥařḥél, fils de Hāřūm* » (*1 Chroniques* 4:8). Les familles de ce fils, [[ʾAḥarḥel|ʾĂḥařḥél]], sont rattachées à [[Qots|Qōts]], de la tribu de Yəhūdāh. Hāřūm est donc peut-être un fils de Qōts. Le verset ne l'écrit pas clairement. Il passe aussitôt à un homme dont on raconte l'histoire, Yaʿbéts.
+Hāřūm n'est cité que pour dire qui est un autre : « [[ʾAḥarḥel|ʾĂḥařḥél]]*, fils de Hāřūm* » (*1 Chroniques* 4:8). Les familles de ce fils, [[ʾAḥarḥel|ʾĂḥařḥél]], sont rattachées à [[Qots|Qōts]], de la tribu de [[Yehudah|Yəhūdāh]]. Hāřūm est donc peut-être un fils de [[Qots|Qōts]]. Le verset ne l'écrit pas clairement. Il passe aussitôt à un homme dont on raconte l'histoire, [[Yaʿbets|Yaʿbéts]].
 
 ## Voir aussi
 

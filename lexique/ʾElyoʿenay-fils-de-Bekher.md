@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי) veut dire « vers **YHWH** sont mes yeux ».
 
 ## Un regard dans un nom
 
-ʾÈlyōʿénay est le quatrième fils de [[Bekher-fils-de-Binyamin|Bèkhèř]], dans la tribu de Binyāmin (*1 Chroniques* 7:8). Son nom est une petite phrase entière : on y entend *ʿénay*, « mes yeux ». Les psaumes disent la même chose avec les mêmes mots : « *Mes yeux sont toujours vers **YHWH*** » (*Psaumes* 25:15).
+ʾÈlyōʿénay est le quatrième fils de [[Bekher-fils-de-Binyamin|Bèkhèř]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 7:8). Son nom est une petite phrase entière : on y entend *ʿénay*, « mes yeux ». Les psaumes disent la même chose avec les mêmes mots : « *Mes yeux sont toujours vers **YHWH*** » (*Psaumes* 25:15).
 
-Cinq autres hommes portent ce nom. La plupart vivent bien plus tard, vers le retour de Bāvèl.
+Cinq autres hommes portent ce nom. La plupart vivent bien plus tard, vers le retour de [[Bavel|Bāvèl]].
 
 ## Voir aussi
 

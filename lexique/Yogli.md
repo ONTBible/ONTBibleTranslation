@@ -4,15 +4,15 @@
 
 *yog-LI* — on appuie sur *LI*.
 
-## Le shém
+## Le **Shém**
 
 (*Yoglī* / יׇגְלִי). Le nom veut dire peut-être « emmené au loin », comme un exilé.
 
 ## Un nom de père
 
-Yoglī est de la tribu de Dān. On le connaît par une seule phrase, celle qui désigne son fils : « *pour la tribu des fils de Dān, un chef : [[Buqqi-fils-de-Yogli|Buqqī]], fils de Yoglī* » (*Nombres* 34:22).
+Yoglī est de la tribu de [[Dan|Dān]]. On le connaît par une seule phrase, celle qui désigne son fils : « *pour la tribu des fils de [[Dan|Dān]], un chef : [[Buqqi-fils-de-Yogli|Buqqī]], fils de Yoglī* » (*Nombres* 34:22).
 
-Ce fils doit prendre part au partage de Kənaʿan. Dans une telle liste, le nom du père sert à savoir de quel homme on parle : un autre [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] vit dans la famille des **kohănīm**.
+Ce fils doit prendre part au partage de [[Kenaʿan|Kənaʿan]]. Dans une telle liste, le nom du père sert à savoir de quel homme on parle : un autre [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] vit dans la famille des **kohănīm**.
 
 ## Voir aussi
 

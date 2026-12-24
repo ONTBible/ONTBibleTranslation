@@ -8,7 +8,7 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) veut dire « œuvre de **YHWH** ».
 

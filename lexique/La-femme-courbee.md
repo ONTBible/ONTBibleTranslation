@@ -8,13 +8,13 @@ Le texte ne donne pas son nom. Il ne dit pas qu'elle soit venue pour être guér
 
 ## Droite
 
-Yéshūaʿ la voit et l'appelle : « *Femme, te voilà déliée de ta faiblesse* » (*Luc* 13:12). Il pose les mains sur elle. Aussitôt elle se redresse, et elle rend **kāvōd** à **ʾĔlohīm** : elle dit tout haut sa grandeur.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la voit et l'appelle : « *Femme, te voilà déliée de ta faiblesse* » (*Luc* 13:12). Il pose les mains sur elle. Aussitôt elle se redresse, et elle rend **kāvōd** à **ʾĔlohīm** : elle dit tout haut sa grandeur.
 
 ## On se dispute à cause d'elle
 
-Le chef de la synagogue est fâché. Le Shabbāth est le jour où l'on cesse le travail. Il ne s'en prend ni à elle, ni à Yéshūaʿ : il parle à la foule. Il y a six jours pour travailler, dit-il, venez vous faire guérir ces jours-là.
+Le chef de la synagogue est fâché. Le Shabbāth est le jour où l'on cesse le travail. Il ne s'en prend ni à elle, ni à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : il parle à la foule. Il y a six jours pour travailler, dit-il, venez vous faire guérir ces jours-là.
 
-Yéshūaʿ répond que chacun détache son bœuf ou son âne, ce jour-là aussi, pour le mener boire. Et elle, « *une fille d'ʾAvřāhām, que l'accusateur avait liée voilà dix-huit ans* », il ne fallait pas la détacher ? (*Luc* 13:16). Les adversaires ont honte, la foule se réjouit. La femme, debout, n'est plus mentionnée.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond que chacun détache son bœuf ou son âne, ce jour-là aussi, pour le mener boire. Et elle, « *une fille d'[[ʾAvraham|ʾAvřāhām]], que l'accusateur avait liée voilà dix-huit ans* », il ne fallait pas la détacher ? (*Luc* 13:16). Les adversaires ont honte, la foule se réjouit. La femme, debout, n'est plus mentionnée.
 
 ## D'où nous le savons
 

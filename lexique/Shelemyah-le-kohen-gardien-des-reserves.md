@@ -8,7 +8,7 @@
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) unit *Yāh*, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Le sens exact est discuté.
 
@@ -16,7 +16,7 @@
 
 Le peuple devait apporter une part de son blé, de son vin et de son huile pour ceux qui servent dans la maison de Dieu. On ne leur donnait plus rien. Ils étaient repartis travailler leurs champs (*Néhémie* 13:10).
 
-Nəḥèmyāh les fait revenir, et les réserves se remplissent. Il faut alors des gens sûrs pour les garder. Shèlèmyāh, un **kohén**, est le premier nommé. Avec les autres, il est chargé « *de partager entre leurs frères* » (*Néhémie* 13:13).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] les fait revenir, et les réserves se remplissent. Il faut alors des gens sûrs pour les garder. Shèlèmyāh, un **kohén**, est le premier nommé. Avec les autres, il est chargé « *de partager entre leurs frères* » (*Néhémie* 13:13).
 
 ## Le même nom
 

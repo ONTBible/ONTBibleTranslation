@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Yivḥāř* / יִבְחָר). Le nom veut dire « il choisit ». Celui qui choisit est sans doute **ʾÉl**, ou **YHWH**.
 
 ## Après les fils de Bath-Shèvaʿ
 
-Une fois à Yəřūshālayim, [[Dawid|Dāwid]] prend encore des femmes et des concubines (*2 Samuel* 5:13). Ses nouveaux fils sont rangés dans une liste. Les quatre premiers sont ceux de [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Yivḥāř vient aussitôt après, dans les trois listes que nous avons.
+Une fois à [[Yerushalayim|Yəřūshālayim]], [[Dawid|Dāwid]] prend encore des femmes et des concubines (*2 Samuel* 5:13). Ses nouveaux fils sont rangés dans une liste. Les quatre premiers sont ceux de [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Yivḥāř vient aussitôt après, dans les trois listes que nous avons.
 
 Le nom de sa mère n'est pas donné. Lui-même ne paraît nulle part ailleurs, et l'on ne sait pas s'il a eu des enfants.
 

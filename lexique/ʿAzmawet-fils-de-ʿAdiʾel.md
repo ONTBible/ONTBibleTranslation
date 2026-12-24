@@ -8,13 +8,13 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAzmāwèth* / עַזְמָוֶת). On ne sait pas avec certitude ce que ce nom veut dire. On y reconnaît *māwèth*, « la mort ».
 
 ## La clé des trésors
 
-ʿAzmāwèth, fils de [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]], est le premier des douze hommes qui gèrent les biens de Dāwid. Il a la charge des « *trésors du **mèlèkh*** » (*1 Chroniques* 27:25). Un second gardien, [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]], s'occupe des réserves qui sont hors de la capitale, dans les champs, les villes, les villages et les tours. ʿAzmāwèth garde donc sans doute celles de Yəřūshālayim.
+ʿAzmāwèth, fils de [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]], est le premier des douze hommes qui gèrent les biens de [[Dawid|Dāwid]]. Il a la charge des « *trésors du **mèlèkh*** » (*1 Chroniques* 27:25). Un second gardien, [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]], s'occupe des réserves qui sont hors de la capitale, dans les champs, les villes, les villages et les tours. ʿAzmāwèth garde donc sans doute celles de [[Yerushalayim|Yəřūshālayim]].
 
 ## Voir aussi
 

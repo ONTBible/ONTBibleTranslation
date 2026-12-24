@@ -7,19 +7,19 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yāwān* / יָוָן), c'est ==la Grèce==. Plus exactement les Ioniens, des Grecs qui vivaient sur la côte de l'Asie Mineure. En grec ancien, leur nom se disait *Iaones*, avec un *w* au milieu, tombé plus tard : *Iāwones*. On y entend *Yāwān*.
 
-Les voisins de l'est ont fait pareil. Les Perses disaient *Yaunā* pour tous les Grecs, et les scribes assyriens notaient déjà *Yauna* sous leur roi Tiglath-Piléser III, entre 744 et 727 avant notre ère. ==Un seul peuple de la côte a donné son nom à tous les autres.== D'où vient ce nom au départ, on en discute encore.
+Les voisins de l'orient ont fait pareil. Les Perses disaient *Yaunā* pour tous les Grecs, et les scribes assyriens notaient déjà *Yauna* sous leur roi Tiglath-Piléser III, entre 744 et 727 avant notre ère. ==Un seul peuple de la côte a donné son nom à tous les autres.== D'où vient ce nom au départ, on en discute encore.
 
 ## Ce que le texte en fait
 
 Dans la table des nations, Yāwān est fils de [[Yafet|Yèfèth]] (*Genèse* 10:2). Il a quatre fils : [[ʾElishah|ʾĔlīshāh]], [[Tarshish|Tařshīsh]], [[Kittīm]] et [[Dodanim|Dodānīm]] (*Genèse* 10:4). C'est d'eux que sortent « *les îles des **gōyim*** », au verset suivant : des gens de la mer.
 
-Ensuite, on le croise au loin. *Ézéchiel* 27:13 le montre au marché de Tsoř, où il échange des objets de bronze et des êtres humains. En *Joël* 4:6 (3:6), un reproche est fait aux gens de Tsoř et de Tsīdon : ils ont vendu les enfants de Yəhūdāh aux *Yəwānīm*, pour les éloigner de leur pays. *Ésaïe* 66:19 le range parmi les îles lointaines qui n'ont pas entendu parler de **YHWH**.
+Ensuite, on le croise au loin. *Ézéchiel* 27:13 le montre au marché de [[Tsor|Tsoř]], où il échange des objets de bronze et des êtres humains. En *Joël* 4:6 (3:6), un reproche est fait aux gens de [[Tsor|Tsoř]] et de [[Tsidon|Tsīdon]] : ils ont vendu les enfants de [[Yehudah|Yəhūdāh]] aux *Yəwānīm*, pour les éloigner de leur pays. *Ésaïe* 66:19 le range parmi les îles lointaines qui n'ont pas entendu parler de **YHWH**.
 
-Puis il se rapproche. *Zacharie* 9:13 dresse les fils de Tsiyyōn contre les fils de Yāwān. Et *Daniel* 8:21 en fait un royaume : le bouc velu de la vision, « *c'est le **mèlèkh** de Yāwān* ».
+Puis il se rapproche. *Zacharie* 9:13 dresse les fils de [[Tsiyyon|Tsiyyōn]] contre les fils de Yāwān. Et *Daniel* 8:21 en fait un royaume : le bouc velu de la vision, « *c'est le **mèlèkh** de Yāwān* ».
 
 ## Ce que ce nom touche dans l'ONT
 

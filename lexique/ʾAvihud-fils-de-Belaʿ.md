@@ -10,15 +10,15 @@
 - *ou* : comme dans « loup ».
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīhūd* / אֲבִיהוּד). Le nom veut dire « mon père est majesté ».
 
 ## Un petit-fils de Binyāmin
 
-[[Belaʿ-fils-de-Binyamin|Bèlaʿ]] est le premier fils de Binyāmin. ʾĂvīhūd est le troisième de ses fils dans la liste (*1 Chroniques* 8:3).
+[[Belaʿ-fils-de-Binyamin|Bèlaʿ]] est le premier fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. ʾĂvīhūd est le troisième de ses fils dans la liste (*1 Chroniques* 8:3).
 
-Son nom réunit deux mots : *ʾāv*, le père, et *hōd*, la majesté. Un des fils d'ʾAhăřon porte presque le même, ʾĂvīhūʾ (*Exode* 6:23). À l'oreille, on les confondrait. En hébreu, la dernière lettre les sépare.
+Son nom réunit deux mots : *ʾāv*, le père, et *hōd*, la majesté. Un des fils d'[[ʾAharon|ʾAhăřon]] porte presque le même, [[ʾAvihuʾ|ʾĂvīhūʾ]] (*Exode* 6:23). À l'oreille, on les confondrait. En hébreu, la dernière lettre les sépare.
 
 ## Voir aussi
 

@@ -9,7 +9,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ) — un verbe, et *Yāhū*. Mais ==quel verbe ? Le nom ne le dit pas==, et l'ONT ne tranche pas. On y lit *řūm* (רוּם) — ==**YHWH** élève==. On y lit aussi *řāmāh* (רָמָה), le verbe de ce qu'on lance, celui du cheval et de son cavalier jetés dans la mer : ==**YHWH** lance==, ou ==**YHWH** fonde==, comme on jette une pierre d'angle. D'autres encore comprennent ==**YHWH** délie==.
 
@@ -17,7 +17,7 @@ Toutes les lectures disent un geste de **YHWH**, et ==aucune ne parle de celui q
 
 ## L'enfant qui ne sait pas parler
 
-Il est fils de Ḥilqiyyāhū, ==d'une famille de **kohén**== établie à [[ʿAnatot|ʿĂnāthōth]], au pays de [[Binyāmīn]], à une heure de marche environ au septentrion de [[Yerushalayim|Yəřūshālayim]] (*Jérémie* 1:1). La parole lui vient la treizième année du roi [[Yoʾshiyyāhū]].
+Il est fils de [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]], ==d'une famille de **kohén**== établie à [[ʿAnatot|ʿĂnāthōth]], au pays de [[Binyāmin]], à une heure de marche environ au septentrion de [[Yerushalayim|Yəřūshālayim]] (*Jérémie* 1:1). La parole lui vient la treizième année du roi [[Yoʾshiyyāhū]].
 
 Elle commence avant lui : « *avant de te façonner dans le ventre, je t'ai connu* » — *yātsař*, le geste du potier, et *yādaʿ*, le connaître de l'intérieur. « *Je t'ai installé* **nāvīʾ** *pour les* **gōyim** » (*Jérémie* 1:5).
 
@@ -29,9 +29,9 @@ Puis une scène d'apprentissage. « *Que vois-tu ?* » — une branche d'amand
 
 Sa charge tient en six verbes, ==quatre pour défaire et deux pour faire== : arracher, abattre, perdre, renverser — bâtir, planter (*Jérémie* 1:10). Il passera presque toute sa vie dans les quatre premiers.
 
-Il annonce la chute de la ville pendant quarante ans, sous cinq rois. On le frappe, on le met aux ceps, on le descend avec des cordes dans une citerne sans eau où ==il s'enfonce dans la boue== (*Jérémie* 38:6). Un étranger, ʿÈvèd-Mèlèkh le Kūshī, l'en tire avec de vieux chiffons.
+Il annonce la chute de la ville pendant quarante ans, sous cinq rois. On le frappe, on le met aux ceps, on le descend avec des cordes dans une citerne sans eau où ==il s'enfonce dans la boue== (*Jérémie* 38:6). Un étranger, [[ʿEved-Melekh|ʿÈvèd Mèlèkh]] le Kūshī, l'en tire avec de vieux chiffons.
 
-Un jour, [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] annonce devant tout le peuple que l'exil finira dans deux ans. Yiřməyāhū répond « *ʾāmén* » : qu'il en soit ainsi, si c'est vrai (*Jérémie* 28:6). Alors Ḥănanyāh lui prend le joug de bois qu'il portait au cou, et le brise. ==Il ne répond rien, et s'en va== (28:10-11). Puis la parole lui vient, et il retourne le dire : à la place du bois, ==un joug de fer== (28:13).
+Un jour, [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] annonce devant tout le peuple que l'exil finira dans deux ans. Yiřməyāhū répond « *ʾāmén* » : qu'il en soit ainsi, si c'est vrai (*Jérémie* 28:6). Alors [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] lui prend le joug de bois qu'il portait au cou, et le brise. ==Il ne répond rien, et s'en va== (28:10-11). Puis la parole lui vient, et il retourne le dire : à la place du bois, ==un joug de fer== (28:13).
 
 Et pendant le siège, ==il achète un champ== à [[ʿAnatot|ʿĂnāthōth]], ==dans un pays déjà perdu==. Il pèse l'argent, écrit l'acte, le scelle devant témoins, et le fait déposer par [[Bāřūkh]] dans un **kəlī** de terre, ==pour qu'il dure des jours nombreux==. Le texte dit pourquoi : « *on achètera encore des maisons, des champs et des vignes dans ce pays* » (*Jérémie* 32:15).
 

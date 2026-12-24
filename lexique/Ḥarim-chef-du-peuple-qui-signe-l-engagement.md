@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥāřim* / חָרִם) veut dire « consacré » : mis à part pour Dieu.
 
 ## Un nom de kohănīm chez les chefs du peuple
 
-Ḥāřim est surtout le nom d'une grande famille de **kohănīm**, ceux qui servent au sanctuaire : 1 017 hommes au retour de Bāvèl (*Esdras* 2:39). Elle a signé l'engagement avec les siens (*Néhémie* 10:6 (10:5)). Cet autre Ḥāřim signe plus bas, avec les chefs du peuple, entre [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]] et [[Baʿanah-dernier-à-signer-l-engagement|Baʿănāh]] (*Néhémie* 10:28 (10:27)). Une [[Ḥarim-ancêtre-de-320-hommes-revenus|famille du peuple]] portait aussi ce nom (*Esdras* 2:32). Il en est peut-être le représentant. Le texte ne le dit pas.
+Ḥāřim est surtout le nom d'une grande famille de **kohănīm**, ceux qui servent au sanctuaire : 1 017 hommes au retour de [[Bavel|Bāvèl]] (*Esdras* 2:39). Elle a signé l'engagement avec les siens (*Néhémie* 10:6 (10:5)). Cet autre Ḥāřim signe plus bas, avec les chefs du peuple, entre [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]] et [[Baʿanah-dernier-à-signer-l-engagement|Baʿănāh]] (*Néhémie* 10:28 (10:27)). Une [[Ḥarim-ancêtre-de-320-hommes-revenus|famille du peuple]] portait aussi ce nom (*Esdras* 2:32). Il en est peut-être le représentant. Le texte ne le dit pas.
 
 ## Le même nom
 

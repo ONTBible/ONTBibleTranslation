@@ -6,13 +6,13 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Naḥbī* / נַחְבִּי). Le nom vient peut-être d'un verbe qui veut dire se cacher.
 
 ## Un pays qui dévore
 
-Naḥbī représente la tribu de [[Naftali|Naftālī]] parmi les douze envoyés en Kənaʿan (*Nombres* 13:14).
+Naḥbī représente la tribu de [[Naftali|Naftālī]] parmi les douze envoyés en [[Kenaʿan|Kənaʿan]] (*Nombres* 13:14).
 
 Le premier rapport, au retour, était mêlé de bon et de mauvais. Ensuite, dix des douze ne parlent plus que du mauvais. Ils disent du pays : « *C'est une terre qui dévore ses habitants* » (*Nombres* 13:32). Naḥbī est de ces dix-là. Le texte ne lui donne pas de paroles à lui ; il les fait parler tous ensemble.
 

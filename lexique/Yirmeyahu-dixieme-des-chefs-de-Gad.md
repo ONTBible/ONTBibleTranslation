@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ) veut peut-être dire « Yāhū délie ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Le dixième
 
-« *Yiřməyāhū, le dixième ; Makhbannay, le onzième* » (*1 Chroniques* 12:14 (12:13)). La liste des chefs de Gād finit sur ces deux noms.
+« *Yiřməyāhū, le dixième ; [[Makhbannay]], le onzième* » (*1 Chroniques* 12:14 (12:13)). La liste des chefs de [[Gad-fils-de-Yaʿaqov|Gād]] finit sur ces deux noms.
 
 Le cinquième chef s'appelait déjà [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]]. L'hébreu écrit le nom court pour l'un et le nom long pour l'autre. Est-ce un hasard, ou un moyen de ne pas les mélanger ? Le texte ne le dit pas. Tous deux sont appelés « *chefs de l'armée* » (*1 Chroniques* 12:15 (12:14)).
 

@@ -7,7 +7,7 @@
 - *se* : un *e* très bref, presque avalé.
 - *m* : il s'entend : on dit *o*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Sədom* / סְדֹם) est l'une des villes de la plaine du [[Yarden|Yařdén]]. On ne sait pas ce que veut dire son nom. ==On ne sait pas non plus où elle était.==
 

@@ -9,15 +9,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōzāvād* / יְהוֹזָבָד) veut dire « **YHWH** a donné ».
 
 ## Le dernier des cinq
 
-Yəhōzāvād ferme la liste des chefs qui servent le **mèlèkh** Yəhōshāfāt. Il est de Binyāmin, comme [[ʾElyadaʿ-gibbor-de-Binyamin|ʾÈlyādāʿ]], qui le précède. Sa troupe est la plus petite des cinq : cent quatre-vingt mille hommes, « *équipés pour l'armée* » (*2 Chroniques* 17:18).
+Yəhōzāvād ferme la liste des chefs qui servent le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]]. Il est de [[Binyamin|Binyāmin]], comme [[ʾElyadaʿ-gibbor-de-Binyamin|ʾÈlyādāʿ]], qui le précède. Sa troupe est la plus petite des cinq : cent quatre-vingt mille hommes, « *équipés pour l'armée* » (*2 Chroniques* 17:18).
 
-Ces hommes ne sont pas les seuls soldats du royaume. Le livre ajoute que le **mèlèkh** en a placé d'autres dans les villes fortifiées, partout en Yəhūdāh (*2 Chroniques* 17:19).
+Ces hommes ne sont pas les seuls soldats du royaume. Le livre ajoute que le **mèlèkh** en a placé d'autres dans les villes fortifiées, partout en [[Yehudah|Yəhūdāh]] (*2 Chroniques* 17:19).
 
 ## Le même nom
 

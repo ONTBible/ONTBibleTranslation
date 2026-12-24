@@ -6,7 +6,7 @@
 
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yiskāh* / יִסְכָּה) — l'étymologie est incertaine. Le *Talmud* y entend un verbe du regard, *sākhāh* : ==celle qui voit==, ou celle que tous regardent. C'est un jeu sur les sons, non une origine établie.
 

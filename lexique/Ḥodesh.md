@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Ḥodèsh* / חֹדֶשׁ). C'est un mot courant de l'hébreu : la nouvelle lune, et le mois qui commence avec elle.
 
 ## La lune et les aurores
 
-[[Shaḥarayim|Shaḥăřayim]], dont le nom fait penser à l'aurore, a pour **ʾishshāh** une femme qui s'appelle « nouvelle lune ». Ils sont dans la campagne de Mōʾāv. Il a renvoyé ses deux autres femmes avant.
+[[Shaḥarayim|Shaḥăřayim]], dont le nom fait penser à l'aurore, a pour **ʾishshāh** une femme qui s'appelle « nouvelle lune ». Ils sont dans la campagne de [[Moʾav|Mōʾāv]]. Il a renvoyé ses deux autres femmes avant.
 
 Ḥodèsh met au monde sept fils, de [[Yovav-fils-de-Shaḥarayim|Yōvāv]] à [[Mirmah|Miřmāh]] (*1 Chroniques* 8:9-10). La liste ajoute qu'ils sont chefs de famille. Des trois femmes, c'est elle qui a le plus d'enfants. Le texte ne dit pas de quel peuple elle vient.
 

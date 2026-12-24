@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Un camp dans un désert. Il faut bâtir la demeure où **YHWH** viendra au milieu du peuple : des planches d'acacia, des tentures de lin, des **kəřūvīm** d'or, une lampe aux calices en fleur d'amandier. L'homme choisi pour mener l'ouvrage s'appelle Bətsalʾél. C'est un artisan.
+Un camp dans un désert. Il faut bâtir la demeure où **YHWH** viendra au milieu du peuple : des planches d'acacia, des tentures de lin, des **kəřūvīm** d'or, une lampe aux calices en fleur d'amandier. L'homme choisi pour mener l'ouvrage s'appelle [[Betsalʾel|Bətsalʾél]]. C'est un artisan.
 
 **YHWH** dit de lui à [[Mosheh|Moshèh]] : « *je l'ai rempli de **Řūaḥ** d'**ʾĔlohīm**, en ḥokhmāh, en təvūnāh et en **daʿath*** ». Et il nomme les travaux : l'or, l'argent et le bronze, la pierre à tailler, le bois à sculpter (Exode 31:3-5).
 
@@ -19,7 +19,7 @@ Le mot que l'on traduit d'ordinaire par « sagesse » nomme donc ici ==une mai
 ## Qui en a
 
 - ==Les femmes qui filent.== Pour cette même demeure, elles filent « *en ḥokhmāh* » le poil de chèvre (Exode 35:26).
-- ==Le fondeur de bronze.== Ḥīřām, fils d'une veuve, vient de Tsoř travailler pour Shəlomoh. Il est rempli de ḥokhmāh, de *təvūnāh* et de **daʿath** (1 Rois 7:14) : les trois mots de Bətsalʾél, dans le même ordre.
+- ==Le fondeur de bronze.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], fils d'une veuve, vient de [[Tsor|Tsoř]] travailler pour [[Shelomoh|Shəlomoh]]. Il est rempli de ḥokhmāh, de *təvūnāh* et de **daʿath** (1 Rois 7:14) : les trois mots de [[Betsalʾel|Bətsalʾél]], dans le même ordre.
 - ==Les marins.== Dans la tempête, ils tournent et titubent comme un homme ivre, « *et toute leur ḥokhmāh est engloutie* » (Psaumes 107:27). Leur métier ne leur sert plus à rien.
 - ==Une femme dans une ville assiégée.== Elle parle à tous « *avec sa ḥokhmāh* », et l'armée lève le siège (2 Samuel 20:22).
 
@@ -27,7 +27,7 @@ Nous avons deux mots, « sagesse » et « habileté », et nous les rangeons
 
 ## Mishlé, ou l'art de conduire sa vie
 
-C'est dans *Mishlé*, les Proverbes, que le mot revient le plus : 39 fois sur 149. Le livre parle de justice et de droiture, et il parle aussi de comptes, de travail, de colère, de langue qu'on retient. Lu avec Bətsalʾél en tête, il change de couleur : ==conduire sa vie y devient un métier==, qu'on apprend et où l'on progresse.
+C'est dans *Mishlé*, les Proverbes, que le mot revient le plus : 39 fois sur 149. Le livre parle de justice et de droiture, et il parle aussi de comptes, de travail, de colère, de langue qu'on retient. Lu avec [[Betsalʾel|Bətsalʾél]] en tête, il change de couleur : ==conduire sa vie y devient un métier==, qu'on apprend et où l'on progresse.
 
 On peut alors rapprocher la ḥokhmāh de **tōv**. L'une est le geste, l'autre est ce qu'on constate quand le geste a porté. Le texte ne fait pas lui-même ce lien ; c'est l'ONT qui le propose.
 

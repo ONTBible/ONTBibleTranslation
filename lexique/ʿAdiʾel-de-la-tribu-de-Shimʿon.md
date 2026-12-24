@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂdīʾél* / עֲדִיאֵל). Le nom veut dire « **ʾÉl** est une parure », comme un bijou qu'on porte sur soi. **ʾÉl** est le nom de Dieu au singulier.
 
 ## Cinquième d'un verset de sept noms
 
-Un verset des *Chroniques* ne contient que des noms : sept chefs de la tribu de Shimʿōn, l'un derrière l'autre (*1 Chroniques* 4:36). ʿĂdīʾél est le cinquième, après [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh]].
+Un verset des *Chroniques* ne contient que des noms : sept chefs de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], l'un derrière l'autre (*1 Chroniques* 4:36). ʿĂdīʾél est le cinquième, après [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh]].
 
-La suite les montre tous ensemble. Leurs familles se sont beaucoup agrandies. Les bêtes manquent d'herbe. Ils partent donc vers l'entrée de Gədoř, à l'orient de la vallée, « *pour chercher un pâturage pour leur petit bétail* » (*1 Chroniques* 4:39).
+La suite les montre tous ensemble. Leurs familles se sont beaucoup agrandies. Les bêtes manquent d'herbe. Ils partent donc vers l'entrée de [[Gedor-ville-de-Yehudah|Gədoř]], à l'orient de la vallée, « *pour chercher un pâturage pour leur petit bétail* » (*1 Chroniques* 4:39).
 
 ## Le même nom
 

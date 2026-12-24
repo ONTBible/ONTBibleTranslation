@@ -9,13 +9,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřoḥām* / יְרֹחָם) est un souhait : « qu'on ait pitié de lui », qu'il trouve de la tendresse.
 
 ## Père du chef de Dān
 
-Le fils de Yəřoḥām, [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]], dirige la tribu de Dān au temps de Dāwid (*1 Chroniques* 27:22). Sept hommes de la Bible s'appellent Yəřoḥām. Le plus connu est [[Yeroḥam-fils-d-ʾElihuʾ|le grand-père]] de Shəmūʾél, celui qui a versé l'huile sur la tête de Dāwid (*1 Samuel* 1:1). Celui-ci vit une ou deux générations plus tard, dans une autre tribu.
+Le fils de Yəřoḥām, [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]], dirige la tribu de [[Dan|Dān]] au temps de [[Dawid|Dāwid]] (*1 Chroniques* 27:22). Sept hommes de la Bible s'appellent Yəřoḥām. Le plus connu est [[Yeroḥam-fils-d-ʾElihuʾ|le grand-père]] de [[Shemuʾel|Shəmūʾél]], celui qui a versé l'huile sur la tête de [[Dawid|Dāwid]] (*1 Samuel* 1:1). Celui-ci vit une ou deux générations plus tard, dans une autre tribu.
 
 ## Voir aussi
 

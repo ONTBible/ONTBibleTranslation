@@ -6,13 +6,13 @@
 
 - *bb* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Zabbay* / זַבַּי) : on ne sait pas ce que ce nom veut dire.
 
 ## Une lettre qui change
 
-Dans le manuscrit hébreu, ce nom a deux formes. Le texte écrit Zabbay. La note en marge demande de lire Zakkay (*Néhémie* 3:20). En hébreu, les deux lettres en cause, le *b* et le *k*, se ressemblent beaucoup, et un copiste a pu les confondre. L'homme est le père de [[Barukh-fils-de-Zabbay|Bāřūkh]], qui répare la muraille avec ardeur. Un [[Zabbay-de-la-famille-de-Bevay|Zabbay]] vit au temps de ʿÈzřāʾ (*Esdras* 10:28), et une famille [[Zakkay-ancêtre-d-une-famille-du-premier-retour|Zakkay]] est revenue de Bāvèl (*Esdras* 2:9).
+Dans le manuscrit hébreu, ce nom a deux formes. Le texte écrit Zabbay. La note en marge demande de lire Zakkay (*Néhémie* 3:20). En hébreu, les deux lettres en cause, le *b* et le *k*, se ressemblent beaucoup, et un copiste a pu les confondre. L'homme est le père de [[Barukh-fils-de-Zabbay|Bāřūkh]], qui répare la muraille avec ardeur. Un [[Zabbay-de-la-famille-de-Bevay|Zabbay]] vit au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 10:28), et une famille [[Zakkay-ancêtre-d-une-famille-du-premier-retour|Zakkay]] est revenue de [[Bavel|Bāvèl]] (*Esdras* 2:9).
 
 ## Voir aussi
 

@@ -7,15 +7,15 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾāsh* / יוֹאָשׁ). Le nom veut dire « **YHWH** est fort ». *Yō* est une forme courte de **YHWH**.
 
 ## Le fils resté en ville
 
-Son père [[ʾAḥʾav|ʾAḥʾāv]] part à la guerre contre ʾĂřām. Yōʾāsh, lui, ne semble pas l'accompagner : c'est à lui et à [[ʾAmon-chef-de-la-ville-de-Shomeron|ʾĀmon]], le chef de la ville, qu'on doit remettre Mīkhāyhū, le **nāvīʾ** que le **mèlèkh** fait emprisonner (*1 Rois* 22:26).
+Son père [[ʾAḥʾav|ʾAḥʾāv]] part à la guerre contre [[ʾAram|ʾĂřām]]. Yōʾāsh, lui, ne semble pas l'accompagner : c'est à lui et à [[ʾAmon-chef-de-la-ville-de-Shomeron|ʾĀmon]], le chef de la ville, qu'on doit remettre [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], le **nāvīʾ** que le **mèlèkh** fait emprisonner (*1 Rois* 22:26).
 
-Le verset l'appelle seulement « *fils du **mèlèkh*** », sans nommer le père. Yōʾāsh ne règne pas. Après ʾAḥʾāv, c'est un autre fils, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], qui prend sa place. *2 Chroniques* 18:25 recopie cette scène, et le nom ne revient plus.
+Le verset l'appelle seulement « *fils du **mèlèkh*** », sans nommer le père. Yōʾāsh ne règne pas. Après [[ʾAḥʾav|ʾAḥʾāv]], c'est un autre fils, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], qui prend sa place. *2 Chroniques* 18:25 recopie cette scène, et le nom ne revient plus.
 
 ## Le même nom
 

@@ -9,13 +9,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
-(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). Les deux mots se lisent « fosse de Mōʾāv ». Mōʾāv est un pays voisin, à l'orient de la mer Morte. Le texte n'explique pas ce nom.
+(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). Les deux mots se lisent « fosse de [[Moʾav|Mōʾāv]] ». [[Moʾav|Mōʾāv]] est un pays voisin, à l'orient de la mer Morte. Le texte n'explique pas ce nom.
 
 ## Le nom d'une grande famille
 
-[[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], qui répare la tour des Fours, est dit « *fils de Paḥath Mōʾāv* » (*Néhémie* 3:11). Or c'est le nom d'[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|une famille]] très nombreuse. Au retour de Bāvèl, elle compte deux mille huit cent douze personnes (*Esdras* 2:6). Paḥath Mōʾāv est donc peut-être l'ancêtre de Ḥashshūv, plutôt que son père. Dans cette liste, le mot « fils » permet les deux.
+[[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], qui répare la tour des Fours, est dit « *fils de Paḥath Mōʾāv* » (*Néhémie* 3:11). Or c'est le nom d'[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|une famille]] très nombreuse. Au retour de [[Bavel|Bāvèl]], elle compte deux mille huit cent douze personnes (*Esdras* 2:6). Paḥath Mōʾāv est donc peut-être l'ancêtre de [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], plutôt que son père. Dans cette liste, le mot « fils » permet les deux.
 
 ## Voir aussi
 

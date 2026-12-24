@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shilshāh* / שִׁלְשָׁה). Le nom se rattache à *shālosh*, le nombre trois.
 
 ## Le nom de l'oncle, un peu changé
 
-Shilshāh est le neuvième des onze fils de [[Tsofaḥ|Tsōfaḥ]] (*1 Chroniques* 7:37). Son père a un frère qui s'appelle Shélèsh (*1 Chroniques* 7:35). Les deux noms viennent du même mot, trois. On a peut-être voulu rappeler l'oncle en nommant le neveu. Tous sont de la tribu d'ʾĀshéř.
+Shilshāh est le neuvième des onze fils de [[Tsofaḥ|Tsōfaḥ]] (*1 Chroniques* 7:37). Son père a un frère qui s'appelle [[Shelesh|Shélèsh]] (*1 Chroniques* 7:35). Les deux noms viennent du même mot, trois. On a peut-être voulu rappeler l'oncle en nommant le neveu. Tous sont de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
 ## Voir aussi
 

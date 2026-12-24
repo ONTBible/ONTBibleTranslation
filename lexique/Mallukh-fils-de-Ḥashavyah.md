@@ -8,15 +8,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mallūkh* / מַלּוּךְ) vient de *mālakh*, le verbe « régner » en hébreu.
 
 ## Le dernier nom du verset
 
-Mallūkh ferme la phrase qui présente le chanteur [[Yedutun|ʾÉthān]] : « *fils de Qīshī, fils de ʿAvdī, fils de Mallūkh* » (*1 Chroniques* 6:29 (6:44)). Il est donc son arrière-grand-père.
+Mallūkh ferme la phrase qui présente le chanteur [[Yedutun|ʾÉthān]] : « *fils de [[Qishi|Qīshī]], fils de [[ʿAvdi-fils-de-Mallukh|ʿAvdī]], fils de Mallūkh* » (*1 Chroniques* 6:29 (6:44)). Il est donc son arrière-grand-père.
 
-Les quatre autres Mallūkh de la Bible vivent tous après le retour de Bāvèl, des siècles plus tard. Celui-ci est le seul d'avant.
+Les quatre autres Mallūkh de la Bible vivent tous après le retour de [[Bavel|Bāvèl]], des siècles plus tard. Celui-ci est le seul d'avant.
 
 ## Voir aussi
 

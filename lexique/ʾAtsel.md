@@ -7,19 +7,19 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ts* : d'un seul geste, comme dans « tsar ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾĀtsél* / אָצֵל). On ne sait pas avec certitude ce que ce nom veut dire.
 
 ## Le père de six fils
 
-ʾĀtsél descend du roi Shāʾūl par Yəhōnāthān. Après une longue suite de pères et de fils, la liste ralentit pour lui : « *ʾĀtsél eut six fils, et voici leurs noms* » (*1 Chroniques* 8:38). Elle les nomme tous, de [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]] à [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]. Puis elle répète : « *tous ceux-là sont fils d'ʾĀtsal* ». La seconde copie de la liste s'arrête au même endroit (*1 Chroniques* 9:44). Le chapitre suivant raconte alors la mort de Shāʾūl.
+ʾĀtsél descend du roi [[Shaʾul-fils-de-Qish|Shāʾūl]] par [[Yehonatan|Yəhōnāthān]]. Après une longue suite de pères et de fils, la liste ralentit pour lui : « *ʾĀtsél eut six fils, et voici leurs noms* » (*1 Chroniques* 8:38). Elle les nomme tous, de [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]] à [[Ḥanan-fils-d-ʾAtsel|Ḥānān]]. Puis elle répète : « *tous ceux-là sont fils d'ʾĀtsal* ». La seconde copie de la liste s'arrête au même endroit (*1 Chroniques* 9:44). Le chapitre suivant raconte alors la mort de [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
 ## De qui est-il le fils ?
 
-Le texte écrit, à la suite : « *Řāfāh son fils, ʾÈlʿāsāh son fils, ʾĀtsél son fils* » (*1 Chroniques* 8:37). On peut comprendre de deux façons. Ou bien les trois hommes sont frères, tous fils de [[Binʿaʾ|Binʿāʾ]]. Ou bien chacun est le fils du précédent, et ʾĀtsél a pour père [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]]. Beaucoup de listes de la Bible avancent de cette seconde façon.
+Le texte écrit, à la suite : « [[Rafah-fils-de-Binʿaʾ|Řāfāh]] *son fils, [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]] son fils, ʾĀtsél son fils* » (*1 Chroniques* 8:37). On peut comprendre de deux façons. Ou bien les trois hommes sont frères, tous fils de [[Binʿaʾ|Binʿāʾ]]. Ou bien chacun est le fils du précédent, et ʾĀtsél a pour père [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]]. Beaucoup de listes de la Bible avancent de cette seconde façon.
 
-Il a aussi un frère, ʿÉshèq, dont les petits-fils sont des archers (*1 Chroniques* 8:39-40).
+Il a aussi un frère, [[ʿEsheq|ʿÉshèq]], dont les petits-fils sont des archers (*1 Chroniques* 8:39-40).
 
 ## Voir aussi
 

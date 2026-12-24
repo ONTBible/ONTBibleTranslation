@@ -9,13 +9,13 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Dāřəyāwèsh* / דָּרְיָוֶשׁ) est un nom perse. L'hébreu n'en donne pas le sens.
 
 ## Un roi pour dater des registres
 
-On écrit les noms des chefs de famille, chez les Ləwiyyim et chez les **kohănīm**. Le livre dit jusqu'à quand : les Ləwiyyim jusqu'au grand **kohén** [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]], les **kohănīm** jusqu'au « *règne de Dāřəyāwèsh le Perse* » (*Néhémie* 12:22).
+On écrit les noms des chefs de famille, chez les [[Lewi|Ləwiyyim]] et chez les **kohănīm**. Le livre dit jusqu'à quand : les [[Lewi|Ləwiyyim]] jusqu'au grand **kohén** [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]], les **kohănīm** jusqu'au « *règne de Dāřəyāwèsh le Perse* » (*Néhémie* 12:22).
 
 Lequel ? Trois rois de Perse ont porté ce nom. Le [[Dareyawesh-melekh-de-Paras|premier]] régnait quand on a rebâti la maison de Dieu. Celui-ci est plus récent : c'est le deuxième ou le troisième. Le texte ne permet pas de choisir.
 

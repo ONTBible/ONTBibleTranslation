@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyāsāf* / אֶלְיָסָף). Le nom veut dire « **ʾÉl** a ajouté ».
 
 ## Les toiles de la tente
 
-ʾÈlyāsāf est à la tête des familles de [[Gereshon|Géřəshōn]], dans la tribu de Léwī (*Nombres* 3:24). Elles campent à l'occident, derrière la tente de **YHWH**.
+ʾÈlyāsāf est à la tête des familles de [[Gereshon|Géřəshōn]], dans la tribu de [[Lewi|Léwī]] (*Nombres* 3:24). Elles campent à l'occident, derrière la tente de **YHWH**.
 
 Elles ont la charge de tout ce qui est tissu et cuir : les toiles, les couvertures, le rideau de l'entrée, les tentures de la cour et leurs cordes (*Nombres* 3:25-26). À chaque départ, il faut tout plier. Pour porter ce chargement, on leur donne deux chariots et quatre bœufs (*Nombres* 7:7).
 

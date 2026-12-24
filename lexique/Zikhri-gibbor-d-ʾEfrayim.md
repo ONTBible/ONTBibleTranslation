@@ -7,13 +7,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zikhřī* / זִכְרִי) vient de *zākhař*, se souvenir. Le sens exact n'est pas sûr.
 
 ## Trois morts autour du trône
 
-Zikhřī est un **gibbōř**, un combattant puissant, de la tribu d'ʾÈfřayim. Il se bat dans l'armée du septentrion contre Yəhūdāh. ==Il tue trois hommes de la cour d'ʾĀḥāz== : [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū]], fils du **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], chef du palais, et [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], le second du royaume (*2 Chroniques* 28:7). Le texte ne dit pas où, ni si c'était le même jour. Zikhřī ne revient plus ensuite dans le récit.
+Zikhřī est un **gibbōř**, un combattant puissant, de la tribu d'[[ʾEfrayim|ʾÈfřayim]]. Il se bat dans l'armée du septentrion contre [[Yehudah|Yəhūdāh]]. ==Il tue trois hommes de la cour d'[[ʾAḥaz|ʾĀḥāz]]== : [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū]], fils du **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], chef du palais, et [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], le second du royaume (*2 Chroniques* 28:7). Le texte ne dit pas où, ni si c'était le même jour. Zikhřī ne revient plus ensuite dans le récit.
 
 ## Le même nom
 

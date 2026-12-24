@@ -6,13 +6,13 @@
 
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Mèlèkh* / מֶלֶךְ). C'est le mot « roi ».
 
 ## Un nom de roi dans une famille qui ne règne plus
 
-Mèlèkh descend de Shāʾūl, le premier **mèlèkh**, le premier roi de Yisřāʾél. Entre les deux, il y a Yəhōnāthān, Məfīvoshèth et [[Mikhah-fils-de-Mefivoshet|Mīkhāh]], son père (*1 Chroniques* 8:34-35). À sa naissance, le trône est passé depuis longtemps à la famille de Dāwid. Ses parents l'ont quand même appelé « roi ». Pensaient-ils à leur ancêtre, ou à Dieu ? Le texte ne l'explique pas. Il le nomme encore dans la seconde liste (*1 Chroniques* 9:41).
+Mèlèkh descend de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh**, le premier roi de [[Yisraʾel|Yisřāʾél]]. Entre les deux, il y a [[Yehonatan|Yəhōnāthān]], [[Mefivoshet|Məfīvoshèth]] et [[Mikhah-fils-de-Mefivoshet|Mīkhāh]], son père (*1 Chroniques* 8:34-35). À sa naissance, le trône est passé depuis longtemps à la famille de [[Dawid|Dāwid]]. Ses parents l'ont quand même appelé « roi ». Pensaient-ils à leur ancêtre, ou à Dieu ? Le texte ne l'explique pas. Il le nomme encore dans la seconde liste (*1 Chroniques* 9:41).
 
 ## Voir aussi
 

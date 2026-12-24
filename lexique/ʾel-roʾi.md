@@ -20,7 +20,7 @@ C'est elle que le **malʾākh** de **YHWH** trouve. Il l'appelle par son nom : �
 
 Alors elle répond, et ce qu'elle fait est rare : « *elle appela le* **shém** *de* **YHWH** *qui lui parlait : tu es* **ʾÉl Řŏʾī** » (Genèse 16:13).
 
-D'autres nommeront ==un lieu== d'après lui, ou ==un autel== : ʾAvřāhām sur la montagne (Genèse 22:14), Moshèh après une bataille (Exode 17:15), Gidʿōn (Juges 6:24). Elle, c'est ==lui== qu'elle nomme, en face, à la deuxième personne. Dans tout le texte hébreu, on ne lit cette tournure pour personne d'autre.
+D'autres nommeront ==un lieu== d'après lui, ou ==un autel== : [[ʾAvraham|ʾAvřāhām]] sur la montagne (Genèse 22:14), [[Mosheh|Moshèh]] après une bataille (Exode 17:15), [[Gidʿon|Gidʿōn]] (Juges 6:24). Elle, c'est ==lui== qu'elle nomme, en face, à la deuxième personne. Dans tout le texte hébreu, on ne lit cette tournure pour personne d'autre.
 
 Et c'est une servante étrangère qui le fait. Le texte ne le commente pas. Il l'enregistre.
 

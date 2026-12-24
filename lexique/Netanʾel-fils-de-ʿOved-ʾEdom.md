@@ -9,7 +9,7 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל) veut dire « **ʾÉl** a donné ». **ʾÉl** est le nom de Dieu au singulier.
 

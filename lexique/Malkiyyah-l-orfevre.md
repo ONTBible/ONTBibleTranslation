@@ -7,13 +7,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) veut dire « Yāh est mon roi ». Yāh est une forme courte de **YHWH**.
 
 ## Dans le quartier des marchands
 
-Malkiyyāh travaille l'or et l'argent. Il répare la muraille jusqu'à la maison des serviteurs du Temple et des marchands, en face de la porte du Mifqād, puis jusqu'à la chambre haute du coin (*Néhémie* 3:31). Ces gens de métier avaient leurs maisons ou leurs boutiques près du Temple, là où passait le monde. Le dernier morceau du tour, entre ce coin et la porte des Brebis, est réparé par d'autres orfèvres et par des marchands (*Néhémie* 3:32).
+Malkiyyāh travaille l'or et l'argent. Il répare la muraille jusqu'à la maison des serviteurs du Temple et des marchands, en face de la porte du [[Mifqad|Mifqād]], puis jusqu'à la chambre haute du coin (*Néhémie* 3:31). Ces gens de métier avaient leurs maisons ou leurs boutiques près du Temple, là où passait le monde. Le dernier morceau du tour, entre ce coin et la porte des Brebis, est réparé par d'autres orfèvres et par des marchands (*Néhémie* 3:32).
 
 ## Le même nom
 

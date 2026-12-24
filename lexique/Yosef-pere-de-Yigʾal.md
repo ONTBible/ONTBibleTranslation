@@ -6,15 +6,15 @@
 
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*Yōséf* / יוֹסֵף). Le nom veut dire « il ajoute ».
 
 ## Deux Yōséf à une ligne d'écart
 
-Ce Yōséf est de la tribu de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Il porte le nom du plus célèbre des fils de Yaʿăqov, celui qui a gouverné Mitsřayim.
+Ce Yōséf est de la tribu de [[Yissakhar|Yissākhāř]]. Il porte le nom du plus célèbre des fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], celui qui a gouverné [[Mitsrayim|Mitsřayim]].
 
-Son fils [[Yigʾal-fils-de-Yosef|Yigʾāl]] est envoyé explorer Kənaʿan (*Nombres* 13:7). Au verset suivant vient l'homme d'ʾÈfřayim, une tribu née de l'autre [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Il ne faut pas les confondre : plusieurs siècles les séparent. Du père de Yigʾāl, la Bible ne donne que le nom.
+Son fils [[Yigʾal-fils-de-Yosef|Yigʾāl]] est envoyé explorer [[Kenaʿan|Kənaʿan]] (*Nombres* 13:7). Au verset suivant vient l'homme d'[[ʾEfrayim|ʾÈfřayim]], une tribu née de l'autre [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Il ne faut pas les confondre : plusieurs siècles les séparent. Du père de [[Yigʾal-fils-de-Yosef|Yigʾāl]], la Bible ne donne que le nom.
 
 ## Voir aussi
 

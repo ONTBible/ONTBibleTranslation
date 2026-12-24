@@ -9,7 +9,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ). Le sens est discuté. Le nom veut peut-être dire « Yāh délie, relâche ». *Yāhū*, à la fin, est une forme de **YHWH**.
 
@@ -19,9 +19,9 @@ Cet homme n'est pas le célèbre **nāvīʾ**, celui qui parle dans le livre de 
 
 ## Deux petits-fils sur le trône
 
-Sa fille [[Ḥamutal|Ḥămūtal]] a épousé le **mèlèkh** Yoʾshiyyāhū. Par elle, il est le grand-père de deux rois : [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], qui règne trois mois (*2 Rois* 23:31), et [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], qui règne onze ans (*2 Rois* 24:18).
+Sa fille [[Ḥamutal|Ḥămūtal]] a épousé le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Par elle, il est le grand-père de deux rois : [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], qui règne trois mois (*2 Rois* 23:31), et [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], qui règne onze ans (*2 Rois* 24:18).
 
-Chaque fois, le texte redit la même phrase : « *Ḥămūtal, fille de Yiřməyāhū, de Livnāh* ». C'est tout ce qu'il raconte de lui.
+Chaque fois, le texte redit la même phrase : « [[Ḥamutal|Ḥămūtal]]*, fille de Yiřməyāhū, de [[Livnah|Livnāh]]* ». C'est tout ce qu'il raconte de lui.
 
 ## Voir aussi
 

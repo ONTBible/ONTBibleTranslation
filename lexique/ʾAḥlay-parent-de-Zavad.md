@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAḥlāy* / אַחְלָי) ressemble à un cri hébreu : « ah, si seulement ! ». Le nom vient peut-être de là.
 
 ## Un père, ou une mère
 
-« *Zāvād, fils d'ʾAḥlāy* » : c'est tout ce qu'on lit (*1 Chroniques* 11:41). [[Zavad-fils-d-ʾAḥlay|Zāvād]] est un des hommes forts de Dāwid.
+« [[Zavad-fils-d-ʾAḥlay|Zāvād]]*, fils d'ʾAḥlāy* » : c'est tout ce qu'on lit (*1 Chroniques* 11:41). [[Zavad-fils-d-ʾAḥlay|Zāvād]] est un des hommes forts de [[Dawid|Dāwid]].
 
-ʾAḥlāy est-il son père ? L'autre personne de ce nom dans la Bible est [[ʾAḥlay-fille-de-Sheshan|une enfant de Shéshān]]. Shéshān n'avait pas de fils, seulement des filles (*1 Chroniques* 2:34). Or sa famille compte, elle aussi, un Zāvād (*1 Chroniques* 2:36). « Fils d'ʾAḥlāy » peut donc vouloir dire « descendant de cette femme ». Ce n'est qu'une possibilité.
+ʾAḥlāy est-il son père ? L'autre personne de ce nom dans la Bible est [[ʾAḥlay-fille-de-Sheshan|une enfant de Shéshān]]. [[Sheshan|Shéshān]] n'avait pas de fils, seulement des filles (*1 Chroniques* 2:34). Or sa famille compte, elle aussi, un [[Zavad-fils-de-Natan|Zāvād]] (*1 Chroniques* 2:36). « Fils d'ʾAḥlāy » peut donc vouloir dire « descendant de cette femme ». Ce n'est qu'une possibilité.
 
 ## Voir aussi
 

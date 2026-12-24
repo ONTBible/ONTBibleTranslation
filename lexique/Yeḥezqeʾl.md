@@ -9,7 +9,7 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Yəḥèzqéʾl* / יְחֶזְקֵאל) — un verbe à l'inaccompli, et **ʾÉl**. Le verbe est *ḥāzaq* (חָזַק) : ==être ferme, tenir bon, durcir==. Le nom dit donc ==**ʾÉl** affermit==, ou ==que **ʾÉl** affermisse== — l'hébreu laisse les deux.
 
@@ -19,13 +19,13 @@ Le texte ne relie pas lui-même ce mot au nom de l'homme. Il emploie le même de
 
 ## Au bord du canal
 
-Il est ==**kohén**==, fils de Būzī, déporté en [[Kasdīm]] avec le roi Yəhōyākhīn. ==Un **kohén** sans maison de **YHWH**==, très loin de l'autel où il aurait dû servir. Il habite au bord du [[Kevar|Kəvāř]], un canal qu'on situe près de Nippur.
+Il est ==**kohén**==, fils de [[Buzi-pere-de-Yeḥezqeʾl|Būzī]], déporté en [[Kasdīm]] avec le roi [[Yehoyakhin|Yəhōyākhīn]]. ==Un **kohén** sans maison de **YHWH**==, très loin de l'autel où il aurait dû servir. Il habite au bord du [[Kevar|Kəvāř]], un canal qu'on situe près de Nippur.
 
-« *La trentième année* » : peut-être la sienne — l'âge où les Ləwiyyim entraient en service (*Nombres* 4:3). Le texte ne le précise pas. Ce jour-là, ==les **shāmayim** s'ouvrent== (*Ézéchiel* 1:1).
+« *La trentième année* » : peut-être la sienne — l'âge où les [[Lewi|Ləwiyyim]] entraient en service (*Nombres* 4:3). Le texte ne le précise pas. Ce jour-là, ==les **shāmayim** s'ouvrent== (*Ézéchiel* 1:1).
 
-Ce qu'il voit, il ne le nomme jamais en face. Tout est *comme*, *l'apparence de*, *la ressemblance de*. Et quand il arrive au sommet, la phrase s'empile : « *c'était l'apparence de la ressemblance du* **kāvōd** *de* **YHWH** » (*Ézéchiel* 1:28). ==Trois écrans avant la chose.== Puis il tombe sur sa face.
+Ce qu'il voit, il ne le nomme jamais en face. Tout est *comme*, *l'apparence de*, *la ressemblance de*. Et quand il arrive au sommet, la phrase s'empile : « *c'était l'apparence de la ressemblance de la* **kāvōd** *de* **YHWH** » (*Ézéchiel* 1:28). ==Trois écrans avant la chose.== Puis il tombe sur sa face.
 
-## Un homme fait signe
+## Un homme devient un signe
 
 On l'appelle presque toujours de la même façon : *bèn-ʾādām* (בֶּן־אָדָם), ==fils d'**ʾĀdām**== — quatre-vingt-treize fois dans son livre. Ce n'est pas un titre de gloire. C'est le rappel de ce qu'il est, tiré de l'**ʾădāmāh**, devant ce qu'il vient de voir.
 
@@ -35,7 +35,7 @@ Et le jour où sa femme meurt — ==la joie de ses yeux== —, il lui est interd
 
 ## Ce qu'il voit partir, et revenir
 
-Il voit le **kāvōd** de **YHWH** ==quitter la maison==, s'arrêter au seuil, puis s'éloigner vers la montagne à l'orient de la ville (*Ézéchiel* 10-11). Il le voit revenir par l'orient, dans la maison mesurée de la fin (*Ézéchiel* 43:2).
+Il voit la **kāvōd** de **YHWH** ==quitter la maison==, s'arrêter au seuil, puis s'éloigner vers la montagne à l'orient de la ville (*Ézéchiel* 10-11). Il la voit revenir par l'orient, dans la maison mesurée de la fin (*Ézéchiel* 43:2).
 
 Entre les deux, une vallée d'os secs. « *Hinnāvéʾ vers la* **řūaḥ** » — le verbe même du **nāvīʾ**, adressé au souffle. Et la **řūaḥ** entre (*Ézéchiel* 37:9).
 
@@ -51,7 +51,7 @@ Une chose à savoir : ==le livre n'emploie jamais le mot **mèřkāvāh**==. C'e
 
 Le texte hébreu porte ce nom trois fois. La troisième est ==un autre homme== : le chef de la vingtième des classes de **kohén**, au temps de [[Dāwid]] (*1 Chroniques* 24:16).
 
-Le livre parle aussi d'un *Danʾel* juste et sage, avec [[Noaḥ]] et [[ʾIyyōv]] (*Ézéchiel* 14:14 ; 28:3). Est-ce [[Dāniyyéʾl]], ou un sage plus ancien ? ==L'ONT ne tranche pas.==
+Le livre parle aussi d'un [[Daniyyeʾl|Danʾel]] juste et sage, avec [[Noaḥ]] et [[ʾIyyōv]] (*Ézéchiel* 14:14 ; 28:3). Est-ce [[Dāniyyéʾl]], ou un sage plus ancien ? ==L'ONT ne tranche pas.==
 
 ## Voir aussi
 

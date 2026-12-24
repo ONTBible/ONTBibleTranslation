@@ -7,17 +7,17 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 Dans ce nom, on entend deux mots. *Bāřāq* (*bāřāq* / בָּרָק), c'est ==l'éclair== ; l'arabe et l'akkadien le disent presque pareil. Et *ʾèl*, c'est **ʾÉl**. ==Éclair d'**ʾÉl**.==
 
 ## Le père de Mahaway
 
-À Qumrân, près de la mer du Sel, on a retrouvé les morceaux d'un livre araméen sur les géants d'avant les eaux. Sur l'un d'eux, l'un des **gibbarayaʾ** raconte ce qu'il a vécu, et il dit : « *Bařaqel, mon père, était avec moi.* » Celui qui parle est [[Mahaway]].
+À Qumrân, près de la mer de Sel, on a retrouvé les morceaux d'un livre araméen sur les géants d'avant les eaux. Sur l'un d'eux, l'un des **gibbarayaʾ** raconte ce qu'il a vécu, et il dit : « *Bařaqel, mon père, était avec moi.* » Celui qui parle est [[Mahaway]].
 
 Bařaqel est donc l'un des **ʿīřīn**, les éveillés, ceux qui sont descendus et qui ont eu des enfants avec des femmes. ==Son fils est à moitié du ciel, à moitié de la terre.==
 
-Des siècles plus tard, les disciples de Mani racontaient encore cette histoire en langue perse. Ils donnaient au père de Mahaway un nom de leur langue, *Wirōgdād*.
+Des siècles plus tard, les disciples de Mani racontaient encore cette histoire en langue perse. Ils donnaient au père de [[Mahaway]] un nom de leur langue, *Wirōgdād*.
 
 ## Ce qu'il a enseigné
 
@@ -27,7 +27,7 @@ Le livre de *Ḥănōkh* dresse la liste des chefs descendus avec [[Shemiḥazah
 
 Relis la liste des descendus : presque tous leurs noms se terminent par **ʾÉl**. Ils ont quitté leur place, et ==leur nom parle toujours de celui qu'ils ont quitté==.
 
-La *Genèse* en donne un autre exemple, sans le commenter. Dans la maison de [[Qayin]], deux hommes s'appellent [[Meḥouyaʾel|Məḥūyāʾél]] et [[Metoushaʾel|Məthūshāʾél]] (*Genèse* 4:18). Leur lignée finit sur un chant de vengeance (4:23-24). Un maître ancien, Rabbi Yehoshua ben Lévi, a entendu dans *Məḥūyāʾél* le verbe *māḥāh*, effacer, et c'est Dieu qui parle : « *je les efface du monde* ». C'est un jeu de mots, pas une étymologie. Mais il dit ce que les deux récits montrent : ==porter **ʾÉl** dans son nom n'a protégé personne==.
+La *Genèse* en donne un autre exemple, sans le commenter. Dans la maison de [[Qayin]], deux hommes s'appellent [[Meḥouyaʾel|Məḥūyāʾél]] et [[Metoushaʾel|Məthūshāʾél]] (*Genèse* 4:18). Leur lignée finit sur un chant de vengeance (4:23-24). Un maître ancien, Rabbi Yehoshua ben Lévi, a entendu dans [[Meḥouyaʾel|Məḥūyāʾél]] le verbe *māḥāh*, effacer, et c'est Dieu qui parle : « *je les efface du monde* ». C'est un jeu de mots, pas une étymologie. Mais il dit ce que les deux récits montrent : ==porter **ʾÉl** dans son nom n'a protégé personne==.
 
 ## Voir aussi
 

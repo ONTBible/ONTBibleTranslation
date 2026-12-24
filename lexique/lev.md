@@ -24,9 +24,9 @@ Mais il fait aussi ce que nous confions à la tête :
 - il ==projette== : « *le* **lév** *de l'homme calcule sa route* » (Proverbes 16:9) ;
 - il ==décide== : [[Mosheh|Moshèh]] affirme que ses actes ne viennent « *pas de mon* **lév** », pas de sa propre idée (Nombres 16:28).
 
-Quand le jeune roi Shəlomoh peut tout demander, il demande un **lév** *shoméaʿ*, « *un* **lév** *qui écoute* », pour juger et pour discerner (1 Rois 3:9). Nous aurions dit : de l'intelligence.
+Quand le jeune roi [[Shelomoh|Shəlomoh]] peut tout demander, il demande un **lév** *shoméaʿ*, « *un* **lév** *qui écoute* », pour juger et pour discerner (1 Rois 3:9). Nous aurions dit : de l'intelligence.
 
-Et la pitié ? Elle a souvent un autre siège. Quand Yōséf revoit son frère, ce sont ses *řaḥămīm* qui s'échauffent, et il court pleurer dans une chambre (Genèse 43:30). *Řaḥămīm*, la compassion, est un mot de la famille de *řèḥèm*, le ventre de la mère.
+Et la pitié ? Elle a souvent un autre siège. Quand [[Yosef-fils-de-Yaʿaqov|Yōséf]] revoit son frère, ce sont ses *řaḥămīm* qui s'échauffent, et il court pleurer dans une chambre (Genèse 43:30). *Řaḥămīm*, la compassion, est un mot de la famille de *řèḥèm*, le ventre de la mère.
 
 ## Pařʿoh, ou le lév qui ne bouge plus
 
@@ -40,7 +40,7 @@ On lit partout que « le cœur de Pharaon s'endurcit », et l'on comprend : il
 
 Aucun ne dit la cruauté. Un **lév** sert à peser ce qui arrive et à changer d'avis s'il le faut. Celui de [[Parʿoh|Pařʿoh]] est raide et lourd : les plaies se suivent, et rien ne le déplace. « *Il ne posa pas son* **lév** *même à cela* » (Exode 7:23), il n'y fit pas attention.
 
-Qui l'alourdit ainsi ? Le texte donne plusieurs réponses. Tantôt c'est Pařʿoh lui-même (Exode 8:11 (8:15)), tantôt c'est **YHWH** (Exode 9:12), tantôt le **lév** se raidit sans qu'on dise par qui (Exode 7:13). Le récit garde les trois.
+Qui l'alourdit ainsi ? Le texte donne plusieurs réponses. Tantôt c'est [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] lui-même (Exode 8:11 (8:15)), tantôt c'est **YHWH** (Exode 9:12), tantôt le **lév** se raidit sans qu'on dise par qui (Exode 7:13). Le récit garde les trois.
 
 Le deuxième verbe du tableau est de la famille de la **kāvōd**, le poids qui donne à quelqu'un son importance. C'est la même racine, *kāvéd*, être lourd : le poids qui honore ailleurs, ici, immobilise.
 
@@ -48,11 +48,11 @@ Le deuxième verbe du tableau est de la famille de la **kāvōd**, le poids qui 
 
 Le mot a deux formes, une courte, **lév**, et une longue, **lévāv** (לֵבָב). Elles alternent sans changer de sens, parfois dans la même page :
 
-- Exode 14:4, « *je raidirai le* **lév** *de Pařʿoh* » ;
-- Exode 14:5, « *le* **lévāv** *de Pařʿoh se retourna* » ;
-- Exode 14:8, « **YHWH** *raidit le* **lév** *de Pařʿoh* ».
+- Exode 14:4, « *je raidirai le* **lév** *de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]* » ;
+- Exode 14:5, « *le* **lévāv** *de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] se retourna* » ;
+- Exode 14:8, « **YHWH** *raidit le* **lév** *de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]* ».
 
-C'est la forme longue que l'on récite dans le *Shəmaʿ* : aimer **YHWH** « *de tout ton* **lévāv** » (Deutéronome 6:5). Et c'est elle quand **YHWH** écarte un grand gaillard que Shəmūʾél prenait pour le futur roi : « *l'homme regarde aux yeux, et* **YHWH** *regarde au* **lévāv** » (1 Samuel 16:7).
+C'est la forme longue que l'on récite dans le *Shəmaʿ* : aimer **YHWH** « *de tout ton* **lévāv** » (Deutéronome 6:5). Et c'est elle quand **YHWH** écarte un grand gaillard que [[Shemuʾel|Shəmūʾél]] prenait pour le futur roi : « *l'homme regarde aux yeux, et* **YHWH** *regarde au* **lévāv** » (1 Samuel 16:7).
 
 ## Deux faux amis
 

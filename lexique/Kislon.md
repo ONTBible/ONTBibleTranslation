@@ -6,13 +6,13 @@
 
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Kislōn* / כִּסְלוֹן). On n'est pas sûr du sens de ce nom.
 
 ## Père du chef de Binyāmin
 
-Kislōn paraît dans une liste de dix hommes, à la fin des années au désert. Ils doivent partager Kənaʿan entre les tribus, avec le **kohén** ʾÈlʿāzāř et Yəhōshuaʿ. Celui de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] s'appelle [[ʾElidad|ʾĔlīdād]], et Kislōn est son père (*Nombres* 34:21).
+Kislōn paraît dans une liste de dix hommes, à la fin des années au désert. Ils doivent partager [[Kenaʿan|Kənaʿan]] entre les tribus, avec le **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] et [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Celui de [[Binyamin|Binyāmin]] s'appelle [[ʾElidad|ʾĔlīdād]], et Kislōn est son père (*Nombres* 34:21).
 
 De Kislōn, on ne sait rien de plus. Son fils doit entrer dans le pays. Lui était sans doute de ceux qui sont morts en route, comme presque tous les hommes de son âge (*Nombres* 26:65).
 

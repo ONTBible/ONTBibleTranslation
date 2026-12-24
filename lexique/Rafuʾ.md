@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Řāfūʾ* / רָפוּא). Le nom veut dire « guéri ». Il vient du verbe *řāfāʾ*, guérir.
 
 ## Le même mot, un chapitre plus tôt
 
-Juste avant le départ des explorateurs, Miřyām, la sœur de Moshèh, tombe malade : sa peau devient blanche comme la neige. Moshèh crie vers **YHWH** : « ***ʾÉl**, guéris-la, je t'en prie* » (*Nombres* 12:13). C'est le verbe qui a donné le nom de Řāfūʾ.
+Juste avant le départ des explorateurs, [[Miryam-sœur-de-Mosheh|Miřyām]], la sœur de [[Mosheh|Moshèh]], tombe malade : sa peau devient blanche comme la neige. [[Mosheh|Moshèh]] crie vers **YHWH** : « ***ʾÉl**, guéris-la, je t'en prie* » (*Nombres* 12:13). C'est le verbe qui a donné le nom de Řāfūʾ.
 
-Peut-être cet homme avait-il été malade enfant. La Bible ne le dit pas. Il est de la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], et son fils [[Palti-fils-de-Rafuʾ|Paltī]] est l'un des douze envoyés en Kənaʿan (*Nombres* 13:9).
+Peut-être cet homme avait-il été malade enfant. La Bible ne le dit pas. Il est de la tribu de [[Binyamin|Binyāmin]], et son fils [[Palti-fils-de-Rafuʾ|Paltī]] est l'un des douze envoyés en [[Kenaʿan|Kənaʿan]] (*Nombres* 13:9).
 
 ## Voir aussi
 

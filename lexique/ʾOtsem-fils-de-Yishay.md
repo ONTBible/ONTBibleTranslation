@@ -8,15 +8,15 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾOtsèm* / אֹצֶם). On ne sait pas ce que ce nom veut dire.
 
 ## Juste avant Dāwid
 
-« *ʾOtsèm, le sixième ; Dāwid, le septième* » (*1 Chroniques* 2:15). ʾOtsèm est le frère qui précède [[Dawid|Dāwid]] dans la liste.
+« *ʾOtsèm, le sixième ; [[Dawid|Dāwid]], le septième* » (*1 Chroniques* 2:15). ʾOtsèm est le frère qui précède [[Dawid|Dāwid]] dans la liste.
 
-Un autre livre compte autrement. [[Yishai|Yishay]] y a huit fils, et Dāwid est le dernier (*1 Samuel* 17:12-14). Il y aurait donc eu un frère de plus entre ʾOtsèm et lui, ou ailleurs dans la liste. Les deux livres ne s'expliquent pas sur ce point.
+Un autre livre compte autrement. [[Yishai|Yishay]] y a huit fils, et [[Dawid|Dāwid]] est le dernier (*1 Samuel* 17:12-14). Il y aurait donc eu un frère de plus entre ʾOtsèm et lui, ou ailleurs dans la liste. Les deux livres ne s'expliquent pas sur ce point.
 
 ## Voir aussi
 

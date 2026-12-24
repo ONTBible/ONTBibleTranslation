@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzī* / עֻזִּי). Le nom se rattache au mot *ʿoz*, la force.
 
 ## Deux frères presque du même nom
 
-ʿUzzī est le deuxième fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]. Le troisième s'appelle [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]] : le même mot, avec le nom de Dieu en plus (*1 Chroniques* 7:7). Leur famille, dans la tribu de Binyāmin, compte 22 034 combattants.
+ʿUzzī est le deuxième fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]. Le troisième s'appelle [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]] : le même mot, avec le nom de Dieu en plus (*1 Chroniques* 7:7). Leur famille, dans la tribu de [[Binyamin|Binyāmin]], compte 22 034 combattants.
 
-Quelques lignes plus haut, un autre [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] dirige une famille de Yissākhāř (*1 Chroniques* 7:2).
+Quelques lignes plus haut, un autre [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] dirige une famille de [[Yissakhar|Yissākhāř]] (*1 Chroniques* 7:2).
 
 ## Voir aussi
 

@@ -7,21 +7,21 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shèmaʿ* / שֶׁמַע). Le nom vient du verbe *shāmaʿ*, entendre. Le même mot désigne une nouvelle qu'on entend, un bruit qui court.
 
 ## Le dernier frère, le premier suivi
 
-Shèmaʿ est le quatrième et dernier fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chroniques* 2:43). C'est pourtant par lui que la liste continue. Il « *fit naître [[Raḥam|Řaḥam]], père de Yořqŏʿām* » (*1 Chroniques* 2:44).
+Shèmaʿ est le quatrième et dernier fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chroniques* 2:43). C'est pourtant par lui que la liste continue. Il « *fit naître [[Raḥam|Řaḥam]], père de [[Yorqoʿam|Yořqŏʿām]]* » (*1 Chroniques* 2:44).
 
-Une ville du midi de Yəhūdāh s'appelle Shəmaʿ, avec les mêmes lettres (*Josué* 15:26). Le texte ne dit pas si elle a un lien avec lui.
+Une ville du midi de [[Yehudah|Yəhūdāh]] s'appelle [[Shemaʿ-ville-de-Yehudah|Shəmaʿ]], avec les mêmes lettres (*Josué* 15:26). Le texte ne dit pas si elle a un lien avec lui.
 
 ## Voir aussi
 
 Sa maison : [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] son père.
 
-Ses frères : [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ]] et [[Reqem-fils-de-Ḥevron|Řèqèm]].
+Ses frères : [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ|Tappūaḥ]] et [[Reqem-fils-de-Ḥevron|Řèqèm]].
 
 Son fils : [[Raḥam|Řaḥam]].
 

@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *she* : un *e* très bref, presque avalé.
 
-## Le shém
+## Le **Shém**
 
 (*Shəlomī* / שְׁלֹמִי). Le nom vient de **shālōm**, l'état d'une chose à qui rien ne manque.
 
 ## Dans une liste de chefs
 
-Les dix hommes qui partageront Kənaʿan sont nommés chacun avec son père. [[ʾAḥihud|ʾĂḥīhūd]], pour la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], est dit « *fils de Shəlomī* » (*Nombres* 34:27).
+Les dix hommes qui partageront [[Kenaʿan|Kənaʿan]] sont nommés chacun avec son père. [[ʾAḥihud|ʾĂḥīhūd]], pour la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], est dit « *fils de Shəlomī* » (*Nombres* 34:27).
 
-Le nom est court et on en trouve de tout proches dans la Bible, comme Shəlomoh, le fils de Dāwid. Celui-ci ne paraît qu'une fois. Shəlomī est donc connu pour une seule chose : son fils a été choisi.
+Le nom est court et on en trouve de tout proches dans la Bible, comme [[Shelomoh|Shəlomoh]], le fils de [[Dawid|Dāwid]]. Celui-ci ne paraît qu'une fois. Shəlomī est donc connu pour une seule chose : son fils a été choisi.
 
 ## Voir aussi
 

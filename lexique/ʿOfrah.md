@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿOfřāh* / עׇפְרָה). Le nom vient sans doute de *ʿofèř*, le faon, le petit de la biche.
 
 ## Un homme au nom de village
 
-ʿOfřāh est l'enfant de [[Meʿonotay|Məʿōnothay]], dans la famille de Qənaz, en Yəhūdāh (*1 Chroniques* 4:14). Le même nom est plus connu comme nom de lieu. À ʿOfřāh, un **malʾākh** de **YHWH**, son envoyé, s'assoit sous un grand arbre et parle à Gidʿōn (*Juges* 6:11). Ce village-là est dans une autre tribu. L'ʿOfřāh de cette liste est peut-être, lui aussi, un village né d'une famille.
+ʿOfřāh est l'enfant de [[Meʿonotay|Məʿōnothay]], dans la famille de [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], en [[Yehudah|Yəhūdāh]] (*1 Chroniques* 4:14). Le même nom est plus connu comme nom de lieu. À [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], un **malʾākh** de **YHWH**, son envoyé, s'assoit sous un grand arbre et parle à [[Gidʿon|Gidʿōn]] (*Juges* 6:11). Ce village-là est dans une autre tribu. L'ʿOfřāh de cette liste est peut-être, lui aussi, un village né d'une famille.
 
 ## Voir aussi
 

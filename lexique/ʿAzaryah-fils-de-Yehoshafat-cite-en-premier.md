@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה) veut dire « **YHWH** a aidé ».
 
 ## Des cadeaux et des villes
 
-Le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] a sept fils. L'aîné, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], reçoit le royaume. Les six autres reçoivent de l'argent, de l'or, des objets précieux et des villes fortifiées en Yəhūdāh. ʿĂzařyāh est le premier nommé des six (*2 Chroniques* 21:2-3).
+Le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] a sept fils. L'aîné, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], reçoit le royaume. Les six autres reçoivent de l'argent, de l'or, des objets précieux et des villes fortifiées en [[Yehudah|Yəhūdāh]]. ʿĂzařyāh est le premier nommé des six (*2 Chroniques* 21:2-3).
 
-Leur père meurt. ==Dès que Yəhōřām est bien installé, il tue tous ses frères par l'épée== (*2 Chroniques* 21:4). Le texte ne dit pas pourquoi. On n'a aucun autre détail sur la mort de ʿĂzařyāh.
+Leur père meurt. ==Dès que [[Yoram-fils-de-Yehoshafat|Yəhōřām]] est bien installé, il tue tous ses frères par l'épée== (*2 Chroniques* 21:4). Le texte ne dit pas pourquoi. On n'a aucun autre détail sur la mort de ʿĂzařyāh.
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥāřim* / חָרִם) veut dire « consacré », mis à part pour Dieu.
 
 ## Un père, ou un ancêtre
 
-Près de la tour des Fours, un des bâtisseurs est [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]], fils de Ḥāřim (*Néhémie* 3:11). Ḥāřim peut être son père. Mais c'est aussi le nom d'[[Ḥarim-ancêtre-de-320-hommes-revenus|une famille]] revenue de Bāvèl, forte de trois cent vingt personnes (*Esdras* 2:32). « Fils de Ḥāřim » voudrait alors dire « de la famille de Ḥāřim ». L'hébreu emploie le même mot dans les deux cas, et le verset n'en dit pas plus.
+Près de la tour des Fours, un des bâtisseurs est [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]], fils de Ḥāřim (*Néhémie* 3:11). Ḥāřim peut être son père. Mais c'est aussi le nom d'[[Ḥarim-ancêtre-de-320-hommes-revenus|une famille]] revenue de [[Bavel|Bāvèl]], forte de trois cent vingt personnes (*Esdras* 2:32). « Fils de Ḥāřim » voudrait alors dire « de la famille de Ḥāřim ». L'hébreu emploie le même mot dans les deux cas, et le verset n'en dit pas plus.
 
 ## Voir aussi
 

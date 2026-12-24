@@ -9,19 +9,19 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». *Yāh* est une forme courte de **YHWH**. On l'appelle aussi Nèḥĕlāmī, d'après son lieu ou sa famille, qu'on ne connaît pas.
+(*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». *Yāh* est une forme courte de **YHWH**. On l'appelle aussi [[Neḥelami|Nèḥĕlāmī]], d'après son lieu ou sa famille, qu'on ne connaît pas.
 
 ## Une plainte envoyée de Bāvèl
 
-[[Yirmeyahu|Yiřməyāhū]] a écrit aux exilés : ce sera long, bâtissez des maisons. À Bāvèl, Shəmaʿyāh s'en indigne. Il écrit à Yəřūshālayim, en son propre nom, à tout le peuple et au **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]].
+[[Yirmeyahu|Yiřməyāhū]] a écrit aux exilés : ce sera long, bâtissez des maisons. À [[Bavel|Bāvèl]], Shəmaʿyāh s'en indigne. Il écrit à [[Yerushalayim|Yəřūshālayim]], en son propre nom, à tout le peuple et au **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]].
 
-Il lui rappelle sa charge : mettre aux entraves et au carcan tout fou qui se donne pour **nāvīʾ**, porteur d'une parole de **YHWH**. « *Pourquoi donc n'as-tu pas menacé Yiřməyāhū ?* » (*Jérémie* 29:27).
+Il lui rappelle sa charge : mettre aux entraves et au carcan tout fou qui se donne pour **nāvīʾ**, porteur d'une parole de **YHWH**. « *Pourquoi donc n'as-tu pas menacé [[Yirmeyahu|Yiřməyāhū]] ?* » (*Jérémie* 29:27).
 
 ## La lettre se retourne contre lui
 
-Tsəfanyāh n'arrête personne. Il lit la lettre à voix haute devant Yiřməyāhū. Alors une réponse repart vers tous les exilés.
+[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] n'arrête personne. Il lit la lettre à voix haute devant [[Yirmeyahu|Yiřməyāhū]]. Alors une réponse repart vers tous les exilés.
 
 **YHWH** n'a pas envoyé Shəmaʿyāh, qui leur a fait croire un mensonge. Aucun de ses descendants ne restera au milieu du peuple. Il ne verra pas le **tōv**, ce bien que **YHWH** prépare pour les siens (*Jérémie* 29:32).
 

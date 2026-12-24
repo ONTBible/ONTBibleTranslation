@@ -6,17 +6,17 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Yōyādāʿ* / יוֹיָדָע) veut dire « **YHWH** connaît ». *Yō* est une forme courte de **YHWH**.
 
 ## Quatrième depuis le retour
 
-Yéshūaʿ était grand **kohén** quand les exilés sont rentrés de Bāvèl. Il dirigeait tous ceux qui servent au sanctuaire. Après lui viennent [[Yoyaqim|Yōyāqīm]], puis [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], puis Yōyādāʿ (*Néhémie* 12:10). Son propre fils est appelé Yōnāthān dans un verset (*Néhémie* 12:11). Dans un autre, à la même place, on lit [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] (*Néhémie* 12:22).
+[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] était grand **kohén** quand les exilés sont rentrés de [[Bavel|Bāvèl]]. Il dirigeait tous ceux qui servent au sanctuaire. Après lui viennent [[Yoyaqim|Yōyāqīm]], puis [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], puis Yōyādāʿ (*Néhémie* 12:10). Son propre fils est appelé [[Yoḥanan-fils-de-Yoyadaʿ|Yōnāthān]] dans un verset (*Néhémie* 12:11). Dans un autre, à la même place, on lit [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] (*Néhémie* 12:22).
 
 ## Le fils renvoyé
 
-Un autre de ses fils se marie dans la famille de [[Sanvallat]] le Ḥořonī. Cet homme avait tout fait pour arrêter les travaux du mur. Nəḥèmyāh, le gouverneur, chasse le jeune marié (*Néhémie* 13:28).
+Un autre de ses fils se marie dans la famille de [[Sanvallat]] le [[Ḥoroni|Ḥořonī]]. Cet homme avait tout fait pour arrêter les travaux du mur. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur, chasse le jeune marié (*Néhémie* 13:28).
 
 Pour lui, c'est grave, parce que la famille du grand **kohén** n'est pas une famille comme les autres. La *tōřāh* lui demande de choisir une épouse dans son peuple (*Lévitique* 21:14). Le texte ne garde aucune parole de Yōyādāʿ.
 

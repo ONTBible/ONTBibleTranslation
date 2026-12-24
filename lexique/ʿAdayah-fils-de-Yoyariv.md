@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה) veut dire « **YHWH** s'est paré », comme on met une parure.
 
 ## Un ancêtre à mi-chemin
 
-[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], de la tribu de Yəhūdāh, est un des chefs qui habitent Yəřūshālayim après le retour de Bāvèl. Le verset remonte sa famille sur sept noms. ʿĂdāyāh est le quatrième en partant de lui (*Néhémie* 11:5). Un [[ʿAdayah-fils-de-Yeroḥam|kohén du même nom]] vit à Yəřūshālayim à cette époque et paraît dans le même chapitre (*Néhémie* 11:12). Ce n'est ni la même tribu ni la même génération.
+[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], de la tribu de [[Yehudah|Yəhūdāh]], est un des chefs qui habitent [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Le verset remonte sa famille sur sept noms. ʿĂdāyāh est le quatrième en partant de lui (*Néhémie* 11:5). Un [[ʿAdayah-fils-de-Yeroḥam|kohén du même nom]] vit à [[Yerushalayim|Yəřūshālayim]] à cette époque et paraît dans le même chapitre (*Néhémie* 11:12). Ce n'est ni la même tribu ni la même génération.
 
 ## Voir aussi
 

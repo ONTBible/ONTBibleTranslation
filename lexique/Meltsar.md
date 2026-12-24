@@ -7,13 +7,13 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*Mèltsař* / מֶּלְצַר). C'est un mot de Bāvèl, qui veut peut-être dire « gardien ». L'hébreu écrit « *le mèltsař* », avec l'article : c'est donc sans doute un titre. On ne connaît pas le nom de l'homme.
+(*Mèltsař* / מֶּלְצַר). C'est un mot de [[Bavel|Bāvèl]], qui veut peut-être dire « gardien ». L'hébreu écrit « *le mèltsař* », avec l'article : c'est donc sans doute un titre. On ne connaît pas le nom de l'homme.
 
 ## Il accepte l'essai
 
-Le chef des serviteurs du palais l'a chargé de veiller sur quatre garçons de Yəhūdāh. [[Daniyyeʾl|Dāniyyéʾl]] lui demande de les nourrir de légumes et d'eau pendant dix jours, puis de juger sur leur mine (*Daniel* 1:11-13).
+Le chef des serviteurs du palais l'a chargé de veiller sur quatre garçons de [[Yehudah|Yəhūdāh]]. [[Daniyyeʾl|Dāniyyéʾl]] lui demande de les nourrir de légumes et d'eau pendant dix jours, puis de juger sur leur mine (*Daniel* 1:11-13).
 
 Le chef, lui, avait eu peur de perdre la tête. Le gardien dit oui. L'essai réussit, et il continue : il enlève la viande et le vin du roi, et leur donne des légumes (*Daniel* 1:16).
 

@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *w* : le *w* de « week-end », lèvres arrondies.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔwī* / אֱוִי). Le nom veut dire peut-être « désir ».
 
 ## Le premier des cinq
 
-ʾĔwī est l'un des cinq **məlākhīm**, les rois, de Midyān. Moshèh envoie contre eux mille hommes de chaque tribu, douze mille en tout. Les cinq sont tués, et ʾĔwī est nommé le premier (*Nombres* 31:8).
+ʾĔwī est l'un des cinq **məlākhīm**, les rois, de [[Midyan|Midyān]]. [[Mosheh|Moshèh]] envoie contre eux mille hommes de chaque tribu, douze mille en tout. Les cinq sont tués, et ʾĔwī est nommé le premier (*Nombres* 31:8).
 
-*Josué* 13:21 rappelle leur mort en décrivant la terre donnée à Řəʾūvén. Cette fois, on ne les appelle plus **məlākhīm**. Ce sont des chefs de Midyān, au service de [[Siḥon|Sīḥōn]], le **mèlèkh** des ʾĔmořī, et ils habitaient ce pays.
+*Josué* 13:21 rappelle leur mort en décrivant la terre donnée à [[Reʾuven|Řəʾūvén]]. Cette fois, on ne les appelle plus **məlākhīm**. Ce sont des chefs de [[Midyan|Midyān]], au service de [[Siḥon|Sīḥōn]], le **mèlèkh** des [[ʾEmori|ʾĔmořī]], et ils habitaient ce pays.
 
 ## D'où nous le savons
 

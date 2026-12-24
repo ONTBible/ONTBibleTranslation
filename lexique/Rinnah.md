@@ -8,13 +8,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *nn* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Řinnāh* / רִנָּה). Le mot désigne un cri, le plus souvent un cri de joie : « *le soir, les pleurs s'installent, et au matin, la řinnāh* » (*Psaumes* 30:6 (30:5)).
 
 ## Le deuxième fils de Shīmōn
 
-Řinnāh est nommé après [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], parmi les fils de [[Shimon|Shīmōn]] (*1 Chroniques* 4:20). Les deux mots qui suivent, *bèn Ḥānān*, posent une question. On en fait souvent un troisième frère. On peut aussi les lire « fils de Ḥānān » et les rattacher à Řinnāh. Son père serait alors Ḥānān, et Shīmōn un ancêtre.
+Řinnāh est nommé après [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], parmi les fils de [[Shimon|Shīmōn]] (*1 Chroniques* 4:20). Les deux mots qui suivent, *bèn Ḥānān*, posent une question. On en fait souvent un troisième frère. On peut aussi les lire « fils de Ḥānān » et les rattacher à Řinnāh. Son père serait alors Ḥānān, et [[Shimon|Shīmōn]] un ancêtre.
 
 ## Voir aussi
 

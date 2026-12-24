@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Gilʿād* / גִּלְעָד). On ne sait pas ce que ce nom veut dire. C'est d'abord celui d'un pays de montagnes, à l'orient du Yařdén.
+(*Gilʿād* / גִּלְעָד). On ne sait pas ce que ce nom veut dire. C'est d'abord celui d'un pays de montagnes, à l'orient du [[Yarden|Yařdén]].
 
 ## Il porte le nom de son pays
 
-La famille de Gilʿād est de la tribu de Gād, et cette tribu habite justement « *en Gilʿād* » (*1 Chroniques* 5:16). L'homme et la région ont le même nom.
+La famille de Gilʿād est de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], et cette tribu habite justement « *en Gilʿād* » (*1 Chroniques* 5:16). L'homme et la région ont le même nom.
 
-Il est un des ancêtres d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:14). Un [[Gilʿad-fils-de-Makhir|autre Gilʿād]], plus ancien et plus connu, est de la tribu de Mənashshèh (*Nombres* 26:29).
+Il est un des ancêtres d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:14). Un [[Gilʿad-fils-de-Makhir|autre Gilʿād]], plus ancien et plus connu, est de la tribu de [[Menashsheh|Mənashshèh]] (*Nombres* 26:29).
 
 ## Voir aussi
 

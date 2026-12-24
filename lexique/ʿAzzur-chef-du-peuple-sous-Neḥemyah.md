@@ -9,7 +9,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAzzūř* / עַזּוּר) vient de *ʿāzař*, aider : celui qui est aidé, ou celui qui aide.
 
@@ -17,7 +17,7 @@
 
 ʿAzzūř est le quatorzième des chefs du peuple, après [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]] (*Néhémie* 10:18 (10:17)). Aucune famille de ce nom n'est comptée parmi celles du premier retour.
 
-Lui et les autres font une promesse qui coûte cher. Une année sur sept, ils ne cultiveront pas leurs champs, et ils ne réclameront pas ce qu'on leur doit (*Néhémie* 10:32 (10:31)). Deux autres ʿAzzūř sont connus, tous deux avant lui. [[ʿAzzur-pere-de-Ḥananyah|L'un]] est de Givʿōn, et son fils Ḥănanyāh est un **nāvīʾ** (*Jérémie* 28:1).
+Lui et les autres font une promesse qui coûte cher. Une année sur sept, ils ne cultiveront pas leurs champs, et ils ne réclameront pas ce qu'on leur doit (*Néhémie* 10:32 (10:31)). Deux autres ʿAzzūř sont connus, tous deux avant lui. [[ʿAzzur-pere-de-Ḥananyah|L'un]] est de [[Givʿon|Givʿōn]], et son fils [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] est un **nāvīʾ** (*Jérémie* 28:1).
 
 ## Le même nom
 

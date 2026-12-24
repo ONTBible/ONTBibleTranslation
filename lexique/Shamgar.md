@@ -8,17 +8,17 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shamgař* / שַׁמְגַּר). On ne sait pas ce que ce nom veut dire. Il n'a pas l'air hébreu.
 
 ## Un bâton de bouvier
 
-Toute son histoire tient dans un verset. Shamgař bat six cents Pəlishtīm avec un aiguillon à bœufs, le long bâton pointu dont on pousse les bêtes. « *Lui aussi sauva Yisřāʾél* » (*Juges* 3:31).
+Toute son histoire tient dans un verset. Shamgař bat six cents [[Pelishtim|Pəlishtīm]] avec un aiguillon à bœufs, le long bâton pointu dont on pousse les bêtes. « *Lui aussi sauva [[Yisraʾel|Yisřāʾél]]* » (*Juges* 3:31).
 
 ## Des routes vides
 
-Le chant de Dəvōřāh se souvient de son époque : « *Aux jours de Shamgař, fils de [[ʿAnat|ʿĂnāth]], aux jours de [[Yaʿel|Yāʿél]], les chemins étaient déserts* » (*Juges* 5:6). Les voyageurs prenaient des sentiers détournés. On évitait les grandes routes.
+Le chant de [[Devorah|Dəvōřāh]] se souvient de son époque : « *Aux jours de Shamgař, fils de [[ʿAnat|ʿĂnāth]], aux jours de [[Yaʿel|Yāʿél]], les chemins étaient déserts* » (*Juges* 5:6). Les voyageurs prenaient des sentiers détournés. On évitait les grandes routes.
 
 ## Voir aussi
 

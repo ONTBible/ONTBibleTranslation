@@ -9,13 +9,13 @@
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Tavřimmon* / טַבְרִמֹּן). Le nom veut dire « Řimmōn est bon », ou « est sage ». Řimmōn est un dieu d'ʾĂřām ; il avait une maison où le **mèlèkh** du pays venait se prosterner (*2 Rois* 5:18).
+(*Tavřimmon* / טַבְרִמֹּן). Le nom veut dire « [[Rimmon-dieu-d-ʾAram|Řimmōn]] est bon », ou « est sage ». [[Rimmon-dieu-d-ʾAram|Řimmōn]] est un dieu d'[[ʾAram|ʾĂřām]] ; il avait une maison où le **mèlèkh** du pays venait se prosterner (*2 Rois* 5:18).
 
 ## Un accord entre deux pères
 
-Tavřimmon est le père de [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], **mèlèkh** d'ʾĂřām à Dammèsèq (*1 Rois* 15:18). Il a sans doute régné avant lui. [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de Yəhūdāh, a besoin d'aide. Il fait dire au fils : « *Il y a une **bəřīth** entre moi et toi, entre mon père et ton père* » (*1 Rois* 15:19). Une **bəřīth** est un engagement qui lie deux parties. On n'en sait pas plus sur celui-là.
+Tavřimmon est le père de [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], **mèlèkh** d'[[ʾAram|ʾĂřām]] à [[Dammeseq|Dammèsèq]] (*1 Rois* 15:18). Il a sans doute régné avant lui. [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de [[Yehudah|Yəhūdāh]], a besoin d'aide. Il fait dire au fils : « *Il y a une **bəřīth** entre moi et toi, entre mon père et ton père* » (*1 Rois* 15:19). Une **bəřīth** est un engagement qui lie deux parties. On n'en sait pas plus sur celui-là.
 
 ## Voir aussi
 

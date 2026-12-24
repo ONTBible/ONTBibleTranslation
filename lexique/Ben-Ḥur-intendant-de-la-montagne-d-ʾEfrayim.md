@@ -9,15 +9,15 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Bèn-Ḥūř* / בֶּן־חוּר). Le nom veut dire « fils de Ḥūř ».
 
 ## Le premier des douze
 
-Shəlomoh partage le pays en douze régions. Dans chacune, un intendant doit nourrir le roi et sa maison pendant un mois de l'année (*1 Rois* 4:7).
+[[Shelomoh|Shəlomoh]] partage le pays en douze régions. Dans chacune, un intendant doit nourrir le roi et sa maison pendant un mois de l'année (*1 Rois* 4:7).
 
-Bèn-Ḥūř est le premier de la liste. Il a la montagne d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], au centre du pays (*1 Rois* 4:8). On ne sait pas s'il avait aussi un nom à lui. Plusieurs intendants de cette liste sont appelés de la même façon, seulement par le nom de leur père.
+Bèn-Ḥūř est le premier de la liste. Il a la montagne d'[[ʾEfrayim|ʾÈfřayim]], au centre du pays (*1 Rois* 4:8). On ne sait pas s'il avait aussi un nom à lui. Plusieurs intendants de cette liste sont appelés de la même façon, seulement par le nom de leur père.
 
 ## Voir aussi
 

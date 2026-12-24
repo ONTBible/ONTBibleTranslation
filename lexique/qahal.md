@@ -23,13 +23,13 @@ Et voici comment ce jour a commencé. **YHWH** dit à [[Mosheh|Moshèh]] : « *h
 
 Le texte hébreu emploie le nom cent vingt-trois fois, et le verbe trente-huit fois. Sans leurs points, rien ne les distingue : ==l'appel et ceux qui viennent portent les mêmes lettres==.
 
-Le verbe a deux formes, presque à égalité. Le hiphil, *wa-yaqhél*, « et il convoqua », a pour sujet ==celui qui appelle== : Moshèh, ou les rois Dāwid et Shəlomoh. Le niphal, *wa-yiqqāhălū*, « et ils s'assemblèrent », a pour sujet ==ceux qui viennent==.
+Le verbe a deux formes, presque à égalité. Le hiphil, *wa-yaqhél*, « et il convoqua », a pour sujet ==celui qui appelle== : [[Mosheh|Moshèh]], ou les rois [[Dawid|Dāwid]] et [[Shelomoh|Shəlomoh]]. Le niphal, *wa-yiqqāhălū*, « et ils s'assemblèrent », a pour sujet ==ceux qui viennent==.
 
-Il arrive que personne n'ait appelé. Au pied même du Sīnay, le peuple s'assemble contre ʾAhăřon et lui réclame des dieux qui marchent devant lui (Exode 32:1). Plus tard, on s'assemble contre Moshèh et ʾAhăřon ensemble (Nombres 16:3 et 20:2). ==Le verbe est le même ; ce qui manque, c'est la voix qui convoque.==
+Il arrive que personne n'ait appelé. Au pied même du [[Sinai|Sīnay]], le peuple s'assemble contre [[ʾAharon|ʾAhăřon]] et lui réclame des dieux qui marchent devant lui (Exode 32:1). Plus tard, on s'assemble contre [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]] ensemble (Nombres 16:3 et 20:2). ==Le verbe est le même ; ce qui manque, c'est la voix qui convoque.==
 
 ## Il ne dit pas si l'on s'assemble pour le bien
 
-Le mot est plus large que le culte. C'est aussi une foule qui avance : « *maintenant ce ==qāhāl== va brouter tout ce qui nous entoure, comme le bœuf broute l'herbe du champ* », dit [[Moʾav|Mōʾāv]] en voyant arriver Yisřāʾél (Nombres 22:4). C'est le « *==qāhāl== des malfaisants* » (Psaumes 26:5), et même celui des **řəfāʾīm**, les morts (Proverbes 21:16).
+Le mot est plus large que le culte. C'est aussi une foule qui avance : « *maintenant ce ==qāhāl== va brouter tout ce qui nous entoure, comme le bœuf broute l'herbe du champ* », dit [[Moʾav|Mōʾāv]] en voyant arriver [[Yisraʾel|Yisřāʾél]] (Nombres 22:4). C'est le « *==qāhāl== des malfaisants* » (Psaumes 26:5), et même celui des **řəfāʾīm**, les morts (Proverbes 21:16).
 
 ==Ce qui fait la valeur du rassemblement, c'est celui à qui il est.== D'où l'expression *qəhal YHWH*, le ==qāhāl== de **YHWH** (Nombres 16:3).
 
@@ -41,9 +41,9 @@ Les traducteurs grecs ont pris surtout deux mots. Sur cent cinq emplois que nous
 
 ## Le même mot, d'une montagne à l'autre
 
-Au Sīnay, la présence descend ==sur la montagne==, et le ==qāhāl== se tient ==au pied==. Une limite passe entre les deux.
+Au [[Sinai|Sīnay]], la présence descend ==sur la montagne==, et le ==qāhāl== se tient ==au pied==. Une limite passe entre les deux.
 
-Les Actes nomment ce peuple-là « *l'*ekklēsia *dans le désert* » (Actes 7:38). Et Shāʾūl écrit à l'*ekklēsia* de Corinthe que le souffle de Dieu ==habite en elle== (1 Corinthiens 1:2 et 3:16). La présence n'est plus au-dessus de ceux qu'elle appelle : elle est ==dedans==.
+Les Actes nomment ce peuple-là « *l'*ekklēsia *dans le désert* » (Actes 7:38). Et [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à l'*ekklēsia* de Corinthe que le souffle de Dieu ==habite en elle== (1 Corinthiens 1:2 et 3:16). La présence n'est plus au-dessus de ceux qu'elle appelle : elle est ==dedans==.
 
 Traduis par « assemblée » d'un côté et par « église » de l'autre, et tu crois lire deux choses. Garde le mot, et tu vois ce qui a bougé. ==Le peuple est devenu la montagne.==
 

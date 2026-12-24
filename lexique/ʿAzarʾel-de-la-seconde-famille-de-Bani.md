@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařʾél* / עֲזַרְאֵל) veut dire « **ʾÉl** a aidé ». **ʾÉl** veut dire Dieu.
 
 ## Trois noms qui parlent de Dieu
 
-ʿĂzařʾél, [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]], [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]] : chacun des trois noms de ce verset contient le nom de Dieu, **ʾÉl** ou **YHWH** (*Esdras* 10:41). ʿĂzařʾél est le vingt-deuxième homme de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] à avoir pris une femme étrangère. Un musicien du même [[ʿAzarʾel-musicien-à-la-fête-du-mur|nom]] marche plus tard derrière ʿÈzřāʾ, le jour où l'on fête la muraille achevée (*Néhémie* 12:36). Rien ne les relie.
+ʿĂzařʾél, [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]], [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]] : chacun des trois noms de ce verset contient le nom de Dieu, **ʾÉl** ou **YHWH** (*Esdras* 10:41). ʿĂzařʾél est le vingt-deuxième homme de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] à avoir pris une femme étrangère. Un musicien du même [[ʿAzarʾel-musicien-à-la-fête-du-mur|nom]] marche plus tard derrière [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], le jour où l'on fête la muraille achevée (*Néhémie* 12:36). Rien ne les relie.
 
 ## Le même nom
 

@@ -10,13 +10,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ). Le nom veut dire « Yāh s'est souvenu », du verbe *zākhař*, se souvenir. *Yāh* est une forme courte de **YHWH**.
 
 ## Le deuxième du registre
 
-Les clans de Řəʾūvén ont été inscrits dans un registre, famille par famille. [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél]] y est le chef. Zəkhařyāhū vient juste après lui (*1 Chroniques* 5:7).
+Les clans de [[Reʾuven|Řəʾūvén]] ont été inscrits dans un registre, famille par famille. [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél]] y est le chef. Zəkhařyāhū vient juste après lui (*1 Chroniques* 5:7).
 
 Le verset ne donne ni son père ni sa ville. Le suivant décrit les terres d'un troisième homme, [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]]. De Zəkhařyāhū, on n'a que le nom et la place.
 

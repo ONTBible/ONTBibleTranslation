@@ -8,13 +8,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) veut dire « œuvre de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## En tête de cinq noms
 
-La famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] est l'une des quatre grandes familles de **kohănīm** revenues de Bāvèl. Elle comptait alors 1 017 hommes (*Esdras* 2:39). Au temps de ʿÈzřāʾ, cinq d'entre eux sont mariés à des étrangères. Maʿăséyāh est nommé le premier, devant [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]] (*Esdras* 10:21).
+La famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] est l'une des quatre grandes familles de **kohănīm** revenues de [[Bavel|Bāvèl]]. Elle comptait alors 1 017 hommes (*Esdras* 2:39). Au temps de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], cinq d'entre eux sont mariés à des étrangères. Maʿăséyāh est nommé le premier, devant [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]] (*Esdras* 10:21).
 
 Le texte ne parle que des hommes. Il ne donne ni le nom des femmes, ni leur pays.
 

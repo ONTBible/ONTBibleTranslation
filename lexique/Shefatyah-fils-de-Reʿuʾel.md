@@ -8,13 +8,13 @@
 - *she* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəfatyāh* / שְׁפַטְיָה). Le nom veut dire « Yāh a jugé », au sens de rendre justice à quelqu'un. *Yāh* est une forme courte de **YHWH**.
 
 ## Un père dans la liste du retour
 
-Shəfatyāh est le père de [[Meshullam-fils-de-Shefatyah|Məshullām]], un chef de famille de Binyāmin à Yəřūshālayim (*1 Chroniques* 9:8). Dāwid avait déjà donné ce nom à [[Shefatyah-fils-de-Dawid|un de ses fils]], né à Ḥèvřōn (*2 Samuel* 3:4). Dans la liste parallèle, une famille de Yəhūdāh compte aussi [[Shefatyah-fils-de-Mahalalʾel|un Shəfatyāh]] parmi ses ancêtres (*Néhémie* 11:4).
+Shəfatyāh est le père de [[Meshullam-fils-de-Shefatyah|Məshullām]], un chef de famille de [[Binyamin|Binyāmin]] à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 9:8). [[Dawid|Dāwid]] avait déjà donné ce nom à [[Shefatyah-fils-de-Dawid|un de ses fils]], né à [[Ḥevron|Ḥèvřōn]] (*2 Samuel* 3:4). Dans la liste parallèle, une famille de [[Yehudah|Yəhūdāh]] compte aussi [[Shefatyah-fils-de-Mahalalʾel|un Shəfatyāh]] parmi ses ancêtres (*Néhémie* 11:4).
 
 ## Voir aussi
 

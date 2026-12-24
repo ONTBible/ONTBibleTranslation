@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yaḥzéřāh* / יַחְזֵרָה). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Lu une seule fois
 
-Yaḥzéřāh est au milieu d'une lignée de **kohănīm** : fils de [[Meshullam-fils-de-Meshillemit|Məshullām]], père de [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] (*1 Chroniques* 9:12). La lignée appartient à Maʿsay, qui habite Yəřūshālayim après le retour de Bāvèl.
+Yaḥzéřāh est au milieu d'une lignée de **kohănīm** : fils de [[Meshullam-fils-de-Meshillemit|Məshullām]], père de [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] (*1 Chroniques* 9:12). La lignée appartient à [[Maʿsay]], qui habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]].
 
 *Néhémie* 11:13 recopie à peu près la même suite. Là où l'on attend Yaḥzéřāh, on lit ʾAḥzay. Les deux noms ont des lettres en commun. L'un est peut-être une autre forme de l'autre.
 

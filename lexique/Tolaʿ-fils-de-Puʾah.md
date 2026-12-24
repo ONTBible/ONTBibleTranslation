@@ -6,15 +6,15 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Tōlāʿ* / תּוֹלָע). Le nom veut dire « ver ». On appelait du même mot un petit insecte dont on tirait une teinture rouge.
 
 ## Vingt-trois ans en deux versets
 
-Après le règne sanglant d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], Tōlāʿ « *se leva pour sauver Yisřāʾél* » (*Juges* 10:1). Le texte ne dit pas de quel ennemi. Il est de la tribu de Yissākhāř, mais il habite Shāmīř, dans la montagne d'ʾÈfřayim.
+Après le règne sanglant d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], Tōlāʿ « *se leva pour sauver [[Yisraʾel|Yisřāʾél]]* » (*Juges* 10:1). Le texte ne dit pas de quel ennemi. Il est de la tribu de [[Yissakhar|Yissākhāř]], mais il habite [[Shamir-ville-d-ʾEfrayim|Shāmīř]], dans la montagne d'[[ʾEfrayim|ʾÈfřayim]].
 
-==Il juge Yisřāʾél vingt-trois ans== : il tranche les affaires et conduit le peuple. Il meurt et on l'enterre à Shāmīř (*Juges* 10:2). Aucune bataille, aucune parole n'est racontée.
+==Il juge [[Yisraʾel|Yisřāʾél]] vingt-trois ans== : il tranche les affaires et conduit le peuple. Il meurt et on l'enterre à [[Shamir-ville-d-ʾEfrayim|Shāmīř]] (*Juges* 10:2). Aucune bataille, aucune parole n'est racontée.
 
 ## Voir aussi
 

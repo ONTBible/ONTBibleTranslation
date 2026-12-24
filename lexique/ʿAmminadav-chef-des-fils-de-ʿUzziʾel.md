@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAmmīnādāv* / עַמִּינָדָב) veut dire « mon parent est noble ».
 
 ## Le dernier des six chefs
 
-ʿAmmīnādāv amène cent douze hommes, les fils de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] (*1 Chroniques* 15:10). Avec lui, le compte des porteurs est complet : six chefs, et huit cent soixante-deux hommes. [[Dawid|Dāwid]] les appelle avec les deux **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et [[ʾEvyatar|ʾÈvyāthāř]] (*1 Chroniques* 15:11). Un homme plus ancien porte le même nom : le [[ʿAmminadav-fils-de-Ram|beau-père]] d'ʾAhăřon, au temps de la sortie de Mitsřayim (*Exode* 6:23).
+ʿAmmīnādāv amène cent douze hommes, les fils de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] (*1 Chroniques* 15:10). Avec lui, le compte des porteurs est complet : six chefs, et huit cent soixante-deux hommes. [[Dawid|Dāwid]] les appelle avec les deux **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] et [[ʾEvyatar|ʾÈvyāthāř]] (*1 Chroniques* 15:11). Un homme plus ancien porte le même nom : le [[ʿAmminadav-fils-de-Ram|beau-père]] d'[[ʾAharon|ʾAhăřon]], au temps de la sortie de [[Mitsrayim|Mitsřayim]] (*Exode* 6:23).
 
 ## Le même nom
 

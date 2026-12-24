@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu », de *shāmaʿ*, entendre. Yāh est une forme courte de **YHWH**.
 
 ## La dernière famille appelée
 
-[[Yedutun|Yədūthūn]] était un des trois maîtres de chant de Dāwid, avec ʾĀsāf et Hémān. Ses descendants ferment la liste de ceux qui viennent nettoyer le Temple : Shəmaʿyāh, puis [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél]] (*2 Chroniques* 29:14). Les trois familles de chantres sont ainsi toutes présentes. À la fin, le groupe va dire au **mèlèkh** : « *Nous avons purifié toute la maison de **YHWH*** » (*2 Chroniques* 29:18).
+[[Yedutun|Yədūthūn]] était un des trois maîtres de chant de [[Dawid|Dāwid]], avec [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] et [[Heman-le-chanteur|Hémān]]. Ses descendants ferment la liste de ceux qui viennent nettoyer le Temple : Shəmaʿyāh, puis [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél]] (*2 Chroniques* 29:14). Les trois familles de chantres sont ainsi toutes présentes. À la fin, le groupe va dire au **mèlèkh** : « *Nous avons purifié toute la maison de **YHWH*** » (*2 Chroniques* 29:18).
 
 ## Voir aussi
 

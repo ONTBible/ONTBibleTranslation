@@ -6,7 +6,7 @@
 
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Tofèth* / תֹּפֶת), que le français écrit Topheth. Le sens est ==débattu==, et l'ONT ne tranche pas. On le rapproche le plus souvent d'un mot araméen qui dit ==le foyer==, l'endroit où l'on entretient un feu.
 

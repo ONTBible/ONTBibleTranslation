@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*Dəvīř* / דְּבִיר). C'est le même mot que la pièce du fond du Temple, la plus retirée. Une ville de Yəhūdāh s'appelle aussi Dəvīř.
+(*Dəvīř* / דְּבִיר). C'est le même mot que la pièce du fond du Temple, la plus retirée. Une ville de [[Yehudah|Yəhūdāh]] s'appelle aussi [[Devir-ville-de-Yehudah|Dəvīř]].
 
 ## Le mèlèkh de ʿÈglōn
 
-Dəvīř règne sur ʿÈglōn, une ville des collines. [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] lui demande de venir attaquer Givʿōn avec lui, et il vient (*Josué* 10:3).
+Dəvīř règne sur [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]], une ville des collines. [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] lui demande de venir attaquer [[Givʿon|Givʿōn]] avec lui, et il vient (*Josué* 10:3).
 
-Les cinq rois alliés sont battus et mis à mort près de la grotte de Maqqédāh. ʿÈglōn tombe peu après, en un seul jour (*Josué* 10:35). Dans ce dernier récit, le nom du roi n'est plus donné.
+Les cinq rois alliés sont battus et mis à mort près de la grotte de [[Maqqedah|Maqqédāh]]. [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] tombe peu après, en un seul jour (*Josué* 10:35). Dans ce dernier récit, le nom du roi n'est plus donné.
 
 ## D'où nous le savons
 

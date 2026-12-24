@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yəshaʿyāh* / יְשַׁעְיָה) veut dire « secours de Yāh » : Yāh sauve. *Yāh* est une forme courte de **YHWH**.
 
 ## Tout en haut de la lignée
 
-[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], de la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], est présenté avec sept ancêtres. Yəshaʿyāh est le septième, le plus lointain (*Néhémie* 11:7). La liste s'arrête sur lui. Son nom est une forme courte de celui du **nāvīʾ** Yəshaʿyāhū, qui portait la parole de **YHWH** au temps des rois de Yəhūdāh. Ce sont deux hommes différents : le **nāvīʾ** était fils d'ʾĀmōts (*Ésaïe* 1:1).
+[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], de la tribu de [[Binyamin|Binyāmin]], est présenté avec sept ancêtres. Yəshaʿyāh est le septième, le plus lointain (*Néhémie* 11:7). La liste s'arrête sur lui. Son nom est une forme courte de celui du **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], qui portait la parole de **YHWH** au temps des rois de [[Yehudah|Yəhūdāh]]. Ce sont deux hommes différents : le **nāvīʾ** était fils d'[[ʾAmots|ʾĀmōts]] (*Ésaïe* 1:1).
 
 ## Voir aussi
 

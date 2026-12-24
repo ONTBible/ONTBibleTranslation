@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. *Yāh* est une forme courte de **YHWH**.
 
 ## Le même nom, un verset plus loin
 
-Zəkhařyāh est le grand-père d'[[ʿAtayah|ʿĂthāyāh]], un homme de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] qui vient habiter Yəřūshālayim (*Néhémie* 11:4). Le verset suivant présente un autre habitant de la même tribu, Maʿăséyāh, et parmi ses ancêtres il y a encore un [[Zekharyah-fils-du-Shiloni|Zəkhařyāh]]. Pour ne pas les confondre, il faut regarder le père. Celui-ci est fils d'ʾĂmařyāh. L'autre est « *fils du Shilonī* » (*Néhémie* 11:5).
+Zəkhařyāh est le grand-père d'[[ʿAtayah|ʿĂthāyāh]], un homme de [[Yehudah|Yəhūdāh]] qui vient habiter Yəřūshālayim (*Néhémie* 11:4). Le verset suivant présente un autre habitant de la même tribu, Maʿăséyāh, et parmi ses ancêtres il y a encore un [[Zekharyah-fils-du-Shiloni|Zəkhařyāh]]. Pour ne pas les confondre, il faut regarder le père. Celui-ci est fils d'ʾĂmařyāh. L'autre est « *fils du Shilonī* » (*Néhémie* 11:5).
 
 ## Voir aussi
 

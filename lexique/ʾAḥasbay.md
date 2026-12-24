@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥasbay* / אֲחַסְבַּי). On ne sait pas ce que ce nom veut dire.
 
 ## Venu de Maʿăkhāh
 
-ʾĂḥasbay est nommé une fois, comme père d'[[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt]], l'un des Trente de Dāwid. Le verset ajoute « *fils du Maʿăkhāthī* » (*2 Samuel* 23:34).
+ʾĂḥasbay est nommé une fois, comme père d'[[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt]], l'un des Trente de [[Dawid|Dāwid]]. Le verset ajoute « *fils du [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]* » (*2 Samuel* 23:34).
 
-Ce surnom veut dire « de Maʿăkhāh ». Il existait un petit royaume de ce nom au septentrion du pays. Son roi avait envoyé mille hommes contre Dāwid (*2 Samuel* 10:6). Mais une ville de Yisřāʾél s'appelait aussi ʾĀvél Béth Maʿăkhāh. On ne sait pas d'où venait la famille.
+Ce surnom veut dire « de [[Maʿakhah-royaume-arameen|Maʿăkhāh]] ». Il existait un petit royaume de ce nom au septentrion du pays. Son roi avait envoyé mille hommes contre [[Dawid|Dāwid]] (*2 Samuel* 10:6). Mais une ville de [[Yisraʾel|Yisřāʾél]] s'appelait aussi [[ʾAvel-Bet-Maʿakhah|ʾĀvél Béth Maʿăkhāh]]. On ne sait pas d'où venait la famille.
 
 ## Voir aussi
 

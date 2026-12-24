@@ -7,13 +7,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Zavdīʾél* / זַבְדִּיאֵל) veut dire « mon cadeau est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## Le père du premier mois
 
-L'armée de Dāwid est partagée en douze troupes. Chacune sert un mois, puis rentre chez elle. La première troupe, celle du premier mois, a pour chef [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], « *fils de Zavdīʾél* » (*1 Chroniques* 27:2). Elle compte 24 000 hommes. Zavdīʾél n'est connu que par ce fils. Le verset suivant ajoute que la famille descend de Pèřèts, un fils de Yəhūdāh. Dāwid en descend aussi.
+L'armée de [[Dawid|Dāwid]] est partagée en douze troupes. Chacune sert un mois, puis rentre chez elle. La première troupe, celle du premier mois, a pour chef [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], « *fils de Zavdīʾél* » (*1 Chroniques* 27:2). Elle compte 24 000 hommes. Zavdīʾél n'est connu que par ce fils. Le verset suivant ajoute que la famille descend de [[Perets-fils-de-Yehudah|Pèřèts]], un fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. [[Dawid|Dāwid]] en descend aussi.
 
 ## Voir aussi
 

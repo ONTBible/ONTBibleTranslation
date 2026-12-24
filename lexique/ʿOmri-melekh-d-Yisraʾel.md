@@ -8,39 +8,39 @@
 - *m* : il s'entend : on dit *o*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿOmřī* / עׇמְרִי). On ne sait pas bien ce que ce nom veut dire.
 
 ## Choisi par les soldats
 
-ʿOmřī est le général de l'armée de Yisřāʾél. Il campe avec ses hommes devant Gibbəthōn, une ville des Pəlishtīm. On apprend que [[Zimri-melekh-pendant-sept-jours|Zimřī]], un officier des chars, a tué le **mèlèkh** à Tiřtsāh. Le jour même, en plein camp, les soldats font d'ʿOmřī leur **mèlèkh** (*1 Rois* 16:16).
+ʿOmřī est le général de l'armée de [[Yisraʾel|Yisřāʾél]]. Il campe avec ses hommes devant [[Gibbeton|Gibbəthōn]], une ville des [[Pelishtim|Pəlishtīm]]. On apprend que [[Zimri-melekh-pendant-sept-jours|Zimřī]], un officier des chars, a tué le **mèlèkh** à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Le jour même, en plein camp, les soldats font d'ʿOmřī leur **mèlèkh** (*1 Rois* 16:16).
 
-Il lève le siège et marche sur Tiřtsāh. La ville tombe. Zimřī brûle avec le palais.
+Il lève le siège et marche sur [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. La ville tombe. [[Zimri-melekh-pendant-sept-jours|Zimřī]] brûle avec le palais.
 
 ## Un pays coupé en deux
 
-Rien n'est encore gagné. La moitié du peuple veut un autre **mèlèkh**, [[Tivni|Tivnī]], fils de [[Ginat|Gīnath]]. Le texte ne raconte pas la lutte. Il en donne le résultat : « *Tivnī mourut, et ʿOmřī régna* » (*1 Rois* 16:22).
+Rien n'est encore gagné. La moitié du peuple veut un autre **mèlèkh**, [[Tivni|Tivnī]], fils de [[Ginat|Gīnath]]. Le texte ne raconte pas la lutte. Il en donne le résultat : « [[Tivni|Tivnī]] *mourut, et ʿOmřī régna* » (*1 Rois* 16:22).
 
-À lire les dates, cette division a duré plusieurs années. Zimřī meurt la vingt-septième année d'[[ʾAsaʾ|ʾĀsāʾ]], et le règne d'ʿOmřī est compté à partir de la trente et unième (*1 Rois* 16:15.23).
+À lire les dates, cette division a duré plusieurs années. [[Zimri-melekh-pendant-sept-jours|Zimřī]] meurt la vingt-septième année d'[[ʾAsaʾ|ʾĀsāʾ]], et le règne d'ʿOmřī est compté à partir de la trente et unième (*1 Rois* 16:15 et 16:23).
 
 ## Il achète une montagne
 
-Pendant six ans, ʿOmřī règne à Tiřtsāh. Puis il se donne une capitale neuve.
+Pendant six ans, ʿOmřī règne à [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Puis il se donne une capitale neuve.
 
-Il choisit une montagne et l'achète à son propriétaire, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], pour deux *kikkāř* d'argent. Un *kikkāř* pèse plus de trente kilos. ==Il y bâtit une ville et l'appelle Shoməřōn, d'après le nom du vendeur== (*1 Rois* 16:24). Les **məlākhīm** de Yisřāʾél y régneront jusqu'à la fin du pays, et c'est là qu'on l'enterre.
+Il choisit une montagne et l'achète à son propriétaire, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], pour deux *kikkāř* d'argent. Un *kikkāř* pèse plus de trente kilos. ==Il y bâtit une ville et l'appelle [[Shomron|Shoməřōn]], d'après le nom du vendeur== (*1 Rois* 16:24). Les **məlākhīm** de [[Yisraʾel|Yisřāʾél]] y régneront jusqu'à la fin du pays, et c'est là qu'on l'enterre.
 
 ## Ce que le livre en retient
 
-Le livre des *Rois* parle de sa puissance, mais il n'en raconte rien. Il renvoie le lecteur à un autre livre, aujourd'hui perdu. Son jugement tient en une phrase : ʿOmřī fit le **řaʿ**, ce qui détruit, « *plus que tous ceux qui étaient avant lui* » (*1 Rois* 16:25). Il a gardé les veaux d'or de Yāřovʿām.
+Le livre des *Rois* parle de sa puissance, mais il n'en raconte rien. Il renvoie le lecteur à un autre livre, aujourd'hui perdu. Son jugement tient en une phrase : ʿOmřī fit le **řaʿ**, ce qui détruit, « *plus que tous ceux qui étaient avant lui* » (*1 Rois* 16:25). Il a gardé les veaux d'or de [[Yarovʿam|Yāřovʿām]].
 
 Son fils [[ʾAḥʾav|ʾAḥʾāv]] lui succède. Le texte dira de lui la même chose, en pire (*1 Rois* 16:30).
 
 ## Jusqu'à Yəřūshālayim
 
-Sa famille entre aussi dans la maison de Dāwid. [[ʿAtalyah|ʿĂthalyāhū]], mère d'un **mèlèkh** de Yəhūdāh, est appelée « *fille d'ʿOmřī* » (*2 Rois* 8:26). Un autre verset dit que le mari avait épousé une fille d'ʾAḥʾāv (*2 Rois* 8:18). Elle serait donc la petite-fille d'ʿOmřī : en hébreu, « fille » peut aussi le dire.
+Sa famille entre aussi dans la maison de [[Dawid|Dāwid]]. [[ʿAtalyah|ʿĂthalyāhū]], mère d'un **mèlèkh** de [[Yehudah|Yəhūdāh]], est appelée « *fille d'ʿOmřī* » (*2 Rois* 8:26). Un autre verset dit que le mari avait épousé une fille d'[[ʾAḥʾav|ʾAḥʾāv]] (*2 Rois* 8:18). Elle serait donc la petite-fille d'ʿOmřī : en hébreu, « fille » peut aussi le dire.
 
-Plus d'un siècle après sa mort, on parle encore de lui. Le **nāvīʾ** Mīkhāh reproche aux gens de son temps de garder « *les règles d'ʿOmřī* » et de faire comme la maison d'ʾAḥʾāv (*Michée* 6:16).
+Plus d'un siècle après sa mort, on parle encore de lui. Le **nāvīʾ** [[Mikhah|Mīkhāh]] reproche aux gens de son temps de garder « *les règles d'ʿOmřī* » et de faire comme la maison d'[[ʾAḥʾav|ʾAḥʾāv]] (*Michée* 6:16).
 
 ## Voir aussi
 

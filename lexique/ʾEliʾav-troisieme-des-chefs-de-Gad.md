@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʾāv* / אֱלִיאָב) veut dire « Dieu est père ».
 
 ## Des visages de lion
 
-Dāwid se cache au désert, dans un refuge difficile à atteindre. Des hommes de Gād viennent à lui, avec le grand bouclier et la lance. Le texte les décrit : « *leurs visages sont des visages de lion* ». Sur les montagnes, ils sont rapides comme des gazelles (*1 Chroniques* 12:9 (12:8)).
+[[Dawid|Dāwid]] se cache au désert, dans un refuge difficile à atteindre. Des hommes de [[Gad-fils-de-Yaʿaqov|Gād]] viennent à lui, avec le grand bouclier et la lance. Le texte les décrit : « *leurs visages sont des visages de lion* ». Sur les montagnes, ils sont rapides comme des gazelles (*1 Chroniques* 12:9 (12:8)).
 
-Onze chefs sont nommés, avec un numéro. ʾĔlīʾāv est « *le troisième* » (*1 Chroniques* 12:10 (12:9)). Le frère aîné de Dāwid s'appelait aussi [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]. Celui-là s'était mis en colère contre lui (*1 Samuel* 17:28).
+Onze chefs sont nommés, avec un numéro. ʾĔlīʾāv est « *le troisième* » (*1 Chroniques* 12:10 (12:9)). Le frère aîné de [[Dawid|Dāwid]] s'appelait aussi [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]. Celui-là s'était mis en colère contre lui (*1 Samuel* 17:28).
 
 ## Le même nom
 

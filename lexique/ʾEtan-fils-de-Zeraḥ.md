@@ -8,15 +8,15 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉthān* / אֵיתָן). Le nom veut dire « durable », ce qui ne tarit pas.
 
 ## Est-ce le sage ?
 
-ʾÉthān est le petit-fils de Yəhūdāh. Son père [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] est l'un des deux jumeaux de Tāmāř (*1 Chroniques* 2:4-6).
+ʾÉthān est le petit-fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Son père [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] est l'un des deux jumeaux de [[Tamar-belle-fille-de-Yehudah|Tāmāř]] (*1 Chroniques* 2:4-6).
 
-Un [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] est resté célèbre pour sa sagesse. On l'appelle hā-ʾÈzřāḥī (*1 Rois* 5:11 (4:31)). En hébreu, on retrouve dans ce surnom les trois lettres de Zèřaḥ. C'est ce qui fait penser au même homme, ou à un homme de sa famille. Le texte ne fait pas le lien lui-même. De celui-ci, il ne dit qu'une chose de plus : il a un fils, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]] (*1 Chroniques* 2:8).
+Un [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] est resté célèbre pour sa sagesse. On l'appelle hā-[[ʾEzraḥi|ʾÈzřāḥī]] (*1 Rois* 5:11 (4:31)). En hébreu, on retrouve dans ce surnom les trois lettres de Zèřaḥ. C'est ce qui fait penser au même homme, ou à un homme de sa famille. Le texte ne fait pas le lien lui-même. De celui-ci, il ne dit qu'une chose de plus : il a un fils, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]] (*1 Chroniques* 2:8).
 
 ## Voir aussi
 

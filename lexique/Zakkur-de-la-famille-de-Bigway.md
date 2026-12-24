@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *kk* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Zakkūř* / זַכּוּר). Le nom vient du verbe *zākhař*, se souvenir.
 
@@ -16,7 +16,7 @@
 
 Dans le texte hébreu, ce nom est écrit זבוד, avec un ב. Les scribes ont noté qu'il fallait le lire avec un כ : Zakkūř. Les deux lettres se ressemblent beaucoup, et une main a pu les confondre. Certaines Bibles gardent donc l'autre nom, Zabbud.
 
-L'homme est l'un des deux chefs de la famille de [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]], avec [[ʿUtay-de-la-famille-de-Bigway|ʿŪthay]]. Ils reviennent de Bāvèl à la tête de soixante-dix hommes (*Esdras* 8:14).
+L'homme est l'un des deux chefs de la famille de [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]], avec [[ʿUtay-de-la-famille-de-Bigway|ʿŪthay]]. Ils reviennent de [[Bavel|Bāvèl]] à la tête de soixante-dix hommes (*Esdras* 8:14).
 
 ## Le même nom
 

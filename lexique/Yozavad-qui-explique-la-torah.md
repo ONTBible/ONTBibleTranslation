@@ -7,13 +7,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) veut dire « **YHWH** a donné ». *Yō*, au début, est une forme courte de **YHWH**.
 
 ## Trois Yōzāvād chez les Ləwiyyim
 
-Yōzāvād est le onzième de ceux qui font comprendre la *tōřāh* au peuple (*Néhémie* 8:7). À la même époque, on connaît d'autres Ləwiyyim de ce nom. [[Yozavad-fils-de-Yeshuaʿ|L'un]], fils de Yéshūaʿ, assiste à la pesée de l'argent et de l'or rapportés de Bāvèl (*Esdras* 8:33). [[Yozavad-charge-des-travaux-du-dehors|L'autre]] s'occupe des travaux extérieurs du temple, avec un Shabbəthay (*Néhémie* 11:16).
+Yōzāvād est le onzième de ceux qui font comprendre la *tōřāh* au peuple (*Néhémie* 8:7). À la même époque, on connaît d'autres [[Lewi|Ləwiyyim]] de ce nom. [[Yozavad-fils-de-Yeshuaʿ|L'un]], fils de [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], assiste à la pesée de l'argent et de l'or rapportés de [[Bavel|Bāvèl]] (*Esdras* 8:33). [[Yozavad-charge-des-travaux-du-dehors|L'autre]] s'occupe des travaux extérieurs du temple, avec un [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay]] (*Néhémie* 11:16).
 
 Or un [[Shabbetay-qui-explique-la-torah|Shabbəthay]] explique aussi la *tōřāh*. Ce sont donc peut-être les deux mêmes hommes. Le texte ne l'affirme pas.
 

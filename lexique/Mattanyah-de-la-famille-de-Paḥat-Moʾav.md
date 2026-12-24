@@ -8,13 +8,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) veut dire « don de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Le premier nom du dernier roi
 
-Le dernier **mèlèkh** de Yəhūdāh, son dernier roi, s'appelait d'abord Mattanyāh. Le roi de Bāvèl l'a mis sur le trône et lui a donné un autre nom, Tsidqiyyāhū (*2 Rois* 24:17). Après le retour de Bāvèl, le nom est encore courant. Ce Mattanyāh-ci est le cinquième des huit hommes de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] qui ont épousé des étrangères (*Esdras* 10:30).
+Le dernier **mèlèkh** de [[Yehudah|Yəhūdāh]], son dernier roi, s'appelait d'abord Mattanyāh. Le roi de [[Bavel|Bāvèl]] l'a mis sur le trône et lui a donné un autre nom, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] (*2 Rois* 24:17). Après le retour de [[Bavel|Bāvèl]], le nom est encore courant. Ce Mattanyāh-ci est le cinquième des huit hommes de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] qui ont épousé des étrangères (*Esdras* 10:30).
 
 ## Le même nom
 

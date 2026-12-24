@@ -10,13 +10,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu », de *zākhař*, se souvenir. Yāhū est une forme courte de **YHWH**.
 
 ## De la famille des chantres
 
-Zəkhařyāhū descend d'ʾĀsāf, un grand chantre du temps de Dāwid. Avec [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], il vient nettoyer le Temple que l'on avait laissé fermé (*2 Chroniques* 29:13). Plus d'un siècle avant, un autre [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]] de la même famille avait eu un fils, Yaḥăzīʾél, qui parla devant toute l'armée de Yəhūdāh (*2 Chroniques* 20:14). Le nom se transmettait donc chez les fils d'ʾĀsāf.
+Zəkhařyāhū descend d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], un grand chantre du temps de [[Dawid|Dāwid]]. Avec [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], il vient nettoyer le Temple que l'on avait laissé fermé (*2 Chroniques* 29:13). Plus d'un siècle avant, un autre [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]] de la même famille avait eu un fils, [[Yaḥaziʾel|Yaḥăzīʾél]], qui parla devant toute l'armée de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 20:14). Le nom se transmettait donc chez les fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
 ## Le même nom
 

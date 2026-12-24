@@ -8,9 +8,9 @@
 - *she* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Shəlomoh* / שְׁלֹמֹה) — bâti sur la racine ש־ל־ם, celle de **shālōm** : ce qui est entier, à qui rien ne manque. Le corpus lit lui-même le nom ainsi. Avant la naissance, **YHWH** dit à [[Dāwid]] : son fils sera un **ʾīsh** de repos, ==car Shəlomoh sera son nom, et je donnerai **shālōm** et tranquillité à Yisřāʾél en ses jours== (*1 Chroniques* 22:9).
+(*Shəlomoh* / שְׁלֹמֹה) — bâti sur la racine ש־ל־ם, celle de **shālōm** : ce qui est entier, à qui rien ne manque. Le corpus lit lui-même le nom ainsi. Avant la naissance, **YHWH** dit à [[Dāwid]] : son fils sera un **ʾīsh** de repos, ==car Shəlomoh sera son nom, et je donnerai **shālōm** et tranquillité à [[Yisraʾel|Yisřāʾél]] en ses jours== (*1 Chroniques* 22:9).
 
 Une autre lecture a été proposée, à partir du verbe de la même racine, *shillém* — ==restituer, compenser==. L'enfant naît après la mort du premier fils de [[Bat-Shevaʿ|Bath-Shèvaʿ]], et son nom dirait ==ce qui compense== cette perte. Le récit de la naissance ne le dit pas.
 
@@ -28,7 +28,7 @@ Il est jeune, et il est roi. À [[Givʿōn]], la nuit, **YHWH** lui parle en rê
 
 Deux femmes arrivent devant lui avec un enfant vivant et un enfant mort. Chacune dit : le vivant est le mien. Il demande une épée et ordonne de couper l'enfant en deux. L'une crie, parce que ==ses entrailles brûlent pour son fils== : donnez-le-lui, mais ne le tuez pas (3:26).
 
-Tout Yisřāʾél l'apprend, et voit ==que la **ḥokhmāh** d'**ʾĔlohīm** est en lui pour faire le **mishpāt**== (3:28). La **ḥokhmāh** n'y est pas un savoir : c'est ==ce qui fait aboutir un jugement==.
+Tout [[Yisraʾel|Yisřāʾél]] l'apprend, et voit ==que la **ḥokhmāh** d'**ʾĔlohīm** est en lui pour faire le **mishpāt**== (3:28). La **ḥokhmāh** n'y est pas un savoir : c'est ==ce qui fait aboutir un jugement==.
 
 ## La maison qu'il bâtit
 
@@ -46,7 +46,7 @@ Après lui, la **mamlākhāh** se déchire. [[ʾĂḥiyyāh]] le **nāvīʾ** d�
 
 ## Ce qu'on lui attribue
 
-*Mishlé* s'ouvre sur ==les proverbes de Shəlomoh, fils de Dāwid== (*Proverbes* 1:1), et une partie en a été recopiée par les gens d'[[Ḥizqiyyāhū]] (25:1). Le Cantique est dit ==de Shəlomoh== (*Cantique* 1:1), et deux psaumes portent son nom (*Psaumes* 72 et 127). [[Qohelet|Qohèlèth]] se dit ==fils de Dāwid, roi à Yəřūshālayim== (*Ecclésiaste* 1:1). ==Il ne dit pas son nom.== La tradition l'a lu comme Shəlomoh ; le texte ne le nomme pas.
+*Mishlé* s'ouvre sur ==les proverbes de Shəlomoh, fils de [[Dawid|Dāwid]]== (*Proverbes* 1:1), et une partie en a été recopiée par les gens d'[[Ḥizqiyyāhū]] (25:1). Le Cantique est dit ==de Shəlomoh== (*Cantique* 1:1), et deux psaumes portent son nom (*Psaumes* 72 et 127). [[Qohelet|Qohèlèth]] se dit ==fils de [[Dawid|Dāwid]], roi à [[Yerushalayim|Yəřūshālayim]]== (*Ecclésiaste* 1:1). ==Il ne dit pas son nom.== La tradition l'a lu comme Shəlomoh ; le texte ne le nomme pas.
 
 ## Dans les Bəsōřōth
 

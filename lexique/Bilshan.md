@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Bilshān* / בִּלְשָׁן) veut peut-être dire « celui qui cherche, qui interroge ». Ce sens n'est pas sûr.
 
 ## Derrière Mořdŏkhay
 
-Bilshān rentre de Bāvèl à Yəřūshālayim, avec les hommes qui conduisent le premier retour. Les deux copies de la liste le placent au même endroit, tout de suite après [[Mordokhay-revenu-avec-Zerubbavel|Mořdŏkhay]] (*Esdras* 2:2 ; *Néhémie* 7:7). La Bible ne dit ni son père, ni sa famille, ni ce qu'il a fait une fois arrivé. Aucun autre homme n'y porte ce nom.
+Bilshān rentre de [[Bavel|Bāvèl]] à [[Yerushalayim|Yəřūshālayim]], avec les hommes qui conduisent le premier retour. Les deux copies de la liste le placent au même endroit, tout de suite après [[Mordokhay-revenu-avec-Zerubbavel|Mořdŏkhay]] (*Esdras* 2:2 ; *Néhémie* 7:7). La Bible ne dit ni son père, ni sa famille, ni ce qu'il a fait une fois arrivé. Aucun autre homme n'y porte ce nom.
 
 ## D'où nous le savons
 

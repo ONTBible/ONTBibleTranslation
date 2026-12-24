@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Miřyām* / מִרְיָם | *Maria* / Μαρία). C'est le nom hébreu de la sœur de Moshèh, écrit à la grecque. On ne sait pas ce qu'il veut dire.
+(*Miřyām* / מִרְיָם | *Maria* / Μαρία). C'est le nom hébreu de la sœur de [[Mosheh|Moshèh]], écrit à la grecque. On ne sait pas ce qu'il veut dire.
 
 ## Une maison où l'on prie la nuit
 
-Miřyām habite Yəřūshālayim. Sa maison est assez grande pour recevoir beaucoup de monde. Elle a une porte sur la rue, et une servante, [[Rode|Rodē]], pour l'ouvrir.
+Miřyām habite [[Yerushalayim|Yəřūshālayim]]. Sa maison est assez grande pour recevoir beaucoup de monde. Elle a une porte sur la rue, et une servante, [[Rode|Rodē]], pour l'ouvrir.
 
-Cette nuit-là, Kéfāʾ est en prison. Le **mèlèkh** veut le présenter au peuple le lendemain. De nombreux disciples prient chez elle. Kéfāʾ, libéré par un **malʾākh**, un envoyé du Seigneur, se retrouve seul dans la rue. ==C'est vers cette maison qu'il se dirige== (*Actes* 12:12). Le texte présente Miřyām par son fils [[Markos]]. D'elle, il ne rapporte aucune parole.
+Cette nuit-là, [[Kefaʾ|Kéfāʾ]] est en prison. Le **mèlèkh** veut le présenter au peuple le lendemain. De nombreux disciples prient chez elle. [[Kefaʾ|Kéfāʾ]], libéré par un **malʾākh**, un envoyé du Seigneur, se retrouve seul dans la rue. ==C'est vers cette maison qu'il se dirige== (*Actes* 12:12). Le texte présente Miřyām par son fils [[Markos]]. D'elle, il ne rapporte aucune parole.
 
 ## Voir aussi
 

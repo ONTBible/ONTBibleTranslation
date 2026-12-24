@@ -9,15 +9,15 @@
 - *sh* : le « ch » de « chat ».
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥattūsh* / חַטּוּשׁ). On ne sait pas ce que ce nom veut dire.
 
 ## Un descendant de Dāwid
 
-Les deux premiers chefs qui quittent Bāvèl avec ʿÈzřāʾ sont des **kohănīm**. Le troisième, Ḥattūsh, est de la famille de [[Dawid|Dāwid]], le **mèlèkh** (*Esdras* 8:2). Il n'est plus question de trône : le pays obéit au roi de Pāřas, et Ḥattūsh rentre comme les autres.
+Les deux premiers chefs qui quittent [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sont des **kohănīm**. Le troisième, Ḥattūsh, est de la famille de [[Dawid|Dāwid]], le **mèlèkh** (*Esdras* 8:2). Il n'est plus question de trône : le pays obéit au roi de [[Paras|Pāřas]], et Ḥattūsh rentre comme les autres.
 
-La liste des descendants de Dāwid contient aussi un [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], de la famille d'un certain Shəkhanyāh (*1 Chroniques* 3:22). Or ce nom de Shəkhanyāh vient juste après celui de Ḥattūsh dans le livre d'*Esdras*. C'est peut-être le même homme.
+La liste des descendants de [[Dawid|Dāwid]] contient aussi un [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], de la famille d'un certain [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chroniques* 3:22). Or ce nom de [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] vient juste après celui de Ḥattūsh dans le livre d'*Esdras*. C'est peut-être le même homme.
 
 ## Le même nom
 

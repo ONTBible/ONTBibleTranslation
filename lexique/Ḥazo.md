@@ -6,13 +6,13 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăzō* / חֲזוֹ). On ne sait pas ce que ce nom veut dire.
 
 ## Une nouvelle de la famille
 
-[[ʾAvraham|ʾAvřāhām]] vient de redescendre de la montagne avec son fils [[Yitsḥaq|Yitsḥāq]], vivant. On lui annonce alors que [[Milkah|Milkāh]] « *a enfanté, elle aussi, des fils à Nāḥōř, ton frère* » (*Genèse* 22:20).
+[[ʾAvraham|ʾAvřāhām]] vient de redescendre de la montagne avec son fils [[Yitsḥaq|Yitsḥāq]], vivant. On lui annonce alors que [[Milkah|Milkāh]] « *a enfanté, elle aussi, des fils à [[Naḥor-fils-de-Teraḥ|Nāḥōř]], ton frère* » (*Genèse* 22:20).
 
 Ḥăzō est le cinquième de ces fils (*Genèse* 22:22). Son nom n'est écrit que là. La Bible ne dit pas ce qu'il est devenu.
 

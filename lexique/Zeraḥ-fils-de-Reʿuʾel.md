@@ -7,19 +7,19 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Zèřaḥ* / זֶרַח). Le nom veut dire « lever », comme on parle du lever du soleil. Le mot dit le moment où la lumière paraît.
 
 ## Deux cousins du même nom
 
-[[ʾEdom|ʿÉsāw]] et Yaʿăqov sont jumeaux. Des deux côtés, un petit-fils s'appelle Zèřaḥ. Chez Yaʿăqov, le plus connu est [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], le fils de Yəhūdāh. Chez ʿÉsāw, c'est celui-ci, le deuxième fils de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genèse* 36:13).
+[[ʿEsaw|ʿÉsāw]] et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sont jumeaux. Des deux côtés, un petit-fils s'appelle Zèřaḥ. Chez [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le plus connu est [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], le fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Chez [[ʿEsaw|ʿÉsāw]], c'est celui-ci, le deuxième fils de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genèse* 36:13).
 
-Il devient *ʾallūf*, chef de clan, dans le pays d'ʾĔdōm (*Genèse* 36:17). *1 Chroniques* 1:37 le nomme encore entre [[Naḥat-fils-de-Reʿuʾel|Naḥath]] et [[Shammah-fils-de-Reʿuʾel|Shammāh]].
+Il devient *ʾallūf*, chef de clan, dans le pays d'[[ʾEdom|ʾĔdōm]] (*Genèse* 36:17). *1 Chroniques* 1:37 le nomme encore entre [[Naḥat-fils-de-Reʿuʾel|Naḥath]] et [[Shammah-fils-de-Reʿuʾel|Shammāh]].
 
 ## Le père d'un mèlèkh ?
 
-Plus bas dans le même chapitre, un **mèlèkh**, un roi d'ʾĔdōm, s'appelle Yōvāv, « *fils de Zèřaḥ, de Botsřāh* » (*Genèse* 36:33). Ce [[Zeraḥ-pere-de-Yovav|Zèřaḥ]] est peut-être le même homme, ou quelqu'un de son clan. Le texte ne fait pas le lien.
+Plus bas dans le même chapitre, un **mèlèkh**, un roi d'[[ʾEdom|ʾĔdōm]], s'appelle [[Yovav-fils-de-Zeraḥ|Yōvāv]], « *fils de [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], de [[Botsrah|Botsřāh]]* » (*Genèse* 36:33). Ce [[Zeraḥ-pere-de-Yovav|Zèřaḥ]] est peut-être le même homme, ou quelqu'un de son clan. Le texte ne fait pas le lien.
 
 ## Voir aussi
 

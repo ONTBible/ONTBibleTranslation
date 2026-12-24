@@ -6,13 +6,13 @@
 
 - *g* : toujours dur, comme dans « gare ».
 
-## Le shém
+## Le **Shém**
 
 (*Gilălay* / גִּלֲלַי). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Un nom à répéter à voix haute
 
-[[Milalay|Milălay]], Gilălay, [[Maʿay|Māʿay]] : ces trois noms se suivent dans la liste des musiciens, et ils finissent tous par le même son (*Néhémie* 12:36). À voix haute, on dirait presque un refrain. Les trois hommes jouent sur la muraille de Yəřūshālayim, le jour de la fête. Devant eux marche ʿÈzřāʾ, le scribe qui a lu la *tōřāh* au peuple. Gilălay n'est cité que là.
+[[Milalay|Milălay]], Gilălay, [[Maʿay|Māʿay]] : ces trois noms se suivent dans la liste des musiciens, et ils finissent tous par le même son (*Néhémie* 12:36). À voix haute, on dirait presque un refrain. Les trois hommes jouent sur la muraille de [[Yerushalayim|Yəřūshālayim]], le jour de la fête. Devant eux marche [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], le scribe qui a lu la *tōřāh* au peuple. Gilălay n'est cité que là.
 
 ## Voir aussi
 

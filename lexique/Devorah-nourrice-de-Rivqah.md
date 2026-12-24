@@ -9,7 +9,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Dəvořāh* / דְּבֹרָה). « Abeille ».
 
@@ -17,7 +17,7 @@
 
 Quand [[Rivqah|Řivqāh]] a quitté sa famille pour se marier, sa nourrice est partie avec elle (*Genèse* 24:59). Le texte ne la nommait pas. On apprend son nom le jour de sa mort, bien plus tard : Dəvořāh.
 
-Elle voyage alors avec Yaʿăqov, le fils de Řivqāh. La Bible n'explique pas comment elle l'a rejoint. On l'enterre près de Béth ʾÉl, sous un grand arbre, et on appelle cet arbre ʾAllōn Bākhūth, « chêne des pleurs » (*Genèse* 35:8). Une nourrice a donc été assez pleurée pour qu'un lieu en garde le nom.
+Elle voyage alors avec [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le fils de [[Rivqah|Řivqāh]]. La Bible n'explique pas comment elle l'a rejoint. On l'enterre près de [[Bet-ʾEl|Béth ʾÉl]], sous un grand arbre, et on appelle cet arbre [[ʾAllon-Bakhut|ʾAllōn Bākhūth]], « chêne des pleurs » (*Genèse* 35:8). Une nourrice a donc été assez pleurée pour qu'un lieu en garde le nom.
 
 ## Le même nom
 

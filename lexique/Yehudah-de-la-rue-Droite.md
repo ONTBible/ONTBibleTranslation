@@ -8,15 +8,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). C'est le nom hébreu Yəhūdāh, écrit en lettres grecques. Dans la *Genèse*, Léʾāh rattache ce nom au verbe louer (*Genèse* 29:35).
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). C'est le nom hébreu Yəhūdāh, écrit en lettres grecques. Dans la *Genèse*, [[Leʾah|Léʾāh]] rattache ce nom au verbe louer (*Genèse* 29:35).
 
 ## La maison où Shāʾūl attend
 
-Sur la route de Dammèsèq, une lumière a rendu [[Shaʾul-de-Tarsos|Shāʾūl]] aveugle. On l'a conduit par la main dans la ville. Pendant trois jours, il ne mange ni ne boit.
+Sur la route de [[Dammeseq|Dammèsèq]], une lumière a rendu [[Shaʾul-de-Tarsos|Shāʾūl]] aveugle. On l'a conduit par la main dans la ville. Pendant trois jours, il ne mange ni ne boit.
 
-Il loge chez Yəhūdāh. On l'apprend par l'ordre que le Seigneur donne à un disciple : va « *dans la rue appelée Droite* », et cherche Shāʾūl « *dans la maison de Yəhūdāh* » (*Actes* 9:11). Yəhūdāh était-il lui-même disciple ? Le texte n'en dit rien.
+Il loge chez Yəhūdāh. On l'apprend par l'ordre que le Seigneur donne à un disciple : va « *dans la rue appelée Droite* », et cherche [[Shaʾul-de-Tarsos|Shāʾūl]] « *dans la maison de Yəhūdāh* » (*Actes* 9:11). Yəhūdāh était-il lui-même disciple ? Le texte n'en dit rien.
 
 ## Le même nom
 

@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Ḥařḥūř* / חַרְחוּר) a presque les mêmes lettres que *ḥařḥuř*, une fièvre brûlante, citée parmi les maladies dans *Deutéronome* 28:22. On ne sait pas si le nom vient de là.
 
 ## Le troisième de sa ligne
 
-Ḥařḥūř est l'ancêtre d'une famille attachée au temple. Quand le peuple rentre de Bāvèl, ses descendants sont comptés après ceux de [[Ḥaqufaʾ|Ḥăqūfāʾ]] (*Esdras* 2:51 ; *Néhémie* 7:53). Le livre ne donne pas leur nombre. Il donne seulement celui de tous les serviteurs réunis : 392 (*Esdras* 2:58).
+Ḥařḥūř est l'ancêtre d'une famille attachée au temple. Quand le peuple rentre de [[Bavel|Bāvèl]], ses descendants sont comptés après ceux de [[Ḥaqufaʾ|Ḥăqūfāʾ]] (*Esdras* 2:51 ; *Néhémie* 7:53). Le livre ne donne pas leur nombre. Il donne seulement celui de tous les serviteurs réunis : 392 (*Esdras* 2:58).
 
 ## D'où nous le savons
 

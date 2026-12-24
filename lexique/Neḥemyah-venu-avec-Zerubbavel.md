@@ -9,7 +9,7 @@
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Nəḥèmyāh* / נְחֶמְיָה) — de **nāḥam**, et de *-yah*, **YHWH** : ==Yāh console==, ou ==Yāh a consolé==. C'est aussi le nom du gouverneur, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], celui qui relève la muraille.
 
@@ -17,11 +17,11 @@
 
 Il ne fait rien dans le récit, et ne dit rien. Il est ==un nom dans la liste de ceux qui rentrent==.
 
-Quand le roi de [[Pāřas]] laisse partir les exilés, une liste ouvre le retour : « *ceux qui vinrent avec Zəřubbāvèl* ». Elle donne d'abord les chefs, et Nəḥèmyāh est le deuxième après [[Zerubbavel|Zəřubbāvèl]], juste après Yéshūaʿ, qui sera **kohén gādōl** (*Esdras* 2:2 ; *Néhémie* 7:7). La liste paraît deux fois, et les deux copies ne disent pas tout à fait la même chose : *Néhémie* 7:7 compte ==douze noms avec Zəřubbāvèl==, *Esdras* 2:2 n'en compte qu'onze. Nəḥèmyāh est dans les deux, au même rang.
+Quand le roi de [[Pāřas]] laisse partir les exilés, une liste ouvre le retour : « *ceux qui vinrent avec [[Zerubbavel|Zəřubbāvèl]]* ». Elle donne d'abord les chefs, et Nəḥèmyāh est le deuxième après [[Zerubbavel|Zəřubbāvèl]], juste après [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], qui sera **kohén gādōl** (*Esdras* 2:2 ; *Néhémie* 7:7). La liste paraît deux fois, et les deux copies ne disent pas tout à fait la même chose : *Néhémie* 7:7 compte ==douze noms avec [[Zerubbavel|Zəřubbāvèl]]==, *Esdras* 2:2 n'en compte qu'onze. Nəḥèmyāh est dans les deux, au même rang.
 
 ## Un homonyme
 
-Il rentre près d'un siècle avant le gouverneur qui porte le même nom et rebâtit le mur. Le texte ne les confond pas : l'un vient ==avec Zəřubbāvèl==, l'autre est ==fils de Ḥăkhalyāh==. C'est tout ce qui les sépare dans l'écriture, et c'est assez.
+Il rentre près d'un siècle avant le gouverneur qui porte le même nom et rebâtit le mur. Le texte ne les confond pas : l'un vient ==avec [[Zerubbavel|Zəřubbāvèl]]==, l'autre est ==fils de [[Ḥakhalyah|Ḥăkhalyāh]]==. C'est tout ce qui les sépare dans l'écriture, et c'est assez.
 
 ## Voir aussi
 

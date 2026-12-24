@@ -8,15 +8,15 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥètsřō* / חֶצְרוֹ) ressemble au mot *ḥātséř*, une cour entourée d'un mur. On ne sait pas si le nom en vient. Il se lit aussi Ḥètsřay.
 
 ## L'homme de Kařmèl
 
-Pour une fois, les deux listes d'hommes forts de Dāwid sont d'accord : « *Ḥètsřō, le Kařməlī* » (*2 Samuel* 23:35 et *1 Chroniques* 11:37). Il vient de Kařmèl, un bourg de Yəhūdāh, au midi de Ḥèvřōn.
+Pour une fois, les deux listes d'hommes forts de [[Dawid|Dāwid]] sont d'accord : « *Ḥètsřō, le [[Karmel|Kařməlī]]* » (*2 Samuel* 23:35 et *1 Chroniques* 11:37). Il vient de [[Karmel|Kařmèl]], un bourg de [[Yehudah|Yəhūdāh]], au midi de [[Ḥevron|Ḥèvřōn]].
 
-Dāwid connaît bien l'endroit. C'est là qu'un homme très riche, [[Naval|Nāvāl]], tondait ses trois mille moutons (*1 Samuel* 25:2). Dāwid lui avait demandé à manger pour ses hommes, et Nāvāl avait refusé. Ḥètsřō était-il déjà de la troupe ? On ne le dit pas.
+[[Dawid|Dāwid]] connaît bien l'endroit. C'est là qu'un homme très riche, [[Naval|Nāvāl]], tondait ses trois mille moutons (*1 Samuel* 25:2). [[Dawid|Dāwid]] lui avait demandé à manger pour ses hommes, et [[Naval|Nāvāl]] avait refusé. Ḥètsřō était-il déjà de la troupe ? On ne le dit pas.
 
 ## D'où nous le savons
 

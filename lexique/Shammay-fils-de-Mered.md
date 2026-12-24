@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shammay* / שַׁמַּי). On ne sait pas au juste ce que ce nom veut dire.
 
 ## Petit-fils d'un roi de Mitsřayim ?
 
-Shammay est nommé entre [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] et [[Yishbaḥ]] (*1 Chroniques* 4:17). Le verset suivant parle des « *fils de [[Bityah|Bithyāh]], fille de Pařʿoh* ». Si ce sont bien ces trois-là, Shammay avait pour grand-père le roi de Mitsřayim, et pour père un homme rangé dans la tribu de Yəhūdāh. Le texte ne dit rien de sa vie. Deux autres hommes de la même tribu portent ce nom.
+Shammay est nommé entre [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] et [[Yishbaḥ]] (*1 Chroniques* 4:17). Le verset suivant parle des « *fils de [[Bityah|Bithyāh]], fille de [[Parʿoh-pere-de-Bityah|Pařʿoh]]* ». Si ce sont bien ces trois-là, Shammay avait pour grand-père le roi de [[Mitsrayim|Mitsřayim]], et pour père un homme rangé dans la tribu de [[Yehudah|Yəhūdāh]]. Le texte ne dit rien de sa vie. Deux autres hommes de la même tribu portent ce nom.
 
 ## Voir aussi
 

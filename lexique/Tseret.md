@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Tsèřèth* / צֶרֶת). On ne sait pas ce que ce nom veut dire.
 
 ## L'aîné de Ḥèlʾāh
 
-La liste donne à [[ʾAshḥur|ʾAshḥūř]] deux femmes et sépare leurs enfants avec soin. Les quatre de [[Naʿarah|Naʿăřāh]] viennent d'abord. Tsèřèth ouvre ensuite le groupe de [[Ḥelʾah|Ḥèlʾāh]] (*1 Chroniques* 4:7). Sa famille est celle de Təqōaʿ, le bourg où Yōʾāv enverra chercher une femme sage pour parler au roi Dāwid (*2 Samuel* 14:2). Lui-même ne paraît que dans ce verset.
+La liste donne à [[ʾAshḥur|ʾAshḥūř]] deux femmes et sépare leurs enfants avec soin. Les quatre de [[Naʿarah|Naʿăřāh]] viennent d'abord. Tsèřèth ouvre ensuite le groupe de [[Ḥelʾah|Ḥèlʾāh]] (*1 Chroniques* 4:7). Sa famille est celle de [[Teqoaʿ|Təqōaʿ]], le bourg où [[Yoʾav|Yōʾāv]] enverra chercher une femme sage pour parler au roi [[Dawid|Dāwid]] (*2 Samuel* 14:2). Lui-même ne paraît que dans ce verset.
 
 ## Voir aussi
 

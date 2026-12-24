@@ -10,7 +10,7 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəkhanyāh* / שְׁכַנְיָה). Le nom veut dire « **YHWH** a pris demeure », il est venu habiter. Il finit par *Yāh*, une forme courte de **YHWH**.
 
@@ -18,7 +18,7 @@
 
 Le chapitre a cité quatre familles dans un seul verset. Trois s'arrêtent là. Celle de Shəkhanyāh est la seule qu'on suive : son fils [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], puis les fils de celui-ci (*1 Chroniques* 3:21-22).
 
-Quand ʿÈzřāʾ monte de Bāvèl, un [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]] de la maison de Dāwid l'accompagne. Les mots « *des fils de Shəkhanyāh* » suivent aussitôt son nom (*Esdras* 8:2-3). Or notre Shəkhanyāh a un petit-fils appelé Ḥattūsh. Il s'agit peut-être de la même famille.
+Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] monte de [[Bavel|Bāvèl]], un [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]] de la maison de [[Dawid|Dāwid]] l'accompagne. Les mots « *des fils de Shəkhanyāh* » suivent aussitôt son nom (*Esdras* 8:2-3). Or notre Shəkhanyāh a un petit-fils appelé [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]]. Il s'agit peut-être de la même famille.
 
 ## Voir aussi
 

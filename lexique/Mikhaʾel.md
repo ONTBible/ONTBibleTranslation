@@ -7,7 +7,7 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). Trois petits morceaux : *mī*, « qui » ; *khā*, « comme » ; *ʾÉl*. ==Qui est comme **ʾÉl** ?==
 
@@ -23,7 +23,7 @@ Les trois autres sont dans *Daniel*, et là, tout change.
 
 ## Celui qui se tient pour un peuple
 
-*Daniel* a une vision. Un messager lui explique son retard : il a été arrêté par le **sař** du royaume de Pāřas, la Perse. Et quelqu'un est venu l'aider, « [[Mīkhāʾél]]*, l'un des premiers* **sāřīm** » (*Daniel* 10:13).
+[[Dāniyyéʾl]] a une vision. Un messager lui explique son retard : il a été arrêté par le **sař** du royaume de [[Paras|Pāřas]], la Perse. Et quelqu'un est venu l'aider, « [[Mīkhāʾél]]*, l'un des premiers* **sāřīm** » (*Daniel* 10:13).
 
 Un peu plus loin, il est « *votre* **sař** » (10:21). Puis vient la dernière scène, au temps de la grande détresse : « *en ce temps-là se tiendra* [[Mīkhāʾél]]*, le grand* **sař***, celui qui se tient sur les fils de ton peuple* » (12:1).
 

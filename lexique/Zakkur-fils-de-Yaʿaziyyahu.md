@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *kk* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Zakkūř* / זַכּוּר) vient du verbe *zākhař*, se souvenir. C'est sans doute « celui dont on se souvient ».
 
 ## Entre deux frères
 
-Zakkūř est nommé entre [[Shoham]] et [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]], dans une petite branche de la famille de Məřāřī (*1 Chroniques* 24:27). Ce sont des Ləwiyyim. Ils vont tirer au sort leur place au service de **YHWH**, devant [[Dawid|Dāwid]]. Au même moment, un [[Zakkur-fils-d-ʾAsaf|autre Zakkūř]] entre dans l'équipe des chanteurs. Celui-là est un fils d'ʾĀsāf, et le livre en parle davantage (*1 Chroniques* 25:2 et 25:10). Pour celui-ci, il n'y a qu'un nom.
+Zakkūř est nommé entre [[Shoham]] et [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]], dans une petite branche de la famille de [[Merari|Məřāřī]] (*1 Chroniques* 24:27). Ce sont des [[Lewi|Ləwiyyim]]. Ils vont tirer au sort leur place au service de **YHWH**, devant [[Dawid|Dāwid]]. Au même moment, un [[Zakkur-fils-d-ʾAsaf|autre Zakkūř]] entre dans l'équipe des chanteurs. Celui-là est un fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], et le livre en parle davantage (*1 Chroniques* 25:2 et 25:10). Pour celui-ci, il n'y a qu'un nom.
 
 ## Voir aussi
 

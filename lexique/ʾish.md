@@ -25,7 +25,7 @@ Le lien ne vient donc pas du dictionnaire. ==C'est le verset qui le crée.==
 
 Le mot est partout : 2 184 fois. Il dit un homme, et souvent le mari : « *Elle en donna aussi à son* **ʾīsh** » (Genèse 3:6). Le français dit de même « mon homme ».
 
-Il dit aussi « quelqu'un », et « chacun ». Les frères de Yōséf vident leurs sacs : « **ʾīsh**, *sa bourse d'argent dans son sac* », chacun la sienne (42:35). Et il sert même aux bêtes de l'arche, « *un* **ʾīsh** *et son* **ʾishshāh** » (7:2) : le mâle avec sa femelle.
+Il dit aussi « quelqu'un », et « chacun ». Les frères de [[Yosef-fils-de-Yaʿaqov|Yōséf]] vident leurs sacs : « **ʾīsh**, *sa bourse d'argent dans son sac* », chacun la sienne (42:35). Et il sert même aux bêtes de l'arche, « *un* **ʾīsh** *et son* **ʾishshāh** » (7:2) : le mâle avec sa femelle.
 
 L'**ʾādām**, c'est l'être humain tiré du sol. L'**ʾīsh**, c'est ==quelqu'un, avec d'autres==.
 

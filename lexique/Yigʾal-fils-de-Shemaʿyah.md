@@ -6,13 +6,13 @@
 
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yigʾāl* / יִגְאָל). Le nom veut dire « il rachète ». Le verbe se dit du proche parent qui reprend une terre perdue ou tire un des siens de la misère.
 
 ## Trois hommes, trois époques
 
-[[Yigʾal-fils-de-Yosef|Le premier]] Yigʾāl est un des douze que Moshèh envoie explorer le pays (*Nombres* 13:7). [[Yigʾal-fils-de-Natan|Le deuxième]] est un combattant de Dāwid (*2 Samuel* 23:36). Celui-ci est le dernier. Il descend de Dāwid et vit après le retour de Bāvèl. Il est le deuxième fils nommé de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], après [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]] (*1 Chroniques* 3:22).
+[[Yigʾal-fils-de-Yosef|Le premier]] Yigʾāl est un des douze que [[Mosheh|Moshèh]] envoie explorer le pays (*Nombres* 13:7). [[Yigʾal-fils-de-Natan|Le deuxième]] est un combattant de [[Dawid|Dāwid]] (*2 Samuel* 23:36). Celui-ci est le dernier. Il descend de [[Dawid|Dāwid]] et vit après le retour de [[Bavel|Bāvèl]]. Il est le deuxième fils nommé de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], après [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]] (*1 Chroniques* 3:22).
 
 ## Voir aussi
 

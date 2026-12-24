@@ -8,15 +8,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). Le grec transcrit un nom hébreu qu'une mère a expliqué : « *Cette fois, je louerai **YHWH*** », dit Léʾāh en nommant son fils (*Genèse* 29:35).
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). Le grec transcrit un nom hébreu qu'une mère a expliqué : « *Cette fois, je louerai **YHWH*** », dit [[Leʾah|Léʾāh]] en nommant son fils (*Genèse* 29:35).
 
 ## Il porte le nom de sa tribu
 
-Dāwid et tous ses descendants sont de la tribu de Yəhūdāh. L'ancêtre de la tribu, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] fils de Yaʿăqov, se trouve d'ailleurs dans la même liste, trois versets plus loin (*Luc* 3:33).
+[[Dawid|Dāwid]] et tous ses descendants sont de la tribu de Yəhūdāh. L'ancêtre de la tribu, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], se trouve d'ailleurs dans la même liste, trois versets plus loin (*Luc* 3:33).
 
-Celui-ci est bien plus récent. Il vient après Dāwid, au temps des rois. Son père est [[Yosef-fils-de-Ionan|Yōséf]] et son fils [[Shimʿon-fils-de-Yehudah|Shimʿōn]] (*Luc* 3:30).
+Celui-ci est bien plus récent. Il vient après [[Dawid|Dāwid]], au temps des rois. Son père est [[Yosef-fils-de-Ionan|Yōséf]] et son fils [[Shimʿon-fils-de-Yehudah|Shimʿōn]] (*Luc* 3:30).
 
 ## Voir aussi
 

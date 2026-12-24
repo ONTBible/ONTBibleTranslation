@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Qōřéʾ* / קוֹרֵא) veut dire « celui qui appelle », du verbe *qāřāʾ*, appeler.
 
 ## À la porte de l'orient
 
-Qōřéʾ est portier. Il garde la porte du Temple tournée vers l'orient, du côté où le soleil se lève. Sous le **mèlèkh** Ḥizqiyyāhū, on lui confie une charge de plus. Les gens offrent librement des dons à **ʾĔlohīm**. ==C'est lui qui les répartit entre ceux qui servent au Temple== (*2 Chroniques* 31:14). Six hommes travaillent sous ses ordres dans les villes où vivent les **kohănīm** (*2 Chroniques* 31:15). Un [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]] plus ancien est lui aussi d'une famille de portiers (*1 Chroniques* 9:19).
+Qōřéʾ est portier. Il garde la porte du Temple tournée vers l'orient, du côté où le soleil se lève. Sous le **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], on lui confie une charge de plus. Les gens offrent librement des dons à **ʾĔlohīm**. ==C'est lui qui les répartit entre ceux qui servent au Temple== (*2 Chroniques* 31:14). Six hommes travaillent sous ses ordres dans les villes où vivent les **kohănīm** (*2 Chroniques* 31:15). Un [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]] plus ancien est lui aussi d'une famille de portiers (*1 Chroniques* 9:19).
 
 ## Voir aussi
 

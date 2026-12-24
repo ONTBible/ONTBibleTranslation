@@ -25,11 +25,11 @@ Et c'est avec ces deux mots que le premier récit parle des humains : « **ʾĔ
 
 Le verset passe de « il le créa » à « il les créa ». ==Le *tsèlèm* est donné à l'**ʾādām**, et l'**ʾādām** est les deux.== Genèse 5:2 le redit : il les créa *zākhāř* et *nəqévāh*, et il leur donna un seul nom, **ʾādām**.
 
-La frontière entre les mots n'est pourtant pas étanche. Dans l'histoire du **mabbūl**, le texte dit une fois des bêtes « *un* **ʾīsh** *et son* **ʾishshāh** » (Genèse 7:2), et juste après, des oiseaux, *zākhāř* et *nəqévāh* (Genèse 7:3).
+La frontière entre les mots n'est pourtant pas étanche. Dans l'histoire du **mabbūl**, le texte dit deux fois des bêtes « *un* **ʾīsh** *et son* **ʾishshāh** » (Genèse 7:2), et juste après, des oiseaux, *zākhāř* et *nəqévāh* (Genèse 7:3).
 
 ## « Un mâle enfante-t-il ? »
 
-Yiřməyāhū en fait une question absurde, pour dire la panique d'un jour terrible : « *Demandez donc, et voyez : un* zākhāř *enfante-t-il ?* » (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jérémie 30:6. Il voit pourtant tous les hommes les mains sur les reins, pâles comme au moment d'un accouchement.
+[[Yirmeyahu|Yiřməyāhū]] en fait une question absurde, pour dire la panique d'un jour terrible : « *Demandez donc, et voyez : un* zākhāř *enfante-t-il ?* » (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jérémie 30:6. Il voit pourtant tous les hommes les mains sur les reins, pâles comme au moment d'un accouchement.
 
 ## Un air de famille avec la mémoire
 

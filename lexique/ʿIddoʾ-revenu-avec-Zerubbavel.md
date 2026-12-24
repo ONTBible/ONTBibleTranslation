@@ -8,15 +8,15 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿIddōʾ* / עִדּוֹא). On ne sait pas ce que ce nom veut dire.
 
 ## Une famille où naît un Zəkhařyāh
 
-ʿIddōʾ est l'un des chefs des **kohănīm** rentrés de Bāvèl avec les premiers exilés (*Néhémie* 12:4). Ce sont les hommes qui servent au sanctuaire. Une génération plus tard, sa famille est dirigée par un certain [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh]] (*Néhémie* 12:16).
+ʿIddōʾ est l'un des chefs des **kohănīm** rentrés de [[Bavel|Bāvèl]] avec les premiers exilés (*Néhémie* 12:4). Ce sont les hommes qui servent au sanctuaire. Une génération plus tard, sa famille est dirigée par un certain [[Zekharyah-de-la-famille-d-ʿIddoʾ|Zəkhařyāh]] (*Néhémie* 12:16).
 
-Or le **nāvīʾ** Zəkhařyāh, qui porte la parole de **YHWH** à cette époque, est lui aussi de la famille d'un [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] (*Zacharie* 1:1). Il se peut que ce soit la même famille, et le même homme. Le texte ne l'écrit pas.
+Or le **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]], qui porte la parole de **YHWH** à cette époque, est lui aussi de la famille d'un [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] (*Zacharie* 1:1). Il se peut que ce soit la même famille, et le même homme. Le texte ne l'écrit pas.
 
 ## Le même nom
 

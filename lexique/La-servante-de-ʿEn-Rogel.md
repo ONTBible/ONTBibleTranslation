@@ -1,10 +1,10 @@
-# La servante de ʿÉn-Rogél
+# La servante de ʿÉn-Řogél
 
 ## Une servante qui va à la source
 
-[[Dawid|Dāwid]] a fui Yəřūshālayim, que son fils ʾAvshālōm a prise. Ses amis restés en ville doivent le prévenir. Deux jeunes hommes, [[Yonatan|Yəhōnāthān]] et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], attendent dehors, à ʿÉn-Rogél, une source au pied de la ville. Ils ne peuvent pas se montrer.
+[[Dawid|Dāwid]] a fui [[Yerushalayim|Yəřūshālayim]], que son fils [[ʾAvshalom|ʾAvshālōm]] a prise. Ses amis restés en ville doivent le prévenir. Deux jeunes hommes, [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]] et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], attendent dehors, à [[ʿEn-Rogel|ʿÉn-Řogél]], une source au pied de la ville. Ils ne peuvent pas se montrer.
 
-« *La servante allait leur porter les nouvelles, et eux allaient les porter au roi Dāwid* » (*2 Samuel* 17:17). Une servante qui sort vers une source, personne n'y fait attention.
+« *La servante allait leur porter les nouvelles, et eux allaient les porter au roi [[Dawid|Dāwid]]* » (*2 Samuel* 17:17). Une servante qui sort vers une source, personne n'y fait attention.
 
 ## Tout ce qu'on sait
 

@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). Le nom est une question : « Qui est comme **ʾÉl** ? » **ʾÉl** est un nom de Dieu.
 
 ## Un nom porté par beaucoup d'autres
 
-Une dizaine d'hommes de la Bible s'appellent Mīkhāʾél. C'est aussi le nom de [[Mikhaʾel|l'être céleste]] qui défend le peuple de Yisřāʾél dans le livre de *Daniel*.
+Une dizaine d'hommes de la Bible s'appellent Mīkhāʾél. C'est aussi le nom de [[Mikhaʾel|l'être céleste]] qui défend le peuple de [[Yisraʾel|Yisřāʾél]] dans le livre de *Daniel*.
 
-Celui-ci est de la famille de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]]. Il est nommé une seule fois, comme père de [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], un chef qui revient de Bāvèl avec ʿÈzřāʾ (*Esdras* 8:8).
+Celui-ci est de la famille de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]]. Il est nommé une seule fois, comme père de [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], un chef qui revient de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:8).
 
 ## Voir aussi
 

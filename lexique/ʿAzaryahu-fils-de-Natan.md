@@ -9,15 +9,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ). Le nom veut dire « *Yāhū* a aidé ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Le chef des intendants
 
-Shəlomoh a douze intendants, un par région. Chacun nourrit la maison du roi pendant un mois de l'année (*1 Rois* 4:7). ʿĂzařyāhū est « *au-dessus des intendants* » (*1 Rois* 4:5). La table du roi dépend donc de lui.
+[[Shelomoh|Shəlomoh]] a douze intendants, un par région. Chacun nourrit la maison du roi pendant un mois de l'année (*1 Rois* 4:7). ʿĂzařyāhū est « *au-dessus des intendants* » (*1 Rois* 4:5). La table du roi dépend donc de lui.
 
-Son père s'appelle Nāthān, comme celui de [[Zavud|Zāvūd]], nommé avec lui. Est-ce [[Natan-le-naviʾ|Nāthān le **nāvīʾ**]], qui parlait à Dāwid au nom de **YHWH** et qui aida Shəlomoh à devenir roi ? On le pense souvent. Mais un fils de Dāwid s'appelait aussi Nāthān, et le verset ne précise pas.
+Son père s'appelle Nāthān, comme celui de [[Zavud|Zāvūd]], nommé avec lui. Est-ce [[Natan-le-naviʾ|Nāthān le **nāvīʾ**]], qui parlait à [[Dawid|Dāwid]] au nom de **YHWH** et qui aida [[Shelomoh|Shəlomoh]] à devenir roi ? On le pense souvent. Mais un fils de [[Dawid|Dāwid]] s'appelait aussi [[Natan-fils-de-Dawid|Nāthān]], et le verset ne précise pas.
 
 ## Voir aussi
 

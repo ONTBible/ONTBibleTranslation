@@ -4,7 +4,7 @@
 
 *ba-NI* — on appuie sur *NI*.
 
-## Le shém
+## Le **Shém**
 
 (*Bānī* / בָּנִי) vient peut-être du verbe *bānāh*, bâtir.
 

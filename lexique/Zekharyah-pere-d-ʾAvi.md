@@ -9,15 +9,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה). Le nom veut dire « Yāh s'est souvenu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le grand-père d'un roi
 
-Beaucoup d'hommes portent ce nom dans la Bible. Celui-ci a une fille, [[ʾAvi|ʾĂvī]], que [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de Yəhūdāh, a épousée. Son petit-fils est le **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Beaucoup d'hommes portent ce nom dans la Bible. Celui-ci a une fille, [[ʾAvi|ʾĂvī]], que [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de [[Yehudah|Yəhūdāh]], a épousée. Son petit-fils est le **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
-On le connaît par une seule phrase, celle qui présente le nouveau règne : l'âge du **mèlèkh**, sa durée, puis « *le nom de sa mère était ʾĂvī, fille de Zəkhařyāh* » (*2 Rois* 18:2). *2 Chroniques* 29:1 dit la même chose. Personne ne précise s'il vivait à Yəřūshālayim, ni quel était son travail.
+On le connaît par une seule phrase, celle qui présente le nouveau règne : l'âge du **mèlèkh**, sa durée, puis « *le nom de sa mère était [[ʾAvi|ʾĂvī]], fille de Zəkhařyāh* » (*2 Rois* 18:2). *2 Chroniques* 29:1 dit la même chose. Personne ne précise s'il vivait à [[Yerushalayim|Yəřūshālayim]], ni quel était son travail.
 
 ## Voir aussi
 

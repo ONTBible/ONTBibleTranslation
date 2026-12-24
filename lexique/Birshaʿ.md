@@ -8,7 +8,7 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Biřshaʿ* / בִּרְשַׁע), roi d'[[ʿĂmořāh]]. Le sens et la racine sont inconnus.
 

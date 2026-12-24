@@ -8,19 +8,19 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Řékhāv* / רֵכָב). Le nom veut peut-être dire « troupe de cavaliers ». Il vient d'un verbe qui veut dire « monter » sur une bête ou un char.
 
 ## Une tête apportée à Ḥèvřōn
 
-Řékhāv et son frère [[Baʿanah-fils-de-Rimmon|Baʿănāh]] sont deux chefs de bande au service d'ʾĪsh-Boshèth, le fils de Shāʾūl. Ils l'ont tué chez lui, pendant son repos. Au matin, ils se présentent devant Dāwid, son rival.
+Řékhāv et son frère [[Baʿanah-fils-de-Rimmon|Baʿănāh]] sont deux chefs de bande au service d'[[ʾIsh-Boshet|ʾĪsh-Boshèth]], le fils de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Ils l'ont tué chez lui, pendant son repos. Au matin, ils se présentent devant [[Dawid|Dāwid]], son rival.
 
-Ils ont préparé leur phrase : « *Voici la tête d'ʾĪsh-Boshèth, fils de Shāʾūl, ton ennemi, qui voulait ta vie* » (*2 Samuel* 4:8). Ils ajoutent que c'est **YHWH** qui a vengé Dāwid ce jour-là.
+Ils ont préparé leur phrase : « *Voici la tête d'[[ʾIsh-Boshet|ʾĪsh-Boshèth]], fils de [[Shaʾul-fils-de-Qish|Shāʾūl]], ton ennemi, qui voulait ta vie* » (*2 Samuel* 4:8). Ils ajoutent que c'est **YHWH** qui a vengé [[Dawid|Dāwid]] ce jour-là.
 
 ## La réponse de Dāwid
 
-[[Dawid|Dāwid]] répond que **YHWH** l'a lui-même tiré de toute détresse. Puis il leur raconte une histoire. Un homme était venu à Tsīqəlag lui annoncer la mort de Shāʾūl. Il croyait porter une bonne nouvelle, et Dāwid l'a fait tuer.
+[[Dawid|Dāwid]] répond que **YHWH** l'a lui-même tiré de toute détresse. Puis il leur raconte une histoire. Un homme était venu à [[Tsiqlag|Tsīqəlag]] lui annoncer la mort de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Il croyait porter une bonne nouvelle, et [[Dawid|Dāwid]] l'a fait tuer.
 
 « *À plus forte raison* », continue-t-il, quand des hommes mauvais ont tué « *un homme juste, dans sa maison, sur son lit* » (*2 Samuel* 4:11). Il donne un ordre à ses soldats, et les deux frères meurent aussitôt.
 

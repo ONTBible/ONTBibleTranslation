@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Tsovévāh* / צֹבֵבָה). On ne sait pas ce que ce nom veut dire.
 
 ## « *La Tsovévāh* »
 
-[[Qots|Qōts]], de la tribu de Yəhūdāh, a deux enfants : « *ʿĀnūv et la Tsovévāh* » (*1 Chroniques* 4:8). Le second nom porte un article, et il a une fin de nom féminin. Est-ce une fille, un homme, ou le nom d'une famille ? Le verset ne tranche pas. Son voisin [[ʿAnuv|ʿĀnūv]] a un nom sans article, comme en ont les hommes.
+[[Qots|Qōts]], de la tribu de [[Yehudah|Yəhūdāh]], a deux enfants : « [[ʿAnuv|ʿĀnūv]] *et la Tsovévāh* » (*1 Chroniques* 4:8). Le second nom porte un article, et il a une fin de nom féminin. Est-ce une fille, un homme, ou le nom d'une famille ? Le verset ne tranche pas. Son voisin [[ʿAnuv|ʿĀnūv]] a un nom sans article, comme en ont les hommes.
 
 ## Voir aussi
 

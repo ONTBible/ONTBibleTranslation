@@ -7,13 +7,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) veut dire « Yāh est mon roi ». Yāh est une forme courte de **YHWH**.
 
 ## Un bâtisseur de la muraille ?
 
-Ce Malkiyyāh est le troisième des hommes de Ḥāřim qui ont épousé des étrangères (*Esdras* 10:31). Dans le livre de *Néhémie*, un [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]] « *fils de Ḥāřim* » répare une partie de la muraille de Yəřūshālayim, et la tour des Fours (*Néhémie* 3:11). Le nom et la famille sont les mêmes. C'est peut-être le même homme, quelques années plus tard. Le texte ne le dit pas.
+Ce Malkiyyāh est le troisième des hommes de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] qui ont épousé des étrangères (*Esdras* 10:31). Dans le livre de *Néhémie*, un [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]] « *fils de [[Ḥarim-pere-de-Malkiyyah|Ḥāřim]]* » répare une partie de la muraille de [[Yerushalayim|Yəřūshālayim]], et la tour des Fours (*Néhémie* 3:11). Le nom et la famille sont les mêmes. C'est peut-être le même homme, quelques années plus tard. Le texte ne le dit pas.
 
 ## Le même nom
 

@@ -6,7 +6,7 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăday* / מַעֲדַי) : on ne sait pas ce que ce nom veut dire.
 

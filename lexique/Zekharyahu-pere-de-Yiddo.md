@@ -10,13 +10,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu », de *zākhař*, se souvenir. *Yāhū* est une forme courte de **YHWH**.
 
 ## Un homme de Gilʿād
 
-Ce Zəkhařyāhū est de la tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]], dans la moitié qui vit en Gilʿād, à l'orient du Yařdén. Son fils [[Yiddo-fils-de-Zekharyahu|Yiddō]] en est le chef (*1 Chroniques* 27:21). Près de trente hommes portent ce nom dans la Bible. Beaucoup sont des gens de Léwī ou des **kohănīm**, qui servent au sanctuaire. Celui-ci n'est ni l'un ni l'autre.
+Ce Zəkhařyāhū est de la tribu de [[Menashsheh|Mənashshèh]], dans la moitié qui vit en [[Gilʿad|Gilʿād]], à l'orient du [[Yarden|Yařdén]]. Son fils [[Yiddo-fils-de-Zekharyahu|Yiddō]] en est le chef (*1 Chroniques* 27:21). Près de trente hommes portent ce nom dans la Bible. Beaucoup sont des gens de [[Lewi|Léwī]] ou des **kohănīm**, qui servent au sanctuaire. Celui-ci n'est ni l'un ni l'autre.
 
 ## Voir aussi
 

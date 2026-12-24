@@ -10,19 +10,19 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəvanyāh* / שְׁבַנְיָה). On ne sait pas au juste ce que ce nom veut dire. Il finit par Yāh, une forme courte de **YHWH**.
 
 ## Crier, puis bénir
 
-Shəvanyāh est un Léwī, de la tribu qui sert au temple. Il vit à Yəřūshālayim au temps de Nəḥèmyāh. Le vingt-quatrième jour du septième mois, le peuple jeûne, en toile de sac. Huit Ləwiyyim montent sur les marches et crient vers **YHWH**. Shəvanyāh est le quatrième (*Néhémie* 9:4).
+Shəvanyāh est un [[Lewi|Léwī]], de la tribu qui sert au temple. Il vit à [[Yerushalayim|Yəřūshālayim]] au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Le vingt-quatrième jour du septième mois, le peuple jeûne, en toile de sac. Huit [[Lewi|Ləwiyyim]] montent sur les marches et crient vers **YHWH**. Shəvanyāh est le quatrième (*Néhémie* 9:4).
 
-Aussitôt après, huit Ləwiyyim disent à la foule de se lever pour bénir **YHWH**. Tous ne sont pas les mêmes. Shəvanyāh, lui, est dans les deux groupes, avant-dernier cette fois, devant [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]] (*Néhémie* 9:5).
+Aussitôt après, huit [[Lewi|Ləwiyyim]] disent à la foule de se lever pour bénir **YHWH**. Tous ne sont pas les mêmes. Shəvanyāh, lui, est dans les deux groupes, avant-dernier cette fois, devant [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]] (*Néhémie* 9:5).
 
 ## Une promesse par écrit
 
-À la fin de la prière, on écrit un engagement. Des chefs, des Ləwiyyim et des **kohănīm** y mettent leur sceau, qui vaut signature. Le nom de Shəvanyāh vient juste après les trois Ləwiyyim du début, devant [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Néhémie* 10:11 (10:10)).
+À la fin de la prière, on écrit un engagement. Des chefs, des [[Lewi|Ləwiyyim]] et des **kohănīm** y mettent leur sceau, qui vaut signature. Le nom de Shəvanyāh vient juste après les trois [[Lewi|Ləwiyyim]] du début, devant [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Néhémie* 10:11 (10:10)).
 
 Trois hommes appelés Shəvanyāh scellent ce document : celui-ci, [[Shevanyah-Lewi-nomme-apres-Shereveyah|un autre Léwī]] et [[Shevanyah-kohen-chef-de-famille|un **kohén**]].
 

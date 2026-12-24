@@ -7,7 +7,7 @@
 - *g* : toujours dur, comme dans « gare ».
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Giddaltī* / גִּדַּלְתִּי) veut dire « j'ai rendu grand ». On comprend : j'ai dit la grandeur de Dieu.
 

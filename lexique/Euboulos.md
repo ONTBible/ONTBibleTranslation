@@ -7,13 +7,13 @@
 - *ou* : comme dans « loup ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Euboulos* / Εὔβουλος). Le nom est grec. Il commence par *eu*, bien, et la suite vient du verbe « vouloir, décider ». Il veut dire « celui qui décide bien ».
 
 ## Le premier à saluer
 
-« *Hâte-toi de venir avant l'hiver. Euboulos te salue* » (*2 Timothée* 4:21). Shāʾūl presse Timotheos : en hiver, les bateaux ne prenaient plus la mer.
+« *Hâte-toi de venir avant l'hiver. Euboulos te salue* » (*2 Timothée* 4:21). [[Shaʾul-de-Tarsos|Shāʾūl]] presse [[Timoteos|Timotheos]] : en hiver, les bateaux ne prenaient plus la mer.
 
 Un peu plus haut, il écrivait que [[Loukas]] était seul avec lui. Voici pourtant quatre noms, et « *tous les frères* ». Euboulos vivait sans doute dans la même ville, sans être auprès du prisonnier. Le texte n'explique pas cette différence.
 

@@ -7,14 +7,14 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Malkī-Tsèdèq* / מַלְכִּי־צֶדֶק). Deux mots : *mèlèkh*, le roi, et **tsèdèq**, l'ordre juste. Comment les attacher ? Il y a deux façons.
 
 - ==Mon roi est **tsèdèq**.== C'est ainsi que se construisent beaucoup de noms anciens, et *Tsèdèq* pourrait même y être un nom divin de la ville.
 - ==Roi de **tsèdèq**.== Josèphe l'entendait ainsi au premier siècle : « *le roi juste* ».
 
-Un autre roi porte un nom bâti pareil : *ʾĂdonī-Tsèdèq*, roi de Yəřūshālayim (*Josué* 10:1).
+Un autre roi porte un nom bâti pareil : [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]], roi de [[Yerushalayim|Yəřūshālayim]] (*Josué* 10:1).
 
 ## Du pain et du vin
 

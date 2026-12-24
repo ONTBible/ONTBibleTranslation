@@ -17,15 +17,15 @@ Un jardin, et un arbre au milieu. Le texte ne dit pas quel fruit il porte. Il le
 
 ## Les deux bouts d'un même fil
 
-L'hébreu aime dire une totalité en nommant ses deux extrémités. « Les cieux et la terre », c'est le monde entier. De même, **ʾĔlohīm** avertit Lāvān de ne rien dire à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] « *du tōv jusqu'au řaʿ* » (Genèse 31:24) : ==rien du tout==.
+L'hébreu aime dire une totalité en nommant ses deux extrémités. « Les cieux et la terre », c'est le monde entier. De même, **ʾĔlohīm** avertit [[Lavan|Lāvān]] de ne rien dire à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] « *du tōv jusqu'au řaʿ* » (Genèse 31:24) : ==rien du tout==.
 
 *Tōv wā-řāʿ* peut donc vouloir dire : tout, d'un bout à l'autre.
 
 ## Qui sait faire la différence
 
 - ==Les petits enfants ne le savent pas encore.== [[Mosheh|Moshèh]] parle de « *vos fils, qui ne connaissent aujourd'hui ni tōv ni řaʿ* » (Deutéronome 1:39).
-- ==Un vieillard ne le sait plus.== Bařzillay a quatre-vingts ans. Il ne goûte plus ce qu'il mange, il n'entend plus les chanteurs. « *Puis-je encore distinguer le tōv du řaʿ ?* » (2 Samuel 19:36 (19:35)).
-- ==Un roi le demande.== Shəlomoh voudrait un cœur qui écoute, « *pour discerner entre le tōv et le řaʿ* », parce qu'il doit juger un peuple (1 Rois 3:9).
+- ==Un vieillard ne le sait plus.== [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] a quatre-vingts ans. Il ne goûte plus ce qu'il mange, il n'entend plus les chanteurs. « *Puis-je encore distinguer le tōv du řaʿ ?* » (2 Samuel 19:36 (19:35)).
+- ==Un roi le demande.== [[Shelomoh|Shəlomoh]] voudrait un cœur qui écoute, « *pour discerner entre le tōv et le řaʿ* », parce qu'il doit juger un peuple (1 Rois 3:9).
 
 La connaissance de l'arbre ressemble donc à ==ce qu'a un adulte, et surtout un juge== : le pouvoir de dire lui-même ce qui est tōv et ce qui est řaʿ.
 
@@ -39,7 +39,7 @@ D'autres lectures existent. Ramban, au treizième siècle, y voit la volonté : 
 
 ## Quand le mot est retourné
 
-Yəshaʿyāhū dénonce plus tard « *ceux qui disent au řaʿ : tōv, et au tōv : řaʿ, qui font du* ḥoshèkh *une* ʾōř » (Ésaïe 5:20). Quand chacun tient la place du juge, les deux mots peuvent changer de côté.
+[[Yeshaʿyahu|Yəshaʿyāhū]] dénonce plus tard « *ceux qui disent au řaʿ : tōv, et au tōv : řaʿ, qui font du* ḥoshèkh *une* ʾōř » (Ésaïe 5:20). Quand chacun tient la place du juge, les deux mots peuvent changer de côté.
 
 ## D'où nous le savons
 

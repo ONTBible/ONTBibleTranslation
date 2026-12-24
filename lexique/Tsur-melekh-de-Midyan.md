@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Tsūř* / צוּר). Le nom veut dire « rocher ».
 
 ## Le troisième des cinq
 
-Tsūř est l'un des cinq **məlākhīm** de Midyān, des rois, tués par l'armée de [[Mosheh|Moshèh]] (*Nombres* 31:8 ; *Josué* 13:21).
+Tsūř est l'un des cinq **məlākhīm** de [[Midyan|Midyān]], des rois, tués par l'armée de [[Mosheh|Moshèh]] (*Nombres* 31:8 ; *Josué* 13:21).
 
-Peu avant, un chef de Midyān du même nom, [[Tsur-pere-de-Kozbi|Tsūř]], avait perdu sa fille Kozbī, transpercée par Pīnəḥās (*Nombres* 25:15). La guerre vient justement de cette affaire. Il s'agit peut-être du même homme : le nom, le peuple et le rang s'accordent. Le texte, lui, ne fait pas le lien.
+Peu avant, un chef de [[Midyan|Midyān]] du même nom, [[Tsur-pere-de-Kozbi|Tsūř]], avait perdu sa fille [[Kozbi|Kozbī]], transpercée par [[Pinḥas|Pīnəḥās]] (*Nombres* 25:15). La guerre vient justement de cette affaire. Il s'agit peut-être du même homme : le nom, le peuple et le rang s'accordent. Le texte, lui, ne fait pas le lien.
 
 ## Le même nom
 

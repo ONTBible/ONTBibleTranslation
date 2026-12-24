@@ -7,15 +7,15 @@
 - *de* : un *e* très bref, presque avalé.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Dədān* / דְּדָן). On ne sait pas ce que ce nom veut dire.
 
 ## Des caravanes à son nom
 
-Dədān est un petit-fils d'[[ʾAvraham|ʾAvřāhām]] et de [[Qeturah|Qətūřāh]]. Ses trois fils portent des noms au pluriel, comme des noms de peuples : ʾAshshūřim, Lətūshīm et Ləʾummīm (*Genèse* 25:3).
+Dədān est un petit-fils d'[[ʾAvraham|ʾAvřāhām]] et de [[Qeturah|Qətūřāh]]. Ses trois fils portent des noms au pluriel, comme des noms de peuples : [[ʾAshshurim|ʾAshshūřim]], [[Letushim|Lətūshīm]] et [[Leʾummim|Ləʾummīm]] (*Genèse* 25:3).
 
-Dədān est aussi un peuple d'Arabie. Ses caravanes passent la nuit dans les broussailles (*Ésaïe* 21:13), et il vend à la ville de Tsoř des couvertures de selle (*Ézéchiel* 27:20). Mais un autre Dədān est fils de Řaʿmāh (*Genèse* 10:7). Le texte ne dit pas duquel vient ce peuple.
+Dədān est aussi un peuple d'Arabie. Ses caravanes passent la nuit dans les broussailles (*Ésaïe* 21:13), et il vend à la ville de [[Tsor|Tsoř]] des couvertures de selle (*Ézéchiel* 27:20). Mais un autre [[Dedan|Dədān]] est fils de [[Raʿamah|Řaʿmāh]] (*Genèse* 10:7). Le texte ne dit pas duquel vient ce peuple.
 
 ## Voir aussi
 
@@ -23,7 +23,7 @@ Sa maison : [[Yoqshan|Yoqshān]] son père.
 
 Son frère : [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]].
 
-Ses enfants : ʾAshshūřim, Lətūshīm et Ləʾummīm.
+Ses enfants : [[ʾAshshurim|ʾAshshūřim]], [[Letushim|Lətūshīm]] et [[Leʾummim|Ləʾummīm]].
 
 ## Le même nom
 

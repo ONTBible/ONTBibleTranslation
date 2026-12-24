@@ -6,13 +6,13 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Māʿay* / מָעַי). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Trois lettres dans une liste
 
-Le nom de Māʿay est l'un des plus courts de la fête du mur : trois lettres en hébreu. Il est au milieu des musiciens, entre [[Gilalay|Gilălay]] et [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]] (*Néhémie* 12:36). Pour ce jour, on était allé chercher les Ləwiyyim partout où ils vivaient. Beaucoup de chanteurs habitaient des villages autour de Yəřūshālayim (*Néhémie* 12:27-29). Māʿay venait peut-être de l'un d'eux.
+Le nom de Māʿay est l'un des plus courts de la fête du mur : trois lettres en hébreu. Il est au milieu des musiciens, entre [[Gilalay|Gilălay]] et [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]] (*Néhémie* 12:36). Pour ce jour, on était allé chercher les [[Lewi|Ləwiyyim]] partout où ils vivaient. Beaucoup de chanteurs habitaient des villages autour de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 12:27-29). Māʿay venait peut-être de l'un d'eux.
 
 ## Voir aussi
 

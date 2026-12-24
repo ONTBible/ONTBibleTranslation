@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yəshaʿyāh* / יְשַׁעְיָה). Le nom veut dire « la délivrance de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le petit-fils du chef du retour
 
-Yəshaʿyāh porte, en plus court, le nom du grand **nāvīʾ** Yəshaʿyāhū, qui parlait aux rois de Yəhūdāh bien avant la captivité. Lui vient après. Son grand-père [[Zerubbavel|Zəřubbāvèl]] a ramené des captifs de Bāvèl. Son père est [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], et son frère Pəlatyāh est cité juste avant lui (*1 Chroniques* 3:21). C'est tout ce qu'on sait de sa vie.
+Yəshaʿyāh porte, en plus court, le nom du grand **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], qui parlait aux rois de [[Yehudah|Yəhūdāh]] bien avant la captivité. Lui vient après. Son grand-père [[Zerubbavel|Zəřubbāvèl]] a ramené des captifs de [[Bavel|Bāvèl]]. Son père est [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], et son frère [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] est cité juste avant lui (*1 Chroniques* 3:21). C'est tout ce qu'on sait de sa vie.
 
 ## Voir aussi
 

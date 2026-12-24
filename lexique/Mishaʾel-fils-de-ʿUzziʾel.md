@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Mīshāʾél* / מִישָׁאֵל). Le nom est une question : « Qui est ce qu'est **ʾÉl** ? »
 
 ## Porter les morts dehors
 
-Mīshāʾél est un cousin d'[[ʾAharon|ʾAhăřon]] et de Moshèh. Deux fils d'ʾAhăřon, Nādāv et ʾĂvīhūʾ, viennent de mourir devant **YHWH**, tués par un feu.
+Mīshāʾél est un cousin d'[[ʾAharon|ʾAhăřon]] et de [[Mosheh|Moshèh]]. Deux fils d'[[ʾAharon|ʾAhăřon]], [[Nadav|Nādāv]] et [[ʾAvihuʾ|ʾĂvīhūʾ]], viennent de mourir devant **YHWH**, tués par un feu.
 
-Moshèh appelle Mīshāʾél et son frère [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] : « *Approchez, emportez vos frères loin du sanctuaire, hors du camp* » (*Lévitique* 10:4). Ils s'approchent et les emportent, encore vêtus de leurs tuniques. ʾAhăřon et ses deux autres fils, eux, n'ont pas le droit de sortir de la tente.
+[[Mosheh|Moshèh]] appelle Mīshāʾél et son frère [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] : « *Approchez, emportez vos frères loin du sanctuaire, hors du camp* » (*Lévitique* 10:4). Ils s'approchent et les emportent, encore vêtus de leurs tuniques. [[ʾAharon|ʾAhăřon]] et ses deux autres fils, eux, n'ont pas le droit de sortir de la tente.
 
 ## Voir aussi
 

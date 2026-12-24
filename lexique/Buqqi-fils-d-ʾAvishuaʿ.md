@@ -8,21 +8,21 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *qq* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Buqqī* / בֻּקִּי). On n'est pas sûr du sens de ce nom.
 
 ## Le cinquième depuis ʾAhăřon
 
-Les **kohănīm** se transmettent leur charge de père en fils. Buqqī est le cinquième de la chaîne : ʾAhăřon, ʾÈlʿāzāř, Pīnəḥās, [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ]], puis lui (*1 Chroniques* 5:31 (6:5)). Une seconde liste donne les mêmes noms dans le même ordre (*1 Chroniques* 6:36 (6:51)).
+Les **kohănīm** se transmettent leur charge de père en fils. Buqqī est le cinquième de la chaîne : [[ʾAharon|ʾAhăřon]], [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], [[Pinḥas|Pīnəḥās]], [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ]], puis lui (*1 Chroniques* 5:31 (6:5)). Une seconde liste donne les mêmes noms dans le même ordre (*1 Chroniques* 6:36 (6:51)).
 
 Il a pour fils [[ʿUzzi-fils-de-Buqqi|ʿUzzī]]. Le texte ne raconte rien de sa vie et ne dit pas où il servait.
 
 ## Des siècles plus tard
 
-Le nom de Buqqī revient dans le livre d'*Esdras*. ʿÈzřāʾ arrive de Bāvèl avec une lettre du **mèlèkh** de Perse. Le livre dit d'où il vient : quinze ancêtres, un par un, jusqu'à ʾAhăřon. Buqqī est l'un d'eux (*Esdras* 7:4).
+Le nom de Buqqī revient dans le livre d'*Esdras*. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] arrive de [[Bavel|Bāvèl]] avec une lettre du **mèlèkh** de Perse. Le livre dit d'où il vient : quinze ancêtres, un par un, jusqu'à [[ʾAharon|ʾAhăřon]]. Buqqī est l'un d'eux (*Esdras* 7:4).
 
-Un autre [[Buqqi-fils-de-Yogli|Buqqī]], de la tribu de Dān, est chargé de partager le pays au temps de Moshèh (*Nombres* 34:22).
+Un autre [[Buqqi-fils-de-Yogli|Buqqī]], de la tribu de [[Dan|Dān]], est chargé de partager le pays au temps de [[Mosheh|Moshèh]] (*Nombres* 34:22).
 
 ## Voir aussi
 

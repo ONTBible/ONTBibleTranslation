@@ -8,13 +8,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mallūkh* / מַלּוּךְ) vient de *mālakh*, le verbe « régner » en hébreu.
 
 ## La même paire, deux fois
 
-Un [[Mallukh-kohen-chef-de-famille|premier Mallūkh]] signe l'engagement parmi les **kohănīm**, ceux qui servent au sanctuaire. Le nom qui suit le sien est Ḥāřim (*Néhémie* 10:5-6 (10:4-5)). Plus bas, dans le groupe des chefs du peuple, les deux noms reviennent côte à côte : Mallūkh, puis [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim]] (*Néhémie* 10:28 (10:27)). Ce sont pourtant d'autres hommes, puisqu'ils signent dans un autre groupe. Du second Mallūkh, on ne connaît ni le père ni la ville.
+Un [[Mallukh-kohen-chef-de-famille|premier Mallūkh]] signe l'engagement parmi les **kohănīm**, ceux qui servent au sanctuaire. Le nom qui suit le sien est [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*Néhémie* 10:5-6 (10:4-5)). Plus bas, dans le groupe des chefs du peuple, les deux noms reviennent côte à côte : Mallūkh, puis [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim]] (*Néhémie* 10:28 (10:27)). Ce sont pourtant d'autres hommes, puisqu'ils signent dans un autre groupe. Du second Mallūkh, on ne connaît ni le père ni la ville.
 
 ## Le même nom
 

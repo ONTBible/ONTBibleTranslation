@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Baʿănāʾ* / בַּעֲנָא). Le nom veut dire « fils de la détresse ».
 
 ## Les villes de la grande vallée
 
-Baʿănāʾ est le cinquième des douze intendants de [[Shelomoh|Shəlomoh]]. Son territoire est décrit avec soin : Taʿnakh, Məgiddō, tout Béth Shəʾān au-dessous de Yizřəʿèʾl, et encore jusqu'à ʾĀvél Məḥōlāh (*1 Rois* 4:12).
+Baʿănāʾ est le cinquième des douze intendants de [[Shelomoh|Shəlomoh]]. Son territoire est décrit avec soin : [[Taʿnakh]], [[Megiddo|Məgiddō]], tout [[Bet-Sheʾan|Béth Shəʾān]] au-dessous de [[Yizreʿeʾl|Yizřəʿèʾl]], et encore jusqu'à [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]] (*1 Rois* 4:12).
 
-Son père s'appelle [[ʾAḥilud|ʾĂḥīlūd]]. Quelques lignes plus haut, un autre fils d'ʾĂḥīlūd porte une charge à la cour : [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], celui qui tient les annales (*1 Rois* 4:3). Les deux hommes sont donc sans doute frères.
+Son père s'appelle [[ʾAḥilud|ʾĂḥīlūd]]. Quelques lignes plus haut, un autre fils d'[[ʾAḥilud|ʾĂḥīlūd]] porte une charge à la cour : [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], celui qui tient les annales (*1 Rois* 4:3). Les deux hommes sont donc sans doute frères.
 
 ## Voir aussi
 

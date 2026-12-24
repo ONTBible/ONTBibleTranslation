@@ -8,15 +8,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) veut dire « que **ʾÉl** vive ». **ʾÉl** est un nom de Dieu.
 
 ## Le père d'un chef
 
-Yəḥīʾél est de la famille de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]. Son fils [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] en conduit deux cent dix-huit hommes quand ʿÈzřāʾ quitte Bāvèl pour Yəřūshālayim (*Esdras* 8:9).
+Yəḥīʾél est de la famille de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]. Son fils [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] en conduit deux cent dix-huit hommes quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quitte [[Bavel|Bāvèl]] pour [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:9).
 
-Le nom revient trois fois au chapitre 10 du même livre : pour le [[Yeḥiʾel-pere-de-Shekhanyah|père]] d'un homme qui parle devant la foule, et pour deux hommes mariés à des étrangères. Aucun n'est de la famille de Yōʾāv.
+Le nom revient trois fois au chapitre 10 du même livre : pour le [[Yeḥiʾel-pere-de-Shekhanyah|père]] d'un homme qui parle devant la foule, et pour deux hommes mariés à des étrangères. Aucun n'est de la famille de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]].
 
 ## Voir aussi
 

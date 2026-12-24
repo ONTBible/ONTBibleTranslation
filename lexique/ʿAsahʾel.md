@@ -9,31 +9,31 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
-(*ʿĂsāhʾél* / עֲשָׂהאֵל) — Asaël dans nos Bibles. *ʿĀsāh* (עָשָׂה), faire, accomplir, et **ʾÉl** : ==**ʾÉl** a fait==. Le texte l'écrit parfois en deux mots, *ʿāsāh ʾèl*.
+(*ʿĂsāhʾél* / עֲשָׂהאֵל) — Asaël dans nos Bibles. *ʿĀsāh* (עָשָׂה), faire, accomplir, et **ʾÉl** : ==**ʾÉl** a fait==. Le texte l'écrit parfois en deux mots, *ʿăsāh ʾél*.
 
 ## Ce que le corpus en fait
 
-Quatre hommes portent ce nom dans la Bible hébraïque : un *léwī* envoyé par le **mèlèkh** Yəhōshāfāt enseigner la Torah dans les villes de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 17:8), un intendant des offrandes au temps de [[Ḥizqiyyāhū]] (*2 Chroniques* 31:13), le père d'un Yōnāthān au temps d'ʿÈzřāʾ (*Esdras* 10:15) — et le plus connu, le neveu de [[Dāwid]].
+Quatre hommes portent ce nom dans la Bible hébraïque : un *léwī* envoyé par le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] enseigner la *tōřāh* dans les villes de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 17:8), un intendant des offrandes au temps de [[Ḥizqiyyāhū]] (*2 Chroniques* 31:13), le père d'un [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] au temps d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 10:15) — et le plus connu, le neveu de [[Dāwid]].
 
-Il est le dernier nommé des trois fils de Tsəřūyāh, avec [[Yōʾāv]] et ʾĂvīshay. Tsəřūyāh est leur mère, et la sœur de Dāwid (*1 Chroniques* 2:16). Le texte le présente d'un seul trait : « *léger de ses pieds comme une des gazelles qui sont dans les champs* » (*2 Samuel* 2:18).
+Il est le dernier nommé des trois fils de [[Tseruyah|Tsəřūyāh]], avec [[Yōʾāv]] et [[ʾAvishay|ʾĂvīshay]]. [[Tseruyah|Tsəřūyāh]] est leur mère, et la sœur de [[Dawid|Dāwid]] (*1 Chroniques* 2:16). Le texte le présente d'un seul trait : « *léger de ses pieds comme une des gazelles qui sont dans les champs* » (*2 Samuel* 2:18).
 
-Près de l'étang de [[Givʿōn]], la bataille tourne contre ʾAvnéř, le chef de l'armée de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʿĂsāhʾél le poursuit, ==sans se détourner ni à droite ni à gauche== (*2 Samuel* 2:19).
+Près de l'étang de [[Givʿōn]], la bataille tourne contre [[ʾAvner|ʾAvnéř]], le chef de l'armée de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʿĂsāhʾél le poursuit, ==sans se détourner ni à droite ni à gauche== (*2 Samuel* 2:19).
 
-ʾAvnéř se retourne. « *C'est toi, ʿĂsāhʾél ?* — *C'est moi.* » Puis il lui parle deux fois. « *Détourne-toi. Prends un des jeunes gens, et ses dépouilles.* » Puis : « *Pourquoi te frapperais-je jusqu'à terre ? Comment lèverais-je ma face devant Yōʾāv ton frère ?* » (*2 Samuel* 2:21-22). Il ne veut pas le tuer. ʿĂsāhʾél refuse de se détourner.
+[[ʾAvner|ʾAvnéř]] se retourne. « *C'est toi, ʿĂsāhʾél ?* — *C'est moi.* » Puis il lui parle deux fois. « *Détourne-toi. Prends un des jeunes gens, et ses dépouilles.* » Puis : « *Pourquoi te frapperais-je jusqu'à terre ? Comment lèverais-je ma face devant [[Yoʾav|Yōʾāv]] ton frère ?* » (*2 Samuel* 2:21-22). Il ne veut pas le tuer. ʿĂsāhʾél refuse de se détourner.
 
-ʾAvnéř le frappe de l'arrière de sa lance, au ventre, et la lance ressort par le dos. Il tombe là, et meurt sur place. « *Et tous ceux qui arrivaient à l'endroit où ʿĂsāhʾél était tombé et mort s'arrêtaient* » (*2 Samuel* 2:23). Le récit ==arrête tout le monde à cet endroit==, et le lecteur avec eux.
+[[ʾAvner|ʾAvnéř]] le frappe de l'arrière de sa lance, au ventre, et la lance ressort par le dos. Il tombe là, et meurt sur place. « *Et tous ceux qui arrivaient à l'endroit où ʿĂsāhʾél était tombé et mort s'arrêtaient* » (*2 Samuel* 2:23). Le récit ==arrête tout le monde à cet endroit==, et le lecteur avec eux.
 
-On le porte dans le tombeau de son père, à [[Beit-Leḥem|Béth Lèḥèm]] (*2 Samuel* 2:32). Sa mort trace la suite : Yōʾāv tuera ʾAvnéř « *pour le sang d'ʿĂsāhʾél son frère* » (*2 Samuel* 3:27), et le **mèlèkh** devra le porter.
+On le porte dans le tombeau de son père, à [[Beit-Leḥem|Béth Lèḥèm]] (*2 Samuel* 2:32). Sa mort trace la suite : [[Yoʾav|Yōʾāv]] tuera [[ʾAvner|ʾAvnéř]] « *pour le sang d'ʿĂsāhʾél son frère* » (*2 Samuel* 3:27), et le **mèlèkh** devra le porter.
 
-Les listes le gardent après sa mort. Il est nommé en tête des Trente, les héros de Dāwid (*2 Samuel* 23:24). Et *1 Chroniques* 27:7 lui confie l'armée du quatrième mois, « *et Zəvadyāh son fils après lui* ». Il était pourtant mort au tout début du règne : on a pensé que la liste garde son nom pour l'honorer.
+Les listes le gardent après sa mort. Il est nommé en tête des Trente, les héros de [[Dawid|Dāwid]] (*2 Samuel* 23:24). Et *1 Chroniques* 27:7 lui confie l'armée du quatrième mois, « *et [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh]] son fils après lui* ». Il était pourtant mort au tout début du règne : on a pensé que la liste garde son nom pour l'honorer.
 
 ## Voir aussi
 
-Ses frères : [[Yōʾāv]], et ʾĂvīshay. Le lieu de sa mort : [[Givʿōn]]. Le lieu de sa tombe : [[Beit-Leḥem|Béth Lèḥèm]]. Son oncle : [[Dāwid]].
+Ses frères : [[Yōʾāv]], et [[ʾAvishay|ʾĂvīshay]]. Le lieu de sa mort : [[Givʿōn]]. Le lieu de sa tombe : [[Beit-Leḥem|Béth Lèḥèm]]. Son oncle : [[Dāwid]].
 
-À ne pas confondre : ʿAsaʾel, l'un des **ʿīřīn** de *1 Ḥănōkh*, dont le nom, écrit sans le *hè*, vient de la même racine. Même nom, autre porteur.
+À ne pas confondre : ʿAsaʾel, l'un des **ʿīřīn** de *1 [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]*, dont le nom, écrit sans le *hè*, vient de la même racine. Même nom, autre porteur.
 
 ## Le même nom
 

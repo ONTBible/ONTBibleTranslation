@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Une famille où l'on fait de la musique
 
-Dans cette famille, on joue et on chante de père en fils. L'ancêtre est [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], que Dāwid avait choisi pour le chant. [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], le petit-fils de Shəmaʿyāh, sonne de la trompette sur le mur de Yəřūshālayim (*Néhémie* 12:35). Dans le même cortège, un [[Shemaʿyah-musicien-à-la-fête-du-mur|autre Shəmaʿyāh]] joue d'un instrument. S'il est le frère de Zəkhařyāh, il porte le nom de son grand-père (*Néhémie* 12:36).
+Dans cette famille, on joue et on chante de père en fils. L'ancêtre est [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], que [[Dawid|Dāwid]] avait choisi pour le chant. [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], le petit-fils de Shəmaʿyāh, sonne de la trompette sur le mur de [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 12:35). Dans le même cortège, un [[Shemaʿyah-musicien-à-la-fête-du-mur|autre Shəmaʿyāh]] joue d'un instrument. S'il est le frère de [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], il porte le nom de son grand-père (*Néhémie* 12:36).
 
 ## Voir aussi
 

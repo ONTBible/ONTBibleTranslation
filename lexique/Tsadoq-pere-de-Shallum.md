@@ -7,19 +7,19 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Tsādōq* / צָדוֹק). Le nom veut dire « juste ». Il est de la même famille que **tsədāqāh**, l'ordre juste, ce qui est droit.
 
 ## Le nom d'un ancêtre célèbre
 
-Ce Tsādōq est de la famille des **kohănīm**, au temps des rois de Yəhūdāh. Il a pour père [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]] et pour fils [[Shallum-fils-de-Tsadoq|Shallūm]] (*1 Chroniques* 5:38 (6:12)).
+Ce Tsādōq est de la famille des **kohănīm**, au temps des rois de [[Yehudah|Yəhūdāh]]. Il a pour père [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]] et pour fils [[Shallum-fils-de-Tsadoq|Shallūm]] (*1 Chroniques* 5:38 (6:12)).
 
-Un autre [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], plus ancien, servait sous Dāwid et a versé l'huile sur la tête de Shəlomoh. Son père s'appelait aussi ʾĂḥītūv. Les deux hommes ont donc le même nom et un père du même nom. Sept générations les séparent dans la liste.
+Un autre [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], plus ancien, servait sous [[Dawid|Dāwid]] et a versé l'huile sur la tête de [[Shelomoh|Shəlomoh]]. Son père s'appelait aussi [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]. Les deux hommes ont donc le même nom et un père du même nom. Sept générations les séparent dans la liste.
 
 ## Trois listes qui ne s'accordent pas tout à fait
 
-Le livre d'*Esdras* reprend la même suite de père en fils : ʾĂḥītūv, Tsādōq, Shallūm (*Esdras* 7:2). Mais deux registres de Yəřūshālayim placent un homme de plus au-dessus de lui : « *Tsādōq, fils de Məřāyōth, fils d'ʾĂḥītūv* » (*1 Chroniques* 9:11 ; *Néhémie* 11:11).
+Le livre d'*Esdras* reprend la même suite de père en fils : [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]], Tsādōq, [[Shallum-fils-de-Tsadoq|Shallūm]] (*Esdras* 7:2). Mais deux registres de [[Yerushalayim|Yəřūshālayim]] placent un homme de plus au-dessus de lui : « *Tsādōq, fils de [[Merayot|Məřāyōth]], fils d'ʾĂḥītūv* » (*1 Chroniques* 9:11 ; *Néhémie* 11:11).
 
 Ces listes ne disent pas toujours tous les noms. « Fils » peut y vouloir dire « descendant ». Il est difficile de savoir laquelle est la plus complète. De la vie de Tsādōq, aucune ne raconte rien.
 

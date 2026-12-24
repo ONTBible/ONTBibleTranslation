@@ -7,19 +7,19 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīfèlèt* / אֱלִיפֶלֶט) veut dire « Dieu est délivrance ».
 
 ## Le plus jeune de trois frères
 
-ʿÉshèq est le frère d'[[ʾAtsel|ʾĀtsél]], un descendant du roi Shāʾūl. Le texte compte ses fils : [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] est l'aîné, [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] le deuxième, « *et ʾĔlīfèlèt le troisième* » (*1 Chroniques* 8:39).
+[[ʿEsheq|ʿÉshèq]] est le frère d'[[ʾAtsel|ʾĀtsél]], un descendant du roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. Le texte compte ses fils : [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] est l'aîné, [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] le deuxième, « *et ʾĔlīfèlèt le troisième* » (*1 Chroniques* 8:39).
 
 L'aîné aura des fils connus comme archers. Du plus jeune, on n'apprend rien de plus. [[ʾElifelet-fils-d-ʾAḥasbay|Un combattant de Dāwid]] avait déjà porté ce nom (*2 Samuel* 23:34).
 
 ## Voir aussi
 
-Sa maison : [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]] son père.
+Sa maison : [[ʿEsheq|ʿÉshèq]] son père.
 
 Ses frères : [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] et [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]].
 

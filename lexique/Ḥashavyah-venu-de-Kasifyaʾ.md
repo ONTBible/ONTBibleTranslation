@@ -9,21 +9,21 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte ». Yāh est une forme courte de **YHWH**.
 
 ## Un renfort sur la route
 
-ʿÈzřāʾ campe avec les siens au bord d'une rivière, en chemin vers Yəřūshālayim. Il n'a pas d'hommes de Léwī pour le service du sanctuaire. Ses envoyés en trouvent à Kāsifyāʾ. Ḥăshavyāh arrive avec [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] et vingt hommes de leur parenté, de la famille de [[Merari|Məřāřī]] (*Esdras* 8:19).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] campe avec les siens au bord d'une rivière, en chemin vers [[Yerushalayim|Yəřūshālayim]]. Il n'a pas d'hommes de [[Lewi|Léwī]] pour le service du sanctuaire. Ses envoyés en trouvent à [[Kasifyaʾ|Kāsifyāʾ]]. Ḥăshavyāh arrive avec [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] et vingt hommes de leur parenté, de la famille de [[Merari|Məřāřī]] (*Esdras* 8:19).
 
 Avec [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], il reçoit la garde de l'argent, de l'or et des objets offerts pour la maison de Dieu, jusqu'à la fin du voyage (*Esdras* 8:24).
 
 ## Chanter à tour de rôle
 
-Plus tard, un Ḥăshavyāh met son sceau sur l'engagement écrit du peuple, parmi les Ləwiyyim (*Néhémie* 10:12 (10:11)).
+Plus tard, un Ḥăshavyāh met son sceau sur l'engagement écrit du peuple, parmi les [[Lewi|Ləwiyyim]] (*Néhémie* 10:12 (10:11)).
 
-On le retrouve aussi en tête des chefs des Ləwiyyim. Deux groupes se tiennent face à face pour louer et remercier Dieu, comme [[Dawid|Dāwid]] l'avait demandé, « *garde après garde* » (*Néhémie* 12:24). Il s'agit probablement du même homme, mais ces listes ne donnent pas son père.
+On le retrouve aussi en tête des chefs des [[Lewi|Ləwiyyim]]. Deux groupes se tiennent face à face pour louer et remercier Dieu, comme [[Dawid|Dāwid]] l'avait demandé, « *garde après garde* » (*Néhémie* 12:24). Il s'agit probablement du même homme, mais ces listes ne donnent pas son père.
 
 ## Le même nom
 

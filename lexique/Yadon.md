@@ -6,13 +6,13 @@
 
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yādōn* / יָדוֹן) : on ne sait pas ce que ce nom veut dire.
 
 ## Venu d'une autre ville
 
-Yādōn n'habite pas Yəřūshālayim. Il est appelé « *le Méřonothī* », d'un lieu qu'on ne connaît presque pas. Il répare la muraille avec [[Melatyah|Məlatyāh]] et des hommes de Givʿōn et de Mitspāh (*Néhémie* 3:7). Au temps de Dāwid, un autre homme du même lieu avait la charge des ânesses du roi (*1 Chroniques* 27:30).
+Yādōn n'habite pas [[Yerushalayim|Yəřūshālayim]]. Il est appelé « *le [[Meronot|Méřonothī]]* », d'un lieu qu'on ne connaît presque pas. Il répare la muraille avec [[Melatyah|Məlatyāh]] et des hommes de [[Givʿon|Givʿōn]] et de [[Mitspah|Mitspāh]] (*Néhémie* 3:7). Au temps de [[Dawid|Dāwid]], un autre homme du même lieu avait la charge des ânesses du roi (*1 Chroniques* 27:30).
 
 La fin du verset parle du siège du gouverneur d'au-delà du Fleuve. L'hébreu permet deux lectures : ces hommes dépendaient de lui, ou bien ils ont réparé jusqu'à sa résidence.
 

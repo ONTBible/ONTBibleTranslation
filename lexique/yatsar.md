@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Yiřməyāhū descend à la maison du potier. L'homme travaille à son tour. Le vase qu'il fait se gâte dans sa main. Il ne jette pas l'argile : « *il en refit un autre vase, comme il lui semblait bon* » (Jérémie 18:3-4).
+[[Yirmeyahu|Yiřməyāhū]] descend à la maison du potier. L'homme travaille à son tour. Le vase qu'il fait se gâte dans sa main. Il ne jette pas l'argile : « *il en refit un autre vase, comme il lui semblait bon* » (Jérémie 18:3-4).
 
 L'artisan de cette scène s'appelle *yōtsér*, le potier, et ce nom vient de notre verbe : *yātsař* (יָצַר), ==façonner==, donner une forme avec ses mains.
 
@@ -35,9 +35,9 @@ On façonne aussi en pensée. Le nom *yétsèř*, de la même racine, désigne c
 
 ## Dans la main du potier
 
-« *Comme l'argile dans la main du potier, ainsi vous êtes dans ma main, maison de Yisřāʾél* » (Jérémie 18:6). La parole avertit : le potier peut défaire. Elle laisse aussi une porte ouverte, puisque le vase raté a été ==repris==, et non jeté.
+« *Comme l'argile dans la main du potier, ainsi vous êtes dans ma main, maison de [[Yisraʾel|Yisřāʾél]]* » (Jérémie 18:6). La parole avertit : le potier peut défaire. Elle laisse aussi une porte ouverte, puisque le vase raté a été ==repris==, et non jeté.
 
-Yəshaʿyāhū en rit : l'argile va-t-elle dire à celui qui la façonne « *que fais-tu ?* » (Ésaïe 45:9). Et plus loin, il en fait une prière : « *nous sommes l'argile, et toi, tu es notre potier* » (Ésaïe 64:7 (64:8)).
+[[Yeshaʿyahu|Yəshaʿyāhū]] en rit : l'argile va-t-elle dire à celui qui la façonne « *que fais-tu ?* » (Ésaïe 45:9). Et plus loin, il en fait une prière : « *nous sommes l'argile, et toi, tu es notre potier* » (Ésaïe 64:7 (64:8)).
 
 ## D'où nous le savons
 

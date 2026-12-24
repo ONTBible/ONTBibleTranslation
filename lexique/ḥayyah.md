@@ -34,7 +34,7 @@ Après les eaux, on retrouve les mêmes mots. La **Bəřīth** n'est pas dressé
 
 ## Les vivants du fleuve
 
-Au bord d'un fleuve étranger, Yəḥèzqéʾl voit quatre formes à quatre faces. Il ne sait pas comment les nommer, et il écrit seulement : quatre *ḥayyōth*, quatre ==vivants== (Ézéchiel 1:5). Le nom viendra plus tard, devant le Temple : « *et je sus que c'étaient des **kəřūvīm*** » (Ézéchiel 10:20). D'abord il a vu qu'ils vivaient. Ensuite il a compris ce qu'ils étaient.
+Au bord d'un fleuve étranger, [[Yeḥezqeʾl|Yəḥèzqéʾl]] voit quatre formes à quatre faces. Il ne sait pas comment les nommer, et il écrit seulement : quatre *ḥayyōth*, quatre ==vivants== (Ézéchiel 1:5). Le nom viendra plus tard, devant le Temple : « *et je sus que c'étaient des **kəřūvīm*** » (Ézéchiel 10:20). D'abord il a vu qu'ils vivaient. Ensuite il a compris ce qu'ils étaient.
 
 ## D'où nous le savons
 

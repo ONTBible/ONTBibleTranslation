@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīfèlèt* / אֱלִיפֶלֶט) veut dire « **ʾÉl** est délivrance ». **ʾÉl** est un nom de Dieu.
 
 ## Les derniers de leur famille
 
-Pour la famille d'[[ʾAdoniqam|ʾĂdonīqām]], la liste ajoute un mot : ceux-ci sont « *les derniers* » (*Esdras* 8:13). Les autres, 666 hommes, étaient partis de Bāvèl au premier retour. Il restait ce groupe.
+Pour la famille d'[[ʾAdoniqam|ʾĂdonīqām]], la liste ajoute un mot : ceux-ci sont « *les derniers* » (*Esdras* 8:13). Les autres, 666 hommes, étaient partis de [[Bavel|Bāvèl]] au premier retour. Il restait ce groupe.
 
 ʾĔlīfèlèt est le premier de ses trois chefs. Il conduit soixante hommes avec [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]] et [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
 

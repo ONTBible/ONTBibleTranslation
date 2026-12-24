@@ -7,13 +7,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾāsh* / יוֹאָשׁ). Le nom veut dire « **YHWH** est fort ».
 
 ## Du côté de Mōʾāv
 
-Yōʾāsh est de la maison de [[Shelah|Shélāh]]. Avec [[Saraf-fils-de-Shelah|Sāřāf]], il a eu affaire à Mōʾāv, le pays à l'orient de la mer Salée. Mais le verbe hébreu a deux sens. Les deux hommes ont « dominé » Mōʾāv, ou bien ils y ont « pris femme » (*1 Chroniques* 4:22).
+Yōʾāsh est de la maison de [[Shelah|Shélāh]]. Avec [[Saraf-fils-de-Shelah|Sāřāf]], il a eu affaire à [[Moʾav|Mōʾāv]], le pays à l'orient de la mer de Sel. Mais le verbe hébreu a deux sens. Les deux hommes ont « dominé » [[Moʾav|Mōʾāv]], ou bien ils y ont « pris femme » (*1 Chroniques* 4:22).
 
 L'auteur de la liste ajoute une note rare : « *et ces choses sont anciennes* ». Il savait déjà qu'il recopiait de vieux souvenirs.
 

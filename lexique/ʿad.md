@@ -11,7 +11,7 @@
 
 *ʿAd* (*ʿad* / עַד) veut dire ==jusqu'à==. Le français dit exactement la même chose, et il n'y a rien à perdre en traduisant. Mais ce petit mot pose des bornes, et les bornes d'un récit valent d'être regardées.
 
-[[Teraḥ|Tèřaḥ]] quitte [[ʾUr Kasdim|ʾŪř Kasdīm]] avec les siens « *pour aller vers le pays de Kənaʿan, et ils vinrent ʿad [[Ḥaran|Ḥāřān]], et ils s'installèrent là* » (*Genèse* 11:31). La phrase dit où l'on voulait aller, puis ==jusqu'où l'on est allé==. Tout est dans l'écart. Quelques versets plus loin, [[ʾAvřām]] repart et traverse le pays « *ʿad le lieu de Shəkhèm* » (12:6).
+[[Teraḥ|Tèřaḥ]] quitte [[ʾUr Kasdim|ʾŪř Kasdīm]] avec les siens « *pour aller vers le pays de [[Kenaʿan|Kənaʿan]], et ils vinrent ʿad [[Ḥaran|Ḥāřān]], et ils s'installèrent là* » (*Genèse* 11:31). La phrase dit où l'on voulait aller, puis ==jusqu'où l'on est allé==. Tout est dans l'écart. Quelques versets plus loin, [[ʾAvřām]] repart et traverse le pays « *ʿad le lieu de [[Shekhem|Shəkhèm]]* » (12:6).
 
 ## « Jusqu'à ton retour »
 
@@ -35,7 +35,7 @@ L'hébreu a d'autres mots qui s'écrivent ע־ד :
 
 - *ʿad*, « jusqu'à » : 1 262 emplois ;
 - *ʿad*, « toujours, la durée sans fin » : 51 emplois, comme dans *lā-ʿad*, « à jamais » ;
-- *ʿéd*, « le témoin » : 70 emplois. « *Vous êtes ʿédīm aujourd'hui* », dit Boʿaz aux anciens de la porte (*Ruth* 4:9).
+- *ʿéd*, « le témoin » : 70 emplois. « *Vous êtes ʿédīm aujourd'hui* », dit [[Boʿaz]] aux anciens de la porte (*Ruth* 4:9).
 
 ==Les deux premiers se prononcent pareil.== Seule la phrase les distingue. Les dictionnaires pensent d'ailleurs qu'ils sont parents : tous deux viendraient d'un verbe qui veut dire « avancer ».
 

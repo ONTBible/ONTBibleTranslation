@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Toḥū* / תֹּחוּ). On ne sait pas ce que ce nom veut dire.
 
 ## Dans la famille de Shəmūʾél
 
-Toḥū est l'un des ancêtres de Shəmūʾél. Le récit présente d'abord cette famille, qui vit dans la montagne d'ʾÈfřayim. Il remonte de père en fils jusqu'à Tsūf. Toḥū est le fils de [[Tsuf|Tsūf]] et le père d'[[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ]] (*1 Samuel* 1:1). Shəmūʾél naîtra quatre générations après lui.
+Toḥū est l'un des ancêtres de [[Shemuʾel|Shəmūʾél]]. Le récit présente d'abord cette famille, qui vit dans la montagne d'[[ʾEfrayim|ʾÈfřayim]]. Il remonte de père en fils jusqu'à [[Tsuf|Tsūf]]. Toḥū est le fils de [[Tsuf|Tsūf]] et le père d'[[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ]] (*1 Samuel* 1:1). [[Shemuʾel|Shəmūʾél]] naîtra quatre générations après lui.
 
 ## Un nom, trois écritures
 

@@ -9,7 +9,7 @@
 - *she* : un *e* très bref, presque avalé.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Gath-Shəmānīm*), que le français appelle Gethsémani. La lecture la plus courante, et l'ONT la retient sans la donner pour sûre : *gath* (גַּת) — ==le pressoir== — et *shəmānīm* (שְׁמָנִים), ==les huiles==. ==Le pressoir à huile.==
 
@@ -19,15 +19,15 @@ L'hébreu connaît le *gath* comme ==un lieu où l'on foule== : ses cinq emplois
 
 ## Ce que le corpus en fait
 
-Un domaine ==au mont des Oliviers==, à l'orient de [[Yerushalayim|Yəřūshālayim]], de l'autre côté du torrent du Qidřōn. *Matthieu* et *Marc* disent *khōrion*, une terre, un domaine ; *Jean* dit *kēpos*, un jardin, et ajoute que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'y retrouvait souvent avec les siens (*Jean* 18:1-2).
+Un domaine ==au mont des Oliviers==, à l'orient de [[Yerushalayim|Yəřūshālayim]], de l'autre côté du torrent du [[Qidron|Qidřōn]]. *Matthieu* et *Marc* disent *khōrion*, une terre, un domaine ; *Jean* dit *kēpos*, un jardin, et ajoute que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'y retrouvait souvent avec les siens (*Jean* 18:1-2).
 
-C'est la nuit, après le repas de Pèsaḥ. Il y prend trois d'entre eux un peu plus loin — [[Kéfāʾ]], et les deux fils de Zavday, [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] —, et leur dit : « *ma* **nèfèsh** *est accablée jusqu'à la mort ; restez ici, et veillez.* » Il s'avance, tombe à terre, et prie que, s'il est possible, l'heure passe loin de lui. Il revient : ils dorment. Trois fois. Puis une troupe arrive avec des épées et des bâtons, et celui qui le livre est avec elle (*Marc* 14:32-46).
+C'est la nuit, après le repas de Pèsaḥ. Il y prend trois d'entre eux un peu plus loin — [[Kéfāʾ]], et les deux fils de [[Zavday]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] —, et leur dit : « *ma* **nèfèsh** *est accablée jusqu'à la mort ; restez ici, et veillez.* » Il s'avance, tombe à terre, et prie que, s'il est possible, l'heure passe loin de lui. Il revient : ils dorment. Trois fois. Puis une troupe arrive avec des épées et des bâtons, et celui qui le livre est avec elle (*Marc* 14:32-46).
 
 ==Les Bəsōřōth ne commentent pas le nom du lieu.== *Matthieu* et *Marc* le donnent, *Luc* dit seulement « le mont des Oliviers », *Jean* « un jardin ».
 
 ## Le même chemin, mille ans plus tôt
 
-Le *Second livre de Samuel* raconte un roi qui ==a déjà fait ce trajet==. Chassé de sa ville par son propre fils, [[Dāwid]] traverse le torrent du Qidřōn, puis gravit la montée des Oliviers ==en pleurant, la tête couverte, pieds nus== (*2 Samuel* 15:23-30).
+Le *Second livre de Samuel* raconte un roi qui ==a déjà fait ce trajet==. Chassé de sa ville par son propre fils, [[Dāwid]] traverse le torrent du [[Qidron|Qidřōn]], puis gravit la montée des Oliviers ==en pleurant, la tête couverte, pieds nus== (*2 Samuel* 15:23-30).
 
 Les Bəsōřōth ne le rappellent pas. Le chemin, lui, est le même.
 
@@ -43,7 +43,7 @@ Le roi qui y passa avant lui : [[Dāwid]], fuyant [[ʾAvshālōm]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Gath*, le pressoir, y paraît cinq fois, toujours pour la vigne ou dans une cuve à vin : *Juges* 6:11, *Ésaïe* 63:2, *Joël* 4:13 (3:13), *Lamentations* 1:15, *Néhémie* 13:15.
 - [« Gethsemani », *Catholic Encyclopedia*](https://www.newadvent.org/cathen/06540a.htm), 1909 : *gath*, le pressoir, et *shèmèn*, l'huile.
 - [« Gethsemane », Wikipédia en anglais](https://en.wikipedia.org/wiki/Gethsemane) : en 1956, Virgilio Corbo a fouillé la grotte de Gethsémani et y a trouvé une installation où l'on faisait de l'huile d'olive à la fin du Second Temple. L'emplacement exact du jardin reste inconnu.
-- [« Oil », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/O/oil.html), 1915, pour le travail du pressoir.
+- [« Oil », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/O/oil.html), 1939, pour le travail du pressoir.
 
 ## Source
 

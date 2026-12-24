@@ -9,7 +9,7 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Shəmūʾél* / שְׁמוּאֵל). Le nom veut dire sans doute « nom de **ʾÉl** », nom de Dieu.
 

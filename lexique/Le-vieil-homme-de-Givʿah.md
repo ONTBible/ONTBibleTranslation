@@ -2,7 +2,7 @@
 
 ## Le soir, en rentrant du champ
 
-Il rentre de son travail, le soir. Il vient de la montagne d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] et vit à Givʿāh sans être de la ville, dont les gens sont de la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Le texte ne donne pas son nom.
+Il rentre de son travail, le soir. Il vient de la montagne d'[[ʾEfrayim|ʾÈfřayim]] et vit à [[Givʿah-de-Binyamin|Givʿāh]] sans être de la ville, dont les gens sont de la tribu de [[Binyamin|Binyāmin]]. Le texte ne donne pas son nom.
 
 Il lève les yeux et voit [[Le-Lewi-de-Givʿah|un voyageur]] assis sur la place, avec [[La-femme-du-Lewi|une femme]], un serviteur et deux ânes. Personne ne les a fait entrer. Il demande : « *Où vas-tu, et d'où viens-tu ?* » (*Juges* 19:17). Le voyageur vient justement de la même montagne que lui.
 

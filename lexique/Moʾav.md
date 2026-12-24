@@ -7,7 +7,7 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Mōʾāv* / מוֹאָב). L'oreille y entend *mé-ʾāv*, ==qui vient du père==. L'hébreu laisse le lecteur l'entendre tout seul. La traduction grecque, elle, l'écrit : « *elle l'appela Moab, disant : de mon père* » (*Genèse* 19:37). C'est l'explication du récit. ==La vraie origine du nom, on ne la connaît pas.==
 
@@ -19,15 +19,15 @@ Le narrateur ne condamne pas, il n'excuse pas. ==Il raconte, et il donne les nom
 
 ## Le voisin d'en face
 
-L'enfant devient un peuple, installé à l'orient de la mer du Sel. Avec Yisřāʾél, l'histoire est mêlée :
+L'enfant devient un peuple, installé à l'orient de la mer de Sel. Avec [[Yisraʾel|Yisřāʾél]], l'histoire est mêlée :
 
 - **YHWH** défend de l'attaquer, car il a donné ce pays « *aux fils de [[Lōt]]* » (*Deutéronome* 2:9) ;
-- un roi de Mōʾāv domine Yisřāʾél dix-huit ans (*Juges* 3:14) ;
-- Dāwid en fuite confie son père et sa mère au roi de Mōʾāv (*1 Samuel* 22:3).
+- un roi de Mōʾāv domine [[Yisraʾel|Yisřāʾél]] dix-huit ans (*Juges* 3:14) ;
+- [[Dawid|Dāwid]] en fuite confie son père et sa mère au roi de Mōʾāv (*1 Samuel* 22:3).
 
-Mōʾāv a parlé aussi, avec sa propre voix. ==Une grande pierre gravée par son roi Méshaʿ== raconte comment il a repris ses villes à Yisřāʾél, au neuvième siècle avant notre ère. Elle est au Louvre. Sa langue est une proche parente de l'hébreu.
+Mōʾāv a parlé aussi, avec sa propre voix. ==Une grande pierre gravée par son roi [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]== raconte comment il a repris ses villes à [[Yisraʾel|Yisřāʾél]], au neuvième siècle avant notre ère. Elle est au Louvre. Sa langue est une proche parente de l'hébreu.
 
-Et puis il y a Řūth. Elle est de Mōʾāv, elle suit sa belle-mère jusqu'à Béth Lèḥèm, et son fils sera ==le grand-père de Dāwid== (*Ruth* 4:17).
+Et puis il y a [[Rut|Řūth]]. Elle est de Mōʾāv, elle suit sa belle-mère jusqu'à [[Beit-Leḥem|Béth Lèḥèm]], et son fils sera ==le grand-père de [[Dawid|Dāwid]]== (*Ruth* 4:17).
 
 ## Voir aussi
 

@@ -7,15 +7,15 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Qallay* / קַלַּי). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Deux noms qui riment
 
-« *Pour Sallay, Qallay* » (*Néhémie* 12:20). La liste des chefs de **kohănīm** va si vite qu'elle ne met que deux mots : le nom de la famille, puis celui de l'homme. Ici, les deux sonnent presque pareil.
+« *Pour [[Sallu|Sallay]], Qallay* » (*Néhémie* 12:20). La liste des chefs de **kohănīm** va si vite qu'elle ne met que deux mots : le nom de la famille, puis celui de l'homme. Ici, les deux sonnent presque pareil.
 
-Sallay est sans doute la maison de [[Sallu|Sallū]], rentré de Bāvèl avec les premiers exilés. Qallay la dirige au temps du grand **kohén** Yōyāqīm. On n'a pas d'autre trace de lui.
+[[Sallu|Sallay]] est sans doute la maison de [[Sallu|Sallū]], rentré de [[Bavel|Bāvèl]] avec les premiers exilés. Qallay la dirige au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]]. On n'a pas d'autre trace de lui.
 
 ## D'où nous le savons
 

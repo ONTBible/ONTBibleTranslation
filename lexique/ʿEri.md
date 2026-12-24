@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉřī* / עֵרִי). On ne sait pas ce que ce nom veut dire. Il ressemble au verbe *ʿūř*, s'éveiller.
 
 ## Au milieu des noms qui changent
 
-Entre la liste du départ pour Mitsřayim et celle du retour, plusieurs fils de [[Gad-fils-de-Yaʿaqov|Gād]] ont changé de nom. Le premier, Tsifyōn, devient Tsəfōn. Le quatrième, ʾÈtsbōn, laisse la place à ʾOznī.
+Entre la liste du départ pour [[Mitsrayim|Mitsřayim]] et celle du retour, plusieurs fils de [[Gad-fils-de-Yaʿaqov|Gād]] ont changé de nom. Le premier, [[Tsifyon|Tsifyōn]], devient [[Tsifyon|Tsəfōn]]. Le quatrième, [[ʾEtsbon-fils-de-Gad|ʾÈtsbōn]], laisse la place à [[ʾEtsbon-fils-de-Gad|ʾOznī]].
 
-ʿÉřī, lui, garde le même nom et le même rang, le cinquième (*Genèse* 46:16 ; *Nombres* 26:16). Ses descendants forment un clan, compté avec les autres sur le bord du Yařdén. Aucun verset ne raconte sa vie.
+ʿÉřī, lui, garde le même nom et le même rang, le cinquième (*Genèse* 46:16 ; *Nombres* 26:16). Ses descendants forment un clan, compté avec les autres sur le bord du [[Yarden|Yařdén]]. Aucun verset ne raconte sa vie.
 
 ## Voir aussi
 

@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Yéhūʾ* / יֵהוּא). Le nom veut dire « **YHWH** est lui », c'est-à-dire : c'est lui qui est **ʾĔlohīm**.
 

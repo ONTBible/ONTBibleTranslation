@@ -8,7 +8,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Tiřḥănāh* / תִּרְחֲנָה). On ne sait pas ce que ce nom veut dire.
 
@@ -22,7 +22,7 @@ Ses frères nés ensuite sont appelés pères de villages. Tiřḥănāh n'a ni 
 
 Ses parents : [[Kalev-fils-de-Ḥetsron|Kālév]] son père et [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]] sa mère.
 
-Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]] et [[Geshan|Géshān]], et d'autres.
+Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]] et [[Shever|Shèvèř]], et d'autres.
 
 ## D'où nous le savons
 

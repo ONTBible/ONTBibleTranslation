@@ -6,7 +6,7 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Boʿaz* / בֹּעַז) — ==l'étymologie n'est pas assurée==. Les uns y entendent *ʿoz* (*ʿoz* / עֹז), ==la force== : *bō ʿoz*, « en lui, la force », ou *bə-ʿoz*, « avec force ». D'autres pensent à un mot qui dirait la rapidité. Le texte ne l'explique pas, et l'ONT ne tranche pas.
 
@@ -20,7 +20,7 @@ Il voit une glaneuse qu'il ne connaît pas et demande à qui elle est. Il sait d
 
 ### La nuit sur l'aire
 
-À minuit il s'éveille en sursaut : ==une **ʾishshāh** est couchée à ses pieds==. « Qui es-tu ? » — « Je suis Řūth ta servante ; étends ton aile sur ta servante, car tu es *goʾél*. »
+À minuit il s'éveille en sursaut : ==une **ʾishshāh** est couchée à ses pieds==. « Qui es-tu ? » — « Je suis [[Rut|Řūth]] ta servante ; étends ton aile sur ta servante, car tu es *goʾél*. »
 
 Il répond par une bénédiction, et par un scrupule. Il y a un *goʾél* plus proche que lui. ==Il ne passera pas devant.==
 

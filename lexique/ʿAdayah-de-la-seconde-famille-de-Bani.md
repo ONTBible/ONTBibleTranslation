@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה) veut dire « **YHWH** s'est paré », comme on met une parure.
 
 ## Le dix-huitième
 
-ʿĂdāyāh vient après [[Natan-de-la-seconde-famille-de-Bani|Nāthān]], dans la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:39). Dix-sept hommes de cette famille sont nommés avant lui, neuf le sont après. Tous ont épousé des femmes d'autres peuples. Un autre [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh]] a déjà été relevé pour la même raison, lui aussi chez des fils de Bānī (*Esdras* 10:29). Le livre les compte séparément.
+ʿĂdāyāh vient après [[Natan-de-la-seconde-famille-de-Bani|Nāthān]], dans la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:39). Dix-sept hommes de cette famille sont nommés avant lui, neuf le sont après. Tous ont épousé des femmes d'autres peuples. Un autre [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh]] a déjà été relevé pour la même raison, lui aussi chez des fils de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Esdras* 10:29). Le livre les compte séparément.
 
 ## Le même nom
 

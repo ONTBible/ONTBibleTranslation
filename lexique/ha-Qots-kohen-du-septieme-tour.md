@@ -9,13 +9,13 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *qq* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ha-Qōts* / הַקּוֹץ) veut dire « l'épine ». Le début, *ha-*, est l'article : « le », « la ».
 
 ## Une famille qui cherche ses papiers
 
-Le sort donne à ha-Qōts le septième tour de service parmi les **kohănīm** (*1 Chroniques* 24:10). Au retour de Bāvèl, des gens se présentent comme « *les fils de ha-Qōts* ». Ils veulent servir à l'autel, eux aussi. Mais il faut prouver de qui l'on descend. « *Ils cherchèrent leur écrit* », la liste de leurs ancêtres, mais on ne les y trouva pas (*Esdras* 2:61-62). On les écarte donc du service, en attendant. Ce sont sans doute les descendants du **kohén** du septième tour.
+Le sort donne à ha-Qōts le septième tour de service parmi les **kohănīm** (*1 Chroniques* 24:10). Au retour de [[Bavel|Bāvèl]], des gens se présentent comme « *les fils de ha-Qōts* ». Ils veulent servir à l'autel, eux aussi. Mais il faut prouver de qui l'on descend. « *Ils cherchèrent leur écrit* », la liste de leurs ancêtres, mais on ne les y trouva pas (*Esdras* 2:61-62). On les écarte donc du service, en attendant. Ce sont sans doute les descendants du **kohén** du septième tour.
 
 ## Le même nom
 

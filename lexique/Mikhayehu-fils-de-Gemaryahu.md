@@ -8,7 +8,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, qui ? *kha*, comme. Et *Yāhū*. ==Qui est comme **YHWH** ?== Une question qui n'attend pas de réponse.
 
@@ -16,17 +16,17 @@
 
 La cinquième année du roi [[Yehoyaqim|Yəhōyāqīm]], au neuvième mois, on proclame un jeûne devant **YHWH**. Le peuple de [[Yerushalayim|Yəřūshālayim]] est là, et ceux qui sont venus des villes de [[Yehudah|Yəhūdāh]] (*Jérémie* 36:9).
 
-[[Bāřūkh]] lit le rouleau. Il le lit dans la maison de **YHWH**, dans la chambre de Gəmařyāhū fils de Shāfān, au parvis supérieur, à l'entrée de la porte Neuve, ==aux oreilles de tout le peuple== (36:10). Le rouleau porte les **dəvāřīm** de [[Yirmeyahu|Yiřməyāhū]].
+[[Bāřūkh]] lit le rouleau. Il le lit dans la maison de **YHWH**, dans la chambre de [[Gemaryahu|Gəmařyāhū]] fils de Shāfān, au parvis supérieur, à l'entrée de la porte Neuve, ==aux oreilles de tout le peuple== (36:10). Le rouleau porte les **dəvāřīm** de [[Yirmeyahu|Yiřməyāhū]].
 
-Le fils de Gəmařyāhū est là, et il écoute. Le texte dit qu'il entend ==les **dəvāřīm** de **YHWH**== — le verset d'avant disait ceux de Yiřməyāhū — « *de dessus le livre* » (36:11). Il ne commente pas ce glissement.
+Le fils de [[Gemaryahu|Gəmařyāhū]] est là, et il écoute. Le texte dit qu'il entend ==les **dəvāřīm** de **YHWH**== — le verset d'avant disait ceux de [[Yirmeyahu|Yiřməyāhū]] — « *de dessus le livre* » (36:11). Il ne commente pas ce glissement.
 
-Il descend à la maison du roi, dans la chambre du scribe. Tous les princes y sont assis, et son père parmi eux. ==Il leur redit tout ce qu'il a entendu== (36:12-13). Les princes font venir Bāřūkh, l'entendent à leur tour, et ont peur (36:14-16).
+Il descend à la maison du roi, dans la chambre du scribe. Tous les princes y sont assis, et son père parmi eux. ==Il leur redit tout ce qu'il a entendu== (36:12-13). Les princes font venir [[Barukh|Bāřūkh]], l'entendent à leur tour, et ont peur (36:14-16).
 
-Le rouleau arrive devant le roi, qui se chauffe devant un brasier : c'est l'hiver. À mesure qu'on lit, trois ou quatre colonnes à la fois, il les ==déchire== au canif du scribe et les jette au feu, jusqu'à la fin du rouleau. Gəmařyāhū, le père de Mīkhāyhū, a supplié le roi de ne pas le brûler ; il n'a pas écouté (36:22-25).
+Le rouleau arrive devant le roi, qui se chauffe devant un brasier : c'est l'hiver. À mesure qu'on lit, trois ou quatre colonnes à la fois, il les ==déchire== au canif du scribe et les jette au feu, jusqu'à la fin du rouleau. [[Gemaryahu|Gəmařyāhū]], le père de Mīkhāyhū, a supplié le roi de ne pas le brûler ; il n'a pas écouté (36:22-25).
 
-Et le texte note : ==ni le roi ni ses serviteurs ne déchirèrent leurs vêtements== (36:24). C'est le même verbe, *qāřaʿ*, pour le canif du roi et pour les vêtements qu'on ne déchire pas — et c'est celui de [[Yoʾshiyyāhū]], qui avait déchiré les siens en entendant lire le livre retrouvé dans la maison de **YHWH** (*2 Rois* 22:11). Ce livre-là, c'est un Shāfān, scribe du roi, qui l'avait lu devant lui (*2 Rois* 22:10). On tient d'ordinaire ce Shāfān pour le grand-père de Mīkhāyhū ; ==le texte ne le dit pas==.
+Et le texte note : ==ni le roi ni ses serviteurs ne déchirèrent leurs vêtements== (36:24). C'est le même verbe, *qāřaʿ*, pour le canif du roi et pour les vêtements qu'on ne déchire pas — et c'est celui de [[Yoʾshiyyāhū]], qui avait déchiré les siens en entendant lire le livre retrouvé dans la maison de **YHWH** (*2 Rois* 22:11). Ce livre-là, c'est un [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], scribe du roi, qui l'avait lu devant lui (*2 Rois* 22:10). On tient d'ordinaire ce [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] pour le grand-père de Mīkhāyhū ; ==le texte ne le dit pas==.
 
-La terre a peut-être gardé la trace de son père. En 1982, dans la ville de [[Dāwid]], on a trouvé une pièce pleine d'empreintes de sceaux dans l'argile ; les documents qu'elles fermaient avaient brûlé. L'une d'elles porte : « *à Gəmařyāhū fils de Shāfān* ». C'est le même nom, le même père et la même époque. Rien n'y prouve que c'est le même homme.
+La terre a peut-être gardé la trace de son père. En 1982, dans la ville de [[Dāwid]], on a trouvé une pièce pleine d'empreintes de sceaux dans l'argile ; les documents qu'elles fermaient avaient brûlé. L'une d'elles porte : « *à [[Gemaryahu|Gəmařyāhū]] fils de Shāfān* ». C'est le même nom, le même père et la même époque. Rien n'y prouve que c'est le même homme.
 
 Le texte ne dit plus rien de Mīkhāyhū. Il n'est ni **nāvīʾ**, ni scribe, ni prince : il est ==celui qui a entendu, et qui a redit==.
 

@@ -7,15 +7,15 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *tse* : un *e* très bref, presque avalé.
 
-## Le shém
+## Le **Shém**
 
 (*Tsəfō* / צְפוֹ). Le nom veut dire peut-être « regard », celui de quelqu'un qui guette au loin.
 
 ## Troisième fils, troisième chef
 
-Tsəfō est l'un des fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], l'aîné de [[ʾEdom|ʿÉsāw]]. Dans la liste des naissances, il vient en troisième, après [[Teman|Témān]] et [[ʾOmar|ʾŌmāř]] (*Genèse* 36:11).
+Tsəfō est l'un des fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], l'aîné de [[ʿEsaw|ʿÉsāw]]. Dans la liste des naissances, il vient en troisième, après [[Teman|Témān]] et [[ʾOmar|ʾŌmāř]] (*Genèse* 36:11).
 
-La liste des chefs suit le même ordre. Tsəfō y est *ʾallūf*, à la tête d'un clan, au pays d'ʾĔdōm (*Genèse* 36:15). On n'apprend ni le nom de ses fils, ni celui de son village.
+La liste des chefs suit le même ordre. Tsəfō y est *ʾallūf*, à la tête d'un clan, au pays d'[[ʾEdom|ʾĔdōm]] (*Genèse* 36:15). On n'apprend ni le nom de ses fils, ni celui de son village.
 
 ## Une lettre qui change
 

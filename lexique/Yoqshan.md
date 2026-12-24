@@ -8,21 +8,21 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yoqshān* / יׇקְשָׁן). On ne sait pas ce que ce nom veut dire.
 
 ## Fils d'un second mariage
 
-Après la mort de Sāřāh, [[ʾAvraham|ʾAvřāhām]] prend une autre **ʾishshāh**, [[Qeturah|Qətūřāh]]. Elle lui donne six fils. Yoqshān est le deuxième (*Genèse* 25:2).
+Après la mort de [[Sarah|Sāřāh]], [[ʾAvraham|ʾAvřāhām]] prend une autre **ʾishshāh**, [[Qeturah|Qətūřāh]]. Elle lui donne six fils. Yoqshān est le deuxième (*Genèse* 25:2).
 
-ʾAvřāhām laisse tous ses biens à [[Yitsḥaq|Yitsḥāq]]. Aux fils de ses concubines, il fait des cadeaux. Puis, de son vivant, il les envoie loin de Yitsḥāq, « *vers l'orient, au pays de l'orient* » (*Genèse* 25:6).
+[[ʾAvraham|ʾAvřāhām]] laisse tous ses biens à [[Yitsḥaq|Yitsḥāq]]. Aux fils de ses concubines, il fait des cadeaux. Puis, de son vivant, il les envoie loin de [[Yitsḥaq|Yitsḥāq]], « *vers l'orient, au pays de l'orient* » (*Genèse* 25:6).
 
 ## Des fils qui deviennent des peuples
 
 Seuls deux des six frères ont des enfants nommés dans la liste : Yoqshān et [[Midyan|Midyān]]. Les deux fils de Yoqshān s'appellent [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]] et [[Dedan-fils-de-Yoqshan|Dədān]] (*Genèse* 25:3).
 
-Ces deux noms sont aussi ceux de peuples marchands d'Arabie. Dans une autre liste, plus ancienne dans le récit, un Shəvāʾ et un Dədān sont frères aussi, mais fils de Řaʿmāh (*Genèse* 10:7). La Bible donne les deux familles sans expliquer comment elles vont ensemble.
+Ces deux noms sont aussi ceux de peuples marchands d'Arabie. Dans une autre liste, plus ancienne dans le récit, un [[Shevaʾ|Shəvāʾ]] et un [[Dedan|Dədān]] sont frères aussi, mais fils de [[Raʿamah|Řaʿmāh]] (*Genèse* 10:7). La Bible donne les deux familles sans expliquer comment elles vont ensemble.
 
 ## Voir aussi
 

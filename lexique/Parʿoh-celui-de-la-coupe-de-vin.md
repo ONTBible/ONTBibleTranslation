@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Pařʿoh* / פַּרְעֹה) est un titre plus qu'un nom. En langue de Mitsřayim, il voulait dire « la grande maison », c'est-à-dire le palais, puis le roi qui l'habite.
+(*Pařʿoh* / פַּרְעֹה) est un titre plus qu'un nom. En langue de [[Mitsrayim|Mitsřayim]], il voulait dire « la grande maison », c'est-à-dire le palais, puis le roi qui l'habite.
 
 ## La coupe qu'on fait passer
 
 **YHWH** tend à [[Yirmeyahu|Yiřməyāhū]] une coupe de vin : c'est sa colère. Toutes les nations doivent en boire. Elles tituberont, à cause de l'épée qui vient (*Jérémie* 25:15-16).
 
-Yəřūshālayim boit la première. Aussitôt après vient « *Pařʿoh, **mèlèkh** de Mitsřayim, ses serviteurs, ses **sāřīm** et tout son peuple* » (*Jérémie* 25:19). Les **sāřīm** sont ses hauts responsables. Le texte ne donne pas le nom de ce roi.
+[[Yerushalayim|Yəřūshālayim]] boit la première. Aussitôt après vient « *Pařʿoh, **mèlèkh** de [[Mitsrayim|Mitsřayim]], ses serviteurs, ses **sāřīm** et tout son peuple* » (*Jérémie* 25:19). Les **sāřīm** sont ses hauts responsables. Le texte ne donne pas le nom de ce roi.
 
 ## Le même nom
 

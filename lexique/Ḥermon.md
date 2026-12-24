@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèřmōn* / חֶרְמוֹן) — on le rattache à la racine *ḥāřam* (*ḥāřam* / חָרַם), ==mettre à part de façon irrévocable==, retirer de tout usage ordinaire. C'est la racine du *ḥéřèm*, ce qui est voué. *Ḥèřmōn* : ==la montagne mise à part==, la montagne interdite. Le pays lui donnait d'autres noms, et le texte les garde : les Tsidoniens l'appellent *Siřyon*, et l'[[ʾĔmořī]] *Sənīř* (*Deutéronome* 3:9). ==Trois peuples, trois noms, une seule montagne.== Un quatrième paraît plus loin, *Sīʾōn* (*Deutéronome* 4:48).
 
@@ -16,15 +16,15 @@
 
 C'est le sommet le plus haut du pays, à plus de deux mille huit cents mètres. Il se dresse au septentrion, au bout de la chaîne qui fait face au [[Levanon|Ləvānōn]], de l'autre côté de la vallée. ==La neige y blanchit la crête== une grande partie de l'année, et on la voit de très loin.
 
-Le texte en fait ==la borne du septentrion== : la conquête va « *du torrent de l'ʾAřnōn jusqu'au mont Ḥèřmōn* » (*Josué* 12:1). Et il en fait une source de vie : « *comme la rosée du Ḥèřmōn qui descend sur les montagnes de* [[Tsiyyōn]] », dit le psaume (*Psaumes* 133:3) — l'eau de la plus haute montagne, portée jusqu'au lieu où **YHWH** donne la bénédiction.
+Le texte en fait ==la borne du septentrion== : la conquête va « *du torrent de l'[[ʾArnon|ʾAřnōn]] jusqu'au mont Ḥèřmōn* » (*Josué* 12:1). Et il en fait une source de vie : « *comme la rosée du Ḥèřmōn qui descend sur les montagnes de* [[Tsiyyōn]] », dit le psaume (*Psaumes* 133:3) — l'eau de la plus haute montagne, portée jusqu'au lieu où **YHWH** donne la bénédiction.
 
 ## Ce qu'en fait le livre de Ḥănōkh
 
-Un texte du Second Temple ==prend le **shém** au mot==. Le livre des **ʿīřīn**, au début de 1 *Ḥănōkh*, raconte que deux cents d'entre eux ==descendirent aux jours de [[Yèřèd]]== sur le sommet du Ḥèřmōn — Yèřèd, dont le **shém** dit la descente.
+Un texte du Second Temple ==prend le **shém** au mot==. Le livre des **ʿīřīn**, au début de 1 *Ḥănōkh*, raconte que deux cents d'entre eux ==descendirent aux jours de [[Yèřèd]]== sur le sommet du Ḥèřmōn — [[Yered|Yèřèd]], dont le **shém** dit la descente.
 
 Ils s'y lient par serment, et chacun s'engage sous peine de malédiction à aller jusqu'au bout. « *On l'appela Ḥèřmōn*, dit le texte, *parce qu'ils y avaient juré et s'y étaient liés les uns les autres par des malédictions* » (*1 Hénoch* 6:6). Au quatrième siècle, Hilaire de Poitiers a entendu parler de cette descente, dans un livre « *de je ne sais qui* », et il traduit le nom de la montagne par ==anathème== : c'est le mot dont la Septante rend le plus souvent le *ḥéřèm*. La montagne mise à part devient ainsi ==le lieu où d'autres se mettent à part par serment== — pour franchir ce qui leur était fermé. [[Shemiḥazah]] les y conduit.
 
-==La Bible hébraïque ne raconte pas cette scène.== Elle nomme la montagne, et le livre de Ḥănōkh ==lit son nom==.
+==La Bible hébraïque ne raconte pas cette scène.== Elle nomme la montagne, et le livre de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] ==lit son nom==.
 
 Au sommet, on a relevé au dix-neuvième siècle les restes d'un sanctuaire, et une inscription grecque où il est question ==de ceux qui prêtent serment==. À l'époque grecque ou romaine, on jurait donc encore là-haut.
 

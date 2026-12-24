@@ -7,13 +7,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Tèřèsh* / תֶּרֶשׁ). C'est un nom étranger, sans doute de Perse. On ne sait pas ce qu'il veut dire.
 
 ## Deux hommes à la porte
 
-Tèřèsh et [[Bigtan|Bigthān]] sont « *de ceux qui gardent le seuil* » du palais, à Shūshan (*Esther* 2:21). Personne n'approche le roi sans passer près d'eux. C'est ce qui rend leur projet dangereux : ils veulent porter la main sur lui.
+Tèřèsh et [[Bigtan|Bigthān]] sont « *de ceux qui gardent le seuil* » du palais, à [[Shushan|Shūshan]] (*Esther* 2:21). Personne n'approche le roi sans passer près d'eux. C'est ce qui rend leur projet dangereux : ils veulent porter la main sur lui.
 
 Un homme assis à la porte les perce à jour : [[Mordekhai|Mořdŏkhay]]. Tèřèsh est pendu avec son complice. Son nom reste dans les annales, et c'est là que le roi le retrouve une nuit, bien plus tard (*Esther* 6:2).
 

@@ -20,7 +20,7 @@ C'est un des verbes les plus fréquents de la Bible : plus de 2 500 emplois. Et 
 
 [[ʾAvřām]] attend devant les bêtes fendues. « *Le soleil était sur le point d'entrer* », dit le verset (*Genèse* 15:12). Un peu plus loin : « *le soleil était entré* » (*ha-shèmèsh bāʾāh*, 15:17).
 
-Entré où ? Le texte ne le dit pas. Nous disons que le soleil « se couche ». En hébreu, il rentre. Et le matin, il sort : « *le soleil sortit sur l'**ʾèřèts**, et [[Lot|Lōt]] arriva à [[Tsoʿar]]* » (19:23). Dans ce verset, le même verbe fait arriver [[Lot|Lōt]] : ==l'un sort, l'autre entre==.
+Entré où ? Le texte ne le dit pas. Nous disons que le soleil « se couche ». En hébreu, il rentre. Et le matin, il sort : « *le soleil sortit sur l'**ʾèřèts**, et [[Lot|Lōt]] arriva à [[Tsoʿar|Tsoʿař]]* » (19:23). Dans ce verset, le même verbe fait arriver [[Lot|Lōt]] : ==l'un sort, l'autre entre==.
 
 Les gens de Babylone parlaient de même. Ils disaient « l'entrée du soleil » pour le soir, et aussi pour l'occident. L'hébreu a tiré du même verbe un mot pareil, *māvōʾ* : « *du lever du soleil jusqu'à son entrée* » (*Malachie* 1:11).
 
@@ -28,7 +28,7 @@ Un psaume dit d'où il sort : comme un jeune marié, de sa chambre (*Psaumes* 19
 
 ## Une carte à hauteur de marcheur
 
-Où s'arrête le pays du Kənaʿănī ? Le texte ne montre pas une ligne. Il dit : depuis Tsīdon, *boʾăkhāh Gəřāřāh*, « ==à ton arrivée à Gəřāř== » (*Genèse* 10:19).
+Où s'arrête le pays du [[Kenaʿani|Kənaʿănī]] ? Le texte ne montre pas une ligne. Il dit : depuis [[Tsidon|Tsīdon]], *boʾăkhāh [[Gerar|Gəřāřāh]]*, « ==à ton arrivée à [[Gerar|Gəřāř]]== » (*Genèse* 10:19).
 
 *Ton* arrivée. La frontière est donnée à quelqu'un qui marche, comme lorsqu'on explique un chemin : tu vas jusqu'au puits, et là, c'est chez eux. La tournure revient en *Genèse* 10:30, 13:10 et 25:18.
 

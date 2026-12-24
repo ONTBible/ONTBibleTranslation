@@ -9,15 +9,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. Yāh est une forme courte de **YHWH**.
 
 ## Vingt-huit hommes
 
-Zəkhařyāh, fils de [[Bevay-pere-de-Zekharyah|Bévay]], revient de Bāvèl avec ʿÈzřāʾ. ==Il conduit le plus petit groupe de la liste : vingt-huit hommes== (*Esdras* 8:11). La famille n'est pourtant pas petite. Au premier retour, elle comptait 623 hommes (*Esdras* 2:11).
+Zəkhařyāh, fils de [[Bevay-pere-de-Zekharyah|Bévay]], revient de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. ==Il conduit le plus petit groupe de la liste : vingt-huit hommes== (*Esdras* 8:11). La famille n'est pourtant pas petite. Au premier retour, elle comptait 623 hommes (*Esdras* 2:11).
 
-Un autre chef de la même route s'appelle aussi [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]]. Lui en mène cent cinquante, de la famille de Pařʿosh.
+Un autre chef de la même route s'appelle aussi [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]]. Lui en mène cent cinquante, de la famille de [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]].
 
 ## Voir aussi
 

@@ -9,15 +9,15 @@
 - *sh* : le « ch » de « chat ».
 - *qq* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿIqqésh* / עִקֵּשׁ). En hébreu, *ʿiqqésh* veut dire « tordu ». C'est un nom surprenant pour un enfant. Le texte ne l'explique pas.
 
 ## Un homme de Təqōaʿ
 
-ʿIqqésh est connu par son fils [[ʿIraʾ-fils-d-ʿIqqesh|ʿĪřāʾ]], un des combattants d'élite de [[Dawid|Dāwid]]. Deux listes le nomment ainsi : « *ʿĪřāʾ, fils d'ʿIqqésh, le Təqōʿī* » (*2 Samuel* 23:26 ; *1 Chroniques* 11:28).
+ʿIqqésh est connu par son fils [[ʿIraʾ-fils-d-ʿIqqesh|ʿĪřāʾ]], un des combattants d'élite de [[Dawid|Dāwid]]. Deux listes le nomment ainsi : « [[ʿIraʾ-fils-d-ʿIqqesh|ʿĪřāʾ]]*, fils d'ʿIqqésh, le [[Teqoaʿ|Təqōʿī]]* » (*2 Samuel* 23:26 ; *1 Chroniques* 11:28).
 
-Təqōʿī veut dire « de Təqōaʿ », une petite ville de Yəhūdāh, au midi de Béth Lèḥèm. C'est de là que Yōʾāv fit venir une femme sage pour parler à Dāwid (*2 Samuel* 14:2). C'est aussi le pays du **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], qui parla plus tard au nom de **YHWH** (*Amos* 1:1).
+[[Teqoaʿ|Təqōʿī]] veut dire « de [[Teqoaʿ|Təqōaʿ]] », une petite ville de [[Yehudah|Yəhūdāh]], au midi de [[Beit-Leḥem|Béth Lèḥèm]]. C'est de là que [[Yoʾav|Yōʾāv]] fit venir une femme sage pour parler à [[Dawid|Dāwid]] (*2 Samuel* 14:2). C'est aussi le pays du **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], qui parla plus tard au nom de **YHWH** (*Amos* 1:1).
 
 ## Le sixième mois
 

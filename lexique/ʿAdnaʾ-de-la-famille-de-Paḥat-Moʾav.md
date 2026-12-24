@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAdnāʾ* / עַדְנָא) veut dire « plaisir ».
 
 ## Une famille au nom de Mōʾāv
 
-ʿAdnāʾ est le premier des huit hommes de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] mariés à des étrangères (*Esdras* 10:30). Mōʾāv est aussi le nom d'un peuple voisin. Il figure parmi ceux dont Yisřāʾél, disent les chefs à ʿÈzřāʾ, ne s'est pas séparé (*Esdras* 9:1). Pourtant cette famille est bien de Yisřāʾél, et elle est revenue de Bāvèl avec les autres. Le livre n'explique pas d'où lui vient son nom. L'autre [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] de la Bible est un **kohén** (*Néhémie* 12:15).
+ʿAdnāʾ est le premier des huit hommes de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] mariés à des étrangères (*Esdras* 10:30). [[Moʾav|Mōʾāv]] est aussi le nom d'un peuple voisin. Il figure parmi ceux dont [[Yisraʾel|Yisřāʾél]], disent les chefs à [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], ne s'est pas séparé (*Esdras* 9:1). Pourtant cette famille est bien de [[Yisraʾel|Yisřāʾél]], et elle est revenue de [[Bavel|Bāvèl]] avec les autres. Le livre n'explique pas d'où lui vient son nom. L'autre [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] de la Bible est un **kohén** (*Néhémie* 12:15).
 
 ## Le même nom
 

@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yədaʿyāh* / יְדַעְיָה) vient de *yādaʿ*, connaître. Il veut dire « Yāh a connu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le second Yədaʿyāh
 
-Vingt-deux chefs de **kohănīm** sont rentrés de Bāvèl avec Zəřubbāvèl. La liste contient deux Yədaʿyāh. Le [[Yedaʿyah-fils-de-Yoyariv|premier]] suit Yōyāřīv (*Néhémie* 12:6). Celui-ci ferme la liste, un verset plus bas (*Néhémie* 12:7).
+Vingt-deux chefs de **kohănīm** sont rentrés de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]]. La liste contient deux Yədaʿyāh. Le [[Yedaʿyah-fils-de-Yoyariv|premier]] suit [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Néhémie* 12:6). Celui-ci ferme la liste, un verset plus bas (*Néhémie* 12:7).
 
-Ce n'est pas une erreur de copie, car la liste de la génération suivante en compte deux aussi. Le premier est remplacé par ʿUzzī, et le second par [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]] (*Néhémie* 12:19 et 21).
+Ce n'est pas une erreur de copie, car la liste de la génération suivante en compte deux aussi. Le premier est remplacé par [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]], et le second par [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]] (*Néhémie* 12:19 et 21).
 
 ## Le même nom
 

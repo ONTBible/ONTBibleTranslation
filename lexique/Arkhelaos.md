@@ -8,15 +8,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Arkhelaos* / Ἀρχέλαος). C'est un nom grec : *arkhō*, commander, et *laos*, le peuple. Il veut dire « celui qui commande au peuple ».
 
 ## Le fils qui fait peur
 
-[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], qui avait voulu tuer l'enfant Yéshūaʿ, est mort. [[Yosef-epoux-de-Miryam|Yōséf]] revient donc de Mitsřayim avec l'enfant et sa mère. En route, il apprend qu'Arkhelaos « *règne sur Yəhūdāh à la place de son père* » (*Matthieu* 2:22).
+[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], qui avait voulu tuer l'enfant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], est mort. [[Yosef-epoux-de-Miryam|Yōséf]] revient donc de [[Mitsrayim|Mitsřayim]] avec l'enfant et sa mère. En route, il apprend qu'Arkhelaos « *règne sur [[Yehudah|Yəhūdāh]] à la place de son père* » (*Matthieu* 2:22).
 
-Yōséf a peur d'y aller. Un rêve l'avertit aussi, et il monte en Gālīl, à Nātsəřath. Arkhelaos ne fait rien dans ce récit : il suffit qu'il règne pour que la famille change de route.
+[[Yosef-epoux-de-Miryam|Yōséf]] a peur d'y aller. Un rêve l'avertit aussi, et il monte en [[Galil|Gālīl]], à [[Natsrat|Nātsəřath]]. Arkhelaos ne fait rien dans ce récit : il suffit qu'il règne pour que la famille change de route.
 
 ## Voir aussi
 

@@ -10,13 +10,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Qətūřāh* / קְטוּרָה). On ne sait pas ce que ce nom veut dire.
 
 ## Une autre femme pour ʾAvřāhām
 
-Sāřāh est morte, et [[Yitsḥaq|Yitsḥāq]] s'est marié. Le récit dit alors : « *ʾAvřāhām prit encore une **ʾishshāh**, et son **shém** était Qətūřāh* » (*Genèse* 25:1). On n'apprend ni d'où elle vient, ni qui est son père.
+[[Sarah|Sāřāh]] est morte, et [[Yitsḥaq|Yitsḥāq]] s'est marié. Le récit dit alors : « [[ʾAvraham|ʾAvřāhām]] *prit encore une **ʾishshāh**, et son **shém** était Qətūřāh* » (*Genèse* 25:1). On n'apprend ni d'où elle vient, ni qui est son père.
 
 Elle donne six fils à [[ʾAvraham|ʾAvřāhām]]. L'un d'eux est [[Midyan|Midyān]], dont le nom sera aussi celui d'un peuple.
 
@@ -24,7 +24,7 @@ Elle donne six fils à [[ʾAvraham|ʾAvřāhām]]. L'un d'eux est [[Midyan|Midy�
 
 ## Des cadeaux et un départ
 
-Avant de mourir, ʾAvřāhām donne tout ce qu'il a à Yitsḥāq. Aux « *fils des concubines* », il fait des cadeaux. Puis il les envoie loin de Yitsḥāq, vers le pays de l'orient (*Genèse* 25:6).
+Avant de mourir, [[ʾAvraham|ʾAvřāhām]] donne tout ce qu'il a à [[Yitsḥaq|Yitsḥāq]]. Aux « *fils des concubines* », il fait des cadeaux. Puis il les envoie loin de [[Yitsḥaq|Yitsḥāq]], vers le pays de l'orient (*Genèse* 25:6).
 
 Le verset ne cite aucun nom. Les fils de Qətūřāh sont sans doute parmi eux, puisqu'on vient d'en lire la liste. La Bible ne dit pas ce que leur mère est devenue.
 

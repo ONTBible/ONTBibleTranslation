@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *g* : toujours dur, comme dans « gare ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾĀgéʾ* / אָגֵא). Le nom veut peut-être dire « fugitif ».
 
 ## Son fils, lui, n'a pas fui
 
-ʾĀgéʾ est nommé une fois, comme père de [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]], l'un des trois premiers combattants de Dāwid (*2 Samuel* 23:11). Il est Hăřāřī : ce nom vient peut-être du mot *hař*, la montagne.
+ʾĀgéʾ est nommé une fois, comme père de [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]], l'un des trois premiers combattants de [[Dawid|Dāwid]] (*2 Samuel* 23:11). Il est [[Harari|Hăřāřī]] : ce nom vient peut-être du mot *hař*, la montagne.
 
-Les Pəlishtīm s'étaient rassemblés près d'un champ de lentilles, et tout le monde s'enfuyait devant eux. Son fils resta seul au milieu du champ et le défendit. De ʾĀgéʾ lui-même, on ne raconte rien.
+Les [[Pelishtim|Pəlishtīm]] s'étaient rassemblés près d'un champ de lentilles, et tout le monde s'enfuyait devant eux. Son fils resta seul au milieu du champ et le défendit. De ʾĀgéʾ lui-même, on ne raconte rien.
 
 ## Voir aussi
 

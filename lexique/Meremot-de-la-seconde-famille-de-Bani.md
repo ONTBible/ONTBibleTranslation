@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Məřémōth* / מְרֵמוֹת) : on ne sait pas ce que ce nom veut dire.
 
 ## L'autre Məřémōth a pesé l'or
 
-Au même moment vit un [[Meremot-fils-d-ʾUriyyah|Məřémōth]] plus connu, un **kohén**, qui sert au sanctuaire. C'est entre ses mains qu'on pèse l'argent et l'or rapportés de Bāvèl (*Esdras* 8:33). Celui-ci est du reste du peuple. Il vient de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], huitième sur vingt-sept, entre Wanyāh et ʾÈlyāshīv. De lui, le livre dit seulement que sa femme était étrangère (*Esdras* 10:36).
+Au même moment vit un [[Meremot-fils-d-ʾUriyyah|Məřémōth]] plus connu, un **kohén**, qui sert au sanctuaire. C'est entre ses mains qu'on pèse l'argent et l'or rapportés de [[Bavel|Bāvèl]] (*Esdras* 8:33). Celui-ci est du reste du peuple. Il vient de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], huitième sur vingt-sept, entre [[Wanyah|Wanyāh]] et [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv]]. De lui, le livre dit seulement que sa femme était étrangère (*Esdras* 10:36).
 
 ## Le même nom
 

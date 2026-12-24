@@ -16,7 +16,7 @@ Les eaux du **mabbūl** montent. Elles portent l'arche, elles couvrent le sol, e
 
 ## Ce qui est haut
 
-Regarde ce que le mot accompagne d'ordinaire. Des murailles, celles des villes du Bāshān (*Deutéronome* 3:5). Des portes, des tours, des collines. Un poteau de cinquante coudées dressé pour pendre un homme (*Esther* 5:14). L'autel de bois vu par Yəḥèzqéʾl, « *trois coudées de haut* » (*Ézéchiel* 41:22).
+Regarde ce que le mot accompagne d'ordinaire. Des murailles, celles des villes du [[Bashan|Bāshān]] (*Deutéronome* 3:5). Des portes, des tours, des collines. Un poteau de cinquante coudées dressé pour pendre un homme (*Esther* 5:14). L'autel de bois vu par [[Yeḥezqeʾl|Yəḥèzqéʾl]], « *trois coudées de haut* » (*Ézéchiel* 41:22).
 
 Et ce verset, dans un chant qui fait le tour du monde et donne à chacun sa place :
 
@@ -26,7 +26,7 @@ C'est *Psaumes* 104:18. La hauteur n'y est pas un trône. ==C'est la maison d'un
 
 ## Ceux qui se tiennent haut
 
-Le mot sert aussi pour les gens, et là il change de ton. « *Ne multipliez pas les paroles hautes, hautes* », chante Ḥannāh, qu'on a longtemps humiliée (*1 Samuel* 2:3). Elle redouble le mot, comme on imite quelqu'un qui parle de haut.
+Le mot sert aussi pour les gens, et là il change de ton. « *Ne multipliez pas les paroles hautes, hautes* », chante [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], qu'on a longtemps humiliée (*1 Samuel* 2:3). Elle redouble le mot, comme on imite quelqu'un qui parle de haut.
 
 *Ecclésiaste* 5:7 (5:8) regarde un pauvre qu'on écrase dans une province, et explique comment cela tient : « *au-dessus d'un haut veille un plus haut, et de plus hauts encore au-dessus d'eux* ». Nous disons « les hauts fonctionnaires ».
 
@@ -34,13 +34,13 @@ Quand l'orgueil est au-dedans, l'hébreu ajoute l'endroit : « *haut de **lév*
 
 ## L'erreur de Shəmūʾél
 
-Shəmūʾél vient chez Yishay désigner un roi. Il voit entrer le fils aîné, grand, solide, et il se dit que c'est lui. **YHWH** l'arrête :
+[[Shemuʾel|Shəmūʾél]] vient chez [[Yishai|Yishay]] désigner un roi. Il voit entrer le fils aîné, grand, solide, et il se dit que c'est lui. **YHWH** l'arrête :
 
 > « *Ne regarde pas son apparence, ni sa haute **qōmāh**, car je l'ai écarté. L'**ʾādām** voit ce qui est devant les yeux, et **YHWH** voit le **lévāv**.* »
 
-C'est *1 Samuel* 16:7. Le lecteur sait pourquoi l'avertissement tombe là. Le roi qu'il faut remplacer, Shāʾūl, était entré dans le récit par ce même mot : « *plus haut que tout le peuple, depuis l'épaule* » (*1 Samuel* 9:2).
+C'est *1 Samuel* 16:7. Le lecteur sait pourquoi l'avertissement tombe là. Le roi qu'il faut remplacer, [[Shaʾul-fils-de-Qish|Shāʾūl]], était entré dans le récit par ce même mot : « *plus haut que tout le peuple, depuis l'épaule* » (*1 Samuel* 9:2).
 
-On avait choisi une fois à la taille. ==La hauteur disait vrai : Shāʾūl était grand. Elle ne disait rien de son **lév**.==
+On avait choisi une fois à la taille. ==La hauteur disait vrai : [[Shaʾul-fils-de-Qish|Shāʾūl]] était grand. Elle ne disait rien de son **lév**.==
 
 ## Vu de plus haut
 
@@ -52,7 +52,7 @@ Un dernier verset retourne le regard. « *Oui, **YHWH** est élevé, et il voit
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 37 fois, dont trois dans la Torah : *Genèse* 7:19, *Deutéronome* 3:5 et 28:52. Il faut y ajouter quatre emplois de la forme courte *gəvah*, que l'on compte à part ; trois disent l'orgueil, celui du **lév**, de la **řūaḥ** ou des yeux, et le quatrième un cèdre.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 37 fois, dont trois dans la *Tōřāh* : *Genèse* 7:19, *Deutéronome* 3:5 et 28:52. Il faut y ajouter quatre emplois de la forme courte *gəvah*, que l'on compte à part ; trois disent l'orgueil, celui du **lév**, de la **řūaḥ** ou des yeux, et le quatrième un cèdre.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גָּבֹהַּ : haut, haut placé, hautain.
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *hupsēlos*, « élevé », 25 fois sur 27. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
 

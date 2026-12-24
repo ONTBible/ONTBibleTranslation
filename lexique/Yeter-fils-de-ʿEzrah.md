@@ -7,15 +7,15 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Yèthèř* / יֶתֶר). Le nom veut dire « abondance », ce qu'on a en plus.
 
 ## Un aîné dans l'ombre de son frère
 
-Yèthèř est le premier des quatre fils de [[ʿEzrah|ʿÈzřāh]] (*1 Chroniques* 4:17). Pourtant la liste passe vite à son frère [[Mered|Mèřèd]], qui a pris pour **ʾishshāh** une fille de Pařʿoh.
+Yèthèř est le premier des quatre fils de [[ʿEzrah|ʿÈzřāh]] (*1 Chroniques* 4:17). Pourtant la liste passe vite à son frère [[Mered|Mèřèd]], qui a pris pour **ʾishshāh** une fille de [[Parʿoh-pere-de-Bityah|Pařʿoh]].
 
-D'autres hommes ont porté ce nom. [[Yeter-fils-de-Gidʿon|Le fils aîné]] de Gidʿōn s'appelait ainsi. Tout jeune, il n'osa pas tirer l'épée quand son père le lui demanda (*Juges* 8:20).
+D'autres hommes ont porté ce nom. [[Yeter-fils-de-Gidʿon|Le fils aîné]] de [[Gidʿon|Gidʿōn]] s'appelait ainsi. Tout jeune, il n'osa pas tirer l'épée quand son père le lui demanda (*Juges* 8:20).
 
 ## Voir aussi
 

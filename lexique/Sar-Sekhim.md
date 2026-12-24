@@ -9,15 +9,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Sař-Səkhīm* / שַׂרְ־סְכִים) est un nom de Bāvèl. On ne sait pas ce qu'il veut dire.
+(*Sař-Səkhīm* / שַׂרְ־סְכִים) est un nom de [[Bavel|Bāvèl]]. On ne sait pas ce qu'il veut dire.
 
 ## Assis à la porte du Milieu
 
-La muraille de Yəřūshālayim est ouverte. Les chefs du **mèlèkh** de Bāvèl entrent et s'assoient à la porte du Milieu (*Jérémie* 39:3). S'asseoir à la porte d'une ville, c'est y commander.
+La muraille de [[Yerushalayim|Yəřūshālayim]] est ouverte. Les chefs du **mèlèkh** de [[Bavel|Bāvèl]] entrent et s'assoient à la porte du Milieu (*Jérémie* 39:3). S'asseoir à la porte d'une ville, c'est y commander.
 
-Sař-Səkhīm est dans la liste, suivi du titre *řav-sāřīs*, « chef des gens du palais ». Les noms étrangers se suivent sans coupure claire. Certains rattachent au sien le mot d'avant, *Nəvō*, un dieu de Bāvèl : il s'appellerait alors Nəvū-Sař-Səkhīm.
+Sař-Səkhīm est dans la liste, suivi du titre *řav-sāřīs*, « chef des gens du palais ». Les noms étrangers se suivent sans coupure claire. Certains rattachent au sien le mot d'avant, [[Nevo-dieu-de-Bavel|Nəvō]], un dieu de [[Bavel|Bāvèl]] : il s'appellerait alors Nəvū-Sař-Səkhīm.
 
 ## D'où nous le savons
 

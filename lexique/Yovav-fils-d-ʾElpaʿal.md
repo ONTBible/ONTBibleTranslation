@@ -6,13 +6,13 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Yōvāv* / יוֹבָב). On ne sait pas ce que ce nom veut dire.
 
 ## Le nom de l'oncle
 
-[[ʾElpaʿal|ʾÈlpaʿal]] avait un demi-frère appelé [[Yovav-fils-de-Shaḥarayim|Yōvāv]], né au pays de Mōʾāv (*1 Chroniques* 8:9). Un de ses fils porte le même nom. Il est nommé en dernier, juste avant les mots « *fils d'ʾÈlpaʿal* » (*1 Chroniques* 8:18). Le texte ne dit pas si l'enfant a été appelé ainsi à cause de son oncle. Tous deux sont comptés dans la tribu de Binyāmin.
+[[ʾElpaʿal|ʾÈlpaʿal]] avait un demi-frère appelé [[Yovav-fils-de-Shaḥarayim|Yōvāv]], né au pays de [[Moʾav|Mōʾāv]] (*1 Chroniques* 8:9). Un de ses fils porte le même nom. Il est nommé en dernier, juste avant les mots « *fils d'[[ʾElpaʿal|ʾÈlpaʿal]]* » (*1 Chroniques* 8:18). Le texte ne dit pas si l'enfant a été appelé ainsi à cause de son oncle. Tous deux sont comptés dans la tribu de [[Binyamin|Binyāmin]].
 
 ## Voir aussi
 

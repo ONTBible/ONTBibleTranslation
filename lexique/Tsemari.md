@@ -8,7 +8,7 @@
 - *tse* : un *e* très bref, presque avalé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Tsəmāřī* / צְמָרִי) nomme ==les gens d'une ville==. On pense à celle que les Assyriens appellent *Ṣimirra* et que les tablettes d'Amarna, plus anciennes, appellent *Ṣumura* : une ville de la côte, au septentrion du Liban. On la situe à Tell Kazel, en Syrie.
 

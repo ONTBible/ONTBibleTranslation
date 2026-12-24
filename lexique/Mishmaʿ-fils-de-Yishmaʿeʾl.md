@@ -7,7 +7,7 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Mishmāʿ* / מִשְׁמָע). Le mot veut dire « ce qu'on entend ». Il vient du verbe *shāmaʿ*, entendre.
 
@@ -15,7 +15,7 @@
 
 On entend *shāmaʿ* dans le nom du fils, et aussi dans celui du père : [[Yishmaʿeʾl|Yishmāʿéʾl]] veut dire « **ʾÉl** entend » (*Genèse* 16:11).
 
-Mishmāʿ est le cinquième des douze frères. Il ouvre un verset fait de trois noms seulement : « *Mishmāʿ, Dūmāh, Massāʾ* » (*Genèse* 25:14). Un autre [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] vit plus tard dans la tribu de Shimʿōn (*1 Chroniques* 4:25).
+Mishmāʿ est le cinquième des douze frères. Il ouvre un verset fait de trois noms seulement : « *Mishmāʿ, [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]* » (*Genèse* 25:14). Un autre [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] vit plus tard dans la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:25).
 
 ## Voir aussi
 

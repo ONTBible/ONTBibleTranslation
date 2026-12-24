@@ -6,13 +6,13 @@
 
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
-(*Iounia* / Ἰουνία) est un nom latin écrit à la grecque. On ne sait pas ce qu'il veut dire. Le verset écrit *Iounian*. Selon l'accent qu'on y met, c'est une femme, Iounia, ou un homme, Iounias. Iounia était un nom de femme courant à Rōmē.
+(*Iounia* / Ἰουνία) est un nom latin écrit à la grecque. On ne sait pas ce qu'il veut dire. Le verset écrit *Iounian*. Selon l'accent qu'on y met, c'est une femme, Iounia, ou un homme, Iounias. Iounia était un nom de femme courant à [[Rome|Rōmē]].
 
 ## Remarquable parmi les envoyés
 
-Shāʾūl la salue avec [[Andronikos]]. Tous deux ont connu la prison comme lui, et suivaient l'Oint avant lui (*Romains* 16:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] la salue avec [[Andronikos]]. Tous deux ont connu la prison comme lui, et suivaient l'Oint avant lui (*Romains* 16:7).
 
 Il dit encore qu'ils sont « *remarquables* » parmi les **shəlīḥīm**, les envoyés. On peut comprendre qu'ils en font partie, ou que les **shəlīḥīm** les estiment. Dans le premier cas, Iounia est la seule femme de la Bible à porter ce titre. Le grec laisse les deux lectures ouvertes.
 

@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) veut dire « que **ʾÉl** vive ». **ʾÉl** est un nom de Dieu. Les lettres de ce verset se lisent plutôt *Yəḥūʾél*.
 
 ## Fils ou descendant ?
 
-Yəḥīʾél est « *des fils de Hémān* », comme [[Shimʿi-descendant-de-Heman|Shimʿī]] (*2 Chroniques* 29:14). [[Heman-le-chanteur|Hémān]] chantait au temps de Dāwid, près de trois siècles plus tôt. « Fils » veut donc dire ici « descendants ». Yəḥīʾél aide à purifier le Temple. Un [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] surveille les réserves du Temple peu après, semble-t-il (*2 Chroniques* 31:13). Rien ne dit si c'est lui.
+Yəḥīʾél est « *des fils de [[Heman-le-chanteur|Hémān]]* », comme [[Shimʿi-descendant-de-Heman|Shimʿī]] (*2 Chroniques* 29:14). [[Heman-le-chanteur|Hémān]] chantait au temps de [[Dawid|Dāwid]], près de trois siècles plus tôt. « Fils » veut donc dire ici « descendants ». Yəḥīʾél aide à purifier le Temple. Un [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] surveille les réserves du Temple peu après, semble-t-il (*2 Chroniques* 31:13). Rien ne dit si c'est lui.
 
 ## Voir aussi
 

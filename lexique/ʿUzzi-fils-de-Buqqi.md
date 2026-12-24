@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*ʿUzzī* / עֻזִּי). Le nom est bâti sur *ʿoz*, « la force ». Plusieurs hommes le portent, surtout dans la tribu de Léwī.
+(*ʿUzzī* / עֻזִּי). Le nom est bâti sur *ʿoz*, « la force ». Plusieurs hommes le portent, surtout dans la tribu de [[Lewi|Léwī]].
 
 ## Une famille qu'on ne voit pas
 
-ʿUzzī est de la famille des **kohănīm**, ceux qui servent au sanctuaire. Il est fils de [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] et père de [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] (*1 Chroniques* 5:31-32 (6:5-6)). Il vient à la sixième place, si l'on compte ʾAhăřon comme le premier.
+ʿUzzī est de la famille des **kohănīm**, ceux qui servent au sanctuaire. Il est fils de [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] et père de [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] (*1 Chroniques* 5:31-32 (6:5-6)). Il vient à la sixième place, si l'on compte [[ʾAharon|ʾAhăřon]] comme le premier.
 
-Au temps de l'enfance de [[Shemuʾel|Shəmūʾél]], le sanctuaire est à Shiloh. Le **kohén** s'appelle ʿÉlī (*1 Samuel* 1:9). ==Or ʿÉlī n'est pas dans la liste de ʿUzzī.== Une autre branche servait donc à Shiloh. Que faisait la famille de ʿUzzī pendant ce temps ? Le texte ne le dit pas.
+Au temps de l'enfance de [[Shemuʾel|Shəmūʾél]], le sanctuaire est à [[Shiloh]]. Le **kohén** s'appelle [[ʿEli-kohen-à-Shiloh|ʿÉlī]] (*1 Samuel* 1:9). ==Or [[ʿEli-kohen-à-Shiloh|ʿÉlī]] n'est pas dans la liste de ʿUzzī.== Une autre branche servait donc à [[Shiloh]]. Que faisait la famille de ʿUzzī pendant ce temps ? Le texte ne le dit pas.
 
 ## Gardé dans les registres
 

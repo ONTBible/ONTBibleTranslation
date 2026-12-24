@@ -16,10 +16,10 @@ Le verset suivant reprend le verbe pour **ʾĔlohīm** : il **kālāh** son ouvr
 
 ## Le même mot dans la tente du désert
 
-Longtemps après, un autre ouvrage arrive à son terme : la tente que les fils de Yisřāʾél ont construite dans le désert. Mets les deux phrases l'une sous l'autre.
+Longtemps après, un autre ouvrage arrive à son terme : la tente que les fils de [[Yisraʾel|Yisřāʾél]] ont construite dans le désert. Mets les deux phrases l'une sous l'autre.
 
 - Genèse 2:2 : *wa-yəkhal ʾĔlohīm … məlaʾkhtō*, « *et* **ʾĔlohīm** **kālāh** *… son ouvrage* ».
-- Exode 40:33 : *wa-yəkhal Moshèh ʾèth ha-məlāʾkhāh*, « *et* [[Mosheh|Moshèh]] **kālāh** *l'ouvrage* ».
+- Exode 40:33 : *wa-yəkhal [[Mosheh|Moshèh]] ʾèth ha-məlāʾkhāh*, « *et* [[Mosheh|Moshèh]] **kālāh** *l'ouvrage* ».
 
 C'est le même verbe et le même nom. Et dès le verset suivant, la **kāvōd** de **YHWH** remplit la demeure.
 
@@ -35,7 +35,7 @@ Compléter, épuiser, détruire : le français prend trois mots. L'hébreu n'en 
 
 ## Le nom, et un mot voisin
 
-Il existe aussi un nom, *kālāh*, écrit de la même façon. Il dit le terme atteint, et presque toujours une destruction complète. Yiřməyāhū le nie pour son peuple : **YHWH** fera *kālāh* de tous les **gōyim**, « *mais de toi, je ne ferai pas* kālāh » (Jérémie 30:11).
+Il existe aussi un nom, *kālāh*, écrit de la même façon. Il dit le terme atteint, et presque toujours une destruction complète. [[Yirmeyahu|Yiřməyāhū]] le nie pour son peuple : **YHWH** fera *kālāh* de tous les **gōyim**, « *mais de toi, je ne ferai pas* kālāh » (Jérémie 30:11).
 
 Un mot de la même famille, *killāyōn*, dit l'usure et la ruine : les yeux qui s'éteignent à force d'attendre (Deutéronome 28:65), la fin décidée (Ésaïe 10:22).
 

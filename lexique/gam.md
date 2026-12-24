@@ -20,13 +20,13 @@ L'**ʾishshāh** prend du fruit et en mange. Puis le texte continue : « *elle 
 
 Ce mot revient souvent entre frères, et il y porte beaucoup.
 
-Hèvèl apporte son offrande après [[Qayin|Qāyin]] : « *Hèvèl apporta, lui aussi* » (*hévīʾ gam hūʾ* / הֵבִיא גַם הוּא), Genèse 4:4.
+[[Hevel|Hèvèl]] apporte son offrande après [[Qayin|Qāyin]] : « [[Hevel|Hèvèl]] *apporta, lui aussi* » (*hévīʾ gam hūʾ* / הֵבִיא גַם הוּא), Genèse 4:4.
 
-ʿÉsāw rentre de la chasse et découvre que son frère a reçu la parole qui lui était destinée. Il pousse un grand cri : « *Dote-moi, moi aussi, mon père !* » (*bāřăkhénī gam ʾānī ʾāvī* / בָּרֲכֵנִי גַם אָנִי אָבִי), Genèse 27:34. ==Toute sa détresse tient dans ce « moi aussi ».==
+[[ʿEsaw|ʿÉsāw]] rentre de la chasse et découvre que son frère a reçu la parole qui lui était destinée. Il pousse un grand cri : « *Dote-moi, moi aussi, mon père !* » (*bāřăkhénī gam ʾānī ʾāvī* / בָּרֲכֵנִי גַם אָנִי אָבִי), Genèse 27:34. ==Toute sa détresse tient dans ce « moi aussi ».==
 
 ## Quand il se répète
 
-Deux *gam* de suite font « et… et… ». Un serviteur fatigué demande s'il y a de la place pour la nuit, et Řivqāh offre plus qu'il n'a demandé : « *et de la paille, et du fourrage en abondance chez nous, et de la place pour la nuit* » (*gam tèvèn gam mispōʾ… gam māqōm* / גַּם תֶּבֶן גַּם מִסְפּוֹא… גַּם מָקוֹם), Genèse 24:25.
+Deux *gam* de suite font « et… et… ». Un serviteur fatigué demande s'il y a de la place pour la nuit, et [[Rivqah|Řivqāh]] offre plus qu'il n'a demandé : « *et de la paille, et du fourrage en abondance chez nous, et de la place pour la nuit* » (*gam tèvèn gam mispōʾ… gam māqōm* / גַּם תֶּבֶן גַּם מִסְפּוֹא… גַּם מָקוֹם), Genèse 24:25.
 
 Le plus souvent, *gam* éclaire le mot qui le suit. Parfois il porte sur toute la phrase, et c'est le contexte qui le dit.
 

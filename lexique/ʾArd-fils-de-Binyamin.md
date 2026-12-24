@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAřd* / אַרְדְּ). On ne sait pas ce que ce nom veut dire.
 
 ## Le dernier des dix
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] est le plus jeune fils de Yaʿăqov. La *Genèse* lui donne pourtant dix fils au départ pour Mitsřayim, plus qu'à aucun de ses frères. ʾAřd ferme la liste (*Genèse* 46:21).
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] est le plus jeune fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. La *Genèse* lui donne pourtant dix fils au départ pour [[Mitsrayim|Mitsřayim]], plus qu'à aucun de ses frères. ʾAřd ferme la liste (*Genèse* 46:21).
 
-Au bord du Yařdén, un [[ʾArd-fils-de-Belaʿ|ʾAřd]] est compté parmi les fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*Nombres* 26:40). Il serait alors petit-fils de Binyāmin. Est-ce le même homme, rangé autrement, ou un neveu qui porte le nom de son oncle ? Le texte ne le dit pas.
+Au bord du [[Yarden|Yařdén]], un [[ʾArd-fils-de-Belaʿ|ʾAřd]] est compté parmi les fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*Nombres* 26:40). Il serait alors petit-fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Est-ce le même homme, rangé autrement, ou un neveu qui porte le nom de son oncle ? Le texte ne le dit pas.
 
 ## Voir aussi
 

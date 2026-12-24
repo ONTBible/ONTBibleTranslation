@@ -9,13 +9,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה). Le nom veut dire « Yāh est mon père ». Yāh est une forme courte de **YHWH**.
 
 ## Le septième sur neuf
 
-[[Bekher-fils-de-Binyamin|Bèkhèř]], fils de Binyāmin, a neuf fils dans cette liste. ʾĂviyyāh est le septième (*1 Chroniques* 7:8). À eux tous, ils sont à l'origine de 20 200 combattants (*1 Chroniques* 7:9).
+[[Bekher-fils-de-Binyamin|Bèkhèř]], fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], a neuf fils dans cette liste. ʾĂviyyāh est le septième (*1 Chroniques* 7:8). À eux tous, ils sont à l'origine de 20 200 combattants (*1 Chroniques* 7:9).
 
 Ce nom a été donné à des gens très différents : un [[ʾAviyyah-fils-de-Reḥavʿam|mèlèkh de Yəhūdāh]], c'est-à-dire un roi, un [[ʾAviyyah-fils-de-Shemuʾel|fils de Shəmūʾél]], et une [[ʾAviyyah-femme-de-Ḥetsron|femme]].
 

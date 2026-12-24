@@ -7,19 +7,19 @@
 - *sh* : le « ch » de « chat ».
 - *w* : le *w* de « week-end », lèvres arrondies.
 
-## Le shém
+## Le **Shém**
 
 (*Yishwī* / יִשְׁוִי). On ne sait pas ce que ce nom veut dire. Il ressemble au verbe *shāwāh*, être égal.
 
 ## Un fils d'ʾĀshéř
 
-Yishwī est le troisième des quatre fils d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] qui descendent à Mitsřayim. Leur sœur [[Seraḥ|Sèřaḥ]] est du voyage (*Genèse* 46:17). Juste avant lui vient [[Yishwah|Yishwāh]], dont le nom ne diffère que par la dernière lettre.
+Yishwī est le troisième des quatre fils d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] qui descendent à [[Mitsrayim|Mitsřayim]]. Leur sœur [[Seraḥ|Sèřaḥ]] est du voyage (*Genèse* 46:17). Juste avant lui vient [[Yishwah|Yishwāh]], dont le nom ne diffère que par la dernière lettre.
 
 ## Celui dont le clan demeure
 
-Quand le peuple est compté près du Yařdén, un seul des deux frères a encore des descendants dans la liste. « *À Yishwī, le clan du Yishwī* » (*Nombres* 26:44). Yishwāh, lui, n'y est plus.
+Quand le peuple est compté près du [[Yarden|Yařdén]], un seul des deux frères a encore des descendants dans la liste. « *À Yishwī, le clan du Yishwī* » (*Nombres* 26:44). [[Yishwah|Yishwāh]], lui, n'y est plus.
 
-*1 Chroniques* 7:30 redonne les quatre frères et leur sœur, dans le même ordre que la *Genèse*. Puis le chapitre suit la famille de Bəřīʿāh et ne dit rien de celle de Yishwī. Bien plus tard, un fils du **mèlèkh** Shāʾūl s'appelle lui aussi Yishwī (*1 Samuel* 14:49).
+*1 Chroniques* 7:30 redonne les quatre frères et leur sœur, dans le même ordre que la *Genèse*. Puis le chapitre suit la famille de [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]] et ne dit rien de celle de Yishwī. Bien plus tard, un fils du **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]] s'appelle lui aussi [[Yishwi-fils-de-Shaʾul|Yishwī]] (*1 Samuel* 14:49).
 
 ## Voir aussi
 

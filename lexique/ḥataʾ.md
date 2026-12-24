@@ -9,7 +9,7 @@
 
 ## Le frondeur
 
-Sept cents hommes de Binyāmin, tous gauchers. Chacun d'eux, dit le récit, « *lance la pierre sur un cheveu, et ne manque pas* » (Juges 20:16). Le verbe employé pour « manquer » est ==**ḥātāʾ**== (*ḥātāʾ* / חָטָא).
+Sept cents hommes de [[Binyamin|Binyāmin]], tous gauchers. Chacun d'eux, dit le récit, « *lance la pierre sur un cheveu, et ne manque pas* » (Juges 20:16). Le verbe employé pour « manquer » est ==**ḥātāʾ**== (*ḥātāʾ* / חָטָא).
 
 C'est de là qu'il faut partir. Ailleurs, « *celui qui presse le pas* » ==**ḥātāʾ**== : il manque le chemin (Proverbes 19:2). Et l'homme en paix qui fait le tour de son troupeau ne ==**ḥātāʾ**== pas : il ne lui manque rien (Job 5:24).
 
@@ -17,13 +17,13 @@ C'est de là qu'il faut partir. Ailleurs, « *celui qui presse le pas* » ==**
 
 Car c'est ce mot-là que nos Bibles traduisent par « pécher ». L'ONT le garde en hébreu pour qu'on entende encore la pierre qui passe à côté : ==un acte qui n'atteint pas ce à quoi il était destiné==.
 
-Ne va pas en faire une maladresse sans gravité. Yōséf, pressé par la femme de son maître, répond : « *comment ferais-je ce grand* **řaʿ**, *et manquerais-je envers* **ʾĔlohīm** *?* » (Genèse 39:9). On ==**ḥātāʾ**== le plus souvent envers quelqu'un : un homme, un roi, **YHWH**. C'est ==à lui== qu'on a manqué.
+Ne va pas en faire une maladresse sans gravité. [[Yosef-fils-de-Yaʿaqov|Yōséf]], pressé par la femme de son maître, répond : « *comment ferais-je ce grand* **řaʿ**, *et manquerais-je envers* **ʾĔlohīm** *?* » (Genèse 39:9). On ==**ḥātāʾ**== le plus souvent envers quelqu'un : un homme, un roi, **YHWH**. C'est ==à lui== qu'on a manqué.
 
 Il y a donc bien des commandements qu'on enfreint, et le mot sert aussi pour cela (Lévitique 4:2). Mais il regarde moins la règle brisée que ==le but manqué==.
 
 ## Trois mots qui se tiennent
 
-Les textes mettent ce verbe avec deux autres mots. Qohèlèth l'oppose au **tōv** : « *il n'y a pas sur l'**ʾèřèts** d'homme **tsaddīq** qui fasse le **tōv** et ne **ḥātāʾ** pas* » (Ecclésiaste 7:20). Et Yōséf, tu viens de le lire, le joint au **řaʿ**.
+Les textes mettent ce verbe avec deux autres mots. [[Qohelet|Qohèlèth]] l'oppose au **tōv** : « *il n'y a pas sur l'**ʾèřèts** d'homme **tsaddīq** qui fasse le **tōv** et ne **ḥātāʾ** pas* » (Ecclésiaste 7:20). Et [[Yosef-fils-de-Yaʿaqov|Yōséf]], tu viens de le lire, le joint au **řaʿ**.
 
 Chacun a sa part. Le **tōv** dit qu'une chose est ajustée à sa destination. Le **řaʿ** dit qu'elle s'en écarte. ==**Ḥātāʾ**== nomme ==l'acte== par lequel l'écart se produit.
 

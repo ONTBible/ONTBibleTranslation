@@ -6,13 +6,13 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*Gomèř* / גֹּמֶר). On ne sait pas ce que ce nom veut dire. Le premier fils de Yèfèth le porte aussi (*Genèse* 10:2).
+(*Gomèř* / גֹּמֶר). On ne sait pas ce que ce nom veut dire. Le premier fils de [[Yafet|Yèfèth]] le porte aussi (*Genèse* 10:2).
 
 ## Trois naissances
 
-**YHWH** demande à [[Hosheaʿ|Hōshéaʿ]] d'épouser une femme infidèle, parce que le pays lui est infidèle (*Osée* 1:2). Hōshéaʿ épouse Gomèř, et elle lui donne un fils (*Osée* 1:3).
+**YHWH** demande à [[Hosheaʿ|Hōshéaʿ]] d'épouser une femme infidèle, parce que le pays lui est infidèle (*Osée* 1:2). [[Hosheaʿ|Hōshéaʿ]] épouse Gomèř, et elle lui donne un fils (*Osée* 1:3).
 
 Une fille naît ensuite, puis un autre garçon. À chaque naissance, c'est **YHWH** qui dicte le nom de l'enfant, et ce nom est un message pour tout le peuple. Gomèř a porté, mis au monde et allaité ces trois enfants. Le livre ne rapporte pas un mot d'elle.
 

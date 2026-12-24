@@ -8,23 +8,23 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿOthnīʾél* / עׇתְנִיאֵל). On n'est pas sûr du sens de ce nom. Il finit par **ʾÉl**, Dieu.
 
 ## Une ville contre un mariage
 
-[[Kalev|Kālév]] promet sa fille [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] à celui qui prendra Qiřyath Séfèř. ʿOthnīʾél, fils de [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], la prend (*Josué* 15:17). Avec sa femme, il reçoit une terre sèche, puis, parce qu'elle le demande, des sources.
+[[Kalev|Kālév]] promet sa fille [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] à celui qui prendra [[Devir-ville-de-Yehudah|Qiřyath Séfèř]]. ʿOthnīʾél, fils de [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], la prend (*Josué* 15:17). Avec sa femme, il reçoit une terre sèche, puis, parce qu'elle le demande, des sources.
 
 ## Le premier juge
 
-Après la mort de Yəhōshuaʿ, Yisřāʾél se tourne vers d'autres dieux. [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], un roi venu de loin, le tient huit ans. Le peuple crie, et **YHWH** fait lever ʿOthnīʾél (*Juges* 3:9).
+Après la mort de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[Yisraʾel|Yisřāʾél]] se tourne vers d'autres dieux. [[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]], un roi venu de loin, le tient huit ans. Le peuple crie, et **YHWH** fait lever ʿOthnīʾél (*Juges* 3:9).
 
-« *La **řūaḥ** de **YHWH** fut sur lui* » : son souffle, sa force. Il juge Yisřāʾél, sort au combat et l'emporte. Le récit tient en trois versets. Il ne décrit ni la bataille ni les armes. Le pays est ensuite tranquille quarante ans, jusqu'à la mort de ʿOthnīʾél (*Juges* 3:11).
+« *La **řūaḥ** de **YHWH** fut sur lui* » : son souffle, sa force. Il juge [[Yisraʾel|Yisřāʾél]], sort au combat et l'emporte. Le récit tient en trois versets. Il ne décrit ni la bataille ni les armes. Le pays est ensuite tranquille quarante ans, jusqu'à la mort de ʿOthnīʾél (*Juges* 3:11).
 
 ## Son nom, bien plus tard
 
-Au temps de Dāwid, le chef des troupes du douzième mois, [[Ḥelev|Ḥèlday]], est « *de ʿOthnīʾél* » (*1 Chroniques* 27:15). La famille existait donc encore.
+Au temps de [[Dawid|Dāwid]], le chef des troupes du douzième mois, [[Ḥelev|Ḥèlday]], est « *de ʿOthnīʾél* » (*1 Chroniques* 27:15). La famille existait donc encore.
 
 ## Voir aussi
 

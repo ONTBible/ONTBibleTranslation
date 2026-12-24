@@ -8,13 +8,13 @@
 - *sh* : le « ch » de « chat ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) veut dire « Dieu rétablit », Dieu remet en place.
 
 ## Trois ʾÈlyāshīv mariés à des étrangères
 
-[[ʾElyashiv-chanteur-marie-à-une-etrangere|Le premier]] est un chanteur (*Esdras* 10:24). Le deuxième est celui-ci, de la famille de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] (*Esdras* 10:27). [[ʾElyashiv-de-la-seconde-famille-de-Bani|Le troisième]] vient quelques lignes plus bas (*Esdras* 10:36). Tous ont épousé des femmes d'autres peuples, après le retour de Bāvèl. ʿÈzřāʾ, qui connaît la loi de Moshèh, demande qu'on se sépare de ces femmes. Pour cet ʾÈlyāshīv, le livre ne raconte pas la suite.
+[[ʾElyashiv-chanteur-marie-à-une-etrangere|Le premier]] est un chanteur (*Esdras* 10:24). Le deuxième est celui-ci, de la famille de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] (*Esdras* 10:27). [[ʾElyashiv-de-la-seconde-famille-de-Bani|Le troisième]] vient quelques lignes plus bas (*Esdras* 10:36). Tous ont épousé des femmes d'autres peuples, après le retour de [[Bavel|Bāvèl]]. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], qui connaît la loi de [[Mosheh|Moshèh]], demande qu'on se sépare de ces femmes. Pour cet ʾÈlyāshīv, le livre ne raconte pas la suite.
 
 ## Le même nom
 

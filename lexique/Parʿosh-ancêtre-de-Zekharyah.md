@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Pařʿosh* / פַּרְעֹשׁ). C'est le mot hébreu pour la puce, le petit insecte qui saute.
 
 ## Une famille qui rentre en deux fois
 
-Un groupe de cent cinquante hommes part de Bāvèl avec ʿÈzřāʾ. Leur chef est [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]], « *des fils de Pařʿosh* » (*Esdras* 8:3). Pařʿosh est donc l'ancêtre dont la famille garde le nom.
+Un groupe de cent cinquante hommes part de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Leur chef est [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]], « *des fils de Pařʿosh* » (*Esdras* 8:3). Pařʿosh est donc l'ancêtre dont la famille garde le nom.
 
-Une famille [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] était déjà rentrée la première fois, avec Zəřubbāvèl : 2 172 hommes, en tête de la liste du peuple (*Esdras* 2:3). Il s'agit très probablement de la même. Une partie était partie, une autre était restée à Bāvèl.
+Une famille [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] était déjà rentrée la première fois, avec [[Zerubbavel|Zəřubbāvèl]] : 2 172 hommes, en tête de la liste du peuple (*Esdras* 2:3). Il s'agit très probablement de la même. Une partie était partie, une autre était restée à [[Bavel|Bāvèl]].
 
 ## Le même nom
 

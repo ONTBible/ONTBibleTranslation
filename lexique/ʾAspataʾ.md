@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAspāthāʾ* / אַסְפָּתָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
 
 ## Le jour qui s'est retourné
 
-[[Haman|Hāmān]] avait fait tirer un jour au sort pour tuer tous les Yəhūdīm de l'empire : le treize du mois de ʾĂdāř. Quand ce jour arrive, Hāmān est mort, et une seconde loi permet aux Yəhūdīm de se défendre.
+[[Haman|Hāmān]] avait fait tirer un jour au sort pour tuer tous les [[Yehudah|Yəhūdīm]] de l'empire : le treize du mois de ʾĂdāř. Quand ce jour arrive, [[Haman|Hāmān]] est mort, et une seconde loi permet aux [[Yehudah|Yəhūdīm]] de se défendre.
 
-À Shūshan, cinq cents hommes sont tués, et dix fils de Hāmān avec eux. ʾAspāthāʾ est le troisième que l'on nomme (*Esther* 9:7).
+À [[Shushan|Shūshan]], cinq cents hommes sont tués, et dix fils de [[Haman|Hāmān]] avec eux. ʾAspāthāʾ est le troisième que l'on nomme (*Esther* 9:7).
 
 ## Voir aussi
 

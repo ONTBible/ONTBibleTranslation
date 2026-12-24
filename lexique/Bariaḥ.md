@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Bāřīaḥ* / בָּרִיחַ). Le nom est le même que le mot hébreu pour « celui qui fuit ».
 
 ## Un mot qui dit aussi le serpent
 
-Ailleurs, *bāřīaḥ* décrit un serpent, le « *serpent qui fuit* » que la main de Dieu a percé (*Job* 26:13). Pourquoi donner ce nom à un enfant ? Le texte ne l'explique pas. Bāřīaḥ est le troisième fils nommé de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], dans la maison de Dāwid, plusieurs générations après le retour de Bāvèl (*1 Chroniques* 3:22). La liste ne lui donne pas d'enfant : elle poursuit avec son frère [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]].
+Ailleurs, *bāřīaḥ* décrit un serpent, le « *serpent qui fuit* » que la main de Dieu a percé (*Job* 26:13). Pourquoi donner ce nom à un enfant ? Le texte ne l'explique pas. Bāřīaḥ est le troisième fils nommé de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], dans la maison de [[Dawid|Dāwid]], plusieurs générations après le retour de [[Bavel|Bāvèl]] (*1 Chroniques* 3:22). La liste ne lui donne pas d'enfant : elle poursuit avec son frère [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]].
 
 ## Voir aussi
 

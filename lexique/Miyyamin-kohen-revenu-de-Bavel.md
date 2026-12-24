@@ -7,13 +7,13 @@
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Miyyāmin* / מִיָּמִן) : on ne sait pas au juste ce que ce nom veut dire.
 
 ## Trois façons de l'écrire
 
-Miyyāmin est un chef de **kohănīm**, ceux qui servent au sanctuaire. Il remonte de Bāvèl au premier retour, le treizième de la liste. Là, son nom s'écrit Miyyāmīn (*Néhémie* 12:5). À la génération suivante, on lit Minyāmīn (*Néhémie* 12:17). Sur l'engagement du peuple, c'est Miyyāmin (*Néhémie* 10:8 (10:7)). C'est le même nom sous trois formes.
+Miyyāmin est un chef de **kohănīm**, ceux qui servent au sanctuaire. Il remonte de [[Bavel|Bāvèl]] au premier retour, le treizième de la liste. Là, son nom s'écrit Miyyāmīn (*Néhémie* 12:5). À la génération suivante, on lit Minyāmīn (*Néhémie* 12:17). Sur l'engagement du peuple, c'est Miyyāmin (*Néhémie* 10:8 (10:7)). C'est le même nom sous trois formes.
 
 ## Le chef qui manque
 

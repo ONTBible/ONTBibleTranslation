@@ -7,15 +7,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăthath* / חֲתַת). Le même mot veut dire « effroi » (*Job* 6:21).
 
 ## Le fils d'un vainqueur
 
-Son père est [[ʿOtniʾel|ʿOthnīʾél]]. Kālév avait promis sa fille à celui qui prendrait la ville de Qiřyath Séfèř. ʿOthnīʾél la prit, et reçut [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] pour **ʾishshāh** (*Juges* 1:12-13). Plus tard, il délivra Yisřāʾél d'un roi étranger (*Juges* 3:9-10).
+Son père est [[ʿOtniʾel|ʿOthnīʾél]]. [[Kalev|Kālév]] avait promis sa fille à celui qui prendrait la ville de [[Devir-ville-de-Yehudah|Qiřyath Séfèř]]. [[ʿOtniʾel|ʿOthnīʾél]] la prit, et reçut [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] pour **ʾishshāh** (*Juges* 1:12-13). Plus tard, il délivra [[Yisraʾel|Yisřāʾél]] d'un roi étranger (*Juges* 3:9-10).
 
-De Ḥăthath, le fils, la Bible ne garde qu'un mot : « *et les fils de ʿOthnīʾél : Ḥăthath* » (*1 Chroniques* 4:13). Le nom de sa mère n'est pas répété.
+De Ḥăthath, le fils, la Bible ne garde qu'un mot : « *et les fils de [[ʿOtniʾel|ʿOthnīʾél]] : Ḥăthath* » (*1 Chroniques* 4:13). Le nom de sa mère n'est pas répété.
 
 ## Voir aussi
 

@@ -6,15 +6,15 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Livnī* / לִבְנִי). Le nom se rattache à *lāvān*, « blanc ».
 
 ## Un nom pris chez les cousins
 
-Livnī est de la tribu de Léwī, dans la famille de [[Merari|Məřāřī]]. Il est fils de Maḥlī (*1 Chroniques* 6:14 (6:29)).
+Livnī est de la tribu de [[Lewi|Léwī]], dans la famille de [[Merari|Məřāřī]]. Il est fils de [[Maḥli-fils-de-Merari|Maḥlī]] (*1 Chroniques* 6:14 (6:29)).
 
-Il a un fils appelé [[Shimʿi-fils-de-Livni|Shimʿī]]. Or ces deux noms vont déjà ensemble ailleurs. Géřəshōn, le frère de Məřāřī, a deux fils : [[Livni-fils-de-Gereshon|Livnī]] et Shimʿī (*Exode* 6:17). Les mêmes noms reviennent donc dans deux branches de la tribu. Une autre liste donne à Maḥlī deux fils différents, ʾÈlʿāzāř et Qīsh (*1 Chroniques* 23:21).
+Il a un fils appelé [[Shimʿi-fils-de-Livni|Shimʿī]]. Or ces deux noms vont déjà ensemble ailleurs. [[Gereshon|Géřəshōn]], le frère de [[Merari|Məřāřī]], a deux fils : [[Livni-fils-de-Gereshon|Livnī]] et [[Shimʿi-fils-de-Gereshon|Shimʿī]] (*Exode* 6:17). Les mêmes noms reviennent donc dans deux branches de la tribu. Une autre liste donne à [[Maḥli-fils-de-Merari|Maḥlī]] deux fils différents, [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] et [[Qish-fils-de-Maḥli|Qīsh]] (*1 Chroniques* 23:21).
 
 ## Voir aussi
 

@@ -8,15 +8,15 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyāqīm* / אֶלְיָקִים) veut dire « Dieu met debout ».
 
 ## Les sept trompettes
 
-Les deux cortèges ont fait le tour de Yəřūshālayim par le haut du mur, chacun de son côté. Ils se rejoignent dans la maison de Dieu. Sept **kohănīm** sont là avec des trompettes, et ʾÈlyāqīm est le premier nommé (*Néhémie* 12:41).
+Les deux cortèges ont fait le tour de [[Yerushalayim|Yəřūshālayim]] par le haut du mur, chacun de son côté. Ils se rejoignent dans la maison de Dieu. Sept **kohănīm** sont là avec des trompettes, et ʾÈlyāqīm est le premier nommé (*Néhémie* 12:41).
 
-Son nom va bien à cette journée : on fête un mur qui était à terre et qu'on a remis debout. Un [[ʾElyaqim|autre ʾÈlyāqīm]] était maître du palais au temps du roi Ḥizqiyyāhū (*2 Rois* 18:18).
+Son nom va bien à cette journée : on fête un mur qui était à terre et qu'on a remis debout. Un [[ʾElyaqim|autre ʾÈlyāqīm]] était maître du palais au temps du roi [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Rois* 18:18).
 
 ## Le même nom
 

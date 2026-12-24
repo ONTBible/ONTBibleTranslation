@@ -8,19 +8,19 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *shsh* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Yishshiyyāh* / יִשִּׁיָּה) veut dire « Yāh prêtera ». Yāh est une forme courte de **YHWH**.
 
 ## Le chef d'une grande famille
 
-Moshèh a un petit-fils, [[Reḥavyah|Řəḥavyāh]], dont les descendants sont « *très nombreux* » (*1 Chroniques* 23:17). Yishshiyyāh est leur chef quand on répartit le service entre les Ləwiyyim (*1 Chroniques* 24:21). Une autre liste donne à Řəḥavyāh un fils au nom assez proche, Yəshaʿyāhū (*1 Chroniques* 26:25). Était-ce le même homme ? Les deux noms ont un sens différent, et le texte ne les rapproche pas.
+[[Mosheh|Moshèh]] a un petit-fils, [[Reḥavyah|Řəḥavyāh]], dont les descendants sont « *très nombreux* » (*1 Chroniques* 23:17). Yishshiyyāh est leur chef quand on répartit le service entre les [[Lewi|Ləwiyyim]] (*1 Chroniques* 24:21). Une autre liste donne à [[Reḥavyah|Řəḥavyāh]] un fils au nom assez proche, Yəshaʿyāhū (*1 Chroniques* 26:25). Était-ce le même homme ? Les deux noms ont un sens différent, et le texte ne les rapproche pas.
 
 ## Voir aussi
 
 Sa maison : [[Reḥavyah|Řəḥavyāh]] son père.
 
-Son fils : [[Yoram-fils-de-Yeshaʿyahu|Yořām]].
+Peut-être son fils : [[Yoram-fils-de-Yeshaʿyahu|Yořām]].
 
 ## Le même nom
 

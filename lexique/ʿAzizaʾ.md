@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzīzāʾ* / עֲזִיזָא) vient d'un verbe hébreu qui veut dire « être fort ». Personne d'autre ne porte ce nom dans la Bible.
 
 ## Sous la pluie
 
-On est au neuvième mois, en pleine saison des pluies. Tous les hommes ont trois jours pour venir à Yəřūshālayim. Celui qui ne vient pas perdra ses biens. Ils s'assoient sur la place, devant la maison de Dieu. Ils tremblent, à cause de l'affaire et à cause de la pluie (*Esdras* 10:8-9). L'affaire, ce sont les mariages avec des étrangères. ʿĂzīzāʾ, de la famille de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], est un des hommes concernés (*Esdras* 10:27).
+On est au neuvième mois, en pleine saison des pluies. Tous les hommes ont trois jours pour venir à [[Yerushalayim|Yəřūshālayim]]. Celui qui ne vient pas perdra ses biens. Ils s'assoient sur la place, devant la maison de Dieu. Ils tremblent, à cause de l'affaire et à cause de la pluie (*Esdras* 10:8-9). L'affaire, ce sont les mariages avec des étrangères. ʿĂzīzāʾ, de la famille de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], est un des hommes concernés (*Esdras* 10:27).
 
 ## D'où nous le savons
 

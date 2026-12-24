@@ -8,9 +8,9 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
-(*Řāḥāv* / רָחָב) — de *řāḥav* (*řāḥav* / רָחַב), ==être large, faire de la place==. C'est la racine de *řəḥōv*, la place ouverte d'une ville — celle de [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] —, et celle du puits que [[Yitsḥāq]] nomme Řəḥovōth : *maintenant **YHWH** nous a fait de la place*.
+(*Řāḥāv* / רָחָב) — de *řāḥav* (*řāḥav* / רָחַב), ==être large, faire de la place==. C'est la racine de *řəḥōv*, la place ouverte d'une ville — celle de [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] —, et celle du puits que [[Yitsḥāq]] nomme [[Reḥovot|Řəḥovōth]] : *maintenant **YHWH** nous a fait de la place*.
 
 ==Ne pas la confondre avec *řahav*== (*řahav* / רַהַב), le monstre des eaux que **YHWH** frappe (*Psaumes* 89:11, *Ésaïe* 51:9), et dont un psaume et un **nāvīʾ** font un nom de [[Mitsřayim]] (*Psaumes* 87:4, *Ésaïe* 30:7). ==Un he là où elle porte un het== : deux mots que l'hébreu n'a jamais confondus, et que le français « Rahab » écrit pareil.
 
@@ -24,7 +24,7 @@ Sa maison est ==dans le mur même== de [[Yeriḥo|Yəřīḥō]] : elle habite l
 
 Puis elle monte au toit et parle.
 
-*Je sais que **YHWH** vous a donné le pays.* Elle a entendu ce qui s'est passé à la mer des Joncs, et ce qui est arrivé aux deux rois de l'[[ʾĔmořī]], Sīḥōn et [[ʿŌg]]. *Notre **lév** a fondu*, dit-elle. Et elle conclut : « car **YHWH** votre **ʾĔlohīm**, il est **ʾĔlohīm** dans les **shāmayim** en haut et sur l'**ʾèřèts** en bas ». ==C'est la formule même que *Deutéronome* 4:39 met dans la bouche de [[Moshèh]]==, prononcée ici par une femme du pays qu'on vient prendre.
+*Je sais que **YHWH** vous a donné le pays.* Elle a entendu ce qui s'est passé à la mer des Joncs, et ce qui est arrivé aux deux rois de l'[[ʾĔmořī]], [[Siḥon|Sīḥōn]] et [[ʿŌg]]. *Notre **lév** a fondu*, dit-elle. Et elle conclut : « car **YHWH** votre **ʾĔlohīm**, il est **ʾĔlohīm** dans les **shāmayim** en haut et sur l'**ʾèřèts** en bas ». ==C'est la formule même que *Deutéronome* 4:39 met dans la bouche de [[Moshèh]]==, prononcée ici par une femme du pays qu'on vient prendre.
 
 Et elle demande ==ce qu'elle a donné== : *j'ai fait avec vous du **ḥèsèd** ; faites, vous aussi, du **ḥèsèd** avec la maison de mon père*. Une *zōnāh* de [[Kenaʿan|Kənaʿan]] parle aux envoyés d'[[Yisřāʾél]] ==dans la langue de la **bəřīth**==.
 

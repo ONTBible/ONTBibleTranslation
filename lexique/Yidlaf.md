@@ -4,13 +4,13 @@
 
 *yid-LAF* — on appuie sur *LAF*.
 
-## Le shém
+## Le **Shém**
 
 (*Yidlāf* / יִדְלָף). On ne sait pas ce que ce nom veut dire.
 
 ## Juste avant Bəthūʾél
 
-Yidlāf est le septième des huit fils que [[Milkah|Milkāh]] donne à [[Naḥor-fils-de-Teraḥ|Nāḥōř]] (*Genèse* 22:22). Le huitième est [[Betuʾel|Bəthūʾél]], et le récit suit la famille de ce petit dernier : sa fille [[Rivqah|Řivqāh]] épousera [[Yitsḥaq|Yitsḥāq]]. Yidlāf est donc l'oncle de Řivqāh. Il ne paraît pas dans l'histoire du mariage.
+Yidlāf est le septième des huit fils que [[Milkah|Milkāh]] donne à [[Naḥor-fils-de-Teraḥ|Nāḥōř]] (*Genèse* 22:22). Le huitième est [[Betuʾel|Bəthūʾél]], et le récit suit la famille de ce petit dernier : sa fille [[Rivqah|Řivqāh]] épousera [[Yitsḥaq|Yitsḥāq]]. Yidlāf est donc l'oncle de [[Rivqah|Řivqāh]]. Il ne paraît pas dans l'histoire du mariage.
 
 ## Voir aussi
 

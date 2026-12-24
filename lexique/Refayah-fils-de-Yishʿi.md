@@ -8,7 +8,7 @@
 - *ře* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Řəfāyāh* / רְפָיָה). Le nom veut dire « Yāh a guéri ». *Yāh* est une forme courte de **YHWH**, et *řāfāʾ* veut dire guérir.
 
@@ -16,7 +16,7 @@
 
 Řəfāyāh est le troisième des quatre frères qui commandent cinq cents hommes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:42).
 
-Ils ne font pas un simple coup de main. Après avoir battu les gens de ʿĂmāléq, ils restent : « *ils habitèrent là jusqu'à ce jour* » (*1 Chroniques* 4:43). « Ce jour », c'est celui où l'on a écrit ces lignes. Des familles de Shimʿōn vivaient donc encore dans la montagne de Séʿīř.
+Ils ne font pas un simple coup de main. Après avoir battu les gens de [[ʿAmaleq|ʿĂmāléq]], ils restent : « *ils habitèrent là jusqu'à ce jour* » (*1 Chroniques* 4:43). « Ce jour », c'est celui où l'on a écrit ces lignes. Des familles de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] vivaient donc encore dans la montagne de [[Seʿir|Séʿīř]].
 
 ## Voir aussi
 

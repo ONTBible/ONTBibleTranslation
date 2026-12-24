@@ -15,7 +15,7 @@ Le ==bāsāř== (*bāsāř* / בָּשָׂר) hébreu est plus simple et plus la
 
 ## Toi, en tant que tu passes
 
-Le texte oppose bien le ==bāsāř== à quelque chose, mais ce n'est pas à ton âme. C'est à la force de ce qui ne meurt pas. Yəshaʿyāhū dit des armées de [[Mitsrayim|Mitsřayim]] : « *leurs chevaux sont* bāsāř *et non* **řūaḥ** » (Ésaïe 31:3). Il ne parle pas d'une faute des chevaux. Il dit qu'ils sont ==fragiles==, et qu'on ne s'appuie pas là-dessus.
+Le texte oppose bien le ==bāsāř== à quelque chose, mais ce n'est pas à ton âme. C'est à la force de ce qui ne meurt pas. [[Yeshaʿyahu|Yəshaʿyāhū]] dit des armées de [[Mitsrayim|Mitsřayim]] : « *leurs chevaux sont* bāsāř *et non* **řūaḥ** » (Ésaïe 31:3). Il ne parle pas d'une faute des chevaux. Il dit qu'ils sont ==fragiles==, et qu'on ne s'appuie pas là-dessus.
 
 Un autre verset le dit de nous : **YHWH** « *se souvint qu'ils étaient* bāsāř, *un souffle qui s'en va et ne revient pas* » (Psaumes 78:39).
 
@@ -27,7 +27,7 @@ Le ==bāsāř==, c'est ==toi, en tant que tu es palpable et mortel==. La **nèf�
 
 ## Mon os et mon bāsāř
 
-Voilà l'emploi que le français a perdu tout à fait. Quand Lāvān reconnaît le fils de sa sœur, il lui dit : « *oui, tu es mon os et mon* bāsāř » (Genèse 29:14). Les tribus le disent à Dāwid pour en faire leur roi (2 Samuel 5:1). Cela veut dire : ==nous sommes de la même maison==.
+Voilà l'emploi que le français a perdu tout à fait. Quand [[Lavan|Lāvān]] reconnaît le fils de sa sœur, il lui dit : « *oui, tu es mon os et mon* bāsāř » (Genèse 29:14). Les tribus le disent à [[Dawid|Dāwid]] pour en faire leur roi (2 Samuel 5:1). Cela veut dire : ==nous sommes de la même maison==.
 
 L'**ʾādām** l'avait dit le premier, devant l'**ʾishshāh** : « *os de mes os et* bāsāř *de mon* bāsāř » (Genèse 2:23). Et quand le verset suivant annonce qu'ils seront ==un seul **bāsāř**==, il dit plus que deux corps qui se touchent : une parenté neuve, là où il y avait deux maisons.
 
@@ -37,11 +37,11 @@ Une quarantaine de fois, le texte dit *kol bāsāř*, « tout bāsāř ». C'e
 
 ## Ce qui n'en a pas
 
-Le texte ne dit jamais d'un **malʾākh** qu'il est ==bāsāř==. Celui qui parle à Mānōaḥ refuse de manger son pain, puis monte dans la flamme de l'autel (Juges 13:16-20). Et les sages de [[Bavel|Bāvèl]] le disent de leurs dieux : « *leur demeure n'est pas avec le* bāsāř » (Daniel 2:11).
+Le texte ne dit jamais d'un **malʾākh** qu'il est ==bāsāř==. Celui qui parle à [[Manoaḥ|Mānōaḥ]] refuse de manger son pain, puis monte dans la flamme de l'autel (Juges 13:16-20). Et les sages de [[Bavel|Bāvèl]] le disent de leurs dieux : « *leur demeure n'est pas avec le* bāsāř » (Daniel 2:11).
 
 La frontière n'est pourtant pas dessinée partout au même trait : les deux **malʾākhīm** reçus chez [[Lot|Lōt]] mangent son pain (Genèse 19:3). Le texte ne l'explique pas.
 
-La *Bəřīth Ḥădāshāh* en tire la suite. Ceux qui se relèvent d'entre les morts « *ne peuvent plus mourir, car ils sont égaux aux* **malʾākhīm** » (Luc 20:36) : un **malʾākh** ne meurt donc pas. Et de Yéshūaʿ il est écrit : « *puisque les enfants ont en commun le sang et la chair, lui aussi y a pris part, de la même façon, afin que par la mort il rende impuissant celui qui tient le pouvoir de la mort* » (Hébreux 2:14). ==Il fallait un bāsāř pour entrer dans la mort, et pour y changer quelque chose.==
+La *Bəřīth Ḥădāshāh* en tire la suite. Ceux qui se relèvent d'entre les morts « *ne peuvent plus mourir, car ils sont égaux aux* **malʾākhīm** » (Luc 20:36) : un **malʾākh** ne meurt donc pas. Et de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] il est écrit : « *puisque les enfants ont en commun le sang et la chair, lui aussi y a pris part, de la même façon, afin que par la mort il rende impuissant celui qui tient le pouvoir de la mort* » (Hébreux 2:14). ==Il fallait un bāsāř pour entrer dans la mort, et pour y changer quelque chose.==
 
 ## Voir aussi
 

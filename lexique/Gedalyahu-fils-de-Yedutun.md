@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Gədalyāhū* / גְּדַלְיָהוּ) veut dire « Yāhū est grand ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Le deuxième tour
 
-Son père [[Yedutun|Yədūthūn]] joue de la lyre pour remercier et pour louer **YHWH**. Six fils jouent sous sa direction, et Gədalyāhū est nommé en premier (*1 Chroniques* 25:3). Quand on tire au sort l'ordre des chanteurs, il sort le deuxième, juste après [[Yosef-fils-d-ʾAsaf|Yōséf]], de la famille d'ʾĀsāf. Le texte précise : « *lui, ses frères et ses fils, douze* » (*1 Chroniques* 25:9). C'est la première fois que ce nombre paraît. Il sera le même pour tous les groupes suivants.
+Son père [[Yedutun|Yədūthūn]] joue de la lyre pour remercier et pour louer **YHWH**. Six fils jouent sous sa direction, et Gədalyāhū est nommé en premier (*1 Chroniques* 25:3). Quand on tire au sort l'ordre des chanteurs, il sort le deuxième, juste après [[Yosef-fils-d-ʾAsaf|Yōséf]], de la famille d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. Le texte précise : « *lui, ses frères et ses fils, douze* » (*1 Chroniques* 25:9). C'est la première fois que ce nombre paraît. Il sera le même pour tous les groupes suivants.
 
 ## Voir aussi
 

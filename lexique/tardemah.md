@@ -19,7 +19,7 @@ La **tařdémāh** paraît sept fois. Six fois, elle est avec le verbe *nāfal*,
 
 - **YHWH** **ʾĔlohīm** la fait tomber sur l'**ʾādām** (*Genèse* 2:21).
 - Elle tombe sur [[ʾAvram|ʾAvřām]] au coucher du soleil (*Genèse* 15:12).
-- Elle est tombée sur le camp de Shāʾūl (*1 Samuel* 26:12).
+- Elle est tombée sur le camp de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 26:12).
 - Elle tombe sur les hommes, la nuit, à l'heure des visions (*Job* 4:13 et 33:15).
 - La paresse la fait tomber (*Proverbes* 19:15).
 
@@ -29,7 +29,7 @@ La septième fois, le verbe change et l'image reste. **YHWH** ==verse== sur des 
 
 ## Au milieu d'un camp endormi
 
-L'histoire la plus vivante est celle de Dāwid. Shāʾūl le poursuit pour le tuer. La nuit, Dāwid descend dans son camp, avance entre les soldats et prend la lance et la gourde posées près de la tête du **mèlèkh**.
+L'histoire la plus vivante est celle de [[Dawid|Dāwid]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] le poursuit pour le tuer. La nuit, [[Dawid|Dāwid]] descend dans son camp, avance entre les soldats et prend la lance et la gourde posées près de la tête du **mèlèkh**.
 
 « *Personne ne vit, personne ne sut, personne ne se réveilla. Tous dormaient, car une **tařdémāh** de **YHWH** était tombée sur eux* » (*1 Samuel* 26:12). ==Trois mille hommes, et pas un bruit.==
 
@@ -49,7 +49,7 @@ Le mot dit ==une chose subie==. C'est le récit qui dit ce qu'elle vaut. Le **s�
 
 ## Un verbe à côté
 
-La même racine donne un verbe, *řādam*, ==dormir profondément==. Il a sept emplois à lui. C'est le sommeil de Yōnāh au fond du bateau pendant la tempête (*Jonas* 1:5), et celui de Daniel, le visage contre terre, quand on lui parle (*Daniel* 8:18). On cite souvent ce dernier verset comme une **tařdémāh**. Le nom n'y est pas, c'est le verbe.
+La même racine donne un verbe, *řādam*, ==dormir profondément==. Il a sept emplois à lui. C'est le sommeil de [[Yonah|Yōnāh]] au fond du bateau pendant la tempête (*Jonas* 1:5), et celui de Daniel, le visage contre terre, quand on lui parle (*Daniel* 8:18). On cite souvent ce dernier verset comme une **tařdémāh**. Le nom n'y est pas, c'est le verbe.
 
 ## Voir aussi
 

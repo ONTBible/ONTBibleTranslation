@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Bəřiʿāh* / בְּרִעָה). On ne sait pas ce que ce nom veut dire. Chez [[Beriʿah-fils-d-ʾEfrayim|un autre Bəřīʿāh]], fils d'ʾÈfřayim, le texte l'entend comme « dans le malheur » (*1 Chroniques* 7:23).
+(*Bəřiʿāh* / בְּרִעָה). On ne sait pas ce que ce nom veut dire. Chez [[Beriʿah-fils-d-ʾEfrayim|un autre Bəřīʿāh]], fils d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], le texte l'entend comme « dans le malheur » (*1 Chroniques* 7:23).
 
 ## Ceux de Gath s'enfuient
 
-Bəřiʿāh et [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]] sont chefs de famille à ʾAyyālōn. Gath est une ville des Pəlishtīm, vers la plaine. Les deux hommes « *mirent en fuite les habitants de Gath* » (*1 Chroniques* 8:13). Le récit s'arrête là : ni date, ni bataille.
+Bəřiʿāh et [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]] sont chefs de famille à [[ʾAyyalon|ʾAyyālōn]]. [[Gat|Gath]] est une ville des [[Pelishtim|Pəlishtīm]], vers la plaine. Les deux hommes « *mirent en fuite les habitants de [[Gat|Gath]]* » (*1 Chroniques* 8:13). Le récit s'arrête là : ni date, ni bataille.
 
-Les hommes de Gath avaient tué des fils d'ʾÈfřayim, et c'est après ce deuil que l'autre Bəřīʿāh avait reçu son nom (*1 Chroniques* 7:21-23). Le texte ne relie pas les deux histoires. Neuf fils de notre Bəřiʿāh sont ensuite nommés (*1 Chroniques* 8:14-16).
+Les hommes de [[Gat|Gath]] avaient tué des fils d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], et c'est après ce deuil que l'autre [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]] avait reçu son nom (*1 Chroniques* 7:21-23). Le texte ne relie pas les deux histoires. Neuf fils de notre Bəřiʿāh sont ensuite nommés (*1 Chroniques* 8:14-16).
 
 ## Voir aussi
 

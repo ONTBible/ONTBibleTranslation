@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Roufos* / Ῥοῦφος). C'est un nom latin, *Rufus*, écrit en lettres grecques : « le roux ».
 
 ## Le Roufos de Rōmē ?
 
-Roufos est nommé une fois, avec son frère [[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]. Leur père est l'homme que les soldats ont obligé à porter la croix de Yéshūaʿ (*Marc* 15:21).
+Roufos est nommé une fois, avec son frère [[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]. Leur père est l'homme que les soldats ont obligé à porter la croix de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 15:21).
 
-Un [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] paraît aussi dans la lettre que Shāʾūl envoie à Rōmē. Il le salue, avec « *sa mère et la mienne* » (*Romains* 16:13). Est-ce le même homme ? Rien ne le prouve. Le nom était très répandu chez les gens de langue latine.
+Un [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] paraît aussi dans la lettre que [[Shaʾul-de-Tarsos|Shāʾūl]] envoie à [[Rome|Rōmē]]. Il le salue, avec « *sa mère et la mienne* » (*Romains* 16:13). Est-ce le même homme ? Rien ne le prouve. Le nom était très répandu chez les gens de langue latine.
 
 ## Voir aussi
 

@@ -7,15 +7,15 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Tsalmōn* / צַלְמוֹן). On ne sait pas avec certitude ce que ce nom veut dire. C'est aussi celui d'une montagne couverte d'arbres, près de Shəkhèm (*Juges* 9:48).
+(*Tsalmōn* / צַלְמוֹן). On ne sait pas avec certitude ce que ce nom veut dire. C'est aussi celui d'une montagne couverte d'arbres, près de [[Shekhem|Shəkhèm]] (*Juges* 9:48).
 
 ## L'ʾĂḥōḥī
 
-Tsalmōn est un des Trente, la troupe d'élite de Dāwid (*2 Samuel* 23:28). Il descend d'[[ʾAḥoaḥ|ʾĂḥōaḥ]], comme [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], l'un des trois premiers combattants.
+Tsalmōn est un des Trente, la troupe d'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:28). Il descend d'[[ʾAḥoaḥ|ʾĂḥōaḥ]], comme [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], l'un des trois premiers combattants.
 
-L'autre liste donne à la même place « *ʿĪlay l'ʾĂḥōḥī* » (*1 Chroniques* 11:29). Le clan est le même, le nom est différent. C'est sans doute le même homme, et l'un des deux noms a pu être mal copié.
+L'autre liste donne à la même place « *ʿĪlay l'[[ʾAḥoaḥ|ʾĂḥōḥī]]* » (*1 Chroniques* 11:29). Le clan est le même, le nom est différent. C'est sans doute le même homme, et l'un des deux noms a pu être mal copié.
 
 ## D'où nous le savons
 

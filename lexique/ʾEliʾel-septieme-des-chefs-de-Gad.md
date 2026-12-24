@@ -6,15 +6,15 @@
 
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) veut dire « **ʾÉl** est Dieu », ou « mon Dieu est Dieu ». Le même mot y est deux fois.
 
 ## Le septième
 
-Le refuge de Dāwid est « *au désert* » (*1 Chroniques* 12:9 (12:8)). Il y vit caché, avec ceux qui l'ont suivi. ʾĔlīʾél y arrive avec dix autres chefs de Gād. Il est « *le septième* », après [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay]] (*1 Chroniques* 12:12 (12:11)).
+Le refuge de [[Dawid|Dāwid]] est « *au désert* » (*1 Chroniques* 12:9 (12:8)). Il y vit caché, avec ceux qui l'ont suivi. ʾĔlīʾél y arrive avec dix autres chefs de [[Gad-fils-de-Yaʿaqov|Gād]]. Il est « *le septième* », après [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay]] (*1 Chroniques* 12:12 (12:11)).
 
-Deux hommes forts de Dāwid s'appellent aussi ʾĔlīʾél, dans la liste du chapitre précédent (*1 Chroniques* 11:46-47). L'un d'eux est peut-être ce chef de Gād. Rien ne permet de l'affirmer.
+Deux hommes forts de [[Dawid|Dāwid]] s'appellent aussi ʾĔlīʾél, dans la liste du chapitre précédent (*1 Chroniques* 11:46-47). L'un d'eux est peut-être ce chef de [[Gad-fils-de-Yaʿaqov|Gād]]. Rien ne permet de l'affirmer.
 
 ## Le même nom
 

@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shammay* / שַׁמַּי). On ne sait pas ce que ce nom veut dire.
 
 ## L'aîné de deux frères
 
-Shammay et [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] sont les deux fils d'[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]] (*1 Chroniques* 2:28). Le livre raconte d'abord la famille de Shammay, puis revient en arrière pour parler de l'autre, qu'il appelle « *Yādāʿ, frère de Shammay* » (*1 Chroniques* 2:32). C'est donc Shammay qui sert de repère.
+Shammay et [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] sont les deux fils d'[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]] (*1 Chroniques* 2:28). Le livre raconte d'abord la famille de Shammay, puis revient en arrière pour parler de l'autre, qu'il appelle « [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]*, frère de Shammay* » (*1 Chroniques* 2:32). C'est donc Shammay qui sert de repère.
 
-Un autre [[Shammay-fils-de-Reqem|Shammay]] paraît quelques versets plus loin, chez les descendants de Kālév. Son père s'appelle Řèqèm.
+Un autre [[Shammay-fils-de-Reqem|Shammay]] paraît quelques versets plus loin, chez les descendants de [[Kalev-fils-de-Ḥetsron|Kālév]]. Son père s'appelle [[Reqem-fils-de-Ḥevron|Řèqèm]].
 
 ## Voir aussi
 

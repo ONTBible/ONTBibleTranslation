@@ -8,9 +8,9 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-*ʾĂřāřāt* (*ʾĂřāřāt* / אֲרָרָט) n'est pas un mot hébreu. C'est le nom d'==un royaume réel==, que les Assyriens appelaient *Urartu*. Il se trouvait dans de hautes montagnes, autour du lac de Van, à l'est de la Turquie d'aujourd'hui. Il fut longtemps le grand rival de l'Assyrie.
+*ʾĂřāřāt* (*ʾĂřāřāt* / אֲרָרָט) n'est pas un mot hébreu. C'est le nom d'==un royaume réel==, que les Assyriens appelaient *Urartu*. Il se trouvait dans de hautes montagnes, autour du lac de Van, à l'orient de la Turquie d'aujourd'hui. Il fut longtemps le grand rival de l'Assyrie.
 
 ## « Les montagnes », et non « le mont »
 
@@ -18,7 +18,7 @@
 
 On parle souvent du « mont Ararat », comme si le texte désignait un sommet. ==Il dit : les montagnes.== Il nomme un pays montagneux, et il ne précise pas où dans ce pays.
 
-Le grand sommet qui porte ce nom aujourd'hui s'élève à plus de 5 000 mètres. Une tradition l'a choisi plus tard. Une autre, très ancienne, regardait vers les montagnes des Kurdes, plus au sud. Josèphe cite un auteur de Babylone, Bérose, qui raconte qu'on y montrait encore des restes du bateau. Le livre des *Jubilés* donne un autre nom, le mont Lubar.
+Le grand sommet qui porte ce nom aujourd'hui s'élève à plus de 5 000 mètres. Une tradition l'a choisi plus tard. Une autre, très ancienne, regardait vers les montagnes des Kurdes, plus au midi. Josèphe cite un auteur de Babylone, Bérose, qui raconte qu'on y montrait encore des restes du bateau. Le livre des *Jubilés* donne un autre nom, le mont Lubar.
 
 ## Elle se pose
 
@@ -28,7 +28,7 @@ Imagine le silence qui suit. Cinq mois sur l'eau, puis un choc sourd sous la coq
 
 ## Le pays, plus tard
 
-Le nom revient trois fois. Les fils du roi d'Assyrie Sanḥéřīv tuent leur père, puis « *ils s'enfuirent au pays d'ʾĂřāřāt* » (*2 Rois* 19:37 ; *Ésaïe* 37:38). Se réfugier chez le vieux rival, c'était bien choisi. Et *Jérémie* 51:27 appelle ce royaume, avec d'autres, à marcher contre [[Bāvèl]].
+Le nom revient trois fois. Les fils du roi d'Assyrie [[Sanḥeriv|Sanḥéřīv]] tuent leur père, puis « *ils s'enfuirent au pays d'ʾĂřāřāt* » (*2 Rois* 19:37 ; *Ésaïe* 37:38). Se réfugier chez le vieux rival, c'était bien choisi. Et *Jérémie* 51:27 appelle ce royaume, avec d'autres, à marcher contre [[Bāvèl]].
 
 ## Voir aussi
 

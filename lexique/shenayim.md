@@ -17,7 +17,7 @@
 - *naʿălayim*, une paire de sandales ;
 - *yōmayim*, deux jours, et *shənāthayim*, deux ans.
 
-Seuls les noms la prennent : ni les verbes, ni les adjectifs. Et elle reste attachée à la paire même quand on compte plus loin. Les êtres que Yəshaʿyāhū voit autour du trône ont « *six ailes* », et « ailes » y garde la forme de deux (*Ésaïe* 6:2).
+Seuls les noms la prennent : ni les verbes, ni les adjectifs. Et elle reste attachée à la paire même quand on compte plus loin. Les êtres que [[Yeshaʿyahu|Yəshaʿyāhū]] voit autour du trône ont « *six ailes* », et « ailes » y garde la forme de deux (*Ésaïe* 6:2).
 
 Attention à deux mots très connus : **shāmayim**, les cieux, et *mayim*, les eaux. Ils finissent aussi par *-ayim*, et on les prend souvent pour des duels. Les grammairiens expliquent que ==ce n'en sont pas== : ce sont des pluriels, qui en ont seulement l'air. Il n'y a donc pas « deux cieux » cachés dans le mot.
 

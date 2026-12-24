@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Qōřéʾ* / קוֹרֵא) veut dire « celui qui appelle », « celui qui crie ».
 
 ## Entre deux portiers
 
-Qōřéʾ est de la famille de [[Qoraḥ|Qořaḥ]], l'homme qui s'était dressé contre Moshèh dans le désert. La terre s'était ouverte sous ses pieds. Ses fils, eux, avaient survécu (*Nombres* 26:11), et leurs descendants gardent les portes du sanctuaire.
+Qōřéʾ est de la famille de [[Qoraḥ|Qořaḥ]], l'homme qui s'était dressé contre [[Mosheh|Moshèh]] dans le désert. La terre s'était ouverte sous ses pieds. Ses fils, eux, avaient survécu (*Nombres* 26:11), et leurs descendants gardent les portes du sanctuaire.
 
-La Bible donne deux fils à Qōřéʾ, dans deux listes. L'un est [[Shallum-fils-de-Qoreʾ|Shallūm]], chef des portiers (*1 Chroniques* 9:19). L'autre est [[Meshelemyahu|Məshèlèmyāhū]], portier au temps de Dāwid (*1 Chroniques* 26:1). Les deux noms se ressemblent. Certains pensent que c'est un seul homme, ou une seule famille.
+La Bible donne deux fils à Qōřéʾ, dans deux listes. L'un est [[Shallum-fils-de-Qoreʾ|Shallūm]], chef des portiers (*1 Chroniques* 9:19). L'autre est [[Meshelemyahu|Məshèlèmyāhū]], portier au temps de [[Dawid|Dāwid]] (*1 Chroniques* 26:1). Les deux noms se ressemblent. Certains pensent que c'est un seul homme, ou une seule famille.
 
 ## Voir aussi
 

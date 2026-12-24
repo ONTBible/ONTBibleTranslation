@@ -7,15 +7,15 @@
 - *g* : toujours dur, comme dans « gare ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Galliōn* / Γαλλίων). C'est un nom latin, *Gallio*, écrit à la grecque. On ne sait pas ce qu'il veut dire.
 
 ## Un procès qui n'a pas lieu
 
-Galliōn gouverne l'Akhaia, le midi de la Grèce, au nom de Rōmē. À Korinthos, des Yəhūdīm amènent [[Shaʾul-de-Tarsos|Shāʾūl]] devant son tribunal. Ils disent qu'il pousse les gens à servir **ʾĔlohīm** d'une façon contraire à la *tōřāh* (*Actes* 18:12-13).
+Galliōn gouverne l'[[Akhaia]], le midi de la Grèce, au nom de [[Rome|Rōmē]]. À [[Korinthos]], des [[Yehudah|Yəhūdīm]] amènent [[Shaʾul-de-Tarsos|Shāʾūl]] devant son tribunal. Ils disent qu'il pousse les gens à servir **ʾĔlohīm** d'une façon contraire à la *tōřāh* (*Actes* 18:12-13).
 
-Shāʾūl va ouvrir la bouche, mais Galliōn parle avant lui. S'il s'agissait d'un crime, il écouterait. Mais ce sont des querelles de mots, de noms, et de votre *tōřāh* : « *Je ne veux pas, moi, être juge de cela* » (*Actes* 18:15). Et il les chasse.
+[[Shaʾul-de-Tarsos|Shāʾūl]] va ouvrir la bouche, mais Galliōn parle avant lui. S'il s'agissait d'un crime, il écouterait. Mais ce sont des querelles de mots, de noms, et de votre *tōřāh* : « *Je ne veux pas, moi, être juge de cela* » (*Actes* 18:15). Et il les chasse.
 
 ## Des coups devant le tribunal
 

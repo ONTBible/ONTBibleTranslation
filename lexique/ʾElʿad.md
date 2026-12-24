@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿād* / אֶלְעָד). Le nom veut dire « Dieu a témoigné ».
 
 ## Tué pour des troupeaux
 
-Gath est une ville des Pəlishtīm. Des hommes de là-bas, « *ceux qui étaient nés dans le pays* », tuent ʾÈlʿād et [[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]] (*1 Chroniques* 7:21).
+[[Gat|Gath]] est une ville des [[Pelishtim|Pəlishtīm]]. Des hommes de là-bas, « *ceux qui étaient nés dans le pays* », tuent ʾÈlʿād et [[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]] (*1 Chroniques* 7:21).
 
-« *Car ils étaient descendus prendre leurs troupeaux* », dit le texte. Les deux hommes venaient-ils voler le bétail de Gath ? Ou bien les gens de Gath venaient-ils voler le leur ? La phrase permet les deux. Leur père [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] les pleure longtemps, et ses frères viennent le consoler (*1 Chroniques* 7:22).
+« *Car ils étaient descendus prendre leurs troupeaux* », dit le texte. Les deux hommes venaient-ils voler le bétail de [[Gat|Gath]] ? Ou bien les gens de [[Gat|Gath]] venaient-ils voler le leur ? La phrase permet les deux. Leur père [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] les pleure longtemps, et ses frères viennent le consoler (*1 Chroniques* 7:22).
 
 ## Voir aussi
 

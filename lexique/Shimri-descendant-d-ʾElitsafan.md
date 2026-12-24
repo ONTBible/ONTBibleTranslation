@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shimřī* / שִׁמְרִי) se rattache à *shāmař*, garder, veiller sur.
 
 ## Le septième des quatorze
 
-Les Ləwiyyim qui répondent à [[Ḥizqiyyahu|Ḥizqiyyāhū]] viennent par deux, famille par famille. Shimřī et [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél]] représentent les fils d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*2 Chroniques* 29:13). Shimřī est le septième nom de la liste. Avec les autres, il réunit ses frères, se prépare, puis entre pour purifier la maison de **YHWH** (*2 Chroniques* 29:15).
+Les [[Lewi|Ləwiyyim]] qui répondent à [[Ḥizqiyyahu|Ḥizqiyyāhū]] viennent par deux, famille par famille. Shimřī et [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél]] représentent les fils d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*2 Chroniques* 29:13). Shimřī est le septième nom de la liste. Avec les autres, il réunit ses frères, se prépare, puis entre pour purifier la maison de **YHWH** (*2 Chroniques* 29:15).
 
 ## Le même nom
 

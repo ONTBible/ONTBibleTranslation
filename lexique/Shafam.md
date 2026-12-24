@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shāfām* / שָׁפָם). On ne sait pas ce que ce nom veut dire.
 
 ## Numéro deux de la tribu
 
-La tribu de Gād a un chef, [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél]]. Shāfām est juste après lui. L'hébreu l'appelle « *le second* », *ha-mishnèh* (*1 Chroniques* 5:12). Ailleurs, le même mot désigne celui qui remplace un grand personnage ou qui l'aide dans sa charge.
+La tribu de [[Gad-fils-de-Yaʿaqov|Gād]] a un chef, [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél]]. Shāfām est juste après lui. L'hébreu l'appelle « *le second* », *ha-mishnèh* (*1 Chroniques* 5:12). Ailleurs, le même mot désigne celui qui remplace un grand personnage ou qui l'aide dans sa charge.
 
-Il vit au pays de Bāshān, au septentrion des terres de Řəʾūvén. Aucun autre homme de la Bible ne s'appelle Shāfām.
+Il vit au pays de [[Bashan|Bāshān]], au septentrion des terres de [[Reʾuven|Řəʾūvén]]. Aucun autre homme de la Bible ne s'appelle Shāfām.
 
 ## D'où nous le savons
 

@@ -10,9 +10,9 @@
 
 ## Une prière contre un conseil
 
-Le roi Dāwid fuit sa ville. Il monte la colline pieds nus, en pleurant. On vient lui dire que son conseiller le plus écouté, ʾĂḥīthofèl, est passé dans le camp de son fils révolté.
+Le roi [[Dawid|Dāwid]] fuit sa ville. Il monte la colline pieds nus, en pleurant. On vient lui dire que son conseiller le plus écouté, [[ʾAḥitofel|ʾĂḥīthofèl]], est passé dans le camp de son fils révolté.
 
-Dāwid ne maudit pas l'homme. Il prie contre ce que cet homme va dire : « *Rends folle, je t'en prie, la **ʿétsāh** d'ʾĂḥīthofèl,* **YHWH** » (*2 Samuel* 15:31).
+[[Dawid|Dāwid]] ne maudit pas l'homme. Il prie contre ce que cet homme va dire : « *Rends folle, je t'en prie, la **ʿétsāh** d'[[ʾAḥitofel|ʾĂḥīthofèl]],* **YHWH** » (*2 Samuel* 15:31).
 
 Il avait de quoi trembler. Le récit dit que la **ʿétsāh** de cet homme valait « *comme si l'on interrogeait la parole d'* **ʾĔlohīm** » (*2 Samuel* 16:23). ==Une seule phrase de lui pouvait décider de la guerre.==
 
@@ -31,7 +31,7 @@ Le mot est fréquent chez Ésaïe. Il y oppose deux plans.
 
 Les peuples en font un : « *Formez une **ʿétsāh**, elle sera brisée* » (*Ésaïe* 8:10). **YHWH** en a un autre : « *Ma **ʿétsāh** tiendra debout* » (*Ésaïe* 46:10). Un psaume met les deux face à face : **YHWH** brise la **ʿétsāh** des **gōyim**, et « *la **ʿétsāh** de **YHWH** tient pour* **ʿōlām** » (*Psaumes* 33:10-11).
 
-C'est exactement ce qui arrive à ʾĂḥīthofèl. Son plan était bon, et le texte le dit. ==On ne l'a pas suivi==, parce que **YHWH** l'avait décidé ainsi (*2 Samuel* 17:14).
+C'est exactement ce qui arrive à [[ʾAḥitofel|ʾĂḥīthofèl]]. Son plan était bon, et le texte le dit. ==On ne l'a pas suivi==, parce que **YHWH** l'avait décidé ainsi (*2 Samuel* 17:14).
 
 ## Le plan et la force
 
@@ -41,7 +41,7 @@ Les deux mots se retrouvent ensemble dans quatre autres versets. Un général as
 
 ## Voir aussi
 
-**gəvūřāh**, sa compagne en *Ésaïe* 11:2. **ḥokhmāh** et **bīnāh**, le couple qui précède. **dāvāř**, la parole à laquelle on comparait celle d'ʾĂḥīthofèl.
+**gəvūřāh**, sa compagne en *Ésaïe* 11:2. **ḥokhmāh** et **bīnāh**, le couple qui précède. **dāvāř**, la parole à laquelle on comparait celle d'[[ʾAḥitofel|ʾĂḥīthofèl]].
 
 ## D'où nous le savons
 

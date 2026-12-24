@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĀtéř* / אָטֵר) veut peut-être dire « celui qui lie ».
 
 ## Deux noms collés
 
-Au premier retour de Bāvèl, on comptait 98 « *fils d'ʾĀtéř, de Ḥizqiyyāh* » (*Néhémie* 7:21). ==Sur l'engagement du peuple, les deux mêmes noms se suivent encore : ʾĀtéř, [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]]== (*Néhémie* 10:18 (10:17)).
+Au premier retour de [[Bavel|Bāvèl]], on comptait 98 « *fils d'[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]* » (*Néhémie* 7:21). ==Sur l'engagement du peuple, les deux mêmes noms se suivent encore : ʾĀtéř, [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]]== (*Néhémie* 10:18 (10:17)).
 
 Est-ce un hasard ? Ce sont peut-être deux chefs de la même famille. Ou bien un seul nom double, qu'on a compté pour deux en recopiant la liste. Le texte ne permet pas de choisir.
 

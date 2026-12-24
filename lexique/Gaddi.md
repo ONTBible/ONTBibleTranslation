@@ -6,15 +6,15 @@
 
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Gaddī* / גַּדִּי). Le nom veut dire « ma chance ».
 
 ## Deux tribus dans un verset
 
-Pour chaque explorateur, la liste dit simplement : « *pour la tribu de…* ». Pour Gaddī, elle s'y prend en deux fois : « *pour la tribu de Yōséf, pour la tribu de Mənashshèh* » (*Nombres* 13:11). [[Menashsheh-fils-de-Yosef|Mənashshèh]] était en effet l'un des deux fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]].
+Pour chaque explorateur, la liste dit simplement : « *pour la tribu de…* ». Pour Gaddī, elle s'y prend en deux fois : « *pour la tribu de [[Yosef-fils-de-Yaʿaqov|Yōséf]], pour la tribu de [[Menashsheh|Mənashshèh]]* » (*Nombres* 13:11). [[Menashsheh-fils-de-Yosef|Mənashshèh]] était en effet l'un des deux fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 
-L'autre fils, ʾÈfřayim, a aussi sa tribu et son envoyé, nommé trois versets plus haut. Gaddī fait le voyage avec lui. Au retour, ils ne donnent pas le même avis : l'homme d'ʾÈfřayim, Yəhōshuaʿ, veut entrer dans le pays.
+L'autre fils, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], a aussi sa tribu et son envoyé, nommé trois versets plus haut. Gaddī fait le voyage avec lui. Au retour, ils ne donnent pas le même avis : l'homme d'[[ʾEfrayim|ʾÈfřayim]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], veut entrer dans le pays.
 
 ## Voir aussi
 

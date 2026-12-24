@@ -8,7 +8,7 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿī* / שִׁמְעִי). Le nom se rattache au verbe *shāmaʿ*, entendre. Seize hommes le portent dans la Bible ; celui-ci est le plus ancien.
 
@@ -18,11 +18,11 @@
 
 ## Deux frères comptés pour un
 
-Quand Dāwid organise le service, on inscrit quatre fils de Shimʿī. Les deux derniers, [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] et Bəřīʿāh, ont eu peu d'enfants. On les réunit donc en une seule maison, avec un seul tour de service (*1 Chroniques* 23:11).
+Quand [[Dawid|Dāwid]] organise le service, on inscrit quatre fils de Shimʿī. Les deux derniers, [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] et [[Beriʿah-fils-de-Shimʿi|Bəřīʿāh]], ont eu peu d'enfants. On les réunit donc en une seule maison, avec un seul tour de service (*1 Chroniques* 23:11).
 
 ## Le jour des pleurs
 
-Le livre de *Zacharie* annonce un jour où tout le pays pleurera, chaque famille de son côté, et les femmes à part. Il en nomme quatre : celles de Dāwid, de Nāthān, de Léwī, puis « *la famille du Shimʿī* » (*Zacharie* 12:13). Comme elle vient juste après Léwī, il s'agit sans doute des descendants de ce Shimʿī.
+Le livre de *Zacharie* annonce un jour où tout le pays pleurera, chaque famille de son côté, et les femmes à part. Il en nomme quatre : celles de [[Dawid|Dāwid]], de [[Natan-fils-de-Dawid|Nāthān]], de [[Lewi|Léwī]], puis « *la famille du Shimʿī* » (*Zacharie* 12:13). Comme elle vient juste après [[Lewi|Léwī]], il s'agit sans doute des descendants de ce Shimʿī.
 
 ## Voir aussi
 

@@ -8,17 +8,17 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bèřèkhyāh* / בֶּרֶכְיָה) veut dire « Yāh bénit ». Yāh est une forme courte de **YHWH**.
 
 ## Nommé trois fois, toujours pour son fils
 
-On ne lit le nom de Bèřèkhyāh qu'à côté de celui de son fils, [[Meshullam-fils-de-Berekhyah|Məshullām]]. Quand Məshullām répare la muraille de Yəřūshālayim près de la porte des Poissons, il est « *fils de Bèřèkhyāh, fils de Məshézavʾél* » (*Néhémie* 3:4). Quand il en répare une autre partie, devant sa propre salle, il est encore « *fils de Bèřèkhyāh* » (*Néhémie* 3:30).
+On ne lit le nom de Bèřèkhyāh qu'à côté de celui de son fils, [[Meshullam-fils-de-Berekhyah|Məshullām]]. Quand [[Meshullam-fils-de-Berekhyah|Məshullām]] répare la muraille de [[Yerushalayim|Yəřūshālayim]] près de la porte des Poissons, il est « *fils de Bèřèkhyāh, fils de [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]* » (*Néhémie* 3:4). Quand il en répare une autre partie, devant sa propre salle, il est encore « *fils de Bèřèkhyāh* » (*Néhémie* 3:30).
 
 ## Une petite-fille mariée chez l'adversaire
 
-La troisième fois, il s'agit d'un mariage. La fille de Məshullām a épousé [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]], le fils de [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] (*Néhémie* 6:18). Or Tōviyyāh cherche à arrêter le chantier. La petite-fille de Bèřèkhyāh vit donc dans la famille d'un homme que son père, sur la muraille, a contre lui. Le livre ne dit pas si Bèřèkhyāh était encore vivant à ce moment.
+La troisième fois, il s'agit d'un mariage. La fille de [[Meshullam-fils-de-Berekhyah|Məshullām]] a épousé [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]], le fils de [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] (*Néhémie* 6:18). Or [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] cherche à arrêter le chantier. La petite-fille de Bèřèkhyāh vit donc dans la famille d'un homme que son père, sur la muraille, a contre lui. Le livre ne dit pas si Bèřèkhyāh était encore vivant à ce moment.
 
 ## Voir aussi
 

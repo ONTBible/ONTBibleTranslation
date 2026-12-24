@@ -8,21 +8,21 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīhūʾ* / אֱלִיהוּא). Le nom veut dire « il est mon **ʾÉl** », il est mon Dieu.
 
 ## L'arrière-grand-père de Shəmūʾél
 
-Ce livre s'ouvre sur un homme de la montagne d'ʾÈfřayim, [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], le père de Shəmūʾél. Avant de raconter son histoire, il nomme quatre de ses ancêtres. ʾĔlīhūʾ est le deuxième en remontant : il est le grand-père d'ʾÈlqānāh (*1 Samuel* 1:1).
+Ce livre s'ouvre sur un homme de la montagne d'[[ʾEfrayim|ʾÈfřayim]], [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], le père de [[Shemuʾel|Shəmūʾél]]. Avant de raconter son histoire, il nomme quatre de ses ancêtres. ʾĔlīhūʾ est le deuxième en remontant : il est le grand-père d'[[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]] (*1 Samuel* 1:1).
 
 ## Trois noms pour un seul homme ?
 
-Les *Chroniques* donnent deux fois la même famille, et l'homme qui se tient à sa place n'y porte pas le même nom. En *1 Chroniques* 6:12 (6:27), c'est ʾĔlīʾāv, « ʾÉl est père ». En *1 Chroniques* 6:19 (6:34), c'est ʾĔlīʾél, « mon Dieu est ʾÉl ».
+Les *Chroniques* donnent deux fois la même famille, et l'homme qui se tient à sa place n'y porte pas le même nom. En *1 Chroniques* 6:12 (6:27), c'est ʾĔlīʾāv, « **ʾÉl** est père ». En *1 Chroniques* 6:19 (6:34), c'est ʾĔlīʾél, « mon Dieu est **ʾÉl** ».
 
 Les trois noms commencent de la même façon, et le père de [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]] n'est pas trois hommes. On pense donc que c'est le même, sous trois formes de son nom. Aucun des textes ne l'explique.
 
-Ces listes ajoutent une chose que le récit ne dit pas : la famille descend de Léwī.
+Ces listes ajoutent une chose que le récit ne dit pas : la famille descend de [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
 ## Voir aussi
 

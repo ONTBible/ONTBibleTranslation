@@ -8,15 +8,15 @@
 - *she* : un *e* très bref, presque avalé.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Shəlomīth* / שְׁלֹמִית). Le nom se rattache à **shālōm**, l'état de celui à qui rien ne manque.
 
 ## « *Leur sœur* »
 
-Le chapitre 3 de *1 Chroniques* aligne des dizaines d'hommes de la maison de Dāwid. Les filles y sont très rares. Au début, après les fils de Dāwid, on lit : « *et Tāmāř, leur sœur* » (*1 Chroniques* 3:9). Dix versets plus loin, la même formule revient pour Shəlomīth, « *leur sœur* », après [[Meshullam-fils-de-Zerubbavel|Məshullām]] et [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] (*1 Chroniques* 3:19).
+Le chapitre 3 de *1 Chroniques* aligne des dizaines d'hommes de la maison de [[Dawid|Dāwid]]. Les filles y sont très rares. Au début, après les fils de [[Dawid|Dāwid]], on lit : « *et [[Tamar-fille-de-Dawid|Tāmāř]], leur sœur* » (*1 Chroniques* 3:9). Dix versets plus loin, la même formule revient pour Shəlomīth, « *leur sœur* », après [[Meshullam-fils-de-Zerubbavel|Məshullām]] et [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] (*1 Chroniques* 3:19).
 
-Elle est la seule fille nommée de [[Zerubbavel|Zəřubbāvèl]], qui a conduit le retour de Bāvèl. Le texte ne dit pas pourquoi on a retenu son nom.
+Elle est la seule fille nommée de [[Zerubbavel|Zəřubbāvèl]], qui a conduit le retour de [[Bavel|Bāvèl]]. Le texte ne dit pas pourquoi on a retenu son nom.
 
 ## Voir aussi
 

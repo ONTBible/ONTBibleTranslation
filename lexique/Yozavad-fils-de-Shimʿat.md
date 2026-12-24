@@ -7,15 +7,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Yōzāvād* / יוֹזָבָד). Le nom veut dire « **YHWH** a donné ». Son complice s'appelle Yəhōzāvād : c'est le même nom, un peu plus long. *2 Chroniques* 24:26 l'écrit simplement *Zāvād*.
+(*Yōzāvād* / יוֹזָבָד). Le nom veut dire « **YHWH** a donné ». Son complice s'appelle [[Yehozavad-fils-de-Shomer|Yəhōzāvād]] : c'est le même nom, un peu plus long. *2 Chroniques* 24:26 l'écrit simplement *Zāvād*.
 
 ## Deux serviteurs contre leur roi
 
-Yōzāvād sert le **mèlèkh** [[Yoʾash|Yōʾāsh]] à Yəřūshālayim. Un jour, il se met d'accord avec [[Yehozavad-fils-de-Shomer|Yəhōzāvād]] pour le tuer. *2 Rois* 12:21-22 (12:20-21) situe la scène à Béth Milloʾ, un bâtiment de la ville. *2 Chroniques* 24:25 dit que le **mèlèkh** était couché, blessé par la guerre, et qu'ils l'ont tué sur son lit.
+Yōzāvād sert le **mèlèkh** [[Yoʾash|Yōʾāsh]] à [[Yerushalayim|Yəřūshālayim]]. Un jour, il se met d'accord avec [[Yehozavad-fils-de-Shomer|Yəhōzāvād]] pour le tuer. *2 Rois* 12:21-22 (12:20-21) situe la scène à [[Bet-Milloʾ|Béth Milloʾ]], un bâtiment de la ville. *2 Chroniques* 24:25 dit que le **mèlèkh** était couché, blessé par la guerre, et qu'ils l'ont tué sur son lit.
 
-C'était, dit ce livre, à cause du sang des fils de Yəhōyādāʿ, le **kohén**. *2 Chroniques* précise aussi que la mère de Yōzāvād, [[Shimʿat|Shimʿāth]], était du peuple de ʿAmmōn. Le **mèlèkh** suivant le fait exécuter.
+C'était, dit ce livre, à cause du sang des fils de [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], le **kohén**. *2 Chroniques* précise aussi que la mère de Yōzāvād, [[Shimʿat|Shimʿāth]], était du peuple de [[ʿAmmon|ʿAmmōn]]. Le **mèlèkh** suivant le fait exécuter.
 
 ## Voir aussi
 

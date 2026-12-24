@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה) veut dire « Yāh a promis », mot à mot « a dit », de *ʾāmař*, dire. Yāh est une forme courte de **YHWH**.
 
 ## Trois listes, un nom
 
-ʾĂmařyāh est un chef de **kohănīm**, ceux qui servent au sanctuaire. Il remonte de Bāvèl au premier retour. Son nom est le quatrième de la liste, suivi de [[Mallukh-kohen-chef-de-famille|Mallūkh]] et de [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Néhémie* 12:2).
+ʾĂmařyāh est un chef de **kohănīm**, ceux qui servent au sanctuaire. Il remonte de [[Bavel|Bāvèl]] au premier retour. Son nom est le quatrième de la liste, suivi de [[Mallukh-kohen-chef-de-famille|Mallūkh]] et de [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Néhémie* 12:2).
 
 À la génération suivante, sa famille a pour chef [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]] (*Néhémie* 12:13).
 

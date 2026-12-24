@@ -9,13 +9,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Məshézavʾél* / מְשֵׁיזַבְאֵל) veut dire « délivré par **ʾÉl** ». **ʾÉl** est un nom de Dieu.
 
 ## Le père d'un homme du roi
 
-Son fils [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] s'occupe, auprès du roi de Perse, de tout ce qui regarde le peuple (*Néhémie* 11:24). La famille est de la tribu de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], dans la branche de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Deux autres hommes portent ce nom au même moment. L'un est le grand-père d'un [[Meshezavʾel-grand-pere-de-Meshullam|ouvrier du mur]] (*Néhémie* 3:4). L'autre [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|signe l'engagement]] du peuple (*Néhémie* 10:22 (10:21)). C'est peut-être parfois le même homme.
+Son fils [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]] s'occupe, auprès du roi de Perse, de tout ce qui regarde le peuple (*Néhémie* 11:24). La famille est de la tribu de [[Yehudah|Yəhūdāh]], dans la branche de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Deux autres hommes portent ce nom au même moment. L'un est le grand-père d'un [[Meshezavʾel-grand-pere-de-Meshullam|ouvrier du mur]] (*Néhémie* 3:4). L'autre [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|signe l'engagement]] du peuple (*Néhémie* 10:22 (10:21)). C'est peut-être parfois le même homme.
 
 ## Voir aussi
 

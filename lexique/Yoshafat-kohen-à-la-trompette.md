@@ -7,9 +7,9 @@
 - *sh* : le « ch » de « chat ».
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Yōshāfāt* / יוֹשָׁפָט) veut dire « **YHWH** a jugé ». C'est la forme courte de Yəhōshāfāt, le nom d'un **mèlèkh**, un roi, de Yəhūdāh.
+(*Yōshāfāt* / יוֹשָׁפָט) veut dire « **YHWH** a jugé ». C'est la forme courte de [[Yehoshafat|Yəhōshāfāt]], le nom d'un **mèlèkh**, un roi, de [[Yehudah|Yəhūdāh]].
 
 ## Dans le bruit de la fête
 

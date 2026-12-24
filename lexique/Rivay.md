@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Řīvay* / רִיבַי). Le nom ressemble au verbe *řīv*, « disputer, plaider une cause ». Son sens exact n'est pas sûr.
 
 ## Père d'un des Trente
 
-Řīvay habite Givʿāh, sur la terre de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Son fils [[ʾIttay-fils-de-Rivay|ʾIttay]] entre dans la troupe d'élite de Dāwid (*2 Samuel* 23:29 ; *1 Chroniques* 11:31).
+Řīvay habite [[Givʿah-de-Binyamin|Givʿāh]], sur la terre de [[Binyamin|Binyāmin]]. Son fils [[ʾIttay-fils-de-Rivay|ʾIttay]] entre dans la troupe d'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:29 ; *1 Chroniques* 11:31).
 
-Givʿāh était la ville du roi Shāʾūl. Řīvay a donc pu le connaître, et voir ensuite son propre fils servir celui qui a pris sa place. Le texte n'en dit rien : il donne seulement le nom et la ville.
+[[Givʿah-de-Binyamin|Givʿāh]] était la ville du roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. Řīvay a donc pu le connaître, et voir ensuite son propre fils servir celui qui a pris sa place. Le texte n'en dit rien : il donne seulement le nom et la ville.
 
 ## Voir aussi
 

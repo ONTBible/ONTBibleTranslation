@@ -34,7 +34,7 @@ Neuf versets plus loin, le même homme demande à voir, et il entend : « *Tu n
 
 Le même chapitre dit donc les deux choses. ==Le texte ne les accorde pas.== Peut-être que parler en face et voir en face ne sont pas la même chose. Il laisse le lecteur devant la question.
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] avait déjà cru passer cette limite. Après une nuit de lutte, il nomme le lieu Pənīʾél, visage de Dieu : « *J'ai vu **ʾĔlohīm*** pānīm ʾèl pānīm, *et ma vie est sauve* » (*Genèse* 32:31 (32:30)).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] avait déjà cru passer cette limite. Après une nuit de lutte, il nomme le lieu [[Peniʾel|Pənīʾél]], visage de Dieu : « *J'ai vu **ʾĔlohīm*** pānīm ʾèl pānīm, *et ma vie est sauve* » (*Genèse* 32:31 (32:30)).
 
 ## Voir aussi
 

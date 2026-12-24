@@ -7,25 +7,25 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 Le français l'appelle Cana de Galilée. Le village ne nous est connu que par le grec, *Kana*. S'il porte le même nom que deux lieux du livre de *Josué*, *Qānāh* (קָנָה), il vient de *qānèh* (קָנֶה), ==le roseau==, la canne qui pousse au bord de l'eau. C'est aussi le mot de la canne à mesurer, et celui des ==branches du chandelier du Mishkān== (*Exode* 25:31-32).
 
 ==Ne pas confondre avec *qānāh*, le verbe== — fonder et maîtriser. Les consonnes sont les mêmes, mais les dictionnaires en font ==deux mots==.
 
-*De Gālīl* n'est pas un ornement : il ==distingue==. Le livre de *Josué* connaît déjà une Qānāh dans le territoire d'ʾĂshèř, près de [[Tsīdon]] (*Josué* 19:28), et un torrent de Qānāh entre [[ʾÈfřayim]] et [[Menashsheh|Mənashshèh]] (*Josué* 16:8 et 17:9). ==Aucune n'est celle-ci.==
+*De [[Galil|Gālīl]]* n'est pas un ornement : il ==distingue==. Le livre de *Josué* connaît déjà une Qānāh dans le territoire d'[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], près de [[Tsīdon]] (*Josué* 19:28), et un torrent de Qānāh entre [[ʾÈfřayim]] et [[Menashsheh|Mənashshèh]] (*Josué* 16:8 et 17:9). ==Aucune n'est celle-ci.==
 
 ## Le village
 
-Un village des collines du bas [[Gālīl]], au septentrion de [[Natsrat|Nātsəřath]]. ==Deux endroits se disputent son nom== : Kafr Kanna, où l'on montre depuis des siècles l'église des noces, et Khirbet Qana, une colline en ruine plus loin vers le septentrion, où l'on a fouillé un village juif du temps des Romains. L'ONT ne tranche pas. C'est le village de Nəthanʾél, celui qui demandait si de [[Natsrat|Nātsəřath]] pouvait sortir quelque chose de bon (*Jean* 21:2).
+Un village des collines du bas [[Gālīl]], au septentrion de [[Natsrat|Nātsəřath]]. ==Deux endroits se disputent son nom== : Kafr Kanna, où l'on montre depuis des siècles l'église des noces, et Khirbet Qana, une colline en ruine plus loin vers le septentrion, où l'on a fouillé un village juif du temps des Romains. L'ONT ne tranche pas. C'est le village de [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*Jean* 21:2), celui qui demandait si de [[Natsrat|Nātsəřath]] pouvait sortir quelque chose de bon (*Jean* 1:46).
 
 ### Les noces
 
 On y célèbre des noces. La mère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est là, et lui aussi, avec les siens. ==Le vin vient à manquer== — un embarras pour la maison qui reçoit.
 
-Il y a là six jarres de pierre, ==« pour la purification des Yəhūdīm »==. De pierre, parce que la pierre ==ne reçoit pas l'impureté==, à la différence de l'argile : l'eau qu'elle garde peut servir à se purifier. Les fouilles du pays ont rendu beaucoup de ces vases de pierre, taillés au temps même du récit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « remplissez d'eau les jarres ». On les remplit jusqu'au bord. « Puisez maintenant, et portez-en au maître du repas. »
+Il y a là six jarres de pierre, ==« pour la purification des [[Yehudah|Yəhūdīm]] »==. De pierre, parce que la pierre ==ne reçoit pas l'impureté==, à la différence de l'argile : l'eau qu'elle garde peut servir à se purifier. Les fouilles du pays ont rendu beaucoup de ces vases de pierre, taillés au temps même du récit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « remplissez d'eau les jarres ». On les remplit jusqu'au bord. « Puisez maintenant, et portez-en au maître du repas. »
 
-Celui-ci goûte, ignore d'où cela vient, et appelle l'époux : ==« tout le monde sert d'abord le bon vin ; toi, tu as gardé le bon jusqu'à maintenant. »== *Jean* conclut : ==« ce fut le commencement des signes »==, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y manifesta son **kāvōd** (*Jean* 2:1-11).
+Celui-ci goûte, ignore d'où cela vient, et appelle l'époux : ==« tout le monde sert d'abord le bon vin ; toi, tu as gardé le bon jusqu'à maintenant. »== *Jean* conclut : ==« ce fut le commencement des signes »==, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y manifesta sa **kāvōd** (*Jean* 2:1-11).
 
 ### Le second signe, à distance
 

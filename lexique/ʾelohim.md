@@ -26,7 +26,7 @@ Et la même formule revient sept fois : ==**ʾĔlohīm**== examina, et c'était 
 
 Les domaines sont délimités, les luminaires règlent les temps, chaque domaine a ses habitants. Alors ==**ʾĔlohīm**== ==cesse== (Genèse 2:2).
 
-Chez les voisins, un dieu ne se repose pas n'importe où : il se repose ==dans son temple==. Dans le grand poème de [[Bāvèl]], les dieux remercient leur roi en lui bâtissant un sanctuaire, et ils disent : « *nous y trouverons le repos* ». L'hébreu parle de même. **YHWH** dit de Tsiyyōn : « *c'est ici mon lieu de repos pour toujours, ici je siégerai* » (Psaumes 132:14).
+Chez les voisins, un dieu ne se repose pas n'importe où : il se repose ==dans son temple==. Dans le grand poème de [[Bāvèl]], les dieux remercient leur roi en lui bâtissant un sanctuaire, et ils disent : « *nous y trouverons le repos* ». L'hébreu parle de même. **YHWH** dit de [[Tsiyyon|Tsiyyōn]] : « *c'est ici mon lieu de repos pour toujours, ici je siégerai* » (Psaumes 132:14).
 
 Se reposer, pour un roi, c'est donc ==prendre place et gouverner==. Beaucoup de lecteurs voient ainsi dans la première page l'entrée en service d'un ==Temple==, qui est le monde entier. *Genèse* 1 n'emploie pas le mot. Mais Ésaïe le dit presque : « *les **shāmayim** sont mon trône, et l'**ʾèřèts** mon marchepied ; quelle est la maison que vous me bâtiriez, et quel est le lieu de mon repos ?* » (Ésaïe 66:1). L'ONT suit cette lecture.
 
@@ -34,9 +34,9 @@ Se reposer, pour un roi, c'est donc ==prendre place et gouverner==. Beaucoup de 
 
 La forme du mot déroute. ==**ʾĔlohīm**== porte la terminaison du pluriel, *-īm*, celle de *məlākhīm*, « des rois ». Pourtant le verbe est au singulier : *bāřāʾ ʾĔlohīm*, « il orchestra », et non « ils orchestrèrent ».
 
-Les grammairiens parlent d'un pluriel ==de plénitude== : il ne compte pas, il rassemble en un seul toute la puissance que le mot désigne. Quelques versets mettent tout de même le verbe au pluriel, ainsi à Béth-ʾÉl : « *là s'étaient découverts à lui les* ʾĔlohīm » (Genèse 35:7). On en discute encore.
+Les grammairiens parlent d'un pluriel ==de plénitude== : il ne compte pas, il rassemble en un seul toute la puissance que le mot désigne. Quelques versets mettent tout de même le verbe au pluriel, ainsi à [[Bet-ʾEl|Béth-ʾÉl]] : « *là s'étaient découverts à lui les* ʾĔlohīm » (Genèse 35:7). On en discute encore.
 
-Le même mot sert d'ailleurs pour d'autres que lui. Ce sont « *d'autres* ʾĕlohīm » que la première Parole interdit (Exode 20:3). Et quand la femme de ʿÉn-Dōř voit monter Shəmūʾél de chez les morts, elle dit : « *je vois des* ʾĕlohīm *qui montent de la terre* » (1 Samuel 28:13). Le mot nomme le plus souvent ==ce qui dépasse la condition des humains== ; le verbe et le récit disent de qui l'on parle.
+Le même mot sert d'ailleurs pour d'autres que lui. Ce sont « *d'autres* ʾĕlohīm » que la première Parole interdit (Exode 20:3). Et quand la femme de [[ʿEn-Dor|ʿÉn-Dōř]] voit monter [[Shemuʾel|Shəmūʾél]] de chez les morts, elle dit : « *je vois des* ʾĕlohīm *qui montent de la terre* » (1 Samuel 28:13). Le mot nomme le plus souvent ==ce qui dépasse la condition des humains== ; le verbe et le récit disent de qui l'on parle.
 
 ## Le lointain et le proche
 

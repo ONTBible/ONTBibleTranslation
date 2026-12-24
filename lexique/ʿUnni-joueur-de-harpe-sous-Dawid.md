@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *nn* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUnnī* / עֻנִּי) : on ne sait pas ce que ce nom veut dire.
 
 ## Cinquième harpe
 
-ʿUnnī est un Léwī. Il est choisi pour jouer pendant que l'on porte à Yəřūshālayim le coffre de **YHWH** (*1 Chroniques* 15:18). On lui donne une harpe. Il est le cinquième des huit, entre [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]] et [[ʾEliʾav-joueur-de-harpe-sous-Dawid|ʾĔlīʾāv]] (*1 Chroniques* 15:20). Ces deux voisins sont gardés ensuite au service du coffre. ʿUnnī, non (*1 Chroniques* 16:5). Un [[ʿUnni-en-face-des-chanteurs|autre ʿUnnī]], Léwī lui aussi, vit après le retour de Bāvèl (*Néhémie* 12:9).
+ʿUnnī est un [[Lewi|Léwī]]. Il est choisi pour jouer pendant que l'on porte à [[Yerushalayim|Yəřūshālayim]] le coffre de **YHWH** (*1 Chroniques* 15:18). On lui donne une harpe. Il est le cinquième des huit, entre [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]] et [[ʾEliʾav-joueur-de-harpe-sous-Dawid|ʾĔlīʾāv]] (*1 Chroniques* 15:20). Ces deux voisins sont gardés ensuite au service du coffre. ʿUnnī, non (*1 Chroniques* 16:5). Un [[ʿUnni-en-face-des-chanteurs|autre ʿUnnī]], [[Lewi|Léwī]] lui aussi, vit après le retour de [[Bavel|Bāvèl]] (*Néhémie* 12:9).
 
 ## Le même nom
 

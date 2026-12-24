@@ -7,13 +7,13 @@
 - *ou* : comme dans « loup ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Būnāh* / בּוּנָה). Le nom veut dire « intelligence ». Il vient du verbe *bīn*, savoir distinguer une chose d'une autre.
 
 ## Le deuxième fils
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] est l'aîné de Ḥètsřōn. Dans sa maison, Būnāh vient juste après [[Ram-fils-de-Yeraḥmeʾel|Řām]], le premier-né (*1 Chroniques* 2:25). Les enfants de Řām sont nommés deux versets plus loin. Pour Būnāh, la liste s'arrête à lui, sans dire s'il a eu des fils. Son nom ne se lit qu'à cet endroit de la Bible.
+[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] est l'aîné de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Dans sa maison, Būnāh vient juste après [[Ram-fils-de-Yeraḥmeʾel|Řām]], le premier-né (*1 Chroniques* 2:25). Les enfants de [[Ram-fils-de-Yeraḥmeʾel|Řām]] sont nommés deux versets plus loin. Pour Būnāh, la liste s'arrête à lui, sans dire s'il a eu des fils. Son nom ne se lit qu'à cet endroit de la Bible.
 
 ## Voir aussi
 

@@ -8,19 +8,19 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) veut dire « serviteur de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un homme, deux noms
 
-ʿOvadyāh est un Léwī. Il s'installe à Yəřūshālayim après le retour de Bāvèl. *1 Chroniques* 9:16 donne sa lignée : fils de [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], fils de Gālāl, fils de Yədūthūn.
+ʿOvadyāh est un [[Lewi|Léwī]]. Il s'installe à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. *1 Chroniques* 9:16 donne sa lignée : fils de [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], fils de [[Galal-fils-de-Yedutun|Gālāl]], fils de [[Yedutun-pere-de-Galal|Yədūthūn]].
 
-*Néhémie* 11:17 suit la même lignée, mais nomme l'homme ʿAvdāʾ, fils de Shammūaʿ. ʿAvdāʾ vient du même mot que ʿOvadyāh, « serviteur ». Il est simplement plus court : le nom de Dieu n'y est plus. C'est très probablement la même personne.
+*Néhémie* 11:17 suit la même lignée, mais nomme l'homme ʿAvdāʾ, fils de [[Shemaʿyah-fils-de-Galal|Shammūaʿ]]. ʿAvdāʾ vient du même mot que ʿOvadyāh, « serviteur ». Il est simplement plus court : le nom de Dieu n'y est plus. C'est très probablement la même personne.
 
 ## Aux portes
 
-Un ʿOvadyāh est cité une troisième fois, avec cinq autres. Ils montent la garde près des portes, là où sont les réserves (*Néhémie* 12:25). Trois de ces voisins sont aussi dans les listes d'habitants : [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], Talmōn et ʿAqqūv. On pense donc au même ʿOvadyāh, sans pouvoir en être certain, car le verset ne donne aucun père.
+Un ʿOvadyāh est cité une troisième fois, avec cinq autres. Ils montent la garde près des portes, là où sont les réserves (*Néhémie* 12:25). Trois de ces voisins sont aussi dans les listes d'habitants : [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], [[Talmon|Talmōn]] et [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]]. On pense donc au même ʿOvadyāh, sans pouvoir en être certain, car le verset ne donne aucun père.
 
 ## Voir aussi
 

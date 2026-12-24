@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*SHA-ḥath* — on appuie sur *SHA*.
+*sha-ḤATH* — on appuie sur *ḤATH*.
 
 - *sh* : le « ch » de « chat ».
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
@@ -16,7 +16,7 @@ Le mot ne sert donc pas à dire qu'une chose est vieille ou laide. Il dit que ==
 
 ## Un mot d'atelier et de champ
 
-Prends une ceinture de lin. Yiřməyāhū l'enterre près d'un fleuve, revient longtemps après et la ressort : elle est *nishḥath*, gâtée, « *elle n'est plus bonne à rien* » (*Jérémie* 13:7). Va ensuite chez le potier. Le vase qu'il tourne se gâte dans sa main, c'est le même verbe, et il en refait un autre avec la même argile (*Jérémie* 18:4).
+Prends une ceinture de lin. [[Yirmeyahu|Yiřməyāhū]] l'enterre près d'un fleuve, revient longtemps après et la ressort : elle est *nishḥath*, gâtée, « *elle n'est plus bonne à rien* » (*Jérémie* 13:7). Va ensuite chez le potier. Le vase qu'il tourne se gâte dans sa main, c'est le même verbe, et il en refait un autre avec la même argile (*Jérémie* 18:4).
 
 Le mot sert ainsi pour toutes sortes de choses :
 

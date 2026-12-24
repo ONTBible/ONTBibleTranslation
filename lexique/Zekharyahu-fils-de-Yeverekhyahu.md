@@ -10,7 +10,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu », de *zākhař*, se souvenir. *Yāhū* est une forme courte de **YHWH**.
 
@@ -18,7 +18,7 @@
 
 [[Yeshaʿyahu|Yəshaʿyāhū]] écrit sur un grand panneau quatre mots qui annoncent un pillage. Il ne dit pas encore de qui il s'agit. Zəkhařyāhū est là, avec le **kohén** [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]]. Ce sont, dit le texte, « *des témoins sûrs* » (*Ésaïe* 8:2).
 
-Leur rôle est simple : pouvoir dire plus tard que ces mots ont été écrits avant les événements, et non après. Un autre Zəkhařyāh, bien plus connu, a laissé un livre ; il a vécu longtemps après celui-ci.
+Leur rôle est simple : pouvoir dire plus tard que ces mots ont été écrits avant les événements, et non après. Un autre [[Zekharyah-le-naviʾ|Zəkhařyāh]], bien plus connu, a laissé un livre ; il a vécu longtemps après celui-ci.
 
 ## Voir aussi
 

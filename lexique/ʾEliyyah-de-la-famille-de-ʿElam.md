@@ -8,7 +8,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÉliyyāh* / אֵלִיָּה) veut dire « Yāh est Dieu ». Yāh est une forme courte de **YHWH**.
 

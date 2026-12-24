@@ -7,15 +7,15 @@
 - *ne* : un *e* très bref, presque avalé.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
-(*Pīnəḥās* / פִּינְחָס). Le nom vient de la langue de Mitsřayim. Il veut dire « le Nubien », l'homme à la peau noire.
+(*Pīnəḥās* / פִּינְחָס). Le nom vient de la langue de [[Mitsrayim|Mitsřayim]]. Il veut dire « le Nubien », l'homme à la peau noire.
 
 ## Un nom déjà célèbre
 
-Le premier [[Pinḥas|Pīnəḥās]] était le petit-fils d'ʾAhăřon. Un jour de malheur, au désert, il s'était levé, une lance à la main (*Nombres* 25:7). Des siècles après, on donne encore son nom à des enfants.
+Le premier [[Pinḥas|Pīnəḥās]] était le petit-fils d'[[ʾAharon|ʾAhăřon]]. Un jour de malheur, au désert, il s'était levé, une lance à la main (*Nombres* 25:7). Des siècles après, on donne encore son nom à des enfants.
 
-Celui-ci est le père d'[[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]], l'un des quatre hommes qui reçoivent l'or rapporté de Bāvèl par ʿÈzřāʾ (*Esdras* 8:33). « Fils de Pīnəḥās » peut aussi vouloir dire : descendant du premier. Le verset ne le précise pas.
+Celui-ci est le père d'[[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]], l'un des quatre hommes qui reçoivent l'or rapporté de [[Bavel|Bāvèl]] par [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:33). « Fils de Pīnəḥās » peut aussi vouloir dire : descendant du premier. Le verset ne le précise pas.
 
 ## Voir aussi
 

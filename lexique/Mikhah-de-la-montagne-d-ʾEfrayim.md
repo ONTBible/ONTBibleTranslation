@@ -7,7 +7,7 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāh* / מִיכָה). C'est la forme courte de Mīkhāyhū, son nom au début du récit : « qui est comme **YHWH** ? ».
 
@@ -19,13 +19,13 @@ Il rend tout. Sa mère avait promis cet argent à **YHWH**, pour en faire une im
 
 ## Un sanctuaire à la maison
 
-Mīkhāh a une maison de **ʾĕlohīm**, un lieu de culte à lui. Il fabrique un *ʾéfōd*, un objet qui sert à consulter Dieu, et des *tərāfīm*, des figures qu'on garde chez soi. Il prend un de ses fils comme **kohén** (*Juges* 17:5). Le récit commente : « *En ces jours-là, il n'y avait pas de **mèlèkh** en Yisřāʾél ; chacun faisait ce qui était droit à ses yeux* » (*Juges* 17:6).
+Mīkhāh a une maison de **ʾĕlohīm**, un lieu de culte à lui. Il fabrique un *ʾéfōd*, un objet qui sert à consulter Dieu, et des *tərāfīm*, des figures qu'on garde chez soi. Il prend un de ses fils comme **kohén** (*Juges* 17:5). Le récit commente : « *En ces jours-là, il n'y avait pas de **mèlèkh** en [[Yisraʾel|Yisřāʾél]] ; chacun faisait ce qui était droit à ses yeux* » (*Juges* 17:6).
 
-Un jeune Léwī de Béth Lèḥèm passe par là. Il cherche où s'installer. Mīkhāh lui propose dix pièces d'argent par an, des vêtements et la nourriture. Il est ravi : « *Maintenant je sais que **YHWH** me fera du bien, puisque j'ai le Léwī pour **kohén*** » (*Juges* 17:13).
+Un jeune [[Lewi|Léwī]] de [[Beit-Leḥem|Béth Lèḥèm]] passe par là. Il cherche où s'installer. Mīkhāh lui propose dix pièces d'argent par an, des vêtements et la nourriture. Il est ravi : « *Maintenant je sais que **YHWH** me fera du bien, puisque j'ai le [[Lewi|Léwī]] pour **kohén*** » (*Juges* 17:13).
 
 ## Six cents hommes en armes
 
-La tribu de Dān cherche des terres. Cinq de ses hommes dorment chez Mīkhāh et remarquent ce qu'il possède. Quand ils repassent, six cents hommes armés les accompagnent. Ils prennent la statue, l'*ʾéfōd*, les *tərāfīm*.
+La tribu de [[Dan|Dān]] cherche des terres. Cinq de ses hommes dorment chez Mīkhāh et remarquent ce qu'il possède. Quand ils repassent, six cents hommes armés les accompagnent. Ils prennent la statue, l'*ʾéfōd*, les *tərāfīm*.
 
 Le jeune homme proteste. On lui dit de se taire : vaut-il mieux être **kohén** pour un seul homme, ou pour toute une tribu ? Son **lév** s'en réjouit, et il part avec eux (*Juges* 18:20).
 
@@ -35,7 +35,7 @@ Mīkhāh réunit ses voisins et court après eux. Ils se retournent et lui deman
 
 Ils lui conseillent de baisser la voix s'il tient à la vie. Mīkhāh voit qu'ils sont plus forts que lui, et il rentre chez lui.
 
-Les hommes de Dān brûlent la ville de Layish, la rebâtissent et y dressent la statue. Elle y reste aussi longtemps que la maison de **ʾĔlohīm** est à Shiloh (*Juges* 18:31).
+Les hommes de [[Dan|Dān]] brûlent la ville de [[Dan|Layish]], la rebâtissent et y dressent la statue. Elle y reste aussi longtemps que la maison de **ʾĔlohīm** est à [[Shiloh]] (*Juges* 18:31).
 
 ## Le même nom
 

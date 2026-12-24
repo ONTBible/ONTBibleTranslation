@@ -6,7 +6,7 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 *Yāvāl* (*Yāvāl* / יָבָל) fait entendre un verbe qui veut dire ==conduire, mener==. Un psaume demande : « *qui me conduira à la ville forte ?* » (*Psaumes* 60:11 (60:9)). Un berger conduit ses bêtes, et le nom va bien au métier.
 
@@ -26,7 +26,7 @@ Imagine le soir où l'on arrive. On plante les piquets, on tend la toile, le tro
 
 Son ancêtre [[Qayin]] avait bâti une ville. Lui fonde l'inverse : une maison sans murs. Le même chapitre raconte les deux.
 
-Plus tard, [[ʾAvraham|ʾAvřāhām]] vivra de cette façon. Il plante sa tente près de Béth-ʾÉl (*Genèse* 12:8), et il est assis à l'entrée de sa tente quand **YHWH** se laisse voir à lui (*Genèse* 18:1). ==Ce qui commence dans la maison de [[Qayin]], la maison de la promesse le vivra aussi.==
+Plus tard, [[ʾAvraham|ʾAvřāhām]] vivra de cette façon. Il plante sa tente près de [[Bet-ʾEl|Béth-ʾÉl]] (*Genèse* 12:8), et il est assis à l'entrée de sa tente quand **YHWH** se laisse voir à lui (*Genèse* 18:1). ==Ce qui commence dans la maison de [[Qayin]], la maison de la promesse le vivra aussi.==
 
 ## Voir aussi
 

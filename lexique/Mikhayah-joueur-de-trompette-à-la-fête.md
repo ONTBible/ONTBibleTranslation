@@ -7,7 +7,7 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāyāh* / מִיכָיָה) est une question : « Qui est comme Yāh ? » *Yāh* est une forme courte de **YHWH**.
 

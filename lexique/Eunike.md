@@ -4,15 +4,15 @@
 
 *éou-NI-kè* — on appuie sur *NI*.
 
-## Le shém
+## Le **Shém**
 
 (*Eunikē* / Εὐνίκη). Le nom est grec : *eu*, bien, et *nikē*, la victoire. Il veut dire « belle victoire ».
 
 ## De mère en fils
 
-Shāʾūl pense à Timotheos et à son **ʾĕmūnāh**, sa façon de tenir ferme en s'appuyant sur **ʾĔlohīm**. Elle a habité d'abord, dit-il, « *dans ta grand-mère [[Lois|Lōis]] et dans ta mère Eunikē* » (*2 Timothée* 1:5).
+[[Shaʾul-de-Tarsos|Shāʾūl]] pense à [[Timoteos|Timotheos]] et à son **ʾĕmūnāh**, sa façon de tenir ferme en s'appuyant sur **ʾĔlohīm**. Elle a habité d'abord, dit-il, « *dans ta grand-mère [[Lois|Lōis]] et dans ta mère Eunikē* » (*2 Timothée* 1:5).
 
-Les *Actes* parlent de cette mère sans la nommer. C'est une femme de Yisřāʾél, qui s'est attachée à Yéshūaʿ ; son mari est grec (*Actes* 16:1). [[Timoteos|Timotheos]] connaît les écrits depuis qu'il est tout petit (*2 Timothée* 3:15). Quelqu'un, dans cette maison, les lui a donc appris.
+Les *Actes* parlent de cette mère sans la nommer. C'est une femme de [[Yisraʾel|Yisřāʾél]], qui s'est attachée à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ; son mari est grec (*Actes* 16:1). [[Timoteos|Timotheos]] connaît les écrits depuis qu'il est tout petit (*2 Timothée* 3:15). Quelqu'un, dans cette maison, les lui a donc appris.
 
 ## Voir aussi
 

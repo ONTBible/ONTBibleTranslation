@@ -8,7 +8,7 @@
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAllōn* / אַלּוֹן). En hébreu, *ʾallōn* veut dire « chêne ».
 
@@ -16,7 +16,7 @@
 
 Beaucoup d'hommes de la Bible portent un nom qui parle de Dieu. Celui-ci porte un nom d'arbre. Le chêne est grand, il dure longtemps, et l'on s'assoit à son ombre.
 
-ʾAllōn est le grand-père de [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], un chef de la tribu de Shimʿōn. Le texte remonte les ancêtres de Zīzāʾ sur cinq générations. ʾAllōn est le deuxième (*1 Chroniques* 4:37). Rien d'autre n'est dit de lui.
+ʾAllōn est le grand-père de [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], un chef de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Le texte remonte les ancêtres de [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] sur cinq générations. ʾAllōn est le deuxième (*1 Chroniques* 4:37). Rien d'autre n'est dit de lui.
 
 ## Voir aussi
 

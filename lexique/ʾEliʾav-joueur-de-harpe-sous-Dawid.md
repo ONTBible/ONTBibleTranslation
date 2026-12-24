@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
-(*ʾĔlīʾāv* / אֱלִיאָב) veut dire « Dieu est père ». Le frère aîné de Dāwid s'appelait aussi [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]].
+(*ʾĔlīʾāv* / אֱלִיאָב) veut dire « Dieu est père ». Le frère aîné de [[Dawid|Dāwid]] s'appelait aussi [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]].
 
 ## Huit harpes dans le cortège
 
-Le coffre de **YHWH** monte à Yəřūshālayim, porté sur l'épaule. Devant marchent les trompettes. Les chanteurs ont leurs instruments. ʾĔlīʾāv est l'un des huit joueurs de harpe (*1 Chroniques* 15:20).
+Le coffre de **YHWH** monte à [[Yerushalayim|Yəřūshālayim]], porté sur l'épaule. Devant marchent les trompettes. Les chanteurs ont leurs instruments. ʾĔlīʾāv est l'un des huit joueurs de harpe (*1 Chroniques* 15:20).
 
 Le verset ajoute deux mots : *ʿal ʿălāmōth*. C'est une indication de musique. On ne sait plus la lire : peut-être une voix haute, comme celle des jeunes filles.
 
@@ -21,7 +21,7 @@ Le verset ajoute deux mots : *ʿal ʿălāmōth*. C'est une indication de musiqu
 
 Le coffre est posé dans la tente dressée par [[Dawid|Dāwid]]. Chacun reçoit du pain et un gâteau de raisins, et tout le monde rentre chez soi (*1 Chroniques* 16:3 et 16:43).
 
-ʾĔlīʾāv, lui, est gardé au service. Dāwid choisit des Ləwiyyim pour rester devant le coffre, « *pour rappeler, pour remercier et pour louer* » (*1 Chroniques* 16:4). Leur chef est [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. ʾĔlīʾāv est le sixième nommé après lui (*1 Chroniques* 16:5).
+ʾĔlīʾāv, lui, est gardé au service. [[Dawid|Dāwid]] choisit des [[Lewi|Ləwiyyim]] pour rester devant le coffre, « *pour rappeler, pour remercier et pour louer* » (*1 Chroniques* 16:4). Leur chef est [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. ʾĔlīʾāv est le sixième nommé après lui (*1 Chroniques* 16:5).
 
 ## Le même nom
 

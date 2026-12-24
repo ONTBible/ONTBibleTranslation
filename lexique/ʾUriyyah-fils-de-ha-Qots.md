@@ -10,19 +10,19 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾŪřiyyāh* / אוּרִיָּה) veut dire « flamme de Yāh », ou bien « ma lumière est Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Le père de celui qui reçoit l'or
 
-ʾŪřiyyāh est toujours nommé à cause de son fils, [[Meremot-fils-d-ʾUriyyah|Məřémōth]]. La première fois, ʿÈzřāʾ vient d'arriver de Bāvèl. On pèse l'argent et l'or dans la maison de Dieu, et on les remet à « *Məřémōth, fils d'ʾŪřiyyāh* », avec le titre de **kohén** (*Esdras* 8:33). Ce titre peut aller au père ou au fils. Dans une famille de **kohănīm**, il convient aux deux.
+ʾŪřiyyāh est toujours nommé à cause de son fils, [[Meremot-fils-d-ʾUriyyah|Məřémōth]]. La première fois, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] vient d'arriver de [[Bavel|Bāvèl]]. On pèse l'argent et l'or dans la maison de Dieu, et on les remet à « [[Meremot-fils-d-ʾUriyyah|Məřémōth]]*, fils d'ʾŪřiyyāh* », avec le titre de **kohén** (*Esdras* 8:33). Ce titre peut aller au père ou au fils. Dans une famille de **kohănīm**, il convient aux deux.
 
 ## Dans les comptes du chantier
 
-On retrouve son nom sur la liste de ceux qui relèvent la muraille de Yəřūshālayim. Son fils y répare un tronçon, puis un second (*Néhémie* 3:4 ; 3:21). Les deux fois, la liste remonte plus haut : Məřémōth, fils d'ʾŪřiyyāh, fils de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]].
+On retrouve son nom sur la liste de ceux qui relèvent la muraille de [[Yerushalayim|Yəřūshālayim]]. Son fils y répare un tronçon, puis un second (*Néhémie* 3:4 ; 3:21). Les deux fois, la liste remonte plus haut : [[Meremot-fils-d-ʾUriyyah|Məřémōth]], fils d'ʾŪřiyyāh, fils de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]].
 
-Ce ha-Qōts est soit le père d'ʾŪřiyyāh, soit l'ancêtre dont la famille porte le nom. Le texte ne dit pas si ʾŪřiyyāh vivait encore pendant les travaux.
+Ce [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]] est soit le père d'ʾŪřiyyāh, soit l'ancêtre dont la famille porte le nom. Le texte ne dit pas si ʾŪřiyyāh vivait encore pendant les travaux.
 
 ## Voir aussi
 

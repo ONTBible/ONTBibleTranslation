@@ -9,7 +9,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Shəvāʾ* / שְׁבָא). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'un peuple et de son pays, au midi de l'Arabie, du côté de l'occident.
 
@@ -17,13 +17,13 @@
 
 Shəvāʾ est le dixième des treize fils de [[Yoqtan|Yoqtān]] (*Genèse* 10:28). La Bible ne raconte rien de lui.
 
-Le pays du même nom, lui, est célèbre. Sa **malkāh**, sa reine, arrive un jour à Yəřūshālayim avec des chameaux chargés d'aromates, d'or et de pierres précieuses (*1 Rois* 10:2). Mais trois hommes s'appellent Shəvāʾ dans la *Genèse*, et le texte ne dit pas duquel ce pays tient son nom.
+Le pays du même nom, lui, est célèbre. Sa **malkāh**, sa reine, arrive un jour à [[Yerushalayim|Yəřūshālayim]] avec des chameaux chargés d'aromates, d'or et de pierres précieuses (*1 Rois* 10:2). Mais trois hommes s'appellent Shəvāʾ dans la *Genèse*, et le texte ne dit pas duquel ce pays tient son nom.
 
 ## Voir aussi
 
 Sa maison : [[Yoqtan|Yoqtān]] son père.
 
-Ses frères : [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾél]], [[ʾOfir|ʾŌfiř]], [[Ḥawilah-fils-de-Yoqtan|Ḥăwīlāh]] et [[Yovav|Yōvāv]].
+Ses frères : [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾél]], [[ʾOfir|ʾŌfīř]], [[Ḥawilah-fils-de-Yoqtan|Ḥăwīlāh]] et [[Yovav|Yōvāv]].
 
 ## Le même nom
 

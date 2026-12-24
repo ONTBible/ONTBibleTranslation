@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה). Le nom veut dire « serviteur de *Yāh* ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le cinquième fils
 
-ʿOvadyāh est nommé entre [[Sheʿaryah|Shəʿařyāh]] et [[Ḥanan-fils-d-ʾAtsel|Ḥānān]], parmi les six fils d'[[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:38 et 9:44). Il est de la famille du roi Shāʾūl.
+ʿOvadyāh est nommé entre [[Sheʿaryah|Shəʿařyāh]] et [[Ḥanan-fils-d-ʾAtsel|Ḥānān]], parmi les six fils d'[[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:38 et 9:44). Il est de la famille du roi [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
 Beaucoup d'hommes ont ce nom. Un court livre de la Bible, celui [[ʿOvadyah|du **nāvīʾ** ʿOvadyāh]], un homme qui rapporte une parole de Dieu, le porte aussi (*Abdias* 1:1). Ce n'est pas le même homme.
 

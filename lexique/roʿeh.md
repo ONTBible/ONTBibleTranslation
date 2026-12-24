@@ -12,9 +12,9 @@
 
 ## Ce que le mot dit
 
-Écoute un berger parler de son métier. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] garde depuis vingt ans les bêtes de Lāvān, et il lui dit enfin ce que c'est : « *la bête déchirée, je ne te l'ai pas rapportée ; c'est moi qui en portais la perte* ». Puis : « *le jour, la chaleur me dévorait, et la glace la nuit, et le sommeil fuyait mes yeux* » (*Genèse* 31:39-40).
+Écoute un berger parler de son métier. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] garde depuis vingt ans les bêtes de [[Lavan|Lāvān]], et il lui dit enfin ce que c'est : « *la bête déchirée, je ne te l'ai pas rapportée ; c'est moi qui en portais la perte* ». Puis : « *le jour, la chaleur me dévorait, et la glace la nuit, et le sommeil fuyait mes yeux* » (*Genèse* 31:39-40).
 
-Un autre raconte ce qui se passe quand le lion ou l'ours emporte une bête : « *je sortais après lui, je le frappais, et je la sauvais de sa gueule* » (*1 Samuel* 17:35). C'est Dāwid, avant d'être roi. Un vieux texte de Mésopotamie dit la même veille : le berger reste éveillé, il ne peut pas dormir.
+Un autre raconte ce qui se passe quand le lion ou l'ours emporte une bête : « *je sortais après lui, je le frappais, et je la sauvais de sa gueule* » (*1 Samuel* 17:35). C'est [[Dawid|Dāwid]], avant d'être roi. Un vieux texte de Mésopotamie dit la même veille : le berger reste éveillé, il ne peut pas dormir.
 
 Voilà le **řoʿèh** : celui qui veille pour que d'autres dorment, et qui répond de chaque tête. Il sait aussi où sont l'herbe et l'eau. Le troupeau, lui, ne voit que ce qui est devant ses pattes. Quand les bêtes suivent, ==la conduite a déjà eu lieu== : elle s'est faite dans le regard de l'homme.
 
@@ -24,13 +24,13 @@ C'est un frère cadet. ==[[Hèvèl]] fut **řoʿèh** de petit bétail== (*řoʿ
 
 ## Un titre de roi
 
-Le mot ne reste pas dans les champs. Au Proche-Orient ancien, ==un roi se disait le berger de son peuple== — « *je suis Hammurabi, le berger* », dit le roi de Babylone au début de ses lois —, et le corpus emploie le même titre. **YHWH** le donne même à un roi étranger : il dit de Kōřèsh, le roi de Perse, « *mon berger* » (*Ésaïe* 44:28).
+Le mot ne reste pas dans les champs. Au Proche-Orient ancien, ==un roi se disait le berger de son peuple== — « *je suis Hammurabi, le berger* », dit le roi de Babylone au début de ses lois —, et le corpus emploie le même titre. **YHWH** le donne même à un roi étranger : il dit de [[Koresh|Kōřèsh]], le roi de Perse, « *mon berger* » (*Ésaïe* 44:28).
 
 Et **YHWH** le prend pour lui. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], au soir de sa vie, nomme ==**ʾĔlohīm** qui a été mon berger depuis que j'existe== (*hā-ʾĔlohīm hā-řoʿèh ʾothī* / הָאֱלֹהִים הָרֹעֶה אֹתִי) — *Genèse* 48:15. Et le psaume le dit en deux mots : **YHWH** *řoʿī* (יְהוָה רֹעִי), ==**YHWH** est mon berger== (*Psaumes* 23:1).
 
 ## Le chapitre des mauvais bergers
 
-Le verbe et son participe paraissent ==trente et une fois== dans un seul chapitre, *Ézéchiel* 34. **YHWH** y parle contre les **řoʿīm** de Yisřāʾél, ==qui se paissent eux-mêmes== : ils mangent la graisse, ils s'habillent de la laine, et ils ne paissent pas le troupeau (34:2-3). Puis il dit : « *me voici, moi, et je chercherai mes brebis* » (34:11).
+Le verbe et son participe paraissent ==trente et une fois== dans un seul chapitre, *Ézéchiel* 34. **YHWH** y parle contre les **řoʿīm** de [[Yisraʾel|Yisřāʾél]], ==qui se paissent eux-mêmes== : ils mangent la graisse, ils s'habillent de la laine, et ils ne paissent pas le troupeau (34:2-3). Puis il dit : « *me voici, moi, et je chercherai mes brebis* » (34:11).
 
 C'est la mesure du mot. Un **řoʿèh** se juge à ==ce que devient le troupeau==, non à ce que le troupeau lui rapporte.
 
@@ -50,10 +50,10 @@ D'où ce que « pasteur » a laissé tomber. Le mot français garde le soin, la 
 L'ONT compte dans le **nāvīʾ** cinq dimensions : le **řoʿèh**, le **shālīaḥ**, le **ḥozèh**, le **məvasséř** et le **mōřèh**. Aucun verset n'en donne la liste. Mais les récits les réunissent.
 
 - [[Mosheh|Moshèh]] garde un troupeau (*Exode* 3:1), il est envoyé (3:10), il enseigne (*Deutéronome* 4:5), et on l'appelle **nāvīʾ** (34:10).
-- Gād est « *le* **nāvīʾ**, *le* **ḥozèh** *de Dāwid* » (*2 Samuel* 24:11).
+- [[Gad-le-naviʾ|Gād]] est « *le* **nāvīʾ**, *le* **ḥozèh** *de [[Dawid|Dāwid]]* » (*2 Samuel* 24:11).
 - Chez Ésaïe, celui qui annonce est aussi envoyé (*Ésaïe* 61:1).
 
-Hōshéaʿ, lui, passe du berger au **nāvīʾ** avec un seul verbe. Yaʿăqov, pour une **ʾishshāh**, « *garda* » les troupeaux de Lāvān ; et Yisřāʾél, « *par un* **nāvīʾ**, *fut gardé* » (*Osée* 12:13-14 (12:12-13)). ==Le **nāvīʾ** porte ceux qu'on lui confie.== L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
+[[Hosheaʿ|Hōshéaʿ]], lui, passe du berger au **nāvīʾ** avec un seul verbe. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], pour une **ʾishshāh**, « *garda* » les troupeaux de [[Lavan|Lāvān]] ; et [[Yisraʾel|Yisřāʾél]], « *par un* **nāvīʾ**, *fut gardé* » (*Osée* 12:13-14 (12:12-13)). ==Le **nāvīʾ** porte ceux qu'on lui confie.== L'Occident a fait de cette dimension un métier à part, et l'a nommé « pasteur ».
 
 ## D'où nous le savons
 

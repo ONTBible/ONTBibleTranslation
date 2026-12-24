@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי). Le nom est une petite phrase : « vers **YHWH** sont mes yeux ». *Yō*, au milieu, est une forme courte de **YHWH**.
 
 ## Des bergers à l'étroit
 
-ʾÈlyōʿénay ouvre une ligne de sept noms, dans la liste des chefs de la tribu de Shimʿōn (*1 Chroniques* 4:36). Ces hommes vivent de leurs troupeaux, dans le midi du pays.
+ʾÈlyōʿénay ouvre une ligne de sept noms, dans la liste des chefs de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:36). Ces hommes vivent de leurs troupeaux, dans le midi du pays.
 
-Leurs familles « *se sont étendues en grand nombre* » (*1 Chroniques* 4:38). Il faut nourrir plus de bêtes. ʾÈlyōʿénay et les autres chefs partent donc chercher de nouvelles terres, au temps du **mèlèkh** Ḥizqiyyāhū.
+Leurs familles « *se sont étendues en grand nombre* » (*1 Chroniques* 4:38). Il faut nourrir plus de bêtes. ʾÈlyōʿénay et les autres chefs partent donc chercher de nouvelles terres, au temps du **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
 ## Le même nom
 

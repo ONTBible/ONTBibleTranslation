@@ -10,13 +10,13 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם) : on ne sait pas ce que ce nom veut dire.
 
 ## Celui qui est intervenu ?
 
-Quand le peuple accepte de renvoyer les étrangères, deux hommes se dressent contre la décision, ou bien s'en chargent : l'hébreu permet les deux. Un [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] les soutient, avec un Léwī nommé Shabbəthay (*Esdras* 10:15). Plus loin, un Məshullām de la famille de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] est sur la liste des hommes mariés à une étrangère (*Esdras* 10:29). Est-ce le même ? Le texte ne le dit pas, et le nom était très courant.
+Quand le peuple accepte de renvoyer les étrangères, deux hommes se dressent contre la décision, ou bien s'en chargent : l'hébreu permet les deux. Un [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] les soutient, avec un [[Lewi|Léwī]] nommé [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]] (*Esdras* 10:15). Plus loin, un Məshullām de la famille de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] est sur la liste des hommes mariés à une étrangère (*Esdras* 10:29). Est-ce le même ? Le texte ne le dit pas, et le nom était très courant.
 
 ## Le même nom
 

@@ -8,7 +8,7 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) veut dire « œuvre de **YHWH** ». Yāh, à la fin, est une forme courte de **YHWH**.
 
@@ -18,7 +18,7 @@ Maʿăséyāh est le trente-huitième des chefs du peuple, après [[Ḥashavnah|
 
 Il promet, comme tous, d'apporter au temple le meilleur de sa pâte, des fruits, du vin nouveau et de l'huile (*Néhémie* 10:38 (10:37)). On les gardera dans des pièces réservées à cela.
 
-Plusieurs Maʿăséyāh vivent alors à Yəřūshālayim. [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|L'un]] était à la droite d'ʿÈzřāʾ pendant la lecture. Rien ne dit que ce soit ce chef.
+Plusieurs Maʿăséyāh vivent alors à [[Yerushalayim|Yəřūshālayim]]. [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|L'un]] était à la droite d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] pendant la lecture. Rien ne dit que ce soit ce chef.
 
 ## Le même nom
 

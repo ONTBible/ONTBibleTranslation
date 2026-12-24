@@ -8,23 +8,23 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAkhsāh* / עַכְסָה). Le nom veut dire « anneau de cheville », un bijou de femme.
 
 ## Promise à celui qui prendra la ville
 
-[[Kalev|Kālév]] a reçu Ḥèvřōn. Il lui reste à prendre Qiřyath Séfèř, une ville des collines. Il fait une promesse : « *Celui qui frappera Qiřyath Séfèř et la prendra, je lui donnerai ma fille ʿAkhsāh pour femme* » (*Josué* 15:16).
+[[Kalev|Kālév]] a reçu [[Ḥevron|Ḥèvřōn]]. Il lui reste à prendre [[Devir-ville-de-Yehudah|Qiřyath Séfèř]], une ville des collines. Il fait une promesse : « *Celui qui frappera Qiřyath Séfèř et la prendra, je lui donnerai ma fille ʿAkhsāh pour femme* » (*Josué* 15:16).
 
 [[ʿOtniʾel|ʿOthnīʾél]] prend la ville. ʿAkhsāh devient sa **ʾishshāh**, sa femme. Jusque-là, elle n'a rien dit.
 
 ## Elle descend de l'âne
 
-En arrivant, elle pousse son mari à demander un champ à Kālév. Puis elle descend de son âne, et son père lui demande : « *Qu'as-tu ?* »
+En arrivant, elle pousse son mari à demander un champ à [[Kalev|Kālév]]. Puis elle descend de son âne, et son père lui demande : « *Qu'as-tu ?* »
 
 Elle répond : « *Donne-moi un cadeau. Puisque tu m'as donné une terre du nègèv, donne-moi des sources d'eau* » (*Josué* 15:19). Le nègèv est le pays sec du midi. Sans eau, le champ ne vaut pas grand-chose.
 
-Kālév lui donne les sources du haut et les sources du bas. ==Elle demandait des sources, elle en reçoit deux groupes.== Le livre des *Juges* raconte la même scène presque mot pour mot (*Juges* 1:12-15).
+[[Kalev|Kālév]] lui donne les sources du haut et les sources du bas. ==Elle demandait des sources, elle en reçoit deux groupes.== Le livre des *Juges* raconte la même scène presque mot pour mot (*Juges* 1:12-15).
 
 ## Voir aussi
 

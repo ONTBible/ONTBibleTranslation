@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Yishʿī* / יִשְׁעִי). Le nom veut dire « salutaire » : qui porte secours. Il est de la famille du verbe hébreu qui veut dire sauver.
 
 ## Quatre fils à la tête de cinq cents hommes
 
-Cinq cents hommes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] partent en guerre vers les montagnes de Séʿīř. Quatre frères marchent devant : « *Pəlatyāh, Nəʿařyāh, Řəfāyāh et ʿUzzīʾél, fils de Yishʿī* » (*1 Chroniques* 4:42).
+Cinq cents hommes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] partent en guerre vers les montagnes de [[Seʿir|Séʿīř]]. Quatre frères marchent devant : « [[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]*, [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]], [[Refayah-fils-de-Yishʿi|Řəfāyāh]] et [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]], fils de Yishʿī* » (*1 Chroniques* 4:42).
 
-Yishʿī n'est pas dit présent. Le texte le nomme parce que ses quatre fils commandent ensemble. Ils battent ce qui restait du peuple de ʿĂmāléq et s'installent dans la montagne.
+Yishʿī n'est pas dit présent. Le texte le nomme parce que ses quatre fils commandent ensemble. Ils battent ce qui restait du peuple de [[ʿAmaleq|ʿĂmāléq]] et s'installent dans la montagne.
 
 ## Voir aussi
 

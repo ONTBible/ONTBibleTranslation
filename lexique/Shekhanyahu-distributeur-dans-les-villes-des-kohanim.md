@@ -11,13 +11,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shəkhanyāhū* / שְׁכַנְיָהוּ) veut dire « **YHWH** a fait sa demeure », de *shākhan*, habiter.
 
 ## Le dernier des six
 
-Shəkhanyāhū termine la liste des hommes envoyés dans les villes des **kohănīm** (*2 Chroniques* 31:15). Ils ne donnent pas au hasard. Des registres disent qui a droit à une part : les **kohănīm** par famille, les Ləwiyyim à partir de vingt ans, et aussi leurs femmes, leurs fils et leurs filles (*2 Chroniques* 31:17-18). Même ceux qui vivent aux champs, autour des villes, reçoivent la leur (*2 Chroniques* 31:19).
+Shəkhanyāhū termine la liste des hommes envoyés dans les villes des **kohănīm** (*2 Chroniques* 31:15). Ils ne donnent pas au hasard. Des registres disent qui a droit à une part : les **kohănīm** par famille, les [[Lewi|Ləwiyyim]] à partir de vingt ans, et aussi leurs femmes, leurs fils et leurs filles (*2 Chroniques* 31:17-18). Même ceux qui vivent aux champs, autour des villes, reçoivent la leur (*2 Chroniques* 31:19).
 
 ## Le même nom
 

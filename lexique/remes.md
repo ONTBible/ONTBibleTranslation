@@ -8,7 +8,7 @@
 
 ## Le roi qui parlait des lézards
 
-Le roi Shəlomoh était célèbre pour sa **ḥokhmāh**. On venait de loin pour l'entendre. De quoi parlait-il ? Des arbres, du grand cèdre jusqu'à la petite plante qui sort d'un mur. Et « *des bêtes, des oiseaux, du* řèmès *et des poissons* » (*1 Rois* 5:13 (4:33)).
+Le roi [[Shelomoh|Shəlomoh]] était célèbre pour sa **ḥokhmāh**. On venait de loin pour l'entendre. De quoi parlait-il ? Des arbres, du grand cèdre jusqu'à la petite plante qui sort d'un mur. Et « *des bêtes, des oiseaux, du* řèmès *et des poissons* » (*1 Rois* 5:13 (4:33)).
 
 *Řèmès* (רֶמֶשׂ), c'est ==ce qui se déplace près du sol==. Le mot vient du verbe *řāmas*, ramper, remuer, se glisser. Le lézard, la souris, le scarabée. ==Ce n'est pas une espèce, c'est une façon de bouger.==
 
@@ -30,7 +30,7 @@ Après les eaux, le mot couvre tous les animaux. **ʾĔlohīm** dit à [[Noaḥ]
 
 ## Sur un mur, dans la nuit
 
-Yəḥèzqéʾl est emmené en vision dans le temple. On lui fait percer un mur. Derrière, il fait sombre, et des anciens brûlent de l'encens. Tout autour, gravées sur la paroi, « *toutes sortes d'images de* řèmès *et de bêtes* » (*Ézéchiel* 8:10-12).
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] est emmené en vision dans le temple. On lui fait percer un mur. Derrière, il fait sombre, et des anciens brûlent de l'encens. Tout autour, gravées sur la paroi, « *toutes sortes d'images de* řèmès *et de bêtes* » (*Ézéchiel* 8:10-12).
 
 Ce ne sont pas les bêtes qui font horreur. ==C'est qu'on se cache pour les adorer.==
 

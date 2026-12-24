@@ -8,7 +8,7 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAmnōn* / אַמְנוֹן). Le nom veut dire « fidèle », celui sur qui l'on peut compter.
 

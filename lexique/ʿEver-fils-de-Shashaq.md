@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉvèř* / עֵבֶר). C'est un mot de l'hébreu : l'autre côté, la rive d'en face.
 
@@ -16,7 +16,7 @@
 
 [[Shashaq|Shāshāq]] a onze fils. ʿÉvèř est nommé entre [[Yishpan|Yishpān]] et [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]] (*1 Chroniques* 8:22).
 
-Dans la même tribu, Binyāmin, [[ʿEver-fils-d-ʾElpaʿal|un fils d'ʾÈlpaʿal]] s'appelle aussi ʿÉvèř (*1 Chroniques* 8:12). Le plus ancien du nom vivait bien avant ʾAvřāhām : c'est [[ʿEver|un descendant de Shém]], le fils de Noaḥ (*Genèse* 10:21).
+Dans la même tribu, [[Binyamin|Binyāmin]], [[ʿEver-fils-d-ʾElpaʿal|un fils d'ʾÈlpaʿal]] s'appelle aussi [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]] (*1 Chroniques* 8:12). Le plus ancien du nom vivait bien avant [[ʾAvraham|ʾAvřāhām]] : c'est [[ʿEver|un descendant de Shém]], le fils de [[Noaḥ]] (*Genèse* 10:21).
 
 ## Voir aussi
 

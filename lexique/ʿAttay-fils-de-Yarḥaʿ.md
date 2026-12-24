@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAttay* / עַתַּי). Le nom veut peut-être dire « venu au bon moment », de *ʿéth*, le temps.
 
 ## Le petit-fils tant attendu
 
-Son grand-père [[Sheshan|Shéshān]] n'avait que des filles. Son père [[Yarḥaʿ|Yařḥāʿ]] est un serviteur venu de Mitsřayim. Sa mère est la fille du maître (*1 Chroniques* 2:35).
+Son grand-père [[Sheshan|Shéshān]] n'avait que des filles. Son père [[Yarḥaʿ|Yařḥāʿ]] est un serviteur venu de [[Mitsrayim|Mitsřayim]]. Sa mère est la fille du maître (*1 Chroniques* 2:35).
 
-Avec ʿAttay, la maison de Shéshān a de nouveau un garçon. Si le nom veut bien dire « venu au bon moment », il lui va très bien. Mais le texte ne l'explique pas. ʿAttay a un fils, [[Natan-fils-d-ʿAttay|Nāthān]], et la famille repart (*1 Chroniques* 2:36).
+Avec ʿAttay, la maison de [[Sheshan|Shéshān]] a de nouveau un garçon. Si le nom veut bien dire « venu au bon moment », il lui va très bien. Mais le texte ne l'explique pas. ʿAttay a un fils, [[Natan-fils-d-ʿAttay|Nāthān]], et la famille repart (*1 Chroniques* 2:36).
 
 ## Voir aussi
 

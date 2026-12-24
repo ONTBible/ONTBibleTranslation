@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה). Le nom veut dire « Yāh a entendu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Deux noms qui se ressemblent
 
-Shəmaʿyāh est le fils de [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], dans la tribu de Řəʾūvén, à l'orient du Yařdén (*1 Chroniques* 5:4). De lui descend une famille de chefs.
+Shəmaʿyāh est le fils de [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], dans la tribu de [[Reʾuven|Řəʾūvén]], à l'orient du [[Yarden|Yařdén]] (*1 Chroniques* 5:4). De lui descend une famille de chefs.
 
-Quatre versets plus loin, un [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]] est lui aussi « *fils de Yōʾél* », dans la même tribu (*1 Chroniques* 5:8). Les deux noms viennent du verbe entendre. S'agit-il d'un seul homme, dont le nom serait écrit de deux façons ? Le texte ne permet pas de le dire.
+Quatre versets plus loin, un [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]] est lui aussi « *fils de [[Yoʾel-pere-de-Shemaʿ|Yōʾél]]* », dans la même tribu (*1 Chroniques* 5:8). Les deux noms viennent du verbe entendre. S'agit-il d'un seul homme, dont le nom serait écrit de deux façons ? Le texte ne permet pas de le dire.
 
 ## Voir aussi
 

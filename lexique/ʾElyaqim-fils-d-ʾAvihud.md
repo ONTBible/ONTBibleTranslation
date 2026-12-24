@@ -8,7 +8,7 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ). C'est un nom hébreu, écrit à la grecque. Il veut dire « **ʾÉl** relèvera » : Dieu remettra debout.
 
@@ -16,7 +16,7 @@
 
 Un seul verset porte trois générations : [[Zerubbavel|Zəřubbāvèl]], puis [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], puis ʾÈlyāqīm, qui engendre à son tour [[Azor|Azōr]] (*Matthieu* 1:13).
 
-Son grand-père était gouverneur de Yəhūdāh sous les rois de Perse. De lui, on ne connaît ni la charge, ni la ville, ni l'époque exacte. Un [[ʾElyaqim|ʾÈlyāqīm]] bien plus connu avait la charge du palais au temps du **mèlèkh** Ḥizqiyyāhū.
+Son grand-père était gouverneur de [[Yehudah|Yəhūdāh]] sous les rois de Perse. De lui, on ne connaît ni la charge, ni la ville, ni l'époque exacte. Un [[ʾElyaqim|ʾÈlyāqīm]] bien plus connu avait la charge du palais au temps du **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
 ## Voir aussi
 

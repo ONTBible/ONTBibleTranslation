@@ -8,25 +8,25 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « YHWH a aidé ». *Yāh* est une forme courte de **YHWH**. À Bāvèl, on l'appellera ʿĂvéd Nəgō. On entend dans le premier mot « serviteur ».
+(*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « Yāh a aidé ». *Yāh* est une forme courte de **YHWH**. À [[Bavel|Bāvèl]], on l'appellera ʿĂvéd Nəgō. On entend dans le premier mot « serviteur ».
 
 ## Un nom changé
 
-ʿĂzařyāh est un garçon de Yəhūdāh. Le roi [[Nevukhadnettsar|Nəvūkhadnètstsař]] a pris Yəřūshālayim et fait emmener des jeunes gens de bonne famille. On les formera trois ans, puis ils serviront au palais.
+ʿĂzařyāh est un garçon de [[Yehudah|Yəhūdāh]]. Le roi [[Nevukhadnettsar|Nəvūkhadnètstsař]] a pris [[Yerushalayim|Yəřūshālayim]] et fait emmener des jeunes gens de bonne famille. On les formera trois ans, puis ils serviront au palais.
 
-Ils sont quatre amis : [[Daniyyeʾl|Dāniyyéʾl]], Ḥănanyāh, Mīshāʾél et ʿĂzařyāh (*Daniel* 1:6). Le chef des serviteurs commence par remplacer leurs noms. Celui d'ʿĂzařyāh parlait de **YHWH**. Le nouveau n'en parle plus (*Daniel* 1:7).
+Ils sont quatre amis : [[Daniyyeʾl|Dāniyyéʾl]], [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]], [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] et ʿĂzařyāh (*Daniel* 1:6). Le chef des serviteurs commence par remplacer leurs noms. Celui d'ʿĂzařyāh parlait de **YHWH**. Le nouveau n'en parle plus (*Daniel* 1:7).
 
 ## Une nuit pour sauver leur tête
 
-Le roi fait un rêve qui l'effraie. Il exige que ses savants le devinent. Ils en sont incapables, et il ordonne de tuer tous les savants de Bāvèl. Les quatre amis sont du nombre.
+Le roi fait un rêve qui l'effraie. Il exige que ses savants le devinent. Ils en sont incapables, et il ordonne de tuer tous les savants de [[Bavel|Bāvèl]]. Les quatre amis sont du nombre.
 
-Dāniyyéʾl rentre à la maison et prévient ses trois compagnons. Il leur demande de supplier le Dieu du ciel avec lui (*Daniel* 2:17-18). La réponse vient dans la nuit. Dāniyyéʾl obtient ensuite que ses amis soient chargés des affaires de la province de Bāvèl (*Daniel* 2:49).
+[[Daniyyeʾl|Dāniyyéʾl]] rentre à la maison et prévient ses trois compagnons. Il leur demande de supplier le Dieu du ciel avec lui (*Daniel* 2:17-18). La réponse vient dans la nuit. [[Daniyyeʾl|Dāniyyéʾl]] obtient ensuite que ses amis soient chargés des affaires de la province de [[Bavel|Bāvèl]] (*Daniel* 2:49).
 
 ## La statue d'or
 
-Le roi dresse une statue d'or de soixante coudées, près de trente mètres. Au son de la musique, tout le monde doit se jeter à terre devant elle. Des Kasdīm viennent dénoncer trois hommes qui ne le font pas. ʿĂvéd Nəgō en est (*Daniel* 3:12).
+Le roi dresse une statue d'or de soixante coudées, près de trente mètres. Au son de la musique, tout le monde doit se jeter à terre devant elle. Des [[Kasdim|Kasdīm]] viennent dénoncer trois hommes qui ne le font pas. ʿĂvéd Nəgō en est (*Daniel* 3:12).
 
 Le roi leur laisse une dernière chance. Ils répondent qu'ils n'ont pas besoin de se défendre. Leur Dieu peut les délivrer du feu. « *Et sinon, sache, ô roi, que nous ne servirons pas tes dieux* » (*Daniel* 3:18). ==Ils ne savent pas s'ils seront sauvés, et ils refusent quand même.==
 

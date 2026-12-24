@@ -8,7 +8,7 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *w* : le *w* de « week-end », lèvres arrondies.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉsāw* / עֵשָׂו) — ==le texte ne l'explique pas==, alors qu'il laisse voir, au verset suivant, d'où vient le nom de son jumeau.
 
@@ -28,7 +28,7 @@ Un détail encore : pour lui, le verbe est au pluriel — *wa-yiqřəʾū*, ==il
 
 Vingt ans plus tard, il vient au-devant de son frère avec quatre cents hommes, et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tremble. Le texte écrit : « *ʿÉsāw courut à sa rencontre, l'étreignit, tomba sur son cou et l'embrassa ; et ils pleurèrent* » (*Genèse* 33:4).
 
-==Dans les manuscrits hébreux, le verbe « il l'embrassa » porte un point au-dessus de chacune de ses lettres.== Les scribes ont marqué ainsi dix endroits de la Torah, sans dire pourquoi. Les rabbins en débattaient déjà : pour l'un, ʿÉsāw l'embrassa ==de tout son **lév**== ; pour l'autre, il voulait ==le mordre==. Les points sont dans le manuscrit ; ==leur sens n'y est pas==, et l'ONT ne le fixe pas.
+==Dans les manuscrits hébreux, le verbe « il l'embrassa » porte un point au-dessus de chacune de ses lettres.== Les scribes ont marqué ainsi dix endroits de la *Tōřāh*, sans dire pourquoi. Les rabbins en débattaient déjà : pour l'un, ʿÉsāw l'embrassa ==de tout son **lév**== ; pour l'autre, il voulait ==le mordre==. Les points sont dans le manuscrit ; ==leur sens n'y est pas==, et l'ONT ne le fixe pas.
 
 ʿÉsāw refuse d'abord les présents : « *j'ai beaucoup, mon frère ; que ce qui est à toi reste à toi* » (33:9). Et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], qui sort de la nuit de [[Peniʾel|Pənīʾél]], lui répond : « *j'ai vu ta face comme on voit la face d'**ʾĔlohīm**, et tu m'as accueilli* » (33:10).
 
@@ -49,7 +49,7 @@ Ce que son portrait a nommé : [[ʾĔdōm]], le roux ; [[Séʿīř]], le velu.
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatre-vingt-dix-sept fois. Les points sur le verbe de *Genèse* 33:4 y sont écrits.
-- [Albert Baumgarten, « Why Is Esau's Kiss Dotted? », *TheTorah.com*](https://www.thetorah.com/article/why-is-esaus-kiss-dotted), 2018 : les dix endroits pointés de la Torah, et le débat rapporté par *Bereshit Rabbah*.
+- [Albert Baumgarten, « Why Is Esau's Kiss Dotted? », *TheTorah.com*](https://www.thetorah.com/article/why-is-esaus-kiss-dotted), 2018 : les dix endroits pointés de la *Tōřāh*, et le débat rapporté par *Bereshit Rabbah*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֵשָׂו : l'homme, son peuple et sa montagne.
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. *Romains* 9:13 et *Hébreux* 12:16-17.
 

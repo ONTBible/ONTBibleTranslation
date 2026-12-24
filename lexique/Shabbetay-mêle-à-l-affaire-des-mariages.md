@@ -9,15 +9,15 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *bb* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shabbəthay* / שַׁבְּתַי) vient de *shabbāth*, le septième jour, celui où l'on cesse de travailler.
 
 ## « Le Léwī »
 
-Des quatre hommes nommés dans ce verset, Shabbəthay est le seul dont on donne la tribu : il est « *le Léwī* ». Avec [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]], il soutient [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] et [[Yaḥzeyah|Yaḥzəyāh]] dans l'affaire des mariages avec des étrangères (*Esdras* 10:15). On ne sait pas si c'était pour s'y opposer ou pour la conduire.
+Des quatre hommes nommés dans ce verset, Shabbəthay est le seul dont on donne la tribu : il est « *le [[Lewi|Léwī]]* ». Avec [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]], il soutient [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] et [[Yaḥzeyah|Yaḥzəyāh]] dans l'affaire des mariages avec des étrangères (*Esdras* 10:15). On ne sait pas si c'était pour s'y opposer ou pour la conduire.
 
-Un [[Shabbetay-qui-explique-la-torah|Shabbəthay]] explique plus tard les instructions de Moshèh au peuple (*Néhémie* 8:7). Le nom est rare. C'est peut-être lui.
+Un [[Shabbetay-qui-explique-la-torah|Shabbəthay]] explique plus tard les instructions de [[Mosheh|Moshèh]] au peuple (*Néhémie* 8:7). Le nom est rare. C'est peut-être lui.
 
 ## Le même nom
 

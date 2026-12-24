@@ -9,13 +9,13 @@
 - *ou* : comme dans « loup ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ). Le nom veut dire sans doute « il vient au secours ».
 
 ## Le premier nommé
 
-Yəʿūsh ouvre la liste des fils de [[Reḥavʿam|Řəḥavʿām]]. Sa mère est [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], la première épouse nommée (*2 Chroniques* 11:19). Il est donc peut-être l'aîné. Pourtant, il ne deviendra pas **mèlèkh**. Son père préfère ʾĂviyyāh, le fils d'une autre épouse, et le met à la tête de ses frères pour qu'il règne (*2 Chroniques* 11:22). La Bible ne dit pas comment Yəʿūsh l'a accepté.
+Yəʿūsh ouvre la liste des fils de [[Reḥavʿam|Řəḥavʿām]]. Sa mère est [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], la première épouse nommée (*2 Chroniques* 11:19). Il est donc peut-être l'aîné. Pourtant, il ne deviendra pas **mèlèkh**. Son père préfère [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], le fils d'une autre épouse, et le met à la tête de ses frères pour qu'il règne (*2 Chroniques* 11:22). La Bible ne dit pas comment Yəʿūsh l'a accepté.
 
 ## Voir aussi
 

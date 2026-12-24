@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yaʿlāh* / יַעְלָה) ressemble à *yaʿălāh*, la femelle du bouquetin, une chèvre des montagnes (*Proverbes* 5:19).
 
 ## Un nom, deux orthographes
 
-Les fils de Yaʿlāh descendent d'un serviteur du roi Shəlomoh. Ils reviennent de Bāvèl avec le premier convoi. *Esdras* écrit leur nom avec un ה à la fin (*Esdras* 2:56), *Néhémie* avec un א (*Néhémie* 7:58). À l'oreille, on n'entend aucune différence. Leur famille est nommée avant celle de [[Darqon|Dařqōn]].
+Les fils de Yaʿlāh descendent d'un serviteur du roi [[Shelomoh|Shəlomoh]]. Ils reviennent de [[Bavel|Bāvèl]] avec le premier convoi. *Esdras* écrit leur nom avec un ה à la fin (*Esdras* 2:56), *Néhémie* avec un א (*Néhémie* 7:58). À l'oreille, on n'entend aucune différence. Leur famille est nommée avant celle de [[Darqon|Dařqōn]].
 
 ## D'où nous le savons
 

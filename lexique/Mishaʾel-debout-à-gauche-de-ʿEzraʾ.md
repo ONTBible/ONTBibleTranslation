@@ -7,7 +7,7 @@
 - *sh* : le « ch » de « chat ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Mīshāʾél* / מִישָׁאֵל) est une question : « Qui est ce que Dieu est ? » **ʾÉl**, à la fin, est le nom de Dieu au singulier.
 
@@ -15,7 +15,7 @@
 
 Mīshāʾél est le deuxième des sept hommes debout à la gauche de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Néhémie* 8:4).
 
-La lecture finie, on renvoie le peuple chez lui, et la consigne est joyeuse : « *mangez des mets gras, buvez des boissons douces* », et envoyez-en à ceux qui n'ont rien de prêt (*Néhémie* 8:10). À Bāvèl, un compagnon de Dāniyyéʾl portait le même nom (*Daniel* 1:6).
+La lecture finie, on renvoie le peuple chez lui, et la consigne est joyeuse : « *mangez des mets gras, buvez des boissons douces* », et envoyez-en à ceux qui n'ont rien de prêt (*Néhémie* 8:10). À [[Bavel|Bāvèl]], un compagnon de [[Daniyyeʾl|Dāniyyéʾl]] portait le même nom (*Daniel* 1:6).
 
 ## Le même nom
 

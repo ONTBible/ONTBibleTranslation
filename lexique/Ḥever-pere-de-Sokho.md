@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèvèř* / חֶבֶר). Le nom est un mot courant : « groupe », « compagnie ».
 
 ## Un fils de la Yəhudiyyāh
 
-Ḥèvèř est né de [[Yehudiyyah|la Yəhudiyyāh]], l'une des deux femmes de [[Mered|Mèřèd]] (*1 Chroniques* 4:18). Il est « *père de [[Sokho|Sōkhō]]* », une ville de Yəhūdāh. Il l'a donc fondée, ou ses habitants descendaient de lui.
+Ḥèvèř est né de [[Yehudiyyah|la Yəhudiyyāh]], l'une des deux femmes de [[Mered|Mèřèd]] (*1 Chroniques* 4:18). Il est « *père de [[Sokho|Sōkhō]]* », une ville de [[Yehudah|Yəhūdāh]]. Il l'a donc fondée, ou ses habitants descendaient de lui.
 
-[[Ḥever-le-Qeni|Un autre Ḥèvèř]] est plus connu, à cause de sa **ʾishshāh** Yāʿél, qui tua un chef d'armée sous sa tente (*Juges* 4:21).
+[[Ḥever-le-Qeni|Un autre Ḥèvèř]] est plus connu, à cause de sa **ʾishshāh** [[Yaʿel|Yāʿél]], qui tua un chef d'armée sous sa tente (*Juges* 4:21).
 
 ## Voir aussi
 

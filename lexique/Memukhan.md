@@ -9,7 +9,7 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Məmūkhān* / מְמוּכָן). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
 
@@ -19,13 +19,13 @@ Le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] a sept conseillers, qui siègent 
 
 ## Une dispute devenue loi
 
-Il agrandit l'affaire. Washtī, dit-il, n'a pas fait tort « *au roi seul* », mais à tous les chefs et à tous les peuples (*Esther* 1:16). Quand les femmes l'apprendront, elles mépriseront leurs maris. Dès aujourd'hui, celles des **sāřīm** répondront comme elle.
+Il agrandit l'affaire. [[Washti|Washtī]], dit-il, n'a pas fait tort « *au roi seul* », mais à tous les chefs et à tous les peuples (*Esther* 1:16). Quand les femmes l'apprendront, elles mépriseront leurs maris. Dès aujourd'hui, celles des **sāřīm** répondront comme elle.
 
-Il propose d'écrire une loi qu'on ne pourra plus changer. Washtī perd sa place, et une autre la reçoit (*Esther* 1:19). Alors, assure-t-il, toutes les femmes respecteront leurs maris.
+Il propose d'écrire une loi qu'on ne pourra plus changer. [[Washti|Washtī]] perd sa place, et une autre la reçoit (*Esther* 1:19). Alors, assure-t-il, toutes les femmes respecteront leurs maris.
 
 ## Des lettres dans toutes les langues
 
-L'avis plaît au roi, qui fait « *selon la parole de Məmūkhān* » (*Esther* 1:21). Des lettres partent vers les cent vingt-sept provinces : que chaque homme commande dans sa maison (*Esther* 1:22). Sans le savoir, Məmūkhān vient de libérer la place où ʾÈstéř va s'asseoir.
+L'avis plaît au roi, qui fait « *selon la parole de Məmūkhān* » (*Esther* 1:21). Des lettres partent vers les cent vingt-sept provinces : que chaque homme commande dans sa maison (*Esther* 1:22). Sans le savoir, Məmūkhān vient de libérer la place où [[ʾEster|ʾÈstéř]] va s'asseoir.
 
 ## D'où nous le savons
 

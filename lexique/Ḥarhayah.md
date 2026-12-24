@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥařhăyāh* / חַרְהֲיָה) finit par Yāh, une forme courte de **YHWH**. On ne sait pas ce que veut dire le début.
 
 ## Une famille d'orfèvres
 
-Ḥařhăyāh est le père d'[[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], qui répare une part de la muraille de Yəřūshālayim. Juste après leurs deux noms vient un mot au pluriel : « *orfèvres* » (*Néhémie* 3:8). Le père travaillait donc peut-être l'or et l'argent, comme son fils. Le métier passait souvent de l'un à l'autre. On ne lit ce nom qu'une fois dans la Bible.
+Ḥařhăyāh est le père d'[[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], qui répare une part de la muraille de [[Yerushalayim|Yəřūshālayim]]. Juste après leurs deux noms vient un mot au pluriel : « *orfèvres* » (*Néhémie* 3:8). Le père travaillait donc peut-être l'or et l'argent, comme son fils. Le métier passait souvent de l'un à l'autre. On ne lit ce nom qu'une fois dans la Bible.
 
 ## Voir aussi
 

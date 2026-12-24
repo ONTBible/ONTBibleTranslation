@@ -8,13 +8,13 @@
 - *le* : un *e* très bref, presque avalé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yaḥləʾél* / יַחְלְאֵל). Le nom veut dire « Attends **ʾÉl** ! », comme un conseil donné à l'enfant : compte sur Dieu, prends patience.
 
 ## Le dernier fils de Zəvūlun
 
-[[Zevulun|Zəvūlun]] n'a que trois fils dans la liste de ceux qui descendent à Mitsřayim. Yaḥləʾél est le troisième (*Genèse* 46:14).
+[[Zevulun|Zəvūlun]] n'a que trois fils dans la liste de ceux qui descendent à [[Mitsrayim|Mitsřayim]]. Yaḥləʾél est le troisième (*Genèse* 46:14).
 
 La Bible le nomme une seconde fois, pour présenter sa famille : « *à Yaḥləʾél, le clan du Yaḥləʾélī* » (*Nombres* 26:26). Avec les clans de ses deux frères, cela fait soixante mille cinq cents hommes en âge de se battre (*Nombres* 26:27). On ne sait rien d'autre de lui.
 

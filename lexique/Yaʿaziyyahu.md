@@ -9,13 +9,13 @@
 - *ou* : comme dans « loup ».
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Yaʿăziyyāhū* / יַעֲזִיָּהוּ) : on ne sait pas bien ce que ce nom veut dire. La fin, Yāhū, est une forme courte de **YHWH**.
 
 ## Un troisième fils inattendu
 
-[[Merari|Məřāřī]] a deux fils, Maḥlī et Mūshī. C'est ce que disent *Exode* 6:19 et *Nombres* 3:33. Pourtant, quand [[Dawid|Dāwid]] fait tirer au sort le service des Ləwiyyim, une troisième branche apparaît, celle de Yaʿăziyyāhū (*1 Chroniques* 24:26). Elle a même plusieurs représentants : [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] et [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]] (*1 Chroniques* 24:27). Yaʿăziyyāhū est peut-être un descendant plus lointain de Məřāřī. Le livre n'explique rien.
+[[Merari|Məřāřī]] a deux fils, [[Maḥli-fils-de-Merari|Maḥlī]] et [[Mushi|Mūshī]]. C'est ce que disent *Exode* 6:19 et *Nombres* 3:33. Pourtant, quand [[Dawid|Dāwid]] fait tirer au sort le service des [[Lewi|Ləwiyyim]], une troisième branche apparaît, celle de Yaʿăziyyāhū (*1 Chroniques* 24:26). Elle a même plusieurs représentants : [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] et [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]] (*1 Chroniques* 24:27). Yaʿăziyyāhū est peut-être un descendant plus lointain de [[Merari|Məřāřī]]. Le livre n'explique rien.
 
 ## Voir aussi
 

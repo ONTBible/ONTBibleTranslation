@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 De *gādaʿ* (*gādaʿ* / גָּדַע) — ==abattre, couper net==, le geste qui tranche un tronc ou brise une corne. Le texte n'explique pas ce nom. Mais c'est le verbe que *Deutéronome* 7:5 emploie pour les poteaux sacrés des peuples du pays : *leurs ʾăshéřīm, vous les abattrez*. Et la nuit même de son appel, cet homme reçoit l'ordre de couper l'*ʾăshéřāh* dressée près de l'autel de son père (*Juges* 6:25). Le verbe y est un autre, *kāřath* ; le geste est le même. ==Celui qui abat== : le nom le dit, et le récit le lui fait faire.
 
 ## Ce que le corpus en fait
 
-On le trouve ==caché==. Il bat le blé dans le pressoir, au fond de la cuve où l'on foule le raisin, pour que Midyān ne voie pas qu'il reste du grain. C'est là que le **malʾākh** de **YHWH** s'assied sous le térébinthe d'ʿOfřāh et lui dit : « **YHWH** est avec toi, **gibbōř** de force ». L'homme qui se cache est salué du nom de ce qu'il n'est pas encore. Il objecte : son millier est le plus faible de [[Menashsheh|Mənashshèh]], et lui le plus petit de la maison de son père.
+On le trouve ==caché==. Il bat le blé dans le pressoir, au fond de la cuve où l'on foule le raisin, pour que [[Midyan|Midyān]] ne voie pas qu'il reste du grain. C'est là que le **malʾākh** de **YHWH** s'assied sous le térébinthe d'[[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] et lui dit : « **YHWH** est avec toi, **gibbōř** de force ». L'homme qui se cache est salué du nom de ce qu'il n'est pas encore. Il objecte : son millier est le plus faible de [[Menashsheh|Mənashshèh]], et lui le plus petit de la maison de son père.
 
 Il bâtit un *mizbéaḥ* et le nomme ==**YHWH** **shālōm**==.
 
@@ -24,15 +24,15 @@ Puis, la nuit même, il fait ce que son **shém** dit. Il renverse le *mizbéa�
 
 Au matin, la ville veut sa mort. Son père répond : si [[Baʿal]] est un dieu, qu'il plaide lui-même. D'où un second **shém**, *Yəřubbaʿal* (*Yəřubbaʿal* / יְרֻבַּעַל) : ==que [[Baʿal]] plaide contre lui== (*Juges* 6:32).
 
-C'est l'explication du récit. Plusieurs savants pensent que le nom voulait d'abord dire autre chose : « *que Baʿal soit grand* ». Il existait en tout cas au temps des juges : on l'a lu, écrit à l'encre, sur une petite cruche trouvée près de Lākhīsh, qui date de 1100 environ avant notre ère. ==Rien ne dit que ce soit la cruche de Gidʿōn== ; c'est le même nom, à la même époque.
+C'est l'explication du récit. Plusieurs savants pensent que le nom voulait d'abord dire autre chose : « *que [[Baʿal]] soit grand* ». Il existait en tout cas au temps des juges : on l'a lu, écrit à l'encre, sur une petite cruche trouvée près de [[Lakhish|Lākhīsh]], qui date de 1100 environ avant notre ère. ==Rien ne dit que ce soit la cruche de Gidʿōn== ; c'est le même nom, à la même époque.
 
-Quand Midyān et ses alliés passent et campent dans la vallée de Yizřəʿèʾl, *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — le verbe du vêtement, avec la **řūaḥ** pour sujet. Il sonne du *shōfāř*, et le clan d'ʾĂvīʿèzèř se lève derrière lui. La même tournure revient pour ʿĂmāsay (*1 Chroniques* 12:19 (12:18)) et pour Zəkhařyāh fils de Yəhōyādāʿ, le **kohén** (*2 Chroniques* 24:20), chaque fois juste avant qu'un homme parle ou agisse pour les autres.
+Quand [[Midyan|Midyān]] et ses alliés passent et campent dans la vallée de [[Yizreʿeʾl|Yizřəʿèʾl]], *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — le verbe du vêtement, avec la **řūaḥ** pour sujet. Il sonne du *shōfāř*, et le clan d'[[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]] se lève derrière lui. La même tournure revient pour [[ʿAmasay-chef-des-Trente|ʿĂmāsay]] (*1 Chroniques* 12:19 (12:18)) et pour [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]] fils de [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], le **kohén** (*2 Chroniques* 24:20), chaque fois juste avant qu'un homme parle ou agisse pour les autres.
 
 ### Ce qui suit
 
 Il demande des signes, et le corpus les lui accorde : la toison mouillée sur l'aire sèche, puis sèche sur l'aire mouillée — la **gizzāh** porte la scène.
 
-Son armée est réduite de trente-deux mille hommes à trois cents, pour que [[Yisřāʾél]] ne dise pas : *ma main m'a sauvé*. La nuit, les trois cents brisent des cruches où brûlent des torches, et le camp de Midyān se retourne contre lui-même.
+Son armée est réduite de trente-deux mille hommes à trois cents, pour que [[Yisřāʾél]] ne dise pas : *ma main m'a sauvé*. La nuit, les trois cents brisent des cruches où brûlent des torches, et le camp de [[Midyan|Midyān]] se retourne contre lui-même.
 
 Quand on lui offre de régner, lui et ses fils après lui, il refuse en trois temps : « je ne gouvernerai pas sur vous, et mon fils ne gouvernera pas sur vous : **YHWH** gouvernera sur vous » (*Juges* 8:23). Puis il se fait un éphod de l'or du butin, et ==cela devient un piège pour sa maison==. Le corpus tient les deux ensemble, sans les accorder.
 

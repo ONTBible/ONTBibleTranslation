@@ -9,13 +9,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte ». *Yāh* est une forme courte de **YHWH**.
 
 ## Vers la fin de la liste
 
-Sous le grand **kohén** Yōyāqīm, chaque famille qui sert au sanctuaire a son chef. Ḥăshavyāh conduit celle de [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Néhémie* 12:21). Il est l'avant-dernier nommé. Après lui vient [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]], et la liste s'arrête. Trois versets plus loin, un autre [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] est cité, mais il est chef chez les Ləwiyyim (*Néhémie* 12:24).
+Sous le grand **kohén** [[Yoyaqim|Yōyāqīm]], chaque famille qui sert au sanctuaire a son chef. Ḥăshavyāh conduit celle de [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Néhémie* 12:21). Il est l'avant-dernier nommé. Après lui vient [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]], et la liste s'arrête. Trois versets plus loin, un autre [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] est cité, mais il est chef chez les [[Lewi|Ləwiyyim]] (*Néhémie* 12:24).
 
 ## Le même nom
 

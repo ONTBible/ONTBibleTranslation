@@ -4,15 +4,15 @@
 
 *SAF* — une seule syllabe.
 
-## Le shém
+## Le **Shém**
 
 (*Saf* / סַף). En hébreu, le mot *saf* désigne un seuil, ou un bassin. On ne sait pas si le nom vient de là.
 
 ## Tué au combat
 
-Saf est un guerrier des Pəlishtīm, de la descendance de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]]. Il meurt dans une bataille contre les hommes de Dāwid, frappé par [[Sibbekhay|Sibbəkhay]] (*2 Samuel* 21:18).
+Saf est un guerrier des [[Pelishtim|Pəlishtīm]], de la descendance de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]]. Il meurt dans une bataille contre les hommes de [[Dawid|Dāwid]], frappé par [[Sibbekhay|Sibbəkhay]] (*2 Samuel* 21:18).
 
-L'autre récit de ce combat change deux détails. L'homme s'y appelle *Sippay*, et l'on se bat à Gèzèř, non à Gōv (*1 Chroniques* 20:4). Il ajoute que les Pəlishtīm furent soumis.
+L'autre récit de ce combat change deux détails. L'homme s'y appelle *Sippay*, et l'on se bat à [[Gezer|Gèzèř]], non à [[Gov|Gōv]] (*1 Chroniques* 20:4). Il ajoute que les [[Pelishtim|Pəlishtīm]] furent soumis.
 
 ## Voir aussi
 

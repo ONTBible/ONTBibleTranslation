@@ -6,15 +6,15 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
-(*Laḥmī* / לַחְמִי) rappelle *lèḥèm*, le pain. C'est aussi la fin de *Béth ha-Laḥmī*, « l'homme de Béth Lèḥèm ».
+(*Laḥmī* / לַחְמִי) rappelle *lèḥèm*, le pain. C'est aussi la fin de *Béth ha-Laḥmī*, « l'homme de [[Beit-Leḥem|Béth Lèḥèm]] ».
 
 ## Le frère de Golyath, ou Golyath ?
 
-Laḥmī combat pour les Pəlishtīm. Le bois de sa lance est gros « *comme un rouleau de tisserands* ». [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] le tue. Laḥmī est, d'après ce récit, le « *frère de Golyath* » (*1 Chroniques* 20:5).
+Laḥmī combat pour les [[Pelishtim|Pəlishtīm]]. Le bois de sa lance est gros « *comme un rouleau de tisserands* ». [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] le tue. Laḥmī est, d'après ce récit, le « *frère de Golyath* » (*1 Chroniques* 20:5).
 
-Un autre livre raconte le même combat, et Laḥmī n'y est pas. Là, ʾÈlḥānān est « *de Béth Lèḥèm* », en hébreu *Béth ha-Laḥmī*, et c'est [[Golyat|Golyath]] lui-même qu'il tue (*2 Samuel* 21:19). Les deux phrases se ressemblent beaucoup. Un copiste a pu lire de travers la fin de *Béth ha-Laḥmī* et en faire un nom d'homme. Ou bien l'erreur est dans l'autre livre. On ne peut pas trancher.
+Un autre livre raconte le même combat, et Laḥmī n'y est pas. Là, [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] est « *de [[Beit-Leḥem|Béth Lèḥèm]]* », en hébreu *Béth ha-Laḥmī*, et c'est [[Golyat|Golyath]] lui-même qu'il tue (*2 Samuel* 21:19). Les deux phrases se ressemblent beaucoup. Un copiste a pu lire de travers la fin de *Béth ha-Laḥmī* et en faire un nom d'homme. Ou bien l'erreur est dans l'autre livre. On ne peut pas trancher.
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿAzřīʾél* / עַזְרִיאֵל) veut dire « mon aide est **ʾÉl** ».
 
 ## Un nom dans un ordre d'arrestation
 
-Le fils de ʿAzřīʾél, [[Serayahu|Səřāyāhū]], sert le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Avec deux autres, il doit saisir Bāřūkh et Yiřməyāhū après l'affaire du rouleau brûlé (*Jérémie* 36:26). Ils ne les trouveront pas.
+Le fils de ʿAzřīʾél, [[Serayahu|Səřāyāhū]], sert le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Avec deux autres, il doit saisir [[Barukh|Bāřūkh]] et [[Yirmeyahu|Yiřməyāhū]] après l'affaire du rouleau brûlé (*Jérémie* 36:26). Ils ne les trouveront pas.
 
 Du père, le texte ne garde que le nom.
 

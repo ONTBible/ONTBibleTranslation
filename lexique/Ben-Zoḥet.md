@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
-(*Bèn-Zōḥéth* / בֶּן־זוֹחֵת). Le nom veut dire « fils de Zōḥéth ». On ne sait pas ce que veut dire Zōḥéth.
+(*Bèn-Zōḥéth* / בֶּן־זוֹחֵת). Le nom veut dire « fils de [[Zoḥet|Zōḥéth]] ». On ne sait pas ce que veut dire [[Zoḥet|Zōḥéth]].
 
 ## Le verset s'arrête trop tôt
 
-« *Et les fils de [[Yishʿi-pere-de-Zoḥet|Yishʿī]] : Zōḥéth et Bèn-Zōḥéth* » (*1 Chroniques* 4:20). Un frère de [[Zoḥet|Zōḥéth]] qui s'appelle « fils de Zōḥéth », c'est étrange. Peut-être le texte disait-il : « et le fils de Zōḥéth », suivi d'un nom qui s'est perdu. La liste passe en effet tout de suite à une autre famille. Bèn-Zōḥéth serait alors un petit-fils de Yishʿī, dont on n'a plus le nom.
+« *Et les fils de [[Yishʿi-pere-de-Zoḥet|Yishʿī]] : [[Zoḥet|Zōḥéth]] et Bèn-Zōḥéth* » (*1 Chroniques* 4:20). Un frère de [[Zoḥet|Zōḥéth]] qui s'appelle « fils de [[Zoḥet|Zōḥéth]] », c'est étrange. Peut-être le texte disait-il : « et le fils de [[Zoḥet|Zōḥéth]] », suivi d'un nom qui s'est perdu. La liste passe en effet tout de suite à une autre famille. Bèn-Zōḥéth serait alors un petit-fils de [[Yishʿi-pere-de-Zoḥet|Yishʿī]], dont on n'a plus le nom.
 
 ## Voir aussi
 

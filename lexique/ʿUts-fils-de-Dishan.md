@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *ts* : d'un seul geste, comme dans « tsar ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿŪts* / עוּץ). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'un pays.
 
 ## Un nom lié au pays d'ʾĔdōm
 
-ʿŪts est le premier des deux fils de [[Dishan-pere-de-ʿUts|Dīshān]], chez les Ḥořī de Séʿīř (*Genèse* 36:28 ; *1 Chroniques* 1:42).
+ʿŪts est le premier des deux fils de [[Dishan-pere-de-ʿUts|Dīshān]], chez les [[Ḥorim|Ḥořī]] de [[Seʿir|Séʿīř]] (*Genèse* 36:28 ; *1 Chroniques* 1:42).
 
-Trois hommes s'appellent ainsi dans la *Genèse*. Celui-ci vit dans la montagne qui deviendra ʾĔdōm. Or les *Lamentations* s'adressent à la « *fille d'ʾĔdōm, qui habites au pays de ʿŪts* » (*Lamentations* 4:21). C'est aussi « *au pays de ʿŪts* » que vit ʾIyyōv (*Job* 1:1). Ce pays doit peut-être son nom au fils de Dīshān, mais aucun verset ne l'affirme.
+Trois hommes s'appellent ainsi dans la *Genèse*. Celui-ci vit dans la montagne qui deviendra [[ʾEdom|ʾĔdōm]]. Or les *Lamentations* s'adressent à la « *fille d'[[ʾEdom|ʾĔdōm]], qui habites au pays de ʿŪts* » (*Lamentations* 4:21). C'est aussi « *au pays de [[ʿOuts|ʿŪts]]* » que vit [[ʾIyyov|ʾIyyōv]] (*Job* 1:1). Ce pays doit peut-être son nom au fils de [[Dishan-pere-de-ʿUts|Dīshān]], mais aucun verset ne l'affirme.
 
 ## Voir aussi
 

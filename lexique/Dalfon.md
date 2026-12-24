@@ -6,7 +6,7 @@
 
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Dalfōn* / דַּלְפוֹן). On n'est pas sûr du sens. Le nom ressemble au verbe hébreu *dālaf*, goutter, comme un toit qui fuit. Mais il peut être perse, comme ceux de ses frères.
 
@@ -14,7 +14,7 @@
 
 Dalfōn suit l'aîné de la liste, [[Parshandataʾ|Pařshandāthāʾ]] (*Esther* 9:7). Son père [[Haman|Hāmān]] se vantait volontiers « *du grand nombre de ses fils* » (*Esther* 5:11).
 
-C'était un soir, devant ses amis et sa **ʾishshāh**. Moins d'un an plus tard, à Shūshan, les dix sont tués le même jour. Le texte aligne leurs noms sans un mot sur aucun d'eux.
+C'était un soir, devant ses amis et sa **ʾishshāh**. Moins d'un an plus tard, à [[Shushan|Shūshan]], les dix sont tués le même jour. Le texte aligne leurs noms sans un mot sur aucun d'eux.
 
 ## Voir aussi
 

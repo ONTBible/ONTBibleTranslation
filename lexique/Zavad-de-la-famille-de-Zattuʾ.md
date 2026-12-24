@@ -7,13 +7,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Zāvād* / זָבָד) veut dire « il a donné », ou bien « un don ».
 
 ## Un nom qui revient trois fois
 
-Zāvād, de la famille de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], a épousé une étrangère (*Esdras* 10:27). Deux autres Zāvād sont dans le même cas, [[Zavad-de-la-famille-de-Ḥashum|l'un]] chez Ḥāshum, [[Zavad-de-la-famille-de-Nevo|l'autre]] chez Nəvō (*Esdras* 10:33 et 10:43). Bien avant eux, un Zāvād avait une mère étrangère : Shimʿāth, du peuple de ʿAmmōn. Il fut l'un des deux hommes qui tuèrent le **mèlèkh** Yōʾāsh, roi de Yəhūdāh (*2 Chroniques* 24:25-26).
+Zāvād, de la famille de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], a épousé une étrangère (*Esdras* 10:27). Deux autres Zāvād sont dans le même cas, [[Zavad-de-la-famille-de-Ḥashum|l'un]] chez [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], [[Zavad-de-la-famille-de-Nevo|l'autre]] chez [[Nevo|Nəvō]] (*Esdras* 10:33 et 10:43). Bien avant eux, un Zāvād avait une mère étrangère : [[Shimʿat|Shimʿāth]], du peuple de [[ʿAmmon|ʿAmmōn]]. Il fut l'un des deux hommes qui tuèrent le **mèlèkh** [[Yoʾash|Yōʾāsh]], roi de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 24:25-26).
 
 ## Le même nom
 

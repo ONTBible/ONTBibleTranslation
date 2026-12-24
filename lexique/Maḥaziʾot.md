@@ -8,7 +8,7 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Maḥăzīʾōth* / מַחֲזִיאוֹת) veut dire « visions ».
 

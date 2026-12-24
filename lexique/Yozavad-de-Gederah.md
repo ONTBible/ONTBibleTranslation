@@ -7,15 +7,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) veut dire « **YHWH** a donné ». *Yō* est une forme courte de **YHWH**.
 
 ## Le Gədéřāthī
 
-Le nom était courant. Dans le même chapitre, deux chefs de Mənashshèh s'appellent aussi Yōzāvād, et ils sont nommés dans une seule phrase. Notre homme se reconnaît à sa ville : c'est « *le Gədéřāthī* », l'homme de Gədéřāh (*1 Chroniques* 12:5 (12:4)).
+Le nom était courant. Dans le même chapitre, deux chefs de [[Menashsheh|Mənashshèh]] s'appellent aussi Yōzāvād, et ils sont nommés dans une seule phrase. Notre homme se reconnaît à sa ville : c'est « *le [[Gederah|Gədéřāthī]]* », l'homme de [[Gederah|Gədéřāh]] (*1 Chroniques* 12:5 (12:4)).
 
-Une Gədéřāh se trouve dans les collines de Yəhūdāh (*Josué* 15:36). Mais la troupe où il est compté vient de Binyāmin. Il y avait donc peut-être une autre Gədéřāh, dont l'emplacement est perdu. [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]] est cité juste avant lui.
+Une [[Gederah|Gədéřāh]] se trouve dans les collines de [[Yehudah|Yəhūdāh]] (*Josué* 15:36). Mais la troupe où il est compté vient de [[Binyamin|Binyāmin]]. Il y avait donc peut-être une autre [[Gederah|Gədéřāh]], dont l'emplacement est perdu. [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]] est cité juste avant lui.
 
 ## Le même nom
 

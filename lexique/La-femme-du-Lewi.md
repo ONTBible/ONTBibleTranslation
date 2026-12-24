@@ -2,7 +2,7 @@
 
 ## Elle s'en va
 
-Elle est de Béth Lèḥèm. [[Le-Lewi-de-Givʿah|Un homme de la tribu de Léwī]] l'a prise pour **ʾishshāh** de second rang, une épouse qui a moins de droits. Le texte ne donne pas son nom.
+Elle est de [[Beit-Leḥem|Béth Lèḥèm]]. [[Le-Lewi-de-Givʿah|Un homme de la tribu de Léwī]] l'a prise pour **ʾishshāh** de second rang, une épouse qui a moins de droits. Le texte ne donne pas son nom.
 
 Elle le quitte et rentre chez son père. Le verset hébreu dit qu'elle s'est prostituée, ou qu'elle lui a été infidèle. Une ancienne traduction grecque dit qu'elle s'est fâchée contre lui. Les deux lectures existent.
 
@@ -10,7 +10,7 @@ Elle reste quatre mois. Quand il vient la chercher, c'est elle qui le fait entre
 
 ## La porte de Givʿāh
 
-Sur la route du retour, ils dorment à Givʿāh, chez [[Le-vieil-homme-de-Givʿah|un vieil homme]]. Des hommes de la ville encerclent la maison. Ils veulent son mari. Le vieil homme leur propose sa propre fille et elle. Ils n'écoutent pas.
+Sur la route du retour, ils dorment à [[Givʿah-de-Binyamin|Givʿāh]], chez [[Le-vieil-homme-de-Givʿah|un vieil homme]]. Des hommes de la ville encerclent la maison. Ils veulent son mari. Le vieil homme leur propose sa propre fille et elle. Ils n'écoutent pas.
 
 Alors son mari la saisit et la pousse dehors. « *Ils la connurent et la maltraitèrent toute la nuit, jusqu'au matin* » (*Juges* 19:25). « Connaître » veut dire ici qu'ils la violent. Ils la laissent partir quand le jour se lève.
 
@@ -22,7 +22,7 @@ Il lui dit de se lever. Elle ne répond pas. Le verset ne dit pas à quel moment
 
 ## Douze morceaux
 
-Il découpe son corps en douze et en envoie les morceaux dans tout [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Elle n'a pas de tombe dans le récit.
+Il découpe son corps en douze et en envoie les morceaux dans tout [[Yisraʾel|Yisřāʾél]]. Elle n'a pas de tombe dans le récit.
 
 Ceux qui voient disent : « *Pensez à elle, tenez conseil et parlez* » (*Juges* 19:30). Plus loin, le narrateur l'appelle « *la femme assassinée* » (*Juges* 20:4).
 

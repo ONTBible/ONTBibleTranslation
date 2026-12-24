@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĀnéř* / עָנֵר), l'un des trois alliés d'[[ʾAvřām]]. On ne sait pas ce que son nom veut dire, et les textes anciens ne l'écrivent pas tous pareil : un rouleau de Qumrân l'appelle *Arnem*.
 
 ## Des alliés dans le pays
 
-Il est frère de [[Mamřéʾ]] l'[[ʾĔmořī]] et d'[[ʾÈshkol]]. Le texte les appelle *baʿălé vəřīth ʾAvřām* : ==ceux qui sont liés à [[ʾAvřām]] par une **bəřīth**== (*Genèse* 14:13).
+Il est frère de [[Mamřéʾ]] l'[[ʾĔmořī]] et d'[[ʾÈshkol]]. Le texte les appelle *baʿălé vəřīth [[ʾAvram|ʾAvřām]]* : ==ceux qui sont liés à [[ʾAvřām]] par une **bəřīth**== (*Genèse* 14:13).
 
 Arrête-toi une seconde là-dessus. [[ʾAvřām]] a reçu la promesse d'un pays, et ce pays est habité. Il n'y vit pourtant pas en ennemi. Il a des voisins, il s'est engagé avec eux, et quand il part de nuit délivrer [[Lōt]], ==ces voisins marchent avec lui==.
 

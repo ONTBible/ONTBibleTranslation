@@ -8,15 +8,15 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) veut dire « œuvre de **YHWH** ».
 
 ## Habitant de Yəřūshālayim
 
-Le livre de *Néhémie* donne les noms des chefs qui vivent dans la ville après la réparation des murs. Pour la tribu de Yəhūdāh, il en cite deux : [[ʿAtayah|ʿĂthāyāh]], puis Maʿăséyāh, avec sept noms d'ancêtres (*Néhémie* 11:5).
+Le livre de *Néhémie* donne les noms des chefs qui vivent dans la ville après la réparation des murs. Pour la tribu de [[Yehudah|Yəhūdāh]], il en cite deux : [[ʿAtayah|ʿĂthāyāh]], puis Maʿăséyāh, avec sept noms d'ancêtres (*Néhémie* 11:5).
 
-Une liste du livre des *Chroniques* ressemble beaucoup à celle-ci. À cette place, elle nomme « *ʿĂsāyāh, le premier-né* », du groupe des Shīlōnī (*1 Chroniques* 9:5). Les deux noms sont proches. C'est peut-être le même homme.
+Une liste du livre des *Chroniques* ressemble beaucoup à celle-ci. À cette place, elle nomme « [[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh]]*, le premier-né* », du groupe des [[Shiloh|Shīlōnī]] (*1 Chroniques* 9:5). Les deux noms sont proches. C'est peut-être le même homme.
 
 ## Voir aussi
 

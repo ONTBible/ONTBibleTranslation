@@ -6,7 +6,7 @@
 
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Shāshay* / שָׁשַׁי) : on ne sait pas ce que ce nom veut dire.
 

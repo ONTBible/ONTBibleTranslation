@@ -9,21 +9,21 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Ḥètsřōn* / חֶצְרוֹן). Le nom vient de *ḥātséř*, une cour fermée par une clôture. Deux lieux du pays de Yəhūdāh, au midi, le portent aussi.
+(*Ḥètsřōn* / חֶצְרוֹן). Le nom vient de *ḥātséř*, une cour fermée par une clôture. Deux lieux du pays de [[Yehudah|Yəhūdāh]], au midi, le portent aussi.
 
 ## Deux Ḥètsřōn dans le même voyage
 
-La famille de Yaʿăqov descend à Mitsřayim, et la *Genèse* donne la liste des voyageurs. Ḥètsřōn y est le troisième fils de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Genèse* 46:9).
+La famille de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] descend à [[Mitsrayim|Mitsřayim]], et la *Genèse* donne la liste des voyageurs. Ḥètsřōn y est le troisième fils de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Genèse* 46:9).
 
-Trois versets plus loin, la liste nomme un second [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], petit-fils de Yəhūdāh. Řəʾūvén et Yəhūdāh sont frères : les deux garçons sont donc de la même parenté.
+Trois versets plus loin, la liste nomme un second [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], petit-fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] et [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] sont frères : les deux garçons sont donc de la même parenté.
 
 ## Deux clans du même nom
 
-Quand on compte le peuple au bord du Yařdén, chacun des deux a donné naissance à un clan, et les deux clans portent le même nom (*Nombres* 26:6 et 26:21). Seule la tribu permet de savoir duquel on parle.
+Quand on compte le peuple au bord du [[Yarden|Yařdén]], chacun des deux a donné naissance à un clan, et les deux clans portent le même nom (*Nombres* 26:6 et 26:21). Seule la tribu permet de savoir duquel on parle.
 
-De l'autre Ḥètsřōn descend le **mèlèkh** Dāwid. De celui-ci, la Bible ne nomme aucun enfant. *1 Chroniques* 5:3 répète seulement sa place parmi les quatre fils de l'aîné.
+De l'autre [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] descend le **mèlèkh** [[Dawid|Dāwid]]. De celui-ci, la Bible ne nomme aucun enfant. *1 Chroniques* 5:3 répète seulement sa place parmi les quatre fils de l'aîné.
 
 ## Voir aussi
 

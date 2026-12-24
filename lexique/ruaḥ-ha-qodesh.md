@@ -20,7 +20,7 @@ Prenons les deux mots l'un après l'autre, et la formule cesse d'être un bloc.
 
 **Qodèsh** : l'état de ce qui est ==mis à part pour un office==. Une jarre qu'on retire de l'usage de la maison pour le service, un jour qu'on retire du compte des jours ordinaires.
 
-**Řūaḥ ha-Qodèsh**, c'est donc ==la **Řūaḥ** de la mise à part==. L'hébreu ne dit pas qu'elle est d'une matière plus pure. Il la nomme par ce à quoi elle appartient. Et un récit montre ce qu'elle fait. Shəmūʾél verse l'huile sur Dāwid au milieu de ses frères, « *et la* **Řūaḥ** *de* **YHWH** *fondit sur Dāwid, à partir de ce jour* » (1 Samuel 16:13). Or verser l'huile sur quelqu'un, c'est le mettre à part : « *tu les oindras, et tu les mettras à part* », dit la loi des **kohănīm** (Exode 30:30). ==L'huile et la **Řūaḥ** arrivent ensemble, sur un homme pris parmi ses frères.==
+**Řūaḥ ha-Qodèsh**, c'est donc ==la **Řūaḥ** de la mise à part==. L'hébreu ne dit pas qu'elle est d'une matière plus pure. Il la nomme par ce à quoi elle appartient. Et un récit montre ce qu'elle fait. [[Shemuʾel|Shəmūʾél]] verse l'huile sur [[Dawid|Dāwid]] au milieu de ses frères, « *et la* **Řūaḥ** *de* **YHWH** *fondit sur [[Dawid|Dāwid]], à partir de ce jour* » (1 Samuel 16:13). Or verser l'huile sur quelqu'un, c'est le mettre à part : « *tu les oindras, et tu les mettras à part* », dit la loi des **kohănīm** (Exode 30:30). ==L'huile et la **Řūaḥ** arrivent ensemble, sur un homme pris parmi ses frères.==
 
 ## Trois versets, et un petit mot en plus
 

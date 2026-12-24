@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿādāh* / אֶלְעָדָה). Le nom veut dire « Dieu a orné », comme on met une parure.
 
 ## Entre deux Taḥath
 
-ʾÈlʿādāh est de la tribu d'ʾÈfřayim. Son père s'appelle [[Taḥat-fils-de-Bered|Taḥath]], et il donne ce nom à son propre fils, [[Taḥat-fils-d-ʾElʿadah|Taḥath]] (*1 Chroniques* 7:20). L'enfant porte donc le nom de son grand-père.
+ʾÈlʿādāh est de la tribu d'[[ʾEfrayim|ʾÈfřayim]]. Son père s'appelle [[Taḥat-fils-de-Bered|Taḥath]], et il donne ce nom à son propre fils, [[Taḥat-fils-d-ʾElʿadah|Taḥath]] (*1 Chroniques* 7:20). L'enfant porte donc le nom de son grand-père.
 
-Un nom presque pareil, ʾÈlʿād, se lit au verset suivant. C'est un autre homme.
+Un nom presque pareil, [[ʾElʿad|ʾÈlʿād]], se lit au verset suivant. C'est un autre homme.
 
 ## Voir aussi
 

@@ -8,19 +8,19 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yədaʿyāh* / יְדַעְיָה). Le nom vient de *yādaʿ*, connaître. Il veut dire « Yāh a connu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un kohén qui habite Yəřūshālayim
 
-Après le retour de Bāvèl, la ville a peu d'habitants. Deux listes gardent les noms de ceux qui s'y installent. Dans les deux, Yədaʿyāh ouvre la partie des **kohănīm**, ceux qui servent au sanctuaire (*1 Chroniques* 9:10 et *Néhémie* 11:10).
+Après le retour de [[Bavel|Bāvèl]], la ville a peu d'habitants. Deux listes gardent les noms de ceux qui s'y installent. Dans les deux, Yədaʿyāh ouvre la partie des **kohănīm**, ceux qui servent au sanctuaire (*1 Chroniques* 9:10 et *Néhémie* 11:10).
 
-Les deux listes ne disent pas tout à fait la même chose. *Néhémie* l'appelle « *Yədaʿyāh, fils de Yōyāřīv* ». *1 Chroniques* écrit « *Yədaʿyāh et Yəhōyāřīv* », comme deux hommes placés côte à côte. Yəhōyāřīv est la forme longue de [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]. Le texte ne dit pas laquelle des deux listes est la bonne.
+Les deux listes ne disent pas tout à fait la même chose. *Néhémie* l'appelle « *Yədaʿyāh, fils de [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]* ». *1 Chroniques* écrit « *Yədaʿyāh et [[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]]* », comme deux hommes placés côte à côte. Yəhōyāřīv est la forme longue de [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]. Le texte ne dit pas laquelle des deux listes est la bonne.
 
 ## Un nom devenu une famille
 
-Les deux noms se suivent encore dans la liste des **kohănīm** montés de Bāvèl avec Zəřubbāvèl et Yéshūaʿ : « *Yōyāřīv, Yədaʿyāh* » (*Néhémie* 12:6). Une génération plus tard, au temps de Yōyāqīm, Yədaʿyāh est le nom d'une maison. Son chef s'appelle [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] (*Néhémie* 12:19).
+Les deux noms se suivent encore dans la liste des **kohănīm** montés de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]] et [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] : « [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]*, Yədaʿyāh* » (*Néhémie* 12:6). Une génération plus tard, au temps de [[Yoyaqim|Yōyāqīm]], Yədaʿyāh est le nom d'une maison. Son chef s'appelle [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] (*Néhémie* 12:19).
 
 Un autre [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh]] est nommé un verset après lui, dans la même liste (*Néhémie* 12:7). Il y avait donc deux familles de ce nom.
 

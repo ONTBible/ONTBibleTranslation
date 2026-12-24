@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Binʿāʾ* / בִּנְעָא). On ne sait pas ce que ce nom veut dire. Il n'est porté par personne d'autre.
 
 ## Une suite de « son fils »
 
-Binʿāʾ est le fils de [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]], dans la famille du roi Shāʾūl. Après son nom, le texte change de manière. Il n'écrit plus « engendra », mais « son fils », trois fois : [[Rafah-fils-de-Binʿaʾ|Řāfāh]], [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]], [[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:37 et 9:43). Binʿāʾ est donc le père des trois, ou bien le père du premier et l'ancêtre des deux autres. La phrase permet les deux lectures.
+Binʿāʾ est le fils de [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]], dans la famille du roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. Après son nom, le texte change de manière. Il n'écrit plus « engendra », mais « son fils », trois fois : [[Rafah-fils-de-Binʿaʾ|Řāfāh]], [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]], [[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:37 et 9:43). Binʿāʾ est donc le père des trois, ou bien le père du premier et l'ancêtre des deux autres. La phrase permet les deux lectures.
 
 ## Voir aussi
 

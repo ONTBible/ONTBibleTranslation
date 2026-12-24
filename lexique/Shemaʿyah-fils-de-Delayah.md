@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
 
 ## Un avertissement payé
 
-La muraille de Yəřūshālayim est presque finie. Nəḥèmyāh, le gouverneur, entre chez Shəmaʿyāh, qui reste enfermé chez lui. Le texte ne dit pas pourquoi. Shəmaʿyāh lui propose de se cacher tous les deux au fond du temple : « *la nuit, ils viennent te tuer* » (*Néhémie* 6:10).
+La muraille de [[Yerushalayim|Yəřūshālayim]] est presque finie. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], le gouverneur, entre chez Shəmaʿyāh, qui reste enfermé chez lui. Le texte ne dit pas pourquoi. Shəmaʿyāh lui propose de se cacher tous les deux au fond du temple : « *la nuit, ils viennent te tuer* » (*Néhémie* 6:10).
 
-Nəḥèmyāh refuse. Un homme comme lui ne s'enfuit pas. Puis il comprend : **ʾĔlohīm** n'a pas envoyé Shəmaʿyāh. ==Deux ennemis de la muraille, Tōviyyāh et Sanvallat, l'ont payé pour lui faire peur== (*Néhémie* 6:12-13).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] refuse. Un homme comme lui ne s'enfuit pas. Puis il comprend : **ʾĔlohīm** n'a pas envoyé Shəmaʿyāh. ==Deux ennemis de la muraille, [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] et [[Sanvallat]], l'ont payé pour lui faire peur== (*Néhémie* 6:12-13).
 
 ## Voir aussi
 

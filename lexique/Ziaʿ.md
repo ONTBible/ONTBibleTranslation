@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Zīaʿ* / זִיעַ). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## L'avant-dernier frère
 
-Zīaʿ est le sixième des sept fils d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:13). Sa tribu, Gād, vit en Gilʿād et en Bāshān, avec ses villages et ses pâturages.
+Zīaʿ est le sixième des sept fils d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:13). Sa tribu, [[Gad-fils-de-Yaʿaqov|Gād]], vit en [[Gilʿad|Gilʿād]] et en [[Bashan|Bāshān]], avec ses villages et ses pâturages.
 
-Des hommes de Gād, avec ceux de Řəʾūvén et la moitié de Mənashshèh, partent un jour en guerre contre les Hagřiʾīm. Ils savent porter le bouclier et tirer à l'arc (*1 Chroniques* 5:18-19). Le texte ne dit pas si Zīaʿ y était.
+Des hommes de [[Gad-fils-de-Yaʿaqov|Gād]], avec ceux de [[Reʾuven|Řəʾūvén]] et la moitié de [[Menashsheh|Mənashshèh]], partent un jour en guerre contre les [[Hagri|Hagřiʾīm]]. Ils savent porter le bouclier et tirer à l'arc (*1 Chroniques* 5:18-19). Le texte ne dit pas si Zīaʿ y était.
 
 ## Voir aussi
 

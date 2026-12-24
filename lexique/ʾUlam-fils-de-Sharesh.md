@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾŪlām* / אוּלָם). On ne sait pas ce que ce nom veut dire.
 
@@ -16,7 +16,7 @@
 
 ʾŪlām est un fils de [[Sharesh|Shāřèsh]] et un petit-fils de [[Makhir-fils-de-Menashsheh|Mākhīř]] (*1 Chroniques* 7:16). Son fils s'appelle [[Bedan-fils-d-ʾUlam|Bədān]].
 
-Le livre conclut alors : « *Voilà les fils de Gilʿād* » (*1 Chroniques* 7:17). C'est étonnant, car Gilʿād est plutôt l'oncle d'ʾŪlām. Mais Gilʿād est aussi le nom d'un pays. La phrase désigne peut-être tous ceux qui y vivent.
+Le livre conclut alors : « *Voilà les fils de Gilʿād* » (*1 Chroniques* 7:17). C'est étonnant, car [[Gilʿad-fils-de-Makhir|Gilʿād]] est plutôt l'oncle d'ʾŪlām. Mais [[Gilʿad|Gilʿād]] est aussi le nom d'un pays. La phrase désigne peut-être tous ceux qui y vivent.
 
 ## Voir aussi
 

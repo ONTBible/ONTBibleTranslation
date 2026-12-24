@@ -7,13 +7,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zikhřī* / זִכְרִי) vient de *zākhař*, se souvenir.
 
 ## Le seul père nommé
 
-Le livre des *Chroniques* énumère les cinq chefs de l'armée de Yəhōshāfāt, **mèlèkh** de Yəhūdāh. Pour quatre d'entre eux, il ne dit pas de qui ils sont les fils. Le troisième fait exception : c'est [[ʿAmasyah|ʿĂmasyāh]], « *fils de Zikhřī* » (*2 Chroniques* 17:16).
+Le livre des *Chroniques* énumère les cinq chefs de l'armée de [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Pour quatre d'entre eux, il ne dit pas de qui ils sont les fils. Le troisième fait exception : c'est [[ʿAmasyah|ʿĂmasyāh]], « *fils de Zikhřī* » (*2 Chroniques* 17:16).
 
 Zikhřī n'est connu que par cette ligne. Une génération plus tard environ, un autre chef de troupe a lui aussi un père appelé [[Zikhri-pere-d-ʾElishafat|Zikhřī]] (*2 Chroniques* 23:1). Le texte ne fait aucun lien entre les deux.
 

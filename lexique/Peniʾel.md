@@ -7,9 +7,9 @@
 - *pe* : un *e* très bref, presque avalé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
-(*Pənīʾél* / פְּנִיאֵל) — *pəné*, ==la face de==, et **ʾÉl**. ==Face d'ʾÉl.== C'est [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] qui le donne, et le texte dit pourquoi : « *car j'ai vu **ʾĔlohīm** face à face, et ma **nèfèsh** a été délivrée* » (*kī-řāʾīthī ʾĔlohīm pānīm ʾèl-pānīm wa-tinnātsél nafshī* / כִּי־רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים וַתִּנָּצֵל נַפְשִׁי), *Genèse* 32:31 (32:30).
+(*Pənīʾél* / פְּנִיאֵל) — *pəné*, ==la face de==, et **ʾÉl**. ==Face d'**ʾÉl**.== C'est [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] qui le donne, et le texte dit pourquoi : « *car j'ai vu **ʾĔlohīm** face à face, et ma **nèfèsh** a été délivrée* » (*kī-řāʾīthī ʾĔlohīm pānīm ʾèl-pānīm wa-tinnātsél nafshī* / כִּי־רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים וַתִּנָּצֵל נַפְשִׁי), *Genèse* 32:31 (32:30).
 
 ==Le texte écrit le nom de deux façons, à un verset d'écart.== Quand [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le donne : *Pənīʾél*, avec un *i*. Au verset suivant, quand il en repart : *Pənūʾél* (פְּנוּאֵל), avec un *ū* — et c'est cette seconde forme que gardent tous les autres livres. C'est le même lieu.
 
@@ -17,9 +17,9 @@
 
 ## Le gué, la nuit, le matin
 
-==Le gué.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] revient de chez [[Lāvān]], et son frère [[ʿÉsāw]] vient au-devant de lui avec quatre cents hommes. La nuit, il fait passer le gué du Yabboq à ses deux **nāshīm**, à ses deux **shəfāḥōth**, à ses onze enfants, à tout ce qu'il a. « *Et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] resta seul* », *Genèse* 32:25 (32:24).
+==Le gué.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] revient de chez [[Lāvān]], et son frère [[ʿÉsāw]] vient au-devant de lui avec quatre cents hommes. La nuit, il fait passer le gué du [[Yabboq]] à ses deux **nāshīm**, à ses deux **shəfāḥōth**, à ses onze enfants, à tout ce qu'il a. « *Et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] resta seul* », *Genèse* 32:25 (32:24).
 
-==La lutte.== « *Un **ʾīsh** lutta avec lui jusqu'à la montée de l'aube.* » Le verbe, *wa-yéʾāvéq*, sonne comme le nom du torrent, *Yabboq*, et comme celui de l'homme, *Yaʿăqov* — le texte les fait entendre ensemble.
+==La lutte.== « *Un **ʾīsh** lutta avec lui jusqu'à la montée de l'aube.* » Le verbe, *wa-yéʾāvéq*, sonne comme le nom du torrent, [[Yabboq|Yabboq]], et comme celui de l'homme, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] — le texte les fait entendre ensemble.
 
 L'**ʾīsh** ne l'emporte pas ; il touche la hanche de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], qui se déboîte. Il demande à partir, car l'aube monte. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] répond : « *je ne te laisserai pas partir que tu ne m'aies doté* ». Il reçoit un autre **shém**, [[Yisřāʾél]]. Il demande le sien à l'**ʾīsh**, qui refuse : « *pourquoi demandes-tu mon **shém** ?* » — et le dote là.
 
@@ -31,7 +31,7 @@ L'**ʾīsh** ne l'emporte pas ; il touche la hanche de [[Yaʿaqov-fils-de-Yits�
 
 ## La ville qui garde le nom
 
-Le lieu devient une ville à l'orient du [[Yařdén]], avec une tour. Ses hommes refusent du pain aux soldats épuisés de [[Gidʿōn]] ; il revient, abat la tour et tue les hommes de la ville (*Juges* 8:8-9, 17). Plus tard, [[Yarovʿam|Yāřovʿām]] la rebâtit (*1 Rois* 12:25). Dans ces livres, elle s'appelle toujours *Pənūʾél*. ==On ne sait pas avec certitude où elle était== : le texte la place au bord du Yabboq, et les savants ont proposé plusieurs collines.
+Le lieu devient une ville à l'orient du [[Yařdén]], avec une tour. Ses hommes refusent du pain aux soldats épuisés de [[Gidʿōn]] ; il revient, abat la tour et tue les hommes de la ville (*Juges* 8:8-9, 17). Plus tard, [[Yarovʿam|Yāřovʿām]] la rebâtit (*1 Rois* 12:25). Dans ces livres, elle s'appelle toujours *Pənūʾél*. ==On ne sait pas avec certitude où elle était== : le texte la place au bord du [[Yabboq]], et les savants ont proposé plusieurs collines.
 
 ## Voir aussi
 

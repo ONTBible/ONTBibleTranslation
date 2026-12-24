@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzī* / עֻזִּי). Le nom vient de *ʿoz*, « la force ».
 
 ## Entre un grand-père et un petit-fils
 
-ʿUzzī est nommé au milieu de trois hommes : [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], son fils, vient avant, et [[Mikhri|Mikhřī]], son père, vient après (*1 Chroniques* 9:8). C'est l'ordre de ces listes, qui partent du vivant et remontent. ʾÉlāh habite Yəřūshālayim. ʿUzzī, lui, n'est pas compté parmi les habitants.
+ʿUzzī est nommé au milieu de trois hommes : [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], son fils, vient avant, et [[Mikhri|Mikhřī]], son père, vient après (*1 Chroniques* 9:8). C'est l'ordre de ces listes, qui partent du vivant et remontent. [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]] habite [[Yerushalayim|Yəřūshālayim]]. ʿUzzī, lui, n'est pas compté parmi les habitants.
 
 Dans la même tribu, bien plus tôt, [[ʿUzzi-fils-de-Belaʿ|un fils de Bèlaʿ]] s'appelait déjà ʿUzzī (*1 Chroniques* 7:7).
 

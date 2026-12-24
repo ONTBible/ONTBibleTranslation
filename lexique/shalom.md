@@ -15,17 +15,17 @@ Un enfant vient de mourir. Sa mère l'a couché sur le lit du **nāvīʾ**, elle
 
 Son fils est mort, et elle dit **shālōm**. Elle passe devant le serviteur, monte jusqu'au **nāvīʾ** et lui saisit les pieds. Le texte n'explique pas sa réponse. L'ONT l'entend ainsi : elle ne déclare pas à un serviteur le manque qu'elle vient ==faire combler==.
 
-La question elle-même est courante. On la pose à qui arrive, à qui l'on croise (*Genèse* 29:6 ; *2 Rois* 9:18). Yōséf la pose à ses frères sur leur père : « *est-ce **shālōm** pour votre père, le vieillard dont vous parliez ? Vit-il encore ?* » (*Genèse* 43:27). C'est à la fois une salutation et une vraie demande : ==est-ce que tout est entier ?==
+La question elle-même est courante. On la pose à qui arrive, à qui l'on croise (*Genèse* 29:6 ; *2 Rois* 9:18). [[Yosef-fils-de-Yaʿaqov|Yōséf]] la pose à ses frères sur leur père : « *est-ce **shālōm** pour votre père, le vieillard dont vous parliez ? Vit-il encore ?* » (*Genèse* 43:27). C'est à la fois une salutation et une vraie demande : ==est-ce que tout est entier ?==
 
 ## Le **shālōm** de la guerre
 
-Voici le verset qui montre le mieux que « paix » ne suffit pas. ʾŪřiyyāh revient du front. Dāwid lui demande « *le **shālōm** de Yōʾāv, le **shālōm** du peuple et le **shālōm** de la guerre* » (*2 Samuel* 11:7).
+Voici le verset qui montre le mieux que « paix » ne suffit pas. [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] revient du front. [[Dawid|Dāwid]] lui demande « *le **shālōm** de [[Yoʾav|Yōʾāv]], le **shālōm** du peuple et le **shālōm** de la guerre* » (*2 Samuel* 11:7).
 
 « La paix de la guerre » n'aurait aucun sens. Il demande ==où en est la guerre==, si tout s'y tient comme il faut. Le mot parle de l'état d'une chose, et il peut se dire même d'un combat.
 
 ## Entier, sans manque
 
-La racine ש־ל־ם dit ==être complet==. On la voit nue quand Néhémie achève la muraille de Yəřūshālayim : au bout de cinquante-deux jours, « *la muraille fut complète* » (*wa-tishlam*, *Néhémie* 6:15).
+La racine ש־ל־ם dit ==être complet==. On la voit nue quand Néhémie achève la muraille de [[Yerushalayim|Yəřūshālayim]] : au bout de cinquante-deux jours, « *la muraille fut complète* » (*wa-tishlam*, *Néhémie* 6:15).
 
 La même racine donne le verbe du remboursement, *shillém*. Un feu part et brûle le grain d'un voisin. Celui qui l'a allumé doit rendre : « *rembourser, il remboursera* » (*shallém yəshallém*, *Exode* 22:5 (22:6)). Rembourser, c'est ==combler ce qui manque==.
 
@@ -39,7 +39,7 @@ L'image est celle d'une plaie mal soignée. ==Dire que tout est entier ne rend r
 
 ## Un nom à ne pas confondre
 
-*ʾAvshālōm* (אַבְשָׁלוֹם), le fils de Dāwid, porte le mot dans son nom, à côté de *ʾāv*, « père ». C'est un **shém**, celui d'un homme, et non un emploi du mot **shālōm**.
+[[ʾAvshalom|ʾAvshālōm]] (אַבְשָׁלוֹם), le fils de [[Dawid|Dāwid]], porte le mot dans son nom, à côté de *ʾāv*, « père ». C'est un **shém**, celui d'un homme, et non un emploi du mot **shālōm**.
 
 ## D'où nous le savons
 

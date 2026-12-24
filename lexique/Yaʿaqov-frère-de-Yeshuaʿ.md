@@ -8,29 +8,29 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 C'est le nom du patriarche, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Yaʿăqov* / יַעֲקֹב) : de *ʿāqév*, le talon, et du verbe qui en sort, marcher sur les talons de quelqu'un, prendre sa place. La fiche du patriarche raconte le nom en entier.
 
-Le français a coupé ce nom en deux : « Jacob » pour la Genèse, « Jacques » pour la *Bəřīth Ḥădāshāh*. Le grec ne le coupe pas, et l'hébreu encore moins. Un homme de [[Natsrat|Nātsəřath]] qui s'appelle ainsi porte ==le nom du père des douze tribus==.
+Le français a coupé ce nom en deux : « Jacob » pour la Genèse, « Jacques » pour la *Bəřīth Ḥădāshāh*. Le grec garde le même nom, avec une terminaison en plus pour le second. L'hébreu n'a qu'une forme. Un homme de [[Natsrat|Nātsəřath]] qui s'appelle ainsi porte ==le nom du père des douze tribus==.
 
 ## Le porteur
 
-Il est l'un des frères de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et le premier que nomment les gens de son village quand ils s'étonnent de lui : « *n'est-il pas le charpentier, le fils de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], le frère de Yaʿăqov, de Yose, de Yəhūdāh et de Shimʿōn ?* » (Marc 6:3). Le grec dit *adelfos*, frère. Les traditions ne s'accordent pas sur ce que ce mot recouvre ici — frère, demi-frère du côté de Yōséf, ou cousin. L'ONT ne tranche pas.
+Il est l'un des frères de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et le premier que nomment les gens de son village quand ils s'étonnent de lui : « *n'est-il pas le charpentier, le fils de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], le frère de Yaʿăqov, de Yose, de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] et de [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn]] ?* » (Marc 6:3). Le grec dit *adelfos*, frère. Les traditions ne s'accordent pas sur ce que ce mot recouvre ici — frère, demi-frère du côté de [[Yosef-epoux-de-Miryam|Yōséf]], ou cousin. L'ONT ne tranche pas.
 
 ## Avant, et après
 
-Jean le dit sans ménagement : ses frères ==ne lui accordaient pas leur confiance== (Jean 7:5). Puis la liste que [[Shaʾul-de-Tarsos|Shāʾūl]] transmet des hommes à qui Yéshūaʿ s'est fait voir, après sa mort, porte ce nom : « *ensuite il s'est fait voir à Yaʿăqov* » (1 Corinthiens 15:7). Le texte ne précise pas lequel ; la plupart des lecteurs y reconnaissent celui-ci. Entre les deux versets, rien n'est raconté. On voit seulement où il était avant, et où on le trouve après.
+Jean le dit sans ménagement : ses frères ==ne lui accordaient pas leur confiance== (Jean 7:5). Puis la liste que [[Shaʾul-de-Tarsos|Shāʾūl]] transmet des hommes à qui [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'est fait voir, après sa mort, porte ce nom : « *ensuite il s'est fait voir à Yaʿăqov* » (1 Corinthiens 15:7). Le texte ne précise pas lequel ; la plupart des lecteurs y reconnaissent celui-ci. Entre les deux versets, rien n'est raconté. On voit seulement où il était avant, et où on le trouve après.
 
 ## Celui qui tient Yəřūshālayim
 
-On le trouve à [[Yerushalayim|Yəřūshālayim]], et au centre. Quand Shāʾūl y monte pour la première fois, il ne voit, en dehors de [[Kéfāʾ]], que lui — « *Yaʿăqov, le frère du maître* » (Galates 1:19). Plus tard, il le compte parmi les trois qu'on tient pour ==des colonnes==, avec Kéfāʾ et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (Galates 2:9). Et quand des gens arrivent à Antioche « *de chez Yaʿăqov* », Kéfāʾ se retire de la table des **gōyim** (Galates 2:12) : son nom suffit à peser à distance.
+On le trouve à [[Yerushalayim|Yəřūshālayim]], et au centre. Quand [[Shaʾul-de-Tarsos|Shāʾūl]] y monte pour la première fois, il ne voit, en dehors de [[Kéfāʾ]], que lui — « *Yaʿăqov, le frère du maître* » (Galates 1:19). Plus tard, il le compte parmi les trois qu'on tient pour ==des colonnes==, avec [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (Galates 2:9). Et quand des gens arrivent à Antioche « *de chez Yaʿăqov* », [[Kefaʾ|Kéfāʾ]] se retire de la table des **gōyim** (Galates 2:12) : son nom suffit à peser à distance.
 
-Dans l'assemblée de Yəřūshālayim, c'est lui qui parle le dernier (Actes des apôtres 15:13-21). Il appelle Kéfāʾ Συμεών, *Sumeōn*, plus près de l'hébreu *Shimʿōn* que le *Simōn* habituel. Et pour dire ce qui arrive aux **gōyim** qui viennent, il va chercher un **nāvīʾ** : « *je relèverai la hutte de [[Dāwid]] qui est tombée* » (Actes des apôtres 15:16, citant Amos 9:11). Une hutte de branchages, celle qu'on dresse pour la fête — non un palais.
+Dans l'assemblée de [[Yerushalayim|Yəřūshālayim]], c'est lui qui parle le dernier (Actes des apôtres 15:13-21). Il appelle [[Kefaʾ|Kéfāʾ]] Συμεών, [[Kefaʾ|Sumeōn]], plus près de l'hébreu *Shimʿōn* que le *Simōn* habituel. Et pour dire ce qui arrive aux **gōyim** qui viennent, il va chercher un **nāvīʾ** : « *je relèverai la hutte de [[Dāwid]] qui est tombée* » (Actes des apôtres 15:16, citant Amos 9:11). Une hutte de branchages, celle qu'on dresse pour la fête — non un palais.
 
 ## Sa mort, et le nom qu'on lui donne
 
-Josèphe, un historien juif de la fin du siècle, raconte sa mort. Vers l'an 62, entre la mort d'un gouverneur romain et l'arrivée du suivant, le **kohén gādōl** Ḥānan fils de Ḥānan fait comparaître « *le frère de Yéshūaʿ qu'on appelle Khristos — Yaʿăqov était son nom* », et le fait lapider. Des habitants de la ville, attachés à la Torah, s'en indignent, et le **kohén gādōl** perd sa charge.
+Josèphe, un historien juif de la fin du siècle, raconte sa mort. Vers l'an 62, entre la mort d'un gouverneur romain et l'arrivée du suivant, le **kohén gādōl** [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] fils de [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] fait comparaître « *le frère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qu'on appelle Khristos — Yaʿăqov était son nom* », et le fait lapider. Des habitants de la ville, attachés à la *tōřāh*, s'en indignent, et le **kohén gādōl** perd sa charge.
 
 La mémoire des premières générations l'a appelé ==le Juste== ; en grec, *ho dikaios*. C'est le mot par lequel la Septante rend presque toujours **tsaddīq**, celui qui est ajusté à l'ordre : ainsi pour [[Noaḥ]] (Genèse 6:9). Et Hégésippe lit sa mort dans un verset d'[[Yeshaʿyahu|Yəshaʿyāhū]] où l'hébreu porte **tsaddīq** (Ésaïe 3:10). Ce même Hégésippe, au deuxième siècle, le montre si souvent à genoux dans le temple, à demander pardon pour le peuple, que ses genoux avaient durci « *comme ceux d'un chameau* ». Il raconte aussi une autre mort : jeté du haut du temple, puis achevé à coups de bâton.
 
@@ -38,7 +38,7 @@ Une des *ʾIggəřōth* porte le nom de Yaʿăqov, et la tradition la lui attrib
 
 ## Voir aussi
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le patriarche dont il porte le nom. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov, fils de Zavday]], l'autre Yaʿăqov des Douze, à ne pas confondre avec lui.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le patriarche dont il porte le nom. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov, fils de Zavday]], l'un des Douze, à ne pas confondre avec lui.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], son frère ; [[Miryam-mère-de-Yeshuaʿ|Miřyām]], sa mère ; [[Natsrat|Nātsəřath]], le village.
 

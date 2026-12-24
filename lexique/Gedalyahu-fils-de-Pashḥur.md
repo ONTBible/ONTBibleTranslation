@@ -9,15 +9,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Gədalyāhū* / גְּדַלְיָהוּ) veut dire « Yāhū est grand ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Il veut la mort du nāvīʾ
 
-Yiřməyāhū répète à la foule que la ville sera prise, et que seuls ceux qui se rendent vivront. Quatre hommes l'entendent. Gədalyāhū, fils de [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], est le deuxième (*Jérémie* 38:1).
+[[Yirmeyahu|Yiřməyāhū]] répète à la foule que la ville sera prise, et que seuls ceux qui se rendent vivront. Quatre hommes l'entendent. Gədalyāhū, fils de [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], est le deuxième (*Jérémie* 38:1).
 
-Ils vont chez le **mèlèkh** demander sa mort, puis ils jettent Yiřməyāhū dans une citerne. Il ne faut pas confondre cet homme avec un autre Gədalyāhū, celui que Bāvèl nommera gouverneur et chez qui Yiřməyāhū ira vivre.
+Ils vont chez le **mèlèkh** demander sa mort, puis ils jettent [[Yirmeyahu|Yiřməyāhū]] dans une citerne. Il ne faut pas confondre cet homme avec un autre [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], celui que [[Bavel|Bāvèl]] nommera gouverneur et chez qui [[Yirmeyahu|Yiřməyāhū]] ira vivre.
 
 ## Voir aussi
 

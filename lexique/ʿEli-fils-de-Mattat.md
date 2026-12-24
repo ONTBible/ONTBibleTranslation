@@ -6,15 +6,15 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
-(*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί). Le grec écrit ici un nom hébreu. On ne sait pas ce qu'il veut dire. Il ressemble au verbe *ʿālāh*, monter. Le [[ʿEli-kohen-à-Shiloh|kohén]] qui éleva le petit Shəmūʾél s'appelait de même.
+(*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί). Le grec écrit ici un nom hébreu. On ne sait pas ce qu'il veut dire. Il ressemble au verbe *ʿālāh*, monter. Le [[ʿEli-kohen-à-Shiloh|kohén]] qui éleva le petit [[Shemuʾel|Shəmūʾél]] s'appelait de même.
 
 ## Le grand-père, selon Luc
 
-Yéshūaʿ a environ trente ans. Il était, « *à ce qu'on pensait, fils de [[Yosef-epoux-de-Miryam|Yōséf]], fils de ʿÉlī* » (*Luc* 3:23). La liste des ancêtres commence là, et ʿÉlī en est le premier nom après Yōséf.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a environ trente ans. Il était, « *à ce qu'on pensait, fils de [[Yosef-epoux-de-Miryam|Yōséf]], fils de ʿÉlī* » (*Luc* 3:23). La liste des ancêtres commence là, et ʿÉlī en est le premier nom après [[Yosef-epoux-de-Miryam|Yōséf]].
 
-*Matthieu* donne un autre père à Yōséf : [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] (*Matthieu* 1:16). On a proposé beaucoup d'explications. Aucun des deux livres n'en donne une.
+*Matthieu* donne un autre père à [[Yosef-epoux-de-Miryam|Yōséf]] : [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] (*Matthieu* 1:16). On a proposé beaucoup d'explications. Aucun des deux livres n'en donne une.
 
 ## Voir aussi
 

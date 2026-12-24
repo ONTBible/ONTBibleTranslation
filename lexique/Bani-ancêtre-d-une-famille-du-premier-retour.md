@@ -4,19 +4,19 @@
 
 *ba-NI* — on appuie sur *NI*.
 
-## Le shém
+## Le **Shém**
 
 (*Bānī* / בָּנִי) vient peut-être du verbe *bānāh*, bâtir.
 
 ## Bānī ou Binnūy
 
-*Esdras* compte 642 hommes chez les fils de Bānī, au retour de Bāvèl (*Esdras* 2:10). À la même place, *Néhémie* écrit un autre nom, Binnūy, et un autre nombre, 648 (*Néhémie* 7:15). Les deux noms se ressemblent beaucoup en hébreu : בני et בנוי, une lettre de plus. C'est sans doute la même famille.
+*Esdras* compte 642 hommes chez les fils de Bānī, au retour de [[Bavel|Bāvèl]] (*Esdras* 2:10). À la même place, *Néhémie* écrit un autre nom, Binnūy, et un autre nombre, 648 (*Néhémie* 7:15). Les deux noms se ressemblent beaucoup en hébreu : בני et בנוי, une lettre de plus. C'est sans doute la même famille.
 
 ## Ceux qui viennent après
 
 Sur la liste des hommes mariés à des étrangères, six sont de Bānī. [[Meshullam-de-la-famille-de-Bani|Məshullām]] est le premier (*Esdras* 10:29). Cinq versets plus loin, la liste nomme encore une famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], plus longue (*Esdras* 10:34). Le livre ne dit pas ce qui les relie.
 
-Au second retour, avec ʿÈzřāʾ, une ligne parle « *des fils de [[Shelomit-fils-de-Yosifyah|Shəlōmīth]], fils de Yōsifyāh* », avec 160 hommes (*Esdras* 8:10). Les autres lignes donnent d'abord le nom de la famille. Ici il manque, et certains pensent que c'était Bānī.
+Au second retour, avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], une ligne parle « *des fils de [[Shelomit-fils-de-Yosifyah|Shəlōmīth]], fils de [[Yosifyah|Yōsifyāh]]* », avec 160 hommes (*Esdras* 8:10). Les autres lignes donnent d'abord le nom de la famille. Ici il manque, et certains pensent que c'était Bānī.
 
 ## Le même nom
 

@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Bèřèkhyāhū* / בֶּרֶכְיָהוּ) veut dire « Yāhū bénit ». Yāhū est une forme courte de **YHWH**.
 
 ## Des vêtements pour les captifs
 
-Bèřèkhyāhū est l'un des quatre chefs d'ʾÈfřayim qui refusent de garder les prisonniers de Yəhūdāh (*2 Chroniques* 28:12). Les soldats laissent là les captifs et le butin. Alors des hommes « *désignés par leur nom* » se lèvent. Ce sont peut-être ces quatre-là. ==Avec le butin, ils habillent ceux qui sont nus== ; ils leur donnent des sandales, à manger, à boire, et mettent les plus faibles sur des ânes (*2 Chroniques* 28:15).
+Bèřèkhyāhū est l'un des quatre chefs d'[[ʾEfrayim|ʾÈfřayim]] qui refusent de garder les prisonniers de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 28:12). Les soldats laissent là les captifs et le butin. Alors des hommes « *désignés par leur nom* » se lèvent. Ce sont peut-être ces quatre-là. ==Avec le butin, ils habillent ceux qui sont nus== ; ils leur donnent des sandales, à manger, à boire, et mettent les plus faibles sur des ânes (*2 Chroniques* 28:15).
 
 ## Voir aussi
 

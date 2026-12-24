@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
-(*ʿĂmāsay* / עֲמָשַׂי) se rattache à *ʿāmas*, porter une charge. Le sens exact n'est pas sûr.
+(*ʿĂmāsay* / עֲמָשַׂי) est souvent rapproché de *ʿāmas*, porter une charge. Mais ce verbe s'écrit avec une autre lettre. Le sens n'est pas sûr.
 
 ## Le premier père de la liste
 
-Quatorze Ləwiyyim se lèvent pour nettoyer le Temple au début du règne de [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Le premier est [[Maḥat-fils-de-ʿAmasay|Maḥath]], « *fils de ʿĂmāsay* » (*2 Chroniques* 29:12). La généalogie de Hémān, le chantre du temps de Dāwid, contient déjà un Maḥath fils d'un ʿĂmāsay (*1 Chroniques* 6:20 (6:35)). Ce sont des ancêtres bien plus anciens, de la même branche de Qəhāth. On y reprenait donc les noms d'autrefois.
+Quatorze [[Lewi|Ləwiyyim]] se lèvent pour nettoyer le Temple au début du règne de [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Le premier est [[Maḥat-fils-de-ʿAmasay|Maḥath]], « *fils de ʿĂmāsay* » (*2 Chroniques* 29:12). La généalogie de [[Heman-le-chanteur|Hémān]], le chantre du temps de [[Dawid|Dāwid]], contient déjà un Maḥath fils d'un ʿĂmāsay (*1 Chroniques* 6:20 (6:35)). Ce sont des ancêtres bien plus anciens, de la même branche de [[Qehat|Qəhāth]]. On y reprenait donc les noms d'autrefois.
 
 ## Voir aussi
 

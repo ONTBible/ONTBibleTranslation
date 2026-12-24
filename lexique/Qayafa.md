@@ -8,7 +8,7 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 Ce n'est pas son nom. C'est ==le nom de sa famille==, ou un surnom qui l'est devenu. Josèphe, l'historien du Second Temple, l'appelle « *Yōséf, qu'on appelait aussi Qayafa* ». Son prénom était donc Yōséf, et *Qayyāfāʾ* disait de quelle maison il était.
 
@@ -18,15 +18,15 @@ Le sens du mot n'est pas établi.
 
 ## Ce que le corpus en fait
 
-Il est **kohén gādōl**, et longtemps. Josèphe le montre nommé par le préfet Valerius Gratus et déposé par Vitellius, le gouverneur de Syrie : cela fait près de dix-huit ans. Il est le gendre de Ḥānan, qui l'a été avant lui (*Jean* 18:13). *Luc* date par eux deux le moment où la parole vient sur [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] au désert (*Luc* 3:2).
+Il est **kohén gādōl**, et longtemps. Josèphe le montre nommé par le préfet Valerius Gratus et déposé par Vitellius, le gouverneur de Syrie : cela fait près de dix-huit ans. Il est le gendre de [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]], qui l'a été avant lui (*Jean* 18:13). *Luc* date par eux deux le moment où la parole vient sur [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] au désert (*Luc* 3:2).
 
 Le **kohén** est celui qui tient ouverts l'un à l'autre le domaine des hommes et celui de **YHWH**. Le récit place cet homme-là, avec cette charge-là, au point où tout se décide.
 
 Un conseil se réunit, inquiet de ce que fait [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et de ce que Rome pourrait en conclure. Qayafa prend la parole : « *vous ne savez rien. Vous ne comprenez pas qu'il vaut mieux pour vous qu'un seul homme meure pour le peuple, et que la nation entière ne périsse pas* » (*Jean* 11:49-50).
 
-*Jean* ajoute aussitôt un commentaire, et c'est lui qui fait de Qayafa un cas : ==il ne l'a pas dit de lui-même==. Étant **kohén gādōl** cette année-là, il a annoncé que Yéshūaʿ allait mourir pour la nation (*Jean* 11:51). Le texte attache la parole à la charge, non à l'homme. « *Cette année-là* » ne peut pas dire un mandat d'un an, puisqu'il est resté en charge bien plus longtemps : c'est l'année dont le récit parle.
+*Jean* ajoute aussitôt un commentaire, et c'est lui qui fait de Qayafa un cas : ==il ne l'a pas dit de lui-même==. Étant **kohén gādōl** cette année-là, il a annoncé que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] allait mourir pour la nation (*Jean* 11:51). Le texte attache la parole à la charge, non à l'homme. « *Cette année-là* » ne peut pas dire un mandat d'un an, puisqu'il est resté en charge bien plus longtemps : c'est l'année dont le récit parle.
 
-C'est dans sa cour que les grands **kohănīm** et les anciens se rassemblent (*Matthieu* 26:3), et c'est à lui que Ḥānan envoie Yéshūaʿ, les mains liées (*Jean* 18:24). Et dans les *Gəvūřōth ha-Nəvīʾīm*, il est encore parmi ceux qui interrogent [[Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Actes des apôtres* 4:6).
+C'est dans sa cour que les grands **kohănīm** et les anciens se rassemblent (*Matthieu* 26:3), et c'est à lui que [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] envoie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], les mains liées (*Jean* 18:24). Et dans les *Gəvūřōth ha-Nəvīʾīm*, il est encore parmi ceux qui interrogent [[Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Actes des apôtres* 4:6).
 
 ## Voir aussi
 

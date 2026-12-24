@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל) est une question : « Qui est comme **ʾÉl** ? », c'est-à-dire comme Dieu.
 
 ## Le premier des quatre frères
 
-Dans la tribu de Yissākhāř, [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] a quatre fils, et Mīkhāʾél est nommé en tête (*1 Chroniques* 7:3). C'était peut-être l'aîné ; le texte ne le précise pas.
+Dans la tribu de [[Yissakhar|Yissākhāř]], [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] a quatre fils, et Mīkhāʾél est nommé en tête (*1 Chroniques* 7:3). C'était peut-être l'aîné ; le texte ne le précise pas.
 
-Au temps de Dāwid, un certain ʿOmřī, « *fils de Mīkhāʾél* », commande la tribu de Yissākhāř (*1 Chroniques* 27:18). Ce [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél]] vient de la même tribu. Rien ne dit si c'est lui.
+Au temps de [[Dawid|Dāwid]], un certain [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]], « *fils de Mīkhāʾél* », commande la tribu de [[Yissakhar|Yissākhāř]] (*1 Chroniques* 27:18). Ce [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél]] vient de la même tribu. Rien ne dit si c'est lui.
 
 ## Voir aussi
 

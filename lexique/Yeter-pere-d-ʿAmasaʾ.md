@@ -7,19 +7,19 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Yèthèř* / יֶתֶר). Le nom veut dire « abondance ». Une fois, il est écrit *Yithřāʾ*.
 
 ## Entré dans la famille de Dāwid
 
-Yèthèř eut un fils d'[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]], la sœur de [[Dawid|Dāwid]] : [[ʿAmasaʾ|ʿĂmāsāʾ]] (*1 Chroniques* 2:17). D'où venait-il ? Un livre le dit Yishməʿéʾlī, de la descendance de [[Yishmaʿeʾl|Yishmāʿéʾl]]. L'autre l'appelle Yisřəʾélī, homme de Yisřāʾél (*2 Samuel* 17:25). La première réponse semble plus probable, car il n'y avait pas de raison de préciser la seconde.
+Yèthèř eut un fils d'[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]], la sœur de [[Dawid|Dāwid]] : [[ʿAmasaʾ|ʿĂmāsāʾ]] (*1 Chroniques* 2:17). D'où venait-il ? Un livre le dit [[Yishmaʿeʾl|Yishməʿéʾlī]], de la descendance de [[Yishmaʿeʾl|Yishmāʿéʾl]]. L'autre l'appelle [[Yisraʾel|Yisřəʾélī]], homme de [[Yisraʾel|Yisřāʾél]] (*2 Samuel* 17:25). La première réponse semble plus probable, car il n'y avait pas de raison de préciser la seconde.
 
 ## Le père d'un homme assassiné
 
-Son fils devint chef de l'armée d'ʾAvshālōm révolté, puis de celle de Dāwid. [[Yoʾav|Yōʾāv]], son cousin, le tua par surprise.
+Son fils devint chef de l'armée d'[[ʾAvshalom|ʾAvshālōm]] révolté, puis de celle de [[Dawid|Dāwid]]. [[Yoʾav|Yōʾāv]], son cousin, le tua par surprise.
 
-Dāwid ne l'oublia pas. En mourant, il rappela ce que Yōʾāv avait fait « *à ʿĂmāsāʾ, fils de Yèthèř* » (*1 Rois* 2:5). Shəlomoh dit à son tour que cet homme valait mieux que son meurtrier (*1 Rois* 2:32).
+[[Dawid|Dāwid]] ne l'oublia pas. En mourant, il rappela ce que [[Yoʾav|Yōʾāv]] avait fait « *à [[ʿAmasaʾ|ʿĂmāsāʾ]], fils de Yèthèř* » (*1 Rois* 2:5). [[Shelomoh|Shəlomoh]] dit à son tour que cet homme valait mieux que son meurtrier (*1 Rois* 2:32).
 
 ## Voir aussi
 

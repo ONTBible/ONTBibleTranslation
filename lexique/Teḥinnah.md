@@ -9,7 +9,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *nn* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Təḥinnāh* / תְּחִנָּה). Le nom est le mot qui dit la supplication, la demande qu'on adresse à plus grand que soi (*1 Rois* 8:28).
 

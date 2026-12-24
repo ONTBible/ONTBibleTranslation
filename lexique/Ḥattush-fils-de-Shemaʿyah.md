@@ -9,15 +9,15 @@
 - *sh* : le « ch » de « chat ».
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥattūsh* / חַטּוּשׁ). On ne sait pas ce que ce nom veut dire.
 
 ## Est-il parti avec ʿÈzřāʾ ?
 
-Ḥattūsh est le premier des fils de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], et le petit-fils de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chroniques* 3:22). Sa famille descend de Dāwid.
+Ḥattūsh est le premier des fils de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], et le petit-fils de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chroniques* 3:22). Sa famille descend de [[Dawid|Dāwid]].
 
-Sous le roi de Perse ʾAřtaḥshastʾ, ʿÈzřāʾ quitte Bāvèl avec des chefs de famille. L'un d'eux est noté ainsi : « *des fils de Dāwid : [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]* ». Les mots suivants sont : « *des fils de Shəkhanyāh* » (*Esdras* 8:2-3). Le nom et la maison sont les mêmes, et l'aïeul aussi, si ces derniers mots parlent encore de lui. C'est peut-être le même homme.
+Sous le roi de Perse [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quitte [[Bavel|Bāvèl]] avec des chefs de famille. L'un d'eux est noté ainsi : « *des fils de [[Dawid|Dāwid]] : [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]* ». Les mots suivants sont : « *des fils de [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]* » (*Esdras* 8:2-3). Le nom et la maison sont les mêmes, et l'aïeul aussi, si ces derniers mots parlent encore de lui. C'est peut-être le même homme.
 
 ## Voir aussi
 

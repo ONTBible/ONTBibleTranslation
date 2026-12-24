@@ -9,15 +9,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. *Yāh* est une forme courte de **YHWH**.
 
 ## Est-ce le nāvīʾ ?
 
-La famille d'[[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] sert au sanctuaire. Au temps du grand **kohén** Yōyāqīm, Zəkhařyāh est son chef (*Néhémie* 12:16).
+La famille d'[[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] sert au sanctuaire. Au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]], Zəkhařyāh est son chef (*Néhémie* 12:16).
 
-Un livre de la Bible porte le même nom, celui du [[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]. Il poussait le peuple à rebâtir la maison de Dieu, et il était lui aussi de la famille d'un ʿIddōʾ (*Zacharie* 1:1). Le nom, la famille et l'époque s'accordent. Il est donc possible que le **nāvīʾ** et ce chef soient une seule personne. Le texte ne le confirme pas.
+Un livre de la Bible porte le même nom, celui du [[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]. Il poussait le peuple à rebâtir la maison de Dieu, et il était lui aussi de la famille d'un [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] (*Zacharie* 1:1). Le nom, la famille et l'époque s'accordent. Il est donc possible que le **nāvīʾ** et ce chef soient une seule personne. Le texte ne le confirme pas.
 
 ## Le même nom
 

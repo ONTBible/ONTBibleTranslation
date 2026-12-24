@@ -6,21 +6,21 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥofnī* / חׇפְנִי). On ne sait pas ce que ce nom veut dire.
 
 ## La fourchette à trois dents
 
-Ḥofnī est **kohén** à Shiloh, avec son frère [[Pineḥas-fils-de-ʿEli|Pīnəḥās]]. Leur père est le vieux [[ʿEli-kohen-à-Shiloh|ʿÉlī]]. On nomme toujours les deux frères ensemble, et le récit les juge d'un mot : « *Ils ne connaissaient pas **YHWH*** » (*1 Samuel* 2:12).
+Ḥofnī est **kohén** à [[Shiloh]], avec son frère [[Pineḥas-fils-de-ʿEli|Pīnəḥās]]. Leur père est le vieux [[ʿEli-kohen-à-Shiloh|ʿÉlī]]. On nomme toujours les deux frères ensemble, et le récit les juge d'un mot : « *Ils ne connaissaient pas **YHWH*** » (*1 Samuel* 2:12).
 
 Quand quelqu'un offre une bête, leur serviteur arrive avec une fourchette à trois dents. Il la plante dans la marmite, et tout ce qu'elle remonte est pour le **kohén**. Il réclame même la viande crue, avant que la graisse soit brûlée pour **YHWH**. Si l'homme proteste, il répond : « *Donne tout de suite, sinon je prends de force* » (*1 Samuel* 2:16).
 
 ## Le même jour que son frère
 
-Un homme de **ʾĔlohīm** avertit ʿÉlī : ses deux fils mourront « *en un seul jour* », et ce sera le signe que le reste arrivera aussi (*1 Samuel* 2:34).
+Un homme de **ʾĔlohīm** avertit [[ʿEli-kohen-à-Shiloh|ʿÉlī]] : ses deux fils mourront « *en un seul jour* », et ce sera le signe que le reste arrivera aussi (*1 Samuel* 2:34).
 
-Yisřāʾél est en guerre contre les Pəlishtīm, le peuple de la côte. Le peuple fait venir l'arche, le coffre de **YHWH**, au milieu du camp. Ḥofnī et Pīnəḥās l'accompagnent. ==L'armée est écrasée, l'arche est prise, et les deux frères meurent== (*1 Samuel* 4:11).
+[[Yisraʾel|Yisřāʾél]] est en guerre contre les [[Pelishtim|Pəlishtīm]], le peuple de la côte. Le peuple fait venir le coffre de **YHWH** au milieu du camp. Ḥofnī et [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] l'accompagnent. ==L'armée est écrasée, le coffre est pris, et les deux frères meurent== (*1 Samuel* 4:11).
 
 ## Voir aussi
 

@@ -8,19 +8,19 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *bb* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Sibbəkhay* / סִבְּכַי). On ne sait pas avec certitude ce que ce nom veut dire. Il est Ḥushāthī, c'est-à-dire de Ḥūshāh, un lieu lié à Béth Lèḥèm (*1 Chroniques* 4:4).
+(*Sibbəkhay* / סִבְּכַי). On ne sait pas avec certitude ce que ce nom veut dire. Il est [[Ḥushah|Ḥushāthī]], c'est-à-dire de [[Ḥushah|Ḥūshāh]], un lieu lié à [[Beit-Leḥem|Béth Lèḥèm]] (*1 Chroniques* 4:4).
 
 ## Un exploit
 
-Sibbəkhay fait partie des **gibbōřīm** de [[Dawid|Dāwid]], ses combattants les plus vaillants (*1 Chroniques* 11:29). Un combat l'a rendu célèbre. Face aux Pəlishtīm, il abat [[Saf]], un descendant de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]] (*2 Samuel* 21:18). Le livre des *Chroniques* place la bataille à Gèzèř (*1 Chroniques* 20:4).
+Sibbəkhay fait partie des **gibbōřīm** de [[Dawid|Dāwid]], ses combattants les plus vaillants (*1 Chroniques* 11:29). Un combat l'a rendu célèbre. Face aux [[Pelishtim|Pəlishtīm]], il abat [[Saf]], un descendant de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]] (*2 Samuel* 21:18). Le livre des *Chroniques* place la bataille à [[Gezer|Gèzèř]] (*1 Chroniques* 20:4).
 
 ## Le huitième mois
 
-Dāwid partage ensuite l'armée en douze troupes. Chacune sert un mois par an. Sibbəkhay commande celle du huitième mois : vingt-quatre mille hommes. On apprend là qu'il est du clan de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], dans la tribu de Yəhūdāh (*1 Chroniques* 27:11).
+[[Dawid|Dāwid]] partage ensuite l'armée en douze troupes. Chacune sert un mois par an. Sibbəkhay commande celle du huitième mois : vingt-quatre mille hommes. On apprend là qu'il est du clan de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], dans la tribu de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 27:11).
 
-Une autre liste des **gibbōřīm** met à cet endroit « *Məvunnay le Ḥushāthī* » (*2 Samuel* 23:27). C'est sans doute le même homme. En hébreu, les deux noms s'écrivent avec des lettres assez proches.
+Une autre liste des **gibbōřīm** met à cet endroit « *Məvunnay le [[Ḥushah|Ḥushāthī]]* » (*2 Samuel* 23:27). C'est sans doute le même homme. En hébreu, les deux noms s'écrivent avec des lettres assez proches.
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Dəʿūʾél* / דְּעוּאֵל). Le nom réunit le verbe *yādaʿ*, connaître, et **ʾÉl**, Dieu. Il veut peut-être dire « connu d'**ʾÉl** ».
 
@@ -21,7 +21,7 @@ Toute la différence tient à la première lettre. En hébreu, le *d* et le *r* 
 
 ## Le père d'ʾÈlyāsāf
 
-Dəʿūʾél est de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Son fils [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] en est le chef au temps de Moshèh. La Bible ne cite le père que pour présenter le fils, et ne raconte rien de lui.
+Dəʿūʾél est de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Son fils [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] en est le chef au temps de [[Mosheh|Moshèh]]. La Bible ne cite le père que pour présenter le fils, et ne raconte rien de lui.
 
 ## Voir aussi
 

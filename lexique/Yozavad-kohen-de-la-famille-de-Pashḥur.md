@@ -7,7 +7,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) veut dire « **YHWH** a donné ». Le nom vient du verbe *zāvad*, faire un cadeau.
 
@@ -15,7 +15,7 @@
 
 Yōzāvād est un **kohén** de la famille de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. L'enquête sur les mariages avec des étrangères relève son nom, le cinquième sur six, après [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél]] (*Esdras* 10:22).
 
-Au verset suivant commence la liste des Ləwiyyim, les hommes de Léwī qui aident les **kohănīm**. Elle s'ouvre sur un autre [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] (*Esdras* 10:23). Le texte les range bien dans deux groupes différents.
+Au verset suivant commence la liste des [[Lewi|Ləwiyyim]], les hommes de [[Lewi|Léwī]] qui aident les **kohănīm**. Elle s'ouvre sur un autre [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] (*Esdras* 10:23). Le texte les range bien dans deux groupes différents.
 
 ## Le même nom
 

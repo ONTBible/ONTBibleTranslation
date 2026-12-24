@@ -9,21 +9,21 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Le texte grec écrit ce nom hébreu à la grecque. Il vient du verbe *shāmaʿ*, entendre. Léʾāh appelle ainsi un de ses fils parce que **YHWH** l'a entendue (*Genèse* 29:33).
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Le texte grec écrit ce nom hébreu à la grecque. Il vient du verbe *shāmaʿ*, entendre. [[Leʾah|Léʾāh]] appelle ainsi un de ses fils parce que **YHWH** l'a entendue (*Genèse* 29:33).
 
 ## Une maison au bord de la mer
 
-Shimʿōn vit à Yāfō, un port. Il est tanneur : il travaille les peaux des bêtes pour en faire du cuir. Sa maison est tout près de l'eau (*Actes* 10:6).
+Shimʿōn vit à [[Yafo|Yāfō]], un port. Il est tanneur : il travaille les peaux des bêtes pour en faire du cuir. Sa maison est tout près de l'eau (*Actes* 10:6).
 
-[[Kefaʾ|Kéfāʾ]] loge chez lui « *de nombreux jours* », après avoir relevé une disciple de la ville qui venait de mourir (*Actes* 9:43). Kéfāʾ s'appelle aussi Shimʿōn. Le texte précise donc à chaque fois : chez Shimʿōn le tanneur.
+[[Kefaʾ|Kéfāʾ]] loge chez lui « *de nombreux jours* », après avoir relevé une disciple de la ville qui venait de mourir (*Actes* 9:43). [[Kefaʾ|Kéfāʾ]] s'appelle aussi [[Kefaʾ|Shimʿōn]]. Le texte précise donc à chaque fois : chez Shimʿōn le tanneur.
 
 ## Ce qui se passe sur son toit
 
-Vers midi, Kéfāʾ monte sur le toit de la maison pour prier. Il a faim, et on lui prépare à manger. Il voit alors descendre du ciel une grande toile pleine d'animaux de toutes sortes, et une voix lui dit d'en manger (*Actes* 10:9-13).
+Vers midi, [[Kefaʾ|Kéfāʾ]] monte sur le toit de la maison pour prier. Il a faim, et on lui prépare à manger. Il voit alors descendre du ciel une grande toile pleine d'animaux de toutes sortes, et une voix lui dit d'en manger (*Actes* 10:9-13).
 
-Pendant qu'il se demande ce que cela veut dire, des hommes appellent à la porte. Ils ont cherché dans la ville la maison de Shimʿōn (*Actes* 10:17). C'est [[Kornelios|Kornēlios]], un centurion romain, qui les envoie. Ils passent la nuit là, et Kéfāʾ part avec eux le lendemain. De l'hôte lui-même, on n'entend pas une parole.
+Pendant qu'il se demande ce que cela veut dire, des hommes appellent à la porte. Ils ont cherché dans la ville la maison de Shimʿōn (*Actes* 10:17). C'est [[Kornelios|Kornēlios]], un centurion romain, qui les envoie. Ils passent la nuit là, et [[Kefaʾ|Kéfāʾ]] part avec eux le lendemain. De l'hôte lui-même, on n'entend pas une parole.
 
 ## Le même nom
 

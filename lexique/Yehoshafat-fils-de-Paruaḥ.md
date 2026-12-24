@@ -9,15 +9,15 @@
 - *sh* : le « ch » de « chat ».
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōshāfāt* / יְהוֹשָׁפָט). Le nom veut dire « **YHWH** a jugé ». *Yəhō* est une forme courte de **YHWH**.
 
-## Le mois d'Yissākhāř
+## Le mois de Yissākhāř
 
-Yəhōshāfāt, fils de [[Paruaḥ|Pāřūaḥ]], est intendant dans la tribu d'Yissākhāř (*1 Rois* 4:17). Il vient en dixième dans la liste.
+Yəhōshāfāt, fils de [[Paruaḥ|Pāřūaḥ]], est intendant dans la tribu de [[Yissakhar|Yissākhāř]] (*1 Rois* 4:17). Il vient en dixième dans la liste.
 
-Comme les autres, il a son mois. Le texte dit de ces hommes qu'« *ils ne laissaient rien manquer* » à la table de [[Shelomoh|Shəlomoh]] (*1 Rois* 5:7 (4:27)). À la même cour, un autre [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], fils d'ʾĂḥīlūd, tient les annales.
+Comme les autres, il a son mois. Le texte dit de ces hommes qu'« *ils ne laissaient rien manquer* » à la table de [[Shelomoh|Shəlomoh]] (*1 Rois* 5:7 (4:27)). À la même cour, un autre [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], fils d'[[ʾAḥilud|ʾĂḥīlūd]], tient les annales.
 
 ## Voir aussi
 

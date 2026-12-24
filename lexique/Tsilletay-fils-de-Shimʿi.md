@@ -9,15 +9,15 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Tsilləthay* / צִלְּתַי). Le nom vient de *tsél*, « l'ombre ». Dans un pays de grand soleil, l'ombre protège.
 
 ## Le cinquième de neuf frères
 
-Tsilləthay est un fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]], de la tribu de Binyāmin (*1 Chroniques* 8:20). Sa famille est une de celles qui habitent Yəřūshālayim (*1 Chroniques* 8:28).
+Tsilləthay est un fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]], de la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:20). Sa famille est une de celles qui habitent [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 8:28).
 
-[[Tsilletay-chef-de-mille-de-Menashsheh|L'autre Tsilləthay]] est de la tribu de Mənashshèh. C'est un chef de mille hommes. Il quitte les siens pour rejoindre Dāwid, quand celui-ci retourne à Tsīqəlag (*1 Chroniques* 12:21 (12:20)).
+[[Tsilletay-chef-de-mille-de-Menashsheh|L'autre Tsilləthay]] est de la tribu de [[Menashsheh|Mənashshèh]]. C'est un chef de mille hommes. Il quitte les siens pour rejoindre [[Dawid|Dāwid]], quand celui-ci retourne à [[Tsiqlag|Tsīqəlag]] (*1 Chroniques* 12:21 (12:20)).
 
 ## Voir aussi
 

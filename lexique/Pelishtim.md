@@ -8,29 +8,29 @@
 - *sh* : le « ch » de « chat ».
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Pəlishtīm* / פְּלִשְׁתִּים) : ce sont ==les Philistins==, le peuple de la plaine côtière, au sud-ouest de [[Kenaʿan|Kənaʿan]]. Le texte n'explique pas leur nom.
+(*Pəlishtīm* / פְּלִשְׁתִּים) : ce sont ==les Philistins==, le peuple de la plaine côtière, au midi-occident de [[Kenaʿan|Kənaʿan]]. Le texte n'explique pas leur nom.
 
-Ils ont cinq villes, chacune avec son chef, un *séřèn* : ʿAzzāh, ʾAshdōd, ʾAshqəlōn, Gath et ʿÈqřōn (Josué 13:3).
+Ils ont cinq villes, chacune avec son chef, un *séřèn* : [[ʿAzzah|ʿAzzāh]], [[ʾAshdod|ʾAshdōd]], [[ʾAshqelon|ʾAshqəlōn]], [[Gat|Gath]] et [[ʿEqron|ʿÈqřōn]] (Josué 13:3).
 
 ## D'où ils viennent
 
-La table des nations les rattache à la maison de [[Mitsřayim]] : elle nomme les [[Kasluḥim|Kasluḥīm]], « *d'où sont sortis les Pəlishtīm* », puis les [[Kaftorim|Kaftořīm]] (Genèse 10:14). D'autres versets les disent venus de Kaftōř, une île ou une côte (Amos 9:7 ; Jérémie 47:4). On la cherche souvent du côté de la Crète.
+La table des nations les rattache à la maison de [[Mitsřayim]] : elle nomme les [[Kasluḥim|Kasluḥīm]], « *d'où sont sortis les Pəlishtīm* », puis les [[Kaftorim|Kaftořīm]] (Genèse 10:14). D'autres versets les disent venus de [[Kaftorim|Kaftōř]], une île ou une côte (Amos 9:7 ; Jérémie 47:4). On la cherche souvent du côté de la Crète.
 
-L'Égypte aussi se souvient d'eux. Sur les murs du temple de Médinet Habou, Ramsès III raconte, en l'an 8 de son règne, une alliance de peuples venus des îles : les ==Peleset== y sont nommés les premiers. La plupart des savants y reconnaissent les Pəlishtīm.
+[[Mitsrayim|Mitsřayim]] aussi se souvient d'eux. Sur les murs du temple de Médinet Habou, Ramsès III raconte, en l'an 8 de son règne, une alliance de peuples venus des îles : les ==Peleset== y sont nommés les premiers. La plupart des savants y reconnaissent les Pəlishtīm.
 
 ## Des voisins qu'on n'évite pas
 
-Ils traversent tout le récit, de Shimshōn à Shāʾūl et à Dāwid. Plus de la moitié de leurs mentions sont dans le premier livre de Samuel, au temps où Yisřāʾél se cherche un roi.
+Ils traversent tout le récit, de [[Shimshon|Shimshōn]] à [[Shaʾul-fils-de-Qish|Shāʾūl]] et à [[Dawid|Dāwid]]. Plus de la moitié de leurs mentions sont dans le premier livre de Samuel, au temps où [[Yisraʾel|Yisřāʾél]] se cherche un roi.
 
-On les croit toujours ennemis, et ce n'est pas exact. Leur roi ʾĂvīmèlèkh conclut une **bəřīth** avec ʾAvřāhām, puis avec Yitsḥāq (Genèse 21:32 ; 26:28). Et quand Dāwid fuit Shāʾūl, c'est chez ʾĀkhīsh, roi de Gath, qu'il trouve refuge avec ses six cents hommes (1 Samuel 27:2).
+On les croit toujours ennemis, et ce n'est pas exact. Leur roi [[ʾAvimelekh|ʾĂvīmèlèkh]] conclut une **bəřīth** avec [[ʾAvraham|ʾAvřāhām]], puis avec [[Yitsḥaq|Yitsḥāq]] (Genèse 21:32 ; 26:28). Et quand [[Dawid|Dāwid]] fuit [[Shaʾul-fils-de-Qish|Shāʾūl]], c'est chez [[ʾAkhish|ʾĀkhīsh]], roi de [[Gat|Gath]], qu'il trouve refuge avec ses six cents hommes (1 Samuel 27:2).
 
-## La phrase d'Amos
+## La phrase d'ʿĀmōs
 
-« *N'ai-je pas fait monter Yisřāʾél de la terre de [[Mitsřayim]], et les Pəlishtīm de Kaftōř, et ʾĂřām de Qīř ?* » (Amos 9:7).
+« *N'ai-je pas fait monter [[Yisraʾel|Yisřāʾél]] de la terre de [[Mitsřayim]], et les Pəlishtīm de [[Kaftorim|Kaftōř]], et [[ʾAram|ʾĂřām]] de [[Qir|Qīř]] ?* » (Amos 9:7).
 
-**YHWH** parle de lui-même, et il met ==trois sorties sur la même ligne==. Celui qui a conduit Yisřāʾél a conduit aussi ses adversaires. Le verset s'adresse à Yisřāʾél, et il commence par une autre comparaison : « *N'êtes-vous pas pour moi comme les fils de [[Koush|Kūsh]] ?* »
+**YHWH** parle de lui-même, et il met ==trois sorties sur la même ligne==. Celui qui a conduit [[Yisraʾel|Yisřāʾél]] a conduit aussi ses adversaires. Le verset s'adresse à [[Yisraʾel|Yisřāʾél]], et il commence par une autre comparaison : « *N'êtes-vous pas pour moi comme les fils de [[Koush|Kūsh]] ?* »
 
 ## Voir aussi
 

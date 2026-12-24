@@ -7,7 +7,7 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Mōtsāʾ* / מוֹצָא). Le mot veut dire « sortie ». Il se dit aussi de l'endroit où l'eau sort de terre, une source.
 
@@ -15,13 +15,13 @@
 
 [[Kalev-fils-de-Ḥetsron|Kālév]] a trois fils de sa concubine [[ʿEfah-concubine-de-Kalev|ʿÉfāh]]. Mōtsāʾ est le deuxième (*1 Chroniques* 2:46). De ses deux frères, l'un a un enfant nommé. Lui n'en a pas.
 
-L'autre [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]] de la Bible descend du roi Shāʾūl, dans la tribu de Binyāmin. Sa famille est suivie sur plusieurs générations. De celui-ci, il ne reste que le nom de ses parents.
+L'autre [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]] de la Bible descend du roi [[Shaʾul-fils-de-Qish|Shāʾūl]], dans la tribu de [[Binyamin|Binyāmin]]. Sa famille est suivie sur plusieurs générations. De celui-ci, il ne reste que le nom de ses parents.
 
 ## Voir aussi
 
 Ses parents : [[Kalev-fils-de-Ḥetsron|Kālév]] son père et [[ʿEfah-concubine-de-Kalev|ʿÉfāh]] sa mère.
 
-Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]] et [[Geshan|Géshān]], et d'autres.
+Ses frères et sœurs : [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]], et d'autres.
 
 ## Le même nom
 

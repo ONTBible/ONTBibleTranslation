@@ -8,13 +8,13 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAzzān* / עַזָּן). Le nom vient d'un mot qui veut dire « fort ».
 
 ## Père du chef de Yissākhāř
 
-ʿAzzān appartient à la tribu de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Quand on désigne les hommes qui partageront Kənaʿan, son fils [[Paltiʾel|Paltīʾél]] est du nombre (*Nombres* 34:26).
+ʿAzzān appartient à la tribu de [[Yissakhar|Yissākhāř]]. Quand on désigne les hommes qui partageront [[Kenaʿan|Kənaʿan]], son fils [[Paltiʾel|Paltīʾél]] est du nombre (*Nombres* 34:26).
 
 La tribu est l'une des plus grandes : soixante-quatre mille trois cents hommes au dernier compte (*Nombres* 26:25). Le chef qui la représente doit donc venir d'une famille en vue. Sur ʿAzzān lui-même, le texte ne dit rien.
 

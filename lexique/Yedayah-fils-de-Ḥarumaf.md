@@ -7,13 +7,13 @@
 - *ye* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yədāyāh* / יְדָיָה). Le nom veut peut-être dire « Yāh est loué ». Yāh est une forme courte de **YHWH**.
 
 ## Le mur devant sa porte
 
-Yədāyāh répare la muraille « *en face de sa maison* » (*Néhémie* 3:10). Il est le premier du chantier dont on dit cela. D'autres feront de même plus loin, du côté de l'orient (*Néhémie* 3:23 et 3:28-30). Celui qui bâtit devant chez lui protège d'abord les siens : si l'ennemi passe par là, il entre dans sa maison. Yədāyāh travaille entre Řəfāyāh, un chef de la ville, et [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
+Yədāyāh répare la muraille « *en face de sa maison* » (*Néhémie* 3:10). Il est le premier du chantier dont on dit cela. D'autres feront de même plus loin, du côté de l'orient (*Néhémie* 3:23 et 3:28-30). Celui qui bâtit devant chez lui protège d'abord les siens : si l'ennemi passe par là, il entre dans sa maison. Yədāyāh travaille entre [[Refayah-fils-de-Ḥur|Řəfāyāh]], un chef de la ville, et [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
 
 ## Voir aussi
 

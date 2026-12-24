@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařʾél* / עֲזַרְאֵל) veut dire « **ʾÉl** a aidé ». **ʾÉl** est un nom de Dieu.
 
 ## Les instruments de Dāwid
 
-ʿĂzařʾél est l'un des huit musiciens du premier cortège, le jour où l'on fête le mur de Yəřūshālayim. Ils jouent « *avec les instruments de chant de Dāwid* » (*Néhémie* 12:36). Dāwid est mort depuis plus de cinq cents ans. On veut sans doute parler d'instruments comme les siens : des cymbales, des harpes et des lyres sont nommées au début de la fête (*Néhémie* 12:27).
+ʿĂzařʾél est l'un des huit musiciens du premier cortège, le jour où l'on fête le mur de [[Yerushalayim|Yəřūshālayim]]. Ils jouent « *avec les instruments de chant de [[Dawid|Dāwid]]* » (*Néhémie* 12:36). [[Dawid|Dāwid]] est mort depuis plus de cinq cents ans. On veut sans doute parler d'instruments comme les siens : des cymbales, des harpes et des lyres sont nommées au début de la fête (*Néhémie* 12:27).
 
 ## Voir aussi
 

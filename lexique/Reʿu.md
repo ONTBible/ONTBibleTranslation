@@ -9,11 +9,11 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Řəʿū* / רְעוּ). On y entend *řéaʿ* (רֵעַ), ==le compagnon==, celui qui marche à côté. Ce serait peut-être la moitié d'un nom plus long, Řəʿūʾél, « compagnon d'**ʾÉl** ».
 
-Ce n'est qu'une possibilité. D'autres ont pensé à un nom de dieu, ou à un peuple araméen, les *Ruʾua*, installés le long de l'Euphrate et du Tigre. ==Le texte ne l'explique pas.==
+Ce n'est qu'une possibilité. D'autres ont pensé à un nom de dieu, ou à un peuple araméen, les [[Ruʾua|Ruʾua]], installés le long de l'Euphrate et du Tigre. ==Le texte ne l'explique pas.==
 
 ## Ce que le texte en fait
 

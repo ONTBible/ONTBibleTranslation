@@ -8,27 +8,27 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAḥʾāv* / אַחְאָב) — *ʾāḥ* (אָח), ==le frère==, et *ʾāv* (אָב), ==le père==. On le lit le plus souvent ==frère du père==. Peut-être voulait-on dire que l'enfant ressemblait au père. Mais le sens des noms formés avec *ʾāḥ* est mal assuré, et l'ONT ne tranche pas.
 
 ## Ce que le corpus en fait
 
-Il est le fils de ʿOmřī, et il règne vingt-deux ans sur [[Yisřāʾél]], à [[Shomron|Shoməřōn]]. Il épouse [[ʾĪzèvèl]], la fille d'[[ʾEtbaʿal|ʾÈthbaʿal]], roi des gens de [[Tsīdon]] ; il sert [[Baʿal]], lui bâtit une maison dans sa capitale, y dresse un autel, et fait l'[[ʾĂshéřāh]]. Le texte le résume d'une phrase (1 Rois 16:33) : ==il en fit plus que tous les rois de Yisřāʾél avant lui==.
+Il est le fils de [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], et il règne vingt-deux ans sur [[Yisřāʾél]], à [[Shomron|Shoməřōn]]. Il épouse [[ʾĪzèvèl]], la fille d'[[ʾEtbaʿal|ʾÈthbaʿal]], roi des gens de [[Tsīdon]] ; il sert [[Baʿal]], lui bâtit une maison dans sa capitale, y dresse un autel, et fait l'[[ʾĂshéřāh]]. Le texte le résume d'une phrase (1 Rois 16:33) : ==il en fit plus que tous les rois de [[Yisraʾel|Yisřāʾél]] avant lui==.
 
-Et pourtant ses enfants portent **YHWH** dans leur nom — [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]]. ==La maison qui sert Baʿal nomme ses fils d'après **YHWH**.== Le texte ne le relève pas ; il laisse les noms parler contre les actes.
+Et pourtant ses enfants portent **YHWH** dans leur nom — [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]]. ==La maison qui sert [[Baʿal]] nomme ses fils d'après **YHWH**.== Le texte ne le relève pas ; il laisse les noms parler contre les actes.
 
-Trois ans sans pluie. Quand il voit enfin [[ʾÉliyyāhū]], il lui lance : « *Est-ce toi, celui qui trouble Yisřāʾél ?* » — *ʿokhéř*, le verbe du trouble que [[ʿĀkhān]] avait jeté sur le camp. ʾÉliyyāhū le lui retourne : ==ce n'est pas moi, c'est toi, et la maison de ton père==. Puis vient le [[Kařmèl]].
+Trois ans sans pluie. Quand il voit enfin [[ʾÉliyyāhū]], il lui lance : « *Est-ce toi, celui qui trouble [[Yisraʾel|Yisřāʾél]] ?* » — *ʿokhéř*, le verbe du trouble que [[ʿĀkhān]] avait jeté sur le camp. [[ʾEliyyahu|ʾÉliyyāhū]] le lui retourne : ==ce n'est pas moi, c'est toi, et la maison de ton père==. Puis vient le [[Kařmèl]].
 
-La vigne de [[Navot|Nāvōth]] le montre de près. Il voulait la vigne voisine de son palais ; Nāvōth refuse de vendre l'héritage de ses pères. ʾAḥʾāv rentre chez lui ==sombre et irrité==, se couche, détourne son visage, et ne mange pas. C'est sa femme qui se lève : « *Est-ce toi qui exerces maintenant la* **məlūkhāh** *sur Yisřāʾél ?* » Nāvōth est lapidé sur de faux témoins. ʾÉliyyāhū l'attend dans la vigne : « ==*As-tu tué, et prends-tu aussi possession ?*== » — « *M'as-tu trouvé, mon ennemi ?* »
+La vigne de [[Navot|Nāvōth]] le montre de près. Il voulait la vigne voisine de son palais ; [[Navot|Nāvōth]] refuse de vendre l'héritage de ses pères. ʾAḥʾāv rentre chez lui ==sombre et irrité==, se couche, détourne son visage, et ne mange pas. C'est sa femme qui se lève : « *Est-ce toi qui exerces maintenant la* **məlūkhāh** *sur [[Yisraʾel|Yisřāʾél]] ?* » [[Navot|Nāvōth]] est lapidé sur de faux témoins. [[ʾEliyyahu|ʾÉliyyāhū]] l'attend dans la vigne : « ==*As-tu tué, et prends-tu aussi possession ?*== » — « *M'as-tu trouvé, mon ennemi ?* »
 
-Alors ʾAḥʾāv déchire ses vêtements, met le sac sur son **bāsāř**, jeûne, se couche dans le sac et marche ==à pas lents==. Et **YHWH** dit à ʾÉliyyāhū : « *As-tu vu comme ʾAḥʾāv* ==*s'est abaissé*== *devant moi ?* » Le mal est reporté aux jours de son fils. Le texte tient les deux ensemble, sans les réconcilier : ==nul ne s'est vendu comme lui pour faire le **řaʿ**==, et c'est de lui que **YHWH** fait remarquer l'abaissement.
+Alors ʾAḥʾāv déchire ses vêtements, met le sac sur son **bāsāř**, jeûne, se couche dans le sac et marche ==à pas lents==. Et **YHWH** dit à [[ʾEliyyahu|ʾÉliyyāhū]] : « *As-tu vu comme ʾAḥʾāv* ==*s'est abaissé*== *devant moi ?* » Le mal est reporté aux jours de son fils. Le texte tient les deux ensemble, sans les réconcilier : ==nul ne s'est vendu comme lui pour faire le **řaʿ**==, et c'est de lui que **YHWH** fait remarquer l'abaissement.
 
-Il meurt à la guerre, à Řāmoth [[Gilʿād]]. Un seul **nāvīʾ**, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], lui annonce sa chute ; ʾAḥʾāv le hait, dit-il, ==parce qu'il ne lui annonce jamais le **tōv**, seulement le **řaʿ**==. Il part déguisé. Un homme tire à l'arc ==au hasard== — l'hébreu dit *lə-thummō*, dans sa simplicité — et la flèche entre ==entre les *dəvāqīm* et la cuirasse==. On le tient debout dans son char jusqu'au soir, face à [[ʾĂřām]], et son sang coule au fond du char. À la mare de Shoməřōn, les chiens le lèchent.
+Il meurt à la guerre, à [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]]. Un seul **nāvīʾ**, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], lui annonce sa chute ; ʾAḥʾāv le hait, dit-il, ==parce qu'il ne lui annonce jamais le **tōv**, seulement le **řaʿ**==. Il part déguisé. Un homme tire à l'arc ==au hasard== — l'hébreu dit *lə-thummō*, dans sa simplicité — et la flèche entre ==entre les *dəvāqīm* et la cuirasse==. On le tient debout dans son char jusqu'au soir, face à [[ʾĂřām]], et son sang coule au fond du char. À la mare de [[Shomron|Shoməřōn]], les chiens le lèchent.
 
 On le connaît aussi par ses ennemis. En 853 avant notre ère, le roi d'[[ʾAssur|ʾAshshūř]] affronte à Qarqar une coalition de rois, et sa stèle fait le compte des troupes : « *deux mille chars et dix mille hommes d'ʾAḥʾāv l'Israélite* ». Aucun autre allié n'a autant de chars, et le chiffre fait douter plus d'un historien. Le texte hébreu ne parle pas de cette bataille.
 
-Le nom reste après lui comme une mesure : [[Mīkhāh]] reproche à son peuple de garder ==les œuvres de la maison d'ʾAḥʾāv==. Et Jérémie 29:21-22 connaît un autre ʾAḥʾāv, fils de Qōlāyāh, qui parle en **nāvīʾ** de mensonge à [[Bāvèl]], et que le roi fait brûler.
+Le nom reste après lui comme une mesure : [[Mīkhāh]] reproche à son peuple de garder ==les œuvres de la maison d'ʾAḥʾāv==. Et Jérémie 29:21-22 connaît un autre [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]], fils de [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]], qui parle en **nāvīʾ** de mensonge à [[Bāvèl]], et que le roi fait brûler.
 
 ## Voir aussi
 

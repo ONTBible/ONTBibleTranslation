@@ -7,13 +7,13 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*Tsofař* / צֹפַר). On ne sait pas ce que ce nom veut dire. Il est Naʿămāthī, d'un lieu nommé Naʿămāh qu'on ne sait pas situer.
+(*Tsofař* / צֹפַר). On ne sait pas ce que ce nom veut dire. Il est [[Naʿamati|Naʿămāthī]], d'un lieu nommé Naʿămāh qu'on ne sait pas situer.
 
 ## Le plus dur des trois
 
-Tsofař est le dernier nommé des trois amis qui viennent pleurer avec [[ʾIyyov|ʾIyyōv]] (*Job* 2:11). Il parle aussi le dernier, et sans douceur. ʾIyyōv se dit innocent ? Tsofař le traite de bavard. Il souhaite que Dieu lui réponde en personne. Et il ajoute : sache que Dieu « *oublie une part de ta faute* » (*Job* 11:6). Autrement dit, tu devrais souffrir davantage.
+Tsofař est le dernier nommé des trois amis qui viennent pleurer avec [[ʾIyyov|ʾIyyōv]] (*Job* 2:11). Il parle aussi le dernier, et sans douceur. [[ʾIyyov|ʾIyyōv]] se dit innocent ? Tsofař le traite de bavard. Il souhaite que Dieu lui réponde en personne. Et il ajoute : sache que Dieu « *oublie une part de ta faute* » (*Job* 11:6). Autrement dit, tu devrais souffrir davantage.
 
 ## Un discours qui manque
 

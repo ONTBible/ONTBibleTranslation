@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿī* / שִׁמְעִי). On y reconnaît le verbe *shāmaʿ*, entendre. Le sens exact du nom n'est pas sûr.
 
 ## Le dernier des sept
 
-Trois Shimʿī sont relevés dans l'enquête de ʿÈzřāʾ. [[Shimʿi-Lewi-marie-à-une-etrangere|Le premier]] est un Léwī, de ceux qui aident au sanctuaire (*Esdras* 10:23). [[Shimʿi-de-la-seconde-famille-de-Bani|Le dernier]] est de la famille de Bānī (*Esdras* 10:38). Celui-ci est entre les deux : son nom ferme la ligne de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] (*Esdras* 10:33). Le jour où ʿÈzřāʾ lit la Tōřāh au peuple, un Ḥāshum est debout à sa gauche (*Néhémie* 8:4). C'est peut-être le chef de cette famille.
+Trois Shimʿī sont relevés dans l'enquête de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. [[Shimʿi-Lewi-marie-à-une-etrangere|Le premier]] est un [[Lewi|Léwī]], de ceux qui aident au sanctuaire (*Esdras* 10:23). [[Shimʿi-de-la-seconde-famille-de-Bani|Le dernier]] est de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:38). Celui-ci est entre les deux : son nom ferme la ligne de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] (*Esdras* 10:33). Le jour où [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lit la Tōřāh au peuple, un [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] est debout à sa gauche (*Néhémie* 8:4). C'est peut-être le chef de cette famille.
 
 ## Le même nom
 

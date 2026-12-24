@@ -7,7 +7,7 @@
 - *ye* : un *e* très bref, presque avalé.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəshīshay* / יְשִׁישַׁי). Le nom vient de *yāshīsh*, « vieillard », un homme avancé en âge.
 
@@ -15,7 +15,7 @@
 
 Donner ce nom à un nouveau-né a de quoi surprendre. Ses parents lui souhaitaient peut-être une longue vie. Le texte n'explique rien.
 
-Yəshīshay est de la tribu de Gād, à l'orient du Yařdén. Il est le père de [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]] et l'un des sept ancêtres nommés d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:14). Il est le seul de la Bible à s'appeler ainsi.
+Yəshīshay est de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], à l'orient du [[Yarden|Yařdén]]. Il est le père de [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]] et l'un des sept ancêtres nommés d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:14). Il est le seul de la Bible à s'appeler ainsi.
 
 ## Voir aussi
 

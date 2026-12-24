@@ -4,15 +4,15 @@
 
 *ba-NI* — on appuie sur *NI*.
 
-## Le shém
+## Le **Shém**
 
 (*Bānī* / בָּנִי). Le nom vient peut-être du verbe *bānāh*, « bâtir ».
 
 ## Un nom de tout le monde
 
-Onze hommes s'appellent Bānī dans la Bible. Beaucoup vivent après le retour de Bāvèl. Celui-ci est bien plus ancien : il est de la tribu de Léwī, plusieurs générations avant Dāwid.
+Onze hommes s'appellent Bānī dans la Bible. Beaucoup vivent après le retour de [[Bavel|Bāvèl]]. Celui-ci est bien plus ancien : il est de la tribu de [[Lewi|Léwī]], plusieurs générations avant [[Dawid|Dāwid]].
 
-Il est le fils de [[Shemer-fils-de-Maḥli|Shèmèř]] et le père d'[[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1 Chroniques* 6:31 (6:46)). De cette famille sortira ʾÉthān, un des trois chanteurs que Dāwid met en tête.
+Il est le fils de [[Shemer-fils-de-Maḥli|Shèmèř]] et le père d'[[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1 Chroniques* 6:31 (6:46)). De cette famille sortira [[ʾEtan-fils-de-Qishi|ʾÉthān]], un des trois chanteurs que [[Dawid|Dāwid]] met en tête.
 
 ## Voir aussi
 

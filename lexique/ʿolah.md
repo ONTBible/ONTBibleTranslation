@@ -31,7 +31,7 @@ Alors **YHWH** « *respira l'odeur apaisante* » (*Genèse* 8:21). Écoute l'h
 
 ## La plus terrible
 
-« *Prends ton fils, ton unique, celui que tu aimes, Yitsḥāq… et fais-le monter là en ==**ʿolāh**==* » (*Genèse* 22:2). En hébreu, le verbe et le nom sont le même mot : *wə-haʿăléhū… lə-ʿolāh*. Ce jour-là, c'est un bélier qui monte à la place du fils (*Genèse* 22:13).
+« *Prends ton fils, ton unique, celui que tu aimes, [[Yitsḥaq|Yitsḥāq]]… et fais-le monter là en ==**ʿolāh**==* » (*Genèse* 22:2). En hébreu, le verbe et le nom sont le même mot : *wə-haʿăléhū… lə-ʿolāh*. Ce jour-là, c'est un bélier qui monte à la place du fils (*Genèse* 22:13).
 
 ## D'où nous le savons
 

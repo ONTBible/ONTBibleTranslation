@@ -9,7 +9,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Baʿal Zəvūv* / בַּעַל זְבוּב) — Belzébuth. *Baʿal*, le maître ; *zəvūv* (זְבוּב), ==la mouche== — le mot des « mouches de mort » qui gâtent l'huile du parfumeur (*Ecclésiaste* 10:1). ==Le maître des mouches.== La Septante traduit le second mot et écrit « Baʿal-mouche ».
 
@@ -18,7 +18,7 @@ Ce que le nom voulait dire est ==débattu==, et l'ONT ne tranche pas :
 - ==un vrai titre== : un dieu que ses fidèles appelaient ainsi, sans moquerie. On ne sait pas alors ce que la mouche disait de lui ;
 - ==une moquerie== : dans la langue d'Ougarit, *zbl* veut dire « prince ». Changer une lettre fait du prince une mouche. La forme [[Baʿal-Zevul|Baʿal-Zəvūl]] des *Bəsōřōth* garderait alors le titre d'avant la moquerie.
 
-Le texte ne dit pas laquelle il entend. À ʿÈqřōn même, on a retrouvé un tesson de jarre du VIIᵉ siècle avant notre ère, dédié « à Baʿal et à Padi », le roi de la ville. On y servait donc bien un Baʿal ; le tesson ne dit rien des mouches.
+Le texte ne dit pas laquelle il entend. À [[ʿEqron|ʿÈqřōn]] même, on a retrouvé un tesson de jarre du VIIᵉ siècle avant notre ère, dédié « à [[Baʿal]] et à Padi », le roi de la ville. On y servait donc bien un [[Baʿal]] ; le tesson ne dit rien des mouches.
 
 ## Ce que le texte en fait
 

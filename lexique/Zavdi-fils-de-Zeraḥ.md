@@ -6,19 +6,19 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Zavdī* / זַבְדִּי). Le nom vient d'un mot qui veut dire « cadeau ».
 
 ## La maison désignée
 
-Après la défaite de ʿAy, Yəhōshuaʿ se lève tôt et fait avancer Yisřāʾél, tribu par tribu. Yəhūdāh est pris. Puis, dans Yəhūdāh, le clan de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Puis, dans ce clan, la maison de Zavdī (*Josué* 7:17).
+Après la défaite de [[ʿAi|ʿAy]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] se lève tôt et fait avancer [[Yisraʾel|Yisřāʾél]], tribu par tribu. [[Yehudah|Yəhūdāh]] est pris. Puis, dans [[Yehudah|Yəhūdāh]], le clan de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Puis, dans ce clan, la maison de Zavdī (*Josué* 7:17).
 
-Il reste à faire avancer les hommes de cette maison, un par un. Le sort tombe sur [[ʿAkhan|ʿĀkhān]], « *fils de Kařmī, fils de Zavdī, fils de Zèřaḥ, de la tribu de Yəhūdāh* » (*Josué* 7:18). C'est lui qui a volé ce qui revenait à **YHWH**. Zavdī est son grand-père ; il n'est pas accusé lui-même.
+Il reste à faire avancer les hommes de cette maison, un par un. Le sort tombe sur [[ʿAkhan|ʿĀkhān]], « *fils de [[Karmi-fils-de-Zavdi|Kařmī]], fils de Zavdī, fils de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], de la tribu de [[Yehudah|Yəhūdāh]]* » (*Josué* 7:18). C'est lui qui a volé ce qui revenait à **YHWH**. Zavdī est son grand-père ; il n'est pas accusé lui-même.
 
 ## Zavdī ou Zimřī
 
-*1 Chroniques* 2:6 compte cinq fils de Zèřaḥ. Le premier s'y appelle Zimřī, et on n'y trouve pas de Zavdī. En hébreu, les deux noms se ressemblent, et l'on pense souvent que c'est le même homme. Les quatre autres portent des noms de sages connus, [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] et [[Heman-fils-de-Zeraḥ|Hémān]] par exemple. Le texte n'explique pas l'écart.
+*1 Chroniques* 2:6 compte cinq fils de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Le premier s'y appelle Zimřī, et on n'y trouve pas de Zavdī. En hébreu, les deux noms se ressemblent, et l'on pense souvent que c'est le même homme. Les quatre autres portent des noms de sages connus, [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] et [[Heman-fils-de-Zeraḥ|Hémān]] par exemple. Le texte n'explique pas l'écart.
 
 ## Voir aussi
 

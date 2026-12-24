@@ -110,7 +110,7 @@ Celles-ci se disent sans effort. C'est leur écriture qui peut tromper.
 - *sh* : le « ch » de « chat ». *Shabbāth* commence comme « chat ».
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *w* : le *w* de « week-end », lèvres arrondies. *Dāwid* : *da-WID*.
-- *y* : celui de « yeux ». *Yisřāʾél*.
+- *y* : celui de « yeux ». [[Yisraʾel|Yisřāʾél]].
 - *h* : un vrai souffle, comme dans l'anglais *house*. En français il est muet, ici il s'entend : *ʾĔlohīm* se dit *ʾè-lo-HIM*, et non « élo-im ». À la fin d'un mot, il ne s'entend presque jamais.
 - *g* : toujours dur, comme dans « gare », même devant *i* et *é* : **gibbōř**.
 - *s* : toujours celui de « sac », même entre deux voyelles : **ḥèsèd** n'est pas « hézed ».

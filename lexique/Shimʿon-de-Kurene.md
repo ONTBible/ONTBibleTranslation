@@ -9,21 +9,21 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Le grec transcrit un nom hébreu, qui vient de *shāmaʿ*, entendre.
 
 ## Il rentrait des champs
 
-Shimʿōn vient de Kurēnē, une ville d'Afrique, à l'occident de Mitsřayim. Des Yəhūdīm y vivaient. Ce jour-là, il arrive de la campagne et passe sur la route, à Yəřūshālayim. Des soldats emmènent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour le crucifier.
+Shimʿōn vient de [[Kurene|Kurēnē]], une ville d'Afrique, à l'occident de [[Mitsrayim|Mitsřayim]]. Des [[Yehudah|Yəhūdīm]] y vivaient. Ce jour-là, il arrive de la campagne et passe sur la route, à [[Yerushalayim|Yəřūshālayim]]. Des soldats emmènent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour le crucifier.
 
-Ils arrêtent Shimʿōn et l'obligent à porter la croix (*Marc* 15:21). Il n'a rien demandé. L'armée de Rōmē pouvait réquisitionner un passant pour une corvée. *Luc* précise qu'il marche « *derrière Yéshūaʿ* » (*Luc* 23:26).
+Ils arrêtent Shimʿōn et l'obligent à porter la croix (*Marc* 15:21). Il n'a rien demandé. L'armée de [[Rome|Rōmē]] pouvait réquisitionner un passant pour une corvée. *Luc* précise qu'il marche « *derrière [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]* » (*Luc* 23:26).
 
 ## Le père d'Alexandros et de Roufos
 
-*Marc* ajoute un détail que les autres n'ont pas : Shimʿōn est « *le père d'Alexandros et de Roufos* ». Il ne dit pas qui ils sont. Ses premiers lecteurs devaient donc les connaître.
+*Marc* ajoute un détail que les autres n'ont pas : Shimʿōn est « *le père d'[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]] et de [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]* ». Il ne dit pas qui ils sont. Ses premiers lecteurs devaient donc les connaître.
 
-Dans une lettre envoyée à Rōmē, Shāʾūl salue un [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] (*Romains* 16:13). Est-ce le fils de Shimʿōn ? On ne peut pas le savoir, car le nom était courant.
+Dans une lettre envoyée à [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] salue un [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] (*Romains* 16:13). Est-ce le fils de Shimʿōn ? On ne peut pas le savoir, car le nom était courant.
 
 ## Voir aussi
 

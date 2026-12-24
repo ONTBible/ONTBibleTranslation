@@ -7,7 +7,7 @@
 - *ou* : comme dans « loup ».
 - *nn* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Binnūy* / בִּנּוּי) veut dire « bâti », du verbe *bānāh*, bâtir.
 

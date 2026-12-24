@@ -4,15 +4,15 @@
 
 *pal-TI* — on appuie sur *TI*.
 
-## Le shém
+## Le **Shém**
 
 (*Paltī* / פַּלְטִי). Le nom vient du verbe *pālat*, s'échapper, être mis hors de danger.
 
 ## Envoyé par Binyāmin
 
-Paltī représente la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] parmi les douze hommes qui explorent Kənaʿan (*Nombres* 13:9).
+Paltī représente la tribu de [[Binyamin|Binyāmin]] parmi les douze hommes qui explorent [[Kenaʿan|Kənaʿan]] (*Nombres* 13:9).
 
-De retour au camp, Kālév propose de monter tout de suite prendre le pays. Ceux qui l'ont accompagné répondent : « *Nous ne pourrons pas monter contre ce peuple, car il est plus fort que nous* » (*Nombres* 13:31). Paltī est du nombre. Un autre [[Palti-fils-de-Layish|Paltī]], au temps de Shāʾūl, sera quelque temps le mari de Mīkhal.
+De retour au camp, [[Kalev|Kālév]] propose de monter tout de suite prendre le pays. Ceux qui l'ont accompagné répondent : « *Nous ne pourrons pas monter contre ce peuple, car il est plus fort que nous* » (*Nombres* 13:31). Paltī est du nombre. Un autre [[Palti-fils-de-Layish|Paltī]], au temps de [[Shaʾul-fils-de-Qish|Shāʾūl]], sera quelque temps le mari de [[Mikhal|Mīkhal]].
 
 ## Voir aussi
 

@@ -9,7 +9,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥizqiyyāh* / חִזְקִיָּה) veut dire « **YHWH** a rendu fort ». Yāh, à la fin, est une forme courte de **YHWH**.
 
@@ -17,7 +17,7 @@
 
 Ḥizqiyyāh est le treizième des chefs du peuple qui scellent l'engagement. Il suit [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř]] (*Néhémie* 10:18 (10:17)).
 
-Dans la liste du premier retour, une famille s'appelle justement « *fils d'ʾĀtéř, de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]* » (*Esdras* 2:16). Le chef qui signe ici est donc peut-être un descendant, qui porte le nom de l'ancêtre. Un **mèlèkh** de Yəhūdāh s'appelait aussi Ḥizqiyyāhū, bien plus tôt.
+Dans la liste du premier retour, une famille s'appelle justement « *fils d'[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]* » (*Esdras* 2:16). Le chef qui signe ici est donc peut-être un descendant, qui porte le nom de l'ancêtre. Un **mèlèkh** de [[Yehudah|Yəhūdāh]] s'appelait aussi [[Ḥizqiyyahu|Ḥizqiyyāhū]], bien plus tôt.
 
 ## Le même nom
 

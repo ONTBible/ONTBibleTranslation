@@ -10,15 +10,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *qq* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAqqūv* / עַקּוּב) vient du même mot que Yaʿăqov : *ʿāqév*, le talon. On ne sait pas exactement ce que le nom veut dire.
 
 ## Il est là chaque fois
 
-Cinq versets le nomment, et chaque fois parmi les portiers, après le retour de Bāvèl. « *Les fils de ʿAqqūv* » sont une des six familles de portiers qui rentrent : 139 hommes pour les six, selon *Esdras* 2:42. *Néhémie* 7:45 en compte 138.
+Cinq versets le nomment, et chaque fois parmi les portiers, après le retour de [[Bavel|Bāvèl]]. « *Les fils de ʿAqqūv* » sont une des six familles de portiers qui rentrent : 139 hommes pour les six, selon *Esdras* 2:42. *Néhémie* 7:45 en compte 138.
 
-À Yəřūshālayim, il est cité parmi les quatre portiers de *1 Chroniques* 9:17. Dans *Néhémie* 11:19, il passe le premier : « *ʿAqqūv, Talmōn et leurs frères, qui gardent aux portes* ». Ils sont alors 172.
+À [[Yerushalayim|Yəřūshālayim]], il est cité parmi les quatre portiers de *1 Chroniques* 9:17. Dans *Néhémie* 11:19, il passe le premier : « *ʿAqqūv, [[Talmon|Talmōn]] et leurs frères, qui gardent aux portes* ». Ils sont alors 172.
 
 ## Ce qu'il y a derrière la porte
 

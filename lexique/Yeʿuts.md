@@ -9,13 +9,13 @@
 - *ou* : comme dans « loup ».
 - *ts* : d'un seul geste, comme dans « tsar ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿūts* / יְעוּץ). Le nom vient peut-être d'un verbe qui veut dire « tenir conseil ».
 
 ## Le cinquième fils
 
-[[Ḥodesh|Ḥodèsh]] a sept fils. Quatre sont nommés dans un verset, trois dans le suivant. Yəʿūts ouvre la seconde ligne (*1 Chroniques* 8:10). Elle se termine par ces mots : « *voilà ses fils, chefs de famille* ». Chacun des sept est donc à la tête d'une maison, avec ses enfants et ses gens. Son père, [[Shaḥarayim|Shaḥăřayim]], est de la tribu de Binyāmin et vit au pays de Mōʾāv.
+[[Ḥodesh|Ḥodèsh]] a sept fils. Quatre sont nommés dans un verset, trois dans le suivant. Yəʿūts ouvre la seconde ligne (*1 Chroniques* 8:10). Elle se termine par ces mots : « *voilà ses fils, chefs de famille* ». Chacun des sept est donc à la tête d'une maison, avec ses enfants et ses gens. Son père, [[Shaḥarayim|Shaḥăřayim]], est de la tribu de [[Binyamin|Binyāmin]] et vit au pays de [[Moʾav|Mōʾāv]].
 
 ## Voir aussi
 

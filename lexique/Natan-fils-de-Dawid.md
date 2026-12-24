@@ -7,21 +7,21 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Nāthān* / נָתָן). Le nom veut dire « il a donné ».
 
 ## Un frère de Shəlomoh
 
-Nāthān est un des fils que [[Dawid|Dāwid]] a eus à Yəřūshālayim (*2 Samuel* 5:14). D'après *1 Chroniques* 3:5, il a la même mère que Shəlomoh, [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Shəlomoh devient **mèlèkh**. Nāthān n'est mêlé à aucun récit.
+Nāthān est un des fils que [[Dawid|Dāwid]] a eus à [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 5:14). D'après *1 Chroniques* 3:5, il a la même mère que [[Shelomoh|Shəlomoh]], [[Bat-Shevaʿ|Bath-Shèvaʿ]]. [[Shelomoh|Shəlomoh]] devient **mèlèkh**. Nāthān n'est mêlé à aucun récit.
 
 Il porte le même nom que le **nāvīʾ** de son père, qui est un autre homme.
 
 ## Une famille qu'on retrouve plus tard
 
-Le livre de *Zacharie* décrit un grand deuil dans le pays. Chaque famille pleure de son côté : la maison de Dāwid, puis « *la famille de la maison de Nāthān* » (*Zacharie* 12:12). Il s'agit probablement de ses descendants, mais le verset ne précise pas de quel Nāthān il parle.
+Le livre de *Zacharie* décrit un grand deuil dans le pays. Chaque famille pleure de son côté : la maison de [[Dawid|Dāwid]], puis « *la famille de la maison de Nāthān* » (*Zacharie* 12:12). Il s'agit probablement de ses descendants, mais le verset ne précise pas de quel Nāthān il parle.
 
-L'évangile de *Luc* donne la liste des ancêtres de Yéshūaʿ. Elle remonte jusqu'à Dāwid en passant par Nāthān (*Luc* 3:31). Celle de *Matthieu* passe par Shəlomoh (*Matthieu* 1:6).
+L'évangile de *Luc* donne la liste des ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Elle remonte jusqu'à [[Dawid|Dāwid]] en passant par Nāthān (*Luc* 3:31). Celle de *Matthieu* passe par [[Shelomoh|Shəlomoh]] (*Matthieu* 1:6).
 
 ## Voir aussi
 

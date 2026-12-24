@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂnāthōth* / עֲנָתוֹת) — ==une forme de pluriel==. On la rapproche de ʿĂnāth, la déesse guerrière que connaissent les textes d'Ougarit : le nom garderait la mémoire d'un lieu qui lui était voué. Le texte ne le dit pas.
 
@@ -15,19 +15,19 @@ Ce que le corpus fait du lieu va dans l'autre sens : ==il ne dit pas un mot de l
 
 ## Où il se trouve
 
-Dans le territoire de [[Binyāmīn]], à trois milles romains, un peu plus de quatre kilomètres, au septentrion-orient de [[Yerushalayim|Yəřūshālayim]], au bord du désert. C'est l'une des quatre villes de Binyāmin données aux **kohănīm** avec leurs pâturages (*Josué* 21:18).
+Dans le territoire de [[Binyāmīn]], à trois milles romains, un peu plus de quatre kilomètres, au septentrion-orient de [[Yerushalayim|Yəřūshālayim]], au bord du désert. C'est l'une des quatre villes de [[Binyamin|Binyāmin]] données aux **kohănīm** avec leurs pâturages (*Josué* 21:18).
 
 ## Ce que le corpus en fait
 
 ==C'est le village où l'on renvoie un **kohén** qu'on écarte, et d'où vient un **nāvīʾ** qu'on ne veut pas entendre.==
 
-Quand [[Shelomoh|Shəlomoh]] monte sur le trône, il écarte le **kohén** ʾÈvyāthāř, qui avait soutenu [[ʾĂdoniyyāh]] : ==va à ʿĂnāthōth, à tes champs==. Tu mériterais la mort, mais je ne te tuerai pas aujourd'hui, ==parce que tu as porté l'arche d'**ʾĂdonāy YHWH** devant [[Dāwid]] mon père, et que tu as souffert de tout ce qu'il a souffert== (*1 Rois* 2:26).
+Quand [[Shelomoh|Shəlomoh]] monte sur le trône, il écarte le **kohén** [[ʾEvyatar|ʾÈvyāthāř]], qui avait soutenu [[ʾĂdoniyyāh]] : ==va à ʿĂnāthōth, à tes champs==. Tu mériterais la mort, mais je ne te tuerai pas aujourd'hui, ==parce que tu as porté le coffre d'**ʾĂdonāy YHWH** devant [[Dāwid]] mon père, et que tu as souffert de tout ce qu'il a souffert== (*1 Rois* 2:26).
 
-Trois siècles plus tard, un fils de **kohén** de ce village se lève : ==paroles de [[Yirmeyahu|Yiřməyāhū]], fils de Ḥilqiyyāhū, des **kohănīm** qui étaient à ʿĂnāthōth, au pays de Binyāmin== (*Jérémie* 1:1). Le texte ne dit pas s'il descend d'ʾÈvyāthāř. Il dit qu'il est de la même ville. Et ce sont les siens qui veulent le faire taire : les hommes d'ʿĂnāthōth cherchent sa **nèfèsh**, et ils disent : ==ne prophétise pas au nom de **YHWH**, et tu ne mourras pas de notre main== (*Jérémie* 11:21).
+Trois siècles plus tard, un fils de **kohén** de ce village se lève : ==paroles de [[Yirmeyahu|Yiřməyāhū]], fils de [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]], des **kohănīm** qui étaient à ʿĂnāthōth, au pays de [[Binyamin|Binyāmin]]== (*Jérémie* 1:1). Le texte ne dit pas s'il descend d'[[ʾEvyatar|ʾÈvyāthāř]]. Il dit qu'il est de la même ville. Et ce sont les siens qui veulent le faire taire : les hommes d'ʿĂnāthōth cherchent sa **nèfèsh**, et ils disent : ==ne prophétise pas au nom de **YHWH**, et tu ne mourras pas de notre main== (*Jérémie* 11:21).
 
 ### Le champ
 
-[[Yerushalayim|Yəřūshālayim]] est assiégée par l'armée de [[Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] est enfermé dans la cour de la garde (*Jérémie* 32:2). Le **dāvāř** lui annonce une visite : son cousin Ḥănamʾél va venir lui dire ==achète mon champ qui est à ʿĂnāthōth, car tu as le droit de rachat== (32:7). Le cousin vient, et dit la phrase. Alors seulement : ==et je sus que c'était le **dāvāř** de **YHWH**== (32:8).
+[[Yerushalayim|Yəřūshālayim]] est assiégée par l'armée de [[Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] est enfermé dans la cour de la garde (*Jérémie* 32:2). Le **dāvāř** lui annonce une visite : son cousin [[Ḥanamʾel|Ḥănamʾél]] va venir lui dire ==achète mon champ qui est à ʿĂnāthōth, car tu as le droit de rachat== (32:7). Le cousin vient, et dit la phrase. Alors seulement : ==et je sus que c'était le **dāvāř** de **YHWH**== (32:8).
 
 Il achète un champ dans un pays que l'ennemi occupe déjà. Il pèse dix-sept sicles d'argent sur la balance, écrit l'acte, le scelle, appelle des témoins (32:9-10). Il fait mettre les deux actes, le scellé et l'ouvert, ==dans un **kəlī** de terre cuite, pour qu'ils durent de longs jours== (32:14).
 

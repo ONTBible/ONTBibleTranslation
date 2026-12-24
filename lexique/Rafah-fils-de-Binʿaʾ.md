@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Řāfāh* / רָפָה). On ne sait pas avec certitude ce que ce nom veut dire. La seconde liste l'écrit plus long, Řəfāyāh, avec *Yāh*, la forme courte de **YHWH**, à la fin.
 
 ## Une forme courte, une forme longue
 
-Řāfāh est un fils de [[Binʿaʾ|Binʿāʾ]], dans la famille du roi Shāʾūl (*1 Chroniques* 8:37). Au chapitre suivant, le même homme est Řəfāyāh (*1 Chroniques* 9:43). La forme courte est sans doute celle qu'on employait à la maison.
+Řāfāh est un fils de [[Binʿaʾ|Binʿāʾ]], dans la famille du roi [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chroniques* 8:37). Au chapitre suivant, le même homme est Řəfāyāh (*1 Chroniques* 9:43). La forme courte est sans doute celle qu'on employait à la maison.
 
-Le même mot désigne ailleurs quelqu'un de bien différent : [[Rafah-l-ancêtre-des-guerriers-de-Gat|l'ancêtre des géants]] que les hommes de Dāwid ont combattus (*2 Samuel* 21:16).
+Le même mot désigne ailleurs quelqu'un de bien différent : [[Rafah-l-ancêtre-des-guerriers-de-Gat|l'ancêtre des géants]] que les hommes de [[Dawid|Dāwid]] ont combattus (*2 Samuel* 21:16).
 
 ## Voir aussi
 

@@ -8,7 +8,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Shiloaḥ* / שִׁלֹחַ), que le français appelle Siloé. De *shālaḥ* (שָׁלַח) — ==envoyer==. C'est la racine du **shālīaḥ**, l'envoyé. Le Shiloaḥ est ==l'eau qu'on envoie== : l'eau qu'un canal conduit d'un endroit à un autre. *Jean* le dit lui-même, en traduisant le nom pour ses lecteurs : « Shiloaḥ — ==ce qui veut dire : envoyé== » (*Jean* 9:7).
 
@@ -16,7 +16,7 @@
 
 Un bassin ==au pied de la ville==, au bout de la colline de [[Dāwid]] qui descend vers le midi, au point le plus bas. Il ne naît pas là : ==son eau vient d'ailleurs==.
 
-Elle vient de la source *Gīḥōn*, la grande eau vive de la ville, qui jaillit sur l'autre flanc de la colline, dans le ravin du Qidřōn, à l'orient. [[Ḥizqiyyāhū]], quand le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] s'avance contre la ville, ==bouche la source et fait descendre ses eaux à l'occident de la ville de [[Dāwid]]== (*2 Chroniques* 32:30). On connaît ce tunnel : plus de cinq cents mètres, taillés dans le roc à partir des deux bouts.
+Elle vient de la source [[Giḥon|Gīḥōn]], la grande eau vive de la ville, qui jaillit sur l'autre flanc de la colline, dans le ravin du [[Qidron|Qidřōn]], à l'orient. [[Ḥizqiyyāhū]], quand le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] s'avance contre la ville, ==bouche la source et fait descendre ses eaux à l'occident de la ville de [[Dāwid]]== (*2 Chroniques* 32:30). On connaît ce tunnel : plus de cinq cents mètres, taillés dans le roc à partir des deux bouts.
 
 En 1880, on y a retrouvé, gravé dans la paroi, un récit en hébreu. Il restait trois coudées à percer quand on entendit ==la voix d'un homme qui appelait l'autre== à travers la pierre. Puis les deux équipes se rejoignirent, pic contre pic, et les eaux coulèrent de la source au bassin.
 

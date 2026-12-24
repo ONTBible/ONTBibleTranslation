@@ -8,7 +8,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəhūdāh* / יְהוּדָה) — le nom d'un homme, avant d'être celui d'une tribu, d'un pays et d'un royaume. Le texte le fait entendre dans *yādāh* (יָדָה), dont la forme causative dit ==rendre hommage==. Les savants tiennent cette origine pour douteuse, et n'en ont pas d'autre qui s'impose.
 
@@ -16,21 +16,21 @@
 
 ## Une tribu au premier rang
 
-Au désert, le camp s'organise autour du *Mishkān*, et chaque tribu a son côté. *Nombres* 2:3 commence par l'orient : « *ceux qui campent en avant, vers le lever du soleil* (*qédmāh mizřāḥāh*) : *la bannière du camp de Yəhūdāh* ». Quand le camp lève, ==c'est elle qui part la première== (*Nombres* 10:14). Son chef s'appelle Naḥshōn fils d'ʿAmmīnādāv, et sa sœur [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] est l'**ʾishshāh** d'ʾAhăřon.
+Au désert, le camp s'organise autour du *Mishkān*, et chaque tribu a son côté. *Nombres* 2:3 commence par l'orient : « *ceux qui campent en avant, vers le lever du soleil* (*qédmāh mizřāḥāh*) : *la bannière du camp de Yəhūdāh* ». Quand le camp lève, ==c'est elle qui part la première== (*Nombres* 10:14). Son chef s'appelle [[Naḥshon|Naḥshōn]] fils d'[[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]], et sa sœur [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] est l'**ʾishshāh** d'[[ʾAharon|ʾAhăřon]].
 
 C'est aussi ==la plus nombreuse== des tribus au recensement du désert : soixante-quatorze mille six cents hommes (*Nombres* 1:27). [[Kālév]], l'un des douze envoyés explorer le pays, en est (*Nombres* 13:6), et [[Betsalʾel|Bətsalʾél]], le bâtisseur du *Mishkān* (*Exode* 31:2).
 
-Le pays partagé, son lot est le premier que *Josué* décrit à l'occident du Yařdén, et le plus détaillé : la frontière du midi au désert de Tsin, celle de l'occident à la grande mer, puis les villes, district par district (*Josué* 15). Ce sont les collines du midi. [[Yerushalayim|Yəřūshālayim]] est sur sa frontière, [[Beit-Leḥem|Béth Lèḥèm]] dans ses collines, et [[Dāwid]] en sort.
+Le pays partagé, son lot est le premier que *Josué* décrit à l'occident du [[Yarden|Yařdén]], et le plus détaillé : la frontière du midi au désert de [[Tsin]], celle de l'occident à la grande mer, puis les villes, district par district (*Josué* 15). Ce sont les collines du midi. [[Yerushalayim|Yəřūshālayim]] est sur sa frontière, [[Beit-Leḥem|Béth Lèḥèm]] dans ses collines, et [[Dāwid]] en sort.
 
-*Hébreux* 7:14 en tire une conséquence : notre maître ==est sorti de Yəhūdāh==, « *une tribu dont Moshèh n'a rien dit au sujet des* **kohănīm** ». De ces deux fils de Léʾāh, l'un donne les **kohănīm**, [[Lewi-fils-de-Yaʿaqov|Léwī]] ; l'autre donne les rois.
+*Hébreux* 7:14 en tire une conséquence : notre maître ==est sorti de Yəhūdāh==, « *une tribu dont [[Mosheh|Moshèh]] n'a rien dit au sujet des* **kohănīm** ». De ces deux fils de [[Leʾah|Léʾāh]], l'un donne les **kohănīm**, [[Lewi-fils-de-Yaʿaqov|Léwī]] ; l'autre donne les rois.
 
 ## Le royaume du midi
 
-Après [[Shelomoh|Shəlomoh]], le pays se coupe en deux. Tout Yisřāʾél fait roi [[Yarovʿam|Yāřovʿām]], et le texte constate : « *personne ne suivit la maison de Dāwid, sinon la tribu de Yəhūdāh, seule* » (*lə-vaddō*), *1 Rois* 12:20. Le verset suivant compte [[Binyāmīn]] avec elle (12:21). ==Yəhūdāh devient le nom de la maison du midi==, celle qui garde [[Yerushalayim|Yəřūshālayim]], en face de [[Yisřāʾél]] et d'[[ʾÈfřayim]] au septentrion.
+Après [[Shelomoh|Shəlomoh]], le pays se coupe en deux. Tout [[Yisraʾel|Yisřāʾél]] fait roi [[Yarovʿam|Yāřovʿām]], et le texte constate : « *personne ne suivit la maison de [[Dawid|Dāwid]], sinon la tribu de Yəhūdāh, seule* » (*lə-vaddō*), *1 Rois* 12:20. Le verset suivant compte [[Binyāmin]] avec elle (12:21). ==Yəhūdāh devient le nom de la maison du midi==, celle qui garde [[Yerushalayim|Yəřūshālayim]], en face de [[Yisřāʾél]] et d'[[ʾÈfřayim]] au septentrion.
 
-Le nom est aussi celui d'une langue. Quand l'armée d'ʾAshshūř campe devant les murs, les hommes du roi supplient l'envoyé assyrien : « *parle à tes serviteurs en araméen, nous le comprenons ; ne nous parle pas* yəhūdīth *aux oreilles du peuple qui est sur la muraille* » (*2 Rois* 18:26). Ils ne veulent pas que le peuple, sur le mur, entende ce qu'on vient lui dire. Plus d'un siècle après la déportation, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] s'indigne que des enfants ne sachent plus parler *yəhūdīth* (*Néhémie* 13:24).
+Le nom est aussi celui d'une langue. Quand l'armée d'[[ʾAssur|ʾAshshūř]] campe devant les murs, les hommes du roi supplient l'envoyé assyrien : « *parle à tes serviteurs en araméen, nous le comprenons ; ne nous parle pas* yəhūdīth *aux oreilles du peuple qui est sur la muraille* » (*2 Rois* 18:26). Ils ne veulent pas que le peuple, sur le mur, entende ce qu'on vient lui dire. Plus d'un siècle après la déportation, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] s'indigne que des enfants ne sachent plus parler *yəhūdīth* (*Néhémie* 13:24).
 
-Les rois d'ʾAshshūř connaissent ce nom. En racontant sa campagne de 701, Sennachérib appelle le roi [[Ḥizqiyyāhū]] « *Ézéchias, le* Iaudai », l'homme de Yəhūdāh, et se vante de lui avoir pris quarante-six villes fortes.
+Les rois d'[[ʾAssur|ʾAshshūř]] connaissent ce nom. En racontant sa campagne de 701, Sennachérib appelle le roi [[Ḥizqiyyāhū]] « *Ézéchias, le* Iaudai », l'homme de Yəhūdāh, et se vante de lui avoir pris quarante-six villes fortes.
 
 Le royaume tombe ensuite sous [[Bāvèl]]. La maison de **YHWH** brûle, et le texte dit la fin d'une ligne : « *et Yəhūdāh partit en exil de dessus son* **ʾădāmāh** » (*2 Rois* 25:21).
 
@@ -38,17 +38,17 @@ Le royaume tombe ensuite sous [[Bāvèl]]. La maison de **YHWH** brûle, et le t
 
 Au retour, le pays n'est plus un royaume : c'est une province de l'empire perse. L'araméen d'*Esdras* l'écrit *Yəhūd* (יְהוּד) — « *nous sommes allés dans la province de Yəhūd* » (*Esdras* 5:8). Et à [[Bāvèl]], on présente [[Dāniyyéʾl]] au roi comme « *un homme d'entre les fils de l'exil de Yəhūd* » (*Daniel* 2:25).
 
-Puis le nom s'élargit à tous. *Esther* 2:5 présente [[Mordekhai|Mořdŏkhay]] comme « *un* **ʾīsh** yəhūdī » — et le même verset le dit ==de la tribu de [[Binyāmīn]]==. Le nom d'une tribu est devenu celui de tous : c'est de *yəhūdī* que vient notre « juif ».
+Puis le nom s'élargit à tous. *Esther* 2:5 présente [[Mordekhai|Mořdŏkhay]] comme « *un* **ʾīsh** yəhūdī » — et le même verset le dit ==de la tribu de [[Binyāmin]]==. Le nom d'une tribu est devenu celui de tous : c'est de *yəhūdī* que vient notre « juif ».
 
-Les *Bəsōřōth* gardent le nom. Elles disent Ἰουδαία, *Ioudaia*, pour le pays, et gardent aussi Ἰούδα, *Iouda*, la forme du nom lui-même ; *Matthieu* écrit les deux à cinq versets d'écart : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] naît à « *Béth Lèḥèm de* Ioudaia », et le **nāvīʾ** cité dit « *Béth Lèḥèm, terre de* Iouda » (*Matthieu* 2:1, 6). Le français les sépare en « Judée » et « Juda ». L'ONT écrit Yəhūdāh dans les deux cas : ==c'est le même nom==.
+Les *Bəsōřōth* gardent le nom. Elles disent Ἰουδαία, *Ioudaia*, pour le pays, et gardent aussi Ἰούδα, *Iouda*, la forme du nom lui-même ; *Matthieu* écrit les deux à cinq versets d'écart : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] naît à « [[Beit-Leḥem|Béth Lèḥèm]] *de* Ioudaia », et le **nāvīʾ** cité dit « [[Beit-Leḥem|Béth Lèḥèm]]*, terre de* Iouda » (*Matthieu* 2:1, 6). Le français les sépare en « Judée » et « Juda ». L'ONT écrit Yəhūdāh dans les deux cas : ==c'est le même nom==.
 
 ## Voir aussi
 
-L'homme dont la tribu porte le nom : [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, fils de Yaʿăqov]]. Le même **shém**, porté par d'autres : [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh, frère de Yéshūaʿ]], [[Yehudah-ʾIsh-Qeriyyot]].
+L'homme dont la tribu porte le nom : [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, fils de Yaʿăqov]]. Le même **shém**, porté par d'autres : [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh, frère de Yéshūaʿ]], [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]].
 
 Ses villes : [[Yerushalayim|Yəřūshālayim]], [[Beit-Leḥem|Béth Lèḥèm]]. Ceux qui en sortent : [[Dāwid]], [[Kālév]], [[Betsalʾel|Bətsalʾél]].
 
-Ses voisins : [[Binyāmīn]], qui reste avec elle ; [[Yisřāʾél]] et [[ʾÈfřayim]], le royaume d'en face. Celui qui la prend : [[Bāvèl]].
+Ses voisins : [[Binyāmin]], qui reste avec elle ; [[Yisřāʾél]] et [[ʾÈfřayim]], le royaume d'en face. Celui qui la prend : [[Bāvèl]].
 
 ## D'où nous le savons
 

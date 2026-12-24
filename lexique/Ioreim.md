@@ -6,7 +6,7 @@
 
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 
-## Le shém
+## Le **Shém**
 
 (*Iōreim* / Ἰωρείμ). On ne sait pas ce que ce nom veut dire. C'est peut-être une variante de *Yōřām*, « **YHWH** est élevé », nom de deux rois. Ce n'est pas sûr.
 
@@ -14,7 +14,7 @@
 
 Iōreim est le fils du [[Mattat-pere-de-Ioreim|Mattāth]] le plus ancien de la liste, et le père d'[[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]] (*Luc* 3:29).
 
-La liste de *Matthieu*, elle, suit les rois : Shəlomoh, Řəḥavʿām, et ceux qui ont régné après eux. Celle de *Luc* passe à côté du trône. C'est pour cela que des hommes comme Iōreim y figurent, alors que les livres des *Rois* les ignorent.
+La liste de *Matthieu*, elle, suit les rois : [[Shelomoh|Shəlomoh]], [[Reḥavʿam|Řəḥavʿām]], et ceux qui ont régné après eux. Celle de *Luc* passe à côté du trône. C'est pour cela que des hommes comme Iōreim y figurent, alors que les livres des *Rois* les ignorent.
 
 ## Voir aussi
 

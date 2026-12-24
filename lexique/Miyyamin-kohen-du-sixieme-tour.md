@@ -7,13 +7,13 @@
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Miyyāmin* / מִיָּמִן) : on ne sait pas bien ce que ce nom veut dire. On y entend *yāmīn*, la main droite.
 
 ## Le sixième tour
 
-Vingt-quatre groupes de **kohănīm** se partagent le service de l'autel. Le sort place Miyyāmin sixième (*1 Chroniques* 24:9). Un quart de la liste est alors écrit. Son nom ne se perd pas. Parmi les chefs des **kohănīm** qui reviennent de Bāvèl, on trouve un Miyyāmin (*Néhémie* 12:5). Ce n'est pas le même homme, car des siècles les séparent. Mais une famille peut garder le nom de son ancêtre, et c'est peut-être le cas.
+Vingt-quatre groupes de **kohănīm** se partagent le service de l'autel. Le sort place Miyyāmin sixième (*1 Chroniques* 24:9). Un quart de la liste est alors écrit. Son nom ne se perd pas. Parmi les chefs des **kohănīm** qui reviennent de [[Bavel|Bāvèl]], on trouve un Miyyāmin (*Néhémie* 12:5). Ce n'est pas le même homme, car des siècles les séparent. Mais une famille peut garder le nom de son ancêtre, et c'est peut-être le cas.
 
 ## Le même nom
 

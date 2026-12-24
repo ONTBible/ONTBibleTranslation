@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Malkīřām* / מַלְכִּירָם). Le nom veut dire « mon roi est élevé ». Le roi dont il parle est **YHWH**.
 
 ## Pendant qu'un roi est en prison
 
-Malkīřām ouvre un groupe de six noms de la maison de Dāwid (*1 Chroniques* 3:18). Il est fils de Yəhōyākhīn, appelé aussi Yəkhonyāh, ou bien fils de [[Sheʾaltiʾel|Shəʾaltīʾél]] : la liste permet les deux.
+Malkīřām ouvre un groupe de six noms de la maison de [[Dawid|Dāwid]] (*1 Chroniques* 3:18). Il est fils de [[Yehoyakhin|Yəhōyākhīn]], appelé aussi [[Yehoyakhin|Yəkhonyāh]], ou bien fils de [[Sheʾaltiʾel|Shəʾaltīʾél]] : la liste permet les deux.
 
-Yəhōyākhīn a été **mèlèkh** trois mois à Yəřūshālayim. Il est ensuite resté captif à Bāvèl. La trente-septième année, un nouveau roi de Bāvèl le fait sortir de prison et le fait manger à sa table (*2 Rois* 25:27-29). Dans la famille de ce roi sans trône, un garçon s'appelle « mon roi est élevé ».
+[[Yehoyakhin|Yəhōyākhīn]] a été **mèlèkh** trois mois à [[Yerushalayim|Yəřūshālayim]]. Il est ensuite resté captif à [[Bavel|Bāvèl]]. La trente-septième année, un nouveau roi de [[Bavel|Bāvèl]] le fait sortir de prison et le fait manger à sa table (*2 Rois* 25:27-29). Dans la famille de ce roi sans trône, un garçon s'appelle « mon roi est élevé ».
 
 ## Voir aussi
 

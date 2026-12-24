@@ -8,13 +8,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *bb* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Tabbāʿōth* / טַבָּעוֹת) veut dire « anneaux ». C'est le mot employé pour les quatre anneaux d'or du coffre sacré, au désert (*Exode* 25:12).
 
 ## Une famille au service du temple
 
-Les fils de Tabbāʿōth sont des *nəthīnīm*, des « donnés » : des familles attachées au temple pour aider les Ləwiyyim. Elles reviennent de Bāvèl avec le premier convoi. Celle de Tabbāʿōth est la troisième, juste derrière celle de [[Ḥasufaʾ|Ḥăsūfāʾ]] (*Esdras* 2:43 ; *Néhémie* 7:46). Plus tard, un ordre du roi de Pāřas dispense ces serviteurs de tout impôt, comme les **kohănīm** (*Esdras* 7:24).
+Les fils de Tabbāʿōth sont des [[Netinim|nəthīnīm]], des « donnés » : des familles attachées au temple pour aider les [[Lewi|Ləwiyyim]]. Elles reviennent de [[Bavel|Bāvèl]] avec le premier convoi. Celle de Tabbāʿōth est la troisième, juste derrière celle de [[Ḥasufaʾ|Ḥăsūfāʾ]] (*Esdras* 2:43 ; *Néhémie* 7:46). Plus tard, un ordre du roi de [[Paras|Pāřas]] dispense ces serviteurs de tout impôt, comme les **kohănīm** (*Esdras* 7:24).
 
 ## D'où nous le savons
 

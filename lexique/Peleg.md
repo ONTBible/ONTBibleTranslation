@@ -4,7 +4,7 @@
 
 *PÈ-lèg* — on appuie sur *PÈ*.
 
-## Le shém
+## Le **Shém**
 
 (*Pèlèg* / פֶּלֶג). Le texte explique ce nom sur-le-champ : « *car en ses jours la terre fut partagée* » (*Genèse* 10:25). En hébreu, on entend le jeu : *Pèlèg*, et *nifləgāh*, « fut partagée ».
 

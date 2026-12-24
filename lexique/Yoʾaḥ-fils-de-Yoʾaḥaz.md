@@ -7,13 +7,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾāḥ* / יוֹאָח) veut dire « **YHWH** est frère ». *Yō* est une forme courte de **YHWH**.
 
 ## Celui qui rappelle
 
-Yōʾāḥ a pour titre *mazkīř*, « celui qui rappelle » : il tient sans doute les archives du roi. Le **mèlèkh** Yoʾshiyyāhū l'envoie, avec [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] et [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū]], faire réparer le Temple (*2 Chroniques* 34:8). Pendant ces travaux, on retrouve le livre de la *tōřāh* (*2 Chroniques* 34:14). Environ quatre-vingt-dix ans plus tôt, sous Ḥizqiyyāhū, un autre [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] avait déjà exactement ce titre (*2 Rois* 18:18).
+Yōʾāḥ a pour titre *mazkīř*, « celui qui rappelle » : il tient sans doute les archives du roi. Le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] l'envoie, avec [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] et [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū]], faire réparer le Temple (*2 Chroniques* 34:8). Pendant ces travaux, on retrouve le livre de la *tōřāh* (*2 Chroniques* 34:14). Environ quatre-vingt-dix ans plus tôt, sous [[Ḥizqiyyahu|Ḥizqiyyāhū]], un autre [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] avait déjà exactement ce titre (*2 Rois* 18:18).
 
 ## Voir aussi
 

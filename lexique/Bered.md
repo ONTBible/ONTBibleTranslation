@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Bèřèd* / בֶּרֶד). Le nom ressemble à *bāřād*, la grêle. On n'est pas sûr qu'il en vienne.
 
 ## De père en fils
 
-La liste d'ʾÈfřayim avance d'une génération à chaque nom : [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], « *Bèřèd son fils, Taḥath son fils* », et ainsi de suite (*1 Chroniques* 7:20). Bèřèd est donc un petit-fils d'ʾÈfřayim, lui-même fils de Yōséf.
+La liste d'[[ʾEfrayim|ʾÈfřayim]] avance d'une génération à chaque nom : [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], « *Bèřèd son fils, [[Taḥat-fils-de-Bered|Taḥath]] son fils* », et ainsi de suite (*1 Chroniques* 7:20). Bèřèd est donc un petit-fils d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], lui-même fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 
-Un lieu porte aussi ce nom, dans le désert du midi. Le puits où Hāgāř s'est arrêtée se trouve entre Qādésh et lui (*Genèse* 16:14).
+Un lieu porte aussi ce nom, dans le désert du midi. Le puits où [[Hagar|Hāgāř]] s'est arrêtée se trouve entre [[Qadesh|Qādésh]] et lui (*Genèse* 16:14).
 
 ## Voir aussi
 

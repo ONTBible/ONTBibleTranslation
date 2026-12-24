@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĀtéř* / אָטֵר) : on ne sait pas avec certitude ce que ce nom veut dire. Il vient peut-être d'un verbe qui veut dire fermer.
 
 ## Garder les portes
 
-Au retour de Bāvèl, les portiers du temple sont comptés à part. Ils gardent les entrées de la maison de **YHWH**, chacun à son tour (*1 Chroniques* 9:23). Six familles sont nommées. Celle de ʾĀtéř est la deuxième, après celle de [[Shallum-fils-de-Qoreʾ|Shallūm]] (*Esdras* 2:42 ; *Néhémie* 7:45). Les six ensemble ne font que 139 hommes selon *Esdras*, 138 selon *Néhémie*. Si son nom vient bien du verbe « fermer », il va très bien à un portier.
+Au retour de [[Bavel|Bāvèl]], les portiers du temple sont comptés à part. Ils gardent les entrées de la maison de **YHWH**, chacun à son tour (*1 Chroniques* 9:23). Six familles sont nommées. Celle de ʾĀtéř est la deuxième, après celle de [[Shallum-fils-de-Qoreʾ|Shallūm]] (*Esdras* 2:42 ; *Néhémie* 7:45). Les six ensemble ne font que 139 hommes selon *Esdras*, 138 selon *Néhémie*. Si son nom vient bien du verbe « fermer », il va très bien à un portier.
 
 ## Le même nom
 

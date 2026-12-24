@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Géřāʾ* / גֵּרָא). On n'est pas sûr du sens de ce nom.
 
@@ -16,7 +16,7 @@
 
 Géřāʾ est le deuxième fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chroniques* 8:3). Deux versets plus bas, dans la même suite de noms, on lit de nouveau « *et Géřāʾ* » (*1 Chroniques* 8:5). Deux frères du même nom ? Un nom copié deux fois ? On ne sait pas.
 
-La tribu de Binyāmin aimait ce nom. La *Genèse* le donne à un [[Geraʾ-fils-de-Binyamin|fils de Binyāmin]] (*Genèse* 46:21). Au temps de Dāwid, c'est celui du [[Geraʾ-pere-de-Shimʿi|père de Shimʿī]], l'homme qui lance des pierres au **mèlèkh** Dāwid, le roi (*2 Samuel* 16:5-6).
+La tribu de [[Binyamin|Binyāmin]] aimait ce nom. La *Genèse* le donne à un [[Geraʾ-fils-de-Binyamin|fils de Binyāmin]] (*Genèse* 46:21). Au temps de [[Dawid|Dāwid]], c'est celui du [[Geraʾ-pere-de-Shimʿi|père de Shimʿī]], l'homme qui lance des pierres au **mèlèkh** [[Dawid|Dāwid]], le roi (*2 Samuel* 16:5-6).
 
 ## Voir aussi
 

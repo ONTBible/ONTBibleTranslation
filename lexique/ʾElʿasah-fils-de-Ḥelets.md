@@ -9,7 +9,7 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿāsāh* / אֶלְעָשָׂה) veut dire « **ʾÉl** a fait ». **ʾÉl** est le nom de Dieu au singulier.
 
@@ -17,7 +17,7 @@
 
 ʾÈlʿāsāh est le fils de [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]] et le père de [[Sismay]] (*1 Chroniques* 2:39-40).
 
-Trois autres hommes portent ce nom. [[ʾElʿasah-descendant-de-Shaʾul|L'un]] descend du roi Shāʾūl. [[ʾElʿasah-fils-de-Shafan|Un autre]] porte à Bāvèl une lettre de Yiřməyāhū (*Jérémie* 29:3). [[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|Le dernier]] est un **kohén** du temps d'ʿÈzřāʾ. Celui-ci descend de Yařḥāʿ, le serviteur venu de Mitsřayim, et il appartient à la tribu de Yəhūdāh.
+Trois autres hommes portent ce nom. [[ʾElʿasah-descendant-de-Shaʾul|L'un]] descend du roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. [[ʾElʿasah-fils-de-Shafan|Un autre]] porte à [[Bavel|Bāvèl]] une lettre de [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 29:3). [[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|Le dernier]] est un **kohén** du temps d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Celui-ci descend de [[Yarḥaʿ|Yařḥāʿ]], le serviteur venu de [[Mitsrayim|Mitsřayim]], et il appartient à la tribu de [[Yehudah|Yəhūdāh]].
 
 ## Voir aussi
 

@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Entendre et se faire entendre
 
-Shəmaʿyāh est le deuxième des huit hommes cités après les joueurs de trompette (*Néhémie* 12:42). Son nom contient le verbe *shāmaʿ*, entendre. Ce verbe revient deux fois dans la suite du récit : les chanteurs « se font entendre », et la joie de Yəřūshālayim « s'entend » de loin (*Néhémie* 12:42-43). L'auteur n'a peut-être pas cherché ce rapprochement. À voix haute, en hébreu, on le remarque pourtant.
+Shəmaʿyāh est le deuxième des huit hommes cités après les joueurs de trompette (*Néhémie* 12:42). Son nom contient le verbe *shāmaʿ*, entendre. Ce verbe revient deux fois dans la suite du récit : les chanteurs « se font entendre », et la joie de [[Yerushalayim|Yəřūshālayim]] « s'entend » de loin (*Néhémie* 12:42-43). L'auteur n'a peut-être pas cherché ce rapprochement. À voix haute, en hébreu, on le remarque pourtant.
 
 ## Le même nom
 

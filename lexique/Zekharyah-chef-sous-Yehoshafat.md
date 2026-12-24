@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. *Yāh* est une forme courte de **YHWH**.
 
 ## Une campagne d'enseignement
 
-Zəkhařyāh est nommé au milieu des cinq **sāřīm**, les chefs que [[Yehoshafat|Yəhōshāfāt]] envoie dans les villes de Yəhūdāh (*2 Chroniques* 17:7). Le texte raconte aussitôt la suite. Les royaumes voisins ont peur de **YHWH**, et aucun ne fait la guerre au roi (*2 Chroniques* 17:10). Ce Zəkhařyāh n'est pas le fils du roi, qui s'appelle presque pareil et que son frère fera tuer (*2 Chroniques* 21:2-4).
+Zəkhařyāh est nommé au milieu des cinq **sāřīm**, les chefs que [[Yehoshafat|Yəhōshāfāt]] envoie dans les villes de [[Yehudah|Yəhūdāh]] (*2 Chroniques* 17:7). Le texte raconte aussitôt la suite. Les royaumes voisins ont peur de **YHWH**, et aucun ne fait la guerre au roi (*2 Chroniques* 17:10). Ce Zəkhařyāh n'est pas le fils du roi, qui s'appelle presque pareil et que son frère fera tuer (*2 Chroniques* 21:2-4).
 
 ## Le même nom
 

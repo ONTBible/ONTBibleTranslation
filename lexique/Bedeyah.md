@@ -7,13 +7,13 @@
 - *de* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bédəyāh* / בֵּדְיָה) finit par Yāh, une forme courte de **YHWH**. On ne sait pas ce que veut dire le début.
 
 ## Entre deux noms
 
-Un verset de trois mots, et ce sont trois noms : [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh]], Bédəyāh, [[Keluhu|Kəlūhū]] (*Esdras* 10:35). Bédəyāh est le cinquième des vingt-sept hommes de Bānī qui ont épousé des étrangères. Personne d'autre ne porte ce nom dans la Bible. Il ressemble beaucoup à celui de son voisin Bənāyāh : en hébreu, une seule lettre les sépare.
+Un verset de trois mots, et ce sont trois noms : [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh]], Bédəyāh, [[Keluhu|Kəlūhū]] (*Esdras* 10:35). Bédəyāh est le cinquième des vingt-sept hommes de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] qui ont épousé des étrangères. Personne d'autre ne porte ce nom dans la Bible. Il ressemble beaucoup à celui de son voisin [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh]] : en hébreu, une seule lettre les sépare.
 
 ## D'où nous le savons
 

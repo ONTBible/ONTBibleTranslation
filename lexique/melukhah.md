@@ -11,7 +11,7 @@
 
 ## Une chose qui tourne
 
-ʾĂdoniyyāhū vient de perdre. Son jeune frère Shəlomoh est sur le trône, et il va voir la mère du vainqueur pour demander une faveur. Il commence ainsi :
+[[ʾAdoniyyah|ʾĂdoniyyāhū]] vient de perdre. Son jeune frère [[Shelomoh|Shəlomoh]] est sur le trône, et il va voir la mère du vainqueur pour demander une faveur. Il commence ainsi :
 
 > « *Tu sais que la* **məlūkhāh** *était à moi* […] *et la* **məlūkhāh** *a tourné, et elle est devenue à mon frère.* » (1 Rois 2:15)
 
@@ -33,13 +33,13 @@ La **məlūkhāh** paraît vingt-quatre fois. Vingt fois, c'est « *la* **məl�
 
 Suis-la de verset en verset, dans l'histoire des rois.
 
-- Shāʾūl la « *conquiert* » (1 Samuel 14:47).
-- À sa mort, **YHWH** la « *fait tourner* » vers Dāwid (1 Chroniques 10:14).
-- Pendant la révolte, on crie à Dāwid qu'elle est « *donnée dans la main* » de son fils ʾAvshālōm (2 Samuel 16:8).
-- Elle est « *prise de la main* » du fils de Shəlomoh, et donnée à Yāřovʿām (1 Rois 11:35).
-- Řəḥavʿām lève une armée pour la « *faire revenir* », et doit y renoncer (1 Rois 12:21).
+- [[Shaʾul-fils-de-Qish|Shāʾūl]] la « *conquiert* » (1 Samuel 14:47).
+- À sa mort, **YHWH** la « *fait tourner* » vers [[Dawid|Dāwid]] (1 Chroniques 10:14).
+- Pendant la révolte, on crie à [[Dawid|Dāwid]] qu'elle est « *donnée dans la main* » de son fils [[ʾAvshalom|ʾAvshālōm]] (2 Samuel 16:8).
+- Elle est « *prise de la main* » du fils de [[Shelomoh|Shəlomoh]], et donnée à [[Yarovʿam|Yāřovʿām]] (1 Rois 11:35).
+- [[Reḥavʿam|Řəḥavʿām]] lève une armée pour la « *faire revenir* », et doit y renoncer (1 Rois 12:21).
 
-Prendre, donner, tourner, ramener. Une fois pourtant, quelqu'un la « fait », au sens de l'exercer. C'est ʾĪzèvèl, qui se moque de son mari : « *c'est toi, maintenant, qui fais la* **məlūkhāh** *sur Yisřāʾél ?* » (1 Rois 21:7). Et c'est elle qui va agir à sa place.
+Prendre, donner, tourner, ramener. Une fois pourtant, quelqu'un la « fait », au sens de l'exercer. C'est [[ʾIzevel|ʾĪzèvèl]], qui se moque de son mari : « *c'est toi, maintenant, qui fais la* **məlūkhāh** *sur [[Yisraʾel|Yisřāʾél]] ?* » (1 Rois 21:7). Et c'est elle qui va agir à sa place.
 
 ## La semence de la məlūkhāh
 
@@ -51,9 +51,9 @@ Le roi de Babylone en prend un, et coupe une **bəřīth** avec lui (Ézéchiel 
 
 ## Où elle s'arrête
 
-Le petit livre de ʿOvadyāh finit sur trois mots hébreux : « *et la* **məlūkhāh** *sera à* **YHWH** » (Abdias 21). Un psaume commencé dans la détresse le dit au présent : « *car à* **YHWH** *est la* **məlūkhāh** » (Psaume 22:29 (22:28)).
+Le petit livre de [[ʿOvadyah|ʿOvadyāh]] finit sur trois mots hébreux : « *et la* **məlūkhāh** *sera à* **YHWH** » (Abdias 21). Un psaume commencé dans la détresse le dit au présent : « *car à* **YHWH** *est la* **məlūkhāh** » (Psaume 22:29 (22:28)).
 
-Réécoute ʾĂdoniyyāhū : « *elle était à moi* », « *elle est devenue à mon frère* ». C'est la même tournure, *la-* et un nom. Elle a beaucoup tourné. Ici, elle a trouvé où se poser.
+Réécoute [[ʾAdoniyyah|ʾĂdoniyyāhū]] : « *elle était à moi* », « *elle est devenue à mon frère* ». C'est la même tournure, *la-* et un nom. Elle a beaucoup tourné. Ici, elle a trouvé où se poser.
 
 ## Voir aussi
 

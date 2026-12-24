@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) veut dire « **ʾÉl** est secours ». **ʾÉl** est un nom de Dieu.
 
 ## Le premier appelé
 
-Depuis trois jours, le groupe de ʿÈzřāʾ attend au bord de l'eau, sur le chemin de Yəřūshālayim. Il lui manque des Ləwiyyim, les hommes de la tribu de Léwī qui servent au sanctuaire. Aucun n'est venu.
+Depuis trois jours, le groupe de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] attend au bord de l'eau, sur le chemin de [[Yerushalayim|Yəřūshālayim]]. Il lui manque des [[Lewi|Ləwiyyim]], les hommes de la tribu de [[Lewi|Léwī]] qui servent au sanctuaire. Aucun n'est venu.
 
-ʿÈzřāʾ appelle onze hommes, et ʾĔlīʿèzèř en premier (*Esdras* 8:16). Il leur dit mot pour mot ce qu'ils devront demander à ʾIddō, le chef d'un lieu nommé Kāsifyāʾ. Ils reviendront avec une quarantaine de Ləwiyyim et deux cent vingt serviteurs du sanctuaire.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] appelle onze hommes, et ʾĔlīʿèzèř en premier (*Esdras* 8:16). Il leur dit mot pour mot ce qu'ils devront demander à [[ʾIddo|ʾIddō]], le chef d'un lieu nommé [[Kasifyaʾ|Kāsifyāʾ]]. Ils reviendront avec une quarantaine de [[Lewi|Ləwiyyim]] et deux cent vingt serviteurs du sanctuaire.
 
 ## Le même nom
 

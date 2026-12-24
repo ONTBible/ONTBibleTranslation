@@ -10,15 +10,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Le père d'un homme tué
 
-Shəmaʿyāhū est le père d'[[ʾUriyyahu|ʾŪřiyyāhū]], qui parlait au nom de **YHWH** contre Yəřūshālayim. Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] l'a fait mourir par l'épée.
+Shəmaʿyāhū est le père d'[[ʾUriyyahu|ʾŪřiyyāhū]], qui parlait au nom de **YHWH** contre [[Yerushalayim|Yəřūshālayim]]. Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] l'a fait mourir par l'épée.
 
-La famille venait de Qiřyath Yəʿāřīm, « la ville des forêts » (*Jérémie* 26:20). C'est là que le coffre de **YHWH** était resté longtemps, avant que Dāwid le fasse monter à Yəřūshālayim. Le texte ne dit rien de plus sur le père.
+La famille venait de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], « la ville des forêts » (*Jérémie* 26:20). C'est là que le coffre de **YHWH** était resté longtemps, avant que [[Dawid|Dāwid]] le fasse monter à [[Yerushalayim|Yəřūshālayim]]. Le texte ne dit rien de plus sur le père.
 
 ## Voir aussi
 

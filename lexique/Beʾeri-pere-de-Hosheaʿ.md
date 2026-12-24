@@ -8,15 +8,15 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Bəʾéřī* / בְּאֵרִי). Le nom veut dire « mon puits ».
 
 ## Un nom avant quatre rois
 
-Bəʾéřī est le père de [[Hosheaʿ|Hōshéaʿ]]. On ne le rencontre qu'à la première ligne du livre de son fils : « *Parole de YHWH qui fut à Hōshéaʿ, fils de Bəʾéřī* » (*Osée* 1:1).
+Bəʾéřī est le père de [[Hosheaʿ|Hōshéaʿ]]. On ne le rencontre qu'à la première ligne du livre de son fils : « *Parole de YHWH qui fut à [[Hosheaʿ|Hōshéaʿ]], fils de Bəʾéřī* » (*Osée* 1:1).
 
-Le verset donne ensuite l'époque. Quatre **məlākhīm**, quatre rois, se suivent en Yəhūdāh, et [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] fils de Yōʾāsh règne en Yisřāʾél. Le texte ne dit ni la ville de Bəʾéřī, ni son métier.
+Le verset donne ensuite l'époque. Quatre **məlākhīm**, quatre rois, se suivent en [[Yehudah|Yəhūdāh]], et [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] fils de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] règne en [[Yisraʾel|Yisřāʾél]]. Le texte ne dit ni la ville de Bəʾéřī, ni son métier.
 
 ## Voir aussi
 

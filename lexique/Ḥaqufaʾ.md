@@ -9,13 +9,13 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăqūfāʾ* / חֲקוּפָא) : on ne sait pas ce que ce nom veut dire.
 
 ## Trois noms qui ne changent pas
 
-Entre *Esdras* et *Néhémie*, beaucoup de noms de la liste du retour s'écrivent un peu autrement. Le verset de Ḥăqūfāʾ, lui, est identique dans les deux livres : [[Baqbuq|Baqbūq]], Ḥăqūfāʾ, [[Ḥarḥur|Ḥařḥūř]] (*Esdras* 2:51 ; *Néhémie* 7:53). Ce sont trois familles de serviteurs du temple, revenues de Bāvèl. On n'a pas d'autre renseignement sur celle-ci.
+Entre *Esdras* et *Néhémie*, beaucoup de noms de la liste du retour s'écrivent un peu autrement. Le verset de Ḥăqūfāʾ, lui, est identique dans les deux livres : [[Baqbuq|Baqbūq]], Ḥăqūfāʾ, [[Ḥarḥur|Ḥařḥūř]] (*Esdras* 2:51 ; *Néhémie* 7:53). Ce sont trois familles de serviteurs du temple, revenues de [[Bavel|Bāvèl]]. On n'a pas d'autre renseignement sur celle-ci.
 
 ## D'où nous le savons
 

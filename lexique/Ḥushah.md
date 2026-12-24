@@ -9,15 +9,15 @@
 - *sh* : le « ch » de « chat ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥūshāh* / חוּשָׁה). Le nom vient peut-être du verbe *ḥūsh*, se hâter.
 
 ## Un fils, ou un village
 
-Le verset l'appelle comme un fils : « *ʿÉzèř, père de Ḥūshāh* » (*1 Chroniques* 4:4). Mais Ḥūshāh est aussi un lieu, en Yəhūdāh. Dans ces listes, un village est souvent écrit comme l'enfant de celui qui l'a fondé, ici [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+Le verset l'appelle comme un fils : « [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]*, père de Ḥūshāh* » (*1 Chroniques* 4:4). Mais Ḥūshāh est aussi un lieu, en [[Yehudah|Yəhūdāh]]. Dans ces listes, un village est souvent écrit comme l'enfant de celui qui l'a fondé, ici [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
-Un homme de là s'est fait un nom : Sibbəkhay le Ḥushāthī, un combattant de Dāwid. Il a tué Saf, un descendant de géants, dans une guerre contre les Pəlishtīm (*2 Samuel* 21:18).
+Un homme de là s'est fait un nom : [[Sibbekhay|Sibbəkhay]] le Ḥushāthī, un combattant de [[Dawid|Dāwid]]. Il a tué [[Saf]], un descendant de géants, dans une guerre contre les [[Pelishtim|Pəlishtīm]] (*2 Samuel* 21:18).
 
 ## Voir aussi
 

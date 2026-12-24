@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shifʿī* / שִׁפְעִי). Le nom vient peut-être de *shèfaʿ*, un mot rare qui veut dire « abondance ».
 
 ## Le père du dernier chef
 
-Treize chefs de Shimʿōn sont nommés l'un après l'autre. Le dernier est [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], « *fils de Shifʿī* » (*1 Chroniques* 4:37). Shifʿī lui-même est fils de [[ʾAllon|ʾAllōn]], « le chêne ».
+Treize chefs de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] sont nommés l'un après l'autre. Le dernier est [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], « *fils de Shifʿī* » (*1 Chroniques* 4:37). Shifʿī lui-même est fils de [[ʾAllon|ʾAllōn]], « le chêne ».
 
 Personne d'autre ne s'appelle Shifʿī dans la Bible. On ne sait de lui que cela : un père, un fils, et une tribu qui vit dans le midi avec ses troupeaux.
 

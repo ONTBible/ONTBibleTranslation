@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Zimřān* / זִמְרָן). On ne sait pas ce que ce nom veut dire. Il ressemble au verbe *zāmař*, jouer d'un instrument, mais le lien n'est pas sûr.
 

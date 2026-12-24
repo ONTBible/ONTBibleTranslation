@@ -7,13 +7,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Yōyāřīv* / יוֹיָרִיב) veut dire « **YHWH** plaide » : il prend la défense de quelqu'un, comme dans un procès. *Yō* est une forme courte de **YHWH**.
 
 ## Deux Yōyāřīv, deux tribus
 
-Ce Yōyāřīv est de la tribu de Yəhūdāh. Son descendant [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]] est un des chefs qui vivent à Yəřūshālayim (*Néhémie* 11:5). Cinq versets plus loin, le même nom revient chez les **kohănīm**, ceux qui servent au sanctuaire (*Néhémie* 11:10). [[Yoyariv-chef-de-famille-de-kohanim|Celui-là]] est à la tête d'une famille connue. De celui-ci, on ne sait que le nom de son père et celui de son fils.
+Ce Yōyāřīv est de la tribu de [[Yehudah|Yəhūdāh]]. Son descendant [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]] est un des chefs qui vivent à [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:5). Cinq versets plus loin, le même nom revient chez les **kohănīm**, ceux qui servent au sanctuaire (*Néhémie* 11:10). [[Yoyariv-chef-de-famille-de-kohanim|Celui-là]] est à la tête d'une famille connue. De celui-ci, on ne sait que le nom de son père et celui de son fils.
 
 ## Voir aussi
 

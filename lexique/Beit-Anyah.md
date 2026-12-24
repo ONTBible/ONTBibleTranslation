@@ -9,13 +9,13 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 Le village ne nous est nommé qu'en grec, *Bēthania* (Βηθανία), que le français appelle Béthanie. *Béth* (בֵּית), c'est ==la maison de== — la forme que prend *bayith* devant un autre mot. Le reste est ==incertain==. Trois lectures sont possibles :
 
 - *ʿanyah* — ==la maison du courbé==, de la famille de **ʿānī**, celui que la vie a fait ployer ;
 - *Ḥănanyāh* — ==la maison de Ḥănanyāh==, un nom de personne ;
-- ou un écho de ʿĂnānəyāh, un bourg de [[Binyāmīn]] que *Néhémie* 11:32 nomme dans ces parages.
+- ou un écho de [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]], un bourg de [[Binyāmin]] que *Néhémie* 11:32 nomme dans ces parages.
 
 Le grec ne peut pas trancher : ==il ne note ni le ʿayin ni l'alef, et souvent pas le ḥéth== — Ḥănanyāh y devient *Ananias*. Les trois lectures y donneraient le même mot. L'ONT écrit *ʿAnyāh*, d'après la première ; c'est un choix, non une lettre qu'un texte hébreu aurait gardée.
 
@@ -29,7 +29,7 @@ C'est ==la maison où l'on revient le soir==. Pendant les derniers jours, [[Yesh
 
 [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] tombe malade, et ses sœurs envoient dire à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « celui que tu aimes est malade ». Il attend deux jours. Quand il arrive, ==le mort est au tombeau depuis quatre jours==, et Marta prévient qu'il sent déjà.
 
-On roule la pierre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crie d'une voix forte : ==« ʾÈlʿāzāř, viens dehors ! »== Et le mort sort, les mains et les pieds liés de bandelettes, le visage enveloppé d'un linge (*Jean* 11:1-44). C'est ==à cause de ce qui s'est passé là== que l'on décide de le faire mourir (*Jean* 11:53).
+On roule la pierre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crie d'une voix forte : ==« [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]], viens dehors ! »== Et le mort sort, les mains et les pieds liés de bandelettes, le visage enveloppé d'un linge (*Jean* 11:1-44). C'est ==à cause de ce qui s'est passé là== que l'on décide de le faire mourir (*Jean* 11:53).
 
 ### Le parfum
 
@@ -39,7 +39,7 @@ Et *Luc* fait finir sa *bəsōřāh* là (*Luc* 24:50) : [[Yeshuaʿ-de-Natsrat|Y
 
 ## Ne pas confondre
 
-*Jean* 1:28 nomme une autre Béth-ʿAnyāh, ==« au-delà du [[Yařdén]] »==, où [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] immergeait. Ce n'est pas ce village. Eusèbe, au IVᵉ siècle, lisait à cet endroit un autre nom, *Bēthabara*.
+*Jean* 1:28 nomme une autre Béth-ʿAnyāh, ==« au-delà du [[Yařdén]] »==, où [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] immergeait. Ce n'est pas ce village. Eusèbe, au IVᵉ siècle, lisait à cet endroit un autre nom, [[Bethabara|Bēthabara]].
 
 ## Voir aussi
 

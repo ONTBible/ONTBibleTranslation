@@ -7,13 +7,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) veut dire « **YHWH** a donné ». *Yō* est une forme courte de **YHWH**.
 
 ## Gardien des dons
 
-Le nom de Yōzāvād parle de don, et ce sont des dons qu'il surveille : le grain, le vin et l'huile que le peuple a apportés au Temple. Il est le sixième des dix hommes choisis pour cela sous [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Chroniques* 31:13). Il rend ses comptes à [[Konanyahu|Kōnanyāhū]], le chef des réserves. Environ cent ans plus tard, un autre [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]] sera chef des Ləwiyyim (*2 Chroniques* 35:9).
+Le nom de Yōzāvād parle de don, et ce sont des dons qu'il surveille : le grain, le vin et l'huile que le peuple a apportés au Temple. Il est le sixième des dix hommes choisis pour cela sous [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Chroniques* 31:13). Il rend ses comptes à [[Konanyahu|Kōnanyāhū]], le chef des réserves. Environ cent ans plus tard, un autre [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]] sera chef des [[Lewi|Ləwiyyim]] (*2 Chroniques* 35:9).
 
 ## Le même nom
 

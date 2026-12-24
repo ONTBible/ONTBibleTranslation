@@ -8,29 +8,29 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAmřām* / עַמְרָם). On ne sait pas avec certitude ce que ce nom veut dire. On y reconnaît peut-être *ʿam*, le peuple, et *řām*, élevé.
 
 ## Un père sans histoire
 
-ʿAmřām est le père de [[Mosheh|Moshèh]], d'ʾAhăřon et de Miřyām. On pourrait s'attendre à un long récit. Il n'y en a pas. La Bible ne rapporte de lui ni une parole, ni un geste, sauf son mariage.
+ʿAmřām est le père de [[Mosheh|Moshèh]], d'[[ʾAharon|ʾAhăřon]] et de [[Miryam-sœur-de-Mosheh|Miřyām]]. On pourrait s'attendre à un long récit. Il n'y en a pas. La Bible ne rapporte de lui ni une parole, ni un geste, sauf son mariage.
 
-Quand le livre de l'*Exode* raconte la naissance de Moshèh, il ne cite même pas ses parents. Il dit seulement : « *Un homme de la maison de Léwī alla prendre la fille de Léwī* » (*Exode* 2:1). Leurs noms n'arrivent que quatre chapitres plus loin, dans une liste de familles.
+Quand le livre de l'*Exode* raconte la naissance de [[Mosheh|Moshèh]], il ne cite même pas ses parents. Il dit seulement : « *Un homme de la maison de [[Lewi|Léwī]] alla prendre la fille de [[Lewi-fils-de-Yaʿaqov|Léwī]]* » (*Exode* 2:1). Leurs noms n'arrivent que quatre chapitres plus loin, dans une liste de familles.
 
 ## Il épouse sa tante
 
-Cette liste précise que ʿAmřām prend pour **ʾishshāh** [[Yokheved|Yōkhèvèd]], « *sa tante* » (*Exode* 6:20). Elle est la fille de [[Lewi-fils-de-Yaʿaqov|Léwī]], donc la sœur de son père Qəhāth.
+Cette liste précise que ʿAmřām prend pour **ʾishshāh** [[Yokheved|Yōkhèvèd]], « *sa tante* » (*Exode* 6:20). Elle est la fille de [[Lewi-fils-de-Yaʿaqov|Léwī]], donc la sœur de son père [[Qehat|Qəhāth]].
 
-Plus tard, les paroles reçues par Moshèh interdiront à un homme de s'unir à la sœur de son père (*Lévitique* 18:12). ==Moshèh lui-même est né d'un mariage de ce genre.== Le texte le dit sans commentaire.
+Plus tard, les paroles reçues par [[Mosheh|Moshèh]] interdiront à un homme de s'unir à la sœur de son père (*Lévitique* 18:12). ==[[Mosheh|Moshèh]] lui-même est né d'un mariage de ce genre.== Le texte le dit sans commentaire.
 
-ʿAmřām vit cent trente-sept ans, exactement comme son grand-père Léwī.
+ʿAmřām vit cent trente-sept ans, exactement comme son grand-père [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
 ## Deux chemins pour ses fils
 
 Ses descendants forment une des quatre familles de [[Qehat|Qəhāth]] (*Nombres* 3:27). Au désert, ces familles portent sur l'épaule ce qu'il y a de plus précieux : le coffre de **YHWH**, la table, le chandelier.
 
-[[ʾAharon|ʾAhăřon]] et ses fils sont mis à part pour brûler l'encens devant **YHWH** et bénir en son nom (*1 Chroniques* 23:13). Les fils de Moshèh, eux, n'ont pas ce rôle : on les compte avec le reste de la tribu de Léwī. L'un de leurs descendants, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], garde les trésors au temps de Dāwid (*1 Chroniques* 26:24).
+[[ʾAharon|ʾAhăřon]] et ses fils sont mis à part pour brûler l'encens devant **YHWH** et bénir en son nom (*1 Chroniques* 23:13). Les fils de [[Mosheh|Moshèh]], eux, n'ont pas ce rôle : on les compte avec le reste de la tribu de [[Lewi|Léwī]]. L'un de leurs descendants, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], garde les trésors au temps de [[Dawid|Dāwid]] (*1 Chroniques* 26:24).
 
 ## Voir aussi
 

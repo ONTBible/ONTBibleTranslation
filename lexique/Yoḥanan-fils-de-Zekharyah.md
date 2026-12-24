@@ -7,9 +7,9 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Yōḥānān* / יוֹחָנָן) se découpe en deux : *Yo-*, la forme brève du Nom divin qui ouvre tant de noms, et *ḥānan* (חָנַן), ==se pencher vers== quelqu'un, lui faire faveur. Soit une phrase : ==**YHWH** s'est penché==.
+(*Yōḥānān* / יוֹחָנָן) se découpe en deux : *Yo-*, la forme brève du Nom divin qui ouvre tant de noms, et *ḥānan* (חָנַן), ==se pencher vers== quelqu'un, lui montrer sa faveur. Soit une phrase : ==**YHWH** s'est penché==.
 
 *Luc* raconte le jour où ce nom est posé, et la scène dit ce qu'il a d'inattendu (*Luc* 1:59-63).
 
@@ -25,21 +25,21 @@ Il se tient au désert, au bord du [[Yařdén]]. Il porte un vêtement de poil d
 
 Le lecteur qui connaît les livres des **nəvīʾīm** reconnaît la silhouette. Quand le roi [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]] demande à quoi ressemblait l'homme qui a arrêté ses messagers, on lui répond : « *un homme maître de poil, une ceinture de cuir serrée sur les reins* » — et le roi dit : c'est [[ʾÉliyyāhū]] (*2 Rois* 1:8). ==Le vêtement est une citation== : la « *ceinture de cuir* » de *Marc* est, mot pour mot, celle de la traduction grecque des *Rois*. « Maître de poil » peut dire un manteau de poil, ou un homme velu ; la Septante a compris « *velu* ».
 
-Les *Bəsōřōth* le disent, et ne le disent pas d'une seule voix. Chez *Luc*, il marchera « *dans la* **řūaḥ** *et la force d'ʾÉliyyāhū* », pour ramener le **lév** des pères vers les enfants (*Luc* 1:17) — les mots mêmes de [[Malʾākhī]], qui annonçait l'envoi d'ʾÉliyyāhū (*Malachie* 3:23-24 (4:5-6)). Chez *Matthieu*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de lui : « *si vous voulez le recevoir, c'est lui, ʾÉliyyāhū qui doit venir* » (*Matthieu* 11:14). Chez *Jean*, quand on lui demande s'il est ʾÉliyyāhū, il répond : « *je ne le suis pas* » (*Jean* 1:21). Les deux réponses restent côte à côte : l'une dit la charge qu'il remplit, l'autre ce qu'il dit de lui-même.
+Les *Bəsōřōth* le disent, et ne le disent pas d'une seule voix. Chez *Luc*, il marchera « *dans la* **řūaḥ** *et la force d'[[ʾEliyyahu|ʾÉliyyāhū]]* », pour ramener le **lév** des pères vers les enfants (*Luc* 1:17) — les mots mêmes de [[Malʾākhī]], qui annonçait l'envoi d'[[ʾEliyyahu|ʾÉliyyāhū]] (*Malachie* 3:23-24 (4:5-6)). Chez *Matthieu*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de lui : « *si vous voulez le recevoir, c'est lui, [[ʾEliyyahu|ʾÉliyyāhū]] qui doit venir* » (*Matthieu* 11:14). Chez *Jean*, quand on lui demande s'il est [[ʾEliyyahu|ʾÉliyyāhū]], il répond : « *je ne le suis pas* » (*Jean* 1:21). Les deux réponses restent côte à côte : l'une dit la charge qu'il remplit, l'autre ce qu'il dit de lui-même.
 
-*Luc* le présente avec la formule même des **nəvīʾīm** : la parole vint sur Yōḥānān fils de Zəkhařyāh, au désert. Et il la date par les grands **kohănīm** de l'année, Ḥānan et [[Qayafa|Qayyāfāʾ]] (*Luc* 3:2). C'est le verset qui lui donne son nom entier.
+*Luc* le présente avec la formule même des **nəvīʾīm** : la parole vint sur Yōḥānān fils de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], au désert. Et il la date par les grands **kohănīm** de l'année, [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] et [[Qayafa|Qayyāfāʾ]] (*Luc* 3:2). C'est le verset qui lui donne son nom entier.
 
-Il immerge pour la **təshūvāh** (*Marc* 1:4) : la **təvīlāh**. Se laver le corps dans l'eau est un geste que la Torah demande déjà après l'impureté (*Lévitique* 15) ; il l'applique au demi-tour de tout un peuple. Yéshūaʿ vient de [[Natsrat|Nātsəřath]] et se fait immerger par lui (*Marc* 1:9). *Jean* place ce lieu à une Béth-ʿAnyāh « *au-delà du Yařdén* », qui n'est pas le village de Marta (*Jean* 1:28).
+Il immerge pour la **təshūvāh** (*Marc* 1:4) : la **təvīlāh**. Se laver le corps dans l'eau est un geste que la *Tōřāh* demande déjà après l'impureté (*Lévitique* 15) ; il l'applique au demi-tour de tout un peuple. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de [[Natsrat|Nātsəřath]] et se fait immerger par lui (*Marc* 1:9). *Jean* place ce lieu à une [[Beit-Anyah|Béth-ʿAnyāh]] « *au-delà du [[Yarden|Yařdén]]* », qui n'est pas le village de Marta (*Jean* 1:28).
 
 ## Sa mort
 
-*Hērōdēs* Antipas (Hérode Antipas), qui tient la [[Gālīl]], le fait enfermer : Yōḥānān lui disait qu'il ne lui était pas permis d'avoir la femme de son frère (*Marc* 6:17-18). Puis il le fait décapiter, au soir d'un banquet, et ses disciples viennent prendre le corps et le mettent dans un tombeau (*Marc* 6:21-29). 
+[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] [[Herodes-le-tetrarque-de-Galil|Antipas]] (Hérode Antipas), qui tient le [[Gālīl]], le fait enfermer : Yōḥānān lui disait qu'il ne lui était pas permis d'avoir la femme de son frère (*Marc* 6:17-18). Puis il le fait décapiter, au soir d'un banquet, et ses disciples viennent prendre le corps et le mettent dans un tombeau (*Marc* 6:21-29). 
 
 *Yōséf bén Mattithyāhū* (Josèphe) raconte aussi sa mort, et il en donne une autre raison. Yōḥānān, écrit-il, était un homme de bien, qui appelait les siens à la justice entre eux et à la piété, et à venir à l'immersion. La foule l'écoutait. Hérode a craint un soulèvement, et l'a fait mettre à mort dans la forteresse de *Makhairous*.
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]], l'un des Douze, sous le nom duquel nous parviennent la quatrième *bəsōřāh*, des lettres et le *maḥăzèh* ; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, père de Kéfāʾ]], que *Jean* donne pour père à Shimʿōn. Le texte hébreu le donne encore à Yōḥānān fils de Qāřéaḥ, qui emmène [[Yirmeyahu|Yiřməyāhū]] en [[Mitsřayim]], et à plusieurs **kohănīm** ; les *Gəvūřōth ha-Nəvīʾīm*, à Yōḥānān qu'on appelle Mařqūs (*Actes des apôtres* 12:12) et à un homme de la famille des grands **kohănīm** (*Actes des apôtres* 4:6).
+Le même **shém**, porté par d'autres : [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]], l'un des Douze, sous le nom duquel nous parviennent la quatrième *bəsōřāh*, des lettres et le *maḥăzèh* ; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, père de Kéfāʾ]], que *Jean* donne pour père à [[Kefaʾ|Shimʿōn]]. Le texte hébreu le donne encore à [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] fils de [[Qareaḥ|Qāřéaḥ]], qui emmène [[Yirmeyahu|Yiřməyāhū]] en [[Mitsřayim]], et à plusieurs **kohănīm** ; les *Gəvūřōth ha-Nəvīʾīm*, à Yōḥānān qu'on appelle [[Markos|Mařqūs]] (*Actes des apôtres* 12:12) et à un homme de la famille des grands **kohănīm** (*Actes des apôtres* 4:6).
 
 Ses parents : [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] et [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. Celui qui donne le nom : [[Gavřīʾél]]. Sa parente : [[Miryam-mère-de-Yeshuaʿ|Miřyām]], à la voix de qui il tressaille avant de naître (*Luc* 1:41).
 
@@ -49,13 +49,14 @@ Celui dont il porte le vêtement : [[ʾÉliyyāhū]] ; celui qui l'annonçait : 
 
 ## Le même nom
 
-Onze autres personnes le portent.
+Douze autres personnes le portent.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer de Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la famille du kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, fils de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, fils de Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, fils de Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, fils de ha-Qātān]]
 - [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, fils de ʾÈlyōʿénay]]
@@ -69,7 +70,7 @@ Onze autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom, dans sa forme courte, y paraît vingt-deux fois. *2 Rois* 1:8 et *Malachie* 3:23-24 (4:5-6) pour la figure d'ʾÉliyyāhū.
 - ==La Septante== de [*2 Rois* 1](https://ebible.org/grcbrent/2KI01.htm) : *zōnēn dermatinēn*, « ceinture de cuir », les mots de *Marc* 1:6.
 - [Josèphe, *Antiquités judaïques*](https://www.gutenberg.org/ebooks/2848), dans la traduction de Whiston, XVIII, 5, 2 : l'homme, son immersion, la crainte d'Hérode et la mort à Makhairous.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יוֹחָנָן : « **YHWH** a fait faveur ».
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יוֹחָנָן : « **YHWH** a montré sa faveur ».
 
 ## Source
 

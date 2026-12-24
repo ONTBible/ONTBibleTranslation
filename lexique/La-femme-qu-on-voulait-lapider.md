@@ -8,13 +8,13 @@ L'homme qui était avec elle n'est pas là. Personne ne le fait remarquer. Pourt
 
 ## Un piège dont elle est l'appât
 
-« *Dans la tōřāh, [[Mosheh|Moshèh]] nous a ordonné de lapider ces femmes-là. Toi, que dis-tu ?* » (*Jean* 8:5). Lapider, c'est tuer à coups de pierres. Ils cherchent de quoi accuser Yéshūaʿ. On parle d'elle devant elle, et on ne lui demande rien.
+« *Dans la tōřāh, [[Mosheh|Moshèh]] nous a ordonné de lapider ces femmes-là. Toi, que dis-tu ?* » (*Jean* 8:5). Lapider, c'est tuer à coups de pierres. Ils cherchent de quoi accuser [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. On parle d'elle devant elle, et on ne lui demande rien.
 
-Yéshūaʿ se baisse et écrit par terre avec son doigt. Le texte ne dit pas quoi. Ils insistent. Il se redresse : « *Que celui de vous qui n'a jamais manqué la cible lui jette le premier la pierre* » (*Jean* 8:7). Manquer la cible, c'est agir de travers. Puis il se baisse de nouveau et continue d'écrire.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se baisse et écrit par terre avec son doigt. Le texte ne dit pas quoi. Ils insistent. Il se redresse : « *Que celui de vous qui n'a jamais manqué la cible lui jette le premier la pierre* » (*Jean* 8:7). Manquer la cible, c'est agir de travers. Puis il se baisse de nouveau et continue d'écrire.
 
 ## Ils partent un par un
 
-Ils sortent l'un après l'autre, les plus vieux d'abord. Il ne reste que Yéshūaʿ, et la femme debout là où on l'avait mise.
+Ils sortent l'un après l'autre, les plus vieux d'abord. Il ne reste que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et la femme debout là où on l'avait mise.
 
 Il se redresse et lui parle. C'est la première fois qu'on lui adresse la parole : « *Où sont-ils, ceux qui t'accusaient ? Personne ne t'a condamnée ?* » (*Jean* 8:10). Elle répond : « *Personne, Seigneur* ». ==En grec, ce sont deux mots, les seuls qu'elle prononce.==
 

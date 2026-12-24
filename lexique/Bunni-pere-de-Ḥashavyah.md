@@ -7,13 +7,13 @@
 - *ou* : comme dans « loup ».
 - *nn* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Būnnī* / בּוּנִּי) vient peut-être du verbe *bānāh*, bâtir.
 
 ## Le dernier nom de la lignée
 
-[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]] est le premier des Ləwiyyim cités à Yəřūshālayim, au temps de Nəḥèmyāh. Ce sont les hommes de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]] qui aident au sanctuaire. Quatre ancêtres sont donnés, et Būnnī est le plus lointain (*Néhémie* 11:15). Le livre des *Chroniques* recopie la même lignée, mais elle finit autrement : au lieu de Būnnī, il écrit « *d'entre les fils de Məřāřī* » (*1 Chroniques* 9:14). Məřāřī est une des trois branches de la tribu.
+[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]] est le premier des [[Lewi|Ləwiyyim]] cités à [[Yerushalayim|Yəřūshālayim]], au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Ce sont les hommes de la tribu de [[Lewi|Léwī]] qui aident au sanctuaire. Quatre ancêtres sont donnés, et Būnnī est le plus lointain (*Néhémie* 11:15). Le livre des *Chroniques* recopie la même lignée, mais elle finit autrement : au lieu de Būnnī, il écrit « *d'entre les fils de [[Merari|Məřāřī]]* » (*1 Chroniques* 9:14). [[Merari|Məřāřī]] est une des trois branches de la tribu.
 
 ## Voir aussi
 

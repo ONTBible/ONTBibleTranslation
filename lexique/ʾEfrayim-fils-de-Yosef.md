@@ -8,31 +8,31 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*ʾÈfřayim* / אֶפְרַיִם) — de *pāřāh* (*pāřāh* / פָּרָה), ==porter du fruit==. C'est Yōséf qui le donne, en [[Mitsřayim]], à son second fils. Il est vice-roi d'un pays étranger, marié à la fille d'un **kohén** d'ʾŌn. Et il dit : « *car dans le pays de mon **ʿŏnī**, **ʾĔlohīm** m'a rendu fécond* » — *kī-hifřanī ʾĔlohīm bə-ʾèřèts ʿonyī* (כִּי־הִפְרַנִי אֱלֹהִים בְּאֶרֶץ עָנְיִי), Genèse 41:52.
+(*ʾÈfřayim* / אֶפְרַיִם) — de *pāřāh* (*pāřāh* / פָּרָה), ==porter du fruit==. C'est [[Yosef-fils-de-Yaʿaqov|Yōséf]] qui le donne, en [[Mitsřayim]], à son second fils. Il est vice-roi d'un pays étranger, marié à la fille d'un **kohén** d'[[ʾOn-ville-de-Mitsrayim|ʾŌn]]. Et il dit : « *car dans le pays de mon **ʿŏnī**, **ʾĔlohīm** m'a rendu fécond* » — *kī-hifřanī ʾĔlohīm bə-ʾèřèts ʿonyī* (כִּי־הִפְרַנִי אֱלֹהִים בְּאֶרֶץ עָנְיִי), Genèse 41:52.
 
 ==La fécondité, et la courbure dans la même phrase.== Il ne dit pas que la courbure est finie : il dit que le fruit est venu ==dans le pays où il a été courbé==.
 
 ## Les mains croisées
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] est malade, et il commence par une adoption : « *tes deux fils, nés en Mitsřayim avant que je vienne, sont à moi ; ʾÈfřayim et Mənashshèh seront à moi comme [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] et [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]* » (Genèse 48:5). Les petits-fils prennent rang parmi les fils.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] est malade, et il commence par une adoption : « *tes deux fils, nés en [[Mitsrayim|Mitsřayim]] avant que je vienne, sont à moi ; ʾÈfřayim et [[Menashsheh-fils-de-Yosef|Mənashshèh]] seront à moi comme [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] et [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]* » (Genèse 48:5). Les petits-fils prennent rang parmi les fils.
 
-Puis Yōséf les amène devant lui : l'aîné, [[Menashsheh-fils-de-Yosef|Mənashshèh]], vers la main droite du vieil homme ; le cadet, ʾÈfřayim, vers sa gauche. Le vieil homme ==croise les mains== (*sikkél ʾèth-yādāw*). Il pose la droite sur la tête d'ʾÈfřayim, « *qui était le plus jeune* », et la gauche sur [[Menashsheh-fils-de-Yosef|Mənashshèh]] (Genèse 48:14). Yōséf veut corriger le geste. Le père refuse : « *je sais, mon fils, je sais* » (Genèse 48:19).
+Puis [[Yosef-fils-de-Yaʿaqov|Yōséf]] les amène devant lui : l'aîné, [[Menashsheh-fils-de-Yosef|Mənashshèh]], vers la main droite du vieil homme ; le cadet, ʾÈfřayim, vers sa gauche. Le vieil homme ==croise les mains== (*sikkél ʾèth-yādāw*). Il pose la droite sur la tête d'ʾÈfřayim, « *qui était le plus jeune* », et la gauche sur [[Menashsheh-fils-de-Yosef|Mənashshèh]] (Genèse 48:14). [[Yosef-fils-de-Yaʿaqov|Yōséf]] veut corriger le geste. Le père refuse : « *je sais, mon fils, je sais* » (Genèse 48:19).
 
-Et il les dote : « *c'est par toi que [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] dotera, en disant : qu'**ʾĔlohīm** te place comme ʾÈfřayim et comme Mənashshèh* » (Genèse 48:20). ==Il met ʾÈfřayim devant.== C'est encore le cadet qui passe — comme [[Yitsḥāq]] devant Yishmāʿéʾl, comme [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] devant [[ʿÉsāw]].
+Et il les dote : « *c'est par toi que [[Yisraʾel|Yisřāʾél]] dotera, en disant : qu'**ʾĔlohīm** te place comme ʾÈfřayim et comme [[Menashsheh-fils-de-Yosef|Mənashshèh]]* » (Genèse 48:20). ==Il met ʾÈfřayim devant.== C'est encore le cadet qui passe — comme [[Yitsḥāq]] devant [[Yishmaʿeʾl|Yishmāʿéʾl]], comme [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] devant [[ʿÉsāw]].
 
 ## Un père en deuil
 
-Le texte le suit au-delà de cette scène. Yōséf voit encore ==les fils de la troisième génération== d'ʾÈfřayim (Genèse 50:23). Et les Chroniques gardent de lui un deuil. Des fils d'ʾÈfřayim descendent prendre le bétail des hommes de [[Gat|Gath]], et ceux-ci les tuent. « *Et ʾÈfřayim leur père fut en deuil des jours nombreux, et ses frères vinrent pour le* **nāḥam**er » (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1 Chroniques 7:22.
+Le texte le suit au-delà de cette scène. [[Yosef-fils-de-Yaʿaqov|Yōséf]] voit encore ==les fils de la troisième génération== d'ʾÈfřayim (Genèse 50:23). Et les Chroniques gardent de lui un deuil. Des fils d'ʾÈfřayim descendent prendre le bétail des hommes de [[Gat|Gath]], et ceux-ci les tuent. « *Et ʾÈfřayim leur père fut en deuil des jours nombreux, et ses frères vinrent pour le* **nāḥam**er » (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1 Chroniques 7:22.
 
-Puis il va vers sa femme, un fils naît, et il le nomme Bəřīʿāh, « *car c'est dans le* **řaʿ** *que sa maison était* » (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1 Chroniques 7:23. ==Celui qui avait été nommé du fruit nomme son fils du malheur.== Et sa fille, Shèʾĕřāh, bâtit les deux Béth-Ḥōřōn, celle d'en bas et celle d'en haut (1 Chroniques 7:24).
+Puis il va vers sa femme, un fils naît, et il le nomme [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], « *car c'est dans le* **řaʿ** *que sa maison était* » (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1 Chroniques 7:23. ==Celui qui avait été nommé du fruit nomme son fils du malheur.== Et sa fille, [[Sheʾerah|Shèʾĕřāh]], bâtit les deux [[Bet-Ḥoron|Béth-Ḥōřōn]], celle d'en bas et celle d'en haut (1 Chroniques 7:24).
 
 ## Voir aussi
 
 Son frère aîné : [[Menashsheh-fils-de-Yosef|Mənashshèh]].
 
-Celui qui croise les mains : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], que le récit nomme ici Yisřāʾél.
+Celui qui croise les mains : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], que le récit nomme ici [[Yisraʾel|Yisřāʾél]].
 
 Ce que son nom deviendra : [[ʾÈfřayim]], la tribu, puis le royaume du septentrion.
 

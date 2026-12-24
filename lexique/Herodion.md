@@ -8,15 +8,15 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Hērōdiōn* / Ἡρωδίων). Le nom est formé sur celui de Hērōdēs, porté par plusieurs rois du pays de Yəhūdāh. On ne sait pas pourquoi il l'a reçu.
+(*Hērōdiōn* / Ἡρωδίων). Le nom est formé sur celui de Hērōdēs, porté par plusieurs rois du pays de [[Yehudah|Yəhūdāh]]. On ne sait pas pourquoi il l'a reçu.
 
 ## « Mon parent »
 
-Shāʾūl écrit : « *Saluez Hērōdiōn, mon parent* » (*Romains* 16:11). Dans la même liste, il donne aussi ce titre à Andronikos et à Iounia (*Romains* 16:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Saluez Hērōdiōn, mon parent* » (*Romains* 16:11). Dans la même liste, il donne aussi ce titre à [[Andronikos]] et à [[Iounia]] (*Romains* 16:7).
 
-Le mot grec peut désigner quelqu'un de la famille. Il peut aussi désigner quelqu'un du même peuple : plus haut dans la lettre, Shāʾūl appelle « *mes parents* » tous ceux de Yisřāʾél (*Romains* 9:3-4). Hērōdiōn, malgré son nom grec, était donc sans doute de Yisřāʾél.
+Le mot grec peut désigner quelqu'un de la famille. Il peut aussi désigner quelqu'un du même peuple : plus haut dans la lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] appelle « *mes parents* » tous ceux de [[Yisraʾel|Yisřāʾél]] (*Romains* 9:3-4). Hērōdiōn, malgré son nom grec, était donc sans doute de [[Yisraʾel|Yisřāʾél]].
 
 ## D'où nous le savons
 

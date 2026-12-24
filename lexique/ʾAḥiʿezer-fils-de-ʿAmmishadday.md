@@ -9,21 +9,21 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥīʿèzèř* / אֲחִיעֶזֶר). Le nom veut dire « mon frère est secours ».
 
 ## Une grande tribu au septentrion
 
-ʾĂḥīʿèzèř est le chef de la tribu de Dān (*Nombres* 1:12). Elle compte 62 700 hommes ; seule celle de Yəhūdāh en a plus. Elle plante sa bannière au septentrion de la tente de **YHWH**, avec les tribus d'ʾĀshéř et de Naftālī (*Nombres* 2:25).
+ʾĂḥīʿèzèř est le chef de la tribu de [[Dan|Dān]] (*Nombres* 1:12). Elle compte 62 700 hommes ; seule celle de [[Yehudah|Yəhūdāh]] en a plus. Elle plante sa bannière au septentrion de la tente de **YHWH**, avec les tribus d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] et de [[Naftali|Naftālī]] (*Nombres* 2:25).
 
 Le dixième jour des offrandes, il se présente à son tour avec ses plats d'argent et ses bêtes (*Nombres* 7:66).
 
 ## Celui qui ferme la marche
 
-Quand le peuple quitte le Sīnay, Dān part en dernier. L'hébreu dit que sa bannière « *ramasse tous les camps* » (*Nombres* 10:25). ==Les neuf tribus parties avant eux comptent plus de quatre cent mille hommes.== Personne ne vient après les trois tribus du septentrion.
+Quand le peuple quitte le [[Sinai|Sīnay]], [[Dan|Dān]] part en dernier. L'hébreu dit que sa bannière « *ramasse tous les camps* » (*Nombres* 10:25). ==Les neuf tribus parties avant eux comptent plus de quatre cent mille hommes.== Personne ne vient après les trois tribus du septentrion.
 
-ʾĂḥīʿèzèř est à sa tête. C'est la dernière fois que la Bible parle de lui. Un autre [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], un archer, rejoindra Dāwid bien plus tard.
+ʾĂḥīʿèzèř est à sa tête. C'est la dernière fois que la Bible parle de lui. Un autre [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], un archer, rejoindra [[Dawid|Dāwid]] bien plus tard.
 
 ## Voir aussi
 

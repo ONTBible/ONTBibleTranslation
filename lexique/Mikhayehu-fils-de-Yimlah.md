@@ -8,19 +8,19 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, qui ? *kha*, comme. Et *Yāhū*. ==Qui est comme **YHWH** ?== La même question que [[Mīkhāʾél]] pose avec **ʾÉl**, et que [[Mīkhāh]] pose avec un nom divin tombé. Une question qui n'attend pas de réponse : personne.
 
 ## Ce que le texte en fait
 
-Il est ==fils de Yimlāh==, **nāvīʾ** dans le royaume du septentrion, au temps du roi [[ʾAḥʾāv]]. Il ne paraît qu'une fois, ==dans un seul récit==, et ce récit est la mort d'un roi (*1 Rois* 22 ; *2 Chroniques* 18).
+Il est ==fils de [[Yimlah|Yimlāh]]==, **nāvīʾ** dans le royaume du septentrion, au temps du roi [[ʾAḥʾāv]]. Il ne paraît qu'une fois, ==dans un seul récit==, et ce récit est la mort d'un roi (*1 Rois* 22 ; *2 Chroniques* 18).
 
 ### Quatre cents contre un
 
-[[ʾAḥʾāv]] veut reprendre Řāmoth [[Gilʿād]] à [[ʾĂřām]], et [[Yehoshafat|Yəhōshāfāt]], roi de [[Yehudah|Yəhūdāh]], est venu se joindre à lui. Avant de monter, Yəhōshāfāt demande qu'on interroge **YHWH**. On rassemble ==quatre cents **nəvīʾīm**==. Tous disent : monte, et réussis. L'un d'eux, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] fils de Kənaʿănāh, s'est fait ==des cornes de fer== : avec cela tu pousseras ʾĂřām jusqu'à l'achever.
+[[ʾAḥʾāv]] veut reprendre [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]] à [[ʾĂřām]], et [[Yehoshafat|Yəhōshāfāt]], roi de [[Yehudah|Yəhūdāh]], est venu se joindre à lui. Avant de monter, [[Yehoshafat|Yəhōshāfāt]] demande qu'on interroge **YHWH**. On rassemble ==quatre cents **nəvīʾīm**==. Tous disent : monte, et réussis. L'un d'eux, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] fils de [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], s'est fait ==des cornes de fer== : avec cela tu pousseras [[ʾAram|ʾĂřām]] jusqu'à l'achever.
 
-Yəhōshāfāt demande s'il n'y en a pas un autre. ʾAḥʾāv répond qu'il en reste un, ==et qu'il le hait== : « *il ne fait jamais sur moi le* **nāvīʾ** *pour le* **tōv**, *mais pour le* **řaʿ** » (*1 Rois* 22:8).
+[[Yehoshafat|Yəhōshāfāt]] demande s'il n'y en a pas un autre. [[ʾAḥʾav|ʾAḥʾāv]] répond qu'il en reste un, ==et qu'il le hait== : « *il ne fait jamais sur moi le* **nāvīʾ** *pour le* **tōv**, *mais pour le* **řaʿ** » (*1 Rois* 22:8).
 
 ### Le nāvīʾ qui imite les autres
 
@@ -40,19 +40,19 @@ Puis il dit ce qu'il a vu plus haut. « *J'ai vu* **YHWH** *assis sur son trôn
 
 ### La gifle et la prison
 
-Tsidqiyyāhū s'approche et le frappe sur la joue : « *par où la* **řūaḥ** *de* **YHWH** *est-elle passée de moi pour te parler ?* » (*1 Rois* 22:24). On l'enferme au pain et à l'eau ==de la détresse==, jusqu'au retour du roi en **shālōm**.
+[[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] s'approche et le frappe sur la joue : « *par où la* **řūaḥ** *de* **YHWH** *est-elle passée de moi pour te parler ?* » (*1 Rois* 22:24). On l'enferme au pain et à l'eau ==de la détresse==, jusqu'au retour du roi en **shālōm**.
 
 Sa dernière parole : « *si tu reviens en* **shālōm**, **YHWH** *n'a pas parlé par moi* ». Et il ajoute : « *Écoutez, peuples, vous tous* » (*1 Rois* 22:28) — ==les premiers mots de l'oracle de [[Mīkhāh]]==, mot pour mot (*Michée* 1:2). Le texte ne dit pas pourquoi.
 
 ### La flèche
 
-À la bataille, ʾAḥʾāv se déguise. Mais ==un homme tire à l'arc, au hasard== — *lə-thummō*, dans sa simplicité —, et la flèche entre ==entre les *dəvāqīm* et la cuirasse==, là où deux pièces se joignent (*1 Rois* 22:34). Le roi meurt le soir. Le texte ne dit plus rien de Mīkhāyhū.
+À la bataille, [[ʾAḥʾav|ʾAḥʾāv]] se déguise. Mais ==un homme tire à l'arc, au hasard== — *lə-thummō*, dans sa simplicité —, et la flèche entre ==entre les *dəvāqīm* et la cuirasse==, là où deux pièces se joignent (*1 Rois* 22:34). Le roi meurt le soir. Le texte ne dit plus rien de Mīkhāyhū.
 
 ## Voir aussi
 
-À ne pas confondre : [[Mīkhāh]], de Mōřèshèth.
+À ne pas confondre : [[Mīkhāh]], de [[Moreshet-Gat|Mōřèshèth]].
 
-Le même **shém**, porté par un autre : [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], qui entend [[Bāřūkh]] lire le rouleau de [[Yirmeyahu|Yiřməyāhū]], deux siècles et demi plus tard. Un homme d'[[ʾÈfřayim]], aux temps des juges, s'appelle lui aussi deux fois *Mīkhāyhū* avant de devenir Mīkhāh (*Juges* 17:1-4). Et le livre des *Chroniques* écrit une fois le nom du fils de Yimlāh *Mīkhāh*, tout court (*2 Chroniques* 18:14).
+Le même **shém**, porté par un autre : [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], qui entend [[Bāřūkh]] lire le rouleau de [[Yirmeyahu|Yiřməyāhū]], deux siècles et demi plus tard. Un homme d'[[ʾÈfřayim]], aux temps des juges, s'appelle lui aussi deux fois [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāyhū]] avant de devenir [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] (*Juges* 17:1-4). Et le livre des *Chroniques* écrit une fois le nom du fils de [[Yimlah|Yimlāh]] *Mīkhāh*, tout court (*2 Chroniques* 18:14).
 
 Les rois devant qui il parle : [[ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]]. Celui qui le frappe : [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]].
 

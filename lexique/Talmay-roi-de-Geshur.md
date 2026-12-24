@@ -4,19 +4,19 @@
 
 *tal-MAÏ* — on appuie sur *MAÏ*.
 
-## Le shém
+## Le **Shém**
 
 (*Talmay* / תַּלְמַי). On ne sait pas ce que ce nom veut dire.
 
 ## Beau-père de Dāwid
 
-Talmay est le **mèlèkh** de Gəshūř, un petit royaume du pays d'ʾĂřām. Son père s'appelle ʿAmmīhūd. Sa fille [[Maʿakhah-fille-de-Talmay|Maʿăkhāh]] épouse Dāwid, qui règne alors à Ḥèvřōn (*2 Samuel* 3:3). Leur fils est ʾAvshālōm.
+Talmay est le **mèlèkh** de [[Geshur|Gəshūř]], un petit royaume du pays d'[[ʾAram|ʾĂřām]]. Son père s'appelle [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd]]. Sa fille [[Maʿakhah-fille-de-Talmay|Maʿăkhāh]] épouse [[Dawid|Dāwid]], qui règne alors à [[Ḥevron|Ḥèvřōn]] (*2 Samuel* 3:3). Leur fils est [[ʾAvshalom|ʾAvshālōm]].
 
 ## Un refuge pour son petit-fils
 
-[[ʾAvshalom|ʾAvshālōm]] fait tuer son demi-frère ʾAmnōn, qui avait violé Tāmāř. Il ne peut plus rester près de son père. Il s'enfuit chez Talmay (*2 Samuel* 13:37), à l'étranger, et y reste trois ans.
+[[ʾAvshalom|ʾAvshālōm]] fait tuer son demi-frère [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], qui avait violé [[Tamar-fille-de-Dawid|Tāmāř]]. Il ne peut plus rester près de son père. Il s'enfuit chez Talmay (*2 Samuel* 13:37), à l'étranger, et y reste trois ans.
 
-C'est [[Yoʾav|Yōʾāv]] qui vient l'y chercher pour le ramener à Yəřūshālayim (*2 Samuel* 14:23). On n'entend jamais Talmay parler. On ne sait pas s'il a approuvé son petit-fils.
+C'est [[Yoʾav|Yōʾāv]] qui vient l'y chercher pour le ramener à [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 14:23). On n'entend jamais Talmay parler. On ne sait pas s'il a approuvé son petit-fils.
 
 ## Voir aussi
 

@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAdnāʾ* / עַדְנָא) veut dire « plaisir ».
 
 ## Chef d'une grande maison
 
-La famille de Ḥāřim est l'une des plus nombreuses parmi les **kohănīm**. Mille dix-sept hommes en étaient rentrés de Bāvèl (*Esdras* 2:39). ʿAdnāʾ la dirige au temps du grand **kohén** Yōyāqīm (*Néhémie* 12:15). Dans la liste du retour, à la même place, on lit [[Reḥum-revenu-avec-Zerubbavel|Řəḥum]] au lieu de Ḥāřim (*Néhémie* 12:3). Les deux noms ont les mêmes trois lettres principales, dans un ordre différent. Un copiste a pu les échanger.
+La famille de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] est l'une des plus nombreuses parmi les **kohănīm**. Mille dix-sept hommes en étaient rentrés de [[Bavel|Bāvèl]] (*Esdras* 2:39). ʿAdnāʾ la dirige au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]] (*Néhémie* 12:15). Dans la liste du retour, à la même place, on lit [[Reḥum-revenu-avec-Zerubbavel|Řəḥum]] au lieu de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*Néhémie* 12:3). Les deux noms ont les mêmes trois lettres principales, dans un ordre différent. Un copiste a pu les échanger.
 
 ## Le même nom
 

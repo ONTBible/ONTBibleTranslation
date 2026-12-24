@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂtāřāh* / עֲטָרָה). Le nom veut dire « couronne ». Un proverbe emploie ce mot pour dire ce qu'une femme de valeur est pour son mari (*Proverbes* 12:4).
 
 ## L'autre femme
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] avait déjà des fils quand le texte ajoute : « *Il eut une autre **ʾishshāh**, du nom de ʿĂtāřāh ; elle est la mère d'ʾŌnām* » (*1 Chroniques* 2:26).
+[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] avait déjà des fils quand le texte ajoute : « *Il eut une autre **ʾishshāh**, du nom de ʿĂtāřāh ; elle est la mère d'[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]* » (*1 Chroniques* 2:26).
 
 Elle n'a qu'un fils nommé, [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]. Mais la liste suit la famille de ce fils bien plus loin que celle des autres. C'est par lui que le nom d'ʿĂtāřāh est resté, alors que la première femme n'est pas nommée clairement.
 

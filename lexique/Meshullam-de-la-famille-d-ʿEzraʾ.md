@@ -10,13 +10,13 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). On ne sait pas au juste ce que ce nom veut dire.
 
 ## Il dirige la maison d'ʿÈzřāʾ
 
-La famille porte le nom d'[[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]], un **kohén** rentré de Bāvèl avec les premiers exilés. Ce n'est pas le scribe du même nom. Au temps du grand **kohén** Yōyāqīm, Məshullām en est le chef (*Néhémie* 12:13).
+La famille porte le nom d'[[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]], un **kohén** rentré de [[Bavel|Bāvèl]] avec les premiers exilés. Ce n'est pas le scribe du même nom. Au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]], Məshullām en est le chef (*Néhémie* 12:13).
 
 Trois versets plus loin, la même liste cite un [[Meshullam-de-la-famille-de-Ginneton|second Məshullām]], à la tête d'une autre famille (*Néhémie* 12:16). Pour les distinguer, on n'a que le nom de leur maison.
 

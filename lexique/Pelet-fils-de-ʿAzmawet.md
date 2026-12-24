@@ -6,15 +6,15 @@
 
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Pèlèt* / פֶּלֶט) vient d'un verbe qui veut dire « échapper », « être sauf ».
 
 ## Un nom pour Tsīqəlag
 
-À Tsīqəlag, Dāwid est lui-même un homme qui a échappé. Shāʾūl l'a poursuivi de cachette en cachette. C'est dans cette ville que Pèlèt vient le trouver, avec son frère [[Yeziʾel|Yəzīʾél]] (*1 Chroniques* 12:3).
+À [[Tsiqlag|Tsīqəlag]], [[Dawid|Dāwid]] est lui-même un homme qui a échappé. [[Shaʾul-fils-de-Qish|Shāʾūl]] l'a poursuivi de cachette en cachette. C'est dans cette ville que Pèlèt vient le trouver, avec son frère [[Yeziʾel|Yəzīʾél]] (*1 Chroniques* 12:3).
 
-Ils sont archers, de la tribu de Binyāmin. Le nom de [[ʿAzmawet-pere-de-Yeziʾel|leur père]] contient le mot « mort ». Celui du fils parle d'en réchapper.
+Ils sont archers, de la tribu de [[Binyamin|Binyāmin]]. Le nom de [[ʿAzmawet-pere-de-Yeziʾel|leur père]] contient le mot « mort ». Celui du fils parle d'en réchapper.
 
 ## Voir aussi
 

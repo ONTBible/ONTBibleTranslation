@@ -8,7 +8,7 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 Il ouvre le récit de la guerre des rois : « *aux jours d'ʾAmřāfèl, roi de [[Shinʿāř]]…* » (*Genèse* 14:1). Puis viennent [[ʾAryokh|ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]] et [[Tidʿal|Tidʿāl]].
 

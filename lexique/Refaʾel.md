@@ -8,13 +8,13 @@
 - *ře* : un *e* très bref, presque avalé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Řəfāʾél* / רְפָאֵל) veut dire « Dieu a guéri », de *řāfāʾ*, guérir.
 
 ## Un portier nommé Řəfāʾél
 
-Beaucoup de gens connaissent ce nom sans savoir qu'un portier l'a porté. Řəfāʾél est le deuxième fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chroniques* 26:7). Il appartient à une grande maison de soixante-deux hommes, celle de son grand-père ʿOvéd ʾĔdōm. Le sort leur a donné la porte du midi et les réserves (*1 Chroniques* 26:15). De ce Řəfāʾél, le livre ne dit rien de plus.
+Beaucoup de gens connaissent ce nom sans savoir qu'un portier l'a porté. Řəfāʾél est le deuxième fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chroniques* 26:7). Il appartient à une grande maison de soixante-deux hommes, celle de son grand-père [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Le sort leur a donné la porte du midi et les réserves (*1 Chroniques* 26:15). De ce Řəfāʾél, le livre ne dit rien de plus.
 
 ## Voir aussi
 

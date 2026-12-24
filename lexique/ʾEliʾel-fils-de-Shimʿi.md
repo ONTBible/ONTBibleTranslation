@@ -6,15 +6,15 @@
 
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל). Le nom veut dire « mon Dieu est **ʾÉl** ». **ʾÉl** est un nom de Dieu.
 
 ## Le sixième fils
 
-ʾĔlīʾél termine un verset de trois noms, après [[ʾEliʿenay|ʾĔlīʿénay]] et Tsilləthay (*1 Chroniques* 8:20). Son père, [[Shimʿi-pere-de-Yaqim|Shimʿī]], n'est nommé qu'au verset suivant.
+ʾĔlīʾél termine un verset de trois noms, après [[ʾEliʿenay|ʾĔlīʿénay]] et [[Tsilletay-fils-de-Shimʿi|Tsilləthay]] (*1 Chroniques* 8:20). Son père, [[Shimʿi-pere-de-Yaqim|Shimʿī]], n'est nommé qu'au verset suivant.
 
-Deux versets plus loin, [[ʾEliʾel-fils-de-Shashaq|un autre ʾĔlīʾél]] vient chez les fils de Shāshāq. Le livre des Chroniques aime ce nom : huit hommes le portent, et tous sont dans ce livre. Trois d'entre eux sont des combattants venus auprès de Dāwid.
+Deux versets plus loin, [[ʾEliʾel-fils-de-Shashaq|un autre ʾĔlīʾél]] vient chez les fils de [[Shashaq|Shāshāq]]. Le livre des Chroniques aime ce nom : huit hommes le portent, et tous sont dans ce livre. Trois d'entre eux sont des combattants venus auprès de [[Dawid|Dāwid]].
 
 ## Voir aussi
 

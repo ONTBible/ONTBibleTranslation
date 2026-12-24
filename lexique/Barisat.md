@@ -29,7 +29,7 @@ Un dieu qu'on remplace dans la journée, et dont la charge est de chauffer un re
 
 ## Le même bois
 
-Yəshaʿyāhū avait raconté la même scène, sans donner de nom au dieu. Un homme coupe un arbre : « *il en prend et se chauffe, il en allume et cuit du pain ; il en fait aussi un **ʾÉl** et se prosterne* » (*Ésaïe* 44:15). Même arbre, même après-midi. ==La moitié chauffe la soupe, l'autre moitié reçoit la prière.==
+[[Yeshaʿyahu|Yəshaʿyāhū]] avait raconté la même scène, sans donner de nom au dieu. Un homme coupe un arbre : « *il en prend et se chauffe, il en allume et cuit du pain ; il en fait aussi un **ʾÉl** et se prosterne* » (*Ésaïe* 44:15). Même arbre, même après-midi. ==La moitié chauffe la soupe, l'autre moitié reçoit la prière.==
 
 ## Voir aussi
 

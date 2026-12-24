@@ -9,21 +9,21 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). On ne sait pas ce que ce nom veut dire.
 
 ## Il pose la question
 
-L'armée de Bāvèl attaque Yəřūshālayim. Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] envoie deux hommes chez [[Yirmeyahu|Yiřməyāhū]] : Pashḥūř, et le **kohén** Tsəfanyāh. Peut-être **YHWH** fera-t-il un prodige, comme autrefois, et l'ennemi partira (*Jérémie* 21:2).
+L'armée de [[Bavel|Bāvèl]] attaque [[Yerushalayim|Yəřūshālayim]]. Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] envoie deux hommes chez [[Yirmeyahu|Yiřməyāhū]] : Pashḥūř, et le **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]. Peut-être **YHWH** fera-t-il un prodige, comme autrefois, et l'ennemi partira (*Jérémie* 21:2).
 
-La réponse est dure : **YHWH** lui-même combattra contre la ville. Qui y reste mourra. Qui sort et se rend aux Kasdīm, les gens de Bāvèl, aura la vie sauve.
+La réponse est dure : **YHWH** lui-même combattra contre la ville. Qui y reste mourra. Qui sort et se rend aux [[Kasdim|Kasdīm]], les gens de [[Bavel|Bāvèl]], aura la vie sauve.
 
 ## Il demande la mort
 
-Plus tard, Pashḥūř entend Yiřməyāhū redire la même chose à tout le peuple. Avec trois autres, il va trouver le **mèlèkh** : « *Que cet homme soit mis à mort* » (*Jérémie* 38:4). Selon eux, il fait tomber les bras aux soldats qui restent.
+Plus tard, Pashḥūř entend [[Yirmeyahu|Yiřməyāhū]] redire la même chose à tout le peuple. Avec trois autres, il va trouver le **mèlèkh** : « *Que cet homme soit mis à mort* » (*Jérémie* 38:4). Selon eux, il fait tomber les bras aux soldats qui restent.
 
-Tsidqiyyāhū cède. Ils descendent Yiřməyāhū avec des cordes dans une citerne pleine de boue. Celui qui était venu demander une parole de **YHWH** veut maintenant faire taire celui qui la porte.
+[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] cède. Ils descendent [[Yirmeyahu|Yiřməyāhū]] avec des cordes dans une citerne pleine de boue. Celui qui était venu demander une parole de **YHWH** veut maintenant faire taire celui qui la porte.
 
 ## Voir aussi
 

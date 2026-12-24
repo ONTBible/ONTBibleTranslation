@@ -4,13 +4,13 @@
 
 *ba-NI* — on appuie sur *NI*.
 
-## Le shém
+## Le **Shém**
 
 (*Bānī* / בָּנִי) vient peut-être du verbe *bānāh*, bâtir.
 
 ## Dans une famille de chanteurs
 
-Bānī est un descendant d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur du temps de Dāwid. Son fils [[ʿUzzi-fils-de-Bani|ʿUzzī]] est responsable des Ləwiyyim à Yəřūshālayim, après le retour de Bāvèl (*Néhémie* 11:22). Le nom de Bānī est très courant à cette époque. D'autres Bānī se lèvent pour prier devant le peuple (*Néhémie* 9:4) ou aident à réparer le mur (*Néhémie* 3:17). Celui-ci n'est connu que comme père d'ʿUzzī.
+Bānī est un descendant d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], le chanteur du temps de [[Dawid|Dāwid]]. Son fils [[ʿUzzi-fils-de-Bani|ʿUzzī]] est responsable des [[Lewi|Ləwiyyim]] à [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]] (*Néhémie* 11:22). Le nom de Bānī est très courant à cette époque. D'autres Bānī se lèvent pour prier devant le peuple (*Néhémie* 9:4) ou aident à réparer le mur (*Néhémie* 3:17). Celui-ci n'est connu que comme père d'[[ʿUzzi-fils-de-Bani|ʿUzzī]].
 
 ## Voir aussi
 

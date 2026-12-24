@@ -10,13 +10,13 @@
 - *ne* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăshavnəyāh* / חֲשַׁבְנְיָה) réunit le verbe *ḥāshav*, penser, compter, et Yāh, une forme courte de **YHWH**.
 
 ## Deux fois dans Néhémie
 
-Le nom ne paraît que dans ce livre, et il y désigne deux hommes. Le premier est le père de [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]], un des bâtisseurs de la muraille (*Néhémie* 3:10). [[Ḥashavneyah-Lewi-qui-appelle-à-benir|Le second]] est un Léwī. Un jour de jeûne, il appelle le peuple à se lever pour louer **YHWH** (*Néhémie* 9:5). Rien n'indique que ce soit le même homme.
+Le nom ne paraît que dans ce livre, et il y désigne deux hommes. Le premier est le père de [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]], un des bâtisseurs de la muraille (*Néhémie* 3:10). [[Ḥashavneyah-Lewi-qui-appelle-à-benir|Le second]] est un [[Lewi|Léwī]]. Un jour de jeûne, il appelle le peuple à se lever pour louer **YHWH** (*Néhémie* 9:5). Rien n'indique que ce soit le même homme.
 
 ## Voir aussi
 

@@ -8,7 +8,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəhūdāh* / יְהוּדָה) — de la racine de *yādāh* (יָדָה), dont la forme causative dit ==rendre hommage==, et aussi ==reconnaître devant tous== ce qu'on doit à un autre. Le texte donne lui-même la raison, au moment de la naissance. [[Léʾāh]] vient d'enfanter son quatrième fils. Aux trois premiers, elle a nommé ce qu'elle attendait : que **YHWH** voie sa courbure, qu'il entende qu'elle n'est pas aimée, que son **ʾīsh** s'attache enfin à elle.
 
@@ -22,28 +22,28 @@ Ce **shém** passera à une tribu, puis à un pays et à un royaume, puis à tou
 
 Le texte le suit en trois scènes, et ce n'est pas le même homme à la fin.
 
-==À [[Dotan|Dothān]]==, les frères tiennent Yōséf au fond d'une citerne vide. C'est Yəhūdāh qui propose de le vendre plutôt que de le tuer : « *quel profit à tuer notre frère ?* » (*Genèse* 37:26). Et il ajoute, pour convaincre : « *c'est notre frère, notre* **bāsāř** » (37:27). Il parle d'abord de profit (*bètsaʿ*), ensuite de parenté.
+==À [[Dotan|Dothān]]==, les frères tiennent [[Yosef-fils-de-Yaʿaqov|Yōséf]] au fond d'une citerne vide. C'est Yəhūdāh qui propose de le vendre plutôt que de le tuer : « *quel profit à tuer notre frère ?* » (*Genèse* 37:26). Et il ajoute, pour convaincre : « *c'est notre frère, notre* **bāsāř** » (37:27). Il parle d'abord de profit (*bètsaʿ*), ensuite de parenté.
 
-==Au bord de la route==. Le chapitre suivant s'ouvre sur un départ : *Yəhūdāh descendit d'auprès de ses frères* (*Genèse* 38:1), aussitôt après la vente. Plus tard, il laisse son sceau, son cordon et son bâton en gage à une femme qu'il n'a pas reconnue (38:16-18). Quand Tamar les fait porter, elle lui fait dire ==les mots mêmes== que les frères avaient dits à leur père en lui tendant la tunique de Yōséf : *hakkèř nāʾ*, « *reconnais donc* » (37:32 ; 38:25). Il **nākhař** — il reconnaît — et dit : « *elle est plus ajustée que moi* » (*tsādəqāh mimmènnī* / צָדְקָה מִמֶּנִּי), *Genèse* 38:26. Le verbe est de la famille de **tsèdèq**.
+==Au bord de la route==. Le chapitre suivant s'ouvre sur un départ : *Yəhūdāh descendit d'auprès de ses frères* (*Genèse* 38:1), aussitôt après la vente. Plus tard, il laisse son sceau, son cordon et son bâton en gage à une femme qu'il n'a pas reconnue (38:16-18). Quand Tamar les fait porter, elle lui fait dire ==les mots mêmes== que les frères avaient dits à leur père en lui tendant la tunique de [[Yosef-fils-de-Yaʿaqov|Yōséf]] : *hakkèř nāʾ*, « *reconnais donc* » (37:32 ; 38:25). Il **nākhař** — il reconnaît — et dit : « *elle est plus ajustée que moi* » (*tsādəqāh mimmènnī* / צָדְקָה מִמֶּנִּי), *Genèse* 38:26. Le verbe est de la famille de **tsèdèq**.
 
-Des jumeaux naissent de Tamar. Le premier force le passage, et sa mère le nomme Pèřèts, ==la brèche== (*Genèse* 38:29). La lignée de [[Dāwid]] partira de lui (*Ruth* 4:18-22).
+Des jumeaux naissent de Tamar. Le premier force le passage, et sa mère le nomme [[Perets-fils-de-Yehudah|Pèřèts]], ==la brèche== (*Genèse* 38:29). La lignée de [[Dāwid]] partira de lui (*Ruth* 4:18-22).
 
-==En [[Mitsřayim]]==, on veut garder [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] comme esclave. Yəhūdāh s'était porté garant du garçon devant son père (*Genèse* 43:9). Il s'avance — *wa-yiggash ʾélāw Yəhūdāh* (*Genèse* 44:18) — et plaide, dix-sept versets durant. Puis il dit : « *que ton serviteur demeure à la place du garçon* » (*yéshèv-nāʾ ʿavdəkhā taḥath ha-naʿař*), *Genèse* 44:33. L'homme qui avait vendu un frère s'offre pour l'autre. Et Yōséf ne peut plus se contenir (45:1).
+==En [[Mitsřayim]]==, on veut garder [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] comme esclave. Yəhūdāh s'était porté garant du garçon devant son père (*Genèse* 43:9). Il s'avance — *wa-yiggash ʾélāw Yəhūdāh* (*Genèse* 44:18) — et plaide, dix-sept versets durant. Puis il dit : « *que ton serviteur demeure à la place du garçon* » (*yéshèv-nāʾ ʿavdəkhā taḥath ha-naʿař*), *Genèse* 44:33. L'homme qui avait vendu un frère s'offre pour l'autre. Et [[Yosef-fils-de-Yaʿaqov|Yōséf]] ne peut plus se contenir (45:1).
 
 Quand la famille descend, c'est lui que le père envoie devant, ==pour montrer la route== jusqu'à Goshèn (*Genèse* 46:28).
 
 ## Le lion, le sceptre, et un mot que personne ne lit sûrement
 
-Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] appelle Yəhūdāh « *un jeune lion* » (*gūř ʾařyéh*), et dit : « *le sceptre ne s'écartera pas de Yəhūdāh ... jusqu'à ce que vienne Shiloh* » (*ʿad kī-yāvoʾ Shiloh*), *Genèse* 49:9-10. Ce dernier mot n'a pas de lecture assurée. Les copistes déjà hésitaient : le texte écrit שילה, et la marge fait lire שילו. On l'a compris de quatre façons :
+Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] appelle Yəhūdāh « *un jeune lion* » (*gūř ʾařyéh*), et dit : « *le sceptre ne s'écartera pas de Yəhūdāh ... jusqu'à ce que vienne [[Shiloh-un-mot-des-paroles-à-Yehudah|Shiloh]]* » (*ʿad kī-yāvoʾ [[Shiloh-un-mot-des-paroles-à-Yehudah|Shiloh]]*), *Genèse* 49:9-10. Ce dernier mot n'a pas de lecture assurée. Les copistes déjà hésitaient : le texte écrit שילה, et la marge fait lire שילו. On l'a compris de quatre façons :
 
-- *jusqu'à ce que vienne Shiloh*, comme un nom de personne ;
-- *jusqu'à ce qu'il vienne à Shiloh*, la ville du sanctuaire ;
+- *jusqu'à ce que vienne [[Shiloh-un-mot-des-paroles-à-Yehudah|Shiloh]]*, comme un nom de personne ;
+- *jusqu'à ce qu'il vienne à [[Shiloh]]*, la ville du sanctuaire ;
 - *jusqu'à ce que vienne ce qui est à lui*, en lisant *shèl-lō* : la Septante va dans ce sens, « *ce qui lui est réservé* ». Le targoum araméen d'Onqelos aussi : « *jusqu'à ce que vienne le* Məshīḥāʾ, *à qui est la royauté* » ;
 - *jusqu'à ce qu'on lui apporte un présent*, en coupant le mot en *shay lō* : une lecture de midrash que rapporte Rachi.
 
 ==Le texte ne tranche pas==, et l'ONT garde le mot tel qu'il est.
 
-Le Chroniste, expliquant pourquoi [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] a perdu son rang d'aîné, écrit : « *Yəhūdāh* **gāvař** *parmi ses frères, et de lui vient le chef — mais le droit d'aînesse est à Yōséf* » (*1 Chroniques* 5:2). L'un l'emporte, l'autre garde le rang du premier-né : le texte ne fond pas les deux.
+Le Chroniste, expliquant pourquoi [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] a perdu son rang d'aîné, écrit : « *Yəhūdāh* **gāvař** *parmi ses frères, et de lui vient le chef — mais le droit d'aînesse est à [[Yosef-fils-de-Yaʿaqov|Yōséf]]* » (*1 Chroniques* 5:2). L'un l'emporte, l'autre garde le rang du premier-né : le texte ne fond pas les deux.
 
 La *Bəřīth Ḥădāshāh* garde l'homme et l'image. La lignée de *Matthieu* passe par lui, et nomme Tamar avec lui (*Matthieu* 1:2-3). Et le *Maḥăzéh Yōḥānān* reprend le lion : on annonce au voyant ==le lion de la tribu de Yəhūdāh== — il regarde, et voit un agneau debout, comme égorgé (*Apocalypse* 5:5-6).
 
@@ -55,7 +55,7 @@ Ce que son **shém** touche : **nākhař**, le geste par lequel il se reconnaît
 
 Ce que son nom deviendra : [[Yehudah|Yəhūdāh]], la tribu, le pays et le royaume.
 
-Le même **shém**, porté par d'autres : [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]], l'auteur de l'*ʾIggèřèth Yəhūdāh* ; [[Yehudah-ʾIsh-Qeriyyot]], l'un des Douze.
+Le même **shém**, porté par d'autres : [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]], l'auteur de l'*ʾIggèřèth Yəhūdāh* ; [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]], l'un des Douze.
 
 ## Le même nom
 

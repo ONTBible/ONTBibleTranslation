@@ -8,15 +8,15 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) veut dire « œuvre de **YHWH** ». Yāh, à la fin, est une forme courte de **YHWH**.
 
 ## Faire taire les pleurs
 
-Maʿăséyāh est le huitième de ceux qui expliquent la *tōřāh* (*Néhémie* 8:7). Mais les gens comprennent, et ils pleurent. Les Ləwiyyim passent alors parmi eux pour les calmer : « *Silence ! car ce jour est à part. Ne vous affligez pas* » (*Néhémie* 8:11).
+Maʿăséyāh est le huitième de ceux qui expliquent la *tōřāh* (*Néhémie* 8:7). Mais les gens comprennent, et ils pleurent. Les [[Lewi|Ləwiyyim]] passent alors parmi eux pour les calmer : « *Silence ! car ce jour est à part. Ne vous affligez pas* » (*Néhémie* 8:11).
 
-Un autre [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]] se tient au même moment à côté d'ʿÈzřāʾ, sur sa droite (*Néhémie* 8:4). Comme les deux groupes sont distincts, ce sont sans doute deux hommes.
+Un autre [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]] se tient au même moment à côté d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], sur sa droite (*Néhémie* 8:4). Comme les deux groupes sont distincts, ce sont sans doute deux hommes.
 
 ## Le même nom
 

@@ -6,7 +6,7 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*baʿal* / בַּעַל) est d'abord ==un mot de tous les jours== : le maître, celui à qui une chose appartient. Le *baʿal ha-bayith* (בַּעַל הַבַּיִת) est le maître de maison ; le *baʿal* d'un bœuf est son propriétaire ; le *baʿal* d'une femme est son mari.
 
@@ -24,9 +24,9 @@ Le narrateur ne commente pas. Il note : *wə-ʾén qōl wə-ʾén ʿonèh* — =
 
 ==Il lui retire son titre.== Chez [[Hōshéaʿ]], **YHWH** parle à son peuple comme à une épouse : tu m'appelleras *ʾīshī* (אִישִׁי), mon **ʾīsh**, et non plus *baʿlī* (בַּעְלִי), mon maître ; et j'ôterai de ta bouche les noms des *Bəʿālīm* (*Osée* 2:18-19 (2:16-17)). Le titre redevient un mot commun — et **YHWH** refuse même ce mot-là pour lui.
 
-==Il le remplace par la honte.== Des fils de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]] portaient le titre dans leur nom : *ʾÈshbāʿal*, *Məřīv-baʿal* (*1 Chroniques* 8:33-34). Le texte de *Shəmūʾél* les écrit *ʾĪsh-boshèth* et [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 2:8 ; 4:4) : *boshèth* (בֹּשֶׁת), ==la honte==, là où était le Maître. [[Gidʿōn]], appelé *Yəřubbaʿal*, y devient *Yəřubbèshèth* (*2 Samuel* 11:21). Et [[Yirmeyahu|Yiřməyāhū]] met les deux mots en parallèle : des autels « pour la honte », des autels « pour le Baʿal » (*Jérémie* 11:13).
+==Il le remplace par la honte.== Des fils de la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]] portaient le titre dans leur nom : [[ʾIsh-Boshet|ʾÈshbāʿal]], *Məřīv-baʿal* (*1 Chroniques* 8:33-34). Le texte de *Shəmūʾél* les écrit *ʾĪsh-boshèth* et [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 2:8 ; 4:4) : *boshèth* (בֹּשֶׁת), ==la honte==, là où était le Maître. [[Gidʿōn]], appelé [[Gidʿon|Yəřubbaʿal]], y devient [[Gidʿon|Yəřubbèshèth]] (*2 Samuel* 11:21). Et [[Yirmeyahu|Yiřməyāhū]] met les deux mots en parallèle : des autels « pour la honte », des autels « pour le Baʿal » (*Jérémie* 11:13).
 
-==Et il le met au pluriel.== *Ha-Bəʿālīm*, les Baʿal (*Juges* 2:11) : le titre que chaque lieu donnait à son maître — Baʿal-Pəʿōř, Baʿal-Bəřīth, [[Baʿal-Zevuv|Baʿal Zəvūv]] à [[ʿÈqřōn]]. Un nom de personne, en hébreu, ne prend ni article ni pluriel ; celui-ci a les deux. Il se comporte comme *ha-mèlèkh*, « le roi » : ==c'est un rang==, et non quelqu'un.
+==Et il le met au pluriel.== *Ha-Bəʿālīm*, les Baʿal (*Juges* 2:11) : le titre que chaque lieu donnait à son maître — Baʿal-[[Peʿor|Pəʿōř]], Baʿal-Bəřīth, [[Baʿal-Zevuv|Baʿal Zəvūv]] à [[ʿÈqřōn]]. Un nom de personne, en hébreu, ne prend ni article ni pluriel ; celui-ci a les deux. Il se comporte comme *ha-mèlèkh*, « le roi » : ==c'est un rang==, et non quelqu'un.
 
 ## Voir aussi
 

@@ -8,19 +8,19 @@
 - *she* : un *e* très bref, presque avalé.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmīdāʿ* / שְׁמִידָע). Le nom veut dire peut-être « le **shém** sait », le nom sait.
 
 ## Une famille de Mənashshèh
 
-[[Gilʿad-fils-de-Makhir|Gilʿād]] a six fils. Au compte des tribus, au bord du Yařdén, Shəmīdāʿ est l'avant-dernier (*Nombres* 26:32). Au partage de la terre, il passe en dernier, après [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]] (*Josué* 17:2). Les deux frères ont échangé leur place, et rien ne l'explique.
+[[Gilʿad-fils-de-Makhir|Gilʿād]] a six fils. Au compte des tribus, au bord du [[Yarden|Yařdén]], Shəmīdāʿ est l'avant-dernier (*Nombres* 26:32). Au partage de la terre, il passe en dernier, après [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]] (*Josué* 17:2). Les deux frères ont échangé leur place, et rien ne l'explique.
 
 ## Quatre fils
 
 *1 Chroniques* 7:19 ajoute ce que les autres livres ne disent pas : les noms de ses fils. Ils sont quatre, et l'un d'eux, [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]], porte le nom de son oncle.
 
-Ce verset arrive seul, après la famille d'une sœur de Gilʿād. Il ne dit pas de qui Shəmīdāʿ est le fils. C'est le livre des *Nombres* qui permet de le savoir. Les quatre fils ne reparaissent nulle part.
+Ce verset arrive seul, après la famille d'une sœur de [[Gilʿad-fils-de-Makhir|Gilʿād]]. Il ne dit pas de qui Shəmīdāʿ est le fils. C'est le livre des *Nombres* qui permet de le savoir. Les quatre fils ne reparaissent nulle part.
 
 ## Voir aussi
 

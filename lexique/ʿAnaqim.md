@@ -8,9 +8,9 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*ʿĂnāqīm* / עֲנָקִים) — ==ceux de l'ʿĂnāq==, le peuple qui porte le **shém** de son ancêtre, [[ʿĂnāq]]. Le mot *ʿănāq* désigne aussi le collier, ce qu'on porte au cou. Les dictionnaires comprennent donc ==« ceux au long cou »==, c'est-à-dire les hommes très grands. Les maîtres du Talmud expliquaient autrement : ils étaient si hauts qu'ils semblaient ==porter le soleil en collier==. L'ONT ne départage pas.
+(*ʿĂnāqīm* / עֲנָקִים) — ==ceux de l'[[ʿAnaq|ʿĂnāq]]==, le peuple qui porte le **shém** de son ancêtre, [[ʿĂnāq]]. Le mot *ʿănāq* désigne aussi le collier, ce qu'on porte au cou. Les dictionnaires comprennent donc ==« ceux au long cou »==, c'est-à-dire les hommes très grands. Les maîtres du Talmud expliquaient autrement : ils étaient si hauts qu'ils semblaient ==porter le soleil en collier==. L'ONT ne départage pas.
 
 Le texte hébreu ne l'écrit jamais qu'==au pluriel== : on ne rencontre pas un ʿĂnāqī seul, on rencontre ==un peuple==.
 
@@ -20,13 +20,13 @@ Ils sont ==la mesure de la hauteur==. Quand *Dəvāřīm* veut dire qu'un peuple
 
 C'est leur rôle dans le récit : ==le nom de ce qui fait peur==. Quand le peuple refuse d'entrer dans le pays, il dit : « *nos frères ont fait fondre notre* **lév** », car ils racontent avoir vu là-bas « *des fils d'ʿĂnāqīm* » (*Deutéronome* 1:28). Le récit des éclaireurs va plus loin : il fait des fils d'[[ʿĂnāq]] des **nəfīlīm**, à côté desquels ils se sentaient « *comme des sauterelles* » (*Nombres* 13:33).
 
-À la veille d'entrer, [[Moshèh]] reprend leur nom, et le proverbe qui allait avec : « *qui tiendra debout devant les fils d'ʿĂnāq ?* » Puis il répond que c'est **YHWH** qui passe devant (*Deutéronome* 9:2-3).
+À la veille d'entrer, [[Moshèh]] reprend leur nom, et le proverbe qui allait avec : « *qui tiendra debout devant les fils d'[[ʿAnaq|ʿĂnāq]] ?* » Puis il répond que c'est **YHWH** qui passe devant (*Deutéronome* 9:2-3).
 
 ### Ce qui en reste
 
 [[Kālév]] a quatre-vingt-cinq ans quand il demande la montagne de [[Ḥèvřōn]]. « *Les ʿĂnāqīm y sont, avec de grandes villes fortes ; peut-être* **YHWH** *sera-t-il avec moi, et je les déposséderai* » (*Josué* 14:12). Il l'obtient.
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] retranche les ʿĂnāqīm de la montagne — de [[Ḥèvřōn]], de Dəvīř, d'ʿĂnāv, de toute la montagne de [[Yehudah|Yəhūdāh]] et d'[[Yisřāʾél]]. Le texte dresse le compte de ce qui reste : ==il n'en demeura qu'à [[ʿAzzāh]], à [[Gat|Gath]] et à [[ʾAshdōd]]==, trois villes que tiendront les [[Pelishtim|Pəlishtīm]] (*Josué* 11:21-22). C'est de [[Gat|Gath]] que sortira plus tard un autre homme démesuré, Golyāth (*1 Samuel* 17:4).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] retranche les ʿĂnāqīm de la montagne — de [[Ḥèvřōn]], de [[Devir-ville-de-Yehudah|Dəvīř]], d'[[ʿAnav|ʿĂnāv]], de toute la montagne de [[Yehudah|Yəhūdāh]] et d'[[Yisřāʾél]]. Le texte dresse le compte de ce qui reste : ==il n'en demeura qu'à [[ʿAzzāh]], à [[Gat|Gath]] et à [[ʾAshdōd]]==, trois villes que tiendront les [[Pelishtim|Pəlishtīm]] (*Josué* 11:21-22). C'est de [[Gat|Gath]] que sortira plus tard un autre homme démesuré, [[Golyat|Golyāth]] (*1 Samuel* 17:4).
 
 ## Voir aussi
 

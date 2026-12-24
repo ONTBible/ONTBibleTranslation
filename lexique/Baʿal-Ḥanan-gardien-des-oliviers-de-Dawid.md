@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Baʿal Ḥānān* / בַּעַל חָנָן) veut dire « Baʿal a montré sa faveur ». *Baʿal*, « le maître », est le nom d'un dieu de Kənaʿan.
+(*Baʿal Ḥānān* / בַּעַל חָנָן) veut dire « [[Baʿal]] a montré sa faveur ». [[Baʿal|Baʿal]], « le maître », est le nom d'un dieu de [[Kenaʿan|Kənaʿan]].
 
 ## Des arbres dans le bas pays
 
-Baʿal Ḥānān vient de Gédèř ou de Gədéřāh. Dāwid lui confie les oliviers et les sycomores du bas pays, entre les montagnes et la mer (*1 Chroniques* 27:28). L'olivier donne l'huile. Le sycomore donne de petites figues et un bois utile. Il y en avait tant, dans cette région, qu'on s'en servait pour dire « beaucoup » (*1 Rois* 10:27). Un vieux roi d'ʾĔdōm portait le même nom (*Genèse* 36:38).
+Baʿal Ḥānān vient de [[Geder|Gédèř]] ou de [[Gederah|Gədéřāh]]. [[Dawid|Dāwid]] lui confie les oliviers et les sycomores du bas pays, entre les montagnes et la mer (*1 Chroniques* 27:28). L'olivier donne l'huile. Le sycomore donne de petites figues et un bois utile. Il y en avait tant, dans cette région, qu'on s'en servait pour dire « beaucoup » (*1 Rois* 10:27). Un vieux roi d'[[ʾEdom|ʾĔdōm]] portait le même nom (*Genèse* 36:38).
 
 ## Le même nom
 

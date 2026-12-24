@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 
-## Le shém
+## Le **Shém**
 
 (*Kəlūhū* / כְּלוּהוּ) : on ne sait pas ce que ce nom veut dire.
 

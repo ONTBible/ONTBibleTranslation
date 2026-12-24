@@ -8,7 +8,7 @@
 - *she* : un *e* très bref, presque avalé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Shəʾāl* / שְׁאָל) veut dire « demande », du verbe *shāʾal*, demander.
 

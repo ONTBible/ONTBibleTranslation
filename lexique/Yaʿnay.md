@@ -6,15 +6,15 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Yaʿnay* / יַעְנַי). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Le troisième des chefs de Gād
 
-La tribu de Gād habite en face de celle de Řəʾūvén, au pays de Bāshān, à l'orient du Yařdén. Quatre hommes sont à sa tête. Le premier est « *le chef* », le deuxième « *le second* » (*1 Chroniques* 5:12).
+La tribu de [[Gad-fils-de-Yaʿaqov|Gād]] habite en face de celle de [[Reʾuven|Řəʾūvén]], au pays de [[Bashan|Bāshān]], à l'orient du [[Yarden|Yařdén]]. Quatre hommes sont à sa tête. Le premier est « *le chef* », le deuxième « *le second* » (*1 Chroniques* 5:12).
 
-Yaʿnay vient ensuite, sans aucun titre, à côté de [[Shafat-de-la-tribu-de-Gad|Shāfāt]]. On ne connaît pas sa famille. Bāshān est un haut pays connu pour ses pâturages et ses taureaux.
+Yaʿnay vient ensuite, sans aucun titre, à côté de [[Shafat-de-la-tribu-de-Gad|Shāfāt]]. On ne connaît pas sa famille. [[Bashan|Bāshān]] est un haut pays connu pour ses pâturages et ses taureaux.
 
 ## D'où nous le savons
 

@@ -11,15 +11,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Shènʾatstsař* / שֶׁנְאַצַּר). Ce n'est pas un nom hébreu. Il vient sans doute de la langue de Bāvèl, et son sens n'est pas sûr.
+(*Shènʾatstsař* / שֶׁנְאַצַּר). Ce n'est pas un nom hébreu. Il vient sans doute de la langue de [[Bavel|Bāvèl]], et son sens n'est pas sûr.
 
 ## Un nom du pays des vainqueurs
 
-Dans le même verset, quatre noms sur six portent une forme courte de **YHWH** : [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], Yəqamyāh, Yəhōshāmāʿ et Nədavyāh. Shènʾatstsař, au milieu d'eux, a un nom de Bāvèl (*1 Chroniques* 3:18). Cette famille de la maison de Dāwid y vit alors en captivité.
+Dans le même verset, quatre noms sur six portent une forme courte de **YHWH** : [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] et [[Nedavyah|Nədavyāh]]. Shènʾatstsař, au milieu d'eux, a un nom de [[Bavel|Bāvèl]] (*1 Chroniques* 3:18). Cette famille de la maison de [[Dawid|Dāwid]] y vit alors en captivité.
 
-Au retour, les objets de la maison de **YHWH** sont remis à un chef de Yəhūdāh nommé Shéshbatstsař (*Esdras* 1:8). Les deux noms se ressemblent. Est-ce le même homme ? Aucun verset ne le dit.
+Au retour, les objets de la maison de **YHWH** sont remis à un chef de [[Yehudah|Yəhūdāh]] nommé [[Sheshbatstsar-chef-de-Yehudah|Shéshbatstsař]] (*Esdras* 1:8). Les deux noms se ressemblent. Est-ce le même homme ? Aucun verset ne le dit.
 
 ## Voir aussi
 

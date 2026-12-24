@@ -10,13 +10,13 @@
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥatsətson Tāmāř* / חַצְצֹן תָּמָר). *Tāmāř*, c'est ==le palmier-dattier==. Le premier mot, on ne le comprend plus. Il fallait donc des palmiers, et de l'eau pour les nourrir.
 
 ## Où étaient ces palmiers ?
 
-*2 Chroniques* 20:2 répond d'un mot : « *c'est ʿÉn Gèdī* ». L'endroit existe toujours, sur la rive occidentale de la mer du Sel. Une source d'eau douce tombe de la falaise, et ses dattes étaient célèbres dans l'Antiquité. ==De l'eau douce, au bord de l'une des eaux les plus salées de la Terre.==
+*2 Chroniques* 20:2 répond d'un mot : « *c'est ʿÉn Gèdī* ». L'endroit existe toujours, sur la rive occidentale de la mer de Sel. Une source d'eau douce tombe de la falaise, et ses dattes étaient célèbres dans l'Antiquité. ==De l'eau douce, au bord de l'une des eaux les plus salées de la Terre.==
 
 Mais cette réponse est discutée. Pour descendre là avec une armée, il faut dévaler six cents mètres de falaise. Beaucoup cherchent donc plutôt le lieu plus au midi, vers une ville appelée Tāmāř. ==On garde les deux, sans choisir.==
 

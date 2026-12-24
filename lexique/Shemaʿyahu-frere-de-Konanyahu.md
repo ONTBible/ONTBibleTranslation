@@ -10,13 +10,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu », de *shāmaʿ*, entendre. Yāhū est une forme courte de **YHWH**.
 
 ## Un don venu des chefs
 
-Pour la fête de *pèsaḥ* de Yoʾshiyyāhū, tout le monde donne. Le roi donne au peuple, les chefs du Temple donnent aux **kohănīm**, les chefs des Ləwiyyim aux Ləwiyyim. Shəmaʿyāhū est de ces derniers. Il est nommé le deuxième, juste après son frère [[Konanyahu|Kōnanyāhū]] et avant [[Netanʾel-frere-de-Konanyahu|Nəthanʾél]] (*2 Chroniques* 35:9).
+Pour la fête de *pèsaḥ* de [[Yoʾshiyyahu|Yoʾshiyyāhū]], tout le monde donne. Le roi donne au peuple, les chefs du Temple donnent aux **kohănīm**, les chefs des [[Lewi|Ləwiyyim]] aux [[Lewi|Ləwiyyim]]. Shəmaʿyāhū est de ces derniers. Il est nommé le deuxième, juste après son frère [[Konanyahu|Kōnanyāhū]] et avant [[Netanʾel-frere-de-Konanyahu|Nəthanʾél]] (*2 Chroniques* 35:9).
 
 ## Le même nom
 

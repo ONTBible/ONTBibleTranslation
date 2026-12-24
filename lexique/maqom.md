@@ -19,7 +19,7 @@ La plupart du temps, c'est un mot de tous les jours : un endroit, une ville, une
 
 **YHWH** parle d'un intendant qu'il va établir : « *je le planterai comme un piquet dans un **māqōm** solide* » (*Ésaïe* 22:23). Tout le poids de la maison viendra pendre à ce piquet. S'il est bien planté, il tient, et ce qu'on y accroche tient avec lui.
 
-L'inverse existe aussi. De celui qui descend au **Shəʾōl**, ʾIyyōv dit : « *il ne revient plus à sa maison, et son **māqōm** ne le reconnaît plus* » (*Job* 7:10). La place est toujours là. Il n'y a plus personne pour s'y tenir debout. ==Un **māqōm** connaît celui qu'il porte.==
+L'inverse existe aussi. De celui qui descend au **Shəʾōl**, [[ʾIyyov|ʾIyyōv]] dit : « *il ne revient plus à sa maison, et son **māqōm** ne le reconnaît plus* » (*Job* 7:10). La place est toujours là. Il n'y a plus personne pour s'y tenir debout. ==Un **māqōm** connaît celui qu'il porte.==
 
 ## « Il y a un māqōm près de moi »
 
@@ -37,7 +37,7 @@ Bien après la Bible hébraïque, les rabbins ont fait du mot un titre de **YHWH
 
 La Bible, elle, ne l'appelle jamais ainsi. Elle dit même le contraire en apparence : « *voici, **YHWH** sort de son* **māqōm** » (*Ésaïe* 26:21). Le titre est donc ==une lecture==, faite par des hommes qui avaient longuement écouté le mot.
 
-Mais elle s'appuie sur quelque chose de vrai. Par la bouche de Yiřməyāhū, **YHWH** demande : « *suis-je un **ʾĔlohīm** de près, et non un **ʾĔlohīm** de loin ?* » (*Jérémie* 23:23). Et il répond au verset suivant : les **shāmayim** et l'**ʾèřèts**, ==il les remplit==.
+Mais elle s'appuie sur quelque chose de vrai. Par la bouche de [[Yirmeyahu|Yiřməyāhū]], **YHWH** demande : « *suis-je un **ʾĔlohīm** de près, et non un **ʾĔlohīm** de loin ?* » (*Jérémie* 23:23). Et il répond au verset suivant : les **shāmayim** et l'**ʾèřèts**, ==il les remplit==.
 
 ## Le mot grec
 

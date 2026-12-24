@@ -9,15 +9,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il s'entend : un souffle léger.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèftsī-Vāh* / חֶפְצִי־בָהּ). Le nom veut dire « mon plaisir est en elle ».
 
 ## Un nom donné aussi à une ville
 
-Ḥèftsī-Vāh est l'**ʾishshāh** de [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Son fils [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] devient **mèlèkh** à douze ans et règne cinquante-cinq ans à Yəřūshālayim. C'est à cette occasion que le texte donne le nom de la mère (*2 Rois* 21:1). Il ne dit rien d'autre d'elle.
+Ḥèftsī-Vāh est l'**ʾishshāh** de [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Son fils [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] devient **mèlèkh** à douze ans et règne cinquante-cinq ans à [[Yerushalayim|Yəřūshālayim]]. C'est à cette occasion que le texte donne le nom de la mère (*2 Rois* 21:1). Il ne dit rien d'autre d'elle.
 
-Le livre d'*Ésaïe* reprend ces mots pour Yəřūshālayim. On ne l'appellera plus « Abandonnée ». « *On t'appellera Ḥèftsī-Vāh* », car **YHWH** prend plaisir en toi (*Ésaïe* 62:4).
+Le livre d'*Ésaïe* reprend ces mots pour [[Yerushalayim|Yəřūshālayim]]. On ne l'appellera plus « Abandonnée ». « *On t'appellera Ḥèftsī-Vāh* », car **YHWH** prend plaisir en toi (*Ésaïe* 62:4).
 
 ## Voir aussi
 

@@ -7,21 +7,21 @@
 - *sh* : le « ch » de « chat ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Shōvāl* / שׁוֹבָל). On ne sait pas avec certitude ce que ce nom veut dire.
 
 ## Le père de Qiřyath Yəʿāřīm
 
-[[Ḥur-de-Yehudah|Ḥūř]], fils de Kālév et d'[[ʾEfratah|ʾÈfřāthāh]], a trois fils nommés ici. Chacun est appelé père d'une ville. [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]] est celui de Béth Lèḥèm. Shōvāl est celui de Qiřyath Yəʿāřīm (*1 Chroniques* 2:50-51). Il en est l'ancêtre ou le fondateur. Le nom veut dire « la ville des forêts ».
+[[Ḥur-de-Yehudah|Ḥūř]], fils de [[Kalev-fils-de-Ḥetsron|Kālév]] et d'[[ʾEfratah|ʾÈfřāthāh]], a trois fils nommés ici. Chacun est appelé père d'une ville. [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]] est celui de [[Beit-Leḥem|Béth Lèḥèm]]. Shōvāl est celui de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Chroniques* 2:50-51). Il en est l'ancêtre ou le fondateur. Le nom veut dire « la ville des forêts ».
 
-C'est dans cette petite ville que le coffre de **YHWH** a été gardé, après son retour de chez les Pəlishtīm. Il y est resté au moins vingt ans (*1 Samuel* 7:1-2). Dāwid viendra l'y chercher pour le conduire à Yəřūshālayim.
+C'est dans cette petite ville que le coffre de **YHWH** a été gardé, après son retour de chez les [[Pelishtim|Pəlishtīm]]. Il y est resté au moins vingt ans (*1 Samuel* 7:1-2). [[Dawid|Dāwid]] viendra l'y chercher pour le conduire à [[Yerushalayim|Yəřūshālayim]].
 
 ## Des familles qui s'étendent
 
-De Qiřyath Yəʿāřīm sortent quatre clans, puis les gens de Tsořʿāh et d'ʾÈshtāʾol (*1 Chroniques* 2:53). Tsořʿāh est le village des parents de Shimshōn, l'homme à la force immense (*Juges* 13:2).
+De [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] sortent quatre clans, puis les gens de [[Tsorʿah|Tsořʿāh]] et d'[[ʾEshtaʾol|ʾÈshtāʾol]] (*1 Chroniques* 2:53). [[Tsorʿah|Tsořʿāh]] est le village des parents de [[Shimshon|Shimshōn]], l'homme à la force immense (*Juges* 13:2).
 
-Plus loin, le livre range Shōvāl parmi les « *fils de Yəhūdāh* » (*1 Chroniques* 4:1). Il est en réalité un descendant éloigné. En hébreu, « fils » peut couvrir plusieurs générations.
+Plus loin, le livre range Shōvāl parmi les « *fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]* » (*1 Chroniques* 4:1). Il est en réalité un descendant éloigné. En hébreu, « fils » peut couvrir plusieurs générations.
 
 ## Voir aussi
 

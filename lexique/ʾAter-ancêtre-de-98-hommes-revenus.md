@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĀtéř* / אָטֵר) : on ne sait pas avec certitude ce que ce nom veut dire. Il vient peut-être d'un verbe qui veut dire fermer, lier.
 
 ## Une petite famille
 
-Jusqu'ici, dans la liste du retour de Bāvèl, chaque famille compte des centaines ou des milliers d'hommes. Celle de ʾĀtéř n'en a que 98 (*Esdras* 2:16 ; *Néhémie* 7:21). Le texte ajoute un nom : « *les fils de ʾĀtéř, de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]* ». Il s'agit sans doute de la branche de Ḥizqiyyāh, dans la famille de ʾĀtéř. Une autre famille de ʾĀtéř rentre au même moment, celle [[ʾAter-le-portier|des portiers]] (*Esdras* 2:42).
+Jusqu'ici, dans la liste du retour de [[Bavel|Bāvèl]], chaque famille compte des centaines ou des milliers d'hommes. Celle de ʾĀtéř n'en a que 98 (*Esdras* 2:16 ; *Néhémie* 7:21). Le texte ajoute un nom : « *les fils de ʾĀtéř, de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]* ». Il s'agit sans doute de la branche de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]], dans la famille de ʾĀtéř. Une autre famille de [[ʾAter-le-portier|ʾĀtéř]] rentre au même moment, celle [[ʾAter-le-portier|des portiers]] (*Esdras* 2:42).
 
 ## Voir aussi
 

@@ -9,13 +9,13 @@
 - *ou* : comme dans « loup ».
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattanyāhū* / מַתַּנְיָהוּ) veut dire « don de Yāhū ». Yāhū est une forme courte de **YHWH**.
 
 ## Un chantre au nettoyage
 
-La famille d'ʾĀsāf chante au Temple depuis le temps de Dāwid. Mais sous ʾĀḥāz on a fermé les portes, et il n'y a plus de service. Quand [[Ḥizqiyyahu|Ḥizqiyyāhū]] rouvre la maison, Mattanyāhū et [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū]] viennent au nom de cette famille (*2 Chroniques* 29:13). Il faut d'abord vider et nettoyer. La musique reprend ensuite, avec les cymbales, les harpes et les lyres (*2 Chroniques* 29:25).
+La famille d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] chante au Temple depuis le temps de [[Dawid|Dāwid]]. Mais sous [[ʾAḥaz|ʾĀḥāz]] on a fermé les portes, et il n'y a plus de service. Quand [[Ḥizqiyyahu|Ḥizqiyyāhū]] rouvre la maison, Mattanyāhū et [[Zekharyahu-descendant-d-ʾAsaf|Zəkhařyāhū]] viennent au nom de cette famille (*2 Chroniques* 29:13). Il faut d'abord vider et nettoyer. La musique reprend ensuite, avec les cymbales, les harpes et les lyres (*2 Chroniques* 29:25).
 
 ## Le même nom
 

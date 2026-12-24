@@ -9,15 +9,15 @@
 - *ou* : comme dans « loup ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ). Le nom veut dire sans doute « il vient au secours ».
 
 ## Une voyelle hésitante
 
-Yəʿūsh est nommé en premier parmi les sept fils de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], dans la tribu de Binyāmin (*1 Chroniques* 7:10). Dans le texte copié à la main, les lettres donnent plutôt Yəʿīsh. Les lecteurs lisaient Yəʿūsh.
+Yəʿūsh est nommé en premier parmi les sept fils de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 7:10). Dans le texte copié à la main, les lettres donnent plutôt Yəʿīsh. Les lecteurs lisaient Yəʿūsh.
 
-La même hésitation existe pour un [[Yeʿush-fils-de-ʿEsaw|fils de ʿÉsāw]] (*Genèse* 36:5). Un autre [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]], bien plus tard, est lui aussi de la tribu de Binyāmin (*1 Chroniques* 8:39).
+La même hésitation existe pour un [[Yeʿush-fils-de-ʿEsaw|fils de ʿÉsāw]] (*Genèse* 36:5). Un autre [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]], bien plus tard, est lui aussi de la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:39).
 
 ## Voir aussi
 

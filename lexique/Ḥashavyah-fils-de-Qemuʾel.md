@@ -9,13 +9,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte ». *Yāh* est une forme courte de **YHWH**.
 
 ## Deux chefs pour Léwī
 
-Chaque tribu a son chef. Celle de [[Lewi-fils-de-Yaʿaqov|Léwī]] en a deux. Ḥăshavyāh, fils de [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]], dirige la tribu. Tsādōq dirige à part les descendants d'ʾAhăřon, les **kohănīm**, qui servent à l'autel (*1 Chroniques* 27:17). Un autre homme de Léwī, au nom presque pareil, surveille à la même époque l'occident du Yařdén (*1 Chroniques* 26:30). Le texte ne dit pas si c'est le même.
+Chaque tribu a son chef. Celle de [[Lewi|Léwī]] en a deux. Ḥăshavyāh, fils de [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]], dirige la tribu. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] dirige à part les descendants d'[[ʾAharon|ʾAhăřon]], les **kohănīm**, qui servent à l'autel (*1 Chroniques* 27:17). Un autre homme de [[Lewi|Léwī]], au nom presque pareil, surveille à la même époque l'occident du [[Yarden|Yařdén]] (*1 Chroniques* 26:30). Le texte ne dit pas si c'est le même.
 
 ## Voir aussi
 

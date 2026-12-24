@@ -7,13 +7,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾāḥāz* / יוֹאָחָז) veut dire « **YHWH** a saisi ». *Yō* est une forme courte de **YHWH**.
 
 ## Deux noms presque pareils
 
-Yōʾāḥāz a appelé son fils [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]]. Les deux noms commencent par les mêmes lettres et ne disent pas la même chose : dans celui du fils, *ʾāḥ* veut dire « frère ». Le fils travaille à la cour du **mèlèkh** Yoʾshiyyāhū, et il est envoyé réparer le Temple (*2 Chroniques* 34:8). Le père n'est nommé que là. Trois rois ont aussi porté ce nom, sous une forme ou une autre.
+Yōʾāḥāz a appelé son fils [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]]. Les deux noms commencent par les mêmes lettres et ne disent pas la même chose : dans celui du fils, *ʾāḥ* veut dire « frère ». Le fils travaille à la cour du **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]], et il est envoyé réparer le Temple (*2 Chroniques* 34:8). Le père n'est nommé que là. Trois rois ont aussi porté ce nom, sous une forme ou une autre.
 
 ## Voir aussi
 

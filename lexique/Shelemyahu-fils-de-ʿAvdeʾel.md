@@ -9,15 +9,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) réunit *Yāhū*, une forme courte de **YHWH**, et sans doute *shèlèm*, le repas de remerciement offert à **YHWH**. Son sens exact reste incertain.
 
 ## Le troisième homme
 
-Trois hommes partent sur l'ordre du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] : le fils du **mèlèkh**, le fils de ʿAzřīʾél, et Shèlèmyāhū, fils de [[ʿAvdeʾel|ʿAvdəʾél]]. Ils doivent ramener le scribe Bāřūkh et le **nāvīʾ** Yiřməyāhū (*Jérémie* 36:26).
+Trois hommes partent sur l'ordre du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] : le fils du **mèlèkh**, le fils de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]], et Shèlèmyāhū, fils de [[ʿAvdeʾel|ʿAvdəʾél]]. Ils doivent ramener le scribe [[Barukh|Bāřūkh]] et le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 36:26).
 
-Ils reviennent sans personne. Caché, Yiřməyāhū dicte de nouveau tout le rouleau, et Bāřūkh l'écrit une seconde fois (*Jérémie* 36:32).
+Ils reviennent sans personne. Caché, [[Yirmeyahu|Yiřməyāhū]] dicte de nouveau tout le rouleau, et [[Barukh|Bāřūkh]] l'écrit une seconde fois (*Jérémie* 36:32).
 
 ## Voir aussi
 

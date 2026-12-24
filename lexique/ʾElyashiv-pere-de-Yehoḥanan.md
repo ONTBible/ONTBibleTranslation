@@ -8,7 +8,7 @@
 - *sh* : le « ch » de « chat ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) veut dire « **ʾÉl** rétablit ». **ʾÉl** est un nom de Dieu.
 
@@ -16,7 +16,7 @@
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quitte la place devant la maison de Dieu et se retire dans une salle. C'est celle de [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān]], fils d'ʾÈlyāshīv (*Esdras* 10:6). On ne sait rien de plus sur ce père.
 
-Le grand **kohén** du temps de Nəḥèmyāh s'appelle aussi [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], et il a un Yōḥānān parmi ses descendants. Beaucoup pensent que c'est la même famille. Le nom est pourtant courant, et le verset ne donne aucun titre.
+Le grand **kohén** du temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] s'appelle aussi [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], et il a un [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] parmi ses descendants. Beaucoup pensent que c'est la même famille. Le nom est pourtant courant, et le verset ne donne aucun titre.
 
 ## Voir aussi
 

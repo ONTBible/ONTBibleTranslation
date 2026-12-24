@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂdīʾél* / עֲדִיאֵל) veut dire « **ʾÉl** est une parure », un bijou qu'on porte. **ʾÉl** est le nom de Dieu au singulier.
 
 ## Un nom qui change d'une liste à l'autre
 
-Son fils [[Maʿsay]] est un des **kohănīm** installés à Yəřūshālayim après le retour de Bāvèl. C'est pour présenter ce fils que *1 Chroniques* 9:12 nomme ʿĂdīʾél.
+Son fils [[Maʿsay]] est un des **kohănīm** installés à [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. C'est pour présenter ce fils que *1 Chroniques* 9:12 nomme ʿĂdīʾél.
 
-La liste de *Néhémie* donne une lignée presque semblable. Elle finit par le même ancêtre, ʾImméř. Mais à la place de ʿĂdīʾél, elle écrit ʿĂzařʾél (*Néhémie* 11:13). C'est peut-être le même homme sous deux noms. Le texte ne l'explique pas.
+La liste de *Néhémie* donne une lignée presque semblable. Elle finit par le même ancêtre, [[ʾImmer-pere-de-Meshillemit|ʾImméř]]. Mais à la place de ʿĂdīʾél, elle écrit ʿĂzařʾél (*Néhémie* 11:13). C'est peut-être le même homme sous deux noms. Le texte ne l'explique pas.
 
 ## Voir aussi
 

@@ -9,9 +9,9 @@
 
 ## Le rendez-vous dans le champ
 
-Deux amis se sont mis d'accord en secret. Yəhōnāthān sortira un matin tirer à l'arc, et Dāwid, caché, saura par les flèches s'il doit s'enfuir.
+Deux amis se sont mis d'accord en secret. [[Yehonatan|Yəhōnāthān]] sortira un matin tirer à l'arc, et [[Dawid|Dāwid]], caché, saura par les flèches s'il doit s'enfuir.
 
-> « *Et au matin, Yəhōnāthān sortit dans le champ, au* mōʿéd *de Dāwid.* » (1 Samuel 20:35)
+> « *Et au matin, [[Yehonatan|Yəhōnāthān]] sortit dans le champ, au* mōʿéd *de [[Dawid|Dāwid]].* » (1 Samuel 20:35)
 
 Au rendez-vous. *Mōʿéd* (מוֹעֵד) vient d'un verbe, *yāʿad*, « fixer, convenir ». C'est ==le moment ou le lieu dont on est convenu==.
 
@@ -25,7 +25,7 @@ Le texte dit lui-même pourquoi elle s'appelle ainsi, en reprenant le verbe : «
 
 « *Les* mōʿădīm *de* **YHWH**, *que vous appellerez convocations de* **qodèsh** » (Lévitique 23:2). Suit la liste : le septième jour d'abord, puis la Pèsaḥ, les pains sans levain, les jours du septième mois.
 
-Nous disons « fêtes ». On s'y réjouit, et l'on s'y souvient aussi, de la sortie d'Égypte par exemple (Exode 13:3). Mais le mot regarde autre chose : la date est prise, et quelqu'un attend.
+Nous disons « fêtes ». On s'y réjouit, et l'on s'y souvient aussi, de la sortie de [[Mitsrayim|Mitsřayim]] par exemple (Exode 13:3). Mais le mot regarde autre chose : la date est prise, et quelqu'un attend.
 
 ## Qui tient le calendrier ?
 
@@ -39,7 +39,7 @@ L'oiseau migrateur est à l'heure. Le peuple a oublié la sienne.
 
 ## « Au rendez-vous, je reviendrai »
 
-[[Sarah|Sāřāh]] a ri derrière la toile de la tente. La réponse tient en une phrase : « *Y a-t-il une chose trop étonnante pour* **YHWH** *? Au* mōʿéd, *je reviendrai vers toi, au temps de la vie, et Sāřāh aura un fils* » (Genèse 18:14). Et l'enfant naît « *au* mōʿéd *dont* **ʾĔlohīm** *lui avait parlé* » (Genèse 21:2).
+[[Sarah|Sāřāh]] a ri derrière la toile de la tente. La réponse tient en une phrase : « *Y a-t-il une chose trop étonnante pour* **YHWH** *? Au* mōʿéd, *je reviendrai vers toi, au temps de la vie, et [[Sarah|Sāřāh]] aura un fils* » (Genèse 18:14). Et l'enfant naît « *au* mōʿéd *dont* **ʾĔlohīm** *lui avait parlé* » (Genèse 21:2).
 
 ## Voir aussi
 

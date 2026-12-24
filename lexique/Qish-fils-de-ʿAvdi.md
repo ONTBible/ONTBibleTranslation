@@ -7,13 +7,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
-(*Qīsh* / קִישׁ) : on ne sait pas ce que ce nom veut dire. Le père de Shāʾūl, le premier roi, le portait aussi.
+(*Qīsh* / קִישׁ) : on ne sait pas ce que ce nom veut dire. Le père de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier roi, le portait aussi.
 
 ## Jusqu'au torrent du Qidřōn
 
-Qīsh est le premier nommé des deux Ləwiyyim de Məřāřī qui viennent nettoyer le Temple (*2 Chroniques* 29:12). Le travail se fait en deux temps. Les **kohănīm** entrent au fond de la maison et sortent dans la cour tout ce qui la souille. Les Ləwiyyim prennent alors le relais : ils emportent ces choses dehors, jusqu'au torrent du Qidřōn, au pied de la ville (*2 Chroniques* 29:16).
+Qīsh est le premier nommé des deux [[Lewi|Ləwiyyim]] de [[Merari|Məřāřī]] qui viennent nettoyer le Temple (*2 Chroniques* 29:12). Le travail se fait en deux temps. Les **kohănīm** entrent au fond de la maison et sortent dans la cour tout ce qui la souille. Les [[Lewi|Ləwiyyim]] prennent alors le relais : ils emportent ces choses dehors, jusqu'au torrent du [[Qidron|Qidřōn]], au pied de la ville (*2 Chroniques* 29:16).
 
 ## Voir aussi
 

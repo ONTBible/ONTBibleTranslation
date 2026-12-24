@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīřām* / אֲבִירָם). Le nom veut dire « celui qui est élevé est mon père ».
 
 ## Le premier-né de Yəřīḥoh
 
-[[Ḥiʾel|Ḥīʾél]] rebâtit la ville de Yəřīḥoh. ʾĂvīřām est son fils aîné. « *Au prix d'ʾĂvīřām, son premier-né, il en posa les fondations* » (*1 Rois* 16:34).
+[[Ḥiʾel|Ḥīʾél]] rebâtit la ville de [[Yeriḥo|Yəřīḥoh]]. ʾĂvīřām est son fils aîné. « *Au prix d'ʾĂvīřām, son premier-né, il en posa les fondations* » (*1 Rois* 16:34).
 
 Le garçon meurt donc au début des travaux. Est-ce un accident, une maladie ? L'a-t-on tué pour le chantier ? Le texte ne le dit pas. Il rappelle seulement une parole ancienne de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui l'avait annoncé.
 

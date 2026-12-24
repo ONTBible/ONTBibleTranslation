@@ -27,13 +27,13 @@ L'hébreu fait entendre cette parenté, *ʾādām* et *ʾădāmāh*. L'origine d
 
 Et elle répond. « *Quand tu serviras* l'**ʾădāmāh**, *elle ne te donnera plus sa force* » (4:12). ==Le sol n'est pas un décor.== Il boit, il laisse monter le cri, puis il se refuse.
 
-Après les eaux, **YHWH** se tourne vers elle : « *Je ne recommencerai plus à* qallél l'**ʾădāmāh** *à cause de* l'**ʾĀdām** » (8:21). *Qallél*, c'est alléger, retirer du poids. Elle retrouve un peu de paix.
+Après les eaux, **YHWH** parle dans son **lév**, et c'est d'elle qu'il parle : « *Je ne recommencerai plus à* qallél l'**ʾădāmāh** *à cause de* l'**ʾĀdām** » (8:21). *Qallél*, c'est alléger, retirer du poids. Elle retrouve un peu de paix.
 
 ## Elle et l'ʾèřèts
 
 L'autre mot pour la terre est **ʾèřèts**, le pays, la terre sous le ciel. Les deux ne disent pas la même chose, mais ==ils se touchent souvent==.
 
-Dans les *Nombres*, Moshèh annonce que l'**ʾădāmāh** ouvrira sa bouche (16:30). Deux versets plus loin, c'est l'**ʾèřèts** qui l'ouvre (16:32). « *Toutes les familles de* l'**ʾădāmāh** » (Genèse 12:3) deviennent « *tous les* **gōyim** *de* l'**ʾèřèts** » (18:18). Et Yəḥèzqéʾl dit dix-sept fois *ʾadmath Yisřāʾél*, pour le pays entier.
+Dans les *Nombres*, [[Mosheh|Moshèh]] annonce que l'**ʾădāmāh** ouvrira sa bouche (16:30). Deux versets plus loin, c'est l'**ʾèřèts** qui l'ouvre (16:32). « *Toutes les familles de* l'**ʾădāmāh** » (Genèse 12:3) deviennent « *tous les* **gōyim** *de* l'**ʾèřèts** » (18:18). Et [[Yeḥezqeʾl|Yəḥèzqéʾl]] dit dix-sept fois *ʾadmath [[Yisraʾel|Yisřāʾél]]*, pour le pays entier.
 
 Les traducteurs grecs, eux, ont presque toujours écrit le même mot pour les deux : *gē*, la terre. L'ONT garde les deux mots hébreux, pour que tu voies lequel le texte a choisi.
 

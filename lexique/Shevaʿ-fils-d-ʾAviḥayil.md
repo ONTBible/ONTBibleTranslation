@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shèvaʿ* / שֶׁבַע). En hébreu, *shèvaʿ* veut dire « sept ».
 
 ## Un frère sur sept
 
-ʾĂvīḥayil, de la tribu de Gād, a sept fils. L'un d'eux s'appelle justement « Sept » (*1 Chroniques* 5:13). Ce n'est pourtant pas le septième : dans la liste, il vient en troisième, après [[Meshullam-fils-d-ʾAviḥayil|Məshullām]].
+[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], a sept fils. L'un d'eux s'appelle justement « Sept » (*1 Chroniques* 5:13). Ce n'est pourtant pas le septième : dans la liste, il vient en troisième, après [[Meshullam-fils-d-ʾAviḥayil|Məshullām]].
 
-Un autre [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] est resté dans les récits. Celui-là sonne du cor et soulève une partie du peuple contre Dāwid (*2 Samuel* 20:1). Celui de Gād n'a laissé que son nom.
+Un autre [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] est resté dans les récits. Celui-là sonne du cor et soulève une partie du peuple contre [[Dawid|Dāwid]] (*2 Samuel* 20:1). Celui de [[Gad-fils-de-Yaʿaqov|Gād]] n'a laissé que son nom.
 
 ## Voir aussi
 

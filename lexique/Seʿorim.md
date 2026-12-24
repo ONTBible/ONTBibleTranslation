@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Səʿořīm* / שְׂעֹרִים) veut dire « orges ». L'orge est la première céréale que l'on moissonne au printemps.
 
 ## Le quatrième tour
 
-Səʿořīm est à la tête d'une famille de **kohănīm**, ceux qui servent à l'autel. Quand on tire au sort l'ordre des vingt-quatre groupes, le sien sort en quatrième, juste après celui de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*1 Chroniques* 24:8). Son nom ne revient jamais. Dans les listes du retour de Bāvèl, plusieurs des vingt-quatre familles sont encore nommées. La sienne ne l'est pas. On ne sait pas ce qu'elle est devenue.
+Səʿořīm est à la tête d'une famille de **kohănīm**, ceux qui servent à l'autel. Quand on tire au sort l'ordre des vingt-quatre groupes, le sien sort en quatrième, juste après celui de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*1 Chroniques* 24:8). Son nom ne revient jamais. Dans les listes du retour de [[Bavel|Bāvèl]], plusieurs des vingt-quatre familles sont encore nommées. La sienne ne l'est pas. On ne sait pas ce qu'elle est devenue.
 
 ## D'où nous le savons
 

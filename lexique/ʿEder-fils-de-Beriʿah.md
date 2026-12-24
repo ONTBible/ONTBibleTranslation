@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÈdèř* / עֶדֶר). Le nom ressemble au mot *ʿédèř*, « le troupeau ».
 
 ## Le sixième fils
 
-La liste des fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] avance trois noms par trois noms. ʿÈdèř ferme le deuxième groupe, après [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]] et [[ʿArad|ʿĂřād]] (*1 Chroniques* 8:15). Il est de la tribu de Binyāmin.
+La liste des fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] avance trois noms par trois noms. ʿÈdèř ferme le deuxième groupe, après [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]] et [[ʿArad|ʿĂřād]] (*1 Chroniques* 8:15). Il est de la tribu de [[Binyamin|Binyāmin]].
 
-[[ʿEder-fils-de-Mushi|L'autre homme]] de ce nom est de la tribu de Léwī. Il est un des trois fils de Mūshī, et sa famille porte le matériel du sanctuaire (*1 Chroniques* 23:23).
+[[ʿEder-fils-de-Mushi|L'autre homme]] de ce nom est de la tribu de [[Lewi|Léwī]]. Il est un des trois fils de [[Mushi|Mūshī]], et sa famille porte le matériel du sanctuaire (*1 Chroniques* 23:23).
 
 ## Voir aussi
 

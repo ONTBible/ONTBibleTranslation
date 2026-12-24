@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿāʾ* / שִׁמְעָא). On rapproche ce nom du verbe *shāmaʿ*, entendre. Son sens exact n'est pas sûr.
 
 ## Un nom de la tribu de Léwī
 
-Shimʿāʾ est fils de [[ʿUzzah|ʿUzzāh]], dans la famille de Məřāřī (*1 Chroniques* 6:15 (6:30)). Son grand-père s'appelait Shimʿī : presque le même nom, tiré du même verbe.
+Shimʿāʾ est fils de [[ʿUzzah|ʿUzzāh]], dans la famille de [[Merari|Məřāřī]] (*1 Chroniques* 6:15 (6:30)). Son grand-père s'appelait [[Shimʿi-fils-de-Livni|Shimʿī]] : presque le même nom, tiré du même verbe.
 
-Un autre [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] est de la même tribu. C'est le grand-père du chanteur ʾĀsāf (*1 Chroniques* 6:24 (6:39)). Les deux sont dans le même chapitre, à neuf versets l'un de l'autre, mais dans deux familles différentes.
+Un autre [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] est de la même tribu. C'est le grand-père du chanteur [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 6:24 (6:39)). Les deux sont dans le même chapitre, à neuf versets l'un de l'autre, mais dans deux familles différentes.
 
 ## Voir aussi
 

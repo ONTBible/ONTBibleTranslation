@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה). Le nom veut dire « Yāh a promis », du verbe *ʾāmař*, dire. *Yāh* est une forme courte de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 ʾĂmařyāh est fils de [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]], dans la famille des **kohănīm** (*1 Chroniques* 5:37 (6:11)). Il est aussi un ancêtre de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 7:3).
 
-Le **mèlèkh** Yəhōshāfāt installe des juges à Yəřūshālayim. Il met au-dessus d'eux un « *ʾĂmařyāhū, **kohén** de tête* », pour toutes les affaires de **YHWH** (*2 Chroniques* 19:11). L'époque peut convenir. Mais ce verset ne donne pas le nom de son père, et l'on ne peut pas être sûr que ce soit lui.
+Le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] installe des juges à [[Yerushalayim|Yəřūshālayim]]. Il met au-dessus d'eux un « [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]]*, **kohén** de tête* », pour toutes les affaires de **YHWH** (*2 Chroniques* 19:11). L'époque peut convenir. Mais ce verset ne donne pas le nom de son père, et l'on ne peut pas être sûr que ce soit lui.
 
 ## Voir aussi
 

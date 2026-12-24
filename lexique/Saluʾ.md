@@ -7,7 +7,7 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Salūʾ* / סַלוּא). On ne sait pas ce que ce nom veut dire.
 
@@ -15,7 +15,7 @@
 
 Salūʾ est de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Son fils [[Zimri-fils-de-Saluʾ|Zimřī]] y est chef d'une maison, c'est-à-dire de tout un groupe de familles parentes.
 
-Ce fils est tué au camp de Shittīm, avec une femme de Midyān, pendant qu'un fléau frappe le peuple. Le récit cache d'abord son nom : il dit seulement « *un homme* ». Quand tout est fini, il le donne enfin, et celui de son père avec (*Nombres* 25:14). Salūʾ n'est cité que là.
+Ce fils est tué au camp de [[Shittim|Shittīm]], avec une femme de [[Midyan|Midyān]], pendant qu'un fléau frappe le peuple. Le récit cache d'abord son nom : il dit seulement « *un homme* ». Quand tout est fini, il le donne enfin, et celui de son père avec (*Nombres* 25:14). Salūʾ n'est cité que là.
 
 ## Voir aussi
 

@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ss* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAssīř* / אַסִּיר). En hébreu, le même mot veut dire « prisonnier ».
 
 ## Le second du nom
 
-Cet ʾAssīř est de la tribu de Léwī, dans la famille de [[Qoraḥ|Qořaḥ]]. Son père est [[ʾEvyasaf|ʾÈvyāsāf]] (*1 Chroniques* 6:8 (6:23)). Un [[ʾAssir-fils-de-Qoraḥ|premier ʾAssīř]], fils de Qořaḥ, est nommé un verset plus haut.
+Cet ʾAssīř est de la tribu de [[Lewi|Léwī]], dans la famille de [[Qoraḥ|Qořaḥ]]. Son père est [[ʾEvyasaf|ʾÈvyāsāf]] (*1 Chroniques* 6:8 (6:23)). Un [[ʾAssir-fils-de-Qoraḥ|premier ʾAssīř]], fils de [[Qoraḥ|Qořaḥ]], est nommé un verset plus haut.
 
-Les ancêtres du chanteur Hémān passent par lui : « *fils de Taḥath, fils d'ʾAssīř, fils d'ʾÈvyāsāf, fils de Qořaḥ* » (*1 Chroniques* 6:22 (6:37)). Pourquoi appeler un enfant « prisonnier » ? Le texte n'en dit rien.
+Les ancêtres du chanteur [[Heman-le-chanteur|Hémān]] passent par lui : « *fils de [[Taḥat-fils-d-ʾAssir|Taḥath]], fils d'ʾAssīř, fils d'[[ʾEvyasaf|ʾÈvyāsāf]], fils de [[Qoraḥ|Qořaḥ]]* » (*1 Chroniques* 6:22 (6:37)). Pourquoi appeler un enfant « prisonnier » ? Le texte n'en dit rien.
 
 ## Voir aussi
 

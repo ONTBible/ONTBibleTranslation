@@ -9,21 +9,21 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). C'est un nom hébreu écrit à la grecque. Il vient de *shāmaʿ*, entendre. Dans la *Genèse*, Léʾāh nomme ainsi son fils parce que **YHWH** l'a entendue (*Genèse* 29:33).
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). C'est un nom hébreu écrit à la grecque. Il vient de *shāmaʿ*, entendre. Dans la *Genèse*, [[Leʾah|Léʾāh]] nomme ainsi son fils parce que **YHWH** l'a entendue (*Genèse* 29:33).
 
 ## Deux surnoms pour un seul mot
 
-Deux des Douze s'appellent Shimʿōn. L'un reçoit de Yéshūaʿ le nom de [[Kefaʾ|Kéfāʾ]]. L'autre est désigné par un surnom.
+Deux des Douze s'appellent Shimʿōn. L'un reçoit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le nom de [[Kefaʾ|Kéfāʾ]]. L'autre est désigné par un surnom.
 
-*Matthieu* et *Marc* l'appellent *Kananaios*. Ce mot ne parle pas du pays de Kənaʿan. Il vient de l'araméen et veut dire « le zélé ». *Luc* le traduit en grec : « *celui qu'on appelait le Zélé* », *zēlōtēs* (*Luc* 6:15).
+*Matthieu* et *Marc* l'appellent *Kananaios*. Ce mot ne parle pas du pays de [[Kenaʿan|Kənaʿan]]. Il vient de l'araméen et veut dire « le zélé ». *Luc* le traduit en grec : « *celui qu'on appelait le Zélé* », *zēlōtēs* (*Luc* 6:15).
 
 ## Zélé pour quoi ?
 
-On a plus tard appelé « zélotes » des hommes qui combattaient le pouvoir de Rōmē. Shimʿōn a-t-il été proche de gens comme eux ? Ou était-il simplement ardent à garder la loi de Moshèh ? Le texte ne l'explique pas.
+On a plus tard appelé « zélotes » des hommes qui combattaient le pouvoir de [[Rome|Rōmē]]. Shimʿōn a-t-il été proche de gens comme eux ? Ou était-il simplement ardent à garder la loi de [[Mosheh|Moshèh]] ? Le texte ne l'explique pas.
 
-Il est nommé vers la fin des listes. Chez *Matthieu*, il vient juste avant [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], celui qui livrera Yéshūaʿ (*Matthieu* 10:4). Dans la chambre haute de Yəřūshālayim, il est encore là, parmi les onze qui restent (*Actes* 1:13).
+Il est nommé vers la fin des listes. Chez *Matthieu*, il vient juste avant [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], celui qui livrera [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 10:4). Dans la chambre haute de [[Yerushalayim|Yəřūshālayim]], il est encore là, parmi les onze qui restent (*Actes* 1:13).
 
 ## Le même nom
 

@@ -11,7 +11,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 Un homme est acculé. Une troupe devant lui, une muraille derrière, et l'espace entre les deux se referme. L'hébreu appelle cela *tsāřāh* (צָרָה), la détresse, un mot de la même famille que *tsař* (צַר), ==l'étroit==. On est serré.
 
@@ -25,7 +25,7 @@ Regardez qui est le sujet de la phrase. Ce n'est pas celui qui porte le nom. Un 
 
 ## Un nom qu'on lui a changé
 
-Il n'est pas né avec. Il s'appelait *Hōshéaʿ* (הוֹשֵׁעַ), « il a délivré » ou « délivre », sans dire qui. Au moment d'envoyer douze hommes voir le pays, [[Moshèh]] ajoute le début du Nom : « [[Moshèh]] *nomma Hōshéaʿ, fils de Nūn, Yəhōshuaʿ* », *Nombres* 13:16. ==Le verbe reçoit son sujet.==
+Il n'est pas né avec. Il s'appelait *Hōshéaʿ* (הוֹשֵׁעַ), « il a délivré » ou « délivre », sans dire qui. Au moment d'envoyer douze hommes voir le pays, [[Moshèh]] ajoute le début du Nom : « [[Moshèh]] *nomma Hōshéaʿ, fils de [[Nun|Nūn]], Yəhōshuaʿ* », *Nombres* 13:16. ==Le verbe reçoit son sujet.==
 
 En hébreu, tout tient dans une seule petite lettre, un *yōd*, posé au début du nom. Les anciens maîtres ont raconté d'où elle venait : c'est la lettre retirée à [[Sarai|Sāřay]] quand elle devint [[Sarah|Sāřāh]]. Elle se plaignait devant **ʾĔlohīm** d'avoir été ôtée d'un si grand nom, et il lui trouva une place dans celui-ci. C'est un récit, bien plus tardif que le texte. Il dit combien ils lisaient ces noms de près.
 
@@ -35,7 +35,7 @@ En hébreu, tout tient dans une seule petite lettre, un *yōd*, posé au début 
 
 Yəhōshuaʿ est l'autre moitié du geste. On le rencontre d'abord au combat, contre [[ʿAmaleqim|ʿĂmāléq]], *Exode* 17:9. Il est ensuite l'homme jeune qui ne quitte pas la tente où **YHWH** parle avec [[Moshèh]], *Exode* 33:11. Puis vient la charge, et sa raison : il est « *un **ʾīsh** en qui il y a une **řūaḥ*** », *Nombres* 27:18. Et sa tâche tient en une phrase : « *c'est lui qui passera devant ce peuple, et c'est lui qui le fera hériter de l'**ʾèřèts** que tu verras* », *Deutéronome* 3:28.
 
-Le texte ne l'appelle jamais **nāvīʾ**. Il porte pourtant le **dāvāř**. Il parle au peuple avec la formule des **nəvīʾīm**, « *ainsi a formulé **YHWH*** », *Josué* 24:2. Et des siècles plus tard, quand un homme rebâtit [[Yeriḥo|Yəřīḥō]] et y perd ses fils, le livre des Rois dit que cela arriva « *selon le **dāvāř** de **YHWH**, qu'il avait dit par la main de Yəhōshuaʿ, fils de Nūn* », *1 Rois* 16:34.
+Le texte ne l'appelle jamais **nāvīʾ**. Il porte pourtant le **dāvāř**. Il parle au peuple avec la formule des **nəvīʾīm**, « *ainsi a formulé **YHWH*** », *Josué* 24:2. Et des siècles plus tard, quand un homme rebâtit [[Yeriḥo|Yəřīḥō]] et y perd ses fils, le livre des Rois dit que cela arriva « *selon le **dāvāř** de **YHWH**, qu'il avait dit par la main de Yəhōshuaʿ, fils de [[Nun|Nūn]]* », *1 Rois* 16:34.
 
 ## L'eau, la ville, la ruse
 

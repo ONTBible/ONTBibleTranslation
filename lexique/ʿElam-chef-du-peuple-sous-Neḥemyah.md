@@ -7,9 +7,9 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*ʿÉlām* / עֵילָם) : on ne sait pas avec certitude ce que ce nom veut dire. C'est aussi celui d'un pays, à l'orient de Bāvèl.
+(*ʿÉlām* / עֵילָם) : on ne sait pas avec certitude ce que ce nom veut dire. C'est aussi celui d'un pays, à l'orient de [[Bavel|Bāvèl]].
 
 ## « Nous ne donnerons pas nos filles »
 

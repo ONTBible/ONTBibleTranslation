@@ -7,15 +7,15 @@
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Sekoundos* / Σεκοῦνδος) est un nom latin écrit à la grecque : *secundus*, « le second ». On pouvait appeler ainsi le deuxième enfant d'une maison.
 
 ## Le deuxième de Thessalonikē
 
-Sekoundos est de Thessalonikē, un grand port de Makedonia. Il part avec Shāʾūl vers Yəřūshālayim. La liste range les compagnons par pays : pour Thessalonikē, il y en a deux, [[Aristarkhos]] d'abord, puis lui (*Actes* 20:4).
+Sekoundos est de [[Thessalonike|Thessalonikē]], un grand port de [[Makedonia]]. Il part avec [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Yerushalayim|Yəřūshālayim]]. La liste range les compagnons par pays : pour [[Thessalonike|Thessalonikē]], il y en a deux, [[Aristarkhos]] d'abord, puis lui (*Actes* 20:4).
 
-Aristarkhos reparaît plusieurs fois dans la suite. Sekoundos, jamais. On sait qu'il a attendu Shāʾūl à Trōas avec les autres (*Actes* 20:5), et c'est tout.
+[[Aristarkhos]] reparaît plusieurs fois dans la suite. Sekoundos, jamais. On sait qu'il a attendu [[Shaʾul-de-Tarsos|Shāʾūl]] à [[Troas|Trōas]] avec les autres (*Actes* 20:5), et c'est tout.
 
 ## D'où nous le savons
 

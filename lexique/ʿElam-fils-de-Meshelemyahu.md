@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*ʿÉlām* / עֵילָם) : on ne sait pas ce que ce nom veut dire. C'est aussi celui d'un peuple et d'un pays, à l'orient de Bāvèl.
+(*ʿÉlām* / עֵילָם) : on ne sait pas ce que ce nom veut dire. C'est aussi celui d'un peuple et d'un pays, à l'orient de [[Bavel|Bāvèl]].
 
 ## Portier, pas étranger
 
-Malgré son nom, cet homme n'est pas du pays de ʿÉlām. Il est de Léwī, dans la famille de Qořaḥ, qui garde les portes du sanctuaire. Son père [[Meshelemyahu|Məshèlèmyāhū]] a sept fils, et il est le cinquième (*1 Chroniques* 26:3). Le texte donne le rang de chacun, comme on range des hommes avant de leur confier un poste. Il ne dit pas pourquoi on lui a donné le nom d'un pays lointain.
+Malgré son nom, cet homme n'est pas du pays de ʿÉlām. Il est de [[Lewi|Léwī]], dans la famille de [[Qoraḥ|Qořaḥ]], qui garde les portes du sanctuaire. Son père [[Meshelemyahu|Məshèlèmyāhū]] a sept fils, et il est le cinquième (*1 Chroniques* 26:3). Le texte donne le rang de chacun, comme on range des hommes avant de leur confier un poste. Il ne dit pas pourquoi on lui a donné le nom d'un pays lointain.
 
 ## Voir aussi
 

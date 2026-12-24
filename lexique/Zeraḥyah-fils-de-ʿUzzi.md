@@ -9,19 +9,19 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəřaḥyāh* / זְרַחְיָה). Le nom veut dire « Yāh s'est levé », comme le soleil se lève et brille. *Yāh* est une forme courte de **YHWH**.
 
 ## Le septième
 
-Zəřaḥyāh est de la famille des **kohănīm**, ceux qui servent au sanctuaire. En comptant depuis ʾAhăřon, il est le septième. Son père est [[ʿUzzi-fils-de-Buqqi|ʿUzzī]], son fils [[Merayot|Məřāyōth]] (*1 Chroniques* 5:32 (6:6)).
+Zəřaḥyāh est de la famille des **kohănīm**, ceux qui servent au sanctuaire. En comptant depuis [[ʾAharon|ʾAhăřon]], il est le septième. Son père est [[ʿUzzi-fils-de-Buqqi|ʿUzzī]], son fils [[Merayot|Məřāyōth]] (*1 Chroniques* 5:32 (6:6)).
 
-La liste est redonnée au chapitre suivant, juste après une phrase sur le travail de la famille : ʾAhăřon et ses fils font fumer les offrandes sur l'autel de la **ʿolāh** et sur celui du parfum (*1 Chroniques* 6:34-36 (6:49-51)). On sait donc quel était son métier, sans rien savoir de sa vie.
+La liste est redonnée au chapitre suivant, juste après une phrase sur le travail de la famille : [[ʾAharon|ʾAhăřon]] et ses fils font fumer les offrandes sur l'autel de la **ʿolāh** et sur celui du parfum (*1 Chroniques* 6:34-36 (6:49-51)). On sait donc quel était son métier, sans rien savoir de sa vie.
 
 ## Dans la famille de ʿÈzřāʾ
 
-Le livre d'*Esdras* le cite parmi les ancêtres de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 7:4). Au chapitre d'après, on rencontre un second [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]]. Celui-là n'est pas nommé parmi les **kohănīm**. Son fils ramène deux cents hommes de Bāvèl (*Esdras* 8:4).
+Le livre d'*Esdras* le cite parmi les ancêtres de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 7:4). Au chapitre d'après, on rencontre un second [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]]. Celui-là n'est pas nommé parmi les **kohănīm**. Son fils ramène deux cents hommes de [[Bavel|Bāvèl]] (*Esdras* 8:4).
 
 ## Voir aussi
 

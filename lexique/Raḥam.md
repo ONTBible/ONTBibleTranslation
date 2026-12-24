@@ -8,15 +8,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Řaḥam* / רַחַם). On n'est pas sûr du sens. Le nom pourrait vouloir dire « jeune fille ». Il a aussi les mêmes lettres que le mot « compassion ».
 
 ## Petit-fils de Ḥèvřōn
 
-Řaḥam est le fils de [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], et le petit-fils de Ḥèvřōn. Il est « *père de [[Yorqoʿam|Yořqŏʿām]]* » (*1 Chroniques* 2:44).
+Řaḥam est le fils de [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], et le petit-fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]. Il est « *père de [[Yorqoʿam|Yořqŏʿām]]* » (*1 Chroniques* 2:44).
 
-Son nom contient les lettres qu'on trouve au milieu de Yəřaḥməʾél, « qu'**ʾÉl** ait compassion ». Yəřaḥməʾél est justement le frère de son ancêtre Kālév. Ce n'est peut-être qu'une rencontre. Le texte ne relève rien.
+Son nom contient les lettres qu'on trouve au milieu de Yəřaḥməʾél, « qu'**ʾÉl** ait compassion ». [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] est justement le frère de son ancêtre [[Kalev-fils-de-Ḥetsron|Kālév]]. Ce n'est peut-être qu'une rencontre. Le texte ne relève rien.
 
 ## Voir aussi
 

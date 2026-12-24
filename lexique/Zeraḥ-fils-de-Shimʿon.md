@@ -7,21 +7,21 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Zèřaḥ* / זֶרַח). Le nom veut dire « lever », comme le lever du soleil. C'est le même mot en hébreu.
 
 ## Deux noms pour une même place
 
-Quand la famille de Yaʿăqov descend à Mitsřayim, la *Genèse* compte six fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Le cinquième s'appelle Tsoḥař (*Genèse* 46:10). *Exode* 6:15 dit la même chose.
+Quand la famille de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] descend à [[Mitsrayim|Mitsřayim]], la *Genèse* compte six fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Le cinquième s'appelle Tsoḥař (*Genèse* 46:10). *Exode* 6:15 dit la même chose.
 
 Dans les listes plus tardives, Tsoḥař a disparu. À sa place, juste avant [[Shaʾul-fils-de-Shimʿon|Shāʾūl]], on lit Zèřaḥ (*Nombres* 26:13 ; *1 Chroniques* 4:24). On pense d'habitude que c'est le même homme sous deux noms. La Bible ne l'explique pas.
 
 ## Une famille qui diminue
 
-À la fin des années au désert, Moshèh fait compter les hommes de vingt ans et plus, famille par famille. Les descendants de Zèřaḥ sont là : on les appelle les Zařḥī.
+À la fin des années au désert, [[Mosheh|Moshèh]] fait compter les hommes de vingt ans et plus, famille par famille. Les descendants de Zèřaḥ sont là : on les appelle les Zařḥī.
 
-Mais leur tribu a fondu. Shimʿōn comptait cinquante-neuf mille trois cents hommes au premier compte (*Nombres* 1:23). ==Il n'en a plus que vingt-deux mille deux cents== (*Nombres* 26:14). Le texte donne les chiffres sans dire pourquoi. Plus tard, on dira encore de ces familles qu'elles n'ont pas eu autant d'enfants que celles de Yəhūdāh (*1 Chroniques* 4:27).
+Mais leur tribu a fondu. [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] comptait cinquante-neuf mille trois cents hommes au premier compte (*Nombres* 1:23). ==Il n'en a plus que vingt-deux mille deux cents== (*Nombres* 26:14). Le texte donne les chiffres sans dire pourquoi. Plus tard, on dira encore de ces familles qu'elles n'ont pas eu autant d'enfants que celles de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 4:27).
 
 ## Voir aussi
 

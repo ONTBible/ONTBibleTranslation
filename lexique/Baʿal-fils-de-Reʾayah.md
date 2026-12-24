@@ -6,13 +6,13 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
-(*Baʿal* / בַּעַל). En hébreu, *baʿal* veut dire « maître », « propriétaire ». C'est aussi le nom d'un dieu que l'on servait en Kənaʿan.
+(*Baʿal* / בַּעַל). En hébreu, *baʿal* veut dire « maître », « propriétaire ». C'est aussi le nom d'un dieu que l'on servait en [[Kenaʿan|Kənaʿan]].
 
 ## Le père du dernier chef
 
-Baʿal est de la tribu de Řəʾūvén (*1 Chroniques* 5:5). Son père s'appelle [[Reʾayah-fils-de-Mikhah|Řəʾāyāh]], « Yāh a vu » : un nom tourné vers **YHWH**. Le sien fait penser au dieu des voisins. Mais le mot peut aussi vouloir dire simplement « maître », et le texte ne dit pas à qui ses parents pensaient.
+Baʿal est de la tribu de [[Reʾuven|Řəʾūvén]] (*1 Chroniques* 5:5). Son père s'appelle [[Reʾayah-fils-de-Mikhah|Řəʾāyāh]], « Yāh a vu » : un nom tourné vers **YHWH**. Le sien fait penser au dieu des voisins. Mais le mot peut aussi vouloir dire simplement « maître », et le texte ne dit pas à qui ses parents pensaient.
 
 Son fils [[Beʾerah|Bəʾéřāh]] sera chef de la tribu, et partira en exil.
 

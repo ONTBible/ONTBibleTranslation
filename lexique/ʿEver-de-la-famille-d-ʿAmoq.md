@@ -8,13 +8,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉvèř* / עֵבֶר) est un mot courant en hébreu : « l'autre côté », la rive d'en face.
 
 ## Un nom très ancien
 
-Le premier [[ʿEver|ʿÉvèř]] de la Bible est un ancêtre d'ʾAvřāhām (*Genèse* 11:16). Celui-ci vit bien plus tard, après le retour de Bāvèl. Il est chef de la famille d'[[ʿAmoq|ʿĀmōq]], l'une de celles qui servent au sanctuaire (*Néhémie* 12:20). Son nom veut dire « l'autre rive », et celui de la famille « profond ». Mis ensemble, ils font penser à un fleuve. C'est un hasard : on ne sait pas pourquoi il s'appelait ainsi.
+Le premier [[ʿEver|ʿÉvèř]] de la Bible est un ancêtre d'[[ʾAvraham|ʾAvřāhām]] (*Genèse* 11:16). Celui-ci vit bien plus tard, après le retour de [[Bavel|Bāvèl]]. Il est chef de la famille d'[[ʿAmoq|ʿĀmōq]], l'une de celles qui servent au sanctuaire (*Néhémie* 12:20). Son nom veut dire « l'autre rive », et celui de la famille « profond ». Mis ensemble, ils font penser à un fleuve. C'est un hasard : on ne sait pas pourquoi il s'appelait ainsi.
 
 ## Le même nom
 

@@ -8,13 +8,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shèkhèm* / שֶׁכֶם). Le même mot veut dire « épaule » en hébreu. C'est aussi le nom d'une ville.
 
 ## Le neveu, ou le frère ?
 
-Shèkhèm est ici le deuxième fils de [[Shemidaʿ|Shəmīdāʿ]] (*1 Chroniques* 7:19). Dans le livre des *Nombres*, un [[Shekhem-fils-de-Gilʿad|Shèkhèm]] est au contraire le frère de Shəmīdāʿ : tous deux sont fils de Gilʿād (*Nombres* 26:31-32).
+Shèkhèm est ici le deuxième fils de [[Shemidaʿ|Shəmīdāʿ]] (*1 Chroniques* 7:19). Dans le livre des *Nombres*, un [[Shekhem-fils-de-Gilʿad|Shèkhèm]] est au contraire le frère de [[Shemidaʿ|Shəmīdāʿ]] : tous deux sont fils de [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Nombres* 26:31-32).
 
 S'agit-il de deux hommes, un oncle et son neveu, ou d'une seule famille placée à deux endroits ? Les deux lectures sont possibles.
 

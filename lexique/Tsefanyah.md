@@ -9,15 +9,15 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Tsəfanyāh* / צְפַנְיָה) — *tsāfan* (צָפַן) et *Yāh*. *Tsāfan*, c'est ==cacher ce qu'on veut garder== : mettre en réserve, mettre à l'abri. La mère de [[Moshèh]] *tsāfan* son fils trois mois pour le soustraire à la mort (*Exode* 2:2). Et le psaume dit : « *dans mon* **lév** *j'ai mis ta parole en réserve* » (*Psaumes* 119:11). Le nom dit donc ==**YHWH** a mis à l'abri==.
+(*Tsəfanyāh* / צְפַנְיָה) — *tsāfan* (צָפַן) et *Yāh*. *Tsāfan*, c'est ==cacher ce qu'on veut garder==, le mettre à l'abri. La mère de [[Moshèh]] *tsāfan* son fils trois mois pour le soustraire à la mort (*Exode* 2:2). Et le psaume dit : « *dans mon* **lév** *j'ai mis ta parole à l'abri* » (*Psaumes* 119:11). Le nom dit donc ==**YHWH** a mis à l'abri==.
 
-Les dictionnaires rangent sous la même racine *tsāfōn*, le septentrion, peut-être ==le côté caché==, le côté sombre. Le même nom s'est retrouvé sur d'anciens sceaux hébreux, et le phénicien en a un tout pareil, avec [[Baʿal]] à la place de *Yāh* : « Baʿal a mis à l'abri ».
+Les dictionnaires rangent sous la même racine *tsāfōn*, le septentrion, peut-être ==le côté caché==, le côté sombre. Le même nom s'est retrouvé sur d'anciens sceaux hébreux, et le phénicien en a un tout pareil, avec [[Baʿal]] à la place de *Yāh* : « [[Baʿal]] a mis à l'abri ».
 
 ## Ce que le corpus en fait
 
-Il parle ==au temps du roi [[Yoʾshiyyāhū]]==, et il est, de tous les **nəvīʾīm** qui ont un livre, celui dont le premier verset donne ==la plus longue généalogie== — quatre générations : fils de Kūshī, fils de Gədalyāh, fils d'ʾĂmařyāh, fils de Ḥizqiyyāh (*Sophonie* 1:1). Ce dernier nom est celui d'un roi. ==Le texte ne dit pas que c'est lui.== Que la généalogie remonte si haut le laisse penser, car les autres s'arrêtent au père, ou au grand-père. Contre cela, il y a un silence : le même verset écrit « *roi de Yəhūdāh* » pour [[Yoʾshiyyāhū]], et rien pour Ḥizqiyyāh.
+Il parle ==au temps du roi [[Yoʾshiyyāhū]]==, et il est, de tous les **nəvīʾīm** qui ont un livre, celui dont le premier verset donne ==la plus longue généalogie== — quatre générations : fils de [[Kushi-fils-de-Gedalyah|Kūshī]], fils de [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], fils d'[[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]], fils de [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] (*Sophonie* 1:1). Ce dernier nom est celui d'un roi. ==Le texte ne dit pas que c'est lui.== Que la généalogie remonte si haut le laisse penser, car les autres s'arrêtent au père, ou au grand-père. Contre cela, il y a un silence : le même verset écrit « *roi de [[Yehudah|Yəhūdāh]]* » pour [[Yoʾshiyyāhū]], et rien pour [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]].
 
 ### Le jour de YHWH
 
@@ -39,7 +39,7 @@ Le livre finit sur **YHWH** qui chante. « **YHWH** *ton* **ʾĔlohīm** *est a
 
 ## Un autre porteur
 
-Tsəfanyāh fils de Maʿăséyāh, ==le **kohén** second== sous le roi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. C'est par lui que le roi interroge [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 21:1 ; 37:3), et c'est lui qui lit à [[Yirmeyahu|Yiřməyāhū]] la lettre écrite contre lui de [[Bāvèl]] (*Jérémie* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] le fait mettre à mort à Řivlāh, après la chute (*Jérémie* 52:24-27). ==Un autre homme, sous le dernier roi de Yəřūshālayim.==
+[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] fils de [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh]], ==le **kohén** second== sous le roi [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. C'est par lui que le roi interroge [[Yirmeyahu|Yiřməyāhū]] (*Jérémie* 21:1 ; 37:3), et c'est lui qui lit à [[Yirmeyahu|Yiřməyāhū]] la lettre écrite contre lui de [[Bāvèl]] (*Jérémie* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] le fait mettre à mort à [[Rivlah|Řivlāh]], après la chute (*Jérémie* 52:24-27). ==Un autre homme, sous le dernier roi de [[Yerushalayim|Yəřūshālayim]].==
 
 ## Le livre qui porte son nom
 

@@ -11,15 +11,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīshūaʿ* / אֲבִישׁוּעַ). Le nom veut dire « mon père est secours », ou « mon père est richesse ».
 
 ## Un autre que le kohén
 
-ʾĂvīshūaʿ est un fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], dans la tribu de Binyāmin. Il ouvre le second verset de la liste (*1 Chroniques* 8:4).
+ʾĂvīshūaʿ est un fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], dans la tribu de [[Binyamin|Binyāmin]]. Il ouvre le second verset de la liste (*1 Chroniques* 8:4).
 
-L'[[ʾAvishuaʿ-fils-de-Pineḥas|autre ʾĂvīshūaʿ]] est de la tribu de Léwī. C'est l'arrière-petit-fils d'ʾAhăřon, dans la famille des **kohănīm**, ceux qui servent au sanctuaire. ʿÈzřāʾ le compte parmi ses ancêtres (*Esdras* 7:5). Les deux hommes n'ont en commun que leur nom.
+L'[[ʾAvishuaʿ-fils-de-Pineḥas|autre ʾĂvīshūaʿ]] est de la tribu de [[Lewi|Léwī]]. C'est l'arrière-petit-fils d'[[ʾAharon|ʾAhăřon]], dans la famille des **kohănīm**, ceux qui servent au sanctuaire. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] le compte parmi ses ancêtres (*Esdras* 7:5). Les deux hommes n'ont en commun que leur nom.
 
 ## Voir aussi
 

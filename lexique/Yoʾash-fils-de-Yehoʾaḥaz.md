@@ -7,31 +7,31 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
-(*Yōʾāsh* / יוֹאָשׁ). Le nom veut dire « **YHWH** est fort ». On trouve aussi la forme longue, *Yəhōʾāsh*. Au même moment, un autre Yōʾāsh règne à Yəřūshālayim, et *2 Rois* 13:10 les nomme tous les deux dans la même phrase.
+(*Yōʾāsh* / יוֹאָשׁ). Le nom veut dire « **YHWH** est fort ». On trouve aussi la forme longue, *Yəhōʾāsh*. Au même moment, un autre [[Yoʾash|Yōʾāsh]] règne à [[Yerushalayim|Yəřūshālayim]], et *2 Rois* 13:10 les nomme tous les deux dans la même phrase.
 
 ## Les flèches
 
-Yōʾāsh est **mèlèkh** de Yisřāʾél, à Shoməřōn, pendant seize ans. [[ʾElishaʿ|ʾĔlīshāʿ]], le vieux **nāvīʾ**, va mourir. Le **mèlèkh** descend chez lui et pleure sur son visage : « *Mon père, mon père ! Char de Yisřāʾél et ses cavaliers !* » (*2 Rois* 13:14).
+Yōʾāsh est **mèlèkh** de [[Yisraʾel|Yisřāʾél]], à [[Shomron|Shoməřōn]], pendant seize ans. [[ʾElishaʿ|ʾĔlīshāʿ]], le vieux **nāvīʾ**, va mourir. Le **mèlèkh** descend chez lui et pleure sur son visage : « *Mon père, mon père ! Char de [[Yisraʾel|Yisřāʾél]] et ses cavaliers !* » (*2 Rois* 13:14).
 
-ʾĔlīshāʿ lui fait prendre un arc. Il pose ses mains sur les mains du **mèlèkh**. La fenêtre s'ouvre vers l'orient, du côté d'ʾĂřām, et la flèche part. C'est, dit ʾĔlīshāʿ, une flèche de victoire.
+[[ʾElishaʿ|ʾĔlīshāʿ]] lui fait prendre un arc. Il pose ses mains sur les mains du **mèlèkh**. La fenêtre s'ouvre vers l'orient, du côté d'[[ʾAram|ʾĂřām]], et la flèche part. C'est, dit [[ʾElishaʿ|ʾĔlīshāʿ]], une flèche de victoire.
 
-Puis il lui demande de frapper la terre avec les autres flèches. ==Yōʾāsh frappe trois fois et s'arrête.== ʾĔlīshāʿ se fâche : il fallait frapper cinq ou six fois. Yōʾāsh ne battra donc ʾĂřām que trois fois (*2 Rois* 13:19).
+Puis il lui demande de frapper la terre avec les autres flèches. ==Yōʾāsh frappe trois fois et s'arrête.== [[ʾElishaʿ|ʾĔlīshāʿ]] se fâche : il fallait frapper cinq ou six fois. Yōʾāsh ne battra donc [[ʾAram|ʾĂřām]] que trois fois (*2 Rois* 13:19).
 
 ## Trois victoires
 
-C'est ce qui arrive. Yōʾāsh bat trois fois [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad]] et rend à Yisřāʾél les villes que son père [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]] avait perdues (*2 Rois* 13:25).
+C'est ce qui arrive. Yōʾāsh bat trois fois [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad]] et rend à [[Yisraʾel|Yisřāʾél]] les villes que son père [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]] avait perdues (*2 Rois* 13:25).
 
 ## L'épine et le cèdre
 
-[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], **mèlèkh** de Yəhūdāh, vient de gagner une guerre contre ʾĔdōm. Il fait dire à Yōʾāsh : viens, qu'on se voie en face. C'est une provocation.
+[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], vient de gagner une guerre contre [[ʾEdom|ʾĔdōm]]. Il fait dire à Yōʾāsh : viens, qu'on se voie en face. C'est une provocation.
 
-Yōʾāsh répond par une petite histoire. Une épine du Ləvānōn demande au cèdre sa fille en mariage pour son fils. Une bête sauvage passe et piétine l'épine (*2 Rois* 14:9). Reste chez toi, conclut-il, pourquoi chercher le malheur ?
+Yōʾāsh répond par une petite histoire. Une épine du [[Levanon|Ləvānōn]] demande au cèdre sa fille en mariage pour son fils. Une bête sauvage passe et piétine l'épine (*2 Rois* 14:9). Reste chez toi, conclut-il, pourquoi chercher le malheur ?
 
-ʾĂmatsyāhū n'écoute pas. Les deux armées se rencontrent à Béth Shèmèsh, et celle de Yəhūdāh s'enfuit. Yōʾāsh capture ʾĂmatsyāhū, marche sur Yəřūshālayim et abat quatre cents coudées de sa muraille, à peu près deux cents mètres. Il emporte l'or, l'argent et des otages, puis rentre à Shoməřōn (*2 Rois* 14:13-14).
+[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] n'écoute pas. Les deux armées se rencontrent à [[Bet-Shemesh|Béth Shèmèsh]], et celle de [[Yehudah|Yəhūdāh]] s'enfuit. Yōʾāsh capture [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], marche sur [[Yerushalayim|Yəřūshālayim]] et abat quatre cents coudées de sa muraille, à peu près deux cents mètres. Il emporte l'or, l'argent et des otages, puis rentre à [[Shomron|Shoməřōn]] (*2 Rois* 14:13-14).
 
-Le livre dit pourtant de lui qu'il fit « *ce qui est **řaʿ** aux yeux de **YHWH*** » (*2 Rois* 13:11). On l'enterre à Shoməřōn, avec les rois de Yisřāʾél. Son fils [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] lui succède. C'est le nom de Yōʾāsh qui aide à dater deux livres de **nəvīʾīm** : ils ont parlé sous « *Yāřovʿām, fils de Yōʾāsh* » (*Osée* 1:1 ; *Amos* 1:1).
+Le livre dit pourtant de lui qu'il fit « *ce qui est **řaʿ** aux yeux de **YHWH*** » (*2 Rois* 13:11). On l'enterre à [[Shomron|Shoməřōn]], avec les rois de [[Yisraʾel|Yisřāʾél]]. Son fils [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] lui succède. C'est le nom de Yōʾāsh qui aide à dater deux livres de **nəvīʾīm** : ils ont parlé sous « [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]*, fils de Yōʾāsh* » (*Osée* 1:1 ; *Amos* 1:1).
 
 ## Voir aussi
 

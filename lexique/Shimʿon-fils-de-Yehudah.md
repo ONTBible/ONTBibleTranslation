@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Shimʿōn* / שִׁמְעוֹן | *Sumeōn* / Συμεών). Ce nom hébreu, écrit en grec, vient du verbe *shāmaʿ*, entendre. Léʾāh l'avait donné à son deuxième fils, parce que **YHWH** l'avait entendue (*Genèse* 29:33).
+(*Shimʿōn* / שִׁמְעוֹן | *Sumeōn* / Συμεών). Ce nom hébreu, écrit en grec, vient du verbe *shāmaʿ*, entendre. [[Leʾah|Léʾāh]] l'avait donné à son deuxième fils, parce que **YHWH** l'avait entendue (*Genèse* 29:33).
 
 ## Deux façons de l'écrire en grec
 
 Le grec connaît deux formes de ce nom. *Sumeōn* reste proche de l'hébreu. *Simōn* est plus courte et existait déjà comme nom grec. *Luc* emploie ici la première, celle des anciens.
 
-Ce Shimʿōn est le fils de [[Yehudah-fils-de-Yosef|Yəhūdāh]] et le père de [[Lewi-fils-de-Shimʿon|Léwī]] (*Luc* 3:29-30). Il aurait vécu au temps des rois de Yəhūdāh.
+Ce Shimʿōn est le fils de [[Yehudah-fils-de-Yosef|Yəhūdāh]] et le père de [[Lewi-fils-de-Shimʿon|Léwī]] (*Luc* 3:29-30). Il aurait vécu au temps des rois de [[Yehudah|Yəhūdāh]].
 
 ## Voir aussi
 

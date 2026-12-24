@@ -9,7 +9,7 @@
 - *sh* : le « ch » de « chat ».
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉn Mishpāt* / עֵין מִשְׁפָּט). *ʿAyin*, c'est ==la source==, et c'est aussi l'œil : l'eau qui brille au ras du sol, comme un œil ouvert. *Mishpāt*, c'est ==le jugement qu'on rend==. ==La source du **mishpāt**.== Et le texte ajoute : « *c'est [[Qādésh]]* » (*Genèse* 14:7).
 
@@ -23,7 +23,7 @@ On a proposé plus précis. *Nombres* 5:17 décrit une épreuve où le **kohén*
 
 En *Genèse* 14, rien de tel : une armée arrive, et elle frappe « *tout le champ de l'[[ʿAmaleqim|ʿĂmāléqī]]* ».
 
-Le nom prendra son poids plus tard. À [[Qādésh]], le peuple cherche querelle à **YHWH** pour de l'eau, et [[Mosheh|Moshèh]] et ʾAhăřon y apprennent qu'ils n'entreront pas dans le pays (*Nombres* 20:12-13). ==Une source, une querelle, une sentence== : le vieux nom convenait. C'est nous qui rapprochons les deux scènes, le texte ne le fait pas.
+Le nom prendra son poids plus tard. À [[Qādésh]], le peuple cherche querelle à **YHWH** pour de l'eau, et [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]] y apprennent qu'ils n'entreront pas dans le pays (*Nombres* 20:12-13). ==Une source, une querelle, une sentence== : le vieux nom convenait. C'est nous qui rapprochons les deux scènes, le texte ne le fait pas.
 
 ## Voir aussi
 

@@ -24,9 +24,9 @@ Voilà pourquoi l'ONT ne traduit pas ce mot par « loi ». Une **ḥuqqāh** n
 
 Le plus souvent, ce sont les règles du service : la Pèsaḥ, le jour de l'expiation, les lampes du sanctuaire. Vingt-trois fois, le texte ajoute **ʿōlām** : *ḥuqqath ʿōlām*, une ordonnance dont on ne voit pas la fin (Exode 12:14, Lévitique 16:34).
 
-Mais le ciel aussi a les siennes. **YHWH** demande à ʾIyyōv : « *connais-tu les* ḥuqqōth *du ciel ?* » (Job 38:33). Chez Yiřməyāhū, ce sont celles de la lune et des étoiles (Jérémie 31:35). Le même mot règle la course des astres et les gestes du sanctuaire.
+Mais le ciel aussi a les siennes. **YHWH** demande à [[ʾIyyov|ʾIyyōv]] : « *connais-tu les* ḥuqqōth *du ciel ?* » (Job 38:33). Chez [[Yirmeyahu|Yiřməyāhū]], ce sont celles de la lune et des étoiles (Jérémie 31:35). Le même mot règle la course des astres et les gestes du sanctuaire.
 
-Et les autres peuples ont leurs *ḥuqqōth* à eux, que Yisřāʾél ne doit pas suivre (Lévitique 18:3). Le mot ne juge donc pas ce qui est gravé. Il dit seulement que ==c'est établi==.
+Et les autres peuples ont leurs *ḥuqqōth* à eux, que [[Yisraʾel|Yisřāʾél]] ne doit pas suivre (Lévitique 18:3). Le mot ne juge donc pas ce qui est gravé. Il dit seulement que ==c'est établi==.
 
 ## Son jumeau, ḥoq
 
@@ -37,7 +37,7 @@ L'hébreu a un second mot de la même racine, au masculin : *ḥoq* (*ḥoq* / �
 | *ḥoq* (חֹק) | la part qui revient à quelqu'un, la tâche fixée, la limite qu'on ne passe pas — la mer a la sienne (Jérémie 5:22) |
 | **ḥuqqāh** (חֻקָּה) | la règle d'un rite, l'ordonnance qui demeure |
 
-Ne force pas la différence. Ce que Yiřməyāhū appelle *ḥuqqōth* dans un verset, il l'appelle *ḥuqqīm* dans le suivant (Jérémie 31:35-36). Et la règle de la Pèsaḥ porte les deux noms dans le même chapitre (Exode 12:14 et 12:24).
+Ne force pas la différence. Ce que [[Yirmeyahu|Yiřməyāhū]] appelle *ḥuqqōth* dans un verset, il l'appelle *ḥuqqīm* dans le suivant (Jérémie 31:35-36). Et la règle de la Pèsaḥ porte les deux noms dans le même chapitre (Exode 12:14 et 12:24).
 
 ## Pourquoi l'ONT appelle ainsi ses textes
 

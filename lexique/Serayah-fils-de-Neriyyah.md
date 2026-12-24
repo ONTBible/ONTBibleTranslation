@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Səřāyāh* / שְׂרָיָה). Le nom veut dire « YHWH persiste ». *Yāh* est une forme courte de **YHWH**. [[Barukh|Bāřūkh]], qui écrit sous la dictée de Yiřməyāhū, est son frère.
+(*Səřāyāh* / שְׂרָיָה). Le nom veut dire « Yāh persiste ». *Yāh* est une forme courte de **YHWH**. [[Barukh|Bāřūkh]], qui écrit sous la dictée de [[Yirmeyahu|Yiřməyāhū]], est son frère.
 
 ## Une pierre dans le Pəřāth
 
-Səřāyāh est le **sař** des haltes : il a la charge des étapes du voyage. Il accompagne [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] à Bāvèl, la quatrième année de son règne (*Jérémie* 51:59).
+Səřāyāh est le **sař** des haltes : il a la charge des étapes du voyage. Il accompagne [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] à [[Bavel|Bāvèl]], la quatrième année de son règne (*Jérémie* 51:59).
 
-[[Yirmeyahu|Yiřməyāhū]] lui confie un rouleau où il a écrit tout le malheur qui viendra sur Bāvèl. Arrivé là-bas, Səřāyāh devra le lire, y attacher une pierre, le jeter au milieu du fleuve Pəřāth et dire : « *Ainsi s'enfoncera Bāvèl, et elle ne se relèvera pas* » (*Jérémie* 51:64). Le récit s'arrête sur cet ordre. Il ne raconte pas comment Səřāyāh l'a accompli.
+[[Yirmeyahu|Yiřməyāhū]] lui confie un rouleau où il a écrit tout le malheur qui viendra sur [[Bavel|Bāvèl]]. Arrivé là-bas, Səřāyāh devra le lire, y attacher une pierre, le jeter au milieu du fleuve [[Prat|Pəřāth]] et dire : « *Ainsi s'enfoncera [[Bavel|Bāvèl]], et elle ne se relèvera pas* » (*Jérémie* 51:64). Le récit s'arrête sur cet ordre. Il ne raconte pas comment Səřāyāh l'a accompli.
 
 ## Voir aussi
 

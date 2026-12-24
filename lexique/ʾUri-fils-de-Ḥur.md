@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 De *ʾūř* (אוּר) — ==la flamme, le feu qui éclaire== : le mot que *Yəshaʿyāhū* emploie pour le feu de **YHWH** dans [[Tsiyyōn]] (*Ésaïe* 31:9) ou pour le feu où l'on se chauffe (44:16). *ʾŪřī* : ==ma flamme==, ==ma lumière==.
 
@@ -18,15 +18,15 @@ Le nom est peut-être ==la forme courte== d'un nom plus long, *ʾŪřiyyāh* ou 
 
 Il est le fils de [[Ḥur-de-Yehudah|Ḥūř]], de la tribu de [[Yehudah|Yəhūdāh]], et le père de [[Betsalʾel|Bətsalʾél]], le bâtisseur du *Mishkān* (*Exode* 31:2 ; 35:30 ; 38:22). Il ne fait rien dans le récit, et ne dit rien. ==Ses six mentions le placent toutes entre son père et son fils.== Son nom est un maillon : celui par lequel le texte rattache l'artisan à sa tribu et à son grand-père.
 
-Quand **YHWH** désigne Bətsalʾél, il ne dit pas seulement son nom : « *vois, j'ai appelé par le* **shém** *Bətsalʾél, fils d'ʾŪřī, fils de Ḥūř* » (*Exode* 31:2). Le **shém** de l'artisan ==se dit avec celui de son père==, et *1 Chroniques* 2:20 refait la chaîne : ==Ḥūř engendra ʾŪřī, et ʾŪřī engendra Bətsalʾél==. Le texte ne raconte pas ʾŪřī : il lui fait ==tenir une place== entre deux autres. C'est par lui que Bətsalʾél est de [[Yehudah|Yəhūdāh]].
+Quand **YHWH** désigne [[Betsalʾel|Bətsalʾél]], il ne dit pas seulement son nom : « *vois, j'ai appelé par le* **shém** [[Betsalʾel|Bətsalʾél]]*, fils d'ʾŪřī, fils de [[Ḥur-de-Yehudah|Ḥūř]]* » (*Exode* 31:2). Le **shém** de l'artisan ==se dit avec celui de son père==, et *1 Chroniques* 2:20 refait la chaîne : ==[[Ḥur-de-Yehudah|Ḥūř]] engendra ʾŪřī, et ʾŪřī engendra [[Betsalʾel|Bətsalʾél]]==. Le texte ne raconte pas ʾŪřī : il lui fait ==tenir une place== entre deux autres. C'est par lui que [[Betsalʾel|Bətsalʾél]] est de [[Yehudah|Yəhūdāh]].
 
 ## À ne pas confondre
 
-Les *ʾŪřīm* du pectoral d'ʾAhăřon (*Exode* 28:30 ; *Nombres* 27:21) s'écrivent avec les mêmes lettres, et viennent peut-être du même mot, *ʾūř*, la flamme ; leur origine n'est pas sûre. C'est un autre mot que le nom.
+Les *ʾŪřīm* du pectoral d'[[ʾAharon|ʾAhăřon]] (*Exode* 28:30 ; *Nombres* 27:21) s'écrivent avec les mêmes lettres, et viennent peut-être du même mot, *ʾūř*, la flamme ; leur origine n'est pas sûre. C'est un autre mot que le nom.
 
 ## Voir aussi
 
-Le même **shém** : [[ʾUri-père-de-Gever|ʾŪřī]], dont le fils est intendant de Shəlomoh en Gilʿād. Un autre ʾŪřī encore est un gardien des portes au retour d'exil, dans la liste de ceux qui ont pris des femmes étrangères (*Esdras* 10:24).
+Le même **shém** : [[ʾUri-père-de-Gever|ʾŪřī]], dont le fils est intendant de [[Shelomoh|Shəlomoh]] en [[Gilʿad|Gilʿād]]. Un autre [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]] encore est un gardien des portes au retour d'exil, dans la liste de ceux qui ont pris des femmes étrangères (*Esdras* 10:24).
 
 Sa lignée : [[Ḥur-de-Yehudah|Ḥūř]] son père, [[Betsalʾel|Bətsalʾél]] son fils, la tribu de [[Yehudah|Yəhūdāh]].
 

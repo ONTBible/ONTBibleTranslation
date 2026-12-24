@@ -9,7 +9,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAvřām* / אַבְרָם). Deux morceaux : *ʾāv* (אָב), le père, et *řām* (רָם), ==élevé==.
 
@@ -45,15 +45,15 @@ En *Genèse* 17:5, il reçoit un autre **shém** : [[ʾAvřāhām]], « *car p�
 
 Le nom revient deux fois, bien plus tard, chez ceux qui se souviennent. *1 Chroniques* 1:27 : « *ʾAvřām, c'est [[ʾAvřāhām]]* ». Et *Néhémie* 9:7, dans une prière : « *tu as choisi ʾAvřām, tu l'as fait sortir d'[[ʾŪř Kasdīm]], et tu as mis son **shém** [[ʾAvřāhām]]* ».
 
-## Un nom gravé en Égypte
+## Un nom gravé en Mitsřayim
 
-À Karnak, le pharaon Shéshonq a fait graver la liste des lieux de sa campagne. C'était au temps du roi Řəḥavʿām, le fils de Shəlomoh. L'un d'eux, au midi du pays, se lit peut-être ==« le champ d'Abram »==. On ne sait pas s'il s'agit de lui. Mais le nom était connu dans la région.
+À Karnak, le pharaon Shéshonq a fait graver la liste des lieux de sa campagne. C'était au temps du roi [[Reḥavʿam|Řəḥavʿām]], le fils de [[Shelomoh|Shəlomoh]]. L'un d'eux, au midi du pays, se lit peut-être ==« le champ d'Abram »==. On ne sait pas s'il s'agit de lui. Mais le nom était connu dans la région.
 
 ## Voir aussi
 
 Ce qu'il devient : [[ʾAvřāhām]].
 
-Sa maison : [[Tèřaḥ]] son père, [[Sarai|Sāřay]] son **ʾishshāh**, [[Lōt]] son neveu, [[Hāgāř]] la Mitsřīth.
+Sa maison : [[Tèřaḥ]] son père, [[Sarai|Sāřay]] son **ʾishshāh**, [[Lōt]] son neveu, [[Hāgāř]] la [[Mitsrayim|Mitsřīth]].
 
 Ce que son histoire touche : la **bəřīth**, l'**ʾĕmūnāh**, la **tsədāqāh**, la **tařdémāh**, et le **kohén** [[Malkī-Tsèdèq]].
 

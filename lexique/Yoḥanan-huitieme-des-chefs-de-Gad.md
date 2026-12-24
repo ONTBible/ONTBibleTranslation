@@ -7,25 +7,26 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yōḥānān* / יוֹחָנָן) veut dire « **YHWH** a montré sa faveur ». *Yō* est une forme courte de **YHWH**.
 
 ## Le huitième
 
-La troupe de Gād sait se battre avec deux armes lourdes, le grand bouclier et la lance (*1 Chroniques* 12:9 (12:8)). Les gens de Binyāmin, eux, avaient l'arc et la fronde. Dāwid a maintenant de quoi frapper de loin et de près.
+La troupe de [[Gad-fils-de-Yaʿaqov|Gād]] sait se battre avec deux armes lourdes, le grand bouclier et la lance (*1 Chroniques* 12:9 (12:8)). Les gens de [[Binyamin|Binyāmin]], eux, avaient l'arc et la fronde. [[Dawid|Dāwid]] a maintenant de quoi frapper de loin et de près.
 
-Yōḥānān est « *le huitième* » des chefs de Gād, avant [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]] (*1 Chroniques* 12:13 (12:12)). Un archer de Binyāmin s'appelait aussi [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]]. Dans le camp, il fallait bien les distinguer.
+Yōḥānān est « *le huitième* » des chefs de [[Gad-fils-de-Yaʿaqov|Gād]], avant [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]] (*1 Chroniques* 12:13 (12:12)). Un archer de [[Binyamin|Binyāmin]] s'appelait aussi [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]]. Dans le camp, il fallait bien les distinguer.
 
 ## Le même nom
 
-Onze autres personnes le portent.
+Douze autres personnes le portent.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer de Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la famille du kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, fils de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, fils de Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, fils de Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, fils de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, fils de ha-Qātān]]

@@ -8,13 +8,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Dəlāyāhū* / דְּלָיָהוּ) veut dire « Yāhū a puisé », comme on remonte un seau du puits. Yāhū est une forme courte de **YHWH**.
 
 ## L'avant-dernier
 
-Il ne reste que deux noms quand celui de Dəlāyāhū est tiré. Il aura le vingt-troisième tour de service des **kohănīm**, et [[Maʿazyahu|Maʿazyāhū]] le dernier (*1 Chroniques* 24:18). Le verbe caché dans son nom est celui des filles de Midyān. Elles racontent qu'un inconnu a puisé l'eau pour elles et pour leurs bêtes (*Exode* 2:19). L'inconnu était [[Mosheh|Moshèh]].
+Il ne reste que deux noms quand celui de Dəlāyāhū est tiré. Il aura le vingt-troisième tour de service des **kohănīm**, et [[Maʿazyahu|Maʿazyāhū]] le dernier (*1 Chroniques* 24:18). Le verbe caché dans son nom est celui des filles de [[Midyan|Midyān]]. Elles racontent qu'un inconnu a puisé l'eau pour elles et pour leurs bêtes (*Exode* 2:19). L'inconnu était [[Mosheh|Moshèh]].
 
 ## Le même nom
 

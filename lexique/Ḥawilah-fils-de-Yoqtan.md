@@ -8,21 +8,21 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăwīlāh* / חֲוִילָה). On ne sait pas ce que ce nom veut dire. Un pays le porte aussi.
 
-## À côté de ʾŌfiř
+## À côté de ʾŌfīř
 
-Dans la liste des fils de [[Yoqtan|Yoqtān]], Ḥăwīlāh est l'avant-dernier. Il suit [[ʾOfir|ʾŌfiř]] (*Genèse* 10:29).
+Dans la liste des fils de [[Yoqtan|Yoqtān]], Ḥăwīlāh est l'avant-dernier. Il suit [[ʾOfir|ʾŌfīř]] (*Genèse* 10:29).
 
-Ces deux noms voisins sont aussi ceux de deux pays de l'or. L'or est au pays de Ḥăwīlāh (*Genèse* 2:11), et les bateaux de Shəlomoh vont en chercher à ʾŌfiř (*1 Rois* 9:28). Le texte ne dit pas si ces pays tiennent leur nom des deux frères. Il situe seulement la famille : elle habite de Méshāʾ jusque vers Səfāř, « *la montagne de l'orient* » (*Genèse* 10:30).
+Ces deux noms voisins sont aussi ceux de deux pays de l'or. L'or est au pays de Ḥăwīlāh (*Genèse* 2:11), et les bateaux de [[Shelomoh|Shəlomoh]] vont en chercher à [[ʾOfir|ʾŌfīř]] (*1 Rois* 9:28). Le texte ne dit pas si ces pays tiennent leur nom des deux frères. Il situe seulement la famille : elle habite de [[Meshaʾ|Méshāʾ]] jusque vers [[Sefar|Səfāř]], « *la montagne de l'orient* » (*Genèse* 10:30).
 
 ## Voir aussi
 
 Sa maison : [[Yoqtan|Yoqtān]] son père.
 
-Ses frères : [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾél]], [[Shevaʾ-fils-de-Yoqtan|Shəvāʾ]], [[ʾOfir|ʾŌfiř]] et [[Yovav|Yōvāv]].
+Ses frères : [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾél]], [[Shevaʾ-fils-de-Yoqtan|Shəvāʾ]], [[ʾOfir|ʾŌfīř]] et [[Yovav|Yōvāv]].
 
 ## Le même nom
 

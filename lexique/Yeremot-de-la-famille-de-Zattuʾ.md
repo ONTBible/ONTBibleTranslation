@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřémōth* / יְרֵמוֹת) : on ne sait pas ce que ce nom veut dire.
 
 ## Une règle déjà connue
 
-Son nom est le quatrième de la famille de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], sur la liste des hommes mariés à des étrangères (*Esdras* 10:27). La règle était connue : « *vos filles, ne les donnez pas à leurs fils, et leurs filles, ne les prenez pas pour vos fils* » (*Esdras* 9:12). ʿÈzřāʾ la répète en priant, à genoux, le vêtement déchiré. C'est après cette prière que l'enquête commence. De cet homme, on ne sait rien de plus.
+Son nom est le quatrième de la famille de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], sur la liste des hommes mariés à des étrangères (*Esdras* 10:27). La règle était connue : « *vos filles, ne les donnez pas à leurs fils, et leurs filles, ne les prenez pas pour vos fils* » (*Esdras* 9:12). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] la répète en priant, à genoux, le vêtement déchiré. C'est après cette prière que l'enquête commence. De cet homme, on ne sait rien de plus.
 
 ## Le même nom
 

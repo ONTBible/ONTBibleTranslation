@@ -7,15 +7,15 @@
 - *ou* : comme dans « loup ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Mūshī* / מוּשִׁי). On ne sait pas ce que ce nom veut dire.
 
 ## Toujours le second
 
-Mūshī paraît dans dix versets, et toujours dans une liste. Le plus souvent, il vient juste après son frère : « *Les fils de Məřāřī : Maḥlī et Mūshī* » (*Exode* 6:19). Leur père [[Merari|Məřāřī]] est le troisième fils de Léwī.
+Mūshī paraît dans dix versets, et toujours dans une liste. Le plus souvent, il vient juste après son frère : « *Les fils de [[Merari|Məřāřī]] : [[Maḥli-fils-de-Merari|Maḥlī]] et Mūshī* » (*Exode* 6:19). Leur père [[Merari|Məřāřī]] est le troisième fils de [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
-La première de ces listes interrompt un récit. Moshèh doit retourner parler à Pařʿoh, et il hésite. Le texte s'arrête alors pour présenter sa famille, la tribu de Léwī, avec toutes ses branches. Celle de Mūshī en fait partie.
+La première de ces listes interrompt un récit. [[Mosheh|Moshèh]] doit retourner parler à [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], et il hésite. Le texte s'arrête alors pour présenter sa famille, la tribu de [[Lewi|Léwī]], avec toutes ses branches. Celle de Mūshī en fait partie.
 
 ## Les piquets et les cordes
 
@@ -25,13 +25,13 @@ Leur charge est celle des charpentiers : les planches, les colonnes, les socles,
 
 ## Tirés au sort
 
-Au temps de Dāwid, trois noms sont inscrits pour Mūshī : [[Maḥli-fils-de-Mushi|Maḥlī]], qui porte le nom de son oncle, puis [[ʿEder-fils-de-Mushi|ʿÉdèř]] et Yəřīmōth (*1 Chroniques* 23:23).
+Au temps de [[Dawid|Dāwid]], trois noms sont inscrits pour Mūshī : [[Maḥli-fils-de-Mushi|Maḥlī]], qui porte le nom de son oncle, puis [[ʿEder-fils-de-Mushi|ʿÉdèř]] et [[Yerimot-fils-de-Mushi|Yəřīmōth]] (*1 Chroniques* 23:23).
 
 Pour savoir qui servira et quand, on tire au sort devant le **mèlèkh**. Le premier d'une famille est traité comme le plus petit de ses frères (*1 Chroniques* 24:30-31).
 
 ## Un chanteur
 
-Un des descendants de Mūshī chante devant la tente de **YHWH** : c'est ʾÉthān. Trois hommes dirigent alors le chant. Hémān est au milieu, ʾÉthān se tient à sa gauche. Sa lignée remonte de père en fils jusqu'à « *Maḥlī, fils de Mūshī, fils de Məřāřī, fils de Léwī* » (*1 Chroniques* 6:32 (6:47)).
+Un des descendants de Mūshī chante devant la tente de **YHWH** : c'est [[ʾEtan-fils-de-Qishi|ʾÉthān]]. Trois hommes dirigent alors le chant. [[Heman-le-chanteur|Hémān]] est au milieu, [[ʾEtan-fils-de-Qishi|ʾÉthān]] se tient à sa gauche. Sa lignée remonte de père en fils jusqu'à « [[Maḥli-fils-de-Mushi|Maḥlī]]*, fils de Mūshī, fils de [[Merari|Məřāřī]], fils de [[Lewi-fils-de-Yaʿaqov|Léwī]]* » (*1 Chroniques* 6:32 (6:47)).
 
 ## Voir aussi
 

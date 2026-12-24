@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉzèř* / עֵזֶר). Le nom veut dire « aide », « secours ».
 
 ## Deux frères tués ensemble
 
-ʿÉzèř et [[ʾElʿad|ʾÈlʿād]] meurent ensemble, pour une affaire de troupeaux. Des hommes de Gath, une ville des Pəlishtīm, les ont tués (*1 Chroniques* 7:21).
+ʿÉzèř et [[ʾElʿad|ʾÈlʿād]] meurent ensemble, pour une affaire de troupeaux. Des hommes de [[Gat|Gath]], une ville des [[Pelishtim|Pəlishtīm]], les ont tués (*1 Chroniques* 7:21).
 
-Leur père est [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Est-ce le fils de Yōséf lui-même, qui a vécu à Mitsřayim, ou un descendant qui portait son nom ? Le texte ne l'explique pas. Il montre un père en deuil « *de longs jours* », puis un nouvel enfant qui naît dans cette maison (*1 Chroniques* 7:22-23).
+Leur père est [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Est-ce le fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]] lui-même, qui a vécu à [[Mitsrayim|Mitsřayim]], ou un descendant qui portait son nom ? Le texte ne l'explique pas. Il montre un père en deuil « *de longs jours* », puis un nouvel enfant qui naît dans cette maison (*1 Chroniques* 7:22-23).
 
 ## Voir aussi
 

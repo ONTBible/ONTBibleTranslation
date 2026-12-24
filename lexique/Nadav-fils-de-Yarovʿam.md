@@ -6,21 +6,21 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Nādāv* / נָדָב). Le nom veut dire « généreux », « noble ».
 
 ## Deux ans de règne
 
-[[Yarovʿam|Yāřovʿām]] meurt après vingt-deux ans sur le trône. Nādāv, son fils, devient **mèlèkh** de Yisřāʾél (*1 Rois* 14:20). Il règne deux ans et continue comme son père : les veaux d'or restent en place.
+[[Yarovʿam|Yāřovʿām]] meurt après vingt-deux ans sur le trône. Nādāv, son fils, devient **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*1 Rois* 14:20). Il règne deux ans et continue comme son père : les veaux d'or restent en place.
 
 ## Tué par un des siens
 
-Nādāv part en guerre. Avec toute son armée, il encercle Gibbəthōn, une ville tenue par les Pəlishtīm. C'est là, pendant le siège, que [[Baʿshaʾ|Baʿshāʾ]], un homme de la tribu d'Yissākhāř, complote contre lui et le frappe à mort (*1 Rois* 15:27).
+Nādāv part en guerre. Avec toute son armée, il encercle [[Gibbeton|Gibbəthōn]], une ville tenue par les [[Pelishtim|Pəlishtīm]]. C'est là, pendant le siège, que [[Baʿshaʾ|Baʿshāʾ]], un homme de la tribu de [[Yissakhar|Yissākhāř]], complote contre lui et le frappe à mort (*1 Rois* 15:27).
 
-Baʿshāʾ prend sa place. Aussitôt, il fait tuer toute la famille de Yāřovʿām : « *il ne laissa personne qui respire* » (*1 Rois* 15:29). Le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] l'avait annoncé à la femme de Yāřovʿām, le jour où elle était venue pour son enfant malade.
+[[Baʿshaʾ|Baʿshāʾ]] prend sa place. Aussitôt, il fait tuer toute la famille de [[Yarovʿam|Yāřovʿām]] : « *il ne laissa personne qui respire* » (*1 Rois* 15:29). Le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] l'avait annoncé à la femme de [[Yarovʿam|Yāřovʿām]], le jour où elle était venue pour son enfant malade.
 
-La lignée de Yāřovʿām s'arrête donc à son fils. Quant à Gibbəthōn, une autre armée de Yisřāʾél campera devant ses murs bien des années plus tard (*1 Rois* 16:15).
+La lignée de [[Yarovʿam|Yāřovʿām]] s'arrête donc à son fils. Quant à [[Gibbeton|Gibbəthōn]], une autre armée de [[Yisraʾel|Yisřāʾél]] campera devant ses murs bien des années plus tard (*1 Rois* 16:15).
 
 ## Voir aussi
 

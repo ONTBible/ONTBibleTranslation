@@ -8,13 +8,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèsèd* / חֶסֶד). C'est le mot **ḥèsèd** lui-même : la bonté fidèle envers ceux à qui l'on est lié.
 
 ## Un beau mot pour nom
 
-Un seul homme de la Bible s'appelle ainsi. On le connaît par son fils, [[Ben-Ḥesed|Bèn-Ḥèsèd]], intendant de [[Shelomoh|Shəlomoh]] à ʾĂřubbōth (*1 Rois* 4:10). La liste ne parle que du fils et de son territoire. Du père, elle ne garde que le nom.
+Un seul homme de la Bible s'appelle ainsi. On le connaît par son fils, [[Ben-Ḥesed|Bèn-Ḥèsèd]], intendant de [[Shelomoh|Shəlomoh]] à [[ʾArubbot|ʾĂřubbōth]] (*1 Rois* 4:10). La liste ne parle que du fils et de son territoire. Du père, elle ne garde que le nom.
 
 ## Voir aussi
 

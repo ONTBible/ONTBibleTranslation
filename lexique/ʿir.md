@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-*ʿĪř* (עִיר) nomme la ville. D'où vient le mot ? On ne le sait pas. On le rapproche d'un mot du sud de l'Arabie qui dit une hauteur fortifiée, et d'un mot d'Ougarit, un port de l'ancienne Syrie. Certains pensent au sumérien *uru*, « ville ». Aucune de ces pistes n'est sûre.
+*ʿĪř* (עִיר) nomme la ville. D'où vient le mot ? On ne le sait pas. On le rapproche d'un mot du midi de l'Arabie qui dit une hauteur fortifiée, et d'un mot d'Ougarit, un port de l'ancienne Syrie. Certains pensent au sumérien *uru*, « ville ». Aucune de ces pistes n'est sûre.
 
 En revanche le texte montre ==ce qu'une ville a==, et c'est là qu'il faut regarder.
 
@@ -17,9 +17,9 @@ En revanche le texte montre ==ce qu'une ville a==, et c'est là qu'il faut regar
 
 Vous marchez depuis des jours. Ce qui paraît d'abord n'est pas une masse de toits, c'est ==un mur==. Ici, ce qui est dedans n'est plus ce qui est dehors.
 
-Puis ==une porte==, et des hommes assis. Ils ne sont pas là par hasard. La porte est ==l'endroit où l'on tranche==. C'est là qu'on amène une affaire aux anciens, *Deutéronome* 21:19, là que Boʿaz règle le rachat d'un champ devant dix témoins, *Ruth* 4:1-2. Et c'est là que [[Lōt]] est assis, à [[Sedom|Sədom]], quand les **malʾākhīm** arrivent, *Genèse* 19:1.
+Puis ==une porte==, et des hommes assis. Ils ne sont pas là par hasard. La porte est ==l'endroit où l'on tranche==. C'est là qu'on amène une affaire aux anciens, *Deutéronome* 21:19, là que [[Boʿaz]] règle le rachat d'un champ devant dix anciens, *Ruth* 4:1-2. Et c'est là que [[Lōt]] est assis, à [[Sedom|Sədom]], quand les **malʾākhīm** arrivent, *Genèse* 19:1.
 
-On a retrouvé de ces portes. À Lākhīsh, dans le pays de Yəhūdāh, celle du huitième siècle avant notre ère compte six salles, trois de chaque côté de la rue. Dans l'une d'elles, il y a encore ==des bancs==.
+On a retrouvé de ces portes. À [[Lakhish|Lākhīsh]], dans le pays de [[Yehudah|Yəhūdāh]], celle du huitième siècle avant notre ère compte six salles, trois de chaque côté de la rue. Dans l'une d'elles, il y a encore ==des bancs==.
 
 ## Le mur, la taille
 
@@ -41,7 +41,7 @@ Retenez la scène telle qu'elle est, sans la juger. ==Celui qui ne peut plus se 
 
 Le texte ne dit jamais que la ville en elle-même est mauvaise. ==Il dit qui a bâti laquelle, et ce qui s'y est fait.==
 
-- [[Nimřod]] a un royaume, et ce royaume se dit ==comme une liste de villes== : « *le commencement de sa **mamlākhāh** fut [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] et Kalnéh* », *Genèse* 10:10. Puis vient [[Ninweh|Nīnəwéh]], avec d'autres.
+- [[Nimřod]] a un royaume, et ce royaume se dit ==comme une liste de villes== : « *le commencement de sa **mamlākhāh** fut [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] et [[Kalneh|Kalnéh]]* », *Genèse* 10:10. Puis vient [[Ninweh|Nīnəwéh]], avec d'autres.
 - À [[Bāvèl]], on énonce le projet en toutes lettres : « *bâtissons-nous une ville et une tour, sa tête dans les **shāmayim**, et faisons-nous un **shém*** », *Genèse* 11:4. La ville est un moyen. Ce qu'on veut obtenir, c'est un nom.
 - À [[Sedom|Sədom]], elle est ==jugée d'un seul tenant==. [[ʾAvřāhām]] demande combien de **tsaddīqīm** il y faudrait pour que « *tout le lieu* » soit épargné, *Genèse* 18:26. Quelques-uns pourraient tenir pour tous.
 
@@ -56,7 +56,7 @@ Deux façons d'être quelque part. L'une se replie ; l'autre reste.
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 1 093 fois. La loi des maisons est en *Lévitique* 25:29-31, les villes ouvertes en *Deutéronome* 3:5.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עִיר. Il dit la racine inconnue, cite le mot du sud de l'Arabie, et précise que le mot vaut pour un lieu de toute taille.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עִיר. Il dit la racine inconnue, cite le mot du midi de l'Arabie, et précise que le mot vaut pour un lieu de toute taille.
 - Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à l'entrée עִיר, pour le mot d'Ougarit et le lien possible avec le sumérien.
 - [*Israel's Tel Lachish Gate Uncovered*, *Archaeology Magazine*](https://archaeology.org/news/2016/09/29/160929-tel-lachish-gate/), 29 septembre 2016. C'est le compte rendu de la fouille conduite par Sa'ar Ganor : les six salles, les bancs, la date.
 

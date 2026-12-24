@@ -9,13 +9,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhallèlʾél* / יְהַלֶּלְאֵל) veut dire « il louera Dieu ». On y entend *hallél*, louer, le verbe de *haləlū-Yāh*.
 
 ## Un nom qui chante
 
-Yəhallèlʾél est de la branche de Məřāřī. Son fils [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]] aide à purifier la maison de **YHWH** (*2 Chroniques* 29:12). Quand le travail est fini, le roi demande aux Ləwiyyim de « *louer **YHWH*** » avec les paroles de Dāwid. Le texte emploie alors le verbe *hallél* deux fois (*2 Chroniques* 29:30). On ne sait pas si Yəhallèlʾél vivait encore pour l'entendre.
+Yəhallèlʾél est de la branche de [[Merari|Məřāřī]]. Son fils [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]] aide à purifier la maison de **YHWH** (*2 Chroniques* 29:12). Quand le travail est fini, le roi demande aux [[Lewi|Ləwiyyim]] de « *louer **YHWH*** » avec les paroles de [[Dawid|Dāwid]]. Le texte emploie alors le verbe *hallél* deux fois (*2 Chroniques* 29:30). On ne sait pas si Yəhallèlʾél vivait encore pour l'entendre.
 
 ## Voir aussi
 

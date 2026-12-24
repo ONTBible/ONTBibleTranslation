@@ -9,13 +9,13 @@
 - *sh* : le « ch » de « chat ».
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Hallōḥésh* / הַלּוֹחֵשׁ) veut dire « celui qui chuchote ». La même racine sert pour les charmeurs de serpents, qui leur parlent tout bas (*Psaumes* 58:6 (58:5)).
 
 ## Un fils chef, et une signature
 
-Son fils [[Shallum-fils-de-Halloḥesh|Shallūm]] est à la tête de la moitié du district de Yəřūshālayim. Il répare la muraille avec ses filles (*Néhémie* 3:12). Après les travaux, les chefs du peuple mettent leur nom sur un engagement écrit à suivre la Tōřāh. Hallōḥésh est dans la liste, à côté de [[Pilḥaʾ|Pilḥāʾ]] (*Néhémie* 10:25 (10:24)). C'est peut-être le père en personne, ou un chef qui signe pour toute sa famille.
+Son fils [[Shallum-fils-de-Halloḥesh|Shallūm]] est à la tête de la moitié du district de [[Yerushalayim|Yəřūshālayim]]. Il répare la muraille avec ses filles (*Néhémie* 3:12). Après les travaux, les chefs du peuple mettent leur nom sur un engagement écrit à suivre la Tōřāh. Hallōḥésh est dans la liste, à côté de [[Pilḥaʾ|Pilḥāʾ]] (*Néhémie* 10:25 (10:24)). C'est peut-être le père en personne, ou un chef qui signe pour toute sa famille.
 
 ## Voir aussi
 

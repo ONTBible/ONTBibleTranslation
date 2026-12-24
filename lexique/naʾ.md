@@ -42,7 +42,7 @@ Il l'avait déjà dit une fois, au moment de se nommer lui-même « *poussière
 
 ## Le cri le plus court
 
-La peau de Miřyām est devenue blanche comme la neige. Son frère crie vers **YHWH**, cinq mots seulement, et deux sont *nāʾ* : « ==*ʾÉl nāʾ řəfāʾ nāʾ lāh*== » (אֵל נָא רְפָא נָא לָהּ, *Nombres* 12:13). « **ʾÉl**, *de grâce, guéris-la, de grâce.* »
+La peau de [[Miryam-sœur-de-Mosheh|Miřyām]] est devenue blanche comme la neige. Son frère crie vers **YHWH**, cinq mots seulement, et deux sont *nāʾ* : « ==*ʾÉl nāʾ řəfāʾ nāʾ lāh*== » (אֵל נָא רְפָא נָא לָהּ, *Nombres* 12:13). « **ʾÉl**, *de grâce, guéris-la, de grâce.* »
 
 ## Une nuance d'écriture
 

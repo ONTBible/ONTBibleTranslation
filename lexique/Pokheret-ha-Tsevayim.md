@@ -13,13 +13,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Pokhèřèth ha-Tsəvāyim* / פֹּכֶרֶת הַצְּבָיִם) veut dire « celle qui attache les gazelles ».
 
 ## Un métier devenu nom ?
 
-Ce nom ressemble à un métier : attraper les gazelles et les lier. Il a la forme d'un mot féminin, mais l'hébreu donne parfois cette forme à une fonction, même tenue par un homme. La famille descend des serviteurs du roi Shəlomoh. Elle revient de Bāvèl avec le premier convoi, juste avant celle de [[ʾAmi|ʾĀmī]] (*Esdras* 2:57 ; *Néhémie* 7:59). On chassait peut-être la gazelle pour la table du roi, mais le texte n'en dit rien ici.
+Ce nom ressemble à un métier : attraper les gazelles et les lier. Il a la forme d'un mot féminin, mais l'hébreu donne parfois cette forme à une fonction, même tenue par un homme. La famille descend des serviteurs du roi [[Shelomoh|Shəlomoh]]. Elle revient de [[Bavel|Bāvèl]] avec le premier convoi, juste avant celle de [[ʾAmi|ʾĀmī]] (*Esdras* 2:57 ; *Néhémie* 7:59). On chassait peut-être la gazelle pour la table du roi, mais le texte n'en dit rien ici.
 
 ## D'où nous le savons
 

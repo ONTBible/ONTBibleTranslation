@@ -10,13 +10,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Pəʿulləthay* / פְּעֻלְּתַי) vient d'un mot hébreu qui veut dire « travail ».
 
 ## Le huitième, et la raison
 
-Avec Pəʿulləthay, la liste des fils de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] se termine. C'est à cet endroit que le texte s'arrête pour expliquer une si grande famille : « *car **ʾĔlohīm** l'avait béni* » (*1 Chroniques* 26:5). On se souvient alors que l'arche de **YHWH**, son coffre sacré, était restée trois mois chez cet homme (*2 Samuel* 6:11). Pəʿulləthay est le plus jeune des huit. Personne d'autre ne porte son nom dans la Bible.
+Avec Pəʿulləthay, la liste des fils de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] se termine. C'est à cet endroit que le texte s'arrête pour expliquer une si grande famille : « *car **ʾĔlohīm** l'avait béni* » (*1 Chroniques* 26:5). On se souvient alors que le coffre sacré de **YHWH** était resté trois mois chez cet homme (*2 Samuel* 6:11). Pəʿulləthay est le plus jeune des huit. Personne d'autre ne porte son nom dans la Bible.
 
 ## Voir aussi
 

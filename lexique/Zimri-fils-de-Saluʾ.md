@@ -7,15 +7,15 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zimřī* / זִמְרִי). Le nom vient sans doute du verbe *zāmař*, chanter en jouant d'un instrument.
 
 ## Devant tout le monde
 
-Au camp de Shittīm, des hommes de Yisřāʾél se sont attachés au dieu Baʿal Pəʿōř. Un fléau tue des milliers de gens. Le peuple pleure devant la tente de **YHWH**.
+Au camp de [[Shittim|Shittīm]], des hommes de [[Yisraʾel|Yisřāʾél]] se sont attachés au dieu [[Peʿor|Baʿal Pəʿōř]]. Un fléau tue des milliers de gens. Le peuple pleure devant la tente de **YHWH**.
 
-À ce moment-là, Zimřī, un chef de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], passe sous leurs yeux avec [[Kozbi|Kozbī]], une femme de Midyān. [[Pinḥas|Pīnəḥās]], le petit-fils d'ʾAhăřon, prend une lance, les suit et les tue tous les deux. ==Le fléau s'arrête== (*Nombres* 25:6-8).
+À ce moment-là, Zimřī, un chef de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], passe sous leurs yeux avec [[Kozbi|Kozbī]], une femme de [[Midyan|Midyān]]. [[Pinḥas|Pīnəḥās]], le petit-fils d'[[ʾAharon|ʾAhăřon]], prend une lance, les suit et les tue tous les deux. ==Le fléau s'arrête== (*Nombres* 25:6-8).
 
 ## Voir aussi
 

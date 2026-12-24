@@ -7,15 +7,15 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Bètsèř* / בֶּצֶר) veut dire « forteresse », un endroit où l'on ne peut pas entrer.
 
 ## L'homme et la ville du désert
 
-Bètsèř est le sixième fils de [[Tsofaḥ|Tsōfaḥ]], dans la tribu d'ʾĀshéř (*1 Chroniques* 7:37).
+Bètsèř est le sixième fils de [[Tsofaḥ|Tsōfaḥ]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:37).
 
-Une ville porte le même nom, très loin de là, de l'autre côté du Yařdén, sur le plateau de Řəʾūvén. Elle fait partie des villes de refuge : celui qui a tué quelqu'un sans le vouloir peut y courir et y rester en vie (*Josué* 20:8-9). Rien n'indique un lien entre la ville et cet homme.
+Une ville porte le même nom, très loin de là, de l'autre côté du [[Yarden|Yařdén]], sur le plateau de [[Reʾuven|Řəʾūvén]]. Elle fait partie des villes de refuge : celui qui a tué quelqu'un sans le vouloir peut y courir et y rester en vie (*Josué* 20:8-9). Rien n'indique un lien entre la ville et cet homme.
 
 ## Voir aussi
 

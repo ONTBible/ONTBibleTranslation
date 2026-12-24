@@ -8,13 +8,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mallūkh* / מַלּוּךְ) vient de *mālakh*, le verbe « régner » en hébreu.
 
 ## Le deuxième de Bānī
 
-Mallūkh vient après [[Meshullam-de-la-famille-de-Bani|Məshullām]] dans la famille de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Esdras* 10:29). Trois versets plus loin, un autre [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh]] est cité dans la famille de Ḥāřim (*Esdras* 10:32). Tous deux avaient, dit l'hébreu, « *fait habiter* » chez eux des femmes étrangères. C'est le verbe que le livre emploie pour ces mariages (*Esdras* 10:10). Il fait voir la femme qui entre dans la maison et qui y demeure.
+Mallūkh vient après [[Meshullam-de-la-famille-de-Bani|Məshullām]] dans la famille de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Esdras* 10:29). Trois versets plus loin, un autre [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh]] est cité dans la famille de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Esdras* 10:32). Tous deux avaient, dit l'hébreu, « *fait habiter* » chez eux des femmes étrangères. C'est le verbe que le livre emploie pour ces mariages (*Esdras* 10:10). Il fait voir la femme qui entre dans la maison et qui y demeure.
 
 ## Le même nom
 

@@ -9,7 +9,7 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shəkhèm* / שְׁכֶם). C'est le nom de sa ville, et le mot qui veut dire « l'épaule ». Son père, [[Ḥamor|Ḥămōř]], commande dans le pays autour.
 
@@ -23,13 +23,13 @@ Ensuite il s'attache à elle. Il l'aime, il parle à son **lév**, et il demande
 
 Il va lui-même parler au père et aux frères : « *Demandez-moi beaucoup, une dot et des cadeaux, je donnerai ce que vous me direz* » (*Genèse* 34:12). Il parle de prix. Il ne dit rien de ce qu'il a fait.
 
-Les frères ont leur réponse prête, et c'est une ruse : que tous les hommes de la ville portent d'abord le signe de la **mīlāh** dans leur chair. Shəkhèm n'attend pas. Il était, dit le récit, « *le plus honoré de toute la maison de son père* » (*Genèse* 34:19). Il convainc la ville avec Ḥămōř.
+Les frères ont leur réponse prête, et c'est une ruse : que tous les hommes de la ville portent d'abord le signe de la **mīlāh** dans leur chair. Shəkhèm n'attend pas. Il était, dit le récit, « *le plus honoré de toute la maison de son père* » (*Genèse* 34:19). Il convainc la ville avec [[Ḥamor|Ḥămōř]].
 
 ## Le troisième jour
 
-Quand les hommes ont encore mal, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] et [[Lewi-fils-de-Yaʿaqov|Léwī]] entrent dans la ville avec leurs épées et tuent tous les hommes. Shəkhèm et son père meurent aussi. Dīnāh était dans sa maison : ses frères l'en font sortir (*Genèse* 34:25-26).
+Quand les hommes ont encore mal, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] et [[Lewi-fils-de-Yaʿaqov|Léwī]] entrent dans la ville avec leurs épées et tuent tous les hommes. Shəkhèm et son père meurent aussi. [[Dinah|Dīnāh]] était dans sa maison : ses frères l'en font sortir (*Genèse* 34:25-26).
 
-Yaʿăqov le leur reproche. Ils répondent par une question, et le récit s'arrête sur elle : « *Traitera-t-on notre sœur comme une prostituée ?* » (*Genèse* 34:31).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le leur reproche. Ils répondent par une question, et le récit s'arrête sur elle : « *Traitera-t-on notre sœur comme une prostituée ?* » (*Genèse* 34:31).
 
 ## Voir aussi
 

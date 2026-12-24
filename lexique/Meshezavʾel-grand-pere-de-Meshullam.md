@@ -9,13 +9,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל) veut dire « **ʾÉl** délivre ». **ʾÉl** veut dire Dieu. La première partie du nom vient d'un verbe araméen, la langue parlée à Bāvèl.
+(*Məshézavʾél* / מְשֵׁיזַבְאֵל) veut dire « **ʾÉl** délivre ». **ʾÉl** veut dire Dieu. La première partie du nom vient d'un verbe araméen, la langue parlée à [[Bavel|Bāvèl]].
 
 ## Trois générations sur une ligne
 
-Le livre présente ainsi un homme qui répare la muraille : « *[[Meshullam-fils-de-Berekhyah|Məshullām]], fils de [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], fils de Məshézavʾél* » (*Néhémie* 3:4). Məshézavʾél ne paraît qu'ici. Il a peut-être vécu à Bāvèl, comme son nom le fait penser, mais le texte ne le dit pas. Un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] signe plus tard l'engagement du peuple à suivre la Tōřāh (*Néhémie* 10:22 (10:21)).
+Le livre présente ainsi un homme qui répare la muraille : « *[[Meshullam-fils-de-Berekhyah|Məshullām]], fils de [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], fils de Məshézavʾél* » (*Néhémie* 3:4). Məshézavʾél ne paraît qu'ici. Il a peut-être vécu à [[Bavel|Bāvèl]], comme son nom le fait penser, mais le texte ne le dit pas. Un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] signe plus tard l'engagement du peuple à suivre la Tōřāh (*Néhémie* 10:22 (10:21)).
 
 ## Voir aussi
 

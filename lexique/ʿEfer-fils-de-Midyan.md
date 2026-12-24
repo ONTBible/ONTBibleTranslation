@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉfèř* / עֵפֶר). On ne sait pas ce que ce nom veut dire. On l'a rapproché de *ʿofèř*, le jeune cerf ou la jeune gazelle, sans certitude.
 
@@ -15,7 +15,7 @@
 
 ʿÉfèř est le deuxième fils de [[Midyan|Midyān]], juste après [[ʿEfah-fils-de-Midyan|ʿÉfāh]] (*Genèse* 25:4). Les deux noms commencent par le même son.
 
-Il vit du côté de l'Arabie, où son grand-père ʾAvřāhām a envoyé les fils de [[Qeturah|Qətūřāh]]. Bien plus tard, deux hommes de Yisřāʾél portent le même nom, l'un en Yəhūdāh (*1 Chroniques* 4:17), l'autre en Mənashshèh (*1 Chroniques* 5:24).
+Il vit du côté de l'Arabie, où son grand-père [[ʾAvraham|ʾAvřāhām]] a envoyé les fils de [[Qeturah|Qətūřāh]]. Bien plus tard, deux hommes de [[Yisraʾel|Yisřāʾél]] portent le même nom, l'un en [[Yehudah|Yəhūdāh]] (*1 Chroniques* 4:17), l'autre en [[Menashsheh|Mənashshèh]] (*1 Chroniques* 5:24).
 
 ## Voir aussi
 

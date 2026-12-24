@@ -9,13 +9,13 @@
 - *d* : il s'entend, même à la fin du mot.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAmmīzāvād* / עַמִּיזָבָד) veut dire « mon parent a fait un don ». Ce parent est sans doute Dieu.
 
 ## Le fils du tueur de lion
 
-Son père [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] est un combattant célèbre. Un jour de neige, il est descendu dans une fosse et il y a tué un lion (*2 Samuel* 23:20). Dāwid lui confie la troupe du troisième mois, 24 000 hommes. Mais Bənāyāhū a d'autres charges, et le verset ajoute : « *et dans sa troupe, ʿAmmīzāvād, son fils* » (*1 Chroniques* 27:6). Il la dirige sans doute avec lui, ou à sa place.
+Son père [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] est un combattant célèbre. Un jour de neige, il est descendu dans une fosse et il y a tué un lion (*2 Samuel* 23:20). [[Dawid|Dāwid]] lui confie la troupe du troisième mois, 24 000 hommes. Mais [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] a d'autres charges, et le verset ajoute : « *et dans sa troupe, ʿAmmīzāvād, son fils* » (*1 Chroniques* 27:6). Il la dirige sans doute avec lui, ou à sa place.
 
 ## Voir aussi
 

@@ -7,9 +7,9 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*ʿĂnāmīm* / עֲנָמִים) est un peuple que la table range parmi les fils de [[Mitsrayim|Mitsřayim]]. Il vivait donc en Égypte, ou tout près. ==C'est tout ce que l'on sait.==
+(*ʿĂnāmīm* / עֲנָמִים) est un peuple que la table range parmi les fils de [[Mitsrayim|Mitsřayim]]. Il vivait donc en [[Mitsrayim|Mitsřayim]], ou tout près. ==C'est tout ce que l'on sait.==
 
 On a proposé une grande oasis du désert, ou la côte de Libye. Aucune preuve ne soutient l'une ou l'autre. Même la forme du nom est incertaine.
 

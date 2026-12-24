@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) veut dire « Dieu a aidé ».
 
 ## Le nom d'un fils d'ʾAhăřon
 
-Le premier [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] de la Bible était le fils d'ʾAhăřon, et il est devenu grand **kohén** après lui. Le nom est resté aimé chez les **kohănīm**. Celui-ci est là quand on fête le mur de Yəřūshālayim. Après sept joueurs de trompette, le texte cite huit hommes de plus, et ʾÈlʿāzāř est le troisième (*Néhémie* 12:42). Le dernier s'appelle [[ʿAzer|ʿĀzèř]], un nom qui vient du même verbe, aider.
+Le premier [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] de la Bible était le fils d'[[ʾAharon|ʾAhăřon]], et il est devenu grand **kohén** après lui. Le nom est resté aimé chez les **kohănīm**. Celui-ci est là quand on fête le mur de [[Yerushalayim|Yəřūshālayim]]. Après sept joueurs de trompette, le texte cite huit hommes de plus, et ʾÈlʿāzāř est le troisième (*Néhémie* 12:42). Le dernier s'appelle [[ʿAzer|ʿĀzèř]], un nom qui vient du même verbe, aider.
 
 ## Le même nom
 

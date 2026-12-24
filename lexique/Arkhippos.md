@@ -8,15 +8,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Arkhippos* / Ἄρχιππος). Le nom est grec : *arkhē*, le commandement, et *hippos*, le cheval. Il veut dire « maître des chevaux ».
 
 ## Un message devant tout le monde
 
-La lettre à ceux de Kolossai se termine presque sur un ordre, que l'assemblée doit lui transmettre : « *Dites à Arkhippos : Regarde le service que tu as reçu dans le Seigneur, pour l'accomplir* » (*Colossiens* 4:17). Quel service ? Eux le savaient. Nous, non.
+La lettre à ceux de [[Kolossai]] se termine presque sur un ordre, que l'assemblée doit lui transmettre : « *Dites à Arkhippos : Regarde le service que tu as reçu dans le Seigneur, pour l'accomplir* » (*Colossiens* 4:17). Quel service ? Eux le savaient. Nous, non.
 
-Shāʾūl l'appelle ailleurs « *notre compagnon de combat* ». Il est nommé avec Filēmōn et [[Apfia]] (*Philémon* 1:2). Il était peut-être de leur famille, mais ce n'est pas écrit.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle ailleurs « *notre compagnon de combat* ». Il est nommé avec [[Filemon|Filēmōn]] et [[Apfia]] (*Philémon* 1:2). Il était peut-être de leur famille, mais ce n'est pas écrit.
 
 ## D'où nous le savons
 

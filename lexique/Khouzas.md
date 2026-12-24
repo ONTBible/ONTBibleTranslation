@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Khouzas* / Χουζᾶς). On ne sait pas ce que ce nom veut dire, ni de quelle langue il vient.
 
 ## Un homme de la maison d'Hērōdēs
 
-Khouzas est l'intendant d'[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] : il gère ses biens. C'est une place de confiance auprès du prince qui gouverne le Gālīl.
+Khouzas est l'intendant d'[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] : il gère ses biens. C'est une place de confiance auprès du prince qui gouverne le [[Galil|Gālīl]].
 
-Or sa **ʾishshāh**, [[Yoḥanah|Yōḥānāh]], suit Yéshūaʿ de village en village et l'aide de ses propres biens (*Luc* 8:3). Hērōdēs, lui, avait fait couper la tête de Yōḥānān, celui qui immergeait les gens (*Luc* 9:9). Le texte ne dit pas ce que Khouzas pensait du choix de sa **ʾishshāh**, ni s'il vivait encore.
+Or sa **ʾishshāh**, [[Yoḥanah|Yōḥānāh]], suit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de village en village et l'aide de ses propres biens (*Luc* 8:3). [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], lui, avait fait couper la tête de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui immergeait les gens (*Luc* 9:9). Le texte ne dit pas ce que Khouzas pensait du choix de sa **ʾishshāh**, ni s'il vivait encore.
 
 ## Voir aussi
 

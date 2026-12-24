@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה) veut dire « Yāh a promis ». Le verbe est *ʾāmař*, dire. Yāh est une forme courte de **YHWH**.
 
 ## Le deuxième de sa maison
 
-ʾĂmařyāh est un Léwī, de la famille de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]. Il est le deuxième de quatre, derrière [[Yeriyyahu|Yəřiyyāhū]] (*1 Chroniques* 23:19). La liste revient au chapitre suivant, et il garde sa place (*1 Chroniques* 24:23). Cette fois, on tire au sort l'ordre du service. Cela se passe devant [[Dawid|Dāwid]] et les chefs de famille. Le plus grand et le plus petit sont traités de la même façon (*1 Chroniques* 24:31).
+ʾĂmařyāh est un [[Lewi|Léwī]], de la famille de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]. Il est le deuxième de quatre, derrière [[Yeriyyahu|Yəřiyyāhū]] (*1 Chroniques* 23:19). La liste revient au chapitre suivant, et il garde sa place (*1 Chroniques* 24:23). Cette fois, on tire au sort l'ordre du service. Cela se passe devant [[Dawid|Dāwid]] et les chefs de famille. Le plus grand et le plus petit sont traités de la même façon (*1 Chroniques* 24:31).
 
 ## Voir aussi
 

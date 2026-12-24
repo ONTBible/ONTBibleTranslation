@@ -9,13 +9,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*Yoʾshiyyāh* / יֹאשִׁיָּה). Le nom veut dire « YHWH soutient ». *Yāh* est une forme courte de **YHWH**.
+(*Yoʾshiyyāh* / יֹאשִׁיָּה). Le nom veut dire « Yāh soutient ». *Yāh* est une forme courte de **YHWH**.
 
 ## La maison où l'on se retrouve
 
-Des exilés rentrent de Bāvèl avec de l'argent et de l'or. Zəkhařyāh doit aller les trouver, et le verset précise l'adresse : « *la maison de Yoʾshiyyāh, fils de Tsəfanyāh* » (*Zacharie* 6:10). C'est là que tout se passe.
+Des exilés rentrent de [[Bavel|Bāvèl]] avec de l'argent et de l'or. [[Zekharyah-le-naviʾ|Zəkhařyāh]] doit aller les trouver, et le verset précise l'adresse : « *la maison de Yoʾshiyyāh, fils de [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]]* » (*Zacharie* 6:10). C'est là que tout se passe.
 
 À la fin, on nomme ceux dont le temple gardera le souvenir. Yoʾshiyyāh n'y est pas. On y trouve un « *Ḥén, fils de [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]]* » (*Zacharie* 6:14). *Ḥén* veut dire faveur. Est-ce un second nom de Yoʾshiyyāh, un frère, ou une façon de dire son bon accueil ? Le texte laisse le choix.
 

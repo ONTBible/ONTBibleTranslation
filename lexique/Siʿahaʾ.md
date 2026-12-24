@@ -8,13 +8,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Sīʿăhāʾ* / סִיעֲהָא) : on ne sait pas ce que ce nom veut dire.
 
 ## Une lettre en moins chez Néhémie
 
-*Esdras* écrit Sīʿăhāʾ (*Esdras* 2:44). *Néhémie*, qui recopie la même liste, écrit Sīʿāʾ, sans le ה (*Néhémie* 7:47). C'est la même famille, à la même place, entre [[Qeros|Qéřos]] et [[Padon|Pādōn]]. Elle fait partie des *nəthīnīm*, les serviteurs attachés au temple. À la fin de la liste, on apprend le nombre de tous ces serviteurs, avec les descendants de ceux de Shəlomoh : 392 (*Esdras* 2:58).
+*Esdras* écrit Sīʿăhāʾ (*Esdras* 2:44). *Néhémie*, qui recopie la même liste, écrit Sīʿāʾ, sans le ה (*Néhémie* 7:47). C'est la même famille, à la même place, entre [[Qeros|Qéřos]] et [[Padon|Pādōn]]. Elle fait partie des [[Netinim|nəthīnīm]], les serviteurs attachés au temple. À la fin de la liste, on apprend le nombre de tous ces serviteurs, avec les descendants de ceux de [[Shelomoh|Shəlomoh]] : 392 (*Esdras* 2:58).
 
 ## D'où nous le savons
 

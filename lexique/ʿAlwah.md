@@ -8,15 +8,15 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAlwāh* / עַלְוָה). On ne sait pas ce que ce nom veut dire.
 
 ## Deuxième chef sur onze
 
-*Genèse* 36 finit par onze noms de chefs, rangés « *selon leurs familles, selon leurs lieux* » (*Genèse* 36:40). ʿAlwāh est le deuxième, après [[Timnaʿ|Timnāʿ]]. Il est *ʾallūf*, chef de clan au pays d'ʾĔdōm.
+*Genèse* 36 finit par onze noms de chefs, rangés « *selon leurs familles, selon leurs lieux* » (*Genèse* 36:40). ʿAlwāh est le deuxième, après [[Timnaʿ|Timnāʿ]]. Il est *ʾallūf*, chef de clan au pays d'[[ʾEdom|ʾĔdōm]].
 
-On ne lui donne pas de père. Dans *1 Chroniques* 1:51, son nom est écrit avec les lettres de ʿAlyāh. Un fils de Shōvāl, [[ʿAlwan|ʿAlwān]], porte un nom proche du sien et connaît le même changement.
+On ne lui donne pas de père. Dans *1 Chroniques* 1:51, son nom est écrit avec les lettres de ʿAlyāh. Un fils de [[Shoval-fils-de-Seʿir|Shōvāl]], [[ʿAlwan|ʿAlwān]], porte un nom proche du sien et connaît le même changement.
 
 ## D'où nous le savons
 

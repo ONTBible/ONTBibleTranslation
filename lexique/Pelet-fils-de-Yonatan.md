@@ -6,7 +6,7 @@
 
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Pèlèth* / פֶּלֶת). On ne sait pas ce que ce nom veut dire.
 
@@ -14,7 +14,7 @@
 
 Pèlèth est l'aîné des deux fils de [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], dans la famille de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Chroniques* 2:33).
 
-Un autre [[Pelet-pere-de-ʾOn|Pèlèth]] est cité dans les *Nombres*. Il est de la tribu de Řəʾūvén, et son fils ʾŌn se dresse contre Moshèh avec Qořaḥ (*Nombres* 16:1). Les deux hommes n'ont que le nom en commun. Pour celui-ci, la liste ne raconte rien.
+Un autre [[Pelet-pere-de-ʾOn|Pèlèth]] est cité dans les *Nombres*. Il est de la tribu de [[Reʾuven|Řəʾūvén]], et son fils [[ʾOn|ʾŌn]] se dresse contre [[Mosheh|Moshèh]] avec [[Qoraḥ|Qořaḥ]] (*Nombres* 16:1). Les deux hommes n'ont que le nom en commun. Pour celui-ci, la liste ne raconte rien.
 
 ## Voir aussi
 

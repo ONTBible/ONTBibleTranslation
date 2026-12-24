@@ -14,7 +14,7 @@ Le cinquième jour s'ouvre sur un verbe et un nom qui se répondent : « *et qu
 
 Nous rangeons les bêtes d'après leur corps : des plumes, un bec, c'est un oiseau. L'hébreu regarde ==ce qu'elles font, et où==. Tout ce qui se tient dans l'air est du *ʿōf*.
 
-La liste du *Lévitique* le montre. Elle énumère le *ʿōf* qu'on ne mange pas, depuis l'aigle, et elle finit par la chauve-souris (*Lévitique* 11:13-19). Aussitôt après vient « *tout ce qui grouille parmi le ʿōf* », les insectes ailés, dont certaines sauterelles qu'on peut manger (11:20-22). ==Un naturaliste ferait trois listes. La Torah n'en fait qu'une.==
+La liste du *Lévitique* le montre. Elle énumère le *ʿōf* qu'on ne mange pas, depuis l'aigle, et elle finit par la chauve-souris (*Lévitique* 11:13-19). Aussitôt après vient « *tout ce qui grouille parmi le ʿōf* », les insectes ailés, dont certaines sauterelles qu'on peut manger (11:20-22). ==Un naturaliste ferait trois listes. La *Tōřāh* n'en fait qu'une.==
 
 Pour l'oiseau tout court, il y a *tsippōř*. Et pour l'aile, *kānāf* : le *ʿōf* de l'air est « *tout ʿōf ailé* » (*Genèse* 1:21).
 
@@ -32,7 +32,7 @@ On s'étonne parfois que poissons et oiseaux soient du même jour. Regarde le pl
 
 Quand [[Noaḥ]] sort de la *tévāh*, il prend « *de toute bête **təhōřāh** et de tout ʿōf **tāhōř*** », et il fait monter des **ʿolōth** sur l'autel (*Genèse* 8:20). Le *ʿōf* a traversé les eaux avec lui, et il est de la première **ʿolāh** du récit.
 
-Bien plus tard, Yiřməyāhū voit son pays dévasté comme un monde qu'on défait. La terre est redevenue *thohū wā-vohū*, les cieux n'ont plus de lumière. Et il ajoute : « *je regardai, et voici, plus d'**ʾādām**, et tout le ʿōf des **shāmayim** s'était enfui* » (*Jérémie* 4:25). ==Un ciel sans rien qui vole : le cinquième jour est effacé.==
+Bien plus tard, [[Yirmeyahu|Yiřməyāhū]] voit son pays dévasté comme un monde qu'on défait. La terre est redevenue *thohū wā-vohū*, les cieux n'ont plus de lumière. Et il ajoute : « *je regardai, et voici, plus d'**ʾādām**, et tout le ʿōf des **shāmayim** s'était enfui* » (*Jérémie* 4:25). ==Un ciel sans rien qui vole : le cinquième jour est effacé.==
 
 ## Voir aussi
 

@@ -7,35 +7,35 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Miřyām* / מִרְיָם) — le nom de la sœur de [[Moshèh]] et d'[[ʾAhăřon]]. Le texte ne l'explique pas ; les lectures proposées sont données à [[Miryam-sœur-de-Mosheh|Miřyām, sœur de Moshèh]]. ==C'est le même **shém**==, et le grec le garde visible : *Luc* et *Jean* l'écrivent le plus souvent Μαριάμ, la forme que la Septante donnait déjà à la sœur d'ʾAhăřon (*Luc* 10:39 ; *Jean* 11-12). Les copies ne s'accordent pas toujours : certaines portent Μαρία aux mêmes endroits.
+(*Miřyām* / מִרְיָם) — le nom de la sœur de [[Moshèh]] et d'[[ʾAhăřon]]. Le texte ne l'explique pas ; les lectures proposées sont données à [[Miryam-sœur-de-Mosheh|Miřyām, sœur de Moshèh]]. ==C'est le même **shém**==, et le grec le garde visible : *Luc* et *Jean* l'écrivent le plus souvent Μαριάμ, la forme que la Septante donnait déjà à la sœur d'[[ʾAharon|ʾAhăřon]] (*Luc* 10:39 ; *Jean* 11-12). Les copies ne s'accordent pas toujours : certaines portent Μαρία aux mêmes endroits.
 
-Le nom est alors si porté que les textes doivent dire de quelle Miřyām ils parlent. Pour celle-ci, ils le font par sa maison : la sœur de Marta et d'ʾÈlʿāzāř, à [[Beit-Anyah|Béth-ʿAnyāh]] (*Jean* 11:1).
+Le nom est alors si porté que les textes doivent dire de quelle Miřyām ils parlent. Pour celle-ci, ils le font par sa maison : la sœur de Marta et d'[[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]], à [[Beit-Anyah|Béth-ʿAnyāh]] (*Jean* 11:1).
 
 ## Aux pieds
 
 [[Beit-Anyah|Béth-ʿAnyāh]] est un village à quinze stades de [[Yerushalayim|Yəřūshālayim]] (*Jean* 11:18). Trois personnes y ont une maison : Marta, sa sœur Miřyām, et leur frère [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]].
 
-*Luc* raconte un passage de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] chez les deux sœurs, sans nommer le village (*Luc* 10:38-42). Marta s'affaire au service. Miřyām s'est assise aux pieds de Yéshūaʿ, et elle écoute sa parole. Marta s'en plaint, et la réponse lui revient : Miřyām a choisi la bonne part, ==et elle ne lui sera pas ôtée==.
+*Luc* raconte un passage de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] chez les deux sœurs, sans nommer le village (*Luc* 10:38-42). Marta s'affaire au service. Miřyām s'est assise aux pieds de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et elle écoute sa parole. Marta s'en plaint, et la réponse lui revient : Miřyām a choisi la bonne part, ==et elle ne lui sera pas ôtée==.
 
 ## La mort de son frère
 
-Quand ʾÈlʿāzāř tombe malade, les deux sœurs font prévenir Yéshūaʿ (*Jean* 11:3). Il arrive quand le frère est au tombeau depuis quatre jours. Marta va au-devant de lui ; ==Miřyām reste assise dans la maison== (*Jean* 11:20).
+Quand [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] tombe malade, les deux sœurs font prévenir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 11:3). Il arrive quand le frère est au tombeau depuis quatre jours. Marta va au-devant de lui ; ==Miřyām reste assise dans la maison== (*Jean* 11:20).
 
 Puis on l'appelle. Elle se lève vite, elle vient, et ==elle tombe à ses pieds== : « *si tu avais été ici, mon frère ne serait pas mort* » (*Jean* 11:32). Marta avait dit les mêmes mots (*Jean* 11:21).
 
-En la voyant pleurer, et pleurer avec elle ceux qui l'ont suivie, Yéshūaʿ frémit et se trouble (*Jean* 11:33). Et il pleure (*Jean* 11:35).
+En la voyant pleurer, et pleurer avec elle ceux qui l'ont suivie, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] frémit et se trouble (*Jean* 11:33). Et il pleure (*Jean* 11:35).
 
 ## Le nard
 
-Six jours avant le Pèsaḥ, à Béth-ʿAnyāh, on donne un repas pour Yéshūaʿ. Miřyām prend ==une livre d'un parfum de nard pur, très coûteux==, en oint les pieds de Yéshūaʿ, et les essuie de ses cheveux ; ==et la maison se remplit de l'odeur du parfum== (*Jean* 12:1-3). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], celui qui le livrera, proteste contre la dépense (*Jean* 12:4-5). La réponse la défend : elle l'a gardé pour le jour de sa mise au tombeau (*Jean* 12:7).
+Six jours avant le Pèsaḥ, à [[Beit-Anyah|Béth-ʿAnyāh]], on donne un repas pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Miřyām prend ==une livre d'un parfum de nard pur, très coûteux==, en oint les pieds de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et les essuie de ses cheveux ; ==et la maison se remplit de l'odeur du parfum== (*Jean* 12:1-3). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], celui qui le livrera, proteste contre la dépense (*Jean* 12:4-5). La réponse la défend : elle l'a gardé pour le jour de sa mise au tombeau (*Jean* 12:7).
 
-*Marc* et *Matthieu* racontent une onction à Béth-ʿAnyāh, dans la maison de Shimʿōn le lépreux, par une femme qu'ils ne nomment pas, sur la tête et non sur les pieds (*Marc* 14:3-9 ; *Matthieu* 26:6-13). *Jean* nomme la sienne, et l'annonce dès le début du récit : Miřyām est celle qui a oint Yéshūaʿ de parfum et lui a essuyé les pieds de ses cheveux (*Jean* 11:2).
+*Marc* et *Matthieu* racontent une onction à [[Beit-Anyah|Béth-ʿAnyāh]], dans la maison de [[Shimʿon-le-lepreux|Shimʿōn]] le lépreux, par une femme qu'ils ne nomment pas, sur la tête et non sur les pieds (*Marc* 14:3-9 ; *Matthieu* 26:6-13). *Jean* nomme la sienne, et l'annonce dès le début du récit : Miřyām est celle qui a oint [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de parfum et lui a essuyé les pieds de ses cheveux (*Jean* 11:2).
 
 ## Ce que le texte ne dit pas
 
-La plupart des auteurs latins n'ont vu qu'une seule femme là où il y en a trois : elle, la femme sans nom qui oint les pieds de Yéshūaʿ en Gālīl (*Luc* 7:36-50), et [[Miryam-de-Migdal|Miřyām de Migdāl]]. Les auteurs grecs, eux, les distinguent. ==Le texte ne les réunit nulle part== : il donne à chacune son lieu et sa scène.
+La plupart des auteurs latins n'ont vu qu'une seule femme là où il y en a trois : elle, la femme sans nom qui oint les pieds de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Galil|Gālīl]] (*Luc* 7:36-50), et [[Miryam-de-Migdal|Miřyām de Migdāl]]. Les auteurs grecs, eux, les distinguent. ==Le texte ne les réunit nulle part== : il donne à chacune son lieu et sa scène.
 
 ## Voir aussi
 

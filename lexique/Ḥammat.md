@@ -8,13 +8,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥammath* / חַמַּת). Le nom est celui des sources chaudes.
 
 ## Une personne ou une ville ?
 
-Des familles de scribes vivent dans une petite ville de Yəhūdāh. Le texte dit d'elles : « *ce sont les Qīnīm venus de Ḥammath, père de la maison de Řékhāv* » (*1 Chroniques* 2:55).
+Des familles de scribes vivent dans une petite ville de [[Yehudah|Yəhūdāh]]. Le texte dit d'elles : « *ce sont les [[Qeni|Qīnīm]] venus de Ḥammath, père de la maison de [[Rekhav-pere-de-Yehonadav|Řékhāv]]* » (*1 Chroniques* 2:55).
 
 « Venus de » fait penser à un lieu. Une ville du septentrion s'appelle d'ailleurs Ḥammath (*Josué* 19:35). « Père de » fait penser à un homme.
 

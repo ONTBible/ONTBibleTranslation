@@ -9,15 +9,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Bəkhōřath* / בְּכוֹרַת). Le nom vient du mot qui désigne le premier-né, l'aîné des fils.
 
 ## Un aîné dans la plus petite tribu
 
-Bəkhōřath est un ancêtre de Shāʾūl. Il est le fils d'[[ʾAfiaḥ|ʾĂfīaḥ]] et le père de [[Tseror|Tsəřōř]] (*1 Samuel* 9:1). Rien d'autre n'est écrit sur lui.
+Bəkhōřath est un ancêtre de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Il est le fils d'[[ʾAfiaḥ|ʾĂfīaḥ]] et le père de [[Tseror|Tsəřōř]] (*1 Samuel* 9:1). Rien d'autre n'est écrit sur lui.
 
-Son nom parle d'aînesse. Pourtant, quand on annonce à Shāʾūl un grand avenir, il s'étonne : il est de Binyāmin, l'une des plus petites tribus de Yisřāʾél, et sa famille est la moindre de toutes (*1 Samuel* 9:21).
+Son nom parle d'aînesse. Pourtant, quand on annonce à [[Shaʾul-fils-de-Qish|Shāʾūl]] un grand avenir, il s'étonne : il est de [[Binyamin|Binyāmin]], l'une des plus petites tribus de [[Yisraʾel|Yisřāʾél]], et sa famille est la moindre de toutes (*1 Samuel* 9:21).
 
 ## Voir aussi
 

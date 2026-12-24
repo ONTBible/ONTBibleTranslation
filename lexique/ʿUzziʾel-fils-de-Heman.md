@@ -9,13 +9,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל) veut dire « ma force est **ʾÉl** ». **ʾÉl** est le nom de Dieu au singulier.
 
 ## ʿUzzīʾél ou ʿĂzařʾél ?
 
-ʿUzzīʾél est le troisième fils de [[Heman-le-chanteur|Hémān]] (*1 Chroniques* 25:4). Mais au tirage au sort, son nom ne sort pas. À la place, le onzième tour tombe sur un ʿĂzařʾél dont on n'avait pas parlé (*1 Chroniques* 25:18). Tous les autres fils de Hémān sont là. On pense donc que c'est le même homme. Les deux noms se ressemblent. L'un dit « ma force », l'autre dit « a aidé ». Le texte n'explique pas l'écart.
+ʿUzzīʾél est le troisième fils de [[Heman-le-chanteur|Hémān]] (*1 Chroniques* 25:4). Mais au tirage au sort, son nom ne sort pas. À la place, le onzième tour tombe sur un ʿĂzařʾél dont on n'avait pas parlé (*1 Chroniques* 25:18). Tous les autres fils de [[Heman-le-chanteur|Hémān]] sont là. On pense donc que c'est le même homme. Les deux noms se ressemblent. L'un dit « ma force », l'autre dit « a aidé ». Le texte n'explique pas l'écart.
 
 ## Voir aussi
 

@@ -9,15 +9,15 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
-(*Shəmūʾél* / שְׁמוּאֵל). Le nom veut dire sans doute « nom de **ʾÉl** », nom de Dieu. C'est aussi celui du **nāvīʾ** qui versera l'huile sur Dāwid, bien plus tard.
+(*Shəmūʾél* / שְׁמוּאֵל). Le nom veut dire sans doute « nom de **ʾÉl** », nom de Dieu. C'est aussi celui du **nāvīʾ** qui versera l'huile sur [[Dawid|Dāwid]], bien plus tard.
 
 ## Pour la tribu de Shimʿōn
 
-Shəmūʾél est le deuxième des dix hommes chargés de partager Kənaʿan, au nom de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Nombres* 34:20). Sa tribu est alors la plus petite : vingt-deux mille deux cents hommes (*Nombres* 26:14).
+Shəmūʾél est le deuxième des dix hommes chargés de partager [[Kenaʿan|Kənaʿan]], au nom de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Nombres* 34:20). Sa tribu est alors la plus petite : vingt-deux mille deux cents hommes (*Nombres* 26:14).
 
-Sa part sera particulière. Shimʿōn ne reçoit pas un territoire séparé, mais des villes prises au milieu de Yəhūdāh, qui avait trop de terre pour lui seul (*Josué* 19:9).
+Sa part sera particulière. [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] ne reçoit pas un territoire séparé, mais des villes prises au milieu de [[Yehudah|Yəhūdāh]], qui avait trop de terre pour lui seul (*Josué* 19:9).
 
 ## Voir aussi
 

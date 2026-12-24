@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל) finit par **ʾÉl**, Dieu. On ne sait pas ce que veut dire le début.
 
 ## Les hommes de Nəvō
 
-Nəvō est sans doute une ville. La liste du premier retour de Bāvèl la cite juste après Béth-ʾÉl et ʿAy, deux autres villes, et ne lui donne que 52 hommes (*Esdras* 2:28-29). Sept de ses hommes ont ensuite épousé des étrangères. Yəʿīʾél est le premier des sept, devant [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] (*Esdras* 10:43). Un [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|homme]] du même nom est rentré avec ʿÈzřāʾ, mais dans une autre famille (*Esdras* 8:13).
+[[Nevo|Nəvō]] est sans doute une ville. La liste du premier retour de [[Bavel|Bāvèl]] la cite juste après [[Bet-ʾEl|Béth-ʾÉl]] et [[ʿAi|ʿAy]], deux autres villes, et ne lui donne que 52 hommes (*Esdras* 2:28-29). Sept de ses hommes ont ensuite épousé des étrangères. Yəʿīʾél est le premier des sept, devant [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] (*Esdras* 10:43). Un [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|homme]] du même nom est rentré avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], mais dans une autre famille (*Esdras* 8:13).
 
 ## Le même nom
 

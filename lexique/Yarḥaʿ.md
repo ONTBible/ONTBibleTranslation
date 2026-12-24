@@ -8,15 +8,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
-(*Yařḥāʿ* / יַרְחָע). On ne sait pas ce que ce nom veut dire. Il vient sans doute de la langue de Mitsřayim.
+(*Yařḥāʿ* / יַרְחָע). On ne sait pas ce que ce nom veut dire. Il vient sans doute de la langue de [[Mitsrayim|Mitsřayim]].
 
 ## Du service à la famille
 
-[[Sheshan|Shéshān]], un homme de Yəhūdāh, a un serviteur originaire de Mitsřayim : Yařḥāʿ. Il n'a pas de fils à qui laisser sa maison. Il donne alors sa fille à Yařḥāʿ pour **ʾishshāh**, pour femme (*1 Chroniques* 2:34-35).
+[[Sheshan|Shéshān]], un homme de [[Yehudah|Yəhūdāh]], a un serviteur originaire de [[Mitsrayim|Mitsřayim]] : Yařḥāʿ. Il n'a pas de fils à qui laisser sa maison. Il donne alors sa fille à Yařḥāʿ pour **ʾishshāh**, pour femme (*1 Chroniques* 2:34-35).
 
-==Le peuple de Yisřāʾél avait été esclave à Mitsřayim ; ici, c'est l'homme de Mitsřayim qui est au service d'un fils de Yisřāʾél.== Il devient son gendre. Le fils qui naît, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], entre dans la liste de Yəhūdāh, et treize générations y sont inscrites à partir de lui.
+==Le peuple de [[Yisraʾel|Yisřāʾél]] avait été esclave à [[Mitsrayim|Mitsřayim]] ; ici, c'est l'homme de [[Mitsrayim|Mitsřayim]] qui est au service d'un fils de [[Yisraʾel|Yisřāʾél]].== Il devient son gendre. Le fils qui naît, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], entre dans la liste de [[Yehudah|Yəhūdāh]], et treize générations y sont inscrites à partir de lui.
 
 ## Voir aussi
 

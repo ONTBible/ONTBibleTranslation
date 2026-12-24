@@ -6,13 +6,13 @@
 
 - *dd* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Yiddō* / יִדּוֹ) : on ne sait pas ce que ce nom veut dire.
 
 ## Yiddō ou Yadday ?
 
-Le texte hébreu écrit trois lettres, ידו, qu'on peut lire Yiddō. Une note des copistes demande de lire Yadday, avec un י à la fin au lieu du ו. Ces deux lettres se confondent facilement. L'homme est le cinquième des sept de Nəvō qui ont épousé des étrangères, entre [[Zevinaʾ|Zəvīnāʾ]] et [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]] (*Esdras* 10:43). Un [[Yiddo-fils-de-Zekharyahu|Yiddō]] plus ancien était chef d'une moitié de tribu sous Dāwid (*1 Chroniques* 27:21).
+Le texte hébreu écrit trois lettres, ידו, qu'on peut lire Yiddō. Une note des copistes demande de lire Yadday, avec un י à la fin au lieu du ו. Ces deux lettres se confondent facilement. L'homme est le cinquième des sept de [[Nevo|Nəvō]] qui ont épousé des étrangères, entre [[Zevinaʾ|Zəvīnāʾ]] et [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]] (*Esdras* 10:43). Un [[Yiddo-fils-de-Zekharyahu|Yiddō]] plus ancien était chef d'une moitié de tribu sous [[Dawid|Dāwid]] (*1 Chroniques* 27:21).
 
 ## Le même nom
 

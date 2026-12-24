@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Səřāyāh* / שְׂרָיָה) veut dire « Yāh tient bon ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un chef de troupe à Mitspāh
 
-Yəřūshālayim est prise, mais des hommes armés sont encore dans la campagne. Ils apprennent que Bāvèl a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Leurs chefs viennent le voir à Mitspāh, et Səřāyāh est l'un d'eux (*2 Rois* 25:23).
+[[Yerushalayim|Yəřūshālayim]] est prise, mais des hommes armés sont encore dans la campagne. Ils apprennent que [[Bavel|Bāvèl]] a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Leurs chefs viennent le voir à [[Mitspah|Mitspāh]], et Səřāyāh est l'un d'eux (*2 Rois* 25:23).
 
-Gədalyāhū leur jure qu'ils peuvent vivre en paix dans le pays. Il leur dit de rentrer le vin, les fruits d'été et l'huile (*Jérémie* 40:10). Le texte ne dit pas ce que Səřāyāh devient après le meurtre du gouverneur.
+[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] leur jure qu'ils peuvent vivre en paix dans le pays. Il leur dit de rentrer le vin, les fruits d'été et l'huile (*Jérémie* 40:10). Le texte ne dit pas ce que Səřāyāh devient après le meurtre du gouverneur.
 
 ## Voir aussi
 

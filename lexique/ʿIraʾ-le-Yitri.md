@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĪřāʾ* / עִירָא). On ne sait pas avec certitude ce que ce nom veut dire.
 
 ## De Qiřyath Yəʿāřīm
 
-ʿĪřāʾ sert parmi les Trente, l'élite de Dāwid. Son surnom, Yithřī, le rattache à une famille de Qiřyath Yəʿāřīm, à l'occident de Yəřūshālayim (*1 Chroniques* 2:53). [[Garev|Gāřév]], du même clan, vient juste après lui (*2 Samuel* 23:38 ; *1 Chroniques* 11:40).
+ʿĪřāʾ sert parmi les Trente, l'élite de [[Dawid|Dāwid]]. Son surnom, [[Qiryat-Yeʿarim|Yithřī]], le rattache à une famille de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], à l'occident de [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 2:53). [[Garev|Gāřév]], du même clan, vient juste après lui (*2 Samuel* 23:38 ; *1 Chroniques* 11:40).
 
-La troupe compte [[ʿIraʾ-fils-d-ʿIqqesh|un autre ʿĪřāʾ]], de Təqōaʿ, au midi. On les distingue par la ville. Aucun récit ne raconte ce que ces deux hommes ont fait.
+La troupe compte [[ʿIraʾ-fils-d-ʿIqqesh|un autre ʿĪřāʾ]], de [[Teqoaʿ|Təqōaʿ]], au midi. On les distingue par la ville. Aucun récit ne raconte ce que ces deux hommes ont fait.
 
 ## Le même nom
 

@@ -9,7 +9,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥīřām* / אֲחִירָם). Le nom réunit « frère » et « élevé » : « le frère est élevé », ou « frère de celui qui est élevé ».
 
@@ -21,7 +21,7 @@ On pense d'habitude que les trois noms désignent le même homme. Le texte ne le
 
 ## Sa famille au bord du Yařdén
 
-Moshèh fait compter les hommes de vingt ans et plus avant de partager le pays. Les gens d'ʾĂḥīřām forment une des familles de Binyāmin, les ʾĂḥīřāmī. Avec les autres, la tribu atteint quarante-cinq mille six cents hommes (*Nombres* 26:41).
+[[Mosheh|Moshèh]] fait compter les hommes de vingt ans et plus avant de partager le pays. Les gens d'ʾĂḥīřām forment une des familles de [[Binyamin|Binyāmin]], les ʾĂḥīřāmī. Avec les autres, la tribu atteint quarante-cinq mille six cents hommes (*Nombres* 26:41).
 
 ## Voir aussi
 

@@ -14,13 +14,13 @@
 
 Pendant toute la première page de la Bible, un seul nom : **ʾĔlohīm**. Il paraît 35 fois, et jamais un autre. Puis, au milieu d'une phrase, ==un second nom vient se placer devant== : « *au jour où **YHWH ʾĔlohīm** fit la terre et les cieux* » (Genèse 2:4).
 
-De là jusqu'à la sortie du Jardin, les deux noms sont ensemble (*YHWH ʾĔlohīm* / יְהוָה אֱלֹהִים) ==vingt fois==. Ensuite, presque plus. Dans tout le reste de la Torah, on ne les retrouve ainsi qu'une seule fois, quand [[Mosheh|Moshèh]] parle à [[Parʿoh|Pařʿoh]] (Exode 9:30).
+De là jusqu'à la sortie du Jardin, les deux noms sont ensemble (*YHWH ʾĔlohīm* / יְהוָה אֱלֹהִים) ==vingt fois==. Ensuite, presque plus. Dans tout le reste de la *Tōřāh*, on ne les retrouve ainsi qu'une seule fois, quand [[Mosheh|Moshèh]] parle à [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (Exode 9:30).
 
 ## Ce que chaque nom apporte
 
 **ʾĔlohīm** dit ==ce qu'il est== : Dieu, celui qui fait et qui ordonne. D'autres peuvent porter ce mot ; les nations aussi ont leurs **ʾĕlohīm**.
 
-**YHWH** dit ==qui il est==. C'est un nom propre, un nom par lequel on peut l'appeler. Le récit le dit plus loin : c'est au temps d'ʾĔnōsh qu'on commença « *à invoquer le **Shém** de **YHWH*** » (Genèse 4:26).
+**YHWH** dit ==qui il est==. C'est un nom propre, un nom par lequel on peut l'appeler. Le récit le dit plus loin : c'est au temps d'[[ʾEnosh|ʾĔnōsh]] qu'on commença « *à invoquer le **Shém** de **YHWH*** » (Genèse 4:26).
 
 ## Ce qui change dans le récit
 
@@ -55,7 +55,7 @@ On ne le sait pas avec certitude. On a proposé que deux récits, l'un disant **
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Nous y avons compté les vingt emplois de Genèse 2:4 à 3:23, les 35 **ʾĔlohīm** de la première page, et l'unique autre emploi de la Torah.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Nous y avons compté les vingt emplois de Genèse 2:4 à 3:23, les 35 **ʾĔlohīm** de la première page, et l'unique autre emploi de la *Tōřāh*.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, sur Genèse 2:4. Il passe en revue les explications et penche pour la réunion de plusieurs textes.
 - [*Bəřéʾshīth Rabbāh*, 12:15](https://www.sefaria.org/Bereishit_Rabbah.12.15), un recueil rabbinique ancien, sur Genèse 2:4 : l'image du roi et de ses coupes.
 

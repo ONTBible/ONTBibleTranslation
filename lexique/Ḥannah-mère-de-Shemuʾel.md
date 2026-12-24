@@ -8,17 +8,17 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *nn* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥannāh* / חַנָּה) — Anne dans nos Bibles. De *ḥānan* (חָנַן), ==se pencher vers quelqu'un pour lui donner== : c'est la racine de *ḥén*, la faveur. Le nom dit qu'une initiative est venue d'ailleurs. Il ne dit rien de ce qui l'aurait méritée.
 
 ## À Shiloh
 
-Elle monte chaque année à [[Shiloh]] avec la maison d'ʾÈlqānāh, son **ʾīsh**. Elle n'a pas d'enfant. L'autre épouse, Pəninnāh, en a, et elle la provoque jusqu'à ce qu'elle pleure et ne mange plus. L'hébreu appelle cette femme *tsāřāthāh* — sa rivale (*1 Samuel* 1:6).
+Elle monte chaque année à [[Shiloh]] avec la maison d'[[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], son **ʾīsh**. Elle n'a pas d'enfant. L'autre épouse, [[Peninnah|Pəninnāh]], en a, et elle la provoque jusqu'à ce qu'elle pleure et ne mange plus. L'hébreu appelle cette femme *tsāřāthāh* — sa rivale (*1 Samuel* 1:6).
 
 Ḥannāh monte prier, et elle fait un vœu. Ses premiers mots demandent un regard : « *si, voir, tu vois le* **ʿŏnī** *de ta servante* » (*1 Samuel* 1:11). Le verbe est doublé — l'infinitif, puis la forme conjuguée : ==l'hébreu insiste==. Et le **ʿŏnī** est ==la courbure sous laquelle on ploie== : le mot même que le **malʾākh** avait dit à [[Hāgāř]] dans le désert (*Genèse* 16:11).
 
-Elle prie ==sur son **lév**== (*mədabbèřèth ʿal-libbāh* / מְדַבֶּרֶת עַל־לִבָּהּ) : seules ses lèvres remuent, et sa voix ne s'entend pas. Le **kohén** ʿÉlī la regarde et la croit ivre (*1 Samuel* 1:13).
+Elle prie ==sur son **lév**== (*mədabbèřèth ʿal-libbāh* / מְדַבֶּרֶת עַל־לִבָּהּ) : seules ses lèvres remuent, et sa voix ne s'entend pas. Le **kohén** [[ʿEli-kohen-à-Shiloh|ʿÉlī]] la regarde et la croit ivre (*1 Samuel* 1:13).
 
 ## L'enfant demandé
 

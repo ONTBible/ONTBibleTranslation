@@ -15,7 +15,7 @@ Restitution (récit sous le **shém** de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥ
 
 *Restitution*. Le livre parle sous le **shém** de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], et il n'est évidemment pas de sa main — il voit des choses que sept générations n'auraient pas su écrire.
 
-Ce que ce régime déclare est précis : ==cette vision appartient à celui qui a traversé sans mourir==. Le nom marque la provenance et l'autorité d'une vérité, non le scribe physique. Et le choix n'a rien d'arbitraire : dans la liste de *Genèse* 5, il est le seul à qui la formule de mort n'est pas appliquée : il chemina avec **ʾĔlohīm**, et **ʾĔlohīm** le prit. Un seul autre homme sera pris ainsi, ʾÉliyyāhū (*2 Rois* 2:11). Écrire sous son **shém**, c'est dire que ce qu'on transmet relève du ==savoir de celui-là==, le seul témoin de l'ère d'avant le **mabbūl** à n'avoir pas eu à revenir.
+Ce que ce régime déclare est précis : ==cette vision appartient à celui qui a traversé sans mourir==. Le nom marque la provenance et l'autorité d'une vérité, non le scribe physique. Et le choix n'a rien d'arbitraire : dans la liste de *Genèse* 5, il est le seul à qui la formule de mort n'est pas appliquée : il chemina avec **ʾĔlohīm**, et **ʾĔlohīm** le prit. Un seul autre homme sera pris ainsi, [[Ḥanokh-qui-marche-avec-ʾElohim|ʾÉliyyāhū]] (*2 Rois* 2:11). Écrire sous son **shém**, c'est dire que ce qu'on transmet relève du ==savoir de celui-là==, le seul témoin de l'ère d'avant le **mabbūl** à n'avoir pas eu à revenir.
 
 ## Thème
 
@@ -71,7 +71,7 @@ L'ONT ne traduit pas : ==**ʿīřīn** est intraduisible==, et il l'est déjà d
 
 ## Échos dans la Bəřīth Ḥădāshāh
 
-*Et ils sont directs, ce qui n'est pas fréquent.* L'*ʾIggèřèth Yəhūdāh* (n° 69) parle des **malʾākhīm** « *qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure* » — les mots diffèrent, mais c'est ==le même geste, la sortie de garde des **ʿīřīn**==. Quelques versets plus loin, elle ==cite nommément Ḥănōkh== et sa prophétie.
+*Et ils sont directs, ce qui n'est pas fréquent.* L'*ʾIggèřèth Yəhūdāh* (n° 69) parle des **malʾākhīm** « *qui n'ont pas gardé leur domaine mais ont quitté leur propre demeure* » — les mots diffèrent, mais c'est ==le même geste, la sortie de garde des **ʿīřīn**==. Quelques versets plus loin, elle ==cite nommément [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]== et sa prophétie.
 
 Il faut lire dans le bon sens ce que ça produit. La lettre cite un texte de ce courant comme **dāvāř** prophétique, et elle ne le présente pas : son auteur suppose que ses lecteurs le connaissent. La *Bəřīth Ḥădāshāh* ==ne projette donc rien sur ce livre — elle corrobore== ce qu'on y lisait déjà.
 
@@ -99,7 +99,7 @@ Il faut lire dans le bon sens ce que ça produit. La lettre cite un texte de ce 
 
 ③ Le livre des luminaires *(ch. 72-82)* — le compte des jours, les portes du soleil, le calendrier de trois cent soixante-quatre jours. Le mode y change : ce n'est plus une vision, c'est un relevé.
 
-④ Le livre des songes *(ch. 83-90)* — deux visions, dont l'histoire de Yisřāʾél déroulée sous la figure d'un troupeau.
+④ Le livre des songes *(ch. 83-90)* — deux visions, dont l'histoire de [[Yisřāʾél]] déroulée sous la figure d'un troupeau.
 
 ⑤ L'épître *(ch. 91-108)* — l'adresse aux générations à venir, les malheurs, et la fin. Les derniers chapitres (106-108) sont des morceaux ajoutés.
 
@@ -115,8 +115,8 @@ Il faut lire dans le bon sens ce que ça produit. La lettre cite un texte de ce 
 - *Genèse* 5:21-24 (verrouillé) — les quatre versets que ce livre relève.
 - *Genèse* 6:1-4 (verrouillé) — les **nəfīlīm**, les **gibbořīm**, les fils d'**ʾĔlohīm**.
 - *Sefar Gibbaraya* (n° 37) — le livre du corpus qui présuppose le plus celui-ci.
-- *Yōvəlīm* (n° 06) — témoin juif du IIᵉ siècle avant l'ère, qui parle déjà des écrits de Ḥănōkh (*Jubilés* 4:17-23).
-- *ʾIggèřèth Yəhūdāh* (n° 69) — cite Ḥănōkh nommément.
+- *Yōvəlīm* (n° 06) — témoin juif du IIᵉ siècle avant l'ère, qui parle déjà des écrits de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (*Jubilés* 4:17-23).
+- *ʾIggèřèth Yəhūdāh* (n° 69) — cite [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] nommément.
 - *Fragments araméens de Qumrân*, grotte 4 — le témoin le plus proche de la source.
 
 ---

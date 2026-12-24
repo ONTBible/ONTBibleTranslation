@@ -8,17 +8,17 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Řitsyāʾ* / רִצְיָא). Le nom se rattache au verbe *řātsāh*, « prendre plaisir à ».
 
 ## Le dernier nom d'ʾĀshéř
 
-Řitsyāʾ est le dernier homme que la liste d'ʾĀshéř nomme (*1 Chroniques* 7:39). Son père y est appelé ʿUllāʾ ; c'est peut-être [[Shuʿal|Shūʿāl]]. Juste après, le livre fait le total de la tribu : des chefs, des combattants, 26 000 hommes (*1 Chroniques* 7:40). Puis il revient à Binyāmin.
+Řitsyāʾ est le dernier homme que la liste d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] nomme (*1 Chroniques* 7:39). Son père y est appelé [[ʿUllaʾ|ʿUllāʾ]] ; c'est peut-être [[Shuʿal|Shūʿāl]]. Juste après, le livre fait le total de la tribu : des chefs, des combattants, 26 000 hommes (*1 Chroniques* 7:40). Puis il revient à [[Binyamin|Binyāmin]].
 
 ## Voir aussi
 
-Sa maison : [[Shuʿal|Shūʿāl]] son père.
+Sa maison : [[ʿUllaʾ|ʿUllāʾ]] son père, peut-être [[Shuʿal|Shūʿāl]].
 
 Ses frères : [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] et [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]].
 

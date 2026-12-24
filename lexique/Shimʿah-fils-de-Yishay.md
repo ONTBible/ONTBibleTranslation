@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿāh* / שִׁמְעָה). Le nom vient du verbe *shāmaʿ*, « entendre ». Il désigne sans doute quelque chose qui a été entendu.
 
 ## Le troisième fils
 
-[[Shemuʾel|Shəmūʾél]] est venu à Béth Lèḥèm chercher un futur **mèlèkh** parmi les fils de [[Yishai|Yishay]]. Ils passent devant lui l'un après l'autre. Le troisième s'avance. « *Celui-ci non plus, **YHWH** ne l'a pas choisi* » (*1 Samuel* 16:9). Le choix tombera sur le dernier, [[Dawid|Dāwid]].
+[[Shemuʾel|Shəmūʾél]] est venu à [[Beit-Leḥem|Béth Lèḥèm]] chercher un futur **mèlèkh** parmi les fils de [[Yishai|Yishay]]. Ils passent devant lui l'un après l'autre. Le troisième s'avance. « *Celui-ci non plus, **YHWH** ne l'a pas choisi* » (*1 Samuel* 16:9). Le choix tombera sur le dernier, [[Dawid|Dāwid]].
 
-Peu après, ses deux aînés et lui partent à la guerre avec Shāʾūl, contre les Pəlishtīm (*1 Samuel* 17:13). C'est à eux que Dāwid apporte du pain, le jour où il affronte Golyāth.
+Peu après, ses deux aînés et lui partent à la guerre avec [[Shaʾul-fils-de-Qish|Shāʾūl]], contre les [[Pelishtim|Pəlishtīm]] (*1 Samuel* 17:13). C'est à eux que [[Dawid|Dāwid]] apporte du pain, le jour où il affronte [[Golyat|Golyāth]].
 
 ## Plusieurs façons d'écrire son nom
 
@@ -25,7 +25,7 @@ Ces deux récits l'appellent Shammāh. Plus loin, il devient Shimʿāh (*2 Samue
 
 ## Ses fils
 
-Lui-même ne fait plus parler de lui, mais on retrouve ses fils auprès de Dāwid. [[Yonadav|Yōnādāv]] est l'ami rusé d'ʾAmnōn, celui qui lui souffle comment attirer sa sœur. Yəhōnāthān tue à Gath un géant aux vingt-quatre doigts (*2 Samuel* 21:20-21).
+Lui-même ne fait plus parler de lui, mais on retrouve ses fils auprès de [[Dawid|Dāwid]]. [[Yonadav|Yōnādāv]] est l'ami rusé d'[[ʾAmnon-fils-de-Dawid|ʾAmnōn]], celui qui lui souffle comment attirer sa sœur. [[Yehonatan-fils-de-Shimʿah|Yəhōnāthān]] tue à [[Gat|Gath]] un géant aux vingt-quatre doigts (*2 Samuel* 21:20-21).
 
 ## Voir aussi
 

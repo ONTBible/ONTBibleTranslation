@@ -20,7 +20,7 @@ C'est un geste de la main. La mère de [[Mosheh|Moshèh]] ==met== l'enfant dans 
 
 C'est aussi ==établir==, fixer une chose pour qu'elle tienne. « *J'ai mis le sable pour limite à la mer* », dit **YHWH** (*Jérémie* 5:22). Les vagues s'agitent, et elles ne passent pas.
 
-C'est encore ==nommer à une charge==. Les anciens viennent trouver Shəmūʾél : « *Mets-nous un roi* » (*1 Samuel* 8:5). Le même verbe va du berceau jusqu'au trône.
+C'est encore ==nommer à une charge==. Les anciens viennent trouver [[Shemuʾel|Shəmūʾél]] : « *Mets-nous un roi* » (*1 Samuel* 8:5). Le même verbe va du berceau jusqu'au trône.
 
 ## Au Jardin
 
@@ -35,8 +35,8 @@ L'hébreu a un verbe proche, *nāthān*, donner. Il sert parfois lui aussi à pl
 L'hébreu dit aussi « mettre un **shém** ». On le trouve quand un nom en remplace un autre, ou quand un maître donne le sien.
 
 - **YHWH** met à [[ʾAvram|ʾAvřām]] le **shém** d'[[ʾAvraham|ʾAvřāhām]] (*Néhémie* 9:7).
-- À Babylone, un officier met de nouveaux noms à Dāniyyéʾl et à ses compagnons (*Daniel* 1:7).
-- Les **kohănīm** bénissent le peuple, et **YHWH** dit : « *Ils mettront mon **shém** sur les fils de Yisřāʾél, et moi je les bénirai* » (*Nombres* 6:27).
+- À Babylone, un officier met de nouveaux noms à [[Daniyyeʾl|Dāniyyéʾl]] et à ses compagnons (*Daniel* 1:7).
+- Les **kohănīm** bénissent le peuple, et **YHWH** dit : « *Ils mettront mon **shém** sur les fils de [[Yisraʾel|Yisřāʾél]], et moi je les bénirai* » (*Nombres* 6:27).
 
 Dans une langue voisine, l'akkadien, le verbe parent *šâmu* veut dire ==fixer un destin== : les dieux « décrètent » ce que chacun sera. L'hébreu n'en dit pas autant. Mais là aussi, ==mettre un nom sur quelqu'un, c'est lui donner sa place==.
 
@@ -46,7 +46,7 @@ Dans une langue voisine, l'akkadien, le verbe parent *šâmu* veut dire ==fixer 
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le verbe y paraît 582 fois.
+- ==Le texte hébreu== du codex de Leningrad, copié vers l'an 1008. Le verbe y paraît 581 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שׂוּם : mettre, placer, établir, nommer à une charge ; rapproché de l'akkadien *šâmu*, fixer, déterminer.
 - [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Š, première partie, 1989, page 358, à l'entrée *šâmu* B : attribuer un pouvoir, un rôle, un sort ; décréter un destin.
 

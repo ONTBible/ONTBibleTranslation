@@ -9,7 +9,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿOvadyāhū* / עֹבַדְיָהוּ). Le nom veut dire « serviteur de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
@@ -21,15 +21,15 @@ Il en prend cent et les cache dans des grottes, cinquante par cinquante. Il leur
 
 ## Une rencontre sur la route
 
-Il n'a pas plu depuis longtemps. ʾAḥʾāv et lui se partagent le pays pour chercher de l'herbe et sauver les chevaux. Chacun part seul, de son côté.
+Il n'a pas plu depuis longtemps. [[ʾAḥʾav|ʾAḥʾāv]] et lui se partagent le pays pour chercher de l'herbe et sauver les chevaux. Chacun part seul, de son côté.
 
-Sur son chemin, ʿOvadyāhū tombe sur [[ʾEliyyahu|ʾÉliyyāhū]], que le **mèlèkh** fait chercher partout. Il se jette le visage contre terre : « *Est-ce bien toi, mon maître ʾÉliyyāhū ?* » (*1 Rois* 18:7).
+Sur son chemin, ʿOvadyāhū tombe sur [[ʾEliyyahu|ʾÉliyyāhū]], que le **mèlèkh** fait chercher partout. Il se jette le visage contre terre : « *Est-ce bien toi, mon maître [[ʾEliyyahu|ʾÉliyyāhū]] ?* » (*1 Rois* 18:7).
 
 ## « Il me tuera »
 
-Le **nāvīʾ** lui demande d'aller l'annoncer à ʾAḥʾāv. ʿOvadyāhū prend peur. Si je te quitte, dit-il, la **řūaḥ** de **YHWH**, son souffle, t'emportera je ne sais où. ʾAḥʾāv ne te trouvera pas, et « *il me tuera* » (*1 Rois* 18:12).
+Le **nāvīʾ** lui demande d'aller l'annoncer à [[ʾAḥʾav|ʾAḥʾāv]]. ʿOvadyāhū prend peur. Si je te quitte, dit-il, la **řūaḥ** de **YHWH**, son souffle, t'emportera je ne sais où. [[ʾAḥʾav|ʾAḥʾāv]] ne te trouvera pas, et « *il me tuera* » (*1 Rois* 18:12).
 
-ʾÉliyyāhū lui jure qu'il se montrera le jour même. ʿOvadyāhū va donc prévenir le **mèlèkh** (*1 Rois* 18:16). Le récit ne parle plus de lui.
+[[ʾEliyyahu|ʾÉliyyāhū]] lui jure qu'il se montrera le jour même. ʿOvadyāhū va donc prévenir le **mèlèkh** (*1 Rois* 18:16). Le récit ne parle plus de lui.
 
 ## Le même nom
 

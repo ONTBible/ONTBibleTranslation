@@ -9,13 +9,13 @@
 - *ge* : un *e* très bref, presque avalé.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ha-Gədōlīm* / הַגְּדוֹלִים) est un mot courant en hébreu : « les grands ». C'est un nom d'homme bien étrange, et peut-être n'en est-ce pas un.
 
 ## Un homme, ou les grands ?
 
-[[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]] dirige 128 **kohănīm** à Yəřūshālayim. Le verset l'appelle « *fils de ha-Gədōlīm* » (*Néhémie* 11:14). On peut y voir le nom de son père. On peut aussi traduire « fils des grands » : un homme né dans une famille importante. L'hébreu s'écrit de la même façon dans les deux cas, et le texte ne donne aucun autre détail.
+[[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]] dirige 128 **kohănīm** à [[Yerushalayim|Yəřūshālayim]]. Le verset l'appelle « *fils de ha-Gədōlīm* » (*Néhémie* 11:14). On peut y voir le nom de son père. On peut aussi traduire « fils des grands » : un homme né dans une famille importante. L'hébreu s'écrit de la même façon dans les deux cas, et le texte ne donne aucun autre détail.
 
 ## Voir aussi
 

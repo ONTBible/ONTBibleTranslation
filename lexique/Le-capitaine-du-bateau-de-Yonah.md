@@ -10,11 +10,11 @@ Il manque un passager. [[Yonah|Yōnāh]] est descendu tout au fond, et il dort.
 
 Le capitaine va le trouver. Le texte ne dit pas son nom, seulement son métier : *řav ha-ḥovél*, « le chef de l'équipage ». Il est stupéfait : « *Qu'as-tu à dormir ? Lève-toi, crie vers ton **ʾĔlohīm** ! Peut-être que l'**ʾĔlohīm** pensera à nous, et nous ne périrons pas* » (*Jonas* 1:6).
 
-« Lève-toi », « crie » : **YHWH** avait employé les deux mêmes verbes pour envoyer Yōnāh à Nīnəwéh (*Jonas* 1:2). Yōnāh s'était enfui. ==Le capitaine lui répète l'ordre sans le savoir.==
+« Lève-toi », « crie » : **YHWH** avait employé les deux mêmes verbes pour envoyer [[Yonah|Yōnāh]] à [[Ninweh|Nīnəwéh]] (*Jonas* 1:2). [[Yonah|Yōnāh]] s'était enfui. ==Le capitaine lui répète l'ordre sans le savoir.==
 
 ## Ensuite
 
-Le texte ne rapporte aucune réponse de Yōnāh. Après cela, le capitaine n'est plus cité à part. Il est sans doute parmi les hommes qui rament pour sauver Yōnāh, puis le jettent à la mer à sa demande, et offrent un sacrifice à **YHWH** quand l'eau se calme (*Jonas* 1:13-16).
+Le texte ne rapporte aucune réponse de [[Yonah|Yōnāh]]. Après cela, le capitaine n'est plus cité à part. Il est sans doute parmi les hommes qui rament pour sauver [[Yonah|Yōnāh]], puis le jettent à la mer à sa demande, et offrent un sacrifice à **YHWH** quand l'eau se calme (*Jonas* 1:13-16).
 
 ## D'où nous le savons
 

@@ -14,7 +14,7 @@
 
 ## La scène
 
-Gidʿōn a peur. Quand on le rencontre, il bat son blé caché dans un pressoir à vin, pour que les pillards de Midyān ne le voient pas (Juges 6:11). Et c'est lui que **YHWH** envoie délivrer Yisřāʾél. Il demande un signe.
+[[Gidʿon|Gidʿōn]] a peur. Quand on le rencontre, il bat son blé caché dans un pressoir à vin, pour que les pillards de [[Midyan|Midyān]] ne le voient pas (Juges 6:11). Et c'est lui que **YHWH** envoie délivrer [[Yisraʾel|Yisřāʾél]]. Il demande un signe.
 
 Cette fois, il choisit un endroit découvert : l'aire, là où l'on bat le grain au grand vent. Il y pose une toison pour la nuit. « *S'il y a de la rosée sur la* **gizzāh** *seule, et que toute la terre reste sèche, je saurai* » (Juges 6:37).
 

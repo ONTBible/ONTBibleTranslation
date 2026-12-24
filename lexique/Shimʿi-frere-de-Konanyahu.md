@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿī* / שִׁמְעִי) se rattache à *shāmaʿ*, entendre. Le sens exact n'est pas sûr.
 
 ## Le second de son frère
 
-Deux frères ont la charge des réserves du Temple. [[Konanyahu|Kōnanyāhū]] commande. Shimʿī est « *second* » (*2 Chroniques* 31:12). On leur confie ce que le peuple a apporté : les dons, la dixième part des récoltes, les choses mises à part pour **YHWH**. Dix surveillants sont « *sous la main de Kōnanyāhū et de Shimʿī son frère* » (*2 Chroniques* 31:13). Le verset nomme donc toujours les deux ensemble.
+Deux frères ont la charge des réserves du Temple. [[Konanyahu|Kōnanyāhū]] commande. Shimʿī est « *second* » (*2 Chroniques* 31:12). On leur confie ce que le peuple a apporté : les dons, la dixième part des récoltes, les choses mises à part pour **YHWH**. Dix surveillants sont « *sous la main de [[Konanyahu|Kōnanyāhū]] et de Shimʿī son frère* » (*2 Chroniques* 31:13). Le verset nomme donc toujours les deux ensemble.
 
 ## Voir aussi
 

@@ -10,15 +10,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
-(*Bath* / בַּת). Ce mot veut dire « fille ». La Bible n'a pas gardé le nom de cette femme : elle l'appelle seulement « *la fille de Shūaʿ* » (*Genèse* 38:12).
+(*Bath* / בַּת). Ce mot veut dire « fille ». La Bible n'a pas gardé le nom de cette femme : elle l'appelle seulement « *la fille de [[Shuaʿ-pere-de-Bat-Shuaʿ|Shūaʿ]]* » (*Genèse* 38:12).
 
 ## L'ʾishshāh de Yəhūdāh
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] s'est éloigné de ses frères. Il voit la fille d'un homme de Kənaʿan, [[Shuaʿ-pere-de-Bat-Shuaʿ|Shūaʿ]], et il la prend pour **ʾishshāh** (*Genèse* 38:2).
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] s'est éloigné de ses frères. Il voit la fille d'un homme de [[Kenaʿan|Kənaʿan]], [[Shuaʿ-pere-de-Bat-Shuaʿ|Shūaʿ]], et il la prend pour **ʾishshāh** (*Genèse* 38:2).
 
-Elle lui donne trois fils. Le père nomme l'aîné ; c'est elle qui donne leur nom aux deux suivants (*Genèse* 38:4-5). Elle voit mourir ses deux premiers garçons, et meurt à son tour bien des jours après. Yəhūdāh traverse son deuil, puis il monte à la tonte de ses moutons (*Genèse* 38:12). *1 Chroniques* 2:3 rappelle qu'elle était de Kənaʿan.
+Elle lui donne trois fils. Le père nomme l'aîné ; c'est elle qui donne leur nom aux deux suivants (*Genèse* 38:4-5). Elle voit mourir ses deux premiers garçons, et meurt à son tour bien des jours après. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] traverse son deuil, puis il monte à la tonte de ses moutons (*Genèse* 38:12). *1 Chroniques* 2:3 rappelle qu'elle était de [[Kenaʿan|Kənaʿan]].
 
 ## Voir aussi
 

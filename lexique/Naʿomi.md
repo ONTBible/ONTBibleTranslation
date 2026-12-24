@@ -6,7 +6,7 @@
 
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Noʿŏmī* / נָעֳמִי) — de *noʿam* (*noʿam* / נֹעַם), ==ce qui est doux, agréable à vivre==. *Noʿŏmī* : ==ma douceur==, ou ==mon agrément==. La terminaison *-ī* peut être celle de « ma ». La même racine donne le **shém** de [[Naʿămāh]], et l'adjectif de *Psaumes* 133:1, quand il dit qu'il fait bon et doux d'habiter ensemble.
 
@@ -14,7 +14,7 @@
 
 Le récit la suit du premier chapitre au dernier.
 
-Au temps où les **shofətīm** jugeaient (*Ruth* 1:1), la famine chasse sa maison de [[Beit-Leḥem|Béth Lèḥèm]] vers les champs de [[Mōʾāv]]. Là, [[ʾĔlīmèlèkh]], son **ʾīsh**, meurt. Ses deux fils épousent des Mōʾăviyyōth, et meurent à leur tour. Elle reste ==sans **ʾīsh** et sans fils==, avec deux belles-filles étrangères.
+Au temps où les **shofətīm** jugeaient (*Ruth* 1:1), la famine chasse sa maison de [[Beit-Leḥem|Béth Lèḥèm]] vers les champs de [[Mōʾāv]]. Là, [[ʾĔlīmèlèkh]], son **ʾīsh**, meurt. Ses deux fils épousent des [[Moʾav|Mōʾăviyyōth]], et meurent à leur tour. Elle reste ==sans **ʾīsh** et sans fils==, avec deux belles-filles étrangères.
 
 Elle rentre. [[Rut|Řūth]] s'attache à elle et ne la quitte pas.
 

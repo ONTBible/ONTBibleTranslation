@@ -8,15 +8,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) veut dire « **ʾÉl** a secouru ». **ʾÉl** est un nom de Dieu.
 
 ## Des noms de famille, à l'envers
 
-Au temps de Moshèh, le **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], fils d'ʾAhăřon, avait un fils nommé Pīnəḥās. Ici, c'est [[Pineḥas-pere-d-ʾElʿazar|Pīnəḥās]] qui a un fils nommé ʾÈlʿāzāř.
+Au temps de [[Mosheh|Moshèh]], le **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], fils d'[[ʾAharon|ʾAhăřon]], avait un fils nommé [[Pinḥas|Pīnəḥās]]. Ici, c'est [[Pineḥas-pere-d-ʾElʿazar|Pīnəḥās]] qui a un fils nommé ʾÈlʿāzāř.
 
-Cet ʾÈlʿāzāř se tient à côté du **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] quand on pèse, dans la maison de Dieu, l'argent et l'or arrivés de Bāvèl avec ʿÈzřāʾ (*Esdras* 8:33). Tout est compté, et le poids est mis par écrit.
+Cet ʾÈlʿāzāř se tient à côté du **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] quand on pèse, dans la maison de Dieu, l'argent et l'or arrivés de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:33). Tout est compté, et le poids est mis par écrit.
 
 ## Voir aussi
 

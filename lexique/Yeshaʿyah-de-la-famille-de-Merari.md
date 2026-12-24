@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yəshaʿyāh* / יְשַׁעְיָה) veut dire « la délivrance de Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Venu avec Ḥăshavyāh
 
-Yəshaʿyāh descend de [[Merari|Məřāřī]], un des trois fils de Léwī. Il vit à Kāsifyāʾ, ou près de là, quand des envoyés de ʿÈzřāʾ viennent demander des hommes pour le sanctuaire de Yəřūshālayim.
+Yəshaʿyāh descend de [[Merari|Məřāřī]], un des trois fils de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Il vit à [[Kasifyaʾ|Kāsifyāʾ]], ou près de là, quand des envoyés de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] viennent demander des hommes pour le sanctuaire de [[Yerushalayim|Yəřūshālayim]].
 
 Il part. Le verset le nomme avec [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], et compte vingt hommes de leur parenté, frères et fils (*Esdras* 8:19).
 

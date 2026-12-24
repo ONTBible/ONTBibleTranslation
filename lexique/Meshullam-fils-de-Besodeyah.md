@@ -10,13 +10,13 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). On ne sait pas au juste ce que ce nom veut dire.
 
 ## Deux Məshullām sur la même muraille
 
-Un [[Meshullam-fils-de-Berekhyah|Məshullām]], fils de Bèřèkhyāh, travaille près de la porte des Poissons (*Néhémie* 3:4). Deux versets plus loin, en voici un autre, à la porte de la Yəshānāh. Le nom du père évite de les confondre. Celui-ci fait équipe avec [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]. À eux deux, ils refont toute la porte, des poutres jusqu'aux barres qui la ferment (*Néhémie* 3:6).
+Un [[Meshullam-fils-de-Berekhyah|Məshullām]], fils de [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], travaille près de la porte des Poissons (*Néhémie* 3:4). Deux versets plus loin, en voici un autre, à la porte de la Yəshānāh. Le nom du père évite de les confondre. Celui-ci fait équipe avec [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]. À eux deux, ils refont toute la porte, des poutres jusqu'aux barres qui la ferment (*Néhémie* 3:6).
 
 ## Voir aussi
 

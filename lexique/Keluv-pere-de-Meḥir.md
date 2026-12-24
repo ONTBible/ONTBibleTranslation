@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Kəlūv* / כְּלוּב). Le nom est aussi un mot courant, celui d'une corbeille ou d'une cage tressée. On y met des oiseaux (*Jérémie* 5:27), ou les fruits de l'été (*Amos* 8:1).
 
 ## Reconnu à son frère
 
-D'habitude, on désigne un homme par son père. Kəlūv, lui, est « *le frère de [[Shuḥah|Shūḥāh]]* » (*1 Chroniques* 4:11). Son père n'est pas nommé : la liste de Yəhūdāh ne dit pas à quelle branche il se rattache. Il a un fils, [[Meḥir|Məḥīř]], et un petit-fils, ʾÈshtōn. Leurs descendants sont « *les hommes de Řékhāh* », un lieu que personne ne sait situer (*1 Chroniques* 4:12).
+D'habitude, on désigne un homme par son père. Kəlūv, lui, est « *le frère de [[Shuḥah|Shūḥāh]]* » (*1 Chroniques* 4:11). Son père n'est pas nommé : la liste de [[Yehudah|Yəhūdāh]] ne dit pas à quelle branche il se rattache. Il a un fils, [[Meḥir|Məḥīř]], et un petit-fils, [[ʾEshton|ʾÈshtōn]]. Leurs descendants sont « *les hommes de [[Rekhah|Řékhāh]]* », un lieu que personne ne sait situer (*1 Chroniques* 4:12).
 
 ## Voir aussi
 

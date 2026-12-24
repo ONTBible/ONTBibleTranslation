@@ -8,13 +8,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Yaʿăqov* / יַעֲקֹב | *Iakōbos* / Ἰάκωβος). C'est un nom hébreu avec une fin grecque. La *Genèse* le relie au talon : le premier Yaʿăqov est né en tenant le talon de son frère (*Genèse* 25:26).
 
 ## Un nom ajouté pour éviter une confusion
 
-Parmi les Douze que Yéshūaʿ choisit, deux s'appellent Yəhūdāh. L'un est celui qui le livrera. Pour que personne ne les confonde, *Luc* écrit pour l'autre : « *[[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]] de Yaʿăqov* » (*Luc* 6:16 ; *Actes* 1:13).
+Parmi les Douze que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] choisit, deux s'appellent Yəhūdāh. L'un est celui qui le livrera. Pour que personne ne les confonde, *Luc* écrit pour l'autre : « *[[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]] de Yaʿăqov* » (*Luc* 6:16 ; *Actes* 1:13).
 
 Ce Yaʿăqov ne sert qu'à cela. Le grec dit seulement « de Yaʿăqov », ce qui veut dire d'habitude « fils de ». On a parfois compris « frère de », mais c'est moins courant. Le texte ne dit rien d'autre de cet homme.
 

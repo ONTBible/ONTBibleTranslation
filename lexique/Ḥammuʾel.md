@@ -9,13 +9,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥammūʾél* / חַמּוּאֵל). Le nom finit par **ʾÉl**, Dieu. On n'est pas sûr du sens du début.
 
 ## Au milieu de la liste
 
-La tribu de Shimʿōn n'a qu'une courte liste. Ḥammūʾél s'y trouve au milieu. Il est le fils de [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]], le père de [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] et le grand-père de Shimʿī (*1 Chroniques* 4:26). Ce petit-fils aura une très grande maison, avec vingt-deux enfants. On ne raconte rien de Ḥammūʾél lui-même, et son nom ne revient nulle part.
+La tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] n'a qu'une courte liste. Ḥammūʾél s'y trouve au milieu. Il est le fils de [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]], le père de [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] et le grand-père de [[Shimʿi-fils-de-Zakkur|Shimʿī]] (*1 Chroniques* 4:26). Ce petit-fils aura une très grande maison, avec vingt-deux enfants. On ne raconte rien de Ḥammūʾél lui-même, et son nom ne revient nulle part.
 
 ## Voir aussi
 

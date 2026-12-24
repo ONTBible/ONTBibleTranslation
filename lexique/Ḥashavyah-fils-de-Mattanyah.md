@@ -9,13 +9,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le grand-père du responsable
 
-Quand Yəřūshālayim est repeuplée, un Léwī nommé [[ʿUzzi-fils-de-Bani|ʿUzzī]] dirige les autres Ləwiyyim de la ville. Ḥăshavyāh est son grand-père (*Néhémie* 11:22). La famille chante depuis le temps de Dāwid : elle descend d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. Un [[Ḥashavyah-fils-de-Bunni|autre Ḥăshavyāh]] paraît sept versets plus haut, chez les Ləwiyyim lui aussi (*Néhémie* 11:15). Mais son père s'appelle Būnnī, et non Mattanyāh.
+Quand [[Yerushalayim|Yəřūshālayim]] est repeuplée, un [[Lewi|Léwī]] nommé [[ʿUzzi-fils-de-Bani|ʿUzzī]] dirige les autres [[Lewi|Ləwiyyim]] de la ville. Ḥăshavyāh est son grand-père (*Néhémie* 11:22). La famille chante depuis le temps de [[Dawid|Dāwid]] : elle descend d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. Un [[Ḥashavyah-fils-de-Bunni|autre Ḥăshavyāh]] paraît sept versets plus haut, chez les [[Lewi|Ləwiyyim]] lui aussi (*Néhémie* 11:15). Mais son père s'appelle [[Bunni-pere-de-Ḥashavyah|Būnnī]], et non [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]].
 
 ## Voir aussi
 

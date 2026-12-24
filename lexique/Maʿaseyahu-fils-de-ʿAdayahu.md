@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de **YHWH** ».
 
 ## Le jour de la couronne
 
-Maʿăséyāhū, fils de [[ʿAdayahu|ʿĂdāyāhū]], commande cent soldats. Avec quatre autres officiers, il se lie au **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chroniques* 23:1). Ils veulent faire régner Yōʾāsh, un garçon de sept ans caché au Temple.
+Maʿăséyāhū, fils de [[ʿAdayahu|ʿĂdāyāhū]], commande cent soldats. Avec quatre autres officiers, il se lie au **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chroniques* 23:1). Ils veulent faire régner [[Yoʾash|Yōʾāsh]], un garçon de sept ans caché au Temple.
 
 On fait sortir l'enfant. On lui met la couronne, on verse l'huile sur lui, et tous crient : « *Vive le **mèlèkh** !* » (*2 Chroniques* 23:11). À la fin, les chefs de cent descendent avec lui du Temple et l'installent sur le trône (*2 Chroniques* 23:20).
 

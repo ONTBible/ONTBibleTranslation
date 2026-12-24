@@ -6,19 +6,19 @@
 
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yōnāh* / יוֹנָה) — ==la colombe==. Le même mot que l'oiseau que [[Noaḥ]] envoie hors de la **tévāh** pour voir si les eaux ont baissé (*Genèse* 8:8).
 
-Son père s'appelle *ʾĂmittay* (אֲמִתַּי), de *ʾĕmèth* (אֱמֶת) — ==la fermeté, ce qui tient==, la famille de l'**ʾĕmūnāh**. ==La colombe, fils de ce qui tient.== Le livre ne joue jamais sur ces deux noms.
+Son père s'appelle [[ʾAmittay|ʾĂmittay]] (אֲמִתַּי), de *ʾĕmèth* (אֱמֶת) — ==la fermeté, ce qui tient==, la famille de l'**ʾĕmūnāh**. ==La colombe, fils de ce qui tient.== Le livre ne joue jamais sur ces deux noms.
 
 Le reste de la Bible, lui, fait de la colombe ==l'oiseau qui fuit et qui gémit== : « *qui me donnera des ailes comme la colombe ? je m'envolerais* » (*Psaumes* 55:7 (55:6)) ; [[ʾÈfřayim]] est « *comme une colombe naïve, sans* **lév** » (*Osée* 7:11). Le rapprochement est au lecteur. ==Le texte ne le fait pas.==
 
 ## Une phrase dans les annales
 
-Il paraît d'abord ==en une seule phrase==, dans les annales d'un roi. Yāřovʿām, fils de Yōʾāsh, roi de [[Yisřāʾél]], rétablit la frontière du royaume « *selon la parole de* **YHWH**… *par la main de son serviteur Yōnāh fils d'ʾĂmittay, le* **nāvīʾ**, *de Gath-ha-Ḥéfèř* » (*2 Rois* 14:25).
+Il paraît d'abord ==en une seule phrase==, dans les annales d'un roi. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], fils de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], roi de [[Yisřāʾél]], rétablit la frontière du royaume « *selon la parole de* **YHWH**… *par la main de son serviteur Yōnāh fils d'[[ʾAmittay|ʾĂmittay]], le* **nāvīʾ**, *de [[Gat-ha-Ḥefer|Gath-ha-Ḥéfèř]]* » (*2 Rois* 14:25).
 
-Un **nāvīʾ** du septentrion, d'un bourg de Zəvūlun, en [[Gālīl]], qu'on situe à quelques kilomètres de [[Natsrat|Nātsəřath]] (*Josué* 19:13). ==Un **nāvīʾ** dont la parole s'est accomplie==, et pour le bien de son pays.
+Un **nāvīʾ** du septentrion, d'un bourg de [[Zevulun|Zəvūlun]], en [[Gālīl]], qu'on situe à quelques kilomètres de [[Natsrat|Nātsəřath]] (*Josué* 19:13). ==Un **nāvīʾ** dont la parole s'est accomplie==, et pour le bien de son pays.
 
 ### La fuite
 
@@ -38,7 +38,7 @@ Le livre finit sur une question de **YHWH**, à propos d'une plante qui a pouss�
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] refuse un signe à ceux qui en demandent, ==sauf le signe de Yōnāh== : trois jours et trois nuits dans le ventre du poisson, trois jours et trois nuits dans le cœur de la terre (*Matthieu* 12:39-41). Et les gens de [[Ninweh|Nīnəwéh]] se lèveront au jugement contre cette génération, parce qu'eux ont fait **təshūvāh**.
 
-Un autre porteur, peut-être : [[Kéfāʾ]] est appelé *Shimʿōn bař Yōnāh* (*Matthieu* 16:17). Mais ==les éditions grecques divergent== sur son père en *Jean* 1:42 : l'une écrit *fils de Yōḥānān*, l'autre *fils de Yōnāh*. L'ONT ne tranche pas.
+Un autre porteur, peut-être : [[Kéfāʾ]] est appelé [[Kefaʾ|Shimʿōn]] *bař Yōnāh* (*Matthieu* 16:17). Mais ==les éditions grecques divergent== sur son père en *Jean* 1:42 : l'une écrit *fils de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*, l'autre *fils de Yōnāh*. L'ONT ne tranche pas.
 
 ## Le livre qui porte son nom
 

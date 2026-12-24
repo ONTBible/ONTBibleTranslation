@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ts* : d'un seul geste, comme dans « tsar ».
 
-## Le shém
+## Le **Shém**
 
 (*Maʿats* / מַעַץ). On ne sait pas ce que ce nom veut dire.
 
 ## Trois générations d'aînés
 
-Son grand-père [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] est un premier-né. Son père [[Ram-fils-de-Yeraḥmeʾel|Řām]] aussi. Maʿats est nommé en tête des fils de Řām : il est sans doute l'aîné à son tour (*1 Chroniques* 2:27).
+Son grand-père [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] est un premier-né. Son père [[Ram-fils-de-Yeraḥmeʾel|Řām]] aussi. Maʿats est nommé en tête des fils de [[Ram-fils-de-Yeraḥmeʾel|Řām]] : il est sans doute l'aîné à son tour (*1 Chroniques* 2:27).
 
-D'ordinaire, l'aîné reçoit la plus grosse part de l'héritage. Pourtant, la liste ne lui connaît aucun enfant, et elle poursuit avec les fils d'un oncle plus jeune, ʾŌnām.
+D'ordinaire, l'aîné reçoit la plus grosse part de l'héritage. Pourtant, la liste ne lui connaît aucun enfant, et elle poursuit avec les fils d'un oncle plus jeune, [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
 ## Voir aussi
 

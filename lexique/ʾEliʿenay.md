@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʿénay* / אֱלִיעֵינַי). C'est sans doute une forme courte d'ʾÈlyōʿénay, « vers **YHWH** sont mes yeux ».
 
 ## Le quatrième fils
 
-ʾĔlīʿénay est un des neuf fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]], dans la tribu de Binyāmin (*1 Chroniques* 8:20). La forme longue de son nom est portée par plusieurs hommes, dont deux qui ont épousé des étrangères après le retour de Bāvèl (*Esdras* 10:22 et 10:27). La forme courte n'est qu'à lui. La liste le nomme entre [[Zavdi-fils-de-Shimʿi|Zavdī]] et Tsilləthay, et passe à la suite.
+ʾĔlīʿénay est un des neuf fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]], dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:20). La forme longue de son nom est portée par plusieurs hommes, dont deux qui ont épousé des étrangères après le retour de [[Bavel|Bāvèl]] (*Esdras* 10:22 et 10:27). La forme courte n'est qu'à lui. La liste le nomme entre [[Zavdi-fils-de-Shimʿi|Zavdī]] et [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], et passe à la suite.
 
 ## Voir aussi
 

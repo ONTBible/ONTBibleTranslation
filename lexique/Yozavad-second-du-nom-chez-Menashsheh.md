@@ -7,13 +7,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) veut dire « **YHWH** a donné ». Le nom vient du verbe *zāvad*, faire un cadeau.
 
 ## Le cinquième des sept
 
-Sept chefs de Mənashshèh rejoignent [[Dawid|Dāwid]] sur la route de Tsīqəlag. Ce Yōzāvād est le cinquième, entre [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél]] et [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]] (*1 Chroniques* 12:21 (12:20)). Le [[Yozavad-premier-du-nom-chez-Menashsheh|premier Yōzāvād]] a déjà été nommé en deuxième place. On pourrait croire à une erreur de copiste, qui aurait écrit le nom deux fois. Mais le texte hébreu les compte bien tous les deux, et il les appelle tous « *têtes de milliers* » : chacun a mille hommes sous ses ordres.
+Sept chefs de [[Menashsheh|Mənashshèh]] rejoignent [[Dawid|Dāwid]] sur la route de [[Tsiqlag|Tsīqəlag]]. Ce Yōzāvād est le cinquième, entre [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél]] et [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]] (*1 Chroniques* 12:21 (12:20)). Le [[Yozavad-premier-du-nom-chez-Menashsheh|premier Yōzāvād]] a déjà été nommé en deuxième place. On pourrait croire à une erreur de copiste, qui aurait écrit le nom deux fois. Mais le texte hébreu les compte bien tous les deux, et il les appelle tous « *têtes de milliers* » : chacun a mille hommes sous ses ordres.
 
 ## Le même nom
 

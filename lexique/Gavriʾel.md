@@ -10,7 +10,7 @@
 
 ## Au bord du ʾŪlāy
 
-Dāniyyéʾl vient de voir une vision, et il ne la comprend pas. Il se tient au bord du ʾŪlāy, un cours d'eau du pays de ʿÉlām. Devant lui se dresse quelqu'un qui a *comme l'aspect d'un homme fort* (*kə-mařʾéh gāvèř* / כְּמַרְאֵה גָבֶר). Puis une voix monte entre les rives : « ==Gavřīʾél==, *fais comprendre à celui-ci la vision* » (Daniel 8:15-16).
+[[Daniyyeʾl|Dāniyyéʾl]] vient de voir une vision, et il ne la comprend pas. Il se tient au bord du [[ʾUlay|ʾŪlāy]], un cours d'eau du pays de [[ʿElam|ʿÉlām]]. Devant lui se dresse quelqu'un qui a *comme l'aspect d'un homme fort* (*kə-mařʾéh gāvèř* / כְּמַרְאֵה גָבֶר). Puis une voix monte entre les rives : « ==Gavřīʾél==, *fais comprendre à celui-ci la vision* » (Daniel 8:15-16).
 
 C'est la première fois que ce nom paraît. Et le texte joue déjà avec lui : il a dit *gāvèř* juste avant de dire *Gavřīʾél*.
 
@@ -26,11 +26,11 @@ Dans les deux lectures, le nom regarde ailleurs que vers son porteur. C'est auss
 
 ## Ce qu'il vient faire
 
-Dans Daniel, il a une seule tâche, et elle revient avec le même verbe : ==faire comprendre==. La voix lui dit *hāvén*, « fais comprendre » (8:16). Il le dit à son tour à Dāniyyéʾl : « *comprends, fils d'homme* » (8:17). Et quand il revient : « *je suis sorti maintenant pour te donner l'intelligence de la* **bīnāh** » (9:22).
+Dans Daniel, il a une seule tâche, et elle revient avec le même verbe : ==faire comprendre==. La voix lui dit *hāvén*, « fais comprendre » (8:16). Il le dit à son tour à [[Daniyyeʾl|Dāniyyéʾl]] : « *comprends, fils d'homme* » (8:17). Et quand il revient : « *je suis sorti maintenant pour te donner l'intelligence de la* **bīnāh** » (9:22).
 
-Ce qu'il explique est chaque fois un temps qui s'achève : le *temps de la fin* au chapitre 8, les soixante-dix semaines au chapitre 9. Dāniyyéʾl ne l'appelle pas **malʾākh**. Il dit « *l'homme Gavřīʾél* » (9:21).
+Ce qu'il explique est chaque fois un temps qui s'achève : le *temps de la fin* au chapitre 8, les soixante-dix semaines au chapitre 9. [[Daniyyeʾl|Dāniyyéʾl]] ne l'appelle pas **malʾākh**. Il dit « *l'homme Gavřīʾél* » (9:21).
 
-Luc le nomme deux fois. Dans le Temple, il se présente lui-même à Zəkhařyāh : « *Je suis Gavřīʾél, celui qui se tient devant* **ʾĔlohīm** » (Luc 1:19). Puis il est envoyé à Nazareth, chez Miřyām (Luc 1:26). Là encore, il vient dire à quelqu'un qu'un temps s'ouvre.
+Luc le nomme deux fois. Dans le Temple, il se présente lui-même à [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] : « *Je suis Gavřīʾél, celui qui se tient devant* **ʾĔlohīm** » (Luc 1:19). Puis il est envoyé à [[Natsrat|Nātsəřath]], chez [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (Luc 1:26). Là encore, il vient dire à quelqu'un qu'un temps s'ouvre.
 
 Hors de ces livres, 1 Hénoch le compte parmi les veilleurs saints. Il y a la charge du jardin et des **kəřuvīm**, et il est envoyé contre les enfants des **ʿīřīn** (20:7 ; 10:9).
 
@@ -38,9 +38,9 @@ Hors de ces livres, 1 Hénoch le compte parmi les veilleurs saints. Il y a la ch
 
 Quand tu lis [[ʾAvraham|ʾAvřāhām]], il y a un homme derrière le nom : il a eu peur, il a ri, il a vieilli. De Gavřīʾél, aucun de ces textes ne raconte rien de tel. Il est là quand il est envoyé, il parle, et le récit ne le suit pas après.
 
-Les anciens lecteurs juifs l'ont dit des **malʾākhīm** : « *nous n'avons pas de nom fixe ; nos noms changent, tout suit le service pour lequel on nous envoie* ». C'est Rashi qui fait parler ainsi celui que Yaʿăqov interroge (Genèse 32:30 (32:29)). Leur **shém** serait donc ==le nom d'une charge==. Un **nāvīʾ** porte lui aussi un **dāvāř**, mais il a une vie entre deux paroles, et son **bāsāř** vieillit. Du **malʾākh**, le texte ne montre que la mission.
+Les anciens lecteurs juifs l'ont dit des **malʾākhīm** : « *nous n'avons pas de nom fixe ; nos noms changent, tout suit le service pour lequel on nous envoie* ». C'est Rashi qui fait parler ainsi celui que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] interroge (Genèse 32:30 (32:29)). Leur **shém** serait donc ==le nom d'une charge==. Un **nāvīʾ** porte lui aussi un **dāvāř**, mais il a une vie entre deux paroles, et son **bāsāř** vieillit. Du **malʾākh**, le texte ne montre que la mission.
 
-Un autre récit va dans ce sens. Mānōaḥ demande son nom au **malʾākh** de **YHWH**, et il s'entend répondre : « *Pourquoi demandes-tu mon* **shém** ? *Il est* pèlīʾ », hors de ce qu'on peut saisir (Juges 13:17-18). Celui-là garde son nom. Gavřīʾél, lui, porte le même dans Daniel et dans Luc ; il dit le sien, et ==ce nom parle d'**ʾÉl**==.
+Un autre récit va dans ce sens. [[Manoaḥ|Mānōaḥ]] demande son nom au **malʾākh** de **YHWH**, et il s'entend répondre : « *Pourquoi demandes-tu mon* **shém** ? *Il est* pèlīʾ », hors de ce qu'on peut saisir (Juges 13:17-18). Celui-là garde son nom. Gavřīʾél, lui, porte le même dans Daniel et dans Luc ; il dit le sien, et ==ce nom parle d'**ʾÉl**==.
 
 ## D'où nous le savons
 
@@ -48,7 +48,7 @@ Un autre récit va dans ce sens. Mānōaḥ demande son nom au **malʾākh** de 
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée *Gavřīʾél*. C'est de là que vient « l'homme de **ʾÉl** ».
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, à la même entrée. C'est de là que vient « force divine ».
 - [R. H. Charles, *The Book of Enoch*, chapitre 20](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_20) et [chapitre 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). C'est la traduction lue ici pour la charge de Gavřīʾél dans 1 Hénoch.
-- [Rashi, *Commentaire de la Genèse*, 32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30), onzième siècle, pour les noms qui changent avec le service. [*Bəřéʾshīth Rabbāh*, 78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4), un recueil rabbinique plus ancien, le disait déjà, en citant Juges 13:18.
+- [Rashi, *Commentaire de la Genèse*, 32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30), onzième siècle, pour les noms qui changent avec le service. [*Bəřéʾshīth Řabbāh*, 78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4), un recueil rabbinique plus ancien, le disait déjà, en citant Juges 13:18.
 
 ## Source
 

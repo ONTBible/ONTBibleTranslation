@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de Yāhū ». Yāhū est une forme courte de **YHWH**.
 
 ## Pour un seul jour ?
 
-Maʿăséyāhū est un Léwī choisi pour la musique quand [[Dawid|Dāwid]] fait venir le coffre de **YHWH** (*1 Chroniques* 15:18). Il joue de la harpe avec sept autres, à côté de [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1 Chroniques* 15:20). Puis le coffre arrive, et Dāwid nomme ceux qui joueront désormais devant lui. Les autres joueurs de harpe y sont presque tous. Maʿăséyāhū et [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] n'y sont pas (*1 Chroniques* 16:5). La raison n'est pas donnée.
+Maʿăséyāhū est un [[Lewi|Léwī]] choisi pour la musique quand [[Dawid|Dāwid]] fait venir le coffre de **YHWH** (*1 Chroniques* 15:18). Il joue de la harpe avec sept autres, à côté de [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1 Chroniques* 15:20). Puis le coffre arrive, et [[Dawid|Dāwid]] nomme ceux qui joueront désormais devant lui. Les autres joueurs de harpe y sont presque tous. Maʿăséyāhū et [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] n'y sont pas (*1 Chroniques* 16:5). La raison n'est pas donnée.
 
 ## Le même nom
 

@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĀmon* / אָמֹן). Le nom veut dire « maître ouvrier », un homme habile dans son métier.
 
 ## Un prisonnier à garder
 
-ʾĀmon est le **sař** de la ville, celui qui en a la charge. Le **mèlèkh** de Yisřāʾél règne à Shoməřōn ; c'est donc sans doute de cette ville qu'il s'agit.
+ʾĀmon est le **sař** de la ville, celui qui en a la charge. Le **mèlèkh** de [[Yisraʾel|Yisřāʾél]] règne à [[Shomron|Shoməřōn]] ; c'est donc sans doute de cette ville qu'il s'agit.
 
 Un jour, on lui amène [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], qui vient d'annoncer au **mèlèkh** un désastre à la guerre. ʾĀmon et [[Yoʾash-fils-d-ʾAḥʾav|Yōʾāsh]], le fils du **mèlèkh**, doivent le mettre en prison, avec peu de pain et peu d'eau, jusqu'au retour du **mèlèkh** « *en **shālōm*** » (*1 Rois* 22:26-27). Le **mèlèkh** meurt au combat. La Bible ne dit pas ce qu'ʾĀmon a fait de son prisonnier.
 

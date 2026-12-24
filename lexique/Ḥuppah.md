@@ -9,13 +9,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *pp* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥuppāh* / חֻפָּה) veut dire « dais ». C'est la tente ou la chambre d'où sort la jeune mariée le jour des noces (*Joël* 2:16).
 
 ## Le treizième tour
 
-Ce beau nom est celui d'un **kohén**, un homme qui sert à l'autel. Le sort ouvre avec lui la seconde moitié des vingt-quatre tours : il a le treizième (*1 Chroniques* 24:13). Le scribe [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] l'inscrit, puis passe à [[Yeshevʾav|Yèshèvʾāv]]. Aucun autre homme de la Bible ne s'appelle Ḥuppāh. Sa famille n'est pas nommée parmi celles qui reviennent de Bāvèl.
+Ce beau nom est celui d'un **kohén**, un homme qui sert à l'autel. Le sort ouvre avec lui la seconde moitié des vingt-quatre tours : il a le treizième (*1 Chroniques* 24:13). Le scribe [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] l'inscrit, puis passe à [[Yeshevʾav|Yèshèvʾāv]]. Aucun autre homme de la Bible ne s'appelle Ḥuppāh. Sa famille n'est pas nommée parmi celles qui reviennent de [[Bavel|Bāvèl]].
 
 ## D'où nous le savons
 

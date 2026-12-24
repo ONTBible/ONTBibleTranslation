@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Malkhos* / Μάλχος). C'est un nom sémitique avec une fin grecque. On y reconnaît **mèlèkh**, le roi.
 
 ## L'oreille droite
 
-La nuit, dans un jardin, une troupe vient arrêter Yéshūaʿ. [[Kefaʾ|Kéfāʾ]] a une épée. Il la tire et frappe le serviteur du **kohén gādōl** : il lui coupe l'oreille droite. « *Le nom du serviteur était Malkhos* » (*Jean* 18:10).
+La nuit, dans un jardin, une troupe vient arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Kefaʾ|Kéfāʾ]] a une épée. Il la tire et frappe le serviteur du **kohén gādōl** : il lui coupe l'oreille droite. « *Le nom du serviteur était Malkhos* » (*Jean* 18:10).
 
-Quatre livres racontent ce coup d'épée, et seul *Jean* donne les deux noms. *Luc* ajoute que Yéshūaʿ touche l'oreille et guérit l'homme (*Luc* 22:51). Un peu plus tard, dans la cour, un parent de Malkhos reconnaît Kéfāʾ : « *Ne t'ai-je pas vu dans le jardin avec lui ?* » (*Jean* 18:26).
+Quatre livres racontent ce coup d'épée, et seul *Jean* donne les deux noms. *Luc* ajoute que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] touche l'oreille et guérit l'homme (*Luc* 22:51). Un peu plus tard, dans la cour, un parent de Malkhos reconnaît [[Kefaʾ|Kéfāʾ]] : « *Ne t'ai-je pas vu dans le jardin avec lui ?* » (*Jean* 18:26).
 
 ## D'où nous le savons
 

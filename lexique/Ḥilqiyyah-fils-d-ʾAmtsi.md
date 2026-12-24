@@ -9,15 +9,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥilqiyyāh* / חִלְקִיָּה). Le nom veut dire « ma part est Yāh ». Yāh est une forme courte de **YHWH**.
 
 ## Un nom qui va bien à un Léwī
 
-Ḥilqiyyāh est de la tribu de Léwī, parmi les ancêtres du chanteur ʾÉthān. Il est le fils d'[[ʾAmtsi-fils-de-Bani|ʾAmtsī]] et le père d'[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] (*1 Chroniques* 6:30 (6:45)).
+Ḥilqiyyāh est de la tribu de [[Lewi|Léwī]], parmi les ancêtres du chanteur [[ʾEtan-fils-de-Qishi|ʾÉthān]]. Il est le fils d'[[ʾAmtsi-fils-de-Bani|ʾAmtsī]] et le père d'[[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] (*1 Chroniques* 6:30 (6:45)).
 
-Quand le pays a été partagé, la tribu de Léwī n'a pas reçu de territoire comme les autres. « *C'est moi ta part* », avait dit **YHWH** à ʾAhăřon (*Nombres* 18:20). Le nom de Ḥilqiyyāh emploie ce même mot, *ḥélèq*, la part. Le texte ne dit pas que ses parents y pensaient.
+Quand le pays a été partagé, la tribu de [[Lewi|Léwī]] n'a pas reçu de territoire comme les autres. « *C'est moi ta part* », avait dit **YHWH** à [[ʾAharon|ʾAhăřon]] (*Nombres* 18:20). Le nom de Ḥilqiyyāh emploie ce même mot, *ḥélèq*, la part. Le texte ne dit pas que ses parents y pensaient.
 
 ## Voir aussi
 

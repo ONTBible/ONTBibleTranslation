@@ -10,13 +10,13 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). On ne sait pas au juste ce que ce nom veut dire. Une vingtaine d'hommes le portent dans la Bible.
 
 ## Le second Məshullām de la liste
 
-Au temps du grand **kohén** Yōyāqīm, Məshullām est chef de la famille de [[Ginneton|Ginnəthōn]] (*Néhémie* 12:16). Cette maison de **kohănīm** était là au premier retour (*Néhémie* 12:4). On retrouve le nom de Ginnəthōn sous l'engagement signé au temps de Nəḥèmyāh, et celui d'un [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] juste après, à un nom près (*Néhémie* 10:7-8 (10:6-7)). Ce sont des familles qui restent, même quand les hommes changent.
+Au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]], Məshullām est chef de la famille de [[Ginneton|Ginnəthōn]] (*Néhémie* 12:16). Cette maison de **kohănīm** était là au premier retour (*Néhémie* 12:4). On retrouve le nom de [[Ginneton|Ginnəthōn]] sous l'engagement signé au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], et celui d'un [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] juste après, à un nom près (*Néhémie* 10:7-8 (10:6-7)). Ce sont des familles qui restent, même quand les hommes changent.
 
 ## Le même nom
 

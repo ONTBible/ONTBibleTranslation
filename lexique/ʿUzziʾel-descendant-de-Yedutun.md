@@ -9,13 +9,13 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל) veut dire « ma force est **ʾÉl** ». **ʾÉl** est un nom de Dieu.
 
 ## Le quatorzième nom
 
-La liste s'arrête avec lui. ʿUzzīʾél descend de [[Yedutun|Yədūthūn]], un maître de chant du temps de Dāwid (*2 Chroniques* 29:14). Les quatorze hommes ne travaillent pas seuls : chacun va d'abord chercher ses frères (*2 Chroniques* 29:15). Ils rapportent aussi les objets que ʾĀḥāz avait mis au rebut. Ils les remettent en état et les posent devant l'autel de **YHWH** (*2 Chroniques* 29:19).
+La liste s'arrête avec lui. ʿUzzīʾél descend de [[Yedutun|Yədūthūn]], un maître de chant du temps de [[Dawid|Dāwid]] (*2 Chroniques* 29:14). Les quatorze hommes ne travaillent pas seuls : chacun va d'abord chercher ses frères (*2 Chroniques* 29:15). Ils rapportent aussi les objets que [[ʾAḥaz|ʾĀḥāz]] avait mis au rebut. Ils les remettent en état et les posent devant l'autel de **YHWH** (*2 Chroniques* 29:19).
 
 ## Voir aussi
 

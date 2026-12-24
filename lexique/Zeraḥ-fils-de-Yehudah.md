@@ -7,7 +7,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Zèřaḥ* / זֶרַח). Le nom veut dire « lumière qui se lève ». Le verbe *zāřaḥ*, se lever, se dit du soleil, le matin.
 
@@ -17,27 +17,27 @@
 
 Mais l'enfant rentre sa main, et son frère passe devant. On appelle ce frère [[Perets-fils-de-Yehudah|Pèřèts]], « brèche », à cause du passage qu'il s'est ouvert. Zèřaḥ naît ensuite, le fil rouge encore à la main (*Genèse* 38:30).
 
-==Sa main est sortie la première, et il est né le second.== Dans les listes de la famille, Pèřèts est nommé avant lui.
+==Sa main est sortie la première, et il est né le second.== Dans les listes de la famille, [[Perets-fils-de-Yehudah|Pèřèts]] est nommé avant lui.
 
 ## Le voleur de la famille
 
-Bien plus tard, la ville de Yəřīḥō est prise. Son butin est réservé à **YHWH** : personne ne doit rien garder. [[ʿAkhan|ʿĀkhān]], un descendant de Zèřaḥ, cache pourtant sous sa tente un beau manteau, de l'argent et un lingot d'or. Peu après, trente-six hommes meurent devant la ville de ʿAy.
+Bien plus tard, la ville de [[Yeriḥo|Yəřīḥō]] est prise. Son butin est réservé à **YHWH** : personne ne doit rien garder. [[ʿAkhan|ʿĀkhān]], un descendant de Zèřaḥ, cache pourtant sous sa tente un beau manteau, de l'argent et un lingot d'or. Peu après, trente-six hommes meurent devant la ville de [[ʿAi|ʿAy]].
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] fait avancer le peuple, tribu par tribu. Le choix tombe sur Yəhūdāh, puis sur le clan de Zèřaḥ, puis sur la maison de Zavdī. Enfin il tombe sur ʿĀkhān, « *fils de Kařmī, fils de Zavdī, fils de Zèřaḥ* » (*Josué* 7:18).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] fait avancer le peuple, tribu par tribu. Le choix tombe sur [[Yehudah|Yəhūdāh]], puis sur le clan de Zèřaḥ, puis sur la maison de [[Zavdi-fils-de-Zeraḥ|Zavdī]]. Enfin il tombe sur [[ʿAkhan|ʿĀkhān]], « *fils de [[Karmi-fils-de-Zavdi|Kařmī]], fils de [[Zavdi-fils-de-Zeraḥ|Zavdī]], fils de Zèřaḥ* » (*Josué* 7:18).
 
-Quand on l'emmène pour le mettre à mort, le texte l'appelle seulement « *ʿĀkhān, fils de Zèřaḥ* » (*Josué* 7:24). En hébreu, « fils » se dit aussi d'un descendant plus lointain.
+Quand on l'emmène pour le mettre à mort, le texte l'appelle seulement « [[ʿAkhan|ʿĀkhān]]*, fils de Zèřaḥ* » (*Josué* 7:24). En hébreu, « fils » se dit aussi d'un descendant plus lointain.
 
 ## Des noms de sages
 
-*1 Chroniques* 2:6 donne cinq fils à Zèřaḥ : Zimřī, ʾÉthān, Hémān, Kalkol et Dāřaʿ. Zimřī est peut-être le Zavdī du livre de *Josué* ; les deux noms se ressemblent, et le texte n'explique pas l'écart.
+*1 Chroniques* 2:6 donne cinq fils à Zèřaḥ : Zimřī, [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]], [[Heman-fils-de-Zeraḥ|Hémān]], [[Kalkol-fils-de-Zeraḥ|Kalkol]] et [[Daraʿ|Dāřaʿ]]. Zimřī est peut-être le [[Zavdi-fils-de-Zeraḥ|Zavdī]] du livre de *Josué* ; les deux noms se ressemblent, et le texte n'explique pas l'écart.
 
-Les quatre autres noms font penser à des sages célèbres. Pour dire combien le **mèlèkh** Shəlomoh est sage, on le place au-dessus d'ʾÉthān, de Hémān, de Kalkol et de Dařdaʿ (*1 Rois* 5:11 (4:31)). Un psaume porte le nom de Hémān, un autre celui d'ʾÉthān (*Psaumes* 88:1 ; 89:1). Tous deux y sont appelés « *l'ʾÈzřāḥī* », ce qui veut peut-être dire « de la famille de Zèřaḥ ».
+Les quatre autres noms font penser à des sages célèbres. Pour dire combien le **mèlèkh** [[Shelomoh|Shəlomoh]] est sage, on le place au-dessus d'[[ʾEtan-l-ʾEzraḥi|ʾÉthān]], de [[Heman-fils-de-Maḥol|Hémān]], de [[Kalkol-fils-de-Maḥol|Kalkol]] et de [[Dardaʿ|Dařdaʿ]] (*1 Rois* 5:11 (4:31)). Un psaume porte le nom de [[Heman-fils-de-Maḥol|Hémān]], un autre celui d'[[ʾEtan-l-ʾEzraḥi|ʾÉthān]] (*Psaumes* 88:1 ; 89:1). Tous deux y sont appelés « *l'[[ʾEzraḥi|ʾÈzřāḥī]]* », ce qui veut peut-être dire « de la famille de Zèřaḥ ».
 
-Sont-ce les mêmes hommes ? *1 Rois* parle aussi de « *fils de Māḥōl* », et le texte ne tranche pas.
+Sont-ce les mêmes hommes ? *1 Rois* parle aussi de « *fils de [[Maḥol|Māḥōl]]* », et le texte ne tranche pas.
 
 ## Un clan qui se maintient
 
-Au désert, les descendants de Zèřaḥ forment l'un des clans de Yəhūdāh (*Nombres* 26:20). Après le retour de Bāvèl, six cent quatre-vingt-dix d'entre eux habitent à Yəřūshālayim, avec [[Yeʿuʾel|Yəʿūʾél]] (*1 Chroniques* 9:6).
+Au désert, les descendants de Zèřaḥ forment l'un des clans de [[Yehudah|Yəhūdāh]] (*Nombres* 26:20). Après le retour de [[Bavel|Bāvèl]], six cent quatre-vingt-dix d'entre eux habitent à [[Yerushalayim|Yəřūshālayim]], avec [[Yeʿuʾel|Yəʿūʾél]] (*1 Chroniques* 9:6).
 
 Un autre, [[Petaḥyah-fils-de-Meshezavʾel|Pəthaḥyāh]], se tient « *à la main du **mèlèkh**, pour toute affaire du peuple* » (*Néhémie* 11:24). Il s'occupe auprès du roi de Perse de ce qui concerne les siens.
 

@@ -8,13 +8,13 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂmatsyāh* / אֲמַצְיָה). Le nom veut dire « Yāh a été puissant ». Yāh est une forme courte de **YHWH**.
 
 ## Le même verbe, deux fois dans la famille
 
-Cet ʾĂmatsyāh est un ancêtre du chanteur ʾÉthān, dans la tribu de Léwī (*1 Chroniques* 6:30 (6:45)). Son père est [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]], et son grand-père s'appelle ʾAmtsī (*1 Chroniques* 6:31 (6:46)).
+Cet ʾĂmatsyāh est un ancêtre du chanteur [[ʾEtan-fils-de-Qishi|ʾÉthān]], dans la tribu de [[Lewi|Léwī]] (*1 Chroniques* 6:30 (6:45)). Son père est [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]], et son grand-père s'appelle [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1 Chroniques* 6:31 (6:46)).
 
 ʾAmtsī et ʾĂmatsyāh viennent du même verbe, *ʾāmats*, « être fort ». Le petit-fils porte donc presque le nom de son grand-père, avec Yāh en plus.
 

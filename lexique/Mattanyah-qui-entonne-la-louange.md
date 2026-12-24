@@ -8,19 +8,19 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) veut dire « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## Celui qui commence
 
-Mattanyāh est un Léwī, de la famille des chanteurs d'[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]. Il habite Yəřūshālayim après le retour de Bāvèl (*1 Chroniques* 9:15). Quand on prie, c'est lui qui donne le départ : il est « *le chef pour commencer* », celui qui lance la louange (*Néhémie* 11:17). ==Les autres attendent sa voix.== [[Baqbuqyah|Baqbuqyāh]] vient après lui, « *le second parmi ses frères* ».
+Mattanyāh est un [[Lewi|Léwī]], de la famille des chanteurs d'[[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]. Il habite [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]] (*1 Chroniques* 9:15). Quand on prie, c'est lui qui donne le départ : il est « *le chef pour commencer* », celui qui lance la louange (*Néhémie* 11:17). ==Les autres attendent sa voix.== [[Baqbuqyah|Baqbuqyāh]] vient après lui, « *le second parmi ses frères* ».
 
 ## Deux autres listes
 
-Une liste nomme les Ləwiyyim montés de Bāvèl avec Zəřubbāvèl. Un Mattanyāh y est chargé des chants de louange, lui et ses frères (*Néhémie* 12:8).
+Une liste nomme les [[Lewi|Ləwiyyim]] montés de [[Bavel|Bāvèl]] avec [[Zerubbavel|Zəřubbāvèl]]. Un Mattanyāh y est chargé des chants de louange, lui et ses frères (*Néhémie* 12:8).
 
-Une autre liste compte Mattanyāh et Baqbuqyāh parmi les portiers. Ils gardent les réserves, près des portes (*Néhémie* 12:25).
+Une autre liste compte Mattanyāh et [[Baqbuqyah|Baqbuqyāh]] parmi les portiers. Ils gardent les réserves, près des portes (*Néhémie* 12:25).
 
 Le nom et le voisin sont les mêmes. Mais ces listes ne parlent pas toutes de la même époque. Est-ce un seul homme, qui aurait vécu longtemps ? Ou une famille qui garde le nom de son ancêtre ? Le texte ne le dit pas.
 

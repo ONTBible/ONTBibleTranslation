@@ -7,23 +7,23 @@
 - *sh* : le « ch » de « chat ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Shélāh* / שֵׁלָה). On ne sait pas ce que ce nom veut dire. Il lui a été donné par sa mère, à Kəzīv (*Genèse* 38:5).
+(*Shélāh* / שֵׁלָה). On ne sait pas ce que ce nom veut dire. Il lui a été donné par sa mère, à [[Keziv|Kəzīv]] (*Genèse* 38:5).
 
 ## Celui qu'on garde à la maison
 
 Shélāh a deux grands frères, et les deux sont morts après avoir pris [[Tamar-belle-fille-de-Yehudah|Tāmāř]] pour **ʾishshāh**. C'est maintenant son tour de donner un enfant à cette maison.
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], son père, a peur. Il renvoie Tāmāř chez son propre père, « *jusqu'à ce que grandisse Shélāh, mon fils* ». En lui-même, il pense : « *De peur qu'il ne meure, lui aussi, comme ses frères* » (*Genèse* 38:11).
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], son père, a peur. Il renvoie [[Tamar-belle-fille-de-Yehudah|Tāmāř]] chez son propre père, « *jusqu'à ce que grandisse Shélāh, mon fils* ». En lui-même, il pense : « *De peur qu'il ne meure, lui aussi, comme ses frères* » (*Genèse* 38:11).
 
-Shélāh grandit. Rien ne se passe. Tāmāř voit bien qu'on ne la lui donne pas (*Genèse* 38:14), et elle agit seule. Plus tard, Yəhūdāh reconnaîtra qu'il a eu tort : « *je ne l'ai pas donnée à Shélāh, mon fils* » (*Genèse* 38:26).
+Shélāh grandit. Rien ne se passe. [[Tamar-belle-fille-de-Yehudah|Tāmāř]] voit bien qu'on ne la lui donne pas (*Genèse* 38:14), et elle agit seule. Plus tard, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] reconnaîtra qu'il a eu tort : « *je ne l'ai pas donnée à Shélāh, mon fils* » (*Genèse* 38:26).
 
 Dans toute cette affaire, Shélāh ne dit pas un mot. On ne sait pas ce qu'il en pensait.
 
 ## Des tisserands et des potiers
 
-Il a eu des enfants, d'une femme que la Bible ne nomme pas. Au désert, ses descendants forment un clan de Yəhūdāh, celui des Shélānī (*Nombres* 26:20).
+Il a eu des enfants, d'une femme que la Bible ne nomme pas. Au désert, ses descendants forment un clan de [[Yehudah|Yəhūdāh]], celui des Shélānī (*Nombres* 26:20).
 
 *1 Chroniques* 4:21-23 parle d'eux avec des détails rares dans une liste. Le premier fils de Shélāh s'appelle [[ʿEr-fils-de-Shelah|ʿÉř]], comme l'oncle mort. Certaines familles travaillent le lin fin. D'autres sont potiers et vivent auprès du **mèlèkh**, à son service. « *Ces choses sont anciennes* », note le texte.
 

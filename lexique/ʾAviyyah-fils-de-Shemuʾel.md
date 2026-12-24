@@ -9,21 +9,21 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה). Le nom veut dire « *Yāh* est mon père ». *Yāh* est une forme courte de **YHWH**.
 
 ## Juge à Bəʾéř Shèvaʿ
 
-[[Shemuʾel|Shəmūʾél]] a vieilli. Il nomme ses deux fils juges en Yisřāʾél. ʾĂviyyāh est le second, après [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]. Ils siègent à Bəʾéř Shèvaʿ, tout au midi du pays (*1 Samuel* 8:2).
+[[Shemuʾel|Shəmūʾél]] a vieilli. Il nomme ses deux fils juges en [[Yisraʾel|Yisřāʾél]]. ʾĂviyyāh est le second, après [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]. Ils siègent à [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], tout au midi du pays (*1 Samuel* 8:2).
 
 Ils ne vivent pas comme leur père. Ils courent après le gain, « *ils prirent des cadeaux et tordirent le **mishpāt*** », le jugement droit (*1 Samuel* 8:3).
 
 ## La demande des anciens
 
-Les anciens de Yisřāʾél viennent trouver Shəmūʾél. ==Tu es vieux, disent-ils, et tes fils ne suivent pas tes chemins : donne-nous un **mèlèkh**== (*1 Samuel* 8:5). C'est ainsi que Yisřāʾél aura son premier roi, Shāʾūl.
+Les anciens de [[Yisraʾel|Yisřāʾél]] viennent trouver [[Shemuʾel|Shəmūʾél]]. ==Tu es vieux, disent-ils, et tes fils ne suivent pas tes chemins : donne-nous un **mèlèkh**== (*1 Samuel* 8:5). C'est ainsi que [[Yisraʾel|Yisřāʾél]] aura son premier roi, [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-ʾĂviyyāh reparaît dans la liste des fils de Shəmūʾél (*1 Chroniques* 6:13 (6:28)). On n'y parle pas de cette affaire.
+ʾĂviyyāh reparaît dans la liste des fils de [[Shemuʾel|Shəmūʾél]] (*1 Chroniques* 6:13 (6:28)). On n'y parle pas de cette affaire.
 
 ## Voir aussi
 

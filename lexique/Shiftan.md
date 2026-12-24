@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Shiftān* / שִׁפְטָן). Le nom vient du verbe *shāfat*, juger, qui a aussi donné **mishpāt**, le jugement.
 
 ## Un père dans la tribu d'ʾÈfřayim
 
-Avant l'entrée en Kənaʿan, **YHWH** nomme à Moshèh les hommes qui répartiront la terre. La liste avance tribu par tribu. Pour [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], elle donne « *un chef : [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]], fils de Shiftān* » (*Nombres* 34:24).
+Avant l'entrée en [[Kenaʿan|Kənaʿan]], **YHWH** nomme à [[Mosheh|Moshèh]] les hommes qui répartiront la terre. La liste avance tribu par tribu. Pour [[ʾEfrayim|ʾÈfřayim]], elle donne « *un chef : [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]], fils de Shiftān* » (*Nombres* 34:24).
 
 C'est la seule fois que Shiftān est nommé. On ne connaît ni son âge, ni sa famille, ni ce qu'il a fait. Le texte ne dit pas non plus s'il était encore en vie.
 

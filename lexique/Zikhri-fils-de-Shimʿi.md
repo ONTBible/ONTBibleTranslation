@@ -7,13 +7,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zikhřī* / זִכְרִי). Le nom se rattache au verbe *zākhař*, se souvenir.
 
 ## Trois Zikhřī en neuf versets
 
-Zikhřī est le deuxième fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]] (*1 Chroniques* 8:19). Quatre versets plus bas, [[Zikhri-fils-de-Shashaq|un fils de Shāshāq]] s'appelle comme lui. Encore quatre versets, et c'est [[Zikhri-fils-de-Yeroḥam|un fils de Yəřoḥām]]. Les trois sont de la tribu de Binyāmin, et leurs familles habitent Yəřūshālayim (*1 Chroniques* 8:28). Dans la même ville, il fallait donc le nom du père pour savoir de quel Zikhřī on parlait.
+Zikhřī est le deuxième fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]] (*1 Chroniques* 8:19). Quatre versets plus bas, [[Zikhri-fils-de-Shashaq|un fils de Shāshāq]] s'appelle comme lui. Encore quatre versets, et c'est [[Zikhri-fils-de-Yeroḥam|un fils de Yəřoḥām]]. Les trois sont de la tribu de [[Binyamin|Binyāmin]], et leurs familles habitent [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 8:28). Dans la même ville, il fallait donc le nom du père pour savoir de quel Zikhřī on parlait.
 
 ## Voir aussi
 

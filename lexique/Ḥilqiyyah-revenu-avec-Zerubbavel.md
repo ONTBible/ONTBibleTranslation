@@ -9,15 +9,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥilqiyyāh* / חִלְקִיָּה) veut dire « ma part, c'est Yāh ». *Yāh* est une forme courte de **YHWH**. La part, c'est ce qui revient à quelqu'un dans un partage.
 
 ## Un nom qui va bien à un kohén
 
-Les **kohănīm** servent au sanctuaire. Quand le pays avait été partagé entre les tribus, eux n'avaient pas reçu de terre : **YHWH** avait dit à ʾAhăřon qu'il serait lui-même sa part (*Nombres* 18:20).
+Les **kohănīm** servent au sanctuaire. Quand le pays avait été partagé entre les tribus, eux n'avaient pas reçu de terre : **YHWH** avait dit à [[ʾAharon|ʾAhăřon]] qu'il serait lui-même sa part (*Nombres* 18:20).
 
-Ḥilqiyyāh est l'un de leurs chefs au retour de Bāvèl (*Néhémie* 12:7). Dans la génération qui suit, sa famille est conduite par [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh]] (*Néhémie* 12:21).
+Ḥilqiyyāh est l'un de leurs chefs au retour de [[Bavel|Bāvèl]] (*Néhémie* 12:7). Dans la génération qui suit, sa famille est conduite par [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh]] (*Néhémie* 12:21).
 
 ## Le même nom
 

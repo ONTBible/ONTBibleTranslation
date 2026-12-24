@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yishpān* / יִשְׁפָּן). On ne sait pas ce que ce nom veut dire.
 
 ## Le premier de onze frères
 
-Yishpān est nommé en tête des fils de [[Shashaq|Shāshāq]] (*1 Chroniques* 8:22). Le texte ne dit pas qu'il est l'aîné, mais dans ces listes le premier nommé l'est souvent. Après lui viennent dix frères, jusqu'à [[Penuʾel-fils-de-Shashaq|Pənūʾél]]. Toute la famille est de la tribu de Binyāmin. Elle est comptée parmi celles qui se sont installées à Yəřūshālayim (*1 Chroniques* 8:28).
+Yishpān est nommé en tête des fils de [[Shashaq|Shāshāq]] (*1 Chroniques* 8:22). Le texte ne dit pas qu'il est l'aîné, mais dans ces listes le premier nommé l'est souvent. Après lui viennent dix frères, jusqu'à [[Penuʾel-fils-de-Shashaq|Pənūʾél]]. Toute la famille est de la tribu de [[Binyamin|Binyāmin]]. Elle est comptée parmi celles qui se sont installées à [[Yerushalayim|Yəřūshālayim]] (*1 Chroniques* 8:28).
 
 ## Voir aussi
 

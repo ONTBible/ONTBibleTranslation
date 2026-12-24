@@ -10,13 +10,13 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Shəvūʾél* / שְׁבוּאֵל) : on ne sait pas ce que ce nom veut dire. On y reconnaît seulement **ʾÉl**, Dieu.
 
 ## Deux hommes, deux écritures
 
-Le quatrième fils de [[Heman-le-chanteur|Hémān]] s'appelle Shəvūʾél dans la liste des frères (*1 Chroniques* 25:4). Il devient Shūvāʾél au treizième tour de chant (*1 Chroniques* 25:20). La même chose arrive à un autre homme de Léwī, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], un descendant de Moshèh. Il est écrit d'une façon en *1 Chroniques* 23:16, et de l'autre en 24:20. C'étaient donc deux formes d'un seul nom.
+Le quatrième fils de [[Heman-le-chanteur|Hémān]] s'appelle Shəvūʾél dans la liste des frères (*1 Chroniques* 25:4). Il devient [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]] au treizième tour de chant (*1 Chroniques* 25:20). La même chose arrive à un autre homme de [[Lewi|Léwī]], [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], un descendant de [[Mosheh|Moshèh]]. Il est écrit d'une façon en *1 Chroniques* 23:16, et de l'autre en 24:20. C'étaient donc deux formes d'un seul nom.
 
 ## Voir aussi
 

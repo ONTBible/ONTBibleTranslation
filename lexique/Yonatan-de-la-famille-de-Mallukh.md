@@ -7,13 +7,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) veut dire « **YHWH** a donné ». *Yō* est une forme courte de **YHWH**.
 
 ## Un nom de famille mal copié ?
 
-Yōnāthān est chef d'une famille de **kohănīm**, au temps du grand **kohén** Yōyāqīm (*Néhémie* 12:14). Laquelle ? Les lettres hébraïques donnent *Məlūkhī*, un nom qu'on ne trouve nulle part ailleurs. Dans la liste du retour, à cette place, il y avait [[Mallukh-kohen-chef-de-famille|Mallūkh]] (*Néhémie* 12:2). C'est donc sans doute de sa maison qu'il s'agit. Le nom qui suivait, Ḥattūsh, n'est pas repris dans la nouvelle liste.
+Yōnāthān est chef d'une famille de **kohănīm**, au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]] (*Néhémie* 12:14). Laquelle ? Les lettres hébraïques donnent [[Mallukh-kohen-chef-de-famille|Məlūkhī]], un nom qu'on ne trouve nulle part ailleurs. Dans la liste du retour, à cette place, il y avait [[Mallukh-kohen-chef-de-famille|Mallūkh]] (*Néhémie* 12:2). C'est donc sans doute de sa maison qu'il s'agit. Le nom qui suivait, [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]], n'est pas repris dans la nouvelle liste.
 
 ## Le même nom
 

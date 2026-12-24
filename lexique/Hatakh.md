@@ -8,7 +8,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Hăthākh* / הֲתָךְ). C'est sans doute un nom étranger. On ne sait pas ce qu'il veut dire.
 
@@ -20,11 +20,11 @@ Il va le trouver sur la place de la ville, devant la porte du roi (*Esther* 4:6)
 
 ## Ce qu'il porte
 
-Mořdŏkhay lui raconte tout : la somme d'argent promise par Hāmān, le peuple qu'on va détruire. Il lui remet une copie de la loi, pour qu'il la montre à la reine. Hăthākh revient et répète ses paroles (*Esther* 4:9).
+[[Mordekhai|Mořdŏkhay]] lui raconte tout : la somme d'argent promise par [[Haman|Hāmān]], le peuple qu'on va détruire. Il lui remet une copie de la loi, pour qu'il la montre à la reine. Hăthākh revient et répète ses paroles (*Esther* 4:9).
 
-ʾÈstéř le renvoie avec une réponse : qui entre chez le roi sans être appelé risque la mort (*Esther* 4:10-11). ==Un secret qui pouvait lui coûter la vie passe par cet homme, et il ne le trahit pas.==
+[[ʾEster|ʾÈstéř]] le renvoie avec une réponse : qui entre chez le roi sans être appelé risque la mort (*Esther* 4:10-11). ==Un secret qui pouvait lui coûter la vie passe par cet homme, et il ne le trahit pas.==
 
-Ensuite, le récit dit seulement qu'« *on rapporta* » les paroles d'ʾÈstéř (*Esther* 4:12). Hăthākh n'est plus nommé.
+Ensuite, le récit dit seulement qu'« *on rapporta* » les paroles d'[[ʾEster|ʾÈstéř]] (*Esther* 4:12). Hăthākh n'est plus nommé.
 
 ## D'où nous le savons
 

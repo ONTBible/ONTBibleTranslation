@@ -8,13 +8,13 @@
 - *she* : un *e* très bref, presque avalé.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Shəlomīth* / שְׁלֹמִית) se rattache à **shālōm**, l'état de celui à qui rien ne manque. Des femmes le portent aussi.
 
 ## Absent d'une liste, chef dans l'autre
 
-[[Yitshar|Yitshāř]] est l'oncle de Moshèh. Le livre de l'*Exode* lui donne trois fils, et Shəlomīth n'y est pas (*Exode* 6:21). Au temps de [[Dawid|Dāwid]], c'est pourtant lui « *le chef* » des fils de Yitshāř (*1 Chroniques* 23:18). « Fils » veut sans doute dire ici « descendant ». Au chapitre suivant, son nom s'écrit Shəlomōth, et [[Yaḥat-fils-de-Shelomit|Yaḥath]] est nommé après lui (*1 Chroniques* 24:22).
+[[Yitshar|Yitshāř]] est l'oncle de [[Mosheh|Moshèh]]. Le livre de l'*Exode* lui donne trois fils, et Shəlomīth n'y est pas (*Exode* 6:21). Au temps de [[Dawid|Dāwid]], c'est pourtant lui « *le chef* » des fils de [[Yitshar|Yitshāř]] (*1 Chroniques* 23:18). « Fils » veut sans doute dire ici « descendant ». Au chapitre suivant, son nom s'écrit Shəlomōth, et [[Yaḥat-fils-de-Shelomit|Yaḥath]] est nommé après lui (*1 Chroniques* 24:22).
 
 ## Voir aussi
 

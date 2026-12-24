@@ -8,15 +8,15 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ».
 
 ## La septième trompette
 
-Ḥănanyāh est le dernier des sept **kohănīm** qui tiennent une trompette, dans la maison de Dieu (*Néhémie* 12:41). On chante, on apporte de grandes offrandes, tout le monde se réjouit. Les femmes et les enfants sont de la fête, et « *la joie de Yəřūshālayim s'entendit de loin* » (*Néhémie* 12:43).
+Ḥănanyāh est le dernier des sept **kohănīm** qui tiennent une trompette, dans la maison de Dieu (*Néhémie* 12:41). On chante, on apporte de grandes offrandes, tout le monde se réjouit. Les femmes et les enfants sont de la fête, et « *la joie de [[Yerushalayim|Yəřūshālayim]] s'entendit de loin* » (*Néhémie* 12:43).
 
-Un [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]] dirigeait une famille de **kohănīm** au temps du grand **kohén** Yōyāqīm (*Néhémie* 12:12). Ce peut être un parent plus âgé, ou le même homme.
+Un [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]] dirigeait une famille de **kohănīm** au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]] (*Néhémie* 12:12). Ce peut être un parent plus âgé, ou le même homme.
 
 ## Le même nom
 

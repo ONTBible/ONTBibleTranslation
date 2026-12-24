@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Tsūř* / צוּר). Le nom veut dire « rocher ».
 
 ## Un chef de Midyān
 
-Tsūř est à la tête de plusieurs clans de Midyān. Sa fille [[Kozbi|Kozbī]] est tuée au camp de Yisřāʾél, en même temps que Zimřī (*Nombres* 25:15).
+Tsūř est à la tête de plusieurs clans de [[Midyan|Midyān]]. Sa fille [[Kozbi|Kozbī]] est tuée au camp de [[Yisraʾel|Yisřāʾél]], en même temps que [[Zimri-fils-de-Saluʾ|Zimřī]] (*Nombres* 25:15).
 
-Peu après, la guerre éclate. Cinq **məlākhīm** de Midyān, des hommes qui y règnent, meurent au combat, et l'un d'eux s'appelle [[Tsur-melekh-de-Midyan|Tsūř]] (*Nombres* 31:8). Est-ce le père de Kozbī ? C'est bien possible, car le pays, le nom et le moment sont les mêmes. Mais le texte ne fait pas le lien.
+Peu après, la guerre éclate. Cinq **məlākhīm** de [[Midyan|Midyān]], des hommes qui y règnent, meurent au combat, et l'un d'eux s'appelle [[Tsur-melekh-de-Midyan|Tsūř]] (*Nombres* 31:8). Est-ce le père de [[Kozbi|Kozbī]] ? C'est bien possible, car le pays, le nom et le moment sont les mêmes. Mais le texte ne fait pas le lien.
 
 ## Voir aussi
 

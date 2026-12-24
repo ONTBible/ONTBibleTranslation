@@ -8,13 +8,13 @@
 - *khe* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Sākhəyāh* / שָׂכְיָה). On ne sait pas ce que ce nom veut dire. Il n'est écrit qu'une fois dans la Bible.
 
 ## Entre deux frères
 
-Sākhəyāh est nommé entre [[Yeʿuts|Yəʿūts]] et [[Mirmah|Miřmāh]] (*1 Chroniques* 8:10). Leur père, de la tribu de Binyāmin, est installé dans la campagne de Mōʾāv. C'est là que ses fils grandissent, loin des villes de leur tribu. La liste les compte pourtant avec Binyāmin : la famille suit le père, où qu'il habite.
+Sākhəyāh est nommé entre [[Yeʿuts|Yəʿūts]] et [[Mirmah|Miřmāh]] (*1 Chroniques* 8:10). Leur père, de la tribu de [[Binyamin|Binyāmin]], est installé dans la campagne de [[Moʾav|Mōʾāv]]. C'est là que ses fils grandissent, loin des villes de leur tribu. La liste les compte pourtant avec [[Binyamin|Binyāmin]] : la famille suit le père, où qu'il habite.
 
 ## Voir aussi
 

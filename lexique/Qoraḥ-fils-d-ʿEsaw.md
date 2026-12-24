@@ -8,23 +8,23 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Qořaḥ* / קֹרַח). Peut-être « calvitie », la tête sans cheveux. Son père, lui, était né couvert de poils (*Genèse* 25:25).
 
 ## Le dernier garçon d'ʾOhŏlīvāmāh
 
-Qořaḥ est le troisième fils que [[ʾOholivamah|ʾOhŏlīvāmāh]] donne à [[ʾEdom|ʿÉsāw]], et le dernier de tous ses fils dans la liste (*Genèse* 36:5). Il naît en Kənaʿan. Sa famille part ensuite pour la montagne de Séʿīř, avec tous ses biens. C'est là qu'il devient chef (*Genèse* 36:18).
+Qořaḥ est le troisième fils que [[ʾOholivamah|ʾOhŏlīvāmāh]] donne à [[ʿEsaw|ʿÉsāw]], et le dernier de tous ses fils dans la liste (*Genèse* 36:5). Il naît en [[Kenaʿan|Kənaʿan]]. Sa famille part ensuite pour la montagne de [[Seʿir|Séʿīř]], avec tous ses biens. C'est là qu'il devient chef (*Genèse* 36:18).
 
 ## Deux chefs du même nom
 
-Deux versets plus haut, la liste nomme déjà un « *chef Qořaḥ* », mais parmi les descendants d'ʾĔlīfaz, un autre fils de ʿÉsāw (*Genèse* 36:16). Est-ce un neveu, [[Qoraḥ-fils-d-ʾElifaz|Qořaḥ]], qui porte le nom de son oncle ? Ou le même groupe, compté dans deux familles ? Le texte ne le dit pas.
+Deux versets plus haut, la liste nomme déjà un « *chef Qořaḥ* », mais parmi les descendants d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], un autre fils de [[ʿEsaw|ʿÉsāw]] (*Genèse* 36:16). Est-ce un neveu, [[Qoraḥ-fils-d-ʾElifaz|Qořaḥ]], qui porte le nom de son oncle ? Ou le même groupe, compté dans deux familles ? Le texte ne le dit pas.
 
-Le Qořaḥ le plus connu viendra plus tard. C'est un homme de Léwī, qui se dresse contre Moshèh au désert (*Nombres* 16:1-3).
+Le [[Qoraḥ|Qořaḥ]] le plus connu viendra plus tard. C'est un homme de [[Lewi|Léwī]], qui se dresse contre [[Mosheh|Moshèh]] au désert (*Nombres* 16:1-3).
 
 ## Voir aussi
 
-Ses parents : [[ʾEdom|ʿÉsāw]] son père et [[ʾOholivamah|ʾOhŏlīvāmāh]] sa mère.
+Ses parents : [[ʿEsaw|ʿÉsāw]] son père et [[ʾOholivamah|ʾOhŏlīvāmāh]] sa mère.
 
 Ses frères : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] et [[Yaʿlam|Yaʿlām]].
 

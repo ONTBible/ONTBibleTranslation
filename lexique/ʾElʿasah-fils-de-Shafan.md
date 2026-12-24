@@ -9,17 +9,17 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿāsāh* / אֶלְעָשָׂה) veut dire « **ʾÉl** a fait ».
 
 ## Une lettre dans les bagages
 
-Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] envoie ʾÈlʿāsāh à Bāvèl, auprès de Nəvūkhadnètstsař, avec [[Gemaryah|Gəmařyāh]]. [[Yirmeyahu|Yiřməyāhū]] profite du voyage. Il leur confie une lettre pour ceux de Yəhūdāh que l'on a déjà emmenés là-bas (*Jérémie* 29:3).
+Le **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] envoie ʾÈlʿāsāh à [[Bavel|Bāvèl]], auprès de [[Nevukhadnettsar|Nəvūkhadnètstsař]], avec [[Gemaryah|Gəmařyāh]]. [[Yirmeyahu|Yiřməyāhū]] profite du voyage. Il leur confie une lettre pour ceux de [[Yehudah|Yəhūdāh]] que l'on a déjà emmenés là-bas (*Jérémie* 29:3).
 
 La lettre surprend. Bâtissez des maisons, plantez des jardins, mariez vos enfants. Cherchez le **shālōm** de la ville où vous êtes, c'est-à-dire que rien ne lui manque.
 
-Le père d'ʾÈlʿāsāh, s'il s'agit bien du scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], a plusieurs fils à la cour, et deux autres prennent aussi la défense de Yiřməyāhū ou de son livre.
+Le père d'ʾÈlʿāsāh, s'il s'agit bien du scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], a plusieurs fils à la cour, et deux autres prennent aussi la défense de [[Yirmeyahu|Yiřməyāhū]] ou de son livre.
 
 ## Voir aussi
 

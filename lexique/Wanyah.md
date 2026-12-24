@@ -8,7 +8,7 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Wanyāh* / וַנְיָה) : on ne sait pas ce que ce nom veut dire.
 

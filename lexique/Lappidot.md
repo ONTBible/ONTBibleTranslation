@@ -7,7 +7,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *pp* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Lappīdōth* / לַפִּידוֹת) — le pluriel de *lappīd* (*lappīd* / לַפִּיד), ==la torche==. *Lappīdōth* : ==des torches==. Le pluriel est curieux. Partout ailleurs, *lappīd* fait *lappidīm*, au masculin ; ici seulement il prend la terminaison *-ōth*, celle du féminin. ==Un **shém** au pluriel, et au pluriel inhabituel== — si c'est bien un **shém**.
 
@@ -15,10 +15,10 @@
 
 Il paraît ==une seule fois==, et pas comme quelqu'un : comme un titre de [[Devorah|Dəvōřāh]]. *ʾishshāh nəvīʾāh, ʾéshèth Lappīdōth* — une **ʾishshāh** qui est **nāvīʾ**, *ʾéshèth Lappīdōth*. Et cette expression ==se lit de deux façons==, que l'hébreu laisse ouvertes l'une et l'autre :
 
-- *ʾéshèth* est la forme construite de **ʾishshāh**, et *ʾéshèth X* dit d'ordinaire ==l'**ʾishshāh** de X== — c'est la tournure du même chapitre pour Yāʿél, *ʾéshèth Ḥèvèř*. Lappīdōth est alors ==son **ʾīsh**==, et le texte n'en dit rien de plus ;
+- *ʾéshèth* est la forme construite de **ʾishshāh**, et *ʾéshèth X* dit d'ordinaire ==l'**ʾishshāh** de X== — c'est la tournure du même chapitre pour [[Yaʿel|Yāʿél]], *ʾéshèth [[Ḥever-le-Qeni|Ḥèvèř]]*. Lappīdōth est alors ==son **ʾīsh**==, et le texte n'en dit rien de plus ;
 - mais *ʾéshèth* dit aussi ==une **ʾishshāh** de== telle qualité — *ʾéshèth ḥayil*, l'**ʾishshāh** de force. *ʾéshèth Lappīdōth* serait alors ==une **ʾishshāh** de torches==, une **ʾishshāh** de flamme.
 
-Une tradition rabbinique a trouvé un troisième chemin : elle fait de Lappīdōth ==un autre nom de Bāřāq==, dont le **shém** dit *l'éclair* — torches et éclair, le feu d'en bas et le feu d'en haut. ==Le texte ne fait pas ce rapprochement==, et l'ONT ne le fait pas à sa place.
+Une tradition rabbinique a trouvé un troisième chemin : elle fait de Lappīdōth ==un autre nom de [[Baraq|Bāřāq]]==, dont le **shém** dit *l'éclair* — torches et éclair, le feu d'en bas et le feu d'en haut. ==Le texte ne fait pas ce rapprochement==, et l'ONT ne le fait pas à sa place.
 
 ## Les torches du même livre
 

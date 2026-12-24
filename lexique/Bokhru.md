@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Bokhřū* / בֹּכְרוּ). Le nom ressemble à *bəkhōř*, « le premier-né ».
 
@@ -16,7 +16,7 @@
 
 Bokhřū est le deuxième fils d'[[ʾAtsel|ʾĀtsél]], après [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]] (*1 Chroniques* 8:38 et 9:44). C'est étrange, pour un nom qui fait penser à l'aîné.
 
-Avec d'autres voyelles, on pourrait lire « ʿAzřīqām, son premier-né », sans second nom. Mais le texte annonce six fils. Sans Bokhřū, il n'y en aurait plus que cinq. Les scribes qui ont noté les voyelles ont compris un nom d'homme, et le compte est bon.
+Avec d'autres voyelles, on pourrait lire « [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], son premier-né », sans second nom. Mais le texte annonce six fils. Sans Bokhřū, il n'y en aurait plus que cinq. Les scribes qui ont noté les voyelles ont compris un nom d'homme, et le compte est bon.
 
 ## Voir aussi
 

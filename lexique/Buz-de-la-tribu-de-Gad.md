@@ -6,15 +6,15 @@
 
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Būz* / בּוּז). Un mot hébreu qui s'écrit pareil veut dire « mépris ». Rien ne prouve que le nom vienne de là.
 
 ## Le plus ancien de la famille
 
-La lignée d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] remonte de père en père et s'arrête à Būz (*1 Chroniques* 5:14). Il a donc vécu sept générations avant lui. Le texte ne dit pas comment Būz descend de Gād, l'ancêtre de la tribu.
+La lignée d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] remonte de père en père et s'arrête à Būz (*1 Chroniques* 5:14). Il a donc vécu sept générations avant lui. Le texte ne dit pas comment Būz descend de [[Gad-fils-de-Yaʿaqov|Gād]], l'ancêtre de la tribu.
 
-Un autre [[Buz-fils-de-Naḥor|Būz]], bien plus ancien, est un neveu d'ʾAvřāhām (*Genèse* 22:21). Les deux n'ont pas de lien connu.
+Un autre [[Buz-fils-de-Naḥor|Būz]], bien plus ancien, est un neveu d'[[ʾAvraham|ʾAvřāhām]] (*Genèse* 22:21). Les deux n'ont pas de lien connu.
 
 ## Voir aussi
 

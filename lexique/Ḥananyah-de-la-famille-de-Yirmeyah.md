@@ -8,13 +8,13 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ».
 
 ## Deux noms qui se retrouvent
 
-Au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]], chaque famille qui sert au sanctuaire a son chef. Pour celle de [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]], c'est Ḥănanyāh (*Néhémie* 12:12). Les deux noms s'étaient déjà croisés, avant l'exil. Un [[Ḥananyah-fils-de-ʿAzzur|autre Ḥănanyāh]] avait arraché et brisé le joug de bois que le **nāvīʾ** Yiřməyāhū portait sur le cou (*Jérémie* 28:10). Ce ne sont pas les mêmes hommes. Ici, l'un parle au nom de l'autre.
+Au temps du grand **kohén** [[Yoyaqim|Yōyāqīm]], chaque famille qui sert au sanctuaire a son chef. Pour celle de [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]], c'est Ḥănanyāh (*Néhémie* 12:12). Les deux noms s'étaient déjà croisés, avant l'exil. Un [[Ḥananyah-fils-de-ʿAzzur|autre Ḥănanyāh]] avait arraché et brisé le joug de bois que le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] portait sur le cou (*Jérémie* 28:10). Ce ne sont pas les mêmes hommes. Ici, l'un parle au nom de l'autre.
 
 ## Le même nom
 

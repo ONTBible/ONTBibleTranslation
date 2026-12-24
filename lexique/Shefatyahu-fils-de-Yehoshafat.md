@@ -9,7 +9,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shəfatyāhū* / שְׁפַטְיָהוּ) veut dire « **YHWH** a jugé », au sens où il rend justice à quelqu'un.
 
@@ -17,7 +17,7 @@
 
 Shəfatyāhū termine la liste des six frères de [[Yoram-fils-de-Yehoshafat|Yəhōřām]] (*2 Chroniques* 21:2). Leur père, [[Yehoshafat|Yəhōshāfāt]], avait prévu une part pour chacun : le royaume à l'aîné, des richesses et des villes fortifiées aux plus jeunes.
 
-Ce partage ne les protège pas. Yəhōřām les fait tous tuer, une fois son pouvoir assuré (*2 Chroniques* 21:4). Il ne règne que huit ans, et il meurt d'une maladie du ventre (*2 Chroniques* 21:18-20).
+Ce partage ne les protège pas. [[Yoram-fils-de-Yehoshafat|Yəhōřām]] les fait tous tuer, une fois son pouvoir assuré (*2 Chroniques* 21:4). Il ne règne que huit ans, et il meurt d'une maladie du ventre (*2 Chroniques* 21:18-20).
 
 ## Voir aussi
 

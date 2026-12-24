@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəmīřāh* / זְמִירָה). Le nom se rattache à un mot qui veut dire « chant ».
 
 ## En tête de la liste
 
-Zəmīřāh est le premier nommé des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chroniques* 7:8). Tous sont de la tribu de Binyāmin. On les a inscrits avec leurs descendants, des combattants : 20 200 hommes en tout (*1 Chroniques* 7:9).
+Zəmīřāh est le premier nommé des neuf fils de [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chroniques* 7:8). Tous sont de la tribu de [[Binyamin|Binyāmin]]. On les a inscrits avec leurs descendants, des combattants : 20 200 hommes en tout (*1 Chroniques* 7:9).
 
 Personne d'autre ne s'appelle Zəmīřāh dans la Bible. Malgré son nom, on ne dit pas qu'il chantait.
 

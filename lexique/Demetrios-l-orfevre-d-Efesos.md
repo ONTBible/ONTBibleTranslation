@@ -7,13 +7,13 @@
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Dēmētrios* / Δημήτριος) est un nom grec : « celui de Dēmētēr », la déesse grecque du blé.
 
 ## Une émeute pour des petits temples d'argent
 
-Dēmētrios travaille l'argent. Il fabrique de petits temples d'Artémis, la déesse d'Efesos, et fait vivre beaucoup d'artisans. Or Shāʾūl répète que « *ce ne sont pas des **ʾĕlohīm**, ceux qui sont faits de main d'homme* » (*Actes* 19:26).
+Dēmētrios travaille l'argent. Il fabrique de petits temples d'[[Artemis|Artémis]], la déesse d'[[Efesos]], et fait vivre beaucoup d'artisans. Or [[Shaʾul-de-Tarsos|Shāʾūl]] répète que « *ce ne sont pas des **ʾĕlohīm**, ceux qui sont faits de main d'homme* » (*Actes* 19:26).
 
 Dēmētrios réunit le métier. Il parle d'abord du gagne-pain, puis de l'honneur de la déesse. La foule court au théâtre et crie deux heures durant. Le secrétaire de la ville la renvoie chez elle : si Dēmētrios a une plainte, il y a des tribunaux (*Actes* 19:38).
 

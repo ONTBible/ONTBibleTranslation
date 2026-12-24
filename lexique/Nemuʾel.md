@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Nəmūʾél* / נְמוּאֵל). On ne sait pas ce que ce nom veut dire.
 
 ## Le frère qu'on ne voit pas
 
-[[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], de la tribu de Řəʾūvén, a trois fils. Deux d'entre eux, [[Datan|Dāthān]] et [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], sont célèbres : ils se sont révoltés contre Moshèh, et la terre les a engloutis.
+[[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], de la tribu de [[Reʾuven|Řəʾūvén]], a trois fils. Deux d'entre eux, [[Datan|Dāthān]] et [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], sont célèbres : ils se sont révoltés contre [[Mosheh|Moshèh]], et la terre les a engloutis.
 
-Le récit de la révolte ne parle jamais du troisième. On découvre Nəmūʾél plus tard, quand on compte le peuple dans les plaines de Mōʾāv. Il est même nommé avant ses frères (*Nombres* 26:9). Rien ne dit qu'il ait pris part à leur révolte.
+Le récit de la révolte ne parle jamais du troisième. On découvre Nəmūʾél plus tard, quand on compte le peuple dans les plaines de [[Moʾav|Mōʾāv]]. Il est même nommé avant ses frères (*Nombres* 26:9). Rien ne dit qu'il ait pris part à leur révolte.
 
 ## Voir aussi
 

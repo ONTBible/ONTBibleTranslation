@@ -9,29 +9,29 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿāsāh* / אֶלְעָשָׂה) veut dire « **ʾÉl** a fait ». **ʾÉl** est un nom de Dieu.
 
 ## Dans la famille du premier roi
 
-ʾÈlʿāsāh est de la tribu de Binyāmin. Par Yəhōnāthān, il descend du roi Shāʾūl. La liste le nomme entre [[Rafah-fils-de-Binʿaʾ|Řāfāh]] et [[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:37 et 9:43).
+ʾÈlʿāsāh est de la tribu de [[Binyamin|Binyāmin]]. Par [[Yehonatan|Yəhōnāthān]], il descend du roi [[Shaʾul-fils-de-Qish|Shāʾūl]]. La liste le nomme entre [[Rafah-fils-de-Binʿaʾ|Řāfāh]] et [[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:37 et 9:43).
 
-Après chacun de ces noms, le texte écrit « *son fils* ». On peut lire que ʾÈlʿāsāh est le fils de Řāfāh, et le père d'ʾĀtsél. On peut lire aussi que les trois sont des frères, fils de [[Binʿaʾ|Binʿāʾ]]. Le texte ne choisit pas.
+Après chacun de ces noms, le texte écrit « *son fils* ». On peut lire que ʾÈlʿāsāh est le fils de [[Rafah-fils-de-Binʿaʾ|Řāfāh]], et le père d'[[ʾAtsel|ʾĀtsél]]. On peut lire aussi que les trois sont des frères, fils de [[Binʿaʾ|Binʿāʾ]]. Le texte ne choisit pas.
 
 ## ʿÉshèq, le frère nommé après
 
-Juste après, la liste parle de « *ʿÉshèq son frère* », le frère d'ʾĀtsél (*1 Chroniques* 8:39). Si ʾÈlʿāsāh est bien le père d'ʾĀtsél, ʿÉshèq est aussi son fils. Il serait alors le grand-père de [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], dont les fils sont connus comme archers.
+Juste après, la liste parle de « [[ʿEsheq|ʿÉshèq]] *son frère* », le frère d'[[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:39). Si ʾÈlʿāsāh est bien le père d'[[ʾAtsel|ʾĀtsél]], [[ʿEsheq|ʿÉshèq]] est aussi son fils. Il serait alors le grand-père de [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], dont les fils sont connus comme archers.
 
-Le même nom est porté par [[ʾElʿasah-fils-de-Shafan|un messager]]. Il emporta à Bāvèl la lettre que Yiřməyāhū écrivait aux déportés (*Jérémie* 29:3).
+Le même nom est porté par [[ʾElʿasah-fils-de-Shafan|un messager]]. Il emporta à [[Bavel|Bāvèl]] la lettre que [[Yirmeyahu|Yiřməyāhū]] écrivait aux déportés (*Jérémie* 29:3).
 
 ## Voir aussi
 
 Sa maison : [[Binʿaʾ|Binʿāʾ]] son père.
 
-Ses frères : [[Rafah-fils-de-Binʿaʾ|Řāfāh]] et [[ʾAtsel|ʾĀtsél]].
+Peut-être ses frères : [[Rafah-fils-de-Binʿaʾ|Řāfāh]] et [[ʾAtsel|ʾĀtsél]].
 
-Ses enfants : [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] et [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]].
+Ou peut-être ses fils : [[ʾAtsel|ʾĀtsél]] et [[ʿEsheq|ʿÉshèq]].
 
 ## Le même nom
 

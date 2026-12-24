@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīḥayil* / אֲבִיחַיִל). Le nom veut dire « mon père est force ».
 
@@ -16,7 +16,7 @@
 
 ʾĂvīḥayil est déjà mort quand l'histoire commence, et sa femme aussi. Leur fille [[ʾEster|ʾÈstéř]] est orpheline. Son cousin [[Mordekhai|Mořdŏkhay]] l'a prise chez lui comme sa fille (*Esther* 2:7).
 
-On nomme pourtant ʾĂvīḥayil à deux moments importants. Le jour où ʾÈstéř entre chez le roi, elle est « *fille d'ʾĂvīḥayil* » (*Esther* 2:15). Et quand, devenue **malkāh**, elle écrit à son peuple pour fixer la fête de Fūřīm, elle l'est encore (*Esther* 9:29). ==La reine de Perse porte le nom de son père.==
+On nomme pourtant ʾĂvīḥayil à deux moments importants. Le jour où [[ʾEster|ʾÈstéř]] entre chez le roi, elle est « *fille d'ʾĂvīḥayil* » (*Esther* 2:15). Et quand, devenue **malkāh**, elle écrit à son peuple pour fixer la fête de Fūřīm, elle l'est encore (*Esther* 9:29). ==La reine de Perse porte le nom de son père.==
 
 ## Voir aussi
 

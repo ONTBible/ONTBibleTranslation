@@ -7,13 +7,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 
-## Le shém
+## Le **Shém**
 
 (*Řohgāh* / רָהְגָּה). On ne sait pas ce que ce nom veut dire.
 
 ## Un nom qui a gêné les copistes
 
-Řohgāh est le deuxième fils de [[Shomer-fils-de-Ḥever|Shōméř]], dans la tribu d'ʾĀshéř (*1 Chroniques* 7:34). Son nom ne ressemble à aucun autre. Les lettres écrites donnent une forme, et la tradition en fait lire une autre, un peu différente. La même chose arrive au nom de son frère [[Ḥubbah|Ḥubbāh]], juste après. Ce verset a été difficile à transmettre.
+Řohgāh est le deuxième fils de [[Shomer-fils-de-Ḥever|Shōméř]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:34). Son nom ne ressemble à aucun autre. Les lettres écrites donnent une forme, et la tradition en fait lire une autre, un peu différente. La même chose arrive au nom de son frère [[Ḥubbah|Ḥubbāh]], juste après. Ce verset a été difficile à transmettre.
 
 ## Voir aussi
 

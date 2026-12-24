@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## Il arrête ses propres soldats
 
-ʿĂzařyāhū est un chef de la tribu d'ʾÈfřayim. Son camp vient de gagner la guerre contre Yəhūdāh. L'armée veut faire entrer ses prisonniers dans Shoməřōn pour en faire des esclaves. Le **nāvīʾ** [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]] vient de dire que c'est une faute. ʿĂzařyāhū est le premier nommé des quatre hommes qui se dressent alors devant les vainqueurs (*2 Chroniques* 28:12). Ils disent : « *Elle est grande, notre faute* » (*2 Chroniques* 28:13). Les captifs seront rendus.
+ʿĂzařyāhū est un chef de la tribu d'[[ʾEfrayim|ʾÈfřayim]]. Son camp vient de gagner la guerre contre [[Yehudah|Yəhūdāh]]. L'armée veut faire entrer ses prisonniers dans [[Shomron|Shoməřōn]] pour en faire des esclaves. Le **nāvīʾ** [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]] vient de dire que c'est une faute. ʿĂzařyāhū est le premier nommé des quatre hommes qui se dressent alors devant les vainqueurs (*2 Chroniques* 28:12). Ils disent : « *Elle est grande, notre faute* » (*2 Chroniques* 28:13). Les captifs seront rendus.
 
 ## Voir aussi
 

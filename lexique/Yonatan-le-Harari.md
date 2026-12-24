@@ -7,15 +7,15 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) veut dire « **YHWH** a donné ». *Yō* est une forme courte de **YHWH**. Il s'écrit aussi en plus long : Yəhōnāthān.
 
 ## Fils de Shāgéh ou de Shammāh ?
 
-Yōnāthān est un des hommes forts de Dāwid. Deux livres recopient cette liste, et son père n'y a pas le même nom. *1 Chroniques* 11:34 dit : « *Yōnāthān, fils de Shāgéh, le Hăřāřī* ». *2 Samuel* 23:32-33 dit seulement « *Yəhōnāthān* », puis « *Shammāh, le Hăřāřī* ». Le petit mot « fils de » a peut-être disparu entre les deux.
+Yōnāthān est un des hommes forts de [[Dawid|Dāwid]]. Deux livres recopient cette liste, et son père n'y a pas le même nom. *1 Chroniques* 11:34 dit : « *Yōnāthān, fils de [[Shammah-le-Harari|Shāgéh]], le [[Harari|Hăřāřī]]* ». *2 Samuel* 23:32-33 dit seulement « *Yəhōnāthān* », puis « [[Shammah-le-Harari|Shammāh]]*, le [[Harari|Hăřāřī]]* ». Le petit mot « fils de » a peut-être disparu entre les deux.
 
-Un autre homme de la liste, [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]], Hăřāřī lui aussi, est resté seul debout dans un champ de lentilles, face aux Pəlishtīm (*2 Samuel* 23:11-12). Était-ce son père ? Le texte ne le dit pas.
+Un autre homme de la liste, [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]], [[Harari|Hăřāřī]] lui aussi, est resté seul debout dans un champ de lentilles, face aux [[Pelishtim|Pəlishtīm]] (*2 Samuel* 23:11-12). Était-ce son père ? Le texte ne le dit pas.
 
 ## Voir aussi
 

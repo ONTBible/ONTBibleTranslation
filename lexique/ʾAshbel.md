@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*ʾAshbél* / אַשְׁבֵּל). On ne sait pas ce que ce nom veut dire.
 
@@ -15,13 +15,13 @@
 
 La Bible donne plusieurs listes des fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], et elles s'accordent mal. ʾAshbél est l'un des rares qu'on retrouve dans trois d'entre elles, chaque fois écrit de la même façon.
 
-Au départ pour Mitsřayim, il est troisième, après [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] et Bèkhèř (*Genèse* 46:21). Dans *1 Chroniques* 8:1, il devient « *ʾAshbél, le second* ».
+Au départ pour [[Mitsrayim|Mitsřayim]], il est troisième, après [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] et [[Bekher-fils-de-Binyamin|Bèkhèř]] (*Genèse* 46:21). Dans *1 Chroniques* 8:1, il devient « *ʾAshbél, le second* ».
 
 ## Son clan
 
-Au bord du Yařdén aussi, il vient tout de suite après Bèlaʿ : « *à ʾAshbél, le clan de l'ʾAshbélī* » (*Nombres* 26:38). Bèkhèř n'est plus là, et ʾAshbél a pris sa place dans la liste. La tribu compte alors quarante-cinq mille six cents hommes en âge de se battre (*Nombres* 26:41).
+Au bord du [[Yarden|Yařdén]] aussi, il vient tout de suite après [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] : « *à ʾAshbél, le clan de l'ʾAshbélī* » (*Nombres* 26:38). [[Bekher-fils-de-Binyamin|Bèkhèř]] n'est plus là, et ʾAshbél a pris sa place dans la liste. La tribu compte alors quarante-cinq mille six cents hommes en âge de se battre (*Nombres* 26:41).
 
-Une autre liste, pourtant, ne donne que trois fils à Binyāmin, et ʾAshbél n'en fait pas partie (*1 Chroniques* 7:6).
+Une autre liste, pourtant, ne donne que trois fils à [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], et ʾAshbél n'en fait pas partie (*1 Chroniques* 7:6).
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿī* / שִׁמְעִי) se rattache à *shāmaʿ*, entendre. Le sens exact n'est pas sûr.
 
 ## Des mains de musicien
 
-Hémān et ses fils jouaient des cymbales et de la harpe dans la maison de **YHWH** (*1 Chroniques* 25:6). Shimʿī est de cette famille. Avec [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]], il vient cette fois pour porter et nettoyer (*2 Chroniques* 29:14). Un [[Shimʿi-frere-de-Konanyahu|Shimʿī]] s'occupe des réserves du Temple un peu plus tard (*2 Chroniques* 31:12). Le texte ne dit pas s'il s'agit du même.
+[[Heman-le-chanteur|Hémān]] et ses fils jouaient des cymbales et de la harpe dans la maison de **YHWH** (*1 Chroniques* 25:6). Shimʿī est de cette famille. Avec [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]], il vient cette fois pour porter et nettoyer (*2 Chroniques* 29:14). Un [[Shimʿi-frere-de-Konanyahu|Shimʿī]] s'occupe des réserves du Temple un peu plus tard (*2 Chroniques* 31:12). Le texte ne dit pas s'il s'agit du même.
 
 ## Voir aussi
 

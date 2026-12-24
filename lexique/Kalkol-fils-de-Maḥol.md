@@ -4,15 +4,15 @@
 
 *kal-KOL* — on appuie sur *KOL*.
 
-## Le shém
+## Le **Shém**
 
 (*Kalkol* / כַּלְכֹּל). Le nom vient peut-être du verbe *kilkél*, nourrir, entretenir quelqu'un.
 
 ## Une mesure de la sagesse
 
-Comment dire à quel point [[Shelomoh|Shəlomoh]] est sage ? Le texte le compare à quatre hommes : ʾÉthān, Hémān, Kalkol et Dařdaʿ. Il était « *plus sage que tous les hommes* », plus sage même que ceux-là (*1 Rois* 5:11 (4:31)). Leur réputation devait donc être grande. Aucune de leurs paroles à eux deux, Kalkol et [[Dardaʿ|Dařdaʿ]], n'a été gardée.
+Comment dire à quel point [[Shelomoh|Shəlomoh]] est sage ? Le texte le compare à quatre hommes : [[ʾEtan-l-ʾEzraḥi|ʾÉthān]], [[Heman-fils-de-Maḥol|Hémān]], Kalkol et [[Dardaʿ|Dařdaʿ]]. Il était « *plus sage que tous les hommes* », plus sage même que ceux-là (*1 Rois* 5:11 (4:31)). Leur réputation devait donc être grande. Aucune de leurs paroles à eux deux, Kalkol et [[Dardaʿ|Dařdaʿ]], n'a été gardée.
 
-Un [[Kalkol-fils-de-Zeraḥ|Kalkol]] est aussi fils de Zèřaḥ, dans la tribu de Yəhūdāh (*1 Chroniques* 2:6). Le même homme, peut-être.
+Un [[Kalkol-fils-de-Zeraḥ|Kalkol]] est aussi fils de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], dans la tribu de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 2:6). Le même homme, peut-être.
 
 ## Voir aussi
 

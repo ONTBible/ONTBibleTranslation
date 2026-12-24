@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīḥayil* / אֲבִיחַיִל). Le nom veut dire « mon père est force ».
 
 ## Un nom d'homme et de femme
 
-ʾĂvīḥayil est de la tribu de Léwī, dans la branche de [[Merari|Məřāřī]]. Un seul verset le nomme, parce que son fils [[Tsuriʾel|Tsūřīʾél]] dirige toute cette branche au temps de Moshèh (*Nombres* 3:35).
+ʾĂvīḥayil est de la tribu de [[Lewi|Léwī]], dans la branche de [[Merari|Məřāřī]]. Un seul verset le nomme, parce que son fils [[Tsuriʾel|Tsūřīʾél]] dirige toute cette branche au temps de [[Mosheh|Moshèh]] (*Nombres* 3:35).
 
-Le nom a servi pour des hommes et pour des femmes. Quatre autres personnes le portent dans la Bible. Parmi elles, il y a le père d'ʾÈstéř (*Esther* 2:15) et une femme de la maison de Dāwid, dans le récit des mariages du **mèlèkh** Řəḥavʿām (*2 Chroniques* 11:18).
+Le nom a servi pour des hommes et pour des femmes. Quatre autres personnes le portent dans la Bible. Parmi elles, il y a le père d'[[ʾEster|ʾÈstéř]] (*Esther* 2:15) et une femme de la maison de [[Dawid|Dāwid]], dans le récit des mariages du **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2 Chroniques* 11:18).
 
 ## Voir aussi
 

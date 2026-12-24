@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « *Yāh* a aidé ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un verset de trois mots
 
-En hébreu, son verset tient en trois mots : « *Et les fils d'ʾÉthān : ʿĂzařyāh* » (*1 Chroniques* 2:8). Le texte écrit « les fils », au pluriel, et n'en donne qu'un.
+En hébreu, son verset tient en trois mots : « *Et les fils d'[[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] : ʿĂzařyāh* » (*1 Chroniques* 2:8). Le texte écrit « les fils », au pluriel, et n'en donne qu'un.
 
-C'est un arrière-petit-fils de Yəhūdāh, par [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] et Zèřaḥ. Le verset d'avant parle d'un parent bien plus connu, ʿĀkhāř, qui a pris pour lui des biens interdits. Sur ʿĂzařyāh, aucune histoire. La liste passe aussitôt aux fils de Ḥètsřōn, la branche d'où viendra Dāwid.
+C'est un arrière-petit-fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], par [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] et [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Le verset d'avant parle d'un parent bien plus connu, [[ʿAkhan|ʿĀkhāř]], qui a pris pour lui des biens interdits. Sur ʿĂzařyāh, aucune histoire. La liste passe aussitôt aux fils de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], la branche d'où viendra [[Dawid|Dāwid]].
 
 ## Voir aussi
 

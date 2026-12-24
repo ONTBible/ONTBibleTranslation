@@ -7,27 +7,27 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-Avec le frère d'[[ʾAshkenaz|ʾAshkənaz]] et de [[Rifat|Řīfath]] (*Togařmāh* / תֹּגַרְמָה), on monte vers le nord, ==dans les montagnes de l'Anatolie==. On ne sait pas ce que le nom veut dire.
+Avec le frère d'[[ʾAshkenaz|ʾAshkənaz]] et de [[Rifat|Řīfath]] (*Togařmāh* / תֹּגַרְמָה), on monte vers le septentrion, ==dans les montagnes de l'Anatolie==. On ne sait pas ce que le nom veut dire.
 
 On sait mieux où le chercher. Les rois d'Assyrie connaissaient là-haut une ville, *Til-garimmu*. Sargon y poursuit un roi vaincu ; Sennachérib y envoie ses archers et ses chars en 695 avant notre ère. ==Beaucoup y reconnaissent Togařmāh==, sans que ce soit prouvé.
 
 ## Un marché de chevaux
 
-Yəḥèzqéʾl décrit le port de Tsoř au temps de sa richesse. Chaque peuple y apporte ce qu'il a de meilleur : de l'argent, de l'ivoire, du blé. Et puis on entend des sabots : « *de la maison de Togařmāh, des chevaux, des chevaux de guerre et des mulets* » (*Ézéchiel* 27:14).
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] décrit le port de [[Tsor|Tsoř]] au temps de sa richesse. Chaque peuple y apporte ce qu'il a de meilleur : de l'argent, de l'ivoire, du blé. Et puis on entend des sabots : « *de la maison de Togařmāh, des chevaux, des chevaux de guerre et des mulets* » (*Ézéchiel* 27:14).
 
-Plus loin, le même **nāvīʾ** revoit cette maison, et elle ne vend plus rien. Elle descend « *du fond du septentrion* » avec toutes ses troupes, dans l'armée de Gōg (*Ézéchiel* 38:6). ==Les chevaux qu'on achetait au port arrivent maintenant avec leurs cavaliers.==
+Plus loin, le même **nāvīʾ** revoit cette maison, et elle ne vend plus rien. Elle descend « *du fond du septentrion* » avec toutes ses troupes, dans l'armée de [[Gog-du-pays-de-Magog|Gōg]] (*Ézéchiel* 38:6). ==Les chevaux qu'on achetait au port arrivent maintenant avec leurs cavaliers.==
 
 ## Ceux qui s'en réclament
 
-Josèphe, au premier siècle, dit que les Grecs appelaient ce peuple les Phrygiens. Plus tard, les Arméniens l'ont pris pour ancêtre : leur historien Jean Catholicos, au dixième siècle, l'appelle « notre premier chef Thorgoma ». ==La Torah avait donné un nom ; un peuple est venu s'y asseoir.==
+Josèphe, au premier siècle, dit que les Grecs appelaient ce peuple les Phrygiens. Plus tard, les Arméniens l'ont pris pour ancêtre : leur historien Jean Catholicos, au dixième siècle, l'appelle « notre premier chef Thorgoma ». ==La *Tōřāh* avait donné un nom ; un peuple est venu s'y asseoir.==
 
 ## Voir aussi
 
 Sa maison : [[Gomèř]] son père, [[Yafet|Yèfèth]] son grand-père ; ses frères [[ʾAshkenaz|ʾAshkənaz]] et [[Rifat|Řīfath]].
 
-Où le corpus le reprend : *Yəḥèzqéʾl* 27 pour le marché, 38 pour l'armée de Gōg — avec [[Gomèř]] et [[Māgōg]].
+Où le corpus le reprend : *Yəḥèzqéʾl* 27 pour le marché, 38 pour l'armée de [[Gog-du-pays-de-Magog|Gōg]] — avec [[Gomèř]] et [[Māgōg]].
 
 ## D'où nous le savons
 

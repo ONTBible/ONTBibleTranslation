@@ -7,15 +7,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zikhřī* / זִכְרִי) vient de *zākhař*, se souvenir.
 
 ## À la fin du verset
 
-Le complot contre ʿĂthalyāhū tient en un verset rempli de noms : cinq officiers et leurs cinq pères. Zikhřī est le tout dernier. Son fils est [[ʾElishafat|ʾĔlīshāfāt]], chef de cent soldats, engagé aux côtés du **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chroniques* 23:1).
+Le complot contre [[ʿAtalyah|ʿĂthalyāhū]] tient en un verset rempli de noms : cinq officiers et leurs cinq pères. Zikhřī est le tout dernier. Son fils est [[ʾElishafat|ʾĔlīshāfāt]], chef de cent soldats, engagé aux côtés du **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chroniques* 23:1).
 
-Ces noms ne sont pas dans l'autre récit du même jour, au livre des *Rois*. Là, on lit seulement que Yəhōyādāʿ fait venir « *les chefs de cent* » (*2 Rois* 11:4). Sans les *Chroniques*, on ne connaîtrait pas Zikhřī.
+Ces noms ne sont pas dans l'autre récit du même jour, au livre des *Rois*. Là, on lit seulement que [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] fait venir « *les chefs de cent* » (*2 Rois* 11:4). Sans les *Chroniques*, on ne connaîtrait pas Zikhřī.
 
 ## Voir aussi
 

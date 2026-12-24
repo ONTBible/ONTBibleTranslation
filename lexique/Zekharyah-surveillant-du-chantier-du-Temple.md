@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) veut dire « Yāh s'est souvenu », de *zākhař*, se souvenir. Yāh est une forme courte de **YHWH**.
 
 ## Les charpentiers et les maçons
 
-Il faut refaire la charpente des bâtiments que les rois de Yəhūdāh ont laissés tomber en ruine (*2 Chroniques* 34:11). Zəkhařyāh dirige une partie du travail. Il est de la branche de [[Qehat|Qəhāth]], comme [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām]] (*2 Chroniques* 34:12). La même année, un [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]] est l'un des chefs du Temple (*2 Chroniques* 35:8). Le nom est presque le même, mais il s'agit sans doute d'un autre homme.
+Il faut refaire la charpente des bâtiments que les rois de [[Yehudah|Yəhūdāh]] ont laissés tomber en ruine (*2 Chroniques* 34:11). Zəkhařyāh dirige une partie du travail. Il est de la branche de [[Qehat|Qəhāth]], comme [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām]] (*2 Chroniques* 34:12). La même année, un [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]] est l'un des chefs du Temple (*2 Chroniques* 35:8). Le nom est presque le même, mais il s'agit sans doute d'un autre homme.
 
 ## Le même nom
 

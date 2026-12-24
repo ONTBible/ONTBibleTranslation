@@ -7,15 +7,15 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAřʾélī* / אַרְאֵלִי). On ne sait pas ce que ce nom veut dire.
 
 ## Le septième fils de Gād
 
-[[Gad-fils-de-Yaʿaqov|Gād]] a sept fils quand la famille de Yaʿăqov part pour Mitsřayim. ʾAřʾélī est le dernier (*Genèse* 46:16).
+[[Gad-fils-de-Yaʿaqov|Gād]] a sept fils quand la famille de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] part pour [[Mitsrayim|Mitsřayim]]. ʾAřʾélī est le dernier (*Genèse* 46:16).
 
-Il est aussi le dernier dans le compte fait au bord du Yařdén : « *à ʾAřʾélī, le clan de l'ʾAřʾélī* » (*Nombres* 26:17). D'habitude, le nom du clan est un peu plus long que celui de l'homme. Ici, les deux sont pareils. Les sept clans de Gād réunis ont quarante mille cinq cents hommes (*Nombres* 26:18).
+Il est aussi le dernier dans le compte fait au bord du [[Yarden|Yařdén]] : « *à ʾAřʾélī, le clan de l'ʾAřʾélī* » (*Nombres* 26:17). D'habitude, le nom du clan est un peu plus long que celui de l'homme. Ici, les deux sont pareils. Les sept clans de [[Gad-fils-de-Yaʿaqov|Gād]] réunis ont quarante mille cinq cents hommes (*Nombres* 26:18).
 
 ## Voir aussi
 

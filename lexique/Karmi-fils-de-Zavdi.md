@@ -6,19 +6,19 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Kařmī* / כַּרְמִי). Le nom vient de *kèřèm*, la vigne : « ma vigne », ou « vigneron ».
 
 ## Son fils a pris ce qu'il ne fallait pas
 
-La ville de Yəřīḥō vient de tomber. Tout ce qu'elle contient est réservé à **YHWH**, et personne ne doit y toucher. [[ʿAkhan|ʿĀkhān]], le fils de Kařmī, prend pourtant un beau manteau, de l'argent et un lingot d'or (*Josué* 7:21). À l'attaque suivante, trente-six hommes meurent.
+La ville de [[Yeriḥo|Yəřīḥō]] vient de tomber. Tout ce qu'elle contient est réservé à **YHWH**, et personne ne doit y toucher. [[ʿAkhan|ʿĀkhān]], le fils de Kařmī, prend pourtant un beau manteau, de l'argent et un lingot d'or (*Josué* 7:21). À l'attaque suivante, trente-six hommes meurent.
 
-On cherche le coupable par le sort : la tribu, puis le clan, puis la maison. La maison désignée est celle de [[Zavdi-fils-de-Zeraḥ|Zavdī]], le père de Kařmī. On fait alors avancer ses hommes un par un, et ʿĀkhān est pris (*Josué* 7:18). Le texte ne montre pas Kařmī dans la scène.
+On cherche le coupable par le sort : la tribu, puis le clan, puis la maison. La maison désignée est celle de [[Zavdi-fils-de-Zeraḥ|Zavdī]], le père de Kařmī. On fait alors avancer ses hommes un par un, et [[ʿAkhan|ʿĀkhān]] est pris (*Josué* 7:18). Le texte ne montre pas Kařmī dans la scène.
 
 ## Un nom changé d'une lettre
 
-*1 Chroniques* 2:7 appelle le fils ʿĀkhāř, « *celui qui troubla Yisřāʾél* » : le nom ressemble au verbe *ʿākhař*, troubler. Le verset nomme Kařmī sans dire de qui il est né.
+*1 Chroniques* 2:7 appelle le fils [[ʿAkhan|ʿĀkhāř]], « *celui qui troubla [[Yisraʾel|Yisřāʾél]]* » : le nom ressemble au verbe *ʿākhař*, troubler. Le verset nomme Kařmī sans dire de qui il est né.
 
 ## Voir aussi
 

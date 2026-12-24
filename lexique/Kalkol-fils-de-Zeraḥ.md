@@ -4,7 +4,7 @@
 
 *kal-KOL* — on appuie sur *KOL*.
 
-## Le shém
+## Le **Shém**
 
 (*Kalkol* / כַּלְכֹּל). Le nom vient peut-être du verbe *kilkél*, nourrir, entretenir quelqu'un.
 

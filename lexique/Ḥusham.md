@@ -9,15 +9,15 @@
 - *sh* : le « ch » de « chat ».
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥushām* / חֻשָׁם). On ne sait pas ce que ce nom veut dire.
 
 ## Venu du midi
 
-Ḥushām est le troisième **mèlèkh**, le troisième roi d'ʾĔdōm. Il règne après la mort de [[Yovav-fils-de-Zeraḥ|Yōvāv]] (*Genèse* 36:34).
+Ḥushām est le troisième **mèlèkh**, le troisième roi d'[[ʾEdom|ʾĔdōm]]. Il règne après la mort de [[Yovav-fils-de-Zeraḥ|Yōvāv]] (*Genèse* 36:34).
 
-Pour d'autres rois, la liste donne un père ou une ville. Pour lui, elle donne un pays : il vient « *du pays du Témānī* ». Les Témānī sont les gens de [[Teman|Témān]], nom qui veut dire « midi ». C'est aussi celui d'un petit-fils de ʿÉsāw, le premier nommé des fils d'ʾĔlīfaz. Ḥushām est donc sorti d'un des grands clans du peuple.
+Pour d'autres rois, la liste donne un père ou une ville. Pour lui, elle donne un pays : il vient « *du pays du [[Teman|Témānī]]* ». Les [[Teman|Témānī]] sont les gens de [[Teman|Témān]], nom qui veut dire « midi ». C'est aussi celui d'un petit-fils de [[ʿEsaw|ʿÉsāw]], le premier nommé des fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]. Ḥushām est donc sorti d'un des grands clans du peuple.
 
 ## Un règne sans récit
 

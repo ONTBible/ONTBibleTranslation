@@ -7,13 +7,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Yākhīn* / יָכִין). Le nom veut dire « il établira ». L'une des deux grandes colonnes dressées à l'entrée de la maison de **YHWH**, à Yəřūshālayim, s'appelle aussi Yākhīn (*1 Rois* 7:21).
+(*Yākhīn* / יָכִין). Le nom veut dire « il établira ». L'une des deux grandes colonnes dressées à l'entrée de la maison de **YHWH**, à [[Yerushalayim|Yəřūshālayim]], s'appelle aussi Yākhīn (*1 Rois* 7:21).
 
 ## Le quatrième fils
 
-Yākhīn est le quatrième des six fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Genèse* 46:10). Il part pour Mitsřayim avec toute la famille de Yaʿăqov. L'*Exode* le nomme de nouveau, au moment où **YHWH** envoie Moshèh et ʾAhăřon parler à Pařʿoh (*Exode* 6:15). Au bord du Yařdén, ses descendants forment un clan (*Nombres* 26:12).
+Yākhīn est le quatrième des six fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Genèse* 46:10). Il part pour [[Mitsrayim|Mitsřayim]] avec toute la famille de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. L'*Exode* le nomme de nouveau, au moment où **YHWH** envoie [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]] parler à [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Exode* 6:15). Au bord du [[Yarden|Yařdén]], ses descendants forment un clan (*Nombres* 26:12).
 
 ## Un nom changé dans la dernière liste
 

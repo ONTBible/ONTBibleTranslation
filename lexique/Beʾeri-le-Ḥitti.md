@@ -8,15 +8,15 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Bəʾéřī* / בְּאֵרִי). Le nom veut dire « mon puits ».
 
 ## Beau-père d'ʿÉsāw
 
-Bəʾéřī est un Ḥittī, un homme du peuple de [[Ḥitti|Ḥéth]], en Kənaʿan. Sa fille [[Yehudit|Yəhūdīth]] épouse [[ʾEdom|ʿÉsāw]], qui a quarante ans (*Genèse* 26:34).
+Bəʾéřī est un [[Ḥitti|Ḥittī]], un homme du peuple de [[Ḥitti|Ḥéth]], en [[Kenaʿan|Kənaʿan]]. Sa fille [[Yehudit|Yəhūdīth]] épouse [[ʿEsaw|ʿÉsāw]], qui a quarante ans (*Genèse* 26:34).
 
-Un hasard du récit : le verset d'avant raconte un puits. Les serviteurs de Yitsḥāq viennent de trouver de l'eau, et la ville voisine s'appelle depuis Bəʾéř Shèvaʿ (*Genèse* 26:33). Le père du **nāvīʾ** Hōshéaʿ porte le même nom que ce Ḥittī (*Osée* 1:1).
+Un hasard du récit : le verset d'avant raconte un puits. Les serviteurs de [[Yitsḥaq|Yitsḥāq]] viennent de trouver de l'eau, et la ville voisine s'appelle depuis [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] (*Genèse* 26:33). Le père du **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]] porte le même nom que ce [[Ḥitti|Ḥittī]] (*Osée* 1:1).
 
 ## Voir aussi
 

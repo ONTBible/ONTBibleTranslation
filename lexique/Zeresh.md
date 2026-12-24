@@ -7,7 +7,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Zèřèsh* / זֶרֶשׁ). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
 
@@ -15,13 +15,13 @@
 
 [[Haman|Hāmān]] rentre chez lui furieux. Il a l'argent, les fils, les honneurs. Mais [[Mordekhai|Mořdŏkhay]] ne s'est pas levé devant lui. Il fait venir ses amis et Zèřèsh, sa **ʾishshāh**, et leur raconte tout (*Esther* 5:10-13).
 
-Zèřèsh est nommée la première à répondre : qu'on dresse un poteau de cinquante coudées, plus de vingt mètres. Au matin, demande au roi d'y pendre Mořdŏkhay, « *puis va joyeux avec le roi au festin* » (*Esther* 5:14). L'idée plaît à Hāmān. Le poteau est fait.
+Zèřèsh est nommée la première à répondre : qu'on dresse un poteau de cinquante coudées, plus de vingt mètres. Au matin, demande au roi d'y pendre [[Mordekhai|Mořdŏkhay]], « *puis va joyeux avec le roi au festin* » (*Esther* 5:14). L'idée plaît à [[Haman|Hāmān]]. Le poteau est fait.
 
 ## « Tu tomberas »
 
-Le lendemain, tout s'est retourné. Le roi a obligé Hāmān à conduire Mořdŏkhay à cheval par la ville, en criant ses honneurs. Hāmān revient la tête couverte.
+Le lendemain, tout s'est retourné. Le roi a obligé [[Haman|Hāmān]] à conduire [[Mordekhai|Mořdŏkhay]] à cheval par la ville, en criant ses honneurs. [[Haman|Hāmān]] revient la tête couverte.
 
-Zèřèsh et les conseillers changent alors de ton. Si Mořdŏkhay est de la descendance des Yəhūdīm, « *tu ne pourras rien contre lui, tu tomberas devant lui* » (*Esther* 6:13). Ils parlent encore quand les serviteurs du roi viennent chercher Hāmān. Il finit sur le poteau que Zèřèsh avait conseillé. Le livre ne dit pas ce qu'elle est devenue.
+Zèřèsh et les conseillers changent alors de ton. Si [[Mordekhai|Mořdŏkhay]] est de la descendance des [[Yehudah|Yəhūdīm]], « *tu ne pourras rien contre lui, tu tomberas devant lui* » (*Esther* 6:13). Ils parlent encore quand les serviteurs du roi viennent chercher [[Haman|Hāmān]]. Il finit sur le poteau que Zèřèsh avait conseillé. Le livre ne dit pas ce qu'elle est devenue.
 
 ## Voir aussi
 

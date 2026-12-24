@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shèmaʿ* / שֶׁמַע). Le nom vient du verbe *shāmaʿ*, entendre. En hébreu, *shémaʿ* est le bruit qu'on entend, la nouvelle qui circule.
 
 ## Une famille d'éleveurs
 
-Shèmaʿ est le grand-père de [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], de la tribu de Řəʾūvén (*1 Chroniques* 5:8). Ses descendants ont tant de bêtes que leurs terres s'étendent jusqu'au bord du désert (*1 Chroniques* 5:9).
+Shèmaʿ est le grand-père de [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], de la tribu de [[Reʾuven|Řəʾūvén]] (*1 Chroniques* 5:8). Ses descendants ont tant de bêtes que leurs terres s'étendent jusqu'au bord du désert (*1 Chroniques* 5:9).
 
-Au temps du **mèlèkh** Shāʾūl, cette tribu fait la guerre aux Hagřiʾīm, un peuple du désert. Elle gagne et s'installe dans leurs tentes (*1 Chroniques* 5:10). Le texte ne dit pas si Shèmaʿ a vécu avant ou après cette guerre.
+Au temps du **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]], cette tribu fait la guerre aux [[Hagri|Hagřiʾīm]], un peuple du désert. Elle gagne et s'installe dans leurs tentes (*1 Chroniques* 5:10). Le texte ne dit pas si Shèmaʿ a vécu avant ou après cette guerre.
 
 ## Voir aussi
 

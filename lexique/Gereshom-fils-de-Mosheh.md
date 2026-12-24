@@ -10,23 +10,23 @@
 - *sh* : le « ch » de « chat ».
 - *m* : il s'entend : on dit *o*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Géřəshom* / גֵּרְשֹׁם). Le texte rapproche ce nom du mot *géř*, l'étranger qui vit chez les autres. [[Mosheh|Moshèh]] explique son choix : « *J'ai été un étranger dans un pays étranger* » (*Exode* 2:22).
 
 ## Né loin des siens
 
-Moshèh a fui Mitsřayim, où l'on veut le tuer. Au pays de Midyān, il épouse [[Tsipporah|Tsippořāh]]. Géřəshom est leur premier enfant. Quand Moshèh et le peuple campent au désert, son grand-père Yithřō l'y amène avec sa mère et son frère (*Exode* 18:3-5).
+[[Mosheh|Moshèh]] a fui [[Mitsrayim|Mitsřayim]], où l'on veut le tuer. Au pays de [[Midyan|Midyān]], il épouse [[Tsipporah|Tsippořāh]]. Géřəshom est leur premier enfant. Quand [[Mosheh|Moshèh]] et le peuple campent au désert, son grand-père [[Yitro|Yithřō]] l'y amène avec sa mère et son frère (*Exode* 18:3-5).
 
 ## Un descendant devant une idole
 
-La tribu de Dān s'empare d'une ville et y dresse une statue. Le **kohén** qui la sert s'appelle [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]], « *fils de Géřəshom, fils de Mənashshèh* » (*Juges* 18:30).
+La tribu de [[Dan|Dān]] s'empare d'une ville et y dresse une statue. Le **kohén** qui la sert s'appelle [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]], « *fils de Géřəshom, fils de Mənashshèh* » (*Juges* 18:30).
 
-Mais Géřəshom est fils de Moshèh. En hébreu, une seule lettre sépare les deux noms, et des manuscrits l'écrivent au-dessus de la ligne, comme ajoutée. Beaucoup lisent donc « fils de Moshèh » : ce **kohén** viendrait de la famille de Moshèh lui-même.
+Mais Géřəshom est fils de [[Mosheh|Moshèh]]. En hébreu, une seule lettre sépare les deux noms, et des manuscrits l'écrivent au-dessus de la ligne, comme ajoutée. Beaucoup lisent donc « fils de [[Mosheh|Moshèh]] » : ce **kohén** viendrait de la famille de [[Mosheh|Moshèh]] lui-même.
 
 ## Les gardiens des trésors
 
-Au temps de Dāwid, un autre descendant, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], est responsable des trésors de la maison de **YHWH** (*1 Chroniques* 26:24). « Fils de Géřəshom » veut dire ici qu'il est de sa famille, plusieurs générations plus tard.
+Au temps de [[Dawid|Dāwid]], un autre descendant, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], est responsable des trésors de la maison de **YHWH** (*1 Chroniques* 26:24). « Fils de Géřəshom » veut dire ici qu'il est de sa famille, plusieurs générations plus tard.
 
 ## Voir aussi
 

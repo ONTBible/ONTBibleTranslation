@@ -4,15 +4,15 @@
 
 *mal-KI* — on appuie sur *KI*.
 
-## Le shém
+## Le **Shém**
 
 (*Malkī* / מַלְכִּי | *Melkhi* / Μελχί). *Luc* écrit en grec un nom hébreu, « mon roi ». Il vient de **mèlèkh**, le roi.
 
 ## Du temps où il y avait encore un roi
 
-Malkī est le père de [[Neri|Néřī]] et le fils d'[[Addi]] (*Luc* 3:27-28). D'après sa place, il aurait vécu à la fin du royaume, quand un **mèlèkh** de la famille de Dāwid régnait encore à Yəřūshālayim.
+Malkī est le père de [[Neri|Néřī]] et le fils d'[[Addi]] (*Luc* 3:27-28). D'après sa place, il aurait vécu à la fin du royaume, quand un **mèlèkh** de la famille de [[Dawid|Dāwid]] régnait encore à [[Yerushalayim|Yəřūshālayim]].
 
-Lui-même était de cette famille, selon la liste, mais il n'a pas régné. Un [[Malki-fils-d-Ianna|autre Malkī]] vient bien après lui, cinq générations avant Yéshūaʿ.
+Lui-même était de cette famille, selon la liste, mais il n'a pas régné. Un [[Malki-fils-d-Ianna|autre Malkī]] vient bien après lui, cinq générations avant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## Voir aussi
 

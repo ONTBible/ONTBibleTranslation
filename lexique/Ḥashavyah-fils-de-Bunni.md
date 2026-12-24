@@ -9,13 +9,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) veut dire « Yāh a tenu compte », comme on tient compte de quelqu'un. *Yāh* est une forme courte de **YHWH**.
 
 ## Et avant lui ?
 
-Ḥăshavyāh est l'arrière-grand-père de [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], un Léwī de Yəřūshālayim après le retour de Bāvèl. Les deux listes qui le nomment se séparent juste après lui. *Néhémie* 11:15 ajoute son père, [[Bunni-pere-de-Ḥashavyah|Būnnī]]. *1 Chroniques* 9:14 dit seulement : « *des fils de Məřāřī* ». Məřāřī est l'un des trois fils de Léwī. L'une donne le père, l'autre donne la branche de la tribu.
+Ḥăshavyāh est l'arrière-grand-père de [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], un [[Lewi|Léwī]] de [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]]. Les deux listes qui le nomment se séparent juste après lui. *Néhémie* 11:15 ajoute son père, [[Bunni-pere-de-Ḥashavyah|Būnnī]]. *1 Chroniques* 9:14 dit seulement : « *des fils de [[Merari|Məřāřī]]* ». [[Merari|Məřāřī]] est l'un des trois fils de [[Lewi-fils-de-Yaʿaqov|Léwī]]. L'une donne le père, l'autre donne la branche de la tribu.
 
 ## Voir aussi
 

@@ -6,7 +6,7 @@
 
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Midyān* / מִדְיָן). On ne sait pas ce que ce nom veut dire.
 
@@ -20,9 +20,9 @@ Il ne reste pas auprès de [[Yitsḥaq|Yitsḥāq]], l'héritier. Leur père fai
 
 De lui, la Bible ne raconte pas d'histoire. Son nom, lui, revient très souvent : c'est celui d'un peuple d'Arabie et du pays où il vit.
 
-Des marchands de Midyān passent quand Yōséf est au fond de la fosse (*Genèse* 37:28). Plus tard, Moshèh fuit Pařʿoh et s'arrête « *au pays de Midyān* », près d'un puits (*Exode* 2:15). Le **kohén** de ce pays a sept filles, et l'une d'elles devient la **ʾishshāh** de Moshèh.
+Des marchands de Midyān passent quand [[Yosef-fils-de-Yaʿaqov|Yōséf]] est au fond de la fosse (*Genèse* 37:28). Plus tard, [[Mosheh|Moshèh]] fuit [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] et s'arrête « *au pays de Midyān* », près d'un puits (*Exode* 2:15). Le **kohén** de ce pays a sept filles, et l'une d'elles devient la **ʾishshāh** de [[Mosheh|Moshèh]].
 
-Au temps de Gidʿōn, ce même peuple monte contre Yisřāʾél dès que les champs sont semés (*Juges* 6:3). ==Tous ces gens viennent, d'après la liste, d'un fils d'ʾAvřāhām.==
+Au temps de [[Gidʿon|Gidʿōn]], ce même peuple monte contre [[Yisraʾel|Yisřāʾél]] dès que les champs sont semés (*Juges* 6:3). ==Tous ces gens viennent, d'après la liste, d'un fils d'[[ʾAvraham|ʾAvřāhām]].==
 
 ## Voir aussi
 

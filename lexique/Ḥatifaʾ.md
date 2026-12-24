@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥătīfāʾ* / חֲטִיפָא) ressemble au verbe *ḥātaf*, saisir, enlever (*Juges* 21:21). Le nom veut peut-être dire « celui qu'on a enlevé », mais ce n'est pas sûr.
 
 ## La dernière famille des « donnés »
 
-Les *nəthīnīm*, les serviteurs « donnés » au temple, sont comptés au retour de Bāvèl famille par famille. Celle de Ḥătīfāʾ est la toute dernière, après celle de [[Netsiaḥ|Nətsīaḥ]] (*Esdras* 2:54 ; *Néhémie* 7:56). La liste passe ensuite à un autre groupe, les descendants des serviteurs du roi Shəlomoh.
+Les [[Netinim|nəthīnīm]], les serviteurs « donnés » au temple, sont comptés au retour de [[Bavel|Bāvèl]] famille par famille. Celle de Ḥătīfāʾ est la toute dernière, après celle de [[Netsiaḥ|Nətsīaḥ]] (*Esdras* 2:54 ; *Néhémie* 7:56). La liste passe ensuite à un autre groupe, les descendants des serviteurs du roi [[Shelomoh|Shəlomoh]].
 
 ## D'où nous le savons
 

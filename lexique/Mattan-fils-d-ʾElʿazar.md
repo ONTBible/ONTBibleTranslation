@@ -7,7 +7,7 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattān* / מַתָּן | *Matthan* / Ματθάν). Le texte grec transcrit un nom hébreu, qui veut dire « cadeau ».
 
@@ -15,7 +15,7 @@
 
 Mattān est le fils d'[[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] et le père de [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] (*Matthieu* 1:15). Il est ainsi le grand-père de [[Yosef-epoux-de-Miryam|Yōséf]].
 
-La liste de Luc donne à Yōséf un autre grand-père, [[Mattat-pere-de-ʿEli|Matthat]] (*Luc* 3:24). Les deux noms se ressemblent, et l'on s'est demandé si c'était le même homme. Mais leurs pères sont différents : ʾÈlʿāzāř pour l'un, Léwī pour l'autre. Le texte ne permet pas de décider.
+La liste de Luc donne à [[Yosef-epoux-de-Miryam|Yōséf]] un autre grand-père, [[Mattat-pere-de-ʿEli|Matthat]] (*Luc* 3:24). Les deux noms se ressemblent, et l'on s'est demandé si c'était le même homme. Mais leurs pères sont différents : [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] pour l'un, [[Lewi-fils-de-Malki|Léwī]] pour l'autre. Le texte ne permet pas de décider.
 
 ## Voir aussi
 

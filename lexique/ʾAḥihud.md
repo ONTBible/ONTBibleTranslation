@@ -10,15 +10,15 @@
 - *ou* : comme dans « loup ».
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥīhūd* / אֲחִיהוּד). Le nom veut dire « frère de majesté ».
 
 ## Le chef d'ʾĀshéř
 
-ʾĂḥīhūd est l'avant-dernier des dix chefs nommés pour le partage de Kənaʿan. Il représente [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Nombres* 34:27).
+ʾĂḥīhūd est l'avant-dernier des dix chefs nommés pour le partage de [[Kenaʿan|Kənaʿan]]. Il représente [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Nombres* 34:27).
 
-Le lot de sa tribu descend jusqu'à la mer, à l'occident, et touche au pays de Tsīdon (*Josué* 19:28). Une partie des villes restera pourtant aux gens du pays : ʾĀshéř s'installe au milieu d'eux, sans les chasser (*Juges* 1:31-32).
+Le lot de sa tribu descend jusqu'à la mer, à l'occident, et touche au pays de [[Tsidon|Tsīdon]] (*Josué* 19:28). Une partie des villes restera pourtant aux gens du pays : [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] s'installe au milieu d'eux, sans les chasser (*Juges* 1:31-32).
 
 ## Voir aussi
 

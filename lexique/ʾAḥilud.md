@@ -9,17 +9,17 @@
 - *ou* : comme dans « loup ».
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥīlūd* / אֲחִילוּד). Le nom veut peut-être dire « frère d'un enfant ». Le premier mot, *ʾāḥ*, est bien « frère ». La suite est moins sûre.
 
 ## Le père d'un homme de confiance
 
-On ne connaît ʾĂḥīlūd que par ses fils. [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]] tient auprès de [[Dawid|Dāwid]] une charge importante : il est celui qui rappelle au **mèlèkh** les affaires en cours. Chaque liste des hommes de la cour le nomme avec son père, « *fils d'ʾĂḥīlūd* » (*2 Samuel* 8:16 ; *2 Samuel* 20:24). Il garde sa place sous le règne suivant, celui de Shəlomoh (*1 Rois* 4:3).
+On ne connaît ʾĂḥīlūd que par ses fils. [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]] tient auprès de [[Dawid|Dāwid]] une charge importante : il est celui qui rappelle au **mèlèkh** les affaires en cours. Chaque liste des hommes de la cour le nomme avec son père, « *fils d'ʾĂḥīlūd* » (*2 Samuel* 8:16 ; *2 Samuel* 20:24). Il garde sa place sous le règne suivant, celui de [[Shelomoh|Shəlomoh]] (*1 Rois* 4:3).
 
 ## Un second fils ?
 
-Shəlomoh partage le pays entre douze responsables. Chacun doit nourrir la maison du **mèlèkh** un mois par an. L'un d'eux est [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]], « *fils d'ʾĂḥīlūd* » lui aussi. Il a la charge de Taʿnakh, de Məgiddō et de toute la région de Béth Shəʾān (*1 Rois* 4:12).
+[[Shelomoh|Shəlomoh]] partage le pays entre douze responsables. Chacun doit nourrir la maison du **mèlèkh** un mois par an. L'un d'eux est [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]], « *fils d'ʾĂḥīlūd* » lui aussi. Il a la charge de [[Taʿnakh]], de [[Megiddo|Məgiddō]] et de toute la région de [[Bet-Sheʾan|Béth Shəʾān]] (*1 Rois* 4:12).
 
 Est-ce le même père ? C'est probable, car les deux noms se lisent à quelques lignes l'un de l'autre. Le texte ne le dit pourtant pas.
 

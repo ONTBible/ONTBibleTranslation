@@ -8,13 +8,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂsāyāh* / עֲשָׂיָה) veut dire « Yāh a fait ». Yāh est une forme courte de **YHWH**.
 
 ## La troupe la plus nombreuse
 
-Six chefs de Ləwiyyim viennent avec leurs hommes pour porter le coffre de **YHWH** à Yəřūshālayim. ʿĂsāyāh amène deux cent vingt hommes, plus que tous les autres (*1 Chroniques* 15:6). Ce sont les fils de [[Merari|Məřāřī]]. Leurs ancêtres avaient au désert la charge la plus lourde : les planches, les colonnes et les socles de la tente de **YHWH** (*Nombres* 4:31-32). [[Dawid|Dāwid]] appelle ʿĂsāyāh par son nom, avec les cinq autres chefs (*1 Chroniques* 15:11).
+Six chefs de [[Lewi|Ləwiyyim]] viennent avec leurs hommes pour porter le coffre de **YHWH** à [[Yerushalayim|Yəřūshālayim]]. ʿĂsāyāh amène deux cent vingt hommes, plus que tous les autres (*1 Chroniques* 15:6). Ce sont les fils de [[Merari|Məřāřī]]. Leurs ancêtres avaient au désert la charge la plus lourde : les planches, les colonnes et les socles de la tente de **YHWH** (*Nombres* 4:31-32). [[Dawid|Dāwid]] appelle ʿĂsāyāh par son nom, avec les cinq autres chefs (*1 Chroniques* 15:11).
 
 ## Le même nom
 

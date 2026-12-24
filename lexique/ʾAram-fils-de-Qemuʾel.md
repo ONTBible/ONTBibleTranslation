@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*ʾĂřām* / אֲרָם). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'un peuple et de ses pays, au septentrion de Kənaʿan.
+(*ʾĂřām* / אֲרָם). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'un peuple et de ses pays, au septentrion de [[Kenaʿan|Kənaʿan]].
 
 ## Nommé pour présenter son père
 
-On apporte un jour à [[ʾAvraham|ʾAvřāhām]] des nouvelles de son frère [[Naḥor-fils-de-Teraḥ|Nāḥōř]] : il a des fils. L'un d'eux est « *Qəmūʾél, père d'ʾĂřām* » (*Genèse* 22:21). ʾĂřām est donc un petit-fils de Nāḥōř.
+On apporte un jour à [[ʾAvraham|ʾAvřāhām]] des nouvelles de son frère [[Naḥor-fils-de-Teraḥ|Nāḥōř]] : il a des fils. L'un d'eux est « [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]*, père d'ʾĂřām* » (*Genèse* 22:21). ʾĂřām est donc un petit-fils de [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
 
-Un autre ʾĂřām est fils de Shém, le fils de Noaḥ (*Genèse* 10:22). Le texte ne relie pas les deux. Dans la famille de Nāḥōř, [[Betuʾel|Bəthūʾél]], l'oncle de celui-ci, est appelé « *l'ʾĂřammī* », l'homme d'ʾĂřām (*Genèse* 25:20).
+Un autre [[ʾAram|ʾĂřām]] est fils de [[Shem-fils-de-Noaḥ|Shém]], le fils de [[Noaḥ]] (*Genèse* 10:22). Le texte ne relie pas les deux. Dans la famille de [[Naḥor-fils-de-Teraḥ|Nāḥōř]], [[Betuʾel|Bəthūʾél]], l'oncle de celui-ci, est appelé « *l'[[ʾAram|ʾĂřammī]]* », l'homme d'ʾĂřām (*Genèse* 25:20).
 
 ## Voir aussi
 

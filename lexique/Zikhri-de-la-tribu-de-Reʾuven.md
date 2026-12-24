@@ -7,13 +7,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zikhřī* / זִכְרִי) vient de *zākhař*, se souvenir.
 
 ## Un nom courant, une tribu lointaine
 
-Douze hommes s'appellent Zikhřī dans la Bible. Pour savoir lequel est celui-ci, il faut regarder sa tribu et son fils. Il est de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], à l'orient du Yařdén, et son fils [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]] en est le chef sous Dāwid (*1 Chroniques* 27:16). C'est tout ce que le texte nous dit de lui. Plusieurs des autres sont de Binyāmin ou de Léwī.
+Douze hommes s'appellent Zikhřī dans la Bible. Pour savoir lequel est celui-ci, il faut regarder sa tribu et son fils. Il est de [[Reʾuven|Řəʾūvén]], à l'orient du [[Yarden|Yařdén]], et son fils [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]] en est le chef sous [[Dawid|Dāwid]] (*1 Chroniques* 27:16). C'est tout ce que le texte nous dit de lui. Plusieurs des autres sont de [[Binyamin|Binyāmin]] ou de [[Lewi|Léwī]].
 
 ## Voir aussi
 

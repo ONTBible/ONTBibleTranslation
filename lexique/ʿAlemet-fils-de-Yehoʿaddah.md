@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĀlèmèth* / עָלֶמֶת). On ne sait pas avec certitude ce que ce nom veut dire. C'est aussi celui d'une ville.
 
 ## Trois frères, trois noms de la région
 
-ʿĀlèmèth est le premier fils de [[Yehoʿaddah|Yəhōʿaddāh]], un descendant du roi Shāʾūl (*1 Chroniques* 8:36 et 9:42). Sur la terre de Binyāmin, une ville s'appelle comme lui. Elle a été donnée aux **kohănīm**, ceux qui servent au sanctuaire (*1 Chroniques* 6:45 (6:60)).
+ʿĀlèmèth est le premier fils de [[Yehoʿaddah|Yəhōʿaddāh]], un descendant du roi [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chroniques* 8:36 et 9:42). Sur la terre de [[Binyamin|Binyāmin]], une ville s'appelle comme lui. Elle a été donnée aux **kohănīm**, ceux qui servent au sanctuaire (*1 Chroniques* 6:45 (6:60)).
 
-Son frère [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] porte lui aussi le nom d'un village proche de Yəřūshālayim. La famille vivait peut-être dans ces lieux. La liste, elle, continue par le troisième frère, [[Zimri-fils-de-Yehoʿaddah|Zimřī]].
+Son frère [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] porte lui aussi le nom d'un village proche de [[Yerushalayim|Yəřūshālayim]]. La famille vivait peut-être dans ces lieux. La liste, elle, continue par le troisième frère, [[Zimri-fils-de-Yehoʿaddah|Zimřī]].
 
 ## Voir aussi
 

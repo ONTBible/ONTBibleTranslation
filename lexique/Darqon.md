@@ -8,13 +8,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Dařqōn* / דַּרְקוֹן) : on ne sait pas ce que ce nom veut dire.
 
 ## Entre Yaʿlāh et Giddél
 
-Un homme du nom de Dařqōn, ou son père, a servi le roi Shəlomoh. Ses descendants ont gardé ce titre pendant des siècles, même loin de leur pays. À leur retour de Bāvèl, on les compte parmi « *les fils des serviteurs de Shəlomoh* ». Ils viennent après la famille de [[Yaʿlah|Yaʿlāh]] et avant celle de [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél]] (*Esdras* 2:55-56 ; *Néhémie* 7:58).
+Un homme du nom de Dařqōn, ou son père, a servi le roi [[Shelomoh|Shəlomoh]]. Ses descendants ont gardé ce titre pendant des siècles, même loin de leur pays. À leur retour de [[Bavel|Bāvèl]], on les compte parmi « *les fils des serviteurs de [[Shelomoh|Shəlomoh]]* ». Ils viennent après la famille de [[Yaʿlah|Yaʿlāh]] et avant celle de [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél]] (*Esdras* 2:55-56 ; *Néhémie* 7:58).
 
 ## D'où nous le savons
 

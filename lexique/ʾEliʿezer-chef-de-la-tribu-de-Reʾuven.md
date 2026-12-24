@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) veut dire « Dieu est une aide ».
 
 ## En tête des tribus
 
-Après les chefs de l'armée, le livre donne un chef pour chaque tribu de Yisřāʾél. La liste commence par Řəʾūvén, le fils aîné de Yaʿăqov. Son chef est ʾĔlīʿèzèř, fils de [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]] (*1 Chroniques* 27:16). Cette tribu habite à l'orient du Yařdén. La liste est placée près d'un compte du peuple que Yōʾāv a commencé et n'a jamais fini (*1 Chroniques* 27:24).
+Après les chefs de l'armée, le livre donne un chef pour chaque tribu de [[Yisraʾel|Yisřāʾél]]. La liste commence par [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], le fils aîné de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Son chef est ʾĔlīʿèzèř, fils de [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]] (*1 Chroniques* 27:16). Cette tribu habite à l'orient du [[Yarden|Yařdén]]. La liste est placée près d'un compte du peuple que [[Yoʾav|Yōʾāv]] a commencé et n'a jamais fini (*1 Chroniques* 27:24).
 
 ## Voir aussi
 

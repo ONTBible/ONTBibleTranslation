@@ -9,7 +9,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Shūthèlaḥ* / שׁוּתֶלַח). On ne sait pas ce que ce nom veut dire.
 
@@ -19,7 +19,7 @@ Dans les deux listes qui parlent de lui, Shūthèlaḥ vient en premier parmi le
 
 ## Un nom repris plus loin
 
-*1 Chroniques* 7:20 ne parle pas d'ʿÉřān. Le livre suit une autre ligne : [[Bered|Bèřèd]], puis plusieurs générations. Au bout de cette ligne, un descendant s'appelle de nouveau [[Shutelaḥ-fils-de-Zavad|Shūthèlaḥ]] (*1 Chroniques* 7:21).
+*1 Chroniques* 7:20 ne parle pas d'[[ʿEran|ʿÉřān]]. Le livre suit une autre ligne : [[Bered|Bèřèd]], puis plusieurs générations. Au bout de cette ligne, un descendant s'appelle de nouveau [[Shutelaḥ-fils-de-Zavad|Shūthèlaḥ]] (*1 Chroniques* 7:21).
 
 Les deux listes ne se contredisent pas forcément : chacune a pu choisir un fils différent. Le texte ne le précise pas.
 

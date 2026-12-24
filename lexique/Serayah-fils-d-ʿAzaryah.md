@@ -8,23 +8,23 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Səřāyāh* / שְׂרָיָה). Le nom veut dire « Yāh tient bon ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le dernier avant l'incendie
 
-Səřāyāh est « ***kohén** de tête* » : le premier de ceux qui servent au temple de Yəřūshālayim. Quand Bāvèl prend la ville, le temple brûle. [[Nevuzarʾadan|Nəvūzařʾădān]], le chef de la garde, arrête Səřāyāh, le **kohén** en second et trois gardiens de l'entrée (*2 Rois* 25:18).
+Səřāyāh est « ***kohén** de tête* » : le premier de ceux qui servent au temple de [[Yerushalayim|Yəřūshālayim]]. Quand [[Bavel|Bāvèl]] prend la ville, le temple brûle. [[Nevuzarʾadan|Nəvūzařʾădān]], le chef de la garde, arrête Səřāyāh, le **kohén** en second et trois gardiens de l'entrée (*2 Rois* 25:18).
 
-On les conduit à Řivlāh, devant le **mèlèkh** de Bāvèl. ==Il les fait mettre à mort== (*2 Rois* 25:21).
+On les conduit à [[Rivlah|Řivlāh]], devant le **mèlèkh** de [[Bavel|Bāvèl]]. ==Il les fait mettre à mort== (*2 Rois* 25:21).
 
 ## La famille continue
 
-Son fils [[Yehotsadaq|Yəhōtsādāq]] part en exil (*1 Chroniques* 5:40-41 (6:14-15)). Son petit-fils Yəhōshuaʿ sera le grand **kohén** du retour, quand on rebâtira le temple (*Aggée* 1:1).
+Son fils [[Yehotsadaq|Yəhōtsādāq]] part en exil (*1 Chroniques* 5:40-41 (6:14-15)). Son petit-fils [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] sera le grand **kohén** du retour, quand on rebâtira le temple (*Aggée* 1:1).
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se présente aussi comme « *fils de Səřāyāh* » (*Esdras* 7:1). Il vit bien plus tard : « fils » veut sans doute dire ici « descendant ».
 
-Un Səřāyāh habite Yəřūshālayim dans une liste du retour (*Néhémie* 11:11). Ses ancêtres portent presque les mêmes noms que ceux de celui-ci. Le texte ne précise pas si c'est lui qu'on rappelle, ou un autre de la famille.
+Un Səřāyāh habite [[Yerushalayim|Yəřūshālayim]] dans une liste du retour (*Néhémie* 11:11). Ses ancêtres portent presque les mêmes noms que ceux de celui-ci. Le texte ne précise pas si c'est lui qu'on rappelle, ou un autre de la famille.
 
 ## Voir aussi
 

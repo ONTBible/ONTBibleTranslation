@@ -9,7 +9,7 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *qq* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ha-Qōts* / הַקּוֹץ) veut dire « l'épine ».
 
@@ -17,7 +17,7 @@
 
 Un des bâtisseurs de la muraille est [[Meremot-fils-d-ʾUriyyah|Məřémōth]], fils d'[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], fils de ha-Qōts. Il répare deux morceaux du mur (*Néhémie* 3:4 et 3:21).
 
-ha-Qōts est aussi le nom d'[[ha-Qots-dont-la-famille-est-ecartee|une famille]] de **kohănīm**, ceux qui servent au sanctuaire. Au retour de Bāvèl, elle n'a pas retrouvé son nom dans les registres, et on l'a écartée du service (*Esdras* 2:61-62). « Fils de ha-Qōts » veut peut-être dire ici que Məřémōth est de cette famille. Le texte ne le précise pas.
+ha-Qōts est aussi le nom d'[[ha-Qots-dont-la-famille-est-ecartee|une famille]] de **kohănīm**, ceux qui servent au sanctuaire. Au retour de [[Bavel|Bāvèl]], elle n'a pas retrouvé son nom dans les registres, et on l'a écartée du service (*Esdras* 2:61-62). « Fils de ha-Qōts » veut peut-être dire ici que [[Meremot-fils-d-ʾUriyyah|Məřémōth]] est de cette famille. Le texte ne le précise pas.
 
 ## Voir aussi
 

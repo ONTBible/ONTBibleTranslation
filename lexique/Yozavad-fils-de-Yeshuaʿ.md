@@ -7,15 +7,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) veut dire « **YHWH** a donné ». Le nom vient du verbe *zāvad*, faire un cadeau.
 
 ## Près de la balance
 
-L'or et l'argent de Bāvèl ont été confiés, au départ, à des **kohănīm** et à des Ləwiyyim. À l'arrivée, c'est pareil. Le **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] et ʾÈlʿāzāř reçoivent la charge, et deux Ləwiyyim sont avec eux : Yōzāvād, fils de [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], et [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]] (*Esdras* 8:33).
+L'or et l'argent de [[Bavel|Bāvèl]] ont été confiés, au départ, à des **kohănīm** et à des [[Lewi|Ləwiyyim]]. À l'arrivée, c'est pareil. Le **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] et [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]] reçoivent la charge, et deux [[Lewi|Ləwiyyim]] sont avec eux : Yōzāvād, fils de [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], et [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]] (*Esdras* 8:33).
 
-Un [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] de Léwī est nommé peu après parmi les hommes mariés à des étrangères (*Esdras* 10:23). C'est peut-être le même.
+Un [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] de [[Lewi|Léwī]] est nommé peu après parmi les hommes mariés à des étrangères (*Esdras* 10:23). C'est peut-être le même.
 
 ## Voir aussi
 

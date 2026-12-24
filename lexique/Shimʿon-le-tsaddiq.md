@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-C'est ==le même **shém**== que celui du fils de [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), de *shāmaʿ*, entendre : ==**YHWH** a entendu==. C'est l'explication que Léʾāh en donne à la naissance de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]] (*Genèse* 29:33).
+C'est ==le même **shém**== que celui du fils de [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), de *shāmaʿ*, entendre : ==**YHWH** a entendu==. C'est l'explication que [[Leʾah|Léʾāh]] en donne à la naissance de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]] (*Genèse* 29:33).
 
-La mémoire de Yisřāʾél le distingue par ce qu'il était : *Shimʿōn ha-tsaddīq*, celui qui est **tsaddīq** — ajusté à l'ordre. Non « le Juste » au sens d'une vertu qu'on cultive : un homme qui tenait sa place dans l'ordre.
+La mémoire de [[Yisraʾel|Yisřāʾél]] le distingue par ce qu'il était : *Shimʿōn ha-tsaddīq*, celui qui est **tsaddīq** — ajusté à l'ordre. Non « le Juste » au sens d'une vertu qu'on cultive : un homme qui tenait sa place dans l'ordre.
 
 ## Le kohén gādōl dont on se souvient
 
-La *Mishnah* ouvre presque par lui la chaîne de ceux qui ont transmis la Torah. Il était, dit-elle, ==l'un des derniers de la Grande Assemblée==, et elle lui prête une seule phrase : le monde tient debout sur trois choses — ==la Torah, le service du Temple, et les actes de **ḥèsèd**== (*Avot* 1:2). Après lui, la chaîne passe à *Antigonos* de Sokho (*Avot* 1:3).
+La *Mishnah* ouvre presque par lui la chaîne de ceux qui ont transmis la *tōřāh*. Il était, dit-elle, ==l'un des derniers de la Grande Assemblée==, et elle lui prête une seule phrase : le monde tient debout sur trois choses — ==la *tōřāh*, le service du Temple, et les actes de **ḥèsèd**== (*Avot* 1:2). Après lui, la chaîne passe à *Antigonos* de Sokho (*Avot* 1:3).
 
 Le Talmud garde de son service un signe : pendant les quarante ans où il fut **kohén gādōl**, au jour des expiations, le sort qui désigne le bouc « pour **YHWH** » montait toujours dans sa main droite (*Yoma* 39a). Après lui, dit le Talmud, il monta tantôt à droite, tantôt à gauche.
 
@@ -29,7 +29,7 @@ Deux hommes nommés Shimʿōn, chacun fils d'un Ḥonyo, ont été **kohén gād
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]], le premier ; [[Kéfāʾ]] ; [[Shimʿon-le-magicien|Shimʿōn, le magicien]] ; [[Shimʿon-appelé-Niger]].
+Le même **shém**, porté par d'autres : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]], le premier ; [[Kéfāʾ]] ; [[Shimʿon-le-magicien|Shimʿōn, le magicien]] ; [[Shimʿon-appelé-Niger|Shimʿōn, appelé Niger]].
 
 **tsaddīq**, pour le nom que la mémoire lui donne ; **ḥèsèd**, pour sa phrase ; **kohén**, pour son office.
 

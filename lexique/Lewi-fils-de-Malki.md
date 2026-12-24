@@ -6,15 +6,15 @@
 
 - *w* : le *w* de « week-end », lèvres arrondies.
 
-## Le shém
+## Le **Shém**
 
-(*Léwī* / לֵוִי | *Leui* / Λευΐ). Le grec transcrit ce nom hébreu lettre après lettre. Quand Léʾāh le donne à son fils, elle pense au verbe « s'attacher » : cette fois, dit-elle, mon mari s'attachera à moi (*Genèse* 29:34).
+(*Léwī* / לֵוִי | *Leui* / Λευΐ). Le grec transcrit ce nom hébreu lettre après lettre. Quand [[Leʾah|Léʾāh]] le donne à son fils, elle pense au verbe « s'attacher » : cette fois, dit-elle, mon mari s'attachera à moi (*Genèse* 29:34).
 
 ## Un Léwī qui n'est pas de la tribu de Léwī
 
-D'habitude, ce nom fait penser à la tribu qui sert au Temple. Mais la liste de *Luc* remonte à Dāwid, et Dāwid est de la tribu de Yəhūdāh. Cet homme porte donc le nom d'une tribu et appartient à une autre.
+D'habitude, ce nom fait penser à la tribu qui sert au Temple. Mais la liste de *Luc* remonte à [[Dawid|Dāwid]], et [[Dawid|Dāwid]] est de la tribu de [[Yehudah|Yəhūdāh]]. Cet homme porte donc le nom d'une tribu et appartient à une autre.
 
-Il est l'arrière-grand-père de [[Yosef-epoux-de-Miryam|Yōséf]], l'époux de Miřyām, par [[Mattat-pere-de-ʿEli|Mattāth]] et [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Luc* 3:23-24).
+Il est l'arrière-grand-père de [[Yosef-epoux-de-Miryam|Yōséf]], l'époux de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], par [[Mattat-pere-de-ʿEli|Mattāth]] et [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Luc* 3:23-24).
 
 ## Voir aussi
 

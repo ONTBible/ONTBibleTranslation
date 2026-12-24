@@ -9,13 +9,13 @@
 - *ne* : un *e* très bref, presque avalé.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
-(*Samgař Nəvō* / סַמְגַּר נְבוֹ) est un nom étranger. On ne sait pas ce qu'il veut dire. On y reconnaît Nəvō, un dieu de Bāvèl.
+(*Samgař Nəvō* / סַמְגַּר נְבוֹ) est un nom étranger. On ne sait pas ce qu'il veut dire. On y reconnaît Nəvō, un dieu de [[Bavel|Bāvèl]].
 
 ## Un nom, ou un morceau de nom
 
-Samgař Nəvō figure parmi les chefs de Bāvèl qui s'assoient à la porte du Milieu, dans Yəřūshālayim vaincue (*Jérémie* 39:3).
+Samgař Nəvō figure parmi les chefs de [[Bavel|Bāvèl]] qui s'assoient à la porte du Milieu, dans [[Yerushalayim|Yəřūshālayim]] vaincue (*Jérémie* 39:3).
 
 Ce n'est peut-être pas une personne. Les noms de cette liste se suivent sans séparation nette. *Samgař* pourrait être le lieu ou le titre de [[Nergal-Sharʾetser-le-premier-nomme-à-la-porte|Néřgal Shařʾètsèř]], nommé juste avant, et *Nəvō* le début du nom suivant, [[Sar-Sekhim|Sař-Səkhīm]].
 

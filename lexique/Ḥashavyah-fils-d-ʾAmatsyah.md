@@ -9,13 +9,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה). Le nom veut dire « Yāh a tenu compte ». Yāh est une forme courte de **YHWH**.
 
 ## Trois noms avec Yāh
 
-Un verset de la liste des chanteurs ne contient que trois noms : Ḥăshavyāh, [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] son père, [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]] son grand-père (*1 Chroniques* 6:30 (6:45)). Tous les trois finissent par Yāh. Pendant trois générations, cette famille de Léwī a donc mis le nom de **YHWH** dans celui d'un de ses fils.
+Un verset de la liste des chanteurs ne contient que trois noms : Ḥăshavyāh, [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] son père, [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]] son grand-père (*1 Chroniques* 6:30 (6:45)). Tous les trois finissent par Yāh. Pendant trois générations, cette famille de [[Lewi|Léwī]] a donc mis le nom de **YHWH** dans celui d'un de ses fils.
 
 ## Voir aussi
 

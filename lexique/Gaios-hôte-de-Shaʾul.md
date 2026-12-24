@@ -7,15 +7,15 @@
 - *g* : toujours dur, comme dans « gare ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Gaios* / Γάϊος). C'est un nom latin très courant, écrit à la grecque. On ne sait pas ce qu'il veut dire.
 
 ## Une maison ouverte à tous
 
-Shāʾūl loge chez un certain Gaios quand il écrit à ceux de Rōmē : « *Gaios vous salue, mon hôte et celui de tout le* **qāhāl** » (*Romains* 16:23). Le **qāhāl**, c'est l'assemblée. Sa maison devait être grande, si tous pouvaient y être reçus.
+[[Shaʾul-de-Tarsos|Shāʾūl]] loge chez un certain Gaios quand il écrit à ceux de [[Rome|Rōmē]] : « *Gaios vous salue, mon hôte et celui de tout le* **qāhāl** » (*Romains* 16:23). Le **qāhāl**, c'est l'assemblée. Sa maison devait être grande, si tous pouvaient y être reçus.
 
-À Korinthos, Shāʾūl a immergé de sa main un Gaios, en même temps que [[Krispos]] (*1 Corinthiens* 1:14). C'est sans doute le même homme, mais aucun des deux versets ne le dit. D'autres Gaios paraissent encore : un [[Gaios-de-Makedonia|compagnon de route]] pris dans l'émeute d'Efesos, et un [[Gaios-de-Derbe|homme de Derbē]].
+À [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] a immergé de sa main un Gaios, en même temps que [[Krispos]] (*1 Corinthiens* 1:14). C'est sans doute le même homme, mais aucun des deux versets ne le dit. D'autres Gaios paraissent encore : un [[Gaios-de-Makedonia|compagnon de route]] pris dans l'émeute d'[[Efesos]], et un [[Gaios-de-Derbe|homme de Derbē]].
 
 ## Le même nom
 

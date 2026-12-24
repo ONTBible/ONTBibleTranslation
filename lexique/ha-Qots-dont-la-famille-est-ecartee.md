@@ -9,13 +9,13 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *qq* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ha-Qōts* / הַקּוֹץ) veut dire « l'épine ».
 
 ## Écartée, puis revenue ?
 
-Du temps de Dāwid, le septième groupe de **kohănīm**, ceux qui servent au sanctuaire, s'appelait déjà [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]] (*1 Chroniques* 24:10). Mais au retour de Bāvèl, la famille ne retrouve pas son nom dans les registres. On lui retire le service (*Esdras* 2:61-62). Plus tard, un certain Məřémōth, fils d'ʾŪřiyyāh, fils de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]], répare la muraille (*Néhémie* 3:4). Or un **kohén** nommé Məřémōth, fils d'ʾŪřiyyāh, pèse l'or du temple (*Esdras* 8:33). La famille a peut-être été rétablie.
+Du temps de [[Dawid|Dāwid]], le septième groupe de **kohănīm**, ceux qui servent au sanctuaire, s'appelait déjà [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]] (*1 Chroniques* 24:10). Mais au retour de [[Bavel|Bāvèl]], la famille ne retrouve pas son nom dans les registres. On lui retire le service (*Esdras* 2:61-62). Plus tard, un certain [[Meremot-fils-d-ʾUriyyah|Məřémōth]], fils d'[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], fils de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]], répare la muraille (*Néhémie* 3:4). Or un **kohén** nommé [[Meremot-fils-d-ʾUriyyah|Məřémōth]], fils d'[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], pèse l'or du temple (*Esdras* 8:33). La famille a peut-être été rétablie.
 
 ## Le même nom
 

@@ -6,9 +6,9 @@
 
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Bildad* / בִּלְדַּד). On ne sait pas ce que ce nom veut dire. On l'appelle le Shūḥī, du nom de sa tribu.
+(*Bildad* / בִּלְדַּד). On ne sait pas ce que ce nom veut dire. On l'appelle le [[Shuaḥ|Shūḥī]], du nom de sa tribu.
 
 ## Sept jours sans parler
 
@@ -16,13 +16,13 @@
 
 ## Trois discours
 
-Quand ʾIyyōv commence à se plaindre, Bildad répond. Pour lui, Dieu ne se trompe jamais : « ***ʾÉl** tord-il le **mishpāt** ?* » (*Job* 8:3). Donc, si les enfants d'ʾIyyōv sont morts, c'est qu'ils avaient mal agi. Il le dit à leur père (*Job* 8:4).
+Quand [[ʾIyyov|ʾIyyōv]] commence à se plaindre, Bildad répond. Pour lui, Dieu ne se trompe jamais : « ***ʾÉl** tord-il le **mishpāt** ?* » (*Job* 8:3). Donc, si les enfants d'[[ʾIyyov|ʾIyyōv]] sont morts, c'est qu'ils avaient mal agi. Il le dit à leur père (*Job* 8:4).
 
 Il parle une deuxième fois, pour décrire la lampe des méchants qui s'éteint sous leur tente (*Job* 18:6). Son dernier discours est le plus bref du livre : six versets, où l'homme n'est qu'un ver (*Job* 25:6).
 
 ## Sept taureaux
 
-À la fin, **YHWH** se fâche contre les trois amis. Ils n'ont pas parlé de lui comme il faut, alors qu'ʾIyyōv, oui. Bildad et les autres apportent sept taureaux et sept béliers pour une **ʿolāh**, une offrande qui monte dans la fumée. ==C'est ʾIyyōv qui prie pour eux== (*Job* 42:7-9).
+À la fin, **YHWH** se fâche contre les trois amis. Ils n'ont pas parlé de lui comme il faut, alors qu'[[ʾIyyov|ʾIyyōv]], oui. Bildad et les autres apportent sept taureaux et sept béliers pour une **ʿolāh**, une offrande qui monte dans la fumée. ==C'est [[ʾIyyov|ʾIyyōv]] qui prie pour eux== (*Job* 42:7-9).
 
 ## D'où nous le savons
 

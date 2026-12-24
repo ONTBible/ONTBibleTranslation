@@ -10,21 +10,21 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾŪřiyyāhū* / אוּרִיָּהוּ) veut dire « ma lumière est **YHWH** » ou « flamme de **YHWH** ».
 
 ## Les mêmes paroles que Yiřməyāhū
 
-ʾŪřiyyāhū vient de Qiřyath Yəʿāřīm. Il parle au nom de **YHWH** contre la ville et contre le pays, « *selon toutes les paroles de Yiřməyāhū* » (*Jérémie* 26:20).
+ʾŪřiyyāhū vient de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]. Il parle au nom de **YHWH** contre [[Yerushalayim|Yəřūshālayim]] et contre le pays, « *selon toutes les paroles de [[Yirmeyahu|Yiřməyāhū]]* » (*Jérémie* 26:20).
 
-Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] l'entend, avec ses **gibbōřīm**, ses guerriers, et ses **sāřīm**, ses hauts responsables. Il cherche à le tuer. ʾŪřiyyāhū l'apprend, prend peur et s'enfuit à Mitsřayim.
+Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] l'entend, avec ses **gibbōřīm**, ses guerriers, et ses **sāřīm**, ses hauts responsables. Il cherche à le tuer. ʾŪřiyyāhū l'apprend, prend peur et s'enfuit à [[Mitsrayim|Mitsřayim]].
 
 ## Ramené pour mourir
 
-La frontière ne le protège pas. Le **mèlèkh** envoie des hommes derrière lui, conduits par [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. Ils le font sortir de Mitsřayim et le ramènent. Yəhōyāqīm le frappe de l'épée et fait jeter son corps dans les tombes des gens du peuple (*Jérémie* 26:23).
+La frontière ne le protège pas. Le **mèlèkh** envoie des hommes derrière lui, conduits par [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. Ils le font sortir de [[Mitsrayim|Mitsřayim]] et le ramènent. [[Yehoyaqim|Yəhōyāqīm]] le frappe de l'épée et fait jeter son corps dans les tombes des gens du peuple (*Jérémie* 26:23).
 
-Le récit est placé là pour montrer ce que risquait [[Yirmeyahu|Yiřməyāhū]]. Il disait la même chose, au même roi. ==L'un est mort, l'autre a vécu, parce qu'un homme puissant, ʾĂḥīqām, l'a protégé.==
+Le récit est placé là pour montrer ce que risquait [[Yirmeyahu|Yiřməyāhū]]. Il disait la même chose, au même roi. ==L'un est mort, l'autre a vécu, parce qu'un homme puissant, [[ʾAḥiqam|ʾĂḥīqām]], l'a protégé.==
 
 ## Voir aussi
 

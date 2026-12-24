@@ -8,13 +8,13 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ».
 
 ## Quatorze fils et trois filles
 
-« *Et **ʾĔlohīm** donna à Hémān quatorze fils et trois filles* » (*1 Chroniques* 25:5). Ḥănanyāh est le sixième des fils. Les filles ne sont pas nommées. Le verset suivant dit que tous chantent dans la maison de **YHWH**, dirigés par leur père [[Heman-le-chanteur|Hémān]]. Le texte ne précise pas si les filles chantent aussi. Ḥănanyāh reçoit par le sort le seizième tour. Son nom s'y lit sous sa forme longue, Ḥănanyāhū (*1 Chroniques* 25:23).
+« *Et **ʾĔlohīm** donna à [[Heman-le-chanteur|Hémān]] quatorze fils et trois filles* » (*1 Chroniques* 25:5). Ḥănanyāh est le sixième des fils. Les filles ne sont pas nommées. Le verset suivant dit que tous chantent dans la maison de **YHWH**, dirigés par leur père [[Heman-le-chanteur|Hémān]]. Le texte ne précise pas si les filles chantent aussi. Ḥănanyāh reçoit par le sort le seizième tour. Son nom s'y lit sous sa forme longue, Ḥănanyāhū (*1 Chroniques* 25:23).
 
 ## Voir aussi
 

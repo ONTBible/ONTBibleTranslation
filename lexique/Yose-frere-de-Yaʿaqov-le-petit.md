@@ -6,25 +6,25 @@
 
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
-(*Yōsé* / יוֹסֵי | *Iōsēs* / Ἰωσῆς). Le grec transcrit un nom hébreu, sans doute une forme courte de *Yōséf*, « il ajoute ». D'ailleurs, là où *Marc* écrit Iōsēs, *Matthieu* 27:56 écrit Iōsēf.
+(*Yōsé* / יוֹסֵי | *Iōsēs* / Ἰωσῆς). Le grec transcrit un nom hébreu, sans doute une forme courte de *Yōséf*, « il ajoute ». D'ailleurs, là où *Marc* écrit Iōsēs, *Matthieu* 27:56 écrit [[Iosekh|Iōsēf]].
 
 ## Connu par sa mère
 
-Beaucoup de femmes suivaient Yéshūaʿ depuis le Gālīl, et plusieurs s'appelaient Miřyām. Il fallait les distinguer. L'une d'elles est « *la mère de Yaʿăqov le petit et de Yōsé* » (*Marc* 15:40).
+Beaucoup de femmes suivaient [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] depuis le [[Galil|Gālīl]], et plusieurs s'appelaient Miřyām. Il fallait les distinguer. L'une d'elles est « *la mère de [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] le petit et de Yōsé* » (*Marc* 15:40).
 
-Yōsé ne sert qu'à cela : dire de [[Miryam-mere-de-Yaʿaqov-et-de-Yose|quelle Miřyām]] on parle. Quelques versets plus loin, son nom suffit : « *Miřyām, celle de Yōsé* », regarde où l'on dépose le corps (*Marc* 15:47). Lui n'est jamais montré. Le texte ne dit pas s'il était à Yəřūshālayim ce jour-là.
+Yōsé ne sert qu'à cela : dire de [[Miryam-mere-de-Yaʿaqov-et-de-Yose|quelle Miřyām]] on parle. Quelques versets plus loin, son nom suffit : « [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]*, celle de Yōsé* », regarde où l'on dépose le corps (*Marc* 15:47). Lui n'est jamais montré. Le texte ne dit pas s'il était à [[Yerushalayim|Yəřūshālayim]] ce jour-là.
 
 ## Un autre Yōsé
 
-Yéshūaʿ avait lui aussi un frère nommé [[Yose-frere-de-Yeshuaʿ|Yōsé]], et un autre nommé Yaʿăqov (*Marc* 6:3). La mère de ceux-là s'appelait également Miřyām. Ces trois noms étaient très courants. Le texte ne dit nulle part qu'il s'agirait de la même famille.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avait lui aussi un frère nommé [[Yose-frere-de-Yeshuaʿ|Yōsé]], et un autre nommé [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Marc* 6:3). La mère de ceux-là s'appelait également [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. Ces trois noms étaient très courants. Le texte ne dit nulle part qu'il s'agirait de la même famille.
 
 ## Voir aussi
 
 Sa maison : [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]] sa mère.
 
-Son frère : [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]].
+Son frère : [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] le petit, peut-être le fils de [[Ḥalfay]].
 
 ## Le même nom
 

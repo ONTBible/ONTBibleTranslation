@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂdīnāʾ* / עֲדִינָא) se rattache peut-être à un mot qui veut dire « délicat », habitué à la douceur. Ce n'est pas certain.
 
 ## Trente hommes derrière lui
 
-ʿĂdīnāʾ n'arrive pas seul auprès de Dāwid. Il est « *chef des Řəʾūvénī, et trente avec lui* » (*1 Chroniques* 11:42). Ces hommes viennent de l'autre côté du Yařdén, où la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] fait paître ses bêtes. Pour rejoindre Dāwid, il faut traverser le fleuve.
+ʿĂdīnāʾ n'arrive pas seul auprès de [[Dawid|Dāwid]]. Il est « *chef des [[Reʾuven|Řəʾūvénī]], et trente avec lui* » (*1 Chroniques* 11:42). Ces hommes viennent de l'autre côté du [[Yarden|Yařdén]], où la tribu de [[Reʾuven|Řəʾūvén]] fait paître ses bêtes. Pour rejoindre [[Dawid|Dāwid]], il faut traverser le fleuve.
 
 Son nom évoque la douceur, son père s'appelle [[Shizaʾ|Shīzāʾ]], et il mène une troupe de guerre. Le texte s'arrête là.
 

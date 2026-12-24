@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת) : on ne sait pas ce que ce nom veut dire.
 
 ## Un fils absent des listes
 
-Le même livre donne les noms des fils de [[Dawid|Dāwid]], et Yəřīmōth n'y est pas. Mais la liste prévient qu'elle est faite « *sans compter les fils des épouses de second rang* » (*1 Chroniques* 3:9). Il était peut-être l'un d'eux. On ne le connaît que par sa fille [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], qui épouse Řəḥavʿām, fils de Shəlomoh (*2 Chroniques* 11:18). Le mari et la femme ont donc le même grand-père.
+Le même livre donne les noms des fils de [[Dawid|Dāwid]], et Yəřīmōth n'y est pas. Mais la liste prévient qu'elle est faite « *sans compter les fils des épouses de second rang* » (*1 Chroniques* 3:9). Il était peut-être l'un d'eux. On ne le connaît que par sa fille [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], qui épouse [[Reḥavʿam|Řəḥavʿām]], fils de [[Shelomoh|Shəlomoh]] (*2 Chroniques* 11:18). Le mari et la femme ont donc le même grand-père.
 
 ## Voir aussi
 

@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīḥayil* / אֲבִיחַיִל). Le nom veut dire « mon père est force ». Des hommes et des femmes l'ont porté.
 
 ## Sept fils et sept ancêtres
 
-ʾĂvīḥayil est un chef de famille de la tribu de Gād, à l'orient du Yařdén. Un verset nomme ses sept fils (*1 Chroniques* 5:13). Le suivant remonte dans l'autre sens et nomme ses sept ancêtres, depuis son père [[Ḥuri|Ḥūřī]] jusqu'à [[Buz-de-la-tribu-de-Gad|Būz]] (*1 Chroniques* 5:14).
+ʾĂvīḥayil est un chef de famille de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], à l'orient du [[Yarden|Yařdén]]. Un verset nomme ses sept fils (*1 Chroniques* 5:13). Le suivant remonte dans l'autre sens et nomme ses sept ancêtres, depuis son père [[Ḥuri|Ḥūřī]] jusqu'à [[Buz-de-la-tribu-de-Gad|Būz]] (*1 Chroniques* 5:14).
 
-==Cela fait quinze noms avec le sien.== Peu de familles de Gād sont aussi bien connues. On a dû garder ces noms dans un registre, au temps des rois Yōthām et Yāřovʿām (*1 Chroniques* 5:17).
+==Cela fait quinze noms avec le sien.== Peu de familles de [[Gad-fils-de-Yaʿaqov|Gād]] sont aussi bien connues. On a dû garder ces noms dans un registre, au temps des rois [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] et [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] (*1 Chroniques* 5:17).
 
 ## Voir aussi
 

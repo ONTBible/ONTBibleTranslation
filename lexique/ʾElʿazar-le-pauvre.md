@@ -8,9 +8,9 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-==Le même **shém**== que celui du fils d'ʾAhăřon, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] : ==**ʾÉl** a secouru==. Le grec l'écrit Λάζαρος, *Lazaros* : c'est le même nom, abrégé.
+==Le même **shém**== que celui du fils d'[[ʾAharon|ʾAhăřon]], [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] : ==**ʾÉl** a secouru==. Le grec l'écrit Λάζαρος, *Lazaros* : c'est le même nom, abrégé.
 
 ## Un nom dans une parabole
 
@@ -20,15 +20,15 @@ Un homme riche se vêt de pourpre et de lin fin, et fait chaque jour une fête b
 
 Le pauvre meurt, et ==les **malʾākhīm** l'emportent dans le sein d'[[ʾAvřāhām]]== — le grec dit *kolpos*, la place contre la poitrine, celle du convive couché le plus près de l'hôte. Le riche meurt aussi, ==et on l'enterre== (16:22).
 
-Depuis le **Shəʾōl** — le grec dit *hadēs*, le mot par lequel la Septante le rend —, le riche lève les yeux et voit de loin ʾAvřāhām, et ʾÈlʿāzāř contre lui. Il demande qu'on lui envoie ʾÈlʿāzāř ==tremper dans l'eau le bout de son doigt== pour rafraîchir sa langue (16:23-24). ʾAvřāhām répond qu'un grand gouffre est établi entre eux, et que les frères du riche ont Moshèh et les **nəvīʾīm** : « *qu'ils les écoutent* » (16:26, 29).
+Depuis le **Shəʾōl** — le grec dit *hadēs*, le mot par lequel la Septante le rend —, le riche lève les yeux et voit de loin [[ʾAvraham|ʾAvřāhām]], et ʾÈlʿāzāř contre lui. Il demande qu'on lui envoie ʾÈlʿāzāř ==tremper dans l'eau le bout de son doigt== pour rafraîchir sa langue (16:23-24). [[ʾAvraham|ʾAvřāhām]] répond qu'un grand gouffre est établi entre eux, et que les frères du riche ont [[Mosheh|Moshèh]] et les **nəvīʾīm** : « *qu'ils les écoutent* » (16:26, 29).
 
 ## Ce que le récit fait du nom
 
-==De tous les personnages que Yéshūaʿ invente dans ses paraboles, lui seul porte un nom.== ʾAvřāhām est nommé aussi, mais les auditeurs le connaissaient déjà. Le riche n'en a pas : le texte l'appelle seulement *plousios*, le riche. Le pauvre a le sien, et c'est celui-là — ==**ʾÉl** a secouru==. Il ne dit pas un mot de tout le récit. Le récit ne commente pas son nom : il le donne, et ne le donne qu'à lui.
+==De tous les personnages que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] invente dans ses paraboles, lui seul porte un nom.== [[ʾAvraham|ʾAvřāhām]] est nommé aussi, mais les auditeurs le connaissaient déjà. Le riche n'en a pas : le texte l'appelle seulement *plousios*, le riche. Le pauvre a le sien, et c'est celui-là — ==**ʾÉl** a secouru==. Il ne dit pas un mot de tout le récit. Le récit ne commente pas son nom : il le donne, et ne le donne qu'à lui.
 
 ## Voir aussi
 
-Le même **shém** : [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, fils de ʾAhăřon]], le **kohén** ; [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], que Yéshūaʿ appelle hors du tombeau — un autre que lui, et qui n'est pas un personnage de récit ; [[ʾElʿazar-l-exorciste]].
+Le même **shém** : [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, fils de ʾAhăřon]], le **kohén** ; [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle hors du tombeau — un autre que lui, et qui n'est pas un personnage de récit ; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, l'exorciste]].
 
 Celui qui l'accueille : [[ʾAvřāhām]]. Le lieu de l'attente : le **Shəʾōl**.
 

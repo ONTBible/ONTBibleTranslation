@@ -9,13 +9,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) veut dire « **YHWH** a montré sa faveur ».
 
 ## Un père en ʾÈfřayim
 
-Son fils [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]] compte parmi les chefs de la tribu d'ʾÈfřayim. Ce fils ose dire non à une armée victorieuse qui rentre avec ses prisonniers (*2 Chroniques* 28:12). Yəhōḥānān n'est là que pour dire de qui ʿĂzařyāhū est le fils. Le royaume du septentrion a rompu depuis longtemps avec Yəřūshālayim, et on y donne encore à ses enfants un nom où l'on entend celui de **YHWH**.
+Son fils [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]] compte parmi les chefs de la tribu d'[[ʾEfrayim|ʾÈfřayim]]. Ce fils ose dire non à une armée victorieuse qui rentre avec ses prisonniers (*2 Chroniques* 28:12). Yəhōḥānān n'est là que pour dire de qui [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]] est le fils. Le royaume du septentrion a rompu depuis longtemps avec [[Yerushalayim|Yəřūshālayim]], et on y donne encore à ses enfants un nom où l'on entend celui de **YHWH**.
 
 ## Voir aussi
 
@@ -23,11 +23,10 @@ Son fils : [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]].
 
 ## Le même nom
 
-Neuf autres personnes le portent.
+Huit autres personnes le portent.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la famille d'ʾĂmařyāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la famille de Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, archer de Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, chef d'armée de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, fils d'ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, fils de Məshèlèmyāhū]]

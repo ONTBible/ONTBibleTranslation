@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Shīmōn* / שִׁימוֹן). On ne sait pas ce que ce nom veut dire. Il ne faut pas le confondre avec Shimʿōn, le fils de Yaʿăqov : il lui manque une lettre, le *ʿayin*.
+(*Shīmōn* / שִׁימוֹן). On ne sait pas ce que ce nom veut dire. Il ne faut pas le confondre avec [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], le fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] : il lui manque une lettre, le *ʿayin*.
 
 ## Une famille sans adresse
 
-Shīmōn a trois ou quatre fils, selon la façon de lire la ligne : [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], [[Rinnah|Řinnāh]], Bèn-Ḥānān et [[Tilon|Tīlōn]] (*1 Chroniques* 4:20). Autour de lui, presque tous les hommes de la liste sont « pères » d'une ville. Pas lui. On le range avec la tribu de Yəhūdāh à cause de la place du verset. Son propre père n'est pas nommé.
+Shīmōn a trois ou quatre fils, selon la façon de lire la ligne : [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], [[Rinnah|Řinnāh]], [[Ben-Ḥanan|Bèn-Ḥānān]] et [[Tilon|Tīlōn]] (*1 Chroniques* 4:20). Autour de lui, presque tous les hommes de la liste sont « pères » d'une ville. Pas lui. On le range avec la tribu de [[Yehudah|Yəhūdāh]] à cause de la place du verset. Son propre père n'est pas nommé.
 
 ## Voir aussi
 

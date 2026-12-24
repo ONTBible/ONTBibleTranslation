@@ -6,9 +6,9 @@
 
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
-(*Lōt* / לוֹט). On y entend un verbe rare, *lūt*, ==envelopper==. L'épée de Golyāth est « *enveloppée dans un manteau* » (*1 Samuel* 21:10 (21:9)). ʾÉliyyāhū enveloppe son visage quand il entend la voix (*1 Rois* 19:13). En *Ésaïe* 25:7, *lōt* est même un nom : ==le voile== posé sur tous les peuples.
+(*Lōt* / לוֹט). On y entend un verbe rare, *lūt*, ==envelopper==. L'épée de [[Golyat|Golyāth]] est « *enveloppée dans un manteau* » (*1 Samuel* 21:10 (21:9)). [[ʾEliyyahu|ʾÉliyyāhū]] enveloppe son visage quand il entend la voix (*1 Rois* 19:13). En *Ésaïe* 25:7, *lōt* est même un nom : ==le voile== posé sur tous les peuples.
 
 ==Le texte ne fait jamais ce rapprochement lui-même==, et l'origine du nom reste obscure. Mais l'oreille l'entend, chez un homme qui verra si tard où il habite.
 
@@ -35,7 +35,7 @@ Ce soir-là, il ouvre sa maison à deux inconnus. Il les protège, au point d'of
 
 À l'aube, il faut fuir. ==Et il traîne.== Alors les **malʾākhīm** le prennent par la main, lui, son **ʾishshāh** et ses deux filles, « *par la compassion de **YHWH** pour lui* » (*Genèse* 19:16). Il dira lui-même qu'un grand **ḥèsèd** a gardé en vie sa **nèfèsh** (*Genèse* 19:19).
 
-Il finit dans une grotte, avec ses filles. Elles croient qu'il ne reste plus d'homme sur la terre, l'enivrent, et ont de lui deux fils : [[Moʾav|Mōʾāv]] et Bèn-ʿAmmī (*Genèse* 19:30-38). Deux peuples en sortiront. Et **YHWH** interdira à Yisřāʾél de toucher à leur pays, car il l'a donné « *aux fils de Lōt* » (*Deutéronome* 2:9 et 2:19).
+Il finit dans une grotte, avec ses filles. Elles croient qu'il ne reste plus d'homme sur la terre, l'enivrent, et ont de lui deux fils : [[Moʾav|Mōʾāv]] et [[Ben-ʿAmmi|Bèn-ʿAmmī]] (*Genèse* 19:30-38). Deux peuples en sortiront. Et **YHWH** interdira à [[Yisraʾel|Yisřāʾél]] de toucher à leur pays, car il l'a donné « *aux fils de Lōt* » (*Deutéronome* 2:9 et 2:19).
 
 ## Voir aussi
 

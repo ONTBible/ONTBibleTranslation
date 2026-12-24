@@ -7,13 +7,13 @@
 - *te* : un *e* très bref, presque avalé.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattənay* / מַתְּנַי) est une forme courte de *Mattanyāh*, « don de Yāh ». *Yāh* est une forme courte de **YHWH**.
 
 ## À la suite de Yōyāřīv
 
-[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] était parmi les chefs de **kohănīm** rentrés avec Zəřubbāvèl. Sous le grand **kohén** Yōyāqīm, Mattənay conduit sa famille (*Néhémie* 12:19). Cette maison avait une place d'honneur : quand on avait tiré au sort l'ordre du service, au temps de Dāwid, son nom était sorti le premier (*1 Chroniques* 24:7). La famille suivante, celle de [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]], a alors [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] pour chef.
+[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] était parmi les chefs de **kohănīm** rentrés avec [[Zerubbavel|Zəřubbāvèl]]. Sous le grand **kohén** [[Yoyaqim|Yōyāqīm]], Mattənay conduit sa famille (*Néhémie* 12:19). Cette maison avait une place d'honneur : quand on avait tiré au sort l'ordre du service, au temps de [[Dawid|Dāwid]], son nom était sorti le premier (*1 Chroniques* 24:7). La famille suivante, celle de [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]], a alors [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] pour chef.
 
 ## Le même nom
 

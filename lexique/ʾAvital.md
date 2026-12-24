@@ -7,13 +7,13 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvītāl* / אֲבִיטָל). Le nom veut dire « mon père est la rosée ».
 
 ## Une des six mères de Ḥèvřōn
 
-[[Dawid|Dāwid]] a six fils à Ḥèvřōn, et chacun a une mère différente. ʾĂvītāl est la cinquième de ces femmes. Son fils est [[Shefatyah-fils-de-Dawid|Shəfatyāh]] (*2 Samuel* 3:4).
+[[Dawid|Dāwid]] a six fils à [[Ḥevron|Ḥèvřōn]], et chacun a une mère différente. ʾĂvītāl est la cinquième de ces femmes. Son fils est [[Shefatyah-fils-de-Dawid|Shəfatyāh]] (*2 Samuel* 3:4).
 
 Pour les trois premières mères, la liste ajoute un détail : une ville, un ancien mari, un père qui règne. Pour ʾĂvītāl, elle n'écrit que son nom. *1 Chroniques* 3:3 le répète sans rien ajouter.
 

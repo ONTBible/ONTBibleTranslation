@@ -9,7 +9,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ) veut peut-être dire « Yāhū délie ». *Yāhū* est une forme courte de **YHWH**.
 

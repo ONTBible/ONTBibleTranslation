@@ -8,15 +8,15 @@ Elle voit une caisse au milieu des roseaux et envoie sa servante la prendre. Ell
 
 ## Nourris-le pour moi
 
-Une fillette s'approche. C'est la sœur du bébé, qui guettait. Elle propose d'aller chercher une nourrice chez les femmes des Hébreux. La fille de Pařʿoh répond d'un mot : « *Va* » (*Exode* 2:8). La sœur ramène la mère de l'enfant.
+Une fillette s'approche. C'est la sœur du bébé, qui guettait. Elle propose d'aller chercher une nourrice chez les femmes des Hébreux. La fille de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] répond d'un mot : « *Va* » (*Exode* 2:8). La sœur ramène la mère de l'enfant.
 
-« *Emmène cet enfant et nourris-le pour moi, et moi je te donnerai ton salaire* » (*Exode* 2:9). ==La mère est payée pour allaiter son propre fils.== Le texte ne dit pas si la fille de Pařʿoh avait deviné.
+« *Emmène cet enfant et nourris-le pour moi, et moi je te donnerai ton salaire* » (*Exode* 2:9). ==La mère est payée pour allaiter son propre fils.== Le texte ne dit pas si la fille de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] avait deviné.
 
 ## Il devient son fils
 
 Quand l'enfant a grandi, on le lui amène, et « *il fut pour elle un fils* » (*Exode* 2:10). Elle l'appelle [[Mosheh|Moshèh]] : « *parce que je l'ai tiré des eaux* ».
 
-Plus tard, on rappellera qu'elle l'a élevé « *comme son fils* » (*Actes* 7:21), et que lui, devenu grand, a refusé d'être appelé « *fils de la fille de Pařʿoh* » (*Hébreux* 11:24).
+Plus tard, on rappellera qu'elle l'a élevé « *comme son fils* » (*Actes* 7:21), et que lui, devenu grand, a refusé d'être appelé « *fils de la fille de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]* » (*Hébreux* 11:24).
 
 ## D'où nous le savons
 

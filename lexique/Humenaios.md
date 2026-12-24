@@ -8,13 +8,13 @@
 - *u* : le *u* de « lune ».
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Humenaios* / Ὑμεναῖος). Le nom vient de celui d'un dieu grec des mariages.
 
 ## Un naufrage
 
-Certains ont fait naufrage dans leur **ʾĕmūnāh** : ils ne tiennent plus à ce qui les portait. Shāʾūl nomme Humenaios et [[Alexandros-le-forgeron|Alexandros]]. Il les a « *livrés à ha-sātān* », l'accusateur, pour qu'ils apprennent à ne plus blasphémer, à ne plus parler contre **ʾĔlohīm** (*1 Timothée* 1:20). Cela veut sans doute dire qu'ils ont été mis hors de l'assemblée.
+Certains ont fait naufrage dans leur **ʾĕmūnāh** : ils ne tiennent plus à ce qui les portait. [[Shaʾul-de-Tarsos|Shāʾūl]] nomme Humenaios et [[Alexandros-le-forgeron|Alexandros]]. Il les a « *livrés à ha-sātān* », l'accusateur, pour qu'ils apprennent à ne plus blasphémer, à ne plus parler contre **ʾĔlohīm** (*1 Timothée* 1:20). Cela veut sans doute dire qu'ils ont été mis hors de l'assemblée.
 
 Le nom revient dans une seconde lettre, avec [[Filetos|Filētos]]. Tous deux disent que le relèvement des morts a déjà eu lieu. Leur parole ronge « *comme la gangrène* » (*2 Timothée* 2:17-18).
 

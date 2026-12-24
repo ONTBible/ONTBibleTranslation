@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) veut dire « œuvre de Yāhū ». Yāhū est une forme courte de **YHWH**.
 
 ## Un fils du roi
 
-Le verset l'appelle « *le fils du **mèlèkh*** ». Le roi est alors [[ʾAḥaz|ʾĀḥāz]]. Des soldats du royaume du septentrion sont entrés en Yəhūdāh, et [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], l'un de leurs combattants, le tue (*2 Chroniques* 28:7). Le texte ne donne pas son âge et ne dit pas s'il devait régner. C'est un autre fils, [[Ḥizqiyyahu|Ḥizqiyyāhū]], qui montera sur le trône après leur père.
+Le verset l'appelle « *le fils du **mèlèkh*** ». Le roi est alors [[ʾAḥaz|ʾĀḥāz]]. Des soldats du royaume du septentrion sont entrés en [[Yehudah|Yəhūdāh]], et [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], l'un de leurs combattants, le tue (*2 Chroniques* 28:7). Le texte ne donne pas son âge et ne dit pas s'il devait régner. C'est un autre fils, [[Ḥizqiyyahu|Ḥizqiyyāhū]], qui montera sur le trône après leur père.
 
 ## Le même nom
 

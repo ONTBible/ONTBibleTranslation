@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂmāsay* / עֲמָשַׂי) : on ne sait pas ce que ce nom veut dire.
 
 ## Sept trompettes
 
-Sept **kohănīm** marchent devant le coffre de **ʾĔlohīm** et sonnent de la trompette. ʿĂmāsay est au milieu, le quatrième (*1 Chroniques* 15:24). Cet instrument est réservé aux **kohănīm**, ceux qui servent au sanctuaire. Les Ləwiyyim ont les harpes, les lyres et les cymbales. La règle est ancienne : « *Les fils d'ʾAhăřon, les **kohănīm**, sonneront des trompettes* » (*Nombres* 10:8).
+Sept **kohănīm** marchent devant le coffre de **ʾĔlohīm** et sonnent de la trompette. ʿĂmāsay est au milieu, le quatrième (*1 Chroniques* 15:24). Cet instrument est réservé aux **kohănīm**, ceux qui servent au sanctuaire. Les [[Lewi|Ləwiyyim]] ont les harpes, les lyres et les cymbales. La règle est ancienne : « *Les fils d'[[ʾAharon|ʾAhăřon]], les **kohănīm**, sonneront des trompettes* » (*Nombres* 10:8).
 
 ## Le même nom
 

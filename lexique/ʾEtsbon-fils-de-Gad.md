@@ -8,15 +8,15 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈtsbōn* / אֶצְבּוֹן). On ne sait pas ce que ce nom veut dire.
 
 ## Remplacé par ʾOznī
 
-ʾÈtsbōn est le quatrième des sept fils de [[Gad-fils-de-Yaʿaqov|Gād]] qui descendent à Mitsřayim (*Genèse* 46:16).
+ʾÈtsbōn est le quatrième des sept fils de [[Gad-fils-de-Yaʿaqov|Gād]] qui descendent à [[Mitsrayim|Mitsřayim]] (*Genèse* 46:16).
 
-Quand le peuple est compté près du Yařdén, le quatrième clan de Gād s'appelle « *le clan de l'ʾOznī* » (*Nombres* 26:16). ʾÈtsbōn n'y est plus. ʾOznī est-il un autre nom du même homme ? C'est possible, puisque les six autres frères sont encore là, dans le même ordre. Le texte ne le dit pas. Un autre [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]] est de la tribu de Binyāmin (*1 Chroniques* 7:7).
+Quand le peuple est compté près du [[Yarden|Yařdén]], le quatrième clan de [[Gad-fils-de-Yaʿaqov|Gād]] s'appelle « *le clan de l'ʾOznī* » (*Nombres* 26:16). ʾÈtsbōn n'y est plus. ʾOznī est-il un autre nom du même homme ? C'est possible, puisque les six autres frères sont encore là, dans le même ordre. Le texte ne le dit pas. Un autre [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]] est de la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 7:7).
 
 ## Voir aussi
 

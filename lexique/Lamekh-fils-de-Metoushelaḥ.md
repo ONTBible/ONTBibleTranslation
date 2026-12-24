@@ -6,11 +6,11 @@
 
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 Le nom s'écrit (*Lèmèkh* / לֶמֶךְ), et son étymologie se dérobe — les racines proposées restent des conjectures. C'est le même **shém** que porte [[Lamekh-fils-de-Metoushael|Lèmèkh]], dans l'autre lignée. Le texte ne commente pas la rencontre.
 
-Mais elle n'est pas la seule. Les deux listes ont aussi chacune un Ḥănōkh (*Genèse* 4:17 et 5:18). Et d'autres noms s'y ressemblent : [[Qayin]] et Qénān, ʿĪřād et Yèřèd, Məthūshāʾél et [[Metoushelaḥ|Məthūshèlaḥ]]. ==La lignée de [[Shet|Shéth]] n'a pas des noms à part : plusieurs sonnent comme ceux de l'autre.==
+Mais elle n'est pas la seule. Les deux listes ont aussi chacune un Ḥănōkh (*Genèse* 4:17 et 5:18). Et d'autres noms s'y ressemblent : [[Qayin]] et [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] et [[Yered|Yèřèd]], [[Metoushaʾel|Məthūshāʾél]] et [[Metoushelaḥ|Məthūshèlaḥ]]. ==La lignée de [[Shet|Shéth]] n'a pas des noms à part : plusieurs sonnent comme ceux de l'autre.==
 
 ## Celui qui nomme le repos
 

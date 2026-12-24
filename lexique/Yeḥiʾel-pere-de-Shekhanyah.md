@@ -8,15 +8,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) veut dire « que **ʾÉl** vive ». **ʾÉl** est un nom de Dieu.
 
 ## Son nom, deux fois dans l'affaire
 
-Son fils [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] se lève devant ʿÈzřāʾ et propose de renvoyer les femmes étrangères (*Esdras* 10:2). Il est de la famille de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]].
+Son fils [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] se lève devant [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] et propose de renvoyer les femmes étrangères (*Esdras* 10:2). Il est de la famille de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]].
 
-Un peu plus loin vient la liste des hommes qui ont épousé une étrangère. Dans cette même famille de ʿÉlām, on lit : [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél]] (*Esdras* 10:26). ==Il se peut que ce soit son père.== Shəkhanyāh aurait alors parlé contre un mariage de sa propre maison. Le texte ne le dit pas.
+Un peu plus loin vient la liste des hommes qui ont épousé une étrangère. Dans cette même famille de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], on lit : [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél]] (*Esdras* 10:26). ==Il se peut que ce soit son père.== [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] aurait alors parlé contre un mariage de sa propre maison. Le texte ne le dit pas.
 
 ## Voir aussi
 

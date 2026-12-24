@@ -9,7 +9,7 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Səthūř* / סְתוּר). Le nom veut dire « caché ». Il vient du verbe *sāthař*, cacher.
 
@@ -17,7 +17,7 @@
 
 Le nom convient bien à un homme qu'on envoie regarder un pays sans se faire prendre. C'est pourtant un hasard : il le portait avant de partir.
 
-Səthūř est l'envoyé de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Nombres* 13:13). Avec les autres, il montre les fruits du pays à Moshèh et à tout le peuple. Puis ils ajoutent un « seulement » : les habitants sont forts, et les villes ont des murs très hauts (*Nombres* 13:26-28).
+Səthūř est l'envoyé de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Nombres* 13:13). Avec les autres, il montre les fruits du pays à [[Mosheh|Moshèh]] et à tout le peuple. Puis ils ajoutent un « seulement » : les habitants sont forts, et les villes ont des murs très hauts (*Nombres* 13:26-28).
 
 ## Voir aussi
 

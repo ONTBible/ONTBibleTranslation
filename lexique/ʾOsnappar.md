@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *pp* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾOsnappař* / אָסְנַפַּר). Ce nom vient d'une langue étrangère. La Bible n'en donne pas le sens.
 
 ## Celui qui a déplacé les peuples
 
-ʾOsnappař est un roi d'ʾAshshūř, un royaume de l'orient. Il ne paraît que dans une lettre, écrite longtemps après lui. Des habitants de Shoməřōn y racontent d'où ils viennent : « *le grand et illustre ʾOsnappař* » a exilé leurs peuples, et les a installés dans cette ville et dans la région (*Esdras* 4:10).
+ʾOsnappař est un roi d'[[ʾAssur|ʾAshshūř]], un royaume de l'orient. Il ne paraît que dans une lettre, écrite longtemps après lui. Des habitants de [[Shomron|Shoməřōn]] y racontent d'où ils viennent : « *le grand et illustre ʾOsnappař* » a exilé leurs peuples, et les a installés dans cette ville et dans la région (*Esdras* 4:10).
 
-Ils parlent avec respect du roi qui les a arrachés à leur pays. Ils écrivent au roi de Pāřas pour faire arrêter la reconstruction de Yəřūshālayim.
+Ils parlent avec respect du roi qui les a arrachés à leur pays. Ils écrivent au roi de [[Paras|Pāřas]] pour faire arrêter la reconstruction de [[Yerushalayim|Yəřūshālayim]].
 
 ## D'où nous le savons
 

@@ -7,21 +7,21 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yōḥānān* / יוֹחָנָן) veut dire « **YHWH** a montré sa faveur ». *Yō* est une forme courte de **YHWH**.
 
 ## Un homme, deux noms ?
 
-La liste des grands **kohănīm** dit : « *Yōyādāʿ engendra Yōnāthān, et Yōnāthān engendra Yaddūaʿ* » (*Néhémie* 12:11). Onze versets plus bas, la même famille est redonnée : [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], [[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ]], Yōḥānān, [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]] (*Néhémie* 12:22). À la place de Yōnāthān, on lit donc Yōḥānān. En hébreu, les deux noms se ressemblent. Il s'agit sans doute du même homme, et un copiste a pu prendre un nom pour l'autre.
+La liste des grands **kohănīm** dit : « [[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ]] *engendra Yōnāthān, et Yōnāthān engendra [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]]* » (*Néhémie* 12:11). Onze versets plus bas, la même famille est redonnée : [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], [[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ]], Yōḥānān, [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]] (*Néhémie* 12:22). À la place de Yōnāthān, on lit donc Yōḥānān. En hébreu, les deux noms se ressemblent. Il s'agit sans doute du même homme, et un copiste a pu prendre un nom pour l'autre.
 
 ## Fils ou petit-fils ?
 
-Le verset suivant l'appelle « *Yōḥānān, fils d'ʾÈlyāshīv* » (*Néhémie* 12:23). D'après la liste, il serait plutôt son petit-fils. En hébreu, *ben*, « fils », peut aussi désigner un descendant. Les deux textes peuvent donc être vrais ensemble.
+Le verset suivant l'appelle « *Yōḥānān, fils d'[[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]]* » (*Néhémie* 12:23). D'après la liste, il serait plutôt son petit-fils. En hébreu, *ben*, « fils », peut aussi désigner un descendant. Les deux textes peuvent donc être vrais ensemble.
 
 ## La fin d'un livre perdu
 
-Les chefs des Ləwiyyim ont été inscrits dans un livre, « *jusqu'aux jours de Yōḥānān* » (*Néhémie* 12:23). Ce livre servait de registre : on y notait les événements au fil du temps. Il n'est pas arrivé jusqu'à nous sous cette forme. Le nom de Yōḥānān marque l'endroit où il s'arrêtait.
+Les chefs des [[Lewi|Ləwiyyim]] ont été inscrits dans un livre, « *jusqu'aux jours de Yōḥānān* » (*Néhémie* 12:23). Ce livre servait de registre : on y notait les événements au fil du temps. Il n'est pas arrivé jusqu'à nous sous cette forme. Le nom de Yōḥānān marque l'endroit où il s'arrêtait.
 
 ## Voir aussi
 
@@ -31,8 +31,9 @@ Son fils : [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]].
 
 ## Le même nom
 
-Onze autres personnes le portent.
+Douze autres personnes le portent.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer de Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la famille du kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, fils de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, fils de Rēsa]]

@@ -6,43 +6,43 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
-(*Yiftāḥ* / יִפְתָּח). Le nom veut dire « il ouvre ». Une ville de Yəhūdāh le porte aussi (*Josué* 15:43).
+(*Yiftāḥ* / יִפְתָּח). Le nom veut dire « il ouvre ». Une ville de [[Yehudah|Yəhūdāh]] le porte aussi (*Josué* 15:43).
 
 ## Chassé par ses frères
 
-Yiftāḥ est de Gilʿād, à l'orient du fleuve Yařdén. C'est un **gibbōř**, un combattant puissant, et le fils d'une prostituée. Son père s'appelle lui aussi [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]], comme le pays. Ses autres fils mettent Yiftāḥ dehors, pour qu'il n'hérite de rien (*Juges* 11:2).
+Yiftāḥ est de [[Gilʿad|Gilʿād]], à l'orient du fleuve [[Yarden|Yařdén]]. C'est un **gibbōř**, un combattant puissant, et le fils d'une prostituée. Son père s'appelle lui aussi [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]], comme le pays. Ses autres fils mettent Yiftāḥ dehors, pour qu'il n'hérite de rien (*Juges* 11:2).
 
 Il s'enfuit au pays de Tōv. Des hommes sans attaches se rassemblent autour de lui et partent en expédition avec lui.
 
 ## « Vous me haïssiez »
 
-Les fils de ʿAmmōn attaquent [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Les anciens de Gilʿād vont alors chercher celui qu'on a chassé. Yiftāḥ leur répond : « *N'est-ce pas vous qui m'avez haï et chassé de la maison de mon père ? Pourquoi venez-vous à moi maintenant que vous êtes en détresse ?* » (*Juges* 11:7).
+Les fils de [[ʿAmmon|ʿAmmōn]] attaquent [[Yisraʾel|Yisřāʾél]]. Les anciens de [[Gilʿad|Gilʿād]] vont alors chercher celui qu'on a chassé. Yiftāḥ leur répond : « *N'est-ce pas vous qui m'avez haï et chassé de la maison de mon père ? Pourquoi venez-vous à moi maintenant que vous êtes en détresse ?* » (*Juges* 11:7).
 
-Il négocie. S'il gagne, il sera leur chef. Les anciens le jurent devant **YHWH**, et le peuple le met à sa tête à Mitspāh.
+Il négocie. S'il gagne, il sera leur chef. Les anciens le jurent devant **YHWH**, et le peuple le met à sa tête à [[Mitspah-de-Gilʿad|Mitspāh]].
 
 ## Des messagers avant l'épée
 
-Yiftāḥ envoie d'abord des messagers au **mèlèkh** des fils de ʿAmmōn : « *Qu'y a-t-il entre toi et moi, pour que tu viennes vers moi combattre dans mon pays ?* » (*Juges* 11:12). L'autre réclame des terres. Yisřāʾél les aurait prises en montant de Mitsřayim.
+Yiftāḥ envoie d'abord des messagers au **mèlèkh** des fils de [[ʿAmmon|ʿAmmōn]] : « *Qu'y a-t-il entre toi et moi, pour que tu viennes vers moi combattre dans mon pays ?* » (*Juges* 11:12). L'autre réclame des terres. [[Yisraʾel|Yisřāʾél]] les aurait prises en montant de [[Mitsrayim|Mitsřayim]].
 
-Yiftāḥ lui raconte l'histoire du pays, point par point. Yisřāʾél habite là depuis trois cents ans, ajoute-t-il ; pourquoi ne rien avoir repris pendant tout ce temps ? Il conclut : que **YHWH**, le juge, juge aujourd'hui entre nous (*Juges* 11:27). Le **mèlèkh** n'écoute pas.
+Yiftāḥ lui raconte l'histoire du pays, point par point. [[Yisraʾel|Yisřāʾél]] habite là depuis trois cents ans, ajoute-t-il ; pourquoi ne rien avoir repris pendant tout ce temps ? Il conclut : que **YHWH**, le juge, juge aujourd'hui entre nous (*Juges* 11:27). Le **mèlèkh** n'écoute pas.
 
 ## La porte de sa maison
 
-La **Řūaḥ** de **YHWH**, son souffle, vient sur Yiftāḥ. Il marche contre ʿAmmōn, et il fait une promesse. S'il est vainqueur, ce qui sortira des portes de sa maison à sa rencontre « *sera à **YHWH**, et je le ferai monter en **ʿolāh*** », l'offrande entièrement brûlée (*Juges* 11:31).
+La **Řūaḥ** de **YHWH**, son souffle, vient sur Yiftāḥ. Il marche contre [[ʿAmmon|ʿAmmōn]], et il fait une promesse. S'il est vainqueur, ce qui sortira des portes de sa maison à sa rencontre « *sera à **YHWH**, et je le ferai monter en **ʿolāh*** », l'offrande entièrement brûlée (*Juges* 11:31).
 
-Il gagne. Il rentre à Mitspāh. ==Sa fille sort à sa rencontre avec des tambourins et des danses. C'est son unique enfant.== Il déchire ses vêtements : « *J'ai ouvert ma bouche vers **YHWH**, et je ne peux pas revenir en arrière* » (*Juges* 11:35).
+Il gagne. Il rentre à [[Mitspah-de-Gilʿad|Mitspāh]]. ==Sa fille sort à sa rencontre avec des tambourins et des danses. C'est son unique enfant.== Il déchire ses vêtements : « *J'ai ouvert ma bouche vers **YHWH**, et je ne peux pas revenir en arrière* » (*Juges* 11:35).
 
-Elle accepte. Elle demande seulement deux mois pour aller pleurer dans les montagnes avec ses amies, elle qui n'aura pas de mari. À son retour, « *il fit pour elle ce qu'il avait promis* » (*Juges* 11:39). Le récit n'en dit pas plus. Beaucoup comprennent qu'elle est morte. D'autres pensent qu'elle est restée sans mari, car le verset ajoute qu'elle n'avait pas connu d'homme. Chaque année, les filles de Yisřāʾél vont quatre jours chanter pour elle.
+Elle accepte. Elle demande seulement deux mois pour aller pleurer dans les montagnes avec ses amies, elle qui n'aura pas de mari. À son retour, « *il fit pour elle ce qu'il avait promis* » (*Juges* 11:39). Le récit n'en dit pas plus. Beaucoup comprennent qu'elle est morte. D'autres pensent qu'elle est restée sans mari, car le verset ajoute qu'elle n'avait pas connu d'homme. Chaque année, les filles de [[Yisraʾel|Yisřāʾél]] vont quatre jours chanter pour elle.
 
 ## Un mot mal prononcé
 
-Les hommes d'ʾÈfřayim menacent de brûler la maison de Yiftāḥ : il est parti se battre sans eux. Il répond qu'il les a appelés, et qu'ils ne sont pas venus. La guerre éclate entre frères.
+Les hommes d'[[ʾEfrayim|ʾÈfřayim]] menacent de brûler la maison de Yiftāḥ : il est parti se battre sans eux. Il répond qu'il les a appelés, et qu'ils ne sont pas venus. La guerre éclate entre frères.
 
-Les gens de Gilʿād gardent les passages du Yařdén. À chaque fuyard, ils font dire *shibbolèth*. Celui qui dit *sibbolèth* est d'ʾÈfřayim, et on le tue (*Juges* 12:6). Quarante-deux mille hommes tombent.
+Les gens de [[Gilʿad|Gilʿād]] gardent les passages du [[Yarden|Yařdén]]. À chaque fuyard, ils font dire *shibbolèth*. Celui qui dit *sibbolèth* est d'[[ʾEfrayim|ʾÈfřayim]], et on le tue (*Juges* 12:6). Quarante-deux mille hommes tombent.
 
-Yiftāḥ juge Yisřāʾél six ans, puis il meurt. *1 Samuel* 12:11 le nomme parmi ceux que **YHWH** a envoyés pour délivrer le peuple. La lettre aux *Hébreux* le cite aussi (*Hébreux* 11:32).
+Yiftāḥ juge [[Yisraʾel|Yisřāʾél]] six ans, puis il meurt. *1 Samuel* 12:11 le nomme parmi ceux que **YHWH** a envoyés pour délivrer le peuple. La lettre aux *Hébreux* le cite aussi (*Hébreux* 11:32).
 
 ## Voir aussi
 

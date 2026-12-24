@@ -8,17 +8,17 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Shimʿī* / שִׁמְעִי). On y reconnaît le verbe *shāmaʿ*, « entendre ». Le sens exact du nom n'est pas sûr.
 
 ## Du bon côté
 
-Quand [[ʾAdoniyyah|ʾĂdoniyyāhū]] se proclame roi avant la mort de Dāwid, un Shimʿī est parmi ceux qui ne le suivent pas (*1 Rois* 1:8).
+Quand [[ʾAdoniyyah|ʾĂdoniyyāhū]] se proclame roi avant la mort de [[Dawid|Dāwid]], un Shimʿī est parmi ceux qui ne le suivent pas (*1 Rois* 1:8).
 
-Sous Shəlomoh, douze intendants nourrissent la maison du roi, chacun un mois par an. Celui de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] est « *Shimʿī, fils d'ʾÉlāʾ* » (*1 Rois* 4:18). C'est peut-être le même homme, récompensé de sa fidélité. Le premier verset ne donne pas le nom de son père.
+Sous [[Shelomoh|Shəlomoh]], douze intendants nourrissent la maison du roi, chacun un mois par an. Celui de [[Binyamin|Binyāmin]] est « *Shimʿī, fils d'[[ʾElaʾ|ʾÉlāʾ]]* » (*1 Rois* 4:18). C'est peut-être le même homme, récompensé de sa fidélité. Le premier verset ne donne pas le nom de son père.
 
-Il ne faut pas le confondre avec [[Shimʿi-fils-de-Geraʾ|l'autre Shimʿī]], qui avait maudit Dāwid.
+Il ne faut pas le confondre avec [[Shimʿi-fils-de-Geraʾ|l'autre Shimʿī]], qui avait maudit [[Dawid|Dāwid]].
 
 ## Voir aussi
 

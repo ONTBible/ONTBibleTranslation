@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה) veut dire « Yāh a fait un cadeau ». Yāh est une forme courte de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Chez les **kohănīm**, la liste des hommes mariés à des étrangères va famille par famille. Celle d'[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] tient en une ligne. Elle ne porte que deux noms, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] et Zəvadyāh (*Esdras* 10:20).
 
-Zəvadyāh n'est pas le [[Zevadyah-fils-de-Mikhaʾel|chef]] du même nom revenu de Bāvèl avec ʿÈzřāʾ. Celui-là appartient à une autre famille, qui n'est pas une famille de **kohănīm**.
+Zəvadyāh n'est pas le [[Zevadyah-fils-de-Mikhaʾel|chef]] du même nom revenu de [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Celui-là appartient à une autre famille, qui n'est pas une famille de **kohănīm**.
 
 ## Le même nom
 

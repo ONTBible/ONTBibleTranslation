@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le premier de 284
 
-Après le retour de Bāvèl, il faut des habitants à Yəřūshālayim. On tire au sort : un homme sur dix quitte son village pour la ville (*Néhémie* 11:1). Les Ləwiyyim, qui servent autour du sanctuaire, y sont 284 (*Néhémie* 11:18).
+Après le retour de [[Bavel|Bāvèl]], il faut des habitants à [[Yerushalayim|Yəřūshālayim]]. On tire au sort : un homme sur dix quitte son village pour la ville (*Néhémie* 11:1). Les [[Lewi|Ləwiyyim]], qui servent autour du sanctuaire, y sont 284 (*Néhémie* 11:18).
 
-Shəmaʿyāh est nommé en tête de ce groupe, dans les deux listes d'habitants (*1 Chroniques* 9:14 et *Néhémie* 11:15). Il est de la branche de [[Merari|Məřāřī]]. Deux versets plus loin, dans la première liste, on lit un autre [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], fils de Gālāl.
+Shəmaʿyāh est nommé en tête de ce groupe, dans les deux listes d'habitants (*1 Chroniques* 9:14 et *Néhémie* 11:15). Il est de la branche de [[Merari|Məřāřī]]. Deux versets plus loin, dans la première liste, on lit un autre [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], fils de [[Galal-fils-de-Yedutun|Gālāl]].
 
 ## Voir aussi
 

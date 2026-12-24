@@ -10,19 +10,19 @@
 - *ou* : comme dans « loup ».
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Řəḥūm* / רְחוּם) veut peut-être dire « compassion », ou « douceur ».
 
 ## En tête du convoi
 
-Řəḥūm est l'avant-dernier des onze hommes nommés en tête du premier retour de Bāvèl, avec [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2). Dans la copie de *Néhémie*, son nom a perdu sa première lettre pour une autre : on lit Nəḥūm (*Néhémie* 7:7).
+Řəḥūm est l'avant-dernier des onze hommes nommés en tête du premier retour de [[Bavel|Bāvèl]], avec [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2). Dans la copie de *Néhémie*, son nom a perdu sa première lettre pour une autre : on lit Nəḥūm (*Néhémie* 7:7).
 
 ## Un kohén du même nom
 
-Une autre liste donne les chefs des **kohănīm**, ceux qui servent au sanctuaire, montés eux aussi avec Zəřubbāvèl. On y trouve un Řəḥūm, entre Shəkhanyāh et Məřémōth (*Néhémie* 12:3). Est-ce le même homme ? C'est possible. Le texte ne le dit pas.
+Une autre liste donne les chefs des **kohănīm**, ceux qui servent au sanctuaire, montés eux aussi avec [[Zerubbavel|Zəřubbāvèl]]. On y trouve un Řəḥūm, entre Shəkhanyāh et Məřémōth (*Néhémie* 12:3). Est-ce le même homme ? C'est possible. Le texte ne le dit pas.
 
-La génération suivante ouvre une autre question. Quand le livre reprend ces familles une par une, on attend Řəḥūm. On lit Ḥāřim, avec [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] pour chef (*Néhémie* 12:15). En hébreu, les deux noms ont les mêmes lettres, רחם et חרם. ==Les deux premières ont changé de place.== Ḥāřim est aussi le nom qu'on lit parmi les **kohănīm** qui signent un engagement au temps de Nəḥèmyāh (*Néhémie* 10:6 (10:5)). La famille s'appelait donc peut-être Ḥāřim, et Řəḥūm serait une erreur de copie.
+La génération suivante ouvre une autre question. Quand le livre reprend ces familles une par une, on attend Řəḥūm. On lit [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], avec [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] pour chef (*Néhémie* 12:15). En hébreu, les deux noms ont les mêmes lettres, רחם et חרם. ==Les deux premières ont changé de place.== [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] est aussi le nom qu'on lit parmi les **kohănīm** qui signent un engagement au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 10:6 (10:5)). La famille s'appelait donc peut-être [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], et Řəḥūm serait une erreur de copie.
 
 ## Le même nom
 

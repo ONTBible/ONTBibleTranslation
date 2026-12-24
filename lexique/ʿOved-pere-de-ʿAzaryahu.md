@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʿŌvéd* / עוֹבֵד) veut dire « celui qui sert » : ici, celui qui sert Dieu.
 
 ## Père d'un officier
 
-Le fils de ʿŌvéd s'appelle [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū]]. Il commande cent hommes, et il est le troisième des officiers qui s'engagent avec [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] pour mettre fin au règne de ʿĂthalyāhū (*2 Chroniques* 23:1).
+Le fils de ʿŌvéd s'appelle [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū]]. Il commande cent hommes, et il est le troisième des officiers qui s'engagent avec [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] pour mettre fin au règne de [[ʿAtalyah|ʿĂthalyāhū]] (*2 Chroniques* 23:1).
 
-On ne sait rien d'autre de ce ʿŌvéd. Son nom est surtout connu par [[ʿOved|un ancêtre de Dāwid]], le fils que Řūth met au monde à Béth Lèḥèm (*Ruth* 4:17). Celui-ci vit bien plus tard, quand un descendant de Dāwid est en danger.
+On ne sait rien d'autre de ce ʿŌvéd. Son nom est surtout connu par [[ʿOved|un ancêtre de Dāwid]], le fils que [[Rut|Řūth]] met au monde à [[Beit-Leḥem|Béth Lèḥèm]] (*Ruth* 4:17). Celui-ci vit bien plus tard, quand un descendant de [[Dawid|Dāwid]] est en danger.
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥāřim* / חָרִם) veut dire « consacré », mis à part pour Dieu.
 
 ## Au milieu des villes
 
-La liste du retour de Bāvèl range d'abord les gens par famille, puis par ville : ceux de Béth Lèḥèm, ceux de Bèthʾél. Les fils de Ḥāřim arrivent tard, au milieu des noms de villes : 320 hommes (*Esdras* 2:32 ; *Néhémie* 7:35). Quelques lignes plus loin, la liste compte d'autres fils de Ḥāřim, 1 017 hommes. Ceux-là sont des **kohănīm**, qui servent au sanctuaire (*Esdras* 2:39). Il ne faut pas confondre les deux familles.
+La liste du retour de [[Bavel|Bāvèl]] range d'abord les gens par famille, puis par ville : ceux de [[Beit-Leḥem|Béth Lèḥèm]], ceux de [[Bet-ʾEl|Béth-ʾÉl]]. Les fils de Ḥāřim arrivent tard, au milieu des noms de villes : 320 hommes (*Esdras* 2:32 ; *Néhémie* 7:35). Quelques lignes plus loin, la liste compte d'autres fils de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], 1 017 hommes. Ceux-là sont des **kohănīm**, qui servent au sanctuaire (*Esdras* 2:39). Il ne faut pas confondre les deux familles.
 
 ## Le même nom
 

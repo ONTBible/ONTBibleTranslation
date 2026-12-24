@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥénādād* / חֵנָדָד) veut dire « faveur de Hădad ». Hădad est le dieu de l'orage chez des peuples voisins.
 
 ## Un nom étranger chez les Ləwiyyim
 
-Le fils de Ḥénādād, [[Bawway]], répare la muraille avec ceux que le texte appelle « *leurs frères* », à la suite des Ləwiyyim (*Néhémie* 3:18). Or une [[Ḥenadad-dont-les-fils-dirigent-le-chantier|famille de Ḥénādād]] existe chez les Ləwiyyim. Elle surveillait déjà les ouvriers quand on a rebâti le Temple (*Esdras* 3:9). Ce Ḥénādād est donc peut-être l'ancêtre de la famille, et son fils un de ses descendants.
+Le fils de Ḥénādād, [[Bawway]], répare la muraille avec ceux que le texte appelle « *leurs frères* », à la suite des [[Lewi|Ləwiyyim]] (*Néhémie* 3:18). Or une [[Ḥenadad-dont-les-fils-dirigent-le-chantier|famille de Ḥénādād]] existe chez les [[Lewi|Ləwiyyim]]. Elle surveillait déjà les ouvriers quand on a rebâti le Temple (*Esdras* 3:9). Ce Ḥénādād est donc peut-être l'ancêtre de la famille, et son fils un de ses descendants.
 
 ## Voir aussi
 

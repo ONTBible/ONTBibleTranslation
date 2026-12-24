@@ -9,23 +9,23 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōyāqīm* / יְהוֹיָקִים) — *Yəhō-*, **YHWH**, et *yāqīm*, ==il fait se lever, il établit== : le verbe est **qūm** à sa forme causative. Le nom dit ==Yāh établit==.
 
-==Ce n'est pas le nom de sa naissance.== Il s'appelait ʾÈlyāqīm — ==ʾÉl établit==. Quand [[Pařʿoh]] Nəkhoh le met sur le trône, il ==change son nom== en Yəhōyāqīm (*2 Rois* 23:34). Le verbe reste ; seul le nom divin change, de **ʾÉl** à *Yāh*.
+==Ce n'est pas le nom de sa naissance.== Il s'appelait ʾÈlyāqīm — ==ʾÉl établit==. Quand [[Pařʿoh]] [[Nekho|Nəkhoh]] le met sur le trône, il ==change son nom== en Yəhōyāqīm (*2 Rois* 23:34). Le verbe reste ; seul le nom divin change, de **ʾÉl** à *Yāh*.
 
 C'est un vainqueur étranger qui le nomme, et qui lui donne un nom de **YHWH**.
 
 ## Ce que le corpus en fait
 
-Son père [[Yoʾshiyyāhū]] vient de mourir à [[Megiddo|Məgiddō]]. Pařʿoh dépose le frère que le peuple avait choisi, installe celui-ci, et impose un tribut ; Yəhōyāqīm le lève sur le peuple ==homme par homme, selon son estimation== (23:35). Il a vingt-cinq ans, et il règne onze ans (23:36).
+Son père [[Yoʾshiyyāhū]] vient de mourir à [[Megiddo|Məgiddō]]. [[Nekho|Pařʿoh]] dépose le frère que le peuple avait choisi, installe celui-ci, et impose un tribut ; Yəhōyāqīm le lève sur le peuple ==homme par homme, selon son estimation== (23:35). Il a vingt-cinq ans, et il règne onze ans (23:36).
 
 Il bâtit. [[Yirmeyahu|Yiřməyāhū]] le voit faire : ==malheur à qui bâtit sa maison sans **tsèdèq**, et ses chambres hautes sans **mishpāt**==, qui fait travailler son prochain pour rien (*Jérémie* 22:13), lambrisse de cèdre et peint au vermillon (22:14).
 
 Et il lui parle de son père : ==ton père ne mangeait-il pas, ne buvait-il pas ? Il faisait **mishpāt** et **tsədāqāh**, et c'était **tōv** pour lui. Il jugeait la cause du **ʿānī** et du pauvre — n'est-ce pas cela, la **daʿath** de moi ?== (22:15-16).
 
-Il fait ramener de [[Mitsřayim]] un **nāvīʾ**, ʾŪřiyyāhū, qui avait parlé comme Yiřməyāhū, et le fait frapper de l'épée (*Jérémie* 26:23).
+Il fait ramener de [[Mitsřayim]] un **nāvīʾ**, [[ʾUriyyahu|ʾŪřiyyāhū]], qui avait parlé comme [[Yirmeyahu|Yiřməyāhū]], et le fait frapper de l'épée (*Jérémie* 26:23).
 
 ### Le rouleau et le brasier
 
@@ -37,21 +37,21 @@ Un homme lit. Chaque fois que trois ou quatre colonnes sont lues, ==on les coupe
 
 Le verbe du canif est *qāřaʿ* (קָרַע), ==déchirer==. À l'oreille, il est tout près de *qāřāʾ*, ==lire==, qui vient de paraître dans le même verset. *Qāřaʿ* est aussi le verbe de son père : quand on avait lu le livre retrouvé devant [[Yoʾshiyyāhū]], ==le roi avait déchiré ses vêtements== (*2 Rois* 22:11). Ici le texte note : ==ils ne tremblèrent pas, et ils ne déchirèrent pas leurs vêtements== (*Jérémie* 36:24). Le père avait déchiré ses vêtements devant un livre ; devant le fils, c'est le livre qu'on déchire.
 
-Il fait chercher Bāřūkh et Yiřməyāhū. ==**YHWH** les avait cachés== — le verbe est celui du **séthèř** (36:26). Yiřməyāhū prend un autre rouleau, le dicte de nouveau à Bāřūkh, ==et bien d'autres paroles semblables y furent ajoutées== (36:32).
+Il fait chercher [[Barukh|Bāřūkh]] et [[Yirmeyahu|Yiřməyāhū]]. ==**YHWH** les avait cachés== — le verbe est celui du **séthèř** (36:26). [[Yirmeyahu|Yiřməyāhū]] prend un autre rouleau, le dicte de nouveau à [[Barukh|Bāřūkh]], ==et bien d'autres paroles semblables y furent ajoutées== (36:32).
 
 ### La fin
 
-Il devient le vassal de [[Nevukhadnettsar|Nəvūkhadnètstsař]], puis se révolte au bout de trois ans (*2 Rois* 24:1). Les chroniques de Bāvèl donnent l'arrière-plan : la victoire de Nəvūkhadnètstsař à Karkemish en 605 avant notre ère, puis, l'année d'après, ==tous les rois de la région== qui viennent lui porter leur tribut. Elles ne nomment pas Yəhōyāqīm. *Dāniyyéʾl* s'ouvre sur ==la troisième année de son règne== (*Daniel* 1:1).
+Il devient le vassal de [[Nevukhadnettsar|Nəvūkhadnètstsař]], puis se révolte au bout de trois ans (*2 Rois* 24:1). Les chroniques de [[Bavel|Bāvèl]] donnent l'arrière-plan : la victoire de [[Nevukhadnettsar|Nəvūkhadnètstsař]] à Karkemish en 605 avant notre ère, puis, l'année d'après, ==tous les rois de la région== qui viennent lui porter leur tribut. Elles ne nomment pas Yəhōyāqīm. *Dāniyyéʾl* s'ouvre sur ==la troisième année de son règne== (*Daniel* 1:1).
 
-Yiřməyāhū avait dit qu'on ne le pleurerait pas : ni « *hélas, mon frère* », ni « *hélas, seigneur* ». ==Il sera enseveli comme on enterre un âne==, traîné et jeté hors des portes de [[Yerushalayim|Yəřūshālayim]] (*Jérémie* 22:18-19). Le livre des *Rois* dit seulement qu'il se coucha avec ses pères (*2 Rois* 24:6). Les *Chroniques* disent que le roi de Bāvèl le lia de chaînes de bronze pour l'emmener (*2 Chroniques* 36:6). ==Les trois textes ne se raccordent pas==, et l'ONT ne les raccorde pas à leur place.
+[[Yirmeyahu|Yiřməyāhū]] avait dit qu'on ne le pleurerait pas : ni « *hélas, mon frère* », ni « *hélas, seigneur* ». ==Il sera enseveli comme on enterre un âne==, traîné et jeté hors des portes de [[Yerushalayim|Yəřūshālayim]] (*Jérémie* 22:18-19). Le livre des *Rois* dit seulement qu'il se coucha avec ses pères (*2 Rois* 24:6). Les *Chroniques* disent que le roi de [[Bavel|Bāvèl]] le lia de chaînes de bronze pour l'emmener (*2 Chroniques* 36:6). ==Les trois textes ne se raccordent pas==, et l'ONT ne les raccorde pas à leur place.
 
-La généalogie de *Matthieu* 1:11 passe de Yoʾshiyyāhū à son petit-fils ==sans le nommer==.
+La généalogie de *Matthieu* 1:11 passe de [[Yoʾshiyyahu|Yoʾshiyyāhū]] à son petit-fils ==sans le nommer==.
 
 ## Voir aussi
 
 Sa maison : [[Yoʾshiyyāhū]] son père, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] son frère, [[Dāwid]] son ancêtre.
 
-En face de lui : [[Yirmeyahu|Yiřməyāhū]], [[Bāřūkh]], [[Néřiyyāhū]] père de Bāřūkh.
+En face de lui : [[Yirmeyahu|Yiřməyāhū]], [[Bāřūkh]], [[Néřiyyāhū]] père de [[Barukh|Bāřūkh]].
 
 Ses maîtres : [[Pařʿoh]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Son nom d'avant : ʾÈlyāqīm.
 

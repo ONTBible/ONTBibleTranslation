@@ -6,13 +6,13 @@
 
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Binyāmin* / בִּנְיָמִן) veut dire « fils de la main droite ».
 
 ## Un homme, ou une tribu ?
 
-Un cortège avance sur le mur réparé de Yəřūshālayim. Après les chefs, le verset nomme « *Yəhūdāh, et Binyāmin, et Shəmaʿyāh, et Yiřməyāh* » (*Néhémie* 12:34). Shəmaʿyāh et [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] sont des hommes. Mais [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]] et Binyāmin sont aussi les noms des deux tribus qui peuplent la ville. S'agit-il de deux personnes, ou des gens de ces tribus ? Le texte laisse les deux lectures ouvertes. Par chance, le cortège part du côté droit.
+Un cortège avance sur le mur réparé de [[Yerushalayim|Yəřūshālayim]]. Après les chefs, le verset nomme « [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]*, et Binyāmin, et [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], et [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]]* » (*Néhémie* 12:34). [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] et [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] sont des hommes. Mais [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]] et Binyāmin sont aussi les noms des deux tribus qui peuplent la ville. S'agit-il de deux personnes, ou des gens de ces tribus ? Le texte laisse les deux lectures ouvertes. Et le nom s'accorde avec la scène : on y entend *yāmīn*, la droite, et ce cortège part « *vers la droite* » (*Néhémie* 12:31).
 
 ## Le même nom
 

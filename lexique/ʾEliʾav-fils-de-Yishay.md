@@ -7,25 +7,25 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʾāv* / אֱלִיאָב). Le nom veut dire « **ʾÉl** est père ».
 
 ## Celui qu'on aurait choisi
 
-**YHWH** envoie [[Shemuʾel|Shəmūʾél]] à Béth Lèḥèm pour verser l'huile sur un fils de Yishay, le futur **mèlèkh**. ʾĔlīʾāv, l'aîné, entre le premier. Il est grand. Shəmūʾél pense que c'est lui.
+**YHWH** envoie [[Shemuʾel|Shəmūʾél]] à [[Beit-Leḥem|Béth Lèḥèm]] pour verser l'huile sur un fils de [[Yishai|Yishay]], le futur **mèlèkh**. ʾĔlīʾāv, l'aîné, entre le premier. Il est grand. [[Shemuʾel|Shəmūʾél]] pense que c'est lui.
 
 **YHWH** l'arrête : « *Ne regarde pas son apparence ni sa haute taille, car je l'ai écarté* ». L'homme voit ce qui est devant ses yeux, et **YHWH** voit le **lév**, le dedans (*1 Samuel* 16:7). Le choix tombera sur le plus jeune.
 
 ## La colère du grand frère
 
-Quelque temps après, ʾĔlīʾāv est à la guerre avec Shāʾūl, face au géant des Pəlishtīm. [[Dawid|Dāwid]] arrive au camp avec des vivres et pose des questions aux soldats. ʾĔlīʾāv l'entend et se fâche : à qui a-t-il laissé ses quelques moutons ? « *Je connais ton arrogance et le mal de ton **lév*** », lui lance-t-il (*1 Samuel* 17:28).
+Quelque temps après, ʾĔlīʾāv est à la guerre avec [[Shaʾul-fils-de-Qish|Shāʾūl]], face au géant des [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] arrive au camp avec des vivres et pose des questions aux soldats. ʾĔlīʾāv l'entend et se fâche : à qui a-t-il laissé ses quelques moutons ? « *Je connais ton arrogance et le mal de ton **lév*** », lui lance-t-il (*1 Samuel* 17:28).
 
-« *Qu'ai-je fait, maintenant ?* » répond Dāwid. Puis il se tourne vers quelqu'un d'autre.
+« *Qu'ai-je fait, maintenant ?* » répond [[Dawid|Dāwid]]. Puis il se tourne vers quelqu'un d'autre.
 
 ## Sa famille chez les rois
 
-ʾĔlīʾāv n'a pas régné, mais sa fille [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]] est nommée dans la parenté d'une épouse de Řəḥavʿām, le petit-fils de Dāwid (*2 Chroniques* 11:18).
+ʾĔlīʾāv n'a pas régné, mais sa fille [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]] est nommée dans la parenté d'une épouse de [[Reḥavʿam|Řəḥavʿām]], le petit-fils de [[Dawid|Dāwid]] (*2 Chroniques* 11:18).
 
 ## Voir aussi
 

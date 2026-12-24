@@ -6,13 +6,13 @@
 
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Pispāh* / פִּסְפָּה). On ne sait pas ce que ce nom veut dire.
 
 ## Le deuxième de trois
 
-Pispāh est nommé entre [[Yefunneh-fils-de-Yitran|Yəfunnèh]] et ʾĂřāʾ, parmi les fils de [[Yitran-fils-de-Tsofaḥ|Yithřān]] (*1 Chroniques* 7:38). Leur tribu est ʾĀshéř. Son nom fait entendre deux fois le même son, *pis* puis *pāh*. En hébreu, la même lettre ouvre les deux syllabes. Aucun autre passage ne le cite.
+Pispāh est nommé entre [[Yefunneh-fils-de-Yitran|Yəfunnèh]] et [[ʾAraʾ|ʾĂřāʾ]], parmi les fils de [[Yitran-fils-de-Tsofaḥ|Yithřān]] (*1 Chroniques* 7:38). Leur tribu est [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Son nom fait entendre deux fois le même son, *pis* puis *pāh*. En hébreu, la même lettre ouvre les deux syllabes. Aucun autre passage ne le cite.
 
 ## Voir aussi
 

@@ -4,15 +4,15 @@
 
 *NÈ-fèg* — on appuie sur *NÈ*.
 
-## Le shém
+## Le **Shém**
 
-(*Nèfèg* / נֶפֶג). On ne sait pas ce que ce nom veut dire. Un fils de Dāwid le porte aussi.
+(*Nèfèg* / נֶפֶג). On ne sait pas ce que ce nom veut dire. Un fils de [[Dawid|Dāwid]] le porte aussi.
 
 ## Le frère du révolté
 
-Nèfèg est nommé une seule fois, entre ses deux frères : « *Les fils de Yitshāř : Qořaḥ, Nèfèg et Zikhřī* » (*Exode* 6:21).
+Nèfèg est nommé une seule fois, entre ses deux frères : « *Les fils de [[Yitshar|Yitshāř]] : [[Qoraḥ|Qořaḥ]], Nèfèg et [[Zikhri-fils-de-Yitshar|Zikhřī]]* » (*Exode* 6:21).
 
-L'aîné, [[Qoraḥ|Qořaḥ]], se dressera contre Moshèh au désert. La liste continue avec les fils de Qořaḥ, puis passe à d'autres. Elle ne donne à Nèfèg aucun enfant, et le récit de la révolte ne le cite pas. On ne sait donc pas quel parti il a pris.
+L'aîné, [[Qoraḥ|Qořaḥ]], se dressera contre [[Mosheh|Moshèh]] au désert. La liste continue avec les fils de [[Qoraḥ|Qořaḥ]], puis passe à d'autres. Elle ne donne à Nèfèg aucun enfant, et le récit de la révolte ne le cite pas. On ne sait donc pas quel parti il a pris.
 
 ## Voir aussi
 

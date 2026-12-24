@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה). Le nom veut dire « Yāh a entendu ». *Yāh* est une forme courte de **YHWH**, et *shāmaʿ* veut dire entendre.
 
 ## Le plus ancien de la lignée
 
-Les ancêtres du chef [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] sont donnés l'un après l'autre : Shifʿī, ʾAllōn, Yədāyāh, Shimřī, et enfin Shəmaʿyāh (*1 Chroniques* 4:37). Le texte s'arrête à lui. Il ne dit pas qui était son père, ni comment il se rattache à Shimʿōn, l'ancêtre de la tribu.
+Les ancêtres du chef [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] sont donnés l'un après l'autre : [[Shifʿi|Shifʿī]], [[ʾAllon|ʾAllōn]], [[Yedayah-fils-de-Shimri|Yədāyāh]], [[Shimri-fils-de-Shemaʿyah|Shimřī]], et enfin Shəmaʿyāh (*1 Chroniques* 4:37). Le texte s'arrête à lui. Il ne dit pas qui était son père, ni comment il se rattache à [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], l'ancêtre de la tribu.
 
 Plus de vingt hommes s'appellent Shəmaʿyāh dans la Bible. Celui-ci n'est connu que par ce verset.
 

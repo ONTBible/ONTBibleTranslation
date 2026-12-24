@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Sīsəřāʾ* / סִיסְרָא) : on ne sait pas ce que ce nom veut dire. Il n'a pas l'air hébreu.
 
 ## Le nom du chef aux neuf cents chars
 
-Un autre [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] commandait l'armée d'un roi de Kənaʿan, avec neuf cents chars de fer. Une femme, Yāʿél, l'a tué dans sa tente (*Juges* 4:2-3 et 4:21). Des siècles plus tard, une famille de serviteurs du temple porte ce nom. Elle rentre de Bāvèl avec le peuple (*Esdras* 2:53 ; *Néhémie* 7:55). On ne sait pas si elle avait un lien avec les gens de Kənaʿan.
+Un autre [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] commandait l'armée d'un roi de [[Kenaʿan|Kənaʿan]], avec neuf cents chars de fer. Une femme, [[Yaʿel|Yāʿél]], l'a tué dans sa tente (*Juges* 4:2-3 et 4:21). Des siècles plus tard, une famille de serviteurs du temple porte ce nom. Elle rentre de [[Bavel|Bāvèl]] avec le peuple (*Esdras* 2:53 ; *Néhémie* 7:55). On ne sait pas si elle avait un lien avec les gens de [[Kenaʿan|Kənaʿan]].
 
 ## Le même nom
 

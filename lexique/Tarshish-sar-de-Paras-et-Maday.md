@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Tařshīsh* / תַּרְשִׁישׁ). Le même mot désigne une pierre précieuse et un port lointain, où vont les grands bateaux. Ici, c'est un homme de la cour de Perse. On ne sait pas si son nom a un lien avec ce mot hébreu.
 
 ## Le quatrième des sept
 
-Tařshīsh est au milieu exact de la liste : trois noms avant lui, trois après (*Esther* 1:14). Il fait partie du petit groupe qui approche le roi ʾĂḥashwéřōsh et que l'on consulte sur la loi.
+Tařshīsh est au milieu exact de la liste : trois noms avant lui, trois après (*Esther* 1:14). Il fait partie du petit groupe qui approche le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] et que l'on consulte sur la loi.
 
-Il est là quand [[Memukhan|Məmūkhān]] propose de retirer à Washtī son titre de reine. Son nom n'est plus écrit ensuite.
+Il est là quand [[Memukhan|Məmūkhān]] propose de retirer à [[Washti|Washtī]] son titre de reine. Son nom n'est plus écrit ensuite.
 
 ## Le même nom
 

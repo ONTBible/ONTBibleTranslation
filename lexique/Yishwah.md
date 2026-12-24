@@ -8,7 +8,7 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yishwāh* / יִשְׁוָה). On ne sait pas ce que ce nom veut dire. Il ressemble au verbe *shāwāh*, être égal.
 
@@ -16,7 +16,7 @@
 
 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] a un fils nommé Yishwāh, puis un autre nommé [[Yishwi-fils-d-ʾAsher|Yishwī]] (*Genèse* 46:17 ; *1 Chroniques* 7:30). En hébreu, seule la dernière lettre change.
 
-Au bord du Yařdén, on compte les clans d'ʾĀshéř. Celui de Yishwī est là, celui de Yishwāh manque (*Nombres* 26:44). Peut-être n'a-t-il pas eu de descendance. Peut-être aussi le même nom a-t-il été copié deux fois. Le texte ne permet pas de choisir.
+Au bord du [[Yarden|Yařdén]], on compte les clans d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Celui de [[Yishwi-fils-d-ʾAsher|Yishwī]] est là, celui de Yishwāh manque (*Nombres* 26:44). Peut-être n'a-t-il pas eu de descendance. Peut-être aussi le même nom a-t-il été copié deux fois. Le texte ne permet pas de choisir.
 
 ## Voir aussi
 

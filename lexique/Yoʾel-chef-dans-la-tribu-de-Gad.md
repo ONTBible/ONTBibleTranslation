@@ -6,15 +6,15 @@
 
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾél* / יוֹאֵל). Le nom veut dire « **YHWH** est Dieu ». *Yō* est une forme courte de **YHWH**.
 
 ## Le chef et son second
 
-Yōʾél est « *le chef* » de la tribu de Gād, au pays de Bāshān. [[Shafam|Shāfām]] est « *le second* » (*1 Chroniques* 5:12).
+Yōʾél est « *le chef* » de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], au pays de [[Bashan|Bāshān]]. [[Shafam|Shāfām]] est « *le second* » (*1 Chroniques* 5:12).
 
-Leurs familles ont été comptées et inscrites. Le texte dit quand : aux jours de Yōthām, **mèlèkh** de Yəhūdāh, et aux jours de Yāřovʿām, **mèlèkh** de Yisřāʾél (*1 Chroniques* 5:17). Peu de temps après, le **mèlèkh** d'ʾAshshūř a emmené la tribu en exil (*1 Chroniques* 5:26).
+Leurs familles ont été comptées et inscrites. Le texte dit quand : aux jours de [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], **mèlèkh** de [[Yehudah|Yəhūdāh]], et aux jours de [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*1 Chroniques* 5:17). Peu de temps après, le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] a emmené la tribu en exil (*1 Chroniques* 5:26).
 
 ## Le même nom
 

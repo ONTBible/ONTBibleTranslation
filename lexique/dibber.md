@@ -25,7 +25,7 @@ Il revient avec [[ʾAvraham|ʾAvřām]], qui s'en va « *comme* **YHWH** *lui a
 
 *Dibbèř* a les lettres de **dāvāř**, la parole et la chose. D'où viennent ces lettres, on ne le sait pas bien. On a pensé à un bruit de voix, un bourdonnement, le même que dans le nom de l'abeille, *dəvōřāh*.
 
-Le cinquième livre s'ouvre sur les deux : « *voici les* **dəvāřīm** *que* [[Mosheh|Moshèh]] *parla à tout Yisřāʾél* » (Deutéronome 1:1). De là son nom hébreu, *Dəvāřīm*. ==Un homme parle à un peuple, avant de mourir.==
+Le cinquième livre s'ouvre sur les deux : « *voici les* **dəvāřīm** *que* [[Mosheh|Moshèh]] *parla à tout [[Yisraʾel|Yisřāʾél]]* » (Deutéronome 1:1). De là son nom hébreu, *Dəvāřīm*. ==Un homme parle à un peuple, avant de mourir.==
 
 Le nom français vient d'ailleurs. Le texte demande au roi de se faire « *une copie de cette* tōřāh » (Deutéronome 17:18). Les traducteurs grecs ont compris « cette seconde loi », *deuteronomion*, et le mot est resté.
 

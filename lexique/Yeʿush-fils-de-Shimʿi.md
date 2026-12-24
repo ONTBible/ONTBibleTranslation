@@ -9,13 +9,13 @@
 - *ou* : comme dans « loup ».
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ) veut dire sans doute « il vient au secours ».
 
 ## Compté avec son frère
 
-Yəʿūsh est le troisième fils de [[Shimʿi-fils-de-Gereshon|Shimʿī]], un Léwī de la branche de Géřəshōn (*1 Chroniques* 23:10). Ses descendants sont peu nombreux, comme ceux de [[Beriʿah-fils-de-Shimʿi|Bəřīʿāh]]. Au moment de répartir le travail, les deux groupes n'en font qu'un : « *une seule maison, un seul compte* » (*1 Chroniques* 23:11). Le même nom avait été donné à un [[Yeʿush-fils-de-ʿEsaw|fils]] de ʿÉsāw, longtemps avant (*Genèse* 36:5).
+Yəʿūsh est le troisième fils de [[Shimʿi-fils-de-Gereshon|Shimʿī]], un [[Lewi|Léwī]] de la branche de [[Gereshon|Géřəshōn]] (*1 Chroniques* 23:10). Ses descendants sont peu nombreux, comme ceux de [[Beriʿah-fils-de-Shimʿi|Bəřīʿāh]]. Au moment de répartir le travail, les deux groupes n'en font qu'un : « *une seule maison, un seul compte* » (*1 Chroniques* 23:11). Le même nom avait été donné à un [[Yeʿush-fils-de-ʿEsaw|fils]] de [[ʿEsaw|ʿÉsāw]], longtemps avant (*Genèse* 36:5).
 
 ## Voir aussi
 

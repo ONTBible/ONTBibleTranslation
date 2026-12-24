@@ -8,15 +8,15 @@
 - *be* : un *e* très bref, presque avalé.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
-(*Yishbō Bənov* / יִשְׁבּוֹ בְּנֹב). On peut y lire « sa demeure est à Nov ». Est-ce vraiment un nom d'homme ? Certains en doutent.
+(*Yishbō Bənov* / יִשְׁבּוֹ בְּנֹב). On peut y lire « sa demeure est à [[Nov]] ». Est-ce vraiment un nom d'homme ? Certains en doutent.
 
 ## Le jour où Dāwid était fatigué
 
-La guerre a repris contre les Pəlishtīm. [[Dawid|Dāwid]] se bat et s'épuise. Yishbō, un descendant de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], veut l'abattre. La pointe de sa lance pèse trois cents poids de bronze, et il porte une arme neuve (*2 Samuel* 21:16).
+La guerre a repris contre les [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] se bat et s'épuise. Yishbō, un descendant de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], veut l'abattre. La pointe de sa lance pèse trois cents poids de bronze, et il porte une arme neuve (*2 Samuel* 21:16).
 
-[[ʾAvishay|ʾĂvīshay]] arrive au secours du roi et tue l'homme. Les soldats font alors jurer à Dāwid de ne plus venir au combat : « *Tu n'éteindras pas la lampe de Yisřāʾél* » (*2 Samuel* 21:17).
+[[ʾAvishay|ʾĂvīshay]] arrive au secours du roi et tue l'homme. Les soldats font alors jurer à [[Dawid|Dāwid]] de ne plus venir au combat : « *Tu n'éteindras pas la lampe de [[Yisraʾel|Yisřāʾél]]* » (*2 Samuel* 21:17).
 
 ## Voir aussi
 

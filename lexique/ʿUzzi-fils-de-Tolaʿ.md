@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzī* / עֻזִּי). Le nom se rattache au mot *ʿoz*, la force.
 
 ## Une famille de 36 000 hommes
 
-ʿUzzī est le premier nommé des six fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], dans la tribu de Yissākhāř (*1 Chroniques* 7:2). C'est le seul dont la liste donne la suite : son fils [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], puis quatre petits-fils (*1 Chroniques* 7:3).
+ʿUzzī est le premier nommé des six fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], dans la tribu de [[Yissakhar|Yissākhāř]] (*1 Chroniques* 7:2). C'est le seul dont la liste donne la suite : son fils [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], puis quatre petits-fils (*1 Chroniques* 7:3).
 
 ==Leurs troupes de guerre comptent 36 000 hommes.== Le livre en donne la raison : « *ils avaient beaucoup de femmes et de fils* » (*1 Chroniques* 7:4).
 

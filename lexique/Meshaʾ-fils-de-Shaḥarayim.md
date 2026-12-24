@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Méshāʾ* / מֵישָׁא). On ne sait pas ce que ce nom veut dire.
 
 ## Presque le nom d'un roi de Mōʾāv
 
-Méshāʾ est le troisième des sept fils que [[Shaḥarayim|Shaḥăřayim]] a de [[Ḥodesh|Ḥodèsh]], dans la campagne de Mōʾāv (*1 Chroniques* 8:9).
+Méshāʾ est le troisième des sept fils que [[Shaḥarayim|Shaḥăřayim]] a de [[Ḥodesh|Ḥodèsh]], dans la campagne de [[Moʾav|Mōʾāv]] (*1 Chroniques* 8:9).
 
-Ce pays a eu un **mèlèkh**, un roi, appelé Méshaʿ. Il élevait des moutons et devait en livrer cent mille au roi de Yisřāʾél (*2 Rois* 3:4). Les deux noms se ressemblent à l'oreille, mais ils ne finissent pas par la même lettre. La Bible ne fait aucun lien entre les deux hommes.
+Ce pays a eu un **mèlèkh**, un roi, appelé [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]. Il élevait des moutons et devait en livrer cent mille au roi de [[Yisraʾel|Yisřāʾél]] (*2 Rois* 3:4). Les deux noms se ressemblent à l'oreille, mais ils ne finissent pas par la même lettre. La Bible ne fait aucun lien entre les deux hommes.
 
 ## Voir aussi
 

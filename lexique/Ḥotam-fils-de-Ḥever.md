@@ -8,13 +8,13 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥōthām* / חוֹתָם) veut dire « sceau » : le petit objet gravé qu'on presse dans l'argile pour signer.
 
 ## Un second nom, trois versets plus loin
 
-Ḥōthām est le troisième fils de [[Ḥever-fils-de-Beriʿah|Ḥèvèř]], dans la tribu d'ʾĀshéř (*1 Chroniques* 7:32). La liste donne ensuite les enfants de chaque frère. Elle commence par ceux de [[Yaflet|Yaflét]], puis passe à ceux de Shōméř.
+Ḥōthām est le troisième fils de [[Ḥever-fils-de-Beriʿah|Ḥèvèř]], dans la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:32). La liste donne ensuite les enfants de chaque frère. Elle commence par ceux de [[Yaflet|Yaflét]], puis passe à ceux de [[Shomer-fils-de-Ḥever|Shōméř]].
 
 On attend alors Ḥōthām. Le texte écrit : « *le fils de Hélèm, son frère* » (*1 Chroniques* 7:35). Hélèm occupe sa place, avec quatre fils. C'est sans doute le même homme sous un autre nom. Le livre ne l'explique pas.
 

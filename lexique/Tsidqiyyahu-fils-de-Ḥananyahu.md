@@ -10,7 +10,7 @@
 - *ou* : comme dans « loup ».
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Tsidqiyyāhū* / צִדְקִיָּהוּ) veut dire « ma justice est **YHWH** ».
 
@@ -18,7 +18,7 @@
 
 Un jour de jeûne, Tsidqiyyāhū siège au palais avec les autres **sāřīm**, les hauts responsables. [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] entre et leur répète ce que [[Barukh|Bāřūkh]] vient de lire (*Jérémie* 36:12).
 
-Ils font venir le lecteur et son rouleau, et ils prennent peur. Ensuite, trois d'entre eux supplient le **mèlèkh** de ne pas le brûler. Le nom de Tsidqiyyāhū n'est pas dans cette liste. Le futur **mèlèkh** de Yəhūdāh portera le même nom, mais c'est un autre homme.
+Ils font venir le lecteur et son rouleau, et ils prennent peur. Ensuite, trois d'entre eux supplient le **mèlèkh** de ne pas le brûler. Le nom de Tsidqiyyāhū n'est pas dans cette liste. Le futur **mèlèkh** de [[Yehudah|Yəhūdāh]] portera le même nom, mais c'est un autre homme.
 
 ## Voir aussi
 

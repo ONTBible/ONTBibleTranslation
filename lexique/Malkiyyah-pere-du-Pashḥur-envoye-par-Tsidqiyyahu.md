@@ -7,19 +7,19 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) veut dire « Yāh est mon roi ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le père de Pashḥūř
 
-Malkiyyāh est nommé derrière son fils [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], un des hommes de confiance du **mèlèkh** Tsidqiyyāhū. Ce fils va interroger le **nāvīʾ** Yiřməyāhū pendant que Bāvèl attaque la ville (*Jérémie* 21:1). Plus tard, il fait partie de ceux qui demandent sa mort (*Jérémie* 38:1).
+Malkiyyāh est nommé derrière son fils [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], un des hommes de confiance du **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Ce fils va interroger le **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] pendant que [[Bavel|Bāvèl]] attaque la ville (*Jérémie* 21:1). Plus tard, il fait partie de ceux qui demandent sa mort (*Jérémie* 38:1).
 
 ## La citerne de Malkiyyāhū
 
-On jette alors Yiřməyāhū « *dans la citerne de Malkiyyāhū, fils du **mèlèkh*** » (*Jérémie* 38:6). Elle se trouve dans la cour de la garde. Il n'y a plus d'eau au fond, seulement de la boue, et Yiřməyāhū s'y enfonce.
+On jette alors [[Yirmeyahu|Yiřməyāhū]] « *dans la citerne de [[Malkiyyahu-fils-du-melekh|Malkiyyāhū]], fils du **mèlèkh*** » (*Jérémie* 38:6). Elle se trouve dans la cour de la garde. Il n'y a plus d'eau au fond, seulement de la boue, et [[Yirmeyahu|Yiřməyāhū]] s'y enfonce.
 
-Ce Malkiyyāhū est-il le père de Pashḥūř ? Le nom est le même, à une petite différence d'écriture près, et les deux paraissent à cinq versets de distance. Le texte ne dit pas que ce soit le même homme. « Fils du **mèlèkh** » peut vouloir dire qu'il était de la famille royale, ou qu'il servait au palais.
+[[Malkiyyahu-fils-du-melekh|Ce Malkiyyāhū]] est-il le père de [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]] ? Le nom est le même, à une petite différence d'écriture près, et les deux paraissent à cinq versets de distance. Le texte ne dit pas que ce soit le même homme. « Fils du **mèlèkh** » peut vouloir dire qu'il était de la famille royale, ou qu'il servait au palais.
 
 ## Voir aussi
 

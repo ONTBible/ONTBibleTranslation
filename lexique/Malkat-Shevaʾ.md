@@ -10,15 +10,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
-(*Malkath Shəvāʾ* / מַלְכַּת־שְׁבָא), « la **malkāh** de Shəvāʾ » : la reine de ce pays. La Bible ne donne jamais son nom à elle. Elle l'appelle toujours ainsi.
+(*Malkath Shəvāʾ* / מַלְכַּת־שְׁבָא), « la **malkāh** de [[Shevaʾ|Shəvāʾ]] » : la reine de ce pays. La Bible ne donne jamais son nom à elle. Elle l'appelle toujours ainsi.
 
 ## Des énigmes pour un mèlèkh
 
 La réputation de [[Shelomoh|Shəlomoh]] est arrivée jusque chez elle. Elle n'y croit pas trop. Elle décide donc d'aller voir, et de « *le mettre à l'épreuve par des énigmes* » (*1 Rois* 10:1).
 
-Elle entre à Yəřūshālayim avec une très grande suite. Ses chameaux portent des aromates, beaucoup d'or et des pierres précieuses. Elle va trouver le **mèlèkh** et lui dit « *tout ce qu'elle avait sur le **lév*** », tout ce qui occupait ses pensées (*1 Rois* 10:2). Il répond à chaque question. Rien ne lui reste caché.
+Elle entre à [[Yerushalayim|Yəřūshālayim]] avec une très grande suite. Ses chameaux portent des aromates, beaucoup d'or et des pierres précieuses. Elle va trouver le **mèlèkh** et lui dit « *tout ce qu'elle avait sur le **lév*** », tout ce qui occupait ses pensées (*1 Rois* 10:2). Il répond à chaque question. Rien ne lui reste caché.
 
 Les énigmes elles-mêmes ne sont pas rapportées. On aimerait les connaître.
 
@@ -30,19 +30,19 @@ Alors elle parle. C'était donc vrai, dit-elle, ce que j'avais entendu dans mon 
 
 ## Ce qu'elle dit de YHWH
 
-Cette reine étrangère parle aussi de **YHWH**. Elle le bénit d'avoir mis Shəlomoh sur le trône de Yisřāʾél. Elle dit même pourquoi il l'y a mis : « *pour faire **mishpāt** et **tsədāqāh*** », pour juger droit et agir avec justice (*1 Rois* 10:9).
+Cette reine étrangère parle aussi de **YHWH**. Elle le bénit d'avoir mis [[Shelomoh|Shəlomoh]] sur le trône de [[Yisraʾel|Yisřāʾél]]. Elle dit même pourquoi il l'y a mis : « *pour faire **mishpāt** et **tsədāqāh*** », pour juger droit et agir avec justice (*1 Rois* 10:9).
 
-Le texte ne dit pas si elle s'est mise à servir **YHWH**. Elle l'appelle « *ton **ʾĔlohīm*** », en parlant à Shəlomoh.
+Le texte ne dit pas si elle s'est mise à servir **YHWH**. Elle l'appelle « *ton **ʾĔlohīm*** », en parlant à [[Shelomoh|Shəlomoh]].
 
 ## Les cadeaux et le départ
 
 Elle offre cent vingt *kikkař* d'or, un poids énorme, plusieurs tonnes. Elle donne aussi des pierres précieuses et des aromates. Il n'en est plus jamais arrivé autant, dit le récit (*1 Rois* 10:10).
 
-Shəlomoh lui donne en retour tout ce qu'elle désire et tout ce qu'elle demande. Puis elle repart dans son pays avec ses serviteurs (*1 Rois* 10:13). *2 Chroniques* 9 raconte la même visite, presque avec les mêmes mots.
+[[Shelomoh|Shəlomoh]] lui donne en retour tout ce qu'elle désire et tout ce qu'elle demande. Puis elle repart dans son pays avec ses serviteurs (*1 Rois* 10:13). *2 Chroniques* 9 raconte la même visite, presque avec les mêmes mots.
 
 ## Yéshūaʿ parle d'elle
 
-Bien des siècles plus tard, Yéshūaʿ la donne en exemple aux gens de son temps. Il l'appelle la reine du midi. Elle est venue du bout du monde pour entendre la sagesse de Shəlomoh, dit-il, « *et il y a ici plus que Shəlomoh* » (*Matthieu* 12:42 ; *Luc* 11:31).
+Bien des siècles plus tard, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la donne en exemple aux gens de son temps. Il l'appelle la reine du midi. Elle est venue du bout du monde pour entendre la sagesse de [[Shelomoh|Shəlomoh]], dit-il, « *et il y a ici plus que [[Shelomoh|Shəlomoh]]* » (*Matthieu* 12:42 ; *Luc* 11:31).
 
 ## D'où nous le savons
 

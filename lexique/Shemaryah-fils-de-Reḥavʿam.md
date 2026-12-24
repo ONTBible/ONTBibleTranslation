@@ -9,13 +9,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmařyāh* / שְׁמַרְיָה) veut dire « Yāh a gardé ». *Yāh* est une forme courte de **YHWH**.
 
 ## Des princes dans les villes fortes
 
-Shəmařyāh est le deuxième fils de [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] et du **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2 Chroniques* 11:19). Un seul fils peut régner. Le roi disperse les autres dans les villes fortifiées de Yəhūdāh et de Binyāmin. Il leur donne beaucoup de nourriture et demande pour eux beaucoup d'épouses (*2 Chroniques* 11:23). Shəmařyāh a sans doute vécu ainsi, loin de la capitale.
+Shəmařyāh est le deuxième fils de [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] et du **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2 Chroniques* 11:19). Un seul fils peut régner. Le roi disperse les autres dans les villes fortifiées de [[Yehudah|Yəhūdāh]] et de [[Binyamin|Binyāmin]]. Il leur donne beaucoup de nourriture et demande pour eux beaucoup d'épouses (*2 Chroniques* 11:23). Shəmařyāh a sans doute vécu ainsi, loin de la capitale.
 
 ## Voir aussi
 

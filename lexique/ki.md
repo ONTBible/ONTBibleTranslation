@@ -36,8 +36,7 @@ Dans ces versets, *kī* n'est pas un connecteur logique : c'est ==la couture ent
 
 ### Le temps — quand
 
-> « *wa-yəhī kī héḥél hā-ʾādām lā-řov* » — « *et il advint, quand l'humanité commença
-> à se multiplier* ».
+> « *wa-yəhī kī héḥél hā-ʾādām lā-řov* » — « *et il advint, quand l'humanité commença à se multiplier* ».
 >
 > « *kī thaʿăvod ʾèth hā-ʾădāmāh* » — « *quand tu travailleras le sol* », dit **YHWH**
 > à [[Qayin]].
@@ -62,8 +61,7 @@ Une combinaison à connaître, car elle inverse le sens.
 
 > « *loʾ yīřāshəkhā zèh, kī ʾim ʾăshèř yétséʾ mi-méʿèkhā hūʾ yīřāshèkhā* »
 >
-> « *celui-ci ne t'héritera pas — ==mais bien== celui qui sortira de tes
-> entrailles, c'est lui qui t'héritera.* »
+> « *celui-ci ne t'héritera pas — ==mais bien== celui qui sortira de tes entrailles, c'est lui qui t'héritera.* »
 
 Après une négation, *kī ʾim* ne dit plus « car si » : il dit ==« mais au contraire »==. La paire fonctionne comme un bloc, et c'est elle qui fait basculer la promesse d'un serviteur vers un fils.
 

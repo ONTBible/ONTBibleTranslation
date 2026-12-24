@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shāřèsh* / שָׁרֶשׁ). Le nom ressemble au mot *shořèsh*, la racine d'une plante.
 
 ## Le frère de Pèřèsh
 
-Shāřèsh est un fils de [[Makhir-fils-de-Menashsheh|Mākhīř]], dans la tribu de Mənashshèh. Le verset raconte comment sa mère [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]] a donné son nom à Pèřèsh, puis il ajoute : « *et le **shém** de son frère était Shāřèsh* » (*1 Chroniques* 7:16).
+Shāřèsh est un fils de [[Makhir-fils-de-Menashsheh|Mākhīř]], dans la tribu de [[Menashsheh|Mənashshèh]]. Le verset raconte comment sa mère [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]] a donné son nom à [[Peresh|Pèřèsh]], puis il ajoute : « *et le **shém** de son frère était Shāřèsh* » (*1 Chroniques* 7:16).
 
-De Pèřèsh, on ne connaît aucun enfant. C'est par Shāřèsh que la famille se poursuit, avec deux fils.
+De [[Peresh|Pèřèsh]], on ne connaît aucun enfant. C'est par Shāřèsh que la famille se poursuit, avec deux fils.
 
 ## Voir aussi
 

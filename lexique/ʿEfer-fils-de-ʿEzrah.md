@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉfèř* / עֵפֶר). On ne sait pas au juste ce que ce nom veut dire. Il ressemble à *ʿofèř*, le petit de la biche.
 
 ## Le troisième des quatre
 
-[[ʿEzrah|ʿÈzřāh]] a quatre fils : Yèthèř, Mèřèd, ʿÉfèř et Yālōn (*1 Chroniques* 4:17). La suite de la liste ne parle que du deuxième, [[Mered|Mèřèd]], de ses femmes et des villages nés de lui. ʿÉfèř reste sans suite connue. La famille est rangée avec la tribu de Yəhūdāh. Un petit-fils d'ʾAvřāhām, bien plus ancien, s'appelait aussi ʿÉfèř (*Genèse* 25:4).
+[[ʿEzrah|ʿÈzřāh]] a quatre fils : [[Yeter-fils-de-ʿEzrah|Yèthèř]], [[Mered|Mèřèd]], ʿÉfèř et [[Yalon|Yālōn]] (*1 Chroniques* 4:17). La suite de la liste ne parle que du deuxième, [[Mered|Mèřèd]], de ses femmes et des villages nés de lui. ʿÉfèř reste sans suite connue. La famille est rangée avec la tribu de [[Yehudah|Yəhūdāh]]. Un petit-fils d'[[ʾAvraham|ʾAvřāhām]], bien plus ancien, s'appelait aussi [[ʿEfer-fils-de-Midyan|ʿÉfèř]] (*Genèse* 25:4).
 
 ## Voir aussi
 

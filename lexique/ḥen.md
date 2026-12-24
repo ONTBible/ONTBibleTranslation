@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] revient au pays après vingt ans. Il a envoyé devant lui des troupeaux entiers, parce qu'il a peur de son frère. ʿÉsāw demande à quoi sert tout ce camp. Il répond : « *à trouver du ḥén aux yeux de mon seigneur* » (Genèse 33:8).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] revient au pays après vingt ans. Il a envoyé devant lui des troupeaux entiers, parce qu'il a peur de son frère. [[ʿEsaw|ʿÉsāw]] demande à quoi sert tout ce camp. Il répond : « *à trouver du ḥén aux yeux de mon seigneur* » (Genèse 33:8).
 
 Le ==ḥén== (*ḥén* / חֵן) est ==l'accueil favorable== que quelqu'un vous fait. Il se passe dans les yeux de l'autre : on ne le possède pas, on le ==trouve==.
 
@@ -19,9 +19,9 @@ Le mot paraît 69 fois, et 43 fois c'est avec le verbe « trouver ».
 
 - « *Et* [[Noaḥ]] *trouva du ḥén aux yeux de **YHWH*** » (Genèse 6:8).
 - « *Ton serviteur a trouvé du ḥén à tes yeux* », dit [[Lot|Lōt]] à ceux qui l'ont tiré de la ville (Genèse 19:19).
-- En prison, c'est **YHWH** qui agit pour Yōséf : il « *mit son ḥén aux yeux du chef de la prison* » (Genèse 39:21).
+- En prison, c'est **YHWH** qui agit pour [[Yosef-fils-de-Yaʿaqov|Yōséf]] : il « *mit son ḥén aux yeux du chef de la prison* » (Genèse 39:21).
 
-Le verbe de la même racine, *ḥānan*, veut dire ==faire bon accueil, prendre en pitié==. **YHWH** s'en sert pour parler de lui-même : « *je fais grâce à qui je fais grâce* » (Exode 33:19).
+Le verbe de la même racine, *ḥānan*, veut dire ==faire bon accueil, prendre en pitié==. **YHWH** s'en sert pour parler de lui-même : « *je montre ma faveur à qui je montre ma faveur* » (Exode 33:19).
 
 ## Ce que le mot ne dit pas
 

@@ -7,13 +7,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zikhřī* / זִכְרִי). Le nom se rattache au verbe *zākhař*, « se souvenir ».
 
 ## Au milieu des onze
 
-Zikhřī est le cinquième fils de [[Shashaq|Shāshāq]], entre [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]] et [[Ḥanan-fils-de-Shashaq|Ḥānān]] (*1 Chroniques* 8:23). Le nom est courant : douze hommes le portent dans la Bible. L'un d'eux, dans la tribu d'ʾÈfřayim, est [[Zikhri-gibbor-d-ʾEfrayim|un combattant]] qui tue le fils du roi ʾĀḥāz pendant une guerre (*2 Chroniques* 28:7). Le fils de Shāshāq, lui, n'est cité que pour sa famille.
+Zikhřī est le cinquième fils de [[Shashaq|Shāshāq]], entre [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]] et [[Ḥanan-fils-de-Shashaq|Ḥānān]] (*1 Chroniques* 8:23). Le nom est courant : douze hommes le portent dans la Bible. L'un d'eux, dans la tribu d'[[ʾEfrayim|ʾÈfřayim]], est [[Zikhri-gibbor-d-ʾEfrayim|un combattant]] qui tue le fils du roi [[ʾAḥaz|ʾĀḥāz]] pendant une guerre (*2 Chroniques* 28:7). Le fils de [[Shashaq|Shāshāq]], lui, n'est cité que pour sa famille.
 
 ## Voir aussi
 

@@ -8,9 +8,9 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
-(*Yəhūdāh* / יְהוּדָה). Quand Léʾāh donne ce nom à son fils, elle le rattache au verbe louer : « *Cette fois, je louerai **YHWH*** » (*Genèse* 29:35).
+(*Yəhūdāh* / יְהוּדָה). Quand [[Leʾah|Léʾāh]] donne ce nom à son fils, elle le rattache au verbe louer : « *Cette fois, je louerai **YHWH*** » (*Genèse* 29:35).
 
 ## Marcher sur la muraille
 

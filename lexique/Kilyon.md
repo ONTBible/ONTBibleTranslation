@@ -6,19 +6,19 @@
 
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Kilyōn* / כִּלְיוֹן). Le nom veut peut-être dire « épuisement » ou « destruction ».
 
 ## Partir à cause de la faim
 
-Il n'y a plus de pain à Béth Lèḥèm. [[ʾElimelekh|ʾĔlīmèlèkh]] emmène sa **ʾishshāh** et ses deux fils au pays de Mōʾāv, de l'autre côté de la mer Salée. Kilyōn est le second des deux (*Ruth* 1:2). Le père meurt là-bas.
+Il n'y a plus de pain à [[Beit-Leḥem|Béth Lèḥèm]]. [[ʾElimelekh|ʾĔlīmèlèkh]] emmène sa **ʾishshāh** et ses deux fils au pays de [[Moʾav|Mōʾāv]], de l'autre côté de la mer de Sel. Kilyōn est le second des deux (*Ruth* 1:2). Le père meurt là-bas.
 
-Les fils épousent des femmes de Mōʾāv. Celle de Kilyōn est [[ʿOrpah|ʿOřpāh]]. Une dizaine d'années passent. Puis Kilyōn meurt, comme son frère, et aucun enfant n'est nommé (*Ruth* 1:5).
+Les fils épousent des femmes de [[Moʾav|Mōʾāv]]. Celle de Kilyōn est [[ʿOrpah|ʿOřpāh]]. Une dizaine d'années passent. Puis Kilyōn meurt, comme son frère, et aucun enfant n'est nommé (*Ruth* 1:5).
 
 ## Ce qui était à lui
 
-Son nom revient à la fin du livre, dans une affaire de terres. À la porte de la ville, devant les anciens, [[Boʿaz]] déclare qu'il achète à Noʿŏmī « *tout ce qui était à Kilyōn et à Maḥlōn* » (*Ruth* 4:9). Cette fois, Kilyōn est nommé le premier.
+Son nom revient à la fin du livre, dans une affaire de terres. À la porte de la ville, devant les anciens, [[Boʿaz]] déclare qu'il achète à [[Naʿomi|Noʿŏmī]] « *tout ce qui était à Kilyōn et à [[Maḥlon|Maḥlōn]]* » (*Ruth* 4:9). Cette fois, Kilyōn est nommé le premier.
 
 ## Voir aussi
 

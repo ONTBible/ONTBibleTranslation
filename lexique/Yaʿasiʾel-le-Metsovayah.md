@@ -8,15 +8,15 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yaʿăsīʾél* / יַעֲשִׂיאֵל) veut dire « **ʾÉl** fait », Dieu agit. Il vient du verbe *ʿāsāh*, « faire ».
 
 ## Le tout dernier nom
 
-La liste des hommes forts de Dāwid commence par Yāshovʿām et sa lance. Elle se termine par Yaʿăsīʾél (*1 Chroniques* 11:47). Il est le seul des trois hommes du verset à avoir un surnom, « *ha-Mətsovāyāh* ». Le mot est obscur. On y a cherché le nom de Tsovāh, un pays au septentrion. Rien n'est sûr.
+La liste des hommes forts de [[Dawid|Dāwid]] commence par [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] et sa lance. Elle se termine par Yaʿăsīʾél (*1 Chroniques* 11:47). Il est le seul des trois hommes du verset à avoir un surnom, « [[Metsovayah|ha-Mətsovāyāh]] ». Le mot est obscur. On y a cherché le nom de [[Tsovah|Tsovāh]], un pays au septentrion. Rien n'est sûr.
 
-Plus tard, un [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél]] commande la tribu de Binyāmin (*1 Chroniques* 27:21). Celui-là a un père connu, ʾAvnéř.
+Plus tard, un [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél]] commande la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 27:21). Celui-là a un père connu, [[ʾAvner|ʾAvnéř]].
 
 ## Le même nom
 

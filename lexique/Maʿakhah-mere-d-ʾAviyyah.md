@@ -8,9 +8,9 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Maʿăkhāh* / מַעֲכָה). On ne sait pas ce que ce nom veut dire. La mère d'ʾAvshālōm, une princesse de Gəshūř, le portait déjà.
+(*Maʿăkhāh* / מַעֲכָה). On ne sait pas ce que ce nom veut dire. La mère d'[[ʾAvshalom|ʾAvshālōm]], une princesse de [[Geshur|Gəshūř]], le portait déjà.
 
 ## La préférée
 
@@ -18,13 +18,13 @@
 
 ## De qui est-elle la fille ?
 
-Le texte la dit fille d'[[ʾAvshalom|ʾAvshālōm]]. Mais ʾAvshālōm n'avait qu'une fille, Tāmāř (*2 Samuel* 14:27). Et *2 Chroniques* 13:2 appelle la mère d'ʾĂviyyāh Mīkhāyāhū, fille d'[[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]. On pense souvent que Maʿăkhāh était la fille de Tāmāř et d'ʾŪřīʾél. Elle serait alors la petite-fille d'ʾAvshālōm : en hébreu, « fille » peut le dire aussi.
+Le texte la dit fille d'[[ʾAvshalom|ʾAvshālōm]]. Mais [[ʾAvshalom|ʾAvshālōm]] n'avait qu'une fille, [[Tamar-fille-d-ʾAvshalom|Tāmāř]] (*2 Samuel* 14:27). Et *2 Chroniques* 13:2 appelle la mère d'[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] Mīkhāyāhū, fille d'[[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]. On pense souvent que Maʿăkhāh était la fille de [[Tamar-fille-d-ʾAvshalom|Tāmāř]] et d'[[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]. Elle serait alors la petite-fille d'[[ʾAvshalom|ʾAvshālōm]] : en hébreu, « fille » peut le dire aussi.
 
 ## L'objet brûlé au Qidřōn
 
-Maʿăkhāh garde longtemps le titre de *gəvīřāh*, la grande dame, la mère du **mèlèkh**. Elle le porte encore sous [[ʾAsaʾ|ʾĀsāʾ]], dont elle est appelée la mère. C'était plutôt sa grand-mère, si ʾĀsāʾ est bien le fils d'ʾĂviyyāh.
+Maʿăkhāh garde longtemps le titre de *gəvīřāh*, la grande dame, la mère du **mèlèkh**. Elle le porte encore sous [[ʾAsaʾ|ʾĀsāʾ]], dont elle est appelée la mère. C'était plutôt sa grand-mère, si [[ʾAsaʾ|ʾĀsāʾ]] est bien le fils d'[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]].
 
-Elle a fait faire un objet horrible pour ʾĂshéřāh, une déesse. ʾĀsāʾ lui retire son rang. Il abat l'objet et le brûle dans la vallée du Qidřōn (*1 Rois* 15:13).
+Elle a fait faire un objet horrible pour [[ʾAsherah|ʾĂshéřāh]], une déesse. [[ʾAsaʾ|ʾĀsāʾ]] lui retire son rang. Il abat l'objet et le brûle dans la vallée du [[Qidron|Qidřōn]] (*1 Rois* 15:13).
 
 ## Voir aussi
 

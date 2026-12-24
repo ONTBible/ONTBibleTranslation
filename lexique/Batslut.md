@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Batslūth* / בַּצְלוּת) : le sens n'est pas sûr. Le nom ressemble à *bātsāl*, l'oignon.
 
 ## Une voyelle hésitante
 
-*Esdras* écrit Batslūth (*Esdras* 2:52), *Néhémie* Batslīth (*Néhémie* 7:54). Dans l'écriture hébraïque, la différence tient à une lettre, ו ou י. Ces deux petits traits se confondent facilement. Il s'agit de la même famille, attachée au service du temple et revenue de Bāvèl. Elle est suivie des fils de [[Meḥidaʾ|Məḥīdāʾ]].
+*Esdras* écrit Batslūth (*Esdras* 2:52), *Néhémie* Batslīth (*Néhémie* 7:54). Dans l'écriture hébraïque, la différence tient à une lettre, ו ou י. Ces deux petits traits se confondent facilement. Il s'agit de la même famille, attachée au service du temple et revenue de [[Bavel|Bāvèl]]. Elle est suivie des fils de [[Meḥidaʾ|Məḥīdāʾ]].
 
 ## D'où nous le savons
 

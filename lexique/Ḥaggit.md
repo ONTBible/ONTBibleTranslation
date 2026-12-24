@@ -9,19 +9,19 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *gg* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥaggīth* / חַגִּית). Le nom veut dire « celle de la fête ». Il vient du mot *ḥag*, la fête. Elle est peut-être née un jour de fête, mais le texte ne le raconte pas.
 
 ## Mère du quatrième fils
 
-Ḥaggīth est l'une des femmes que [[Dawid|Dāwid]] a eues à Ḥèvřōn. Elle met au monde son quatrième fils, [[ʾAdoniyyah|ʾĂdoniyyāhū]] (*2 Samuel* 3:4). D'où elle vient et qui est son père, on l'ignore.
+Ḥaggīth est l'une des femmes que [[Dawid|Dāwid]] a eues à [[Ḥevron|Ḥèvřōn]]. Elle met au monde son quatrième fils, [[ʾAdoniyyah|ʾĂdoniyyāhū]] (*2 Samuel* 3:4). D'où elle vient et qui est son père, on l'ignore.
 
 ## Deux mères, un seul trône
 
-Dāwid est devenu très vieux. « *ʾĂdoniyyāh, fils de Ḥaggīth, s'élevait en disant : C'est moi qui régnerai* » (*1 Rois* 1:5). Il se procure un char et des coureurs.
+[[Dawid|Dāwid]] est devenu très vieux. « [[ʾAdoniyyah|ʾĂdoniyyāh]]*, fils de Ḥaggīth, s'élevait en disant : C'est moi qui régnerai* » (*1 Rois* 1:5). Il se procure un char et des coureurs.
 
-Le **nāvīʾ** Nāthān va aussitôt avertir une autre femme de Dāwid, [[Bat-Shevaʿ|Bath-Shèvaʿ]], la mère de Shəlomoh. Il lui annonce que « *le fils de Ḥaggīth* » règne déjà, à l'insu de Dāwid (*1 Rois* 1:11). Bath-Shèvaʿ agit pour son fils, et Shəlomoh devient **mèlèkh**.
+Le **nāvīʾ** [[Natan-le-naviʾ|Nāthān]] va aussitôt avertir une autre femme de [[Dawid|Dāwid]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], la mère de [[Shelomoh|Shəlomoh]]. Il lui annonce que « *le fils de Ḥaggīth* » règne déjà, à l'insu de [[Dawid|Dāwid]] (*1 Rois* 1:11). [[Bat-Shevaʿ|Bath-Shèvaʿ]] agit pour son fils, et [[Shelomoh|Shəlomoh]] devient **mèlèkh**.
 
 Ḥaggīth ne paraît pas dans cette lutte. On ne sait même pas si elle vivait encore.
 

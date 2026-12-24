@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Pèřèsh* / פֶּרֶשׁ). On ne sait pas ce que ce nom veut dire.
 
 ## Nommé par sa mère
 
-« *Maʿăkhāh, la **ʾishshāh** de Mākhīř, mit au monde un fils et appela son **shém** Pèřèsh* » (*1 Chroniques* 7:16). Dans ces longues listes, on ne lit presque que des pères. Ici, on voit une mère donner un nom à son enfant : [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]].
+« [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]*, la **ʾishshāh** de [[Makhir-fils-de-Menashsheh|Mākhīř]], mit au monde un fils et appela son **shém** Pèřèsh* » (*1 Chroniques* 7:16). Dans ces longues listes, on ne lit presque que des pères. Ici, on voit une mère donner un nom à son enfant : [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]].
 
-Pèřèsh est donc un petit-fils de Mənashshèh. Le texte passe aussitôt à son frère [[Sharesh|Shāřèsh]], dont le nom rime avec le sien.
+Pèřèsh est donc un petit-fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. Le texte passe aussitôt à son frère [[Sharesh|Shāřèsh]], dont le nom rime avec le sien.
 
 ## Voir aussi
 

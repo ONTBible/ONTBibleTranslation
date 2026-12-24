@@ -6,7 +6,7 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Kařkas* / כַּרְכַּס). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
 
@@ -14,7 +14,7 @@
 
 Kařkas ferme la liste des serviteurs que le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] envoie vers la reine (*Esther* 1:10). Sept jours de festin, sept serviteurs, et un peu plus loin sept conseillers : ce début du livre d'*Esther* compte par sept.
 
-Kařkas n'est nommé qu'ici. Avec les six autres, il doit ramener Washtī devant les invités. Il n'y arrive pas, et le livre ne dit pas si le roi leur en a voulu.
+Kařkas n'est nommé qu'ici. Avec les six autres, il doit ramener [[Washti|Washtī]] devant les invités. Il n'y arrive pas, et le livre ne dit pas si le roi leur en a voulu.
 
 ## D'où nous le savons
 

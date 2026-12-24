@@ -10,15 +10,15 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). On ne sait pas au juste ce que ce nom veut dire. Une vingtaine d'hommes le portent dans la Bible.
 
 ## Un père, deux listes
 
-Məshullām est le père de [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], un homme de Binyāmin installé à Yəřūshālayim. Ici, il est fils de [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1 Chroniques* 9:7).
+Məshullām est le père de [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], un homme de [[Binyamin|Binyāmin]] installé à [[Yerushalayim|Yəřūshālayim]]. Ici, il est fils de [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1 Chroniques* 9:7).
 
-Le livre de Néhémie donne lui aussi un [[Salluʾ-descendant-de-Yoʿed|Sallūʾ, fils de Məshullām]], dans la même tribu et la même ville. Mais les ancêtres d'avant ne sont pas les mêmes : là, Məshullām est fils de Yōʿéd (*Néhémie* 11:7). Une des listes a peut-être sauté des noms. Il se peut aussi que ce soient deux familles.
+Le livre de Néhémie donne lui aussi un [[Salluʾ-descendant-de-Yoʿed|Sallūʾ, fils de Məshullām]], dans la même tribu et la même ville. Mais les ancêtres d'avant ne sont pas les mêmes : là, Məshullām est fils de [[Yoʿed|Yōʿéd]] (*Néhémie* 11:7). Une des listes a peut-être sauté des noms. Il se peut aussi que ce soient deux familles.
 
 ## Voir aussi
 

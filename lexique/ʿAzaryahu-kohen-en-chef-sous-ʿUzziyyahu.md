@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) veut dire « **YHWH** a aidé ».
 
 ## Il arrête un mèlèkh
 
-ʿUzziyyāhū est devenu puissant. Un jour, il entre au Temple pour brûler l'encens sur l'autel. Or seuls les **kohănīm**, les fils d'ʾAhăřon, ont cette charge.
+[[ʿUzziyyahu|ʿUzziyyāhū]] est devenu puissant. Un jour, il entre au Temple pour brûler l'encens sur l'autel. Or seuls les **kohănīm**, les fils d'[[ʾAharon|ʾAhăřon]], ont cette charge.
 
 ʿĂzařyāhū entre derrière lui, avec quatre-vingts **kohănīm** courageux (*2 Chroniques* 26:17). Ils se dressent devant lui : « *Sors du sanctuaire* » (*2 Chroniques* 26:18). Le **mèlèkh** se met en colère, l'encensoir à la main. ==À cet instant, une maladie de peau apparaît sur son front.== ʿĂzařyāhū et les autres la voient, et ils le font vite sortir. Lui-même se dépêche de partir (*2 Chroniques* 26:20). Il restera malade jusqu'à sa mort.
 

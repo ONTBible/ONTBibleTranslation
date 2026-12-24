@@ -22,8 +22,8 @@ Douze versets plus loin, le même verbe sert pour la nourriture : « *voici, je
 Avec ce verbe, on fait aussi de quelqu'un ce qu'il n'était pas.
 
 - À [[ʾAvřāhām]] : « *je t'ai ==établi== père d'une multitude de **gōyim*** » (*Genèse* 17:5).
-- À [[Mosheh|Moshèh]] : « *vois, je t'ai ==établi== **ʾĕlohīm** pour Pařʿoh* » (*Exode* 7:1).
-- À Yiřməyāhū : « *je t'ai ==établi== **nāvīʾ** pour les **gōyim*** » (*Jérémie* 1:5).
+- À [[Mosheh|Moshèh]] : « *vois, je t'ai ==établi== **ʾĕlohīm** pour [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]* » (*Exode* 7:1).
+- À [[Yirmeyahu|Yiřməyāhū]] : « *je t'ai ==établi== **nāvīʾ** pour les **gōyim*** » (*Jérémie* 1:5).
 
 L'homme est le même, et ==sa place a changé==.
 
@@ -35,13 +35,13 @@ Après le fruit, **YHWH** **ʾĔlohīm** interroge l'**ʾĀdām**. Il répond : 
 
 ## La terre et la **bəřīth**
 
-À [[ʾAvřām]], arrivé dans un pays déjà habité, **YHWH** dit : « *à ta semence, je ==donnerai== cette terre-ci* » (*Genèse* 12:7). La phrase reviendra tout au long de la Torah.
+À [[ʾAvřām]], arrivé dans un pays déjà habité, **YHWH** dit : « *à ta semence, je ==donnerai== cette terre-ci* » (*Genèse* 12:7). La phrase reviendra tout au long de la *Tōřāh*.
 
 Et la **bəřīth** elle-même se « donne ». D'ordinaire, l'hébreu dit qu'on la *coupe*. Mais **YHWH** dit : « *je ==donnerai== ma **bəřīth** entre moi et toi* » (17:2). Et après les eaux : « *mon arc, je l'ai ==posé== dans la nuée* » (9:13), le même verbe que pour les luminaires. ==L'arc est posé là-haut, à sa place, et il a un emploi== : il sert de signe.
 
 ## Des noms qui remercient
 
-Beaucoup de noms gardent ce verbe. Nāthān, le **nāvīʾ** de Dāwid, veut dire « il a donné ». Yəhōnāthān, « **YHWH** a donné ». ==Un enfant qu'on nomme ainsi est un merci.==
+Beaucoup de noms gardent ce verbe. [[Natan-le-naviʾ|Nāthān]], le **nāvīʾ** de [[Dawid|Dāwid]], veut dire « il a donné ». Yəhōnāthān, « **YHWH** a donné ». ==Un enfant qu'on nomme ainsi est un merci.==
 
 ## D'où nous le savons
 

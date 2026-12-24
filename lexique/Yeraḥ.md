@@ -7,11 +7,11 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Yèřaḥ* / יֶרַח). En hébreu, ce mot veut dire ==le mois==. La lune se dit presque pareil, *yāřéaḥ* (יָרֵחַ), avec les mêmes lettres. Cela se comprend : ==un mois, c'est le temps d'une lune==.
 
-On compte ainsi l'enfant caché. En *Exode* 2:2, la mère de Moshèh le garde « *trois yəřāḥīm* », trois lunes, avant de le confier au fleuve.
+On compte ainsi l'enfant caché. En *Exode* 2:2, la mère de [[Mosheh|Moshèh]] le garde « *trois yəřāḥīm* », trois lunes, avant de le confier au fleuve.
 
 Le nom de cet homme vient-il de là ? Beaucoup l'ont pensé, car on honorait la lune dans tout le midi de l'Arabie. ==Le texte ne l'explique pas.==
 

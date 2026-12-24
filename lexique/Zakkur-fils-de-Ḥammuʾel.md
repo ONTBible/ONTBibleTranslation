@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *kk* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Zakkūř* / זַכּוּר). Le nom vient du verbe *zākhař*, se souvenir.
 
 ## Entre Ḥammūʾél et Shimʿī
 
-Zakkūř appartient à la tribu de Shimʿōn, installée tout au midi du pays. Il est le fils de [[Ḥammuʾel|Ḥammūʾél]] et le père de [[Shimʿi-fils-de-Zakkur|Shimʿī]], l'homme aux seize fils et aux six filles (*1 Chroniques* 4:26-27). La liste ne nomme qu'un enfant de lui. Mais elle parle des « *frères* » de Shimʿī. Si le mot est pris au sens strict, Zakkūř avait donc d'autres fils.
+Zakkūř appartient à la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], installée tout au midi du pays. Il est le fils de [[Ḥammuʾel|Ḥammūʾél]] et le père de [[Shimʿi-fils-de-Zakkur|Shimʿī]], l'homme aux seize fils et aux six filles (*1 Chroniques* 4:26-27). La liste ne nomme qu'un enfant de lui. Mais elle parle des « *frères* » de [[Shimʿi-fils-de-Zakkur|Shimʿī]]. Si le mot est pris au sens strict, Zakkūř avait donc d'autres fils.
 
 ## Voir aussi
 

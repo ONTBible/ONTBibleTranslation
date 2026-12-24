@@ -11,13 +11,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Yəhōshuaʿ* / יְהוֹשֻׁעַ). Le nom veut dire « **YHWH** est salut », c'est-à-dire secours. *Yəhō*, au début, est une forme de **YHWH**.
 
 ## Une porte à son nom
 
-Yəhōshuaʿ est « *le **sař** de la ville* » : il en a la charge. Une porte s'appelle « *la porte de Yəhōshuaʿ* ». Le verset ne nomme pas la ville. On pense à Yəřūshālayim, où se passe tout le récit.
+Yəhōshuaʿ est « *le **sař** de la ville* » : il en a la charge. Une porte s'appelle « *la porte de Yəhōshuaʿ* ». Le verset ne nomme pas la ville. On pense à [[Yerushalayim|Yəřūshālayim]], où se passe tout le récit.
 
 À l'entrée de cette porte, sur la gauche, il y avait des *bāmōth*, des lieux où l'on offrait des sacrifices. Le **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] les fait démolir (*2 Rois* 23:8). Le texte ne dit pas ce que Yəhōshuaʿ en a pensé, ni même s'il vivait encore.
 

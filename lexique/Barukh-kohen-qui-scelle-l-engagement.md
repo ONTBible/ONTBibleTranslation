@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Bāřūkh* / בָּרוּךְ) veut dire « béni ».
 
@@ -16,7 +16,7 @@
 
 Bāřūkh est le quinzième des **kohănīm** qui scellent l'engagement du peuple, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 10:7 (10:6)). Son voisin [[Ginneton|Ginnəthōn]] est connu par d'autres listes de **kohănīm**. Lui ne l'est pas.
 
-Un [[Barukh-fils-de-Zabbay|Bāřūkh]], fils de Zabbay, a réparé la muraille avec ardeur, jusqu'à la porte de la maison du grand **kohén** (*Néhémie* 3:20). Ce pourrait être lui. Rien ne le prouve. Le Bāřūkh qui écrivait sous la dictée de Yiřməyāhū, lui, vivait bien avant.
+Un [[Barukh-fils-de-Zabbay|Bāřūkh]], fils de [[Zabbay-pere-de-Barukh|Zabbay]], a réparé la muraille avec ardeur, jusqu'à la porte de la maison du grand **kohén** (*Néhémie* 3:20). Ce pourrait être lui. Rien ne le prouve. Le [[Barukh|Bāřūkh]] qui écrivait sous la dictée de [[Yirmeyahu|Yiřməyāhū]], lui, vivait bien avant.
 
 ## Le même nom
 

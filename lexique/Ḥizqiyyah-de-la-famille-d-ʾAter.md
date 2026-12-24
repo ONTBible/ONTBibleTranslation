@@ -9,15 +9,15 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥizqiyyāh* / חִזְקִיָּה) veut dire « **YHWH** a rendu fort ». Yāh, à la fin, est une forme courte de **YHWH**.
 
 ## Quatre-vingt-dix-huit hommes
 
-La liste des familles rentrées de Bāvèl compte les hommes par ancêtre. Une ligne dit : « *Fils d'ʾĀtéř, de Ḥizqiyyāh : quatre-vingt-dix-huit* » (*Esdras* 2:16). C'est un des petits groupes de la liste. *Néhémie* 7:21 donne le même nombre.
+La liste des familles rentrées de [[Bavel|Bāvèl]] compte les hommes par ancêtre. Une ligne dit : « *Fils d'[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de Ḥizqiyyāh : quatre-vingt-dix-huit* » (*Esdras* 2:16). C'est un des petits groupes de la liste. *Néhémie* 7:21 donne le même nombre.
 
-Ḥizqiyyāh sert donc à dire de quelle branche de la famille d'[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] on parle. Un **mèlèkh** de Yəhūdāh avait porté ce nom avant lui. Rien ne dit que cette famille vienne de lui.
+Ḥizqiyyāh sert donc à dire de quelle branche de la famille d'[[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] on parle. Un **mèlèkh** de [[Yehudah|Yəhūdāh]] avait porté ce nom avant lui. Rien ne dit que cette famille vienne de lui.
 
 ## Voir aussi
 

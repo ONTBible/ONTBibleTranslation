@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Magpīʿāsh* / מַגְפִּיעָשׁ). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte.
 
@@ -15,7 +15,7 @@
 
 Magpīʿāsh est le vingt et unième des chefs du peuple qui scellent l'engagement. Il est nommé devant [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām]] (*Néhémie* 10:21 (10:20)).
 
-Dans la liste du premier retour de Bāvèl, on compte 156 « *fils de Magbīsh* » (*Esdras* 2:30). À l'oreille, Magbīsh et Magpīʿāsh sont proches. Le chef du document vient peut-être de ce groupe. Dans l'autre copie de la liste, celle de *Néhémie* 7, Magbīsh manque.
+Dans la liste du premier retour de [[Bavel|Bāvèl]], on compte 156 « *fils de [[Magbish|Magbīsh]]* » (*Esdras* 2:30). À l'oreille, [[Magbish|Magbīsh]] et Magpīʿāsh sont proches. Le chef du document vient peut-être de ce groupe. Dans l'autre copie de la liste, celle de *Néhémie* 7, [[Magbish|Magbīsh]] manque.
 
 ## D'où nous le savons
 

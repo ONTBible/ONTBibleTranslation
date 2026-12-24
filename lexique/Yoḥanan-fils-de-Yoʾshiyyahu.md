@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yōḥānān* / יוֹחָנָן). Le nom veut dire « **YHWH** a montré sa faveur », il s'est penché vers nous.
 
 ## L'aîné qui n'a pas régné
 
-Il est le premier fils de [[Yoʾshiyyahu|Yoʾshiyyāhū]], **mèlèkh** de Yəhūdāh. La liste le dit clairement : « *l'aîné, Yōḥānān* » (*1 Chroniques* 3:15).
+Il est le premier fils de [[Yoʾshiyyahu|Yoʾshiyyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. La liste le dit clairement : « *l'aîné, Yōḥānān* » (*1 Chroniques* 3:15).
 
 Quand le père meurt à la guerre, c'est d'habitude l'aîné qui prend sa place. Or on fait **mèlèkh** un autre fils, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] (*2 Rois* 23:30). Puis deux de ses frères régneront encore. De Yōḥānān, plus un mot.
 
@@ -25,8 +25,9 @@ Sa maison : [[Yoʾshiyyahu|Yoʾshiyyāhū]] son père.
 
 ## Le même nom
 
-Onze autres personnes le portent.
+Douze autres personnes le portent.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer de Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la famille du kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, fils de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, fils de Rēsa]]

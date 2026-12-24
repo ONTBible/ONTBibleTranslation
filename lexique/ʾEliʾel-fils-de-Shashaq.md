@@ -6,7 +6,7 @@
 
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל). Le nom veut dire « mon Dieu est **ʾÉl** ». **ʾÉl** est un nom de Dieu.
 

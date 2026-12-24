@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shammay* / שַׁמַּי). On ne sait pas ce que ce nom veut dire.
 
 ## Un fils au nom de ville
 
-Shammay est le fils de [[Reqem-fils-de-Ḥevron|Řèqèm]] et le père de [[Maʿon-fils-de-Shammay|Māʿōn]] (*1 Chroniques* 2:44-45). La famille se rattache à Kālév, fils de Ḥètsřōn, dans la tribu de Yəhūdāh.
+Shammay est le fils de [[Reqem-fils-de-Ḥevron|Řèqèm]] et le père de [[Maʿon-fils-de-Shammay|Māʿōn]] (*1 Chroniques* 2:44-45). La famille se rattache à [[Kalev-fils-de-Ḥetsron|Kālév]], fils de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], dans la tribu de [[Yehudah|Yəhūdāh]].
 
-Quelques versets plus haut, un autre [[Shammay-fils-d-ʾOnam|Shammay]] est le fils d'ʾŌnām. Un troisième paraît au chapitre 4. Tous trois sont de Yəhūdāh. Celui-ci se reconnaît à son fils, dont le nom est aussi celui d'une ville du midi.
+Quelques versets plus haut, un autre [[Shammay-fils-d-ʾOnam|Shammay]] est le fils d'[[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]. Un troisième paraît au chapitre 4. Tous trois sont de [[Yehudah|Yəhūdāh]]. Celui-ci se reconnaît à son fils, dont le nom est aussi celui d'une ville du midi.
 
 ## Voir aussi
 

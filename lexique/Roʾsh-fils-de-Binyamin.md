@@ -8,15 +8,15 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Řoʾsh* / רֹאשׁ). Le nom veut dire « tête ». Le même mot désigne aussi un chef.
 
 ## Dans la liste du départ
 
-Řoʾsh est le septième des dix fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] qui descendent à Mitsřayim (*Genèse* 46:21). Ensuite, on ne trouve plus ce nom dans la tribu. Aucun clan ne le porte au bord du Yařdén (*Nombres* 26:38-41).
+Řoʾsh est le septième des dix fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] qui descendent à [[Mitsrayim|Mitsřayim]] (*Genèse* 46:21). Ensuite, on ne trouve plus ce nom dans la tribu. Aucun clan ne le porte au bord du [[Yarden|Yařdén]] (*Nombres* 26:38-41).
 
-*1 Chroniques* 8:2 donne à Binyāmin un cinquième fils nommé Řāfāʾ. Certains y voient Řoʾsh sous un autre nom. Les deux commencent par la même lettre, et rien de plus ne permet de l'affirmer.
+*1 Chroniques* 8:2 donne à [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] un cinquième fils nommé [[Rafaʾ-fils-de-Binyamin|Řāfāʾ]]. Certains y voient Řoʾsh sous un autre nom. Les deux commencent par la même lettre, et rien de plus ne permet de l'affirmer.
 
 ## Voir aussi
 

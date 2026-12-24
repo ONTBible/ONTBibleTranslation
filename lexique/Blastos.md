@@ -6,7 +6,7 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Blastos* / Βλάστος). C'est un nom grec. Il vient peut-être du verbe *blastanō*, pousser, bourgeonner.
 
@@ -14,7 +14,7 @@
 
 Blastos est chargé de la chambre du **mèlèkh** [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]]. Il le voit donc de près, chaque jour.
 
-Hērōdēs est furieux contre deux villes de la côte, Tsoř et Tsīdon. Or elles tirent leur nourriture de son pays. Leurs envoyés gagnent d'abord Blastos à leur cause, puis demandent la paix au roi (*Actes* 12:20). Le texte ne dit pas comment ils l'ont convaincu, ni ce que Blastos a dit à son maître.
+[[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] est furieux contre deux villes de la côte, [[Tsor|Tsoř]] et [[Tsidon|Tsīdon]]. Or elles tirent leur nourriture de son pays. Leurs envoyés gagnent d'abord Blastos à leur cause, puis demandent la paix au roi (*Actes* 12:20). Le texte ne dit pas comment ils l'ont convaincu, ni ce que Blastos a dit à son maître.
 
 ## D'où nous le savons
 

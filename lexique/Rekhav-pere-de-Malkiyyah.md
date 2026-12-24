@@ -8,13 +8,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Řékhāv* / רֵכָב) veut peut-être dire « troupe de cavaliers ». Il vient d'un verbe qui veut dire « monter », sur une bête ou sur un char.
 
 ## Les gens des tentes ?
 
-[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], fils de Řékhāv, rebâtit la porte des Ordures (*Néhémie* 3:14). Un [[Rekhav-pere-de-Yehonadav|Řékhāv]] plus ancien a donné son nom à une famille connue. Ses descendants ne buvaient pas de vin, ne construisaient pas de maisons et vivaient sous la tente (*Jérémie* 35:6-10). Si Malkiyyāh est de cette famille, le voilà bâtisseur, et chef d'un district nommé « maison de la vigne ». Le texte ne dit pas si c'est le cas.
+[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], fils de Řékhāv, rebâtit la porte des Ordures (*Néhémie* 3:14). Un [[Rekhav-pere-de-Yehonadav|Řékhāv]] plus ancien a donné son nom à une famille connue. Ses descendants ne buvaient pas de vin, ne construisaient pas de maisons et vivaient sous la tente (*Jérémie* 35:6-10). Si [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]] est de cette famille, le voilà bâtisseur, et chef d'un district nommé « maison de la vigne ». Le texte ne dit pas si c'est le cas.
 
 ## Voir aussi
 

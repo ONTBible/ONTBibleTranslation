@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Shāshāq* / שָׁשָׁק). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Onze fils
 
-Shāshāq est le deuxième fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], chef à ʾAyyālōn (*1 Chroniques* 8:14). Ses propres enfants viennent un peu plus loin : [[Yishpan|Yishpān]] le premier, [[Penuʾel-fils-de-Shashaq|Pənūʾél]] le dernier (*1 Chroniques* 8:22-25). Cela fait onze fils, plus que tous les autres pères de cette partie de la liste.
+Shāshāq est le deuxième fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], chef à [[ʾAyyalon|ʾAyyālōn]] (*1 Chroniques* 8:14). Ses propres enfants viennent un peu plus loin : [[Yishpan|Yishpān]] le premier, [[Penuʾel-fils-de-Shashaq|Pənūʾél]] le dernier (*1 Chroniques* 8:22-25). Cela fait onze fils, plus que tous les autres pères de cette partie de la liste.
 
-La famille n'est pas restée à ʾAyyālōn. Le texte finit ainsi : « *ceux-là habitèrent à Yəřūshālayim* » (*1 Chroniques* 8:28).
+La famille n'est pas restée à [[ʾAyyalon|ʾAyyālōn]]. Le texte finit ainsi : « *ceux-là habitèrent à [[Yerushalayim|Yəřūshālayim]]* » (*1 Chroniques* 8:28).
 
 ## Voir aussi
 

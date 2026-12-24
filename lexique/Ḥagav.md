@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
-(*Ḥāgāv* / חָגָב) veut dire « sauterelle ». Les hommes envoyés par Moshèh voir le pays de Kənaʿan emploient ce mot : à côté de ses habitants, disent-ils, « *nous étions à nos yeux comme des sauterelles* » (*Nombres* 13:33).
+(*Ḥāgāv* / חָגָב) veut dire « sauterelle ». Les hommes envoyés par [[Mosheh|Moshèh]] voir le pays de [[Kenaʿan|Kənaʿan]] emploient ce mot : à côté de ses habitants, disent-ils, « *nous étions à nos yeux comme des sauterelles* » (*Nombres* 13:33).
 
 ## Un seul verset
 
-Les fils de Ḥāgāv sont des serviteurs du temple revenus de Bāvèl. Leur nom ouvre une ligne de trois familles, avec celles de [[Shalmay]] et de [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān]] (*Esdras* 2:46). La copie de *Néhémie* ne les a pas. Sans *Esdras*, on ne connaîtrait donc pas cette famille.
+Les fils de Ḥāgāv sont des serviteurs du temple revenus de [[Bavel|Bāvèl]]. Leur nom ouvre une ligne de trois familles, avec celles de [[Shalmay]] et de [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān]] (*Esdras* 2:46). La copie de *Néhémie* ne les a pas. Sans *Esdras*, on ne connaîtrait donc pas cette famille.
 
 ## D'où nous le savons
 

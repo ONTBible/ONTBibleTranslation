@@ -4,13 +4,13 @@
 
 *sis-MAÏ* — on appuie sur *MAÏ*.
 
-## Le shém
+## Le **Shém**
 
 (*Sismay* / סִסְמַי). On ne sait pas ce que ce nom veut dire.
 
 ## Un nom étrange
 
-Dans sa famille, on reconnaît le sens de presque tous les noms : Dieu a donné, Dieu a aidé, Dieu a fait. Celui de Sismay reste obscur, et personne d'autre ne le porte. Il est peut-être étranger. La famille descend d'un homme de Mitsřayim, Yařḥāʿ, mais dix générations les séparent.
+Dans sa famille, on reconnaît le sens de presque tous les noms : Dieu a donné, Dieu a aidé, Dieu a fait. Celui de Sismay reste obscur, et personne d'autre ne le porte. Il est peut-être étranger. La famille descend d'un homme de [[Mitsrayim|Mitsřayim]], [[Yarḥaʿ|Yařḥāʿ]], mais dix générations les séparent.
 
 Sismay est le fils d'[[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]] et le père de [[Shallum-fils-de-Sismay|Shallūm]] (*1 Chroniques* 2:40).
 

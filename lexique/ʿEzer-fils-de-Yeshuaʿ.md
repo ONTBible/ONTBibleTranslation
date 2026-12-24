@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉzèř* / עֵזֶר) veut dire « aide », « secours ».
 
 ## La montée des armes
 
-ʿÉzèř est le **sař**, le chef, de Mitspāh. Il répare un second morceau de la muraille, « *en face de la montée des armes, à l'angle* » (*Néhémie* 3:19). Il y avait donc là un dépôt d'armes, et un chemin en pente pour y monter. Mitspāh envoie beaucoup de monde sur le chantier : des habitants de la ville (*Néhémie* 3:7), ʿÉzèř, et [[Shallun|Shallūn]], qui commande le district autour (*Néhémie* 3:15).
+ʿÉzèř est le **sař**, le chef, de [[Mitspah|Mitspāh]]. Il répare un second morceau de la muraille, « *en face de la montée des armes, à l'angle* » (*Néhémie* 3:19). Il y avait donc là un dépôt d'armes, et un chemin en pente pour y monter. [[Mitspah|Mitspāh]] envoie beaucoup de monde sur le chantier : des habitants de la ville (*Néhémie* 3:7), ʿÉzèř, et [[Shallun|Shallūn]], qui commande le district autour (*Néhémie* 3:15).
 
 ## Voir aussi
 

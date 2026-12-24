@@ -8,15 +8,15 @@
 - *sh* : le « ch » de « chat ».
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīshāfāt* / אֱלִישָׁפָט) veut dire « Dieu a jugé ».
 
 ## Le dernier des cinq chefs
 
-ʾĔlīshāfāt, fils de [[Zikhri-pere-d-ʾElishafat|Zikhřī]], commande cent hommes. Il est le cinquième officier à s'engager avec le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] pour rendre le royaume au jeune Yōʾāsh (*2 Chroniques* 23:1).
+ʾĔlīshāfāt, fils de [[Zikhri-pere-d-ʾElishafat|Zikhřī]], commande cent hommes. Il est le cinquième officier à s'engager avec le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] pour rendre le royaume au jeune [[Yoʾash|Yōʾāsh]] (*2 Chroniques* 23:1).
 
-Le plan réussit. La reine ʿĂthalyāhū arrive au Temple, voit l'enfant couronné et crie au complot. Yəhōyādāʿ donne alors un ordre à ces chefs : la faire sortir entre les rangs, car elle ne doit pas être tuée dans la maison de **YHWH** (*2 Chroniques* 23:14). Personne d'autre ne porte le nom d'ʾĔlīshāfāt dans la Bible.
+Le plan réussit. La reine [[ʿAtalyah|ʿĂthalyāhū]] arrive au Temple, voit l'enfant couronné et crie au complot. [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] donne alors un ordre à ces chefs : la faire sortir entre les rangs, car elle ne doit pas être tuée dans la maison de **YHWH** (*2 Chroniques* 23:14). Personne d'autre ne porte le nom d'ʾĔlīshāfāt dans la Bible.
 
 ## Voir aussi
 

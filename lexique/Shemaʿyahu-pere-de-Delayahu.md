@@ -10,15 +10,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Le père d'un haut responsable
 
-Shəmaʿyāhū a un fils au palais, [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]. Ce fils fait partie des hommes à qui l'on rapporte la lecture faite par Bāřūkh (*Jérémie* 36:12), et il demandera au **mèlèkh** de ne pas brûler le rouleau.
+Shəmaʿyāhū a un fils au palais, [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]. Ce fils fait partie des hommes à qui l'on rapporte la lecture faite par [[Barukh|Bāřūkh]] (*Jérémie* 36:12), et il demandera au **mèlèkh** de ne pas brûler le rouleau.
 
-À la même époque, le père d'ʾŪřiyyāhū, l'homme tué par ce même **mèlèkh**, s'appelle aussi Shəmaʿyāhū. Rien ne dit que ce soit la même personne.
+À la même époque, le père d'[[ʾUriyyahu|ʾŪřiyyāhū]], l'homme tué par ce même **mèlèkh**, s'appelle aussi [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]]. Rien ne dit que ce soit la même personne.
 
 ## Voir aussi
 

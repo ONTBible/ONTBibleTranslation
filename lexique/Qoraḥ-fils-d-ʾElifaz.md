@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Qořaḥ* / קֹרַח). Le nom veut dire peut-être « calvitie », une tête sans cheveux.
 
 ## Un chef que la première liste oublie
 
-*Genèse* 36:11-12 donne les fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] : aucun ne s'appelle Qořaḥ. Quatre versets plus loin, parmi les chefs issus d'ʾĔlīfaz, on lit pourtant « *l'ʾallūf Qořaḥ* », le chef de clan Qořaḥ (*Genèse* 36:16).
+*Genèse* 36:11-12 donne les fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] : aucun ne s'appelle Qořaḥ. Quatre versets plus loin, parmi les chefs issus d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], on lit pourtant « *l'ʾallūf Qořaḥ* », le chef de clan Qořaḥ (*Genèse* 36:16).
 
-Un autre [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]] est fils de ʿÉsāw, et *ʾallūf* lui aussi (*Genèse* 36:18). Y avait-il deux hommes, l'oncle et le neveu, ou un seul clan compté dans deux familles ? Le texte ne tranche pas.
+Un autre [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]] est fils de [[ʿEsaw|ʿÉsāw]], et *ʾallūf* lui aussi (*Genèse* 36:18). Y avait-il deux hommes, l'oncle et le neveu, ou un seul clan compté dans deux familles ? Le texte ne tranche pas.
 
 ## Voir aussi
 

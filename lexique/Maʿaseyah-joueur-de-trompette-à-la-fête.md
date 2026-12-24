@@ -8,13 +8,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) veut dire « œuvre de **YHWH** ».
 
 ## Le deuxième des sept
 
-Maʿăséyāh sonne de la trompette dans la maison de Dieu, quand les deux cortèges du mur s'y retrouvent (*Néhémie* 12:41). Il est **kohén**. Le verset suivant commence par le même nom, celui d'un [[Maʿaseyah-present-à-la-fête-du-mur|autre Maʿăséyāh]] (*Néhémie* 12:42). Ils étaient donc au moins deux dans la même cour, le même jour. Quelques années plus tôt, trois **kohănīm** de ce nom avaient été inscrits au temps d'ʿÈzřāʾ, dans trois familles différentes (*Esdras* 10:18, 21 et 22).
+Maʿăséyāh sonne de la trompette dans la maison de Dieu, quand les deux cortèges du mur s'y retrouvent (*Néhémie* 12:41). Il est **kohén**. Le verset suivant commence par le même nom, celui d'un [[Maʿaseyah-present-à-la-fête-du-mur|autre Maʿăséyāh]] (*Néhémie* 12:42). Ils étaient donc au moins deux dans la même cour, le même jour. Quelques années plus tôt, trois **kohănīm** de ce nom avaient été inscrits au temps d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], dans trois familles différentes (*Esdras* 10:18, 21 et 22).
 
 ## Le même nom
 

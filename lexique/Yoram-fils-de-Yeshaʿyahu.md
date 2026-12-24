@@ -7,17 +7,17 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yořām* / יֹרָם) veut dire « **YHWH** est élevé ».
 
 ## Un descendant de Moshèh
 
-Moshèh a eu deux fils. Du second, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], part une ligne de cinq noms : Řəḥavyāhū, Yəshaʿyāhū, Yořām, Zikhřī, Shəlomōth (*1 Chroniques* 26:25). Yořām est au milieu. Son père Yəshaʿyāhū est sans doute celui qu'un autre chapitre appelle [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] (*1 Chroniques* 24:21). Le livre remonte cette ligne pour présenter le dernier, Shəlomōth, petit-fils de Yořām. C'est lui qui garde les trésors de **YHWH** au temps de Dāwid.
+[[Mosheh|Moshèh]] a eu deux fils. Du second, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], part une ligne de cinq noms : [[Reḥavyah|Řəḥavyāhū]], Yəshaʿyāhū, Yořām, [[Zikhri-fils-de-Yoram|Zikhřī]], [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Chroniques* 26:25). Yořām est au milieu. Son père Yəshaʿyāhū est peut-être celui qu'un autre chapitre appelle [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] (*1 Chroniques* 24:21). Le livre remonte cette ligne pour présenter le dernier, [[Shelomot-fils-de-Zikhri|Shəlomōth]], petit-fils de Yořām. C'est lui qui garde les trésors de **YHWH** au temps de [[Dawid|Dāwid]].
 
 ## Voir aussi
 
-Sa maison : [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] son père.
+Sa maison : [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]], peut-être son père.
 
 Son fils : [[Zikhri-fils-de-Yoram|Zikhřī]].
 

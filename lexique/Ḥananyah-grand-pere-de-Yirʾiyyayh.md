@@ -8,15 +8,15 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ».
 
 ## Le grand-père d'un garde
 
-À la porte de Binyāmin, un officier de la garde arrête Yiřməyāhū. C'est [[Yirʾiyyayh|Yiřʾiyyāyh]], « *fils de Shèlèmyāh, fils de Ḥănanyāh* » (*Jérémie* 37:13).
+À la porte de [[Binyamin|Binyāmin]], un officier de la garde arrête [[Yirmeyahu|Yiřməyāhū]]. C'est [[Yirʾiyyayh|Yiřʾiyyāyh]], « *fils de [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]], fils de Ḥănanyāh* » (*Jérémie* 37:13).
 
-Quelques années plus tôt, un Ḥănanyāh de Givʿōn s'était dressé contre Yiřməyāhū et en était mort. Certains lecteurs se demandent si le garde ne serait pas son petit-fils. Le texte n'en dit rien, et le nom était très courant.
+Quelques années plus tôt, un [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] de [[Givʿon|Givʿōn]] s'était dressé contre [[Yirmeyahu|Yiřməyāhū]] et en était mort. Certains lecteurs se demandent si le garde ne serait pas son petit-fils. Le texte n'en dit rien, et le nom était très courant.
 
 ## Voir aussi
 

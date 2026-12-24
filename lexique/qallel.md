@@ -9,7 +9,7 @@
 
 ## Des pierres et des mots
 
-Le roi Dāwid quitte sa ville, vaincu. Sur la colline d'en face, un homme le suit. Il s'appelle Shimʿī, et il hurle : « *Va-t'en, va-t'en, homme de sang !* » Il jette des pierres, il jette de la poussière. Le texte résume : il *qillél* (*2 Samuel* 16:5-13).
+Le roi [[Dawid|Dāwid]] quitte sa ville, vaincu. Sur la colline d'en face, un homme le suit. Il s'appelle [[Shimʿi-fils-de-Geraʾ|Shimʿī]], et il hurle : « *Va-t'en, va-t'en, homme de sang !* » Il jette des pierres, il jette de la poussière. Le texte résume : il *qillél* (*2 Samuel* 16:5-13).
 
 On traduit par « maudire » ou « insulter ». C'est juste. Mais ==la racine dit autre chose : être léger==.
 
@@ -35,7 +35,7 @@ Pourquoi cette loi ? Il n'entendra rien. Il ne sera même pas blessé. Mais ==on
 
 Au Jardin, le sol avait été frappé, mais avec un autre mot : il était *ʾāřūř* (*Genèse* 3:17). Le texte ne dit donc pas que l'**ʾădāmāh** ait été « allégée » ce jour-là. On ne sait pas s'il regarde vers le Jardin ou vers les eaux qui viennent de tout couvrir. La fin du verset parle des eaux : « *je ne frapperai plus tout vivant* ».
 
-Écoute pourtant la racine. Un peu plus haut, elle a servi deux fois pour les eaux : elles *qallū*, elles se sont faites légères (8:8 et 8:11). Elle revient ici à la forme intensive, celle de Shimʿī et de ses pierres. ==Les eaux ont perdu leur poids, et **YHWH** dit qu'il ne traitera plus le sol comme une chose qui n'en a pas.==
+Écoute pourtant la racine. Un peu plus haut, elle a servi deux fois pour les eaux : elles *qallū*, elles se sont faites légères (8:8 et 8:11). Elle revient ici à la forme intensive, celle de [[Shimʿi-fils-de-Geraʾ|Shimʿī]] et de ses pierres. ==Les eaux ont perdu leur poids, et **YHWH** dit qu'il ne traitera plus le sol comme une chose qui n'en a pas.==
 
 ## Deux mots pour maudire
 

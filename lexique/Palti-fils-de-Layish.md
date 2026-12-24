@@ -4,15 +4,15 @@
 
 *pal-TI* — on appuie sur *TI*.
 
-## Le shém
+## Le **Shém**
 
 (*Paltī* / פַּלְטִי). Le nom vient du verbe *pālat*, s'échapper, être mis hors de danger. *2 Samuel* 3:15 l'appelle Paltīʾél, une forme plus longue : « délivrance de **ʾÉl** ».
 
 ## Il la suit en pleurant
 
-Dāwid est en fuite. Shāʾūl reprend sa fille [[Mikhal|Mīkhal]], la **ʾishshāh** de Dāwid, et la donne à Paltī (*1 Samuel* 25:44). Des années passent. Dāwid, devenu **mèlèkh**, roi, à Ḥèvřōn, réclame Mīkhal. Un fils de Shāʾūl, ʾĪsh-Boshèth, envoie la prendre chez son mari.
+[[Dawid|Dāwid]] est en fuite. [[Shaʾul-fils-de-Qish|Shāʾūl]] reprend sa fille [[Mikhal|Mīkhal]], la **ʾishshāh** de [[Dawid|Dāwid]], et la donne à Paltī (*1 Samuel* 25:44). Des années passent. [[Dawid|Dāwid]], devenu **mèlèkh**, roi, à [[Ḥevron|Ḥèvřōn]], réclame [[Mikhal|Mīkhal]]. Un fils de [[Shaʾul-fils-de-Qish|Shāʾūl]], [[ʾIsh-Boshet|ʾĪsh-Boshèth]], envoie la prendre chez son mari.
 
-==Paltī marche derrière elle et pleure tout le long du chemin==, jusqu'à Baḥuřīm. Là, ʾAvnéř, le chef de l'armée, lui dit : « *Va, retourne* » (*2 Samuel* 3:16). Il s'en retourne, et le texte ne parle plus de lui.
+==Paltī marche derrière elle et pleure tout le long du chemin==, jusqu'à [[Baḥurim|Baḥūřīm]]. Là, [[ʾAvner|ʾAvnéř]], le chef de l'armée, lui dit : « *Va, retourne* » (*2 Samuel* 3:16). Il s'en retourne, et le texte ne parle plus de lui.
 
 ## Voir aussi
 

@@ -9,7 +9,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāhū* / חֲנַנְיָהוּ) veut dire « **YHWH** a montré sa faveur ».
 
@@ -17,7 +17,7 @@
 
 Dans la salle du scribe, au palais, siègent les **sāřīm**, les hauts responsables du royaume. Le dernier que l'on nomme est [[Tsidqiyyahu-fils-de-Ḥananyahu|Tsidqiyyāhū]], « *fils de Ḥănanyāhū* » (*Jérémie* 36:12).
 
-Ils vont entendre le rouleau de Yiřməyāhū et trembler. De Ḥănanyāhū lui-même, rien n'est raconté. Un homme presque du même nom, Ḥănanyāh de Givʿōn, s'est opposé à Yiřməyāhū quelques années plus tard ; le texte ne le rattache pas à cette famille.
+Ils vont entendre le rouleau de [[Yirmeyahu|Yiřməyāhū]] et trembler. De Ḥănanyāhū lui-même, rien n'est raconté. Un homme presque du même nom, [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] de [[Givʿon|Givʿōn]], s'est opposé à [[Yirmeyahu|Yiřməyāhū]] quelques années plus tard ; le texte ne le rattache pas à cette famille.
 
 ## Voir aussi
 

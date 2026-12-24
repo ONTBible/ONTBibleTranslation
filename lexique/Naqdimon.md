@@ -7,23 +7,23 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 C'est ==un nom grec==, porté par un homme de [[Yerushalayim|Yəřūshālayim]] : Νικόδημος, *Nikodēmos*, de *nikē*, la victoire, et *dēmos*, le peuple. ==La victoire du peuple.==
 
 Le Talmud connaît un homme de ce nom, Naqdimon fils de Guryon, l'un des riches de la ville au temps du siège par Rome. Et il fait ce qu'on fait d'un nom étranger qu'on veut garder : il l'explique en hébreu. Son vrai nom, dit-il, était Buni ; on l'appela Naqdimon parce que, pour lui, ==le soleil perça== — *niqdera* — les nuages (*Taʿanit* 20a). Le même récit raconte que la pluie avait rempli les citernes, et que le soleil s'était remis à briller à sa prière. Un nom grec relu comme un mot hébreu.
 
-Qu'il s'agisse du même homme que celui des *Bəsōřōth* n'est pas établi. L'un vient trouver Yéshūaʿ vers l'an 30, l'autre est riche au temps du siège, vers l'an 70.
+Qu'il s'agisse du même homme que celui des *Bəsōřōth* n'est pas établi. L'un vient trouver [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vers l'an 30, l'autre est riche au temps du siège, vers l'an 70.
 
 ## Ce que le texte en fait
 
 Seul *Jean* le connaît, et il le fait paraître trois fois. La première scène se passe ==de nuit==, et la dernière le rappelle. Entre les deux, le texte ne commente jamais le chemin.
 
-==La nuit.== Un pharisien, un des notables, vient trouver Yéshūaʿ de nuit, et l'appelle *rabbi* (*Jean* 3:1-2). Naqdimon prend au pied de la lettre ce qui lui est dit, et demande comment ce serait possible (*Jean* 3:4, 9). Le texte ne dit pas comment il repart.
+==La nuit.== Un pharisien, un des notables, vient trouver [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de nuit, et l'appelle *rabbi* (*Jean* 3:1-2). Naqdimon prend au pied de la lettre ce qui lui est dit, et demande comment ce serait possible (*Jean* 3:4, 9). Le texte ne dit pas comment il repart.
 
-==Le conseil.== Plus tard, ceux de son rang veulent faire arrêter Yéshūaʿ. Naqdimon pose une seule question, et c'est une question de droit : « *notre Torah juge-t-elle un homme sans l'avoir d'abord entendu, et sans savoir ce qu'il fait ?* » (*Jean* 7:51). C'est le **mishpāt** que la Torah demande — entendre avant de trancher. On lui répond par une moquerie : « *serais-tu de Gālīl, toi aussi ?* » (*Jean* 7:52).
+==Le conseil.== Plus tard, ceux de son rang veulent faire arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Naqdimon pose une seule question, et c'est une question de droit : « *notre tōřāh juge-t-elle un homme sans l'avoir d'abord entendu, et sans savoir ce qu'il fait ?* » (*Jean* 7:51). C'est le **mishpāt** que la *tōřāh* demande — entendre avant de trancher. On lui répond par une moquerie : « *serais-tu de [[Galil|Gālīl]], toi aussi ?* » (*Jean* 7:52).
 
-==La tombe.== Après la mort de Yéshūaʿ, il vient, « *lui qui était d'abord venu de nuit* », et il apporte un mélange de myrrhe et d'aloès d'environ cent livres (*Jean* 19:39). Une trentaine de kilos d'aromates. C'est beaucoup. Pour un roi, la Bible hébraïque raconte qu'on coucha [[ʾĀsāʾ]] « *sur un lit rempli d'aromates* » (*2 Chroniques* 16:14). Et cette fois, le texte ne dit pas « de nuit ».
+==La tombe.== Après la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], il vient, « *lui qui était d'abord venu de nuit* », et il apporte un mélange de myrrhe et d'aloès d'environ cent livres (*Jean* 19:39). Une trentaine de kilos d'aromates. C'est beaucoup. Pour un roi, la Bible hébraïque raconte qu'on coucha [[ʾĀsāʾ]] « *sur un lit rempli d'aromates* » (*2 Chroniques* 16:14). Et cette fois, le texte ne dit pas « de nuit ».
 
 ## Voir aussi
 

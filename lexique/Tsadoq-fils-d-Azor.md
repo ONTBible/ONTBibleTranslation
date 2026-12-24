@@ -7,13 +7,13 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Tsādōq* / צָדוֹק | *Sadōk* / Σαδώκ). C'est un nom hébreu passé en lettres grecques. Il veut dire « juste », celui qui est droit.
 
 ## Un nom de kohén chez les fils de Dāwid
 
-Le [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] le plus connu était le **kohén** de Dāwid : il servait au sanctuaire. Celui-ci n'est pas de sa famille. *Matthieu* le compte parmi les descendants de Dāwid lui-même, donc dans la tribu de Yəhūdāh.
+Le [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] le plus connu était le **kohén** de [[Dawid|Dāwid]] : il servait au sanctuaire. Celui-ci n'est pas de sa famille. *Matthieu* le compte parmi les descendants de [[Dawid|Dāwid]] lui-même, donc dans la tribu de [[Yehudah|Yəhūdāh]].
 
 Il est le fils d'[[Azor|Azōr]] et le père d'[[Akheim]] (*Matthieu* 1:14). Le texte ne dit rien d'autre de lui.
 

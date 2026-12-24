@@ -9,13 +9,13 @@
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shallūm* / שַׁלּוּם). Le nom veut peut-être dire « rétribution », ce qu'on rend à quelqu'un pour ce qu'il a fait.
 
 ## « Shallūm est le chef »
 
-Quatre portiers sont nommés à Yəřūshālayim, après le retour de Bāvèl. Shallūm est le premier, et le texte répète son nom pour dire son rang : « *Shallūm est le chef* » (*1 Chroniques* 9:17). Son poste est à l'orient, à la porte du **mèlèkh**, du roi (*1 Chroniques* 9:18).
+Quatre portiers sont nommés à [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]]. Shallūm est le premier, et le texte répète son nom pour dire son rang : « *Shallūm est le chef* » (*1 Chroniques* 9:17). Son poste est à l'orient, à la porte du **mèlèkh**, du roi (*1 Chroniques* 9:18).
 
 ## Un métier de famille
 
@@ -23,7 +23,7 @@ Shallūm descend de [[Qoraḥ|Qořaḥ]]. Lui et ses frères gardent les seuils 
 
 ## Une famille qui rentre
 
-« *Les fils de Shallūm* » ouvrent la liste des portiers revenus de Bāvèl (*Esdras* 2:42 et *Néhémie* 7:45). Est-ce la famille de ce Shallūm, ou celle d'un ancêtre du même nom ? Le texte ne le dit pas.
+« *Les fils de Shallūm* » ouvrent la liste des portiers revenus de [[Bavel|Bāvèl]] (*Esdras* 2:42 et *Néhémie* 7:45). Est-ce la famille de ce Shallūm, ou celle d'un ancêtre du même nom ? Le texte ne le dit pas.
 
 ## Voir aussi
 

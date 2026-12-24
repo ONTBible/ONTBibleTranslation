@@ -8,13 +8,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
-(*Nəqōdāʾ* / נְקוֹדָא) ressemble au mot *nāqod*, « tacheté ». C'est celui des bêtes que Yaʿăqov demande pour salaire à Lāvān (*Genèse* 30:32). Ce sens n'est pas sûr.
+(*Nəqōdāʾ* / נְקוֹדָא) ressemble au mot *nāqod*, « tacheté ». C'est celui des bêtes que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] demande pour salaire à [[Lavan|Lāvān]] (*Genèse* 30:32). Ce sens n'est pas sûr.
 
 ## Ne pas confondre les deux familles
 
-Une famille de Nəqōdāʾ fait partie des serviteurs du temple revenus de Bāvèl. Elle vient après celle de [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Esdras* 2:48 ; *Néhémie* 7:50). Une autre famille de [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]] paraît douze versets plus loin. Celle-là n'arrive pas à prouver qu'elle est de Yisřāʾél (*Esdras* 2:59-60). Le livre ne dit pas si les deux étaient parentes.
+Une famille de Nəqōdāʾ fait partie des serviteurs du temple revenus de [[Bavel|Bāvèl]]. Elle vient après celle de [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Esdras* 2:48 ; *Néhémie* 7:50). Une autre famille de [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]] paraît douze versets plus loin. Celle-là n'arrive pas à prouver qu'elle est de [[Yisraʾel|Yisřāʾél]] (*Esdras* 2:59-60). Le livre ne dit pas si les deux étaient parentes.
 
 ## Le même nom
 

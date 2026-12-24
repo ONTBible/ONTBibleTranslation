@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂnāyāh* / עֲנָיָה) veut dire « Yāh a répondu », de *ʿānāh*, répondre. Yāh est une forme courte de **YHWH**.
 
@@ -15,7 +15,7 @@
 
 ʿĂnāyāh est le vingt-neuvième des chefs du peuple, après [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Néhémie* 10:23 (10:22)).
 
-Ce nom ne paraît que deux fois dans la Bible, et à quelques semaines d'écart. Le premier jour du septième mois, [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|un ʿĂnāyāh]] se tient à la droite d'ʿÈzřāʾ, qui lit la *tōřāh* devant tout le peuple (*Néhémie* 8:4). Puis vient l'engagement écrit à suivre cette *tōřāh*. Il est tentant d'y voir le même homme. Le texte ne le dit pas.
+Ce nom ne paraît que deux fois dans la Bible, et à quelques semaines d'écart. Le premier jour du septième mois, [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|un ʿĂnāyāh]] se tient à la droite d'[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], qui lit la *tōřāh* devant tout le peuple (*Néhémie* 8:4). Puis vient l'engagement écrit à suivre cette *tōřāh*. Il est tentant d'y voir le même homme. Le texte ne le dit pas.
 
 ## Le même nom
 

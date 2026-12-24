@@ -9,15 +9,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
-(*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ). Le nom veut peut-être dire « Adar est prince », Adar étant un dieu. Un dieu des gens de Səfařwayim s'appelle aussi ʾAdřammèlèkh : ils brûlaient leurs enfants pour lui (*2 Rois* 17:31).
+(*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ). Le nom veut peut-être dire « Adar est prince », Adar étant un dieu. Un dieu des gens de [[Sefarwayim|Səfařwayim]] s'appelle aussi [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]] : ils brûlaient leurs enfants pour lui (*2 Rois* 17:31).
 
 ## Il tue son père
 
-[[Sanḥeriv|Sanḥéřīv]] est rentré à Nīnəwéh après avoir échoué devant Yəřūshālayim. Il est prosterné dans la maison de Nisřokh, son dieu. ʾAdřammèlèkh et son frère [[Sarʾetser|Sařʾètsèř]] « *le frappèrent de l'épée* » (*2 Rois* 19:37).
+[[Sanḥeriv|Sanḥéřīv]] est rentré à [[Ninweh|Nīnəwéh]] après avoir échoué devant [[Yerushalayim|Yəřūshālayim]]. Il est prosterné dans la maison de [[Nisrokh|Nisřokh]], son dieu. ʾAdřammèlèkh et son frère [[Sarʾetser|Sařʾètsèř]] « *le frappèrent de l'épée* » (*2 Rois* 19:37).
 
-Yəshaʿyāhū l'avait annoncé : cet homme tomberait par l'épée dans son propre pays (*2 Rois* 19:7). Les deux fils s'échappent au pays d'ʾĂřāřāt. ʾAdřammèlèkh ne devient pas **mèlèkh** : c'est un autre frère qui règne.
+[[Yeshaʿyahu|Yəshaʿyāhū]] l'avait annoncé : cet homme tomberait par l'épée dans son propre pays (*2 Rois* 19:7). Les deux fils s'échappent au pays d'[[ʾArarat|ʾĂřāřāt]]. ʾAdřammèlèkh ne devient pas **mèlèkh** : c'est un autre frère qui règne.
 
 ## Voir aussi
 

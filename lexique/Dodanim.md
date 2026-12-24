@@ -6,7 +6,7 @@
 
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Dodānīm* / דֹּדָנִים), le quatrième fils de [[Yawan|Yāwān]], porte peut-être ==un nom mal recopié==.
 

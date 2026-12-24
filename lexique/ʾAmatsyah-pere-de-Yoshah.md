@@ -8,13 +8,13 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂmatsyāh* / אֲמַצְיָה). Le nom veut dire « **YHWH** a été fort ». Il finit par *Yāh*, une forme courte de **YHWH**.
 
 ## Le père d'un chef
 
-ʾĂmatsyāh est de la tribu de Shimʿōn. On ne parle de lui que pour présenter son fils : « *[[Yoshah|Yōshāh]], fils de ʾĂmatsyāh* » (*1 Chroniques* 4:34). Ce fils est l'un des chefs de famille qui sont partis chercher de nouveaux pâturages. Parmi les treize chefs nommés, quelques-uns seulement ont leur père à côté d'eux. ʾĂmatsyāh est le premier père cité.
+ʾĂmatsyāh est de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. On ne parle de lui que pour présenter son fils : « *[[Yoshah|Yōshāh]], fils de ʾĂmatsyāh* » (*1 Chroniques* 4:34). Ce fils est l'un des chefs de famille qui sont partis chercher de nouveaux pâturages. Parmi les treize chefs nommés, quelques-uns seulement ont leur père à côté d'eux. ʾĂmatsyāh est le premier père cité.
 
 ## Voir aussi
 

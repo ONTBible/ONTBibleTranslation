@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Řèshèf* / רֶשֶׁף). Le même mot veut dire « flamme » ou « éclair ».
 
 ## Un mot qui manque
 
-Dans ce verset, chaque nom est suivi de « *son fils* ». Řèfaḥ son fils, [[Telaḥ|Tèlaḥ]] son fils, Taḥan son fils. Seul Řèshèf n'a pas ces mots (*1 Chroniques* 7:25).
+Dans ce verset, chaque nom est suivi de « *son fils* ». [[Refaḥ|Řèfaḥ]] son fils, [[Telaḥ|Tèlaḥ]] son fils, [[Taḥan-fils-de-Telaḥ|Taḥan]] son fils. Seul Řèshèf n'a pas ces mots (*1 Chroniques* 7:25).
 
-Est-il le frère de [[Refaḥ|Řèfaḥ]] ou son fils ? On ne peut pas le savoir. Il appartient en tout cas à la famille d'ʾÈfřayim d'où viendra Yəhōshuaʿ.
+Est-il le frère de [[Refaḥ|Řèfaḥ]] ou son fils ? On ne peut pas le savoir. Il appartient en tout cas à la famille d'[[ʾEfrayim|ʾÈfřayim]] d'où viendra [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
 ## Voir aussi
 

@@ -9,15 +9,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu ». Yāh est une forme courte de **YHWH**.
 
 ## Un chef pris dans le camp
 
-ʿÈzřāʾ a besoin de messagers. Il les choisit parmi les gens rassemblés avec lui au départ de Bāvèl. Shəmaʿyāh est le troisième, après [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]] et [[ʾAriʾel-envoye-vers-ʾIddo|ʾĂřīʾél]] (*Esdras* 8:16).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] a besoin de messagers. Il les choisit parmi les gens rassemblés avec lui au départ de [[Bavel|Bāvèl]]. Shəmaʿyāh est le troisième, après [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]] et [[ʾAriʾel-envoye-vers-ʾIddo|ʾĂřīʾél]] (*Esdras* 8:16).
 
-Un [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]] vient justement d'être nommé parmi les chefs de famille du voyage (*Esdras* 8:13). C'est peut-être lui que ʿÈzřāʾ envoie. Le verset ne donne ni son père, ni sa famille.
+Un [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]] vient justement d'être nommé parmi les chefs de famille du voyage (*Esdras* 8:13). C'est peut-être lui que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envoie. Le verset ne donne ni son père, ni sa famille.
 
 ## Le même nom
 

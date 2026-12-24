@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĪř* / עִיר). Le même mot veut dire « ville ».
 
 ## Un père difficile à placer
 
-ʿĪř a deux fils, [[Shuppim-fils-de-ʿIr|Shuppim]] et [[Ḥuppim-fils-de-ʿIr|Ḥuppim]] (*1 Chroniques* 7:12). La ligne arrive juste après les familles de Binyāmin, sans dire comment elle s'y rattache.
+ʿĪř a deux fils, [[Shuppim-fils-de-ʿIr|Shuppim]] et [[Ḥuppim-fils-de-ʿIr|Ḥuppim]] (*1 Chroniques* 7:12). La ligne arrive juste après les familles de [[Binyamin|Binyāmin]], sans dire comment elle s'y rattache.
 
-Un peu plus haut, un fils de Bèlaʿ s'appelle ʿĪřī (*1 Chroniques* 7:7). C'est peut-être le même homme, avec un nom raccourci. Il serait alors un petit-fils de Binyāmin. Le verset est trop bref pour l'affirmer.
+Un peu plus haut, un fils de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] s'appelle [[ʿIri|ʿĪřī]] (*1 Chroniques* 7:7). C'est peut-être le même homme, avec un nom raccourci. Il serait alors un petit-fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Le verset est trop bref pour l'affirmer.
 
 ## Voir aussi
 

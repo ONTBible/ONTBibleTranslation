@@ -8,15 +8,15 @@
 - *ou* : comme dans « loup ».
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Pənūʾél* / פְּנוּאֵל). Le nom veut dire « face de Dieu ».
 
 ## Le nom donné par Yaʿăqov
 
-Yaʿăqov avait appelé ainsi un lieu près du Yařdén, après y avoir lutté toute une nuit : « *j'ai vu* **ʾĔlohīm** *face à face* » (*Genèse* 32:31 (32:30)).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] avait appelé ainsi un lieu près du [[Yarden|Yařdén]], après y avoir lutté toute une nuit : « *j'ai vu* **ʾĔlohīm** *face à face* » (*Genèse* 32:31 (32:30)).
 
-Ici, c'est le nom d'un homme, le dernier des onze fils de [[Shashaq|Shāshāq]] (*1 Chroniques* 8:25). Les anciens scribes ont gardé deux façons de l'écrire, Pənīʾél et Pənūʾél. Le récit de Yaʿăqov connaît aussi ces deux formes.
+Ici, c'est le nom d'un homme, le dernier des onze fils de [[Shashaq|Shāshāq]] (*1 Chroniques* 8:25). Les anciens scribes ont gardé deux façons de l'écrire, Pənīʾél et Pənūʾél. Le récit de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] connaît aussi ces deux formes.
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 
 ## Il crie contre un autel
 
-Il vient de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Le récit l'appelle « l'homme d'**ʾĔlohīm** » et ne donne pas son nom. À Béth-ʾÉl, le roi [[Yarovʿam|Yāřovʿām]] se tient près de l'autel qu'il a fait construire.
+Il vient de [[Yehudah|Yəhūdāh]]. Le récit l'appelle « l'homme d'**ʾĔlohīm** » et ne donne pas son nom. À [[Bet-ʾEl|Béth-ʾÉl]], le roi [[Yarovʿam|Yāřovʿām]] se tient près de l'autel qu'il a fait construire.
 
 L'homme ne parle pas au roi. Il parle à la pierre : « *Autel, autel !* » (*1 Rois* 13:2). Un jour, un fils naîtra dans la maison de [[Dawid|Dāwid]], et on brûlera sur toi des os humains. Il dit même son nom : [[Yoʾshiyyahu|Yoʾshiyyāhū]].
 
@@ -24,7 +24,7 @@ Le vieil homme vient le chercher, le pleure et le met dans sa propre tombe : «
 
 ## Bien des règnes plus tard
 
-Le roi Yoʾshiyyāhū naît, comme il l'avait dit. Il détruit l'autel de Béth-ʾÉl et y brûle les os des tombes voisines. Puis il voit un monument et demande ce que c'est. C'est la tombe de l'homme venu de Yəhūdāh, répondent les gens, celui qui avait annoncé tout cela. « *Laissez-le, que personne ne remue ses os* » (*2 Rois* 23:18).
+Le roi [[Yoʾshiyyahu|Yoʾshiyyāhū]] naît, comme il l'avait dit. Il détruit l'autel de [[Bet-ʾEl|Béth-ʾÉl]] et y brûle les os des tombes voisines. Puis il voit un monument et demande ce que c'est. C'est la tombe de l'homme venu de [[Yehudah|Yəhūdāh]], répondent les gens, celui qui avait annoncé tout cela. « *Laissez-le, que personne ne remue ses os* » (*2 Rois* 23:18).
 
 ## D'où nous le savons
 

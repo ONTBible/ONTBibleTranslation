@@ -8,15 +8,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂḥīnādāv* / אֲחִינָדָב). Le nom veut dire « mon frère est noble ».
 
-## À Maḥănāyim
+## À Maḥănayim
 
-ʾĂḥīnādāv, fils de [[ʿIddoʾ-pere-d-ʾAḥinadav|ʿIddoʾ]], est le septième des douze intendants de [[Shelomoh|Shəlomoh]]. En hébreu, quatre mots suffisent pour lui : son nom, celui de son père et sa ville, Maḥănāyim (*1 Rois* 4:14).
+ʾĂḥīnādāv, fils de [[ʿIddoʾ-pere-d-ʾAḥinadav|ʿIddoʾ]], est le septième des douze intendants de [[Shelomoh|Shəlomoh]]. En hébreu, quatre mots suffisent pour lui : son nom, celui de son père et sa ville, [[Maḥanayim|Maḥănayim]] (*1 Rois* 4:14).
 
-La ville a une histoire. C'est là que Dāwid s'était réfugié quand son fils ʾAvshālōm avait pris les armes contre lui (*2 Samuel* 17:24). Une génération plus tard, elle envoie sa part de nourriture à la table de Shəlomoh.
+La ville a une histoire. C'est là que [[Dawid|Dāwid]] s'était réfugié quand son fils [[ʾAvshalom|ʾAvshālōm]] avait pris les armes contre lui (*2 Samuel* 17:24). Une génération plus tard, elle envoie sa part de nourriture à la table de [[Shelomoh|Shəlomoh]].
 
 ## Voir aussi
 

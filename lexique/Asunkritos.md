@@ -8,15 +8,15 @@
 - *u* : le *u* de « lune ».
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 
-## Le shém
+## Le **Shém**
 
 (*Asunkritos* / Ἀσύγκριτος). Le nom est grec et veut dire « incomparable » : celui qu'on ne peut comparer à personne.
 
 ## Cinq hommes et leurs frères
 
-Asunkritos ouvre un groupe de cinq hommes que Shāʾūl salue d'une seule traite : lui, [[Flegon|Flegōn]], [[Hermes|Hermēs]], [[Patrobas]] et [[Hermas]], « *et les frères qui sont avec eux* » (*Romains* 16:14).
+Asunkritos ouvre un groupe de cinq hommes que [[Shaʾul-de-Tarsos|Shāʾūl]] salue d'une seule traite : lui, [[Flegon|Flegōn]], [[Hermes|Hermēs]], [[Patrobas]] et [[Hermas]], « *et les frères qui sont avec eux* » (*Romains* 16:14).
 
-Ces derniers mots laissent penser à un petit groupe qui se réunissait, quelque part dans Rōmē, autour d'eux. Contrairement à d'autres dans la liste, aucun des cinq ne reçoit un mot personnel.
+Ces derniers mots laissent penser à un petit groupe qui se réunissait, quelque part dans [[Rome|Rōmē]], autour d'eux. Contrairement à d'autres dans la liste, aucun des cinq ne reçoit un mot personnel.
 
 ## D'où nous le savons
 

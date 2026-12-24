@@ -11,7 +11,7 @@
 
 *Tévāh* (תֵּבָה) désigne ==un caisson==. Lis les consignes données à [[Noaḥ]], et cherche le navire (*Genèse* 6:14-16). Il y a du bois, des compartiments, de la poix dedans et dehors, une porte sur le côté. Trois cents coudées de long, cinquante de large, trente de haut : une longue boîte.
 
-Il n'y a ==ni gouvernail, ni rame, ni voile==. L'hébreu a pourtant des mots pour « navire » : *ʾŏniyyāh*, par exemple, celui que prend Yōnāh pour s'enfuir. Le récit n'en emploie aucun. Cette chose ne se conduit pas. Elle flotte.
+Il n'y a ==ni gouvernail, ni rame, ni voile==. L'hébreu a pourtant des mots pour « navire » : *ʾŏniyyāh*, par exemple, celui que prend [[Yonah|Yōnāh]] pour s'enfuir. Le récit n'en emploie aucun. Cette chose ne se conduit pas. Elle flotte.
 
 Et quand tout le monde est dedans, celui qui est à l'intérieur ne ferme même pas la porte : « *et **YHWH** ferma derrière lui* » (*Genèse* 7:16).
 
@@ -19,7 +19,7 @@ Et quand tout le monde est dedans, celui qui est à l'intérieur ne ferme même 
 
 Le mot paraît 28 fois dans toute la Bible hébraïque. Vingt-six fois pour le caisson de [[Noaḥ]]. Les deux autres sont dans l'*Exode*.
 
-Pařʿoh a ordonné de jeter les garçons des Hébreux dans le fleuve. Une mère a caché le sien trois mois, et ne peut plus. Elle prend une *tévāh* de papyrus, elle l'enduit de bitume et de poix, elle y met l'enfant, et elle la pose « *dans les roseaux, au bord du fleuve* » (*Exode* 2:3). La fille de Pařʿoh l'aperçoit et l'envoie chercher (*Exode* 2:5). L'enfant sera [[Mosheh|Moshèh]].
+[[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] a ordonné de jeter les garçons des Hébreux dans le fleuve. Une mère a caché le sien trois mois, et ne peut plus. Elle prend une *tévāh* de papyrus, elle l'enduit de bitume et de poix, elle y met l'enfant, et elle la pose « *dans les roseaux, au bord du fleuve* » (*Exode* 2:3). La fille de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] l'aperçoit et l'envoie chercher (*Exode* 2:5). L'enfant sera [[Mosheh|Moshèh]].
 
 Mets les deux scènes côte à côte. ==Une boîte enduite, des eaux qui tuent, et une vie gardée à l'intérieur.== Le texte n'explique pas ce rapprochement. Il est dans le mot : il n'y a que ces deux *tévāh*. Et la mère a regardé son fils, et vu « *qu'il était **tōv*** » (*Exode* 2:2), comme **ʾĔlohīm** regardait ses œuvres (*Genèse* 1).
 

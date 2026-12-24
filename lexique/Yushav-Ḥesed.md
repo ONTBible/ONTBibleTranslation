@@ -11,13 +11,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yūshav Ḥèsèd* / יוּשַׁב חֶסֶד). Le nom est fait de deux mots : « le **ḥèsèd** sera rendu ». Le **ḥèsèd** est la bonté fidèle, celle qui tient parole.
 
 ## Une phrase pour nom
 
-Presque tous les noms de la liste tiennent en un mot. Celui-ci est une petite phrase. Yūshav vient du verbe revenir, *shūv*, celui qu'on emploie aussi pour les captifs qui rentrent chez eux. Or le père de l'enfant, [[Zerubbavel|Zəřubbāvèl]], est justement l'homme qui a mené le retour de Bāvèl. Le texte ne fait pas lui-même ce rapprochement. Yūshav Ḥèsèd est le dernier nommé de ses fils (*1 Chroniques* 3:20).
+Presque tous les noms de la liste tiennent en un mot. Celui-ci est une petite phrase. Yūshav vient du verbe revenir, *shūv*, celui qu'on emploie aussi pour les captifs qui rentrent chez eux. Or le père de l'enfant, [[Zerubbavel|Zəřubbāvèl]], est justement l'homme qui a mené le retour de [[Bavel|Bāvèl]]. Le texte ne fait pas lui-même ce rapprochement. Yūshav Ḥèsèd est le dernier nommé de ses fils (*1 Chroniques* 3:20).
 
 ## Voir aussi
 

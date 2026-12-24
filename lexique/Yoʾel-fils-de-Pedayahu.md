@@ -6,13 +6,13 @@
 
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yōʾél* / יוֹאֵל) veut dire « **YHWH** est Dieu ».
 
 ## La moitié d'une tribu
 
-La tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]] est coupée en deux par le fleuve Yařdén. Chaque moitié a donc son propre chef. Yōʾél, fils de [[Pedayahu|Pədāyāhū]], dirige la première (*1 Chroniques* 27:20). Le verset suivant donne le chef de l'autre, qui habite en Gilʿād, à l'orient. Yōʾél est donc à l'occident du fleuve, à côté de la tribu d'ʾÈfřayim, qui est nommée juste avant la sienne.
+La tribu de [[Menashsheh|Mənashshèh]] est coupée en deux par le fleuve [[Yarden|Yařdén]]. Chaque moitié a donc son propre chef. Yōʾél, fils de [[Pedayahu|Pədāyāhū]], dirige la première (*1 Chroniques* 27:20). Le verset suivant donne le chef de l'autre, qui habite en [[Gilʿad|Gilʿād]], à l'orient. Yōʾél est donc à l'occident du fleuve, à côté de la tribu d'[[ʾEfrayim|ʾÈfřayim]], qui est nommée juste avant la sienne.
 
 ## Voir aussi
 

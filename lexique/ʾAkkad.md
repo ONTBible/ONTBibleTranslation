@@ -8,7 +8,7 @@
 - *d* : il s'entend, même à la fin du mot.
 - *kk* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAkkad* / אַכַּד) est une ville de [[Shinʿāř]]. La Bible ne la nomme qu'==une fois==, en Genèse 10:10, parmi les premières villes de [[Nimřod]]. On ne sait pas ce que veut dire son nom.
 

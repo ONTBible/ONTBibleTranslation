@@ -7,13 +7,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*Pāsakh* / פָּסַךְ). On ne sait pas ce que ce nom veut dire.
 
 ## Un nom, puis le silence
 
-Pāsakh est le premier nommé des fils de [[Yaflet|Yaflét]] (*1 Chroniques* 7:33). Il ne faut pas confondre son nom avec *pèsaḥ*, le mot de la fête du départ de Mitsřayim. À l'oreille, les deux se ressemblent ; en hébreu, la dernière lettre n'est pas la même. Sa famille est de la tribu d'ʾĀshéř.
+Pāsakh est le premier nommé des fils de [[Yaflet|Yaflét]] (*1 Chroniques* 7:33). Il ne faut pas confondre son nom avec *pèsaḥ*, le mot de la fête du départ de [[Mitsrayim|Mitsřayim]]. À l'oreille, les deux se ressemblent ; en hébreu, la dernière lettre n'est pas la même. Sa famille est de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
 ## Voir aussi
 

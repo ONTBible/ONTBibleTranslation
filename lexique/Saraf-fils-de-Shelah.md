@@ -6,13 +6,13 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
-(*Sāřāf* / שָׂרָף). Le nom veut dire « brûlant ». Le même mot désigne le serpent que Moshèh façonne au désert (*Nombres* 21:8), et les êtres à six ailes que voit Yəshaʿyāhū (*Ésaïe* 6:2).
+(*Sāřāf* / שָׂרָף). Le nom veut dire « brûlant ». Le même mot désigne le serpent que [[Mosheh|Moshèh]] façonne au désert (*Nombres* 21:8), et les êtres à six ailes que voit [[Yeshaʿyahu|Yəshaʿyāhū]] (*Ésaïe* 6:2).
 
 ## Avec Yōʾāsh, en Mōʾāv
 
-Sāřāf descend de [[Shelah|Shélāh]], le fils de Yəhūdāh. Une ligne le lie à [[Yoʾash-fils-de-Shelah|Yōʾāsh]] et au pays de Mōʾāv. Les deux y ont été les maîtres, ou bien ils y ont trouvé leurs femmes : l'hébreu permet les deux lectures (*1 Chroniques* 4:22). Le reste de l'histoire est perdu.
+Sāřāf descend de [[Shelah|Shélāh]], le fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Une ligne le lie à [[Yoʾash-fils-de-Shelah|Yōʾāsh]] et au pays de [[Moʾav|Mōʾāv]]. Les deux y ont été les maîtres, ou bien ils y ont trouvé leurs femmes : l'hébreu permet les deux lectures (*1 Chroniques* 4:22). Le reste de l'histoire est perdu.
 
 ## Voir aussi
 

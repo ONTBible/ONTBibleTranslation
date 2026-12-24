@@ -10,7 +10,7 @@
 - *w* : le *w* de « week-end », lèvres arrondies.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥătsařmāwèth* / חֲצַרְמָוֶת), c'est ==le Hadramaout==, sur la côte du midi de l'Arabie, dans le Yémen d'aujourd'hui. Le pays n'a jamais changé de nom. Dans les inscriptions de l'Arabie ancienne, on lit *ḥḍrmwt* ; en arabe, *Ḥaḍramawt*.
 

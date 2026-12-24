@@ -9,15 +9,15 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי) veut dire « mes yeux sont tournés vers **YHWH** ».
 
 ## Deux cents hommes à conduire
 
-ʾÈlyəhōʿénay, fils de [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]], quitte Bāvèl avec ʿÈzřāʾ. Il mène deux cents hommes de la famille de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Esdras* 8:4). Seules deux autres familles de ce voyage sont plus nombreuses.
+ʾÈlyəhōʿénay, fils de [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]], quitte [[Bavel|Bāvèl]] avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Il mène deux cents hommes de la famille de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Esdras* 8:4). Seules deux autres familles de ce voyage sont plus nombreuses.
 
-Les siens avaient déjà donné beaucoup de monde au premier retour : 2 812 hommes (*Esdras* 2:6). Ceux que conduit ʾÈlyəhōʿénay étaient restés à Bāvèl jusque-là.
+Les siens avaient déjà donné beaucoup de monde au premier retour : 2 812 hommes (*Esdras* 2:6). Ceux que conduit ʾÈlyəhōʿénay étaient restés à [[Bavel|Bāvèl]] jusque-là.
 
 ## Voir aussi
 

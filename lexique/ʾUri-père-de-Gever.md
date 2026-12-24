@@ -8,25 +8,25 @@
 - *ou* : comme dans « loup ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 De *ʾūř* (אוּר) — ==la flamme, le feu qui éclaire== : *ʾŪřī*, ==ma flamme==, ==ma lumière==. On y a vu aussi une forme courte d'*ʾŪřiyyāh*, ==Yāh est ma lumière==. Un autre [[ʾUri-fils-de-Ḥur|ʾŪřī]], plus connu, porte le même nom.
 
 ## Un nom qui désigne un fils
 
-Il ne paraît qu'une fois, et il n'y fait rien : il sert à désigner son fils. [[Shelomoh|Shəlomoh]] a douze intendants, les *nitstsāvīm*, sur tout Yisřāʾél ; chacun nourrit le roi et sa maison un mois par an (*1 Rois* 4:7). Le dernier de la liste est « *Gèvèř, fils d'ʾŪřī, au pays de Gilʿād — le pays de Sīḥōn,* **mèlèkh** *des ʾĔmořī, et d'ʿŌg,* **mèlèkh** *du Bāshān* » (4:19). Le fils tient donc ==l'ancien royaume d'[[ʿŌg]]==, le [[Bāshān]], avec le [[Gilʿād]].
+Il ne paraît qu'une fois, et il n'y fait rien : il sert à désigner son fils. [[Shelomoh|Shəlomoh]] a douze intendants, les *nitstsāvīm*, sur tout [[Yisraʾel|Yisřāʾél]] ; chacun nourrit le roi et sa maison un mois par an (*1 Rois* 4:7). Le dernier de la liste est « [[Gever-fils-de-ʾUri|Gèvèř]]*, fils d'ʾŪřī, au pays de [[Gilʿad|Gilʿād]] — le pays de [[Siḥon|Sīḥōn]],* **mèlèkh** *des [[ʾEmori|ʾĔmořī]], et d'[[ʿOg|ʿŌg]],* **mèlèkh** *du [[Bashan|Bāshān]]* » (4:19). Le fils tient donc ==l'ancien royaume d'[[ʿŌg]]==, le [[Bāshān]], avec le [[Gilʿād]].
 
-Le nom du père a son utilité. Quelques versets plus haut, un autre intendant s'appelle *Bèn-Gèvèř*, le fils de Gèvèř, et il siège lui aussi en Gilʿād, à Řāmoth (4:13). ==Pour le lecteur, ʾŪřī est ce qui sépare les deux.==
+Le nom du père a son utilité. Quelques versets plus haut, un autre intendant s'appelle [[Ben-Gever|Bèn-Gèvèř]], le fils de [[Gever-fils-de-ʾUri|Gèvèř]], et il siège lui aussi en [[Gilʿad|Gilʿād]], à [[Ramot-Gilʿad|Řāmoth]] (4:13). ==Pour le lecteur, ʾŪřī est ce qui sépare les deux.==
 
 ## Deux remarques de lettre
 
 Le texte hébreu écrit ici le nom ==sans le *waw*==, אֻרִי, la seule fois où il le fait. C'est le même nom, noté plus court.
 
-Et le nom du fils, *Gèvèř*, s'écrit comme **gèvèř**, l'homme en tant qu'il prévaut. Ici, c'est un nom propre.
+Et le nom du fils, [[Gever-fils-de-ʾUri|Gèvèř]], s'écrit comme **gèvèř**, l'homme en tant qu'il prévaut. Ici, c'est un nom propre.
 
 ## Voir aussi
 
-Le même **shém** : [[ʾUri-fils-de-Ḥur|ʾŪřī]], le père de Bətsalʾél.
+Le même **shém** : [[ʾUri-fils-de-Ḥur|ʾŪřī]], le père de [[Betsalʾel|Bətsalʾél]].
 
 Le pays : [[Gilʿād]], [[Bāshān]], et celui qui le tenait, [[ʿŌg]]. Le roi que sert son fils : [[Shelomoh|Shəlomoh]].
 

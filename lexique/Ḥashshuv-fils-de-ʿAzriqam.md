@@ -10,13 +10,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *shsh* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥashshūv* / חַשּׁוּב) veut dire « attentionné », celui qui pense aux autres.
 
 ## Le verbe de l'arrière-grand-père
 
-Dans cette famille de Ləwiyyim, on lit Ḥashshūv, fils de [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]], fils de [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]] (*1 Chroniques* 9:14 et *Néhémie* 11:15). Ḥashshūv et son grand-père ont des noms tirés du même verbe, *ḥāshav* : penser, compter. Le petit-fils a peut-être reçu un nom qui rappelle celui de l'aïeul. Son propre fils, Shəmaʿyāh, est le premier Léwī nommé parmi les habitants de Yəřūshālayim, après le retour de Bāvèl.
+Dans cette famille de [[Lewi|Ləwiyyim]], on lit Ḥashshūv, fils de [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]], fils de [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]] (*1 Chroniques* 9:14 et *Néhémie* 11:15). Ḥashshūv et son grand-père ont des noms tirés du même verbe, *ḥāshav* : penser, compter. Le petit-fils a peut-être reçu un nom qui rappelle celui de l'aïeul. Son propre fils, [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], est le premier [[Lewi|Léwī]] nommé parmi les habitants de [[Yerushalayim|Yəřūshālayim]], après le retour de [[Bavel|Bāvèl]].
 
 ## Voir aussi
 

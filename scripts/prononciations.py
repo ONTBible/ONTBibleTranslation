@@ -26,7 +26,7 @@ FULL_VOWELS = set("ִֵֶַָׇֹֺֻ")
 SHVA, DAGESH = "ְ", "ּ"
 # Accents que le scribe pose hors de la syllabe tonique.
 MISPLACED = re.compile("[\u0599\u05A9\u0592\u05AE\u05A0\u05AD\u059A]")
-BY_HAND = {"Zucheus", "YHWH", "YHWH ʾElohim", "ʾAdonai YHWH", "prononciation"}
+BY_HAND = {"Zucheus", "YHWH", "YHWH ʾElohim", "ʾAdonai YHWH", "prononciation", "Gittayim", "Modiʿin", "Ruʾua"}
 # Fiches dont la Source porte une autre forme que le titre.
 HEBREW = {
     "Gur": "גּוּר", "Koush": "כּוּשׁ", "Loud": "לוּד", "Put": "פּוּט", "Shur": "שׁוּר",
@@ -34,6 +34,9 @@ HEBREW = {
     "Yaʿaqov-fils-de-Yitsḥaq": "יַעֲקֹב", "Yafet": "יֶפֶת", "huʾ": "הוּא",
     "qum": "קוּם", "shuv": "שׁוּב", "ʿOuts": "עוּץ", "Ḥoul": "חוּל",
     "mut": "מוּת",
+    "Suf": "סוּף", "La-montee-de-Gur": "גּוּר", "Kozevaʾ": "כֹּזֵבָא", "Kushan": "כּוּשָׁן", "Noʾ-ʾAmon": "נֹא אָמוֹן",
+    "ʾElqosh": "אֶלְקֹשׁ", "Meronot": "מֵרֹנֹת", "Tishbi": "הַתִּשְׁבִּי",
+    "ʿEmeq-ʿAkhor": "עֵמֶק עָכוֹר", "Ḥaret": "חָרֶת", "Ḥarod": "חֲרֹד",
     "roʿeh": "רֹעֶה",
     "min": "מִין",
     "sim": "שִׂים",
@@ -178,8 +181,9 @@ def read_stresses():
 
 
 # *Tūval-Qayin* : le témoin dit *TOU-val* devant Qayin (Genèse 4:22), et une forme
-# verbale aux mêmes lettres brouille le compte.
-SETTLED = {"תּוּבַל": 1}
+# verbale aux mêmes lettres brouille le compte. *Shāḥath* : le témoin n'écrit ces
+# points que pour « la fosse » en fin de phrase (SHA-ḥath), jamais pour le verbe.
+SETTLED = {"תּוּבַל": 1, "שָׁחַת": 0}
 
 
 def stress_of(word, stresses):

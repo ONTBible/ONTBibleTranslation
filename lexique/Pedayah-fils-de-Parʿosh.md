@@ -7,13 +7,13 @@
 - *pe* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Pədāyāh* / פְּדָיָה) veut dire « Yāh a racheté », libéré en payant le prix. Yāh est une forme courte de **YHWH**.
 
 ## Une phrase sans verbe
 
-Le texte dit seulement : « *après lui, Pədāyāh, fils de Pařʿosh* » (*Néhémie* 3:25). Il ne précise pas quel morceau il répare. Le verset suivant parle du ʿOfèl, la pente où logent les serviteurs du Temple, jusqu'à la porte des Eaux. Sa part allait peut-être jusque-là. Il travaille après [[Palal-fils-de-ʾUzay|Pālāl]], près de l'ancienne maison du roi. Le jour où ʿÈzřāʾ lit la Tōřāh, un [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh]] se tient à sa gauche (*Néhémie* 8:4). On ignore si c'est lui.
+Le texte dit seulement : « *après lui, Pədāyāh, fils de [[Parʿosh-pere-de-Pedayah|Pařʿosh]]* » (*Néhémie* 3:25). Il ne précise pas quel morceau il répare. Le verset suivant parle du [[ʿOfel|ʿOfèl]], la pente où logent les serviteurs du Temple, jusqu'à la porte des Eaux. Sa part allait peut-être jusque-là. Il travaille après [[Palal-fils-de-ʾUzay|Pālāl]], près de l'ancienne maison du roi. Le jour où [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lit la Tōřāh, un [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh]] se tient à sa gauche (*Néhémie* 8:4). On ignore si c'est lui.
 
 ## Voir aussi
 

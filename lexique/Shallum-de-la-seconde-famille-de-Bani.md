@@ -9,13 +9,13 @@
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shallūm* / שַׁלּוּם) veut peut-être dire « rétribution », ce qu'on rend à quelqu'un pour ce qu'il a fait.
 
 ## Un portier et lui
 
-Deux Shallūm sont relevés pour avoir épousé des étrangères. [[Shallum-portier-marie-à-une-etrangere|L'un]] garde les portes du Temple (*Esdras* 10:24). L'autre est celui-ci, vingt-cinquième de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). Le nom est un des plus courants de la Bible : treize hommes le portent, dont [[Shallum-fils-de-Yavesh|Shallūm]], un **mèlèkh** de Yisřāʾél, un roi qui n'a régné qu'un mois (*2 Rois* 15:13).
+Deux Shallūm sont relevés pour avoir épousé des étrangères. [[Shallum-portier-marie-à-une-etrangere|L'un]] garde les portes du Temple (*Esdras* 10:24). L'autre est celui-ci, vingt-cinquième de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). Le nom est un des plus courants de la Bible : treize hommes le portent, dont [[Shallum-fils-de-Yavesh|Shallūm]], un **mèlèkh** de [[Yisraʾel|Yisřāʾél]], un roi qui n'a régné qu'un mois (*2 Rois* 15:13).
 
 ## Le même nom
 

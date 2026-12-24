@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Mèřèd* / מֶרֶד). Le même mot veut dire « révolte ».
 
 ## Le gendre de Pařʿoh
 
-Mèřèd est fils de [[ʿEzrah|ʿÈzřāh]]. Il a deux femmes. L'une est appelée « *la Yəhudiyyāh* », la femme de Yəhūdāh. L'autre est [[Bityah|Bithyāh]], « *fille de Pařʿoh, que Mèřèd avait prise* » (*1 Chroniques* 4:18). Pařʿoh est le titre du roi de Mitsřayim. Comment un homme de Yəhūdāh a-t-il épousé sa fille ? Aucun récit ne le raconte.
+Mèřèd est fils de [[ʿEzrah|ʿÈzřāh]]. Il a deux femmes. L'une est appelée « *la [[Yehudiyyah|Yəhudiyyāh]]* », la femme de [[Yehudah|Yəhūdāh]]. L'autre est [[Bityah|Bithyāh]], « *fille de [[Parʿoh-pere-de-Bityah|Pařʿoh]], que Mèřèd avait prise* » (*1 Chroniques* 4:18). [[Parʿoh|Pařʿoh]] est le titre du roi de [[Mitsrayim|Mitsřayim]]. Comment un homme de [[Yehudah|Yəhūdāh]] a-t-il épousé sa fille ? Aucun récit ne le raconte.
 
-De cette maison sortent plusieurs villes : ʾÈshtəmoaʿ, Gədōř, Sōkhō, Zānōaḥ. Les fils en sont appelés les « pères ».
+De cette maison sortent plusieurs villes : [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]], [[Gedor-ville-de-Yehudah|Gədōř]], [[Sokho|Sōkhō]], [[Zanoaḥ|Zānōaḥ]]. Les fils en sont appelés les « pères ».
 
 Les deux versets semblent en désordre. On ne voit pas toujours quelle mère a eu quels enfants.
 

@@ -6,13 +6,13 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Zavdī* / זַבְדִּי). Le nom vient d'un mot qui veut dire « cadeau ».
 
 ## De la vigne à la cave
 
-Deux hommes se suivent dans le même verset. [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī]] veille sur les vignes. Zavdī veille sur ce qu'elles donnent, « *pour les réserves de vin* » (*1 Chroniques* 27:27). Il faut presser le raisin, remplir les jarres et les garder au frais. Zavdī est appelé le *Shifmī*, sans doute d'après son village. On ne sait pas où il se trouvait.
+Deux hommes se suivent dans le même verset. [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī]] veille sur les vignes. Zavdī veille sur ce qu'elles donnent, « *pour les réserves de vin* » (*1 Chroniques* 27:27). Il faut presser le raisin, remplir les jarres et les garder au frais. Zavdī est appelé le [[Shefam|Shifmī]], sans doute d'après son village. On ne sait pas où il se trouvait.
 
 ## Le même nom
 

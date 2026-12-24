@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂřīdāthāʾ* / אֲרִידָתָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire. Un de ses frères porte un nom très proche, [[ʾAriday|ʾĂřiday]].
 
 ## Le sixième fils
 
-ʾĂřīdāthāʾ est nommé une fois, au milieu des dix fils de [[Haman|Hāmān]] tués à Shūshan (*Esther* 9:8).
+ʾĂřīdāthāʾ est nommé une fois, au milieu des dix fils de [[Haman|Hāmān]] tués à [[Shushan|Shūshan]] (*Esther* 9:8).
 
-Le soir même, on apporte au roi le nombre des morts. Il le répète à ʾÈstéř : cinq cents hommes, « *et les dix fils de Hāmān* ». Puis il lui demande ce qu'elle veut encore (*Esther* 9:12).
+Le soir même, on apporte au roi le nombre des morts. Il le répète à [[ʾEster|ʾÈstéř]] : cinq cents hommes, « *et les dix fils de [[Haman|Hāmān]]* ». Puis il lui demande ce qu'elle veut encore (*Esther* 9:12).
 
 ## Voir aussi
 

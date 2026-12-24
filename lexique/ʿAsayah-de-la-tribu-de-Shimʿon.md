@@ -8,15 +8,15 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂsāyāh* / עֲשָׂיָה). Le nom veut dire « Yāh a fait ». *Yāh* est une forme courte de **YHWH**.
 
 ## Un pays bien ouvert
 
-ʿĂsāyāh est un chef de famille de la tribu de Shimʿōn (*1 Chroniques* 4:36). Avec douze autres, il conduit les siens hors de leurs terres, devenues trop étroites.
+ʿĂsāyāh est un chef de famille de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chroniques* 4:36). Avec douze autres, il conduit les siens hors de leurs terres, devenues trop étroites.
 
-Ils trouvent « *un pâturage gras et **tōv*** », une herbe riche et bonne. Le pays est large, calme, tranquille (*1 Chroniques* 4:40). Mais des gens y vivent déjà. Au temps du **mèlèkh** Ḥizqiyyāhū, les hommes de Shimʿōn abattent leurs tentes et prennent leur place (*1 Chroniques* 4:41).
+Ils trouvent « *un pâturage gras et **tōv*** », une herbe riche et bonne. Le pays est large, calme, tranquille (*1 Chroniques* 4:40). Mais des gens y vivent déjà. Au temps du **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], les hommes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] abattent leurs tentes et prennent leur place (*1 Chroniques* 4:41).
 
 ## Le même nom
 

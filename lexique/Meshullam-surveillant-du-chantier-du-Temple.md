@@ -10,13 +10,13 @@
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshullām* / מְשֻׁלָּם) : on ne sait pas au juste ce que ce nom veut dire. Une vingtaine d'hommes le portent dans la Bible.
 
 ## Le quatrième chef de chantier
 
-Məshullām est un Léwī de la branche de [[Qehat|Qəhāth]]. Avec [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh]], il dirige les réparations du Temple sous Yoʾshiyyāhū (*2 Chroniques* 34:12). Un autre [[Meshullam-grand-pere-de-Shafan|Məshullām]] touche à la même histoire : c'est le grand-père de Shāfān, le scribe qui apporte l'argent des travaux (*2 Rois* 22:3). Rien ne dit que les deux hommes sont parents.
+Məshullām est un [[Lewi|Léwī]] de la branche de [[Qehat|Qəhāth]]. Avec [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh]], il dirige les réparations du Temple sous [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Chroniques* 34:12). Un autre [[Meshullam-grand-pere-de-Shafan|Məshullām]] touche à la même histoire : c'est le grand-père de [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], le scribe qui apporte l'argent des travaux (*2 Rois* 22:3). Rien ne dit que les deux hommes sont parents.
 
 ## Le même nom
 

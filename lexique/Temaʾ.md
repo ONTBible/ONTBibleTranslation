@@ -6,15 +6,15 @@
 
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Témāʾ* / תֵּימָא). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'un pays d'Arabie.
 
 ## De l'eau pour celui qui a soif
 
-Témāʾ est le neuvième fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:15). Ses descendants vivent sur la route des caravanes. ʾIyyōv parle de voyageurs de Témāʾ qui cherchent des yeux un torrent, et le trouvent à sec (*Job* 6:19).
+Témāʾ est le neuvième fils de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:15). Ses descendants vivent sur la route des caravanes. [[ʾIyyov|ʾIyyōv]] parle de voyageurs de Témāʾ qui cherchent des yeux un torrent, et le trouvent à sec (*Job* 6:19).
 
-Yəshaʿyāhū, lui, s'adresse aux « *habitants du pays de Témāʾ* ». Des gens fuient devant l'épée. Ils ont soif, et Témāʾ vient à leur rencontre avec de l'eau et du pain (*Ésaïe* 21:14-15).
+[[Yeshaʿyahu|Yəshaʿyāhū]], lui, s'adresse aux « *habitants du pays de Témāʾ* ». Des gens fuient devant l'épée. Ils ont soif, et Témāʾ vient à leur rencontre avec de l'eau et du pain (*Ésaïe* 21:14-15).
 
 ## Voir aussi
 

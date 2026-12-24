@@ -6,7 +6,7 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Meleas* / Μελεᾶς). On ne sait pas ce que ce nom veut dire, ni de quelle langue il vient.
 
@@ -14,7 +14,7 @@
 
 Meleas et son père [[Mainan]] se suivent en tête de *Luc* 3:31. En grec, on lit « *tou Melea tou Menna* » : les deux noms sonnent presque pareil. Aucun des deux ne se lit ailleurs dans la Bible.
 
-Meleas est le père d'[[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]]. Dāwid est son arrière-arrière-grand-père, si la liste n'a sauté personne.
+Meleas est le père d'[[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]]. [[Dawid|Dāwid]] est son arrière-arrière-grand-père, si la liste n'a sauté personne.
 
 ## Voir aussi
 

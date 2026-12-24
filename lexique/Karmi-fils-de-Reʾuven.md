@@ -6,21 +6,21 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Kařmī* / כַּרְמִי). Le nom vient de *kèřèm*, la vigne. Il veut peut-être dire « vigneron ».
 
 ## Le dernier des quatre
 
-[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] est l'aîné des fils de Yaʿăqov. Il a quatre garçons, et Kařmī ferme toujours la liste (*Genèse* 46:9 ; *Exode* 6:14 ; *1 Chroniques* 5:3). Aucun verset ne raconte ce qu'il a fait.
+[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] est l'aîné des fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Il a quatre garçons, et Kařmī ferme toujours la liste (*Genèse* 46:9 ; *Exode* 6:14 ; *1 Chroniques* 5:3). Aucun verset ne raconte ce qu'il a fait.
 
-Il est du voyage quand toute la famille quitte Kənaʿan, poussée par la faim, pour rejoindre Yōséf à Mitsřayim. Ce jour-là, on compte soixante-dix personnes.
+Il est du voyage quand toute la famille quitte [[Kenaʿan|Kənaʿan]], poussée par la faim, pour rejoindre [[Yosef-fils-de-Yaʿaqov|Yōséf]] à [[Mitsrayim|Mitsřayim]]. Ce jour-là, on compte soixante-dix personnes.
 
 ## Un clan à son nom
 
-Bien des années plus tard, le peuple est ressorti de Mitsřayim et campe au bord du Yařdén. [[Mosheh|Moshèh]] fait compter les hommes capables de se battre. Les descendants de Kařmī forment alors « *le clan du Kařmī* » (*Nombres* 26:6).
+Bien des années plus tard, le peuple est ressorti de [[Mitsrayim|Mitsřayim]] et campe au bord du [[Yarden|Yařdén]]. [[Mosheh|Moshèh]] fait compter les hommes capables de se battre. Les descendants de Kařmī forment alors « *le clan du Kařmī* » (*Nombres* 26:6).
 
-Un autre [[Karmi-fils-de-Zavdi|Kařmī]] est de la tribu de Yəhūdāh. Son fils ʿĀkhān a volé une part du butin de Yəřīḥō (*Josué* 7:1). Il ne faut pas confondre les deux familles.
+Un autre [[Karmi-fils-de-Zavdi|Kařmī]] est de la tribu de [[Yehudah|Yəhūdāh]]. Son fils [[ʿAkhan|ʿĀkhān]] a volé une part du butin de [[Yeriḥo|Yəřīḥō]] (*Josué* 7:1). Il ne faut pas confondre les deux familles.
 
 ## Voir aussi
 

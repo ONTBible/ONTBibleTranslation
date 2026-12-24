@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *è*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 *ʿÉdèn* (*ʿÉdèn* / עֵדֶן) est le nom de la région où **YHWH** **ʾĔlohīm** plante son jardin. L'oreille hébraïque y entend ==le délice==. Un mot tout proche, *ʿădānīm*, sert à dire à **YHWH** : « *tu les abreuves au torrent de tes délices* » (*Psaumes* 36:9 (36:8)).
 
@@ -31,11 +31,11 @@ Remarque le mot : ==le chemin est gardé==. Le jardin n'est pas détruit, et le 
 
 ## Le nom que l'on garde en mémoire
 
-Après ces chapitres, ʿÉdèn devient ==une image== : celle d'une terre pleine de vie. Les prophètes s'en servent pour parler d'un pays en ruine qui revivra.
+Après ces chapitres, ʿÉdèn devient ==une image== : celle d'une terre pleine de vie. Les **nəvīʾīm** s'en servent pour parler d'un pays en ruine qui revivra.
 
 > « *Cette terre qui était dévastée est devenue comme le jardin d'ʿÉdèn.* » (*Ézéchiel* 36:35)
 
-*Ésaïe* 51:3 le dit de Tsiyyōn : **YHWH** rend son désert « *comme ʿÉdèn* », et sa steppe « *comme le jardin de* **YHWH** ». *Joël* 2:3 retourne l'image. Devant l'armée qui avance, la terre est comme le jardin d'ʿÉdèn ; derrière elle, c'est un désert.
+*Ésaïe* 51:3 le dit de [[Tsiyyon|Tsiyyōn]] : **YHWH** rend son désert « *comme ʿÉdèn* », et sa steppe « *comme le jardin de* **YHWH** ». *Joël* 2:3 retourne l'image. Devant l'armée qui avance, la terre est comme le jardin d'ʿÉdèn ; derrière elle, c'est un désert.
 
 ## Voir aussi
 

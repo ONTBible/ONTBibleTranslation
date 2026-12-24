@@ -7,15 +7,15 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yaʿkān* / יַעְכָּן). On ne sait pas ce que ce nom veut dire. Il ne paraît qu'une fois dans la Bible.
 
 ## L'un des sept
 
-Les chefs de la tribu de Gād viennent d'être nommés. Puis le texte ajoute « *leurs frères, selon la maison de leurs pères* », c'est-à-dire leurs parents (*1 Chroniques* 5:13). Ils sont sept, et Yaʿkān est le cinquième.
+Les chefs de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] viennent d'être nommés. Puis le texte ajoute « *leurs frères, selon la maison de leurs pères* », c'est-à-dire leurs parents (*1 Chroniques* 5:13). Ils sont sept, et Yaʿkān est le cinquième.
 
-Leur père, [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], a droit à toute une lignée d'ancêtres au verset suivant. La famille habite Gilʿād et Bāshān, des pays de pâturages à l'orient du Yařdén (*1 Chroniques* 5:16).
+Leur père, [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], a droit à toute une lignée d'ancêtres au verset suivant. La famille habite [[Gilʿad|Gilʿād]] et [[Bashan|Bāshān]], des pays de pâturages à l'orient du [[Yarden|Yařdén]] (*1 Chroniques* 5:16).
 
 ## Voir aussi
 

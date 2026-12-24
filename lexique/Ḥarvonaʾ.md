@@ -9,15 +9,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥařvōnāʾ* / חַרְבוֹנָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
 
 ## Celui qui montre le poteau
 
-Ḥařvōnāʾ est l'un des sept serviteurs envoyés chercher la reine Washtī (*Esther* 1:10). Des sept, il est le seul qu'on revoit.
+Ḥařvōnāʾ est l'un des sept serviteurs envoyés chercher la reine [[Washti|Washtī]] (*Esther* 1:10). Des sept, il est le seul qu'on revoit.
 
-Des années plus tard, le roi découvre que [[Haman|Hāmān]], son ministre, a voulu la mort du peuple d'ʾÈstéř. Ḥařvōnāʾ prend alors la parole : « *Voici justement le poteau que Hāmān a fait pour [[Mordekhai|Mořdŏkhay]]* », dressé chez lui, haut de cinquante coudées, plus de vingt mètres. Il rappelle que Mořdŏkhay avait parlé pour le bien du roi. ==La réponse tombe : « *Pendez-le dessus* » (*Esther* 7:9).==
+Des années plus tard, le roi découvre que [[Haman|Hāmān]], son ministre, a voulu la mort du peuple d'[[ʾEster|ʾÈstéř]]. Ḥařvōnāʾ prend alors la parole : « *Voici justement le poteau que [[Haman|Hāmān]] a fait pour [[Mordekhai|Mořdŏkhay]]* », dressé chez lui, haut de cinquante coudées, plus de vingt mètres. Il rappelle que [[Mordekhai|Mořdŏkhay]] avait parlé pour le bien du roi. ==La réponse tombe : « *Pendez-le dessus* » (*Esther* 7:9).==
 
 ## D'où nous le savons
 

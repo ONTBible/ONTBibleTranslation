@@ -8,21 +8,21 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *m* : il s'entend : on dit *è*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Řèqèm* / רֶקֶם). Le nom vient sans doute d'un verbe qui veut dire « broder », mêler des fils de couleur.
 
 ## Après son frère
 
-Řèqèm est le troisième des quatre fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chroniques* 2:43). Au verset suivant, le livre suit la famille du quatrième, [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], avant de revenir à lui : « *et Řèqèm fit naître Shammay* » (*1 Chroniques* 2:44).
+Řèqèm est le troisième des quatre fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chroniques* 2:43). Au verset suivant, le livre suit la famille du quatrième, [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], avant de revenir à lui : « *et Řèqèm fit naître [[Shammay-fils-de-Reqem|Shammay]]* » (*1 Chroniques* 2:44).
 
-De [[Shammay-fils-de-Reqem|Shammay]] viendront Māʿōn, puis Béth Tsūř, deux noms de lieux au midi de Yəřūshālayim. Les deux premiers fils de Ḥèvřōn, eux, n'ont pas de suite dans la liste.
+De [[Shammay-fils-de-Reqem|Shammay]] viendront [[Maʿon-fils-de-Shammay|Māʿōn]], puis [[Bet-Tsur|Béth Tsūř]], deux noms de lieux au midi de [[Yerushalayim|Yəřūshālayim]]. Les deux premiers fils de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], eux, n'ont pas de suite dans la liste.
 
 ## Voir aussi
 
 Sa maison : [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] son père.
 
-Ses frères : [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ]] et [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
+Ses frères : [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ|Tappūaḥ]] et [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
 
 Son fils : [[Shammay-fils-de-Reqem|Shammay]].
 

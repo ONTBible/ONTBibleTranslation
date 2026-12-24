@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Sèřèd* / סֶרֶד). On ne sait pas ce que ce nom veut dire.
 
 ## L'aîné de Zəvūlun
 
-Sèřèd est nommé en tête des trois fils de [[Zevulun|Zəvūlun]], parmi ceux qui descendent à Mitsřayim (*Genèse* 46:14). Son grand-père Yaʿăqov fait le voyage dans un des chariots envoyés par Pařʿoh (*Genèse* 46:5).
+Sèřèd est nommé en tête des trois fils de [[Zevulun|Zəvūlun]], parmi ceux qui descendent à [[Mitsrayim|Mitsřayim]] (*Genèse* 46:14). Son grand-père [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] fait le voyage dans un des chariots envoyés par [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] (*Genèse* 46:5).
 
-Ses descendants reviendront de Mitsřayim à pied, à travers le désert. Au bord du Yařdén, ils sont comptés sous le nom de « *clan du Sařdī* » (*Nombres* 26:26). En hébreu, le nom de Sèřèd se transforme un peu quand il devient celui d'une famille.
+Ses descendants reviendront de [[Mitsrayim|Mitsřayim]] à pied, à travers le désert. Au bord du [[Yarden|Yařdén]], ils sont comptés sous le nom de « *clan du Sařdī* » (*Nombres* 26:26). En hébreu, le nom de Sèřèd se transforme un peu quand il devient celui d'une famille.
 
 ## Voir aussi
 

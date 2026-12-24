@@ -9,13 +9,13 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřiyyāh* / יְרִיָּה) : on ne sait pas bien ce que ce nom veut dire. Il finit par *Yāh*, une forme courte de **YHWH**.
 
 ## Une recherche, la quarantième année
 
-C'est la quarantième année du règne de [[Dawid|Dāwid]], la dernière. On fait des recherches dans les familles de Léwī. À Yaʿzéř, au pays de Gilʿād, on trouve des **gibbōřīm** de valeur, des hommes forts, de la famille de Ḥèvřōn (*1 Chroniques* 26:31). Yəřiyyāh est leur chef. Dāwid lui confie, avec 2 700 des siens, les tribus établies à l'orient du Yařdén (*1 Chroniques* 26:32). C'est sans doute l'homme appelé ailleurs [[Yeriyyahu|Yəřiyyāhū]] (*1 Chroniques* 23:19).
+C'est la quarantième année du règne de [[Dawid|Dāwid]], la dernière. On fait des recherches dans les familles de [[Lewi|Léwī]]. À [[Yaʿzer|Yaʿzéř]], au pays de [[Gilʿad|Gilʿād]], on trouve des **gibbōřīm** de valeur, des hommes forts, de la famille de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chroniques* 26:31). Yəřiyyāh est leur chef. [[Dawid|Dāwid]] lui confie, avec 2 700 des siens, les tribus établies à l'orient du [[Yarden|Yařdén]] (*1 Chroniques* 26:32). C'est sans doute l'homme appelé ailleurs [[Yeriyyahu|Yəřiyyāhū]] (*1 Chroniques* 23:19).
 
 ## D'où nous le savons
 

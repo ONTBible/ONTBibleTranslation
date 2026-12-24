@@ -9,7 +9,7 @@
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shallum* / שַׁלֻּם). On ne sait pas au juste ce que ce nom veut dire. Il ressemble à un verbe hébreu qui signifie « rendre, payer ce qu'on doit ».
 
@@ -17,7 +17,7 @@
 
 Shallum a une charge : il est « *gardien des vêtements* » (*2 Rois* 22:14). Sont-ce les habits du **mèlèkh**, ou ceux des **kohănīm** qui servent au temple ? Le texte ne le dit pas.
 
-Il habite Yəřūshālayim, dans le second quartier, avec son **ʾishshāh** [[Ḥuldah|Ḥuldāh]]. Le jour où cinq hauts personnages viennent chez eux de la part du roi, c'est elle qu'ils veulent entendre. Le récit ne montre pas Shallum. *2 Chroniques* 34:22 répète sa charge et sa famille.
+Il habite [[Yerushalayim|Yəřūshālayim]], dans le second quartier, avec son **ʾishshāh** [[Ḥuldah|Ḥuldāh]]. Le jour où cinq hauts personnages viennent chez eux de la part du roi, c'est elle qu'ils veulent entendre. Le récit ne montre pas Shallum. *2 Chroniques* 34:22 répète sa charge et sa famille.
 
 ## Voir aussi
 

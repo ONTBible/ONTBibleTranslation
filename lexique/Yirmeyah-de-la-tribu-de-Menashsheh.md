@@ -8,7 +8,7 @@
 - *me* : un *e* très bref, presque avalé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yiřməyāh* / יִרְמְיָה). Le nom veut peut-être dire « Yāh desserre », comme on ouvre ce qui était noué. *Yāh* est une forme courte de **YHWH**.
 

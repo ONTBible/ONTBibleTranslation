@@ -8,13 +8,13 @@ Le récit ne donne ni son nom, ni celui de son fils.
 
 ## « Ne pleure pas »
 
-Elle ne demande rien. C'est Yéshūaʿ qui la voit le premier. « *Il fut pris aux entrailles pour elle* », dit le grec, et il lui dit : « *Ne pleure pas* » (*Luc* 7:13). Puis il touche le brancard. Les porteurs s'arrêtent. Il parle au mort : « *Jeune homme, je te le dis, réveille-toi* » (*Luc* 7:14).
+Elle ne demande rien. C'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui la voit le premier. « *Il fut pris aux entrailles pour elle* », dit le grec, et il lui dit : « *Ne pleure pas* » (*Luc* 7:13). Puis il touche le brancard. Les porteurs s'arrêtent. Il parle au mort : « *Jeune homme, je te le dis, réveille-toi* » (*Luc* 7:14).
 
 Le mort s'assied et se met à parler. On ne sait pas ce qu'il dit.
 
 ## Rendu à sa mère
 
-« *Et il le donna à sa mère* » (*Luc* 7:15). Des siècles plus tôt, le **nāvīʾ** ʾÉliyyāhū avait ramené à la vie le fils d'une veuve, à Tsāřəfath. Le livre des Rois dit alors la même chose : « *il le donna à sa mère* » (*1 Rois* 17:23).
+« *Et il le donna à sa mère* » (*Luc* 7:15). Des siècles plus tôt, le **nāvīʾ** [[ʾEliyyahu|ʾÉliyyāhū]] avait ramené à la vie le fils d'une veuve, à [[Tsarefat|Tsāřəfath]]. Le livre des Rois dit alors la même chose : « *il le donna à sa mère* » (*1 Rois* 17:23).
 
 Les gens ont peur. Ils disent qu'un grand **nāvīʾ**, un homme qui porte la parole de **YHWH**, s'est levé parmi eux (*Luc* 7:16). La mère, elle, ne dit rien dans ce récit. On ne sait pas ce qu'elle et son fils sont devenus.
 

@@ -4,15 +4,15 @@
 
 *GOG* — une seule syllabe.
 
-## Le shém
+## Le **Shém**
 
 (*Gōg* / גּוֹג). On ne sait pas ce que ce nom veut dire.
 
 ## Un nom devenu terrible
 
-Ce Gōg est un homme de la tribu de Řəʾūvén. Il est le petit-fils de [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], et l'on ne sait rien de sa vie (*1 Chroniques* 5:4).
+Ce Gōg est un homme de la tribu de [[Reʾuven|Řəʾūvén]]. Il est le petit-fils de [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], et l'on ne sait rien de sa vie (*1 Chroniques* 5:4).
 
-Son nom, lui, est resté célèbre à cause d'un autre. Dans le livre d'*Ézéchiel*, Gōg, « *du pays du Māgōg* », est un chef venu du septentrion. Il monte avec une armée immense contre Yisřāʾél (*Ézéchiel* 38:2). Rien ne relie les deux, sauf le nom.
+Son nom, lui, est resté célèbre à cause d'un autre. Dans le livre d'*Ézéchiel*, [[Gog-du-pays-de-Magog|Gōg]], « *du pays du [[Magog|Māgōg]]* », est un chef venu du septentrion. Il monte avec une armée immense contre [[Yisraʾel|Yisřāʾél]] (*Ézéchiel* 38:2). Rien ne relie les deux, sauf le nom.
 
 ## Voir aussi
 

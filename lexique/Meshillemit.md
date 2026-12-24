@@ -9,7 +9,7 @@
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Məshillémīth* / מְשִׁלֵּמִית). On ne sait pas au juste ce que ce nom veut dire. Il ressemble au verbe *shillém*, rendre ce que l'on doit.
 

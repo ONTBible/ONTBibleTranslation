@@ -7,15 +7,15 @@
 - *ou* : comme dans « loup ».
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*Sūsī* / סוּסִי). Le nom vient de *sūs*, le cheval.
 
 ## Un cheval au désert
 
-Dans l'histoire de la sortie de Mitsřayim, les chevaux sont ceux de Pařʿoh. Ils tirent les chars qui poursuivent le peuple jusqu'à la mer (*Exode* 14:9). Rien ne dit pourquoi un homme du peuple portait ce nom.
+Dans l'histoire de la sortie de [[Mitsrayim|Mitsřayim]], les chevaux sont ceux de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]. Ils tirent les chars qui poursuivent le peuple jusqu'à la mer (*Exode* 14:9). Rien ne dit pourquoi un homme du peuple portait ce nom.
 
-Sūsī est de la tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. Son fils [[Gaddi|Gaddī]] est choisi pour aller voir Kənaʿan avec onze autres (*Nombres* 13:11). C'est tout ce qu'on sait de lui.
+Sūsī est de la tribu de [[Menashsheh|Mənashshèh]]. Son fils [[Gaddi|Gaddī]] est choisi pour aller voir [[Kenaʿan|Kənaʿan]] avec onze autres (*Nombres* 13:11). C'est tout ce qu'on sait de lui.
 
 ## Voir aussi
 

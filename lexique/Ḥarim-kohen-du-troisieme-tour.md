@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥāřim* / חָרִם) veut dire « consacré », mis à part pour un usage réservé.
 
@@ -18,13 +18,13 @@
 
 ## Mille dix-sept
 
-La famille traverse l'exil. Au retour de Bāvèl, on compte mille dix-sept « *fils de Ḥāřim* » parmi les **kohănīm** (*Esdras* 2:39 et *Néhémie* 7:42). « Fils » veut dire ici descendants : Ḥāřim est mort depuis des siècles.
+La famille traverse l'exil. Au retour de [[Bavel|Bāvèl]], on compte mille dix-sept « *fils de Ḥāřim* » parmi les **kohănīm** (*Esdras* 2:39 et *Néhémie* 7:42). « Fils » veut dire ici descendants : Ḥāřim est mort depuis des siècles.
 
 ## Une liste d'hommes mariés
 
-Plus tard, ʿÈzřāʾ fait dresser la liste des hommes qui ont épousé des femmes d'autres peuples. Cinq d'entre eux sont des fils de Ḥāřim : [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]], [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]], [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]], [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] et [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Esdras* 10:21).
+Plus tard, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] fait dresser la liste des hommes qui ont épousé des femmes d'autres peuples. Cinq d'entre eux sont des fils de Ḥāřim : [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]], [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]], [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]], [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] et [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Esdras* 10:21).
 
-Dix versets plus loin, le nom de Ḥāřim revient avec d'autres hommes (*Esdras* 10:31). Mais la liste en est alors aux simples gens de Yisřāʾél, et non plus aux **kohănīm**. Il s'agit sans doute d'une autre famille. Le retour de Bāvèl en connaît bien deux qui portent ce nom.
+Dix versets plus loin, le nom de Ḥāřim revient avec d'autres hommes (*Esdras* 10:31). Mais la liste en est alors aux simples gens de [[Yisraʾel|Yisřāʾél]], et non plus aux **kohănīm**. Il s'agit sans doute d'une autre famille. Le retour de [[Bavel|Bāvèl]] en connaît bien deux qui portent ce nom.
 
 ## Le même nom
 

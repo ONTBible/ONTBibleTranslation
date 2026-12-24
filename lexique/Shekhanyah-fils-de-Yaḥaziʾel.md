@@ -10,13 +10,13 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəkhanyāh* / שְׁכַנְיָה) veut dire « Yāh a établi sa demeure ». Yāh est une forme courte de **YHWH**.
 
 ## Le groupe le plus nombreux
 
-ʿÈzřāʾ compte les hommes de chaque famille qui rentre avec lui de Bāvèl. ==La famille de Shəkhanyāh en donne trois cents : aucune autre n'en a autant== (*Esdras* 8:5).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] compte les hommes de chaque famille qui rentre avec lui de [[Bavel|Bāvèl]]. ==La famille de Shəkhanyāh en donne trois cents : aucune autre n'en a autant== (*Esdras* 8:5).
 
 Le verset le dit fils de [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]. Mais il se peut que Shəkhanyāh soit seulement le nom de la famille, et que celui du chef ait disparu de la phrase. Deux versets plus haut, un autre [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] est cité, lui aussi sans nom de chef.
 

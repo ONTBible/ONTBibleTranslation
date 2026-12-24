@@ -9,15 +9,15 @@
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shallum* / שַׁלֻּם). Le nom vient d'un verbe qui veut dire « rendre ce qui est dû ».
 
 ## Le petit-fils d'une femme de Kənaʿan
 
-Son père est [[Shaʾul-fils-de-Shimʿon|Shāʾūl]], un fils de Shimʿōn. La *Genèse* précise que la mère de ce Shāʾūl était une femme de Kənaʿan (*Genèse* 46:10). Shallum a donc du sang des deux peuples.
+Son père est [[Shaʾul-fils-de-Shimʿon|Shāʾūl]], un fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. La *Genèse* précise que la mère de ce [[Shaʾul-fils-de-Shimʿon|Shāʾūl]] était une femme de [[Kenaʿan|Kənaʿan]] (*Genèse* 46:10). Shallum a donc du sang des deux peuples.
 
-« *Shallum son fils, [[Mivsam-fils-de-Shallum|Mivsām]] son fils, Mishmāʿ son fils* » : en six mots hébreux, on descend trois générations (*1 Chroniques* 4:25). Beaucoup d'autres hommes, et un roi, ont porté le nom de Shallum.
+« *Shallum son fils, [[Mivsam-fils-de-Shallum|Mivsām]] son fils, [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] son fils* » : en six mots hébreux, on descend trois générations (*1 Chroniques* 4:25). Beaucoup d'autres hommes, et un roi, ont porté le nom de Shallum.
 
 ## Voir aussi
 

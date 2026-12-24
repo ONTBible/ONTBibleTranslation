@@ -9,17 +9,17 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) veut dire « Yāh a entendu », de *shāmaʿ*, entendre. *Yāh* est une forme courte de **YHWH**.
 
 ## Le premier-né
 
-Shəmaʿyāh est l'aîné des huit fils de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] (*1 Chroniques* 26:4). La famille est chargée de garder les portes et les réserves de la maison de **YHWH**. Au temps où Dāwid organise ce service, elle est de loin la plus nombreuse des familles de portiers : soixante-deux hommes, contre dix-huit et treize pour les deux autres.
+Shəmaʿyāh est l'aîné des huit fils de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] (*1 Chroniques* 26:4). La famille est chargée de garder les portes et les réserves de la maison de **YHWH**. Au temps où [[Dawid|Dāwid]] organise ce service, elle est de loin la plus nombreuse des familles de portiers : soixante-deux hommes, contre dix-huit et treize pour les deux autres.
 
 ## Des fils qui commandent
 
-De ses frères, on ne sait que le nom et le rang. De lui, on sait autre chose. Il a des fils, et ils dirigent la maison de leur père, « *car ce sont des **gibbōřīm** de valeur* », des hommes forts et capables (*1 Chroniques* 26:6). Le verset suivant donne leurs noms : ʿOthnī, Řəfāʾél, ʿŌvéd et ʾÈlzāvād, puis ʾĔlīhū et Səmakhyāhū (*1 Chroniques* 26:7). ==Trois générations de la même famille sont donc comptées ensemble aux portes.== Le grand-père, ʿOvéd ʾĔdōm, a reçu le côté du midi. Ses fils ont les réserves (*1 Chroniques* 26:15).
+De ses frères, on ne sait que le nom et le rang. De lui, on sait autre chose. Il a des fils, et ils dirigent la maison de leur père, « *car ce sont des **gibbōřīm** de valeur* », des hommes forts et capables (*1 Chroniques* 26:6). Le verset suivant donne leurs noms : [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]] et [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], puis [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] et [[Semakhyahu|Səmakhyāhū]] (*1 Chroniques* 26:7). ==Trois générations de la même famille sont donc comptées ensemble aux portes.== Le grand-père, [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], a reçu le côté du midi. Ses fils ont les réserves (*1 Chroniques* 26:15).
 
 ## Voir aussi
 

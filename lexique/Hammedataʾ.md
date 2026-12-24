@@ -10,7 +10,7 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Hammədāthāʾ* / הַמְּדָתָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
 
@@ -18,11 +18,11 @@
 
 Hammədāthāʾ ne fait rien dans le récit. Il est le père de [[Haman|Hāmān]], l'homme que le roi place au-dessus de tous les autres **sāřīm** (*Esther* 3:1). Son nom est écrit cinq fois, et toujours à côté de celui de son fils.
 
-Ce sont des moments graves. Hāmān reçoit l'anneau du roi, qui lui permet de signer la mort de tout un peuple (*Esther* 3:10). ʾÈstéř demande qu'on annule ses lettres (*Esther* 8:5). Les dix fils de Hāmān sont tués (*Esther* 9:10). À la fin, on résume toute l'affaire : Hāmān avait jeté le *pūř*, le sort, pour choisir le jour du massacre (*Esther* 9:24).
+Ce sont des moments graves. [[Haman|Hāmān]] reçoit l'anneau du roi, qui lui permet de signer la mort de tout un peuple (*Esther* 3:10). [[ʾEster|ʾÈstéř]] demande qu'on annule ses lettres (*Esther* 8:5). Les dix fils de [[Haman|Hāmān]] sont tués (*Esther* 9:10). À la fin, on résume toute l'affaire : [[Haman|Hāmān]] avait jeté le *pūř*, le sort, pour choisir le jour du massacre (*Esther* 9:24).
 
 ## Le mot ʾĂgāgī
 
-Hāmān est appelé « *fils de Hammədāthāʾ, l'ʾĂgāgī* ». Ce mot peut faire penser à [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], le **mèlèkh** de ʿĂmāléq que Shāʾūl avait vaincu (*1 Samuel* 15:8). Hammədāthāʾ descendrait alors d'un vieil ennemi de Yisřāʾél. Le livre laisse le mot sans explication.
+[[Haman|Hāmān]] est appelé « *fils de Hammədāthāʾ, l'ʾĂgāgī* ». Ce mot peut faire penser à [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], le **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]] que [[Shaʾul-fils-de-Qish|Shāʾūl]] avait vaincu (*1 Samuel* 15:8). Hammədāthāʾ descendrait alors d'un vieil ennemi de [[Yisraʾel|Yisřāʾél]]. Le livre laisse le mot sans explication.
 
 ## Voir aussi
 

@@ -7,13 +7,13 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Zikhřī* / זִכְרִי) se rattache au verbe *zākhař*, se souvenir.
 
 ## Nommé pour son fils
 
-Le fils de Zikhřī, [[Yoʾel-fils-de-Zikhri|Yōʾél]], est responsable des hommes de Binyāmin qui habitent Yəřūshālayim (*Néhémie* 11:9). Yōʾél est un nom répandu, et celui du père dit duquel on parle. Le livre des *Chroniques* cite trois Zikhřī dans la tribu de Binyāmin (*1 Chroniques* 8:19, 23 et 27). Le nom y était donc courant. Aucun d'eux n'est donné comme le père d'un Yōʾél.
+Le fils de Zikhřī, [[Yoʾel-fils-de-Zikhri|Yōʾél]], est responsable des hommes de [[Binyamin|Binyāmin]] qui habitent [[Yerushalayim|Yəřūshālayim]] (*Néhémie* 11:9). Yōʾél est un nom répandu, et celui du père dit duquel on parle. Le livre des *Chroniques* cite trois Zikhřī dans la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:19, 23 et 27). Le nom y était donc courant. Aucun d'eux n'est donné comme le père d'un Yōʾél.
 
 ## Voir aussi
 

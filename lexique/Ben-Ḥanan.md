@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Bèn-Ḥānān* / בֶּן־חָנָן). Le nom veut dire « fils de Ḥānān ». *Ḥānān* vient d'un verbe qui dit « se pencher avec bonté vers quelqu'un ».
 
 ## Un homme ou deux ?
 
-On compte d'habitude quatre fils de [[Shimon|Shīmōn]], et Bèn-Ḥānān serait le troisième (*1 Chroniques* 4:20). Mais l'hébreu ne met pas « et » devant son nom, alors qu'il le met devant les autres. On peut donc lire aussi : « *et Řinnāh, fils de Ḥānān* ». Dans ce cas, Bèn-Ḥānān n'est pas une personne de plus. Ces mots disent de qui [[Rinnah|Řinnāh]] est le fils.
+On compte d'habitude quatre fils de [[Shimon|Shīmōn]], et Bèn-Ḥānān serait le troisième (*1 Chroniques* 4:20). Mais l'hébreu ne met pas « et » devant son nom, alors qu'il le met devant les autres. On peut donc lire aussi : « *et [[Rinnah|Řinnāh]], fils de Ḥānān* ». Dans ce cas, Bèn-Ḥānān n'est pas une personne de plus. Ces mots disent de qui [[Rinnah|Řinnāh]] est le fils.
 
 ## Voir aussi
 

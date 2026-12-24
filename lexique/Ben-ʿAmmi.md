@@ -8,7 +8,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Bèn-ʿAmmī* / בֶּן־עַמִּי) — *bèn*, « fils » ; *ʿammī*, « mon *ʿam* ». Et ce petit mot a deux sens.
 
@@ -22,13 +22,13 @@ L'aînée appelle le sien [[Mōʾāv]]. On y entend *mé-ʾāv*, ==« du père�
 
 La cadette dit *Bèn-ʿAmmī*, « fils de mon parent ». C'est la même chose, ==dite de plus loin== : le mot « père » n'y est plus.
 
-Rashi, au onzième siècle, relevait déjà cette différence. L'aînée parle sans pudeur, écrit-il ; la cadette parle « *en langage propre* ». Il en voit la trace bien plus tard. Pour Mōʾāv, l'ordre est : ne les provoque pas « *à la guerre* » (*Deutéronome* 2:9). Pour ʿAmmōn, il est plus large : ne les provoque pas, sans rien d'autre (2:19). Le récit, lui, donne les deux noms et passe à la suite.
+Rashi, au onzième siècle, relevait déjà cette différence. L'aînée parle sans pudeur, écrit-il ; la cadette parle « *en langage propre* ». Il en voit la trace bien plus tard. Pour [[Moʾav|Mōʾāv]], l'ordre est : ne les provoque pas « *à la guerre* » (*Deutéronome* 2:9). Pour [[ʿAmmon|ʿAmmōn]], il est plus large : ne les provoque pas, sans rien d'autre (2:19). Le récit, lui, donne les deux noms et passe à la suite.
 
 ## Un peuple, et une terre
 
-« *C'est lui le père des fils de ʿAmmōn, jusqu'à ce jour* » (*Genèse* 19:38). Le nom de l'enfant devient celui d'un peuple, qui vivra de l'autre côté du [[Yařdén]]. Il sera un voisin, et souvent un ennemi.
+« *C'est lui le père des fils de [[ʿAmmon|ʿAmmōn]], jusqu'à ce jour* » (*Genèse* 19:38). Le nom de l'enfant devient celui d'un peuple, qui vivra de l'autre côté du [[Yařdén]]. Il sera un voisin, et souvent un ennemi.
 
-Pourtant, quand Yisřāʾél passe près de chez eux, **YHWH** l'arrête. Ne les attaque pas, dit-il, je ne te donnerai rien de leur pays : « *c'est aux fils de* [[Lōt]] *que je l'ai donné en possession* » (*Deutéronome* 2:19).
+Pourtant, quand [[Yisraʾel|Yisřāʾél]] passe près de chez eux, **YHWH** l'arrête. Ne les attaque pas, dit-il, je ne te donnerai rien de leur pays : « *c'est aux fils de* [[Lōt]] *que je l'ai donné en possession* » (*Deutéronome* 2:19).
 
 ==Ce qui a commencé dans une grotte a reçu une terre, et personne n'a le droit de la leur prendre.==
 

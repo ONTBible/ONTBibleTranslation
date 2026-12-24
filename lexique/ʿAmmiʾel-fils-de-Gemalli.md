@@ -8,15 +8,15 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAmmīʾél* / עַמִּיאֵל). Le nom veut dire « mon parent est **ʾÉl** ».
 
 ## Comme des sauterelles
 
-ʿAmmīʾél est envoyé en Kənaʿan par la tribu de Dān (*Nombres* 13:12).
+ʿAmmīʾél est envoyé en [[Kenaʿan|Kənaʿan]] par la tribu de [[Dan|Dān]] (*Nombres* 13:12).
 
-À leur retour, lui et ses compagnons racontent ce qui les a effrayés. Ils ont vu des hommes très grands, les fils de ʿĂnāq : « *Nous étions à nos yeux comme des sauterelles, et nous l'étions aussi à leurs yeux* » (*Nombres* 13:33). Kālév et Yəhōshuaʿ disent qu'il ne faut pas avoir peur. ʿAmmīʾél et les neuf autres ne les suivent pas. Le peuple pleure toute la nuit.
+À leur retour, lui et ses compagnons racontent ce qui les a effrayés. Ils ont vu des hommes très grands, les fils de [[ʿAnaq|ʿĂnāq]] : « *Nous étions à nos yeux comme des sauterelles, et nous l'étions aussi à leurs yeux* » (*Nombres* 13:33). [[Kalev|Kālév]] et [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] disent qu'il ne faut pas avoir peur. ʿAmmīʾél et les neuf autres ne les suivent pas. Le peuple pleure toute la nuit.
 
 ## Voir aussi
 

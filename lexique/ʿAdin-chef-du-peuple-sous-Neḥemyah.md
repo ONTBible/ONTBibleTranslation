@@ -7,13 +7,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĀdīn* / עָדִין) est un mot hébreu : quelqu'un qui aime le plaisir, la vie douce.
 
 ## Sa part de sicle
 
-ʿĀdīn est le onzième des chefs du peuple qui scellent l'engagement, après [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]] (*Néhémie* 10:17 (10:16)). Une famille [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] avait suivi le même Bigway dans la liste du premier retour (*Esdras* 2:14-15).
+ʿĀdīn est le onzième des chefs du peuple qui scellent l'engagement, après [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]] (*Néhémie* 10:17 (10:16)). Une famille [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] avait suivi le même [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]] dans la liste du premier retour (*Esdras* 2:14-15).
 
 Ces chefs fixent un impôt pour le temple. Chacun donnera chaque année un tiers de sicle, un petit poids d'argent (*Néhémie* 10:33 (10:32)). Avec cela, on paiera le pain, les offrandes et l'entretien de la maison de Dieu.
 

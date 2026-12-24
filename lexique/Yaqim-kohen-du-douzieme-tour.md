@@ -7,13 +7,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yāqīm* / יָקִים) veut dire « il relève », il fait tenir debout.
 
 ## Au milieu de la liste
 
-Avec Yāqīm, la moitié des tours est attribuée. Son groupe de **kohănīm** sort le douzième sur vingt-quatre, après celui d'[[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv]] (*1 Chroniques* 24:12). Les deux noms se suivent dans le verset et se répondent : l'un dit « rétablir », l'autre « relever ». C'est un hasard, puisque le sort a décidé. Yāqīm ne paraît nulle part ailleurs. Un [[Yaqim-fils-de-Shimʿi|autre Yāqīm]] est de la tribu de Binyāmin (*1 Chroniques* 8:19).
+Avec Yāqīm, la moitié des tours est attribuée. Son groupe de **kohănīm** sort le douzième sur vingt-quatre, après celui d'[[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv]] (*1 Chroniques* 24:12). Les deux noms se suivent dans le verset et se répondent : l'un dit « rétablir », l'autre « relever ». C'est un hasard, puisque le sort a décidé. Yāqīm ne paraît nulle part ailleurs. Un [[Yaqim-fils-de-Shimʿi|autre Yāqīm]] est de la tribu de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:19).
 
 ## Le même nom
 

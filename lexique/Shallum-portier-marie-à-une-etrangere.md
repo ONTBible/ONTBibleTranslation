@@ -9,15 +9,15 @@
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shallum* / שַׁלֻּם). Le nom a la même racine que **shālōm**, l'état de celui à qui rien ne manque. Son sens exact n'est pas sûr.
 
 ## Un nom de portier
 
-Les portiers gardent les entrées du sanctuaire. Shallum est le premier des trois que l'enquête de ʿÈzřāʾ trouve mariés à des étrangères, avec [[Telem|Tèlèm]] et [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]] (*Esdras* 10:24).
+Les portiers gardent les entrées du sanctuaire. Shallum est le premier des trois que l'enquête de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] trouve mariés à des étrangères, avec [[Telem|Tèlèm]] et [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]] (*Esdras* 10:24).
 
-Le nom revient souvent dans ce métier. Une famille de portiers s'appelle ainsi au premier retour de Bāvèl (*Esdras* 2:42), et le chef des portiers de Yəřūshālayim est aussi un [[Shallum-fils-de-Qoreʾ|Shallum]] (*1 Chroniques* 9:17). C'est peut-être le même homme.
+Le nom revient souvent dans ce métier. Une famille de portiers s'appelle ainsi au premier retour de [[Bavel|Bāvèl]] (*Esdras* 2:42), et le chef des portiers de [[Yerushalayim|Yəřūshālayim]] est aussi un [[Shallum-fils-de-Qoreʾ|Shallum]] (*1 Chroniques* 9:17). C'est peut-être le même homme.
 
 ## Le même nom
 

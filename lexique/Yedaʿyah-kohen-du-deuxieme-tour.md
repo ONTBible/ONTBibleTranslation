@@ -8,7 +8,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Yədaʿyāh* / יְדַעְיָה) veut dire « Yāh a connu ». Yāh est une forme courte de **YHWH**.
 
@@ -18,7 +18,7 @@
 
 ## Neuf cent soixante-treize
 
-Des siècles passent. La maison de **YHWH** est brûlée, et le peuple est emmené à Bāvèl. Quand une partie revient, on compte les familles. Le nom de Yədaʿyāh est toujours là, en tête des **kohănīm** : « *les fils de Yədaʿyāh, de la maison de Yéshūaʿ : neuf cent soixante-treize* » (*Esdras* 2:36).
+Des siècles passent. La maison de **YHWH** est brûlée, et le peuple est emmené à [[Bavel|Bāvèl]]. Quand une partie revient, on compte les familles. Le nom de Yədaʿyāh est toujours là, en tête des **kohănīm** : « *les fils de Yədaʿyāh, de la maison de Yéshūaʿ : neuf cent soixante-treize* » (*Esdras* 2:36).
 
 Le même nombre est écrit dans un second livre (*Néhémie* 7:39). Quatre familles de **kohănīm** sont comptées ce jour-là. Celle de Yədaʿyāh est la plus petite des quatre.
 

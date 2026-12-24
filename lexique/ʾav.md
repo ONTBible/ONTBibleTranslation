@@ -20,16 +20,16 @@ Le sens de tous les jours est celui qu'on attend : l'homme de qui l'on naît. Il
 On le donne aussi à des hommes qui n'ont engendré personne de la maison :
 
 - celui qui protège : « *J'étais un* ʾāv *pour les pauvres* » (Job 29:16) ;
-- celui qu'on consulte : un homme engage un jeune Lévite et lui dit : « *Sois pour moi un* ʾāv *et un* **kohén** » (Juges 17:10). Le verset suivant ajoute que ce « père » était traité comme un fils de la maison ;
-- celui qui conduit : Yōséf dit à ses frères que Dieu a fait de lui « *un* ʾāv *pour* [[Parʿoh|Pařʿoh]] » (Genèse 45:8).
+- celui qu'on consulte : un homme engage un jeune [[Lewi|Léwī]] et lui dit : « *Sois pour moi un* ʾāv *et un* **kohén** » (Juges 17:10). Le verset suivant ajoute que ce « père » était traité comme un fils de la maison ;
+- celui qui conduit : [[Yosef-fils-de-Yaʿaqov|Yōséf]] dit à ses frères que Dieu a fait de lui « *un* ʾāv *pour* [[Parʿoh|Pařʿoh]] » (Genèse 45:8).
 
 ## Père d'une multitude
 
 **YHWH** change le **shém** d'[[ʾAvřām]] et donne la raison : « *Je fais de toi le père d'une multitude de* **gōyim** » (Genèse 17:5). En hébreu, *ʾav hămōn gōyim*. L'oreille entend *ʾav-hăm* dans [[ʾAvřāhām]].
 
-À ce moment-là, l'homme a quatre-vingt-dix-neuf ans et un seul fils, celui de [[Hagar|Hāgāř]]. Des **gōyim** et des rois sortiront de lui, dit le verset suivant. Le mot parle donc bien de descendance. Mais il fait plus : ==il donne une place avant que personne ne soit né==.
+À ce moment-là, l'homme a quatre-vingt-dix-neuf ans et un seul fils, celui de [[Hagar|Hāgāř]]. Des **gōyim** et des rois sortiront de lui, dit le verset suivant. Le mot parle donc bien de descendance. Mais il fait plus : ==il donne une place avant que ce peuple ne soit né==.
 
-Deux chapitres plus loin, un nouveau-né reçoit la même place. La fille cadette de [[Lōt]] nomme son fils [[Ben-ʿAmmi|Bèn-ʿAmmī]], et le récit ajoute : « *C'est lui le père des fils de ʿAmmōn, jusqu'à ce jour* » (Genèse 19:38).
+Deux chapitres plus loin, un nouveau-né reçoit la même place. La fille cadette de [[Lōt]] nomme son fils [[Ben-ʿAmmi|Bèn-ʿAmmī]], et le récit ajoute : « *C'est lui le père des fils de [[ʿAmmon|ʿAmmōn]], jusqu'à ce jour* » (Genèse 19:38).
 
 ## Aller vers ses pères
 

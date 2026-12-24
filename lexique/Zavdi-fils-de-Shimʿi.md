@@ -6,15 +6,15 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Zavdī* / זַבְדִּי). Le nom vient d'un mot qui veut dire « cadeau ».
 
 ## Le troisième fils
 
-Zavdī est un fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]], de la tribu de Binyāmin. Il ferme un verset de trois noms, après [[Yaqim-fils-de-Shimʿi|Yāqīm]] et [[Zikhri-fils-de-Shimʿi|Zikhřī]] (*1 Chroniques* 8:19).
+Zavdī est un fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]], de la tribu de [[Binyamin|Binyāmin]]. Il ferme un verset de trois noms, après [[Yaqim-fils-de-Shimʿi|Yāqīm]] et [[Zikhri-fils-de-Shimʿi|Zikhřī]] (*1 Chroniques* 8:19).
 
-Dans la tribu de Yəhūdāh, [[Zavdi-fils-de-Zeraḥ|un autre Zavdī]] est l'ancêtre de ʿĀkhān, l'homme qui prit pour lui une part du butin interdit de Yəřīḥō (*Josué* 7:1). Les deux hommes ne sont pas de la même famille.
+Dans la tribu de [[Yehudah|Yəhūdāh]], [[Zavdi-fils-de-Zeraḥ|un autre Zavdī]] est l'ancêtre de [[ʿAkhan|ʿĀkhān]], l'homme qui prit pour lui une part du butin interdit de [[Yeriḥo|Yəřīḥō]] (*Josué* 7:1). Les deux hommes ne sont pas de la même famille.
 
 ## Voir aussi
 

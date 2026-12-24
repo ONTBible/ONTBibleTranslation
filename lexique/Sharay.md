@@ -7,13 +7,13 @@
 - *sh* : le « ch » de « chat ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shāřāy* / שָׁרָי) : on ne sait pas ce que ce nom veut dire.
 
 ## À une nuance de Sāřāy
 
-Écrit sans ses points, ce nom a les mêmes lettres que celui de Sāřāy, la **ʾishshāh** d'ʾAvřām, avant qu'elle s'appelle Sāřāh. Seul un point change de côté, et *sh* devient *s*. Ce sont pourtant deux noms différents. Shāřāy est un homme de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], le vingt et unième. Il a épousé une étrangère après le retour de Bāvèl (*Esdras* 10:40).
+Écrit sans ses points, ce nom a les mêmes lettres que celui de [[Sarai|Sāřāy]], la **ʾishshāh** d'[[ʾAvram|ʾAvřām]], avant qu'elle s'appelle [[Sarah|Sāřāh]]. Seul un point change de côté, et *sh* devient *s*. Ce sont pourtant deux noms différents. Shāřāy est un homme de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], le vingt et unième. Il a épousé une étrangère après le retour de [[Bavel|Bāvèl]] (*Esdras* 10:40).
 
 ## D'où nous le savons
 

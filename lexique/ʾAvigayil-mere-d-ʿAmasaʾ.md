@@ -7,7 +7,7 @@
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂvīgayil* / אֲבִיגַיִל). Le nom veut peut-être dire « mon père est joie ». Une fois, il est écrit plus court : *ʾĂvīgal*.
 
@@ -15,13 +15,13 @@
 
 Après les sept fils de [[Yishai|Yishay]], *1 Chroniques* nomme « *leurs sœurs* » : [[Tseruyah|Tsəřūyāh]] et ʾĂvīgayil (*1 Chroniques* 2:16). Elle est donc la sœur de [[Dawid|Dāwid]].
 
-*2 Samuel* 17:25 la présente autrement : « *fille de [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]], sœur de Tsəřūyāh* ». Nāḥāsh est-il un premier mari de sa mère, ou bien le nom de cette mère ? Le texte ne le dit pas.
+*2 Samuel* 17:25 la présente autrement : « *fille de [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]], sœur de [[Tseruyah|Tsəřūyāh]]* ». [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]] est-il un premier mari de sa mère, ou bien le nom de cette mère ? Le texte ne le dit pas.
 
 ## Deux cousins face à face
 
-Son fils [[ʿAmasaʾ|ʿĂmāsāʾ]] a pour père [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]. Un livre le dit descendant de Yishmāʿéʾl, l'autre l'appelle un homme de Yisřāʾél.
+Son fils [[ʿAmasaʾ|ʿĂmāsāʾ]] a pour père [[Yeter-pere-d-ʿAmasaʾ|Yèthèř]]. Un livre le dit descendant de [[Yishmaʿeʾl|Yishmāʿéʾl]], l'autre l'appelle un homme de [[Yisraʾel|Yisřāʾél]].
 
-Quand [[ʾAvshalom|ʾAvshālōm]] se révolte contre son père Dāwid, il met ʿĂmāsāʾ à la tête de son armée. En face, l'armée de Dāwid obéit à [[Yoʾav|Yōʾāv]], le fils de Tsəřūyāh. ==Les fils des deux sœurs commandent donc les deux camps.== Plus tard, Yōʾāv prend ʿĂmāsāʾ par la barbe comme pour l'embrasser, et le tue (*2 Samuel* 20:9-10).
+Quand [[ʾAvshalom|ʾAvshālōm]] se révolte contre son père [[Dawid|Dāwid]], il met [[ʿAmasaʾ|ʿĂmāsāʾ]] à la tête de son armée. En face, l'armée de [[Dawid|Dāwid]] obéit à [[Yoʾav|Yōʾāv]], le fils de [[Tseruyah|Tsəřūyāh]]. ==Les fils des deux sœurs commandent donc les deux camps.== Plus tard, [[Yoʾav|Yōʾāv]] prend [[ʿAmasaʾ|ʿĂmāsāʾ]] par la barbe comme pour l'embrasser, et le tue (*2 Samuel* 20:9-10).
 
 ## Voir aussi
 

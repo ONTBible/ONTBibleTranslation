@@ -7,13 +7,13 @@
 - *s* : celui de « sac », même entre deux voyelles.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Kèsèd* / כֶּשֶׂד). On ne sait pas ce que ce nom veut dire.
 
 ## Quatrième sur huit
 
-La liste des fils de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] tient sur deux versets. Le premier donne un détail pour chacun : l'aîné, son frère, le père d'ʾĂřām. Le second commence par Kèsèd, et là les noms se suivent sans un mot de plus (*Genèse* 22:22).
+La liste des fils de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] tient sur deux versets. Le premier donne un détail pour chacun : l'aîné, son frère, le père d'[[ʾAram-fils-de-Qemuʾel|ʾĂřām]]. Le second commence par Kèsèd, et là les noms se suivent sans un mot de plus (*Genèse* 22:22).
 
 On sait donc seulement qu'il est né de [[Milkah|Milkāh]] et qu'[[ʾAvraham|ʾAvřāhām]] était son oncle.
 

@@ -6,13 +6,13 @@
 
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Béřī* / בֵּרִי). On n'est pas sûr du sens de ce nom.
 
 ## Le quatrième d'une grande famille
 
-Béřī a dix frères. Leur père est [[Tsofaḥ|Tsōfaḥ]], de la tribu d'ʾĀshéř (*1 Chroniques* 7:36). Son nom est court et ne se lit qu'ici. Il ressemble à Bəʾéřī, le nom du père du **nāvīʾ** Hōshéaʿ, un homme qui porte la parole de **YHWH** (*Osée* 1:1). Ce sont deux personnes différentes, sans lien connu.
+Béřī a dix frères. Leur père est [[Tsofaḥ|Tsōfaḥ]], de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chroniques* 7:36). Son nom est court et ne se lit qu'ici. Il ressemble à [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], le nom du père du **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]], un homme qui porte la parole de **YHWH** (*Osée* 1:1). Ce sont deux personnes différentes, sans lien connu.
 
 ## Voir aussi
 

@@ -10,9 +10,9 @@
 
 ## Le serment sur la montagne
 
-Ils sont deux cents, et ils ont vu les filles des hommes. Leur chef hésite : il a peur de porter seul la faute. « *Jurons tous* », répondent-ils, et ils se lient par un serment au sommet du Ḥeřmōn. C'est ainsi que 1 Hénoch ouvre l'histoire des **ʿīřīn** (6:1-6), et ==leur chef s'appelle Shemiḥazah==.
+Ils sont deux cents, et ils ont vu les filles des hommes. Leur chef hésite : il a peur de porter seul la faute. « *Jurons tous* », répondent-ils, et ils se lient par un serment au sommet du [[Ḥermon|Ḥèřmōn]]. C'est ainsi que 1 Hénoch ouvre l'histoire des **ʿīřīn** (6:1-6), et ==leur chef s'appelle Shemiḥazah==.
 
-## Le shém
+## Le **Shém**
 
 Le nom est araméen, et les fragments de Qumrân l'écrivent שמיחזה. On y reconnaît *shəmī* (שְׁמִי), ==mon **shém**==, et *ḥāzāh* (חָזָה), ==voir==. Józef Milik, qui a édité ces fragments, le traduit : ==« mon **Shém** a vu »==.
 
@@ -24,7 +24,7 @@ Il est ==le chef des **ʿīřīn**== qui ont quitté leur garde. La liste des ch
 
 Son nom fait entendre *ḥāzāh*, et ce verbe a du poids. C'est celui de la vision du **nāvīʾ**, le *ḥāzōn*, et celui du **ḥozèh**.
 
-Or 1 Hénoch oppose deux façons de voir. Ḥănōkh raconte une vision « *que les anges m'ont montrée* » (1:2). Les descendus, eux, « *virent* » les filles des hommes et les désirèrent (6:2). Puis Ḥănōkh doit leur dire : « *vous étiez au ciel, mais tous les mystères ne vous avaient pas encore été révélés* », et ce qu'ils savaient, ils l'ont livré aux femmes (16:3). ==L'un reçoit ce qu'on lui montre, les autres prennent.== Le livre ne le rattache pas au nom de leur chef ; c'est le verbe caché dans ce nom qui y fait penser.
+Or 1 Hénoch oppose deux façons de voir. [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] raconte une vision « *que les anges m'ont montrée* » (1:2). Les descendus, eux, « *virent* » les filles des hommes et les désirèrent (6:2). Puis [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] doit leur dire : « *vous étiez au ciel, mais tous les mystères ne vous avaient pas encore été révélés* », et ce qu'ils savaient, ils l'ont livré aux femmes (16:3). ==L'un reçoit ce qu'on lui montre, les autres prennent.== Le livre ne le rattache pas au nom de leur chef ; c'est le verbe caché dans ce nom qui y fait penser.
 
 Dans le livre des **gibbarayaʾ**, il est père. Ses deux fils, [[ʾOhyah]] et [[Hahyah]], font des songes qui les réveillent, et c'est à lui qu'ils courent les raconter.
 

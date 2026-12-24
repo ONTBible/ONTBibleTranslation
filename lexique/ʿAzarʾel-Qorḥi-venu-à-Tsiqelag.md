@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařʾél* / עֲזַרְאֵל) veut dire « **ʾÉl** a secouru ».
 
 ## Cinq Qořḥīm
 
-ʿĂzařʾél est au milieu d'un groupe de cinq hommes, tous appelés « *les Qořḥīm* » (*1 Chroniques* 12:7 (12:6)). Le mot désigne d'habitude les descendants de [[Qoraḥ|Qořaḥ]], qui chantent et gardent les portes au sanctuaire. Que feraient-ils à la guerre, dans une troupe d'archers ?
+ʿĂzařʾél est au milieu d'un groupe de cinq hommes, tous appelés « *les [[Qoraḥ|Qořḥīm]]* » (*1 Chroniques* 12:7 (12:6)). Le mot désigne d'habitude les descendants de [[Qoraḥ|Qořaḥ]], qui chantent et gardent les portes au sanctuaire. Que feraient-ils à la guerre, dans une troupe d'archers ?
 
-Certains pensent donc à un autre Qořaḥ, ou à un lieu. Le texte ne l'explique pas. Il dit qu'ils sont venus aider Dāwid.
+Certains pensent donc à un autre Qořaḥ, ou à un lieu. Le texte ne l'explique pas. Il dit qu'ils sont venus aider [[Dawid|Dāwid]].
 
 ## Le même nom
 

@@ -7,13 +7,13 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Tsādōq* / צָדוֹק) veut dire « juste », celui qui est droit.
 
 ## Le long des maisons
 
-Du côté de l'orient, près de la porte des Chevaux, les maisons sont proches de la muraille. Chacun relève ce qu'il voit de chez lui. Tsādōq répare « *en face de sa maison* » (*Néhémie* 3:29). Il vient après les **kohănīm** et avant [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], le gardien d'une porte. Il est donc probablement **kohén** lui-même. Un autre [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], fils de Baʿănāʾ, bâtit près de la porte des Poissons (*Néhémie* 3:4).
+Du côté de l'orient, près de la porte des Chevaux, les maisons sont proches de la muraille. Chacun relève ce qu'il voit de chez lui. Tsādōq répare « *en face de sa maison* » (*Néhémie* 3:29). Il vient après les **kohănīm** et avant [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], le gardien d'une porte. Il est donc probablement **kohén** lui-même. Un autre [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], fils de [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], bâtit près de la porte des Poissons (*Néhémie* 3:4).
 
 ## Voir aussi
 

@@ -7,15 +7,15 @@
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 
-## Le shém
+## Le **Shém**
 
 (*Onēsiforos* / Ὀνησίφορος). Le nom est grec et veut dire « celui qui apporte ce qui est utile ».
 
 ## Il a cherché, il a trouvé
 
-Être l'ami d'un prisonnier pouvait être dangereux. Onēsiforos vient pourtant à Rōmē, une ville immense, et cherche où l'on a enfermé Shāʾūl. « *Il m'a cherché avec ardeur, et il m'a trouvé* » (*2 Timothée* 1:17). Il est revenu souvent, et n'a pas eu honte de sa chaîne.
+Être l'ami d'un prisonnier pouvait être dangereux. Onēsiforos vient pourtant à [[Rome|Rōmē]], une ville immense, et cherche où l'on a enfermé [[Shaʾul-de-Tarsos|Shāʾūl]]. « *Il m'a cherché avec ardeur, et il m'a trouvé* » (*2 Timothée* 1:17). Il est revenu souvent, et n'a pas eu honte de sa chaîne.
 
-Shāʾūl demande pour sa maison le **ḥèsèd** du Seigneur, sa bonté fidèle (*2 Timothée* 1:16). À la fin, il salue encore « *la maison d'Onēsiforos* », mais pas lui (*2 Timothée* 4:19). Était-il mort, ou en voyage ? On ne le sait pas.
+[[Shaʾul-de-Tarsos|Shāʾūl]] demande pour sa maison le **ḥèsèd** du Seigneur, sa bonté fidèle (*2 Timothée* 1:16). À la fin, il salue encore « *la maison d'Onēsiforos* », mais pas lui (*2 Timothée* 4:19). Était-il mort, ou en voyage ? On ne le sait pas.
 
 ## D'où nous le savons
 

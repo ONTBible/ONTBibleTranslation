@@ -9,15 +9,15 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ). Le nom veut peut-être dire « Adar est prince », Adar étant un dieu. On y entend le mot *mèlèkh*, celui qui règne.
 
 ## Un dieu venu avec les déplacés
 
-ʾAdřammèlèkh n'est pas un homme. C'est un dieu. Le **mèlèkh** d'ʾAshshūř a vidé Shoməřōn de ses habitants. À leur place, il installe des gens pris dans d'autres pays. Certains viennent de Səfařwayim (*2 Rois* 17:24).
+ʾAdřammèlèkh n'est pas un homme. C'est un dieu. Le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] a vidé [[Shomron|Shoməřōn]] de ses habitants. À leur place, il installe des gens pris dans d'autres pays. Certains viennent de [[Sefarwayim|Səfařwayim]] (*2 Rois* 17:24).
 
-Chaque peuple garde ses dieux. Ceux de Səfařwayim en ont deux, ʾAdřammèlèkh et [[ʿAnammelekh-dieu-des-gens-de-Sefarwayim|ʿĂnammèlèkh]]. Pour eux, ils brûlent leurs propres enfants dans le feu (*2 Rois* 17:31). Un fils du **mèlèkh** Sanḥéřīv porte le même nom (*Ésaïe* 37:38).
+Chaque peuple garde ses dieux. Ceux de [[Sefarwayim|Səfařwayim]] en ont deux, ʾAdřammèlèkh et [[ʿAnammelekh-dieu-des-gens-de-Sefarwayim|ʿĂnammèlèkh]]. Pour eux, ils brûlent leurs propres enfants dans le feu (*2 Rois* 17:31). Un fils du **mèlèkh** [[Sanḥeriv|Sanḥéřīv]] porte le même nom (*Ésaïe* 37:38).
 
 ## Le même nom
 

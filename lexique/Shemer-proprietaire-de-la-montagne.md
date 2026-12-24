@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shèmèř* / שֶׁמֶר). Le nom est proche du verbe *shāmař*, garder.
 
 ## La montagne vendue
 
-Shèmèř possède une montagne. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** de Yisřāʾél, la lui achète pour deux *kikkāř* d'argent, plus de soixante kilos. Il y bâtit une ville.
+Shèmèř possède une montagne. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], la lui achète pour deux *kikkāř* d'argent, plus de soixante kilos. Il y bâtit une ville.
 
-Il aurait pu lui donner son propre nom. Il prend celui du vendeur : « *d'après le **shém** de Shèmèř, le maître de la montagne* », il l'appelle Shoməřōn (*1 Rois* 16:24). Ce sera la capitale du pays.
+Il aurait pu lui donner son propre nom. Il prend celui du vendeur : « *d'après le **shém** de Shèmèř, le maître de la montagne* », il l'appelle [[Shomron|Shoməřōn]] (*1 Rois* 16:24). Ce sera la capitale du pays.
 
 ## Le même nom
 

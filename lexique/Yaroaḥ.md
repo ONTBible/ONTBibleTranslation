@@ -8,13 +8,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *a* : le petit *a* de la fin vient tout seul, parce que la bouche doit s'ouvrir avant le dernier son. On n'appuie pas dessus.
 
-## Le shém
+## Le **Shém**
 
 (*Yāřōaḥ* / יָרוֹחַ). On ne sait pas ce que ce nom veut dire. On l'a rapproché de *yāřéaḥ*, la lune, sans certitude.
 
 ## Entre Gilʿād et Ḥūřī
 
-Yāřōaḥ est le grand-père d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], dans la tribu de Gād (*1 Chroniques* 5:14). Son père s'appelle [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]], comme la région où ils habitent.
+Yāřōaḥ est le grand-père d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], dans la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chroniques* 5:14). Son père s'appelle [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]], comme la région où ils habitent.
 
 Le verset aligne huit hommes. Entre eux, un seul mot revient sept fois : *bèn*, « fils de ». Aucun métier, aucune ville, aucun fait. Yāřōaḥ est le troisième.
 

@@ -7,15 +7,15 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Qīsh* / קִישׁ). On ne sait pas ce que ce nom veut dire.
 
 ## Qui a été emmené ?
 
-Qīsh est le plus ancien des trois pères nommés pour [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5). Le verset suivant ajoute : « *qui fut exilé de Yəřūshālayim* », au temps du **mèlèkh** Yəkhonyāh (*Esther* 2:6). La phrase peut parler de Qīsh. Elle peut aussi parler de Mořdŏkhay, qui serait alors très vieux.
+Qīsh est le plus ancien des trois pères nommés pour [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5). Le verset suivant ajoute : « *qui fut exilé de [[Yerushalayim|Yəřūshālayim]]* », au temps du **mèlèkh** [[Yehoyakhin|Yəkhonyāh]] (*Esther* 2:6). La phrase peut parler de Qīsh. Elle peut aussi parler de [[Mordekhai|Mořdŏkhay]], qui serait alors très vieux.
 
-Le premier **mèlèkh** de Yisřāʾél, Shāʾūl, était lui aussi de Binyāmin, et son père s'appelait [[Qish|Qīsh]]. Notre Qīsh est peut-être cet homme-là, cité comme ancêtre lointain. Le texte ne le dit pas.
+Le premier **mèlèkh** de [[Yisraʾel|Yisřāʾél]], [[Shaʾul-fils-de-Qish|Shāʾūl]], était lui aussi de [[Binyamin|Binyāmin]], et son père s'appelait [[Qish|Qīsh]]. Notre Qīsh est peut-être cet homme-là, cité comme ancêtre lointain. Le texte ne le dit pas.
 
 ## Voir aussi
 

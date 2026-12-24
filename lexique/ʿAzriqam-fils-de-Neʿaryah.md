@@ -9,13 +9,13 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAzřīqām* / עַזְרִיקָם). On y reconnaît deux mots : *ʿézèř*, l'aide, et *qūm*, se lever. Le nom veut peut-être dire « mon aide s'est levée ».
 
 ## Le dernier de trois frères
 
-[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], un descendant de Dāwid, a trois fils. ʿAzřīqām vient en troisième (*1 Chroniques* 3:23). Un autre [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]] avait vécu tout près des rois de Yəhūdāh : il dirigeait la maison du roi, et il fut tué à la guerre (*2 Chroniques* 28:7). Celui de cette liste vit bien plus tard, quand il n'y a plus de roi à Yəřūshālayim.
+[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], un descendant de [[Dawid|Dāwid]], a trois fils. ʿAzřīqām vient en troisième (*1 Chroniques* 3:23). Un autre [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]] avait vécu tout près des rois de [[Yehudah|Yəhūdāh]] : il dirigeait la maison du roi, et il fut tué à la guerre (*2 Chroniques* 28:7). Celui de cette liste vit bien plus tard, quand il n'y a plus de roi à [[Yerushalayim|Yəřūshālayim]].
 
 ## Voir aussi
 

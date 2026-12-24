@@ -9,13 +9,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Bəřīʿāh* / בְּרִיעָה). Le texte explique le nom par un jeu de sons : *Bəřīʿāh* ressemble à *bəřāʿāh*, « dans le malheur ».
 
 ## L'enfant d'après le deuil
 
-[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] vient de perdre des fils, tués par les hommes de Gath. Il les pleure longtemps. Ses frères viennent le consoler.
+[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] vient de perdre des fils, tués par les hommes de [[Gat|Gath]]. Il les pleure longtemps. Ses frères viennent le consoler.
 
 Puis il va vers sa **ʾishshāh**. Elle attend un enfant et met au monde un fils. Son père l'appelle Bəřīʿāh, « *parce que le malheur était dans sa maison* » (*1 Chroniques* 7:23). ==L'enfant qui naît porte dans son nom la peine de son père.==
 

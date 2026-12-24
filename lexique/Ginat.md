@@ -7,13 +7,13 @@
 - *g* : toujours dur, comme dans « gare ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Gīnath* / גִּינַת). On ne sait pas ce que ce nom veut dire.
 
 ## Le père d'un rival
 
-Gīnath n'est connu que par son fils, [[Tivni|Tivnī]]. Le pays vient de perdre deux **məlākhīm** en une semaine. La moitié du peuple suit alors « *Tivnī, fils de Gīnath* », et l'autre moitié suit le général [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] (*1 Rois* 16:21).
+Gīnath n'est connu que par son fils, [[Tivni|Tivnī]]. Le pays vient de perdre deux **məlākhīm** en une semaine. La moitié du peuple suit alors « [[Tivni|Tivnī]]*, fils de Gīnath* », et l'autre moitié suit le général [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] (*1 Rois* 16:21).
 
 Le texte répète le nom du père au verset suivant, quand le parti de son fils est battu (*1 Rois* 16:22). Il ne dit ni sa ville ni sa tribu.
 

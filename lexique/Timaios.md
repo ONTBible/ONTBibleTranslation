@@ -6,13 +6,13 @@
 
 - *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Timaios* / Τιμαῖος). On ne sait pas ce que ce nom veut dire. En grec, il ressemble à *timē*, l'honneur. Mais il peut aussi venir de l'araméen, la langue qu'on parlait alors dans le pays.
 
 ## Le père d'un mendiant
 
-On ne connaît Timaios que par son fils. Celui-ci est aveugle. Il mendie au bord de la route, à la sortie de Yəřīḥō, quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe avec une foule (*Marc* 10:46).
+On ne connaît Timaios que par son fils. Celui-ci est aveugle. Il mendie au bord de la route, à la sortie de [[Yeriḥo|Yəřīḥō]], quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe avec une foule (*Marc* 10:46).
 
 *Marc* l'appelle « *le fils de Timaios, Bartimaios* ». Il dit ainsi deux fois la même chose, car *bar* veut dire « fils » en araméen. [[Bar-Timai|Le mendiant]] porte donc, pour tout nom, celui de son père. De Timaios lui-même, le texte ne raconte rien : ni son métier, ni s'il était encore en vie.
 

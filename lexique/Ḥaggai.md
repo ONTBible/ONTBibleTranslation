@@ -7,7 +7,7 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *gg* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥaggay* / חַגַּי) — de *ḥag* (חַג), ==la fête de pèlerinage==, celle où l'on monte vers le lieu saint. Le nom dit ==celui de la fête==, peut-être ==né un jour de fête==. C'est l'explication des dictionnaires ; le texte, lui, n'en donne pas.
 
@@ -15,7 +15,7 @@ Une chose se constate, sans qu'on en tire davantage : deux de ses paroles tomben
 
 ## Ce que le corpus en fait
 
-On ne sait de lui ni le père ni la ville. ==Il paraît d'un coup, avec une date== : la deuxième année du roi [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], le sixième mois. Le retour de [[Bāvèl]] a eu lieu depuis près de vingt ans, les fondations de la maison de **YHWH** ont été posées, et le chantier dort. Il parle à deux hommes : [[Zerubbavel|Zəřubbāvèl]], gouverneur de [[Yehudah|Yəhūdāh]], et Yəhōshuaʿ fils de Yəhōtsādāq, le **kohén gādōl** (Aggée 1:1).
+On ne sait de lui ni le père ni la ville. ==Il paraît d'un coup, avec une date== : la deuxième année du roi [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], le sixième mois. Le retour de [[Bāvèl]] a eu lieu depuis près de vingt ans, les fondations de la maison de **YHWH** ont été posées, et le chantier dort. Il parle à deux hommes : [[Zerubbavel|Zəřubbāvèl]], gouverneur de [[Yehudah|Yəhūdāh]], et [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] fils de [[Yehotsadaq|Yəhōtsādāq]], le **kohén gādōl** (Aggée 1:1).
 
 ### Les maisons lambrissées
 
@@ -31,13 +31,13 @@ Le mot le permet, parce qu'il dit d'abord ==une mission==. Mais l'ONT distingue 
 
 ### La seconde maison
 
-Ceux qui ont vu la première maison ne voient rien dans la seconde (Aggée 2:3). Il leur répond : « *grand sera le* **kāvōd** *de cette maison-ci, la dernière, plus que de la première… et en ce* **māqōm** *je donnerai le* **shālōm** » (Aggée 2:9).
+Ceux qui ont vu la première maison ne voient rien dans la seconde (Aggée 2:3). Il leur répond : « *grande sera la* **kāvōd** *de cette maison-ci, la dernière, plus que de la première… et en ce* **māqōm** *je donnerai le* **shālōm** » (Aggée 2:9).
 
-Et il dit à [[Zerubbavel|Zəřubbāvèl]], petit-fils du roi déporté : « *je te prendrai, et je te poserai comme un sceau* » (Aggée 2:23). Le sceau, c'est l'image par laquelle [[Yirmeyahu|Yiřməyāhū]] avait rejeté le grand-père, le roi Konyāhū : « *même s'il était un sceau à ma main droite, je l'arracherais* » (Jérémie 22:24). Le texte ne cite pas l'oracle de [[Yirmeyahu|Yiřməyāhū]]. ==Le mot est le même.==
+Et il dit à [[Zerubbavel|Zəřubbāvèl]], petit-fils du roi déporté : « *je te prendrai, et je te poserai comme un sceau* » (Aggée 2:23). Le sceau, c'est l'image par laquelle [[Yirmeyahu|Yiřməyāhū]] avait rejeté le grand-père, le roi [[Yehoyakhin|Konyāhū]] : « *même s'il était un sceau à ma main droite, je l'arracherais* » (Jérémie 22:24). Le texte ne cite pas l'oracle de [[Yirmeyahu|Yiřməyāhū]]. ==Le mot est le même.==
 
 ## Le livre qui porte son nom
 
-*Ḥaggay*, que l'ONT range dans les **Nəvīʾīm**, parmi les Douze, ==avant [[Zekharyah-le-naviʾ|Zəkhařyāh]]==, qui parle la même année. Les deux sont nommés ensemble quand l'œuvre réussit : ==les anciens bâtissaient et prospéraient par la parole de Ḥaggay et de Zəkhařyāh== (Esdras 6:14).
+*Ḥaggay*, que l'ONT range dans les **Nəvīʾīm**, parmi les Douze, ==avant [[Zekharyah-le-naviʾ|Zəkhařyāh]]==, qui parle la même année. Les deux sont nommés ensemble quand l'œuvre réussit : ==les anciens bâtissaient et prospéraient par la parole de Ḥaggay et de [[Zekharyah-le-naviʾ|Zəkhařyāh]]== (Esdras 6:14).
 
 L'*ʾIggèřèth hā-ʿIvřīm* reprend son « *encore une fois, j'ébranlerai les* **shāmayim** *et* l'**ʾèřèts** » (Hébreux 12:26 ; Aggée 2:6).
 

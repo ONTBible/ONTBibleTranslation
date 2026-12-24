@@ -9,7 +9,7 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 Deux mots, et une phrase : *ʾāvī* (אָבִי), ==mon père==, et *hūʾ* (הוּא), ==lui==. *ʾĂvīhūʾ* : ==il est mon père==, ou ==mon père, c'est lui==.
 
@@ -21,15 +21,15 @@ Il est le deuxième fils d'[[ʾAhăřon]] et d'[[ʾElishevaʿ-fille-d-ʿAmminada
 
 ## Ce qu'il a vu
 
-Ils montent ensemble avec Moshèh, ʾAhăřon et soixante-dix anciens, et le texte dit ce qu'ils voient : sous les pieds de l'**ʾĔlohīm** de Yisřāʾél, ==comme un ouvrage de dalles de saphir==, comme le **shāmayim** pour la clarté. **ʾĔlohīm** n'étend pas la main sur eux. « *Ils contemplèrent* **ʾĔlohīm** *et ils mangèrent, et ils burent* » (*Exode* 24:9-11).
+Ils montent ensemble avec [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] et soixante-dix anciens, et le texte dit ce qu'ils voient : sous les pieds de l'**ʾĔlohīm** de [[Yisraʾel|Yisřāʾél]], ==comme un ouvrage de dalles de saphir==, comme le **shāmayim** pour la clarté. **ʾĔlohīm** n'étend pas la main sur eux. « *Ils contemplèrent* **ʾĔlohīm** *et ils mangèrent, et ils burent* » (*Exode* 24:9-11).
 
 Un fils qui s'appelle *Lui est mon père* est de ceux qui ==ont vu== — et qui sont redescendus.
 
 ## Le feu
 
-Consacrés **kohănīm**, les deux frères approchent devant **YHWH** ==un feu étranger, qu'il ne leur avait pas ordonné==. Un feu sort de devant **YHWH** et les dévore, et ils meurent devant **YHWH** (*Lévitique* 10:1-2). Moshèh rapporte alors à leur père une parole : « *par ceux qui m'approchent je serai mis à part* ». Et ʾAhăřon se tait (*Lévitique* 10:3). Le texte ne dit pas en quoi le feu était étranger, et l'ONT ne tranche pas (voir [[Nādāv]]).
+Consacrés **kohănīm**, les deux frères approchent devant **YHWH** ==un feu étranger, qu'il ne leur avait pas ordonné==. Un feu sort de devant **YHWH** et les dévore, et ils meurent devant **YHWH** (*Lévitique* 10:1-2). [[Mosheh|Moshèh]] rapporte alors à leur père une parole : « *par ceux qui m'approchent je serai mis à part* ». Et [[ʾAharon|ʾAhăřon]] se tait (*Lévitique* 10:3). Le texte ne dit pas en quoi le feu était étranger, et l'ONT ne tranche pas (voir [[Nādāv]]).
 
-==Ils n'avaient pas de fils== (*Nombres* 3:4). La charge passe à leurs frères, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] et ʾĪthāmāř. Et la loi du jour où l'on entre dans le lieu le plus mis à part s'ouvre sur leur mort : « *après la mort des deux fils d'ʾAhăřon, quand ils s'approchèrent devant* **YHWH** *et moururent* » (*Lévitique* 16:1).
+==Ils n'avaient pas de fils== (*Nombres* 3:4). La charge passe à leurs frères, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] et [[ʾItamar|ʾĪthāmāř]]. Et la loi du jour où l'on entre dans le lieu le plus mis à part s'ouvre sur leur mort : « *après la mort des deux fils d'[[ʾAharon|ʾAhăřon]], quand ils s'approchèrent devant* **YHWH** *et moururent* » (*Lévitique* 16:1).
 
 ## Voir aussi
 

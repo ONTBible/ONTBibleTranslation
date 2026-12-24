@@ -6,13 +6,13 @@
 
 - *bb* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Gabbay* / גַּבַּי). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Un verset difficile à lire
 
-La liste des habitants de Yəřūshālayim vient de présenter [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], de la tribu de Binyāmin. Le verset suivant tient en quelques mots : « *Et après lui Gabbay, Sallāy, neuf cent vingt-huit* » (*Néhémie* 11:8). Est-ce qu'on parle de deux hommes, Gabbay et [[Sallay|Sallāy]], ou d'un seul qui porte deux noms ? L'hébreu ne met pas de « et » entre les deux. Le texte est peut-être abîmé à cet endroit.
+La liste des habitants de [[Yerushalayim|Yəřūshālayim]] vient de présenter [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], de la tribu de [[Binyamin|Binyāmin]]. Le verset suivant tient en quelques mots : « *Et après lui Gabbay, [[Sallay|Sallāy]], neuf cent vingt-huit* » (*Néhémie* 11:8). Est-ce qu'on parle de deux hommes, Gabbay et [[Sallay|Sallāy]], ou d'un seul qui porte deux noms ? L'hébreu ne met pas de « et » entre les deux. Le texte est peut-être abîmé à cet endroit.
 
 ## D'où nous le savons
 

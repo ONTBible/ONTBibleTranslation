@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Miřmāh* / מִרְמָה). Le nom s'écrit comme un mot courant, *miřmāh*, qui veut dire « tromperie ». Le texte n'explique pas pourquoi un enfant l'aurait reçu.
 
 ## Un mot qu'on connaît ailleurs
 
-Le vieux Yitsḥāq emploie ce mot quand il apprend que Yaʿăqov s'est fait passer pour son frère : « *ton frère est venu avec tromperie* » (*Genèse* 27:35).
+Le vieux [[Yitsḥaq|Yitsḥāq]] emploie ce mot quand il apprend que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] s'est fait passer pour son frère : « *ton frère est venu avec tromperie* » (*Genèse* 27:35).
 
-Ici, c'est un nom d'homme. Miřmāh est le dernier des sept fils de [[Shaḥarayim|Shaḥăřayim]] et de [[Ḥodesh|Ḥodèsh]], nés au pays de Mōʾāv (*1 Chroniques* 8:10). Il est chef de famille, comme ses frères.
+Ici, c'est un nom d'homme. Miřmāh est le dernier des sept fils de [[Shaḥarayim|Shaḥăřayim]] et de [[Ḥodesh|Ḥodèsh]], nés au pays de [[Moʾav|Mōʾāv]] (*1 Chroniques* 8:10). Il est chef de famille, comme ses frères.
 
 ## Voir aussi
 

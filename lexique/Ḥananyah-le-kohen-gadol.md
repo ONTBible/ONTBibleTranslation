@@ -8,15 +8,15 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). Le texte grec écrit ce nom hébreu à la grecque. Il veut dire « Yāh a montré sa faveur ». *Yāh* est une forme courte de **YHWH**.
 
 ## « Frappez-le sur la bouche »
 
-Ḥănanyāh est **kohén gādōl**, le premier de ceux qui servent au Temple. [[Shaʾul-de-Tarsos|Shāʾūl]] commence à parler devant le conseil. Ḥănanyāh ordonne de le frapper sur la bouche. Shāʾūl répond que **ʾĔlohīm** le frappera à son tour, et l'appelle « *mur blanchi* » (*Actes* 23:3). On lui reproche d'insulter le **kohén gādōl**. Il dit qu'il ne savait pas que c'était lui.
+Ḥănanyāh est **kohén gādōl**, le premier de ceux qui servent au Temple. [[Shaʾul-de-Tarsos|Shāʾūl]] commence à parler devant le conseil. Ḥănanyāh ordonne de le frapper sur la bouche. [[Shaʾul-de-Tarsos|Shāʾūl]] répond que **ʾĔlohīm** le frappera à son tour, et l'appelle « *mur blanchi* » (*Actes* 23:3). On lui reproche d'insulter le **kohén gādōl**. Il dit qu'il ne savait pas que c'était lui.
 
-Cinq jours plus tard, Ḥănanyāh descend à Kaisareia avec des anciens et un avocat, [[Tertullos]]. Il vient accuser Shāʾūl devant le gouverneur (*Actes* 24:1).
+Cinq jours plus tard, Ḥănanyāh descend à [[Kaisareia-au-bord-de-la-mer|Kaisareia]] avec des anciens et un avocat, [[Tertullos]]. Il vient accuser [[Shaʾul-de-Tarsos|Shāʾūl]] devant le gouverneur (*Actes* 24:1).
 
 ## Le même nom
 

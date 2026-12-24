@@ -7,7 +7,7 @@
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Qīshī* / קִישִׁי). On ne sait pas ce que ce nom veut dire.
 
@@ -15,7 +15,7 @@
 
 Le chanteur [[Yedutun|ʾÉthān]] est présenté deux fois avec le nom de son père. La première fois, il est « *fils de Qīshī* » (*1 Chroniques* 6:29 (6:44)). La seconde, « *fils de Qūshāyāhū* » (*1 Chroniques* 15:17).
 
-Il s'agit du même père. La forme longue finit par *Yāhū*, une forme de **YHWH** ; la forme courte l'a perdue. La famille descend de [[Merari|Məřāřī]], troisième fils de Léwī. Le jour où l'arche entre à Yəřūshālayim, le fils de Qīshī frappe les cymbales de bronze avec Hémān et ʾĀsāf (*1 Chroniques* 15:19).
+Il s'agit du même père. La forme longue finit par *Yāhū*, une forme de **YHWH** ; la forme courte l'a perdue. La famille descend de [[Merari|Məřāřī]], troisième fils de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Le jour où le coffre de **YHWH** entre à [[Yerushalayim|Yəřūshālayim]], le fils de Qīshī frappe les cymbales de bronze avec [[Heman-le-chanteur|Hémān]] et [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chroniques* 15:19).
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ».
 
 ## Un nom très porté
 
-Il y a beaucoup de Ḥănanyāh dans la Bible. [[Ḥananyah-fils-de-ʿAzzur|L'un]] brise le joug de bois que Yiřməyāh portait sur le cou (*Jérémie* 28:10). [[Ḥananyah-sar-de-la-forteresse|Un autre]] commande la forteresse de Yəřūshālayim après le retour de Bāvèl (*Néhémie* 7:2). Celui-ci n'a laissé que son nom. Il est de la famille de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], deuxième de quatre hommes, après [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]], et il a pris une femme dans un autre peuple (*Esdras* 10:28).
+Il y a beaucoup de Ḥănanyāh dans la Bible. [[Ḥananyah-fils-de-ʿAzzur|L'un]] brise le joug de bois que [[Yirmeyahu|Yiřməyāh]] portait sur le cou (*Jérémie* 28:10). [[Ḥananyah-sar-de-la-forteresse|Un autre]] commande la forteresse de [[Yerushalayim|Yəřūshālayim]] après le retour de [[Bavel|Bāvèl]] (*Néhémie* 7:2). Celui-ci n'a laissé que son nom. Il est de la famille de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], deuxième de quatre hommes, après [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]], et il a pris une femme dans un autre peuple (*Esdras* 10:28).
 
 ## Le même nom
 

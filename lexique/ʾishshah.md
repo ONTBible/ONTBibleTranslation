@@ -19,7 +19,7 @@ L'**ʾādām** dort. À son réveil, quelqu'un est devant lui. Il dit : « *Cet
 
 L'**ʾādām** a été *façonné*, comme un pot. Pour elle, le verbe change : **YHWH** **ʾĔlohīm** « *bâtit le côté qu'il avait pris* » (2:22). *Bānāh*, c'est le verbe des villes, des tours, des autels. Dans la *Genèse*, Dieu ne « bâtit » aucun autre être vivant.
 
-Deux femmes le reprendront. [[Sarai|Sāřay]] n'a pas d'enfant et dit : « *Peut-être serai-je bâtie par elle* » (16:2). Řāḥél dira de même (30:3). Avoir un fils, c'est être bâtie, comme une maison.
+Deux femmes le reprendront. [[Sarai|Sāřay]] n'a pas d'enfant et dit : « *Peut-être serai-je bâtie par elle* » (16:2). [[Raḥel|Řāḥél]] dira de même (30:3). Avoir un fils, c'est être bâtie, comme une maison.
 
 ## Un secours, en face
 

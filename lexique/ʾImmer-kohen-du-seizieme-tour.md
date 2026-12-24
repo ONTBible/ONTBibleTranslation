@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʾImméř* / אִמֵּר) : on ne sait pas ce que ce nom veut dire.
 
@@ -24,7 +24,7 @@ Près de quatre siècles plus tard, [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], «
 
 Le malheur annoncé arrive. La ville tombe et le peuple est emmené. La famille d'ʾImméř ne disparaît pas pour autant. Au retour, elle compte mille cinquante-deux personnes (*Esdras* 2:37 et *Néhémie* 7:40).
 
-Quand ʿÈzřāʾ fait chercher les hommes mariés à des femmes d'autres peuples, il en trouve deux dans cette famille : [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] et [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]] (*Esdras* 10:20).
+Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] fait chercher les hommes mariés à des femmes d'autres peuples, il en trouve deux dans cette famille : [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] et [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]] (*Esdras* 10:20).
 
 ## Le même nom
 

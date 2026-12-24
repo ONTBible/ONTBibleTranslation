@@ -9,13 +9,13 @@
 - *m* : il s'entend : on dit *ou*, puis *m*, sans parler du nez.
 - *ll* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Shallūm* / שַׁלּוּם) veut peut-être dire « rétribution », ce qu'on rend à quelqu'un.
 
 ## « Lui et ses filles »
 
-Shallūm est le **sař**, le chef, de la moitié du district de Yəřūshālayim. Il répare sa part de muraille, et le verset ajoute : « *lui et ses filles* » (*Néhémie* 3:12). ==Dans toute la liste des bâtisseurs, ce sont les seules femmes dont on parle.== Leurs noms ne sont pas donnés. Le chef de l'autre moitié du district, [[Refayah-fils-de-Ḥur|Řəfāyāh]], travaille un peu plus haut. Ailleurs, « filles » désigne parfois les villages autour d'une ville, et certains le comprennent ainsi. Mais ici, le mot suit le nom d'un homme.
+Shallūm est le **sař**, le chef, de la moitié du district de [[Yerushalayim|Yəřūshālayim]]. Il répare sa part de muraille, et le verset ajoute : « *lui et ses filles* » (*Néhémie* 3:12). ==Dans toute la liste des bâtisseurs, ce sont les seules femmes dont on parle.== Leurs noms ne sont pas donnés. Le chef de l'autre moitié du district, [[Refayah-fils-de-Ḥur|Řəfāyāh]], travaille un peu plus haut. Ailleurs, « filles » désigne parfois les villages autour d'une ville, et certains le comprennent ainsi. Mais ici, le mot suit le nom d'un homme.
 
 ## Voir aussi
 

@@ -8,9 +8,9 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
-De *shāmaʿ* (*shāmaʿ* / שָׁמַע) — ==entendre== — et d'**ʾÉl**. ==**ʾÉl** entend==. C'est un **shém** théophore, c'est-à-dire un nom qui porte celui de Dieu. On l'a retrouvé aussi dans des inscriptions d'Arabie du sud. Et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
+De *shāmaʿ* (*shāmaʿ* / שָׁמַע) — ==entendre== — et d'**ʾÉl**. ==**ʾÉl** entend==. C'est un **shém** théophore, c'est-à-dire un nom qui porte celui de Dieu. On l'a retrouvé aussi dans des inscriptions d'Arabie méridionale. Et il est donné avant la naissance : ==l'existence même de cet enfant dira un acte de **YHWH**==.
 
 ## Ce que le corpus en fait
 
@@ -22,9 +22,9 @@ Le récit rejoue ce nom deux fois. [[ʾAvřāhām]] plaide pour lui, et **ʾĔlo
 
 Le **malʾākh** annonce aussi ce qu'il sera : ==un onagre d'homme==, sa main contre tous et la main de tous contre lui, et il demeurera ==à la face de tous ses frères== (*Genèse* 16:12). L'onagre est l'âne sauvage du désert, celui que personne n'attelle. Le texte ne le condamne pas : il décrit une liberté rétive. « À la face de » laisse deux lectures ouvertes : en vis-à-vis, ou contre eux.
 
-[[ʾAvřāhām]] le circoncit à treize ans, le jour même où il l'est aussi (*Genèse* 17:25-26). Et c'est avec [[Yitsḥāq]] qu'il enterrera son père, dans la grotte de Makhpélāh (*Genèse* 25:9). Les deux frères sont là, côte à côte.
+[[ʾAvřāhām]] le circoncit à treize ans, le jour même où il l'est aussi (*Genèse* 17:25-26). Et c'est avec [[Yitsḥāq]] qu'il enterrera son père, dans la grotte de [[Makhpelah|Makhpélāh]] (*Genèse* 25:9). Les deux frères sont là, côte à côte.
 
-D'autres hommes porteront ce **shém**. L'un d'eux tue Gədalyāhū, le gouverneur laissé par [[Bāvèl]] (*Jérémie* 41:2).
+D'autres hommes porteront ce **shém**. L'un d'eux tue [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], le gouverneur laissé par [[Bāvèl]] (*Jérémie* 41:2).
 
 ## Voir aussi
 

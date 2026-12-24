@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAmmīnādāv* / עַמִּינָדָב). Le nom veut dire « mon peuple est généreux ». Dans ce verset, l'hébreu l'écrit en deux mots : *ʿammī nādīv*.
 

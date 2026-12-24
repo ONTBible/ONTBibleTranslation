@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥèlqāy* / חֶלְקָי) se rattache peut-être à *ḥélèq*, la part, ce qui revient à quelqu'un dans un partage. Personne d'autre ne porte ce nom dans la Bible.
 
 ## Pour la maison de Məřāyōth
 
-Ḥèlqāy est cité avec [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] dans la liste des chefs de familles de **kohănīm**, sous le grand **kohén** Yōyāqīm (*Néhémie* 12:15). Il parle pour la maison de Məřāyōth. Celui qui était rentré de Bāvèl s'appelait plutôt [[Meremot-fils-d-ʾUriyyah|Məřémōth]] (*Néhémie* 12:3). Le nom de la famille a donc un peu changé d'une liste à l'autre. Celui de Ḥèlqāy, lui, n'est écrit qu'une fois.
+Ḥèlqāy est cité avec [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] dans la liste des chefs de familles de **kohănīm**, sous le grand **kohén** [[Yoyaqim|Yōyāqīm]] (*Néhémie* 12:15). Il parle pour la maison de [[Merayot|Məřāyōth]]. Celui qui était rentré de [[Bavel|Bāvèl]] s'appelait plutôt Məřémōth (*Néhémie* 12:3). Le nom de la famille a donc un peu changé d'une liste à l'autre. Celui de Ḥèlqāy, lui, n'est écrit qu'une fois.
 
 ## D'où nous le savons
 

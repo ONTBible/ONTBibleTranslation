@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *qq* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Buqqiyyāhū* / בֻּקִּיָּהוּ) veut dire « éprouvé par Yāhū », mis à l'épreuve par lui. *Yāhū* est une forme courte de **YHWH**.
 
 ## L'aîné de la plus grande famille
 
-Trois familles chantent pour Dāwid. ʾĀsāf y amène quatre fils, Yədūthūn six, et [[Heman-le-chanteur|Hémān]] quatorze. Buqqiyyāhū ouvre la liste des quatorze (*1 Chroniques* 25:4). Au tirage au sort, les cinq premiers tours vont aux deux autres familles. Celle de Hémān attend. Son premier tour est le sixième, et il tombe sur Buqqiyyāhū (*1 Chroniques* 25:13). Aucun autre homme de la Bible ne porte ce nom.
+Trois familles chantent pour [[Dawid|Dāwid]]. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] y amène quatre fils, [[Yedutun|Yədūthūn]] six, et [[Heman-le-chanteur|Hémān]] quatorze. Buqqiyyāhū ouvre la liste des quatorze (*1 Chroniques* 25:4). Au tirage au sort, les cinq premiers tours vont aux deux autres familles. Celle de [[Heman-le-chanteur|Hémān]] attend. Son premier tour est le sixième, et il tombe sur Buqqiyyāhū (*1 Chroniques* 25:13). Aucun autre homme de la Bible ne porte ce nom.
 
 ## Voir aussi
 

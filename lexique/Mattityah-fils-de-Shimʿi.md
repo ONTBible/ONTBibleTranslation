@@ -8,7 +8,7 @@
 - *h* : à la fin du mot, il ne s'entend pas.
 - *tt* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας). Nom hébreu à la mode grecque : « don de Yāh ». Yāh est une forme courte de **YHWH**.
 

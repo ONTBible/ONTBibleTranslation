@@ -7,15 +7,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *sh* : le « ch » de « chat ».
 
-## Le shém
+## Le **Shém**
 
 (*Tařshīsh* / תַּרְשִׁישׁ). On ne sait pas ce que ce nom veut dire. Le même mot désigne une pierre précieuse, et un port très lointain.
 
 ## Un enfant au nom de port
 
-Tařshīsh est le sixième des sept fils de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Chroniques* 7:10). Sa tribu, Binyāmin, vit dans les collines, loin des grands voyages.
+Tařshīsh est le sixième des sept fils de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Chroniques* 7:10). Sa tribu, [[Binyamin|Binyāmin]], vit dans les collines, loin des grands voyages.
 
-Le port de Tařshīsh, lui, est au bout de la mer. On ne sait plus exactement où. C'est là que Yōnāh veut s'enfuir quand il monte sur un bateau (*Jonas* 1:3). Le texte n'explique pas pourquoi un enfant de Binyāmin a reçu ce nom.
+Le port de Tařshīsh, lui, est au bout de la mer. On ne sait plus exactement où. C'est là que [[Yonah|Yōnāh]] veut s'enfuir quand il monte sur un bateau (*Jonas* 1:3). Le texte n'explique pas pourquoi un enfant de [[Binyamin|Binyāmin]] a reçu ce nom.
 
 ## Voir aussi
 

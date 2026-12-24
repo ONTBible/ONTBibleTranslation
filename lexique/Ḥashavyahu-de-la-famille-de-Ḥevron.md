@@ -10,13 +10,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) veut dire « Yāhū a tenu compte ». *Yāhū* est une forme courte de **YHWH**.
 
 ## Mille sept cents hommes
 
-Tous les gens de Léwī ne travaillent pas au sanctuaire. Ḥăshavyāhū, de la famille de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], est à la tête de 1 700 hommes de valeur. Avec eux, il surveille le pays de Yisřāʾél à l'occident du fleuve Yařdén. Ils s'occupent là de deux choses à la fois : « *tout le travail de **YHWH** et le service du **mèlèkh*** » (*1 Chroniques* 26:30). De l'autre côté du fleuve, la même tâche revient à [[Yeriyyah|Yəřiyyāh]].
+Tous les gens de [[Lewi|Léwī]] ne travaillent pas au sanctuaire. Ḥăshavyāhū, de la famille de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], est à la tête de 1 700 hommes de valeur. Avec eux, il surveille le pays de [[Yisraʾel|Yisřāʾél]] à l'occident du fleuve [[Yarden|Yařdén]]. Ils s'occupent là de deux choses à la fois : « *tout le travail de **YHWH** et le service du **mèlèkh*** » (*1 Chroniques* 26:30). De l'autre côté du fleuve, la même tâche revient à [[Yeriyyah|Yəřiyyāh]].
 
 ## Le même nom
 

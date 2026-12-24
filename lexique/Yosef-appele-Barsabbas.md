@@ -6,13 +6,13 @@
 
 - *s* : celui de « sac », même entre deux voyelles.
 
-## Le shém
+## Le **Shém**
 
 (*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). Le grec écrit un nom hébreu, « il ajoute ». L'homme a deux autres noms : Barsabbas, en araméen, et Ioustos, du latin *Justus*, « le juste ».
 
 ## Celui que le sort n'a pas désigné
 
-Il manque un homme aux Douze, car Yəhūdāh l'Iskariōtēs est mort. Kéfāʾ propose de le remplacer. Il faut quelqu'un qui ait suivi Yéshūaʿ depuis la **təvīlāh** de Yōḥānān, l'immersion dans l'eau, jusqu'au dernier jour.
+Il manque un homme aux Douze, car [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] l'[[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]] est mort. [[Kefaʾ|Kéfāʾ]] propose de le remplacer. Il faut quelqu'un qui ait suivi [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] depuis la **təvīlāh** de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], l'immersion dans l'eau, jusqu'au dernier jour.
 
 Deux hommes conviennent : Yōséf et [[Mattityah-choisi-par-le-sort|Mattithyāh]] (*Actes* 1:23). On prie, puis on tire au sort. Le sort tombe sur l'autre. Yōséf avait donc tout vu depuis le début. Aucun livre ne parle de lui avant ce jour, ni après.
 

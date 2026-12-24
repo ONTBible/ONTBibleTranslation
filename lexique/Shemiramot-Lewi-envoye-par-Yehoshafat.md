@@ -9,15 +9,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
-## Le shém
+## Le **Shém**
 
 (*Shəmīřāmōth* / שְׁמִירָמוֹת) : on ne sait pas ce que ce nom veut dire.
 
 ## Un nom écrit de deux façons
 
-Dans ce verset, les lettres du nom sont dans un autre ordre : le M vient après le R. La tradition de lecture corrige, et l'on dit Shəmīřāmōth, comme pour [[Shemiramot-joueur-de-harpe-sous-Dawid|un musicien]] du temps de Dāwid (*1 Chroniques* 15:18).
+Dans ce verset, les lettres du nom sont dans un autre ordre : le Y (*yod*) vient après le R. La tradition de lecture corrige, et l'on dit Shəmīřāmōth, comme pour [[Shemiramot-joueur-de-harpe-sous-Dawid|un musicien]] du temps de [[Dawid|Dāwid]] (*1 Chroniques* 15:18).
 
-Celui-ci vit plus tard, sous le **mèlèkh** Yəhōshāfāt. C'est un des neuf Ləwiyyim envoyés dans les villes de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] pour enseigner le peuple (*2 Chroniques* 17:8). On le trouve au milieu de la liste, en cinquième place.
+Celui-ci vit plus tard, sous le **mèlèkh** [[Yehoshafat|Yəhōshāfāt]]. C'est un des neuf [[Lewi|Ləwiyyim]] envoyés dans les villes de [[Yehudah|Yəhūdāh]] pour enseigner le peuple (*2 Chroniques* 17:8). On le trouve au milieu de la liste, en cinquième place.
 
 ## Le même nom
 

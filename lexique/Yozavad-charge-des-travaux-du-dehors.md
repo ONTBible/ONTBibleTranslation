@@ -7,15 +7,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) commence par *Yō*, une forme courte de **YHWH**. La suite se rattache au verbe *zāvad*, faire un cadeau : « **YHWH** a donné ».
 
 ## Le travail à l'extérieur
 
-Yōzāvād est un des chefs des Ləwiyyim, les hommes de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Avec [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay]], il est chargé « *du travail extérieur de la maison de Dieu* » (*Néhémie* 11:16). Le texte ne précise pas lequel. Ce n'est pas le chant ni le service de l'intérieur, confiés à d'autres dans la même liste.
+Yōzāvād est un des chefs des [[Lewi|Ləwiyyim]], les hommes de la tribu de [[Lewi|Léwī]]. Avec [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay]], il est chargé « *du travail extérieur de la maison de Dieu* » (*Néhémie* 11:16). Le texte ne précise pas lequel. Ce n'est pas le chant ni le service de l'intérieur, confiés à d'autres dans la même liste.
 
-Un [[Yozavad-qui-explique-la-torah|Yōzāvād]] et un Shabbəthay aident aussi à expliquer la *tōřāh* au peuple rassemblé (*Néhémie* 8:7). Ce sont peut-être les deux mêmes hommes.
+Un [[Yozavad-qui-explique-la-torah|Yōzāvād]] et un [[Shabbetay-qui-explique-la-torah|Shabbəthay]] aident aussi à expliquer la *tōřāh* au peuple rassemblé (*Néhémie* 8:7). Ce sont peut-être les deux mêmes hommes.
 
 ## Le même nom
 

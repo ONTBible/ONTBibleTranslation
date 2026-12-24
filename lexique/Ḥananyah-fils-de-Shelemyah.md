@@ -8,13 +8,13 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ».
 
 ## Vers la fin du tour
 
-La liste des bâtisseurs a fait presque tout le tour de Yəřūshālayim. Il ne reste que quelques morceaux avant la porte des Brebis, d'où elle était partie. Ḥănanyāh en répare un avec [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] (*Néhémie* 3:30). Leur voisin est [[Meshullam-fils-de-Berekhyah|Məshullām]], qui travaille devant sa salle. Le texte dit « *un second morceau* ». Ḥănanyāh avait donc peut-être déjà travaillé ailleurs. Un [[Ḥananyah-le-parfumeur|Ḥănanyāh]] figure bien plus haut dans la liste, mais il est présenté comme parfumeur, sans nom de père.
+La liste des bâtisseurs a fait presque tout le tour de [[Yerushalayim|Yəřūshālayim]]. Il ne reste que quelques morceaux avant la porte des Brebis, d'où elle était partie. Ḥănanyāh en répare un avec [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] (*Néhémie* 3:30). Leur voisin est [[Meshullam-fils-de-Berekhyah|Məshullām]], qui travaille devant sa salle. Le texte dit « *un second morceau* ». Ḥănanyāh avait donc peut-être déjà travaillé ailleurs. Un [[Ḥananyah-le-parfumeur|Ḥănanyāh]] figure bien plus haut dans la liste, mais il est présenté comme parfumeur, sans nom de père.
 
 ## Voir aussi
 

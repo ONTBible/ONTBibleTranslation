@@ -7,7 +7,7 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה). Le nom veut dire « Yāh s'est paré », comme on met un bijou. *Yāh* est une forme courte de **YHWH**.
 
@@ -15,7 +15,7 @@
 
 [[Shimʿi-pere-de-Yaqim|Shimʿī]] a neuf fils. Les trois derniers sont dans le même verset : ʿĂdāyāh, [[Beraʾyah|Bəřāʾyāh]] et [[Shimrat|Shimřāth]] (*1 Chroniques* 8:21). Deux de ces trois noms finissent par *Yāh*.
 
-[[ʿAdayah-pere-de-Yedidah|Un autre ʿĂdāyāh]] est le grand-père d'un roi de Yəhūdāh, Yoʾshiyyāhū. Il vivait dans une petite ville, Botsqath (*2 Rois* 22:1).
+[[ʿAdayah-pere-de-Yedidah|Un autre ʿĂdāyāh]] est le grand-père d'un roi de [[Yehudah|Yəhūdāh]], [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Il vivait dans une petite ville, [[Botsqat|Botsqath]] (*2 Rois* 22:1).
 
 ## Voir aussi
 

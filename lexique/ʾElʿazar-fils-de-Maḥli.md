@@ -8,23 +8,23 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) veut dire « Dieu a secouru ».
 
 ## Des filles seulement
 
-ʾÈlʿāzāř est un Léwī de la famille de Məřāřī. [[Maḥli-fils-de-Merari|Maḥlī]], son père, a deux fils : lui et [[Qish-fils-de-Maḥli|Qīsh]] (*1 Chroniques* 23:21). « *ʾÈlʿāzāř mourut, et il n'eut pas de fils, mais des filles* » (*1 Chroniques* 23:22).
+ʾÈlʿāzāř est un [[Lewi|Léwī]] de la famille de [[Merari|Məřāřī]]. [[Maḥli-fils-de-Merari|Maḥlī]], son père, a deux fils : lui et [[Qish-fils-de-Maḥli|Qīsh]] (*1 Chroniques* 23:21). « *ʾÈlʿāzāř mourut, et il n'eut pas de fils, mais des filles* » (*1 Chroniques* 23:22).
 
-En Yisřāʾél, le nom et la part d'un homme passent par ses fils. Sans eux, sa maison peut s'éteindre.
+En [[Yisraʾel|Yisřāʾél]], le nom et la part d'un homme passent par ses fils. Sans eux, sa maison peut s'éteindre.
 
 ## Les cousins
 
-Les filles d'ʾÈlʿāzāř épousent leurs cousins, les fils de Qīsh (*1 Chroniques* 23:22). Le livre ne dit ni combien elles sont, ni comment elles s'appellent. Une règle ancienne va dans ce sens : une fille qui hérite de son père se marie dans sa propre tribu, pour que son bien n'en sorte pas (*Nombres* 36:8).
+Les filles d'ʾÈlʿāzāř épousent leurs cousins, les fils de [[Qish-fils-de-Maḥli|Qīsh]] (*1 Chroniques* 23:22). Le livre ne dit ni combien elles sont, ni comment elles s'appellent. Une règle ancienne va dans ce sens : une fille qui hérite de son père se marie dans sa propre tribu, pour que son bien n'en sorte pas (*Nombres* 36:8).
 
 ## Une maison sans chef
 
-Quand on répartit le service entre les Ləwiyyim, la branche d'ʾÈlʿāzāř n'a personne à présenter. La liste le note en quelques mots : « *Il n'avait pas de fils* » (*1 Chroniques* 24:28). Elle passe ensuite à Qīsh, dont le fils s'appelle [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Chroniques* 24:29).
+Quand on répartit le service entre les [[Lewi|Ləwiyyim]], la branche d'ʾÈlʿāzāř n'a personne à présenter. La liste le note en quelques mots : « *Il n'avait pas de fils* » (*1 Chroniques* 24:28). Elle passe ensuite à [[Qish-fils-de-Maḥli|Qīsh]], dont le fils s'appelle [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Chroniques* 24:29).
 
 ## Voir aussi
 

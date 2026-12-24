@@ -50,7 +50,7 @@ Après le Ḥurban de 70 de l'ère : le livre voit le Temple brûlé (ch. 27) �
 
 *Bə-řéʾshīth* 15 contracte en vingt et un versets une nuit immense. **YHWH** commande cinq animaux, [[ʾAvřām]] les partage, un rapace descend sur les corps, une *tařdémāh* tombe, une grande obscurité et un effroi le saisissent, il lui est dit quatre cents ans et une quatrième génération, un four fumant passe entre les morceaux — et le texte passe à [[Hāgāř]]. Ce livre relève ce que *Bə-řéʾshīth* laisse contracté :
 
-> *Que vit ʾAvřāhām dans la grande obscurité, entre les morceaux de la **Bəřīth** ?*
+> *Que vit [[ʾAvřāhām]] dans la grande obscurité, entre les morceaux de la **Bəřīth** ?*
 
 Sa réponse est architecturale, non morale : il fut porté au-dessus du firmament et il vit ==l'ordre du réel depuis le lieu où il est décidé== — le trône, les vivants, les étendues, puis l'histoire entière déployée comme une image sous ses yeux, jusqu'au sanctuaire brûlé et jusqu'à la fin. Ce que la **Bəřīth** engageait, il lui fut donné de le voir engagé.
 
@@ -94,7 +94,7 @@ Le livre a deux versants, et une charnière nette.
 | *L'échelle du discernement* | on ne prouve pas **ʾÉl**, on discerne qui assigne les fonctions | *Genèse* 1:14-18 (démythologisation des luminaires) |
 | Le sacrifice comme véhicule | la **Bəřīth** des morceaux n'est pas le cadre du livre : elle en est l'armature | *Bə-řéʾshīth* 15 (verrouillé) |
 | [[Yahōʾél]], le **malʾākh** qui porte le **Shém** | l'envoyé en qui le Nom habite — sa fonction *est* son **shém** | *Exode* 23:20-21 ; *Bə-řéʾshīth* 16 (ambiguïté déjà maintenue) |
-| *==ʿĂzāʾzél==, l'oiseau impur* | le rapace anonyme de *Genèse* 15:11, identifié ; défini par son lot, non par une nature | *Genèse* 15:11 ; *==Ḥănōkh==* 8-10 ; *Wa-yiqřāʾ* 16 |
+| [[ʿĂzāʾzél]], *l'oiseau impur* | le rapace anonyme de *Genèse* 15:11, identifié ; défini par son lot, non par une nature | *Genèse* 15:11 ; *==Ḥănōkh==* 8-10 ; *Wa-yiqřāʾ* 16 |
 | Le vêtement échangé | la **kāvōd** est un vêtement fonctionnel : ce qu'on quitte, un autre le reçoit | *Tōlədōth* (kāvōd d'**ʾĀdām**) ; 1QS 4:22-23 ; CD 3:20 |
 | *Les oiseaux non divisés* | la Torah dit qu'il ne les divisa pas, sans dire pourquoi — ici ils portent | *Genèse* 15:10 |
 | Le chant à la place de la prosternation | le support du geste ayant disparu, la fonction migre vers la voix | *Ésaïe* 6:3 ; 4Q400-407 (Cantiques du sabbat) |
@@ -111,11 +111,11 @@ Et une convergence qui mérite d'être relevée. Au chapitre 28, les traductions
 
 *(Voix méta — ces échos éclairent le livre du dehors ; ils n'entrent pas dans son corps.)*
 
-L'écho le plus net est aussi le plus surprenant. Dans *Bə-řéʾshīth ha-Yōḥānān* 8:56, Yéshūaʿ dit : « [[ʾAvřāhām]] *votre père a tressailli de voir mon jour ; il l'a vu, et il s'est réjoui.* » La phrase suppose acquise, chez ses auditeurs, ==une tradition où il fut montré à ʾAvřāhām ce qui viendrait== — ce qui est précisément la revendication de ce livre. Elle ne la tire pas d'ici, et ce livre ne la tire pas de là : les deux témoignent d'un réel qui circulait.
+L'écho le plus net est aussi le plus surprenant. Dans *Bə-řéʾshīth ha-Yōḥānān* 8:56, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « [[ʾAvřāhām]] *votre père a tressailli de voir mon jour ; il l'a vu, et il s'est réjoui.* » La phrase suppose acquise, chez ses auditeurs, ==une tradition où il fut montré à [[ʾAvřāhām]] ce qui viendrait== — ce qui est précisément la revendication de ce livre. Elle ne la tire pas d'ici, et ce livre ne la tire pas de là : les deux témoignent d'un réel qui circulait.
 
-Shāʾūl, une ou deux générations plus tôt, argumente tout entier sur le chapitre que ce livre traverse : « [[ʾAvřāhām]] *fit **ʾĕmūnā** à **ʾĔlohīm**, et cela lui fut compté comme **tsədāqāh*** » (*Genèse* 15:6, repris en *Romains* 4 et *Galates* 3). Deux lectures d'un même chapitre, proches dans le temps : l'une déploie ce qu'[[ʾAvřāhām]] *crut*, l'autre ce qu'il *vit*.
+[[Shaʾul-de-Tarsos|Shāʾūl]], une ou deux générations plus tôt, argumente tout entier sur le chapitre que ce livre traverse : « [[ʾAvřāhām]] *fit **ʾĕmūnā** à **ʾĔlohīm**, et cela lui fut compté comme **tsədāqāh*** » (*Genèse* 15:6, repris en *Romains* 4 et *Galates* 3). Deux lectures d'un même chapitre, proches dans le temps : l'une déploie ce qu'[[ʾAvřāhām]] *crut*, l'autre ce qu'il *vit*.
 
-Shāʾūl encore, ravi jusqu'au troisième ciel et ne sachant dire si ce fut dans le corps ou hors du corps (*2 Corinthiens* 12:2-4) : la montée d'[[ʾAvřāhām]] est du même ordre — portée, corporelle, sans que rien se détache. C'est la cosmologie native d'un Hébreu du Second Temple, non le vol d'une âme.
+[[Shaʾul-de-Tarsos|Shāʾūl]] encore, ravi jusqu'au troisième ciel et ne sachant dire si ce fut dans le corps ou hors du corps (*2 Corinthiens* 12:2-4) : la montée d'[[ʾAvřāhām]] est du même ordre — portée, corporelle, sans que rien se détache. C'est la cosmologie native d'un Hébreu du Second Temple, non le vol d'une âme.
 
 Enfin le *Maḥăzéh Yōḥānān* (n° 70), qui occupe dans la *Bəřīth Ḥădāshāh* le mode que ce livre ouvre dans la Kənèsèth : le trône, les vivants, les yeux, la trompette du rassemblement. Le vocabulaire est le même parce que la traversée est la même.
 
@@ -123,7 +123,7 @@ Enfin le *Maḥăzéh Yōḥānān* (n° 70), qui occupe dans la *Bəřīth Ḥ�
 
 *Découpage en **pāřāshiyyōth** proposé.* Les chapitres slavons sont indiqués entre parenthèses à titre de repère critique ; l'ONT suit la fonction accomplie, non la division du manuscrit.
 
-*La maison de ==Tèřaḥ== :* ① l'atelier, la pierre brisée et le bois consumé (sl. 1-4) → ② l'échelle du discernement (sl. 5-7) → ③ la voix, la sortie, le feu sur la maison (sl. 8).
+*La maison de [[Tèřaḥ]] :* ① l'atelier, la pierre brisée et le bois consumé (sl. 1-4) → ② l'échelle du discernement (sl. 5-7) → ③ la voix, la sortie, le feu sur la maison (sl. 8).
 
 *La charnière — la **Bəřīth** :* ④ les cinq animaux commandés et les quarante jours (sl. 9) → ⑤ [[Yahōʾél]] envoyé pour le relever (sl. 10-11) → ⑥ l'Horeb, les corps disposés, l'oiseau impur chassé (sl. 12-14).
 
@@ -135,7 +135,7 @@ Enfin le *Maḥăzéh Yōḥānān* (n° 70), qui occupe dans la *Bəřīth Ḥ�
 
 ## Ce qui n'entre pas au corps
 
-*Le chapitre slavon 29* — un homme sortant du côté gauche, celui des **gōyim**, que les uns adorent et que les autres frappent — est ==écarté== et tenu en note d'apparat comme fait de transmission. Box en 1918 et Rubinkiewicz y voient une addition chrétienne, le second pour les versets 3 à 13 seulement ; [Kulik](https://www.marquette.edu/maqom/kuliktranslation.html) garde le passage. L'ONT suit les premiers. Le motif du retrait n'est pas confessionnel : l'ONT inclut la *Bəřīth Ḥădāshāh* tout entière et tient les **shəlīḥīm** de Yéshūaʿ pour des témoins corroborants. Trois raisons, toutes internes au livre :
+*Le chapitre slavon 29* — un homme sortant du côté gauche, celui des **gōyim**, que les uns adorent et que les autres frappent — est ==écarté== et tenu en note d'apparat comme fait de transmission. Box en 1918 et Rubinkiewicz y voient une addition chrétienne, le second pour les versets 3 à 13 seulement ; [Kulik](https://www.marquette.edu/maqom/kuliktranslation.html) garde le passage. L'ONT suit les premiers. Le motif du retrait n'est pas confessionnel : l'ONT inclut la *Bəřīth Ḥădāshāh* tout entière et tient les **shəlīḥīm** de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour des témoins corroborants. Trois raisons, toutes internes au livre :
 
 - *c'est une greffe sur un témoin, non une couche du texte* — c'est le jugement de ces deux éditeurs, dans un livre que des chrétiens ont copié pendant des siècles. Même statut que les chapitres 1-2 et 15-16 de *Ḥăzōn ʿÈzřāʾ*, que l'ONT écarte déjà nommément pour ce motif ;
 - *elle contredit la structure de son hôte* — le livre vient d'assigner les deux lots ; faire sortir la figure décisive du côté gauche défait l'assignation qu'il construit ;
@@ -147,13 +147,13 @@ Que la même réalité soit portée ailleurs, et légitimement, ne change rien :
 
 ## Repères
 
-- [[Yahōʾél]] (*Yahōʾél* / יַהוֹאֵל) — ==nom propre== (non balisé), **malʾākh** envoyé relever [[ʾAvřāhām]]. Les manuscrits écrivent *Iaoil* ; la forme hébraïque est une restitution. Son **shém** compose YHW et **ʾÉl** : il *dit* sa fonction — l'envoyé en qui le Nom habite (*Exode* 23:21). Niveau 3 et glose à la première occurrence. Précédents : ==Mīkhāʾél== (*Tōlədōth*), ==Řāfāʾél== (*Sefar Gibbaraya*).
+- [[Yahōʾél]] (*Yahōʾél* / יַהוֹאֵל) — ==nom propre== (non balisé), **malʾākh** envoyé relever [[ʾAvřāhām]]. Les manuscrits écrivent *Iaoil* ; la forme hébraïque est une restitution. Son **shém** compose YHW et **ʾÉl** : il *dit* sa fonction — l'envoyé en qui le Nom habite (*Exode* 23:21). Niveau 3 et glose à la première occurrence. Précédents : [[Mīkhāʾél]] (*Tōlədōth*), [[Řāfāʾél]] (*Sefar Gibbaraya*).
 - [[ʿĂzāʾzél]] (*ʿĂzāʾzél* / עֲזָאזֵל) — ==nom propre== (non balisé), déjà nommé dans le corpus (*Sefar Gibbaraya*, parmi les **ʿīřīn**). Ici il parle : il vient en oiseau impur sur les corps de la **Bəřīth**, et son lot est ==la terre==. Défini par son domaine assigné, non par une nature — même logique fonctionnelle que le **malʾākh**. Traitement définitif réservé à son locus légal, *Wa-yiqřāʾ* 16.
 - **ʿōlām** (*ʿōlām* / עוֹלָם) — *intraduisible déjà posé* (premier emploi *Genèse* 3:22). Restitué sous le slavon *vekъ* là où les traductions donnent « âges » ou « siècle ». Le livre s'ouvre sur la promesse de les montrer et se referme sur « *une heure de l'**ʿōlām*** ».
 - **kāvōd** (*kāvōd* / כָּבוֹד) — *intraduisible déjà posé*. Pièce maîtresse du livre sous la forme du ==vêtement== : ce qu'un être du domaine haut a quitté est mis en réserve pour [[ʾAvřāhām]]. Même ontologie que la **kāvōd** d'ʾĀdām (*Tōlədōth*), et même logique **kāvōd** / *qālal* que *Bə-řéʾshīth* 7-8.
 - **mèřkāvāh**, **malʾākh**, **mishpāt**, **bəřīth**, **gōyim**, **tsədāqāh**, **shém** — *tous déjà posés*. Ce livre n'introduit ==aucun intraduisible neuf== : il réactive un vocabulaire acquis dans un registre nouveau.
 - *Vocabulaire hébreu restitué et traduit* — *ḥayyōth* (les vivants), *ʾōfannīm* (les roues), *tařdémāh* (déjà posé, *Genèse* 15:12), *gan* (le Jardin) : traduits dans le corps, niveau 3 restitué comme repère critique.
-- Noms propres déjà dans le corpus : [[ʾAvřāhām]], [[Tèřaḥ]], Nāḥōř, [[Hāřān]] le frère et [[Ḥāřān]] la ville (*Bə-řéʾshīth* 11-12, verrouillés). **ʾĀdām** et [[Ḥawwāh]] au Jardin (sl. 23) sont des ==personnes nommées==.
+- Noms propres déjà dans le corpus : [[ʾAvřāhām]], [[Tèřaḥ]], [[Naḥor-fils-de-Teraḥ|Nāḥōř]], [[Hāřān]] le frère et [[Ḥāřān]] la ville (*Bə-řéʾshīth* 11-12, verrouillés). **ʾĀdām** et [[Ḥawwāh]] au Jardin (sl. 23) sont des ==personnes nommées==.
 - *Fondations parallèles* : ==*Bə-řéʾshīth* 15== avant tout (l'armature entière) ; *Bə-řéʾshīth* 1 (les luminaires démythologisés), *Bə-řéʾshīth* 11-12 ([[Tèřaḥ]], *lèkh-ləkhā*), *Bə-řéʾshīth* 16 (le **malʾākh** ambigu) ; Yəḥèzqéʾl 1 et 8-11 ; Daniel 7 ; *==Ḥănōkh==* 8-10 ; *Yōvəlīm* 11-12.
 
 ## Sources à consulter

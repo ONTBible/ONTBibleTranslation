@@ -9,7 +9,7 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *zz* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל). Le nom veut dire « Ma force est **ʾÉl** ».
 
@@ -17,21 +17,21 @@
 
 ʿUzzīʾél est le dernier des quatre fils de [[Qehat|Qəhāth]], et l'oncle d'[[ʾAharon|ʾAhăřon]].
 
-Au désert, un malheur frappe la maison d'ʾAhăřon. Deux de ses fils apportent devant **YHWH** un feu qu'il n'avait pas demandé. Un feu sort et les tue. Il faut enlever les corps, et leur père ne doit pas quitter la tente.
+Au désert, un malheur frappe la maison d'[[ʾAharon|ʾAhăřon]]. Deux de ses fils apportent devant **YHWH** un feu qu'il n'avait pas demandé. Un feu sort et les tue. Il faut enlever les corps, et leur père ne doit pas quitter la tente.
 
-Moshèh appelle alors [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]] et ʾÈltsāfān, « *fils de ʿUzzīʾél, oncle d'ʾAhăřon* » (*Lévitique* 10:4). Les deux cousins s'approchent et emportent les morts hors du camp, dans leurs tuniques.
+[[Mosheh|Moshèh]] appelle alors [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]] et [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]], « *fils de ʿUzzīʾél, oncle d'[[ʾAharon|ʾAhăřon]]* » (*Lévitique* 10:4). Les deux cousins s'approchent et emportent les morts hors du camp, dans leurs tuniques.
 
 ## La plus jeune branche à la tête des autres
 
-Les descendants des quatre frères forment un seul groupe, celui de Qəhāth. Ils campent au midi de la tente de **YHWH**. À chaque départ, ils portent le coffre, la table et le chandelier.
+Les descendants des quatre frères forment un seul groupe, celui de [[Qehat|Qəhāth]]. Ils campent au midi de la tente de **YHWH**. À chaque départ, ils portent le coffre, la table et le chandelier.
 
-On attendrait à leur tête un fils de l'aîné. C'est pourtant [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], « *fils de ʿUzzīʾél* » (*Nombres* 3:30), qui les commande. C'est le même homme qu'ʾÈltsāfān : son nom s'écrit de deux façons. Le texte n'explique pas ce choix.
+On attendrait à leur tête un fils de l'aîné. C'est pourtant [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], « *fils de ʿUzzīʾél* » (*Nombres* 3:30), qui les commande. C'est le même homme qu'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] : son nom s'écrit de deux façons. Le texte n'explique pas ce choix.
 
 ## Cent douze hommes pour le coffre
 
-Au temps de Dāwid, la famille existe toujours. Quand le coffre de **YHWH** monte à Yəřūshālayim, elle envoie [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv]], son **sař**, son chef, avec cent douze hommes (*1 Chroniques* 15:10). Les gens d'ʾĔlītsāfān sont comptés à part : ils sont deux cents.
+Au temps de [[Dawid|Dāwid]], la famille existe toujours. Quand le coffre de **YHWH** monte à [[Yerushalayim|Yəřūshālayim]], elle envoie [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv]], son **sař**, son chef, avec cent douze hommes (*1 Chroniques* 15:10). Les gens d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] sont comptés à part : ils sont deux cents.
 
-Puis Dāwid répartit le travail pour la maison que son fils va bâtir. Deux chefs sont inscrits pour ʿUzzīʾél : [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]], le premier, et Yishshiyyāh, le second (*1 Chroniques* 23:20).
+Puis [[Dawid|Dāwid]] répartit le travail pour la maison que son fils va bâtir. Deux chefs sont inscrits pour ʿUzzīʾél : [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]], le premier, et [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]], le second (*1 Chroniques* 23:20).
 
 ## Voir aussi
 

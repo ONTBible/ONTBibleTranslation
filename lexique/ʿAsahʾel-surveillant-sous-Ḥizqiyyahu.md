@@ -9,13 +9,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂsāhʾél* / עֲשָׂהאֵל) veut dire « Dieu a fait ».
 
 ## Après le coureur
 
-Le [[ʿAsahʾel|premier ʿĂsāhʾél]] de la Bible courait « *comme une gazelle* » et mourut à la guerre, au temps de Dāwid (*2 Samuel* 2:18). Celui-ci a une tâche plus calme. Il surveille les réserves du Temple : le grain, l'huile et le vin donnés par le peuple. Il est le quatrième des dix hommes placés sous [[Konanyahu|Kōnanyāhū]] (*2 Chroniques* 31:13).
+Le [[ʿAsahʾel|premier ʿĂsāhʾél]] de la Bible courait « *comme une gazelle* » et mourut à la guerre, au temps de [[Dawid|Dāwid]] (*2 Samuel* 2:18). Celui-ci a une tâche plus calme. Il surveille les réserves du Temple : le grain, l'huile et le vin donnés par le peuple. Il est le quatrième des dix hommes placés sous [[Konanyahu|Kōnanyāhū]] (*2 Chroniques* 31:13).
 
 ## Le même nom
 

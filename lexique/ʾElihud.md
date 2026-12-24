@@ -9,7 +9,7 @@
 - *ou* : comme dans « loup ».
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīhūd* / אֱלִיהוּד | *Elioud* / Ἐλιούδ). Le texte n'a que la forme grecque. On y reconnaît deux mots hébreux : **ʾÉl**, Dieu, et *hōd*, la majesté.
 
@@ -17,7 +17,7 @@
 
 Ce nom n'est écrit nulle part dans les livres hébreux de la Bible. Il ne se lit que chez *Matthieu*, qui place ʾĔlīhūd entre [[Akheim]], son père, et [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]], son fils (*Matthieu* 1:14-15).
 
-Après lui viennent encore ʾÈlʿāzāř, Mattān et Yaʿăqov. Puis la liste arrive à [[Yosef-epoux-de-Miryam|Yōséf]], et l'on retrouve enfin quelqu'un dont l'histoire est racontée.
+Après lui viennent encore [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]], [[Mattan-fils-d-ʾElʿazar|Mattān]] et [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]]. Puis la liste arrive à [[Yosef-epoux-de-Miryam|Yōséf]], et l'on retrouve enfin quelqu'un dont l'histoire est racontée.
 
 ## Voir aussi
 

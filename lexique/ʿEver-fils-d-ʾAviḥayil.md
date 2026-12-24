@@ -8,15 +8,15 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʿÉvèř* / עֵבֶר). Le même mot désigne en hébreu l'autre rive, ce qui est de l'autre côté.
 
 ## De l'autre côté du fleuve
 
-Pour quelqu'un de Yəřūshālayim, ce ʿÉvèř porte bien son nom : sa tribu, celle de Gād, vit de l'autre côté du Yařdén. Le texte ne fait pas lui-même ce rapprochement.
+Pour quelqu'un de [[Yerushalayim|Yəřūshālayim]], ce ʿÉvèř porte bien son nom : sa tribu, celle de [[Gad-fils-de-Yaʿaqov|Gād]], vit de l'autre côté du [[Yarden|Yařdén]]. Le texte ne fait pas lui-même ce rapprochement.
 
-ʿÉvèř est le dernier de sept frères. Le verset donne leurs noms, puis il compte : « *sept* » (*1 Chroniques* 5:13). Un [[ʿEver|ʿÉvèř]] bien plus ancien est un ancêtre d'ʾAvřāhām (*Genèse* 11:16-26).
+ʿÉvèř est le dernier de sept frères. Le verset donne leurs noms, puis il compte : « *sept* » (*1 Chroniques* 5:13). Un [[ʿEver|ʿÉvèř]] bien plus ancien est un ancêtre d'[[ʾAvraham|ʾAvřāhām]] (*Genèse* 11:16-26).
 
 ## Voir aussi
 

@@ -7,17 +7,17 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Mīkhāʾ* / מִיכָא) est une autre façon d'écrire Mīkhāh : « qui est comme **YHWH** ? ».
 
 ## Une dîme de la dîme
 
-Mīkhāʾ est le neuvième des dix-sept Ləwiyyim qui scellent l'engagement du peuple. [[Reḥov-Lewi-qui-scelle-l-engagement|Řəḥōv]] le suit (*Néhémie* 10:12 (10:11)).
+Mīkhāʾ est le neuvième des dix-sept [[Lewi|Ləwiyyim]] qui scellent l'engagement du peuple. [[Reḥov-Lewi-qui-scelle-l-engagement|Řəḥōv]] le suit (*Néhémie* 10:12 (10:11)).
 
-Une des promesses les concerne directement. Chacun donnera aux Ləwiyyim la dixième partie de ce que produit sa terre. Eux, à leur tour, porteront un dixième de ce dixième dans les réserves du temple (*Néhémie* 10:38-39 (10:37-38)).
+Une des promesses les concerne directement. Chacun donnera aux [[Lewi|Ləwiyyim]] la dixième partie de ce que produit sa terre. Eux, à leur tour, porteront un dixième de ce dixième dans les réserves du temple (*Néhémie* 10:38-39 (10:37-38)).
 
-Un [[Mikhaʾ-fils-de-Zikhri|autre Mīkhāʾ]], Léwī lui aussi, est l'ancêtre d'un chanteur (*Néhémie* 11:17).
+Un [[Mikhaʾ-fils-de-Zikhri|autre Mīkhāʾ]], [[Lewi|Léwī]] lui aussi, est l'ancêtre d'un chanteur (*Néhémie* 11:17).
 
 ## Le même nom
 

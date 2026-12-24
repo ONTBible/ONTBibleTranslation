@@ -10,7 +10,7 @@
 - *ou* : comme dans « loup ».
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥilqiyyāhū* / חִלְקִיָּהוּ). Le nom veut dire « ma part, c'est Yāh ». *Yāh* est une forme courte de **YHWH**.
 
@@ -24,13 +24,13 @@ On ne demande pas de comptes à ces ouvriers. Ils travaillent honnêtement, dit 
 
 Pendant qu'on sort l'argent, Ḥilqiyyāhū tombe sur un livre (*2 Chroniques* 34:14). Il l'annonce au scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] : « *J'ai trouvé le livre de la* tōřāh *dans la maison de **YHWH*** » (*2 Rois* 22:8). La *tōřāh* est l'enseignement donné par **YHWH**.
 
-Le texte ne dit pas où était ce livre, ni depuis combien de temps on l'avait perdu de vue. Shāfān le lit au **mèlèkh**, qui déchire ses vêtements.
+Le texte ne dit pas où était ce livre, ni depuis combien de temps on l'avait perdu de vue. [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] le lit au **mèlèkh**, qui déchire ses vêtements.
 
-Ḥilqiyyāhū part alors à la tête de cinq hommes pour consulter [[Ḥuldah|Ḥuldāh]], qui porte la parole de **YHWH** (*2 Rois* 22:14). C'est donc une femme de la ville qui dit au grand **kohén** ce que **YHWH** pense de tout cela.
+Ḥilqiyyāhū part alors avec quatre hommes pour consulter [[Ḥuldah|Ḥuldāh]], qui porte la parole de **YHWH** (*2 Rois* 22:14). C'est donc une femme de la ville qui dit au grand **kohén** ce que **YHWH** pense de tout cela.
 
 ## Il vide le temple
 
-Le **mèlèkh** lui donne un nouvel ordre : sortir du temple tous les objets faits pour Baʿal, pour ʾĂshéřāh et pour l'armée du ciel. Baʿal et ʾĂshéřāh sont des dieux du pays, et l'armée du ciel, ce sont les astres. ==Ces objets étaient dans la maison même de **YHWH**.== On les brûle hors de la ville, dans les champs du Qidřōn (*2 Rois* 23:4).
+Le **mèlèkh** lui donne un nouvel ordre : sortir du temple tous les objets faits pour [[Baʿal]], pour [[ʾAsherah|ʾĂshéřāh]] et pour l'armée du ciel. [[Baʿal]] et [[ʾAsherah|ʾĂshéřāh]] sont des dieux du pays, et l'armée du ciel, ce sont les astres. ==Ces objets étaient dans la maison même de **YHWH**.== On les brûle hors de la ville, dans les champs du [[Qidron|Qidřōn]] (*2 Rois* 23:4).
 
 Puis on célèbre une grande fête de Pèsaḥ. Ḥilqiyyāhū est nommé avec deux autres responsables de la maison d'**ʾĔlohīm**. À eux trois, ils donnent aux **kohănīm** deux mille six cents bêtes du petit bétail et trois cents bœufs (*2 Chroniques* 35:8).
 
@@ -38,13 +38,13 @@ Puis on célèbre une grande fête de Pèsaḥ. Ḥilqiyyāhū est nommé avec d
 
 Son père s'appelle [[Shallum-fils-de-Tsadoq|Shallūm]] dans une liste (*1 Chroniques* 5:39 (6:13)), Məshullām dans une autre (*1 Chroniques* 9:11). Les deux noms se ressemblent beaucoup en hébreu, et il s'agit sans doute du même homme.
 
-Parmi ses descendants, il y a ʿÈzřāʾ, le scribe qui reviendra de Bāvèl avec la *tōřāh* (*Esdras* 7:1). Le nom de Ḥilqiyyāhū figure dans la liste de ses pères.
+Parmi ses descendants, il y a [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], le scribe qui reviendra de [[Bavel|Bāvèl]] avec la *tōřāh* (*Esdras* 7:1). Le nom de Ḥilqiyyāhū figure dans la liste de ses pères.
 
 ## Voir aussi
 
 Sa maison : [[Shallum-fils-de-Tsadoq|Shallūm]] son père.
 
-Ses enfants : [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh]] et [[Gemaryah|Gəmařyāh]].
+Son fils : [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh]].
 
 ## Le même nom
 

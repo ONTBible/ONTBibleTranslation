@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה). Le nom veut dire « Yāh a promis ». *Yāh* est une forme courte de **YHWH**.
 
 ## Au milieu de quatre pères
 
-Le livre de [[Tsefanyah|Tsəfanyāh]] commence par une longue série de pères : Kūshī, Gədalyāh, ʾĂmařyāh, Ḥizqiyyāh (*Sophonie* 1:1). ʾĂmařyāh est l'arrière-grand-père. D'ordinaire, un livre de ce genre nomme le père et s'arrête là.
+Le livre de [[Tsefanyah|Tsəfanyāh]] commence par une longue série de pères : [[Kushi-fils-de-Gedalyah|Kūshī]], [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], ʾĂmařyāh, [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] (*Sophonie* 1:1). ʾĂmařyāh est l'arrière-grand-père. D'ordinaire, un livre de ce genre nomme le père et s'arrête là.
 
 Si son propre père, [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]], est le **mèlèkh** qui portait ce nom, alors ʾĂmařyāh était fils de roi. Le texte ne le dit pas. Aucun autre livre ne donne à ce roi un fils de ce nom.
 

@@ -7,21 +7,21 @@
 - *sh* : le « ch » de « chat ».
 - *t* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*Shāfāt* / שָׁפָט). Le nom veut dire « il a jugé ».
 
 ## Une ferme à ʾĀvél Məḥōlāh
 
-Shāfāt est le père d'[[ʾElishaʿ|ʾĔlīshāʿ]]. La famille vit à ʾĀvél Məḥōlāh. Elle a de la terre et des bêtes : quand [[ʾEliyyahu|ʾÉliyyāhū]] arrive, douze paires de bœufs labourent, et le fils mène la dernière (*1 Rois* 19:19).
+Shāfāt est le père d'[[ʾElishaʿ|ʾĔlīshāʿ]]. La famille vit à [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. Elle a de la terre et des bêtes : quand [[ʾEliyyahu|ʾÉliyyāhū]] arrive, douze paires de bœufs labourent, et le fils mène la dernière (*1 Rois* 19:19).
 
-ʾÉliyyāhū jette son manteau sur le jeune homme. C'est un appel à le suivre. ʾĔlīshāʿ demande une seule chose : « *Que j'embrasse mon père et ma mère, et j'irai derrière toi* » (*1 Rois* 19:20). Puis il tue sa paire de bœufs, fait un repas pour les gens, et part.
+[[ʾEliyyahu|ʾÉliyyāhū]] jette son manteau sur le jeune homme. C'est un appel à le suivre. [[ʾElishaʿ|ʾĔlīshāʿ]] demande une seule chose : « *Que j'embrasse mon père et ma mère, et j'irai derrière toi* » (*1 Rois* 19:20). Puis il tue sa paire de bœufs, fait un repas pour les gens, et part.
 
 ## « Fils de Shāfāt »
 
-Le nom du père suit ensuite le fils jusque chez les **məlākhīm**. En pleine guerre, on cherche un **nāvīʾ**. Un serviteur répond : « *Il y a ici ʾĔlīshāʿ, fils de Shāfāt* » (*2 Rois* 3:11).
+Le nom du père suit ensuite le fils jusque chez les **məlākhīm**. En pleine guerre, on cherche un **nāvīʾ**. Un serviteur répond : « *Il y a ici [[ʾElishaʿ|ʾĔlīshāʿ]], fils de Shāfāt* » (*2 Rois* 3:11).
 
-Plus tard, Shoməřōn est assiégée et meurt de faim. Le **mèlèkh**, hors de lui, jure de faire tomber « *la tête d'ʾĔlīshāʿ, fils de Shāfāt* » le jour même (*2 Rois* 6:31). Il n'y arrivera pas.
+Plus tard, [[Shomron|Shoməřōn]] est assiégée et meurt de faim. Le **mèlèkh**, hors de lui, jure de faire tomber « *la tête d'[[ʾElishaʿ|ʾĔlīshāʿ]], fils de Shāfāt* » le jour même (*2 Rois* 6:31). Il n'y arrivera pas.
 
 ## Voir aussi
 

@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *n* : il s'entend : on dit *ou*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥānūn* / חָנוּן) veut dire « celui à qui l'on montre de la faveur ».
 
 ## Le sixième
 
-Ḥānūn est présenté d'une façon rare : « *Ḥānūn, fils de Tsālāf, le sixième* » (*Néhémie* 3:30). Il avait donc au moins cinq frères plus âgés. Aucun d'eux n'est nommé sur le chantier. Pourquoi avoir noté son rang ? Le livre ne l'explique pas. Il répare un second morceau de la muraille avec [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]]. Un autre [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] a refait la porte de la Vallée, à l'opposé de la ville (*Néhémie* 3:13).
+Ḥānūn est présenté d'une façon rare : « *Ḥānūn, fils de [[Tsalaf|Tsālāf]], le sixième* » (*Néhémie* 3:30). Il avait donc au moins cinq frères plus âgés. Aucun d'eux n'est nommé sur le chantier. Pourquoi avoir noté son rang ? Le livre ne l'explique pas. Il répare un second morceau de la muraille avec [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]]. Un autre [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] a refait la porte de la Vallée, à l'opposé de la ville (*Néhémie* 3:13).
 
 ## Voir aussi
 

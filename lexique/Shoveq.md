@@ -8,7 +8,7 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *q* : un *k* fait tout au fond de la bouche, contre la luette.
 
-## Le shém
+## Le **Shém**
 
 (*Shōvéq* / שׁוֹבֵק) veut peut-être dire « celui qui laisse », celui qui abandonne.
 
@@ -16,7 +16,7 @@
 
 Shōvéq est le trente-cinquième des chefs du peuple, après [[Pilḥaʾ|Pilḥāʾ]] (*Néhémie* 10:25 (10:24)). Personne d'autre ne porte ce nom.
 
-Le document qu'il scelle se termine par ces mots : « *nous n'abandonnerons pas la maison de notre Dieu* » (*Néhémie* 10:40 (10:39)). Le verbe hébreu n'est pas celui de son nom, et le texte ne joue pas avec. Cette promesse ne tient pas longtemps. Nəḥèmyāh s'absente, et à son retour il demande : « *Pourquoi la maison de Dieu est-elle abandonnée ?* » (*Néhémie* 13:11).
+Le document qu'il scelle se termine par ces mots : « *nous n'abandonnerons pas la maison de notre Dieu* » (*Néhémie* 10:40 (10:39)). Le verbe hébreu n'est pas celui de son nom, et le texte ne joue pas avec. Cette promesse ne tient pas longtemps. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] s'absente, et à son retour il demande : « *Pourquoi la maison de Dieu est-elle abandonnée ?* » (*Néhémie* 13:11).
 
 ## D'où nous le savons
 

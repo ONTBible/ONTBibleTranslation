@@ -8,21 +8,21 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
-(*ʿOřév* / עֹרֵב). Le nom veut dire « corbeau ». L'homme pris avec lui s'appelle Zəʾév, « loup ».
+(*ʿOřév* / עֹרֵב). Le nom veut dire « corbeau ». L'homme pris avec lui s'appelle [[Zeʾev|Zəʾév]], « loup ».
 
 ## Le rocher qui porte son nom
 
-ʿOřév est l'un des deux **sāřīm** de Midyān, ses chefs de guerre. [[Gidʿon|Gidʿōn]] a surpris leur camp en pleine nuit, et l'armée s'enfuit vers le fleuve Yařdén. Les hommes d'ʾÈfřayim lui coupent la route.
+ʿOřév est l'un des deux **sāřīm** de [[Midyan|Midyān]], ses chefs de guerre. [[Gidʿon|Gidʿōn]] a surpris leur camp en pleine nuit, et l'armée s'enfuit vers le fleuve [[Yarden|Yařdén]]. Les hommes d'[[ʾEfrayim|ʾÈfřayim]] lui coupent la route.
 
-Ils prennent ʿOřév et [[Zeʾev|Zəʾév]]. ==Ils tuent ʿOřév « *au rocher de ʿOřév* »== et portent les deux têtes à Gidʿōn, de l'autre côté du fleuve (*Juges* 7:25). Le lieu garde le nom de l'homme.
+Ils prennent ʿOřév et [[Zeʾev|Zəʾév]]. ==Ils tuent ʿOřév « *au rocher de ʿOřév* »== et portent les deux têtes à [[Gidʿon|Gidʿōn]], de l'autre côté du fleuve (*Juges* 7:25). Le lieu garde le nom de l'homme.
 
 ## Ce qu'on fait de sa mort
 
-Les hommes d'ʾÈfřayim étaient furieux : Gidʿōn ne les avait pas appelés au combat. Il les calme en rappelant cette prise. **ʾĔlohīm** a livré ʿOřév et Zəʾév entre vos mains, leur dit-il ; qu'ai-je fait, moi, à côté de vous ? Leur colère tombe (*Juges* 8:3).
+Les hommes d'[[ʾEfrayim|ʾÈfřayim]] étaient furieux : [[Gidʿon|Gidʿōn]] ne les avait pas appelés au combat. Il les calme en rappelant cette prise. **ʾĔlohīm** a livré ʿOřév et [[Zeʾev|Zəʾév]] entre vos mains, leur dit-il ; qu'ai-je fait, moi, à côté de vous ? Leur colère tombe (*Juges* 8:3).
 
-Le rocher revient chez *Ésaïe*. **YHWH** frappera ʾAshshūř comme il a frappé « *Midyān au rocher de ʿOřév* » (*Ésaïe* 10:26). Et un psaume demande que les ennemis d'aujourd'hui finissent comme ʿOřév et comme Zəʾév (*Psaumes* 83:12 (83:11)).
+Le rocher revient chez *Ésaïe*. **YHWH** frappera [[ʾAssur|ʾAshshūř]] comme il a frappé « [[Midyan|Midyān]] *au rocher de ʿOřév* » (*Ésaïe* 10:26). Et un psaume demande que les ennemis d'aujourd'hui finissent comme ʿOřév et comme [[Zeʾev|Zəʾév]] (*Psaumes* 83:12 (83:11)).
 
 ## D'où nous le savons
 

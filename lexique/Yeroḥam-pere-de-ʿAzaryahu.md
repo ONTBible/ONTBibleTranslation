@@ -9,13 +9,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *m* : il s'entend : on dit *a*, puis *m*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
 (*Yəřoḥām* / יְרֹחָם) veut dire « qu'on ait pitié de lui ». C'est un souhait pour l'enfant qui vient de naître.
 
 ## Le premier père de la liste
 
-Cinq officiers s'engagent avec le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] contre ʿĂthalyāhū, qui règne à Yəřūshālayim. Chacun est nommé avec son père. La liste s'ouvre sur « *ʿĂzařyāhū fils de Yəřoḥām* » (*2 Chroniques* 23:1).
+Cinq officiers s'engagent avec le **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] contre [[ʿAtalyah|ʿĂthalyāhū]], qui règne à [[Yerushalayim|Yəřūshālayim]]. Chacun est nommé avec son père. La liste s'ouvre sur « [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]] *fils de Yəřoḥām* » (*2 Chroniques* 23:1).
 
 Ce père est utile au récit : un [[ʿAzaryahu-fils-de-ʿOved|second ʿĂzařyāhū]] se trouve parmi les cinq. Sans le nom de Yəřoḥām, on ne saurait pas de qui l'on parle.
 

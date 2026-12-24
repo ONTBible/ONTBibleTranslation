@@ -8,13 +8,13 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) veut dire « **ʾÉl** est secours ». **ʾÉl** est un nom de Dieu.
 
 ## Une main donnée
 
-Après trois mois d'enquête, la liste des hommes mariés à des étrangères est prête. Les **kohănīm** viennent en tête. ʾĔlīʿèzèř est le deuxième, après [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh]] (*Esdras* 10:18). Il est de la famille de [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]], le grand **kohén** du premier retour.
+Après trois mois d'enquête, la liste des hommes mariés à des étrangères est prête. Les **kohănīm** viennent en tête. ʾĔlīʿèzèř est le deuxième, après [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh]] (*Esdras* 10:18). Il est de la famille de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], le grand **kohén** du premier retour.
 
 Lui et les siens « *donnèrent leur main* » : ils s'engagent à renvoyer leurs femmes. Ils offrent un bélier pour leur faute (*Esdras* 10:19). Ce que ces femmes sont devenues, le livre ne le raconte pas.
 

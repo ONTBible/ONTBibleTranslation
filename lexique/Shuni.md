@@ -7,15 +7,15 @@
 - *sh* : le « ch » de « chat ».
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Shūnī* / שׁוּנִי). On ne sait pas ce que ce nom veut dire.
 
 ## Troisième dans les deux listes
 
-Shūnī est le troisième fils de [[Gad-fils-de-Yaʿaqov|Gād]]. Il est nommé deux fois, à deux moments importants : le départ de la famille pour Mitsřayim (*Genèse* 46:16), et le compte du peuple avant l'entrée en Kənaʿan (*Nombres* 26:15).
+Shūnī est le troisième fils de [[Gad-fils-de-Yaʿaqov|Gād]]. Il est nommé deux fois, à deux moments importants : le départ de la famille pour [[Mitsrayim|Mitsřayim]] (*Genèse* 46:16), et le compte du peuple avant l'entrée en [[Kenaʿan|Kənaʿan]] (*Nombres* 26:15).
 
-La première fois, c'est un petit-fils de Yaʿăqov parmi d'autres. La seconde, son nom est celui d'un clan entier. La Bible ne dit rien de ce qui s'est passé pour lui entre les deux.
+La première fois, c'est un petit-fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] parmi d'autres. La seconde, son nom est celui d'un clan entier. La Bible ne dit rien de ce qui s'est passé pour lui entre les deux.
 
 ## Voir aussi
 

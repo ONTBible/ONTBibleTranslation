@@ -8,13 +8,13 @@
 - *ou* : comme dans « loup ».
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Yāshūv* / יָשׁוּב) veut dire « il reviendra », du verbe *shūv*, revenir.
 
 ## Un nom ancien
 
-Du temps de Moshèh, un clan de Yisřāʾél portait déjà le nom de son ancêtre [[Yashuv-fils-de-Yissakhar|Yāshūv]] (*Nombres* 26:24). Celui-ci vit bien plus tard, après le retour de Bāvèl. Il est de la famille de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]], qui comptait 642 hommes au premier retour (*Esdras* 2:10). Il est le quatrième des six hommes de cette famille qui ont épousé des étrangères (*Esdras* 10:29).
+Du temps de [[Mosheh|Moshèh]], un clan de [[Yisraʾel|Yisřāʾél]] portait déjà le nom de son ancêtre [[Yashuv-fils-de-Yissakhar|Yāshūv]] (*Nombres* 26:24). Celui-ci vit bien plus tard, après le retour de [[Bavel|Bāvèl]]. Il est de la famille de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]], qui comptait 642 hommes au premier retour (*Esdras* 2:10). Il est le quatrième des six hommes de cette famille qui ont épousé des étrangères (*Esdras* 10:29).
 
 ## Le même nom
 

@@ -8,9 +8,9 @@ Le grec peut vouloir dire « le fils » ou « un fils ». Dans *Luc* 23:47, 
 
 ## Pilatos l'interroge
 
-Le soir, [[Yosef-de-Harimataia|Yōséf]], un homme de Harimathaia, vient demander le corps. [[Pilatos]], le gouverneur, s'étonne que Yéshūaʿ soit déjà mort. Sur une croix, on pouvait mettre des jours à mourir. Il fait donc appeler le centurion et lui demande si c'est vrai, et depuis longtemps (*Marc* 15:44).
+Le soir, [[Yosef-de-Harimataia|Yōséf]], un homme de [[Harimathaia]], vient demander le corps. [[Pilatos]], le gouverneur, s'étonne que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] soit déjà mort. Sur une croix, on pouvait mettre des jours à mourir. Il fait donc appeler le centurion et lui demande si c'est vrai, et depuis longtemps (*Marc* 15:44).
 
-Le centurion le confirme. Alors seulement Pilatos donne le corps à Yōséf (*Marc* 15:45). ==La mort de Yéshūaʿ a été constatée par l'officier qui montait la garde.==
+Le centurion le confirme. Alors seulement [[Pilatos]] donne le corps à [[Yosef-de-Harimataia|Yōséf]] (*Marc* 15:45). ==La mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a été constatée par l'officier qui montait la garde.==
 
 ## D'où nous le savons
 

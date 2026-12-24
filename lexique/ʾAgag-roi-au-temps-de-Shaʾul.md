@@ -6,33 +6,33 @@
 
 - *ʾ* : au début du mot, on l'entend à peine : la voix part d'un coup net.
 
-## Le shém
+## Le **Shém**
 
-(*ʾĂgāg* / אֲגָג). Le nom veut peut-être dire « violent ». Un ʾĂgāg est déjà nommé bien plus tôt, dans les paroles de Bilʿām (*Nombres* 24:7). C'était peut-être un nom que plusieurs rois de ʿĂmāléq ont porté.
+(*ʾĂgāg* / אֲגָג). Le nom veut peut-être dire « violent ». Un ʾĂgāg est déjà nommé bien plus tôt, dans les paroles de [[Bilʿam|Bilʿām]] (*Nombres* 24:7). C'était peut-être un nom que plusieurs rois de [[ʿAmaleq|ʿĂmāléq]] ont porté.
 
 ## Le seul qu'on laisse vivre
 
-ʿĂmāléq est un peuple du désert. Il avait attaqué Yisřāʾél à sa sortie de Mitsřayim. **YHWH** ordonne à [[Shaʾul-fils-de-Qish|Shāʾūl]] de le détruire tout entier, hommes et bêtes, sans rien garder.
+[[ʿAmaleq|ʿĂmāléq]] est un peuple du désert. Il avait attaqué [[Yisraʾel|Yisřāʾél]] à sa sortie de [[Mitsrayim|Mitsřayim]]. **YHWH** ordonne à [[Shaʾul-fils-de-Qish|Shāʾūl]] de le détruire tout entier, hommes et bêtes, sans rien garder.
 
-Shāʾūl gagne la bataille. Il prend ʾĂgāg, le **mèlèkh** de ʿĂmāléq, et le garde vivant. Avec ses hommes, il épargne aussi le meilleur du bétail. Seul ce qui ne vaut rien est détruit (*1 Samuel* 15:9).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] gagne la bataille. Il prend ʾĂgāg, le **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]], et le garde vivant. Avec ses hommes, il épargne aussi le meilleur du bétail. Seul ce qui ne vaut rien est détruit (*1 Samuel* 15:9).
 
 ## Les bêlements
 
-[[Shemuʾel|Shəmūʾél]], le **nāvīʾ**, arrive au Gilgāl. Shāʾūl affirme qu'il a obéi. Shəmūʾél lui demande d'où viennent les cris de moutons qu'il entend.
+[[Shemuʾel|Shəmūʾél]], le **nāvīʾ**, arrive au [[Gilgal|Gilgāl]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] affirme qu'il a obéi. [[Shemuʾel|Shəmūʾél]] lui demande d'où viennent les cris de moutons qu'il entend.
 
-Shāʾūl se défend. Les bêtes sont là pour être offertes à **YHWH**, dit-il, et il a bien ramené « *ʾĂgāg, **mèlèkh** de ʿĂmāléq* » (*1 Samuel* 15:20). Il présente donc le prisonnier comme une preuve. Pour Shəmūʾél, c'est la preuve du contraire. ==À cause de cette journée, Shāʾūl perd la royauté.==
+[[Shaʾul-fils-de-Qish|Shāʾūl]] se défend. Les bêtes sont là pour être offertes à **YHWH**, dit-il, et il a bien ramené « *ʾĂgāg, **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]]* » (*1 Samuel* 15:20). Il présente donc le prisonnier comme une preuve. Pour [[Shemuʾel|Shəmūʾél]], c'est la preuve du contraire. ==À cause de cette journée, [[Shaʾul-fils-de-Qish|Shāʾūl]] perd la royauté.==
 
 ## Devant Shəmūʾél
 
-Shəmūʾél fait approcher ʾĂgāg. Le mot qui décrit sa démarche est rare : on comprend « d'un air joyeux », ou bien « enchaîné ». ʾĂgāg dit : « *Vraiment, l'amertume de la mort s'est éloignée* » (*1 Samuel* 15:32). Se croit-il sauvé, ou est-il prêt à mourir ? Le texte ne tranche pas.
+[[Shemuʾel|Shəmūʾél]] fait approcher ʾĂgāg. Le mot qui décrit sa démarche est rare : on comprend « d'un air joyeux », ou bien « enchaîné ». ʾĂgāg dit : « *Vraiment, l'amertume de la mort s'est éloignée* » (*1 Samuel* 15:32). Se croit-il sauvé, ou est-il prêt à mourir ? Le texte ne tranche pas.
 
-Shəmūʾél lui répond : « *Comme ton épée a privé des femmes de leurs enfants, ta mère sera privée d'enfant parmi les femmes* » (*1 Samuel* 15:33). Et il le met en pièces devant **YHWH**.
+[[Shemuʾel|Shəmūʾél]] lui répond : « *Comme ton épée a privé des femmes de leurs enfants, ta mère sera privée d'enfant parmi les femmes* » (*1 Samuel* 15:33). Et il le met en pièces devant **YHWH**.
 
 ## Le surnom de Hāmān
 
-Le nom reparaît dans le livre d'*Esther*, au temps de l'empire de Perse. [[Haman|Hāmān]], l'homme qui veut faire périr tous les Yəhūdīm, y est appelé « *l'ʾĂgāgī* » (*Esther* 3:1).
+Le nom reparaît dans le livre d'*Esther*, au temps de l'empire de Perse. [[Haman|Hāmān]], l'homme qui veut faire périr tous les [[Yehudah|Yəhūdīm]], y est appelé « *l'ʾĂgāgī* » (*Esther* 3:1).
 
-Ce surnom veut dire « celui d'ʾĂgāg ». Hāmān descend-il du **mèlèkh** tué au Gilgāl ? Le livre ne le dit pas. Mais un lecteur qui connaît l'histoire de Shāʾūl reconnaît le nom d'un vieil ennemi.
+Ce surnom veut dire « celui d'ʾĂgāg ». [[Haman|Hāmān]] descend-il du **mèlèkh** tué au [[Gilgal|Gilgāl]] ? Le livre ne le dit pas. Mais un lecteur qui connaît l'histoire de [[Shaʾul-fils-de-Qish|Shāʾūl]] reconnaît le nom d'un vieil ennemi.
 
 ## Le même nom
 

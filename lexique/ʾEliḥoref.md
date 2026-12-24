@@ -8,15 +8,15 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĔlīḥořèf* / אֱלִיחֹרֶף). Le nom veut peut-être dire « **ʾÉl** de l'automne ». **ʾÉl** est un nom de Dieu, et *ḥořèf* est la saison froide.
 
 ## Scribe du roi
 
-ʾĔlīḥořèf et son frère [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]] sont les deux scribes de Shəlomoh (*1 Rois* 4:3). Dāwid n'en avait qu'un. Le royaume avait grandi, et il y avait sans doute plus à écrire.
+ʾĔlīḥořèf et son frère [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]] sont les deux scribes de [[Shelomoh|Shəlomoh]] (*1 Rois* 4:3). [[Dawid|Dāwid]] n'en avait qu'un. Le royaume avait grandi, et il y avait sans doute plus à écrire.
 
-Ils sont « *fils de Shīshāʾ* ». C'est probablement un autre nom de [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], le scribe de Dāwid. Le verset nomme à côté d'eux [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], chargé de garder le souvenir des affaires du roi. Lui servait déjà sous Dāwid.
+Ils sont « *fils de [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]* ». C'est probablement un autre nom de [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], le scribe de [[Dawid|Dāwid]]. Le verset nomme à côté d'eux [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], chargé de garder le souvenir des affaires du roi. Lui servait déjà sous [[Dawid|Dāwid]].
 
 ## Voir aussi
 

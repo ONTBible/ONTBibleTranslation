@@ -9,7 +9,7 @@
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Savtəkhāʾ* / סַבְתְּכָא) est le cinquième et dernier fils de [[Koush|Kūsh]]. ==Où vivait-il ? Personne ne le sait.==
 

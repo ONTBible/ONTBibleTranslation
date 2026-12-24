@@ -8,7 +8,7 @@
 - *ou* : comme dans « loup ».
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
-## Le shém
+## Le **Shém**
 
 (*ʾUkhāl* / אֻכָל). On ne sait pas ce que ce nom veut dire. Il n'est même pas sûr que ce soit un nom.
 

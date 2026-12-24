@@ -4,15 +4,15 @@
 
 *klaou-DI-a* — on appuie sur *DI*.
 
-## Le shém
+## Le **Shém**
 
-(*Klaudia* / Κλαυδία). C'est un nom latin, le féminin de Klaudios, nom d'une grande famille de Rōmē. On ne sait pas ce qu'il veut dire.
+(*Klaudia* / Κλαυδία). C'est un nom latin, le féminin de Klaudios, nom d'une grande famille de [[Rome|Rōmē]]. On ne sait pas ce qu'il veut dire.
 
 ## La seule femme nommée
 
-Dans sa dernière salutation à Timotheos, Shāʾūl, prisonnier, transmet le bonjour de quatre personnes : [[Euboulos]], [[Poudes|Poudēs]], [[Linos]] et Klaudia (*2 Timothée* 4:21). Elle est la seule femme des quatre, et la dernière nommée.
+Dans sa dernière salutation à [[Timoteos|Timotheos]], [[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, transmet le bonjour de quatre personnes : [[Euboulos]], [[Poudes|Poudēs]], [[Linos]] et Klaudia (*2 Timothée* 4:21). Elle est la seule femme des quatre, et la dernière nommée.
 
-Timotheos devait la connaître, puisque son nom suffit. Était-elle mariée à l'un des trois hommes ? On l'a imaginé. Rien dans la lettre ne le dit.
+[[Timoteos|Timotheos]] devait la connaître, puisque son nom suffit. Était-elle mariée à l'un des trois hommes ? On l'a imaginé. Rien dans la lettre ne le dit.
 
 ## D'où nous le savons
 

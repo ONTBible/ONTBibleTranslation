@@ -9,13 +9,13 @@
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzūvāh* / עֲזוּבָה). En hébreu, ce mot veut dire « abandon » : il se dit d'un lieu que ses habitants ont quitté. Le texte n'explique pas pourquoi une fille a reçu ce nom.
 
 ## La mère d'un roi de trente-cinq ans
 
-Quand un **mèlèkh** de Yəhūdāh commence à régner, le livre des *Rois* donne souvent son âge, la durée de son règne et le nom de sa mère. C'est ainsi qu'on connaît ʿĂzūvāh. Son fils, [[Yehoshafat|Yəhōshāfāt]], a trente-cinq ans quand il monte sur le trône, et il règne vingt-cinq ans à Yəřūshālayim (*1 Rois* 22:42).
+Quand un **mèlèkh** de [[Yehudah|Yəhūdāh]] commence à régner, le livre des *Rois* donne souvent son âge, la durée de son règne et le nom de sa mère. C'est ainsi qu'on connaît ʿĂzūvāh. Son fils, [[Yehoshafat|Yəhōshāfāt]], a trente-cinq ans quand il monte sur le trône, et il règne vingt-cinq ans à [[Yerushalayim|Yəřūshālayim]] (*1 Rois* 22:42).
 
 Son père à elle, [[Shilḥi|Shilḥī]], est nommé dans le même verset. *2 Chroniques* 20:31 reprend la notice presque mot pour mot. Rien n'est raconté de sa vie.
 

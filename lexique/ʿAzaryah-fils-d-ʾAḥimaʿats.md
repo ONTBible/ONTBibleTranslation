@@ -8,15 +8,15 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). Le nom veut dire « *Yāh* a aidé ». *Yāh* est une forme courte de **YHWH**.
 
 ## Le premier de la liste
 
-Shəlomoh est roi, et l'on dresse la liste de ses **sāřīm**, les hommes qui ont une charge auprès de lui. Le premier est « *ʿĂzařyāhū, fils de Tsādōq, le **kohén*** » (*1 Rois* 4:2).
+[[Shelomoh|Shəlomoh]] est roi, et l'on dresse la liste de ses **sāřīm**, les hommes qui ont une charge auprès de lui. Le premier est « *ʿĂzařyāhū, fils de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], le **kohén*** » (*1 Rois* 4:2).
 
-La généalogie des **kohănīm** place une personne entre eux. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] est le père d'[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], et ʾĂḥīmaʿats celui d'ʿĂzařyāh (*1 Chroniques* 5:35 (6:9)). En hébreu, « fils » peut vouloir dire « petit-fils ». Son père était le coureur qui portait les messages à Dāwid.
+La généalogie des **kohănīm** place une personne entre eux. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] est le père d'[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] celui d'ʿĂzařyāh (*1 Chroniques* 5:35 (6:9)). En hébreu, « fils » peut vouloir dire « petit-fils ». Son père était le coureur qui portait les messages à [[Dawid|Dāwid]].
 
 ## Voir aussi
 

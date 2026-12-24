@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Des vieillards sont assis sur une place, un bâton à la main. Autour d'eux, des enfants jouent. C'est ainsi que Zəkhařyāh imagine Yəřūshālayim en paix : « *des vieux et des vieilles s'assiéront encore sur ses places* » (Zacharie 8:4).
+Des vieillards sont assis sur une place, un bâton à la main. Autour d'eux, des enfants jouent. C'est ainsi que [[Zekharyah-le-naviʾ|Zəkhařyāh]] imagine [[Yerushalayim|Yəřūshālayim]] en paix : « *des vieux et des vieilles s'assiéront encore sur ses places* » (Zacharie 8:4).
 
 Le verbe est *yāshav* (יָשַׁב). Il veut dire ==s'asseoir==, et il veut dire aussi ==rester, habiter==. Pour nous ce sont trois verbes. ==En hébreu, habiter un pays, c'est s'y asseoir.==
 
@@ -29,7 +29,7 @@ Suis [[Lot|Lōt]] à la trace, et le verbe raconte tout seul :
 
 ## Qayin au pays de l'errance
 
-[[Qayin]] est condamné à être « *errant et vagabond* » (Genèse 4:12). Puis le texte écrit : « *et il s'installa au pays de Nōd* » (Genèse 4:16). Or *Nōd* ressemble au mot « vagabond », *nād*. ==Il s'est assis au pays de l'Errance.== Au verset suivant, il bâtit une ville.
+[[Qayin]] est condamné à être « *errant et vagabond* » (Genèse 4:12). Puis le texte écrit : « *et il s'installa au pays de [[Nod|Nōd]]* » (Genèse 4:16). Or *Nōd* ressemble au mot « vagabond », *nād*. ==Il s'est assis au pays de l'Errance.== Au verset suivant, il bâtit une ville.
 
 Le texte ne dit pas s'il a trouvé le repos. Il laisse les deux mots se heurter.
 

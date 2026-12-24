@@ -9,13 +9,13 @@
 - *de* : un *e* très bref, presque avalé.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*ʿAvdəʾél* / עַבְדְּאֵל) veut dire « serviteur d'**ʾÉl** ».
 
 ## Le père d'un homme chargé d'une arrestation
 
-Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] vient de brûler le rouleau de Yiřməyāhū. Il veut maintenant ceux qui l'ont écrit. Il donne l'ordre à trois hommes, et le troisième est [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]], « *fils de ʿAvdəʾél* » (*Jérémie* 36:26).
+Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] vient de brûler le rouleau de [[Yirmeyahu|Yiřməyāhū]]. Il veut maintenant ceux qui l'ont écrit. Il donne l'ordre à trois hommes, et le troisième est [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]], « *fils de ʿAvdəʾél* » (*Jérémie* 36:26).
 
 ʿAvdəʾél n'est nommé que là. Aucun autre homme ne porte ce nom dans les livres hébreux.
 

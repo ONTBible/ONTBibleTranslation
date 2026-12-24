@@ -6,15 +6,15 @@
 
 - *v* : le *v* de « vase ». En hébreu c'est la même lettre que le *b*, ב, sans son point.
 
-## Le shém
+## Le **Shém**
 
 (*Yōvāv* / יוֹבָב). On ne sait pas ce que ce nom veut dire.
 
 ## L'aîné de Ḥodèsh
 
-Yōvāv est nommé le premier des sept fils de [[Ḥodesh|Ḥodèsh]], dans la campagne de Mōʾāv (*1 Chroniques* 8:9). Il est le chef d'une des familles de Binyāmin.
+Yōvāv est nommé le premier des sept fils de [[Ḥodesh|Ḥodèsh]], dans la campagne de [[Moʾav|Mōʾāv]] (*1 Chroniques* 8:9). Il est le chef d'une des familles de [[Binyamin|Binyāmin]].
 
-Deux rois ont porté ce nom avant lui : [[Yovav-fils-de-Zeraḥ|l'un]] régnait en ʾĔdōm, le pays voisin de Mōʾāv (*Genèse* 36:33), [[Yovav-melekh-de-Madon|l'autre]] à Mādōn (*Josué* 11:1). Neuf versets plus loin, la même liste nomme encore [[Yovav-fils-d-ʾElpaʿal|un Yōvāv]], fils d'ʾÈlpaʿal. Celui-là est le neveu de notre homme.
+Deux rois ont porté ce nom avant lui : [[Yovav-fils-de-Zeraḥ|l'un]] régnait en [[ʾEdom|ʾĔdōm]], le pays voisin de [[Moʾav|Mōʾāv]] (*Genèse* 36:33), [[Yovav-melekh-de-Madon|l'autre]] à [[Madon|Mādōn]] (*Josué* 11:1). Neuf versets plus loin, la même liste nomme encore [[Yovav-fils-d-ʾElpaʿal|un Yōvāv]], fils d'[[ʾElpaʿal|ʾÈlpaʿal]]. Celui-là est le neveu de notre homme.
 
 ## Voir aussi
 

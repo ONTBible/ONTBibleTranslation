@@ -4,13 +4,13 @@
 
 *pil-TAÏ* — on appuie sur *TAÏ*.
 
-## Le shém
+## Le **Shém**
 
 (*Piltāy* / פִּלְטָי). On ne sait pas ce que ce nom veut dire. Personne d'autre ne le porte dans la Bible.
 
 ## Juste après un trou dans le texte
 
-La liste des chefs de **kohănīm** suit un rythme simple : pour telle famille, tel homme. Soudain, il manque un nom : « *Pour ʾĂviyyāh, Zikhřī ; pour Minyāmīn ; pour Mōʿadyāh, Piltāy* » (*Néhémie* 12:17). Le chef de Minyāmīn a disparu, sans doute oublié par un copiste. Piltāy vient aussitôt après. Il dirige la famille de [[Maʿazyah|Mōʿadyāh]], appelée ailleurs Maʿadyāh (*Néhémie* 12:5).
+La liste des chefs de **kohănīm** suit un rythme simple : pour telle famille, tel homme. Soudain, il manque un nom : « *Pour [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]] ; pour [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]] ; pour [[Maʿazyah|Mōʿadyāh]], Piltāy* » (*Néhémie* 12:17). Le chef de [[Miyyamin-kohen-revenu-de-Bavel|Minyāmīn]] a disparu, sans doute oublié par un copiste. Piltāy vient aussitôt après. Il dirige la famille de [[Maʿazyah|Mōʿadyāh]], appelée ailleurs [[Maʿazyah|Maʿadyāh]] (*Néhémie* 12:5).
 
 ## D'où nous le savons
 

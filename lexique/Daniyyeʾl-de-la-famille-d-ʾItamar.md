@@ -7,15 +7,15 @@
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 - *yy* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Dāniyyéʾl* / דָּנִיֵּאל) veut dire « **ʾÉl** est mon juge ». **ʾÉl** est un nom de Dieu. Le [[Daniyyeʾl|Dāniyyéʾl]] de la fosse aux lions porte le même nom.
 
 ## Un kohén sur la route du retour
 
-ʿÈzřāʾ quitte Bāvèl pour Yəřūshālayim et note les chefs de famille qui partent avec lui. Dāniyyéʾl est le deuxième. Il descend d'[[ʾItamar|ʾĪthāmāř]], un fils d'ʾAhăřon : c'est donc une famille de **kohănīm**, ceux qui servent au sanctuaire (*Esdras* 8:2).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] quitte [[Bavel|Bāvèl]] pour [[Yerushalayim|Yəřūshālayim]] et note les chefs de famille qui partent avec lui. Dāniyyéʾl est le deuxième. Il descend d'[[ʾItamar|ʾĪthāmāř]], un fils d'[[ʾAharon|ʾAhăřon]] : c'est donc une famille de **kohănīm**, ceux qui servent au sanctuaire (*Esdras* 8:2).
 
-Plus tard, le peuple s'engage par écrit à suivre la *tōřāh*, les instructions de Moshèh. Un Dāniyyéʾl y met son sceau parmi les **kohănīm** (*Néhémie* 10:7 (10:6)). C'est peut-être le même homme. Le texte ne le précise pas.
+Plus tard, le peuple s'engage par écrit à suivre la *tōřāh*, les instructions de [[Mosheh|Moshèh]]. Un Dāniyyéʾl y met son sceau parmi les **kohănīm** (*Néhémie* 10:7 (10:6)). C'est peut-être le même homme. Le texte ne le précise pas.
 
 ## Le même nom
 

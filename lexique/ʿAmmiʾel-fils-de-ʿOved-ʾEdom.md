@@ -8,7 +8,7 @@
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 - *mm* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*ʿAmmīʾél* / עַמִּיאֵל) veut dire « Dieu est de ma parenté ».
 

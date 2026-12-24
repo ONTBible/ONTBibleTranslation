@@ -7,7 +7,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 
-## Le shém
+## Le **Shém**
 
 (*Dařdaʿ* / דַּרְדַּע). On ne sait pas ce que ce nom veut dire.
 
@@ -15,7 +15,7 @@
 
 Dařdaʿ est le dernier des quatre sages que [[Shelomoh|Shəlomoh]] a dépassés. Avec [[Kalkol-fils-de-Maḥol|Kalkol]], il est dit fils de [[Maḥol|Māḥōl]] (*1 Rois* 5:11 (4:31)).
 
-*1 Chroniques* 2:6 donne une liste presque pareille : ʾÉthān, Hémān, Kalkol et Dāřaʿ. Mais là, ils sont fils de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], et le dernier nom est plus court d'une lettre. C'est sans doute le même homme sous deux formes de son nom. Pour le père, les deux livres ne s'accordent pas.
+*1 Chroniques* 2:6 donne une liste presque pareille : [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]], [[Heman-fils-de-Zeraḥ|Hémān]], [[Kalkol-fils-de-Zeraḥ|Kalkol]] et [[Daraʿ|Dāřaʿ]]. Mais là, ils sont fils de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], et le dernier nom est plus court d'une lettre. C'est sans doute le même homme sous deux formes de son nom. Pour le père, les deux livres ne s'accordent pas.
 
 ## Voir aussi
 

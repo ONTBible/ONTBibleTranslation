@@ -4,11 +4,11 @@
 
 *si-NAÏ* — on appuie sur *NAÏ*.
 
-## Le shém
+## Le **Shém**
 
-(*Sīnay* / סִינַי) — le nom d'une montagne dans le désert. ==On ne sait pas ce qu'il voulait dire==, et l'on ne sait pas non plus avec certitude laquelle c'est. La tradition montre le djebel Moussa, « la montagne de Moshèh ». D'autres savants l'ont cherchée ailleurs.
+(*Sīnay* / סִינַי) — le nom d'une montagne dans le désert. ==On ne sait pas ce qu'il voulait dire==, et l'on ne sait pas non plus avec certitude laquelle c'est. La tradition montre le djebel Moussa, « la montagne de [[Mosheh|Moshèh]] ». D'autres savants l'ont cherchée ailleurs.
 
-Le corpus l'appelle aussi *Ḥořév*.
+Le corpus l'appelle aussi [[Ḥorev|Ḥořév]].
 
 ## Un peuple qu'on appelle
 
@@ -36,7 +36,7 @@ Les deux scènes sont écrites avec les mêmes mots. Au Sīnay, la **kāvōd** *
 
 Et bien plus tard, dans la *Bəřīth Ḥădāshāh*, l'assemblée du désert et celle des disciples porteront le même mot grec, *ekklēsia*. C'est celui que la Septante emploie le plus souvent pour **qāhāl**.
 
-Une montagne, puis une tente. Le but, lui, avait été dit : « *je demeurerai au milieu des fils de Yisřāʾél* » (*Exode* 29:45). ==Le sommet n'était pas le terme.==
+Une montagne, puis une tente. Le but, lui, avait été dit : « *je demeurerai au milieu des fils de [[Yisraʾel|Yisřāʾél]]* » (*Exode* 29:45). ==Le sommet n'était pas le terme.==
 
 ## Voir aussi
 

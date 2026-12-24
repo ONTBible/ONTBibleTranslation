@@ -6,13 +6,13 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Tāmaḥ* / תָּמַח) : on ne sait pas ce que ce nom veut dire.
 
 ## Vers la fin de la liste
 
-La liste des serviteurs du temple revenus de Bāvèl compte plus de trente familles. Celle de Tāmaḥ est l'une des trois dernières. Elle suit celle de [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] et précède celle de [[Netsiaḥ|Nətsīaḥ]] (*Esdras* 2:53-54 ; *Néhémie* 7:55-56). La Bible ne parle jamais de Tāmaḥ en dehors de ces deux listes.
+La liste des serviteurs du temple revenus de [[Bavel|Bāvèl]] compte plus de trente familles. Celle de Tāmaḥ est l'une des trois dernières. Elle suit celle de [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] et précède celle de [[Netsiaḥ|Nətsīaḥ]] (*Esdras* 2:53-54 ; *Néhémie* 7:55-56). La Bible ne parle jamais de Tāmaḥ en dehors de ces deux listes.
 
 ## D'où nous le savons
 

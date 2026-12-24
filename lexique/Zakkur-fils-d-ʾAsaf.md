@@ -8,17 +8,17 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *kk* : on reste un instant sur la lettre.
 
-## Le shém
+## Le **Shém**
 
 (*Zakkūř* / זַכּוּר) vient de *zākhař*, se souvenir.
 
 ## Premier de la liste, troisième au sort
 
-Dāwid et les chefs de son armée mettent à part trois familles pour chanter devant **YHWH**, avec des lyres, des harpes et des cymbales. Celle d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] est nommée d'abord, et Zakkūř est le premier de ses fils (*1 Chroniques* 25:1-2). Puis on tire au sort l'ordre des groupes. Le premier tour va à son frère Yōséf. Zakkūř reçoit le troisième (*1 Chroniques* 25:10).
+[[Dawid|Dāwid]] et les chefs de son armée mettent à part trois familles pour chanter devant **YHWH**, avec des lyres, des harpes et des cymbales. Celle d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] est nommée d'abord, et Zakkūř est le premier de ses fils (*1 Chroniques* 25:1-2). Puis on tire au sort l'ordre des groupes. Le premier tour va à son frère [[Yosef-fils-d-ʾAsaf|Yōséf]]. Zakkūř reçoit le troisième (*1 Chroniques* 25:10).
 
 ## Des siècles après, sur la muraille
 
-Yəřūshālayim a été détruite, puis rebâtie. Le jour où l'on fête la muraille neuve, deux grands chœurs marchent dessus. Dans le premier avance [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]. Le texte remonte la liste de ses pères : Yōnāthān, Shəmaʿyāh, Mattanyāh, Mīkhāyāh, puis « *fils de Zakkūř, fils d'ʾĀsāf* » (*Néhémie* 12:35). La famille de Zakkūř fait donc encore de la musique pour **YHWH**.
+[[Yerushalayim|Yəřūshālayim]] a été détruite, puis rebâtie. Le jour où l'on fête la muraille neuve, deux grands chœurs marchent dessus. Dans le premier avance [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]. Le texte remonte la liste de ses pères : [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]], [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]], [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]], puis « *fils de Zakkūř, fils d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]* » (*Néhémie* 12:35). La famille de Zakkūř fait donc encore de la musique pour **YHWH**.
 
 ## Voir aussi
 

@@ -10,13 +10,13 @@
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *ou* : comme dans « loup ».
 
-## Le shém
+## Le **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) veut dire « Yāhū s'est souvenu ». Yāhū est une forme courte de **YHWH**.
 
 ## Deux cousins à la suite
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] a dans sa descendance deux frères, Mīkhāh et [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]. Chacun a une maison. La première est représentée par [[Shamir|Shāmīř]], la seconde par Zəkhařyāhū (*1 Chroniques* 24:25). Ils tirent au sort avec les autres Ləwiyyim, devant [[Dawid|Dāwid]]. Zəkhařyāhū est l'un des noms les plus fréquents de la Bible. Plusieurs autres Ləwiyyim le portent à la même époque, dont un musicien et un portier.
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] a dans sa descendance deux frères, [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] et [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]. Chacun a une maison. La première est représentée par [[Shamir|Shāmīř]], la seconde par Zəkhařyāhū (*1 Chroniques* 24:25). Ils tirent au sort avec les autres [[Lewi|Ləwiyyim]], devant [[Dawid|Dāwid]]. Zəkhařyāhū est l'un des noms les plus fréquents de la Bible. Plusieurs autres [[Lewi|Ləwiyyim]] le portent à la même époque, dont un musicien et un portier.
 
 ## Voir aussi
 

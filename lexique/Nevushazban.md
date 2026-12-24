@@ -10,15 +10,15 @@
 - *sh* : le « ch » de « chat ».
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 
-## Le shém
+## Le **Shém**
 
-(*Nəvūshazbān* / נְבוּשַׁזְבָּן) est un nom de Bāvèl. Il veut dire « Nəvō me délivre ». Nəvō était le dieu des scribes.
+(*Nəvūshazbān* / נְבוּשַׁזְבָּן) est un nom de [[Bavel|Bāvèl]]. Il veut dire « [[Nevo-dieu-de-Bavel|Nəvō]] me délivre ». [[Nevo-dieu-de-Bavel|Nəvō]] était le dieu des scribes.
 
 ## Il délivre un prisonnier
 
-Nəvūshazbān est *řav-sāřīs*, chef des hommes de confiance du palais. Yəřūshālayim brûle, et l'on trie les captifs. Avec [[Nevuzarʾadan|Nəvūzařʾădān]] et d'autres chefs, il envoie chercher [[Yirmeyahu|Yiřməyāhū]] dans la cour de la garde (*Jérémie* 39:13-14).
+Nəvūshazbān est *řav-sāřīs*, chef des hommes de confiance du palais. [[Yerushalayim|Yəřūshālayim]] brûle, et l'on trie les captifs. Avec [[Nevuzarʾadan|Nəvūzařʾădān]] et d'autres chefs, il envoie chercher [[Yirmeyahu|Yiřməyāhū]] dans la cour de la garde (*Jérémie* 39:13-14).
 
-Ils le confient à [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], pour qu'il rentre chez lui. Yiřməyāhū, que les siens avaient enfermé, est libéré par les vainqueurs.
+Ils le confient à [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], pour qu'il rentre chez lui. [[Yirmeyahu|Yiřməyāhū]], que les siens avaient enfermé, est libéré par les vainqueurs.
 
 ## D'où nous le savons
 

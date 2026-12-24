@@ -8,15 +8,15 @@
 - *m* : il s'entend : on dit *i*, puis *m*, sans parler du nez.
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 
-## Le shém
+## Le **Shém**
 
 (*Shimřī* / שִׁמְרִי). Le nom vient peut-être du verbe *shāmař*, garder, veiller sur quelque chose.
 
 ## Une famille de bergers
 
-Shimřī est de la tribu de Shimʿōn. Il est le quatrième ancêtre de [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], un des chefs qui partent chercher des pâturages près de Gədoř (*1 Chroniques* 4:37-39).
+Shimřī est de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Il est le quatrième ancêtre de [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], un des chefs qui partent chercher des pâturages près de [[Gedor-ville-de-Yehudah|Gədoř]] (*1 Chroniques* 4:37-39).
 
-De tous ces chefs, Zīzāʾ est celui dont la famille est donnée le plus loin. C'est ainsi que Shimřī, mort depuis longtemps, a son nom dans la liste. Le texte ne raconte rien de lui.
+De tous ces chefs, [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] est celui dont la famille est donnée le plus loin. C'est ainsi que Shimřī, mort depuis longtemps, a son nom dans la liste. Le texte ne raconte rien de lui.
 
 ## Voir aussi
 

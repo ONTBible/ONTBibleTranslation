@@ -8,13 +8,13 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה) veut dire « Yāh a promis ». *Yāh* est une forme courte de **YHWH**.
 
 ## Au milieu de la lignée d'ʿĂthāyāh
 
-Les murs de Yəřūshālayim sont relevés, mais la ville est presque vide. On jette le sort pour y faire venir un habitant sur dix. Le livre nomme alors les chefs installés dans la ville, en remontant de père en père. Pour [[ʿAtayah|ʿĂthāyāh]], de la tribu de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], la liste compte cinq ancêtres. ʾĂmařyāh est celui du milieu, l'arrière-grand-père (*Néhémie* 11:4). Rien d'autre n'est écrit sur lui.
+Les murs de [[Yerushalayim|Yəřūshālayim]] sont relevés, mais la ville est presque vide. On jette le sort pour y faire venir un habitant sur dix. Le livre nomme alors les chefs installés dans la ville, en remontant de père en père. Pour [[ʿAtayah|ʿĂthāyāh]], de la tribu de [[Yehudah|Yəhūdāh]], la liste compte cinq ancêtres. ʾĂmařyāh est celui du milieu, l'arrière-grand-père (*Néhémie* 11:4). Rien d'autre n'est écrit sur lui.
 
 ## Voir aussi
 

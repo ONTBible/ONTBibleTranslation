@@ -8,7 +8,7 @@
 - *ts* : d'un seul geste, comme dans « tsar ».
 - *ʾ* : s'écrit, mais ne s'entend pas ici.
 
-## Le shém
+## Le **Shém**
 
 (*Béth-Tsaydāʾ*), que le français appelle Bethsaïda. *Béth*, ==la maison de==. *Tsaida* est de la racine *tsūd* (צוּד) — ==guetter, prendre au filet ou à la chasse==. L'hébreu en tire *tsayid*, le gibier, et *tsayyād*, celui qui chasse (Jérémie 16:16). L'araméen a de même *tsédāʾ*, la prise, le gibier.
 
@@ -16,9 +16,9 @@ Le nom serait donc ==la maison de la prise==, celle du chasseur ou celle du pêc
 
 ## Ce que le corpus en fait
 
-Un village ==au septentrion du lac de *Kinnèřèth*==, près de l'endroit où le [[Yařdén]] y entre — à l'orient du fleuve, sur la terre que gouvernait Filippos, l'un des fils du roi. Josèphe raconte que ce Filippos éleva le village au rang de ville et l'appela Julias, du nom de la fille de l'empereur. ==Où elle était exactement est débattu== : deux sites se la disputent, et-Tell, sur une hauteur dans les terres, et el-Araj, au bord de l'eau.
+Un village ==au septentrion du lac de [[Kinneret|Kinnèřèth]]==, près de l'endroit où le [[Yařdén]] y entre — à l'orient du fleuve, sur la terre que gouvernait [[Filippos-tetrarque-de-l-Itouraia|Filippos]], l'un des fils du roi. Josèphe raconte que ce [[Filippos-tetrarque-de-l-Itouraia|Filippos]] éleva le village au rang de ville et l'appela Julias, du nom de la fille de l'empereur. ==Où elle était exactement est débattu== : deux sites se la disputent, et-Tell, sur une hauteur dans les terres, et el-Araj, au bord de l'eau.
 
-Trois des premiers qui suivent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en viennent : Filippos — un autre que le prince —, Andreas, et son frère [[Kéfāʾ]] (Jean 1:44). Des pêcheurs, dans un village dont le nom dit peut-être la pêche.
+Trois des premiers qui suivent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en viennent : [[Filippos-l-un-des-Douze|Filippos]] — un autre que le prince —, [[Andreas]], et son frère [[Kéfāʾ]] (Jean 1:44). Des pêcheurs, dans un village dont le nom dit peut-être la pêche.
 
 ### L'aveugle qu'on emmène dehors
 

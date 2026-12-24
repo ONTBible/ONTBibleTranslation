@@ -6,13 +6,13 @@
 
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 
-## Le shém
+## Le **Shém**
 
 (*Yaḥmay* / יַחְמַי). On ne sait pas ce que ce nom veut dire.
 
 ## Un chef dont on n'a que le nom
 
-Les listes de *1 Chroniques* passent les tribus en revue et donnent souvent le nombre d'hommes capables de se battre. Pour Yissākhāř, elles commencent par les fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Yaḥmay est le quatrième, entre [[Yeriʾel|Yəřīʾél]] et Yivsām (*1 Chroniques* 7:2). Il est à la tête d'une maison de cette famille. Personne d'autre ne s'appelle ainsi dans la Bible.
+Les listes de *1 Chroniques* passent les tribus en revue et donnent souvent le nombre d'hommes capables de se battre. Pour [[Yissakhar|Yissākhāř]], elles commencent par les fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Yaḥmay est le quatrième, entre [[Yeriʾel|Yəřīʾél]] et [[Yivsam|Yivsām]] (*1 Chroniques* 7:2). Il est à la tête d'une maison de cette famille. Personne d'autre ne s'appelle ainsi dans la Bible.
 
 ## Voir aussi
 

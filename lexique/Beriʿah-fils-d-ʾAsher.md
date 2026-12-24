@@ -9,17 +9,17 @@
 - *ʿ* : la gorge se serre au même endroit que pour faire de la buée sur une vitre, et la voix passe quand même. Le son est plein, un peu étranglé.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
-(*Bəřīʿāh* / בְּרִיעָה). On ne sait pas ce que ce nom veut dire. Dans la tribu d'ʾÈfřayim, un père le donne à son fils parce qu'il y a eu du malheur, *řāʿāh*, dans sa maison (*1 Chroniques* 7:23). Rien ne dit que celui-ci ait reçu le sien pour la même raison.
+(*Bəřīʿāh* / בְּרִיעָה). On ne sait pas ce que ce nom veut dire. Dans la tribu d'[[ʾEfrayim|ʾÈfřayim]], un père le donne à son fils parce qu'il y a eu du malheur, *řāʿāh*, dans sa maison (*1 Chroniques* 7:23). Rien ne dit que celui-ci ait reçu le sien pour la même raison.
 
 ## Déjà père au départ
 
-Bəřīʿāh est le quatrième fils d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Quand la famille part pour Mitsřayim, il a déjà deux garçons, [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] et [[Malkiʾel|Malkīʾél]]. La liste les nomme avec lui (*Genèse* 46:17). C'est rare : de tous les petits-fils de Yaʿăqov, seuls Pèřèts et Bəřīʿāh y ont des enfants.
+Bəřīʿāh est le quatrième fils d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Quand la famille part pour [[Mitsrayim|Mitsřayim]], il a déjà deux garçons, [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] et [[Malkiʾel|Malkīʾél]]. La liste les nomme avec lui (*Genèse* 46:17). C'est rare : de tous les petits-fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], seuls [[Perets-fils-de-Yehudah|Pèřèts]] et Bəřīʿāh y ont des enfants.
 
 ## Trois clans pour une famille
 
-Au bord du Yařdén, on compte « *le clan du Bəřīʿī* », puis deux autres clans, ceux de ses fils (*Nombres* 26:44-45). Sur les cinq clans d'ʾĀshéř, trois viennent donc de lui.
+Au bord du [[Yarden|Yařdén]], on compte « *le clan du Bəřīʿī* », puis deux autres clans, ceux de ses fils (*Nombres* 26:44-45). Sur les cinq clans d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], trois viennent donc de lui.
 
 *1 Chroniques* 7 continue la liste de ses descendants sur plusieurs générations. Elle finit par des chefs de famille et des **gibbōřīm**, des hommes prêts pour le combat (*1 Chroniques* 7:30-40).
 

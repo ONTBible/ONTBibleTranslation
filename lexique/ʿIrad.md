@@ -8,7 +8,7 @@
 - *ř* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe. Jamais le *r* français, qui se fait dans la gorge.
 - *d* : il s'entend, même à la fin du mot.
 
-## Le shém
+## Le **Shém**
 
 (*ʿĪřād* / עִירָד). ==On ne sait pas ce que ce nom veut dire.== Les dictionnaires n'en donnent aucune étymologie.
 
@@ -22,7 +22,7 @@ Il est ==un maillon==. La lignée passe par lui pour arriver à [[Lamekh-fils-de
 
 ## Un nom qui a bougé
 
-Les traducteurs grecs écrivent *Gaïdad*. Le *g* du début rend l'*ʿayin*, comme dans « Gaza », que l'hébreu écrit *ʿAzzāh*. Le milieu, *-dad* au lieu de *-řād*, vient sans doute d'un ř lu comme un d : en hébreu, ר et ד se ressemblent beaucoup.
+Les traducteurs grecs écrivent *Gaïdad*. Le *g* du début rend l'*ʿayin*, comme dans « Gaza », que l'hébreu écrit [[ʿAzzah|ʿAzzāh]]. La fin, *-dad* au lieu de *-řād*, vient sans doute d'un ř lu comme un d : en hébreu, ר et ד se ressemblent beaucoup.
 
 ## Voir aussi
 

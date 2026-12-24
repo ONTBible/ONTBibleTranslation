@@ -8,13 +8,13 @@
 - *n* : il s'entend : on dit *a*, puis *n*, sans parler du nez.
 - *h* : à la fin du mot, il ne s'entend pas.
 
-## Le shém
+## Le **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) veut dire « **YHWH** a montré sa faveur ». Yāh, à la fin, est une forme courte de **YHWH**.
 
 ## Les clés de la ville
 
-La muraille de Yəřūshālayim est debout et les portes sont posées. Il faut maintenant quelqu'un pour garder la ville. Nəḥèmyāh choisit deux hommes : son frère [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], et Ḥănanyāh, **sař** de la forteresse, celui qui la commande.
+La muraille de [[Yerushalayim|Yəřūshālayim]] est debout et les portes sont posées. Il faut maintenant quelqu'un pour garder la ville. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] choisit deux hommes : son frère [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], et Ḥănanyāh, **sař** de la forteresse, celui qui la commande.
 
 Il donne ses raisons : c'est un homme de vérité, qui craint **ʾĔlohīm** « *plus que beaucoup* » (*Néhémie* 7:2). La consigne est précise. On n'ouvre pas les portes avant que le soleil chauffe, et les habitants montent la garde, chacun devant sa maison (*Néhémie* 7:3).
 

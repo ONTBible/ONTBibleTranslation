@@ -7,13 +7,13 @@
 - *ḥ* : un *h* fort et chaud, soufflé du fond de la gorge, comme pour faire de la buée sur une vitre. La gorge se serre un peu, mais rien ne racle.
 - *ʾ* : un petit arrêt de la voix, comme entre les deux « ah » de « ah ! ah ! ».
 
-## Le shém
+## Le **Shém**
 
 (*Yaḥăzīʾél* / יַחֲזִיאֵל) veut dire « **ʾÉl** voit ». **ʾÉl** est un nom de Dieu.
 
 ## Sonner sans cesse
 
-Le coffre de la **bəřīth**, l'engagement de **ʾĔlohīm**, est enfin dans sa tente à Yəřūshālayim. La fête est finie, mais [[Dawid|Dāwid]] ne veut pas que le silence revienne. Il place devant le coffre une équipe de musiciens. Deux **kohănīm** s'y joignent avec des trompettes : [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] et Yaḥăzīʾél. Leur tâche est de sonner « *sans cesse* » (*1 Chroniques* 16:6). Yaḥăzīʾél n'était pas parmi les sept trompettes du cortège (*1 Chroniques* 15:24). On le découvre ici.
+Le coffre de la **bəřīth**, l'engagement de **ʾĔlohīm**, est enfin dans sa tente à [[Yerushalayim|Yəřūshālayim]]. La fête est finie, mais [[Dawid|Dāwid]] ne veut pas que le silence revienne. Il place devant le coffre une équipe de musiciens. Deux **kohănīm** s'y joignent avec des trompettes : [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] et Yaḥăzīʾél. Leur tâche est de sonner « *sans cesse* » (*1 Chroniques* 16:6). Yaḥăzīʾél n'était pas parmi les sept trompettes du cortège (*1 Chroniques* 15:24). On le découvre ici.
 
 ## Le même nom
 
