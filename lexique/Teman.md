@@ -14,7 +14,7 @@ C'est le nom d'un homme, puis celui de son peuple et de leur pays. Dans la Bible
 
 ## L'aîné de l'aîné
 
-[[ʾEdom|ʿÉsāw]] s'est installé dans la montagne de [[Seʿir|Séʿīř]], au pays d'[[ʾEdom|ʾĔdōm]]. Son premier-né est [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]. Témān est nommé en tête des fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:11).
+[[ʿEsaw|ʿÉsāw]] s'est installé dans la montagne de [[Seʿir|Séʿīř]], au pays d'[[ʾEdom|ʾĔdōm]]. Son premier-né est [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]. Témān est nommé en tête des fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:11).
 
 Il est appelé *ʾallūf*, chef de clan (*Genèse* 36:15). Le même titre revient à la fin du chapitre, dans une autre liste : « *l'ʾallūf [[Qenaz-fils-d-ʾElifaz|Qənaz]], l'ʾallūf Témān, l'ʾallūf [[Mivtsar|Mivtsāř]]* » (*Genèse* 36:42). Celle-ci range les chefs d'[[ʾEdom|ʾĔdōm]] d'après les lieux où ils habitent. Témān y est peut-être déjà une région autant qu'un homme.
 

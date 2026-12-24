@@ -12,9 +12,9 @@
 
 ## À peine arrivé
 
-Fēstos remplace [[Felix|Fēlix]] comme gouverneur de la [[Yehudah|Yəhūdāh]]. Il trouve dans la prison de Kaisareia un homme que l'autre n'a pas jugé, [[Shaʾul-de-Tarsos|Shāʾūl]], enchaîné depuis deux ans.
+Fēstos remplace [[Felix|Fēlix]] comme gouverneur de la [[Yehudah|Yəhūdāh]]. Il trouve dans la prison de [[Kaisareia-au-bord-de-la-mer|Kaisareia]] un homme que l'autre n'a pas jugé, [[Shaʾul-de-Tarsos|Shāʾūl]], enchaîné depuis deux ans.
 
-Trois jours après son arrivée dans le pays, il monte à [[Yerushalayim|Yəřūshālayim]]. Les chefs des **kohănīm**, ceux qui servent au Temple, lui demandent une faveur : faire venir [[Shaʾul-de-Tarsos|Shāʾūl]] dans leur ville. Ils préparent une embuscade pour le tuer en chemin (*Actes* 25:3). Fēstos refuse, sans que le texte dise s'il se doute de quelque chose. [[Shaʾul-de-Tarsos|Shāʾūl]] reste à Kaisareia. Que ses accusateurs descendent avec lui.
+Trois jours après son arrivée dans le pays, il monte à [[Yerushalayim|Yəřūshālayim]]. Les chefs des **kohănīm**, ceux qui servent au Temple, lui demandent une faveur : faire venir [[Shaʾul-de-Tarsos|Shāʾūl]] dans leur ville. Ils préparent une embuscade pour le tuer en chemin (*Actes* 25:3). Fēstos refuse, sans que le texte dise s'il se doute de quelque chose. [[Shaʾul-de-Tarsos|Shāʾūl]] reste à [[Kaisareia-au-bord-de-la-mer|Kaisareia]]. Que ses accusateurs descendent avec lui.
 
 ## « Tu iras devant l'empereur »
 

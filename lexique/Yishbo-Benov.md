@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*Yishbō Bənov* / יִשְׁבּוֹ בְּנֹב). On peut y lire « sa demeure est à Nov ». Est-ce vraiment un nom d'homme ? Certains en doutent.
+(*Yishbō Bənov* / יִשְׁבּוֹ בְּנֹב). On peut y lire « sa demeure est à [[Nov]] ». Est-ce vraiment un nom d'homme ? Certains en doutent.
 
 ## Le jour où Dāwid était fatigué
 

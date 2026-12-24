@@ -19,7 +19,7 @@ Le mot dit la même chose d'un monde, et de ce qu'on y fait. Un pauvre t'a laiss
 
 La **tsədāqāh** marche souvent avec le **mishpāt** : un verset sur trois les met ensemble. On peut les entendre ainsi : la **tsədāqāh** est ==l'ordre juste==, le **mishpāt** est ==la décision qui le rétablit==. Le français dit « justice » pour les deux.
 
-*Yəshaʿyāhū* joue de leur son. **YHWH** attendait de sa vigne le **mishpāt**, et voici *mispāḥ*, sans doute le sang versé. Il attendait la **tsədāqāh**, et voici *tsəʿāqāh*, ==le cri== (Ésaïe 5:7). Une seule lettre change, et tout est perdu.
+*Yəshaʿyāhū* joue de leur son. **YHWH** attendait de sa vigne le **mishpāt**, et voici *mispāḥ*, sans doute le sang versé. Il attendait la **tsədāqāh**, et voici *tsəʿāqāh*, ==le cri== (Ésaïe 5:7). En hébreu, une seule lettre change, et tout est perdu.
 
 ## Ce qui est compté à ʾAvřām
 

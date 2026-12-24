@@ -28,8 +28,6 @@ Enfin, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] descend de cette famille : « *
 
 Sa maison : [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] son père.
 
-Son frère : [[Gemaryah|Gəmařyāh]].
-
 Son fils : [[Serayah-fils-d-ʿAzaryah|Səřāyāh]].
 
 ## Le même nom

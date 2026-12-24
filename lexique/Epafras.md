@@ -9,11 +9,11 @@
 
 ## Le **Shém**
 
-(*Epafras* / Ἐπαφρᾶς). C'est sans doute la forme courte du nom grec *Epafroditos*, « voué à Afroditē », une déesse des Grecs. Un [[Epafroditos]] vit à Filippoi ; Epafras, lui, est de Kolossai.
+(*Epafras* / Ἐπαφρᾶς). C'est sans doute la forme courte du nom grec *Epafroditos*, « voué à Afroditē », une déesse des Grecs. Un [[Epafroditos]] vit à [[Filippoi]] ; Epafras, lui, est de [[Kolossai]].
 
 ## Celui qui leur a tout appris
 
-Les gens de Kolossai n'ont jamais vu le visage de [[Shaʾul-de-Tarsos|Shāʾūl]] (*Colossiens* 2:1). L'annonce leur est venue par un homme de chez eux : « *Vous l'avez apprise d'Epafras* » (*Colossiens* 1:7). Puis il est allé trouver [[Shaʾul-de-Tarsos|Shāʾūl]] et lui a parlé d'eux, et de leur amour.
+Les gens de [[Kolossai]] n'ont jamais vu le visage de [[Shaʾul-de-Tarsos|Shāʾūl]] (*Colossiens* 2:1). L'annonce leur est venue par un homme de chez eux : « *Vous l'avez apprise d'Epafras* » (*Colossiens* 1:7). Puis il est allé trouver [[Shaʾul-de-Tarsos|Shāʾūl]] et lui a parlé d'eux, et de leur amour.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle « *notre bien-aimé compagnon de service* ». Tous deux servent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], l'Oint.
 
@@ -21,7 +21,7 @@ Les gens de Kolossai n'ont jamais vu le visage de [[Shaʾul-de-Tarsos|Shāʾūl]
 
 Epafras est loin de sa ville. ==Il se bat pour elle autrement== : « *toujours en train de lutter pour vous dans ses prières* » (*Colossiens* 4:12). Il demande qu'ils tiennent debout, jusqu'au bout, dans ce que veut **ʾĔlohīm**.
 
-Deux villes voisines sont aussi dans ses pensées, Laodikeia et Hierapolis. [[Shaʾul-de-Tarsos|Shāʾūl]] s'en porte garant : cet homme se donne beaucoup de peine pour elles.
+Deux villes voisines sont aussi dans ses pensées, [[Laodikeia]] et [[Hierapolis]]. [[Shaʾul-de-Tarsos|Shāʾūl]] s'en porte garant : cet homme se donne beaucoup de peine pour elles.
 
 ## En prison
 

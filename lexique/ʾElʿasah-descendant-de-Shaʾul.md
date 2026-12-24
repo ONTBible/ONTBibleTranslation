@@ -29,9 +29,9 @@ Le même nom est porté par [[ʾElʿasah-fils-de-Shafan|un messager]]. Il emport
 
 Sa maison : [[Binʿaʾ|Binʿāʾ]] son père.
 
-Ses frères : [[Rafah-fils-de-Binʿaʾ|Řāfāh]] et [[ʾAtsel|ʾĀtsél]].
+Peut-être ses frères : [[Rafah-fils-de-Binʿaʾ|Řāfāh]] et [[ʾAtsel|ʾĀtsél]].
 
-Ses enfants : [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] et [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]].
+Ou peut-être ses fils : [[ʾAtsel|ʾĀtsél]] et [[ʿEsheq|ʿÉshèq]].
 
 ## Le même nom
 

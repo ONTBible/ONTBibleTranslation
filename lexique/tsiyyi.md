@@ -27,7 +27,7 @@ Puis le même verset remplit la ville : « *leurs maisons se rempliront de* ʾo
 
 Le même tableau revient sur [[ʾEdom|ʾĔdōm]]. On tend sur le pays « *le cordeau du* tohū *et les pierres du* vohū » (*qaw thohū wə-ʾavné vohū* / קַו תֹהוּ וְאַבְנֵי בֹהוּ), *Ésaïe* 34:11. Ce sont les deux mots de *Genèse* 1:2, l'état d'avant l'ordre : le pays est ramené à ce qui n'avait ni fonction ni habitant.
 
-Et c'est là, trois versets plus loin, que les **tsiyyīm** paraissent : « *les **tsiyyīm** y rencontreront les* ʾiyyīm, *et le **sāʿīř** appellera son compagnon ; là même, Līlīth s'est posée, et s'y est trouvé un lieu de repos* » (*ū-fāgəshū tsiyyīm ʾèth ʾiyyīm* / וּפָגְשׁוּ צִיִּים אֶת אִיִּים), *Ésaïe* 34:14.
+Et c'est là, trois versets plus loin, que les **tsiyyīm** paraissent : « *les **tsiyyīm** y rencontreront les* ʾiyyīm, *et le **sāʿīř** appellera son compagnon ; là même, [[Lilit|Līlīth]] s'est posée, et s'y est trouvé un lieu de repos* » (*ū-fāgəshū tsiyyīm ʾèth ʾiyyīm* / וּפָגְשׁוּ צִיִּים אֶת אִיִּים), *Ésaïe* 34:14.
 
 [[Yirmeyahu|Yiřməyāhū]] reprend la paire sur [[Bāvèl]] : « *c'est pourquoi les **tsiyyīm** habiteront avec les* ʾiyyīm » (*lā-khén yéshəvū tsiyyīm ʾèth ʾiyyīm* / לָכֵן יֵשְׁבוּ צִיִּים אֶת אִיִּים), *Jérémie* 50:39.
 
@@ -45,7 +45,7 @@ Le sixième emploi est le plus obscur. Il parle du pays des [[Kasdīm]] : « [[
 
 ### Ce que le mot laisse ouvert
 
-Six emplois, et le texte ne dit jamais ce que sont les **tsiyyīm**. Ils couchent parmi des bêtes, en *Ésaïe* 13:21. Ils plient le genou comme des peuples, en *Psaumes* 72:9. Ils se rencontrent avec le **sāʿīř** et voisinent avec Līlīth, en *Ésaïe* 34:14.
+Six emplois, et le texte ne dit jamais ce que sont les **tsiyyīm**. Ils couchent parmi des bêtes, en *Ésaïe* 13:21. Ils plient le genou comme des peuples, en *Psaumes* 72:9. Ils se rencontrent avec le **sāʿīř** et voisinent avec [[Lilit|Līlīth]], en *Ésaïe* 34:14.
 
 Les premiers traducteurs, ceux de la Bible grecque, ont hésité aussi. En *Ésaïe* 13:21, ils écrivent θηρία, *thēria*, « des bêtes sauvages ». En *Ésaïe* 34:14, δαιμόνια, *daimonia*, des puissances invisibles. En *Jérémie* 50:39, ἰνδάλματα, *indalmata*, « des apparitions ». Et dans les deux psaumes, Αἰθίοπες, *Aithiopes*, « les Éthiopiens ».
 

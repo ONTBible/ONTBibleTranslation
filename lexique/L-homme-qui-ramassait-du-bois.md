@@ -2,7 +2,7 @@
 
 ## Du bois, un jour de Shabbāth
 
-Le peuple d'[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] est au désert. « *Ils trouvèrent un homme qui ramassait du bois le jour du Shabbāth* » (*Nombres* 15:32). Le septième jour, personne ne doit travailler. Le texte ne dit ni son nom, ni à quoi le bois devait servir.
+Le peuple d'[[Yisraʾel|Yisřāʾél]] est au désert. « *Ils trouvèrent un homme qui ramassait du bois le jour du Shabbāth* » (*Nombres* 15:32). Le septième jour, personne ne doit travailler. Le texte ne dit ni son nom, ni à quoi le bois devait servir.
 
 Ceux qui l'ont vu l'amènent à [[Mosheh|Moshèh]], à [[ʾAharon|ʾAhăřon]] et à toute l'assemblée. On l'enferme, « *car on n'avait pas précisé ce qu'il fallait lui faire* » (*Nombres* 15:34).
 

@@ -14,7 +14,7 @@
 
 ## Nommé pour son absence
 
-Fugellos est un homme d'Asia, la région d'Efesos. Tout ce qu'on sait de lui tient en une phrase : avec [[Hermogenes|Hermogenēs]], il s'est détourné de [[Shaʾul-de-Tarsos|Shāʾūl]] prisonnier (*2 Timothée* 1:15).
+Fugellos est un homme d'Asia, la région d'[[Efesos]]. Tout ce qu'on sait de lui tient en une phrase : avec [[Hermogenes|Hermogenēs]], il s'est détourné de [[Shaʾul-de-Tarsos|Shāʾūl]] prisonnier (*2 Timothée* 1:15).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] ne dit pas qu'il a cessé de s'attacher à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il dit : « *Ils se sont détournés de moi.* » Le verset suivant nomme un homme qui a fait le contraire : [[Onesiforos|Onēsiforos]] n'a pas eu honte des chaînes de [[Shaʾul-de-Tarsos|Shāʾūl]].
 

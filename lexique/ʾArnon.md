@@ -20,7 +20,7 @@ Une telle entaille fait une bonne frontière : « *l'ʾAřnōn est la limite de
 
 ## Le jour où l'on passe
 
-[[Yisraʾel|Yisřāʾél]] a contourné [[Moʾav|Mōʾāv]]. Devant lui, au-delà de la gorge, règne [[Siḥon|Sīḥōn]]. **YHWH** dit : « *Levez-vous, partez, passez le torrent de l'ʾAřnōn* » (*Deutéronome* 2:24). [[Siḥon|Sīḥōn]] est battu, et son pays est pris, de l'ʾAřnōn jusqu'au Yabboq, un autre torrent plus au septentrion (*Nombres* 21:24).
+[[Yisraʾel|Yisřāʾél]] a contourné [[Moʾav|Mōʾāv]]. Devant lui, au-delà de la gorge, règne [[Siḥon|Sīḥōn]]. **YHWH** dit : « *Levez-vous, partez, passez le torrent de l'ʾAřnōn* » (*Deutéronome* 2:24). [[Siḥon|Sīḥōn]] est battu, et son pays est pris, de l'ʾAřnōn jusqu'au [[Yabboq]], un autre torrent plus au septentrion (*Nombres* 21:24).
 
 C'est aussi là que [[Balaq|Bālāq]], inquiet, vient au-devant de [[Bilʿam|Bilʿām]] (*Nombres* 22:36).
 

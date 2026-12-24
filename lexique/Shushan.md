@@ -24,13 +24,13 @@ Presque toute l'histoire se passe ici.
 
 Le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] donne une fête de cent quatre-vingts jours pour ses grands. Puis il en donne une autre, de sept jours, pour tous les gens de la citadelle, dans le jardin. Il y a des tentures blanches et bleues, des colonnes de marbre, des lits d'or et d'argent (*Esther* 1:4-6).
 
-[[Mordekhai|Mořdŏkhay]], un [[Yehudi|Yəhūdī]], vit là. [[ʾEster|ʾÈstéř]], sa cousine, est emmenée au palais (*Esther* 2:5-8).
+[[Mordekhai|Mořdŏkhay]], un [[Yehudah|Yəhūdī]], vit là. [[ʾEster|ʾÈstéř]], sa cousine, est emmenée au palais (*Esther* 2:5-8).
 
-Un jour, un ordre part de Shūshan : tuer tous les [[Yehudi|Yəhūdīm]] de l'empire. « *Le roi et [[Haman|Hāmān]] s'assirent pour boire, et la ville de Shūshan était bouleversée* » (*Esther* 3:15).
+Un jour, un ordre part de Shūshan : tuer tous les [[Yehudah|Yəhūdīm]] de l'empire. « *Le roi et [[Haman|Hāmān]] s'assirent pour boire, et la ville de Shūshan était bouleversée* » (*Esther* 3:15).
 
 À la fin, [[Mordekhai|Mořdŏkhay]] sort de chez le roi en vêtement bleu et blanc, avec une grande couronne d'or. « *Et la ville de Shūshan cria de joie* » (*Esther* 8:15).
 
-Le jour prévu pour les tuer, les [[Yehudi|Yəhūdīm]] se battent, et c'est eux qui l'emportent. À Shūshan, cela dure deux jours : ils tuent cinq cents hommes, puis trois cents (*Esther* 9:6, 15). C'est pourquoi la fête y tombe un jour plus tard qu'ailleurs (*Esther* 9:18-19).
+Le jour prévu pour les tuer, les [[Yehudah|Yəhūdīm]] se battent, et c'est eux qui l'emportent. À Shūshan, cela dure deux jours : ils tuent cinq cents hommes, puis trois cents (*Esther* 9:6, 15). C'est pourquoi la fête y tombe un jour plus tard qu'ailleurs (*Esther* 9:18-19).
 
 ## Deux autres hommes
 

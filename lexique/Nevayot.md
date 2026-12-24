@@ -18,7 +18,7 @@ Nəvāyōth est le « *premier-né de [[Yishmaʿeʾl|Yishmāʿéʾl]]* » (*Ge
 
 ## Le frère de la mariée
 
-[[ʾEdom|ʿÉsāw]] a compris que ses femmes de [[Kenaʿan|Kənaʿan]] déplaisent à son père [[Yitsḥaq|Yitsḥāq]]. Il va donc chez son oncle [[Yishmaʿeʾl|Yishmāʿéʾl]] et prend pour **ʾishshāh** une fille de la famille : [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], « *la sœur de Nəvāyōth* » (*Genèse* 28:9).
+[[ʿEsaw|ʿÉsāw]] a compris que ses femmes de [[Kenaʿan|Kənaʿan]] déplaisent à son père [[Yitsḥaq|Yitsḥāq]]. Il va donc chez son oncle [[Yishmaʿeʾl|Yishmāʿéʾl]] et prend pour **ʾishshāh** une fille de la famille : [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], « *la sœur de Nəvāyōth* » (*Genèse* 28:9).
 
 Plus loin, cette fille de [[Yishmaʿeʾl|Yishmāʿéʾl]] s'appelle [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], mais elle est toujours « *la sœur de Nəvāyōth* » (*Genèse* 36:3). C'est par son frère aîné qu'on la situe, à côté du nom de son père.
 

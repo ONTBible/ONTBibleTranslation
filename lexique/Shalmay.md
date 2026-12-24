@@ -12,7 +12,7 @@
 
 ## Deux lettres échangées
 
-Shalmay a donné son nom à une famille de Nəthīnīm, les gens attachés aux travaux du temple. Elle rentre de [[Bavel|Bāvèl]] au premier retour.
+Shalmay a donné son nom à une famille de [[Netinim|Nəthīnīm]], les gens attachés aux travaux du temple. Elle rentre de [[Bavel|Bāvèl]] au premier retour.
 
 Dans *Néhémie* 7:48, le nom s'écrit Shalmay. Dans *Esdras* 2:46, le texte porte deux lettres à l'envers : Shamlay. La tradition de lecture demande pourtant de prononcer Shalmay. Un copiste a sans doute interverti le *m* et le *l*. Selon la liste, la famille voisine est celle de [[Ḥagavah|Ḥăgāvāh]] ou celle de [[Ḥagav|Ḥāgāv]].
 

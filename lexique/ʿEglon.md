@@ -13,7 +13,7 @@
 
 ## Dix-huit ans de tribut
 
-ʿÈglōn est **mèlèkh**, roi, de [[Moʾav|Mōʾāv]], à l'orient de la mer Salée. [[Yisraʾel|Yisřāʾél]] recommence à faire ce qui est **řaʿ**, mauvais, aux yeux de **YHWH**, et **YHWH** rend ce roi plus fort que lui. ʿÈglōn s'allie à [[ʿAmmon|ʿAmmōn]] et à [[ʿAmaleq|ʿĂmāléq]]. Il prend « *la ville des palmiers* », près du [[Yarden|Yařdén]] (*Juges* 3:13).
+ʿÈglōn est **mèlèkh**, roi, de [[Moʾav|Mōʾāv]], à l'orient de la mer de Sel. [[Yisraʾel|Yisřāʾél]] recommence à faire ce qui est **řaʿ**, mauvais, aux yeux de **YHWH**, et **YHWH** rend ce roi plus fort que lui. ʿÈglōn s'allie à [[ʿAmmon|ʿAmmōn]] et à [[ʿAmaleq|ʿĂmāléq]]. Il prend « *la ville des palmiers* », près du [[Yarden|Yařdén]] (*Juges* 3:13).
 
 Pendant dix-huit ans, [[Yisraʾel|Yisřāʾél]] lui apporte un tribut. Le texte note en passant qu'ʿÈglōn était un homme très gros (*Juges* 3:17).
 

@@ -14,7 +14,7 @@
 
 Pendant toute la première page de la Bible, un seul nom : **ʾĔlohīm**. Il paraît 35 fois, et jamais un autre. Puis, au milieu d'une phrase, ==un second nom vient se placer devant== : « *au jour où **YHWH ʾĔlohīm** fit la terre et les cieux* » (Genèse 2:4).
 
-De là jusqu'à la sortie du Jardin, les deux noms sont ensemble (*YHWH ʾĔlohīm* / יְהוָה אֱלֹהִים) ==vingt fois==. Ensuite, presque plus. Dans tout le reste de la *Tōřāh*, on ne les retrouve ainsi qu'une seule fois, quand [[Mosheh|Moshèh]] parle à [[Parʿoh|Pařʿoh]] (Exode 9:30).
+De là jusqu'à la sortie du Jardin, les deux noms sont ensemble (*YHWH ʾĔlohīm* / יְהוָה אֱלֹהִים) ==vingt fois==. Ensuite, presque plus. Dans tout le reste de la *Tōřāh*, on ne les retrouve ainsi qu'une seule fois, quand [[Mosheh|Moshèh]] parle à [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (Exode 9:30).
 
 ## Ce que chaque nom apporte
 

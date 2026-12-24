@@ -13,7 +13,7 @@
 
 ## L'envoyé de Filippoi
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est en prison. Ceux de Filippoi veulent l'aider. Ils lui envoient un des leurs, Epafroditos, avec des dons (*Philippiens* 4:18). [[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle leur **shālīaḥ**, celui qu'on envoie à sa place. Il l'appelle aussi « *mon frère, mon compagnon de travail et de combat* » (*Philippiens* 2:25).
+[[Shaʾul-de-Tarsos|Shāʾūl]] est en prison. Ceux de [[Filippoi]] veulent l'aider. Ils lui envoient un des leurs, Epafroditos, avec des dons (*Philippiens* 4:18). [[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle leur **shālīaḥ**, celui qu'on envoie à sa place. Il l'appelle aussi « *mon frère, mon compagnon de travail et de combat* » (*Philippiens* 2:25).
 
 En recevant ces dons, il pense aux offrandes du Temple : c'est, dit-il, « *un parfum de bonne odeur* » qui plaît à **ʾĔlohīm**.
 
@@ -21,7 +21,7 @@ En recevant ces dons, il pense aux offrandes du Temple : c'est, dit-il, « *un 
 
 Loin de chez lui, Epafroditos tombe malade. « *Il a été tout près de la mort* » (*Philippiens* 2:27). Il a risqué sa vie pour finir ce qu'on lui avait confié.
 
-La nouvelle arrive à Filippoi. ==Alors c'est lui qui se tourmente, parce que les siens l'ont su malade== (*Philippiens* 2:26).
+La nouvelle arrive à [[Filippoi]]. ==Alors c'est lui qui se tourmente, parce que les siens l'ont su malade== (*Philippiens* 2:26).
 
 ## Le retour
 

@@ -22,7 +22,7 @@ Il gagne. Au retour, il arrête un jeune homme de la ville. ==Le garçon lui éc
 
 ## Le bronze du Temple
 
-La ville est donnée à la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*Josué* 13:27). C'est entre Sukkōth et Tsāřəthān, dans la terre argileuse du [[Yarden|Yařdén]], que [[Shelomoh|Shəlomoh]] fait couler les objets de bronze de la maison de **YHWH** (*1 Rois* 7:46).
+La ville est donnée à la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*Josué* 13:27). C'est entre Sukkōth et [[Tsaretan|Tsāřəthān]], dans la terre argileuse du [[Yarden|Yařdén]], que [[Shelomoh|Shəlomoh]] fait couler les objets de bronze de la maison de **YHWH** (*1 Rois* 7:46).
 
 ## Où c'est
 

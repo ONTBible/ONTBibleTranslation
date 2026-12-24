@@ -17,7 +17,7 @@
 
 Gədéřāh est l'une des quatorze villes d'un même groupe, dans les collines basses de [[Yehudah|Yəhūdāh]], entre la montagne et la mer (*Josué* 15:33-36). On a proposé Khirbet Jadireh, à environ cinq kilomètres de [[Gezer|Gèzèř]]. Ce n'est pas prouvé.
 
-Un verset parle de potiers, « *les habitants de Nətāʿīm et de Gədéřāh* », qui travaillaient pour le **mèlèkh** (*1 Chroniques* 4:23). C'est peut-être la même ville. On peut aussi comprendre « des plantations et des enclos ».
+Un verset parle de potiers, « *les habitants de [[Netaʿim|Nətāʿīm]] et de Gədéřāh* », qui travaillaient pour le **mèlèkh** (*1 Chroniques* 4:23). C'est peut-être la même ville. On peut aussi comprendre « des plantations et des enclos ».
 
 ## Peut-être une autre Gədéřāh
 

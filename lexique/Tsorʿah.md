@@ -27,7 +27,7 @@ La ville est donnée tantôt à [[Yehudah|Yəhūdāh]], tantôt à [[Dan-fils-de
 
 ## Où c'est
 
-À une vingtaine de kilomètres à l'occident de [[Yerushalayim|Yəřūshālayim]], sur une haute colline. Au pied passe la vallée de [[Soreq|Sōřéq]], qui descend vers les [[Pelishtim|Pəlishtīm]]. Le village arabe de Sar'a, sur la colline, avait gardé le nom.
+À une vingtaine de kilomètres à l'occident de [[Yerushalayim|Yəřūshālayim]], sur une haute colline. Au pied passe la vallée de [[Soreq|Sořéq]], qui descend vers les [[Pelishtim|Pəlishtīm]]. Le village arabe de Sar'a, sur la colline, avait gardé le nom.
 
 Un habitant de Tsořʿāh est un Tsořʿī ou un Tsāřəʿāthī (*1 Chroniques* 2:53-54 ; 4:2).
 

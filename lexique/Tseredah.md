@@ -19,7 +19,7 @@ Le royaume de [[Shelomoh|Shəlomoh]] va se couper en deux. L'homme qui prendra l
 
 ## Un autre endroit, peut-être
 
-*2 Chroniques* 4:17 nomme Tsəřédāthāh, dans la plaine du [[Yarden|Yařdén]]. Entre [[Sukkot|Sukkōth]] et cet endroit, [[Shelomoh|Shəlomoh]] fait couler le bronze de la maison de **YHWH** dans la terre argileuse. Le même récit, en *1 Rois* 7:46, écrit un autre nom : Tsāřəthān. On ne sait pas si c'est la ville de [[Yarovʿam|Yāřovʿām]].
+*2 Chroniques* 4:17 nomme Tsəřédāthāh, dans la plaine du [[Yarden|Yařdén]]. Entre [[Sukkot|Sukkōth]] et cet endroit, [[Shelomoh|Shəlomoh]] fait couler le bronze de la maison de **YHWH** dans la terre argileuse. Le même récit, en *1 Rois* 7:46, écrit un autre nom : [[Tsaretan|Tsāřəthān]]. On ne sait pas si c'est la ville de [[Yarovʿam|Yāřovʿām]].
 
 ## Voir aussi
 

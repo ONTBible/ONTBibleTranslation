@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Gədalyāhū* / גְּדַלְיָהוּ). Le nom veut dire « Yāh est grand ». *Yāhū*, à la fin, est une forme de **YHWH**.
+(*Gədalyāhū* / גְּדַלְיָהוּ). Le nom veut dire « Yāhū est grand ». *Yāhū*, à la fin, est une forme de **YHWH**.
 
 ## Gouverner ce qui reste
 

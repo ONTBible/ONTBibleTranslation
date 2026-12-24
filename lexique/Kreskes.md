@@ -13,9 +13,9 @@
 
 ## Parti en Galatia
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, compte ceux qui ne sont plus près de lui. [[Demas|Dēmas]] l'a abandonné. Puis viennent deux noms et deux pays : « *Krēskēs en Galatia, [[Titos]] en Dalmatia* » (*2 Timothée* 4:10).
+[[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, compte ceux qui ne sont plus près de lui. [[Demas|Dēmas]] l'a abandonné. Puis viennent deux noms et deux pays : « *Krēskēs en [[Galatia]], [[Titos]] en [[Dalmatia]]* » (*2 Timothée* 4:10).
 
-Pour Krēskēs, il n'y a pas de reproche. Il est sans doute parti travailler, peut-être sur la demande de [[Shaʾul-de-Tarsos|Shāʾūl]]. La Galatia est au centre de l'actuelle Turquie. Des assemblées y vivaient déjà : [[Shaʾul-de-Tarsos|Shāʾūl]] leur a écrit la lettre aux *Galates*.
+Pour Krēskēs, il n'y a pas de reproche. Il est sans doute parti travailler, peut-être sur la demande de [[Shaʾul-de-Tarsos|Shāʾūl]]. La [[Galatia]] est au centre de l'actuelle Turquie. Des assemblées y vivaient déjà : [[Shaʾul-de-Tarsos|Shāʾūl]] leur a écrit la lettre aux *Galates*.
 
 ## D'où nous le savons
 

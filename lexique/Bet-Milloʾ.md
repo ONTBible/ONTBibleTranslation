@@ -14,7 +14,7 @@
 
 ## La mort de Yōʾāsh
 
-« *Ses serviteurs se levèrent, ils complotèrent, et ils frappèrent [[Yoʾash|Yōʾāsh]] à Béth Milloʾ, qui descend vers Sillāʾ* » (*2 Rois* 12:21 (12:20)). Les deux meurtriers sont [[Yozavad-fils-de-Shimʿat|Yōzāvād]] et [[Yehozavad-fils-de-Shomer|Yəhōzāvād]]. Personne ne sait plus où était Sillāʾ.
+« *Ses serviteurs se levèrent, ils complotèrent, et ils frappèrent [[Yoʾash|Yōʾāsh]] à Béth Milloʾ, qui descend vers [[Sillaʾ|Sillāʾ]]* » (*2 Rois* 12:21 (12:20)). Les deux meurtriers sont [[Yozavad-fils-de-Shimʿat|Yōzāvād]] et [[Yehozavad-fils-de-Shomer|Yəhōzāvād]]. Personne ne sait plus où était [[Sillaʾ|Sillāʾ]].
 
 ==Le lieu est peut-être le Millōʾ de [[Yerushalayim|Yəřūshālayim]].== [[Dawid|Dāwid]] bâtit tout autour, « *depuis le Millōʾ et vers l'intérieur* » (*2 Samuel* 5:9). [[Shelomoh|Shəlomoh]] y fait travailler des hommes de corvée (*1 Rois* 9:15).
 

@@ -6,7 +6,7 @@
 
 ## Mère de Pīnəḥās
 
-La même liste nomme deux autres épouses de la famille : [[Yokheved|Yōkhèvèd]], la mère d'[[ʾAharon|ʾAhăřon]] et de [[Mosheh|Moshèh]] (*Exode* 6:20), et [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]], l'**ʾishshāh** d'[[ʾAharon|ʾAhăřon]] (*Exode* 6:23). Pour elle, la liste ne donne que son père et son fils, [[Pinḥas|Pīnəḥās]]. Il sera **kohén**, celui qui sert au sanctuaire, comme son père et son grand-père.
+La même liste nomme deux autres épouses de la famille : [[Yokheved|Yōkhèvèd]], la mère d'[[ʾAharon|ʾAhăřon]] et de [[Mosheh|Moshèh]] (*Exode* 6:20), et [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]], l'**ʾishshāh** d'[[ʾAharon|ʾAhăřon]] (*Exode* 6:23). Pour la fille de [[Putiʾel|Pūtīʾél]], la liste ne donne que son père et son fils, [[Pinḥas|Pīnəḥās]]. Il sera **kohén**, celui qui sert au sanctuaire, comme son père et son grand-père.
 
 ## D'où nous le savons
 

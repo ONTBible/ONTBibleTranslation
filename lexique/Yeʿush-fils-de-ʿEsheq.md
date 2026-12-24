@@ -21,7 +21,7 @@ Le nom est ancien. [[Yeʿush-fils-de-ʿEsaw|Un fils de ʿÉsāw]] le portait, au
 
 ## Voir aussi
 
-Sa maison : [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]] son père.
+Sa maison : [[ʿEsheq|ʿÉshèq]] son père.
 
 Ses frères : [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] et [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]].
 

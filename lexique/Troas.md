@@ -9,13 +9,13 @@
 
 ## Le **Shém**
 
-(*Trōas* / Τρῳάς). C'est un nom grec : la ville « du pays de Troie ». Elle s'appelait en entier Alexandreia Trōas, en souvenir du roi Alexandre.
+(*Trōas* / Τρῳάς). C'est un nom grec : la ville « du pays de Troie ». Elle s'appelait en entier [[Alexandreia]] Trōas, en souvenir du roi Alexandre.
 
 ## Un appel dans la nuit
 
-Trōas est un port, sur la côte occidentale de l'Asie Mineure, la Turquie d'aujourd'hui. En face, de l'autre côté de la mer, commence la Makedonia.
+Trōas est un port, sur la côte occidentale de l'Asie Mineure, la Turquie d'aujourd'hui. En face, de l'autre côté de la mer, commence la [[Makedonia]].
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] y arrive sans savoir où aller ensuite. La nuit, il voit un homme de Makedonia, debout, qui le supplie : « *Passe en Makedonia, viens à notre secours* » (*Actes* 16:9). Ils prennent aussitôt un bateau.
+[[Shaʾul-de-Tarsos|Shāʾūl]] y arrive sans savoir où aller ensuite. La nuit, il voit un homme de [[Makedonia]], debout, qui le supplie : « *Passe en [[Makedonia]], viens à notre secours* » (*Actes* 16:9). Ils prennent aussitôt un bateau.
 
 ## La fenêtre du troisième étage
 

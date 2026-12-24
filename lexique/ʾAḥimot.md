@@ -20,7 +20,7 @@ Mais la liste qui remonte depuis [[Heman-le-chanteur|Hémān]] met à cet endroi
 
 ## Voir aussi
 
-Sa maison : [[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay]] son père.
+Sa maison : [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] son père, si l'on suit le verset ; [[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay]], son frère ou son père.
 
 Son fils : [[ʾElqanah-fils-d-ʾAḥimot|ʾÈlqānāh]].
 

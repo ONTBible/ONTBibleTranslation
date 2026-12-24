@@ -18,7 +18,7 @@
 
 [[Yitsḥaq|Yitsḥāq]] est devenu riche, et ses voisins de [[Gerar|Gəřāř]] ne veulent plus de lui. Il s'éloigne avec ses troupeaux. Dans ce pays sec, sans puits, on ne tient pas.
 
-Ses serviteurs creusent et trouvent l'eau. Les bergers de [[Gerar|Gəřāř]] arrivent : « *L'eau est à nous* » (*Genèse* 26:20). Il appelle ce puits ʿÉsèq, « dispute ». Ils en creusent un autre. On se dispute encore. Il l'appelle Sitnāh, « opposition ».
+Ses serviteurs creusent et trouvent l'eau. Les bergers de [[Gerar|Gəřāř]] arrivent : « *L'eau est à nous* » (*Genèse* 26:20). Il appelle ce puits [[ʿEseq|ʿÉsèq]], « dispute ». Ils en creusent un autre. On se dispute encore. Il l'appelle [[Sitnah|Sitnāh]], « opposition ».
 
 Il va plus loin et creuse une troisième fois. Cette fois, personne ne vient. « *Et il l'appela Řəḥovōth, et il dit : Car maintenant* **YHWH** *nous a mis au large* » (26:22).
 
@@ -26,7 +26,7 @@ On a proposé la ruine de Ruheibeh, à une journée de marche au midi de [[Beʾe
 
 ## Deux autres lieux
 
-Un roi d'[[ʾEdom|ʾĔdōm]], [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]], vient de Řəḥovōth ha-Nāhāř, « Řəḥovōth du fleuve » (*Genèse* 36:37). C'est un autre endroit. Et [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] est une ville près de [[Ninweh|Nīnəwéh]] (*Genèse* 10:11).
+Un roi d'[[ʾEdom|ʾĔdōm]], [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]], vient de [[Reḥovot-ha-Nahar|Řəḥovōth ha-Nāhāř]], « Řəḥovōth du fleuve » (*Genèse* 36:37). C'est un autre endroit. Et [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] est une ville près de [[Ninweh|Nīnəwéh]] (*Genèse* 10:11).
 
 ## Voir aussi
 

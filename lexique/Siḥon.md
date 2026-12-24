@@ -19,7 +19,7 @@ Il ne l'a pas reçue de ses pères. Il a fait la guerre à un **mèlèkh** de [[
 
 ## « Laisse-moi passer »
 
-Après des années au désert, [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] arrive à sa frontière. [[Mosheh|Moshèh]] lui envoie des messagers avec « *des paroles de **shālōm*** », des paroles de paix (*Deutéronome* 2:26).
+Après des années au désert, [[Yisraʾel|Yisřāʾél]] arrive à sa frontière. [[Mosheh|Moshèh]] lui envoie des messagers avec « *des paroles de **shālōm*** », des paroles de paix (*Deutéronome* 2:26).
 
 La demande est modeste. Le peuple restera sur la grande route. Il n'entrera ni dans les champs ni dans les vignes. Il paiera ce qu'il mange, et même l'eau qu'il boit (*Deutéronome* 2:27-28).
 
@@ -27,7 +27,7 @@ Sīḥōn refuse. Le livre des *Juges* dit qu'il n'a pas eu confiance (*Juges* 1
 
 ## La bataille de Yāhtsāh
 
-Il rassemble tout son peuple et sort au-devant d'eux, vers le désert. On se bat à [[Yahtsah|Yāhtsāh]]. Sīḥōn est battu, et sa terre est prise, de l'[[ʾArnon|ʾAřnōn]] jusqu'au Yabboq (*Nombres* 21:23-24).
+Il rassemble tout son peuple et sort au-devant d'eux, vers le désert. On se bat à [[Yahtsah|Yāhtsāh]]. Sīḥōn est battu, et sa terre est prise, de l'[[ʾArnon|ʾAřnōn]] jusqu'au [[Yabboq]] (*Nombres* 21:23-24).
 
 Le *Deutéronome* dit qu'on ne laissa aucun survivant dans ses villes, pas même les enfants (*Deutéronome* 2:34). ==Celui qui avait pris [[Ḥeshbon|Ḥèshbōn]] par la guerre la perd par la guerre.==
 

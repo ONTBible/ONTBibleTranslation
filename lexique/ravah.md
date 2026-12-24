@@ -40,7 +40,7 @@ L'hébreu peut doubler un verbe pour appuyer : *hařbāh ʾařbèh*, « multipl
 - À [[Hagar|Hāgāř]], dans le désert : « *Je multiplierai ta descendance, on ne pourra pas la compter* » (16:10).
 - À [[ʾAvraham|ʾAvřāhām]], sur la montagne : ses descendants seront « *comme les étoiles des* **shāmayim** » (22:17).
 
-La première annonce une peine, les deux autres une promesse. ==La servante chassée reçoit les mêmes mots que le père du peuple.==
+La première annonce une peine, les deux autres une promesse. ==La servante en fuite reçoit les mêmes mots que le père du peuple.==
 
 ## Un roi a peur
 

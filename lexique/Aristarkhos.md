@@ -14,7 +14,7 @@
 
 ## Traîné au théâtre
 
-Aristarkhos est de [[Thessalonike|Thessalonikē]], en Makedonia. Il voyage avec [[Shaʾul-de-Tarsos|Shāʾūl]]. À Efesos, les orfèvres soulèvent la ville contre leur groupe. La foule attrape Aristarkhos et [[Gaios-de-Makedonia|Gaios]], et les entraîne au théâtre (*Actes* 19:29). Le secrétaire de la ville finit par calmer tout le monde et reconnaît que ces hommes n'ont rien volé, ni insulté la déesse (*Actes* 19:37).
+Aristarkhos est de [[Thessalonike|Thessalonikē]], en [[Makedonia]]. Il voyage avec [[Shaʾul-de-Tarsos|Shāʾūl]]. À [[Efesos]], les orfèvres soulèvent la ville contre leur groupe. La foule attrape Aristarkhos et [[Gaios-de-Makedonia|Gaios]], et les entraîne au théâtre (*Actes* 19:29). Le secrétaire de la ville finit par calmer tout le monde et reconnaît que ces hommes n'ont rien volé, ni insulté la déesse (*Actes* 19:37).
 
 ## Sur le bateau du prisonnier
 
@@ -22,7 +22,7 @@ Il repart avec [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Yerushalayim|Yəřūshāla
 
 ## Nommé dans deux lettres
 
-De sa prison, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à la ville de Kolossai. Il transmet le salut d'Aristarkhos, « *mon compagnon de captivité* » (*Colossiens* 4:10). Aristarkhos compte parmi les rares hommes de la **mīlāh**, la circoncision, qui travaillent alors avec lui et le consolent (*Colossiens* 4:11). Dans la lettre à Philémon, il envoie encore son salut. [[Shaʾul-de-Tarsos|Shāʾūl]] le nomme parmi ses compagnons de travail, entre [[Markos]] et [[Demas|Dēmas]] (*Philémon* 1:24).
+De sa prison, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à la ville de [[Kolossai]]. Il transmet le salut d'Aristarkhos, « *mon compagnon de captivité* » (*Colossiens* 4:10). Aristarkhos compte parmi les rares hommes de la **mīlāh**, la circoncision, qui travaillent alors avec lui et le consolent (*Colossiens* 4:11). Dans la lettre à Philémon, il envoie encore son salut. [[Shaʾul-de-Tarsos|Shāʾūl]] le nomme parmi ses compagnons de travail, entre [[Markos]] et [[Demas|Dēmas]] (*Philémon* 1:24).
 
 ## D'où nous le savons
 

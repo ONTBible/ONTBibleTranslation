@@ -13,7 +13,7 @@ Dans ce nom, on entend deux mots. *Bāřāq* (*bāřāq* / בָּרָק), c'est 
 
 ## Le père de Mahaway
 
-À Qumrân, près de la mer du Sel, on a retrouvé les morceaux d'un livre araméen sur les géants d'avant les eaux. Sur l'un d'eux, l'un des **gibbarayaʾ** raconte ce qu'il a vécu, et il dit : « *Bařaqel, mon père, était avec moi.* » Celui qui parle est [[Mahaway]].
+À Qumrân, près de la mer de Sel, on a retrouvé les morceaux d'un livre araméen sur les géants d'avant les eaux. Sur l'un d'eux, l'un des **gibbarayaʾ** raconte ce qu'il a vécu, et il dit : « *Bařaqel, mon père, était avec moi.* » Celui qui parle est [[Mahaway]].
 
 Bařaqel est donc l'un des **ʿīřīn**, les éveillés, ceux qui sont descendus et qui ont eu des enfants avec des femmes. ==Son fils est à moitié du ciel, à moitié de la terre.==
 

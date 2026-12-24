@@ -14,7 +14,7 @@
 
 ## Le dernier garçon d'ʾOhŏlīvāmāh
 
-Qořaḥ est le troisième fils que [[ʾOholivamah|ʾOhŏlīvāmāh]] donne à [[ʾEdom|ʿÉsāw]], et le dernier de tous ses fils dans la liste (*Genèse* 36:5). Il naît en [[Kenaʿan|Kənaʿan]]. Sa famille part ensuite pour la montagne de [[Seʿir|Séʿīř]], avec tous ses biens. C'est là qu'il devient chef (*Genèse* 36:18).
+Qořaḥ est le troisième fils que [[ʾOholivamah|ʾOhŏlīvāmāh]] donne à [[ʿEsaw|ʿÉsāw]], et le dernier de tous ses fils dans la liste (*Genèse* 36:5). Il naît en [[Kenaʿan|Kənaʿan]]. Sa famille part ensuite pour la montagne de [[Seʿir|Séʿīř]], avec tous ses biens. C'est là qu'il devient chef (*Genèse* 36:18).
 
 ## Deux chefs du même nom
 
@@ -24,7 +24,7 @@ Le [[Qoraḥ|Qořaḥ]] le plus connu viendra plus tard. C'est un homme de [[Lew
 
 ## Voir aussi
 
-Ses parents : [[ʾEdom|ʿÉsāw]] son père et [[ʾOholivamah|ʾOhŏlīvāmāh]] sa mère.
+Ses parents : [[ʿEsaw|ʿÉsāw]] son père et [[ʾOholivamah|ʾOhŏlīvāmāh]] sa mère.
 
 Ses frères : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] et [[Yaʿlam|Yaʿlām]].
 

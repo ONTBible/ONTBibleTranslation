@@ -25,7 +25,7 @@
 
 ### Le tombeau, situé deux fois
 
-Le texte le place sur la route d'[[ʾEfratah|ʾÈfřāth]], « *qui est [[Beit-Leḥem|Béth Lèḥèm]]* » (*Genèse* 35:19 ; 48:7). *1 Samuel* 10:2 le place « *dans le territoire de [[Binyāmīn]]* », à [[Tseltsaḥ|Tsèltsaḥ]]. ==Le texte donne les deux==, et chacun a son appui. Pour le midi, il y a ces deux versets de la *Genèse*, qui nomment la ville. Pour le septentrion, il y a [[Yirmeyahu|Yiřməyāhū]], qui entend Řāḥél pleurer à [[Ramah|Řāmāh]] (*Jérémie* 31:15) ; or [[Ramah|Řāmāh]] est une ville de [[Binyamin|Binyāmin]] (*Josué* 18:25).
+Le texte le place sur la route d'[[ʾEfratah|ʾÈfřāth]], « *qui est [[Beit-Leḥem|Béth Lèḥèm]]* » (*Genèse* 35:19 ; 48:7). *1 Samuel* 10:2 le place « *dans le territoire de [[Binyāmin]]* », à [[Tseltsaḥ|Tsèltsaḥ]]. ==Le texte donne les deux==, et chacun a son appui. Pour le midi, il y a ces deux versets de la *Genèse*, qui nomment la ville. Pour le septentrion, il y a [[Yirmeyahu|Yiřməyāhū]], qui entend Řāḥél pleurer à [[Ramah|Řāmāh]] (*Jérémie* 31:15) ; or [[Ramah|Řāmāh]] est une ville de [[Binyamin|Binyāmin]] (*Josué* 18:25).
 
 ## Celle qui pleure ses fils
 

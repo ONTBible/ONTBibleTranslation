@@ -15,7 +15,7 @@
 
 ## Du pain moisi
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] avance et prend les villes. Quatre d'entre elles préfèrent la ruse : [[Givʿon|Givʿōn]], Kəfīřāh, Bəʾéřōth et [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*Josué* 9:17). Leurs habitants sont des [[Ḥiwwi|Ḥiwwī]]. Ils envoient des hommes en sandales usées, avec du pain sec et moisi, qui disent venir de très loin. On leur jure la paix. Trois jours après, on découvre que ce sont des voisins.
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] avance et prend les villes. Quatre d'entre elles préfèrent la ruse : [[Givʿon|Givʿōn]], [[Kefirah|Kəfīřāh]], Bəʾéřōth et [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*Josué* 9:17). Leurs habitants sont des [[Ḥiwwi|Ḥiwwī]]. Ils envoient des hommes en sandales usées, avec du pain sec et moisi, qui disent venir de très loin. On leur jure la paix. Trois jours après, on découvre que ce sont des voisins.
 
 Le serment tient. Les gens de Bəʾéřōth restent en vie, et la ville est comptée à [[Binyamin|Binyāmin]] (*Josué* 18:25).
 
@@ -23,13 +23,13 @@ Le serment tient. Les gens de Bəʾéřōth restent en vie, et la ville est comp
 
 Deux chefs de bande sont de Bəʾéřōth, [[Rekhav-fils-de-Rimmon|Řékhāv]] et [[Baʿanah-fils-de-Rimmon|Baʿănāh]]. Ils servent [[ʾIsh-Boshet|ʾĪsh-Boshèth]], le fils de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Un jour de grande chaleur, ils entrent chez lui pendant sa sieste, le tuent et portent sa tête à [[Dawid|Dāwid]], qui les fait mettre à mort (*2 Samuel* 4:5-12).
 
-Le récit s'arrête pour une précision : les gens de Bəʾéřōth s'étaient enfuis à [[Gittayim|Gittāyim]], et ils y vivent en étrangers « *jusqu'à ce jour* » (4:3). Il ne dit pas pourquoi.
+Le récit s'arrête pour une précision : les gens de Bəʾéřōth s'étaient enfuis à [[Gittayim|Gittayim]], et ils y vivent en étrangers « *jusqu'à ce jour* » (4:3). Il ne dit pas pourquoi.
 
 Un autre homme de la ville a mieux servi [[Dawid|Dāwid]] : [[Naḥray|Naḥřay]], qui portait les armes de [[Yoʾav|Yōʾāv]] (*2 Samuel* 23:37).
 
 ## Le retour
 
-Après l'exil, on compte ensemble les gens de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], de Kəfīřāh et de Bəʾéřōth : sept cent quarante-trois (*Esdras* 2:25). Trois des quatre villes de la ruse sont encore côte à côte.
+Après l'exil, on compte ensemble les gens de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], de [[Kefirah|Kəfīřāh]] et de Bəʾéřōth : sept cent quarante-trois (*Esdras* 2:25). Trois des quatre villes de la ruse sont encore côte à côte.
 
 On cherche Bəʾéřōth au septentrion de [[Yerushalayim|Yəřūshālayim]]. On a longtemps proposé el-Bireh, près de Ramallah. On préfère aujourd'hui une ruine plus proche, Khirbet el-Burj. Rien n'est prouvé.
 

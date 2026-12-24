@@ -26,17 +26,17 @@ Il a pris à solde cent mille hommes de [[Yisraʾel|Yisřāʾél]], pour cent ta
 
 Il bat [[ʾĔdōm]] dans la vallée du Sel, dix mille hommes, et prend la Roche, à laquelle il donne un nom nouveau, [[Yoqteʾel|Yoqthəʾél]] (*2 Rois* 14:7). Puis il rapporte ==les dieux des fils de [[Séʿīř]]==, les dresse pour lui en dieux, et se prosterne devant eux (*2 Chroniques* 25:14).
 
-Un **nāvīʾ** vient lui demander : pourquoi chercher les dieux d'un peuple qui n'ont pas su délivrer leur peuple de ta main ? Le roi le coupe : « *T'a-t-on fait conseiller du roi ? Arrête !* » Le **nāvīʾ** s'arrête, et dit une dernière phrase : « *Je sais qu'**ʾĔlohīm** a arrêté de te détruire, parce que tu as fait cela et que tu n'as pas écouté mon* **ʿétsāh** » (25:15-16).
+Un **nāvīʾ** vient lui demander : pourquoi chercher les dieux d'un peuple qui n'ont pas su délivrer leur peuple de ta main ? Le roi le coupe : « *T'a-t-on fait conseiller du roi ? Arrête !* » Le **nāvīʾ** s'arrête, et dit une dernière phrase : « *Je sais qu'**ʾĔlohīm** a résolu de te détruire, parce que tu as fait cela et que tu n'as pas écouté mon* **ʿétsāh** » (25:15-16).
 
 ==La même racine revient trois fois== — *yōʿéts*, le conseiller ; *yāʿats*, arrêter un dessein ; *ʿétsāh*, le dessein arrêté. Le roi refuse l'**ʿétsāh** d'un homme, et **ʾĔlohīm** arrête la sienne. Et le verset suivant s'ouvre encore sur ce verbe : ʾĂmatsyāh ==prend conseil== — de qui, le texte ne le dit pas — et envoie défier le roi de [[Yisraʾel|Yisřāʾél]] (25:17).
 
 ## Le chardon et le cèdre
 
-« *Viens, regardons-nous en face* » (*2 Rois* 14:8). Le roi qu'il défie porte le nom de son père : [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], ou Yəhōʾāsh, fils de [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]]. ==Deux rois du même nom==, le père de l'un et l'ennemi de l'autre.
+« *Viens, regardons-nous en face* » (*2 Rois* 14:8). Le roi qu'il défie porte le nom de son père : [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], ou Yəhōʾāsh, fils de [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]]. ==Deux rois ont le même nom== : l'un est le père d'ʾĂmatsyāh, l'autre son ennemi.
 
 L'autre lui répond par une fable : le chardon du [[Levanon|Ləvānōn]] envoya dire au cèdre du [[Levanon|Ləvānōn]] : donne ta fille à mon fils pour **ʾishshāh** ; une bête des champs passa, ==et piétina le chardon== (14:9). Puis il lui dit ce qui le pousse : ==ton **lév** t'a soulevé==. Et il ajoute *hikkāvéd*, du verbe de la **kāvōd**, le poids : ==sois lourd, mais chez toi== (14:10).
 
-ʾĂmatsyāh n'écoute pas. Les deux rois se regardent en face à Béth-Shèmèsh, en [[Yehudah|Yəhūdāh]] ; [[Yehudah|Yəhūdāh]] est battu, chacun fuit à sa tente. Le roi de [[Yisraʾel|Yisřāʾél]] le prend, vient à [[Yerushalayim|Yəřūshālayim]], ==ouvre dans son mur une brèche de quatre cents coudées==, et emporte l'or, l'argent et tous les **kélīm** de la maison de **YHWH** (14:11-14).
+ʾĂmatsyāh n'écoute pas. Les deux rois se regardent en face à [[Bet-Shemesh|Béth-Shèmèsh]], en [[Yehudah|Yəhūdāh]] ; [[Yehudah|Yəhūdāh]] est battu, chacun fuit à sa tente. Le roi de [[Yisraʾel|Yisřāʾél]] le prend, vient à [[Yerushalayim|Yəřūshālayim]], ==ouvre dans son mur une brèche de quatre cents coudées==, et emporte l'or, l'argent et tous les **kélīm** de la maison de **YHWH** (14:11-14).
 
 ## La fin
 

@@ -19,7 +19,7 @@ Le narrateur ne condamne pas, il n'excuse pas. ==Il raconte, et il donne les nom
 
 ## Le voisin d'en face
 
-L'enfant devient un peuple, installé à l'orient de la mer du Sel. Avec [[Yisraʾel|Yisřāʾél]], l'histoire est mêlée :
+L'enfant devient un peuple, installé à l'orient de la mer de Sel. Avec [[Yisraʾel|Yisřāʾél]], l'histoire est mêlée :
 
 - **YHWH** défend de l'attaquer, car il a donné ce pays « *aux fils de [[Lōt]]* » (*Deutéronome* 2:9) ;
 - un roi de Mōʾāv domine [[Yisraʾel|Yisřāʾél]] dix-huit ans (*Juges* 3:14) ;

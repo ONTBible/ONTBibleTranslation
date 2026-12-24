@@ -17,7 +17,7 @@ Le français l'appelle Cana de Galilée. Le village ne nous est connu que par le
 
 ## Le village
 
-Un village des collines du bas [[Gālīl]], au septentrion de [[Natsrat|Nātsəřath]]. ==Deux endroits se disputent son nom== : Kafr Kanna, où l'on montre depuis des siècles l'église des noces, et Khirbet Qana, une colline en ruine plus loin vers le septentrion, où l'on a fouillé un village juif du temps des Romains. L'ONT ne tranche pas. C'est le village de [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]], celui qui demandait si de [[Natsrat|Nātsəřath]] pouvait sortir quelque chose de bon (*Jean* 21:2).
+Un village des collines du bas [[Gālīl]], au septentrion de [[Natsrat|Nātsəřath]]. ==Deux endroits se disputent son nom== : Kafr Kanna, où l'on montre depuis des siècles l'église des noces, et Khirbet Qana, une colline en ruine plus loin vers le septentrion, où l'on a fouillé un village juif du temps des Romains. L'ONT ne tranche pas. C'est le village de [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*Jean* 21:2), celui qui demandait si de [[Natsrat|Nātsəřath]] pouvait sortir quelque chose de bon (*Jean* 1:46).
 
 ### Les noces
 

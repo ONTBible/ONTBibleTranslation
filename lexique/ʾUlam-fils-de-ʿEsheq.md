@@ -20,7 +20,7 @@ La tribu de [[Binyamin|Binyāmin]] était connue pour ses archers. Plusieurs sav
 
 ## Voir aussi
 
-Sa maison : [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]] son père.
+Sa maison : [[ʿEsheq|ʿÉshèq]] son père.
 
 Ses frères : [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] et [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]].
 

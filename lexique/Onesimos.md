@@ -24,7 +24,7 @@ Puis il demande à [[Filemon|Filēmōn]] de le reprendre, « *non plus comme un
 
 ## De retour à Kolossai
 
-Dans la lettre à ceux de Kolossai, Onēsimos voyage avec [[Tukhikos]]. Ils apportent des nouvelles de [[Shaʾul-de-Tarsos|Shāʾūl]]. Celui-ci présente Onēsimos ainsi : « *le frère fidèle et bien-aimé, qui est de chez vous* » (*Colossiens* 4:9). Le mot « esclave » n'y est pas. On ne sait pas ce que [[Filemon|Filēmōn]] a décidé.
+Dans la lettre à ceux de [[Kolossai]], Onēsimos voyage avec [[Tukhikos]]. Ils apportent des nouvelles de [[Shaʾul-de-Tarsos|Shāʾūl]]. Celui-ci présente Onēsimos ainsi : « *le frère fidèle et bien-aimé, qui est de chez vous* » (*Colossiens* 4:9). Le mot « esclave » n'y est pas. On ne sait pas ce que [[Filemon|Filēmōn]] a décidé.
 
 ## D'où nous le savons
 

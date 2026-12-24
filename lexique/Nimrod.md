@@ -44,7 +44,7 @@ Ce que son **shém** touche : les **gibbořīm** et les **nəfīlīm** d'avant l
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatre fois : Genèse 10:8 et 10:9, 1 Chroniques 1:10, Michée 5:5 (5:6). *Mamlākhāh* y est compté de même.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatre fois : Genèse 10:8 et 10:9, 1 Chroniques 1:10, Michée 5:5 (5:6). *Mamlākhāh* est compté dans le même codex.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נִמְרֹד : étymologie « entièrement inconnue », avec la liste des rapprochements babyloniens.
 - [W. H. Bennett, *Nimrod*, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nimrod), 1911, volume 19, page 703. Pour les lectures de « devant **YHWH** » et de « sortit ʾAshshūř ». Il note que le nom n'a été trouvé dans aucun écrit ancien hors de la Bible.
 - [Talmud de Babylone, *Eruvin* 53a](https://www.sefaria.org/Eruvin.53a), pour l'explication par la rébellion.

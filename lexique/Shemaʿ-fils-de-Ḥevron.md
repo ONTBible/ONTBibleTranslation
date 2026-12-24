@@ -21,7 +21,7 @@ Une ville du midi de [[Yehudah|Yəhūdāh]] s'appelle [[Shemaʿ-ville-de-Yehudah
 
 Sa maison : [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] son père.
 
-Ses frères : [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ]] et [[Reqem-fils-de-Ḥevron|Řèqèm]].
+Ses frères : [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ|Tappūaḥ]] et [[Reqem-fils-de-Ḥevron|Řèqèm]].
 
 Son fils : [[Raḥam|Řaḥam]].
 

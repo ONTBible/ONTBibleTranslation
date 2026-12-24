@@ -18,7 +18,7 @@ En ce temps-là, le mot pouvait sans doute se dire aussi de **YHWH**, le maître
 
 ## Voir aussi
 
-Sa maison : [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère ; [[ʾAviʾel|ʾĂvīʾél]], peut-être son père.
+Sa maison : [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère ; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] son père.
 
 Ses frères : [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] et [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

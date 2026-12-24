@@ -31,7 +31,7 @@ L'hébreu met volontiers ce mot au pluriel pour marquer le rang. Ésaïe annonce
 
 Presque toujours, le mot est tenu par un autre. Seul, il est rare : quinze fois dans la Bible.
 
-Dans la *Genèse*, il n'est seul que dans la bouche de [[Yosef-fils-de-Yaʿaqov|Yōséf]], deux versets de suite : « *un* ʾādōn *pour toute sa maison* », « *un* ʾādōn *pour tout* [[Mitsřayim]] » (45:8-9). Ailleurs, des orgueilleux demandent : « *Qui est maître sur nous ?* » (Psaume 12:5).
+Dans la *Genèse*, il n'est seul que dans la bouche de [[Yosef-fils-de-Yaʿaqov|Yōséf]], deux versets de suite : « *un* ʾādōn *pour toute sa maison* », « *un* ʾādōn *pour tout* [[Mitsřayim]] » (45:8-9). Ailleurs, des orgueilleux demandent : « *Qui est maître sur nous ?* » (Psaumes 12:5 (12:4)).
 
 Et avec l'article, *hā-ʾādōn*, « le Maître », c'est **YHWH** (Exode 23:17 ; Malachie 3:1). Josué l'appelle « l'ʾādōn *de toute* l'**ʾèřèts** » (3:11).
 

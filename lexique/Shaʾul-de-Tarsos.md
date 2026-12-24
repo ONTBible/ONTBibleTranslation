@@ -12,7 +12,7 @@
 
 Ce **nāvīʾ** porte le nom du premier **mèlèkh** d'[[Yisřāʾél]], [[Shaʾul-fils-de-Qish|Shāʾūl]] fils de [[Qīsh]] (*Shāʾūl* / שָׁאוּל) : le participe passif de (*shāʾal* / שָׁאַל), demander — ==le demandé==.
 
-Et c'est ==le même **shém**==, dans la même tribu. Il dit deux fois qu'il est de la tribu de [[Binyāmīn]] (*Romains* 11:1 ; *Philippiens* 3:5), et la seconde fois il ajoute : « *hébreu né d'hébreux* ». ==Il porte le nom du **mèlèkh**, dans la tribu du **mèlèkh**.==
+Et c'est ==le même **shém**==, dans la même tribu. Il dit deux fois qu'il est de la tribu de [[Binyāmin]] (*Romains* 11:1 ; *Philippiens* 3:5), et la seconde fois il ajoute : « *hébreu né d'hébreux* ». ==Il porte le nom du **mèlèkh**, dans la tribu du **mèlèkh**.==
 
 Le grec l'écrit de deux façons, et la différence parle. Le récit l'appelle *Saulos* (Σαῦλος), avec une terminaison grecque qui se décline. Mais quand une voix s'adresse à lui, le nom redevient hébreu : *Saoul* (Σαούλ), qui ne se décline pas. Quinze fois *Saulos*, huit fois *Saoul* — et un neuvième *Saoul*, qui est le **mèlèkh**.
 
@@ -20,7 +20,7 @@ Les lettres שאול, sans leurs voyelles, sont aussi celles du **Shəʾōl**. S
 
 ## L'homme de Tarsos
 
-Il naît à *Tarsos* (Tarse), en *Kilikia* (Cilicie), et grandit à [[Yerushalayim|Yəřūshālayim]], « *aux pieds de* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] » (*Actes des apôtres* 22:3). Arrêté dans le Temple, il dit d'où il vient : « *je suis un homme* yəhūdī, *de* [[Tarsos]] *en* Kilikia, *citoyen d'une ville qui n'est pas sans renom* » (*Actes des apôtres* 21:39).
+Il naît à *Tarsos* (Tarse), en *Kilikia* (Cilicie), et grandit à [[Yerushalayim|Yəřūshālayim]], « *aux pieds de* [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] » (*Actes des apôtres* 22:3). Arrêté dans le Temple, il dit d'où il vient : « *je suis un homme* yəhūdī, *de* [[Tarsos]] *en* [[Kilikia]], *citoyen d'une ville qui n'est pas sans renom* » (*Actes des apôtres* 21:39).
 
 Le récit le fait entrer en silence. Des hommes lapident *Stefanos* (Étienne) hors de la ville, et les témoins déposent leurs vêtements « *aux pieds d'un jeune homme qu'on appelait* Saulos » (*Actes des apôtres* 7:58). Puis il entre dans les maisons et traîne au-dehors ceux du **qāhāl**, hommes et femmes (*Actes des apôtres* 8:3).
 
@@ -70,7 +70,7 @@ L'ONT range sous son nom dix *ʾIggəřōth* écrites avant le *Ḥurban*, la de
 
 ## Voir aussi
 
-Le même **shém**, dans la même tribu : [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** d'[[Yisřāʾél]], de [[Binyāmīn]] comme lui — celui qu'il nomme à *Antiokheia*.
+Le même **shém**, dans la même tribu : [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** d'[[Yisřāʾél]], de [[Binyāmin]] comme lui — celui qu'il nomme à *Antiokheia*.
 
 [[Dammeseq|Dammèsèq]], où il est arrêté. [[Yerushalayim|Yəřūshālayim]], où il a grandi. [[Kéfāʾ]] et [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], qu'il va voir à [[Yerushalayim|Yəřūshālayim]]. [[Shimʿon-appelé-Niger|Shimʿōn]] appelé Niger et [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], avec qui il est compté à *Antiokheia*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], dont la voix l'arrête.
 

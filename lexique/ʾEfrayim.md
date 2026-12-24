@@ -38,7 +38,7 @@ Et [[Yirmeyahu|Yiřməyāhū]] : « *ʾÈfřayim est-il pour moi un fils préci
 
 L'homme dont elle porte le nom : [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]].
 
-Sa sœur : [[Menashsheh|Mənashshèh]]. Sa voisine au midi : [[Binyāmīn]]. Le royaume qu'elle affronte : [[Yehudah|Yəhūdāh]].
+Sa sœur : [[Menashsheh|Mənashshèh]]. Sa voisine au midi : [[Binyāmin]]. Le royaume qu'elle affronte : [[Yehudah|Yəhūdāh]].
 
 Ceux qui parlent d'elle comme d'un fils : [[Hōshéaʿ]], [[Yirmeyahu|Yiřməyāhū]].
 

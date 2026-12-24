@@ -16,7 +16,7 @@ Le reste de la Bible, lui, fait de la colombe ==l'oiseau qui fuit et qui gémit=
 
 ## Une phrase dans les annales
 
-Il paraît d'abord ==en une seule phrase==, dans les annales d'un roi. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], fils de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], roi de [[Yisřāʾél]], rétablit la frontière du royaume « *selon la parole de* **YHWH**… *par la main de son serviteur Yōnāh fils d'[[ʾAmittay|ʾĂmittay]], le* **nāvīʾ**, *de Gath-ha-Ḥéfèř* » (*2 Rois* 14:25).
+Il paraît d'abord ==en une seule phrase==, dans les annales d'un roi. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], fils de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], roi de [[Yisřāʾél]], rétablit la frontière du royaume « *selon la parole de* **YHWH**… *par la main de son serviteur Yōnāh fils d'[[ʾAmittay|ʾĂmittay]], le* **nāvīʾ**, *de [[Gat-ha-Ḥefer|Gath-ha-Ḥéfèř]]* » (*2 Rois* 14:25).
 
 Un **nāvīʾ** du septentrion, d'un bourg de [[Zevulun|Zəvūlun]], en [[Gālīl]], qu'on situe à quelques kilomètres de [[Natsrat|Nātsəřath]] (*Josué* 19:13). ==Un **nāvīʾ** dont la parole s'est accomplie==, et pour le bien de son pays.
 

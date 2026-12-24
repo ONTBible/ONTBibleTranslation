@@ -21,7 +21,7 @@ Garde les deux. ==Le repos est dans le nom, la consolation est dans la bouche du
 
 ## Celui qui trouva faveur
 
-L'**ʾèřèts** s'est remplie de violence. **YHWH** est **nāḥam** d'avoir fait l'**ʾādām**, « *et il eut mal jusque dans son* **lév** » (*Genèse* 6:6). C'est le verbe même que son père avait employé. Puis vient une phrase très courte :
+L'**ʾèřèts** s'est remplie de violence. **YHWH** est **nāḥam** d'avoir fait l'**ʾādām**, « *et il eut mal jusque dans son* **lév** » (*Genèse* 6:6). C'est le verbe même que le père de Noaḥ avait employé. Puis vient une phrase très courte :
 
 > « *Mais Noaḥ trouva faveur aux yeux de **YHWH**.* » (*Genèse* 6:8)
 

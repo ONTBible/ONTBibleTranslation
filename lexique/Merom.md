@@ -15,7 +15,7 @@
 
 [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], **mèlèkh** de [[Ḥatsor|Ḥātsōř]], a réuni les rois du septentrion. Leur armée est « *nombreuse comme le sable au bord de la mer* », avec beaucoup de chevaux et de chars (*Josué* 11:4). Ils campent ensemble près des eaux de Méřōm.
 
-Du côté d'[[Yisraʾel|Yisřāʾél]], le récit ne parle d'aucun char. **YHWH** dit à [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] de ne pas avoir peur : demain, à cette heure, ce sera fini. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] arrive d'un coup et tombe sur le camp. Les alliés s'enfuient, très loin, jusque vers [[Tsidon|Tsīdōn]].
+Du côté d'[[Yisraʾel|Yisřāʾél]], le récit ne parle d'aucun char. **YHWH** dit à [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] de ne pas avoir peur : demain, à cette heure, ce sera fini. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] arrive d'un coup et tombe sur le camp. Les alliés s'enfuient, très loin, jusque vers [[Tsidon|Tsīdon]].
 
 Ensuite, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] coupe les jarrets des chevaux et brûle les chars, comme **YHWH** l'a demandé (*Josué* 11:5-9). ==Il ne garde pas pour lui l'arme la plus forte de ses ennemis.==
 

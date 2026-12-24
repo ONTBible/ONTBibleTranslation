@@ -36,7 +36,7 @@ Elles ne servent pas qu'au malheur. **YHWH** promet de les ouvrir encore, pour v
 
 ## Et chez les voisins ?
 
-À Babylone, un long poème raconte aussi des eaux coupées en deux. Le dieu Marduk affronte Tiāmat, la mer, la tue et fend son corps « *comme un poisson plat* ». D'une moitié, il couvre le ciel ; puis il pose un verrou et un gardien, pour que les eaux ne sortent pas.
+À Babylone, un long poème raconte aussi des eaux coupées en deux. Le dieu [[Merodakh|Marduk]] affronte Tiāmat, la mer, la tue et fend son corps « *comme un poisson plat* ». D'une moitié, il couvre le ciel ; puis il pose un verrou et un gardien, pour que les eaux ne sortent pas.
 
 Le verrou se ressemble. La scène, non. Dans Genèse 1, il n'y a pas de combat, et l'eau n'est l'ennemie de personne. **ʾĔlohīm** parle, et elle prend sa place.
 

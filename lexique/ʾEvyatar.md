@@ -15,7 +15,7 @@
 
 ## Le seul qui s'échappe
 
-ʾÈvyāthāř est de Nov, la ville des **kohănīm**, ceux qui servent au sanctuaire. Son père, [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], a donné du pain et une épée à [[Dawid|Dāwid]] en fuite. [[Shaʾul-fils-de-Qish|Shāʾūl]] le fait tuer pour cela, avec toute sa maison.
+ʾÈvyāthāř est de [[Nov]], la ville des **kohănīm**, ceux qui servent au sanctuaire. Son père, [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], a donné du pain et une épée à [[Dawid|Dāwid]] en fuite. [[Shaʾul-fils-de-Qish|Shāʾūl]] le fait tuer pour cela, avec toute sa maison.
 
 ==Un seul fils s'échappe : c'est lui== (*1 Samuel* 22:20). Il court rejoindre [[Dawid|Dāwid]] et lui apprend le massacre. [[Dawid|Dāwid]] se dit responsable de ces morts. Il lui répond : « *Reste avec moi, ne crains pas. Celui qui cherche ma **nèfèsh** cherche ta **nèfèsh*** » (*1 Samuel* 22:23). La **nèfèsh**, c'est ici la vie.
 

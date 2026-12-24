@@ -18,7 +18,7 @@
 
 Des lettres circulent entre les notables de [[Yehudah|Yəhūdāh]] et [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], qui ne veut pas de la muraille. Pourquoi lui écrivent-ils ? [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] l'explique : [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] est « *le gendre de Shəkhanyāh, fils d'[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]* » (*Néhémie* 6:18).
 
-Shəkhanyāh a donc donné sa fille à cet homme. Beaucoup, en [[Yehudah|Yəhūdāh]], sont liés à [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] par serment. Ils vantent ses qualités devant [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], puis lui rapportent ce que [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] a répondu (*Néhémie* 6:19).
+Shəkhanyāh a donc donné sa fille à cet homme. Beaucoup, en [[Yehudah|Yəhūdāh]], sont liés à [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] par serment. Ils vantent ses qualités devant [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], puis rapportent à [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] ce que [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] a répondu (*Néhémie* 6:19).
 
 ## Voir aussi
 

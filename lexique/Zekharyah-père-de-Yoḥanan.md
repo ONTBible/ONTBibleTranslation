@@ -15,7 +15,7 @@
 
 ## Le kohén dans le hékhāl
 
-Zəkhařyāh, **kohén** de la classe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]], au temps de *Hērōdēs* (Hérode), roi de la Judée (*Luc* 1:5). La classe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] est ==le huitième des vingt-quatre tours de service== que *1 Chroniques* attribue aux **kohănīm** par le sort (*1 Chroniques* 24:10). Sa femme, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], est ==des filles d'[[ʾAharon|ʾAhăřon]]== : les deux maisons sont de **kohănīm**. « *Tous deux étaient* **tsaddīqīm** *devant* **ʾĔlohīm** », et ils n'ont pas d'enfant ; ils sont avancés dans leurs jours (*Luc* 1:6-7).
+Zəkhařyāh, **kohén** de la classe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]], au temps de *Hērōdēs* (Hérode), roi de [[Yehudah|Yəhūdāh]] (*Luc* 1:5). La classe d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] est ==le huitième des vingt-quatre tours de service== que *1 Chroniques* attribue aux **kohănīm** par le sort (*1 Chroniques* 24:10). Sa femme, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], est ==des filles d'[[ʾAharon|ʾAhăřon]]== : les deux maisons sont de **kohănīm**. « *Tous deux étaient* **tsaddīqīm** *devant* **ʾĔlohīm** », et ils n'ont pas d'enfant ; ils sont avancés dans leurs jours (*Luc* 1:6-7).
 
 Le sort le désigne pour offrir l'encens dans le *hékhāl* (*Luc* 1:9). ==[[Gavřīʾél]] s'y tient, à droite de l'autel==, et lui annonce un fils. Il demande à quoi il connaîtra la chose (*Luc* 1:18), et il reçoit le silence : ==muet jusqu'à la naissance==. Quand on veut nommer l'enfant comme son père, il demande une tablette et écrit : « [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *est son nom* » (*Luc* 1:63). Alors sa bouche s'ouvre.
 

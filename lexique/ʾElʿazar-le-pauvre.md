@@ -28,7 +28,7 @@ Depuis le **Shəʾōl** — le grec dit *hadēs*, le mot par lequel la Septante 
 
 ## Voir aussi
 
-Le même **shém** : [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, fils de ʾAhăřon]], le **kohén** ; [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle hors du tombeau — un autre que lui, et qui n'est pas un personnage de récit ; [[ʾElʿazar-l-exorciste]].
+Le même **shém** : [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, fils de ʾAhăřon]], le **kohén** ; [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle hors du tombeau — un autre que lui, et qui n'est pas un personnage de récit ; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, l'exorciste]].
 
 Celui qui l'accueille : [[ʾAvřāhām]]. Le lieu de l'attente : le **Shəʾōl**.
 

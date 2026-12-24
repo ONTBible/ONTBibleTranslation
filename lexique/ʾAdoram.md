@@ -16,7 +16,7 @@
 
 Sous [[Dawid|Dāwid]], ʾĂdořām a une charge redoutée : il est « *sur la corvée* » (*2 Samuel* 20:24). Il commande les hommes obligés de travailler pour le roi.
 
-Il la garde sous [[Shelomoh|Shəlomoh]], qui bâtit beaucoup. Trente mille hommes sont levés dans tout [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Ils partent par groupes de dix mille au [[Levanon|Ləvānōn]], où l'on coupe les arbres : un mois là-bas, deux mois à la maison (*1 Rois* 5:28 (5:14)).
+Il la garde sous [[Shelomoh|Shəlomoh]], qui bâtit beaucoup. Trente mille hommes sont levés dans tout [[Yisraʾel|Yisřāʾél]]. Ils partent par groupes de dix mille au [[Levanon|Ləvānōn]], où l'on coupe les arbres : un mois là-bas, deux mois à la maison (*1 Rois* 5:28 (5:14)).
 
 ## Les pierres
 

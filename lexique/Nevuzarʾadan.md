@@ -13,7 +13,7 @@
 
 ## Le **Shém**
 
-(*Nəvūzařʾădān* / נְבוּזַרְאֲדָן). Le nom vient de la langue de [[Bavel|Bāvèl]] : « Nəvō a donné une descendance ». Nəvō est un dieu de [[Bavel|Bāvèl]].
+(*Nəvūzařʾădān* / נְבוּזַרְאֲדָן). Le nom vient de la langue de [[Bavel|Bāvèl]] : « [[Nevo-dieu-de-Bavel|Nəvō]] a donné une descendance ». [[Nevo-dieu-de-Bavel|Nəvō]] est un dieu de [[Bavel|Bāvèl]].
 
 ## Il brûle Yəřūshālayim
 

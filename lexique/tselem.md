@@ -19,9 +19,9 @@ Des sages juifs ont pensé à la même image. Hillel, raconte-t-on, partait un j
 
 ## Le roi, image d'un dieu
 
-Les Assyriens disaient déjà d'un homme qu'il était l'image d'un dieu. On lit dans une lettre au roi : « *Le père du roi, mon seigneur, était l'image même de Bél ; et le roi, mon seigneur, est lui aussi l'image même de Bél.* »
+Les Assyriens disaient déjà d'un homme qu'il était l'image d'un dieu. On lit dans une lettre au roi : « *Le père du roi, mon seigneur, était l'image même de [[Merodakh|Bél]] ; et le roi, mon seigneur, est lui aussi l'image même de [[Merodakh|Bél]].* »
 
-On le disait aussi du prêtre qui récitait les paroles du dieu Marduk. ==C'était l'honneur de quelques-uns.== La *Genèse* emploie le mot pour l'**ʾādām**, homme et femme. Elle ne cite aucun roi : le rapprochement tient au mot, qui est le même. Mais il fait entendre ce que la phrase avait d'inouï.
+On le disait aussi du prêtre qui récitait les paroles du dieu [[Merodakh|Marduk]]. ==C'était l'honneur de quelques-uns.== La *Genèse* emploie le mot pour l'**ʾādām**, homme et femme. Elle ne cite aucun roi : le rapprochement tient au mot, qui est le même. Mais il fait entendre ce que la phrase avait d'inouï.
 
 ## Est-ce que l'image ressemble ?
 

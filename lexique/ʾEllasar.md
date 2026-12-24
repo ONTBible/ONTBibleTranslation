@@ -15,7 +15,7 @@
 
 ## Un des quatre rois
 
-Quatre rois viennent de loin, de l'orient, faire la guerre près de la mer Salée. L'un d'eux est [[ʾAryokh|ʾAřyōkh]], roi d'ʾÈllāsāř (*Genèse* 14:1). Leur chef est [[Kedorlaʿomer|Kədořlāʿomèř]], roi d'[[ʿElam|ʿÉlām]]. Ils prennent [[Lot|Lōt]], et [[ʾAvram|ʾAvřām]] part le chercher.
+Quatre rois viennent de loin, de l'orient, faire la guerre près de la mer de Sel. L'un d'eux est [[ʾAryokh|ʾAřyōkh]], roi d'ʾÈllāsāř (*Genèse* 14:1). Leur chef est [[Kedorlaʿomer|Kədořlāʿomèř]], roi d'[[ʿElam|ʿÉlām]]. Ils prennent [[Lot|Lōt]], et [[ʾAvram|ʾAvřām]] part le chercher.
 
 Le nom revient une fois, quand les quatre rois affrontent les cinq rois du pays (*Genèse* 14:9). ==La Bible ne dit pas où est cette ville.==
 

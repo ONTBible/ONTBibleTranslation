@@ -20,7 +20,7 @@
 
 Puis [[Yosef-fils-de-Yaʿaqov|Yōséf]] les amène devant lui : l'aîné, [[Menashsheh-fils-de-Yosef|Mənashshèh]], vers la main droite du vieil homme ; le cadet, ʾÈfřayim, vers sa gauche. Le vieil homme ==croise les mains== (*sikkél ʾèth-yādāw*). Il pose la droite sur la tête d'ʾÈfřayim, « *qui était le plus jeune* », et la gauche sur [[Menashsheh-fils-de-Yosef|Mənashshèh]] (Genèse 48:14). [[Yosef-fils-de-Yaʿaqov|Yōséf]] veut corriger le geste. Le père refuse : « *je sais, mon fils, je sais* » (Genèse 48:19).
 
-Et il les dote : « *c'est par toi que [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] dotera, en disant : qu'**ʾĔlohīm** te place comme ʾÈfřayim et comme [[Menashsheh-fils-de-Yosef|Mənashshèh]]* » (Genèse 48:20). ==Il met ʾÈfřayim devant.== C'est encore le cadet qui passe — comme [[Yitsḥāq]] devant [[Yishmaʿeʾl|Yishmāʿéʾl]], comme [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] devant [[ʿÉsāw]].
+Et il les dote : « *c'est par toi que [[Yisraʾel|Yisřāʾél]] dotera, en disant : qu'**ʾĔlohīm** te place comme ʾÈfřayim et comme [[Menashsheh-fils-de-Yosef|Mənashshèh]]* » (Genèse 48:20). ==Il met ʾÈfřayim devant.== C'est encore le cadet qui passe — comme [[Yitsḥāq]] devant [[Yishmaʿeʾl|Yishmāʿéʾl]], comme [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] devant [[ʿÉsāw]].
 
 ## Un père en deuil
 

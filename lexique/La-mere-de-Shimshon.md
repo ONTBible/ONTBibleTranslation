@@ -4,7 +4,7 @@
 
 Elle vit à [[Tsorʿah|Tsořʿāh]]. Son mari s'appelle [[Manoaḥ|Mānōaḥ]]. D'elle, le texte ne donne pas le nom. Il dit qu'elle ne peut pas avoir d'enfant.
 
-Le **malʾākh** de **YHWH**, son envoyé, se montre à elle, et à elle seule : « *Tu deviendras enceinte et tu mettras au monde un fils* » (*Juges* 13:3). Il lui donne des consignes précises. Pas de vin, rien d'interdit à manger. Et le rasoir ne passera pas sur la tête du garçon, car il sera mis à part pour **ʾĔlohīm** dès le ventre. Il commencera à délivrer [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] de la main des [[Pelishtim|Pəlishtīm]].
+Le **malʾākh** de **YHWH**, son envoyé, se montre à elle, et à elle seule : « *Tu deviendras enceinte et tu mettras au monde un fils* » (*Juges* 13:3). Il lui donne des consignes précises. Pas de vin, rien d'interdit à manger. Et le rasoir ne passera pas sur la tête du garçon, car il sera mis à part pour **ʾĔlohīm** dès le ventre. Il commencera à délivrer [[Yisraʾel|Yisřāʾél]] de la main des [[Pelishtim|Pəlishtīm]].
 
 Elle va tout raconter à son mari. Elle dit bien ce qu'elle ne sait pas : « *Je ne lui ai pas demandé d'où il était, et il ne m'a pas dit son nom* » (*Juges* 13:6). Elle ajoute même un détail que l'envoyé n'avait pas dit : le garçon sera mis à part « *jusqu'au jour de sa mort* » (*Juges* 13:7).
 

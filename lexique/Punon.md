@@ -19,7 +19,7 @@ On le reconnaît d'ordinaire à Faynan, dans l'actuelle Jordanie, entre la mer M
 
 ## Le serpent de cuivre
 
-L'autre récit du même voyage ne nomme pas Pūnon. Mais il raconte ce qui arrive sur ce morceau de route : des serpents mordent le peuple, et [[Mosheh|Moshèh]] fabrique un serpent de cuivre qu'il dresse sur une perche. Celui qui le regarde vit (*Nombres* 21:4-9). L'étape suivante est la même dans les deux livres, ʾOvoth (*Nombres* 21:10 ; 33:43).
+L'autre récit du même voyage ne nomme pas Pūnon. Mais il raconte ce qui arrive sur ce morceau de route : des serpents mordent le peuple, et [[Mosheh|Moshèh]] fabrique un serpent de cuivre qu'il dresse sur une perche. Celui qui le regarde vit (*Nombres* 21:4-9). L'étape suivante est la même dans les deux livres, [[ʾOvot|ʾOvoth]] (*Nombres* 21:10 ; 33:43).
 
 Le serpent de cuivre a-t-il été fait près des mines ? Le texte ne le dit pas. La carte permet de se le demander.
 

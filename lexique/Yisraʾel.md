@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-Une nuit, au gué du Yabboq. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a fait passer de l'autre côté sa maison, ses troupeaux, tout ce qu'il a. Lui reste en arrière, ==seul== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). Et un **ʾīsh** lutte avec lui jusqu'à ce que monte l'aube.
+Une nuit, au gué du [[Yabboq]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a fait passer de l'autre côté sa maison, ses troupeaux, tout ce qu'il a. Lui reste en arrière, ==seul== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). Et un **ʾīsh** lutte avec lui jusqu'à ce que monte l'aube.
 
 Le verbe de la lutte est *wa-yéʾāvéq* (וַיֵּאָבֵק) — de *ʾāvāq*, la poussière : on s'empoigne au ras du sol, on roule. Et le texte fait sonner trois mots ensemble : *Yabboq* le gué, *yéʾāvéq* il lutte, *Yaʿăqov* l'homme.
 

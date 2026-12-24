@@ -13,7 +13,7 @@
 
 ## Un officier romain qui prie
 
-Kornēlios est centurion à Kaisareia, un port au bord de la mer. Il commande une centaine de soldats dans une troupe appelée l'Italique. Il n'est pas de [[Yisraʾel|Yisřāʾél]]. Pourtant il craint **ʾĔlohīm**, avec toute sa maison. Il donne beaucoup aux pauvres et prie sans cesse (*Actes* 10:2).
+Kornēlios est centurion à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], un port au bord de la mer. Il commande une centaine de soldats dans une troupe appelée l'Italique. Il n'est pas de [[Yisraʾel|Yisřāʾél]]. Pourtant il craint **ʾĔlohīm**, avec toute sa maison. Il donne beaucoup aux pauvres et prie sans cesse (*Actes* 10:2).
 
 Un jour, vers trois heures de l'après-midi, il voit clairement un **malʾākh**, un envoyé d'**ʾĔlohīm**, entrer chez lui et l'appeler par son nom. Il a peur. L'envoyé le rassure : ses prières et ses dons sont montés jusqu'à **ʾĔlohīm**. Puis il lui donne un ordre : faire venir de [[Yafo|Yāfō]] un homme appelé [[Kefaʾ|Shimʿōn]], qu'on surnomme [[Kefaʾ|Kéfāʾ]].
 

@@ -49,7 +49,7 @@ Est-elle toujours sans condition ? Non. Avec [[ʾAvřāhām]], l'incirconcis «�
 
 L'une est donnée, l'autre demande d'être gardée. ==Mais dans les deux cas, c'est **YHWH** qui commence.==
 
-Et quand elle est rompue, il ne s'en va pas. Il en annonce une autre : « *des jours viennent […] où je couperai avec la maison de [[Yisraʾel|Yisřāʾél]] et avec la maison de [[Yehudah|Yəhūdāh]] une **bəřīth** neuve* ». Où sera-t-elle écrite ? « *Sur leur **lév*** » (*Jérémie* 31:31, 33).
+Et quand elle est rompue, **YHWH** ne s'en va pas. Il en annonce une autre : « *des jours viennent […] où je couperai avec la maison de [[Yisraʾel|Yisřāʾél]] et avec la maison de [[Yehudah|Yəhūdāh]] une **bəřīth** neuve* ». Où sera-t-elle écrite ? « *Sur leur **lév*** » (*Jérémie* 31:31, 33).
 
 Un autre l'a dit avec des montagnes : « *les montagnes peuvent s'écarter, […] ma **bəřīth** de **shālōm** ne chancellera pas* » (*Ésaïe* 54:10).
 

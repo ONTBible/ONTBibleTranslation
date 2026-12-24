@@ -17,7 +17,7 @@
 
 ## Un chariot dans son champ
 
-C'est la moisson du blé, dans la vallée de Béth Shèmèsh. Les gens lèvent les yeux et voient venir un chariot tiré par deux vaches, sans conducteur. Il porte le coffre de **YHWH**, qui marque sa présence. Les [[Pelishtim|Pəlishtīm]], le peuple de la côte, l'avaient pris au combat, et ils le renvoient.
+C'est la moisson du blé, dans la vallée de [[Bet-Shemesh|Béth Shèmèsh]]. Les gens lèvent les yeux et voient venir un chariot tiré par deux vaches, sans conducteur. Il porte le coffre de **YHWH**, qui marque sa présence. Les [[Pelishtim|Pəlishtīm]], le peuple de la côte, l'avaient pris au combat, et ils le renvoient.
 
 ==Le chariot entre dans le champ de Yəhōshuaʿ et s'arrête, près d'une grande pierre.== On fend le bois du chariot et on offre les vaches en **ʿolāh**, brûlées entièrement pour **YHWH** (*1 Samuel* 6:14). La pierre est restée dans ce champ, dit le récit, « *jusqu'à ce jour* » (*1 Samuel* 6:18). De Yəhōshuaʿ lui-même, on ne sait rien de plus.
 

@@ -16,7 +16,7 @@
 
 Shèlèmyāh a un fils au service du **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] : [[Yehukhal|Yəhūkhal]]. On envoie d'abord ce fils demander à [[Yirmeyahu|Yiřməyāhū]] de prier pour la ville (*Jérémie* 37:3). Il reparaît ensuite parmi ceux qui veulent le faire mourir (*Jérémie* 38:1).
 
-Dans le même chapitre, l'officier qui arrête [[Yirmeyahu|Yiřməyāhū]] est lui aussi fils d'un [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]. Ce Shèlèmyāh-là est présenté comme fils de [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], et le texte ne dit pas que ce soit le même homme.
+Au chapitre 37, l'officier qui arrête [[Yirmeyahu|Yiřməyāhū]] est lui aussi fils d'un [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]. Ce Shèlèmyāh-là est présenté comme fils de [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], et le texte ne dit pas que ce soit le même homme.
 
 ## Voir aussi
 

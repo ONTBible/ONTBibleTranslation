@@ -10,7 +10,7 @@
 
 ## Le gouverneur à Kaisareia
 
-Fēlix gouverne la [[Yehudah|Yəhūdāh]] pour [[Rome|Rōmē]], depuis Kaisareia, au bord de la mer. Un jour, des cavaliers lui amènent un prisonnier, [[Shaʾul-de-Tarsos|Shāʾūl]], avec une lettre de l'officier [[Lusias]] (*Actes* 23:24-33).
+Fēlix gouverne la [[Yehudah|Yəhūdāh]] pour [[Rome|Rōmē]], depuis [[Kaisareia-au-bord-de-la-mer|Kaisareia]], au bord de la mer. Un jour, des cavaliers lui amènent un prisonnier, [[Shaʾul-de-Tarsos|Shāʾūl]], avec une lettre de l'officier [[Lusias]] (*Actes* 23:24-33).
 
 Cinq jours après, les accusateurs arrivent. Leur avocat commence par des compliments. Fēlix écoute les deux côtés, puis renvoie l'affaire à plus tard. Il connaît assez bien la Voie, le chemin des disciples (*Actes* 24:22). [[Shaʾul-de-Tarsos|Shāʾūl]] reste gardé, mais les siens peuvent s'occuper de lui.
 

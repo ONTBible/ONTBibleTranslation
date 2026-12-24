@@ -31,7 +31,7 @@ Une dernière fois, il le rejoint au désert. « *Il fortifia sa main en **ʾĔ
 
 La complainte de [[Dawid|Dāwid]] s'appelle ==l'Arc== : on doit l'enseigner aux fils de [[Yehudah|Yəhūdāh]] (*2 Samuel* 1:18). « *L'arc de Yəhōnāthān ne reculait pas* » ; « [[Shaʾul-fils-de-Qish|Shāʾūl]] *et Yəhōnāthān, aimés et aimables dans leur vie, ne furent pas séparés dans leur mort* » ; « *Ton amour m'était merveilleux* » (*2 Samuel* 1:22-26).
 
-La demande de **ḥèsèd** sera tenue : [[Dawid|Dāwid]] fera asseoir à sa table le fils boiteux de Yəhōnāthān, [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 9:1). Et ses os seront rapportés, avec ceux de son père, dans le tombeau de [[Qīsh]], en [[Binyāmīn]] (*2 Samuel* 21:12-14).
+La demande de **ḥèsèd** sera tenue : [[Dawid|Dāwid]] fera asseoir à sa table le fils boiteux de Yəhōnāthān, [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 9:1). Et ses os seront rapportés, avec ceux de son père, dans le tombeau de [[Qīsh]], en [[Binyāmin]] (*2 Samuel* 21:12-14).
 
 ## Voir aussi
 

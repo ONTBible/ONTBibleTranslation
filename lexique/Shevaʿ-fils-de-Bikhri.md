@@ -16,7 +16,7 @@
 
 [[ʾAvshalom|ʾAvshālōm]] est mort et [[Dawid|Dāwid]] revient. Les tribus se disputent déjà autour de lui. Shèvaʿ, un homme de [[Binyamin|Binyāmin]] que le texte traite de vaurien, sonne du cor : « *Nous n'avons pas de part avec [[Dawid|Dāwid]]* ». Et il appelle chacun à rentrer chez soi, « *à ses tentes* » (*2 Samuel* 20:1).
 
-Les hommes de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] le suivent. Seuls ceux de [[Yehudah|Yəhūdāh]] restent attachés à leur roi.
+Les hommes de [[Yisraʾel|Yisřāʾél]] le suivent. Seuls ceux de [[Yehudah|Yəhūdāh]] restent attachés à leur roi.
 
 ## La poursuite
 

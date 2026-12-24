@@ -29,7 +29,7 @@ C'est ce qui arrive. Yōʾāsh bat trois fois [[Ben-Hadad-fils-de-Ḥazaʾel|Bè
 
 Yōʾāsh répond par une petite histoire. Une épine du [[Levanon|Ləvānōn]] demande au cèdre sa fille en mariage pour son fils. Une bête sauvage passe et piétine l'épine (*2 Rois* 14:9). Reste chez toi, conclut-il, pourquoi chercher le malheur ?
 
-[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] n'écoute pas. Les deux armées se rencontrent à Béth Shèmèsh, et celle de [[Yehudah|Yəhūdāh]] s'enfuit. Yōʾāsh capture [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], marche sur [[Yerushalayim|Yəřūshālayim]] et abat quatre cents coudées de sa muraille, à peu près deux cents mètres. Il emporte l'or, l'argent et des otages, puis rentre à [[Shomron|Shoməřōn]] (*2 Rois* 14:13-14).
+[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] n'écoute pas. Les deux armées se rencontrent à [[Bet-Shemesh|Béth Shèmèsh]], et celle de [[Yehudah|Yəhūdāh]] s'enfuit. Yōʾāsh capture [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], marche sur [[Yerushalayim|Yəřūshālayim]] et abat quatre cents coudées de sa muraille, à peu près deux cents mètres. Il emporte l'or, l'argent et des otages, puis rentre à [[Shomron|Shoməřōn]] (*2 Rois* 14:13-14).
 
 Le livre dit pourtant de lui qu'il fit « *ce qui est **řaʿ** aux yeux de **YHWH*** » (*2 Rois* 13:11). On l'enterre à [[Shomron|Shoməřōn]], avec les rois de [[Yisraʾel|Yisřāʾél]]. Son fils [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] lui succède. C'est le nom de Yōʾāsh qui aide à dater deux livres de **nəvīʾīm** : ils ont parlé sous « [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]*, fils de Yōʾāsh* » (*Osée* 1:1 ; *Amos* 1:1).
 

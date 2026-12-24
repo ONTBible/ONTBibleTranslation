@@ -12,7 +12,7 @@
 
 ## Un adieu sur le rivage
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est pressé. Il veut être à [[Yerushalayim|Yəřūshālayim]] pour la fête de la Pentecôte. Son bateau passe devant Efesos sans s'y arrêter : il y perdrait du temps. Il descend à Milētos, un port plus au midi, et fait appeler les anciens d'Efesos (*Actes* 20:15-17).
+[[Shaʾul-de-Tarsos|Shāʾūl]] est pressé. Il veut être à [[Yerushalayim|Yəřūshālayim]] pour la fête de la Pentecôte. Son bateau passe devant [[Efesos]] sans s'y arrêter : il y perdrait du temps. Il descend à Milētos, un port plus au midi, et fait appeler les anciens d'[[Efesos]] (*Actes* 20:15-17).
 
 Ils viennent. Il leur parle longtemps. Des chaînes l'attendent, il le sait (*Actes* 20:23). « *Vous ne verrez plus mon visage* », leur dit-il (*Actes* 20:25). Puis il se met à genoux et prie avec eux. ==Ils pleurent, ils se jettent à son cou, ils l'embrassent.== Et ils l'accompagnent jusqu'au bateau (*Actes* 20:36-38).
 

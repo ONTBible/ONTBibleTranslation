@@ -14,7 +14,7 @@
 
 ## Quatre villes à l'occident
 
-Bèn-Dèqèř est le deuxième des douze intendants de [[Shelomoh|Shəlomoh]]. On lui confie quatre villes : [[Maqats|Māqats]], [[Shaʿalvim|Shaʿalvīm]], Béth Shèmèsh et ʾÉlōn Béth Ḥānān (*1 Rois* 4:9).
+Bèn-Dèqèř est le deuxième des douze intendants de [[Shelomoh|Shəlomoh]]. On lui confie quatre villes : [[Maqats|Māqats]], [[Shaʿalvim|Shaʿalvīm]], [[Bet-Shemesh|Béth Shèmèsh]] et [[ʾElon-Bet-Ḥanan|ʾÉlōn Béth Ḥānān]] (*1 Rois* 4:9).
 
 Un mois par an, il fait porter à [[Yerushalayim|Yəřūshālayim]] de quoi nourrir la table du **mèlèkh**. Pour un seul jour, il faut entre autres trente bœufs et cent moutons (*1 Rois* 5:3 (4:23)).
 

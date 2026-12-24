@@ -14,7 +14,7 @@
 
 ## Une ville du midi
 
-[[Yehudah|Yəhūdāh]] reçoit sa part du pays. La liste de ses villes commence tout au midi, du côté d'[[ʾEdom|ʾĔdōm]], là où la terre devient sèche. Shəmaʿ y est nommée entre ʾĂmām et Mōlādāh, un peu avant [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] (*Josué* 15:26-28). ==C'est la seule fois==, et l'on ne sait pas où elle était.
+[[Yehudah|Yəhūdāh]] reçoit sa part du pays. La liste de ses villes commence tout au midi, du côté d'[[ʾEdom|ʾĔdōm]], là où la terre devient sèche. Shəmaʿ y est nommée entre [[ʾAmam|ʾĂmām]] et [[Moladah|Mōlādāh]], un peu avant [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] (*Josué* 15:26-28). ==C'est la seule fois==, et l'on ne sait pas où elle était.
 
 Un homme porte les mêmes lettres : [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], un descendant de [[Kalev-fils-de-Ḥetsron|Kālév]], dans la même tribu (*1 Chroniques* 2:43). La ville tient peut-être son nom de lui, ou lui d'elle. Le texte ne fait pas le lien.
 

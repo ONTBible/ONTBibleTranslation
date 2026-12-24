@@ -12,7 +12,7 @@
 
 (*ʿĂthalyāh* / עֲתַלְיָה) — la fin est sûre : *-yah*, la forme brève de **YHWH**. Le début ne l'est pas. La Bible hébraïque ne connaît aucune racine *ʿatal*. On rapproche ce début d'un mot akkadien, *etellu*, ==le prince, le seigneur== : le nom dirait alors ==**YHWH** est seigneur==. D'autres traduisent « **YHWH** est élevé ». Le rapprochement n'est pas démontré, et l'ONT ne le tient pas pour acquis.
 
-Le nom n'est pas réservé aux femmes : le texte le donne aussi à un homme de [[Binyāmīn]] et à un père de famille revenu avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Celle qu'on connaît est ==la seule femme qui ait régné sur [[Yehudah|Yəhūdāh]]==.
+Le nom n'est pas réservé aux femmes : le texte le donne aussi à un homme de [[Binyāmin]] et à un père de famille revenu avec [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Celle qu'on connaît est ==la seule femme qui ait régné sur [[Yehudah|Yəhūdāh]]==.
 
 ## Ce que le récit en fait
 

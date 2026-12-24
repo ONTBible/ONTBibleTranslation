@@ -16,7 +16,7 @@ Le sens du nom, lui, n'est pas connu, et le corpus ne le commente pas. On l'a ra
 
 Voici ce qu'il faut tenir pour lire les trois versets de la *Genèse* où il paraît (11:28, 11:31 et 15:7).
 
-Les Kasdīm comme puissance historique sont ==tardifs==. Les textes assyriens les nomment à partir du IXᵉ siècle avant notre ère, comme des tribus du midi de la Babylonie. En 626, un de leurs chefs, Nabopolassar, se soulève contre l'Assyrie et fonde la dynastie de Babylone. L'époque où le récit place [[Tèřaḥ]] et sa maison à Ur est ==bien plus ancienne== : un millénaire environ, si l'on suit les années que le texte compte.
+Les Kasdīm comme puissance historique sont ==tardifs==. Les textes assyriens les nomment à partir du IXᵉ siècle avant notre ère, comme des tribus du midi de la Babylonie. En 626 avant notre ère, un de leurs chefs, Nabopolassar, se soulève contre l'Assyrie et fonde la dynastie de Babylone. L'époque où le récit place [[Tèřaḥ]] et sa maison à Ur est ==bien plus ancienne== : un millénaire environ, si l'on suit les années que le texte compte.
 
 Le narrateur emploie donc, selon toute apparence, un nom que ses personnages n'auraient pas connu, pour situer un lieu à l'usage de qui l'écoute. Il fait exactement pareil avec les [[ʿĂmāléqīm]], nommés d'après un ancêtre qui n'est pas né. ==Le texte nomme les lieux dans la langue de son auditeur, non dans celle de ses personnages== — et le voir n'affaiblit rien : cela montre depuis quand on parle.
 
@@ -46,7 +46,7 @@ L'autre nom donné trop tôt : [[ʿĂmāléqīm]], par le même procédé de nar
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dans 80 versets, dont 46 de *Jérémie*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כַּשְׂדִּים. Ils expliquent l'assyrien *Kaldu* par un plus ancien *Kašdu*, et citent Kèsèd comme un ancêtre peut-être supposé.
-- [Muhammad Dandamayev, « Chaldeans », *Encyclopædia Iranica*](https://web.archive.org/web/20241209014158/https://www.iranicaonline.org/articles/chaldeans-kaldu-west-semitic-tribes), volume V, 1991, p. 353-354. Il donne la première mention au début du IXᵉ siècle avant notre ère, la révolte de Nabopolassar en 626, et le sens d'« astrologues » chez les auteurs grecs et latins.
+- [Muhammad Dandamayev, « Chaldeans », *Encyclopædia Iranica*](https://web.archive.org/web/20241209014158/https://www.iranicaonline.org/articles/chaldeans-kaldu-west-semitic-tribes), volume V, 1991, p. 353-354. Il donne la première mention au début du IXᵉ siècle avant notre ère, la révolte de Nabopolassar en 626 avant notre ère, et le sens d'« astrologues » chez les auteurs grecs et latins.
 
 ## Source
 

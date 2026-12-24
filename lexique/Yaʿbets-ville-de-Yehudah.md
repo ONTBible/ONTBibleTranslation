@@ -13,7 +13,7 @@
 
 ## La ville des scribes
 
-Un seul verset la nomme. Il parle des « *familles de scribes qui habitent Yaʿbéts* » et en donne trois : les Tiřʿāthīm, les Shimʿāthīm et les Sūkhāthīm. Ce sont des [[Qeni|Qīnīm]], un peuple voisin qui vit avec [[Yehudah|Yəhūdāh]]. Ils viennent de [[Ḥammat|Ḥammath]], « *père de la maison de [[Rekhav-pere-de-Yehonadav|Řékhāv]]* » (*1 Chroniques* 2:55).
+Un seul verset la nomme. Il parle des « *familles de scribes qui habitent Yaʿbéts* » et en donne trois : les [[Tirʿatim|Tiřʿāthīm]], les [[Tirʿatim|Shimʿāthīm]] et les [[Tirʿatim|Sūkhāthīm]]. Ce sont des [[Qeni|Qīnīm]], un peuple voisin qui vit avec [[Yehudah|Yəhūdāh]]. Ils viennent de [[Ḥammat|Ḥammath]], « *père de la maison de [[Rekhav-pere-de-Yehonadav|Řékhāv]]* » (*1 Chroniques* 2:55).
 
 Un scribe sait lire, écrire et tenir les comptes. Dans ce village, le métier passait dans des familles entières.
 

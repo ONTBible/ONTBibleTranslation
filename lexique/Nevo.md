@@ -11,10 +11,10 @@
 
 (*Nəvō* / נְבוֹ) — l'étymologie est ==débattue==, et l'ONT ne tranche pas :
 
-- ==le nom d'un dieu== : Nabû, le dieu babylonien de l'écriture, s'écrit exactement de même. *Ésaïe* 46:1 le montre ployé sous sa charge : « *Bel s'est courbé, Nəvō s'affaisse* » ;
+- ==le nom d'un dieu== : [[Nevo-dieu-de-Bavel|Nabû]], le dieu babylonien de l'écriture, s'écrit exactement de même. *Ésaïe* 46:1 le montre ployé sous sa charge : « *Bel s'est courbé, Nəvō s'affaisse* » ;
 - ==la hauteur== : on rapproche aussi le nom d'un mot arabe, *nabāwa*, un lieu élevé.
 
-Un verset laisse voir que ces noms gênaient. Quand les fils de [[Reʾuven|Řəʾūvén]] rebâtissent Nəvō et [[Baʿal-Meʿon|Baʿal-Məʿōn]], il précise qu'ils le font « *en changeant les noms* » (*Nombres* 32:38). Il ne dit pas pourquoi.
+Un verset laisse voir que ces noms gênaient. Quand les fils de [[Reʾuven|Řəʾūvén]] rebâtissent Nəvō et [[Baʿal-Meʿon|Baʿal-Məʿōn]], il ajoute que ces villes sont « *aux noms changés* » (*Nombres* 32:38). Il ne dit pas pourquoi.
 
 ## Une montagne et une ville
 
@@ -24,11 +24,11 @@ Le nom désigne ==une montagne== du pays de [[Mōʾāv]], en face de [[Yeriḥo|
 
 Le même jour, **YHWH** parle à [[Mosheh|Moshèh]] : « *monte sur cette montagne des [[ʿAvarim|ʿĂvāřīm]], le mont Nəvō, qui est au pays de [[Moʾav|Mōʾāv]], en face de [[Yeriḥo|Yəřīḥō]] ; et regarde le pays de* [[Kenaʿan|Kənaʿan]] *que je donne aux fils de [[Yisraʾel|Yisřāʾél]]. Et meurs sur la montagne où tu montes* » (*Deutéronome* 32:49-50). ==Le pays lui est donné à voir, non à fouler.== « *Car de loin tu verras le pays ; mais tu n'y entreras pas* » (32:52).
 
-Le geste a un ancêtre. À [[ʾAvřām]], au début, il avait été dit : « *lève les yeux, et regarde* », vers le septentrion, le midi, l'orient et l'occident (*Genèse* 13:14). *Deutéronome* 3:27 redonne le même ordre à [[Mosheh|Moshèh]], au sommet du Pisgah : lève les yeux vers les quatre horizons, et regarde. ==Le premier regarde un pays promis ; le dernier, un pays tout proche, où il n'entrera pas.== Ni l'un ni l'autre n'y possède encore rien.
+Le geste a un ancêtre. À [[ʾAvřām]], au début, il avait été dit : « *lève les yeux, et regarde* », vers le septentrion, le midi, l'orient et l'occident (*Genèse* 13:14). *Deutéronome* 3:27 redonne le même ordre à [[Mosheh|Moshèh]], au sommet du [[Pisgah]] : lève les yeux vers les quatre horizons, et regarde. ==Le premier regarde un pays promis ; le dernier, un pays tout proche, où il n'entrera pas.== Ni l'un ni l'autre n'y possède encore rien.
 
 ## Le dernier regard
 
-[[Mosheh|Moshèh]] monte des plaines de [[Moʾav|Mōʾāv]] au mont Nəvō, « *au sommet du Pisgah* ». Et **YHWH** lui fait voir tout le pays, comme on suit une carte du doigt : [[Gilʿād]] jusqu'à [[Dān]] ; tout [[Naftali|Naftālī]] ; le pays d'[[ʾÈfřayim]] et de [[Menashsheh|Mənashshèh]] ; tout le pays de [[Yehudah|Yəhūdāh]] jusqu'à la mer de l'occident ; le [[Nègèv]] ; la plaine, [[Yeriḥo|Yəřīḥō]] la ville des palmiers, jusqu'à [[Tsoʿař]] (*Deutéronome* 34:1-3). « *Voici le pays que j'ai juré à [[ʾAvraham|ʾAvřāhām]], à [[Yitsḥaq|Yitsḥāq]] et à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Je te l'ai fait voir de tes yeux ; mais là, tu ne passeras pas* » (34:4).
+[[Mosheh|Moshèh]] monte des plaines de [[Moʾav|Mōʾāv]] au mont Nəvō, « *au sommet du [[Pisgah]]* ». Et **YHWH** lui fait voir tout le pays, comme on suit une carte du doigt : [[Gilʿād]] jusqu'à [[Dān]] ; tout [[Naftali|Naftālī]] ; le pays d'[[ʾÈfřayim]] et de [[Menashsheh|Mənashshèh]] ; tout le pays de [[Yehudah|Yəhūdāh]] jusqu'à la mer de l'occident ; le [[Nègèv]] ; la plaine, [[Yeriḥo|Yəřīḥō]] la ville des palmiers, jusqu'à [[Tsoʿař]] (*Deutéronome* 34:1-3). « *Voici le pays que j'ai juré à [[ʾAvraham|ʾAvřāhām]], à [[Yitsḥaq|Yitsḥāq]] et à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Je te l'ai fait voir de tes yeux ; mais là, tu ne passeras pas* » (34:4).
 
 [[Mosheh|Moshèh]] meurt là, « *sur la bouche de* **YHWH** » (*ʿal-pī YHWH*, 34:5) — selon sa parole, ou, comme le lisent les rabbins du Talmud, par un baiser. « *Et il l'enterra dans la vallée* » (34:6). ==Le texte ne dit pas qui.== Le verbe est au singulier, et le dernier nommé est **YHWH** : c'est ainsi que Rashi l'entend. Rabbi Yishmāʿéʾl, qu'il cite, comprend que [[Mosheh|Moshèh]] s'est enterré lui-même. La Septante met le pluriel, « *ils l'enterrèrent* ». L'hébreu laisse le sujet vide, et l'ONT le laisse vide. « *Et nul ne connaît son tombeau jusqu'à ce jour.* »
 
@@ -46,7 +46,7 @@ Une tradition du Second Temple, écrite en grec, raconte qu'au moment de la chut
 
 ## Voir aussi
 
-Celui qui y meurt : [[Moshèh]]. Celui qui y conduit [[Bilʿām]] : [[Bālāq]], au même sommet du Pisgah.
+Celui qui y meurt : [[Moshèh]]. Celui qui y conduit [[Bilʿām]] : [[Bālāq]], au même sommet du [[Pisgah]].
 
 Le pays qu'on y voit : [[Kenaʿan|Kənaʿan]], et la ville d'en face, [[Yeriḥo|Yəřīḥō]]. Le dieu du voisin : [[Kemosh|Kəmōsh]].
 

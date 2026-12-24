@@ -15,7 +15,7 @@
 
 Dans l'épopée de [[Gilgamesh]], le grand récit de la Mésopotamie, un être terrible garde la forêt des Cèdres. Il s'appelle ==Humbaba==. [[Gilgamesh]] et son ami partent le combattre, et ils le tuent.
 
-Des siècles après, à Qumrân, près de la mer du Sel, on lit un livre araméen sur les géants d'avant les eaux. Et dans ce livre, à côté de [[Gilgamesh]], il y a un ==Ḥobabish==. Des savants pensent que ==c'est le même==.
+Des siècles après, à Qumrân, près de la mer de Sel, on lit un livre araméen sur les géants d'avant les eaux. Et dans ce livre, à côté de [[Gilgamesh]], il y a un ==Ḥobabish==. Des savants pensent que ==c'est le même==.
 
 Le nom a bougé en route. Un morceau l'écrit avec un *sh* à la fin, un autre avec un *s*. Plus tard encore, chez les disciples de Mani, il devient *Hōbābīsh*.
 

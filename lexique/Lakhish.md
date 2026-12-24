@@ -27,7 +27,7 @@ Lākhīsh garde les collines entre la mer et la montagne. Son roi se joint à qu
 
 ## Les derniers signaux
 
-Un siècle plus tard, [[Bavel|Bāvèl]] arrive. Il ne reste que deux villes fortes debout, Lākhīsh et ʿĂzéqāh (*Jérémie* 34:7). On a retrouvé dans les ruines des lettres écrites à l'encre sur des tessons. L'une dit : « *Nous guettons les signaux de Lākhīsh. Nous ne voyons pas ʿĂzéqāh.* »
+Un siècle plus tard, [[Bavel|Bāvèl]] arrive. Il ne reste que deux villes fortes debout, Lākhīsh et [[ʿAzeqah|ʿĂzéqāh]] (*Jérémie* 34:7). On a retrouvé dans les ruines des lettres écrites à l'encre sur des tessons. L'une dit : « *Nous guettons les signaux de Lākhīsh. Nous ne voyons pas [[ʿAzeqah|ʿĂzéqāh]].* »
 
 Après l'exil, des gens de [[Yehudah|Yəhūdāh]] y reviennent (*Néhémie* 11:30).
 

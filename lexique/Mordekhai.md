@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Mořdŏkhay* / מָרְדֳּכַי) — le Mardochée des traductions françaises. Le nom n'est pas hébreu : on y reconnaît d'ordinaire ==Marduk, le dieu de [[Bāvèl]]==. La forme *Marduka* était un nom d'homme en ce temps-là : une tablette de l'époque de Darius Iᵉʳ ou de Xerxès nomme ainsi un fonctionnaire perse. Certains ont voulu y voir ce Mořdŏkhay ; rien ne le prouve.
+(*Mořdŏkhay* / מָרְדֳּכַי) — le Mardochée des traductions françaises. Le nom n'est pas hébreu : on y reconnaît d'ordinaire ==[[Merodakh|Marduk]], le dieu de [[Bāvèl]]==. La forme *Marduka* était un nom d'homme en ce temps-là : une tablette de l'époque de Darius Iᵉʳ ou de Xerxès nomme ainsi un fonctionnaire perse. Certains ont voulu y voir ce Mořdŏkhay ; rien ne le prouve.
 
 Un fils de l'exil porterait donc le nom du dieu de l'empire qui a déporté son peuple. Ce n'est pas un cas isolé : [[Dāniyyéʾl]] reçoit lui aussi, à [[Bavel|Bāvèl]], un nouveau nom (*Daniel* 1:7) — « *selon le nom de mon dieu* », dira le roi (*Daniel* 4:5 (4:8)). ==L'exil passe jusque dans les noms.==
 

@@ -29,7 +29,7 @@ Deux hommes nommés Shimʿōn, chacun fils d'un Ḥonyo, ont été **kohén gād
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]], le premier ; [[Kéfāʾ]] ; [[Shimʿon-le-magicien|Shimʿōn, le magicien]] ; [[Shimʿon-appelé-Niger]].
+Le même **shém**, porté par d'autres : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]], le premier ; [[Kéfāʾ]] ; [[Shimʿon-le-magicien|Shimʿōn, le magicien]] ; [[Shimʿon-appelé-Niger|Shimʿōn, appelé Niger]].
 
 **tsaddīq**, pour le nom que la mémoire lui donne ; **ḥèsèd**, pour sa phrase ; **kohén**, pour son office.
 

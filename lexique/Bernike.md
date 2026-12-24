@@ -12,7 +12,7 @@
 
 ## Qui est-elle ?
 
-Elle arrive à Kaisareia avec le roi [[Agrippas]], pour saluer le nouveau gouverneur, [[Festos|Fēstos]] (*Actes* 25:13). Le texte donne son nom et rien d'autre. Il ne dit pas qu'elle est l'**ʾishshāh** du roi. L'historien Josèphe, qui vivait à la même époque, dit qu'elle est sa sœur. Tous deux sont de la famille des Hērōdēs.
+Elle arrive à [[Kaisareia-au-bord-de-la-mer|Kaisareia]] avec le roi [[Agrippas]], pour saluer le nouveau gouverneur, [[Festos|Fēstos]] (*Actes* 25:13). Le texte donne son nom et rien d'autre. Il ne dit pas qu'elle est l'**ʾishshāh** du roi. L'historien Josèphe, qui vivait à la même époque, dit qu'elle est sa sœur. Tous deux sont de la famille des Hērōdēs.
 
 ## Trois fois présente, jamais entendue
 

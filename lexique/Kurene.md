@@ -19,7 +19,7 @@ Kurēnē est une ville grecque, sur la côte d'Afrique. Beaucoup de [[Yehudah|Y�
 
 D'autres sont là le jour où chacun entend parler sa langue (*Actes* 2:10). À [[Yerushalayim|Yəřūshālayim]], ils ont une maison de réunion, seuls ou avec d'autres : la phrase grecque n'est pas claire. Des hommes de ce groupe discutent contre [[Stefanos]] (6:9).
 
-Plus tard, des hommes de l'île de Kupros et de Kurēnē arrivent à Antiokheia, en Syrie. Les autres ne parlaient qu'aux [[Yehudah|Yəhūdīm]]. Eux parlent aussi à ceux de langue grecque (11:19-20). [[Loukios]] le *Kurēnaios* est de ceux qui enseignent là (13:1).
+Plus tard, des hommes de l'île de [[Kupros]] et de Kurēnē arrivent à [[Antiokheia-de-Syrie|Antiokheia]], en Syrie. Les autres ne parlaient qu'aux [[Yehudah|Yəhūdīm]]. Eux parlent aussi à ceux de langue grecque (11:19-20). [[Loukios]] le *Kurēnaios* est de ceux qui enseignent là (13:1).
 
 ## Où elle se trouve
 

@@ -23,7 +23,7 @@ Elle est dans la montagne, à l'occident de [[Yerushalayim|Yəřūshālayim]], l
 
 ## Vingt ans avec le coffre
 
-Les [[Pelishtim|Pəlishtīm]] ont pris le coffre de **YHWH** à la guerre. Il leur porte malheur, et ils le renvoient. À Béth Shèmèsh, des gens meurent. On a peur. Qui voudra le garder ?
+Les [[Pelishtim|Pəlishtīm]] ont pris le coffre de **YHWH** à la guerre. Il leur porte malheur, et ils le renvoient. À [[Bet-Shemesh|Béth Shèmèsh]], des gens meurent. On a peur. Qui voudra le garder ?
 
 Les hommes de Qiřyath Yəʿāřīm viennent le chercher. Ils le posent chez [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], sur la hauteur, et son fils [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř]] est mis à part pour veiller dessus (*1 Samuel* 7:1). « *Et les jours se multiplièrent, et ce furent vingt ans* » (7:2).
 
@@ -35,7 +35,7 @@ Puis [[Dawid|Dāwid]] monte avec tout [[Yisraʾel|Yisřāʾél]] pour l'emmener 
 
 Le **nāvīʾ** [[ʾUriyyahu|ʾŪřiyyāhū]] en vient aussi. Il parle contre la ville et contre le pays, comme [[Yirmeyahu|Yiřməyāhū]]. Le roi [[Yehoyaqim|Yəhōyāqīm]] le fait ramener de [[Mitsrayim|Mitsřayim]] et tuer par l'épée (*Jérémie* 26:20-23).
 
-Après l'exil, on compte ensemble les gens de trois villes voisines qui reviennent, Qiřyath Yəʿāřīm, Kəfīřāh et [[Beʾerot|Bəʾéřōth]] : 743 hommes (*Néhémie* 7:29).
+Après l'exil, on compte ensemble les gens de trois villes voisines qui reviennent, Qiřyath Yəʿāřīm, [[Kefirah|Kəfīřāh]] et [[Beʾerot|Bəʾéřōth]] : 743 hommes (*Néhémie* 7:29).
 
 ## Où elle était
 

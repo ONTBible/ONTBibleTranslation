@@ -13,7 +13,7 @@
 
 ## L'ʾAřbī
 
-Paʿăřay est nommé parmi les Trente, l'élite de [[Dawid|Dāwid]], après [[Ḥetsro|Ḥètsřō]] le [[Karmel|Kařməlī]]. On l'appelle « *l'[[ʾArav|ʾAřbī]]* » (*2 Samuel* 23:35). Il venait peut-être d'[[ʾArav|ʾĂřāv]], un village de la montagne de [[Yehudah|Yəhūdāh]] (*Josué* 15:52).
+Paʿăřay est nommé parmi les Trente, l'élite de [[Dawid|Dāwid]], après [[Ḥetsro|Ḥètsřō]] le [[Karmel|Kařməlī]]. On l'appelle « *l'[[ʾArav|ʾAřbī]]* » (*2 Samuel* 23:35). Il venait peut-être d'[[ʾArav|ʾĂřav]], un village de la montagne de [[Yehudah|Yəhūdāh]] (*Josué* 15:52).
 
 L'autre liste met à cette place « [[Naʿaray|Naʿăřay]]*, fils d'[[ʾEzbay|ʾÈzbāy]]* » (*1 Chroniques* 11:37). En hébreu, les deux noms ne diffèrent que par la première lettre. C'est peut-être un seul homme, dont un copiste a mal lu le nom.
 

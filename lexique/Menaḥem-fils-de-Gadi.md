@@ -24,7 +24,7 @@ Le nom dit ==celui qui console==. Le récit ne dit rien qui console, et ne comme
 
 À [[Shomron|Shoməřōn]] : [[Shomron|Shoməřōn]], et l'empire qui le fait payer, [[ʾAssur|ʾAshshūř]]. La racine de son nom : **nāḥam**, et [[Noaḥ]].
 
-Le même **shém**, porté par un autre, huit siècles plus tard : [[Menaḥem-nourri-avec-Hērōdēs]], du **qāhāl** d'*Antiokheia*.
+Le même **shém**, porté par un autre, huit siècles plus tard : [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém, nourri avec Hērōdēs]], du **qāhāl** d'*Antiokheia*.
 
 ## Le même nom
 

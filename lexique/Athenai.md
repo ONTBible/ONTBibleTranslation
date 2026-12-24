@@ -20,7 +20,7 @@ Il parle avec ceux qu'il rencontre, à la synagogue et sur la place du marché. 
 
 On l'emmène devant l'Aréopage, le vieux conseil de la ville. Il commence par ce qu'il a vu en marchant : un autel où il est écrit « *À un dieu inconnu* » (*Actes* 17:23). Ce que vous honorez sans le connaître, dit-il, c'est cela que je vous annonce.
 
-Quand il parle d'un homme relevé des morts, les uns rient. D'autres lui disent : une autre fois. Quelques-uns le suivent, dont [[Dionusios|Dionusios]] et une femme, [[Damaris|Damaris]]. Puis il part pour Korinthos (*Actes* 18:1).
+Quand il parle d'un homme relevé des morts, les uns rient. D'autres lui disent : une autre fois. Quelques-uns le suivent, dont [[Dionusios|Dionusios]] et une femme, [[Damaris|Damaris]]. Puis il part pour [[Korinthos]] (*Actes* 18:1).
 
 ## Voir aussi
 

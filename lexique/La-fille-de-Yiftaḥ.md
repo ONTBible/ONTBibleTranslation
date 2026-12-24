@@ -16,7 +16,7 @@ Elle demande une seule chose, deux mois. Elle veut aller dans les montagnes avec
 
 Au bout des deux mois, elle revient d'elle-même. « *Il lui fit selon le vœu qu'il avait fait* » (*Juges* 11:39). Le verset n'en dit pas plus. La plupart comprennent qu'il l'a tuée. D'autres pensent qu'elle a été gardée sans mari pour **YHWH**, parce que la phrase continue ainsi : « *elle n'avait pas connu d'homme* ». Le texte ne décrit rien.
 
-Une coutume naît d'elle. Chaque année, pendant quatre jours, les filles d'[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] vont chanter pour la fille de [[Yiftaḥ|Yiftāḥ]] (*Juges* 11:40).
+Une coutume naît d'elle. Chaque année, pendant quatre jours, les filles d'[[Yisraʾel|Yisřāʾél]] vont chanter pour la fille de [[Yiftaḥ|Yiftāḥ]] (*Juges* 11:40).
 
 ## D'où nous le savons
 

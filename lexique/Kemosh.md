@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Kəmōsh* / כְּמוֹשׁ) — Kemosh. Le dieu de [[Mōʾāv]], le peuple du plateau qui domine, à l'orient, la vallée du [[Yařdén]] et la mer du Sel. ==On ne sait pas ce que son nom veut dire.== On l'a rapproché d'un mot arabe qui dit un visage menaçant, sans pouvoir le prouver.
+(*Kəmōsh* / כְּמוֹשׁ) — Kemosh. Le dieu de [[Mōʾāv]], le peuple du plateau qui domine, à l'orient, la vallée du [[Yařdén]] et la mer de Sel. ==On ne sait pas ce que son nom veut dire.== On l'a rapproché d'un mot arabe qui dit un visage menaçant, sans pouvoir le prouver.
 
 ## Ce que le corpus en fait
 
@@ -23,7 +23,7 @@ Puis [[Yirmeyahu|Yiřməyāhū]] prononce sa fin : Kəmōsh ==partira en exil, a
 
 Au IXe siècle avant notre ère, un roi de [[Mōʾāv]], [[Meshaʿ-roi-de-Moʾav|Méshaʿ]] (Mésha), fait graver une stèle. Il y écrit que [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], roi d'[[Yisřāʾél]], ==opprima [[Moʾav|Mōʾāv]] de longs jours, parce que Kəmōsh était irrité contre son pays== ; puis que Kəmōsh lui a dit « va », et qu'il a repris ses villes. À [[Nevo|Nəvō]], il dit avoir pris les objets de **YHWH** et les avoir traînés devant Kəmōsh.
 
-La pierre est un bloc de basalte noir. Elle a été trouvée à Dhiban, à l'orient de la mer du Sel, et elle est aujourd'hui au Louvre.
+La pierre est un bloc de basalte noir. Elle a été trouvée à Dhiban, à l'orient de la mer de Sel, et elle est aujourd'hui au Louvre.
 
 C'est l'une des plus anciennes mentions de **YHWH** hors du corpus. Et c'est ==le même raisonnement que celui de *Shofətīm*==, tenu de l'autre côté de la frontière : un peuple est livré quand son dieu se détourne de lui, et relevé quand il revient.
 
@@ -45,4 +45,4 @@ Les dieux voisins que [[Shelomoh|Shəlomoh]] a servis avec lui : [[ʿAshtoret|ʿ
 
 3645 · כְּמוֹשׁ
 
-En *Jérémie* 48:7, le texte écrit כמיש (*Kemish*) et se lit *Kəmōsh* : une variante de copie que les vocalisateurs ont signalée sans la corriger.
+En *Jérémie* 48:7, le texte écrit כמיש (*Kəmīsh*) et se lit *Kəmōsh* : une variante de copie que les vocalisateurs ont signalée sans la corriger.

@@ -13,7 +13,7 @@
 
 ## Une fille de Ḥéth
 
-ʿĀdāh est la fille d'[[ʾElon-le-Ḥitti|ʾÉlon]], un homme du peuple de [[Ḥet|Ḥéth]]. [[ʾEdom|ʿÉsāw]] la prend pour **ʾishshāh** parmi les filles de [[Kenaʿan|Kənaʿan]] (*Genèse* 36:2).
+ʿĀdāh est la fille d'[[ʾElon-le-Ḥitti|ʾÉlon]], un homme du peuple de [[Ḥet|Ḥéth]]. [[ʿEsaw|ʿÉsāw]] la prend pour **ʾishshāh** parmi les filles de [[Kenaʿan|Kənaʿan]] (*Genèse* 36:2).
 
 Un autre passage raconte ce mariage : [[ʿEsaw|ʿÉsāw]] a quarante ans, et ses femmes sont une amertume pour ses parents (*Genèse* 26:34-35). Mais là, la fille d'[[ʾElon-le-Ḥitti|ʾÉlon]] s'appelle [[Basemat-fille-d-ʾElon|Bāsəmath]]. A-t-elle eu deux noms, ou étaient-elles deux sœurs ? Le texte ne le dit pas.
 
@@ -27,7 +27,7 @@ Parmi ses petits-fils, il y a [[ʿAmaleq|ʿĂmāléq]]. Son nom sera celui d'un 
 
 Sa maison : [[ʾElon-le-Ḥitti|ʾÉlon]] son père.
 
-Son **ʾīsh** : [[ʾEdom|ʿÉsāw]].
+Son **ʾīsh** : [[ʿEsaw|ʿÉsāw]].
 
 Son fils : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]].
 

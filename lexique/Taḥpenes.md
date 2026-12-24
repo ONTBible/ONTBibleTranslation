@@ -13,7 +13,7 @@
 
 ## Un neveu élevé au palais
 
-Taḥpənés est la **ʾishshāh** de [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]. Le texte l'appelle *ha-gəvīřāh*, la grande dame. Son mari donne sa sœur en mariage à [[Hadad-adversaire-de-Shelomoh|Hădad]], un jeune réfugié d'[[ʾEdom|ʾĔdōm]] (*1 Rois* 11:19).
+Taḥpənés est la **ʾishshāh** de [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]. Le texte l'appelle *ha-gəvīřāh*, la grande dame. Son mari donne la sœur de Taḥpənés en mariage à [[Hadad-adversaire-de-Shelomoh|Hădad]], un jeune réfugié d'[[ʾEdom|ʾĔdōm]] (*1 Rois* 11:19).
 
 Cette sœur a un fils, [[Genuvat|Gənuvath]]. C'est Taḥpənés qui le sèvre, « *au milieu de la maison de [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]* » (*1 Rois* 11:20). L'enfant grandit là, avec les fils du **mèlèkh**. Le récit ne dit pas pourquoi la tante s'en charge.
 

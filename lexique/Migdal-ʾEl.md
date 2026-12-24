@@ -12,7 +12,7 @@
 
 ## Une ville forte de Naftālī
 
-Quand on partage le pays, [[Naftali|Naftālī]] reçoit les collines du septentrion. La liste compte ses villes fortifiées, et Migdal-ʾÉl est du nombre, entre Yiřʾōn et Ḥŏřém (*Josué* 19:38). Le nom ne revient plus.
+Quand on partage le pays, [[Naftali|Naftālī]] reçoit les collines du septentrion. La liste compte ses villes fortifiées, et Migdal-ʾÉl est du nombre, entre [[Yirʾon|Yiřʾōn]] et [[Ḥorem|Ḥŏřém]] (*Josué* 19:38). Le nom ne revient plus.
 
 Son emplacement n'est pas sûr. On a proposé deux lieux du haut [[Galil|Gālīl]], à cause de leur nom, Mejdel, qui ressemble à *migdāl*. D'autres pensent à [[Migdal|Migdāl]], au bord du lac, qu'on appelle aussi Magdala.
 

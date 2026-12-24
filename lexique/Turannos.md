@@ -14,7 +14,7 @@
 
 ## Deux ans dans son école
 
-À Efesos, [[Shaʾul-de-Tarsos|Shāʾūl]] parle trois mois dans la synagogue. Certains refusent de l'écouter et disent du mal de la Voie devant tout le monde. Il s'en va avec les disciples, et parle désormais chaque jour « *dans l'école de Turannos* » (*Actes* 19:9).
+À [[Efesos]], [[Shaʾul-de-Tarsos|Shāʾūl]] parle trois mois dans la synagogue. Certains refusent de l'écouter et disent du mal de la Voie devant tout le monde. Il s'en va avec les disciples, et parle désormais chaque jour « *dans l'école de Turannos* » (*Actes* 19:9).
 
 Le mot grec, *skholē*, désigne une salle où l'on enseigne. Turannos y donnait peut-être ses leçons, ou bien elle était à lui. Le texte ne le précise pas, et ne dit pas non plus s'il était disciple. [[Shaʾul-de-Tarsos|Shāʾūl]] y reste deux ans (*Actes* 19:10).
 

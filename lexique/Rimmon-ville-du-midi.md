@@ -22,18 +22,18 @@ On la place le plus souvent à Khirbet Umm er-Rumamin, à une quinzaine de kilom
 
 ## Les autres Řimmōn
 
-- Une ville de [[Zevulun|Zəvūlūn]] (*Josué* 19:13), donnée aux [[Lewi|Ləwiyyim]] (*1 Chroniques* 6:62 (6:77)).
+- Une ville de [[Zevulun|Zəvūlun]] (*Josué* 19:13), donnée aux [[Lewi|Ləwiyyim]] (*1 Chroniques* 6:62 (6:77)).
 - Une halte dans le désert, Řimmon Pāřèts (*Nombres* 33:19). Personne ne sait où.
 
 ## Voir aussi
 
-Les tribus : [[Yehudah|Yəhūdāh]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Zevulun|Zəvūlūn]]. Le rocher : [[Rimmon-le-rocher|Řimmōn]]. Le dieu : [[Rimmon-dieu-d-ʾAram|Řimmōn]]. L'homme : [[Rimmon|Řimmōn]].
+Les tribus : [[Yehudah|Yəhūdāh]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Zevulun|Zəvūlun]]. Le rocher : [[Rimmon-le-rocher|Řimmōn]]. Le dieu : [[Rimmon-dieu-d-ʾAram|Řimmōn]]. L'homme : [[Rimmon|Řimmōn]].
 
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Josué* 15:32, 19:7 et 19:13, *1 Chroniques* 4:32 et 6:62, *Zacharie* 14:10, *Nombres* 33:19-20. ʿÉn Řimmōn est en *Néhémie* 11:29.
 - [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/E/en-rimmon.html), article « En-rimmon », édité par James Orr, 1939 : Khirbet Umm er-Rumamin.
-- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/R/rimmon-%281%29.html), article « Rimmon (1) », édité par James Orr, 1939 : la ville du midi et celle de [[Zevulun|Zəvūlūn]].
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/R/rimmon-%281%29.html), article « Rimmon (1) », édité par James Orr, 1939 : la ville du midi et celle de [[Zevulun|Zəvūlun]].
 
 ## Source
 

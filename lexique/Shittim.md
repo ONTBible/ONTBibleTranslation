@@ -40,7 +40,7 @@ Ceux qui y meurent : [[Zimri-fils-de-Saluʾ|Zimřī]], [[Kozbi|Kozbī]]. Celui q
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cinq fois seul, et une fois dans *ʾĀvél ha-Shittīm*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שִׁטִּים, et à l'entrée אָבֵל : « le pré des acacias ».
-- [« Shittim », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/shittim.html), 1939 : le lieu du camp, et la vallée de *Joël*, que l'auteur cherche entre [[Yerushalayim|Yəřūshālayim]] et la mer du Sel.
+- [« Shittim », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/shittim.html), 1939 : le lieu du camp, et la vallée de *Joël*, que l'auteur cherche entre [[Yerushalayim|Yəřūshālayim]] et la mer de Sel.
 
 ## Source
 

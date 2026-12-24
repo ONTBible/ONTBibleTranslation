@@ -29,7 +29,7 @@ Il tourne bride en criant à [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] : *trah
 
 ## Une pierre qui le nomme peut-être
 
-À [[Dan|Dān]], on a trouvé en 1993 et 1994 les morceaux d'une stèle en araméen. Un roi s'y vante d'avoir tué un roi de [[Yisraʾel|Yisřāʾél]], « *…řam, fils de…* », et un roi de la maison de [[Dāwid]]. Le début du premier nom et celui du père sont perdus. Beaucoup complètent : « [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]*, fils d'[[ʾAḥʾav|ʾAḥʾāv]]* ». Si c'est juste, la stèle dit autre chose que *2 Rois* : là, le roi d'[[ʾAram|ʾĂřām]] a la victoire ; ici, c'est la main de [[Yehuʾ|Yéhūʾ]].
+À [[Dan|Dān]], on a trouvé en 1993 et 1994 les morceaux d'une stèle en araméen. Un roi s'y vante d'avoir tué un roi de [[Yisraʾel|Yisřāʾél]], « *…řam, fils de…* », et un roi de la maison de [[Dāwid]]. Le début du premier nom et celui du père sont perdus. Beaucoup complètent : « [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]*, fils d'[[ʾAḥʾav|ʾAḥʾāv]]* ». Si c'est juste, la stèle dit autre chose que *2 Rois* : sur la stèle, c'est le roi d'[[ʾAram|ʾĂřām]] qui l'a tué ; dans *2 Rois*, c'est [[Yehuʾ|Yéhūʾ]].
 
 ## Voir aussi
 

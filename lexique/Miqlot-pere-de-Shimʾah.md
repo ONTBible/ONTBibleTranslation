@@ -25,7 +25,7 @@ De Miqlōth, on connaît un seul fils, [[Shimʾah-fils-de-Miqlot|Shimʾāh]]. [[
 
 ## Voir aussi
 
-Sa maison : [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère ; [[ʾAviʾel|ʾĂvīʾél]], peut-être son père.
+Sa maison : [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] sa mère ; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] son père.
 
 Ses frères : [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]] et [[Zekher|Zèkhèř]].
 

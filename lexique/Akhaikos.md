@@ -9,13 +9,13 @@
 
 ## Le **Shém**
 
-(*Akhaikos* / Ἀχαϊκός). Le nom est grec : « celui de l'Akhaia », le pays de Korinthos.
+(*Akhaikos* / Ἀχαϊκός). Le nom est grec : « celui de l'[[Akhaia]] », le pays de [[Korinthos]].
 
 ## Trois visiteurs de Korinthos
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est à Efesos, de l'autre côté de la mer, quand trois hommes arrivent de Korinthos : [[Stefanas]], [[Fortounatos]] et Akhaikos. « *Ce qui me manquait de vous, eux l'ont comblé* », écrit-il (*1 Corinthiens* 16:17).
+[[Shaʾul-de-Tarsos|Shāʾūl]] est à [[Efesos]], de l'autre côté de la mer, quand trois hommes arrivent de [[Korinthos]] : [[Stefanas]], [[Fortounatos]] et Akhaikos. « *Ce qui me manquait de vous, eux l'ont comblé* », écrit-il (*1 Corinthiens* 16:17).
 
-Akhaikos est nommé en dernier. Il appartenait peut-être à la maison de [[Stefanas]], mais ce n'est pas écrit. [[Shaʾul-de-Tarsos|Shāʾūl]] demande à ceux de Korinthos de savoir reconnaître de tels hommes (*1 Corinthiens* 16:18).
+Akhaikos est nommé en dernier. Il appartenait peut-être à la maison de [[Stefanas]], mais ce n'est pas écrit. [[Shaʾul-de-Tarsos|Shāʾūl]] demande à ceux de [[Korinthos]] de savoir reconnaître de tels hommes (*1 Corinthiens* 16:18).
 
 ## D'où nous le savons
 

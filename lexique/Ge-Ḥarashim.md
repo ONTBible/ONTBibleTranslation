@@ -19,7 +19,7 @@
 
 [[Yoʾav-fils-de-Serayah|Yōʾāv]], fils de [[Serayah-fils-de-Qenaz|Səřāyāh]], est appelé « *père de Gé Ḥăřāshīm, car ils étaient artisans* » (*1 Chroniques* 4:14). Le « père » d'un lieu, c'est sans doute l'ancêtre des gens qui y vivent. ==Toute une vallée vit du même métier, et le métier devient son nom.==
 
-Des siècles plus tard, des gens reviennent de [[Bavel|Bāvèl]]. Ceux de [[Binyamin|Binyāmin]] s'installent dans leurs anciens villages. Le dernier de la liste est « *Lod et [[ʾOno|ʾŌnō]], la vallée des artisans* » (*Néhémie* 11:35). Lod est dans la plaine, entre [[Yerushalayim|Yəřūshālayim]] et la mer. La vallée doit être de ce côté.
+Des siècles plus tard, des gens reviennent de [[Bavel|Bāvèl]]. Ceux de [[Binyamin|Binyāmin]] s'installent dans leurs anciens villages. Le dernier de la liste est « [[Lod]] *et [[ʾOno|ʾŌnō]], la vallée des artisans* » (*Néhémie* 11:35). [[Lod]] est dans la plaine, entre [[Yerushalayim|Yəřūshālayim]] et la mer. La vallée doit être de ce côté.
 
 ## Voir aussi
 

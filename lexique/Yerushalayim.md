@@ -22,7 +22,7 @@ Le texte hébreu garde une trace de ce nom qui a bougé. Ses consonnes écrivent
 
 On y ==monte==, dit l'hébreu. La ville tient une crête des montagnes de [[Yehudah|Yəhūdāh]], entre deux ravins : le *Qidřōn* à l'orient, et à l'occident et au midi la vallée de [[Hinnom]].
 
-==La frontière entre deux tribus passe juste sous ses murs.== Josué 15:8 la fait courir au fond de la vallée de [[Hinnom]], « *jusqu'à l'épaule du* [[Yevousi|Yəvūsī]], *au midi — c'est Yəřūshālayim* ». La ville est comptée à [[Binyāmīn]] et touche [[Yehudah|Yəhūdāh]].
+==La frontière entre deux tribus passe juste sous ses murs.== Josué 15:8 la fait courir au fond de la vallée de [[Hinnom]], « *jusqu'à l'épaule du* [[Yevousi|Yəvūsī]], *au midi — c'est Yəřūshālayim* ». La ville est comptée à [[Binyāmin]] et touche [[Yehudah|Yəhūdāh]].
 
 Avant d'être à [[Yisraʾel|Yisřāʾél]], elle est à d'autres. *Juges* 19:10 l'appelle encore [[Yevousi|Yəvūs]], la ville du [[Yevousi|Yəvūsī]] ; un [[Lewi|Léwī]] passe devant le soir et refuse d'y dormir, ==parce qu'elle est étrangère==.
 

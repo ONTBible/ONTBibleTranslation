@@ -22,7 +22,7 @@ Bālāq ne lève pas d'abord une armée. ==Il cherche une parole.==
 
 Il envoie chercher [[Bilʿām]] au loin, et il compte le payer — « *il a loué contre toi [[Bilʿam|Bilʿām]]* », dira *Deutéronome* 23:5 (23:4). Son message est court : « *viens, frappe-moi ce peuple, car il est plus fort que moi* » (22:6). Et quand [[Bilʿam|Bilʿām]] tarde, il s'étonne : « *ne puis-je donc pas t'honorer ?* » (22:37). Le verbe est *kabbéd* — ==donner du poids==, de la racine de la **kāvōd**.
 
-Il le conduit sur trois hauteurs, d'où l'on voit le camp : Bamot-[[Baʿal]], puis le champ des guetteurs ==au sommet du Pisgah==, puis le sommet du [[Peʿor|Pəʿōř]]. Sur chacune, sept autels, un taureau et un bélier sur chaque autel (*Nombres* 22:41 ; 23:14, 28). *Deutéronome* 34:1 nomme le même sommet : le [[Nevo|Nəvō]], « *au sommet du Pisgah* ». ==C'est de là, d'où Bālāq voulait faire défaire [[Yisraʾel|Yisřāʾél]], que [[Mosheh|Moshèh]] verra le pays donné à [[Yisraʾel|Yisřāʾél]].==
+Il le conduit sur trois hauteurs, d'où l'on voit le camp : Bamot-[[Baʿal]], puis le champ des guetteurs ==au sommet du [[Pisgah]]==, puis le sommet du [[Peʿor|Pəʿōř]]. Sur chacune, sept autels, un taureau et un bélier sur chaque autel (*Nombres* 22:41 ; 23:14, 28). *Deutéronome* 34:1 nomme le même sommet : le [[Nevo|Nəvō]], « *au sommet du [[Pisgah]]* ». ==C'est de là, d'où Bālāq voulait faire défaire [[Yisraʾel|Yisřāʾél]], que [[Mosheh|Moshèh]] verra le pays donné à [[Yisraʾel|Yisřāʾél]].==
 
 ## Ce qu'il obtient
 

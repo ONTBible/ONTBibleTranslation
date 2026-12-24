@@ -24,7 +24,7 @@ Quand la famine pousse les frères vers [[Mitsřayim]], [[Yaʿaqov-fils-de-Yits�
 
 Quand [[Yosef-fils-de-Yaʿaqov|Yōséf]] le voit enfin, le texte écrit que ==ses entrailles se nouèrent pour son frère== (*kī nikhməřū řaḥămāw ʾèl-ʾāḥīw*), et qu'il sortit pleurer dans une chambre (*Genèse* 43:30). À table, la part de Binyāmin est cinq fois plus grande que celle des autres (*Genèse* 43:34). Puis la coupe d'argent est trouvée dans son sac (44:12) — et c'est pour lui que [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] s'offre en esclave (44:33).
 
-Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le dit ainsi : « *Binyāmin est un loup qui déchire ; le matin il mange la proie, le soir il partage le butin* » (*Genèse* 49:27). La parole est adressée au fils ; elle regarde déjà vers la tribu qui sortira de lui, [[Binyāmīn]].
+Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le dit ainsi : « *Binyāmin est un loup qui déchire ; le matin il mange la proie, le soir il partage le butin* » (*Genèse* 49:27). La parole est adressée au fils ; elle regarde déjà vers la tribu qui sortira de lui, [[Binyāmin]].
 
 ## Voir aussi
 
@@ -32,7 +32,7 @@ Le premier nom : [[Bèn-ʾŌnī]], celui que sa mère lui donne en mourant.
 
 Sa maison : [[Řāḥél]] sa mère, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son père ; [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], qui se porte garant de lui ; [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], dont la garantie n'est pas reçue.
 
-Ce que son nom deviendra : [[Binyāmīn]], la tribu et son pays.
+Ce que son nom deviendra : [[Binyāmin]], la tribu et son pays.
 
 Le même **shém**, porté par d'autres que le corpus ne fait que nommer : un fils de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Chroniques* 7:10), un des fils de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] au retour de l'exil (*Esdras* 10:32), un homme qui répare le mur (*Néhémie* 3:23).
 
@@ -55,4 +55,4 @@ Quatre autres personnes le portent.
 
 — · בִּנְיָמִין
 
-Les dictionnaires rangent ce nom sous le numéro 1144, celui de Binyāmīn, la tribu : le texte hébreu y nomme la tribu et son territoire bien plus souvent que l'homme dont ils tiennent leur nom.
+Les dictionnaires rangent ce nom sous le numéro 1144, celui de Binyāmin, la tribu : le texte hébreu y nomme la tribu et son territoire bien plus souvent que l'homme dont ils tiennent leur nom.

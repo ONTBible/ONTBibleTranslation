@@ -15,7 +15,7 @@
 
 Son père [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] est le premier-né de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Lui-même est le premier-né de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]. Le verset répète le mot deux fois de suite (*1 Chroniques* 2:25).
 
-Il porte le nom de son oncle, un autre [[Ram-fils-de-Ḥetsron|Řām]], l'ancêtre de [[Dawid|Dāwid]]. Il ne faut pas les confondre. Les fils de celui-ci sont [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] et [[ʿEqer|ʿÉqèř]] (*1 Chroniques* 2:27). Sa branche s'arrête là dans le livre.
+Il porte le nom de son oncle, un autre [[Ram-fils-de-Ḥetsron|Řām]], l'ancêtre de [[Dawid|Dāwid]]. Il ne faut pas les confondre. Les fils de Řām, fils de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], sont [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] et [[ʿEqer|ʿÉqèř]] (*1 Chroniques* 2:27). Sa branche s'arrête là dans le livre.
 
 ## Voir aussi
 

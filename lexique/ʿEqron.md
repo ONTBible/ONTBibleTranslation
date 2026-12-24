@@ -19,7 +19,7 @@ Elle est la plus septentrionale des cinq villes des [[Pelishtim|Pəlishtīm]], a
 
 Quand le coffre de **YHWH**, pris à [[Yisraʾel|Yisřāʾél]], arrive à ʿÈqřōn, après [[ʾAshdōd]] et [[Gat|Gath]], la ville crie : « *Ils ont fait venir chez moi le coffre du **ʾĔlohīm** d'[[Yisřāʾél]], pour me faire mourir, moi et mon peuple !* » (*1 Samuel* 5:10).
 
-Les chefs des [[Pelishtim|Pəlishtīm]] la renvoient alors sur un chariot neuf, tiré par deux vaches qui allaitent, leurs veaux enfermés derrière elles. Les vaches prennent tout droit la route de Béth-Shèmèsh, ==en mugissant tout le long du chemin==, sans s'écarter ni à droite ni à gauche. Les chefs les suivent jusqu'à la frontière, regardent, et rentrent à ʿÈqřōn le jour même (*1 Samuel* 6:12, 16).
+Les chefs des [[Pelishtim|Pəlishtīm]] la renvoient alors sur un chariot neuf, tiré par deux vaches qui allaitent, leurs veaux enfermés derrière elles. Les vaches prennent tout droit la route de [[Bet-Shemesh|Béth-Shèmèsh]], ==en mugissant tout le long du chemin==, sans s'écarter ni à droite ni à gauche. Les chefs les suivent jusqu'à la frontière, regardent, et rentrent à ʿÈqřōn le jour même (*1 Samuel* 6:12, 16).
 
 Après la chute de [[Golyat|Golyāth]], les hommes de [[Yisraʾel|Yisřāʾél]] poursuivent les [[Pelishtim|Pəlishtīm]] jusqu'aux portes d'ʿÈqřōn (*1 Samuel* 17:52).
 

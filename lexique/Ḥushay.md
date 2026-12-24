@@ -28,7 +28,7 @@
 
 [[ʾAḥitofel|ʾĂḥīthofèl]] propose de partir la nuit même, avec douze mille hommes, et de frapper [[Dawid|Dāwid]] pendant qu'il est épuisé. Le plan plaît. [[ʾAvshalom|ʾAvshālōm]] veut tout de même entendre Ḥūshay.
 
-« *Le conseil qu'[[ʾAḥitofel|ʾĂḥīthofèl]] a donné n'est pas **tōv**, cette fois* », dit-il (*2 Samuel* 17:7). [[Dawid|Dāwid]] et ses hommes sont des **gibbōřīm**, des combattants redoutables, furieux « *comme une ourse privée de ses petits* ». Il faut d'abord rassembler tout [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], nombreux comme le sable de la mer. Alors on tombera sur lui comme la rosée tombe sur le sol.
+« *Le conseil qu'[[ʾAḥitofel|ʾĂḥīthofèl]] a donné n'est pas **tōv**, cette fois* », dit-il (*2 Samuel* 17:7). [[Dawid|Dāwid]] et ses hommes sont des **gibbōřīm**, des combattants redoutables, furieux « *comme une ourse privée de ses petits* ». Il faut d'abord rassembler tout [[Yisraʾel|Yisřāʾél]], nombreux comme le sable de la mer. Alors on tombera sur lui comme la rosée tombe sur le sol.
 
 ==[[ʾAvshalom|ʾAvshālōm]] et les siens préfèrent ce conseil.== Le récit dit pourquoi : **YHWH** avait décidé de faire échouer celui d'[[ʾAḥitofel|ʾĂḥīthofèl]], qui était le bon (*2 Samuel* 17:14).
 

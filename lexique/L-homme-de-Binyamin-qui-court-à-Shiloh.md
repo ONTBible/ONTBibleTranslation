@@ -2,7 +2,7 @@
 
 ## Il court depuis la bataille
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] vient d'être battu par les [[Pelishtim|Pəlishtīm]]. Un homme de la tribu de [[Binyamin|Binyāmin]] quitte les rangs et court jusqu'à [[Shiloh]], le jour même. Ses vêtements sont déchirés et il a de la terre sur la tête (*1 Samuel* 4:12). Ce sont des signes de deuil. Le texte ne dit pas son nom.
+[[Yisraʾel|Yisřāʾél]] vient d'être battu par les [[Pelishtim|Pəlishtīm]]. Un homme de la tribu de [[Binyamin|Binyāmin]] quitte les rangs et court jusqu'à [[Shiloh]], le jour même. Ses vêtements sont déchirés et il a de la terre sur la tête (*1 Samuel* 4:12). Ce sont des signes de deuil. Le texte ne dit pas son nom.
 
 ## Celui qui ne voit pas
 

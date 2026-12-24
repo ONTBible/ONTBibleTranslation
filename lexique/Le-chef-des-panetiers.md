@@ -14,7 +14,7 @@ L'échanson parle le premier et reçoit une bonne nouvelle : il retrouvera sa p
 
 Il y a trois paniers de pain blanc sur sa tête. Dans celui du dessus, toutes sortes de choses cuites au four pour [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]. « *Et les oiseaux les mangeaient dans le panier, au-dessus de ma tête* » (*Genèse* 40:17). Dans le rêve de l'échanson, la coupe arrivait jusqu'à la main du roi. Ici, le pain n'arrive pas.
 
-## La même phrase, deux mots de plus
+## La même phrase, un mot de plus
 
 [[Yosef-fils-de-Yaʿaqov|Yōséf]] répond : les trois paniers sont trois jours. Il commence comme pour l'autre : « *Dans trois jours, [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] relèvera ta tête* ». Puis il ajoute : « *de dessus toi* » (*Genèse* 40:19). Cela change tout. On le pendra à un arbre, et les oiseaux mangeront sa chair.
 

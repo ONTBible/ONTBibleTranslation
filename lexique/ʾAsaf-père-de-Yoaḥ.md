@@ -21,7 +21,7 @@ Ils demandent à l'officier de leur parler en araméen, ==et non en *yəhūdīth
 
 ## Le titre du fils
 
-*Mazkīř* est un participe de *zākhāř*, ==se souvenir== : celui qui fait souvenir. On y voit d'ordinaire l'homme qui tient les annales du roi, ou qui porte les affaires devant lui. Le texte donne le titre et ne décrit jamais le travail.
+*Mazkīř* est un participe de *zākhař*, ==se souvenir== : celui qui fait souvenir. On y voit d'ordinaire l'homme qui tient les annales du roi, ou qui porte les affaires devant lui. Le texte donne le titre et ne décrit jamais le travail.
 
 ## Fils d'un ʾĀsāf, ou de la maison d'ʾĀsāf ?
 
@@ -29,7 +29,7 @@ Ils demandent à l'officier de leur parler en araméen, ==et non en *yəhūdīth
 
 ## Voir aussi
 
-Le même **shém** : [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, fils de Bèřèkhyāhū]], le chantre de [[Dawid|Dāwid]] ; [[ʾAsaf-gardien-du-parc]], au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
+Le même **shém** : [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, fils de Bèřèkhyāhū]], le chantre de [[Dawid|Dāwid]] ; [[ʾAsaf-gardien-du-parc|ʾĀsāf, gardien du parc]], au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
 
 Ceux qui sortent avec son fils : [[ʾÈlyāqīm]], [[Shèvnāʾ]]. Le roi qu'ils servent : [[Ḥizqiyyāhū]].
 

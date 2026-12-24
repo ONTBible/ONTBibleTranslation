@@ -22,7 +22,7 @@ Il lève le siège et marche sur [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. La vil
 
 Rien n'est encore gagné. La moitié du peuple veut un autre **mèlèkh**, [[Tivni|Tivnī]], fils de [[Ginat|Gīnath]]. Le texte ne raconte pas la lutte. Il en donne le résultat : « [[Tivni|Tivnī]] *mourut, et ʿOmřī régna* » (*1 Rois* 16:22).
 
-À lire les dates, cette division a duré plusieurs années. [[Zimri-melekh-pendant-sept-jours|Zimřī]] meurt la vingt-septième année d'[[ʾAsaʾ|ʾĀsāʾ]], et le règne d'ʿOmřī est compté à partir de la trente et unième (*1 Rois* 16:15.23).
+À lire les dates, cette division a duré plusieurs années. [[Zimri-melekh-pendant-sept-jours|Zimřī]] meurt la vingt-septième année d'[[ʾAsaʾ|ʾĀsāʾ]], et le règne d'ʿOmřī est compté à partir de la trente et unième (*1 Rois* 16:15 et 16:23).
 
 ## Il achète une montagne
 

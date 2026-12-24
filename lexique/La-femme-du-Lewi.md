@@ -22,7 +22,7 @@ Il lui dit de se lever. Elle ne répond pas. Le verset ne dit pas à quel moment
 
 ## Douze morceaux
 
-Il découpe son corps en douze et en envoie les morceaux dans tout [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Elle n'a pas de tombe dans le récit.
+Il découpe son corps en douze et en envoie les morceaux dans tout [[Yisraʾel|Yisřāʾél]]. Elle n'a pas de tombe dans le récit.
 
 Ceux qui voient disent : « *Pensez à elle, tenez conseil et parlez* » (*Juges* 19:30). Plus loin, le narrateur l'appelle « *la femme assassinée* » (*Juges* 20:4).
 

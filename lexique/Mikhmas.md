@@ -18,7 +18,7 @@ Et il n'y a plus un seul forgeron dans le pays. Les [[Pelishtim|Pəlishtīm]] y 
 
 ## Sur les mains et sur les pieds
 
-Entre les deux camps, il y a un ravin. Deux dents de rocher le bordent. Elles ont chacune un nom : Bōtséts, au septentrion, du côté de Mikhmās, et Sènnèh, au midi (*1 Samuel* 14:4-5).
+Entre les deux camps, il y a un ravin. Deux dents de rocher le bordent. Elles ont chacune un nom : [[Botsets|Bōtséts]], au septentrion, du côté de Mikhmās, et [[Senneh|Sènnèh]], au midi (*1 Samuel* 14:4-5).
 
 [[Yehonatan|Yōnāthān]] part avec le garçon qui porte ses armes, sans le dire à son père. Rien n'empêche **YHWH** de sauver, dit-il, « *avec beaucoup ou avec peu* » (*1 Samuel* 14:6). Les gardes le voient et se moquent : montez donc ! Il monte, « *sur ses mains et sur ses pieds* » (*1 Samuel* 14:13). Une vingtaine d'hommes tombent. La peur prend le camp, la terre tremble, et l'armée se défait. On la poursuit jusqu'à [[ʾAyyalon|ʾAyyālōn]] (*1 Samuel* 14:31).
 

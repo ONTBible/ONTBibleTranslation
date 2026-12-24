@@ -15,7 +15,7 @@
 
 Nerōn est empereur de [[Rome|Rōmē]] de l'an 54 à l'an 68. ==Le texte grec ne donne jamais son nom.== Il dit seulement « Kaisar », le titre des empereurs.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], jugé loin de [[Rome|Rōmē]], demande à passer devant lui : « *J'en appelle à Kaisar* » (*Actes* 25:11). C'était sans doute Nerōn. Quand [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à Filippoi, des gens attachés à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vivent jusque chez l'empereur : « *ceux de la maison de Kaisar* » envoient leur salut (*Philippiens* 4:22). C'étaient sans doute des serviteurs ou des esclaves. Le nom de Nerōn se lit dans une note ajoutée plus tard, dans certaines copies, au bas de la seconde lettre à [[Timoteos|Timotheos]].
+[[Shaʾul-de-Tarsos|Shāʾūl]], jugé loin de [[Rome|Rōmē]], demande à passer devant lui : « *J'en appelle à Kaisar* » (*Actes* 25:11). C'était sans doute Nerōn. Quand [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à [[Filippoi]], des gens attachés à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vivent jusque chez l'empereur : « *ceux de la maison de Kaisar* » envoient leur salut (*Philippiens* 4:22). C'étaient sans doute des serviteurs ou des esclaves. Le nom de Nerōn se lit dans une note ajoutée plus tard, dans certaines copies, au bas de la seconde lettre à [[Timoteos|Timotheos]].
 
 ## D'où nous le savons
 

@@ -14,7 +14,7 @@
 
 ## Un visiteur sans escorte
 
-ʾĂḥīmèlèkh est **kohén** à Nov, une ville où vivent beaucoup de **kohănīm**. Un jour, [[Dawid|Dāwid]] arrive. ʾĂḥīmèlèkh vient à sa rencontre en tremblant : « *Pourquoi es-tu seul, sans personne avec toi ?* » (*1 Samuel* 21:2 (21:1)).
+ʾĂḥīmèlèkh est **kohén** à [[Nov]], une ville où vivent beaucoup de **kohănīm**. Un jour, [[Dawid|Dāwid]] arrive. ʾĂḥīmèlèkh vient à sa rencontre en tremblant : « *Pourquoi es-tu seul, sans personne avec toi ?* » (*1 Samuel* 21:2 (21:1)).
 
 [[Dawid|Dāwid]] fuit [[Shaʾul-fils-de-Qish|Shāʾūl]], le **mèlèkh**, qui veut le tuer. Mais il ne l'avoue pas. Il raconte que le **mèlèkh** l'a chargé d'une affaire secrète, et qu'il retrouvera ses hommes plus loin.
 
@@ -30,11 +30,11 @@ Un serviteur de [[Shaʾul-fils-de-Qish|Shāʾūl]] se trouve dans le sanctuaire 
 
 [[Doʾeg|Doʾég]] rapporte ce qu'il a vu. [[Shaʾul-fils-de-Qish|Shāʾūl]] fait venir ʾĂḥīmèlèkh avec toute sa famille et l'accuse de complot. Le **kohén** répond sans détour : « *Qui, parmi tous tes serviteurs, est fidèle comme [[Dawid|Dāwid]] ?* » (*1 Samuel* 22:14). C'est le gendre du **mèlèkh**, un homme honoré dans sa maison. Quant au reste, ʾĂḥīmèlèkh ne savait rien.
 
-« *Tu mourras, ʾĂḥīmèlèkh, toi et toute la maison de ton père* », dit [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 22:16). Ses gardes refusent de lever la main sur les **kohănīm** de **YHWH**. C'est [[Doʾeg|Doʾég]] qui frappe. ==Quatre-vingt-cinq hommes meurent ce jour-là==, et la ville de Nov est détruite avec ses habitants.
+« *Tu mourras, ʾĂḥīmèlèkh, toi et toute la maison de ton père* », dit [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 22:16). Ses gardes refusent de lever la main sur les **kohănīm** de **YHWH**. C'est [[Doʾeg|Doʾég]] qui frappe. ==Quatre-vingt-cinq hommes meurent ce jour-là==, et la ville de [[Nov]] est détruite avec ses habitants.
 
 ## Celui qui s'échappe
 
-Un seul fils d'ʾĂḥīmèlèkh se sauve : [[ʾEvyatar|ʾÈvyāthāř]]. Il court rejoindre [[Dawid|Dāwid]], qui s'écrie qu'il est responsable de ces morts. Il avait vu [[Doʾeg|Doʾég]] à Nov et s'était douté qu'il parlerait (*1 Samuel* 22:22).
+Un seul fils d'ʾĂḥīmèlèkh se sauve : [[ʾEvyatar|ʾÈvyāthāř]]. Il court rejoindre [[Dawid|Dāwid]], qui s'écrie qu'il est responsable de ces morts. Il avait vu [[Doʾeg|Doʾég]] à [[Nov]] et s'était douté qu'il parlerait (*1 Samuel* 22:22).
 
 ## Un second nom ?
 

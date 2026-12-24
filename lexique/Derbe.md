@@ -12,11 +12,11 @@
 
 ## Le lendemain des pierres
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas|Barnabas]] parcourent les hautes plaines de Lukaonia. À Lustra, on jette des pierres à [[Shaʾul-de-Tarsos|Shāʾūl]]. On le traîne hors de la ville, on le croit mort. Les disciples font cercle autour de lui. Il se lève et rentre dans la ville.
+[[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas|Barnabas]] parcourent les hautes plaines de [[Lukaonia]]. À [[Lustra]], on jette des pierres à [[Shaʾul-de-Tarsos|Shāʾūl]]. On le traîne hors de la ville, on le croit mort. Les disciples font cercle autour de lui. Il se lève et rentre dans la ville.
 
 « *Et le lendemain, il partit avec [[Barnabas|Barnabas]] pour Derbē* » (*Actes* 14:20). ==Il fait cette route un jour après avoir été laissé pour mort.== À Derbē, personne ne le chasse. Ils annoncent la bonne nouvelle et font beaucoup de disciples (14:21).
 
-Derbē est la dernière ville de leur route. Ils font demi-tour et repassent par Lustra, la ville des pierres.
+Derbē est la dernière ville de leur route. Ils font demi-tour et repassent par [[Lustra]], la ville des pierres.
 
 ## Il y revient
 
@@ -28,7 +28,7 @@ Au cœur de la Turquie d'aujourd'hui, une colline s'appelle Kerti Höyük. En 19
 
 ## Voir aussi
 
-L'homme guéri à Lustra : [[L-infirme-de-Lustra|l'infirme de Lustra]].
+L'homme guéri à [[Lustra]] : [[L-infirme-de-Lustra|l'infirme de Lustra]].
 
 ## D'où nous le savons
 

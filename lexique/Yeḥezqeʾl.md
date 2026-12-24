@@ -25,7 +25,7 @@ Il est ==**kohén**==, fils de [[Buzi-pere-de-Yeḥezqeʾl|Būzī]], déporté e
 
 Ce qu'il voit, il ne le nomme jamais en face. Tout est *comme*, *l'apparence de*, *la ressemblance de*. Et quand il arrive au sommet, la phrase s'empile : « *c'était l'apparence de la ressemblance de la* **kāvōd** *de* **YHWH** » (*Ézéchiel* 1:28). ==Trois écrans avant la chose.== Puis il tombe sur sa face.
 
-## Un homme fait signe
+## Un homme devient un signe
 
 On l'appelle presque toujours de la même façon : *bèn-ʾādām* (בֶּן־אָדָם), ==fils d'**ʾĀdām**== — quatre-vingt-treize fois dans son livre. Ce n'est pas un titre de gloire. C'est le rappel de ce qu'il est, tiré de l'**ʾădāmāh**, devant ce qu'il vient de voir.
 

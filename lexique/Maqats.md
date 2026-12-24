@@ -13,7 +13,7 @@
 
 ## Un mois de repas pour le roi
 
-[[Shelomoh|Shəlomoh]] partage le pays entre douze intendants. Chacun nourrit le **mèlèkh** et sa maison un mois par an (*1 Rois* 4:7). L'un d'eux est [[Ben-Deqer|bèn Dèqèř]], et Māqats est la première de ses villes. Les autres sont [[Shaʿalvim|Shaʿalvīm]], Béth Shèmèsh et ʾÉlōn Béth Ḥānān (*1 Rois* 4:9).
+[[Shelomoh|Shəlomoh]] partage le pays entre douze intendants. Chacun nourrit le **mèlèkh** et sa maison un mois par an (*1 Rois* 4:7). L'un d'eux est [[Ben-Deqer|bèn Dèqèř]], et Māqats est la première de ses villes. Les autres sont [[Shaʿalvim|Shaʿalvīm]], [[Bet-Shemesh|Béth Shèmèsh]] et [[ʾElon-Bet-Ḥanan|ʾÉlōn Béth Ḥānān]] (*1 Rois* 4:9).
 
 Māqats n'est nommée nulle part ailleurs, et on ne sait pas où elle était. Ses voisines sont dans les collines, à l'occident de [[Yerushalayim|Yəřūshālayim]].
 

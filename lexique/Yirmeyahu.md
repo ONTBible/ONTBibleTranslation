@@ -17,7 +17,7 @@ Toutes les lectures disent un geste de **YHWH**, et ==aucune ne parle de celui q
 
 ## L'enfant qui ne sait pas parler
 
-Il est fils de [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]], ==d'une famille de **kohén**== établie à [[ʿAnatot|ʿĂnāthōth]], au pays de [[Binyāmīn]], à une heure de marche environ au septentrion de [[Yerushalayim|Yəřūshālayim]] (*Jérémie* 1:1). La parole lui vient la treizième année du roi [[Yoʾshiyyāhū]].
+Il est fils de [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]], ==d'une famille de **kohén**== établie à [[ʿAnatot|ʿĂnāthōth]], au pays de [[Binyāmin]], à une heure de marche environ au septentrion de [[Yerushalayim|Yəřūshālayim]] (*Jérémie* 1:1). La parole lui vient la treizième année du roi [[Yoʾshiyyāhū]].
 
 Elle commence avant lui : « *avant de te façonner dans le ventre, je t'ai connu* » — *yātsař*, le geste du potier, et *yādaʿ*, le connaître de l'intérieur. « *Je t'ai installé* **nāvīʾ** *pour les* **gōyim** » (*Jérémie* 1:5).
 

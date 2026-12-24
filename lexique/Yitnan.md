@@ -13,7 +13,7 @@
 
 ## Un nom dans une liste
 
-*Josué* 15 énumère les villes de [[Yehudah|Yəhūdāh]]. Il commence par le midi, vers la frontière d'[[ʾEdom|ʾĔdōm]], là où le pays devient désert. Yithnān est dans ce premier groupe, après Qèdèsh et Ḥātsōř (*Josué* 15:23). Ce Ḥātsōř est une autre ville que la grande [[Ḥatsor|Ḥātsōř]] du septentrion.
+*Josué* 15 énumère les villes de [[Yehudah|Yəhūdāh]]. Il commence par le midi, vers la frontière d'[[ʾEdom|ʾĔdōm]], là où le pays devient désert. Yithnān est dans ce premier groupe, après [[Qedesh-ville-du-midi|Qèdèsh]] et Ḥātsōř (*Josué* 15:23). Ce Ḥātsōř est une autre ville que la grande [[Ḥatsor|Ḥātsōř]] du septentrion.
 
 Aucun récit ne s'y passe, et l'endroit n'a pas été retrouvé.
 

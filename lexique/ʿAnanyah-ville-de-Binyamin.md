@@ -14,7 +14,7 @@
 
 ## Un nom dans une liste
 
-Après le retour de [[Bavel|Bāvèl]], [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] écrit où chacun s'est installé. Pour les fils de [[Binyamin|Binyāmin]], il aligne des villages : « [[ʿAnatot|ʿĂnāthōth]], *Nov, ʿĂnānəyāh* » (*Néhémie* 11:32). C'est la seule fois qu'on entend parler de celui-ci.
+Après le retour de [[Bavel|Bāvèl]], [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] écrit où chacun s'est installé. Pour les fils de [[Binyamin|Binyāmin]], il aligne des villages : « [[ʿAnatot|ʿĂnāthōth]], [[Nov]]*, ʿĂnānəyāh* » (*Néhémie* 11:32). C'est la seule fois qu'on entend parler de celui-ci.
 
 Les deux premiers sont tout près de [[Yerushalayim|Yəřūshālayim]]. Le troisième l'était sans doute aussi. On pense souvent à [[Beit-Anyah|Béth-ʿAnyāh]], sur la pente du mont des Oliviers, dont le nom viendrait de lui. D'autres proposent Beit Hanina, de l'autre côté de la ville. Le texte ne permet pas de choisir.
 

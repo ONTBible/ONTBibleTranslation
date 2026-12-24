@@ -42,8 +42,7 @@ La Septante commence le travail sans l'achever. Le **nāvīʾ** y devient presqu
 
 Regarde ce que ce mot unique retient : ==une fonction de porte-voix==. Quelqu'un qui transmet un message. Et regarde ce qu'il perd : ==la différence des regards==. Après cette traduction, on ne peut plus dire, en lisant un texte, si l'on parle d'une identité, d'une vision ordinaire, ou d'une contemplation de ce qui est voilé. Les trois portent le même habit.
 
-> C'est le cas où la perte se mesure le mieux : ==trois mots entrent, un seul
-> sort==, et rien dans le mot qui sort ne dit qu'il en a avalé deux.
+> C'est le cas où la perte se mesure le mieux : ==trois mots entrent, un seul sort==, et rien dans le mot qui sort ne dit qu'il en a avalé deux.
 
 ## D'où nous le savons
 

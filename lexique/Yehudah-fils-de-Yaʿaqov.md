@@ -55,7 +55,7 @@ Ce que son **shém** touche : **nākhař**, le geste par lequel il se reconnaît
 
 Ce que son nom deviendra : [[Yehudah|Yəhūdāh]], la tribu, le pays et le royaume.
 
-Le même **shém**, porté par d'autres : [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]], l'auteur de l'*ʾIggèřèth Yəhūdāh* ; [[Yehudah-ʾIsh-Qeriyyot]], l'un des Douze.
+Le même **shém**, porté par d'autres : [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]], l'auteur de l'*ʾIggèřèth Yəhūdāh* ; [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]], l'un des Douze.
 
 ## Le même nom
 

@@ -22,7 +22,7 @@ Les hommes envoyés pour voir [[Kenaʿan|Kənaʿan]] partent du désert et march
 
 [[Shelomoh|Shəlomoh]] fait une grande fête pour l'ouverture du Temple. ==On y vient depuis Ləvōʾ Ḥămāth jusqu'au torrent de== [[Mitsrayim|Mitsřayim]] : d'un bout du pays à l'autre (*1 Rois* 8:65). [[Dawid|Dāwid]] avait déjà rassemblé le peuple de la même façon, pour faire venir le coffre de **ʾĔlohīm** (*1 Chroniques* 13:5).
 
-Plus tard, ce bout du pays est perdu. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] le reprend, comme le **nāvīʾ** [[Yonah|Yōnāh]] l'avait annoncé : la frontière va de nouveau de Ləvōʾ Ḥămāth à la mer du Sel (*2 Rois* 14:25). À la même époque, [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] retourne la phrase. Un peuple viendra, dit-il, et vous écrasera « *depuis Ləvōʾ Ḥămāth jusqu'au torrent de la ʿĂřāvāh* » (*Amos* 6:14).
+Plus tard, ce bout du pays est perdu. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] le reprend, comme le **nāvīʾ** [[Yonah|Yōnāh]] l'avait annoncé : la frontière va de nouveau de Ləvōʾ Ḥămāth à la mer de Sel (*2 Rois* 14:25). À la même époque, [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] retourne la phrase. Un peuple viendra, dit-il, et vous écrasera « *depuis Ləvōʾ Ḥămāth jusqu'au torrent de la ʿĂřāvāh* » (*Amos* 6:14).
 
 ## Où c'est
 

@@ -15,15 +15,15 @@
 
 [[Miryam-mere-de-Markos|Miřyām]], sa mère, a une maison à [[Yerushalayim|Yəřūshālayim]]. Les disciples s'y réunissent. Une nuit, ils y prient pour [[Kefaʾ|Kéfāʾ]], qui est en prison, quand [[Kefaʾ|Kéfāʾ]] lui-même frappe à la porte.
 
-[[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] viennent d'apporter de l'aide à la ville. En repartant pour Antiokheia, ils emmènent Markos (*Actes* 12:25).
+[[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] viennent d'apporter de l'aide à la ville. En repartant pour [[Antiokheia-de-Syrie|Antiokheia]], ils emmènent Markos (*Actes* 12:25).
 
 ## Il fait demi-tour
 
-[[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] prennent la mer pour porter l'annonce. Markos les aide (*Actes* 13:5). Ils traversent l'île de Kupros, puis débarquent sur le continent, à [[Perge|Pergē]]. Là, Markos les quitte et rentre à [[Yerushalayim|Yəřūshālayim]] (*Actes* 13:13). Le texte ne dit pas pourquoi.
+[[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] prennent la mer pour porter l'annonce. Markos les aide (*Actes* 13:5). Ils traversent l'île de [[Kupros]], puis débarquent sur le continent, à [[Perge|Pergē]]. Là, Markos les quitte et rentre à [[Yerushalayim|Yəřūshālayim]] (*Actes* 13:13). Le texte ne dit pas pourquoi.
 
 ## Deux amis se séparent à cause de lui
 
-Plus tard, [[Barnabas]] veut l'emmener de nouveau. [[Shaʾul-de-Tarsos|Shāʾūl]] refuse : cet homme les a laissés en route. ==La dispute est si vive qu'ils se séparent.== [[Barnabas]] prend Markos et s'embarque pour Kupros (*Actes* 15:39). [[Shaʾul-de-Tarsos|Shāʾūl]] part de son côté avec [[Silas]].
+Plus tard, [[Barnabas]] veut l'emmener de nouveau. [[Shaʾul-de-Tarsos|Shāʾūl]] refuse : cet homme les a laissés en route. ==La dispute est si vive qu'ils se séparent.== [[Barnabas]] prend Markos et s'embarque pour [[Kupros]] (*Actes* 15:39). [[Shaʾul-de-Tarsos|Shāʾūl]] part de son côté avec [[Silas]].
 
 ## « Il m'est utile »
 

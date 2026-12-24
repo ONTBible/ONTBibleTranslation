@@ -22,7 +22,7 @@ De [[Shammay-fils-de-Reqem|Shammay]] viendront [[Maʿon-fils-de-Shammay|Māʿōn
 
 Sa maison : [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] son père.
 
-Ses frères : [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ]] et [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
+Ses frères : [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ|Tappūaḥ]] et [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
 
 Son fils : [[Shammay-fils-de-Reqem|Shammay]].
 

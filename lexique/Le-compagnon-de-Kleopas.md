@@ -2,7 +2,7 @@
 
 ## Ils s'en vont
 
-Deux disciples quittent [[Yerushalayim|Yəřūshālayim]], le troisième jour après la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ils vont à Emmaous, un village à soixante stades, environ onze kilomètres. L'un s'appelle [[Kleopas]]. De l'autre, *Luc* ne dit pas le nom. Il ne dit même pas si c'est un homme ou une femme. On sait seulement que cette personne n'est pas des Onze, puisqu'elle les retrouve le soir.
+Deux disciples quittent [[Yerushalayim|Yəřūshālayim]], le troisième jour après la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ils vont à [[Emmaous]], un village à soixante stades, environ onze kilomètres. L'un s'appelle [[Kleopas]]. De l'autre, *Luc* ne dit pas le nom. Il ne dit même pas si c'est un homme ou une femme. On sait seulement que cette personne n'est pas des Onze, puisqu'elle les retrouve le soir.
 
 En marchant, ils reparlent de tout ce qui vient d'arriver. Un inconnu les rattrape et fait route avec eux. C'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *mais leurs yeux étaient empêchés de le reconnaître* » (*Luc* 24:16).
 

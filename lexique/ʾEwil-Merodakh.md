@@ -12,7 +12,7 @@
 
 ## Le **Shém**
 
-(*ʾĔwīl Məřodakh* / אֱוִיל מְרֹדַךְ) est un nom de [[Bavel|Bāvèl]]. Il veut dire « homme de Məřodakh ». Məřodakh, ou Marduk, était le grand dieu de cette ville.
+(*ʾĔwīl Məřodakh* / אֱוִיל מְרֹדַךְ) est un nom de [[Bavel|Bāvèl]]. Il veut dire « homme de Məřodakh ». Məřodakh, ou [[Merodakh|Marduk]], était le grand dieu de cette ville.
 
 ## Le prisonnier qu'il fait sortir
 

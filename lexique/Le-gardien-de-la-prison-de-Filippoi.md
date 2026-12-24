@@ -2,7 +2,7 @@
 
 ## Un ordre strict
 
-Il garde la prison de Filippoi. On lui amène [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]], qu'on vient de battre à coups de bâton. L'ordre est de les surveiller de près. Il les met tout au fond, et leur serre les pieds dans une pièce de bois (*Actes* 16:24). Il ne s'occupe pas de leurs plaies. Le texte ne donne pas son nom.
+Il garde la prison de [[Filippoi]]. On lui amène [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]], qu'on vient de battre à coups de bâton. L'ordre est de les surveiller de près. Il les met tout au fond, et leur serre les pieds dans une pièce de bois (*Actes* 16:24). Il ne s'occupe pas de leurs plaies. Le texte ne donne pas son nom.
 
 ## L'épée tirée
 

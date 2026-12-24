@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) est un nom de [[Bavel|Bāvèl]]. Il commence par celui de Néřgal, le dieu de la guerre et de la mort. Le reste demande sans doute à ce dieu de protéger le roi.
+(*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) est un nom de [[Bavel|Bāvèl]]. Il commence par celui de [[Nergal|Néřgal]], le dieu de la guerre et de la mort. Le reste demande sans doute à ce dieu de protéger le roi.
 
 ## Le premier de la liste
 

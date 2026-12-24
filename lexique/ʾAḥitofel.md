@@ -14,7 +14,7 @@
 
 ## Le meilleur conseiller
 
-ʾĂḥīthofèl vient de Giloh, une ville de [[Yehudah|Yəhūdāh]]. Il est le conseiller de [[Dawid|Dāwid]] (*1 Chroniques* 27:33). Sa réputation est immense. Demander son avis, dit le texte, c'était comme interroger « *le **dāvāř** d'**ʾĔlohīm*** », sa parole même (*2 Samuel* 16:23).
+ʾĂḥīthofèl vient de [[Giloh]], une ville de [[Yehudah|Yəhūdāh]]. Il est le conseiller de [[Dawid|Dāwid]] (*1 Chroniques* 27:33). Sa réputation est immense. Demander son avis, dit le texte, c'était comme interroger « *le **dāvāř** d'**ʾĔlohīm*** », sa parole même (*2 Samuel* 16:23).
 
 [[ʾAvshalom|ʾAvshālōm]], le fils de [[Dawid|Dāwid]], prépare en secret une révolte. Il fait venir ʾĂḥīthofèl de sa ville, et celui-ci passe de son côté (*2 Samuel* 15:12). Le texte ne dit pas pourquoi il abandonne [[Dawid|Dāwid]].
 

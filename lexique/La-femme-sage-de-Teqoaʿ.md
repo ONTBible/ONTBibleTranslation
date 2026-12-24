@@ -16,7 +16,7 @@ Le roi veut la renvoyer avec une promesse vague. Elle ne part pas. Elle parle en
 
 ## Et maintenant, toi
 
-Elle tient son serment. Alors elle demande : puis-je dire encore un mot ? « *En disant cette parole, le roi est comme coupable, puisqu'il ne fait pas revenir celui qu'il a banni* » (*2 Samuel* 14:13). L'histoire des deux frères était celle du roi.
+Elle a maintenant le serment du roi. Alors elle demande : puis-je dire encore un mot ? « *En disant cette parole, le roi est comme coupable, puisqu'il ne fait pas revenir celui qu'il a banni* » (*2 Samuel* 14:13). L'histoire des deux frères était celle du roi.
 
 Elle continue par une image : « *Mourir, nous mourrons. Nous sommes comme l'eau versée à terre, qu'on ne peut pas ramasser* » (*2 Samuel* 14:14). Mais **ʾĔlohīm**, dit-elle, cherche comment ne pas laisser au loin celui qui est banni.
 

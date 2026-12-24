@@ -13,7 +13,7 @@
 
 ## Le fils du milieu
 
-[[ʾOholivamah|ʾOhŏlīvāmāh]] donne trois fils à [[ʾEdom|ʿÉsāw]]. Yaʿlām est le deuxième (*Genèse* 36:5). Il naît au pays de [[Kenaʿan|Kənaʿan]], là où vit encore son oncle [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
+[[ʾOholivamah|ʾOhŏlīvāmāh]] donne trois fils à [[ʿEsaw|ʿÉsāw]]. Yaʿlām est le deuxième (*Genèse* 36:5). Il naît au pays de [[Kenaʿan|Kənaʿan]], là où vit encore son oncle [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 Les deux frères ont alors trop de bêtes. La terre « *ne pouvait pas les porter, à cause de leurs troupeaux* » (*Genèse* 36:7). [[ʿEsaw|ʿÉsāw]] s'en va donc avec toute sa maison. Yaʿlām quitte l'endroit où il est né et grandit, sans doute, dans la montagne de [[Seʿir|Séʿīř]].
 
@@ -23,7 +23,7 @@ Là-bas, il devient l'un des chefs d'[[ʾEdom|ʾĔdōm]], comme [[Yeʿush-fils-d
 
 ## Voir aussi
 
-Ses parents : [[ʾEdom|ʿÉsāw]] son père et [[ʾOholivamah|ʾOhŏlīvāmāh]] sa mère.
+Ses parents : [[ʿEsaw|ʿÉsāw]] son père et [[ʾOholivamah|ʾOhŏlīvāmāh]] sa mère.
 
 Ses frères : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] et [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
 

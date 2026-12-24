@@ -24,7 +24,7 @@ Alors [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tourne vers la femme, tout en parlan
 
 Puis il lui parle, à elle : « *Tes manquements sont remis* », et « *Ton **ʾĕmūnāh** t'a sauvée, va en paix* » (*Luc* 7:48 et 7:50). L'**ʾĕmūnāh**, c'est s'appuyer sur quelqu'un qui tient.
 
-Une tradition plus tardive a dit que c'était [[Miryam-de-Migdal|Miřyām]] de Magdala. *Luc* ne le dit pas.
+Une tradition plus tardive a dit que c'était [[Miryam-de-Migdal|Miřyām]] de [[Migdal|Migdāl]]. *Luc* ne le dit pas.
 
 ## D'où nous le savons
 

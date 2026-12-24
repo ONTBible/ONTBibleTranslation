@@ -48,7 +48,7 @@ Un autre récit va dans ce sens. [[Manoaḥ|Mānōaḥ]] demande son nom au **ma
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée *Gavřīʾél*. C'est de là que vient « l'homme de **ʾÉl** ».
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, à la même entrée. C'est de là que vient « force divine ».
 - [R. H. Charles, *The Book of Enoch*, chapitre 20](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_20) et [chapitre 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). C'est la traduction lue ici pour la charge de Gavřīʾél dans 1 Hénoch.
-- [Rashi, *Commentaire de la Genèse*, 32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30), onzième siècle, pour les noms qui changent avec le service. [*Bəřéʾshīth Rabbāh*, 78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4), un recueil rabbinique plus ancien, le disait déjà, en citant Juges 13:18.
+- [Rashi, *Commentaire de la Genèse*, 32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30), onzième siècle, pour les noms qui changent avec le service. [*Bəřéʾshīth Řabbāh*, 78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4), un recueil rabbinique plus ancien, le disait déjà, en citant Juges 13:18.
 
 ## Source
 

@@ -22,7 +22,7 @@ Le même recueil reprend la phrase, et cette fois il met en face le chemin inver
 
 Le verbe « s'élever » est **gāvah**, être haut. ==Ce qui se dresse va vers la brisure ; ce qui ploie va vers le poids.== Celui qui a vu tomber une branche trop haute comprend sans explication.
 
-Et une troisième fois : « *la suite de la **ʿănāwāh**, de la **yiřʾath YHWH**, c'est richesse, et **kāvōd**, et vie* » (*Proverbes* 22:4). Trois fois la **kāvōd** vient au bout.
+Et une troisième fois : « *la suite de la **ʿănāwāh**, de la **yiřʾath YHWH**, c'est richesse, et **kāvōd**, et vie* » (*Proverbes* 22:4). Trois fois la **kāvōd** vient après.
 
 ## Cherchez-la
 

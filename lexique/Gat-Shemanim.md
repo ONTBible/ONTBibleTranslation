@@ -43,7 +43,7 @@ Le roi qui y passa avant lui : [[Dāwid]], fuyant [[ʾAvshālōm]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Gath*, le pressoir, y paraît cinq fois, toujours pour la vigne ou dans une cuve à vin : *Juges* 6:11, *Ésaïe* 63:2, *Joël* 4:13 (3:13), *Lamentations* 1:15, *Néhémie* 13:15.
 - [« Gethsemani », *Catholic Encyclopedia*](https://www.newadvent.org/cathen/06540a.htm), 1909 : *gath*, le pressoir, et *shèmèn*, l'huile.
 - [« Gethsemane », Wikipédia en anglais](https://en.wikipedia.org/wiki/Gethsemane) : en 1956, Virgilio Corbo a fouillé la grotte de Gethsémani et y a trouvé une installation où l'on faisait de l'huile d'olive à la fin du Second Temple. L'emplacement exact du jardin reste inconnu.
-- [« Oil », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/O/oil.html), 1915, pour le travail du pressoir.
+- [« Oil », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/O/oil.html), 1939, pour le travail du pressoir.
 
 ## Source
 

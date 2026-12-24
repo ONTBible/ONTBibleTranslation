@@ -13,7 +13,7 @@
 
 ## Une nuit, ou plus
 
-[[Yisraʾel|Yisřāʾél]] marche dans le désert, de [[Mitsrayim|Mitsřayim]] jusqu'aux plaines de [[Moʾav|Mōʾāv]]. Le livre des *Nombres* garde la liste des arrêts. Chacun tient en une ligne : « *Ils partirent de* Maqhéloth *et campèrent à* Taḥath. *Ils partirent de* Taḥath *et campèrent à* Tāřaḥ » (*Nombres* 33:26-27).
+[[Yisraʾel|Yisřāʾél]] marche dans le désert, de [[Mitsrayim|Mitsřayim]] jusqu'aux plaines de [[Moʾav|Mōʾāv]]. Le livre des *Nombres* garde la liste des arrêts. Chacun tient en une ligne : « *Ils partirent de* [[Maqhelot|Maqhéloth]] *et campèrent à* Taḥath. *Ils partirent de* Taḥath *et campèrent à* [[Teraḥ-etape-du-desert|Tāřaḥ]] » (*Nombres* 33:26-27).
 
 ==On ne sait rien de plus== : ni combien de temps on y est resté, ni ce qui s'y est passé, ni où c'était.
 

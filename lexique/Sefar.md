@@ -34,7 +34,7 @@ Ceux dont il marque le pays : les fils de [[Yoqtān]]. L'autre bout : [[Meshaʾ|
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom n'y paraît qu'une fois.
-- [*International Standard Bible Encyclopedia*, article « Sephar »](https://www.internationalstandardbible.com/S/sephar.html), 1915. Pour les deux villes, et pour la difficulté du premier son. L'auteur préfère celle de la côte.
+- [*International Standard Bible Encyclopedia*, article « Sephar »](https://www.internationalstandardbible.com/S/sephar.html), 1939. Pour les deux villes, et pour la difficulté du premier son. L'auteur préfère celle de la côte.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סְפָר : un lieu « *en Arabie méridionale* », sans plus.
 
 ## Source

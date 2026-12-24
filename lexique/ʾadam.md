@@ -41,7 +41,7 @@ Il mangera d'elle avec peine. Puis il y retournera, « *car c'est d'elle que tu
 
 Pour dire « un humain », l'hébreu dit aussi *bèn ʾādām*, « fils d'**ʾādām** ». C'est ainsi que **YHWH** appelle [[Yeḥezqeʾl|Yəḥèzqéʾl]], quatre-vingt-treize fois.
 
-Un psaume s'en étonne : « *Qu'est-ce que le fils* d'**ʾādām**, *que tu prennes soin de lui ?* » (Psaume 8:5). Le mot rappelle d'où l'on vient. Le psaume s'émerveille qu'on ne soit pas oublié pour autant.
+Un psaume s'en étonne : « *Qu'est-ce que le fils* d'**ʾādām**, *que tu prennes soin de lui ?* » (Psaumes 8:5 (8:4)). Le mot rappelle d'où l'on vient. Le psaume s'émerveille qu'on ne soit pas oublié pour autant.
 
 ## D'où nous le savons
 

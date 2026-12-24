@@ -22,7 +22,7 @@ Un homme qui a grandi à cette table se tient maintenant parmi ceux qui jeûnent
 
 ## Voir aussi
 
-À *Antiokheia* : [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shimʿon-appelé-Niger]]. Celui que *Hērōdēs* a fait mourir : [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
+À *Antiokheia* : [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shimʿon-appelé-Niger|Shimʿōn, appelé Niger]]. Celui que *Hērōdēs* a fait mourir : [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
 La racine de son nom : **nāḥam**, et [[Noaḥ]].
 

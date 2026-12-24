@@ -6,7 +6,7 @@ Elle vit dans la montagne d'[[ʾEfrayim|ʾÈfřayim]]. On lui a pris onze cents 
 
 Elle ne lui fait aucun reproche. Elle répond : « *Que mon fils soit béni de **YHWH** !* » Sa malédiction était tombée sur son propre fils. Elle a peut-être voulu l'effacer par ces mots. Le texte ne le dit pas. Il ne donne pas non plus son nom.
 
-## Une statue pour YHWH
+## Une statue pour **YHWH**
 
 Il lui rend tout. Elle déclare alors qu'elle met cet argent à part pour **YHWH**, au profit de son fils, « *pour faire une image taillée et une image de métal fondu* » (*Juges* 17:3). Or les dix paroles données à [[Mosheh|Moshèh]] interdisent de se faire une image taillée (*Exode* 20:4). Elle ne semble voir aucune difficulté.
 

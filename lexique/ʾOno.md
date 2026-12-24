@@ -12,7 +12,7 @@
 
 ## Une ville de la plaine
 
-ʾŌnō est dans la plaine, près de la mer, à une dizaine de kilomètres à l'orient de [[Yafo|Yāfō]]. Le livre des *Chroniques* en attribue la construction à la famille d'[[ʾElpaʿal|ʾÈlpaʿal]], de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:12). Elle va presque toujours avec Lod, sa voisine. Après l'exil, plus de sept cents hommes de ces lieux reviennent de [[Bavel|Bāvèl]] (*Esdras* 2:33).
+ʾŌnō est dans la plaine, près de la mer, à une dizaine de kilomètres à l'orient de [[Yafo|Yāfō]]. Le livre des *Chroniques* en attribue la construction à la famille d'[[ʾElpaʿal|ʾÈlpaʿal]], de [[Binyamin|Binyāmin]] (*1 Chroniques* 8:12). Elle va presque toujours avec [[Lod]], sa voisine. Après l'exil, plus de sept cents hommes de ces lieux reviennent de [[Bavel|Bāvèl]] (*Esdras* 2:33).
 
 ## L'invitation
 

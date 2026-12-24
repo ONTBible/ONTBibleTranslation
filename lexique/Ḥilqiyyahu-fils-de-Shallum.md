@@ -44,7 +44,7 @@ Parmi ses descendants, il y a [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], le scrib
 
 Sa maison : [[Shallum-fils-de-Tsadoq|Shallūm]] son père.
 
-Ses enfants : [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh]] et [[Gemaryah|Gəmařyāh]].
+Son fils : [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh]].
 
 ## Le même nom
 

@@ -2,7 +2,7 @@
 
 ## Il a déjà gagné une fois
 
-La ville de [[ʿAi|ʿAy]] est petite. Les hommes d'[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] l'ont attaquée avec trois mille hommes, et ils ont dû s'enfuir. Trente-six d'entre eux ont été tués (*Josué* 7:5). Le **mèlèkh** de [[ʿAi|ʿAy]], son roi, a donc des raisons de se croire fort. Le texte ne dit pas son nom.
+La ville de [[ʿAi|ʿAy]] est petite. Les hommes d'[[Yisraʾel|Yisřāʾél]] l'ont attaquée avec trois mille hommes, et ils ont dû s'enfuir. Trente-six d'entre eux ont été tués (*Josué* 7:5). Le **mèlèkh** de [[ʿAi|ʿAy]], son roi, a donc des raisons de se croire fort. Le texte ne dit pas son nom.
 
 ## Le piège
 

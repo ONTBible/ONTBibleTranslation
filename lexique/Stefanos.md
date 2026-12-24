@@ -28,7 +28,7 @@ Ils grincent des dents. Lui regarde le ciel et dit qu'il le voit ouvert, avec [[
 
 Les hommes qui l'ont accusé ont posé leurs vêtements aux pieds d'un jeune homme : [[Shaʾul-de-Tarsos|Shāʾūl]]. Il approuve cette mort. Des années plus tard, devenu disciple, il le dira lui-même (*Actes* 22:20).
 
-Des hommes pieux enterrent Stefanos et le pleurent. Les disciples, eux, se dispersent. Certains vont jusqu'à Antiokheia et y portent l'annonce (*Actes* 11:19).
+Des hommes pieux enterrent Stefanos et le pleurent. Les disciples, eux, se dispersent. Certains vont jusqu'à [[Antiokheia-de-Syrie|Antiokheia]] et y portent l'annonce (*Actes* 11:19).
 
 ## D'où nous le savons
 

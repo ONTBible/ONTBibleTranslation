@@ -53,7 +53,7 @@ Une autre personne le porte.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît onze fois, pour les deux hommes réunis.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לֶמֶךְ. Ils disent que le sens du nom n'est que conjecture.
-- [*International Standard Bible Encyclopedia*, article « Lamech »](https://www.internationalstandardbible.com/L/lamech.html), 1915. Il propose « un jeune homme fort », avec un point d'interrogation, et note que c'est le premier homme à deux femmes dont on ait le récit.
+- [*International Standard Bible Encyclopedia*, article « Lamech »](https://www.internationalstandardbible.com/L/lamech.html), 1939. Il propose « un jeune homme fort », avec un point d'interrogation, et note que c'est le premier homme à deux femmes dont on ait le récit.
 - [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), le grand recueil des anciens maîtres sur la Genèse : Naʿămāh, femme de Noaḥ selon l'un, une autre Naʿămāh selon ses collègues.
 
 ## Source

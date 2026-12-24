@@ -15,7 +15,7 @@ Ce sont aussi ==les consonnes d'**ʾădāmāh**== et d'**ʾĀdām** (אדם). Le
 
 ## Le pays
 
-Il se tient ==au midi-orient de la mer du Sel==, sur la montagne de [[Séʿīř]] et au-delà : un massif coupé de gorges profondes, que longe la route des caravanes, de la mer Rouge à [[Dammeseq|Dammèsèq]]. Autour de Pétra, les falaises sont roses. Le texte ne parle pas de la couleur des pierres ; le pays la montre.
+Il se tient ==au midi-orient de la mer de Sel==, sur la montagne de [[Séʿīř]] et au-delà : un massif coupé de gorges profondes, que longe la route des caravanes, de la mer Rouge à [[Dammeseq|Dammèsèq]]. Autour de Pétra, les falaises sont roses. Le texte ne parle pas de la couleur des pierres ; le pays la montre.
 
 Le nom est ancien. Un papyrus de [[Mitsrayim|Mitsřayim]], à la fin du XIIIe siècle avant notre ère, parle déjà des *Shasou* d'ʾĔdōm, des nomades qu'on laisse passer la frontière.
 

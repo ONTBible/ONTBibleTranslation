@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) est un nom de [[Bavel|Bāvèl]], formé sur celui du dieu Néřgal. Il demande sans doute à ce dieu de protéger le roi.
+(*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) est un nom de [[Bavel|Bāvèl]], formé sur celui du dieu [[Nergal|Néřgal]]. Il demande sans doute à ce dieu de protéger le roi.
 
 ## Un chef qui fait sortir Yiřməyāhū
 

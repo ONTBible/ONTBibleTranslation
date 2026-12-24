@@ -38,7 +38,7 @@ Le tumulte grandit. Pilatos prend de l'eau et se lave les mains devant la foule 
 
 Sur la croix, il fait mettre : « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de [[Natsrat|Nātsəřath]], le roi des [[Yehudah|Yəhūdīm]]* », en hébreu, en latin et en grec. Les chefs des **kohănīm** voudraient corriger : c'est lui qui prétendait être roi. Pilatos refuse : « *Ce que j'ai écrit, je l'ai écrit* » (*Jean* 19:22).
 
-Le soir, [[Yosef-de-Harimataia|Yōséf]] de Harimathaia vient demander le corps. Pilatos s'étonne que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] soit déjà mort. Il interroge le centurion, puis accorde le corps (*Marc* 15:44-45). Le lendemain, il laisse mettre une garde au tombeau.
+Le soir, [[Yosef-de-Harimataia|Yōséf]] de [[Harimathaia]] vient demander le corps. Pilatos s'étonne que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] soit déjà mort. Il interroge le centurion, puis accorde le corps (*Marc* 15:44-45). Le lendemain, il laisse mettre une garde au tombeau.
 
 Les disciples garderont son nom. [[Kefaʾ|Kéfāʾ]] rappelle au peuple que Pilatos avait jugé bon de relâcher [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Actes* 3:13).
 

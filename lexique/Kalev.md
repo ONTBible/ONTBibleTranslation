@@ -77,4 +77,4 @@ Une autre personne le porte.
 
 Plusieurs personnes portent ce nom ; le numéro 3612 est le leur à toutes.
 
-Le texte hébreu compte à part *kèlèv*, le chien (3611), et le lieu nommé Kalev-ʾEfratah en *1 Chroniques* 2:24 (3613).
+Le texte hébreu compte à part *kèlèv*, le chien (numéro 3611), et le lieu nommé Kālév ʾÈfřāthāh en *1 Chroniques* 2:24 (numéro 3613).

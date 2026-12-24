@@ -15,13 +15,13 @@
 
 ## Qui est le Shilonī ?
 
-Zəkhařyāh est un ancêtre de [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], un chef de [[Yehudah|Yəhūdāh]] qui habite [[Yerushalayim|Yəřūshālayim]]. Au-dessus de lui, le verset ne donne plus un nom mais un surnom. Il est « *fils du Shilonī* » (*Néhémie* 11:5).
+Zəkhařyāh est un ancêtre de [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], un chef de [[Yehudah|Yəhūdāh]] qui habite [[Yerushalayim|Yəřūshālayim]]. Au-dessus de lui, le verset ne donne plus un nom mais un surnom. Il est « *fils du [[Shiloh|Shilonī]]* » (*Néhémie* 11:5).
 
 Ce mot se comprend de deux façons. Il peut désigner un homme de la ville de [[Shiloh]]. Il peut aussi désigner la famille de [[Shelah|Shélāh]], un des fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] : elle porte un nom très proche, [[Shelah|Shélānī]] (*Nombres* 26:20). Le texte ne tranche pas.
 
 ## Voir aussi
 
-Sa maison : Shilonī son ancêtre.
+Sa maison : [[Shiloh|Shilonī]] son ancêtre.
 
 Son fils : [[Yoyariv-fils-de-Zekharyah|Yōyāřīv]].
 

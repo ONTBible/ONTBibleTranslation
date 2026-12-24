@@ -23,7 +23,7 @@
 
 Sa maison : [[Miryam-mère-de-Yeshuaʿ|Miřyām]] sa mère.
 
-Ses frères : [[Yeshuaʿ-de-Natsrat|ʿImmānūʾél]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Yose-frere-de-Yeshuaʿ|Yōsé]] et [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]].
+Ses frères : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Yose-frere-de-Yeshuaʿ|Yōsé]] et [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]].
 
 ## Le même nom
 

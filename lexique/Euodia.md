@@ -12,7 +12,7 @@
 
 Au milieu d'une lettre pleine de joie, [[Shaʾul-de-Tarsos|Shāʾūl]] s'arrête sur une querelle : « *Euodia, je l'encourage, et [[Suntukhe|Suntukhē]], je l'encourage, à penser la même chose dans le Seigneur* » (*Philippiens* 4:2). Il répète le verbe, une fois pour chacune. Il ne donne raison ni à l'une ni à l'autre.
 
-On ne sait pas ce qui l'opposait à [[Suntukhe|Suntukhē]]. La lettre devait être lue devant tous, à Filippoi : tout le monde a donc entendu leurs deux noms.
+On ne sait pas ce qui l'opposait à [[Suntukhe|Suntukhē]]. La lettre devait être lue devant tous, à [[Filippoi]] : tout le monde a donc entendu leurs deux noms.
 
 ## D'où nous le savons
 

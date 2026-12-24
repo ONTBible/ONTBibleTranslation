@@ -29,7 +29,7 @@
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] s'enfuit avec les filles de Lāvān et ses propres troupeaux. Lāvān le poursuit sept jours. La nuit, **ʾĔlohīm** vient à Lāvān « *l'[[ʾAram|ʾĂřammī]]* » en songe : « *garde-toi de parler avec [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » — *mi-tōv ʿad-řaʿ*, de **tōv** jusqu'à **řaʿ** (*Genèse* 31:24). Les deux bouts pour dire ==rien du tout==.
 
-Il finit par la question qui le brûle : « *pourquoi as-tu volé mes **ʾĕlohīm** ?* » (31:30). Il fouille la tente de [[Řāḥél]], qui est assise dessus.
+Il finit par la question qui le brûle : « *pourquoi as-tu volé mes **ʾĕlohīm** ?* » (*Genèse* 31:30). Il fouille la tente de [[Řāḥél]], qui est assise dessus.
 
 Ils dressent enfin un monceau de pierres comme témoin entre eux. Lāvān le nomme dans sa langue, *Yəgař Sāhădūthāʾ* ; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dans la sienne, *Galʿéd* — ==le même sens, le monceau du témoin, en deux langues== (*Genèse* 31:47). Ces deux mots sont ==le seul araméen de toute la *Tōřāh*==, et ils sont dans la bouche de Lāvān. Le nom hébreu est proche de celui du pays de [[Gilʿād]].
 

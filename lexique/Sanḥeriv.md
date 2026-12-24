@@ -35,7 +35,7 @@ La même nuit, le **malʾākh** de **YHWH**, son envoyé, frappe le camp d'[[ʾA
 
 ## Il meurt dans le temple de son dieu
 
-Un jour, il se prosterne dans la maison de Nisřokh, son dieu. Deux de ses fils, [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]] et [[Sarʾetser|Sařʾètsèř]], le tuent à l'épée (*Ésaïe* 37:38). Le texte ne dit pas pourquoi.
+Un jour, il se prosterne dans la maison de [[Nisrokh|Nisřokh]], son dieu. Deux de ses fils, [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]] et [[Sarʾetser|Sařʾètsèř]], le tuent à l'épée (*Ésaïe* 37:38). Le texte ne dit pas pourquoi.
 
 Ils s'enfuient au pays d'[[ʾArarat|ʾĂřāřāt]]. Un autre fils, [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]], devient **mèlèkh** à sa place.
 

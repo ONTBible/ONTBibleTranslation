@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*ʿĂmāsay* / עֲמָשַׂי). Le sens n'est pas sûr. On y reconnaît peut-être le verbe *ʿāmas*, « porter une charge ».
+(*ʿĂmāsay* / עֲמָשַׂי). Le sens n'est pas sûr. On y reconnaît peut-être le verbe *ʿāmas*, « porter une charge », mais il s'écrit avec une autre lettre.
 
 ## La réponse à la porte du refuge
 

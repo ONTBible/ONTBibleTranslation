@@ -14,7 +14,7 @@
 
 ## Petit-fils de ʿÉsāw et de Bāsəmath
 
-Shammāh est le troisième fils de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Son grand-père est [[ʾEdom|ʿÉsāw]] ; sa grand-mère, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] (*Genèse* 36:13). La liste nomme avec soin la grand-mère, parce que [[ʿEsaw|ʿÉsāw]] a eu trois femmes et que ses descendants sont rangés d'après elles.
+Shammāh est le troisième fils de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Son grand-père est [[ʿEsaw|ʿÉsāw]] ; sa grand-mère, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] (*Genèse* 36:13). La liste nomme avec soin la grand-mère, parce que [[ʿEsaw|ʿÉsāw]] a eu trois femmes et que ses descendants sont rangés d'après elles.
 
 ## Un chef parmi d'autres
 

@@ -27,7 +27,7 @@ Ces princes lui offrent chacun mille cent pièces d'argent pour savoir ==où est
 
 ### Tout son lév
 
-La quatrième fois, elle ne demande plus un secret. Elle lui reproche ==son **lév**== : « *comment dis-tu “je t'aime”, quand ton **lév** n'est pas avec moi ?* » Elle le presse de ses paroles tous les jours, jusqu'à ce que sa **nèfèsh** en soit ==raccourci à en mourir==. Alors ==il lui dit tout son **lév**== — le texte répète l'expression, et elle la redit elle-même aux princes : « *il m'a dit tout son **lév*** ». Elle l'endort sur ses genoux, elle appelle un homme, et le texte écrit au féminin : ==elle rasa== les sept tresses (*Juges* 16:19).
+La quatrième fois, elle ne demande plus un secret. Elle lui reproche ==son **lév**== : « *comment dis-tu “je t'aime”, quand ton **lév** n'est pas avec moi ?* » Elle le presse de ses paroles tous les jours, jusqu'à ce que sa **nèfèsh** en soit ==raccourcie à en mourir==. Alors ==il lui dit tout son **lév**== — le texte répète l'expression, et elle la redit elle-même aux princes : « *il m'a dit tout son **lév*** ». Elle l'endort sur ses genoux, elle appelle un homme, et le texte écrit au féminin : ==elle rasa== les sept tresses (*Juges* 16:19).
 
 Les princes étaient montés chez elle ==l'argent à la main== (16:18). Ensuite le récit ne la nomme plus. Il ne la juge pas, il ne la punit pas.
 

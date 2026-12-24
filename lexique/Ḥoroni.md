@@ -19,7 +19,7 @@ La troisième fois, à la fin du livre, le mot fait mal : un petit-fils du grand
 
 ## D'où vient-il ?
 
-On hésite entre deux lieux. Les uns pensent à [[Bet-Ḥoron|Béth Ḥōřōn]], deux villages sur la route qui monte de la mer. Les autres pensent à Ḥōřonayim, une ville de [[Moʾav|Mōʾāv]] (*Ésaïe* 15:5). ==Dans le premier cas, il vient du pays même. Dans le second, d'un pays étranger.== Le texte ne le dit pas.
+On hésite entre deux lieux. Les uns pensent à [[Bet-Ḥoron|Béth Ḥōřōn]], deux villages sur la route qui monte de la mer. Les autres pensent à [[Ḥoronayim|Ḥōřonayim]], une ville de [[Moʾav|Mōʾāv]] (*Ésaïe* 15:5). ==Dans le premier cas, il vient du pays même. Dans le second, d'un pays étranger.== Le texte ne le dit pas.
 
 ## D'où nous le savons
 

@@ -13,9 +13,9 @@
 
 ## Un lit pour la fin du voyage
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons montent à [[Yerushalayim|Yəřūshālayim]]. On l'a prévenu que la prison l'y attend. Des disciples de Kaisareia font la route avec eux et les mènent chez l'homme qui va les loger : « *un certain Mnasōn, de Kupros, un ancien disciple* » (*Actes* 21:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons montent à [[Yerushalayim|Yəřūshālayim]]. On l'a prévenu que la prison l'y attend. Des disciples de [[Kaisareia-au-bord-de-la-mer|Kaisareia]] font la route avec eux et les mènent chez l'homme qui va les loger : « *un certain Mnasōn, de [[Kupros]], un ancien disciple* » (*Actes* 21:16).
 
-Kupros est la grande île en face de la Syrie. « Ancien » veut dire ici qu'il est disciple depuis les débuts. Le texte ne précise pas si sa maison est à [[Yerushalayim|Yəřūshālayim]] même ou dans un village, à l'étape.
+[[Kupros]] est la grande île en face de la Syrie. « Ancien » veut dire ici qu'il est disciple depuis les débuts. Le texte ne précise pas si sa maison est à [[Yerushalayim|Yəřūshālayim]] même ou dans un village, à l'étape.
 
 ## D'où nous le savons
 

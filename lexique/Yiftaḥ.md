@@ -18,7 +18,7 @@ Il s'enfuit au pays de Tōv. Des hommes sans attaches se rassemblent autour de l
 
 ## « Vous me haïssiez »
 
-Les fils de [[ʿAmmon|ʿAmmōn]] attaquent [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Les anciens de [[Gilʿad|Gilʿād]] vont alors chercher celui qu'on a chassé. Yiftāḥ leur répond : « *N'est-ce pas vous qui m'avez haï et chassé de la maison de mon père ? Pourquoi venez-vous à moi maintenant que vous êtes en détresse ?* » (*Juges* 11:7).
+Les fils de [[ʿAmmon|ʿAmmōn]] attaquent [[Yisraʾel|Yisřāʾél]]. Les anciens de [[Gilʿad|Gilʿād]] vont alors chercher celui qu'on a chassé. Yiftāḥ leur répond : « *N'est-ce pas vous qui m'avez haï et chassé de la maison de mon père ? Pourquoi venez-vous à moi maintenant que vous êtes en détresse ?* » (*Juges* 11:7).
 
 Il négocie. S'il gagne, il sera leur chef. Les anciens le jurent devant **YHWH**, et le peuple le met à sa tête à [[Mitspah-de-Gilʿad|Mitspāh]].
 

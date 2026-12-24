@@ -17,7 +17,7 @@ Pergē est dans l'actuelle Turquie, sur la côte du midi, à une quinzaine de ki
 
 ## Là où Markos fait demi-tour
 
-[[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] viennent de l'île de Kupros. [[Markos]] les accompagne. Ils débarquent et arrivent à Pergē. C'est là que [[Markos]] les quitte et rentre à [[Yerushalayim|Yəřūshālayim]] (*Actes* 13:13). Le verset l'appelle par son nom hébreu, [[Markos|Yōḥānān]]. Le récit ne dit pas pourquoi. [[Shaʾul-de-Tarsos|Shāʾūl]], lui, ne l'oubliera pas (*Actes* 15:38).
+[[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] viennent de l'île de [[Kupros]]. [[Markos]] les accompagne. Ils débarquent et arrivent à Pergē. C'est là que [[Markos]] les quitte et rentre à [[Yerushalayim|Yəřūshālayim]] (*Actes* 13:13). Le verset l'appelle par son nom hébreu, [[Markos|Yōḥānān]]. Le récit ne dit pas pourquoi. [[Shaʾul-de-Tarsos|Shāʾūl]], lui, ne l'oubliera pas (*Actes* 15:38).
 
 Les deux autres continuent vers l'intérieur du pays. Au retour, ils repassent par Pergē. Cette fois, ils y parlent aux gens, puis descendent prendre un bateau (*Actes* 14:25).
 

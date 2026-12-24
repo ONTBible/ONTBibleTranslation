@@ -36,7 +36,7 @@ Vers 325, l'empereur Constantin apprend que des gens de plusieurs cultes y sacri
 
 ## Voir aussi
 
-[[Ḥevron|Ḥèvřōn]], la ville ; [[ʾEshkol|ʾÈshkol]] et [[ʿAner|ʿĀnéř]], ses frères ; [[Sedom|Sədom]], dont on parle ce jour-là.
+[[Ḥevron|Ḥèvřōn]], la ville ; [[ʾEshkol|ʾÈshkol]] et [[ʿAner|ʿĀnéř]], les frères de Mamréʾ ; [[Sedom|Sədom]], dont on parle ce jour-là.
 
 ## D'où nous le savons
 

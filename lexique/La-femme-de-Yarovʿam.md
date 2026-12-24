@@ -2,7 +2,7 @@
 
 ## Déguise-toi
 
-Son mari est [[Yarovʿam|Yāřovʿām]], roi d'[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Leur fils [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh]] est tombé malade. Le texte l'appelle « la femme de [[Yarovʿam|Yāřovʿām]] » et ne donne pas son nom.
+Son mari est [[Yarovʿam|Yāřovʿām]], roi d'[[Yisraʾel|Yisřāʾél]]. Leur fils [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh]] est tombé malade. Le texte l'appelle « la femme de [[Yarovʿam|Yāřovʿām]] » et ne donne pas son nom.
 
 Le roi veut interroger le **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]], à [[Shiloh]], mais il ne veut pas qu'on le sache. Il l'envoie, elle : « *Lève-toi, déguise-toi, et qu'on ne sache pas que tu es la femme de [[Yarovʿam|Yāřovʿām]]* » (*1 Rois* 14:2). Elle prendra dix pains, des gâteaux et un pot de miel. Elle ne dit rien, elle y va.
 

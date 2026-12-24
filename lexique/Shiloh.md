@@ -45,7 +45,7 @@ Ce que la tente y porte : **qāhāl**, **kāvōd**, **māqōm**.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 32 fois : dix dans *1 Samuel*, huit dans *Josué*, cinq dans *Juges* et cinq dans *Jérémie*.
 - [« Shiloh », Biblical Archaeology](https://biblical-archaeology.org/en/locations/shiloh/), pour les fouilles de Khirbet Seilūn : les bâtiments, les jarres et l'incendie du milieu du XIᵉ siècle.
-- [« Shiloh », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/shiloh-%282%29.html), 1915 : *Juges* 21:19 décrit si bien la route que le site n'est pas douteux ; c'est Seilūn, au septentrion de Béth-ʾÉl.
+- [« Shiloh », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/shiloh-%282%29.html), 1939 : *Juges* 21:19 décrit si bien la route que le site n'est pas douteux ; c'est Seilūn, au septentrion de Béth-ʾÉl.
 
 ## Formes
 

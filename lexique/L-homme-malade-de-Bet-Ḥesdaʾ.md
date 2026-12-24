@@ -1,8 +1,8 @@
-# L'homme malade de Béth-Ḥesdāʾ
+# L'homme malade de Béth-Ḥèsdāʾ
 
 ## Trente-huit ans
 
-À [[Yerushalayim|Yəřūshālayim]], près de la porte des Brebis, il y a un bassin entouré de cinq galeries. On l'appelle [[Beit-Ḥesda|Béth-Ḥesdāʾ]]. Des malades y sont couchés en grand nombre : des aveugles, des boiteux, des gens aux membres desséchés. L'un d'eux est malade depuis trente-huit ans (*Jean* 5:5). Le texte ne dit ni son nom, ni son mal. On voit seulement qu'il ne peut pas se déplacer vite.
+À [[Yerushalayim|Yəřūshālayim]], près de la porte des Brebis, il y a un bassin entouré de cinq galeries. On l'appelle [[Beit-Ḥesda|Béth-Ḥèsdāʾ]]. Des malades y sont couchés en grand nombre : des aveugles, des boiteux, des gens aux membres desséchés. L'un d'eux est malade depuis trente-huit ans (*Jean* 5:5). Le texte ne dit ni son nom, ni son mal. On voit seulement qu'il ne peut pas se déplacer vite.
 
 ## « Je n'ai personne »
 

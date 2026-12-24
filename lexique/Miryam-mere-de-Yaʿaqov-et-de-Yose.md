@@ -13,13 +13,13 @@
 
 ## « L'autre Miřyām »
 
-Plusieurs Miřyām suivent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Celle-ci est reconnue par ses fils : Yaʿăqov le petit et [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] (*Marc* 15:40). *Matthieu* l'appelle aussi « *l'autre Miřyām* », à côté de [[Miryam-de-Migdal|celle de Magdala]].
+Plusieurs Miřyām suivent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Celle-ci est reconnue par ses fils : Yaʿăqov le petit et [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] (*Marc* 15:40). *Matthieu* l'appelle aussi « *l'autre Miřyām* », à côté de [[Miryam-de-Migdal|celle de Migdāl]].
 
 Elle suivait [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] déjà en [[Galil|Gālīl]], avec d'autres femmes, et l'aidait. Quand il meurt sur la croix, elles regardent de loin. Le soir, les deux Miřyām restent assises en face du tombeau (*Matthieu* 27:61).
 
 ## Le tombeau ouvert
 
-Le sabbat passé, elle achète des aromates avec celle de Magdala et [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]], pour en mettre sur le corps (*Marc* 16:1). En route, elles se demandent qui leur roulera la pierre. La pierre est déjà roulée.
+Le sabbat passé, elle achète des aromates avec celle de [[Migdal|Migdāl]] et [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]], pour en mettre sur le corps (*Marc* 16:1). En route, elles se demandent qui leur roulera la pierre. La pierre est déjà roulée.
 
 Chez *Matthieu*, un **malʾākh** leur dit : « *Il n'est pas ici, il s'est relevé* » (*Matthieu* 28:6). Elles courent l'annoncer aux disciples. Chez *Luc*, les disciples prennent leurs paroles pour des sornettes et ne les croient pas (*Luc* 24:10-11).
 

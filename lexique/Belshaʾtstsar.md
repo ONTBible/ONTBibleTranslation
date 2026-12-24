@@ -13,7 +13,7 @@
 
 ## Le **Shém**
 
-(*Bélshaʾtstsař* / בֵּלְשַׁאצַּר) est un nom de [[Bavel|Bāvèl]]. Il veut dire « Bél, protège le roi ». Bél est un dieu de [[Bavel|Bāvèl]].
+(*Bélshaʾtstsař* / בֵּלְשַׁאצַּר) est un nom de [[Bavel|Bāvèl]]. Il veut dire « [[Merodakh|Bél]], protège le roi ». [[Merodakh|Bél]] est un dieu de [[Bavel|Bāvèl]].
 
 ## Les coupes du temple
 

@@ -44,7 +44,7 @@ Pařʿoh se lève et fait appeler [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]] 
 
 Le peuple est en route, et Pařʿoh regrette : « *Qu'avons-nous fait ?* » (*Exode* 14:5). Ses esclaves sont partis. Il attelle son char, rassemble six cents chars d'élite, et rattrape le peuple campé au bord de la mer.
 
-La mer s'ouvre, [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] passe à pied sec. Les chars s'y engagent derrière lui. Au matin, l'eau revient. De l'armée de Pařʿoh, « *il n'en resta pas un seul* » (*Exode* 14:28).
+La mer s'ouvre, [[Yisraʾel|Yisřāʾél]] passe à pied sec. Les chars s'y engagent derrière lui. Au matin, l'eau revient. De l'armée de Pařʿoh, « *il n'en resta pas un seul* » (*Exode* 14:28).
 
 Et lui ? Le récit parle de ses chevaux, de ses chars, de ses cavaliers. Il ne dit pas clairement que le **mèlèkh** est mort avec eux. Un psaume chante que **YHWH** « *secoua Pařʿoh et son armée dans la mer* » (*Psaumes* 136:15).
 

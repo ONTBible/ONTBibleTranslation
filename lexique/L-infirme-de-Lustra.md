@@ -2,7 +2,7 @@
 
 ## Il n'avait jamais marché
 
-À Lustra, une ville d'Asie Mineure, un homme est assis. Ses pieds ne le portent pas. Il est ainsi depuis sa naissance : « *il n'avait jamais marché* » (*Actes* 14:8). Son nom n'est pas écrit.
+À [[Lustra]], une ville d'Asie Mineure, un homme est assis. Ses pieds ne le portent pas. Il est ainsi depuis sa naissance : « *il n'avait jamais marché* » (*Actes* 14:8). Son nom n'est pas écrit.
 
 Il écoute parler [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Shaʾul-de-Tarsos|Shāʾūl]] le fixe et voit qu'il a l'**ʾĕmūnāh** pour être sauvé : cet homme s'appuie déjà sur ce qu'il entend. Il lui dit d'une voix forte : « *Lève-toi, droit sur tes pieds !* » (*Actes* 14:10). L'homme bondit et marche.
 

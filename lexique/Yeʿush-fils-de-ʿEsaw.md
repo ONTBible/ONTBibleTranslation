@@ -15,7 +15,7 @@
 
 ## Né en Kənaʿan
 
-[[ʾEdom|ʿÉsāw]] a trois femmes. [[ʾOholivamah|ʾOhŏlīvāmāh]] lui donne trois fils, et Yəʿūsh est le premier (*Genèse* 36:5). Ils naissent en [[Kenaʿan|Kənaʿan]], au temps où [[ʿEsaw|ʿÉsāw]] y vit encore.
+[[ʿEsaw|ʿÉsāw]] a trois femmes. [[ʾOholivamah|ʾOhŏlīvāmāh]] lui donne trois fils, et Yəʿūsh est le premier (*Genèse* 36:5). Ils naissent en [[Kenaʿan|Kənaʿan]], au temps où [[ʿEsaw|ʿÉsāw]] y vit encore.
 
 Puis la famille s'en va. [[ʿEsaw|ʿÉsāw]] et son frère [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ont tous deux trop de bêtes : « *la terre où ils séjournaient ne pouvait pas les porter* » (*Genèse* 36:7). [[ʿEsaw|ʿÉsāw]] emmène tout le monde dans la montagne de [[Seʿir|Séʿīř]]. Yəʿūsh fait donc partie du départ, à un âge que le texte ne donne pas.
 
@@ -29,7 +29,7 @@ Deux fois, le texte hébreu écrit ce nom avec les lettres de *Yəʿīsh*, et un
 
 ## Voir aussi
 
-Ses parents : [[ʾEdom|ʿÉsāw]] son père et [[ʾOholivamah|ʾOhŏlīvāmāh]] sa mère.
+Ses parents : [[ʿEsaw|ʿÉsāw]] son père et [[ʾOholivamah|ʾOhŏlīvāmāh]] sa mère.
 
 Ses frères : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yaʿlam|Yaʿlām]] et [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
 

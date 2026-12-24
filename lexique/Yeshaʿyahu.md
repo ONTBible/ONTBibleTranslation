@@ -36,7 +36,7 @@ Il ne parle pas seulement : ==sa maison parle==. Sa femme est appelée *ha-nəv�
 
 Il le dit lui-même : « *moi et les enfants que* **YHWH** *m'a donnés, nous sommes des signes* » (*Ésaïe* 8:18). Et pendant trois ans il marche nu et pieds nus, ==signe vivant== contre [[Mitsřayim]] et [[Koush|Kūsh]] (*Ésaïe* 20:3).
 
-Quand l'armée d'[[ʾAssur|ʾAshshūř]] encercle la ville, le roi [[Ḥizqiyyāhū]] déchire ses vêtements et envoie chercher Yəshaʿyāhū (*2 Rois* 19:2). La réponse vient : la ville ne sera pas prise. Elle ne l'est pas.
+Quand l'armée d'[[ʾAssur|ʾAshshūř]] encercle la ville, le roi [[Ḥizqiyyāhū]] déchire ses vêtements et envoie des hommes à Yəshaʿyāhū (*2 Rois* 19:2). La réponse vient : la ville ne sera pas prise. Elle ne l'est pas.
 
 ## Le livre qui porte son nom
 

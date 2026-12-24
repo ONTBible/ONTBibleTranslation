@@ -32,7 +32,7 @@ Les chefs des tribus offrent six chariots pour le transport. Géřəshōn en re�
 
 Dans le pays de [[Kenaʿan|Kənaʿan]], la tribu de [[Lewi|Léwī]] ne reçoit pas de territoire à elle. Les autres tribus lui cèdent des villes, avec des pâturages autour. On tire au sort. Les fils de Géřəshōn obtiennent treize villes, au septentrion du pays et dans le [[Bashan|Bāshān]] (*Josué* 21:6).
 
-L'une d'elles est Qèdèsh, en [[Galil|Gālīl]]. C'est une ville de refuge : celui qui a tué quelqu'un peut y courir se mettre à l'abri (*Josué* 21:32).
+L'une d'elles est [[Qedesh-de-Naftali|Qèdèsh]], en [[Galil|Gālīl]]. C'est une ville de refuge : celui qui a tué quelqu'un peut y courir se mettre à l'abri (*Josué* 21:32).
 
 ## Des chanteurs et des gardiens de trésor
 

@@ -27,7 +27,7 @@ Les Anciens se représentaient-ils une vraie voûte, dure ? Probablement. Les tr
 
 ## Une histoire de Babylone
 
-Les Babyloniens racontaient aussi des eaux coupées en deux. Dans leur poème, le dieu Marduk tue Tiamat, la mer. Il la fend « *comme un coquillage* ». D'une moitié il fait un toit pour le ciel, il pose un verrou et des gardes, et il leur ordonne ==de ne pas laisser sortir ses eaux==.
+Les Babyloniens racontaient aussi des eaux coupées en deux. Dans leur poème, le dieu [[Merodakh|Marduk]] tue Tiamat, la mer. Il la fend « *comme un coquillage* ». D'une moitié il fait un toit pour le ciel, il pose un verrou et des gardes, et il leur ordonne ==de ne pas laisser sortir ses eaux==.
 
 Dans la *Genèse*, il y a des eaux en haut et une séparation. ==Il n'y a ni combat, ni cadavre, ni gardes.== Une parole suffit.
 

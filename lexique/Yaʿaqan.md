@@ -14,7 +14,7 @@
 
 ## Un nom au bord du chemin
 
-Yaʿăqān est le troisième fils d'[[ʾEtser|ʾÉtsèř]], un des chefs qui vivaient au pays de [[Seʿir|Séʿīř]] avant les fils d'[[ʾEdom|ʿÉsāw]] (*1 Chroniques* 1:42).
+Yaʿăqān est le troisième fils d'[[ʾEtser|ʾÉtsèř]], un des chefs qui vivaient au pays de [[Seʿir|Séʿīř]] avant les fils d'[[ʿEsaw|ʿÉsāw]] (*1 Chroniques* 1:42).
 
 Bien plus tard, le peuple de [[Yisraʾel|Yisřāʾél]] traverse le désert après sa sortie de [[Mitsrayim|Mitsřayim]]. Une de ses étapes s'appelle *Bəné Yaʿăqān*, « les fils de Yaʿăqān » (*Nombres* 33:31). Il y avait là des puits (*Deutéronome* 10:6). C'est peut-être le lieu de sa famille. Le texte ne le dit pas.
 

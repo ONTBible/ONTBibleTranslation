@@ -50,7 +50,7 @@ Le corps n'en est pas absent pour autant. Le verset d'après dit qu'ils étaient
 
 C'est la traduction habituelle. Elle est juste mot à mot. Mais en français, « chair » ne fait plus penser à la famille, et l'on n'entend que la moitié.
 
-**ʾèḥād** est le nombre un, tout simplement. Il se dit aussi de plusieurs choses qu'on a jointes : cinquante tentures attachées ensemble, et « *la Demeure sera **ʾèḥād*** » (*Exode* 26:6). Aucune n'a fondu dans les autres.
+**ʾèḥād** est le nombre un, tout simplement. Il se dit aussi de plusieurs choses qu'on a jointes : des tentures jointes par cinquante agrafes, et « *la Demeure sera **ʾèḥād*** » (*Exode* 26:6). Aucune n'a fondu dans les autres.
 
 Regarde le verset : le verbe est au pluriel, « *ils deviennent* » (*wə-hāyū*), et la ligne d'après dit encore « *tous les deux* » (*shənéhèm*, 2:25). ==Ils sont un, et ils sont toujours deux.== D'ailleurs, dès la page suivante, chacun répond pour soi.
 

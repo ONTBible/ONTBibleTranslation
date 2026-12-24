@@ -29,7 +29,7 @@ Un ʿĂnāh figure aussi parmi les chefs des [[Ḥorim|Ḥořī]], chacun à la 
 
 ## Le père d'une épouse de ʿÉsāw
 
-ʿĂnāh a un fils, [[Dishon|Dīshōn]], et une fille, [[ʾOholivamah|ʾOhŏlīvāmāh]] (*Genèse* 36:25). [[ʾEdom|ʿÉsāw]] épouse cette fille. Voilà pourquoi une famille de [[Seʿir|Séʿīř]] entre dans celle de [[Yitsḥaq|Yitsḥāq]].
+ʿĂnāh a un fils, [[Dishon|Dīshōn]], et une fille, [[ʾOholivamah|ʾOhŏlīvāmāh]] (*Genèse* 36:25). [[ʿEsaw|ʿÉsāw]] épouse cette fille. Voilà pourquoi une famille de [[Seʿir|Séʿīř]] entre dans celle de [[Yitsḥaq|Yitsḥāq]].
 
 Trois petits-fils de ʿĂnāh deviennent des chefs à leur tour. La liste les rattache encore à lui : « *ce sont les chefs d'[[ʾOholivamah|ʾOhŏlīvāmāh]], fille de ʿĂnāh* » (*Genèse* 36:18).
 

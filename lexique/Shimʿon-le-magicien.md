@@ -33,7 +33,7 @@ Un siècle plus tard, Justin, né lui aussi dans la région de [[Shomron|Shomə�
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]], le premier ; [[Kéfāʾ]], qui lui répond ; [[Shimʿon-appelé-Niger]] ; [[Shimʿon-le-tsaddiq|Shimʿōn, le tsaddīq]].
+Le même **shém**, porté par d'autres : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]], le premier ; [[Kéfāʾ]], qui lui répond ; [[Shimʿon-appelé-Niger|Shimʿōn, appelé Niger]] ; [[Shimʿon-le-tsaddiq|Shimʿōn, le tsaddīq]].
 
 [[Shomron|Shoməřōn]], où il pratique la magie. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], qui descend avec [[Kefaʾ|Kéfāʾ]].
 

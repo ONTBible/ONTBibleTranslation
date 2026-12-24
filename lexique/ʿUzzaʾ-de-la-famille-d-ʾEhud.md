@@ -15,13 +15,13 @@
 
 ## Né après le départ ?
 
-La famille de [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] vient d'être emmenée de [[Gevaʿ|Gèvaʿ]] à [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]]. Aussitôt après, on lit : « *et il engendra ʿUzzāʾ et [[ʾAḥiḥud|ʾĂḥīḥud]]* » (*1 Chroniques* 8:7). L'ordre des mots laisse penser que les deux garçons sont nés dans la nouvelle ville. Le texte ne le dit pas clairement. Il ne dit pas non plus si leur père est [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] ou [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]].
+La famille de [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] vient d'être emmenée de [[Gevaʿ|Gèvaʿ]] à [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]]. Aussitôt après, on lit : « *et il engendra ʿUzzāʾ et [[ʾAḥiḥud|ʾĂḥīḥud]]* » (*1 Chroniques* 8:7). L'ordre des mots laisse penser que les deux garçons sont nés dans la nouvelle ville. Le texte ne le dit pas clairement. Il ne dit pas non plus si leur père est [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] ou [[ʾEḥud|ʾÉḥūd]].
 
 Un autre [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] conduisait le chariot qui portait le coffre de **ʾĔlohīm**, du temps de [[Dawid|Dāwid]] (*2 Samuel* 6:3).
 
 ## Voir aussi
 
-Sa maison : [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], peut-être son père.
+Sa maison : [[ʾEḥud|ʾÉḥūd]], peut-être son père.
 
 Ses frères : [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] et [[ʾAḥiḥud|ʾĂḥīḥud]].
 

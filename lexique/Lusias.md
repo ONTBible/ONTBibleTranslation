@@ -17,7 +17,7 @@ Lusias commande les soldats de [[Rome|Rōmē]] à [[Yerushalayim|Yəřūshālayi
 
 ## La lettre qui arrange un peu les faits
 
-Un jeune homme vient le prévenir : plus de quarante hommes ont juré de tuer [[Shaʾul-de-Tarsos|Shāʾūl]]. C'est le fils de la sœur du prisonnier. Lusias le prend par la main et l'écoute à l'écart. La nuit même, il fait partir [[Shaʾul-de-Tarsos|Shāʾūl]] pour Kaisareia, avec près de cinq cents soldats (*Actes* 23:23).
+Un jeune homme vient le prévenir : plus de quarante hommes ont juré de tuer [[Shaʾul-de-Tarsos|Shāʾūl]]. C'est le fils de la sœur du prisonnier. Lusias le prend par la main et l'écoute à l'écart. La nuit même, il fait partir [[Shaʾul-de-Tarsos|Shāʾūl]] pour [[Kaisareia-au-bord-de-la-mer|Kaisareia]], avec près de cinq cents soldats (*Actes* 23:23).
 
 Il écrit au gouverneur, [[Felix|Fēlix]]. ==Dans sa lettre, il dit avoir sauvé [[Shaʾul-de-Tarsos|Shāʾūl]] parce qu'il avait appris qu'il était romain== (*Actes* 23:27). Or il l'a su plus tard, au moment du fouet, et il n'en parle pas. Il ajoute qu'il n'a rien trouvé qui mérite la mort.
 

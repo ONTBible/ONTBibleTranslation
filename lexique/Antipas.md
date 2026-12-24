@@ -12,7 +12,7 @@
 
 ## Tué à Pergamos
 
-Dans une vision, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dicte à [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] un message pour l'assemblée de Pergamos, une grande ville d'Asia. Il sait où elle vit : là « *où est le trône de ha-sātān* », l'accusateur.
+Dans une vision, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dicte à [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] un message pour l'assemblée de [[Pergamos]], une grande ville d'Asia. Il sait où elle vit : là « *où est le trône de ha-sātān* », l'accusateur.
 
 Quelqu'un y est mort : « *Antipas, mon témoin, mon fidèle, qui a été tué chez vous* » (*Apocalypse* 2:13). ==Ces jours-là, les autres ont pourtant tenu ferme.== Ils n'ont pas renié leur **ʾĕmūnāh**, ce sur quoi ils s'appuyaient. Qui l'a tué, et comment ? Le texte ne le raconte pas.
 

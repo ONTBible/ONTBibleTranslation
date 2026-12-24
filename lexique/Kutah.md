@@ -14,9 +14,9 @@
 
 ## Des maisons vides
 
-[[Shomron|Shoməřōn]] est tombée, et ses habitants ont été emmenés. Le roi d'[[ʾAssur|ʾAshshūř]] fait venir d'autres gens à leur place : de [[Bavel|Bāvèl]], de Kūthāh, de ʿAwwāʾ, de [[Ḥamat|Ḥămāth]], de [[Sefarwayim|Səfařwayim]]. « *Ils habitèrent dans ses villes* » (*2 Rois* 17:24).
+[[Shomron|Shoməřōn]] est tombée, et ses habitants ont été emmenés. Le roi d'[[ʾAssur|ʾAshshūř]] fait venir d'autres gens à leur place : de [[Bavel|Bāvèl]], de Kūthāh, de [[ʿAwwaʾ|ʿAwwāʾ]], de [[Ḥamat|Ḥămāth]], de [[Sefarwayim|Səfařwayim]]. « *Ils habitèrent dans ses villes* » (*2 Rois* 17:24).
 
-Chaque groupe apporte son dieu. « *Les hommes de Kūth firent Néřəgal* » (17:30), c'est-à-dire une image de lui. ==C'est bien le dieu de leur ville== : les anciens textes y placent son temple, l'E-meslam.
+Chaque groupe apporte son dieu. « *Les hommes de Kūth firent [[Nergal|Néřəgal]]* » (17:30), c'est-à-dire une image de lui. ==C'est bien le dieu de leur ville== : les anciens textes y placent son temple, l'E-meslam.
 
 Plus tard, on appellera « Kūthīm » tous les habitants de cette région, comme s'ils venaient tous de là.
 

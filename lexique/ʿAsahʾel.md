@@ -11,7 +11,7 @@
 
 ## Le **Shém**
 
-(*ʿĂsāhʾél* / עֲשָׂהאֵל) — Asaël dans nos Bibles. *ʿĀsāh* (עָשָׂה), faire, accomplir, et **ʾÉl** : ==**ʾÉl** a fait==. Le texte l'écrit parfois en deux mots, *ʿāsāh ʾèl*.
+(*ʿĂsāhʾél* / עֲשָׂהאֵל) — Asaël dans nos Bibles. *ʿĀsāh* (עָשָׂה), faire, accomplir, et **ʾÉl** : ==**ʾÉl** a fait==. Le texte l'écrit parfois en deux mots, *ʿăsāh ʾél*.
 
 ## Ce que le corpus en fait
 

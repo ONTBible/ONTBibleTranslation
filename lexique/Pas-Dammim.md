@@ -13,7 +13,7 @@
 
 ## Là où campait Golyāth
 
-Le lieu est dans les collines de [[Yehudah|Yəhūdāh]], entre Sōkhoh et ʿĂzéqāh, au bord de la plaine des [[Pelishtim|Pəlishtīm]]. C'est là qu'ils dressent leur camp le jour où [[Golyat|Golyāth]] vient défier l'armée de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 17:1).
+Le lieu est dans les collines de [[Yehudah|Yəhūdāh]], entre Sōkhoh et [[ʿAzeqah|ʿĂzéqāh]], au bord de la plaine des [[Pelishtim|Pəlishtīm]]. C'est là qu'ils dressent leur camp le jour où [[Golyat|Golyāth]] vient défier l'armée de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 17:1).
 
 ## Le champ d'orge
 

@@ -6,7 +6,7 @@ Aucun récit ne la montre. On sait que [[Kefaʾ|Kéfāʾ]] est marié parce que 
 
 ## Sur les routes
 
-Elle reparaît des années plus tard, dans une lettre de [[Shaʾul-de-Tarsos|Shāʾūl]] aux gens de Korinthos. Il y défend les droits de ceux qui voyagent pour porter l'annonce. Il demande : « *N'avons-nous pas le droit d'emmener avec nous une sœur, une femme, comme les autres **shəlīḥīm**, les frères du Seigneur et [[Kefaʾ|Kéfāʾ]] ?* » (*1 Corinthiens* 9:5). Les **shəlīḥīm** sont les envoyés. « Sœur » veut dire qu'elle s'appuie, elle aussi, sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Elle accompagnait donc son mari en voyage. [[Shaʾul-de-Tarsos|Shāʾūl]] ne dit pas où ils sont allés, ni ce qu'elle y faisait.
+Elle reparaît des années plus tard, dans une lettre de [[Shaʾul-de-Tarsos|Shāʾūl]] aux gens de [[Korinthos]]. Il y défend les droits de ceux qui voyagent pour porter l'annonce. Il demande : « *N'avons-nous pas le droit d'emmener avec nous une sœur, une femme, comme les autres **shəlīḥīm**, les frères du Seigneur et [[Kefaʾ|Kéfāʾ]] ?* » (*1 Corinthiens* 9:5). Les **shəlīḥīm** sont les envoyés. « Sœur » veut dire qu'elle s'appuie, elle aussi, sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Elle accompagnait donc son mari en voyage. [[Shaʾul-de-Tarsos|Shāʾūl]] ne dit pas où ils sont allés, ni ce qu'elle y faisait.
 
 ## D'où nous le savons
 

@@ -15,11 +15,11 @@
 
 [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh**, est mort au combat. Son petit-fils [[Mefivoshet|Məfīvoshèth]] était alors un enfant de cinq ans. Sa nourrice l'a laissé tomber en s'enfuyant, et il ne marche plus.
 
-Quand [[Dawid|Dāwid]] demande où il est, [[Tsivaʾ|Tsīvāʾ]] répond : « *Le voici dans la maison de Mākhīř, fils d'[[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél]], à [[Lo-Devar|Loʾ Dəvāř]]* » (*2 Samuel* 9:4). Mākhīř abritait donc chez lui un descendant du **mèlèkh** déchu. [[Dawid|Dāwid]] le fait venir, non pour le tuer, mais pour l'asseoir à sa table.
+Quand [[Dawid|Dāwid]] demande où il est, [[Tsivaʾ|Tsīvāʾ]] répond : « *Le voici dans la maison de Mākhīř, fils d'[[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél]], à [[Lo-Devar|Lō Dəvāř]]* » (*2 Samuel* 9:4). Mākhīř abritait donc chez lui un descendant du **mèlèkh** déchu. [[Dawid|Dāwid]] le fait venir, non pour le tuer, mais pour l'asseoir à sa table.
 
 ## Il nourrit un fugitif
 
-Plus tard, c'est [[Dawid|Dāwid]] qui fuit, devant son fils [[ʾAvshalom|ʾAvshālōm]]. Il arrive épuisé à [[Maḥanayim|Maḥănāyim]], de l'autre côté du [[Yarden|Yařdén]]. Trois hommes de la région l'attendent : [[Shovi|Shovī]], Mākhīř et [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] (*2 Samuel* 17:27).
+Plus tard, c'est [[Dawid|Dāwid]] qui fuit, devant son fils [[ʾAvshalom|ʾAvshālōm]]. Il arrive épuisé à [[Maḥanayim|Maḥănayim]], de l'autre côté du [[Yarden|Yařdén]]. Trois hommes de la région l'attendent : [[Shovi|Shovī]], Mākhīř et [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] (*2 Samuel* 17:27).
 
 Ils apportent des lits, des bassins, de la vaisselle d'argile. Ils apportent aussi du blé, de l'orge, des fèves, des lentilles, du miel et des brebis. Car, disent-ils, « *le peuple a faim, il est fatigué, il a soif dans le désert* » (*2 Samuel* 17:29). ==Mākhīř a secouru tour à tour la maison de [[Shaʾul-fils-de-Qish|Shāʾūl]] et celle de [[Dawid|Dāwid]].==
 

@@ -21,7 +21,7 @@ Le nom revient sous le **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], dans la mê
 
 Sa maison : [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] son père.
 
-Son fils : [[ʾAḥimot|ʾĂḥīmōth]].
+Son frère, ou son fils : [[ʾAḥimot|ʾĂḥīmōth]].
 
 ## Le même nom
 

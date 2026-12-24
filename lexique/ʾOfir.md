@@ -15,7 +15,7 @@
 
 Quand un poète cherche ce qu'il y a de plus précieux, il dit ʾŌfīř. En *Job* 28:16, la **ḥokhmāh** « *ne se pèse pas avec l'or de ʾŌfīř* ». Au *Psaume* 45:10 (45:9), une reine se tient à la droite du roi, vêtue de cet or.
 
-Ce n'était pas qu'une image. À Tell Qasile, dans l'actuelle Tel-Aviv, on a trouvé un tesson de poterie. Un scribe y a noté, vers l'an 700 avant notre ère : ==« *or de ʾŌfīř, pour [[Bet-Ḥoron|Béth-Ḥořōn]], 30 sicles* »==. L'or de ʾŌfīř passait donc de main en main, et on l'inscrivait dans les comptes.
+Ce n'était pas qu'une image. À Tell Qasile, dans l'actuelle Tel-Aviv, on a trouvé un tesson de poterie. Un scribe y a noté, vers l'an 700 avant notre ère : ==« *or de ʾŌfīř, pour [[Bet-Ḥoron|Béth-Ḥōřōn]], 30 sicles* »==. L'or de ʾŌfīř passait donc de main en main, et on l'inscrivait dans les comptes.
 
 ## Les bateaux de Shəlomoh
 

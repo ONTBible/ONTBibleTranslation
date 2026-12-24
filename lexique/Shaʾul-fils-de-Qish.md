@@ -22,7 +22,7 @@ Une chose encore, qui touche la lecture. Les lettres שאול, ==sans leurs voye
 
 Le texte le présente d'une phrase : « *jeune et **tōv** ; il n'y avait pas d'**ʾīsh** parmi les fils de [[Yisraʾel|Yisřāʾél]] plus **tōv** que lui, et de l'épaule et au-dessus il était plus **gāvoah** que tout le peuple* » (*1 Samuel* 9:2).
 
-Son père [[Qīsh]], un homme de [[Binyāmīn]], a perdu ses ânesses, et l'envoie les chercher (*1 Samuel* 9:3). Il ne trouve pas les ânesses. Il trouve [[Shemuʾel|Shəmūʾél]], qui l'attendait, et qui lui parle comme à celui vers qui va tout le désir d'[[Yisřāʾél]] (*1 Samuel* 9:20). Il répond par sa tribu : « *ne suis-je pas un* bèn-yəmīnī, *de la plus petite des tribus de [[Yisraʾel|Yisřāʾél]] ?* » (*1 Samuel* 9:21).
+Son père [[Qīsh]], un homme de [[Binyāmin]], a perdu ses ânesses, et l'envoie les chercher (*1 Samuel* 9:3). Il ne trouve pas les ânesses. Il trouve [[Shemuʾel|Shəmūʾél]], qui l'attendait, et qui lui parle comme à celui vers qui va tout le désir d'[[Yisřāʾél]] (*1 Samuel* 9:20). Il répond par sa tribu : « *ne suis-je pas un* bèn-yəmīnī, *de la plus petite des tribus de [[Yisraʾel|Yisřāʾél]] ?* » (*1 Samuel* 9:21).
 
 [[Shemuʾel|Shəmūʾél]] prend une fiole d'huile, la verse sur sa tête, et l'embrasse (*1 Samuel* 10:1). C'est le premier **mèlèkh** que le corpus appellera le *māshīaḥ* de **YHWH** : ==l'oint== (*1 Samuel* 12:3).
 
@@ -54,7 +54,7 @@ Le mot **kəlī** est courant ; ce qui frappe, c'est où il tombe. Avant même q
 
 ## Voir aussi
 
-Le même **shém**, dans la même tribu : [[Shaʾul-de-Tarsos|Shāʾūl]] — un homme de [[Binyāmīn]] venu un millénaire plus tard, qui le nomme en entier dans une synagogue d'*Antiokheia*.
+Le même **shém**, dans la même tribu : [[Shaʾul-de-Tarsos|Shāʾūl]] — un homme de [[Binyāmin]] venu un millénaire plus tard, qui le nomme en entier dans une synagogue d'*Antiokheia*.
 
 Sa maison : [[Qīsh]] son père ; [[Yehonatan|Yəhōnāthān]] son fils, qui tombe avec lui ; [[Mīkhal]] sa fille ; [[Mefivoshet|Məfīvoshèth]], le fils de [[Yehonatan|Yəhōnāthān]]. Celui qui l'oint : [[Shemuʾel|Shəmūʾél]]. Celui qui le remplace : [[Dāwid]], fils de [[Yishai|Yishay]]. Celle qui prononce son nom sur un autre enfant : [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]. Ceux qu'il combat : les [[Pelishtim|Pəlishtīm]], [[ʿĂmāléq]]. Le serment qu'il rompt : [[Givʿōn]].
 
@@ -75,7 +75,7 @@ Quatre autres personnes le portent.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 406 fois, dont 397 pour ce **mèlèkh** : surtout de *1 Samuel* 9 à *2 Samuel* 21, puis dans *1 Chroniques*, dans les titres de cinq psaumes (18, 52, 54, 57 et 59), et une fois dans le nom d'une colline, Givʿath Shāʾūl (*Ésaïe* 10:29).
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées שָׁאַל et שָׁאוּל : « le demandé ». Ils séparent le roi des trois autres hommes du même nom.
-- ==Le texte grec== de l'édition SBLGNT, 2010 : *Saoul* y paraît neuf fois, toutes dans les *Actes des apôtres*. Une seule désigne le roi (13:21) ; les huit autres sont l'appel lancé à Shāʾūl de Tařsōs.
+- ==Le texte grec== de l'édition SBLGNT, 2010 : *Saoul* y paraît neuf fois, toutes dans les *Actes des apôtres*. Une seule désigne le roi (13:21) ; les huit autres sont l'appel lancé à Shāʾūl de Tarsos.
 
 ## Source
 

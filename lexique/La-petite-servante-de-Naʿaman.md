@@ -2,7 +2,7 @@
 
 ## Prise dans un raid
 
-Des bandes venues d'[[ʾAram|ʾĂřām]] ont fait une razzia au pays d'[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Elles en ont ramené « *une petite jeune fille* » (*2 Rois* 5:2). Le texte ne donne pas son nom. Il ne dit rien de ses parents, ni de ce qu'ils sont devenus.
+Des bandes venues d'[[ʾAram|ʾĂřām]] ont fait une razzia au pays d'[[Yisraʾel|Yisřāʾél]]. Elles en ont ramené « *une petite jeune fille* » (*2 Rois* 5:2). Le texte ne donne pas son nom. Il ne dit rien de ses parents, ni de ce qu'ils sont devenus.
 
 Elle sert maintenant la femme de [[Naʿaman|Naʿămān]]. C'est le **sař** de l'armée d'[[ʾAram|ʾĂřām]], son chef, un **gibbōř**, un homme fort et couvert d'honneurs. Mais il a une grave maladie de la peau.
 

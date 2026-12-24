@@ -15,7 +15,7 @@
 
 ʾÈlyaḥbāʾ est l'un des Trente, la troupe d'élite de [[Dawid|Dāwid]]. Les deux listes le nomment de la même façon : « *ʾÈlyaḥbāʾ le [[Shaʿalvim|Shaʿalvonī]]* » (*2 Samuel* 23:32 ; *1 Chroniques* 11:33).
 
-Il vient donc sans doute de [[Shaʿalvim|Shaʿalbīm]], ou [[Shaʿalvim|Shaʿălabbīn]]. Cette ville avait été attribuée à la tribu de [[Dan|Dān]] (*Josué* 19:42). On ne raconte de lui aucun combat. Son nom est placé après celui d'[[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]].
+Il vient donc sans doute de [[Shaʿalvim|Shaʿalvīm]], ou [[Shaʿalvim|Shaʿălabbīn]]. Cette ville avait été attribuée à la tribu de [[Dan|Dān]] (*Josué* 19:42). On ne raconte de lui aucun combat. Son nom est placé après celui d'[[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]].
 
 ## D'où nous le savons
 

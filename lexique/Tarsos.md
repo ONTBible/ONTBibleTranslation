@@ -13,19 +13,19 @@
 
 ## La ville
 
-Tarsos est la grande ville de Kilikia, au midi de la Turquie d'aujourd'hui. Elle est dans une plaine, sur un fleuve, à une quinzaine de kilomètres de la mer. Au septentrion, une chaîne de hautes montagnes. Un passage étroit la traverse, et la grande route vers l'intérieur du pays passe par là. On y venait aussi pour étudier.
+Tarsos est la grande ville de [[Kilikia]], au midi de la Turquie d'aujourd'hui. Elle est dans une plaine, sur un fleuve, à une quinzaine de kilomètres de la mer. Au septentrion, une chaîne de hautes montagnes. Un passage étroit la traverse, et la grande route vers l'intérieur du pays passe par là. On y venait aussi pour étudier.
 
 ## Un homme de Tarsos
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] y est né (*Actes* 22:3). À [[Dammeseq|Dammèsèq]], un disciple, [[Ḥananyah-de-Dammaseq|Ḥănanyāh]], doit aller le trouver. On le lui désigne ainsi : « *cherche un nommé* [[Shaʾul-de-Tarsos|Shāʾūl]], *de Tarsos* » (*Actes* 9:11).
 
-Plus tard, des soldats l'arrêtent à [[Yerushalayim|Yəřūshālayim]] et le prennent pour un autre. Il répond : « *Je suis un [[Yehudi|Yəhūdī]], de Tarsos en Kilikia, citoyen d'une ville qui n'est pas sans renom* » (*Actes* 21:39).
+Plus tard, des soldats l'arrêtent à [[Yerushalayim|Yəřūshālayim]] et le prennent pour un autre. Il répond : « *Je suis un [[Yehudah|Yəhūdī]], de Tarsos en [[Kilikia]], citoyen d'une ville qui n'est pas sans renom* » (*Actes* 21:39).
 
 ## Les années dont on ne sait rien
 
 Un jour, sa vie est en danger à [[Yerushalayim|Yəřūshālayim]]. Les frères le conduisent au port et le renvoient à Tarsos (*Actes* 9:30). Le livre ne dit pas ce qu'il y fait.
 
-Puis [[Barnabas]] a besoin de lui à Antiokheia. ==Il va jusqu'à Tarsos pour le chercher==, le trouve et le ramène (*Actes* 11:25-26). Les voyages commencent après.
+Puis [[Barnabas]] a besoin de lui à [[Antiokheia-de-Syrie|Antiokheia]]. ==Il va jusqu'à Tarsos pour le chercher==, le trouve et le ramène (*Actes* 11:25-26). Les voyages commencent après.
 
 ## Voir aussi
 

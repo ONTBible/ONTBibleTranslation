@@ -15,7 +15,7 @@
 
 ## Trois femmes et neuf fils
 
-Shaḥăřayim est de la tribu de [[Binyamin|Binyāmin]], mais il a des enfants « *dans la campagne de [[Moʾav|Mōʾāv]]* », un pays voisin, à l'orient de la mer Salée. Il a d'abord renvoyé deux femmes, [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] et [[Baʿaraʾ|Baʿăřāʾ]] (*1 Chroniques* 8:8). Puis [[Ḥodesh|Ḥodèsh]], sa **ʾishshāh**, lui donne sept fils. Tous deviennent chefs de famille (*1 Chroniques* 8:9-10). [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] lui en avait donné deux.
+Shaḥăřayim est de la tribu de [[Binyamin|Binyāmin]], mais il a des enfants « *dans la campagne de [[Moʾav|Mōʾāv]]* », un pays voisin, à l'orient de la mer de Sel. Il a d'abord renvoyé deux femmes, [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] et [[Baʿaraʾ|Baʿăřāʾ]] (*1 Chroniques* 8:8). Puis [[Ḥodesh|Ḥodèsh]], sa **ʾishshāh**, lui donne sept fils. Tous deviennent chefs de famille (*1 Chroniques* 8:9-10). [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] lui en avait donné deux.
 
 Rien n'explique pourquoi il vit en [[Moʾav|Mōʾāv]]. D'autres y sont allés à cause de la faim, comme la famille de [[Naʿomi|Noʿŏmī]] (*Ruth* 1:1).
 

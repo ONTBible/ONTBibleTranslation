@@ -26,7 +26,7 @@ Dans le *Cantique*, la jeune femme dit : « *Je suis une fleur du Shāřōn, un
 
 Quand le pays est en deuil, dit le livre d'*Ésaïe*, le Shāřōn est devenu « *comme la steppe* » (*Ésaïe* 33:9). Quand la vie revient, il retrouve sa splendeur (*Ésaïe* 35:2), et les moutons s'y couchent de nouveau (*Ésaïe* 65:10). ==La plaine verte sert à mesurer la joie et le malheur.==
 
-Bien plus tard, [[Kefaʾ|Kéfāʾ]] relève [[Aineas]], un homme couché depuis huit ans, à Lod. Tous ceux de Lod et du Shāřōn le voient (*Actes* 9:35).
+Bien plus tard, [[Kefaʾ|Kéfāʾ]] relève [[Aineas]], un homme couché depuis huit ans, à [[Lod]]. Tous ceux de [[Lod]] et du Shāřōn le voient (*Actes* 9:35).
 
 ## D'autres Shāřōn
 

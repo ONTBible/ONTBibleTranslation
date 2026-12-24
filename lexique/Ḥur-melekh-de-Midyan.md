@@ -2,7 +2,7 @@
 
 ## Prononciation
 
-*ḤUR* — une seule syllabe.
+*ḤOUŘ* — une seule syllabe.
 
 Le *ḥ* est un ==het== : serre le fond de la gorge comme pour souffler sur une vitre, et souffle. ==Jamais le « ch » de « chat »==, et jamais le *h* muet du français.
 

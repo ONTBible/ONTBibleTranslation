@@ -15,7 +15,7 @@
 
 [[Shimʿi-pere-de-Yaqim|Shimʿī]] a neuf fils. Les trois derniers sont dans le même verset : ʿĂdāyāh, [[Beraʾyah|Bəřāʾyāh]] et [[Shimrat|Shimřāth]] (*1 Chroniques* 8:21). Deux de ces trois noms finissent par *Yāh*.
 
-[[ʿAdayah-pere-de-Yedidah|Un autre ʿĂdāyāh]] est le grand-père d'un roi de [[Yehudah|Yəhūdāh]], [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Il vivait dans une petite ville, Botsqath (*2 Rois* 22:1).
+[[ʿAdayah-pere-de-Yedidah|Un autre ʿĂdāyāh]] est le grand-père d'un roi de [[Yehudah|Yəhūdāh]], [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Il vivait dans une petite ville, [[Botsqat|Botsqath]] (*2 Rois* 22:1).
 
 ## Voir aussi
 

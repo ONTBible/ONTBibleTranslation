@@ -27,7 +27,7 @@ On ne sait pas ce qui s'était passé sous ce figuier. Mais ces mots suffisent �
 
 ## Au bord du lac
 
-On le retrouve à la fin du livre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est mort, puis il s'est montré vivant. Nəthanʾél passe une nuit à pêcher avec [[Kefaʾ|Kéfāʾ]], [[Toma|Tōmāʾ]] et quatre autres. Ils ne prennent rien. Au matin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les attend sur la rive (*Jean* 21:2-4).
+On le retrouve à la fin du livre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est mort, puis il s'est montré vivant. Nəthanʾél passe une nuit à pêcher avec [[Kefaʾ|Kéfāʾ]], [[Toma|Toma]] et quatre autres. Ils ne prennent rien. Au matin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les attend sur la rive (*Jean* 21:2-4).
 
 Son nom n'est dans aucune liste des Douze. Seul *Jean* parle de lui.
 

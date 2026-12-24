@@ -20,7 +20,7 @@ Leur aîné est [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]. Parmi les autres f
 
 ## Voir aussi
 
-Peut-être son **ʾīsh** : [[ʾAviʾel|ʾĂvīʾél]].
+Son **ʾīsh** : [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]].
 
 Ses enfants : [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] et [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

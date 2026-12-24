@@ -12,7 +12,7 @@ Il est là quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] meurt, debout près de sa m�
 
 ## La course au tombeau
 
-Deux jours après, [[Miryam-de-Migdal|Miřyām]] de Magdala arrive en courant : on a enlevé le Seigneur du tombeau. [[Kefaʾ|Kéfāʾ]] et lui partent en courant. Il va plus vite et arrive le premier (*Jean* 20:4). Il se penche, voit les bandes de lin par terre, et n'entre pas. [[Kefaʾ|Kéfāʾ]] arrive, et entre tout de suite.
+Deux jours après, [[Miryam-de-Migdal|Miřyām]] de [[Migdal|Migdāl]] arrive en courant : on a enlevé le Seigneur du tombeau. [[Kefaʾ|Kéfāʾ]] et lui partent en courant. Il va plus vite et arrive le premier (*Jean* 20:4). Il se penche, voit les bandes de lin par terre, et n'entre pas. [[Kefaʾ|Kéfāʾ]] arrive, et entre tout de suite.
 
 Alors il entre aussi : « *il vit, et il s'appuya* » (*Jean* 20:8). Le verbe grec est celui de l'**ʾĕmūnāh**, tenir ferme sur quelqu'un. Il n'a encore vu que des linges.
 

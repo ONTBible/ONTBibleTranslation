@@ -32,7 +32,7 @@ Les cinq qui se sont révoltés : [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois comme nom propre, en *Genèse* 14:1 et 14:9.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גּוֹיִם : probablement un nom babylonien ou élamite déformé ; la proposition des *Gutî*.
-- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Goiim), éditions Zondervan, à l'article « Goiim » : contre les *Gutî*, et pour la Syrie, à cause du nom de Tidʿal. L'article pense aussi au mot akkadien.
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Goiim), éditions Zondervan, à l'article « Goiim » : contre les *Gutî*, et pour la Syrie, à cause du nom de Tidʿāl. L'article pense aussi au mot akkadien.
 
 ## Source
 

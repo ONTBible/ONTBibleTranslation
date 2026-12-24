@@ -40,7 +40,7 @@ Il pose beaucoup de questions. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne répond rie
 
 ## Ce qu'on dit de lui ensuite
 
-Dans une prière, les disciples nomment Hērōdēs avec [[Pilatos]] parmi ceux qui se sont unis contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Actes* 4:27). À Antiokheia, un des hommes qui enseignent dans le **qāhāl**, l'assemblée des disciples, a été élevé avec lui : [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]] (*Actes* 13:1).
+Dans une prière, les disciples nomment Hērōdēs avec [[Pilatos]] parmi ceux qui se sont unis contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Actes* 4:27). À [[Antiokheia-de-Syrie|Antiokheia]], un des hommes qui enseignent dans le **qāhāl**, l'assemblée des disciples, a été élevé avec lui : [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]] (*Actes* 13:1).
 
 ## Voir aussi
 

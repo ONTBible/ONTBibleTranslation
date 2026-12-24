@@ -14,7 +14,7 @@
 
 Dans le texte hébreu, les consonnes disent Nōvāy. La tradition de lecture, elle, demande de changer la première voyelle. On a donc gardé les deux formes. L'homme est le vingtième des chefs du peuple sur l'engagement écrit (*Néhémie* 10:20 (10:19)).
 
-Son voisin s'appelle [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], comme une ville. Tout près d'elle, il y avait une ville nommée Nov : « [[ʿAnatot|ʿĂnāthōth]]*, Nov, [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]]* » (*Néhémie* 11:32). Le nom de Nōvāy vient peut-être de là.
+Son voisin s'appelle [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], comme une ville. Tout près d'elle, il y avait une ville nommée [[Nov]] : « [[ʿAnatot|ʿĂnāthōth]]*, [[Nov]], [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]]* » (*Néhémie* 11:32). Le nom de Nōvāy vient peut-être de là.
 
 ## D'où nous le savons
 

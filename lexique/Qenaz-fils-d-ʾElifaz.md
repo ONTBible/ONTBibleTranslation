@@ -13,7 +13,7 @@
 
 ## Le cinquième fils
 
-Qənaz est un petit-fils de [[ʾEdom|ʿÉsāw]]. Il ferme la liste des cinq fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:11). Il devient l'un des chefs du pays d'[[ʾEdom|ʾĔdōm]], avec ses frères [[Teman|Témān]], [[ʾOmar|ʾŌmāř]] et [[Tsefo|Tsəfō]] (*Genèse* 36:15).
+Qənaz est un petit-fils de [[ʿEsaw|ʿÉsāw]]. Il ferme la liste des cinq fils d'[[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:11). Il devient l'un des chefs du pays d'[[ʾEdom|ʾĔdōm]], avec ses frères [[Teman|Témān]], [[ʾOmar|ʾŌmāř]] et [[Tsefo|Tsəfō]] (*Genèse* 36:15).
 
 ## Deux listes de chefs
 

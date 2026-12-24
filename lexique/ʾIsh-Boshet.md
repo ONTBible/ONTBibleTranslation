@@ -14,7 +14,7 @@
 
 ## Mis sur le trône par un autre
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] est mort à la guerre avec trois de ses fils. [[ʾAvner|ʾAvnéř]], le chef de son armée, prend ʾĪsh-Boshèth, l'emmène de l'autre côté du [[Yarden|Yařdén]], à [[Maḥanayim|Maḥănāyim]], et le fait **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Il a quarante ans. Son règne dure deux ans (*2 Samuel* 2:10).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] est mort à la guerre avec trois de ses fils. [[ʾAvner|ʾAvnéř]], le chef de son armée, prend ʾĪsh-Boshèth, l'emmène de l'autre côté du [[Yarden|Yařdén]], à [[Maḥanayim|Maḥănayim]], et le fait **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Il a quarante ans. Son règne dure deux ans (*2 Samuel* 2:10).
 
 La tribu de [[Yehudah|Yəhūdāh]] ne le reconnaît pas. Elle suit [[Dawid|Dāwid]], qui règne à [[Ḥevron|Ḥèvřōn]]. La guerre entre les deux maisons est longue.
 

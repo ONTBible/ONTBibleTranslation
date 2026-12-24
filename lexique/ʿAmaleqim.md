@@ -16,7 +16,7 @@ Philon d'Alexandrie, au premier siècle, l'entendait comme « le peuple qui lè
 
 ## Le peuple du sec
 
-Ce qu'on sait tient au pays. Les éclaireurs envoyés par [[Mosheh]] le disent en Nombres 13:29 : « [[ʿAmaleq|ʿĂmāléq]] *habite au pays du midi* ». C'est ==le Négev et le désert qui le suit==, entre [[Kenaʿan|Kənaʿan]] et [[Mitsřayim]].
+Ce qu'on sait tient au pays. Les éclaireurs envoyés par [[Mosheh|Moshèh]] le disent en Nombres 13:29 : « [[ʿAmaleq|ʿĂmāléq]] *habite au pays du midi* ». C'est ==le Négev et le désert qui le suit==, entre [[Kenaʿan|Kənaʿan]] et [[Mitsřayim]].
 
 Ce sont surtout des gens de troupeaux et de coups de main. Ils montent avec leurs chameaux et leurs tentes quand les récoltes de [[Yisraʾel|Yisřāʾél]] sont mûres, et ne laissent rien derrière eux (Juges 6:3-5). Mais ils ont aussi une ville, que le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] vient attaquer (1 Samuel 15:5).
 

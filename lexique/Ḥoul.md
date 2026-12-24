@@ -29,7 +29,7 @@ Sa maison : [[ʾĂřām]] son père, [[Shem-fils-de-Noaḥ|Shém]] son grand-pè
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חוּל. Ils disent seulement « un fils d'Aram », et rangent le verbe à part.
-- [*International Standard Bible Encyclopedia*, article « Hul »](https://www.internationalstandardbible.com/H/hul.html), 1915 : un peuple dont l'identité et le lieu sont incertains.
+- [*International Standard Bible Encyclopedia*, article « Hul »](https://www.internationalstandardbible.com/H/hul.html), 1939 : un peuple dont l'identité et le lieu sont incertains.
 - [Flavius Josèphe, *Antiquités juives*, I, 6, 4](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_I), dans la traduction anglaise de Whiston : « Ul founded Armenia ».
 
 ## Formes

@@ -10,7 +10,7 @@ Une femme crie depuis la ville : « *Écoutez, écoutez ! Dites donc à [[Yo�
 
 Elle vérifie d'abord à qui elle parle : « *Es-tu [[Yoʾav|Yōʾāv]] ?* » Puis elle lui rappelle un vieux dicton. Autrefois, on venait à [[ʾAvel-Bet-Maʿakhah|ʾĀvél]] demander conseil, et l'affaire était réglée.
 
-Et elle pose la question en face : « *Toi, tu cherches à faire mourir une ville, une mère en [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Pourquoi veux-tu avaler ce qui appartient à **YHWH** ?* » (*2 Samuel* 20:19).
+Et elle pose la question en face : « *Toi, tu cherches à faire mourir une ville, une mère en [[Yisraʾel|Yisřāʾél]]. Pourquoi veux-tu avaler ce qui appartient à **YHWH** ?* » (*2 Samuel* 20:19).
 
 ## Une tête contre la ville
 

@@ -12,9 +12,9 @@
 
 ## Venu d'Antiokheia
 
-Nikolaos ferme la liste des sept hommes choisis pour distribuer la nourriture aux veuves de [[Yerushalayim|Yəřūshālayim]]. Il est le seul dont on dise d'où il vient : « *un prosélyte d'Antiokheia* » (*Actes* 6:5).
+Nikolaos ferme la liste des sept hommes choisis pour distribuer la nourriture aux veuves de [[Yerushalayim|Yəřūshālayim]]. Il est le seul dont on dise d'où il vient : « *un prosélyte d'[[Antiokheia-de-Syrie|Antiokheia]]* » (*Actes* 6:5).
 
-Un prosélyte est un homme né chez les **gōyim**, les autres peuples, et entré dans le peuple de [[Yisraʾel|Yisřāʾél]]. ==Nikolaos avait donc déjà changé de peuple avant de rejoindre les disciples.== Antiokheia, sa ville, est en Syrie, loin au septentrion. L'annonce y arrivera un peu plus tard (*Actes* 11:19-20).
+Un prosélyte est un homme né chez les **gōyim**, les autres peuples, et entré dans le peuple de [[Yisraʾel|Yisřāʾél]]. ==Nikolaos avait donc déjà changé de peuple avant de rejoindre les disciples.== [[Antiokheia-de-Syrie|Antiokheia]], sa ville, est en Syrie, loin au septentrion. L'annonce y arrivera un peu plus tard (*Actes* 11:19-20).
 
 ## D'où nous le savons
 

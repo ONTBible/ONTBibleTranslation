@@ -19,7 +19,7 @@ Les deux mots ont les mêmes lettres, dans un autre ordre. À l'oreille, le nom 
 
 ## Le vert au milieu du sel
 
-Imagine la descente. Tout est pierre et poussière, il fait de plus en plus chaud, et tu approches de la mer du Sel. Puis, au fond, ==une tache verte==.
+Imagine la descente. Tout est pierre et poussière, il fait de plus en plus chaud, et tu approches de la mer de Sel. Puis, au fond, ==une tache verte==.
 
 Une source sort de terre. Le corpus appelle l'endroit *ʿīř ha-təmāřīm*, ==« la ville des palmiers »== (*Deutéronome* 34:3). Josèphe, au premier siècle, en parle comme d'un lieu divin : des palmiers de toutes sortes, du miel, du baume, et un air si doux qu'on y porte du lin quand il neige dans le reste du pays.
 

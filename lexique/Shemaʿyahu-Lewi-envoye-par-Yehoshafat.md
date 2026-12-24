@@ -12,7 +12,7 @@
 
 ## Le **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) veut dire « Yāh a entendu », de *shāmaʿ*, entendre. Yāh est une forme courte de **YHWH**.
+(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) veut dire « Yāhū a entendu », de *shāmaʿ*, entendre. *Yāhū* est une forme courte de **YHWH**.
 
 ## Enseigner de ville en ville
 

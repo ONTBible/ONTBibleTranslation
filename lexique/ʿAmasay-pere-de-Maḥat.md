@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*ʿĂmāsay* / עֲמָשַׂי) se rattache à *ʿāmas*, porter une charge. Le sens exact n'est pas sûr.
+(*ʿĂmāsay* / עֲמָשַׂי) est souvent rapproché de *ʿāmas*, porter une charge. Mais ce verbe s'écrit avec une autre lettre. Le sens n'est pas sûr.
 
 ## Le premier père de la liste
 

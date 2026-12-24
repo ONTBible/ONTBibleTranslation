@@ -13,13 +13,13 @@
 
 ## Ceux qui rentrent
 
-Des familles reviennent de [[Bavel|Bāvèl]], après l'exil. On les compte par ville. Les gens de Lod, de Ḥādīd et de [[ʾOno|ʾŌnō]] sont comptés ensemble : 725 dans une liste (*Esdras* 2:33), 721 dans l'autre (*Néhémie* 7:37). Ce sont des familles de [[Binyamin|Binyāmin]] (*Néhémie* 11:31-34).
+Des familles reviennent de [[Bavel|Bāvèl]], après l'exil. On les compte par ville. Les gens de [[Lod]], de Ḥādīd et de [[ʾOno|ʾŌnō]] sont comptés ensemble : 725 dans une liste (*Esdras* 2:33), 721 dans l'autre (*Néhémie* 7:37). Ce sont des familles de [[Binyamin|Binyāmin]] (*Néhémie* 11:31-34).
 
-La colline est à cinq kilomètres environ de Lod. Un village y a longtemps gardé le nom, el-Haditheh. On y a trouvé deux tablettes d'argile, couvertes de signes en forme de clous, datées de 698 et 664 avant notre ère. ==Certains des gens qu'elles nomment portent des noms de Mésopotamie== : l'empire vidait des villes, et il y installait des gens venus d'ailleurs.
+La colline est à cinq kilomètres environ de [[Lod]]. Un village y a longtemps gardé le nom, el-Haditheh. On y a trouvé deux tablettes d'argile, couvertes de signes en forme de clous, datées de 698 et 664 avant notre ère. ==Certains des gens qu'elles nomment portent des noms de Mésopotamie== : l'empire vidait des villes, et il y installait des gens venus d'ailleurs.
 
 ## Voir aussi
 
-Les villes voisines : [[ʾOno|ʾŌnō]], [[Tsevoʿim|Tsəvoʿīm]]. Celui qui rebâtit Lod et [[ʾOno|ʾŌnō]] : [[Shamed|Shāmèd]].
+Les villes voisines : [[ʾOno|ʾŌnō]], [[Tsevoʿim|Tsəvoʿīm]]. Celui qui rebâtit [[Lod]] et [[ʾOno|ʾŌnō]] : [[Shamed|Shāmèd]].
 
 ## D'où nous le savons
 

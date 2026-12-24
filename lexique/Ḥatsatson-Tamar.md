@@ -16,7 +16,7 @@
 
 ## Où étaient ces palmiers ?
 
-*2 Chroniques* 20:2 répond d'un mot : « *c'est ʿÉn Gèdī* ». L'endroit existe toujours, sur la rive occidentale de la mer du Sel. Une source d'eau douce tombe de la falaise, et ses dattes étaient célèbres dans l'Antiquité. ==De l'eau douce, au bord de l'une des eaux les plus salées de la Terre.==
+*2 Chroniques* 20:2 répond d'un mot : « *c'est ʿÉn Gèdī* ». L'endroit existe toujours, sur la rive occidentale de la mer de Sel. Une source d'eau douce tombe de la falaise, et ses dattes étaient célèbres dans l'Antiquité. ==De l'eau douce, au bord de l'une des eaux les plus salées de la Terre.==
 
 Mais cette réponse est discutée. Pour descendre là avec une armée, il faut dévaler six cents mètres de falaise. Beaucoup cherchent donc plutôt le lieu plus au midi, vers une ville appelée Tāmāř. ==On garde les deux, sans choisir.==
 

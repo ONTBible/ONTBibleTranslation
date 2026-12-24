@@ -13,7 +13,7 @@
 
 ==C'est le même **shém**.== Le français a fait de l'une « Myriam » et de l'autre « Marie », et le lecteur ne voit plus qu'il s'agit d'un seul nom. *Luc* l'écrit presque toujours Μαριάμ, exactement comme la Septante écrivait la sœur d'[[ʾAharon|ʾAhăřon]] ; *Matthieu* et *Marc* écrivent le plus souvent Μαρία, une forme grecque du même nom.
 
-En Judée, vers le premier siècle, c'est ==l'un des deux noms de femme les plus portés==, avec Shəlomīth et ses formes — on le sait par les textes et les inscriptions de ce temps. Les *Bəsōřōth* doivent donc dire de laquelle elles parlent, et pour celle-ci elles le font par son fils.
+En [[Yehudah|Yəhūdāh]], vers le premier siècle, c'est ==l'un des deux noms de femme les plus portés==, avec Shəlomīth et ses formes — on le sait par les textes et les inscriptions de ce temps. Les *Bəsōřōth* doivent donc dire de laquelle elles parlent, et pour celle-ci elles le font par son fils.
 
 ## L'annonce
 

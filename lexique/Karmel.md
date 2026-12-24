@@ -49,7 +49,7 @@ Où [[ʾEliyyahu|ʾÉliyyāhū]] fuit ensuite : [[Ḥořév]].
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom propre y paraît 24 fois, pour la montagne et pour la ville. Le récit du feu est en *1 Rois* 18:19-46.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כַּרְמֶל : la terre plantée, les épis frais, la formation sur *kèřèm*, et la ville, aujourd'hui Kurmul, au midi d'Hébron. Il range *Jérémie* 4:26 sous le mot commun.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée כַּרְמֶל : la terre plantée, les épis frais, la formation sur *kèřèm*, et la ville, aujourd'hui Kurmul, au midi de Ḥèvřōn. Il range *Jérémie* 4:26 sous le mot commun.
 - ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à la même entrée : la même dérivation, qu'il donne comme probable.
 - ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à la même entrée : il la juge peu naturelle.
 

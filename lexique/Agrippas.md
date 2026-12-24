@@ -14,7 +14,7 @@
 
 ## Une visite de politesse
 
-Un nouveau gouverneur, [[Festos|Fēstos]], vient de s'installer à Kaisareia. Le roi Agrippas arrive pour le saluer, avec [[Bernike|Bernikē]]. Le texte ne dit pas qui elle est pour lui. L'historien Josèphe, qui vivait à la même époque, dit que c'est sa sœur.
+Un nouveau gouverneur, [[Festos|Fēstos]], vient de s'installer à [[Kaisareia-au-bord-de-la-mer|Kaisareia]]. Le roi Agrippas arrive pour le saluer, avec [[Bernike|Bernikē]]. Le texte ne dit pas qui elle est pour lui. L'historien Josèphe, qui vivait à la même époque, dit que c'est sa sœur.
 
 Le séjour dure. [[Festos|Fēstos]] lui parle d'un prisonnier embarrassant, [[Shaʾul-de-Tarsos|Shāʾūl]]. Agrippas est curieux : « *Je voudrais, moi aussi, entendre cet homme* » (*Actes* 25:22). Il l'entendra dès le lendemain.
 

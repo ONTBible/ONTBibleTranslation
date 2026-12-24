@@ -33,7 +33,7 @@ Est-ce la même ville ? [[Shimshon|Shimshōn]] y descend, [[Yehudah-fils-de-Yaʿ
 
 Elle est sur la limite de [[Yehudah|Yəhūdāh]] (*Josué* 15:10), et on la compte chez [[Dan|Dān]] (*Josué* 19:43). Au temps du roi [[ʾAḥaz|ʾĀḥāz]], les [[Pelishtim|Pəlishtīm]] la reprennent (*2 Chroniques* 28:18).
 
-On la reconnaît à Tel Batash, une butte de la vallée, à sept kilomètres de Béth Shèmèsh. On y a trouvé une ville fortifiée du temps des [[Pelishtim|Pəlishtīm]].
+On la reconnaît à Tel Batash, une butte de la vallée, à sept kilomètres de [[Bet-Shemesh|Béth Shèmèsh]]. On y a trouvé une ville fortifiée du temps des [[Pelishtim|Pəlishtīm]].
 
 ## Voir aussi
 

@@ -14,7 +14,7 @@
 
 ## Le dernier mot du chapitre
 
-ʿĪřām est le onzième et dernier chef de clan d'[[ʾEdom|ʾĔdōm]] (*Genèse* 36:43 ; *1 Chroniques* 1:54). Après lui, la *Genèse* referme la longue liste de cette famille : « *Voilà les chefs d'[[ʾEdom|ʾĔdōm]], selon leurs demeures, au pays qui leur appartient. C'est [[ʾEdom|ʿÉsāw]], le père d'[[ʾEdom|ʾĔdōm]].* »
+ʿĪřām est le onzième et dernier chef de clan d'[[ʾEdom|ʾĔdōm]] (*Genèse* 36:43 ; *1 Chroniques* 1:54). Après lui, la *Genèse* referme la longue liste de cette famille : « *Voilà les chefs d'[[ʾEdom|ʾĔdōm]], selon leurs demeures, au pays qui leur appartient. C'est [[ʿEsaw|ʿÉsāw]], le père d'[[ʾEdom|ʾĔdōm]].* »
 
 Le chapitre suivant passe à la maison de son jumeau, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], et commence l'histoire de [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 

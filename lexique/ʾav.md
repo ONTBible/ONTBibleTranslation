@@ -27,7 +27,7 @@ On le donne aussi à des hommes qui n'ont engendré personne de la maison :
 
 **YHWH** change le **shém** d'[[ʾAvřām]] et donne la raison : « *Je fais de toi le père d'une multitude de* **gōyim** » (Genèse 17:5). En hébreu, *ʾav hămōn gōyim*. L'oreille entend *ʾav-hăm* dans [[ʾAvřāhām]].
 
-À ce moment-là, l'homme a quatre-vingt-dix-neuf ans et un seul fils, celui de [[Hagar|Hāgāř]]. Des **gōyim** et des rois sortiront de lui, dit le verset suivant. Le mot parle donc bien de descendance. Mais il fait plus : ==il donne une place avant que personne ne soit né==.
+À ce moment-là, l'homme a quatre-vingt-dix-neuf ans et un seul fils, celui de [[Hagar|Hāgāř]]. Des **gōyim** et des rois sortiront de lui, dit le verset suivant. Le mot parle donc bien de descendance. Mais il fait plus : ==il donne une place avant que ce peuple ne soit né==.
 
 Deux chapitres plus loin, un nouveau-né reçoit la même place. La fille cadette de [[Lōt]] nomme son fils [[Ben-ʿAmmi|Bèn-ʿAmmī]], et le récit ajoute : « *C'est lui le père des fils de [[ʿAmmon|ʿAmmōn]], jusqu'à ce jour* » (Genèse 19:38).
 

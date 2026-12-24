@@ -35,7 +35,7 @@ On y a trouvé aussi une petite plaque de calcaire, très ancienne. Elle dit les
 
 ## Voir aussi
 
-Son roi : [[Horam|Hořām]]. Celui qui la rebâtit : [[Shelomoh|Shəlomoh]]. Les villes rebâties avec elle : [[Ḥatsor|Ḥātsōř]], [[Megiddo|Məgiddō]], [[Bet-Ḥoron|Béth Ḥořōn]].
+Son roi : [[Horam|Hořām]]. Celui qui la rebâtit : [[Shelomoh|Shəlomoh]]. Les villes rebâties avec elle : [[Ḥatsor|Ḥātsōř]], [[Megiddo|Məgiddō]], [[Bet-Ḥoron|Béth Ḥōřōn]].
 
 ## D'où nous le savons
 

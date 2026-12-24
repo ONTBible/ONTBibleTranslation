@@ -8,7 +8,7 @@
 
 ## Le **Shém**
 
-(*Bèlaʿ* / בֶּלַע). Le même mot veut dire « ce qu'on avale ». On ne sait pas si c'est le sens du nom. Une petite ville près de la mer Salée s'est aussi appelée [[Belaʿ|Bèlaʿ]] (*Genèse* 14:2).
+(*Bèlaʿ* / בֶּלַע). Le même mot veut dire « ce qu'on avale ». On ne sait pas si c'est le sens du nom. Une petite ville près de la mer de Sel s'est aussi appelée [[Belaʿ|Bèlaʿ]] (*Genèse* 14:2).
 
 ## Le premier mèlèkh d'ʾĔdōm
 

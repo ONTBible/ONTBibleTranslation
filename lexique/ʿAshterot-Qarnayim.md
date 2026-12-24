@@ -22,7 +22,7 @@ On peut aussi comprendre le nom autrement : ʿAshtəřoth *près de* Qařnayim, 
 
 ## Le premier coup
 
-C'est ici que la guerre des rois commence, à l'orient du lac de Galilée. La coalition frappe les **řəfāʾīm**, un peuple dont on se souvenait comme de géants (*Genèse* 14:5).
+C'est ici que la guerre des rois commence, à l'orient du lac du [[Galil|Gālīl]]. La coalition frappe les **řəfāʾīm**, un peuple dont on se souvenait comme de géants (*Genèse* 14:5).
 
 Le lieu reviendra. Dans *Deutéronome* 1:4, une ville nommée [[ʿAshtarot|ʿAshtāřōth]] est celle où habite [[ʿOg|ʿŌg]], roi du [[Bashan|Bāshān]]. Et [[ʿOg|ʿŌg]] est, dit *Deutéronome* 3:11, « *le seul resté du reste des **řəfāʾīm*** ». ==Le même peuple, et presque le même nom de lieu, d'un livre à l'autre.==
 

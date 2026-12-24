@@ -17,11 +17,11 @@
 
 Dix tribus viennent de quitter [[Reḥavʿam|Řəḥavʿām]]. Il réunit cent quatre-vingt mille hommes pour les ramener de force.
 
-Shəmaʿyāh, « *homme de **ʾĔlohīm*** », reçoit alors une parole pour lui et pour toute la troupe : « *Vous ne monterez pas et vous ne vous battrez pas contre vos frères* ». Que chacun rentre chez soi, car « *c'est de moi que cela est venu* » (*1 Rois* 12:22-24). Ils écoutent, et ils repartent. La guerre n'a pas lieu.
+Shəmaʿyāh, « *homme de **ʾĔlohīm*** », reçoit alors une parole pour [[Reḥavʿam|Řəḥavʿām]] et pour toute la troupe : « *Vous ne monterez pas et vous ne vous battrez pas contre vos frères* ». Que chacun rentre chez soi, car « *c'est de moi que cela est venu* » (*1 Rois* 12:22-24). Ils écoutent, et ils repartent. La guerre n'a pas lieu.
 
 ## Devant Shīshaq
 
-Cinq ans après, le danger vient de [[Mitsrayim|Mitsřayim]]. [[Shishaq|Shīshaq]] a pris les villes fortifiées, et les **sāřīm** se sont réfugiés à [[Yerushalayim|Yəřūshālayim]]. Shəmaʿyāh, appelé cette fois **nāvīʾ**, vient leur dire pourquoi : ils ont abandonné **YHWH** (*2 Chroniques* 12:5).
+La cinquième année de [[Reḥavʿam|Řəḥavʿām]], le danger vient de [[Mitsrayim|Mitsřayim]]. [[Shishaq|Shīshaq]] a pris les villes fortifiées, et les **sāřīm** se sont réfugiés à [[Yerushalayim|Yəřūshālayim]]. Shəmaʿyāh, appelé cette fois **nāvīʾ**, vient leur dire pourquoi : ils ont abandonné **YHWH** (*2 Chroniques* 12:5).
 
 Le **mèlèkh** et les chefs se courbent et disent : « ***YHWH** est juste* ». Une seconde parole arrive, plus douce : « *Je ne les détruirai pas* » (*2 Chroniques* 12:7). La ville est pillée, mais elle reste debout.
 

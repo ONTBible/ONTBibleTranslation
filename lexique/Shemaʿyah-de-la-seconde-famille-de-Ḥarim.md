@@ -15,7 +15,7 @@
 
 ## Deux familles de Ḥāřim
 
-Deux familles revenues de [[Bavel|Bāvèl]] s'appellent Ḥāřim. [[Ḥarim-kohen-du-troisieme-tour|L'une]] est faite de **kohănīm**, ceux qui servent au sanctuaire. L'autre est du reste du peuple (*Esdras* 2:32 et 2:39). Chacune a un Shəmaʿyāh marié à une étrangère. [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Celui]] des **kohănīm** est cité d'abord (*Esdras* 10:21). Celui-ci vient dix versets plus loin. Il est le quatrième de la seconde famille, entre [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh]] et [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn]] (*Esdras* 10:31).
+Deux familles revenues de [[Bavel|Bāvèl]] s'appellent Ḥāřim. [[Ḥarim-kohen-du-troisieme-tour|L'une]] est faite de **kohănīm**, ceux qui servent au sanctuaire (*Esdras* 2:39). L'autre est du reste du peuple (*Esdras* 2:32). Chacune a un Shəmaʿyāh marié à une étrangère. [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Celui]] des **kohănīm** est cité d'abord (*Esdras* 10:21). Celui-ci vient dix versets plus loin. Il est le quatrième de la seconde famille, entre [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh]] et [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn]] (*Esdras* 10:31).
 
 ## Le même nom
 

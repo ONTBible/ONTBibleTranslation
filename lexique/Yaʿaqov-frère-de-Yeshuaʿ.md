@@ -12,7 +12,7 @@
 
 C'est le nom du patriarche, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Yaʿăqov* / יַעֲקֹב) : de *ʿāqév*, le talon, et du verbe qui en sort, marcher sur les talons de quelqu'un, prendre sa place. La fiche du patriarche raconte le nom en entier.
 
-Le français a coupé ce nom en deux : « Jacob » pour la Genèse, « Jacques » pour la *Bəřīth Ḥădāshāh*. Le grec ne le coupe pas, et l'hébreu encore moins. Un homme de [[Natsrat|Nātsəřath]] qui s'appelle ainsi porte ==le nom du père des douze tribus==.
+Le français a coupé ce nom en deux : « Jacob » pour la Genèse, « Jacques » pour la *Bəřīth Ḥădāshāh*. Le grec garde le même nom, avec une terminaison en plus pour le second. L'hébreu n'a qu'une forme. Un homme de [[Natsrat|Nātsəřath]] qui s'appelle ainsi porte ==le nom du père des douze tribus==.
 
 ## Le porteur
 
@@ -38,7 +38,7 @@ Une des *ʾIggəřōth* porte le nom de Yaʿăqov, et la tradition la lui attrib
 
 ## Voir aussi
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le patriarche dont il porte le nom. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov, fils de Zavday]], l'autre [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] des Douze, à ne pas confondre avec lui.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le patriarche dont il porte le nom. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov, fils de Zavday]], l'un des Douze, à ne pas confondre avec lui.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], son frère ; [[Miryam-mère-de-Yeshuaʿ|Miřyām]], sa mère ; [[Natsrat|Nātsəřath]], le village.
 

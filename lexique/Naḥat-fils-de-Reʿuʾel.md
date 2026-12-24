@@ -13,7 +13,7 @@
 
 ## En tête des fils de Řəʿūʾél
 
-[[ʾEdom|ʿÉsāw]] a deux fils qui lui donnent beaucoup de petits-enfants, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] et [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Naḥath est le premier nommé chez [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genèse* 36:13). Sa grand-mère est [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], fille de [[Yishmaʿeʾl|Yishmāʿéʾl]].
+[[ʿEsaw|ʿÉsāw]] a deux fils qui lui donnent beaucoup de petits-enfants, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] et [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Naḥath est le premier nommé chez [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genèse* 36:13). Sa grand-mère est [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], fille de [[Yishmaʿeʾl|Yishmāʿéʾl]].
 
 ## Un clan à son nom
 

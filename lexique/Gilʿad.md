@@ -17,7 +17,7 @@
 
 ## Le pays
 
-Un haut pays ==à l'orient du [[Yařdén]]==, de part et d'autre du Yabboq. *Shīř ha-Shīřīm* compare une chevelure aux chèvres qui en descendent (*Cantique* 4:1). Au septentrion, il touche le [[Bāshān]]. C'est ==un pays de bétail==, dit le texte (*Nombres* 32:1). [[Reʾuven|Řəʾūvén]] et Gad, qui ont des troupeaux nombreux, le demandent à [[Moshèh]] plutôt que de passer le fleuve ; la demi-tribu de [[Menashsheh|Mənashshèh]] s'y installe aussi.
+Un haut pays ==à l'orient du [[Yařdén]]==, de part et d'autre du [[Yabboq]]. *Shīř ha-Shīřīm* compare une chevelure aux chèvres qui en descendent (*Cantique* 4:1). Au septentrion, il touche le [[Bāshān]]. C'est ==un pays de bétail==, dit le texte (*Nombres* 32:1). [[Reʾuven|Řəʾūvén]] et Gad, qui ont des troupeaux nombreux, le demandent à [[Moshèh]] plutôt que de passer le fleuve ; la demi-tribu de [[Menashsheh|Mənashshèh]] s'y installe aussi.
 
 ## Le monceau-témoin
 

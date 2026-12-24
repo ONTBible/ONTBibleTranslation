@@ -17,7 +17,7 @@ Le verbe *bāřāʾ* est rare dans ce chapitre. Il ouvre le récit au premier ve
 
 Le *tannīn* (תַּנִּין) est ==un grand serpent==, ou un monstre des eaux. Le mot est vieux. On le parlait déjà à Ougarit, une ville de la côte de Syrie, bien avant que la *Genèse* soit écrite.
 
-À Babylone, on racontait la naissance du monde comme une guerre. La mer y est une déesse, Tiamat. Le dieu Marduk la tue, la fend en deux « *comme un poisson plat* », et d'une moitié il fait la voûte du ciel.
+À Babylone, on racontait la naissance du monde comme une guerre. La mer y est une déesse, Tiamat. Le dieu [[Merodakh|Marduk]] la tue, la fend en deux « *comme un poisson plat* », et d'une moitié il fait la voûte du ciel.
 
 Relis maintenant le cinquième jour. ==Aucun combat.== Les grands *tannīnim* sont dans la liste, avec les poissons et les oiseaux. **ʾĔlohīm** les a faits comme le reste, « *et **ʾĔlohīm** vit que c'était **tōv*** ». Ce qui faisait peur est devenu ==une créature parmi les autres==. Un psaume va plus loin encore, avec un autre monstre des eaux : « [[Liwyatan|Liwyāthān]]*, que tu as façonné pour jouer avec lui* » (*Psaumes* 104:26).
 

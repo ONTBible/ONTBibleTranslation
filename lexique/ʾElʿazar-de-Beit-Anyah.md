@@ -36,7 +36,7 @@ Le texte ne dit pas ce qu'il est devenu.
 
 ## Voir aussi
 
-Le même **shém** : [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, fils de ʾAhăřon]], le **kohén** dont il porte le nom ; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]], le personnage d'une parabole — un autre que lui ; [[ʾElʿazar-l-exorciste]].
+Le même **shém** : [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, fils de ʾAhăřon]], le **kohén** dont il porte le nom ; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]], le personnage d'une parabole — un autre que lui ; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, l'exorciste]].
 
 Ceux de [[Beit-Anyah|Béth-ʿAnyāh]] : Marta, [[Miryam-de-Beit-Anyah|Miřyām]], et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Le village : [[Beit-Anyah|Béth-ʿAnyāh]].
 

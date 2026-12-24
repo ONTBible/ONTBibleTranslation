@@ -19,7 +19,7 @@
 
 ## Des fils kohănīm
 
-Au temps de [[Shaʾul-fils-de-Qish|Shāʾūl]], un fils d'ʾĂḥitūv, [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh]], porte l'*ʾéfōd*, le vêtement du **kohén**, dans le camp (*1 Samuel* 14:3). Un autre passage nomme [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], « *fils d'ʾĂḥitūv* », **kohén** à Nov (*1 Samuel* 22:9). Est-ce le même homme sous deux noms, ou deux frères ? Le texte ne tranche pas.
+Au temps de [[Shaʾul-fils-de-Qish|Shāʾūl]], un fils d'ʾĂḥitūv, [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh]], porte l'*ʾéfōd*, le vêtement du **kohén**, dans le camp (*1 Samuel* 14:3). Un autre passage nomme [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], « *fils d'ʾĂḥitūv* », **kohén** à [[Nov]] (*1 Samuel* 22:9). Est-ce le même homme sous deux noms, ou deux frères ? Le texte ne tranche pas.
 
 ## La maison d'ʾĂḥitūv frappée
 

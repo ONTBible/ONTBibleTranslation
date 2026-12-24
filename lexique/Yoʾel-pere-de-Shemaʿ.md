@@ -12,7 +12,7 @@
 
 ## Le même Yōʾél que plus haut ?
 
-Ce Yōʾél est l'arrière-grand-père de [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], un homme de la tribu de [[Reʾuven|Řəʾūvén]] qui habite à l'orient de la mer Salée (*1 Chroniques* 5:8).
+Ce Yōʾél est l'arrière-grand-père de [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], un homme de la tribu de [[Reʾuven|Řəʾūvén]] qui habite à l'orient de la mer de Sel (*1 Chroniques* 5:8).
 
 Quatre versets plus haut, la même tribu a déjà un [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], à la tête d'une autre lignée (*1 Chroniques* 5:4). C'est peut-être le même homme, avec deux branches de descendants. Le texte ne tranche pas.
 

@@ -21,9 +21,7 @@ Son père s'appelle [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]]. C'était le n
 
 ## Voir aussi
 
-Sa maison : [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] son père.
-
-Son frère : [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh]].
+Sa maison : [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]] son père.
 
 ## D'où nous le savons
 

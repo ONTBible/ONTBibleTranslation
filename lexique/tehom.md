@@ -12,7 +12,7 @@
 
 Avant tout, il y a de l'eau. Pas une mer avec des rivages — de l'eau sans fond et sans bord, où rien ne flotte parce qu'il n'y a ni haut ni bas. L'hébreu l'appelle ==təhōm== (*thəhōm* / תְהוֹם). Au deuxième verset, « *ténèbres sur la face du* təhōm*, et la **Řūaḥ** d'**ʾĔlohīm** planait sur la face des eaux* » (*Genèse* 1:2).
 
-Les voisins connaissaient ce mot, ou son cousin. À Ougarit, on écrivait *thm*. À Babylone, *tiamtu* ou *tâmtu* est simplement ==la mer==. Et dans le grand poème babylonien de la création, cette mer est une déesse, ==Tiamat==. Le dieu Marduk la tue, la fend en deux « *comme un poisson plat* », et de l'une des moitiés il fait la voûte du ciel. La ressemblance des noms n'est pas un hasard : les langues sont sœurs, et les deux mots ont la même origine.
+Les voisins connaissaient ce mot, ou son cousin. À Ougarit, on écrivait *thm*. À Babylone, *tiamtu* ou *tâmtu* est simplement ==la mer==. Et dans le grand poème babylonien de la création, cette mer est une déesse, ==Tiamat==. Le dieu [[Merodakh|Marduk]] la tue, la fend en deux « *comme un poisson plat* », et de l'une des moitiés il fait la voûte du ciel. La ressemblance des noms n'est pas un hasard : les langues sont sœurs, et les deux mots ont la même origine.
 
 Regarde alors ce que ce chapitre fait — et surtout ce qu'il ne fait pas. Aucun combat. Aucune divinité. Pas un mot d'hostilité. Le *təhōm* est ==là==, simplement, et **ʾĔlohīm** ne le terrasse pas : il ==sépare== les eaux d'avec les eaux (*Genèse* 1:6), et dégage entre elles un espace habitable. Ce qui était une guerre chez les voisins devient ici ==une opération d'ordre==.
 

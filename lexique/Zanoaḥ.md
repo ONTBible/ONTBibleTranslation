@@ -15,7 +15,7 @@
 
 Le mur de [[Yerushalayim|Yəřūshālayim]] est en ruine depuis plus d'un siècle. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] arrive de l'orient, où il servait le roi de [[Paras|Pāřas]], et partage le travail : à chacun son morceau. [[Ḥanun-avec-les-gens-de-Zanoaḥ|Ḥānūn]] et les habitants de Zānōaḥ prennent la porte de la Vallée. Ils la bâtissent, posent les battants, les verrous et les barres. Puis ils réparent mille coudées de mur, près de cinq cents mètres (*Néhémie* 3:13).
 
-Ces gens n'habitent pas [[Yerushalayim|Yəřūshālayim]]. Leur village est plus bas, dans les collines basses, à l'occident (*Josué* 15:34 ; *Néhémie* 11:30). On le place à Khirbet Zanu', près de Béth Shèmèsh, où le nom s'est gardé.
+Ces gens n'habitent pas [[Yerushalayim|Yəřūshālayim]]. Leur village est plus bas, dans les collines basses, à l'occident (*Josué* 15:34 ; *Néhémie* 11:30). On le place à Khirbet Zanu', près de [[Bet-Shemesh|Béth Shèmèsh]], où le nom s'est gardé.
 
 ## Une seconde Zānōaḥ
 

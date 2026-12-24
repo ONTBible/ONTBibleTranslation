@@ -16,7 +16,7 @@
 
 Maʿăkhāh est unie à [[Kalev-fils-de-Ḥetsron|Kālév]] avec un rang plus bas que l'épouse. Elle lui donne [[Shever|Shèvèř]] et [[Tirḥanah|Tiřḥănāh]]. Puis le texte ajoute : « *elle enfanta aussi [[Shaʿaf-pere-de-Madmannah|Shaʿaf]], père de [[Madmannah|Madmannāh]]* », et [[Shewaʾ|Shəwāʾ]], père de deux autres lieux (*1 Chroniques* 2:48-49).
 
-[[Madmannah|Madmannāh]] est une ville du midi de [[Yehudah|Yəhūdāh]]. Plusieurs villages de cette région se disaient donc issus de ses fils. D'autres femmes portent ce nom, dont la mère d'[[ʾAvshalom|ʾAvshālōm]].
+[[Madmannah|Madmannāh]] est une ville du midi de [[Yehudah|Yəhūdāh]]. Plusieurs villages de cette région se disaient donc issus des fils de Maʿăkhāh. D'autres femmes portent ce nom, dont la mère d'[[ʾAvshalom|ʾAvshālōm]].
 
 ## Voir aussi
 

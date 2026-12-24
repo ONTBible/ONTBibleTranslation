@@ -12,7 +12,7 @@
 
 ## De loin, près de la croix
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de mourir. Des femmes regardent « *de loin* ». *Marc* en nomme trois : [[Miryam-de-Migdal|Miřyām de Magdala]], une autre [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], et Salōmē (*Marc* 15:40). Elles le suivaient déjà dans le [[Galil|Gālīl]], et elles le servaient.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de mourir. Des femmes regardent « *de loin* ». *Marc* en nomme trois : [[Miryam-de-Migdal|Miřyām de Migdāl]], une autre [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], et Salōmē (*Marc* 15:40). Elles le suivaient déjà dans le [[Galil|Gālīl]], et elles le servaient.
 
 ## Qui roulera la pierre ?
 

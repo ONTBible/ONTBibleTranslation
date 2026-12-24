@@ -12,7 +12,7 @@
 
 ## Le **Shém**
 
-(*Məřodakh Balʾădān* / מְרֹדַךְ בַּלְאֲדָן) est un nom de [[Bavel|Bāvèl]]. Il veut dire « Marduk a donné un fils ». Marduk, en hébreu Məřodakh, était le grand dieu de cette ville. *2 Rois* 20:12 écrit le nom avec un *b* : Bəřoʾdakh.
+(*Məřodakh Balʾădān* / מְרֹדַךְ בַּלְאֲדָן) est un nom de [[Bavel|Bāvèl]]. Il veut dire « [[Merodakh|Marduk]] a donné un fils ». [[Merodakh|Marduk]], en hébreu Məřodakh, était le grand dieu de cette ville. *2 Rois* 20:12 écrit le nom avec un *b* : Bəřoʾdakh.
 
 ## Des lettres et un cadeau
 

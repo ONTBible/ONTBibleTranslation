@@ -19,7 +19,7 @@ Puis, au verset suivant, un mot que le texte hébreu ne donne à ==aucun autre r
 
 ## La même main, revendiquée deux fois
 
-Ce qui suit ne vient pas du texte : c'est ==ce que l'on sait du monde de ce temps-là==. Un cylindre d'argile, écrit à [[Bāvèl]] pour le roi, raconte une scène semblable avec un autre dieu : Marduk a cherché un roi juste, ==il a pris sa main et l'a appelé par son nom, Kuruš==.
+Ce qui suit ne vient pas du texte : c'est ==ce que l'on sait du monde de ce temps-là==. Un cylindre d'argile, écrit à [[Bāvèl]] pour le roi, raconte une scène semblable avec un autre dieu : [[Merodakh|Marduk]] a cherché un roi juste, ==il a pris sa main et l'a appelé par son nom, Kuruš==.
 
 Les deux gestes sont les mêmes, et dans les deux textes : ==la main saisie, le nom appelé==. Était-ce une façon habituelle de parler d'un roi choisi, ou l'un des textes répond-il à l'autre ? On ne le sait pas. Mais *Ésaïe* attribue le geste à **YHWH**, et dit deux fois que Kōřèsh, lui, ne le connaissait pas (45:4-5).
 

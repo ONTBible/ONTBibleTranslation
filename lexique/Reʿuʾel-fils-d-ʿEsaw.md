@@ -16,7 +16,7 @@
 
 ## Petit-fils de deux frères
 
-Řəʿūʾél est le fils de [[ʾEdom|ʿÉsāw]] et de la fille de [[Yishmaʿeʾl|Yishmāʿéʾl]]. Le livre appelle cette femme [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] dans un passage, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] dans un autre (*Genèse* 28:9 ; 36:4).
+Řəʿūʾél est le fils de [[ʿEsaw|ʿÉsāw]] et de la fille de [[Yishmaʿeʾl|Yishmāʿéʾl]]. Le livre appelle cette femme [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] dans un passage, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] dans un autre (*Genèse* 28:9 ; 36:4).
 
 Ses deux grands-pères sont donc [[Yitsḥaq|Yitsḥāq]] et [[Yishmaʿeʾl|Yishmāʿéʾl]], les fils d'[[ʾAvraham|ʾAvřāhām]]. Enfants, ils avaient été séparés. Leurs familles se retrouvent en lui.
 
@@ -28,7 +28,7 @@ Son nom reparaît au temps de [[Mosheh|Moshèh]]. À [[Midyan|Midyān]], le pèr
 
 ## Voir aussi
 
-Ses parents : [[ʾEdom|ʿÉsāw]] son père et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] sa mère.
+Ses parents : [[ʿEsaw|ʿÉsāw]] son père et [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] sa mère.
 
 Ses frères : [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]], [[Yaʿlam|Yaʿlām]] et [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
 

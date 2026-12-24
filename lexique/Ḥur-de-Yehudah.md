@@ -77,4 +77,4 @@ Trois autres personnes le portent.
 
 Plusieurs personnes portent ce nom ; le numéro 2354 est le leur à toutes.
 
-Le texte hébreu porte aussi, sous un autre numéro, un mot écrit de même, *ḥūř*, l'étoffe blanche d'*Esther* 1:6 (2353), et le nom de Ben-Ḥur, un intendant de Shəlomoh (1133).
+Le texte hébreu porte aussi, sous un autre numéro, un mot écrit de même, *ḥūř*, l'étoffe blanche d'*Esther* 1:6 (numéro 2353), et le nom de Ben-Ḥur, un intendant de Shəlomoh (numéro 1133).

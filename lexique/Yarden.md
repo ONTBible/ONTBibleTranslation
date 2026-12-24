@@ -13,7 +13,7 @@
 
 Presque toujours, on dit *ha-Yařdén*, « le Yařdén », comme on dirait « le fleuve ».
 
-En tout cas, le nom lui va bien. Il naît de sources au pied du [[Ḥermon|Ḥèřmōn]], et il finit dans la mer du Sel, plus de quatre cents mètres au-dessous des autres mers. ==C'est le rivage le plus bas du monde.==
+En tout cas, le nom lui va bien. Il naît de sources au pied du [[Ḥermon|Ḥèřmōn]], et il finit dans la mer de Sel, plus de quatre cents mètres au-dessous des autres mers. ==C'est le rivage le plus bas du monde.==
 
 ## La plaine que l'on choisit
 
@@ -39,8 +39,8 @@ La ville qu'on trouve après l'avoir passé : [[Yeriḥo|Yəřīḥō]].
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le nom y paraît cent quatre-vingt-deux fois, et deux fois seulement sans « le » quand il est seul (*Psaumes* 42:7 (42:6) et *Job* 40:23).
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יַרְדֵּן, pour « celui qui descend » et pour l'avis contraire de Bernhard Stade.
-- [*International Standard Bible Encyclopedia*, article « Jordan »](https://www.internationalstandardbible.com/J/jordan.html), 1915, pour les sources au pied du Ḥèřmōn et le cours du fleuve.
-- [Geology.com, « Land Below Sea Level »](https://geology.com/below-sea-level/), pour la mer du Sel, le rivage le plus bas du monde.
+- [*International Standard Bible Encyclopedia*, article « Jordan »](https://www.internationalstandardbible.com/J/jordan.html), 1939, pour les sources au pied du Ḥèřmōn et le cours du fleuve.
+- [Geology.com, « Land Below Sea Level »](https://geology.com/below-sea-level/), pour la mer de Sel, le rivage le plus bas du monde.
 
 ## Source
 

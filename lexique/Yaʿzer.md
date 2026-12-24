@@ -19,7 +19,7 @@ Deux tribus, [[Reʾuven|Řəʾūvén]] et [[Gad-fils-de-Yaʿaqov|Gād]], ont bea
 
 ## Les vignes
 
-Plus tard, elle est à [[Moʾav|Mōʾāv]]. Ses vignes étaient connues. Quand le pays est ravagé, *Ésaïe* pleure avec elle : « *Je pleure, avec les pleurs de Yaʿzéř, la vigne de Sivmāh* » (*Ésaïe* 16:9). *Jérémie* reprend la plainte (*Jérémie* 48:32).
+Plus tard, elle est à [[Moʾav|Mōʾāv]]. Ses vignes étaient connues. Quand le pays est ravagé, *Ésaïe* pleure avec elle : « *Je pleure, avec les pleurs de Yaʿzéř, la vigne de [[Sivmah|Sivmāh]]* » (*Ésaïe* 16:9). *Jérémie* reprend la plainte (*Jérémie* 48:32).
 
 On a proposé plusieurs ruines à l'occident et au septentrion d'Amman, la capitale de la Jordanie. Aucune n'est sûre.
 

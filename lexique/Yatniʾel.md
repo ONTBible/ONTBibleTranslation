@@ -13,7 +13,7 @@
 
 ## Une famille de portiers
 
-La maison de **YHWH** a des portes, et il faut des hommes pour les garder. [[Meshelemyahu|Məshèlèmyāhū]] et ses sept fils font ce travail. Yathnīʾél est le quatrième, au milieu exact de la liste (*1 Chroniques* 26:2). Le sort confie à son père la porte de l'orient (*1 Chroniques* 26:14). C'est la seule porte où l'on met six gardiens. Les autres en ont quatre par jour (*1 Chroniques* 26:17).
+La maison de **YHWH** a des portes, et il faut des hommes pour les garder. [[Meshelemyahu|Məshèlèmyāhū]] et ses sept fils font ce travail. Yathnīʾél est le quatrième, au milieu exact de la liste (*1 Chroniques* 26:2). Le sort confie à son père la porte de l'orient (*1 Chroniques* 26:14). On y met six gardiens. Au septentrion et au midi, il y en a quatre par jour (*1 Chroniques* 26:17).
 
 ## Voir aussi
 

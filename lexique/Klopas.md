@@ -14,7 +14,7 @@
 
 Des femmes se tiennent près de la croix de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. L'une est « *[[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]] de Klōpas* » (*Jean* 19:25). Le grec ne précise pas le lien. On comprend d'habitude qu'elle est sa **ʾishshāh**, mais elle pourrait être sa fille.
 
-Le nom ressemble à celui de [[Kleopas]], le marcheur d'Emmaous. L'un est écrit avec un *ō*, l'autre avec *eo*. Est-ce le même homme ? On l'a souvent pensé. Rien dans le texte ne permet de le dire.
+Le nom ressemble à celui de [[Kleopas]], le marcheur d'[[Emmaous]]. L'un est écrit avec un *ō*, l'autre avec *eo*. Est-ce le même homme ? On l'a souvent pensé. Rien dans le texte ne permet de le dire.
 
 ## D'où nous le savons
 

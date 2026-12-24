@@ -18,7 +18,7 @@ Là, personne ne les fait entrer. [[Le-vieil-homme-de-Givʿah|Un vieil homme]] l
 
 Au matin, il ouvre la porte « *pour aller son chemin* » (*Juges* 19:27). Elle est tombée là, les mains sur le seuil. Il lui dit : « *Lève-toi, et partons* » (*Juges* 19:28). Personne ne répond. Il la charge sur l'âne.
 
-Chez lui, il prend le couteau. Il découpe son corps en douze morceaux et les envoie dans tout le pays d'[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Tous ceux qui voient cela disent qu'une chose pareille n'est jamais arrivée.
+Chez lui, il prend le couteau. Il découpe son corps en douze morceaux et les envoie dans tout le pays d'[[Yisraʾel|Yisřāʾél]]. Tous ceux qui voient cela disent qu'une chose pareille n'est jamais arrivée.
 
 ## Ce qu'il raconte, ce qu'il tait
 

@@ -14,7 +14,7 @@
 
 ## Ce que le texte en fait
 
-C'est une vallée, et surtout ==un passage==. Elle monte de la plaine côtière vers les hauteurs de [[Binyāmīn]], par la descente de [[Bet-Ḥoron|Béth-Ḥōřōn]]. Qui veut aller de la mer aux collines passe par là ; les armées aussi.
+C'est une vallée, et surtout ==un passage==. Elle monte de la plaine côtière vers les hauteurs de [[Binyāmin]], par la descente de [[Bet-Ḥoron|Béth-Ḥōřōn]]. Qui veut aller de la mer aux collines passe par là ; les armées aussi.
 
 Le jour où les cinq **məlākhīm** des [[ʾĔmořī]] attaquent [[Givʿōn]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] les met en fuite par cette route. Alors il dit : « *Shèmèsh, à [[Givʿon|Givʿōn]], dom ; et yāřéaḥ, dans la vallée d'ʾAyyālōn* » (*Josué* 10:12). Le soleil est sur la colline, la lune sur la vallée — ==les deux astres nommés ensemble, chacun au-dessus de son lieu==.
 

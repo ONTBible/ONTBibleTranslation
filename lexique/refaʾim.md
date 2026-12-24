@@ -21,7 +21,7 @@ Ils se tournent vers lui, et ils disent : « *Toi aussi, te voilà sans force c
 
 Et voici le même mot, ailleurs, pour tout autre chose.
 
-« *Seul* [[ʿOg|ʿŌg]], *roi du [[Bashan|Bāshān]], restait du reste des **řəfāʾīm**. Son lit est un lit de fer. N'est-il pas à [[Rabbah|Rabbāh]], chez les fils de [[ʿAmmon|ʿAmmōn]] ? Neuf coudées de long, quatre de large* » (*Deutéronome* 3:11). ==Environ quatre mètres.==
+« *Seul* [[ʿOg|ʿŌg]], *roi du [[Bashan|Bāshān]], restait du reste des **řəfāʾīm**. Son lit est un lit de fer. N'est-il pas à [[Rabbah|Řabbāh]], chez les fils de [[ʿAmmon|ʿAmmōn]] ? Neuf coudées de long, quatre de large* » (*Deutéronome* 3:11). ==Environ quatre mètres.==
 
 Ici, les **řəfāʾīm** sont ==un peuple ancien==, à l'orient du [[Yarden|Yařdén]], que l'on disait très grand. Leurs voisins leur donnaient d'autres noms : [[ʾEmim|ʾÉmīm]] chez ceux de [[Moʾav|Mōʾāv]], *Zamzummīm* chez les fils de [[ʿAmmon|ʿAmmōn]] (*Deutéronome* 2:10-11, 20). Dans la *Genèse*, des rois venus de l'orient les battent en chemin (*Genèse* 14:5).
 

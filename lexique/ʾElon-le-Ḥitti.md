@@ -13,7 +13,7 @@
 
 ## Le père de quelle fille ?
 
-ʾÉlon est un [[Ḥitti|Ḥittī]], un homme de [[Kenaʿan|Kənaʿan]]. Une de ses filles épouse [[ʾEdom|ʿÉsāw]]. Mais la Bible lui donne deux noms.
+ʾÉlon est un [[Ḥitti|Ḥittī]], un homme de [[Kenaʿan|Kənaʿan]]. Une de ses filles épouse [[ʿEsaw|ʿÉsāw]]. Mais la Bible lui donne deux noms.
 
 D'abord, c'est [[Basemat-fille-d-ʾElon|Bāsəmath]], « *fille d'ʾÉlon le [[Ḥitti|Ḥittī]]* » (*Genèse* 26:34). Dix chapitres plus loin, la fille d'ʾÉlon s'appelle [[ʿAdah-fille-d-ʾElon|ʿĀdāh]], et [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] est une fille de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 36:2-3). Est-ce une seule femme avec deux noms, ou deux sœurs ? Le texte ne l'explique pas.
 

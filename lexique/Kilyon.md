@@ -12,7 +12,7 @@
 
 ## Partir à cause de la faim
 
-Il n'y a plus de pain à [[Beit-Leḥem|Béth Lèḥèm]]. [[ʾElimelekh|ʾĔlīmèlèkh]] emmène sa **ʾishshāh** et ses deux fils au pays de [[Moʾav|Mōʾāv]], de l'autre côté de la mer Salée. Kilyōn est le second des deux (*Ruth* 1:2). Le père meurt là-bas.
+Il n'y a plus de pain à [[Beit-Leḥem|Béth Lèḥèm]]. [[ʾElimelekh|ʾĔlīmèlèkh]] emmène sa **ʾishshāh** et ses deux fils au pays de [[Moʾav|Mōʾāv]], de l'autre côté de la mer de Sel. Kilyōn est le second des deux (*Ruth* 1:2). Le père meurt là-bas.
 
 Les fils épousent des femmes de [[Moʾav|Mōʾāv]]. Celle de Kilyōn est [[ʿOrpah|ʿOřpāh]]. Une dizaine d'années passent. Puis Kilyōn meurt, comme son frère, et aucun enfant n'est nommé (*Ruth* 1:5).
 

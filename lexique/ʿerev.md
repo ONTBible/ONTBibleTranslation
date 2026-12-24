@@ -22,7 +22,7 @@ On lit parfois que *ʿèřèv* veut dire « mélange », parce que tout se con
 
 Le calendrier des fêtes compte de la même façon. Pour le jour des Kippourim, il est écrit : « *D'un soir à l'autre soir, vous observerez votre* shabbāth » (*Lévitique* 23:32). Et quand Néhémie veut protéger le *shabbāth*, il fait fermer les portes de la ville la veille, dès que l'ombre y descend (*Néhémie* 13:19).
 
-Le premier chapitre va aussi de l'obscurité à la lumière. L'ONT aime y voir le mouvement du récit entier. Mais le texte ne l'explique pas : il compte les jours, simplement.
+Le premier chapitre va aussi de l'obscurité à la lumière. L'ONT aime y voir le mouvement de tout le récit de la création. Mais le texte ne l'explique pas : il compte les jours, simplement.
 
 ## Ce que le soir termine
 

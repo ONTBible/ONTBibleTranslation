@@ -18,7 +18,7 @@ Il a trois fils. Le verset les nomme, puis se referme sur eux : « *Voilà les 
 
 ## Un territoire qui porte son nom ?
 
-Quand le pays est partagé, on trace une frontière pour les fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Elle descend vers la mer. Elle touche « *la limite du Yaflétī* », c'est-à-dire des gens de Yaflét, puis [[Bet-Ḥoron|Béth Ḥořōn]] la basse, puis la ville de [[Gezer|Gèzèř]] (*Josué* 16:3).
+Quand le pays est partagé, on trace une frontière pour les fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Elle descend vers la mer. Elle touche « *la limite du Yaflétī* », c'est-à-dire des gens de Yaflét, puis [[Bet-Ḥoron|Béth Ḥōřōn]] la basse, puis la ville de [[Gezer|Gèzèř]] (*Josué* 16:3).
 
 Ces gens viennent-ils de lui ? Leur nom le fait penser. Mais la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] habite bien plus au septentrion, près de [[Tsor|Tsoř]]. Il a pu y avoir un autre Yaflét, ou une famille partie s'installer loin des siens. Le texte ne donne pas la réponse.
 

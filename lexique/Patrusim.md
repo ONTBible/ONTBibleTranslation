@@ -22,7 +22,7 @@ La table des nations range Pathřusīm parmi les fils de [[Mitsřayim]] (Genèse
 
 Ézéchiel appelle Pathřōs ==le pays d'origine== des [[Mitsrayim|Mitsřīm]] (Ézéchiel 29:14). Jérémie, lui, y trouve les siens. Après la ruine de [[Yerushalayim|Yəřūshālayim]], des Judéens sont allés vivre là, et il leur parle en « *pays de* Pathřōs » (Jérémie 44:1 et 44:15).
 
-Ésaïe voit plus loin. Un jour, **YHWH** étendra la main une seconde fois pour racheter le reste de son peuple, « *d'*[[ʾAssur|ʾAshshūř]] *et de* [[Mitsrayim|Mitsřayim]], *de* Pathřōs *et de* [[Koush|Kūsh]] » (Ésaïe 11:11). Ce sont ==les trois mêmes noms, dans le même ordre==, que dans le titre du roi d'Assyrie. Ce que l'empire énumère pour dire ce qu'il possède, le **nāvīʾ** l'énumère pour dire ==d'où l'on reviendra==.
+Ésaïe voit plus loin. Un jour, **YHWH** étendra la main une seconde fois pour racheter le reste de son peuple, « *d'*[[ʾAssur|ʾAshshūř]] *et de* [[Mitsrayim|Mitsřayim]], *de* Pathřōs *et de* [[Koush|Kūsh]] » (Ésaïe 11:11). Ce sont ==trois noms, [[Mitsrayim|Mitsřayim]], Pathřōs et [[Koush|Kūsh]], dans le même ordre== que dans le titre du roi d'Assyrie. Ce que l'empire énumère pour dire ce qu'il possède, le **nāvīʾ** l'énumère pour dire ==d'où l'on reviendra==.
 
 ## Voir aussi
 

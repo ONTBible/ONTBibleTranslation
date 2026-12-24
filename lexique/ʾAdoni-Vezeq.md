@@ -10,11 +10,11 @@
 
 ## Le **Shém**
 
-(*ʾĂdonī-Vèzèq* / אֲדֹנִי־בֶזֶק). Le nom veut dire « seigneur de Bèzèq ». Bèzèq est la ville où il est vaincu. C'est donc peut-être un titre plutôt qu'un nom.
+(*ʾĂdonī-Vèzèq* / אֲדֹנִי־בֶזֶק). Le nom veut dire « seigneur de [[Bezeq|Bèzèq]] ». [[Bezeq|Bèzèq]] est la ville où il est vaincu. C'est donc peut-être un titre plutôt qu'un nom.
 
 ## La fuite
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] est mort. [[Yehudah|Yəhūdāh]] et [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] montent ensemble contre les gens de [[Kenaʿan|Kənaʿan]] et battent dix mille hommes à Bèzèq. ʾĂdonī-Vèzèq est là. Il s'enfuit, on le poursuit, on le rattrape. On lui coupe les pouces des mains et les gros orteils (*Juges* 1:6).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] est mort. [[Yehudah|Yəhūdāh]] et [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] montent ensemble contre les gens de [[Kenaʿan|Kənaʿan]] et battent dix mille hommes à [[Bezeq|Bèzèq]]. ʾĂdonī-Vèzèq est là. Il s'enfuit, on le poursuit, on le rattrape. On lui coupe les pouces des mains et les gros orteils (*Juges* 1:6).
 
 Le texte n'explique pas ce geste. Sans pouce, un homme ne peut plus guère tenir une arme.
 

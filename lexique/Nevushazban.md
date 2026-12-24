@@ -12,7 +12,7 @@
 
 ## Le **Shém**
 
-(*Nəvūshazbān* / נְבוּשַׁזְבָּן) est un nom de [[Bavel|Bāvèl]]. Il veut dire « Nəvō me délivre ». Nəvō était le dieu des scribes.
+(*Nəvūshazbān* / נְבוּשַׁזְבָּן) est un nom de [[Bavel|Bāvèl]]. Il veut dire « [[Nevo-dieu-de-Bavel|Nəvō]] me délivre ». [[Nevo-dieu-de-Bavel|Nəvō]] était le dieu des scribes.
 
 ## Il délivre un prisonnier
 

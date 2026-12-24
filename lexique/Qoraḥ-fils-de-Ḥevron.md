@@ -22,7 +22,7 @@ Celui-ci n'a rien à voir avec cette histoire. Il est de la tribu de [[Yehudah|Y
 
 Sa maison : [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] son père.
 
-Ses frères : [[Tappuaḥ]], [[Reqem-fils-de-Ḥevron|Řèqèm]] et [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
+Ses frères : [[Tappuaḥ|Tappūaḥ]], [[Reqem-fils-de-Ḥevron|Řèqèm]] et [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
 
 ## Le même nom
 

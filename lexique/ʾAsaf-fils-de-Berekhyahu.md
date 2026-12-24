@@ -37,7 +37,7 @@ Le nom devient celui d'une maison de chantres. Un fils d'ʾĀsāf, [[Yaḥăzī�
 
 ## Voir aussi
 
-Le même **shém** : [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, père de Yōʾāḥ]], dont le fils est chancelier de [[Ḥizqiyyahu|Ḥizqiyyāhū]] ; [[ʾAsaf-gardien-du-parc]], le gardien du *pařdés* du roi de [[Paras|Pāřas]] au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
+Le même **shém** : [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, père de Yōʾāḥ]], dont le fils est chancelier de [[Ḥizqiyyahu|Ḥizqiyyāhū]] ; [[ʾAsaf-gardien-du-parc|ʾĀsāf]], le gardien du *pařdés* du roi de [[Paras|Pāřas]] au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
 
 Avec lui : [[Dāwid]], [[Yedutun|Yədūthūn]]. Ses fils : [[Yaḥăzīʾél]].
 

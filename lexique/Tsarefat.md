@@ -15,7 +15,7 @@
 
 ## Deux morceaux de bois
 
-Il ne pleut plus depuis longtemps. **YHWH** envoie [[ʾEliyyahu|ʾÉliyyāhū]] hors de [[Yisraʾel|Yisřāʾél]], sur la côte, dans une petite ville qui dépend de [[Tsidon|Tsīdōn]]. À la porte, une veuve ramasse du bois. Il lui demande de l'eau, puis un morceau de pain.
+Il ne pleut plus depuis longtemps. **YHWH** envoie [[ʾEliyyahu|ʾÉliyyāhū]] hors de [[Yisraʾel|Yisřāʾél]], sur la côte, dans une petite ville qui dépend de [[Tsidon|Tsīdon]]. À la porte, une veuve ramasse du bois. Il lui demande de l'eau, puis un morceau de pain.
 
 Elle n'a pas de pain. Elle n'a plus que ceci : « *une poignée de farine dans la jarre et un peu d'huile dans la cruche* ». Elle ramasse deux morceaux de bois pour cuire un dernier repas : « *nous le mangerons, et nous mourrons* » (*1 Rois* 17:12).
 
@@ -29,7 +29,7 @@ Ensuite son fils tombe malade et ne respire plus. [[ʾEliyyahu|ʾÉliyyāhū]] l
 
 ## Où c'est
 
-Entre [[Tsidon|Tsīdōn]] et [[Tsor|Tsoř]], au bord de la mer, près du village libanais de Sarafand. Les archéologues ont fouillé la ville ancienne.
+Entre [[Tsidon|Tsīdon]] et [[Tsor|Tsoř]], au bord de la mer, près du village libanais de Sarafand. Les archéologues ont fouillé la ville ancienne.
 
 ## Voir aussi
 
@@ -37,7 +37,7 @@ La femme : [[La-veuve-de-Tsarefat|la veuve de Tsāřəfath]].
 
 Celui qu'elle nourrit : [[ʾEliyyahu|ʾÉliyyāhū]].
 
-Les villes voisines : [[Tsidon|Tsīdōn]] et [[Tsor|Tsoř]].
+Les villes voisines : [[Tsidon|Tsīdon]] et [[Tsor|Tsoř]].
 
 ## D'où nous le savons
 

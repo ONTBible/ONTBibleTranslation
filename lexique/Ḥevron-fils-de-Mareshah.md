@@ -23,7 +23,7 @@ La liste de la famille de [[Kalev-fils-de-Ḥetsron|Kālév]] dit que [[Mareshah
 
 Sa maison : [[Mareshah-pere-de-Ḥevron|Māřéshāh]] son père.
 
-Ses enfants : [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ]], [[Reqem-fils-de-Ḥevron|Řèqèm]] et [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
+Ses enfants : [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ|Tappūaḥ]], [[Reqem-fils-de-Ḥevron|Řèqèm]] et [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
 
 ## Le même nom
 

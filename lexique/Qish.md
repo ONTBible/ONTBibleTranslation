@@ -13,7 +13,7 @@
 
 ## Ce que le corpus en fait
 
-« *Il y avait un homme de [[Binyāmīn]], du nom de Qīsh, fils d'[[ʾAviʾel|ʾĂvīʾél]]* » (*1 Samuel* 9:1). Le texte en fait un **gibbōř** : un homme qui pèse, par son bien et son rang. Il est le père de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** de [[Yisřāʾél]].
+« *Il y avait un homme de [[Binyāmin]], du nom de Qīsh, fils d'[[ʾAviʾel|ʾĂvīʾél]]* » (*1 Samuel* 9:1). Le texte en fait un **gibbōř** : un homme qui pèse, par son bien et son rang. Il est le père de [[Shaʾul-fils-de-Qish|Shāʾūl]], le premier **mèlèkh** de [[Yisřāʾél]].
 
 Son histoire commence par une perte. Ses ânesses se sont égarées. Il dit à son fils : « *Prends avec toi un des garçons, lève-toi, va chercher les ânesses* » (*1 Samuel* 9:3). [[Shaʾul-fils-de-Qish|Shāʾūl]] cherche trois jours, et la recherche le mène au **řoʾèh** [[Shemuʾel|Shəmūʾél]], qui lui dit d'abord : « *Les ânesses, ne t'en mets pas le **lév** en peine, elles sont retrouvées* » (*1 Samuel* 9:20).
 
@@ -33,7 +33,7 @@ D'autres Qīsh, des *ləwiyyīm*, paraissent dans les listes des Chroniques (*1 
 
 ## Voir aussi
 
-Son fils : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Son petit-fils : [[Yehonatan|Yəhōnāthān]]. Sa tribu : [[Binyāmīn]]. Le **řoʾèh** qui retrouve ses ânesses : [[Shemuʾel|Shəmūʾél]]. L'homme de [[Shushan|Shūshan]] qui compte un Qīsh parmi ses pères : [[Mordekhai|Mořdŏkhay]].
+Son fils : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Son petit-fils : [[Yehonatan|Yəhōnāthān]]. Sa tribu : [[Binyāmin]]. Le **řoʾèh** qui retrouve ses ânesses : [[Shemuʾel|Shəmūʾél]]. L'homme de [[Shushan|Shūshan]] qui compte un Qīsh parmi ses pères : [[Mordekhai|Mořdŏkhay]].
 
 ## Le même nom
 

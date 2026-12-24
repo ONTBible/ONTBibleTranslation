@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Séʿīř* / שֵׂעִיר) — un pays de montagnes, au midi de la mer du Sel.
+(*Séʿīř* / שֵׂעִיר) — un pays de montagnes, au midi de la mer de Sel.
 
 Son nom ressemble beaucoup à *sāʿīř*, le bouc, ==« le velu »==. Peut-être une montagne couverte de broussailles, comme une bête de son poil. ==Les savants n'en sont pas sûrs.==
 

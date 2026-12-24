@@ -13,7 +13,7 @@
 
 ## L'homme de Botsqath
 
-ʿĂdāyāh habite Botsqath. C'est une ville de [[Yehudah|Yəhūdāh]], citée ailleurs entre [[Lakhish|Lākhīsh]] et [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Josué* 15:39). Sa fille [[Yedidah|Yədīdāh]] a épousé le **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
+ʿĂdāyāh habite [[Botsqat|Botsqath]]. C'est une ville de [[Yehudah|Yəhūdāh]], citée ailleurs entre [[Lakhish|Lākhīsh]] et [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Josué* 15:39). Sa fille [[Yedidah|Yədīdāh]] a épousé le **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
 
 Leur fils [[Yoʾshiyyahu|Yoʾshiyyāhū]] devient **mèlèkh** à huit ans. ʿĂdāyāh est donc le grand-père d'un roi enfant. On ne le connaît que par cette phrase (*2 Rois* 22:1).
 

@@ -34,7 +34,7 @@ Le passage parle d'un homme mené à la mort comme une brebis, sans ouvrir la bo
 
 ## Une maison à Kaisareia
 
-Filippos se retrouve à [[ʾAshdod|ʾAshdōd]], puis va de ville en ville jusqu'à Kaisareia, au bord de la mer.
+Filippos se retrouve à [[ʾAshdod|ʾAshdōd]], puis va de ville en ville jusqu'à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], au bord de la mer.
 
 Bien des années après, [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons logent chez lui. Il est appelé « *celui qui porte l'annonce, l'un des Sept* » (*Actes* 21:8). Il a quatre filles, non mariées, qui parlent comme des **nəvīʾīm** : elles portent la parole d'**ʾĔlohīm** (*Actes* 21:9).
 

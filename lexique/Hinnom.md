@@ -18,7 +18,7 @@ Le grec en a fait *geenna* — d'où le français « géhenne ».
 
 Un ravin profond qui ==enveloppe la ville par l'occident et par le midi==, avant de rejoindre le [[Qidron|Qidřōn]]. Au-dessus, les murs ; dans ses flancs, des tombes creusées dans le roc. C'est là, à l'endroit qu'on appelle aujourd'hui Ketef Hinnom, qu'on a retrouvé deux petits rouleaux d'argent gravés vers l'an 600, avec les mots de *Nombres* 6:24-26 : « *que* **YHWH** *te dote et te garde* ».
 
-C'est d'abord ==une frontière==. Celle de [[Yehudah|Yəhūdāh]] et de [[Binyāmīn]] passe au fond de la vallée, « *jusqu'à l'épaule du* [[Yevousi|Yəvūsī]], *au midi — c'est* [[Yerushalayim|Yəřūshālayim]] » (*Josué* 15:8). Au retour d'exil, [[Yehudah|Yəhūdāh]] s'établit encore « de [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]] jusqu'à la vallée de Hinnom » (*Néhémie* 11:30).
+C'est d'abord ==une frontière==. Celle de [[Yehudah|Yəhūdāh]] et de [[Binyāmin]] passe au fond de la vallée, « *jusqu'à l'épaule du* [[Yevousi|Yəvūsī]], *au midi — c'est* [[Yerushalayim|Yəřūshālayim]] » (*Josué* 15:8). Au retour d'exil, [[Yehudah|Yəhūdāh]] s'établit encore « de [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]] jusqu'à la vallée de Hinnom » (*Néhémie* 11:30).
 
 ### La vallée où l'on brûle
 
@@ -50,7 +50,7 @@ Ce qu'elle n'est pas : le **Shəʾōl**.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît treize fois, en onze versets : *Josué* 15:8 et 18:16, *2 Rois* 23:10, *Jérémie* 7, 19 et 32, *Néhémie* 11:30, *2 Chroniques* 28:3 et 33:6.
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. *Geenna* y paraît douze fois. Le **Shəʾōl** y a son propre mot, *hadēs*.
-- [« Hinnom, Valley of », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/H/hinnom-valley-of.html), 1915. Le sens du nom est inconnu ; la vallée est le Wādī er-Rabābī, au midi de la vieille ville.
+- [« Hinnom, Valley of », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/H/hinnom-valley-of.html), 1939. Le sens du nom est inconnu ; la vallée est le Wādī er-Rabābī, au midi de la vieille ville.
 - [Les rouleaux d'argent de Ketef Hinnom](https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/), trouvés par Gabriel Barkay en 1979 dans une chambre funéraire ; Center for Online Judaic Studies.
 - [R. H. Charles, *The Book of Enoch*](http://www.pseudepigrapha.com/pseudepigrapha/enoch.htm), 1917, chapitres 26 et 27.
 

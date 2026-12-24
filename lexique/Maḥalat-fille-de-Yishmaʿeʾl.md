@@ -13,7 +13,7 @@
 
 ## Une troisième femme pour plaire au père
 
-[[ʾEdom|ʿÉsāw]] a déjà deux femmes, prises chez les gens de [[Kenaʿan|Kənaʿan]]. Un jour, il comprend que son père [[Yitsḥaq|Yitsḥāq]] ne les supporte pas (*Genèse* 28:8). Son frère vient de partir chercher une **ʾishshāh** dans la parenté. [[ʿEsaw|ʿÉsāw]] fait un peu la même chose : il va chez son oncle [[Yishmaʿeʾl|Yishmāʿéʾl]] et prend sa fille Maḥălath, « *en plus de ses femmes* » (*Genèse* 28:9).
+[[ʿEsaw|ʿÉsāw]] a déjà deux femmes, prises chez les gens de [[Kenaʿan|Kənaʿan]]. Un jour, il comprend que son père [[Yitsḥaq|Yitsḥāq]] ne les supporte pas (*Genèse* 28:8). Son frère vient de partir chercher une **ʾishshāh** dans la parenté. [[ʿEsaw|ʿÉsāw]] fait un peu la même chose : il va chez son oncle [[Yishmaʿeʾl|Yishmāʿéʾl]] et prend sa fille Maḥălath, « *en plus de ses femmes* » (*Genèse* 28:9).
 
 Il ne renvoie donc pas les deux autres. Et le texte ne dit pas si son père fut content.
 
@@ -29,7 +29,7 @@ Sa maison : [[Yishmaʿeʾl|Yishmāʿéʾl]] son père.
 
 Ses frères : [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]] et [[Qedmah|Qédmāh]].
 
-Son **ʾīsh** : [[ʾEdom|ʿÉsāw]].
+Son **ʾīsh** : [[ʿEsaw|ʿÉsāw]].
 
 Son fils : [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]].
 

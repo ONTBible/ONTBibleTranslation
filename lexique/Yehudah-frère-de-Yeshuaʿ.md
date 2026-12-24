@@ -42,7 +42,7 @@ Sous l'empereur *Domitianus* (Domitien), on dénonce les petits-fils de Yəhūd�
 
 ## Voir aussi
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, fils de Yaʿăqov]], le fils de [[Leʾah|Léʾāh]] dont il porte le **shém** ; [[Yehudah|Yəhūdāh]], la tribu et le pays qui le portent aussi. [[Yehudah-ʾIsh-Qeriyyot]], l'autre [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] des *Bəsōřōth*, à ne pas confondre avec lui.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, fils de Yaʿăqov]], le fils de [[Leʾah|Léʾāh]] dont il porte le **shém** ; [[Yehudah|Yəhūdāh]], la tribu et le pays qui le portent aussi. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]], l'autre [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] des *Bəsōřōth*, à ne pas confondre avec lui.
 
 Sa maison : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], son frère ; [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], le frère par qui il se nomme ; [[Miryam-mère-de-Yeshuaʿ|Miřyām]] ; [[Natsrat|Nātsəřath]], le village.
 

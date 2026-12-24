@@ -25,7 +25,7 @@ Pour les gens de [[Yisraʾel|Yisřāʾél]], c'était loin. « *L'entrée de �
 
 [[ʾAssur|ʾAshshūř]] finit par la prendre. Son envoyé, le [[Ravshaqeh|Řavshāqéh]], s'en moque sous les murs de [[Yerushalayim|Yəřūshālayim]] : « *Où sont les dieux de Ḥămāth et* d'[[ʾArpad|ʾAřpād]] ? » (*2 Rois* 18:34).
 
-Des gens de Ḥămāth sont déplacés dans les villes de [[Shomron|Shoməřōn]], à la place des exilés. Ils y apportent leur dieu, ʾĂshīmāʾ (*2 Rois* 17:24-30). ==On vidait une ville pour en remplir une autre.==
+Des gens de Ḥămāth sont déplacés dans les villes de [[Shomron|Shoməřōn]], à la place des exilés. Ils y apportent leur dieu, [[ʾAshimaʾ|ʾĂshīmāʾ]] (*2 Rois* 17:24-30). ==On vidait une ville pour en remplir une autre.==
 
 ## Les jours de Řivlāh
 

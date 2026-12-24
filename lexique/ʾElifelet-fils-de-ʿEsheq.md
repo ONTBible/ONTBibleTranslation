@@ -19,7 +19,7 @@ L'aîné aura des fils connus comme archers. Du plus jeune, on n'apprend rien de
 
 ## Voir aussi
 
-Sa maison : [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]] son père.
+Sa maison : [[ʿEsheq|ʿÉshèq]] son père.
 
 Ses frères : [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] et [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]].
 

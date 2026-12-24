@@ -19,7 +19,7 @@
 
 À [[Yerushalayim|Yəřūshālayim]], au lever du jour, des femmes portent des aromates au tombeau. Il est ouvert, et le corps n'y est plus. Deux hommes aux habits éclatants leur disent que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est vivant.
 
-*Luc* nomme alors trois d'entre elles : [[Miryam-de-Migdal|Miřyām de Magdala]], Yōḥānāh et [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām, mère de Yaʿăqov]]. Elles racontent tout aux **shəlīḥīm**, les envoyés. ==Eux trouvent que ce sont des paroles en l'air, et ne les croient pas== (*Luc* 24:10-11).
+*Luc* nomme alors trois d'entre elles : [[Miryam-de-Migdal|Miřyām de Migdāl]], Yōḥānāh et [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām, mère de Yaʿăqov]]. Elles racontent tout aux **shəlīḥīm**, les envoyés. ==Eux trouvent que ce sont des paroles en l'air, et ne les croient pas== (*Luc* 24:10-11).
 
 ## Voir aussi
 

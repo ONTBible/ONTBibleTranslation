@@ -19,11 +19,11 @@ Trois hommes montent, « *aux yeux de toute l'assemblée* » : [[ʾAharon|ʾAh
 
 ==Trois sont montés, deux redescendent, et le fils porte les habits du père.== Le peuple comprend. Il pleure [[ʾAharon|ʾAhăřon]] trente jours (20:29).
 
-[[ʾAharon|ʾAhăřon]] avait cent vingt-trois ans (33:39). *Deutéronome* 10:6 place sa mort à Mōséřāh. On ne sait pas comment les deux noms s'accordent.
+[[ʾAharon|ʾAhăřon]] avait cent vingt-trois ans (33:39). *Deutéronome* 10:6 place sa mort à [[Moserot|Mōséřāh]]. On ne sait pas comment les deux noms s'accordent.
 
 ## L'autre Hoř
 
-Une seconde montagne du même nom sert de repère à la frontière du septentrion, entre la grande mer et [[Levoʾ-Ḥamat|Ləvoʾ Ḥămāth]] (*Nombres* 34:7-8).
+Une seconde montagne du même nom sert de repère à la frontière du septentrion, entre la grande mer et [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]] (*Nombres* 34:7-8).
 
 ## Où elle se trouve
 

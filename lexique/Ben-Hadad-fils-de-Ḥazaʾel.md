@@ -16,7 +16,7 @@
 
 Pendant des années, [[Ḥazaʾel|Ḥăzāʾél]] puis son fils Bèn-Hădad tiennent [[Yisraʾel|Yisřāʾél]] sous leur main (*2 Rois* 13:3). Des villes changent de maître, et l'armée de [[Yisraʾel|Yisřāʾél]] n'est presque plus rien.
 
-À la mort de son père, Bèn-Hădad devient **mèlèkh** à [[Dammeseq|Dammèsèq]]. Le vent tourne. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], le bat trois fois et reprend les villes que [[Ḥazaʾel|Ḥăzāʾél]] avait enlevées à son père (*2 Rois* 13:24-25).
+À la mort de son père, Bèn-Hădad devient **mèlèkh** à [[Dammeseq|Dammèsèq]]. Le vent tourne. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], le bat trois fois et reprend les villes que [[Ḥazaʾel|Ḥăzāʾél]] avait enlevées au père de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] (*2 Rois* 13:24-25).
 
 ## Des palais en feu
 

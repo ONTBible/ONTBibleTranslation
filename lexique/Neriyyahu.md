@@ -45,7 +45,7 @@ Où sombre le livre : le [[Prat|Pəřāth]], à [[Bāvèl]].
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix fois, toutes dans *Jérémie* : sept fois *Néřiyyāh*, trois fois *Néřiyyāhū*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נֵרִיָּהוּ : le père de Bāřūkh et de Səřāyāh.
-- [Hershel Shanks, *Six Biblical Signatures*](https://cojs.org/six-biblical-signatures/), pour le sceau de Səřāyāhū, publié par Nahman Avigad en 1978. On connaît aussi deux empreintes au nom de « *Bèrèkhyāhū fils de Néřiyyāhū, le scribe* ». Leur authenticité est [contestée depuis 2014](https://repositorio.uca.edu.ar/bitstream/123456789/7509/4/authenticity-berekhyahu-bullae.pdf), et nous ne nous appuyons pas dessus.
+- [Hershel Shanks, *Six Biblical Signatures*](https://cojs.org/six-biblical-signatures/), pour le sceau de Səřāyāhū, publié par Nahman Avigad en 1978. On connaît aussi deux empreintes au nom de « *Bèřèkhyāhū fils de Néřiyyāhū, le scribe* ». Leur authenticité est [contestée depuis 2014](https://repositorio.uca.edu.ar/bitstream/123456789/7509/4/authenticity-berekhyahu-bullae.pdf), et nous ne nous appuyons pas dessus.
 
 ## Formes
 

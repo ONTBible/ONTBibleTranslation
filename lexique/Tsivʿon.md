@@ -15,7 +15,7 @@
 
 ## Le grand-père d'une épouse
 
-Tsivʿōn est nommé parce que sa petite-fille [[ʾOholivamah|ʾOhŏlīvāmāh]] épouse [[ʾEdom|ʿÉsāw]] (*Genèse* 36:2). Il a des ânes, que son fils [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]] mène paître au désert (*Genèse* 36:24).
+Tsivʿōn est nommé parce que sa petite-fille [[ʾOholivamah|ʾOhŏlīvāmāh]] épouse [[ʿEsaw|ʿÉsāw]] (*Genèse* 36:2). Il a des ânes, que son fils [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]] mène paître au désert (*Genèse* 36:24).
 
 De quel peuple est-il ? Un verset l'appelle [[Ḥiwwi|Ḥiwwī]] (*Genèse* 36:2). Un peu plus loin, Tsivʿōn est un fils de [[Seʿir|Séʿīř]], un [[Ḥorim|Ḥořī]], et l'un des chefs de la montagne (*Genèse* 36:20 ; 36:29). Les deux mots se ressemblent beaucoup en hébreu. Le texte garde les deux.
 

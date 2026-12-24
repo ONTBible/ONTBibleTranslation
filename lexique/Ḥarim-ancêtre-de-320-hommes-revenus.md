@@ -14,7 +14,7 @@
 
 ## Au milieu des villes
 
-La liste du retour de [[Bavel|Bāvèl]] range d'abord les gens par famille, puis par ville : ceux de [[Beit-Leḥem|Béth Lèḥèm]], ceux de [[Bet-ʾEl|Bèthʾél]]. Les fils de Ḥāřim arrivent tard, au milieu des noms de villes : 320 hommes (*Esdras* 2:32 ; *Néhémie* 7:35). Quelques lignes plus loin, la liste compte d'autres fils de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], 1 017 hommes. Ceux-là sont des **kohănīm**, qui servent au sanctuaire (*Esdras* 2:39). Il ne faut pas confondre les deux familles.
+La liste du retour de [[Bavel|Bāvèl]] range d'abord les gens par famille, puis par ville : ceux de [[Beit-Leḥem|Béth Lèḥèm]], ceux de [[Bet-ʾEl|Béth-ʾÉl]]. Les fils de Ḥāřim arrivent tard, au milieu des noms de villes : 320 hommes (*Esdras* 2:32 ; *Néhémie* 7:35). Quelques lignes plus loin, la liste compte d'autres fils de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], 1 017 hommes. Ceux-là sont des **kohănīm**, qui servent au sanctuaire (*Esdras* 2:39). Il ne faut pas confondre les deux familles.
 
 ## Le même nom
 

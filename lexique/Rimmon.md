@@ -14,7 +14,7 @@
 
 ## Un homme de Bəʾéřōth
 
-Řimmōn habite [[Beʾerot|Bəʾéřōth]], ou en est originaire. La ville est comptée dans la tribu de [[Binyamin|Binyāmin]], mais ses premiers habitants étaient d'un autre peuple : ils avaient conclu un accord avec [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], avec ceux de [[Givʿon|Givʿōn]] (*Josué* 9:17). Le récit précise qu'ils se sont enfuis à [[Gittayim|Gittāyim]] et qu'ils y vivent en étrangers (*2 Samuel* 4:3).
+Řimmōn habite [[Beʾerot|Bəʾéřōth]], ou en est originaire. La ville est comptée dans la tribu de [[Binyamin|Binyāmin]], mais ses premiers habitants étaient d'un autre peuple : ils avaient conclu un accord avec [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], avec ceux de [[Givʿon|Givʿōn]] (*Josué* 9:17). Le récit précise qu'ils se sont enfuis à [[Gittayim]] et qu'ils y vivent en étrangers (*2 Samuel* 4:3).
 
 ## Le père de deux meurtriers
 

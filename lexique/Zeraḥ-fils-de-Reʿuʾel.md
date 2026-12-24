@@ -13,7 +13,7 @@
 
 ## Deux cousins du même nom
 
-[[ʾEdom|ʿÉsāw]] et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sont jumeaux. Des deux côtés, un petit-fils s'appelle Zèřaḥ. Chez [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le plus connu est [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], le fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Chez [[ʿEsaw|ʿÉsāw]], c'est celui-ci, le deuxième fils de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genèse* 36:13).
+[[ʿEsaw|ʿÉsāw]] et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sont jumeaux. Des deux côtés, un petit-fils s'appelle Zèřaḥ. Chez [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le plus connu est [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], le fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Chez [[ʿEsaw|ʿÉsāw]], c'est celui-ci, le deuxième fils de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genèse* 36:13).
 
 Il devient *ʾallūf*, chef de clan, dans le pays d'[[ʾEdom|ʾĔdōm]] (*Genèse* 36:17). *1 Chroniques* 1:37 le nomme encore entre [[Naḥat-fils-de-Reʿuʾel|Naḥath]] et [[Shammah-fils-de-Reʿuʾel|Shammāh]].
 

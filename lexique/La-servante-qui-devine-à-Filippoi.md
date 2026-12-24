@@ -2,7 +2,7 @@
 
 ## Elle rapporte de l'argent
 
-À Filippoi, en Macédoine, une jeune servante devine l'avenir. Une **řūaḥ** la tient. Le grec l'appelle un « *souffle python* » : Python était le serpent de Delphes, là où les Grecs allaient consulter leur dieu. Les gens paient pour ses réponses, et l'argent va à ses maîtres (*Actes* 16:16). Elle en a plusieurs. Le texte ne donne pas son nom.
+À [[Filippoi]], en Macédoine, une jeune servante devine l'avenir. Une **řūaḥ** la tient. Le grec l'appelle un « *souffle python* » : Python était le serpent de Delphes, là où les Grecs allaient consulter leur dieu. Les gens paient pour ses réponses, et l'argent va à ses maîtres (*Actes* 16:16). Elle en a plusieurs. Le texte ne donne pas son nom.
 
 ## Elle crie derrière eux
 

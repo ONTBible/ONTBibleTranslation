@@ -18,7 +18,7 @@
 
 [[Naḥor-fils-de-Teraḥ|Nāḥōř]] a une **ʾishshāh**, [[Milkah|Milkāh]], et une concubine, une femme de rang inférieur dans la maison : c'est Řəʾūmāh. La nouvelle qu'on porte à [[ʾAvraham|ʾAvřāhām]] parlait de [[Milkah|Milkāh]] et de ses huit fils. Řəʾūmāh vient ensuite, en un seul verset : « *elle enfanta, elle aussi* » (*Genèse* 22:24). Quatre noms suivent.
 
-Avec elle, [[Naḥor-fils-de-Teraḥ|Nāḥōř]] a douze enfants dans cette liste.
+Avec ses quatre enfants, [[Naḥor-fils-de-Teraḥ|Nāḥōř]] en a douze dans cette liste.
 
 ## Voir aussi
 

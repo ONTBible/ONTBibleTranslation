@@ -21,7 +21,7 @@ Le livre des *Rois* le juge en une ligne. Il a fait ce qui est **řaʿ**, comme 
 
 ## Les frontières retrouvées
 
-Pourtant, sous son règne, le pays retrouve ses anciennes limites, depuis [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]], au septentrion, jusqu'à la mer du Sel, la mer Morte. Un **nāvīʾ** l'avait annoncé : [[Yonah|Yōnāh]], fils d'[[ʾAmittay|ʾĂmittay]] (*2 Rois* 14:25).
+Pourtant, sous son règne, le pays retrouve ses anciennes limites, depuis [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]], au septentrion, jusqu'à la mer de Sel, la mer Morte. Un **nāvīʾ** l'avait annoncé : [[Yonah|Yōnāh]], fils d'[[ʾAmittay|ʾĂmittay]] (*2 Rois* 14:25).
 
 Le texte en donne la raison. ==**YHWH** a vu la misère de [[Yisraʾel|Yisřāʾél]], « *très amère* », et personne pour l'aider.== Il les a sauvés par la main de Yāřovʿām (*2 Rois* 14:26-27). *2 Rois* 14:28 ajoute qu'il a repris [[Dammeseq|Dammèsèq]] et [[Ḥamat|Ḥămāth]].
 

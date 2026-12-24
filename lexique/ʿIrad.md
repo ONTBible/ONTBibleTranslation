@@ -22,7 +22,7 @@ Il est ==un maillon==. La lignée passe par lui pour arriver à [[Lamekh-fils-de
 
 ## Un nom qui a bougé
 
-Les traducteurs grecs écrivent *Gaïdad*. Le *g* du début rend l'*ʿayin*, comme dans « Gaza », que l'hébreu écrit *ʿAzzāh*. Le milieu, *-dad* au lieu de *-řād*, vient sans doute d'un ř lu comme un d : en hébreu, ר et ד se ressemblent beaucoup.
+Les traducteurs grecs écrivent *Gaïdad*. Le *g* du début rend l'*ʿayin*, comme dans « Gaza », que l'hébreu écrit *ʿAzzāh*. La fin, *-dad* au lieu de *-řād*, vient sans doute d'un ř lu comme un d : en hébreu, ר et ד se ressemblent beaucoup.
 
 ## Voir aussi
 

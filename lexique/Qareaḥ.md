@@ -15,7 +15,7 @@
 
 ## Nommé derrière son fils
 
-Qāřéaḥ n'agit jamais dans le récit. Son nom revient pourtant quatorze fois, toujours dans la même formule : « [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] *fils de Qāřéaḥ* ».
+Qāřéaḥ n'agit jamais dans le récit. Son nom revient pourtant quatorze fois, presque toujours dans la même formule : « [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] *fils de Qāřéaḥ* ».
 
 En hébreu, le nom du père aide à savoir de qui l'on parle. Beaucoup d'hommes s'appellent Yōḥānān. Celui-ci est le fils de Qāřéaḥ, et le texte le répète presque à chaque fois. On ne sait rien d'autre du père : ni sa ville, ni son métier, ni s'il vivait encore.
 

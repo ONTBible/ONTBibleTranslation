@@ -36,7 +36,7 @@ Une seule voix emploie un autre mot au milieu de cette querelle, et c'est celle 
 
 Puis [[Hāgāř]] sort au matin, avec du pain et une outre d'eau. L'eau finit. Elle couche l'enfant sous un arbuste et va s'asseoir à une portée d'arc, parce qu'elle ne veut pas le voir mourir.
 
-Dans ces trois versets, ==le texte cesse de dire « le fils »==. Il dit *ha-yèlèd*, trois fois de suite. Il n'y a plus personne à qui appartenir, plus personne pour se le disputer. Il reste ==qu'il a été enfanté==, et qu'il est là.
+Dans ces trois versets, ==le texte cesse de dire « le fils »==. Il dit *ha-yèlèd*, trois fois de suite. Plus personne ne demande à qui il est, plus personne ne se le dispute. Il reste ==qu'il a été enfanté==, et qu'il est là.
 
 Puis **ʾĔlohīm** entend une voix. Et de ce moment jusqu'à la fin du chapitre, il est *ha-naʿař* — et le texte dit qu'il ==grandit==.
 

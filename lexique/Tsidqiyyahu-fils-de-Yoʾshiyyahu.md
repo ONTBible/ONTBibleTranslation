@@ -30,7 +30,7 @@ Le verbe est *kāřath*, couper, et le rite le dit : on a coupé un veau en deux
 
 ## Le roi qui demande à couvert
 
-Quatre fois il fait demander [[Yirmeyahu|Yiřməyāhū]]. Deux fois par des envoyés, dont le **kohén** [[Tsefanyah|Tsəfanyāh]] : *peut-être **YHWH** fera-t-il pour nous selon tous ses prodiges* (*Jérémie* 21:1-2) ; *prie pour nous* (37:3).
+Quatre fois il fait demander [[Yirmeyahu|Yiřməyāhū]]. Deux fois par des envoyés, dont le **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] : *peut-être **YHWH** fera-t-il pour nous selon tous ses prodiges* (*Jérémie* 21:1-2) ; *prie pour nous* (37:3).
 
 Puis il le fait chercher dans la maison-citerne où on l'a jeté, et l'interroge chez lui, ==dans le **séthèř**==, à couvert : « *Y a-t-il un* **Dāvāř** *de la part de* **YHWH** *?* » — « *Il y en a un : tu seras livré dans la main du roi de [[Bavel|Bāvèl]]* » (37:17). Il le fait garder dans la cour de la garde, et lui donne chaque jour ==un pain de la rue des boulangers==, tant qu'il reste du pain dans la ville (37:21).
 
@@ -56,7 +56,7 @@ Le même **shém**, porté par un autre : [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidq
 
 Sa maison : [[Yoʾshiyyāhū]] son père, [[Yehoyaqim|Yəhōyāqīm]] son frère, [[Dāwid]] son ancêtre.
 
-Au temps de son règne : [[Yirmeyahu|Yiřməyāhū]], qu'il interroge à couvert ; [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], qui brise le joug la quatrième année ; [[Tsefanyah|Tsəfanyāh]], par qui il fait demander ; [[Nevukhadnettsar|Nəvūkhadnètstsař]], qui le nomme et qui l'aveugle.
+Au temps de son règne : [[Yirmeyahu|Yiřməyāhū]], qu'il interroge à couvert ; [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], qui brise le joug la quatrième année ; [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], par qui il fait demander ; [[Nevukhadnettsar|Nəvūkhadnètstsař]], qui le nomme et qui l'aveugle.
 
 Un autre nom posé par [[Bavel|Bāvèl]] : celui de [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]]. À l'un, [[Bavel|Bāvèl]] donne un nom qui dit *Yāh* ; à l'autre, elle en retire un. Le texte ne rapproche pas les deux.
 

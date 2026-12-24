@@ -61,7 +61,7 @@ Ses haltes : [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkhèm]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Son nom y paraît trois cent quarante-neuf fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées עָקֵב et עָקַב, pour le talon et pour le verbe. Pour le sens « supplanter » : ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987.
 - [« Jacob », *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jacob), pour l'autre sens du nom, « Dieu protège », et pour les noms babyloniens semblables.
-- [*International Standard Bible Encyclopedia*, article « Dew »](https://www.internationalstandardbible.com/D/dew.html), 1915, pour la rosée d'été.
+- [*International Standard Bible Encyclopedia*, article « Dew »](https://www.internationalstandardbible.com/D/dew.html), 1939, pour la rosée d'été.
 
 ## Source
 

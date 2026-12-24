@@ -15,7 +15,7 @@
 
 ## Des gens qu'on déplace
 
-[[ʾAssur|ʾAshshūř]] a pris le royaume de [[Shomron|Shoməřōn]] et emmené ses habitants. Pour remplir les villes vides, son roi y installe des gens d'ailleurs : de [[Bavel|Bāvèl]], de [[Kutah|Kūthāh]], de ʿAwwāʾ, de [[Ḥamat|Ḥămāth]] et de Səfařwayim (*2 Rois* 17:24).
+[[ʾAssur|ʾAshshūř]] a pris le royaume de [[Shomron|Shoməřōn]] et emmené ses habitants. Pour remplir les villes vides, son roi y installe des gens d'ailleurs : de [[Bavel|Bāvèl]], de [[Kutah|Kūthāh]], de [[ʿAwwaʾ|ʿAwwāʾ]], de [[Ḥamat|Ḥămāth]] et de Səfařwayim (*2 Rois* 17:24).
 
 Chacun apporte ses dieux. Les Səfařwīm en ont deux, [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]] et [[ʿAnammelekh-dieu-des-gens-de-Sefarwayim|ʿĂnammèlèkh]], et ==ils brûlent leurs fils au feu pour eux== (*2 Rois* 17:31).
 

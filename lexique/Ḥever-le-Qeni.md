@@ -14,7 +14,7 @@
 
 ## Une tente à l'écart
 
-Les [[Qeni|Qénī]] descendent de la belle-famille de [[Mosheh|Moshèh]]. Ḥèvèř est l'un d'eux, mais il s'est séparé des siens. Il a planté sa tente loin d'eux, près d'un grand arbre, du côté de Qèdèsh (*Juges* 4:11).
+Les [[Qeni|Qénī]] descendent de la belle-famille de [[Mosheh|Moshèh]]. Ḥèvèř est l'un d'eux, mais il s'est séparé des siens. Il a planté sa tente loin d'eux, près d'un grand arbre, du côté de [[Qedesh-de-Naftali|Qèdèsh]] (*Juges* 4:11).
 
 Le récit donne ce détail au milieu des préparatifs d'une bataille, sans l'expliquer. On le comprend six versets plus loin : le chef vaincu va passer par là.
 

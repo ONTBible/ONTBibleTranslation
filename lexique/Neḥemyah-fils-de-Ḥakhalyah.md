@@ -78,7 +78,7 @@ Deux autres personnes le portent.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît huit fois, pour trois hommes. Celui-ci y est nommé cinq fois ; ailleurs il dit « je ».
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées נְחֶמְיָה, « Yāh console », et תִּרְשָׁתָא, le titre du gouverneur perse en Juda.
-- [« Tirshatha », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/T/tirshatha.html), 1915, pour les explications du titre, perses ou babyloniennes.
+- [« Tirshatha », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/T/tirshatha.html), 1939, pour les explications du titre, perses ou babyloniennes.
 - [*Trésor de la langue française*, « paradis »](https://www.cnrtl.fr/etymologie/paradis) : le grec *paradeisos*, le parc des rois perses, est emprunté à l'iranien.
 
 ## Source

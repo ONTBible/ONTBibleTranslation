@@ -2,7 +2,7 @@
 
 ## Amené par d'autres
 
-La Dekapolis, « les dix villes », est une région à l'orient du lac de [[Galil|Gālīl]]. On y amène à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] un homme qui n'entend pas et qui parle avec peine. Ce sont les autres qui demandent pour lui : qu'il pose la main sur lui (*Marc* 7:32). Le texte ne dit pas son nom. *Marc* est le seul à raconter cette histoire.
+La [[Dekapolis]], « les dix villes », est une région à l'orient du lac de [[Galil|Gālīl]]. On y amène à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] un homme qui n'entend pas et qui parle avec peine. Ce sont les autres qui demandent pour lui : qu'il pose la main sur lui (*Marc* 7:32). Le texte ne dit pas son nom. *Marc* est le seul à raconter cette histoire.
 
 ## Des gestes qu'il peut comprendre
 

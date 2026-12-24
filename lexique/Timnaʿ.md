@@ -13,7 +13,7 @@
 
 ## La concubine d'ʾĔlīfaz
 
-Timnāʿ vit au pays de [[Seʿir|Séʿīř]], là où [[ʾEdom|ʿÉsāw]] est venu s'installer. Le fils aîné de [[ʿEsaw|ʿÉsāw]], [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], la prend pour concubine : une femme de rang inférieur dans la maison.
+Timnāʿ vit au pays de [[Seʿir|Séʿīř]], là où [[ʿEsaw|ʿÉsāw]] est venu s'installer. Le fils aîné de [[ʿEsaw|ʿÉsāw]], [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], la prend pour concubine : une femme de rang inférieur dans la maison.
 
 Elle lui donne un fils, [[ʿAmaleq|ʿĂmāléq]] (*Genèse* 36:12). La liste s'arrête exprès pour le dire, alors qu'elle ne parle pas de la mère des autres fils. Un peuple portera le nom de cet enfant, et ce peuple fera la guerre à [[Yisraʾel|Yisřāʾél]] dès la sortie de [[Mitsrayim|Mitsřayim]] (*Exode* 17:8).
 

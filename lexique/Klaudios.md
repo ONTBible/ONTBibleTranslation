@@ -12,13 +12,13 @@
 
 ## La famine
 
-À Antiokheia, un **nāvīʾ** nommé [[Agabos]] annonce une grande famine. Le livre des *Actes* ajoute : « *elle eut lieu sous Klaudios* » (*Actes* 11:28). Les disciples de la ville n'attendent pas. Chacun donne selon ce qu'il a, et l'argent part pour les frères de [[Yehudah|Yəhūdāh]].
+À [[Antiokheia-de-Syrie|Antiokheia]], un **nāvīʾ** nommé [[Agabos]] annonce une grande famine. Le livre des *Actes* ajoute : « *elle eut lieu sous Klaudios* » (*Actes* 11:28). Les disciples de la ville n'attendent pas. Chacun donne selon ce qu'il a, et l'argent part pour les frères de [[Yehudah|Yəhūdāh]].
 
 ## Dehors, tous les Yəhūdīm
 
 Klaudios ordonne à tous les [[Yehudah|Yəhūdīm]] de quitter [[Rome|Rōmē]] (*Actes* 18:2). Le texte ne dit pas pourquoi.
 
-==Cet ordre jette sur les routes un homme et sa **ʾishshāh** : [[Akulas]] et [[Priskilla]].== Ils quittent l'Italie et s'installent à Korinthos. C'est là que [[Shaʾul-de-Tarsos|Shāʾūl]] les rencontre et travaille avec eux.
+==Cet ordre jette sur les routes un homme et sa **ʾishshāh** : [[Akulas]] et [[Priskilla]].== Ils quittent l'Italie et s'installent à [[Korinthos]]. C'est là que [[Shaʾul-de-Tarsos|Shāʾūl]] les rencontre et travaille avec eux.
 
 ## Accusés de trahir César
 
@@ -26,7 +26,7 @@ Klaudios ordonne à tous les [[Yehudah|Yəhūdīm]] de quitter [[Rome|Rōmē]] (
 
 ## « J'en appelle à César »
 
-Bien plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier à Kaisareia. Le gouverneur [[Festos|Fēstos]] lui propose d'être jugé à [[Yerushalayim|Yəřūshālayim]]. Il refuse : « *J'en appelle à César* » (*Actes* 25:11). Un citoyen romain peut demander à être jugé par l'empereur. [[Festos|Fēstos]] répond : « *À César tu iras* » (*Actes* 25:12). C'est pour cela que [[Shaʾul-de-Tarsos|Shāʾūl]] prend la mer vers [[Rome|Rōmē]].
+Bien plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier à [[Kaisareia-au-bord-de-la-mer|Kaisareia]]. Le gouverneur [[Festos|Fēstos]] lui propose d'être jugé à [[Yerushalayim|Yəřūshālayim]]. Il refuse : « *J'en appelle à César* » (*Actes* 25:11). Un citoyen romain peut demander à être jugé par l'empereur. [[Festos|Fēstos]] répond : « *À César tu iras* » (*Actes* 25:12). C'est pour cela que [[Shaʾul-de-Tarsos|Shāʾūl]] prend la mer vers [[Rome|Rōmē]].
 
 Ces chapitres disent seulement « César ». Ils ne donnent pas son nom. Il s'agit peut-être déjà de [[Neron|Nerōn]], l'empereur suivant.
 

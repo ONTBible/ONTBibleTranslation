@@ -57,4 +57,4 @@ Trois autres personnes le portent.
 
 — · חֲנוֹךְ
 
-Les dictionnaires donnent un seul numéro à ce nom, 2585, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.
+Les dictionnaires donnent un seul numéro à ce nom, 2585, et quatre hommes portent ce nom dans la *Genèse*. Le numéro est le leur à tous.

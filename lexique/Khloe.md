@@ -12,9 +12,9 @@
 
 ## Par elle, la nouvelle arrive
 
-À Korinthos, on se dispute. L'un dit : « *Moi, je suis de [[Shaʾul-de-Tarsos|Shāʾūl]]* », un autre : « *Moi, de [[Kefaʾ|Kéfāʾ]]* » (*1 Corinthiens* 1:12). [[Shaʾul-de-Tarsos|Shāʾūl]] est loin. Il l'a pourtant appris, et il dit comment : « *par ceux de chez Khloē* » (*1 Corinthiens* 1:11).
+À [[Korinthos]], on se dispute. L'un dit : « *Moi, je suis de [[Shaʾul-de-Tarsos|Shāʾūl]]* », un autre : « *Moi, de [[Kefaʾ|Kéfāʾ]]* » (*1 Corinthiens* 1:12). [[Shaʾul-de-Tarsos|Shāʾūl]] est loin. Il l'a pourtant appris, et il dit comment : « *par ceux de chez Khloē* » (*1 Corinthiens* 1:11).
 
-Ces gens sont peut-être ses serviteurs, ou sa famille. Khloē était assez connue pour que son nom suffise. On ne sait pas si elle vivait à Korinthos, ni si elle s'attachait elle-même à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+Ces gens sont peut-être ses serviteurs, ou sa famille. Khloē était assez connue pour que son nom suffise. On ne sait pas si elle vivait à [[Korinthos]], ni si elle s'attachait elle-même à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## D'où nous le savons
 

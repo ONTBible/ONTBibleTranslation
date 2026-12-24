@@ -13,7 +13,7 @@
 
 ## La mère d'un roi de huit ans
 
-Yədīdāh, fille de [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]], vient de Botsqath. Son mari [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] est tué dans sa maison par ses propres serviteurs. Leur fils [[Yoʾshiyyahu|Yoʾshiyyāhū]] n'a que huit ans, et le peuple le fait **mèlèkh**.
+Yədīdāh, fille de [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]], vient de [[Botsqat|Botsqath]]. Son mari [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] est tué dans sa maison par ses propres serviteurs. Leur fils [[Yoʾshiyyahu|Yoʾshiyyāhū]] n'a que huit ans, et le peuple le fait **mèlèkh**.
 
 Il régnera trente et un ans (*2 Rois* 22:1). Le texte ne dit pas qui a gouverné pendant qu'il grandissait. Il ne dit pas non plus si Yədīdāh y a eu une part.
 

@@ -12,7 +12,7 @@
 
 ## Trop de troupeaux
 
-Bèlaʿ, de la tribu de [[Reʾuven|Řəʾūvén]], habite à l'orient de la mer Salée, de [[ʿAroʿer|ʿĂřoʿéř]] jusqu'à [[Nevo|Nəvō]] (*1 Chroniques* 5:8). [[Nevo|Nəvō]] est aussi le nom de la montagne d'où [[Mosheh|Moshèh]] a regardé le pays avant de mourir.
+Bèlaʿ, de la tribu de [[Reʾuven|Řəʾūvén]], habite à l'orient de la mer de Sel, de [[ʿAroʿer|ʿĂřoʿéř]] jusqu'à [[Nevo|Nəvō]] (*1 Chroniques* 5:8). [[Nevo|Nəvō]] est aussi le nom de la montagne d'où [[Mosheh|Moshèh]] a regardé le pays avant de mourir.
 
 Vers l'orient, il va jusqu'à l'entrée du désert, celui qui s'étend depuis le fleuve [[Prat|Pəřāth]]. Le texte en donne la raison : « *leurs troupeaux s'étaient multipliés au pays de [[Gilʿad|Gilʿād]]* » (*1 Chroniques* 5:9). Le verset parle de lui, puis de tous les siens.
 

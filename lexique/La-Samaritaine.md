@@ -2,7 +2,7 @@
 
 ## Au puits, à midi
 
-Près de la ville de Sukhar, au pays de [[Shomron|Shoməřōn]], il y a le puits de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], l'ancêtre de [[Yisraʾel|Yisřāʾél]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'est assis au bord, fatigué par la route. Il est environ midi. Une femme vient puiser de l'eau. Le texte ne donne pas son nom.
+Près de la ville de [[Sukhar]], au pays de [[Shomron|Shoməřōn]], il y a le puits de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], l'ancêtre de [[Yisraʾel|Yisřāʾél]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'est assis au bord, fatigué par la route. Il est environ midi. Une femme vient puiser de l'eau. Le texte ne donne pas son nom.
 
 Il lui dit : « *Donne-moi à boire* » (*Jean* 4:7). Elle s'étonne : « *Comment ! Toi, un Yəhūdī, tu me demandes à boire, à moi, une femme de [[Shomron|Shoməřōn]] ?* » (*Jean* 4:9). Les deux peuples ne se fréquentent pas.
 

@@ -12,7 +12,7 @@
 
 ## Un membre du conseil
 
-Yōséf est riche. Il vient de Harimathaia, une ville de [[Yehudah|Yəhūdāh]], et il siège au conseil, à [[Yerushalayim|Yəřūshālayim]]. Ce conseil a livré [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au gouverneur. Lui n'était pas d'accord. *Luc* le dit bon et **tsaddīq**, un homme droit (*Luc* 23:50-51).
+Yōséf est riche. Il vient de [[Harimathaia]], une ville de [[Yehudah|Yəhūdāh]], et il siège au conseil, à [[Yerushalayim|Yəřūshālayim]]. Ce conseil a livré [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au gouverneur. Lui n'était pas d'accord. *Luc* le dit bon et **tsaddīq**, un homme droit (*Luc* 23:50-51).
 
 *Jean* ajoute qu'il était disciple de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *mais en secret, par peur des [[Yehudah|Yəhūdīm]]* » (*Jean* 19:38).
 

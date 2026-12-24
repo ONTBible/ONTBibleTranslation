@@ -13,7 +13,7 @@
 
 [[Léʾāh]] vient d'accoucher de son deuxième fils, dans une maison où elle sait qu'elle n'est pas aimée. Elle dit : « *parce que* **YHWH** *a entendu que j'étais haïe, il m'a donné celui-ci aussi* » — et elle l'appelle *Shimʿōn* (*Genèse* 29:33). (*Shimʿōn* / שִׁמְעוֹן) vient de *shāmaʿ* (שָׁמַע), ==entendre==. Le nom garde la phrase de sa mère : ==**YHWH** a entendu==. C'est l'explication du texte lui-même ; les savants, eux, hésitent sur l'origine du nom.
 
-La Septante le transcrit au plus près : Συμεών. Des siècles plus tard, au temps du Second Temple, ce sera ==le nom d'homme le plus porté== du pays, et les textes devront dire lequel — par un surnom, un métier, une ville, un père, comme pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Les *Bəsōřōth* et les *Gəvūřōth ha-Nəvīʾīm* en nomment beaucoup sans les faire paraître ailleurs : un frère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 6:3), un homme de [[Yerushalayim|Yəřūshālayim]] qui prend l'enfant dans ses bras au Temple (*Luc* 2:25-28), un homme de *Kurēnē* (Cyrène) qu'on force à porter la croix (*Marc* 15:21), un des Douze qu'on appelle le zélote (*Luc* 6:15), un lépreux de [[Beit-Anyah|Béth-ʿAnyāh]] (*Marc* 14:3), un tanneur de [[Yāfō]] (*Actes des apôtres* 9:43). Tous portent ==le **shém** du fils de [[Leʾah|Léʾāh]]==.
+La Septante le transcrit au plus près : Συμεών. Des siècles plus tard, au temps du Second Temple, ce sera ==le nom d'homme le plus porté== du pays, et les textes devront dire lequel — par un surnom, un métier, une ville, un père, comme pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Les *Bəsōřōth* et les *Gəvūřōth ha-Nəvīʾīm* en nomment beaucoup : un frère de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 6:3), un homme de [[Yerushalayim|Yəřūshālayim]] qui prend l'enfant dans ses bras au Temple (*Luc* 2:25-28), un homme de *Kurēnē* (Cyrène) qu'on force à porter la croix (*Marc* 15:21), un des Douze qu'on appelle le zélote (*Luc* 6:15), un lépreux de [[Beit-Anyah|Béth-ʿAnyāh]] (*Marc* 14:3), un tanneur de [[Yāfō]] (*Actes des apôtres* 9:43). Tous portent ==le **shém** du fils de [[Leʾah|Léʾāh]]==.
 
 ## Les deux gestes durs
 
@@ -41,11 +41,11 @@ Regarde ce que devient la tribu qui sort de lui. Elle reçoit sa part ==à l'int
 
 Les nombres vont dans le même sens. Au premier dénombrement du désert, la tribu compte cinquante-neuf mille trois cents hommes (*Nombres* 1:23) ; au second, vingt-deux mille deux cents (26:14). Entre les deux il y a [[Peʿor|Pəʿōř]], et l'homme qui fait entrer une Midyanite dans le camp est un chef de maison de Shimʿōn (25:14). Le texte ne relie pas ce chiffre à cet homme.
 
-Quand [[Moshèh]] dote les tribus avant de mourir, ==il ne nomme pas Shimʿōn== (*Deutéronome* 33) — lui qui, quelques chapitres plus tôt, l'avait placé parmi ceux qui se tiendraient sur le mont Gerizim pour doter le peuple (27:12). Et le **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]], dans la terre qu'il voit partagée de nouveau entre les tribus, lui rend ==une bande entière==, d'orient en occident, et une porte qui porte son nom, au midi de la ville (*Ézéchiel* 48:24-25, 33).
+Quand [[Moshèh]] dote les tribus avant de mourir, ==il ne nomme pas Shimʿōn== (*Deutéronome* 33) — lui qui, quelques chapitres plus tôt, l'avait placé parmi ceux qui se tiendraient sur le mont [[Gerizim|Gəřizīm]] pour doter le peuple (27:12). Et le **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]], dans la terre qu'il voit partagée de nouveau entre les tribus, lui rend ==une bande entière==, d'orient en occident, et une porte qui porte son nom, au midi de la ville (*Ézéchiel* 48:24-25, 33).
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[Kéfāʾ]], qui s'appelait [[Kefaʾ|Shimʿōn]] ; [[Shimʿon-le-magicien|Shimʿōn, le magicien]] ; [[Shimʿon-appelé-Niger]] ; [[Shimʿon-le-tsaddiq|Shimʿōn, le tsaddīq]].
+Le même **shém**, porté par d'autres : [[Kéfāʾ]], qui s'appelait [[Kefaʾ|Shimʿōn]] ; [[Shimʿon-le-magicien|Shimʿōn, le magicien]] ; [[Shimʿon-appelé-Niger|Shimʿōn, appelé Niger]] ; [[Shimʿon-le-tsaddiq|Shimʿōn, le tsaddīq]].
 
 [[Léʾāh]], qui donne le nom ; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le père ; [[Lewi-fils-de-Yaʿaqov|Léwī]], le frère d'armes ; [[Shekhem|Shəkhèm]] ; [[Yehudah|Yəhūdāh]], dont le lot enveloppe le sien.
 

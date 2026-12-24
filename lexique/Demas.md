@@ -14,7 +14,7 @@
 
 Quand [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à [[Filemon|Filēmōn]], quatre hommes joignent leur salut au sien : [[Markos]], [[Aristarkhos]], Dēmas et [[Loukas]]. Il les appelle « *mes compagnons de travail* » (*Philémon* 1:24).
 
-Dans la lettre à ceux de Kolossai, il salue encore, juste après [[Loukas]] (*Colossiens* 4:14). [[Loukas]] y est « *le médecin, le bien-aimé* ». Dēmas n'a que son nom : [[Shaʾul-de-Tarsos|Shāʾūl]] n'ajoute rien.
+Dans la lettre à ceux de [[Kolossai]], il salue encore, juste après [[Loukas]] (*Colossiens* 4:14). [[Loukas]] y est « *le médecin, le bien-aimé* ». Dēmas n'a que son nom : [[Shaʾul-de-Tarsos|Shāʾūl]] n'ajoute rien.
 
 ## « Il m'a abandonné »
 

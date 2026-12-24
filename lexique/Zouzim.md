@@ -9,7 +9,7 @@
 
 ## Un peuple qu'on frappe en passant
 
-(*ha-zūzīm* / הַזּוּזִים). Des rois venus de l'orient descendent vers le midi, à l'orient du [[Yarden|Yařdén]], et frappent tout ce qui se trouve sur leur route. Le texte compte les coups : les **řəfāʾīm** à [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==les Zūzīm à [[Ham|Hām]]==, les [[ʾEmim|ʾÉmīm]] à [[Shaweh-Qiryatayim|Shāwéh Qiřyāthāyim]], puis les [[Ḥorim|Ḥořīm]] dans la montagne (Genèse 14:5-6).
+(*ha-zūzīm* / הַזּוּזִים). Des rois venus de l'orient descendent vers le midi, à l'orient du [[Yarden|Yařdén]], et frappent tout ce qui se trouve sur leur route. Le texte compte les coups : les **řəfāʾīm** à [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==les Zūzīm à [[Ham|Hām]]==, les [[ʾEmim|ʾÉmīm]] à [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], puis les [[Ḥorim|Ḥořīm]] dans la montagne (Genèse 14:5-6).
 
 Ces quatre noms ont un point commun. Ce sont, dans le souvenir de [[Yisraʾel|Yisřāʾél]], ==les habitants d'avant== : ceux qui tenaient ces terres quand [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]] et [[ʾEdom|ʾĔdōm]] n'y étaient pas encore. La guerre des rois traverse un monde plus vieux que celui des lecteurs.
 

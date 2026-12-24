@@ -14,7 +14,7 @@
 
 ## Des briques pour le Pařʿoh
 
-Les fils de [[Yisraʾel|Yisřāʾél]] sont devenus nombreux en [[Mitsrayim|Mitsřayim]], et le [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] s'inquiète. Il met sur eux des chefs de corvée, pour les écraser sous les charges. Le peuple travaille : « *Et il bâtit des villes de réserves pour [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]], Pithom et Řaʿamsés* » (*Exode* 1:11).
+Les fils de [[Yisraʾel|Yisřāʾél]] sont devenus nombreux en [[Mitsrayim|Mitsřayim]], et le [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] s'inquiète. Il met sur eux des chefs de corvée, pour les écraser sous les charges. Le peuple travaille : « *Et il bâtit des villes de réserves pour [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]], [[Pitom|Pithom]] et Řaʿamsés* » (*Exode* 1:11).
 
 Une ville de réserves sert à garder le grain et les provisions.
 

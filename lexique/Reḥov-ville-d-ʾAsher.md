@@ -15,19 +15,19 @@
 
 ## Une ville qui garde ses habitants
 
-Řəḥov est au septentrion, dans la part de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], du côté de [[Tsidon|Tsīdōn]]. *Josué* 19 la nomme deux fois dans la même liste (19:28 et 19:30). Il y en avait peut-être deux.
+Řəḥov est au septentrion, dans la part de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], du côté de [[Tsidon|Tsīdon]]. *Josué* 19 la nomme deux fois dans la même liste (19:28 et 19:30). Il y en avait peut-être deux.
 
 L'une d'elles est donnée aux [[Lewi|Ləwiyyim]] (*Josué* 21:31). Mais [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] ne chasse pas ses habitants (*Juges* 1:31). La tribu vit au milieu d'eux.
 
 ## Une autre, plus loin encore
 
-[[Mosheh|Moshèh]] envoie des hommes voir le pays. Ils le parcourent « *du désert de Tsin jusqu'à Řəḥov* », vers [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]] (*Nombres* 13:21). C'est l'autre bout, tout au septentrion. On y reconnaît [[Bet-Reḥov|Béth Řəḥōv]], près de l'endroit où la tribu de [[Dan|Dān]] s'installe (*Juges* 18:28), un lieu tenu par [[ʾAram|ʾĂřām]] au temps de [[Dawid|Dāwid]].
+[[Mosheh|Moshèh]] envoie des hommes voir le pays. Ils le parcourent « *du désert de [[Tsin]] jusqu'à Řəḥov* », vers [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]] (*Nombres* 13:21). C'est l'autre bout, tout au septentrion. On y reconnaît [[Bet-Reḥov|Béth Řəḥōv]], près de l'endroit où la tribu de [[Dan|Dān]] s'installe (*Juges* 18:28), un lieu tenu par [[ʾAram|ʾĂřām]] au temps de [[Dawid|Dāwid]].
 
 Ni l'une ni l'autre n'est le Tel Rehov que l'on fouille près de [[Bet-Sheʾan|Béth Shəʾān]].
 
 ## Voir aussi
 
-La tribu : [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Les hommes du même nom : [[Reḥov-Lewi-qui-scelle-l-engagement|Řəḥōv]], un [[Lewi|Léwī]], et [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], père de [[Hadadʿezer|Hădadʿèzèř]]. L'autre lieu : [[Bet-Reḥov|Béth Řəḥōv]]. Le voisin : [[Tsidon|Tsīdōn]].
+La tribu : [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Les hommes du même nom : [[Reḥov-Lewi-qui-scelle-l-engagement|Řəḥōv]], un [[Lewi|Léwī]], et [[Reḥov-pere-de-Hadadʿezer|Řəḥov]], père de [[Hadadʿezer|Hădadʿèzèř]]. L'autre lieu : [[Bet-Reḥov|Béth Řəḥōv]]. Le voisin : [[Tsidon|Tsīdon]].
 
 ## D'où nous le savons
 

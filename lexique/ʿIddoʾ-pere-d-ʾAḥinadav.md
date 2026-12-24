@@ -14,7 +14,7 @@
 
 ## Son fils a une charge
 
-ʿIddoʾ est nommé une seule fois. [[ʾAḥinadav|ʾĂḥīnādāv]], son fils, est intendant à [[Maḥanayim|Maḥănāyim]], à l'orient du [[Yarden|Yařdén]] (*1 Rois* 4:14). Parmi les douze intendants, la plupart sont présentés de cette façon, par le nom de leur père. Cela évitait de les confondre : deux d'entre eux s'appellent Baʿănāʾ.
+ʿIddoʾ est nommé une seule fois. [[ʾAḥinadav|ʾĂḥīnādāv]], son fils, est intendant à [[Maḥanayim|Maḥănayim]], à l'orient du [[Yarden|Yařdén]] (*1 Rois* 4:14). Parmi les douze intendants, la plupart sont présentés de cette façon, par le nom de leur père. Cela évitait de les confondre : deux d'entre eux s'appellent Baʿănāʾ.
 
 ## Voir aussi
 

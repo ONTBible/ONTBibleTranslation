@@ -13,9 +13,9 @@
 
 ## Ceux qui restent
 
-La ville est dans la part de [[Naftali|Naftālī]], au septentrion (*Josué* 19:38). Mais la tribu n'en prend pas vraiment possession : « [[Naftali|Naftālī]] *ne chassa pas les habitants de Béth Shèmèsh ni les habitants de Béth ʿĂnāth* » (*Juges* 1:33).
+La ville est dans la part de [[Naftali|Naftālī]], au septentrion (*Josué* 19:38). Mais la tribu n'en prend pas vraiment possession : « [[Naftali|Naftālī]] *ne chassa pas les habitants de [[Bet-Shemesh|Béth Shèmèsh]] ni les habitants de Béth ʿĂnāth* » (*Juges* 1:33).
 
-Les deux peuples vivent donc ensemble. Le texte dit même que c'est [[Naftali|Naftālī]] qui habite « au milieu » des gens de [[Kenaʿan|Kənaʿan]]. Ceux de Béth Shèmèsh et de Béth ʿĂnāth doivent travailler pour lui : c'est la corvée, le travail forcé.
+Les deux peuples vivent donc ensemble. Le texte dit même que c'est [[Naftali|Naftālī]] qui habite « au milieu » des gens de [[Kenaʿan|Kənaʿan]]. Ceux de [[Bet-Shemesh|Béth Shèmèsh]] et de Béth ʿĂnāth doivent travailler pour lui : c'est la corvée, le travail forcé.
 
 ## Où elle se trouve
 

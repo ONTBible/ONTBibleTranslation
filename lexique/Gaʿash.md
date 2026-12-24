@@ -13,9 +13,9 @@
 
 ## Près d'un tombeau
 
-Gāʿash est une montagne au centre du pays, chez les gens d'[[ʾEfrayim|ʾÈfřayim]]. ==La Bible la nomme pour dire où [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] est enterré== : sur sa terre, à Timnath [[Seraḥ|Sèřaḥ]], « *au septentrion du mont Gāʿash* » (*Josué* 24:30). *Juges* 2:9 le répète, mais il appelle le lieu Timnath Ḥèřès.
+Gāʿash est une montagne au centre du pays, chez les gens d'[[ʾEfrayim|ʾÈfřayim]]. ==La Bible la nomme pour dire où [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] est enterré== : sur sa terre, à [[Timnat-Seraḥ|Timnath Sèřaḥ]], « *au septentrion du mont Gāʿash* » (*Josué* 24:30). *Juges* 2:9 le répète, mais il appelle le lieu [[Timnat-Seraḥ|Timnath Ḥèřès]].
 
-Des ravins descendent de cette montagne. Un des hommes forts de [[Dawid|Dāwid]] vient de là : « [[Hidday|Hidday]], *des torrents de Gāʿash* » (*2 Samuel* 23:30). *1 Chroniques* 11:32 l'appelle Ḥūřay.
+Des ravins descendent de cette montagne. Un des hommes forts de [[Dawid|Dāwid]] vient de là : « [[Hidday|Hidday]], *des torrents de Gāʿash* » (*2 Samuel* 23:30). *1 Chroniques* 11:32 l'appelle [[Hidday|Ḥūřay]].
 
 On ne sait pas quelle montagne c'est.
 

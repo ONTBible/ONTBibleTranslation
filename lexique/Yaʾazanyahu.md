@@ -17,7 +17,7 @@
 
 [[Yeḥezqeʾl|Yəḥèzqéʾl]] est à [[Bavel|Bāvèl]], et il se voit transporté au temple de [[Yerushalayim|Yəřūshālayim]]. Il creuse un trou dans un mur, il trouve une porte, il entre. Tout autour, des bêtes rampantes et des idoles sont gravées sur la paroi.
 
-Soixante-dix anciens de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] sont debout devant ces images, chacun son encensoir à la main. Au milieu d'eux, un seul est nommé : Yaʾăzanyāhū (*Ézéchiel* 8:11). Ils se disent : « *YHWH ne nous voit pas* » (*Ézéchiel* 8:12). ==L'homme dont le nom dit que YHWH entend se tient parmi eux.==
+Soixante-dix anciens de [[Yisraʾel|Yisřāʾél]] sont debout devant ces images, chacun son encensoir à la main. Au milieu d'eux, un seul est nommé : Yaʾăzanyāhū (*Ézéchiel* 8:11). Ils se disent : « **YHWH** *ne nous voit pas* » (*Ézéchiel* 8:12). ==L'homme dont le nom dit que **YHWH** entend se tient parmi eux.==
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*ʿĂmāsāʾ* / עֲמָשָׂא) se rattache à *ʿāmas*, porter une charge. Il veut peut-être dire « fardeau ».
+(*ʿĂmāsāʾ* / עֲמָשָׂא) est souvent rapproché de *ʿāmas*, porter une charge. Il voudrait dire « fardeau ». Mais ce verbe s'écrit avec une autre lettre. Le sens n'est pas sûr.
 
 ## Le quatrième à se lever
 

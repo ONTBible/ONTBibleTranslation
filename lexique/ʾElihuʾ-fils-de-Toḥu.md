@@ -18,7 +18,7 @@ Ce livre s'ouvre sur un homme de la montagne d'[[ʾEfrayim|ʾÈfřayim]], [[ʾEl
 
 ## Trois noms pour un seul homme ?
 
-Les *Chroniques* donnent deux fois la même famille, et l'homme qui se tient à sa place n'y porte pas le même nom. En *1 Chroniques* 6:12 (6:27), c'est ʾĔlīʾāv, « ʾÉl est père ». En *1 Chroniques* 6:19 (6:34), c'est ʾĔlīʾél, « mon Dieu est ʾÉl ».
+Les *Chroniques* donnent deux fois la même famille, et l'homme qui se tient à sa place n'y porte pas le même nom. En *1 Chroniques* 6:12 (6:27), c'est ʾĔlīʾāv, « **ʾÉl** est père ». En *1 Chroniques* 6:19 (6:34), c'est ʾĔlīʾél, « mon Dieu est **ʾÉl** ».
 
 Les trois noms commencent de la même façon, et le père de [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]] n'est pas trois hommes. On pense donc que c'est le même, sous trois formes de son nom. Aucun des textes ne l'explique.
 

@@ -13,7 +13,7 @@
 
 ## La première de la montagne
 
-Quand [[Yehudah|Yəhūdāh]] reçoit sa part du pays, le texte compte ses villes, région par région. Il arrive à la montagne, et ==Shāmīř ouvre la liste== : « *Et dans la montagne : Shāmīř, Yattīř et* [[Sokho|Sōkhoh]] » (*Josué* 15:48). Onze villes sont nommées à cet endroit.
+Quand [[Yehudah|Yəhūdāh]] reçoit sa part du pays, le texte compte ses villes, région par région. Il arrive à la montagne, et ==Shāmīř ouvre la liste== : « *Et dans la montagne : Shāmīř, [[Yattir|Yattīř]] et* [[Sokho|Sōkhoh]] » (*Josué* 15:48). Onze villes sont nommées à cet endroit.
 
 Rien d'autre n'est dit d'elle. Une ville du même nom, [[Shamir-ville-d-ʾEfrayim|Shāmīř]], est plus au septentrion, dans la montagne d'[[ʾEfrayim|ʾÈfřayim]].
 

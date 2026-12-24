@@ -16,7 +16,7 @@
 
 Tavīthāʾ est une disciple de [[Yafo|Yāfō]], au bord de la mer. Elle fait beaucoup de bien autour d'elle et donne aux pauvres. Elle tombe malade et meurt. On lave son corps et on le dépose dans la chambre du haut.
 
-[[Kefaʾ|Kéfāʾ]] est tout près, à Lod. Deux hommes courent le chercher. Quand il monte, les veuves l'entourent en pleurant. ==Elles lui montrent les tuniques et les manteaux que Tavīthāʾ cousait quand elle était avec elles== (*Actes* 9:39).
+[[Kefaʾ|Kéfāʾ]] est tout près, à [[Lod]]. Deux hommes courent le chercher. Quand il monte, les veuves l'entourent en pleurant. ==Elles lui montrent les tuniques et les manteaux que Tavīthāʾ cousait quand elle était avec elles== (*Actes* 9:39).
 
 ## « Lève-toi »
 

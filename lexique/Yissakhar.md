@@ -10,7 +10,7 @@
 
 ## Une lettre qu'on écrit et qu'on ne dit pas
 
-Le texte hébreu écrit ce nom יִשָּׂשכָר : ==deux *sin* de suite==, et le second ==ne porte aucun point==. Il est écrit, et la lecture reçue ne le prononce pas : on dit *Yissākhāř*. Elle est là dans chacun des quarante-trois emplois du nom.
+Le texte hébreu écrit ce nom יִשָּׂשכָר : ==deux *sin* de suite==, et le second ==ne porte aucun point==. Cette seconde lettre est écrite, et la lecture reçue ne la prononce pas : on dit *Yissākhāř*. Elle est là dans chacun des quarante-trois emplois du nom.
 
 Les scribes eux-mêmes ne lisaient pas tous de la même façon. Au Xᵉ siècle, l'école de Bèn ʾĀshéř disait *Yissākhāř*, et celle de Bèn Naftālī *Yishsākhāř*, en donnant un son à chacune des deux lettres.
 

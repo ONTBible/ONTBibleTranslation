@@ -20,7 +20,7 @@ Un autre [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] est cité près de la croix,
 
 Sa maison : [[Miryam-mère-de-Yeshuaʿ|Miřyām]] sa mère.
 
-Ses frères : [[Yeshuaʿ-de-Natsrat|ʿImmānūʾél]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn]] et [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]].
+Ses frères : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn]] et [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]].
 
 ## Le même nom
 

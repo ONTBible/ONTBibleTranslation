@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*ʿĂmāsāʾ* / עֲמָשָׂא) — « Amasa » dans nos Bibles. On le rattache d'ordinaire à *ʿamas*, ==charger, porter un fardeau== — mais ce verbe s'écrit avec un *samekh*, et le nom avec un *sin* : deux lettres qui se disent *s* l'une et l'autre, et qui ne sont pas la même. On a proposé aussi de lire un autre nom, *ʿAmmīshay*, où l'on entendrait [[Yishai|Yishay]], le nom du père de [[Dāwid]]. ==L'étymologie reste incertaine.==
+(*ʿĂmāsāʾ* / עֲמָשָׂא) — « Amasa » dans nos Bibles. On le rattache d'ordinaire à *ʿāmas*, ==charger, porter un fardeau== — mais ce verbe s'écrit avec un *samekh*, et le nom avec un *sin* : deux lettres qui se disent *s* l'une et l'autre, et qui ne sont pas la même. On a proposé aussi de lire un autre nom, *ʿAmmīshay*, où l'on entendrait [[Yishai|Yishay]], le nom du père de [[Dāwid]]. ==L'étymologie reste incertaine.==
 
 ## Ce que le corpus en fait
 
@@ -41,7 +41,7 @@ Une autre personne le porte.
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît seize fois, dont onze dans *2 Samuel* 17 à 20 ; une seule fois, c'est l'autre porteur.
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֲמָשָׂא : le rapprochement avec *ʿamas* est suivi d'un point d'interrogation ; l'autre lecture, *ʿAmmīshay*, y est donnée d'après Wellhausen.
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֲמָשָׂא : le rapprochement avec *ʿāmas* est suivi d'un point d'interrogation ; l'autre lecture, *ʿAmmīshay*, y est donnée d'après Wellhausen.
 
 ## Source
 

@@ -32,7 +32,7 @@ Les *Bəsōřōth* placent un homme de ce nom parmi les Douze (*Marc* 3:18 ; *Lu
 
 *Matthieu* raconte son appel, et la scène tient en un verset (*Matthieu* 9:9). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe. Un homme est assis au bureau de péage, là où l'on paie le droit de faire passer ses marchandises. Il s'appelle Mattithyāhū. On lui dit : « *suis-moi* ». Il se lève et le suit.
 
-Le bureau de péage n'est pas un détail. Celui qui y siège lève l'argent pour le compte du pouvoir en place, et les *Bəsōřōth* le rangent d'un mot avec ceux qu'on tient à l'écart : on reproche à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de manger avec les gens du péage et les **ḥattāʾīm** (*Marc* 2:15-16). C'est d'une table pareille que l'homme se lève.
+Le bureau de péage n'est pas un détail. Celui qui y siège lève l'argent pour le compte du pouvoir en place, et les *Bəsōřōth* le rangent d'un mot avec ceux qu'on tient à l'écart : on reproche à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de manger avec les gens du péage et les **ḥattāʾīm** (*Marc* 2:15-16). C'est de ce bureau que l'homme se lève.
 
 Une question reste ouverte. *Marc* et *Luc* racontent la même scène — le même bureau, le même appel, le même lever —, mais l'homme s'y appelle *Léwī* (*Luc* 5:27) — *Léwī* fils de *Halfaios*, précise *Marc* (*Marc* 2:14). Et la liste des Douze, chez *Matthieu*, est la seule à préciser : « *Mattithyāhū, le collecteur de taxes* » (*Matthieu* 10:3). La tradition a fait des deux noms un seul homme ; ==les textes ne le disent pas==, et l'ONT ne tranche pas.
 
@@ -44,7 +44,7 @@ L'ONT la range parmi les *ʿÉdūyōth*, les trois témoins — au sens de *Deut
 
 ## Voir aussi
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qui l'appelle. [[Toma|Tōmāʾ]], avec qui les listes l'apparient. [[Kéfāʾ]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] et les autres Douze.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qui l'appelle. [[Toma|Toma]], avec qui les listes l'apparient. [[Kéfāʾ]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] et les autres Douze.
 
 **qāhāl**, pour le jour de la lecture où son homonyme se tient debout. **ḥattāʾth**, pour ceux avec qui il mange.
 

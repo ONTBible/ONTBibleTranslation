@@ -12,7 +12,7 @@
 
 (*Ḥātsōř* / חָצוֹר) — de *ḥātséř* (*ḥātséř* / חָצֵר), ==l'enclos==, l'espace entouré d'une clôture : la cour d'une maison, le parvis de la tente, ou le hameau qui n'a pas de rempart. *Ḥātsōř* : ==le lieu enclos==.
 
-Le nom est commun, et le texte le donne à ==plusieurs lieux== : des villages de [[Yehudah|Yəhūdāh]] et de [[Binyāmīn]], et, chez [[Yirmeyahu|Yiřməyāhū]], des « royaumes de Ḥātsōř » au fond du désert, chez les fils de [[Qedar|Qédāř]]. La plus connue est ==la grande ville du septentrion==, et c'est elle qu'on suit ici.
+Le nom est commun, et le texte le donne à ==plusieurs lieux== : des villages de [[Yehudah|Yəhūdāh]] et de [[Binyāmin]], et, chez [[Yirmeyahu|Yiřməyāhū]], des « royaumes de Ḥātsōř » au fond du désert, chez les fils de [[Qedar|Qédāř]]. La plus connue est ==la grande ville du septentrion==, et c'est elle qu'on suit ici.
 
 ## Le lieu
 

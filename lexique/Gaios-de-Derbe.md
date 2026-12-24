@@ -13,9 +13,9 @@
 
 ## Le voyageur de Derbē
 
-[[Derbe|Derbē]] est une petite ville de Lukaonia, dans les terres. [[Shaʾul-de-Tarsos|Shāʾūl]] y a enseigné et y a fait beaucoup de disciples (*Actes* 14:21). Gaios vient de là. Il est l'un des sept hommes qui accompagnent [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Yerushalayim|Yəřūshālayim]] (*Actes* 20:4). Le texte le nomme juste avant [[Timoteos|Timotheos]], qui est de la même région.
+[[Derbe|Derbē]] est une petite ville de [[Lukaonia]], dans les terres. [[Shaʾul-de-Tarsos|Shāʾūl]] y a enseigné et y a fait beaucoup de disciples (*Actes* 14:21). Gaios vient de là. Il est l'un des sept hommes qui accompagnent [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Yerushalayim|Yəřūshālayim]] (*Actes* 20:4). Le texte le nomme juste avant [[Timoteos|Timotheos]], qui est de la même région.
 
-Les sept partent devant et attendent à [[Troas|Trōas]], un port de la côte (*Actes* 20:5). Après cela, on ne lit plus rien de ce Gaios. [[Gaios-de-Makedonia|Celui]] que la foule a saisi à Efesos venait de Makedonia.
+Les sept partent devant et attendent à [[Troas|Trōas]], un port de la côte (*Actes* 20:5). Après cela, on ne lit plus rien de ce Gaios. [[Gaios-de-Makedonia|Celui]] que la foule a saisi à [[Efesos]] venait de [[Makedonia]].
 
 ## Le même nom
 

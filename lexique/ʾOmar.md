@@ -13,7 +13,7 @@
 
 ## Un petit-fils de ʿÉsāw
 
-[[ʾEdom|ʿÉsāw]] est le frère jumeau de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Il a quitté [[Kenaʿan|Kənaʿan]] avec ses femmes, ses enfants et ses troupeaux, pour s'installer dans la montagne de [[Seʿir|Séʿīř]] (*Genèse* 36:8). On appelle ce pays [[ʾEdom|ʾĔdōm]].
+[[ʿEsaw|ʿÉsāw]] est le frère jumeau de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Il a quitté [[Kenaʿan|Kənaʿan]] avec ses femmes, ses enfants et ses troupeaux, pour s'installer dans la montagne de [[Seʿir|Séʿīř]] (*Genèse* 36:8). On appelle ce pays [[ʾEdom|ʾĔdōm]].
 
 *Genèse* 36 donne la liste de ceux qui sont nés de lui. ʾŌmāř est le deuxième fils de son aîné, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genèse* 36:11).
 

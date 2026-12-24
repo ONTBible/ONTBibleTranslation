@@ -20,7 +20,7 @@ Son pouvoir est partout dans les récits, même quand on ne la nomme pas : les s
 
 Beaucoup de Juifs y vivent déjà. Certains sont à [[Yerushalayim|Yəřūshālayim]] le jour de la fête de Shāvuʿōth (*Actes* 2:10).
 
-Un jour, [[Klaudios]], le maître de l'empire, « *ordonne à tous les Juifs de quitter Rōmē* » (*Actes* 18:2). [[Akulas]] et [[Priskilla]] doivent partir. Ils arrivent à Korinthos avec leur métier de faiseurs de tentes, et c'est là que [[Shaʾul-de-Tarsos|Shāʾūl]] les rencontre. Plus tard, on les retrouve à Rōmē (*Romains* 16:3).
+Un jour, [[Klaudios]], le maître de l'empire, « *ordonne à tous les Juifs de quitter Rōmē* » (*Actes* 18:2). [[Akulas]] et [[Priskilla]] doivent partir. Ils arrivent à [[Korinthos]] avec leur métier de faiseurs de tentes, et c'est là que [[Shaʾul-de-Tarsos|Shāʾūl]] les rencontre. Plus tard, on les retrouve à Rōmē (*Romains* 16:3).
 
 ## Shāʾūl y arrive enchaîné
 

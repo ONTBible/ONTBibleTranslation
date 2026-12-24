@@ -16,7 +16,7 @@ Il est de [[Beit-Leḥem|Béth Lèḥèm]], fils d'[[ʿŌvéd]], petit-fils de [
 
 [[Shemuʾel|Shəmūʾél]] vient chez lui pour oindre l'un de ses fils. Sept passent devant lui, et aucun n'est le bon. « *Est-ce là tous les garçons ?* » — « *Il reste encore le plus petit ; il fait paître le troupeau* » (*1 Samuel* 16:11). Le père ==ne l'avait pas appelé==. Le plus jeune est dehors, **řoʿèh**, avec les bêtes.
 
-C'est Yishay qui l'envoie, chaque fois. À [[Shaʾul-fils-de-Qish|Shāʾūl]], avec un âne chargé de pain, une outre de vin et un chevreau (*1 Samuel* 16:20). Puis au camp, avec du grain grillé, dix pains et dix fromages pour l'officier : « *et tu visiteras tes frères pour le **shālōm*** » (*1 Samuel* 17:17-18). Un père envoie son fils voir si rien ne manque à ses aînés — et c'est ainsi que [[Dawid|Dāwid]] arrive dans la vallée où se tient [[Golyat|Golyāth]].
+C'est Yishay qui l'envoie, chaque fois. À [[Shaʾul-fils-de-Qish|Shāʾūl]], avec un âne chargé de pain, une outre de vin et un chevreau (*1 Samuel* 16:20). Puis au camp, avec du grain grillé et dix pains pour ses frères, et dix fromages pour l'officier : « *et tu visiteras tes frères pour le **shālōm*** » (*1 Samuel* 17:17-18). Un père envoie son fils voir si rien ne manque à ses aînés — et c'est ainsi que [[Dawid|Dāwid]] arrive dans la vallée où se tient [[Golyat|Golyāth]].
 
 Quand [[Shaʾul-fils-de-Qish|Shāʾūl]] pourchasse [[Dawid|Dāwid]], [[Dawid|Dāwid]] conduit son père et sa mère au **mèlèkh** de [[Moʾav|Mōʾāv]], pour les mettre à l'abri (*1 Samuel* 22:3-4). La maison revient, le temps d'un danger, au pays d'où venait [[Rut|Řūth]].
 

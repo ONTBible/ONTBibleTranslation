@@ -17,7 +17,7 @@
 
 Gath-Řimmōn est dans le pays de la tribu de [[Dan|Dān]], dans la plaine, vers la mer (*Josué* 19:45). Les *ləwiyyīm*, les gens de [[Lewi-fils-de-Yaʿaqov|Léwī]], ne reçoivent pas de région à eux. Chaque tribu leur donne des villes, avec les prés autour. [[Dan|Dān]] donne celle-ci (*Josué* 21:24).
 
-Le verset suivant nomme encore une Gath-Řimmōn, donnée cette fois par [[Menashsheh|Mənashshèh]] (*Josué* 21:25). La liste de *1 Chroniques* 6:55 (6:70) écrit là un autre nom de ville, [[Bilʿam|Bilʿām]]. ==Un copiste a peut-être répété le nom de la ligne d'avant.==
+Le verset suivant nomme encore une Gath-Řimmōn, donnée cette fois par [[Menashsheh|Mənashshèh]] (*Josué* 21:25). La liste de *1 Chroniques* 6:55 (6:70) écrit là un autre nom de ville, [[Bilʿam-ville-de-Menashsheh|Bilʿām]]. ==Un copiste a peut-être répété le nom de la ligne d'avant.==
 
 Son emplacement n'est pas connu. Ce n'est pas [[Gat|Gath]], la ville de [[Golyat|Golyāth]].
 

@@ -15,7 +15,7 @@
 
 « *Alexandros, le forgeron, m'a fait beaucoup de mal* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] à [[Timoteos|Timotheos]]. Il ne dit pas comment. Il prévient seulement : « *Garde-toi de lui, toi aussi* », car il s'est opposé à leurs paroles (*2 Timothée* 4:14-15). Le mot grec désigne un homme qui travaille le cuivre et le bronze.
 
-Dans une autre lettre au même [[Timoteos|Timotheos]], un Alexandros est mis dehors avec [[Humenaios]], parce qu'il blasphémait (*1 Timothée* 1:20). Est-ce le forgeron ? C'est probable, mais le nom était très répandu. [[Alexandros-que-la-foule-d-Efesos-fait-taire|Un autre]] est poussé devant la foule à Efesos.
+Dans une autre lettre au même [[Timoteos|Timotheos]], un Alexandros est mis dehors avec [[Humenaios]], parce qu'il blasphémait (*1 Timothée* 1:20). Est-ce le forgeron ? C'est probable, mais le nom était très répandu. [[Alexandros-que-la-foule-d-Efesos-fait-taire|Un autre]] est poussé devant la foule à [[Efesos]].
 
 ## Le même nom
 

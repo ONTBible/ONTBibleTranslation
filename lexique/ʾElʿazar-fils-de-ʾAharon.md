@@ -26,7 +26,7 @@ Après la révolte de [[Qořaḥ]], deux cent cinquante hommes ont été consum�
 
 ## La montagne
 
-Puis la montagne, [[Hor-ha-Har|Hoř]] ha-Har. [[Mosheh|Moshèh]] ôte à [[ʾAharon|ʾAhăřon]] ses vêtements et en revêt ʾÈlʿāzāř. Le père meurt au sommet ; ==le fils redescend vêtu de la charge==. « [[Mosheh|Moshèh]] *et ʾÈlʿāzāř descendirent de la montagne* » : ils étaient montés trois (*Nombres* 20:25-28).
+Puis la montagne, [[Hor-ha-Har|Hoř hā-Hāř]]. [[Mosheh|Moshèh]] ôte à [[ʾAharon|ʾAhăřon]] ses vêtements et en revêt ʾÈlʿāzāř. Le père meurt au sommet ; ==le fils redescend vêtu de la charge==. « [[Mosheh|Moshèh]] *et ʾÈlʿāzāř descendirent de la montagne* » : ils étaient montés trois (*Nombres* 20:25-28).
 
 ## Celui qui demande
 
@@ -38,7 +38,7 @@ Avec [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], il partage le pays (*Josué* 14:1)
 
 ## Voir aussi
 
-Le même **shém**, porté par d'autres : [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle hors du tombeau ; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]] couché à la porte du riche (*Luc* 16:20) ; [[ʾElʿazar-l-exorciste]], que décrit *Yōséf bén Mattithyāhū* (Josèphe).
+Le même **shém**, porté par d'autres : [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle hors du tombeau ; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, le pauvre]] couché à la porte du riche (*Luc* 16:20) ; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, l'exorciste]], que décrit *Yōséf bén Mattithyāhū* (Josèphe).
 
 Les livres de *Shəmūʾél* le donnent encore au fils d'[[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]], mis à part pour garder le coffre de **YHWH** à [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Samuel* 7:1), et à l'un des trois **gibbořīm** de [[Dāwid]], dont la main, fatiguée, ==colle à l'épée== — c'est le verbe **dāvaq** (*2 Samuel* 23:10).
 
