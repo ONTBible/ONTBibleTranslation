@@ -14074,31 +14074,34 @@ numérotée de l'introduction.
 | `ONTBibleWebapp` | rien : le site reçoit `chuqqot.json` déjà trié |
 | `ONTBibleTranslation` | qui retouche le titre d'une ḥuqqah retouche la même ligne de la liste d'ordre ; sinon la ḥuqqah passe en fin de liste, et le rapport le dit |
 
-## 24 décembre 2026 — « atelier » devient « workshop » dans le code, les contrats en service sous les deux noms
+## 24 décembre 2026 — « atelier » devient « workshop » dans le code ; les contrats gardent l'ancien nom (#929)
 
 Décision de Gloire, au sélecteur : « tout, contrats en douceur ». Le mot
 « atelier » était le dernier gros reste français dans les identifiants, les
-fichiers, les routes et les clés. Il devient « workshop » partout dans le code,
-et l'interface française garde « atelier ».
+fichiers, les routes et les clés. Le code dit « workshop » partout ; les
+commentaires français et l'interface française gardent « atelier ».
 
 **L'invariant : aucune app installée ne perd l'atelier.** Les contrats déjà en
 service s'apprennent donc sous les deux noms avant que l'ancien ne parte.
 
-| contrat | ce qui change | qui le lit |
-|---|---|---|
-| routes | `/workshop` et `/workshop/manifest` s'ajoutent ; `/atelier` reste | iOS, Android |
-| type du pointeur | `application/vnd.ont.workshop-pointer+json` accepté à côté de l'ancien ; la réponse reprend celui qui a été demandé | iOS, Android |
-| droits | `workshop` et `workshop-preview` acceptés **en entrée** (ONT_DROITS, PUT, base) ; le serveur **émet toujours** `atelier` et `atelier-essai` | iOS, Android, **le site** (écran d'administration) |
-| variables d'environnement | `ONT_WORKSHOP_*` lue d'abord, puis `ONT_ATELIER_*` | backend, pipeline |
-| dossier sur l'appareil | `atelier/` migré vers `workshop/` au lancement | iOS, Android |
-| dossier du vault | `atelier/` → `workshop/`, **en dernier** | scripts d'empaquetage |
+| contrat | ce que le backend accepte | ce qu'il émet | qui le lit |
+|---|---|---|---|
+| routes | `/workshop`, `/workshop/manifest` **et** `/atelier`, `/atelier/manifeste` | — | iOS, Android |
+| pointeur | `application/vnd.ont.workshop-pointer+json` **et** `application/vnd.ont.atelier-pointer+json` | le type demandé, le neuf si les deux | iOS, Android |
+| droits | `workshop`, `workshop-preview` **et** `atelier`, `atelier-essai` (ONT_DROITS, PUT, base) | **`atelier`, `atelier-essai`** — inchangé | iOS, Android, **le site** (écran d'administration) |
+| environnement | `ONT_WORKSHOP_BUCKET`/`_DIR`, sinon `ONT_ATELIER_*` | — | backend, pipeline |
 
-### Pourquoi l'émission ne change pas encore
+Deux dossiers changent aussi de nom : sur l'appareil, `atelier/` est migré vers
+`workshop/` au lancement (iOS, Android) ; dans le vault, `atelier/` devient
+`workshop/`, **en dernier**.
 
-Android et le site comparent la chaîne littérale `"atelier"`. Un serveur qui
-répondrait `workshop` leur couperait l'accès, sans qu'aucune compilation ne
-rougisse. Le basculement de l'émission viendra quand toutes les versions
-installées liront les deux noms, sur décision de Gloire.
+### Pourquoi l'émission des droits ne change pas encore
+
+Les versions installées d'iOS et d'Android comparent la chaîne littérale
+`"atelier"`. Un serveur qui répondrait `workshop` leur couperait l'accès, sans
+qu'aucune compilation ne rougisse. Elle basculera quand toutes les versions
+installées liront les deux noms, sur décision de Gloire. Terraform et les clés
+S3 `lambda-atelier/…` restent tels quels : les renommer est un `terraform apply`.
 
 ### L'ordre
 
@@ -14106,8 +14109,7 @@ installées liront les deux noms, sur décision de Gloire.
    décision de Gloire. Terraform a déjà ajouté `ONT_WORKSHOP_BUCKET` à côté de
    l'ancien nom (1 modification, 0 destruction) ; le bucket, l'IAM et les clés
    S3 gardent leur nom, parce que les renommer remplacerait des ressources.
-2. Les clients : iOS/macOS (#944), Android (#931, fusionnée), le site (son
-   écran d'administration accepte les deux clés).
+2. Les clients : iOS/macOS (#944), Android (#931), le site (site #393).
 3. Le pipeline (#942) et les scripts (#943). Les scripts passent **après** le
    backend : le paquet embarque `workshop.json.gz`, que seul ce backend lit.
 4. Le vault déplace `atelier/` une fois les scripts sur toutes les voies qui
@@ -14115,14 +14117,49 @@ installées liront les deux noms, sur décision de Gloire.
 5. Plus tard, avec Gloire : retirer `ONT_ATELIER_BUCKET` (un `terraform apply`),
    basculer l'émission des droits, renommer les branches du dépôt privé.
 
-`Status::Atelier`, le statut d'unité du pipeline, garde son nom : le site le
-nomme dans un `match`, et ce n'est pas le même mot que le canal.
+Les points 1 à 3 sont fusionnés dans `device` (le site, dans `main`).
+
+### Ce que ça change pour les voisins
 
 | dépôt | état |
 |---|---|
-| ONTBibleApp | backend #932, iOS #944, pipeline #942, scripts #943 ouvertes ; Android #931 fusionnée. Android lit encore les anciens contrats : routes `/atelier`, pointeur sous les deux types, droits `workshop*` ramenés à `atelier*`, `files/atelier` migré vers `files/workshop` au lancement, canal de notification renommé sans perdre son importance |
-| ONTBibleWebapp | à faire : accepter `workshop` et `workshop-preview` à côté des anciennes clés |
-| ONTBibleTranslation | à faire en dernier : déplacer `atelier/` |
+| `ONTBibleApp` | fusionnés dans `device` : backend #932 (issue #929), iOS/macOS #944, pipeline #942, scripts et CI #943, Android #931 (issue #930). Android lit encore les anciens contrats : routes `/atelier`, pointeur sous les deux types, droits `workshop*` ramenés à `atelier*`, `files/atelier` migré vers `files/workshop` au lancement, canal de notification renommé sans perdre son importance |
+| `ONTBibleWebapp` | fait (site #393) : `/admin` lit `workshop` et `workshop-preview` comme les anciens noms, et ses PUT écrivent toujours les anciens |
+| `ONTBibleTranslation` | à faire en dernier : déplacer `atelier/`. Les clés S3 de publication ne changent pas |
+
+## 24 décembre 2026 — « atelier » devient « workshop » dans le pipeline et les scripts
+
+**Ce qui traverse** : la suite de l'entrée du même jour sur le backend. Le
+pipeline et les scripts disent « workshop », et tout ce qu'un poste ou un
+service en place connaît encore sous l'ancien nom reste lu.
+
+| ce qui change | le nom neuf | l'ancien, encore lu |
+|---|---|---|
+| drapeau du pipeline | `ONT_WORKSHOP=1` | `ONT_ATELIER=1` |
+| bucket des deux canaux | `ONT_WORKSHOP_BUCKET` | `ONT_ATELIER_BUCKET` |
+| référence du vault privé | `ONT_WORKSHOP_REF` | `ONT_ATELIER_REF` |
+| paquets locaux du déploiement | `ONT_WORKSHOP_PACKAGE`, `ONT_WORKSHOP_PREVIEW_PACKAGE` | `ONT_ATELIER_PAQUET`, `ONT_ATELIER_ESSAI_PAQUET` |
+| sortie par défaut | `dist-workshop/` | `dist-atelier/`, renommé à la lecture |
+| fichiers du paquet | `workshop.json.gz`, `workshop-manifest.json` | `atelier.json.gz`, `atelier-manifeste.json` |
+| scripts | `package-workshop.sh`, `workshop-envelope.py`, `workshop-bridges.sh` | — renommés |
+
+**Ce qui ne change pas, exprès** : les clés S3 `lambda-atelier/…`, le bucket
+`ont-atelier-…` et les branches `lambda-atelier*` du vault privé. Ils sont liés
+aux droits IAM de Terraform ou au vault, et renommer le bucket le détruirait.
+La variante est devenue `Status::Workshop` (#936), une fois que le site a cessé
+de la nommer (site #393). Sa valeur JSON reste `"atelier"`.
+
+**L'ordre compte** : le zip de la Lambda embarque désormais `workshop.json.gz`.
+Seul le backend de #929 sait le lire. Cette PR se fusionne donc **après** #932,
+jamais avant. Un déploiement fait depuis un commit qui a les scripts sans le
+backend servirait un atelier vide. L'ordre a été tenu : #932, puis #942 (pipeline),
+puis #943 (scripts), toutes dans `device` le 24 décembre.
+
+| dépôt | ce qu'il a à faire |
+|---|---|
+| `ONTBibleApp` | relancer `engendrer-les-alias.sh` après la fusion : trois scripts ont changé de nom |
+| `ONTBibleWebapp` | rien : il ne lit ni le paquet ni ces scripts |
+| `ONTBibleTranslation` | rien : `workshop/ponts.json` est déjà le nom lu en premier (#928). Le dossier `atelier/` se déplacera au signal d'iOS, une fois les scripts sur `webapp` et `app-store` |
 
 ## 24 décembre 2026 — la variante britannique des fiches, en-GB
 
@@ -14135,7 +14172,7 @@ en-GB, puis en, puis le français, fiche par fiche.
 | dépôt | ce que ça engage |
 |---|---|
 | `ONTBibleTranslation` | écrire `traductions/en-GB/lexique/` : en cours, sur la branche `traductions-essai` |
-| `ONTBibleApp` | iOS : codé (#950), fusion après #898. **Android** : à porter |
+| `ONTBibleApp` | iOS : fait (#950, dans `device`). **Android** : à porter |
 | `ONTBibleWebapp` | `corpus-publie.py` publie `shemot/en-GB/` sous `shemot.languages["en-GB"]` |
 
 ## 24 décembre 2026 — les scripts du vault lisent l'ancien et le nouveau rangement
@@ -14151,3 +14188,100 @@ contrôles identiques. ==Rien n'est encore déplacé== : le vault attend que
 | `ONTBibleTranslation` | déplacer les textes et corriger les chemins cités, dans un seul commit, au signal d'iOS |
 | `ONTBibleApp` | porter #926 sur toutes les voies, puis prévenir le vault |
 | `ONTBibleWebapp` | rien |
+
+## 24 décembre 2026 — les mots d'or dans la langue de l'interface
+
+Un lecteur en anglais qui touchait un mot d'or lisait du français : le pipeline
+n'émettait traduites que les fiches de Shem. Un mot d'or traduit vit au même
+endroit et sous le même nom de fichier que les autres,
+`traductions/<langue>/lexique/berit.md`.
+
+**L'émission (ONTBibleApp #966, issue #965).** `dist/glossary/<langue>/index.json`
+donne `lemme → {title, part}`, pour les seules fiches traduites, et
+`dist/glossary/<langue>/<part>.json` porte les corps, sur la forme de
+`shemot/<part>.json`. L'index nomme la part de chaque fiche : une liseuse qui la
+recalculerait divergerait au premier caractère inattendu. `glossary.json` ne
+bouge pas, et le schéma du manifeste reste à 2.
+
+**La lecture.** Les Shemot et les mots d'or suivent la même règle : `en-GB`, puis
+`en`, puis le français, fiche par fiche. Une fiche ne change de langue que si la
+part de son corps est là ; sinon elle reste entièrement française. L'hébreu, les
+formes, le rendu et les occurrences restent ceux du français. Le manifeste publié
+pourra porter la carte facultative
+`glossary.languages.<langue> = {index, parts}` ; l'app ne télécharge que la
+langue de l'interface. Le plafond de 2 Mo compressés par langue s'applique à
+`glossary/` à part de `shemot/`.
+
+**Un trou, mesuré.** Le lexique compte 175 mots d'or livrés. Quarante-sept fiches
+de mots courants (`bayit`, `yom`, `ben`…) n'atteignent aucun lecteur, dans aucune
+langue : elles n'ont pas d'entrée au §2.5 ni au §3 de `CLAUDE.md`, et le pipeline
+ne livre que celles qui en ont une (ONTBibleApp #967, ouverte).
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | rien à changer : les fiches traduites sont sur la branche `traductions-essai`, pas encore dans `lambda-corpus` |
+| `ONTBibleApp` | iOS et macOS : fait (#966, dans `device`). **Android** : à porter. Pipeline : livrer les 47 fiches (#967) |
+| `ONTBibleWebapp` | `corpus-publie.py` publie `shemot/<langue>/`, pas encore `glossary/<langue>/` : à ajouter, avec la carte `glossary.languages`. Sans elle, l'app garde les mots d'or traduits de son paquet |
+
+## 24 décembre 2026 — les langues sources se téléchargent sur iOS et sur Android
+
+L'hébreu mot à mot du verset d'origine était figé dans les apps, quand les fiches,
+elles, se mettent à jour par le réseau. Une graphie renommée (`noach` → `noaḥ`)
+laissait donc des mots du verset source sans fiche.
+
+- **iOS (#963, issue #962).** `SourcesUpdater` existait depuis septembre, et rien
+  dans l'app ne l'appelait.
+- **Android, étape 1 (#957, issue #956).** La couche des sources arrive : un appui
+  long sur un verset ouvre le verset d'origine, lu depuis le paquet.
+- **Android, étape 2 (#975, issue #974).** Elle se télécharge.
+
+> ==`https://ontbible.com/sources/manifeste.json` est un contrat à trois== : le
+> site le sert, iOS et Android le lisent. Son chemin et sa forme ne changent plus
+> sans les trois.
+
+**Sa forme** : `schema` (1), `genere` (date), `temoins`, et
+`livres.<livre>.temoins.<témoin> = {chemin, octets, sha256}`. La taille et
+l'empreinte se vérifient sur les octets reçus ; une génération s'installe entière
+ou pas du tout. Une `genere` absente ou mal formée est un refus.
+
+**Le moment de la bascule diffère, exprès.** Les sources basculent en même temps
+que les fiches, sinon l'écart se rouvre dans l'autre sens : au lancement suivant
+sur Android, dont le corpus ne se recharge pas à chaud ; aussitôt sur iOS, dont le
+corpus se recharge à chaud.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleApp` | les trois PR sont dans `device`. ==#957 et #975 forment un bloc== : aucune des deux ne monte vers `dev` sans l'autre |
+| `ONTBibleWebapp` | sert le manifeste (`scripts/sources-publie.py`) : en changer la forme ou le chemin demande d'abord les deux apps |
+| `ONTBibleTranslation` | une graphie changée dans `lexique/` atteint les deux couches ensemble, sans nouvelle version de l'app |
+
+## 24 décembre 2026 — une épreuve déclare tout ce qu'elle lit
+
+Plusieurs épreuves d'`ontdata`, sur Android, lisent `app/Resources/data`, et Gradle
+ne le savait pas. Un corpus régénéré les laissait `UP-TO-DATE`, ou leur rendait du
+cache les résultats d'un autre corpus. Le dossier est maintenant une entrée déclarée
+(ONTBibleApp #973, issue #972).
+
+> ==Une épreuve qui lit un fichier non déclaré reste verte sur des données
+> périmées.==
+
+| dépôt | ce que ça engage |
+|---|---|
+| tous | un outil de construction à cache ne relance une épreuve que si une entrée **déclarée** a changé : déclarer le corpus partout où une épreuve le lit |
+
+## 24 décembre 2026 — « Réduire les animations » respecté partout dans les apps
+
+Le réglage de l'appareil n'éteignait qu'une partie des mouvements.
+
+- **iOS et macOS (#938, #940, issue #937).** Tous les `withAnimation` passent par
+  `ONTMouvement.avec(reduit, …)`, Récents compris. La fermeture de l'écran
+  d'ouverture, le mouvement le plus long de l'app (0,45 s), jouait quand même.
+- **Android (#977, issue #976).** « Supprimer les animations » se lit au seul
+  endroit `rememberReducedMotion()`, qui remplace six copies. `MouvementReduitTest`
+  refuse toute autre lecture. La pause avant l'allumage d'un verset visé saute aussi.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleApp` | fait, dans `device`. Une animation neuve passe par ces deux points d'entrée. Sur iOS, l'épreuve à l'écran avec le réglage allumé reste à faire |
+| `ONTBibleWebapp` | rien ne change de son côté |
+| `ONTBibleTranslation` | rien |
