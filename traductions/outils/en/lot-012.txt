@@ -1,0 +1,1202 @@
+@@ 2e5a91d3
+(*Mīkhāh* / מִיכָה) — ==a question==. *Mi*, who? *kha*, like. And the divine name, which has fallen away: the full form is *Mīkhāyāh*, ==who is like *Yāh*?== The Hebrew text keeps it once for him. When the elders of [[Yehudah|Yəhūdāh]] recall his oracle, they call him *Mīkhāyāh ha-Mōřashtī* (*Jérémie* 26:18) — the text writes מיכיה, the whole name.
+@@ a27a2318
+It is the question that [[Mīkhāʾél]] also asks — *who is like* **ʾÉl**? A question that ==expects no answer==, because the answer is: no one.
+@@ 0d2fa9b7
+And his book ==ends on his name==. The last lines ask: *mi-ʾÉl kāmōkhā* — “*who is an* **ʾÉl** *like you, who carries the fault and passes over the revolt… because he delights in* **ḥèsèd**?” (*Michée* 7:18). The text does not say that it is his name. ==It asks the question of it, on the last page== — with **ʾÉl** in place of *Yāh*.
+@@ 260eb534
+He is ==from Mōřèshèth-Gath==, a small town of the Lowlands, southwest of [[Yerushalayim|Yəřūshālayim]], toward the plain of the [[Pelishtim|Pəlishtīm]] (*Michée* 1:1, 14). A man from the country, who speaks against the two capitals — [[Shomron|Shoməřōn]] and [[Yerushalayim|Yəřūshālayim]] —, in the time of Yōthām, of [[ʾĀḥāz]] and of [[Ḥizqiyyāhū]]. He lived at the same time as [[Yeshaʿyahu|Yəshaʿyāhū]]. He says what no one wanted to hear in the city of the house of **YHWH**: “[[Tsiyyōn]] *will be plowed like a field, Yəřūshālayim will become heaps of ruins, and the mountain of the house, wooded heights*” (*Michée* 3:12).
+@@ 9b1da5db
+### An oracle that saves another man
+@@ 92137a9e
+A century later, [[Yirmeyahu|Yiřməyāhū]] says the same thing in the courtyard of the house of **YHWH**, and every **kohén** and the **nəvīʾīm** want his death. Then some elders stand up and recall Mīkhāh: ==he had said this under [[Ḥizqiyyāhū]], and the king had not killed him==: he had pleaded with the face of **YHWH** (*Jérémie* 26:17-19).
+@@ 346bf4af
+==Here a book of one **nāvīʾ** quotes another **nāvīʾ** by name, and almost letter for letter==: “ruins” is written *ʿiyyīn* in Mīkhāh, *ʿiyyīm* in Yiřməyāhū, and the rest is identical. And the quotation serves to keep a man alive.
+@@ 16766fa7
+### What has been kept of him
+@@ 1b7d5eb1
+The oracle of the swords turned into plowshares, which [[Yeshaʿyahu|Yəshaʿyāhū]] also has, almost word for word (*Michée* 4:1-3; *Ésaïe* 2:2-4). ==The corpus does not say which of them received it first.==
+@@ cdd83f21
+[[Beit-Leḥem|Béth Lèḥèm]] ʾÈfřāthāh, ==too small to count among the clans of [[Yehudah|Yəhūdāh]]==, from which the one who is to govern will come (*Michée* 5:1 (5:2)). The Bəsōřōth will quote him to say where [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is born (*Matthieu* 2:6).
+@@ 34041fdd
+And the answer to the one who asks what must be brought: ==**mishpāt** to do, **ḥèsèd** to love, and walking with restraint with one's **ʾĔlohīm**== — *hatsnéaʿ lèkhèth* (*Michée* 6:8).
+@@ 67b65088
+Many people bear the name. A man of [[ʾÈfřayim]] who has an idol made for himself, in the time of the judges, is first called *Mīkhāyhū* and then Mīkhāh (*Juges* 17-18). Some Levites, a descendant of king Shāʾūl. And [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] son of Yimlah, whom the Chronicler once writes *Mīkhāh* (*2 Chroniques* 18:14) — ==another man==.
+@@ 486098e7
+*Mīkhāh*, one of the twelve small books of the **Nəvīʾīm**.
+@@ 68797a5e
+Not to be confused with him: [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], son of Yimlah, before king [[ʾAḥʾāv]].
+@@ b499af9f
+The same question in another name: [[Mīkhāʾél]].
+@@ fdff48d2
+His contemporary: [[Yeshaʿyahu|Yəshaʿyāhū]]. The one he protects a century later: [[Yirmeyahu|Yiřməyāhū]].
+@@ 471d9cb1
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008: *Michée* 1, 3 to 7; *Jérémie* 26:17-19, where the written consonants give the whole name, מיכיה, and where the oracle of *Michée* 3:12 comes back with only one letter different.
+@@ c0a13556
+- ==The Greek text== of the *Bəřīth Ḥădāshāh*, in the [SBLGNT](https://sblgnt.com/) edition, 2010: *Matthieu* 2:6.
+@@ 4aaae072
+- Francis Brown and others, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, at the word מִיכָה: the seven bearers of the name, and the long forms *Mīkhāyāh* and *Mīkhāyhū*.
+@@ e55513f0
+(*Mīkhal* / מִיכַל) — Michal in our Bibles. It is usually read as a short form of [[Mīkhāʾél]] — “==who is like **ʾÉl**?==” —, the question without its end. The etymology is not certain, and the ONT does not present it as established.
+@@ 9e211150
+She is the younger of the two daughters of [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 14:49). The story holds her ==between her father and her husband==, and it places her twice at a window.
+@@ baf0d1cc
+“*Mīkhal, daughter of Shāʾūl, loved Dāwid*” (*1 Samuel* 18:20). In the stories of the Hebrew Bible, she is ==the only woman of whom it is said that she loves a man who is not her son==. Only the beloved woman of the *Song of Songs* says it too, in a poem. Shāʾūl makes use of it: as the bride-price, he asks for a hundred **ʿořlāh** of the [[Pelishtim|Pəlishtīm]], hoping that [[Dāwid]] will fall. Dāwid brings back two hundred, and receives her (*1 Samuel* 18:25-27).
+@@ f296cb34
+The first window. The men of Shāʾūl are guarding the house to kill Dāwid in the morning. Mīkhal lets him down through the window, and he flees. Then she lays the *təřāfīm* in the bed, puts at the head something made of goat hair — the Hebrew word is not certain —, and covers it all with a garment (*1 Samuel* 19:12-13). In front of her father, she lies to cover for her husband.
+@@ bf99c9b1
+Shāʾūl then gives her to another man, Palti, son of Layish (*1 Samuel* 25:44). Years later, Dāwid demands that she be given back to him. Her husband follows her weeping as far as Baḥūřīm, and ʾAvnéř has to tell him: “*Go, turn back*” (*2 Samuel* 3:16). The text gives us the husband's tears. It says nothing of what she feels.
+@@ eb03ac79
+The second window. The ark enters the city of Dāwid, and Dāwid leaps and whirls before **YHWH**. “*Mīkhal, daughter of Shāʾūl, was looking through the window*” — the text does not say “wife of Dāwid” — “*and she despised him in her **lév***” (*2 Samuel* 6:16).
+@@ 4b6857c6
+She goes out to meet him, and her words are about **kāvōd**: “*What **kāvōd** he has given himself today, the **mèlèkh** of [[Yisřāʾél]], uncovering himself in front of the servant women of his servants!*” Dāwid answers her with the same word: with those very servant women, ==that is where he will have weight== (*2 Samuel* 6:20-22). The quarrel is about what has weight.
+@@ f5a0a152
+The chapter ends on one sentence: “*And Mīkhal, daughter of Shāʾūl, had no child until the day of her death*” (*2 Samuel* 6:23). The text sets it down next, ==without saying what it follows from==.
+@@ d1a5f739
+One last verse names her again, and it is a difficult one. *2 Samuel* 21:8 speaks of the five sons “*whom Mīkhal, daughter of Shāʾūl, bore to ʿAdřīʾél*”. But ʿAdřīʾél was the husband of her sister Méřav (*1 Samuel* 18:19), and some of the ancient translations, Greek and Syriac, read “Méřav” here. The received text does not resolve the discrepancy.
+@@ 13eaf612
+Her father: [[Shaʾul-fils-de-Qish|Shāʾūl]]. Her brother: [[Yehonatan|Yəhōnāthān]]. Her husband: [[Dāwid]]. The name of which hers would be the short form: [[Mīkhāʾél]].
+@@ 22d39714
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 18 times, in 17 verses: ten times in *1 Samuel*, seven in *2 Samuel*, one in *1 Chronicles* (15:29), which takes up the window scene again. The count of the uses of the verb *ʾāhav*, “to love”, with a woman as subject was made on the same text.
+@@ 8ffc8526
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִיכַל: perhaps a contraction of Mīkhāʾél. They hold Mīkhal, in *2 Samuel* 21:8, to be a mistake in place of Méřav.
+@@ b81cb442
+- [“Michal”, *Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/michal), for the ancient translations of *2 Samuel* 21:8 and for the reference to the Talmud (*Sanhedrin* 19b), which discusses the discrepancy.
+@@ d4491a8d
+(*Mīkhāyāh* / מִיכָיָה) is a question: “Who is like Yāh?” *Yāh* is a short form of **YHWH**.
+@@ 2ab0a0df
+## A question among the trumpets
+@@ ee8c9011
+Seven **kohănīm** stand in the house of God with trumpets, at the end of the great walk on the wall. Mīkhāyāh is the fourth, the one in the middle (*Néhémie* 12:41). He must not be confused with the [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]] of verse 35, who is a distant ancestor of one of the musicians. This one is alive, and he is blowing.
+@@ c7357f4f
+(*Mīkhāyāh* / מִיכָיָה). The name is a question: “Who is like Yāh?” *Yāh* is a short form of **YHWH**.
+@@ e44bdcff
+Mīkhāyāh appears behind his son [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], one of the five men sent to Ḥuldāh by [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Rois* 22:12).
+@@ 4a62e1ac
+The book of *Chronicles* shortens his name to Mīkhāh, and it calls his son ʿAvdōn (*2 Chroniques* 34:20). Mīkhāh is the same question, without the name of **YHWH** written at the end. Of the father, we know nothing more: neither his city nor his trade.
+@@ 8b99c1e4
+(*Mīkhāyāhū* / מִיכָיָהוּ) is a question: “who is like Yāhū?” *Yāhū* is a short form of **YHWH**.
+@@ 03d5d0de
+## The fifth man sent
+@@ 6ba69cfb
+Mīkhāyāhū is the last of the five **sāřīm**, the chiefs whom [[Yehoshafat|Yəhōshāfāt]] sends to teach in the cities (*2 Chroniques* 17:7). The same king will later meet another [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], a **nāvīʾ**, who will announce a disaster that the king of Yisřāʾél did not want to hear about (*1 Rois* 22:17). The two names are almost the same, but they are not the same men. This one serves the king in his own kingdom.
+@@ 25e3ac75
+(*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, who? *kha*, like. And *Yahu*. ==Who is like **YHWH**?== A question that expects no answer.
+@@ 0847118d
+## The one who hears, and who repeats
+@@ 57066a3c
+In the fifth year of king [[Yehoyaqim|Yəhōyāqīm]], in the ninth month, a fast is proclaimed before **YHWH**. The people of [[Yerushalayim|Yəřūshālayim]] are there, and those who have come from the cities of [[Yehudah|Yəhūdāh]] (*Jérémie* 36:9).
+@@ 913308e4
+[[Bāřūkh]] reads the scroll. He reads it in the house of **YHWH**, in the room of Gəmařyāhū son of Shāfān, in the upper courtyard, at the entrance of the New Gate, ==in the ears of all the people== (36:10). The scroll carries the **dəvāřīm** of [[Yirmeyahu|Yiřməyāhū]].
+@@ b7baf289
+The son of Gəmařyāhū is there, and he listens. The text says that he hears ==the **dəvāřīm** of **YHWH**== — the verse before said those of Yiřməyāhū — “*from upon the book*” (36:11). It does not comment on this shift.
+@@ 74cb8982
+He goes down to the king's house, to the scribe's room. All the princes are sitting there, and his father among them. ==He repeats to them everything he has heard== (36:12-13). The princes send for Bāřūkh, hear him in turn, and are afraid (36:14-16).
+@@ 3db1d950
+The scroll comes before the king, who is warming himself in front of a brazier: it is winter. As it is read, three or four columns at a time, he ==tears== them with the scribe's knife and throws them into the fire, to the end of the scroll. Mīkhāyhū's father, Gəmařyāhū, begged him not to burn it; he did not listen (36:22-25).
+@@ dcfa829f
+And the text notes: ==neither the king nor his servants tore their clothes== (36:24). It is the same verb, *qāřaʿ*, for the king's knife and for the clothes that are not torn — and it is the one used of [[Yoʾshiyyāhū]], who had torn his own on hearing the reading of the book found in the house of **YHWH** (*2 Rois* 22:11). That book had been read before him by a Shāfān, the king's scribe (*2 Rois* 22:10). This Shāfān is usually taken to be the grandfather of Mīkhāyhū; ==the text does not say so==.
+@@ e2bf4e24
+The earth has perhaps kept a trace of his father. In 1982, in the city of [[Dāwid]], a room was found full of seal impressions in clay; the documents they closed had burned. One of them reads: “*belonging to Gəmařyāhū son of Shāfān*”. It is the same name, the same father and the same period. Nothing in it proves that it is the same man.
+@@ 55b5330f
+The text says nothing more of Mīkhāyhū. He is neither **nāvīʾ**, nor scribe, nor prince: he is ==the one who heard, and who repeated==.
+@@ 572f361f
+The same **shém**, borne by another man: [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], the **nāvīʾ** who stands before [[ʾAḥʾāv]], two and a half centuries earlier.
+@@ 77c17586
+Those in the scene: [[Bāřūkh]], who reads; [[Yirmeyahu|Yiřməyāhū]], whose **dəvāřīm** are read; [[Yehoyaqim|Yəhōyāqīm]], who burns the scroll. The king who had listened to the other book: [[Yoʾshiyyāhū]].
+@@ 61bfbb29
+What he carries: the **dāvāř**, which is heard and repeated.
+@@ 5492d962
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Jérémie* 36:9-25 and *2 Rois* 22:8-11. The name is written in it eighteen times, for several men; this one appears in it only in *Jérémie* 36:11 and 13.
+@@ 58d419dd
+- [“Four Bullas from the City of David”, *The Posen Library*](https://www.posenlibrary.com/entry/four-bullas-city-david): the text of the seal, “*Belonging to Gemaryahu son of Shaphan*”. The editors write that this may be the man of *Jérémie* 36:10.
+@@ 8029d8bf
+- [“The Seal Impression of Gemaryahu Son of Shaphan”, City of David](https://timeline.cityofdavid.org.il/event/the-seal-of-gemaryhau-son-of-shaphan): Yigal Shiloh's discovery in 1982, with fifty-one impressions in a single room.
+@@ 02d0bcfc
+This name has the number 4321, which goes to Mīkhāyhū son of Yimlāh, the one of the two who is named most often. In *Jérémie* 36:11 and 13, it is written without the first *yod*: מִכָיְהוּ.
+@@ f152db28
+(*Mīkhāyhū* / מִיכָיְהוּ) — *mi*, who? *kha*, like. And *Yahu*. ==Who is like **YHWH**?== The same question that [[Mīkhāʾél]] asks with **ʾÉl**, and that [[Mīkhāh]] asks with a divine name that has fallen away. A question that expects no answer: no one.
+@@ f6894f88
+He is ==son of Yimlāh==, a **nāvīʾ** in the northern kingdom, in the time of king [[ʾAḥʾāv]]. He appears only once, ==in a single story==, and that story is the death of a king (*1 Rois* 22; *2 Chroniques* 18).
+@@ c85a827c
+### Four hundred against one
+@@ df8d9213
+[[ʾAḥʾāv]] wants to take Ramot-[[Gilʿād]] back from [[ʾĂřām]], and [[Yehoshafat|Yəhōshāfāt]], king of [[Yehudah|Yəhūdāh]], has come to join him. Before going up, Yəhōshāfāt asks that **YHWH** be consulted. ==Four hundred **nəvīʾīm**== are gathered. All of them say: go up, and succeed. One of them, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]] son of Kənaʿănāh, has made himself ==horns of iron==: with these you will push ʾĂřām until you finish it off.
+@@ 10d0dabf
+Yəhōshāfāt asks if there is not another one. ʾAḥʾāv answers that there is one left, ==and that he hates him==: “*he never acts as* **nāvīʾ** *about me for* **tōv**, *but for* **řaʿ**” (*1 Rois* 22:8).
+@@ 12281802
+### The nāvīʾ who imitates the others
+@@ 6bb5ddee
+They go to fetch him, and the messenger advises him to speak like everyone else. He answers: ==what **YHWH** tells me, I will say==.
+@@ a025012c
+In front of the two kings, he first says… ==exactly what the four hundred say==: go up, and succeed. The king can hear that it is false. “*How many times must I make you swear to tell me nothing but the truth?*”
+@@ f479ff6b
+Then he says what he sees: “*I saw all* [[Yisřāʾél]] *scattered on the mountains, like sheep that have no* **řoʿèh**” (*1 Rois* 22:17). A flock without a shepherd. ==A people without a king.==
+@@ a50aa2b5
+### The council of the shāmayim
+@@ 1cf042e4
+Then he says what he saw higher up. “*I saw* **YHWH** *sitting on his throne, and all the army of the* **shāmayim** *standing near him, on his right and on his left*” (*1 Rois* 22:19).
+@@ 4468b23c
+**YHWH** asks who will entice [[ʾAḥʾāv]] to go up and fall. One says this, another says that. Then ==the **řūaḥ** comes forward== — with the article, *hā-řūaḥ* — and says: “*I will be a* **řūaḥ** *of falsehood in the mouth of all his* **nəvīʾīm**” (*1 Rois* 22:21-22).
+@@ 35dd86bb
+==The four hundred were not lying of their own accord.== They were saying what had been put in their mouths. And the only one who knows it is the one who saw the deliberation.
+@@ f105fc46
+### The slap and the prison
+@@ 1ae4c9ad
+Tsidqiyyāhū comes up and strikes him on the cheek: “*which way did the* **řūaḥ** *of* **YHWH** *pass from me to speak to you?*” (*1 Rois* 22:24). He is locked up on bread and water ==of distress==, until the king returns in **shālōm**.
+@@ 9339c1f9
+His last words: “*if you come back in* **shālōm**, **YHWH** *has not spoken through me*”. And he adds: “*Hear, peoples, all of you*” (*1 Rois* 22:28) — ==the first words of the oracle of [[Mīkhāh]]==, word for word (*Michée* 1:2). The text does not say why.
+@@ 3cc3065b
+### The arrow
+@@ 5d975916
+At the battle, ʾAḥʾāv disguises himself. But ==a man draws his bow, at random== — *lə-thummō*, in his simplicity —, and the arrow goes in ==between the *dəvāqīm* and the breastplate==, where two pieces join (*1 Rois* 22:34). The king dies in the evening. The text says nothing more of Mīkhāyhū.
+@@ 3f77f298
+Not to be confused with him: [[Mīkhāh]], of Mōřèshèth.
+@@ 8ade5d7d
+The same **shém**, borne by another man: [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], who hears [[Bāřūkh]] read the scroll of [[Yirmeyahu|Yiřməyāhū]], two and a half centuries later. A man of [[ʾÈfřayim]], in the time of the judges, is also called *Mīkhāyhū* twice before becoming Mīkhāh (*Juges* 17:1-4). And the book of *Chronicles* once writes the name of the son of Yimlāh as just *Mīkhāh* (*2 Chroniques* 18:14).
+@@ 1c2a3b8f
+The kings before whom he speaks: [[ʾAḥʾāv]], [[Yehoshafat|Yəhōshāfāt]]. The one who strikes him: [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]].
+@@ bb3eff37
+What he sees: the **řūaḥ**, the **shāmayim**, and a people without a **řoʿèh**.
+@@ ab10cb17
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it nine times in *1 Rois* 22 and seven times in *2 Chroniques* 18.
+@@ 4a913c4c
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִיכָיְהוּ: the men who bear it, and the same name engraved on an Israelite scarab.
+@@ f2e6ac70
+Mīkhāyhū son of Yimlah
+@@ f876beb2
+Two uses in *Jérémie* 36 have the same name, and name another man: Mīkhāyhū son of Gəmařyāhū.
+@@ f7310aa3
+(*Mīkhāʾ* / מִיכָא) is another way of writing Mīkhāh: “who is like **YHWH**?”.
+@@ fc205182
+## A tithe of the tithe
+@@ 063be3fa
+Mīkhāʾ is the ninth of the seventeen Ləwiyyim who seal the people's pledge. [[Reḥov-Lewi-qui-scelle-l-engagement|Řəḥōv]] follows him (*Néhémie* 10:12 (10:11)).
+@@ c4677204
+One of the promises concerns them directly. Everyone will give the Ləwiyyim a tenth of what his land produces. They, in their turn, will bring a tenth of that tenth to the storerooms of the temple (*Néhémie* 10:38-39 (10:37-38)).
+@@ ed23bd62
+[[Mikhaʾ-fils-de-Zikhri|Another Mīkhāʾ]], also a man of Léwī, is the ancestor of a singer (*Néhémie* 11:17).
+@@ bee8cfff
+(*Mīkhāʾ* / מִיכָא) is a short form of *Mīkhāyāh*, which is a question: “Who is like Yāh?” *Yāh* is a short form of **YHWH**.
+@@ 0694811c
+The first text calls him Mīkhāʾ, in the family of [[ʿUzzi-fils-de-Bani|ʿUzzī]], the man in charge of the Ləwiyyim (*Néhémie* 11:22). The second calls him Mīkhāyāh, in the family of [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], the trumpet player. This second text adds the name of his father, [[Zakkur-fils-d-ʾAsaf|Zakkūř]], son of ʾĀsāf (*Néhémie* 12:35). But [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] sang in the time of Dāwid, many centuries before. So the list probably skips some generations.
+@@ 7db6c7e6
+(*Mīkhāʾ* / מִיכָא) is probably a short form of Mīkhāyāh, “who is like Yāh?”. *Yāh* is a short form of **YHWH**.
+@@ 4698c34c
+## Three ways of writing a name
+@@ 0dca58dc
+Mīkhāʾ is the father of [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], the man of Léwī who leads the praise in Yəřūshālayim after the return from Bāvèl. *1 Chroniques* 9:15 writes it Mīkhāʾ, *Néhémie* 11:17 writes it Mīkhāh: the last letter changes.
+@@ ac3f3145
+Further on, a trumpet player has as ancestors “*Mattanyāh, son of Mīkhāyāh, son of Zakkūř, son of ʾĀsāf*” (*Néhémie* 12:35). It is probably the same family, with the name written in full.
+@@ d20c0133
+(*Mīkhāʾél* / מִיכָאֵל) is a question: “Who is like **ʾÉl**?” **ʾÉl** is a name of God.
+@@ c436ae44
+## Against the band
+@@ b4fc935f
+Mīkhāʾél commands a thousand men of the tribe of Mənashshèh. He joins [[Dawid|Dāwid]], who is going back to Tsiqlag (*1 Chroniques* 12:21 (12:20)). He comes just in time. He and his six companions help Dāwid “*against the band*” (*1 Chroniques* 12:22 (12:21)). This probably means the ʿĂmāléqī raiders. They have just burned Tsiqlag and carried off the women and children (*1 Samuel* 30:1-2). After that, the seven chiefs become **sāřīm**, commanders, in the army of Dāwid.
+@@ 690c816c
+(*Mīkhāʾél* / מִיכָאֵל). The name is a question: “Who is like **ʾÉl**?” **ʾÉl** is the name of God in the singular.
+@@ 6cc02d1d
+## An ancestor's name
+@@ d8d58bfe
+Mīkhāʾél is named first of the seven sons of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], in the tribe of Gād (*1 Chroniques* 5:13).
+@@ ae6567fb
+The next verse goes back up the family, from father to father. In it we find [[Mikhaʾel-fils-de-Yeshishay|another Mīkhāʾél]], five generations higher (*1 Chroniques* 5:14). So the child bears the name of one of his ancestors. The text does not say whether this was intended.
+@@ 82fba904
+(*Mīkhāʾél* / מִיכָאֵל) is a question: “Who is like **ʾÉl**?”, that is, like God.
+@@ cedbd262
+## The singer's great-grandfather
+@@ a3cc6822
+Eleven people bear this name in the Bible. This one is from the tribe of Léwī. His father is [[Baʿaseyah|Baʿăséyāh]], his son [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1 Chroniques* 6:25 (6:40)).
+@@ 2aed3414
+Three generations after him ʾĀsāf is born, whom Dāwid puts in charge of singing before the ark. It is because of ʾĀsāf that the name of Mīkhāʾél has been kept: the book wanted to say from whom the singer descended.
+@@ eca629b5
+(*Mīkhāʾél* / מִיכָאֵל). The name is a question: “Who is like God?”
+@@ 7152bda9
+## The name of a chief of heaven
+@@ cd65f46a
+Mīkhāʾél is the seventh son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], in the tribe of Binyāmin (*1 Chroniques* 8:16). Ten others bear this name in the Bible.
+@@ 1fee4bc1
+[[Mikhaʾel|The best known]] is not a man. In the book of Dāniyyéʾl, he is a **sař**, a chief among those who stand before God, and he comes to the help of the one who is speaking to Dāniyyéʾl (*Daniel* 10:13). Our Mīkhāʾél, on the other hand, is a family man. We know only his father and his brothers.
+@@ 46eddf40
+(*Mīkhāʾél* / מִיכָאֵל) is a question: “Who is like **ʾÉl**?” **ʾÉl** is the name of God in the singular.
+@@ 94f53303
+## Killed by his brother
+@@ edc1d3d4
+Mīkhāʾél is a son of [[Yehoshafat|Yəhōshāfāt]], the second to last on the list (*2 Chroniques* 21:2). When their father dies, the eldest, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], takes the kingdom. He puts his six brothers to death, and with them some **sāřīm**, chiefs of the land.
+@@ 187e7f29
+What follows in the story strikes the family of Yəhōřām in its turn. Enemies enter his house and carry off his wives and his sons. He has only the youngest left (*2 Chroniques* 21:17).
+@@ 52aed273
+## Taken up again five generations later
+@@ 2bc0306d
+Mīkhāʾél is from the tribe of Gād. His son is [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]], and among his descendants is [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chroniques* 5:14).
+@@ 7bb5b496
+Now the first named son of ʾĂvīḥayil is also called [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]] (*1 Chroniques* 5:13). So the name came back in the family after five generations. About ten men bear it in the Bible.
+@@ 5b21be33
+## The first of the four brothers
+@@ bc64871d
+In the tribe of Yissākhāř, [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] has four sons, and Mīkhāʾél is named at the head (*1 Chroniques* 7:3). He was perhaps the eldest; the text does not say.
+@@ b537847c
+In the time of Dāwid, a certain ʿOmřī, “*son of Mīkhāʾél*”, commands the tribe of Yissākhāř (*1 Chroniques* 27:18). This [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél]] comes from the same tribe. Nothing says whether it is he.
+@@ 0b0140e1
+(*Mīkhāʾél* / מִיכָאֵל). The name is a question: “Who is like **ʾÉl**?” No one, of course.
+@@ 002f4039
+## The first to bear this name
+@@ 3b907724
+About ten men in the Bible are called Mīkhāʾél. In the book of *Daniel*, it is also the name of a **sař** of heaven, a chief who watches over the people (*Daniel* 12:1).
+@@ ebe44675
+This one is the first you meet when you read the Bible from the beginning. He is from the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], and his son [[Setur|Səthūř]] sets out to explore Kənaʿan (*Nombres* 13:13). Nothing else is said of him.
+@@ 8516785a
+(*Mīkhāʾél* / מִיכָאֵל). The name is a question: “Who is like **ʾÉl**?” **ʾÉl** is a name of God.
+@@ 1d93358b
+## A name borne by many others
+@@ 8a6addd9
+About ten men in the Bible are called Mīkhāʾél. It is also the name of [[Mikhaʾel|the heavenly being]] who defends the people of Yisřāʾél in the book of *Daniel*.
+@@ 9ff0da0b
+This one is from the family of [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]]. He is named only once, as the father of [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], a chief who comes back from Bāvèl with ʿÈzřāʾ (*Esdras* 8:8).
+@@ b1fdd945
+(*Mīkhāʾél* / מִיכָאֵל) is a question: “who is like God?”
+@@ f3adbe90
+## From the tribe of Yissākhāř
+@@ 848e4ab1
+Mīkhāʾél is the father of [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]], chief of the tribe of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] in the time of Dāwid (*1 Chroniques* 27:18). His name is borne by eleven people in the Bible. The best known is not a man: in the book of *Daniel*, [[Mikhaʾel|Mīkhāʾél]] is a **sař**, a chief, who fights for the people of Dāniyyéʾl (*Daniel* 10:13). Another Mīkhāʾél is also from Yissākhāř (*1 Chroniques* 7:3). Nothing connects the two.
+@@ 1456d3a5
+(*Mīkhāʾél* / מִיכָאֵל). Three small pieces: *mī*, “who”; *khā*, “like”; *ʾÉl*. ==Who is like **ʾÉl**?==
+@@ db689c80
+This name is ==a question==. It does not say of the one who bears it that he is great. It makes you look elsewhere, and each time he is called, the question is asked again.
+@@ 59742047
+In Assyria, people bore names built in the same way: “who is like the great god?” So it was a known way of naming a child.
+@@ 45e48542
+## First of all a man's name
+@@ 2930af65
+In the Hebrew text, the name appears thirteen times. ==Ten times, it is an ordinary man.== The first is the father of one of the twelve sent to see the land (*Nombres* 13:13).
+@@ 1bed7467
+The other three are in *Daniel*, and there, everything changes.
+@@ 3b327cab
+## The one who stands for a people
+@@ e2bd24d1
+*Daniel* has a vision. A messenger explains to him why he is late: he was stopped by the **sař** of the kingdom of Pāřās, Persia. And someone came to help him, “[[Mīkhāʾél]]*, one of the first* **sāřīm**” (*Daniel* 10:13).
+@@ ce2e0102
+A little further on, he is “*your* **sař**” (10:21). Then comes the last scene, in the time of the great distress: “*in that time* [[Mīkhāʾél]] *will stand, the great* **sař***, the one who stands over the sons of your people*” (12:1).
+@@ 4cfd30c6
+==He stands.== That is what he does. The text does not say that he reigns over this people. It says that he is on his feet.
+@@ 04de3f24
+## In the other books
+@@ 444b7fc6
+The book of *Ḥănōkh* places him among the four who look at the earth from above and see the spilled blood, with ʾŪřīʾél, [[Řāfāʾél]] and [[Gavřīʾél]] (9:1).
+@@ 981b9ce8
+And in *Tōlədōth ʾĀdām wə-Ḥawwāh*, he is ==the first **malʾākh** whom the ONT calls by his name==. He comes to fetch **ʾĀdām** to lift him up in a vision, and he stands near his body when he dies.
+@@ 67eac15d
+A **malʾākh** is someone sent: the word says his mission, not what he is made of. Mīkhāʾél is his name. ==One says the task, the other says who is being called.==
+@@ da8a66f4
+The other sent ones who are named: [[Řāfāʾél]], [[Gavřīʾél]], and [[Yahōʾél]] in the *Ḥăzōn ʾAvřāhām*.
+@@ b54cf706
+What he is: a **malʾākh**, and, in *Daniel*, a **sař**.
+@@ 2e676dbe
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name has been counted in it: thirteen uses, three of them in *Daniel*.
+@@ 74713f86
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִיכָאֵל, for the meaning and for the similar Assyrian names.
+@@ 5c639cab
+- [*The Book of Enoch*, translation by R. H. Charles, chapter 9](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_09), for the four who look at the earth.
+@@ 43bb6370
+(*Mikhřī* / מִכְרִי). The name resembles the verb *mākhař*, “to sell”. The meaning remains uncertain.
+@@ a6481ed3
+## A grandfather from Binyāmin
+@@ 3324ce18
+Mikhřī is the father of [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] and the grandfather of [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], who lives in Yəřūshālayim after the return from Bāvèl (*1 Chroniques* 9:8). No other man in the Bible has this name. We do not know where he himself lived. Two generations before the grandson, he was perhaps still among the deported.
+@@ 9b8da1c6
+(*Milălay* / מִלֲלַי). We do not know what this name means. No one else in the Bible bears it.
+@@ 234a597c
+## Almost the same as his neighbor's
+@@ e8a1fff0
+Milălay is named just before [[Gilalay|Gilălay]] (*Néhémie* 12:36). A single letter separates the two names. You may wonder whether a copyist did not write the same one twice. But nothing proves it, and the text does count eight musicians. They play as they walk on the wall of Yəřūshālayim, in the procession led by [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] the scribe.
+@@ 3a4fbe7f
+(*Milkāh* / מִלְכָּה). The name means “queen”. It is a form of the word **malkāh**.
+@@ fdfcde4f
+## A question Moshèh does not know how to settle
+@@ 807dea19
+Milkāh is the fourth of the five daughters of [[Tselofḥad|Tsəlofḥād]]. Their father died in the desert, without leaving a son. They come to ask to receive land in his place.
+@@ 29d91a59
+The case is new. Moshèh decides nothing: he brings their **mishpāt**, their case to be judged, before **YHWH** (*Nombres* 27:5).
+@@ 035fdbf2
+## A rule for all other women
+@@ e5096067
+The answer is yes. It even goes further than the request. ==From now on, when a man dies without a son, what he owns passes to his daughter== (*Nombres* 27:8). The rule holds for the whole people, and it was born of the question of five sisters.
+@@ 2a61f0c1
+Milkāh then marries a son of her uncles (*Nombres* 36:11). When the land is divided, the five come before [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] and remind him of the order that was given. Their land is handed over to them (*Josué* 17:4).
+@@ 198c04ec
+(*Milkāh* / מִלְכָּה). You can hear in it *malkāh* (מַלְכָּה), ==the queen==. The family seems to give itself court names: her sister-in-law is called [[Sarai|Sāřay]], and in that one you can hear *sāřāh*, the princess.
+@@ a1d90f2c
+Now [[Ḥāřān]], the neighboring city, honored the moon and its house. *Sharratu*, “the queen”, was a title of the goddess there, and *Malkatu*, “the princess”, a title of Ishtar. ==The two names in the family resemble these two titles.== Is it chance? Some scholars doubt it. The story itself keeps no trace of it.
+@@ c4f5af74
+## The orphan who became the mother of eight sons
+@@ d9768d9c
+Her father [[Hāřān]] is dead. Her uncle [[Naḥor-fils-de-Teraḥ|Nāḥōř]] takes her as **ʾishshāh** (*Genèse* 11:29). In the same verse, her other uncle, [[ʾAvřām]], takes [[Sarai|Sāřay]]. And the next verse says that [[Sarai|Sāřay]] has no child.
+@@ 5febb2d4
+The years go by. One day, news is brought to [[ʾAvřāhām]]: “*look, Milkāh too has borne sons to [[Naḥor-fils-de-Teraḥ|Nāḥōř]] your brother*” (*Genèse* 22:20). ==“She too.”== [[ʾAvřāhām]] has just come back from the mountain, where he nearly lost his own.
+@@ d6e30a51
+There are eight of them. The last, Bəthūʾél, is the father of Řivqāh (*Genèse* 22:23). When the young woman comes out with her jug on her shoulder, the text will introduce her this way: daughter of Bəthūʾél, “*son of Milkāh*” (*Genèse* 24:15). ==The grandmother is named before the grandfather.==
+@@ b74a3bb5
+Milkāh does not say a word in the whole book. But Řivqāh, Yitsḥāq and everything that follows pass through her.
+@@ 2f6c2bd0
+## Another Milkāh
+@@ e29eb6bd
+Much later, five sisters without a brother claim their father's inheritance, and they obtain it. One of them is called Milkāh, daughter of Tsəlofḥād (*Nombres* 27:1-7).
+@@ d1fc320c
+Her house: [[Hāřān]] her father, [[Naḥor-fils-de-Teraḥ|Nāḥōř]] her **ʾīsh**, [[Lōt]] and [[Yiskāh]] her brother and her sister.
+@@ eb132690
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it eleven times: seven for her, four for the daughter of Tsəlofḥād.
+@@ b88346d9
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִלְכָּה: the name is probably the same word as *malkāh*, the queen.
+@@ 59665e59
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pp. 237-238: the two titles honored in [[Ḥāřān]], and their resemblance to the names of the two **nāshīm**.
+@@ e6ee2242
+(*Milkom* / מִלְכֹּם) — the name has the consonants of *mèlèkh*, ==the king==, with an ending in *-om*. He is the god of [[ʿAmmōn]], the people of the plateau east of the [[Yařdén]]. The exact meaning of the ending ==is not established==.
+@@ a43724ff
+This people may have named him itself. An engraved stone, found in the 1960s on the citadel of Amman, the ancient capital, opens with a damaged word of which *-lkm* remains. It is usually completed as ==Milkom==. It seems to speak of a building, of its gates and its columns, and of a threat against anyone who attacks it. ==The first letter is missing==: this is a reading, not a certainty.
+@@ c5e84a5d
+He enters the text through [[Shelomoh|Shəlomoh]]. The king is growing old, his wives from the nations turn his **lév**, and he goes ==after ʿAshtořèth, the **ʾĕlohīm** of the Tsīdonīm, and after Milkom, the horror of the ʿAmmōnīm== (*1 Rois* 11:5).
+@@ 976be1f1
+The narrator chooses his word: *shiqquts* (שִׁקֻּץ), ==what one turns away from in disgust==. He does not refute the god; he gives him a label. Further on, in the word of **YHWH** that [[ʾĂḥiyyāh]] carries, the same god is called *ʾĕlohé vəné ʿAmmōn*, the **ʾĕlohīm** of the sons of [[ʿAmmōn]] (11:33) — the text knows both words, and it uses them both.
+@@ 55b568f8
+The high place that [[Shelomoh|Shəlomoh]] built for him lasts about three centuries, facing [[Yerushalayim|Yəřūshālayim]], to the right of a height the text calls *hař ha-mashḥīth*, ==the mountain of ruin==. There, the word changes again: Milkom is *tōʿăvath bəné ʿAmmōn*, the abomination of the sons of [[ʿAmmōn]]. [[Yoʾshiyyāhū]] makes the place impure (*2 Rois* 23:13).
+@@ 2219f850
+## One vowel between the god and the king
+@@ 89b5950a
+The consonants מלכם can be read *Milkom*, or *malkām*, “their king”. ==The writing does not tell them apart==; only the vowels, added much later, choose.
+@@ ef1051b6
+- In *Jérémie* 49:1 and 49:3, the Hebrew is pointed “their king”. But this king goes into exile ==with his **kohănīm**==. The Septuagint, for its part, read a proper name there, *Melkhol*.
+@@ 71a65643
+- In *2 Samuel* 12:30, [[Dāwid]] takes from the head of *malkām* a crown weighing a talent of gold — a weight hard to imagine on a man's head. The Septuagint writes both there: “*Molkhom, their king*”.
+@@ 91bb2d5a
+- In *Sophonie* 1:5, people swear by **YHWH** and by *malkām*. The Septuagint reads “their king”; many scholars read Milkom.
+@@ 64d46de2
+The text does not always separate the king of [[ʿAmmōn]] from the god whose name sounds like “king”. The ONT does not do it in its place.
+@@ c7ce717b
+The name that *1 Rois* 11:7 writes for the god of [[ʿAmmōn]]: [[Molèkh]].
+@@ e56bd8cb
+The other gods of [[Shelomoh|Shəlomoh]] in his old age: [[ʿAshtoret|ʿAshtořèth]], [[Kemosh|Kəmōsh]].
+@@ e9445ddb
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Milkom* is pointed this way in it three times: *1 Rois* 11:5 and 11:33, *2 Rois* 23:13.
+@@ 065d3f30
+- ==The Septuagint==, the ancient Greek translation: [Jérémie 49](https://ebible.org/grcbrent/JER30.htm), which is chapter 30 there, [2 Samuel 12:30](https://ebible.org/grcbrent/2SA12.htm), [Sophonie 1:5](https://ebible.org/grcbrent/ZEP01.htm).
+@@ 965b7e2d
+- [The inscription of the Amman citadel](https://dornsife.usc.edu/wsrp/amman-citadel-inscription/), presented and translated by the University of Southern California. Walter Aufrecht translates it differently, but he too reads [Milkom](https://www.livius.org/pictures/jordan/amman/amman-citadel-inscription/) in it.
+@@ 3ab193cc
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִלְכֹּם: the god of the ʿAmmōnīm, and the proposal to read this name in *Jérémie* 49, *Sophonie* 1:5 and *2 Samuel* 12:30.
+@@ aaf28a3d
+The dictionaries separate a word spelled the same, *4445 a*: *Malkām*, a man of [[Binyāmīn]] (*1 Chroniques* 8:9). They place *Sophonie* 1:5 under the god; elsewhere, *malkām* is placed under *mèlèkh* (4428).
+@@ 60c2eebe
+(*Minyāmin* / מִנְיָמִן). You can hear in it *yāmīn*, the right hand. The name may mean “from the right hand”.
+@@ 645c6c40
+## Between ʿÉdèn and Yéshūaʿ
+@@ 40a6d419
+Minyāmin is the second of the six assistants of [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] (*2 Chroniques* 31:15). They share out the gifts among the **kohănīm**, group by group, in the order of their service. Centuries later, a [[Minyamin-joueur-de-trompette-à-la-fête|Minyāmin]] is a **kohén** and sounds the trumpet when the wall of Yəřūshālayim is inaugurated (*Néhémie* 12:41). We do not know if they are from the same family.
+@@ a2fdc864
+(*Minyāmīn* / מִנְיָמִין) means “from the right hand”. For a Hebrew, the right hand is the hand of strength.
+@@ 0d2b0261
+## A family that had lost its chief
+@@ 3b087ba9
+Minyāmīn is one of the seven **kohănīm** who sound the trumpet, in the house of God (*Néhémie* 12:41). His name is also that of a family. In the list of chiefs, under the high **kohén** Yōyāqīm, we read “*for Minyāmīn*”, then nothing more: the man's name is missing (*Néhémie* 12:17). The trumpet player was perhaps from that house. The text does not say.
+@@ b6d4d6b7
+(*Miqlōth* / מִקְלוֹת): we do not know what this name means.
+@@ a697fd36
+## Two names for one month
+@@ 95af1555
+The troop of the second month belongs to Dōday, a man from the family of [[ʾAḥoaḥ|ʾĂḥōaḥ]]. But the verse adds at once: “*and Miqlōth, the chief*” (*1 Chroniques* 27:4). The sentence is short, and we do not know how the two men share the task. Miqlōth perhaps commands in the field, under the orders of Dōday. Their troop numbers 24,000 men, like the eleven others.
+@@ c30dce47
+(*Miqlōth* / מִקְלוֹת). In Hebrew, this word resembles the plural of “stick”. We do not know if that really is the meaning of the name.
+@@ e40ad15e
+## A name left unexplained
+@@ 3652a8f5
+The list of Binyāmin names the sons of the founder of Givʿōn, then it goes on: “*and Miqlōth fathered Shimʾāh*” (*1 Chroniques* 8:32). We do not know where this Miqlōth comes from, for he has not been introduced.
+@@ 74532107
+The next chapter gives the same list again. There, his name is in its proper place, at the end of the sons of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], after Zəkhařyāh (*1 Chroniques* 9:37). A copyist probably skipped it in the first passage.
+@@ 08429eaa
+## Between Givʿōn and Yəřūshālayim
+@@ 97cbc9c1
+His family comes from Givʿōn, but part of it did not stay there. It lives in Yəřūshālayim, with other people of the tribe, “*opposite their brothers*” (*1 Chroniques* 8:32 and 9:38). The two cities are close: you can walk from one to the other in a few hours.
+@@ d7c1da6e
+Of Miqlōth, only one son is known, [[Shimʾah-fils-de-Miqlot|Shimʾāh]]. [[Miqlot-chef-dans-l-armee-de-Dawid|Another Miqlōth]] serves in the army of Dāwid (*1 Chroniques* 27:4).
+@@ e9f6f8fb
+(*Miqnéyāhū* / מִקְנֵיָהוּ) means “possession of Yāhū”, what belongs to him. Yāhū is a short form of **YHWH**. No one else in the Bible bears this name.
+@@ 469c7e22
+## A lyre between two neighbors
+@@ 1e027ba0
+Miqnéyāhū appears twice, three verses apart, and always between the same two men: [[ʾElifelehu|ʾĔlīfəléhū]] before him, [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] after. The first time, the musicians for the ark of **YHWH** are chosen (*1 Chroniques* 15:18). The second time, they are given an instrument, and he has a lyre (*1 Chroniques* 15:21). Once the ark has arrived, others are appointed to stay. He is not named again.
+@@ 1b1f0673
+(*Miřmāh* / מִרְמָה). The name is written like an ordinary word, *miřmāh*, which means “deceit”. The text does not explain why a child would have received it.
+@@ 2f346ea5
+## A word known from elsewhere
+@@ 28987466
+Old Yitsḥāq uses this word when he learns that Yaʿăqov passed himself off as his brother: “*your brother came with deceit*” (*Genèse* 27:35).
+@@ a5df966f
+Here, it is a man's name. Miřmāh is the last of the seven sons of [[Shaḥarayim|Shaḥăřayim]] and [[Ḥodesh|Ḥodèsh]], born in the land of Mōʾāv (*1 Chroniques* 8:10). He is a family chief, like his brothers.
+@@ a72429eb
+(*Miřyām* / מִרְיָם) — the name of the sister of [[Moshèh]] and [[ʾAhăřon]]. The text does not explain it; the proposed readings are given under [[Miryam-sœur-de-Mosheh|Miřyām, sister of Moshèh]]. ==It is the same **shém**==, and the Greek keeps it visible: *Luke* and *John* most often write it Μαριάμ, the form the Septuagint already gave to the sister of ʾAhăřon (*Luc* 10:39; *Jean* 11-12). The copies do not always agree: some have Μαρία in the same places.
+@@ c81bc659
+The name is so common at that time that the texts have to say which Miřyām they are speaking of. For this one, they do it by her house: the sister of Marta and ʾÈlʿāzāř, in [[Beit-Anyah|Béth-ʿAnyāh]] (*Jean* 11:1).
+@@ bd54157b
+## At the feet
+@@ 1ea2ed1b
+[[Beit-Anyah|Béth-ʿAnyāh]] is a village fifteen stadia from [[Yerushalayim|Yəřūshālayim]] (*Jean* 11:18). Three people have a house there: Marta, her sister Miřyām, and their brother [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]].
+@@ 8fb402f9
+*Luke* tells of a visit by [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] to the two sisters, without naming the village (*Luc* 10:38-42). Marta is busy serving. Miřyām has sat down at the feet of Yéshūaʿ, and she is listening to his word. Marta complains about it, and the answer comes back to her: Miřyām has chosen the good part, ==and it will not be taken away from her==.
+@@ a2f0b8e6
+## The death of her brother
+@@ f9404e1b
+When ʾÈlʿāzāř falls ill, the two sisters send word to Yéshūaʿ (*Jean* 11:3). He arrives when the brother has been in the tomb for four days. Marta goes out to meet him; ==Miřyām stays seated in the house== (*Jean* 11:20).
+@@ d7aeb38a
+Then she is called. She gets up quickly, she comes, and ==she falls at his feet==: “*if you had been here, my brother would not have died*” (*Jean* 11:32). Marta had said the same words (*Jean* 11:21).
+@@ 1fe59309
+When he sees her weeping, and those who followed her weeping with her, Yéshūaʿ shudders and is troubled (*Jean* 11:33). And he weeps (*Jean* 11:35).
+@@ b62fa748
+## The nard
+@@ 889383a3
+Six days before the Pèsaḥ, in Béth-ʿAnyāh, a meal is given for Yéshūaʿ. Miřyām takes ==a pound of perfume of pure nard, very costly==, anoints the feet of Yéshūaʿ with it, and wipes them with her hair; ==and the house fills with the scent of the perfume== (*Jean* 12:1-3). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], the one who will hand him over, protests against the expense (*Jean* 12:4-5). The answer defends her: she kept it for the day he would be laid in the tomb (*Jean* 12:7).
+@@ 0508d8b5
+*Mark* and *Matthew* tell of an anointing in Béth-ʿAnyāh, in the house of Shimʿōn the leper, by a woman they do not name, on the head and not on the feet (*Marc* 14:3-9; *Matthieu* 26:6-13). *John* names his, and announces it at the very beginning of the story: Miřyām is the one who anointed Yéshūaʿ with perfume and wiped his feet with her hair (*Jean* 11:2).
+@@ e65fbb55
+Most Latin authors saw only one woman where there are three: she herself, the unnamed woman who anoints the feet of Yéshūaʿ in Gālīl (*Luc* 7:36-50), and [[Miryam-de-Migdal|Miřyām of Migdāl]]. The Greek authors, on the other hand, tell them apart. ==Nowhere does the text make them one==: it gives each her place and her scene.
+@@ 72424b92
+Her house: [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]], her brother; Marta, her sister; the village, [[Beit-Anyah|Béth-ʿAnyāh]]. The one she welcomes: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The one who protests: [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]].
+@@ 3499c1fb
+- The Greek text of *Luc* 10:38-42 and of *Jean* 11:1-45 and 12:1-8, in [the edition of the Society of Biblical Literature](https://www.sblgnt.com/): nine times Μαριάμ, twice Μαρία. The apparatus notes the copies that differ there.
+@@ 7dacbea1
+- [The Septuagint, Greek text of the Brenton edition](https://ebible.org/grcbrent/EXO15.htm), Exode 15:20 — the sister of ʾAhăřon is named Μαριάμ there.
+@@ 78524f9c
+- [*Catholic Encyclopedia*, “St. Mary Magdalen”](https://www.newadvent.org/cathen/09761a.htm), 1910: the Greek authors tell the three women apart, most of the Latin authors make them one.
+@@ cd96ca5a
+In the Hebrew text, this name has the number 4813, and there it refers to the sister of Moshèh. This Miřyām does not appear in any Hebrew verse: she comes to us only from the Greek, Μαριάμ. It is the same name.
+@@ e888bf84
+(*Miřyām* / מִרְיָם) — the name of the sister of [[Moshèh]] and [[ʾAhăřon]]. The text does not explain it, and the readings that have been given of it are under [[Miryam-sœur-de-Mosheh|her entry]]. ==It is the same **shém**.== A woman of [[Gālīl]] bears, many centuries later, the name of the one who danced by the sea.
+@@ 2f7b9f48
+The Greek calls her Μαρία ἡ Μαγδαληνή, *Maria hē Magdalēnē* — Miřyām, the one from [[Migdāl]], the town on the shore of the lake of [[Gālīl]]. The name is then ==one of the two most common among the women of the land==, so much so that the *Bəsōřōth* have to say which Miřyām they are speaking of, and for this one they do it by her town.
+@@ 2ea543d4
+## The women who follow
+@@ dc0665b4
+*Luc* 8:1-3 names her among the women who follow [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] with the Twelve, from town to village, and who support them with what they own: Miřyām, “*from whom seven demons had gone out*”; then Yoḥanah, wife of the steward of King *Hērōdēs*, and Shoshannah. The text says nothing more about her life.
+@@ 3eea0146
+## There, to the end
+@@ bf5f56bd
+She is there ==when he dies==, at a distance, with other women (*Marc* 15:40). She is there ==when he is laid in the tomb==, and she looks to see where (*Marc* 15:47). She comes back ==on the first day of the week, while it is still dark==, and finds the stone taken away (*Jean* 20:1).
+@@ c3c05803
+## Her name
+@@ fd651815
+*Jean* 20:11-18 leaves her alone before the tomb, in tears. Someone speaks to her, and she takes him for the gardener.
+@@ f86be055
+He says her name. The Greek story called her Μαρία, *Maria*; in the mouth of Yéshūaʿ, it writes Μαριάμ, *Mariam* (*Jean* 20:16) — ==the form that keeps the Hebrew name==. Not all the manuscripts agree, and the Byzantine text writes Μαρία here too.
+@@ 0e5d6029
+She turns around, and she answers *rabbuni*, my master. ==In Hebrew==, the text adds.
+@@ e703e337
+In *John*, she is ==the first to see him==, and the first sent to tell the others that she has seen him (*Jean* 20:17-18). The long ending of *Mark* says it too: he appeared first to her (*Marc* 16:9). *Matthew*, for its part, shows her with another Miřyām when he comes to meet them (*Matthieu* 28:1, 9).
+@@ f895a675
+==It does not say what a later tradition attributed to her.== In Rome, about the year 591, a homily of Pope Gregory merged her with the nameless sinner of *Luc* 7:36-50 and with [[Miryam-de-Beit-Anyah|Miřyām]], and the West read her that way for almost fourteen centuries. That is where the repentant prostitute of the paintings comes from. The texts themselves give each woman her name, her place and her scene.
+@@ 3131e132
+Her town: [[Migdāl]], on the lake of [[Gālīl]]. The one she follows, and whom she is the first to see: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+@@ a5fbd1e4
+- ==The Greek text== of the *Bəřīth Ḥădāshāh*, read in [the SBL edition](https://sblgnt.com/), 2010, and in the Byzantine text of Robinson and Pierpont. *Luc* 8:1-3; *Marc* 15:40-47 and 16:9; *Matthieu* 27:56-61 and 28:1-10; *Jean* 20:1-18. For *Jean* 20:16, the two editions do not give the same form of the name.
+@@ 3805cf49
+- [Gregory the Great, *Homilies on the Gospels*, 33](https://www.roger-pearse.com/weblog/2020/10/12/a-homily-of-gregory-the-great-and-mary-magdalene/), given in Rome about 591, in translation. He says there that the sinner of *Luke*, the Miřyām of *Jean* 11 and the one from whom seven demons had gone out are one and the same woman, and he reads the seven demons as “all the vices”.
+@@ dfeeacc7
+- [Luuk van de Weghe, “Name Recall in the Synoptic Gospels”, *New Testament Studies* 69](https://www.cambridge.org/core/product/9507AEED21DACD1E1AC096B5321699C5/core-reader), 2023. According to Tal Ilan's list of Jewish names, Miřyām and Salome together are borne by more than one woman in four among those whose names have come down to us.
+@@ 5856139c
+Hebrew knows this name through the sister of Moshèh (4813). The Miřyām of Migdal does not appear in any Hebrew verse: she comes to us only from the Greek, Μαρία or Μαριάμ. It is the same name.
+@@ 7f42a075
+(*Miřyām* / מִרְיָם | *Maria* / Μαρία). The Greek text writes this Hebrew name in the Greek way. We do not know what it means.
+@@ d860da87
+## “She has worked hard for you”
+@@ 9a68cfce
+Shāʾūl has never yet been to Rōmē, but he knows people there. He greets more than twenty of them, one by one. Miřyām is the fourth, with a sentence for her: “*she has worked hard for you*” (*Romains* 16:6).
+@@ 96e7fd6b
+The Greek word is the one for work that tires. Shāʾūl does not say what she did: the people in Rōmē probably knew. Several women bear this name around Yéshūaʿ, among them [[Miryam-mère-de-Yeshuaʿ|his mother]]. Nothing allows us to say that this one is one of them.
+@@ 1f38a0bb
+(*Miřyām* / מִרְיָם). We do not know what this name means.
+@@ 1288ce31
+## A daughter, or a son?
+@@ 9a03ba99
+[[Miryam-sœur-de-Mosheh|The sister]] of Moshèh is also called Miřyām. She is the one who takes a tambourine and leads the women in dancing after the crossing of the sea (*Exode* 15:20).
+@@ d478a05a
+The other Miřyām fits into a few words: “*and she conceived Miřyām, Shammay and Yishbaḥ*” (*1 Chroniques* 4:17). The mother is probably [[Bityah|Bithyāh]], and the father [[Mered|Mèřèd]]. The name makes you think of a girl. But the list does not say so, and some see a boy there.
+@@ 1dddeab8
+(*Miřyām* / מִרְיָם | *Maria* / Μαρία). It is the Hebrew name of the sister of Mosheh, written in the Greek way. We do not know what it means.
+@@ 21863903
+## A house where people pray at night
+@@ 4bd2999c
+Miřyām lives in Yəřūshālayim. Her house is large enough to receive many people. It has a door on the street, and a servant, [[Rode|Rodē]], to open it.
+@@ 410576e4
+That night, Kéfāʾ is in prison. The **mèlèkh** wants to bring him before the people the next day. Many disciples are praying at her house. Kéfāʾ, freed by a **malʾākh**, one sent by the Lord, finds himself alone in the street. ==It is toward this house that he goes== (*Actes* 12:12). The text introduces Miřyām by her son [[Markos]]. It reports no word of hers.
+@@ d6ad4e52
+(*Miřyām* / מִרְיָם | *Maria* / Μαρία). It is a Hebrew name written in the Greek way. We do not know what it means. The sister of Moshèh already bore it.
+@@ a45fdbae
+## “The other Miřyām”
+@@ 91ad787c
+Several women named Miřyām follow Yéshūaʿ. This one is known by her sons: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] the small and [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] (*Marc* 15:40). *Matthew* also calls her “*the other Miřyām*”, beside [[Miryam-de-Migdal|the one from Magdala]].
+@@ b8d80dc3
+She was already following Yéshūaʿ in Gālīl, with other women, and helping him. When he dies on the cross, they watch from a distance. In the evening, the two women named Miřyām stay seated opposite the tomb (*Matthieu* 27:61).
+@@ ebe1f29e
+## The open tomb
+@@ 7f7321ce
+Once the sabbath is over, she buys spices with the one from Magdala and Salōmē, to put them on the body (*Marc* 16:1). On the way, they wonder who will roll away the stone for them. The stone is already rolled away.
+@@ 2de22b67
+In *Matthew*, a **malʾākh** tells them: “*He is not here, he has risen*” (*Matthieu* 28:6). They run to tell the disciples. In *Luke*, the disciples take their words for nonsense and do not believe them (*Luc* 24:10-11).
+@@ 09131ee5
+## The one of Klōpas?
+@@ ea4334b7
+*John* names near the cross a “*Miřyām, the one of Klōpas*” (*Jean* 19:25). It is usually understood as the **ʾishshāh** of [[Klopas|Klōpas]]. She is perhaps the same woman. The text does not say.
+@@ a96e6be8
+(*Mīshāʾél* / מִישָׁאֵל). The name is a question: “Who is what God is?” No answer is expected, for no one is like him. In Bāvèl, he will be called Méshakh.
+@@ f9215751
+## Ten days of vegetables
+@@ 0e8ced28
+Mīshāʾél is one of the four boys of Yəhūdāh chosen for the palace of Bāvèl (*Daniel* 1:6). They are well fed: the meat and the wine come from the king's table. [[Daniyyeʾl|Dāniyyéʾl]] does not want to defile himself with this, and his friends follow him.
+@@ 7db8c590
+They propose a test: ten days of vegetables and water, and then a comparison (*Daniel* 1:12-13). At the end of the ten days, they look healthier than all the others. They are allowed to eat as they wish.
+@@ 6aaa00da
+Three years go by. [[Nevukhadnettsar|Nəvūkhadnètstsař]] receives them and questions them himself. In the whole group, he finds none like these four (*Daniel* 1:19). He judges them “*ten times*” better than all the magicians of his kingdom (*Daniel* 1:20).
+@@ 73c9ae7e
+So Mīshāʾél enters the king's service. Later, he shares a night of prayer with his companions, when all the wise men are condemned because of a dream that no one can guess (*Daniel* 2:17-18).
+@@ 9a339861
+## The king's question
+@@ 6a234d10
+Now an official in the province, Méshakh refuses to bow before the golden statue that the king has just set up. [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]] and ʿĂzařyāh refuse too. The king has them brought in, furious. He threatens them with the furnace and asks them: “*What god is there who will deliver you from my hand?*” (*Daniel* 3:15).
+@@ df42d78c
+The name of Mīshāʾél was already asking a question about God. The three men answer with one voice: “*We have no need to answer you about this*” (*Daniel* 3:16).
+@@ 71ca03e8
+## A fourth in the furnace
+@@ dbbcc883
+They are tied up and thrown into the fire. The king counts: he had three thrown in, he sees four, walking freely. The fourth, he says, “*looks like a son of the gods*” (*Daniel* 3:25). He will say afterward that it was a **malʾākh**, one sent by their God (*Daniel* 3:28).
+@@ 385d31d9
+Mīshāʾél comes out without a burn. The whole court comes to look at his clothes (*Daniel* 3:27). ==Then the king himself answers his own question==: “*There is no other god who can deliver like this*” (*Daniel* 3:29).
+@@ a654378f
+(*Mīshāʾél* / מִישָׁאֵל) is a question: “Who is what God is?” **ʾÉl**, at the end, is the name of God in the singular.
+@@ 2dfbfb51
+## Before the feast meal
+@@ 88c4f9e2
+Mīshāʾél is the second of the seven men standing on the left of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Néhémie* 8:4).
+@@ 3488411b
+When the reading is over, the people are sent home, and the instruction is a joyful one: “*eat rich food, drink sweet drinks*”, and send some to those who have nothing ready (*Néhémie* 8:10). In Bāvèl, a companion of Dāniyyéʾl bore the same name (*Daniel* 1:6).
+@@ a4d3e832
+(*Mīshāʾél* / מִישָׁאֵל). The name is a question: “Who is what **ʾÉl** is?”
+@@ 1858496c
+## Carrying the dead outside
+@@ c9ee62b1
+Mīshāʾél is a cousin of [[ʾAharon|ʾAhăřon]] and Moshèh. Two sons of ʾAhăřon, Nādāv and ʾĂvīhūʾ, have just died before **YHWH**, killed by a fire.
+@@ 5845abb9
+Moshèh calls Mīshāʾél and his brother [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]: “*Come near, carry your brothers away from the sanctuary, outside the camp*” (*Lévitique* 10:4). They come near and carry them away, still dressed in their tunics. ʾAhăřon and his two other sons, however, are not allowed to leave the tent.
+@@ 5a3c181e
+(*Mishmannāh* / מִשְׁמַנָּה) is perhaps related to a word that means “fat”, as one says of rich soil. This is not certain.
+@@ cb58dee9
+## The fourth
+@@ 11ef2d9f
+Of Mishmannāh, we know the tribe and the rank: he is “*the fourth*” of the chiefs of Gād who came to Dāwid (*1 Chroniques* 12:11 (12:10)). [[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]] is the third, [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]] the fifth.
+@@ 1fd3752a
+The tribe of Gād has good pastures, east of the Yařdén, and a great many livestock (*Nombres* 32:1). These men left their animals for the desert, where Dāwid is hiding.
+@@ f7eb6cfa
+(*Mishmāʿ* / מִשְׁמָע). The name comes from the verb *shāmaʿ*, to hear. It means “what is heard”.
+@@ e5cf7209
+## A starting point
+@@ fab270e1
+The list of Shimʿōn goes down from son to son, only one in each generation: [[Shallum-fils-de-Shaʾul|Shallum]], [[Mivsam-fils-de-Shallum|Mivsām]], Mishmāʿ. There it pauses and starts again from him: “*and the sons of Mishmāʿ*” (*1 Chroniques* 4:25-26). Then come [[Ḥammuʾel|Ḥammūʾél]], Zakkūř and Shimʿī.
+@@ a39aa2be
+So Mishmāʿ must have been the ancestor whom one branch of the tribe claimed as its own. A son of Yishmāʿéʾl bears the same name (*Genèse* 25:14).
+@@ e7e3561f
+(*Mishmāʿ* / מִשְׁמָע). The word means “what is heard”. It comes from the verb *shāmaʿ*, to hear.
+@@ c18709ea
+## The same verb as his father
+@@ 49ee368a
+You can hear *shāmaʿ* in the son's name, and also in the father's: [[Yishmaʿeʾl|Yishmāʿéʾl]] means “**ʾÉl** hears” (*Genèse* 16:11).
+@@ 8caf3483
+Mishmāʿ is the fifth of the twelve brothers. He opens a verse made of only three names: “*Mishmāʿ, Dūmāh, Massāʾ*” (*Genèse* 25:14). Another [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] lives later in the tribe of Shimʿōn (*1 Chroniques* 4:25).
+@@ 77125009
+(*Mishʿām* / מִשְׁעָם). We do not know what this name means.
+@@ a4d7b882
+Mishʿām is the second of the three sons of [[ʾElpaʿal|ʾÈlpaʿal]] who are named together, after [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]] and before [[Shamed|Shāmèd]] (*1 Chroniques* 8:12). The verse goes on with the founding of two towns, ʾŌnō and Lod. But it says “he”, in the singular: this work is that of one man only, probably Shāmèd. Mishʿām has only his name, and his place in a family of Binyāmin.
+@@ bc1a216b
+(*Mispāř* / מִסְפָּר) means “number”. *Néhémie* 7:7 writes it with one more letter: Mispèřèth.
+@@ 03f85225
+## The number before the numbers
+@@ 9fa3c409
+Mispāř comes back from Bāvèl with [[Zerubbavel|Zəřubbāvèl]] and the other leading men (*Esdras* 2:2). His name falls in an amusing place. In the same verse, a few words further on, the book writes *mispař* to announce “*the number of the men of the people of Yisřāʾél*”. Then the figures begin: so many men for this family, so many for that town. Of Mispāř himself, we learn nothing else.
+@@ e99a256b
+(*Mithřədāth* / מִתְרְדָת) is a name from Pāřas, Persia. The text does not let us know what it means.
+@@ b2fbc777
+## Five thousand four hundred objects
+@@ 22d63ff8
+The king of Bāvèl had emptied the house of **YHWH**, in Yəřūshālayim, and put its objects in the house of his gods. [[Koresh|Kōřèsh]], **mèlèkh** of Pāřas, decides to give them back. He entrusts them to Mithřədāth, his treasurer. Mithřədāth counts them one by one before Shéshbatstsař, the chief of Yəhūdāh (*Esdras* 1:7-8). The book keeps the count: thirty gold basins, a thousand silver basins, bowls. In all, 5,400 objects of gold and silver set out again for Yəřūshālayim (*Esdras* 1:9-11).
+@@ bd9903ab
+(*Mithřədāth* / מִתְרְדָת). It is a name from Pāřās, the great kingdom of the east. The Bible does not give its meaning.
+@@ 02bc7974
+## The second signer
+@@ a4b7f5df
+Mithřədāth writes to the **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] with [[Bishlam|Bishlām]], [[Taveʾel|Tāvəʾél]] and other companions (*Esdras* 4:7). We know neither what office he held, nor where he lived.
+@@ b8bdc05d
+The same book speaks of another [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]], an earlier one. That one was treasurer of the **mèlèkh** Kōřèsh. He counted the objects of the house of **YHWH** that were being sent back to Yəřūshālayim (*Esdras* 1:8).
+@@ 0692f4e1
+(*Mitsřayim* / מִצְרַיִם) ends in *-ayim*, like the words for things that come in pairs, the hands or the eyes. So people have often read in it ==the two lands==, the Upper and the Lower valley of the river. The Egyptians themselves said “the Two Lands”.
+@@ 704fb2ed
+But this is not certain. Other scholars see in it ==only a place-name ending==. The neighbors, for their part, said the word without this ending: *Muṣur* or *Miṣir* in Assyria, and *Miṣr* still today in Arabic. What the root means, we do not know.
+@@ c09227ab
+The Egyptians themselves called their land *Kemet*, ==the black earth==, the earth that the Nile leaves behind as it withdraws.
+@@ 409c49fd
+## The son of Ḥām
+@@ f7a6b0dd
+The table of the nations makes Mitsřayim a son of [[Ḥām]], with [[Koush|Kūsh]] and [[Kenaʿan|Kənaʿan]] as brothers (Genèse 10:6). The psalms remember it. To say that [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] came to settle there, one of them sings that he stayed “*in the land of* Ḥām” (Psaumes 105:23).
+@@ 43e99807
+## The land you go down to
+@@ feba4b62
+People do not go to Mitsřayim, they ==go down== to it. The verb is *yāřad*, the same one as for leaving a mountain. They go down there when the rain fails: in the land of Mitsřayim, it is the river that waters the ground, and grain grows there when it no longer grows in [[Kenaʿan|Kənaʿan]].
+@@ 538d0873
+[[ʾAvřām]] goes down there as early as Genèse 12:10, and he comes back richer, with male and female servants. When the story introduces [[Hāgāř]], it says that she is a Mitsřīth (Genèse 16:1). The text does not say that she comes from that journey; ==it lets the reader think of it==.
+@@ 332079d6
+## The same verb, on both sides
+@@ b6a33dd5
+[[Sarai|Sāřay]] ==mistreats== Hāgāř the Mitsřīth, and Hāgāř runs away (Genèse 16:6). The verb is **ʿānāh**, to bend someone down.
+@@ 8c239d9c
+One chapter earlier, it is announced that the descendants of [[ʾAvřām]] will be strangers in a land that is not theirs, and that they will be ==bent down== there for four hundred years (Genèse 15:13). When Exodus tells of the forced labor in Mitsřayim, it is this verb again (Exode 1:11). ==What was done to the Mitsřīth will be done by Mitsřayim.==
+@@ 01eea677
+His house: [[Ḥām]] his father, [[Koush|Kūsh]] and [[Kenaʿan|Kənaʿan]] his brothers. The land to the south, upstream: [[Patrusim|Pathřusīm]].
+@@ c58bc74d
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִצְרַיִם. They give the Assyrian and Arabic names, and the two explanations of the ending: the dual, or a place-name ending.
+@@ c2708a24
+- [Salima Ikram, *Ancient Egypt*](https://assets.cambridge.org/97805218/59073/excerpt/9780521859073_excerpt.pdf), Cambridge University Press, chapter 1, the box “Egypt's Name”, for *Kemet* and “the Two Lands”.
+@@ c8fccb6a
+This word is ==a name made from a name==. Hebrew takes a land, [[Mitsřayim]], and adds a small *-ī* to it: מִצְרִי, the one who comes from there. English does something similar with “Paris” and “Parisian”. The same *-ī* gives [[Kenaʿani|Kənaʿănī]], the inhabitant of [[Kenaʿan|Kənaʿan]].
+@@ 1d19e97a
+[[Mitsřayim]] ends in *-ayim*, like what comes in pairs: the eyes, the hands. People often hear in it the two halves of the land, the upper and the lower. Others see in it only an old place-name ending. ==In the name of the inhabitant, this ending disappears==: one says *Mitsřī*.
+@@ 499cc4f5
+Three forms are found as early as *Genesis*:
+@@ 9ca5993f
+- ==Mitsřī== (מִצְרִי), a man. The officer who buys Yōséf is “*a mitsřī* **ʾīsh**” (*Genèse* 39:1);
+@@ f5820b85
+- ==Mitsřīth== (מִצְרִית), a woman. This is [[Hāgāř]] (*Genèse* 16:1);
+@@ 2f9eab12
+- ==Mitsřīm== (מִצְרִים), the people. [[ʾAvřām]] fears what they will do when they see [[Sarai|Sāřay]] (*Genèse* 12:12).
+@@ 7a2799bb
+## The shifḥāh in the tent
+@@ 188260fb
+[[Sarai|Sāřay]] has a **shifḥāh**. The text says two things about her before anything else: ==she is mitsřīth, and her name is [[Hāgāř]]== (*Genèse* 16:1).
+@@ 14cc940f
+Where does she come from? Four chapters earlier, [[Pařʿoh]] had showered [[ʾAvřām]] with animals, servants and **shəfāḥōth** (*Genèse* 12:16). She was perhaps among them. The text does not say; it lets the reader remember it.
+@@ 928dc9f3
+Listen to the verb too. [[Sarai|Sāřay]] bends her down, **ʿānāh** (*Genèse* 16:6). One chapter before, the same verb announced what the descendants of [[ʾAvřām]] would suffer in a foreign land (*Genèse* 15:13). And it will return when [[Mitsřayim]] bends Yisřāʾél down (*Exode* 1:11-12). ==The first one bent down is a Mitsřīth, in the tent of [[ʾAvřām]].==
+@@ 96396b07
+## When the land means the people
+@@ c9858233
+Hebrew often says the land for its inhabitants. *Genèse* 41:55 does it in a single verse. “*The whole land of [[Mitsřayim]] was hungry*”: these are the fields. Then [[Pařʿoh]] speaks “*to all [[Mitsřayim]]*”: these are people asking for bread.
+@@ 66036d5a
+And here is a meal, in *Genèse* 43:32. ==They are served separately three times==: Yōséf alone, his brothers among themselves, the Mitsřīm among themselves. For the Mitsřīm “*cannot eat bread with the ʿivřīm*”. Yōséf looks at his brothers from his table. They take him for one of the others.
+@@ a0a52a36
+## A stranger who is not to be despised
+@@ 8013397e
+After slavery, you would expect a law of revenge. *Deutéronome* 23:8 (23:7) says the opposite: ==“*you shall not abhor the Mitsřī, for you were a stranger in his land*”==.
+@@ 5cb5094a
+## Why the ONT keeps this word
+@@ b39c19ab
+“Egyptian” makes you think of a passport. The Hebrew word says only ==where one comes from==. So the ONT writes Mitsřī, Mitsřīth, Mitsřīm. For a thing, a language or a title, it says “of [[Mitsřayim]]”.
+@@ 0b072839
+The land: [[Mitsřayim]]. The first woman to bear this word: [[Hāgāř]].
+@@ 96421f48
+The same process: [[Kenaʿani|Kənaʿănī]].
+@@ 96fbf639
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The inhabitant is named in it thirty times: nineteen times a man, four times a woman, seven times several people.
+@@ d67a4190
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִצְרִי and מִצְרַיִם: all the forms, and the discussion of the ending in *-ayim*.
+@@ bd93d512
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under the word מִצְרִי: the name of the land, and the *-ī* of origin.
+@@ f1276c0e
+Mitsri · Mitsrit · Mitsrim
+@@ fcf904e1
+(*Mivsām* / מִבְשָׂם). The name comes from *bosèm*, perfume, balm.
+@@ f10beb40
+## Two names from the desert?
+@@ e8779c8c
+[[Mivsam-fils-de-Yishmaʿeʾl|A son]] of Yishmāʿéʾl is called Mivsām, and the next one is called Mishmāʿ (*Genèse* 25:13-14). Now, in the tribe of Shimʿōn, we find these two names together again: Mivsām, son of [[Shallum-fils-de-Shaʾul|Shallum]], then his son [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chroniques* 4:25).
+@@ 4a548802
+Shimʿōn lived in the south, at the edge of the desert where the people of Yishmāʿéʾl passed. Some families may have mixed. The text does not say.
+@@ 0e2164f4
+(*Mivsām* / מִבְשָׂם). The name probably comes from *bosèm*, perfume, spice.
+@@ e8731c48
+## Two names found together again
+@@ c31582c1
+Mivsām is the fourth son of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genèse* 25:13). The fifth, in the next verse, is [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]].
+@@ 6e44316f
+Much later, in the tribe of Shimʿōn, a man is also called [[Mivsam-fils-de-Shallum|Mivsām]], and his son is called Mishmāʿ (*1 Chroniques* 4:25). The same two names, side by side, in two different peoples. The text does not say whether there is a link between the two families.
+@@ 79139af2
+(*Mivtsāř* / מִבְצָר). The word means “stronghold”, a city protected by walls.
+@@ 2f828b25
+## A man or a citadel?
+@@ 51150add
+“*The ʾallūf Qənaz, the ʾallūf Témān, the ʾallūf Mivtsāř*”: the whole verse consists of these three names (*Genèse* 36:42; *1 Chroniques* 1:53). An *ʾallūf* is a clan chief.
+@@ f330d5fb
+[[Qenaz-fils-d-ʾElifaz|Qənaz]] and [[Teman|Témān]] are known as grandsons of ʿÉsāw. Mivtsāř does not appear in any list of sons. A psalm uses this word for a city of ʾĔdōm: “*Who will bring me to the city of the mivtsāř? Who will lead me as far as ʾĔdōm?*” (*Psaumes* 108:11). The chief perhaps held that place.
+@@ 976eae9f
+(*Mivḥāř* / מִבְחָר) means “the choice”, the best of what one has.
+@@ 5290c747
+## What is chosen first
+@@ 4c3501ae
+When ʾAvřāhām is looking for a tomb for Sāřāh, his neighbors offer him “*the best of our tombs*” (*Genèse* 23:6). The Hebrew word is *mivḥař*. A father gave this word to his son as a name.
+@@ 5eadd260
+Mivḥāř is one of the strong men of Dāwid. He is “*son of [[Hagri|Hagřī]]*” (*1 Chroniques* 11:38), a name also borne by a people of the east. *2 Samuel* 23:36 does not have this name. In its place, we read “*Bānī the Gādī*”.
+@@ db07bc54
+(*Miyyāmin* / מִיָּמִן): we do not know what this name means.
+@@ b477ea71
+## A name borne mostly by kohănīm
+@@ 091c0681
+The other men named Miyyāmin in the Bible are **kohănīm**, those who serve in the sanctuary. [[Miyyamin-kohen-du-sixieme-tour|One]] lives in the time of Dāwid (*1 Chroniques* 24:9), [[Miyyamin-kohen-revenu-de-Bavel|the other]] after the return from Bāvèl (*Néhémie* 10:8 (10:7)). This one is not one of them. He is counted with the rest of the people, in the family of [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]. His name is written down because he took a foreign woman as his wife, after the return from Bāvèl (*Esdras* 10:25). He is the fourth of his family on this list.
+@@ d71bf20c
+(*Miyyāmin* / מִיָּמִן): we do not really know what this name means. You can hear in it *yāmīn*, the right hand.
+@@ 7e2b909a
+## The sixth turn
+@@ bb973712
+Twenty-four groups of **kohănīm** share the service of the altar. The lot places Miyyāmin sixth (*1 Chroniques* 24:9). A quarter of the list is then written. His name is not lost. Among the chiefs of the **kohănīm** who come back from Bāvèl, we find a Miyyāmin (*Néhémie* 12:5). He is not the same man, for centuries separate them. But a family can keep the name of its ancestor, and that is perhaps the case here.
+@@ f469441a
+(*Miyyāmin* / מִיָּמִן): we do not know exactly what this name means.
+@@ 707868d7
+## Three ways to write it
+@@ e70a7327
+Miyyāmin is a chief of **kohănīm**, those who serve in the sanctuary. He comes up from Bāvèl at the first return, the thirteenth on the list. There, his name is written Miyyāmīn (*Néhémie* 12:5). In the next generation, we read Minyāmīn (*Néhémie* 12:17). On the pledge of the people, it is Miyyāmin (*Néhémie* 10:8 (10:7)). It is the same name in three forms.
+@@ f8300220
+## The missing chief
+@@ b9106a62
+The list in *Néhémie* 12:12-21 always follows the same pattern: the family, then the man who leads it. “*For [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]*”. For Minyāmīn, nothing. ==The text goes straight on to the next family== (*Néhémie* 12:17). A name probably dropped out when the list was copied.
+@@ a73aed5d
+The family still existed in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], since a Miyyāmin puts his seal on the document. Was he its chief, or a man who signed with the ancestor's name? We do not know.
+@@ ce7e54ef
+(*Mizzāh* / מִזָּה). We do not know what this name means.
+@@ 9e8238db
+[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] is a son of [[ʾEdom|ʿÉsāw]]. His mother, Bāsəmath, is a daughter of Yishmāʿéʾl (*Genèse* 36:3). So Mizzāh has the two sons of ʾAvřāhām as his great-grandfathers, Yitsḥāq on the side of ʿÉsāw, Yishmāʿéʾl on the side of Bāsəmath.
+@@ ec41533b
+Řəʿūʾél has four sons, and Mizzāh closes the list (*Genèse* 36:13).
+@@ 6ddd5ebc
+## Chief in the land of ʾĔdōm
+@@ c72c2d78
+The four brothers become *ʾallūf*, clan chiefs: “*the ʾallūf Naḥath, the ʾallūf Zèřaḥ, the ʾallūf Shammāh, the ʾallūf Mizzāh*” (*Genèse* 36:17). Being named last did not keep him from having his clan, like the others.
+@@ cce87660
+*1 Chroniques* 1:37 gives the four names again. After that, the Bible no longer speaks of Mizzāh or of his people.
+@@ 9dd6817f
+(*Mnasōn* / Μνάσων). We do not know what this name means.
+@@ 48c3e2a8
+## A bed for the end of the journey
+@@ 6c94d323
+Shāʾūl and his companions are going up to Yəřūshālayim. He has been warned that prison is waiting for him there. Disciples from Kaisareia travel with them and take them to the house of the man who will lodge them: “*a certain Mnasōn, from Kupros, an early disciple*” (*Actes* 21:16).
+@@ 06680fa6
+Kupros is the large island off the coast of Syria. “Early” means here that he has been a disciple since the beginnings. The text does not say whether his house is in Yəřūshālayim itself or in a village, where they stop on the way.
+@@ 8d1da412
+This name comes to us only from the Greek of the New Testament: Μνάσων.
+@@ 9397fbcd
+(*Molèkh* / מֹלֶךְ) — Moloch. ==The consonants of *mèlèkh*==, the king, with other vowels. The name appears eight times pointed this way, and seven times with the article: *la-Molèkh*, ==to the Molèkh==.
+@@ 1a60fc41
+What this name refers to is ==debated==. Three readings each have their support:
+@@ 952e8d16
+- ==a god called “the King”==, to whom the scribes who wrote down the vowels supposedly gave those of *boshèth* (בֹּשֶׁת), shame. Abraham Geiger proposed it in 1857. The support: proper names made with [[Baʿal]] are written elsewhere with *boshèth*. But no text describes this change of vowels, and some scholars find it forced;
+@@ 4a4b8d29
+- ==a god of the world below==. The tablets of Ugarit know a god *Mlk*, and Mesopotamia a *Malik*, twice identified with Nergal, who reigns over the dead;
+@@ b0ac22b6
+- ==a sacrifice, not a god==. In the Punic inscriptions of North Africa, *mlk* refers to a kind of offering, and *la-Molèkh* would mean “as a *mlk* offering”. Otto Eissfeldt proposed it in 1935. One difficulty: *Lévitique* 20:5 speaks of running “*after the Molèkh*”, and one does not run after an offering.
+@@ 786fe529
+The Septuagint reads a title there: in *Lévitique* 18:21, it translates *arkhōn* (ἄρχων), ==the chief==. In *2 Rois* 23:10, it keeps the name: *Molokh*.
+@@ d7541bed
+No verse describes the Molèkh. He is given no story, no statue, no word. The text describes ==an act==: *lə-haʿăvīř* (לְהַעֲבִיר), ==to make== a son or a daughter ==pass through the fire==, for the Molèkh.
+@@ 7e75d622
+The act has a place: the [[Tofet|Tofèth]], in the valley of [[Hinnom|Bèn-Hinnom]], at the foot of [[Yerushalayim|Yəřūshālayim]]. [[Yoʾshiyyāhū]] makes it impure ==so that no one may make his child pass through there again== (*2 Rois* 23:10).
+@@ d5cac4f4
+The Torah forbids it by linking it to the **Shém**: to give of one's offspring to make it pass to the Molèkh is ==to profane the **Shém**== of one's **ʾĔlohīm** (*Lévitique* 18:21). And [[Yirmeyahu|Yiřməyāhū]] has **YHWH** say a very harsh sentence: this act, ==“I did not command it, and it did not come up on my **lév**”== (*Jérémie* 32:35).
+@@ b7084737
+In *1 Rois* 11:7, the Molèkh is ==the horror of the sons of [[ʿAmmōn]]== — where the neighboring verses name [[Milkom]]. One god under two names, or two gods: the text does not say.
+@@ 705e4823
+## A reading that the Bəřīth Ḥădāshāh took up
+@@ f71b9736
+In *Amos* 5:26, the Hebrew text reads *malkəkhèm*, “your king”. The Septuagint reads ==“the tent of Moloch”==; this is the reading quoted by the speech reported in *Actes des apôtres* 7:43. The Hebrew consonants, *m-l-k*, are the same: everything depends on the vowels one gives them.
+@@ a872b35c
+The god of [[ʿAmmōn]] whom *1 Rois* 11 names beside him: [[Milkom]].
+@@ 9f9c4ca7
+The place: the [[Tofet|Tofèth]], in the valley of [[Hinnom|Bèn-Hinnom]].
+@@ e22ae12a
+The neighboring gods: [[Kemosh|Kəmōsh]], [[Baʿal]].
+@@ f27f3a94
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it five times in *Leviticus* (18:21; 20:2-5), then in *1 Rois* 11:7, *2 Rois* 23:10 and *Jérémie* 32:35.
+@@ c487499d
+- [“Moloch, Cult of”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/moloch-cult): Geiger's proposal, the Punic inscriptions, and the objection drawn from *Lévitique* 20:5.
+@@ 9ef27891
+- [“Moloch”, English *Wikipedia*](https://en.wikipedia.org/wiki/Moloch): the state of the debate, from Eissfeldt (1935) to John Day and Heath Dewrell (2017), and the gods *Mlk* and *Malik*.
+@@ aea35f0c
+- ==The Septuagint==, the ancient Greek translation: [*Lévitique* 18](https://ebible.org/grcbrent/LEV18.htm), [*2 Rois* 23](https://ebible.org/grcbrent/2KI23.htm), [*Amos* 5](https://ebible.org/grcbrent/AMO05.htm).
+@@ 436302c1
+(*Mōlīd* / מוֹלִיד). The name means “the one who causes birth”, the father of a child.
+@@ ce0c1cbb
+## The very word of the lists
+@@ 99e5eea0
+In the family lists, one verb keeps coming back: *hōlīd*, “he fathered”. This man fathered that man. Mōlīd is taken from this verb.
+@@ 96cf8a48
+==Yet the man called “the one who causes birth” has no child in the list.== The text does not point it out. It gives only his father [[ʾAvishur|ʾĂvīshūř]], his mother [[ʾAviḥayil-femme-d-ʾAvishur|ʾĂvīḥayil]] and his brother (*1 Chroniques* 2:29).
+@@ ffad1bdd
+(*Mořdŏkhay* / מָרְדֳּכַי) — the Mordecai of English translations. The name is not Hebrew: people usually recognize in it ==Marduk, the god of [[Bāvèl]]==. The form *Marduka* was a man's name at that time: a tablet from the time of Darius I or of Xerxes gives this name to a Persian official. Some have wanted to see this Mořdŏkhay in him; nothing proves it.
+@@ 5e695ffa
+A son of the exile would then bear the name of the god of the empire that deported his people. This is not an isolated case: [[Dāniyyéʾl]] too receives a new name in Bāvèl (*Daniel* 1:7) — “*according to the name of my god*”, the king will say (*Daniel* 4:5 (4:8)). ==The exile reaches even into the names.==
+@@ 74216efc
+“*There was in Shūshān, the citadel, a Yəhūdī; his name was Mořdŏkhay, son of Yāʾīř, son of Shimʿī, son of Qīsh, a Yəmīnī*” (*Esther* 2:5) — that is, a man of Binyāmīn. The next verse goes on: “*who had been exiled from* [[Yerushalayim|Yəřūshālayim]] *with Yəkhonyāh*”, in the time of [[Nevukhadnettsar|Nəvūkhadnèʾttsař]] (*Esther* 2:6). The Hebrew sentence can attach this “who” to Mořdŏkhay or to his ancestor Qīsh. The grammar allows both. The dates point rather to Qīsh: the exile of Yəkhonyāh is from 597, and the king of *Esther* is usually recognized as Xerxes, who reigns from 486 on.
+@@ 60f39e89
+He brings up [[ʾÈstéř]], his uncle's daughter, left without father or mother, and takes her as his daughter.
+@@ 8763805c
+### The man who does not bow
+@@ 078ebfd1
+Mořdŏkhay stands ==at the king's gate==. There he discovers a plot against ʾĂḥashwéřōsh, makes it known, and the matter is written in the book of the chronicles — then forgotten (*Esther* 2:21-23).
+@@ 44c4c253
+When [[Hāmān]] is raised up and everyone bows before him, Mořdŏkhay stays standing. He is asked why, day after day. The text gives only one reason, and it is he who said it: ==he is a Yəhūdī== (*Esther* 3:4). The story sets out the contrast without commenting on it. Mořdŏkhay ordered ʾÈstéř to keep silent about her people (*Esther* 2:10); he himself says it at the gate.
+@@ c0393deb
+### From another place
+@@ 6c3b83b6
+When the decree falls, he tears his clothes, puts on sackcloth and ashes, and cries out in the city ==a great and bitter cry== (*Esther* 4:1). Then he has ʾÈstéř told: “*if, being silent, you are silent at this time, relief and deliverance will arise for the Yəhūdīm from another* **māqōm**” (*Esther* 4:14).
+@@ 91967b00
+The book never names **YHWH**, nor **ʾĔlohīm** — not once. This “*other* **māqōm**” is what comes closest to it. Does it refer to **YHWH**, as the usage of the sages will later do, who call him *ha-Māqōm*, “the Place”? Does it refer only to another source of help? ==The text leaves the sentence open.==
+@@ dae4af43
+And he adds: “*who knows whether it is not for a time like this one that you have come to the* **malkhūth**?”
+@@ f2dbd6c6
+### The reversal
+@@ 0ec0ead5
+One night, the king does not sleep. The book of the chronicles is read to him, and he comes upon the plot reported by Mořdŏkhay, ==never rewarded== (*Esther* 6:1-3). The next day, it is Hāmān who must lead Mořdŏkhay on horseback through the city.
+@@ e941aaa9
+He ends with the king's ring on his finger, dressed in blue and white, a great golden crown on his head (*Esther* 8:2, 15). He writes to fix the days of Purim. The book closes on him: ==he seeks the **tōv** of his people and speaks **shālōm** to all his descendants== (*Esther* 10:3).
+@@ 7077cbd7
+## The other Mořdŏkhay
+@@ 61b038cc
+A Mořdŏkhay also appears among those who go up with [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2; *Néhémie* 7:7). Nothing says that he is the same man.
+@@ 57743f8a
+The one he brings up: [[ʾÈstéř]]. The one who wants his ruin: [[Hāmān]]. The empire: [[Pāřas]]. The place deliverance comes from, in his own words: **māqōm**.
+@@ e8df1ca4
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it sixty times, fifty-eight of them in *Esther*. In that book, neither **YHWH** nor **ʾĔlohīm** appears a single time.
+@@ dbc84175
+- [“Mordecai”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mordecai): the official *Marduka*, the exile of 597, and Xerxes (486-465).
+@@ bac62af8
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מָרְדֳּכַי: the name comes “perhaps” from Marduk.
+@@ 970fc212
+- The [*Mishnah*, *Pesahim* 10:5](https://www.sefaria.org/Mishnah_Pesachim.10.5).
+@@ cb7932a6
+Mořdŏkhay
+@@ d79230de
+(*Mořdŏkhay* / מׇרְדֳּכַי) is a name of foreign origin. We do not know for certain what it means.
+@@ 90b05eaa
+## The same one as with ʾÈstéř?
+@@ 9af6e0ba
+A Mořdŏkhay comes back from Bāvèl to Yəřūshālayim, among the men who lead the convoy with [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2; *Néhémie* 7:7). Another [[Mordekhai|Mořdŏkhay]] is much more famous. He brings up his cousin ʾÈstéř, who becomes queen. That one lives in Shūshan, the city of the king of Pāřas, and the book of *Esther* does not speak of a return. Nothing in the text says that the two men are one and the same.
+@@ 2c3ac579
+Someone asks you the way. You can do two things.
+@@ 3805fb10
+You can describe the road — the turns, the landmarks, the distance. Or you can
+@@ 37449d9c
+==raise your arm and point==.
+@@ 5c515c51
+These are two different acts, and Hebrew names the second.
+@@ 6b7c4414
+**Mōřèh** (מוֹרֶה) comes from *yāřāh* (*yāřāh* / יָרָה) — and the first meaning of this
+@@ d1b77ead
+verb is not to teach. It is ==to throw, to cast, to shoot==. The song of the sea uses it for what is done to an army: *yāřāh va-yām*
+@@ 1fb532cc
+(*yāřāh va-yām* / יָרָה בַיָּם) — he ==threw== it into the sea (*Exode* 15:4). Nothing of a
+@@ 941d0a33
+teacher.
+@@ 9f689f7e
+And the word **mōřèh** itself, in exactly this form, refers to ==the archer in the
+@@ d3d48037
+act of shooting==. Yəhōnāthān sends his boy to look for the arrows
+@@ 62cc238b
+*ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — the ones
+@@ 4a70af97
+that I shoot —, and the end of the verse says the bare verb again: he shot the arrow
+@@ 1c014b21
+(*1 Samuel* 20:36). The participle and the verb answer each other in the same breath, and
+@@ b569d436
+they speak only of a path through the air.
+@@ 2da3858f
+The same form serves elsewhere for a contemptible man who ==makes signs with his
+@@ e108b5e2
+fingers==: *mōřèh bə-ʾètsbəʿothāw* (*mōřèh bə-ʾètsbəʿothāw* / מֹרֶה
+@@ 61ea0092
+בְּאֶצְבְּעֹתָיו), in the book of *Proverbs* (6:13). ==He points==, and that is enough to show what he means.
+@@ d8401b3a
+And here is the gesture from the beginning, the one about the way. Yaʿăqov is going down to his son Yōséf, and he
+@@ 5c404da6
+sends Yəhūdāh ahead of him *lə-hōřoth* (*lə-hōřoth* / לְהוֹרֹת), ==to show the
+@@ 95806235
+way== to Goshèn (*Genèse* 46:28). It is the same verb. This is not
+@@ 99af9d04
+about a lesson: it is about arriving.
+@@ b1b3bc5e
+There is the whole word. A hand that throws, a hand that shows: ==a single gesture,
+@@ b7965844
+and it always goes from here to there==. To teach, in this language, is ==to direct someone's attention toward a
+@@ 5da1c4fe
+precise place==. It is not to fill — it is to aim.
+@@ bb37a271
+## The rain bears the same name
+@@ 6db48a95
+There is a third use, and at first it is puzzling.
+@@ 3816af1f
+**Mōřèh** is also ==the early rain==: the one that falls in autumn, that
+@@ 8989c0ad
+softens ground turned to stone and that ==opens the plowing season==. Without
+@@ bc9e70d3
+it, one cannot even break the soil. All the rest of the year depends on it.
+@@ 0e96c778
+*Yōʾél* names it in a verse that has the word twice (*Joël* 2:23). The second time,
+@@ c3ab88a0
+there is no ambiguity — the Hebrew writes *gèshèm mōřèh ū-malqōsh*
+@@ 42d0e524
+(*gèshèm mōřèh ū-malqōsh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ): the rain, that of the
+@@ 16236642
+beginning and that of the end, the two limits of the farming year.
+@@ 1aea7551
+Now look at what the rain does. ==It is thrown from above to
+@@ f2eb61c6
+below.== It is the archer's gesture, turned toward the earth. The common name of this
+@@ cc1af179
+rain, *yōřèh* (*yōřèh* / יוֹרֶה), in *Deutéronome* 11:14, is formed from the same
+@@ f4c4309b
+verb.
+@@ 63849985
+Scholars discuss it. Some see a single verb behind the arrow, the rain
+@@ 6c2ffcae
+and teaching; others count three roots that came to sound
+@@ a1926e36
+the same.
+@@ 4e2f1f99
+The connection, in any case, is ancient. The Talmud explains the name of the rain by
+@@ 1ddd211a
+that of teaching: *yōřèh*, because it *mōřèh*, because it teaches
+@@ 699989e2
+people to repair their roofs and to bring in their harvests. And *Hōshéaʿ* uses the verb
+@@ 80d744b4
+in the middle of a line about sowing and harvest: **YHWH** will come, “*and he* yořèh
+@@ 6217e14b
+**tsèdèq** *for you*” (*Osée* 10:12). Will he make it rain? Will he teach it?
+@@ 91608388
+The verse lets both be heard.
+@@ 1acf1b1a
+> ==Something sets out from up there and arrives precisely here. The rain does this,
+@@ c20040fe
+> and so does the one who shows the direction.==
+@@ d7778e29
+### And the first half of the verse cannot be decided
+@@ 4c5fbe2f
+The same sentence of *Yōʾél* begins with *nāthān lākhèm ʾèth-ha-mōřèh li-tsdāqāh*
+@@ 5ede3b81
+(*ha-mōřèh li-tsdāqāh* / הַמּוֹרֶה לִצְדָקָה), and there ==the Hebrew leaves both
+@@ 53fe18db
+readings available==:
+@@ 138c6a8b
+- ==he has given you the early rain for **tsədāqāh**== — the rain as
+@@ 2a937116
+  an act of adjustment, which puts the cycle of the seasons back in its place;
+@@ e22dce34
+- ==he has given you the **mōřèh** of **tsədāqāh**== — the one who shows where
+@@ d24be435
+  the right order passes.
+@@ ee98a37c
+The text does not choose, and the ONT does not choose either. That the second
+@@ ca1a98c9
+half of the verse speaks without question of rain ==inclines without closing==: the same
+@@ d74dc3b2
+word can carry its two meanings two steps apart, and poetic Hebrew
+@@ 60b5c3c1
+likes that.
+@@ 73f2af8c
+The second reading was held very early. The Vulgate translates *doctorem justitiae*, “a
+@@ 4dc624a8
+teacher of justice”. And the Qumran scrolls speak of a *mōřèh ha-tsèdèq*, the one
+@@ 2be4ee07
+who shows the right order. Many scholars think that this title comes from this
+@@ dc956d22
+verse, or from *Osée* 10:12, or from both; a few think that the community
+@@ 3d267b7e
+coined it without them.
+@@ d036a91b
+## The discovery the word contains
+@@ 0e9eeb3d
+And here is what changes everything, once you have seen it: ==*Tōřāh* comes from the same
+@@ 28dd41b7
+root==.
+@@ 04b8b22d
+We hear it as “the Law” — a body of rules, a code. Yet the dictionaries
+@@ bd99c437
+put another meaning first: ==direction, instruction==. If the word
+@@ d145acf7
+comes from *yāřāh*, the *Tōřāh* is not first of all a code.
+@@ 1aee176a
+> ==It is a direction shown.==
+@@ 19ab9215
+Not “here is what is forbidden”, but ==“here is where to look, here is where
+@@ 702ae59a
+the way passes”==. The word itself says it, and we no longer heard it.
+@@ e71a79a5
+## The one who teaches
+@@ fd4b2628
+The word also refers to a person. When foreign settlers populate Samaria,
+@@ a2bf16bd
+they are sent a deported **kohén**, and among them he is ==*mōřèh*==: he shows them how
+@@ d771f38f
+to stand before **YHWH** (*2 Rois* 17:28).
+@@ 3be3461e
+The most beautiful passage is in *Yəshaʿyāhū*. “*Your eyes will see your **mōřèh**, and your*
+@@ 86c804df
+*ears will hear a word behind you: this is the way, walk in it*” (*Isaiah*
+@@ 1658d4b5
+30:20-21). The one who teaches first stands in front, where he can be seen. Then he moves
+@@ 27a6388e
+behind, and only his voice remains, saying ==which way==. Teaching is still
+@@ 74125310
+a way that is shown.
+@@ 2650f9c4
+## What “teacher” has dropped
+@@ 5b417c64
+The English word means someone who ==possesses knowledge== and passes it on. We
+@@ 523234f2
+measure his skill by what he knows, and one can know a great deal without having
+@@ f570ffb4
+lived anything.
+@@ aa5bf6fb
+Hebrew puts the **mōřèh** beside **daʿath**. “*To whom will he teach* (yōřèh) déʿāh*?*”,
+@@ 519b2937
+asks *Yəshaʿyāhū* (*Ésaïe* 28:9), with a word of the same family. And the lips of the
+@@ 061f0559
+**kohén** “*keep* **daʿath**” when people seek *tōřāh* from his mouth
+@@ e008f615
+(*Malachie* 2:7). Now this knowing is also said of the **ʾādām** and of Ḥawwāh, his
+@@ bc01de8e
+**ʾishshāh** (*Genèse* 4:1). It is to know ==from having come near==, not from having read.
+@@ b8f1c0cd
+In other words:
+@@ 93f6d109
+> ==A **mōřèh** who does not see gives the map of a territory he has not
+@@ c6176f3f
+> visited.==
+@@ eef37cb5
+What he passes on is not information. It is ==a capacity to hold== what
+@@ 37e44eff
+he himself has received — he forms **kélīm**, vessels fit to receive.
+@@ d8392664
+## The oak of Mōřèh
+@@ 5e766f46
+The same word names ==a place==, and so the reader who touches one arrives here.
+@@ d20d09f4
+This is not an accident of spelling: ==the place bears the name of the concept==.
+@@ be760b4c
+Imagine the arrival. A man has left his house, his kindred, the city of his
+@@ a3240846
+father. He moves forward in a land he has never seen and where he owns ==nothing== —
+@@ 8997510b
+not a field, not a well, not a tomb. He has no right to this soil. The corpus takes the trouble to
+@@ 933b36ab
+say so in the same sentence: ==the [[Kenaʿani|Kənaʿănī]] was then in the land==.
+@@ 4be7f062
+He goes through as far as the ==place== of [[Shekhem|Shəkhèm]] — and the verse says literally
+@@ 730b3948
+*məqōm Shəkhèm* (*məqōm Shəkhèm* / מְקוֹם שְׁכֶם), the **māqōm**, that which keeps
+@@ 60f0dfb8
+standing what is found there. Then he stops under a tree:
+@@ b57e541b
+*ʾélōn Mōřèh* (*ʾélōn Mōřèh* / אֵלוֹן מוֹרֶה).
+@@ 1c5c1d3f
+We do not know exactly which tree it was. The Greek translation says “the high oak”,
+@@ a40bdb7d
+and many scholars lean toward a terebinth.
+@@ 5b1cdc2f
+A large tree standing alone, in that world, is not scenery. It is ==what you see
+@@ 848ad117
+from far away== when everything else is flat and dry, the only shaded spot for
+@@ 4127a18d
+hours of walking, the landmark you give to someone who has to find you. People sit down
+@@ 26bab3e0
+there because that is where people sit down. ==What follows is a reading, not the verse==: some have seen
+@@ 85f75b3f
+in *ʾélōn Mōřèh* a tree where people came to seek a direction. The name lends itself to this, and the corpus knows other trees where people come to seek a word: the palm tree where they go up to Dəvōřāh for **mishpāt** (*Juges* 4:5), and, near Shəkhèm in fact, the *ʾélōn məʿōnənīm*, “the diviners' tree” (*Juges* 9:37). ==The verse itself names only the place and the tree.==
+@@ 092b5904
+So [[ʾAvřām]] is not in a desert. He is ==at the most visible point of
+@@ 9eac7f1b
+another man's land==, with nothing to hold him there.
+@@ 11deb6f1
+And it is there, under that very tree, that **YHWH** ==lets himself be seen by him== and
+@@ 67135318
+tells him: “*to your offspring I will give this land*”. It is the first time that the
+@@ 0823f59f
+text says that he lets himself be seen, and the first time that he promises ==this very land== — both in the
+@@ caf86649
+same spot. And there [[ʾAvřām]] builds an altar (*mizbéaḥ* / מִזְבֵּחַ) to **YHWH**, who had let himself be seen by him (*Bə-řéʾshīth* 12:7).
+@@ 1703b30b
+## What the name of the place does
+@@ 02ce26cd
+Now go back to the name of the tree.
+@@ 6be91ec8
+[[ʾAvřām]] receives his direction ==at the spot called “the one who shows the
+@@ c6afe45e
+direction”==.
+@@ 376ef376
+The corpus states the fact and does not say one word more about it.
+@@ 12b275d8
+## What the corpus does with the place elsewhere
+@@ f7e77d08
+The name comes back twice, and never as a mere point on a map.
+@@ 919fddcc
+*Dəvāřīm* recalls it ==in the plural== — *ʾélōné Mořèh*
+@@ 3112e447
+(*ʾélōné Mořèh* / אֵלוֹנֵי מֹרֶה), the trees of Mořèh — to locate two
+@@ 79bb240b
+mountains, Gəřizīm and ʿÉvāl, opposite Gilgal (*Deutéronome* 11:29-30).
+@@ e43e5c52
+*Shofətīm* names a ==hill== (*Juges* 7:1): *Givʿath ha-Mōřèh*
+@@ 24507741
+(*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). Gidʿōn camps facing it, at the spring of
+@@ 8b38680f
+Ḥăřod; the camp of Midyān stretches to the north, in the valley, ==from
+@@ 8d063800
+that very hill==. This time, the place that shows the direction is on the side of
+@@ 18a1cbd2
+what has to be faced.
+@@ 37b42f33
+## Its place among the five
+@@ d1e2ae42
+Shəmūʾél, as he hands over the leading of the people to a king, still promises them one thing:
+@@ f053fad4
+“*I will teach you the way that is **tōv** and straight*” (*1 Samuel* 12:23). It is
+@@ 1eee2f0c
+the verb of the **mōřèh**, in the mouth of a **nāvīʾ**.
+@@ 700f6520
+So the ONT places teaching among the five tasks it counts for the **nāvīʾ**, and
+@@ e30aa74d
+this one is ==the one that remains after him==. The **məvasséř** carries outward, the **ḥozèh** enters into what is veiled, the
+@@ a60eb273
+**řoʿèh** leads. The **mōřèh** ==builds what will last==: people able
+@@ 519f22ca
+to receive, and so to pass on in their turn.
+@@ c4c85af7
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The place appears in it three times and the rain three times. The verb is counted in it 84 times.
+@@ b50cd565
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under ירה, מוֹרֶה, אֵלוֹן and תּוֹרָה. They give the verb the meanings of throwing, then of showing, and render the name of the tree as “the terebinth of the teacher”. They report the opinion of Frants Buhl, who separated three roots, and judge his evidence insufficient.
+@@ aa83527c
+- [John C. Reeves, “The Meaning of *Moreh Ṣedeq* in the Light of 11QTorah”, *Revue de Qumrân*](https://web.archive.org/web/20260122104000/http://pages.charlotte.edu/john-reeves/wp-content/uploads/sites/521/2013/04/reeves-rq-1988.pdf), 1988, pp. 287-290. He gathers the opinions on the origin of the title, and quotes the Vulgate of *Osée* 10:12 and of *Joël* 2:23.
+@@ 8c8eaab6
+- ==The Septuagint== of *Genèse* 12:6, read in [Brenton's English translation](https://biblehub.com/sep/genesis/12.htm): “the high oak”.
+@@ 0deadc14
+- [Babylonian Talmud, *Taʿanit* 6a](https://www.sefaria.org/Taanit.6a.2), for the name of the rain explained by teaching.
+@@ 9f7650eb
+Two numbers, and ==the Hebrew text separates them perfectly== — not by meaning, but
+@@ 569f6462
+by grammatical category:
+@@ 0db02841
+    4176   proper name   Bə-řéʾshīth 12:6 · Dəvāřīm 11:30 · Shofətīm 7:1
+@@ 3c3bc258
+    4175   common noun   Yōʾél 2:23 (×2) · Təhillīm 84:7
+@@ 13354353
+Three and three, without a single exception. ==It is the place that has the separate
+@@ c077fd8c
+number==, and this entry declares them both rather than splitting in two: what
+@@ 3d84c586
+it teaches is precisely that ==the place bears the name of the concept==, and
+@@ 274eb93a
+two entries would undo that. Decision of the author, September 17, 2026.
+@@ e799ef04
+This line used to have only `4175`, and *Bə-řéʾshīth* 12:6 — the only use in the
+@@ d6e61321
+written corpus — is `4176`. ==So the entry was reached by a word that it did not
+@@ a8e37070
+declare.==

@@ -1,0 +1,1018 @@
+@@ d18c96dd
+(*Yāřovʿām* / יָרָבְעָם) — a verb and *ʿām* (עָם), ==the people==. The verb is ==debated==, and the ONT does not decide:
+@@ 3d8b1dd6
+- *ravav*, ==to be many==: ==may the people multiply==;
+@@ 86f8d207
+- *řīv* (רִיב), ==to plead, to contest==: ==the people pleads==, or the one who pleads for it.
+@@ b897120b
+Two kings bore it in [[Yisřāʾél]]. The first is ==son of Nəvāt==: it is his story that follows. The second, son of Yōʾāsh, reigns forty-one years in [[Shomron|Shoməřōn]] a century and a half later, in the time of Amos and [[Hōshéaʿ]]; he gives the country back its borders, ==according to the word of [[Yōnāh]]== (*2 Rois* 14:23-29).
+@@ 2f8b4740
+He is from [[ʾÈfřayim]], the son of a widow. A young man of worth: [[Shelomoh|Shəlomoh]] sees him at work and puts him in charge of the forced labor ==of his own tribe==, the house of Yōséf.
+@@ 62a96767
+On a road outside [[Yerushalayim|Yəřūshālayim]], the **nāvīʾ** [[ʾĂḥiyyāh]] of [[Shiloh]] stops him. They are alone in a field. ʾĂḥiyyāh takes hold of a new cloak, tears it into twelve pieces and gives him ten: ==so **YHWH** tears the **mamlākhāh**== from the hand of Shəlomoh (*1 Rois* 11:29-31). Yāřovʿām flees to [[Mitsřayim]] until the king's death.
+@@ 74af8d07
+At [[Shekhem|Shəkhèm]], Shəlomoh's son answers the people harshly, and the people answers: “What share do we have in [[Dāwid]]? ==To your tents, Yisřāʾél!==” (*1 Rois* 12:16). Ten tribes make Yāřovʿām king.
+@@ 96b0b352
+Then fear enters him, and the text says exactly where: ==he says in his **lév**== — if this people goes up to offer its sacrifices in Yəřūshālayim, the **lév** of this people will go back to the house of Dāwid, and I will be killed (*1 Rois* 12:26-27). He makes two golden calves, one at [[Bet-ʾEl|Béth-ʾÉl]], the other at [[Dān]], and he says: “==Here are your **ʾĕlohīm**, Yisřāʾél, who brought you up from the land of Mitsřayim.==” These are, almost word for word, the words spoken at the foot of the mountain over ʾAhăřon's calf (*Exode* 32:4). The text does not point out the likeness; it leaves the reader to hear it.
+@@ e883beee
+He makes **kohănīm** who are not sons of Léwī — for the high places, for the **səʿīřīm** and for the calves (*2 Chroniques* 11:15). He sets a feast in the eighth month, ==a month he had invented in his **lév**== (*1 Rois* 12:33). The calendar too comes out of him.
+@@ 4b5dbf49
+A man of **ʾĔlohīm** who has come from [[Yehudah|Yəhūdāh]] cries out against the altar of Béth-ʾÉl, and names the one who will profane it three centuries later: [[Yoʾshiyyāhū]] (*1 Rois* 13:2; *2 Rois* 23:15). Yāřovʿām stretches out his hand to have him seized, ==and his hand dries up==.
+@@ 418bdcc7
+Then his son falls ill, and he sends his wife ==in disguise== to ʾĂḥiyyāh, who has gone blind. The **nāvīʾ** recognizes her step at the door, and the child dies (*1 Rois* 14:1-18).
+@@ 33fa9b6d
+### The name that becomes a measure
+@@ 9cfb06d6
+After him, every king of Yisřāʾél is judged ==by comparison with him==. In the two books of *Məlākhīm*, twenty-one verses put his name and the same verb together. The most frequent wording says: Yāřovʿām son of Nəvāt, ==who made Yisřāʾél **ḥātāʾ**== (*1 Rois* 14:16; *2 Rois* 14:24). And from king to king the refrain returns: he did not turn away from his faults.
+@@ 4935dff4
+The verb is in the form that means making someone do: he did not only miss the mark, ==he made a whole people miss it==. Even [[Yéhūʾ]], who strikes down Baʿal, does not touch his calves.
+@@ 50dd8ff3
+The one who gives him the ten pieces: [[ʾĂḥiyyāh]]. The one he takes them from: [[Shelomoh|Shəlomoh]]. His places: [[Shekhem|Shəkhèm]], [[Bet-ʾEl|Béth-ʾÉl]], [[Dān]]. The one who will undo his altar: [[Yoʾshiyyāhū]].
+@@ cec3a80d
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 104 times, for the two kings, 79 of them in the books of Kings. The first reign is told in *1 Rois* 11:26 to 14:20 and in *2 Chroniques* 10 to 13; the second in *2 Rois* 14:23-29.
+@@ fd10b4ff
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יָרָבְעָם: “the people increases”, a reading it holds to be probable, or “the people contests”, or again the name of a god *ʿAmm* who pleads.
+@@ e0342a9d
+Yāřovʿām
+@@ aa889a53
+(*Yařḥāʿ* / יַרְחָע). We do not know what this name means. It probably comes from the language of Mitsřayim.
+@@ 5bed9b81
+## From service to the family
+@@ df3be861
+[[Sheshan|Shéshān]], a man of Yəhūdāh, has a servant who comes from Mitsřayim: Yařḥāʿ. He has no son to leave his house to. So he gives his daughter to Yařḥāʿ as his **ʾishshāh**, his wife (*1 Chroniques* 2:34-35).
+@@ 7b850c37
+==The people of Yisřāʾél had been slaves in Mitsřayim; here, it is the man from Mitsřayim who serves a son of Yisřāʾél.== He becomes his son-in-law. The son who is born, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], enters the list of Yəhūdāh, and thirteen generations are written there starting from him.
+@@ 1f2f3404
+(*Yāshén* / יָשֵׁן). In Hebrew, *yāshén* means “asleep”.
+@@ ad53e257
+## Sons without a name
+@@ 501a9335
+In the list of the Thirty, Dāwid's best fighters, we suddenly read “*the sons of Yāshén*” (*2 Samuel* 23:32). The sentence does not say how many they are, nor what they are called. The next word is [[Yonatan-le-Harari|Yōnāthān]], who has another father.
+@@ 95d78e85
+The other list writes “*the sons of Hāshém the Gizōnī*” (*1 Chroniques* 11:34). Yāshén and Hāshém are probably the same man. The word “sons” may have been added by mistake: Yāshén would then be the fighter himself.
+@@ 276e0a54
+(*Yāshovʿām* / יָשׇׁבְעָם) may mean “the people will return”. We recognize in it the word *ʿam*, “people”.
+@@ fd57af3b
+## A hero's name
+@@ 2a94c176
+One chapter earlier, the list of Dāwid's men opened with a [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] who swung his spear against three hundred enemies. This one closes a group of five Qořḥīm (*1 Chroniques* 12:7 (12:6)).
+@@ 64b7fa0e
+Could it be the same man? The other is the son of Zavdīʾél, from the tribe of Yəhūdāh. This one is counted with [[Yoʿezer|Yōʿèzèř]] and the people who came from Binyāmin. So they are held to be two persons.
+@@ 9b0e3646
+## One spear against three hundred
+@@ 25eb3d69
+Some men helped Dāwid to become **mèlèkh**, king. Their list begins with him. He swung his spear against three hundred men, and they fell “*in a single time*” (*1 Chroniques* 11:11). He is a **gibbōř**, a man whose strength carries weight.
+@@ a692ac5b
+*2 Samuel* 23:8 tells almost the same thing, with differences. There the dead are eight hundred. And the name is not the same: we read Yoshév ba-Shèvèth. The two names begin with the same letters. A copyist may have misread.
+@@ 4e108140
+## The first month
+@@ a3b9ae46
+Later, [[Dawid|Dāwid]] divides his army into twelve divisions. Each serves for one month. Yāshovʿām commands the first, in the first month of the year: 24,000 men (*1 Chroniques* 27:2). That is where we learn his father's name, [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]]. He descends from Pèrèts, like Dāwid (*1 Chroniques* 27:3).
+@@ d9f8d8e1
+(*Yāshūv* / יָשׁוּב) means “he will return”, from the verb *shūv*, to return.
+@@ a78888ad
+## An old name
+@@ 198ab8be
+In Moshèh's time, a clan of Yisřāʾél already bore the name of its ancestor [[Yashuv-fils-de-Yissakhar|Yāshūv]] (*Nombres* 26:24). This one lives much later, after the return from Bāvèl. He is of the family of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]], which counted 642 men at the first return (*Esdras* 2:10). He is the fourth of the six men of this family who married foreign women (*Esdras* 10:29).
+@@ a782faf6
+(*Yāshūv* / יָשׁוּב). The name means “he returns”, or “he will return”, from the verb *shūv*, to return.
+@@ fc870718
+## Yōv, then Yāshūv
+@@ 791793fe
+[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] has four sons. The third, in *Genesis*, is called Yōv (*Genèse* 46:13). The name is shorter: it lacks one letter, the *shīn*.
+@@ 040e9379
+When Moshèh has the tribes counted before the entry into Kənaʿan, the same place is held by Yāshūv, and his family is called the Yāshūvī (*Nombres* 26:24). *1 Chroniques* 7:1 also gives this name, again in third place, with a small difference in spelling. The Bible does not say whether the man changed his name or whether one of the lists copied it badly.
+@@ 2d1cfe34
+## A large tribe
+@@ 165a644f
+The four families of Yissākhāř together give sixty-four thousand three hundred men aged twenty and over (*Nombres* 26:25). Of Yāshūv himself, no action is told. We know that he was a son of Yissākhāř and that people said they came from him.
+@@ ff66510b
+(*Yathnīʾél* / יַתְנִיאֵל) means “**ʾÉl** takes into his service”, as you hire a worker. **ʾÉl** is the name of God in the singular.
+@@ 4b493acd
+## A family of gatekeepers
+@@ 15fd04df
+The house of **YHWH** has gates, and men are needed to guard them. [[Meshelemyahu|Məshèlèmyāhū]] and his seven sons do this work. Yathnīʾél is the fourth, in the exact middle of the list (*1 Chroniques* 26:2). The lot gives his father the east gate (*1 Chroniques* 26:14). It is the only gate where six guards are posted. The others have four a day (*1 Chroniques* 26:17).
+@@ 206cf513
+*Yāvāl* (*Yāvāl* / יָבָל) brings to the ear a verb that means ==to lead, to bring==. A psalm asks: “*who will lead me to the strong city?*” (*Psaumes* 60:11 (60:9)). A shepherd leads his animals, and the name suits the trade.
+@@ 7114fc92
+The same root gives a common noun, *yāvāl*, “the stream” (*Ésaïe* 30:25). Others think rather of *yōvél*, “the ram”. The text does not choose: it does not explain the name.
+@@ 71fdd522
+Listen also to those of his brothers: ==Yāvāl, [[Youval|Yūvāl]], [[Tūval-Qayin|Tūval]]==. Three names that almost rhyme. It helps you remember them, as in a nursery rhyme.
+@@ 25990c04
+## The father of those who live in tents
+@@ 552da2a1
+> “[[ʿĀdāh]] *gave birth to Yāvāl: it was he who was the father of the one who lives in the tent with the flock.*” (*Genèse* 4:20)
+@@ cc0d72ce
+“Father” here means: ==the one through whom this begins==. He is not the first shepherd, since [[Hèvèl]] already kept sheep and goats. What begins with him is a way of living. The house is folded, loaded, and follows the animals.
+@@ 403df3a0
+Imagine the evening of an arrival. The pegs are driven in, the cloth is stretched, the flock lies down all around. Tomorrow or in a month, they will set off again.
+@@ 2d99a2aa
+## The city and the tent
+@@ 02ba6eb8
+His ancestor [[Qayin]] had built a city. He founds the opposite: a house without walls. The same chapter tells of both.
+@@ 8c04fe13
+Later, [[ʾAvraham|ʾAvřāhām]] will live in this way. He pitches his tent near Béth-ʾÉl (*Genèse* 12:8), and he is sitting at the entrance of his tent when **YHWH** lets himself be seen by him (*Genèse* 18:1). ==What begins in the house of [[Qayin]], the house of the promise will live too.==
+@@ 1f3671ab
+His house: [[Lamekh-fils-de-Metoushael|Lèmèkh]] and [[ʿĀdāh]] his parents, [[Youval|Yūvāl]] his brother.
+@@ f70e99b6
+Their half-brother and half-sister: [[Tūval-Qayin]] and [[Naʿămāh]].
+@@ 8842a8d2
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it only once, *Genèse* 4:20.
+@@ 8faad9e7
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יָבָל, for the stream and for the verb “to lead”, from the same root.
+@@ e99d3285
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 118 to 120, for the proposed link with *yōvél*, the ram, and for the three names that echo one another.
+@@ fd8e8563
+- [*Encyclopaedia Judaica*, “Jabal”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jabal), which gives the two explanations without deciding.
+@@ a5bd08ee
+(*Yāvésh* / יָבֵשׁ). The name means “dry”, like land without water.
+@@ e0479157
+## A father, or a town?
+@@ 22a9b04c
+Yāvésh appears three times, always in the same wording: “[[Shallum-fils-de-Yavesh|Shallūm]], son of Yāvésh”. This Shallūm kills the **mèlèkh** [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]] and takes his throne in Shoməřōn (*2 Rois* 15:10). He keeps it for a month. Then [[Menaḥem-fils-de-Gadi|Mənaḥém]] comes from Tiřtsāh and kills him in turn (*2 Rois* 15:13-14).
+@@ 0c31fb04
+Yāvésh is also the name of a town, in the land of Gilʿād, east of the Yařdén. Its people had once taken in the body of the **mèlèkh** Shāʾūl (*1 Samuel* 31:11-13). “Son of Yāvésh” could therefore mean “man of Yāvésh”. The text does not say. It is usually read here as the name of a father.
+@@ 45787c23
+(*Yāvīn* / יָבִין). The name means “he discerns”: the one who understands.
+@@ 4d71264c
+## The last great gathering
+@@ 60f0b293
+Yāvīn is the **mèlèkh**, the king, of Ḥātsōř, in the north. He learns that Yəhōshuaʿ has taken the whole south. He then calls [[Yovav-melekh-de-Madon|Yōvāv]] and all the kings of the region (*Josué* 11:1). Their army is as numerous “*as the sand on the seashore*”, with horses and chariots.
+@@ 169efd50
+Yəhōshuaʿ takes them by surprise near the waters of Méřōm. The king of Ḥātsōř is killed, and his city burned (*Josué* 11:10-11).
+@@ 26f795fe
+Later, another [[Yavin-maître-de-Siseraʾ|Yāvīn]] reigns in Ḥātsōř.
+@@ c75b95b3
+## Nine hundred iron chariots
+@@ 6b48fa2f
+Yāvīn is called the **mèlèkh**, the king, of Kənaʿan. He reigns in Ḥātsōř, a city that Yəhōshuaʿ had nevertheless burned, after defeating another [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]]. Perhaps the name was handed down in the royal family. The text does not say.
+@@ 13f70d4d
+He has nine hundred iron chariots, and he crushes Yisřāʾél for twenty years (*Juges* 4:3).
+@@ f54f6aff
+## A king we do not see
+@@ 8ae99c7a
+Yāvīn himself never appears. It is [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], the commander of his army, who fights and who loses.
+@@ 711d915a
+Yet there is an important detail. Yāvīn is in **shālōm**, at peace, with the house of [[Ḥever-le-Qeni|Ḥèvèř]] the Qénī (*Juges* 4:17). So Sīsəřāʾ, on the run, thinks he is safe in this family's tent. [[Yaʿel|Yāʿél]], Ḥèvèř's wife, kills him.
+@@ 36aa473b
+## Little by little
+@@ 7a999188
+That day, Yāvīn is brought low. He is not yet destroyed. The hand of Yisřāʾél weighs on him more and more, until his end (*Juges* 4:24).
+@@ f3c5a908
+A psalm asks **ʾĔlohīm** to treat other enemies “*like Sīsəřāʾ, like Yāvīn, at the torrent of Qīshōn*” (*Psaumes* 83:10 (83:9)).
+@@ 1a0a9c56
+(*Yāwān* / יָוָן) is ==Greece==. More exactly the Ionians, Greeks who lived on the coast of Asia Minor. In ancient Greek, their name was *Iaones*, with a *w* in the middle that dropped out later: *Iāwones*. You can hear *Yāwān* in it.
+@@ 2a7c8df3
+The neighbors to the east did the same. The Persians said *Yaunā* for all the Greeks, and the Assyrian scribes were already writing *Yauna* under their king Tiglath-Pileser III, between 744 and 727 BCE. ==A single people of the coast gave its name to all the others.== Where this name came from in the first place is still debated.
+@@ f4cf1e43
+In the table of the nations, Yāwān is a son of [[Yafet|Yèfèth]] (*Genèse* 10:2). He has four sons: [[ʾElishah|ʾĔlīshāh]], [[Tarshish|Tařshīsh]], [[Kittīm]] and [[Dodanim|Dodānīm]] (*Genèse* 10:4). From them come “*the islands of the **gōyim***”, in the next verse: people of the sea.
+@@ 0e52de2c
+After that, we meet him from far off. *Ézéchiel* 27:13 shows him at the market of Tsoř, where he trades objects of bronze and human beings. In *Joël* 4:6 (3:6), a reproach is made to the people of Tsoř and Tsīdon: they sold the children of Yəhūdāh to the *Yəwānīm*, to send them far from their country. *Ésaïe* 66:19 places him among the distant islands that have not heard of **YHWH**.
+@@ 683011f9
+Then he comes closer. *Zacharie* 9:13 sets the sons of Tsiyyōn against the sons of Yāwān. And *Daniel* 8:21 makes him a kingdom: the hairy goat of the vision, “*it is the **mèlèkh** of Yāwān*”.
+@@ 7d84150e
+## What this name touches in the ONT
+@@ 77412839
+[[Noaḥ]] said of [[Yafet|Yèfèth]]: “*may **ʾĔlohīm** enlarge [[Yafet|Yèfèth]], and may he dwell in the tents of [[Shem-fils-de-Noaḥ|Shém]]*” (*yaft ʾĔlohīm lə-Yèfèth* / יַפְתְּ אֱלֹהִים לְיֶפֶת), *Genèse* 9:27. The text stops there. ==It says nothing about what history has done with it.==
+@@ 471ff2f5
+The ONT does look at this history. Greek became the language of educated people, then the one in which Hebrew was read. With the language came its ways of thinking. Words like “soul” or “justice” have come down to us loaded with Greek meanings, and ==they have settled on the Hebrew words like a coat of paint==.
+@@ 9a0aa1fe
+It is this coat that the ONT is trying to take off. That is why it chooses its books by asking whether they think in Hebrew. This choice is its own, not that of the table of the nations. And it is not a trial of Greece: in the table, Yāwān is a son among the others, and the word spoken over his father is a good word.
+@@ 2731e838
+His house: [[Yafet|Yèfèth]] his father, [[Noaḥ]] his grandfather. His sons: [[ʾElishah|ʾĔlīshāh]], [[Tarshish|Tařshīsh]], [[Kittīm]], [[Dodanim|Dodānīm]].
+@@ fa5d6328
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it eleven times, from *Genesis* to *Daniel*, and the people, *Yəwānīm*, once.
+@@ 7088c932
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יָוָן: the Ionians, Greece, with the old Greek form and the Persian, Assyrian and Egyptian forms.
+@@ a9b99956
+- [Karen Radner and Alexander Vacek, “The Settlement of Yauna”, *Journal of Hellenic Studies*, 142](https://doi.org/10.1017/S007542692200012X), 2022, p. 65-99: the two Assyrian letters from the reign of Tiglath-Pileser III (744-727), and the debate about the origin of the name.
+@@ 81663235
+- [Jona Lendering, “Yaunâ”, *Livius*](https://www.livius.org/articles/people/yauna/): the Persian name of the Greeks, as early as the Behistun inscription, around 520 BCE.
+@@ 1073f116
+- [Flavius Josephus, *Jewish Antiquities*, I, 6](https://www.gutenberg.org/ebooks/2848), English translation by William Whiston: “*from Javan come Ionia and all the Greeks*”. So it was already read this way in the first century.
+@@ ac234fb7
+(*Yāzīz* / יָזִיז): we do not know what this name means.
+@@ 905de78a
+## The Hagřī and the sheep
+@@ d43c7c85
+Dāwid's sheep and goats are kept by Yāzīz, a [[Hagri|Hagřī]] (*1 Chroniques* 27:31). The Hagřīm are a people of herders, east of Gilʿād. In Shāʾūl's time, the tribe of Řəʾūvén had made war on them (*1 Chroniques* 5:10). Yet Yāzīz works for the king of Yisřāʾél, in a position of trust. He is the last in the list. The text concludes: “*all these were the **sāřīm** over the goods of the **mèlèkh** Dāwid*”, the men in charge of them.
+@@ e1f928c6
+(*Yaʾăzanyāh* / יַאֲזַנְיָה) means “Yāh listens”. We hear in it the word *ʾozèn*, “ear”. *Yāh* is a short form of **YHWH**.
+@@ 2095530e
+## Full cups in front of him
+@@ 33751c7d
+Yaʾăzanyāh is one of the Řékhāvīm, a clan that lives in tents and drinks no wine. The **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] takes him with his brothers and his sons into a room of the house of **YHWH**. He sets full jugs and cups in front of them: “*Drink wine*” (*Jérémie* 35:5).
+@@ 69260642
+They refuse. Their ancestor Yōnādāv forbade it, and they have obeyed him for generations. Yiřməyāhū holds them up as an example to the whole city. ==They listen to a man long dead, and Yəhūdāh does not listen to **YHWH**.==
+@@ 42b48d96
+(*Yaʾăzanyāh* / יַאֲזַנְיָה). The name means “YHWH hears”. *Yāh* is a short form of **YHWH**.
+@@ e9ccc2e5
+## The pot and the meat
+@@ 9ee6720b
+Yaʾăzanyāh is one of the **sāřīm** of the people, one of its leaders. In a vision, Yəḥèzqéʾl sees him at the east gate of the temple, among twenty-five men (*Ézéchiel* 11:1).
+@@ 50c95016
+They have an image of their own to speak of the danger: “*It is the pot, and we are the meat*” (*Ézéchiel* 11:3). “It” is the city. They probably think that its walls protect them, as the pot keeps the meat from the fire. **YHWH** turns the image around: the meat is the dead with whom they have filled the streets, and they themselves will be dragged out (*Ézéchiel* 11:7).
+@@ bbc9648f
+(*Yaʾăzanyāhū* / יַאֲזַנְיָהוּ). The name means “YHWH hears”. *Yāhū* is a short form of **YHWH**.
+@@ 12dc48a8
+## In the dark room
+@@ 05da441c
+Yəḥèzqéʾl is in Bāvèl, and he sees himself carried to the temple of Yəřūshālayim. He digs a hole in a wall, he finds a door, he goes in. All around, crawling creatures and idols are carved on the wall.
+@@ 75966f89
+Seventy elders of [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] are standing before these images, each with his censer in his hand. Among them, only one is named: Yaʾăzanyāhū (*Ézéchiel* 8:11). They say to one another: “*YHWH does not see us*” (*Ézéchiel* 8:12). ==The man whose name says that YHWH hears is standing among them.==
+@@ 35d5e86d
+(*Yāʾīř* / יָאִיר) — from *ʾōř* (*ʾōř* / אוֹר), ==light==. The form is that of a verb: ==he makes shine==, or ==he will give light==. ==It is the same **shém**== as that of the **shofét** of [[Gilʿād]], [[Yaʾir-de-Gilʿad|Yāʾīř]], and of the other Yāʾīřs of the Hebrew Bible. English Bibles write “Jair” for the one and “Jairus” for the other; it is a single name.
+@@ 0c980fab
+The *Bəsōřōth* give him neither a father nor a town. They describe him by what he is: ==one of the leaders of the synagogue== (*Marc* 5:22).
+@@ db3b7092
+The *Bəsōřōth* call him Ἰάϊρος. He is one of the synagogue leaders of the shore where [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has just landed — ==a man who has a place==: the leader of the synagogue chooses those who read and those who teach, and sees to the good order of the assembly. Yet he comes and falls at his feet: his little daughter is ==at the point of death== (*Marc* 5:22-23). *Luke* adds that she is his only daughter, and that she is about twelve years old (*Luc* 8:42).
+@@ 7ba62962
+On the way, a woman who has been losing blood for ==twelve years== touches Yéshūaʿ's garment, and everything stops for her. Meanwhile, people come from the house: “*your daughter is dead; why trouble the teacher any more?*” (*Marc* 5:35). Yéshūaʿ hears, and says to him: “*do not be afraid; only hold firm*” (*Marc* 5:36) — the verb that Hebrew says *hèʾĕmin*, to lean on what holds, from which **ʾĕmūnāh** comes.
+@@ 80b9adb6
+### The house
+@@ 42202559
+People are weeping and crying out. “*The child is not dead, she is sleeping*”, says Yéshūaʿ — and they laugh at him. He sends everyone out. He keeps only ==the father and the mother==, and three of his own: [[Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Marc* 5:37-40).
+@@ ca5aba1f
+He takes the child's hand and speaks to her ==in Aramaic==. The Greek text keeps the Aramaic as it is before translating it: *talitaʾ qūm* (ταλιθα κουμ), ==little girl, get up== — the verb is **qūm**, to rise, to stand.
+@@ 60b04306
+She gets up and walks. She was ==twelve years old==. And he says to give her something to eat (*Marc* 5:41-43).
+@@ 9f728f1f
+## What the Greek does not say
+@@ 091da51d
+Ἰάϊρος cannot show which throat sound the Hebrew had. Greek has neither alef nor ayin: behind it, we can read *Yāʾīř*, ==he makes shine==, or *Yāʿīř* (*Yāʿīř* / יָעִיר), ==he will wake== — another **shém**, which tradition reads for the father of ʾÈlḥānān in *1 Chroniques* 20:5. The story is that of an awakening, and it draws us toward the second reading. ==Nothing proves it==: almost everyone reads Yāʾīř, and the ONT keeps this form without holding the other to be impossible.
+@@ 02450171
+The same **shém**, borne by others: [[Yaʾir-de-Gilʿad|Yāʾīř]], the **shofét**. The Hebrew Bible also gives it to a Yāʾīř son of [[Menashsheh-fils-de-Yosef|Mənashshèh]], who names the camps of Gilʿād, and to the father of [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5).
+@@ 60b6fc7b
+The one who comes to his house: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Those who go in with him: [[Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
+@@ 5a459ba3
+**qūm**, for the word that raises the child; **ʾĕmūnāh**, for the one that is asked of the father.
+@@ 3f135d65
+- ==The Greek text== of the SBLGNT edition, 2010: *Iaïros* appears in it twice, in *Marc* 5:22 and in *Luc* 8:41. *Matthieu* 9:18 tells the same scene without giving the name.
+@@ 5b576649
+- [Thayer, *A Greek-English Lexicon of the New Testament*](https://biblehub.com/greek/2383.htm), 1889, under Ἰάειρος: it is Yāʾīř, as in *Nombres* 32:41. Under [ἀρχισυνάγωγος](https://biblehub.com/greek/752.htm), he describes the office.
+@@ f90259bb
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יָאִיר, “he gives light”, and under יָעִיר, “he wakes”. In *1 Chroniques* 20:5, the letters written are יעור; it is the reading noted in the margin that gives Yāʿīř.
+@@ 3be4d370
+- ==The Septuagint==, in Brenton's edition, writes the two names almost the same way: *Iair* for Yāʾīř ([*Nombres* 32:41](https://ebible.org/grcbrent/NUM32.htm)), *Iaeir* for Yāʿīř ([*1 Chroniques* 20:5](https://ebible.org/grcbrent/1CH20.htm)). So the Greek is not enough to separate them.
+@@ f0eb5825
+Dictionaries list this name under number 2971: six of its nine uses are Yāʾīř son of Mənashshèh. The leader of the synagogue does not appear in any Hebrew verse; he comes to us only from the Greek, Ἰάϊρος. Identifying it with *Yāʾīř* is the usual reading, but Greek does not distinguish alef from ayin, and *Yāʿīř*, he will wake, remains possible.
+@@ ad89ffc5
+(*Yāʾīř* / יָאִיר) — from *ʾōř* (*ʾōř* / אוֹר), ==light==. The form is that of a verb: ==he makes shine==, or ==he will give light==. The **shém** is old in [[Yisřāʾél]], and it belongs above all to ==the east of the [[Yařdén]]==. The text names this one by his country: *Yāʾīř ha-Gilʿādī*, Yāʾīř the Gilʿādī (*Juges* 10:3) — as the Hebrews distinguished one man from another of the same name.
+@@ 34a4cdb1
+==It is the same **shém**== as that of the leader of the synagogue in the *Bəsōřōth*, [[Yaʾir-chef-de-synagogue|Yāʾīř]]. English Bibles write “Jair” for the one and “Jairus” for the other; it is a single name.
+@@ eb0be6a2
+## Twenty-two years
+@@ 6a210679
+After Tōlāʿ, ==Yāʾīř the Gilʿādī arose==, and he carried out the office of **shofét** in Yisřāʾél for twenty-two years (*Juges* 10:3). The text credits him with no war, no deliverance, no word. It says what he had:
+@@ eac92cb9
+“*He had thirty sons, riding on thirty young donkeys, and they had thirty towns*” (*Juges* 10:4).
+@@ d121400d
+The Hebrew writes ==the same word twice==: *ʿăyāřīm* (עֲיָרִים), the young donkeys, and *ʿăyāřīm* again for their towns, where we would expect *ʿāřīm*. Rashi explains the second by *ʿăyāřōth*, small towns without walls. But the two words are written the same way, and the sentence sounds like a rhyme: thirty sons, thirty mounts, thirty towns.
+@@ b1fc1193
+In this world, riding a young donkey belongs to people of rank: the song of [[Devorah|Dəvōřāh]] speaks to those who ride white donkeys (*Juges* 5:10), and another **shofét**, ʿAvdōn, has sons and grandsons riding on seventy young donkeys (*Juges* 12:14).
+@@ a9ba362f
+The towns ==bear his name to this day==: (*Ḥawwoth Yāʾīř* / חַוֺּת יָאִיר), the camps of Yāʾīř, in the land of [[Gilʿād]]. Then: “*Yāʾīř died, and he was buried at Qamon*” (*Juges* 10:5).
+@@ a0f0eb05
+## The same name for villages, twice
+@@ 3b471c77
+The *Ḥawwoth Yāʾīř* had been named long before him. *Nombres* 32:41 and *Deutéronome* 3:14 give them to a Yāʾīř ==son of [[Menashsheh-fils-de-Yosef|Mənashshèh]]==. He takes the camps when Yisřāʾél settles east of the Yařdén, and gives them his name. *1 Chroniques* 2:22 speaks of a Yāʾīř son of Səgūv, who had twenty-three towns in the land of Gilʿād. And *Juges* 10:4 gives the same name to the towns of the **shofét**.
+@@ 460994c3
+The text does not say how the two fit together: two men with the same **shém** on the same land, the second taking up the name of the first; or two stories about a single place name. ==The ONT does not decide.==
+@@ 0c7a97d8
+The same **shém**, borne by others: [[Yaʾir-chef-de-synagogue|Yāʾīř]]. The Hebrew text also gives it to Yāʾīř son of Mənashshèh, who names the *Ḥawwoth Yāʾīř*, and to the father of [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5).
+@@ 79754784
+His country: [[Gilʿād]], and [[Bāshān]] to the north. **shofét**, for the office he carries out.
+@@ e174118d
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Juges* 10:3-5, with 5:10 and 12:14 for the young donkeys; *Nombres* 32:41, *Deutéronome* 3:14 and *1 Chroniques* 2:22 for the other Yāʾīř.
+@@ b8321f6f
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יאיר, and under אור, light: “he gives light”.
+@@ efe122e1
+- [“Jair”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jair): the name, “*who gives light*”, and the history of the *Ḥawwoth Yāʾīř*.
+@@ a742a890
+- [Rashi, *Commentary on Judges*, 10:4](https://www.sefaria.org/Rashi_on_Judges.10.4), eleventh century: thirty small towns without walls.
+@@ af2fc030
+This name has the number 2971. Of its nine uses, six go to Yāʾīř son of Mənashshèh or son of Səgūv, one to the father of Mořdŏkhay, and only two to the **shofét** (*Juges* 10:3, 5).
+@@ 808e2845
+(*Yāʾīř* / יָאִיר). The name means “he gives light”.
+@@ cc254785
+## Villages with his name
+@@ d95a7c57
+The tribe of [[Menashsheh-fils-de-Yosef|Mənashshèh]] is taking the heights of Gilʿād, east of the Yařdén. Yāʾīř sets out on his own. He seizes several villages and calls them Ḥawwoth Yāʾīř, “the villages of Yāʾīř” (*Nombres* 32:41).
+@@ aca46366
+*Deutéronome* 3:14 makes the conquest larger: the whole region of ʾAřgov, in Bāshān, as far as the border of the Gəshūřī. The name stayed there “*to this day*”.
+@@ b78dc091
+## From which tribe?
+@@ 36d354d0
+He is called “son of Mənashshèh”. Yet his father, [[Seguv-fils-de-Ḥetsron|Səgūv]], descends from Yəhūdāh. It is his grandmother who was from Mənashshèh: the daughter of Mākhīř (*1 Chroniques* 2:21-22). So Yāʾīř is counted in this woman's family, where he took his land.
+@@ d23bcc75
+*1 Chronicles* gives him twenty-three towns. It adds that the people of Gəshūř and of ʾĂřām took them back (*1 Chroniques* 2:23).
+@@ 3a45cace
+## The name after him
+@@ f7cb5ba4
+Under the **mèlèkh** Shəlomoh, a steward, [[Ben-Gever|Bèn-Gèvèř]], is still in charge of these villages (*1 Rois* 4:13). Another [[Yaʾir-de-Gilʿad|Yāʾīř]], a judge in Gilʿād, has thirty sons and thirty towns, which are also called Ḥawwoth Yāʾīř (*Juges* 10:4).
+@@ 2255711a
+## A father in exile
+@@ c23bd274
+Yāʾīř is the father of [[Mordekhai|Mořdŏkhay]], the man who will bring up ʾÈstéř. His name comes at the moment when his son is introduced: “*Mořdŏkhay, son of Yāʾīř, son of [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], son of Qīsh, a man of Binyāmin*” (*Esther* 2:5).
+@@ 08d561eb
+The family lives in Shūshan, in Persia, very far from its own country. It has been there since the **mèlèkh** of Bāvèl took the people of Yəřūshālayim away. The book does not say whether Yāʾīř knew Yəřūshālayim, nor whether he is still alive.
+@@ 69f0519a
+(*Yaʿăqān* / יַעֲקָן). We do not know what this name means. *Genèse* 36:27 writes it shorter: *ʿĂqān*.
+@@ 9a694add
+## A name beside the road
+@@ a73f0b91
+Yaʿăqān is the third son of [[ʾEtser|ʾÉtsèř]], one of the leaders who lived in the land of Séʿīř before the sons of [[ʾEdom|ʿÉsāw]] (*1 Chroniques* 1:42).
+@@ 909b062a
+Much later, the people of Yisřāʾél cross the desert after coming out of Mitsřayim. One of their stops is called *Bəné Yaʿăqān*, “the sons of Yaʿăqān” (*Nombres* 33:31). There were wells there (*Deutéronome* 10:6). It may be the place of his family. The text does not say.
+@@ 88d52688
+(*Yaʿăqov* / יַעֲקֹב | *Iakōb* / Ἰακώβ). It is a Hebrew name written the Greek way. In *Genesis*, it is linked to the heel: the first Yaʿăqov is born holding his brother's heel (*Genèse* 25:26).
+@@ 45c7d36f
+## Two fathers for Yōséf
+@@ 7d0d9b3c
+*Matthew* writes: “*Yaʿăqov fathered Yōséf, the husband of Miřyām*” (*Matthieu* 1:16). Luke, for his part, calls [[Yosef-epoux-de-Miryam|Yōséf]] son of [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Luc* 3:23). So the two lists give a different father to the same man, and neither explains the other.
+@@ 1ba2048c
+Together, Yaʿăqov and his son bear the names of a much older father and son: Yaʿăqov, who received the name of Yisřāʾél, and Yōséf, sold by his brothers into Mitsřayim. The text makes no remark about it.
+@@ 5859116a
+The New Testament is in Greek and writes this name only this way: Ἰακώβ. The Hebrew given here is the name that stands behind it.
+@@ 982d46a9
+A woman gives birth to twins. The first comes out. Then comes the second, and ==his hand is holding his brother's heel== (*Genèse* 25:26).
+@@ 3f74a8ac
+The heel is called *ʿāqév* (*ʿāqév* / עָקֵב). So he is named *Yaʿăqov* (*Yaʿăqov* / יַעֲקֹב). His name tells of his birth: ==the one of the heel==.
+@@ b5ff9cfd
+The same root gives a verb, *ʿāqav*: to come from behind, to take someone's place. And one day, his brother ʿÉsāw will throw it in his face: “*is it because he was called Yaʿăqov that he has supplanted me twice?*” (27:36).
+@@ 52a57c66
+Many scholars think that the name first had another meaning. Very similar names existed in Babylon, long before: *Yaʿqub-ʾÉl*, probably ==“may **ʾÉl** protect”==. *Genesis* does not speak of that meaning. It hears the heel.
+@@ 099eff0a
+## The dew taken from his brother
+@@ 913bfbea
+[[Yitsḥāq]] is old and can no longer see. Yaʿăqov covers himself with goatskins so as to be taken for his brother, the hairy man. And he receives what was meant for the other: “*may the **ʾĔlohīm** give you dew from the sky*” (*Genèse* 27:28).
+@@ a04e2fba
+In this country, it hardly rains from April to October. ==It is the dew of the night that keeps the plants alive.== To receive the dew is to receive what it takes to last all summer.
+@@ 129b6dd6
+## The stone and the ladder
+@@ f2459ffc
+He has to flee. On the way, night falls, and he sleeps outside, his head on a stone. He sees a ladder set on the earth, whose top touches the sky. **malʾākhīm** ==are going up and coming down on it== (*Genèse* 28:12).
+@@ 96b7fd32
+He wakes up: “***YHWH** is in this place, and I, I did not know it*” (28:16). He sets the stone upright, and he calls the place [[Bet-ʾEl|Béth-ʾÉl]].
+@@ 0c2ffc3a
+He will stay twenty years far from home (31:41).
+@@ f5946c44
+## The night when he changes his name
+@@ 2e49170d
+On the way back, he is alone beside a ford. A man wrestles with him until dawn, and strikes him on the hip. Yaʿăqov does not let go: I will not let you leave unless you bless me.
+@@ 4a7aa646
+What is your name? asks the other. He has to say it: *Yaʿăqov*. ==The one who supplants.==
+@@ d9049fe0
+“*Your name will no longer be called Yaʿăqov, but* ==Yisřāʾél==*, for you have wrestled with **ʾĔlohīm** and with men, and you have held*” (*Genèse* 32:29 (32:28)).
+@@ 71126a9c
+He asks the other for his, and gets only a question: “*why do you ask my name?*” A **malʾākh** of **YHWH** will give the same answer, word for word, to Shimshōn's father (*Juges* 13:18). Who was it? *Genesis* says “a man”. *Hosea* will say a **malʾākh** (12:5 (12:4)).
+@@ 400194ae
+At sunrise, ==he is limping==.
+@@ 9f9cf27a
+## Both names remain
+@@ a09b15ed
+When ʾAvřām becomes [[ʾAvřāhām]], *Genesis* never calls him anything else again. For Yaʿăqov, it is not so. Much later, at night, **ʾĔlohīm** still calls him “*Yaʿăqov, Yaʿăqov*” (*Genèse* 46:2).
+@@ bde63c5e
+==Yisřāʾél became a people. And the man of the heel stayed underneath.==
+@@ a63a1b59
+His house: [[Yitsḥāq]] his father, [[ʾAvřāhām]] his grandfather. His brother's mountain: [[Séʿīř]].
+@@ c24395ec
+His stopping places: [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkhèm]].
+@@ 4de6ac39
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008, read for all the verses quoted. His name appears in it three hundred and forty-nine times.
+@@ 8f37af08
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עָקֵב and under עָקַב, for the heel and for the verb. For the meaning “to supplant”: ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987.
+@@ 0f56b3b0
+- [“Jacob”, *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jacob), for the other meaning of the name, “God protects”, and for the similar Babylonian names.
+@@ df8e0d33
+- [*International Standard Bible Encyclopedia*, article “Dew”](https://www.internationalstandardbible.com/D/dew.html), 1915, for the summer dew.
+@@ b2251cd4
+The name is that of the patriarch, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Yaʿăqov* / יַעֲקֹב): the heel, and the one who follows on another's heels. The patriarch's entry tells the whole story of the name.
+@@ 6e554283
+The father, Zavday, Ζεβεδαῖος in Greek, bears a name from the family of *zāvad* (זָבַד): ==to endow==. It is the verb used by [[Léʾāh]] at the birth of her sixth son: “**ʾĔlohīm** *has endowed me with a dowry that is* **tōv**” (Genèse 30:20) — the only use of the verb in the whole Hebrew text. We also read in it the name *Zavdī*, and the long form *Zəvadyāh* — ==**YHWH** has endowed==. *Zavday* would be a short form of it.
+@@ 8c4ccd19
+This *Yaʿăqov* is not the brother of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The texts know several of them; this one is recognized by his father, and by his brother [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
+@@ 124a6a22
+We meet him in a boat, on the sea of [[Gālīl]]. With his brother, he is mending the nets. They are called, and they leave their father in the boat, with the workers he employs (Marc 1:19-20). A fishing business, and two sons who walk away.
+@@ 7b78ee7f
+Yéshūaʿ gives them a nickname, which Mark translates: ==“sons of thunder”== (Marc 3:17). The word that Mark writes down, Βοανηργές, cannot easily be traced back to Hebrew or Aramaic; but the meaning he gives for it is clear.
+@@ ba0e1a34
+And the nickname is well earned. When a village of [[Shomron|Shoməřōn]] refuses to receive them, the two brothers offer to bring fire down from the sky on it (Luc 9:54). The Byzantine Greek text adds: “*as ʾÉliyyāhū did*” — who had brought fire down on a king's men (2 Rois 1:10).
+@@ 8f020838
+With [[Kéfāʾ]] and Yōḥānān, he is one of those who are taken along alone: into the house of [[Yaʾir-chef-de-synagogue|Yāʾīř]], onto the high mountain, to [[Gat-Shemanim|Gath-Shəmānīm]] (Marc 5:37; 9:2; 14:33).
+@@ a25268c5
+## The cup
+@@ 5a15a334
+One day, the two brothers ask to sit, one on the right and the other on the left, when the reign comes. Matthew has their mother make the request (Matthieu 20:20); Mark puts it in their own mouths (Marc 10:35-37). The ONT keeps both.
+@@ f5369e23
+The answer is a question: “*can you drink the cup that I drink?*” They say: we can. And they are told: ==you will drink it== (Marc 10:38-39).
+@@ c91b6799
+For him, the sentence soon comes true. Herod Agrippa “*put to death with the sword Yaʿăqov, the brother of Yōḥānān*” (Actes des apôtres 12:2). A single verse, with no story. He is ==the only one of the Twelve whose execution is told by the *Gəvūřōth ha-Nəvīʾīm*==.
+@@ 4a28beb7
+As for his mother, she was among the women who watched the death of Yéshūaʿ from a distance (Matthieu 27:55-56).
+@@ b1020ffa
+[[Yoḥanan-fils-de-Zavdai|Yōḥānān]], his brother. [[Kéfāʾ]], the third of the close companions.
+@@ 4737c25f
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], the patriarch whose name he bears. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov, brother of Yéshūaʿ]], another man with the name, not to be confused with him.
+@@ e2f937f2
+[[ʾÉliyyāhū]], whose fire is called upon. [[Gālīl]], the lake. [[Léʾāh]], for the verb *zāvad*.
+@@ a5382c3a
+- ==The Greek text== of the New Testament, edition of the Society of Biblical Literature (SBLGNT, 2010). Marc 1:19-20, 3:17, 5:37, 9:2, 10:35-39 and 14:33; Matthieu 20:20 and 27:56; Luc 9:54; Actes 12:2. The sentence about ʾÉliyyāhū is in the Byzantine text of Luc 9:54, and not in this edition.
+@@ 4e39b822
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Zāvad* appears in it only in Genèse 30:20. *Zavdī* is a man's name in it six times, *Zəvadyāh* nine times.
+@@ 5dd4f322
+In a Hebrew verse, יַעֲקֹב means the patriarch. This man comes to us only from the Greek, Ἰάκωβος.
+@@ 8d3cdc32
+The father's name, Ζεβεδαῖος, has no attested Hebrew form either.
+@@ 767807b3
+(*Yaʿăqov* / יַעֲקֹב | *Iakōbos* / Ἰάκωβος). It is a Hebrew name, with a Greek ending. In *Genesis*, it is linked to the heel: the first Yaʿăqov is born holding his brother's heel (*Genèse* 25:26).
+@@ f9bf5df0
+## The second Yaʿăqov of the Twelve
+@@ 326d6f6f
+Two of the Twelve are called Yaʿăqov. [[Yaʿaqov-fils-de-Zavdai|The first]] is the son of Zavday, and he is often seen near Yéshūaʿ. The second is “*Yaʿăqov, the one of [[Ḥalfay]]*” (*Matthieu* 10:3).
+@@ 52c07fa3
+The lists in *Matthew*, *Mark*, *Luke* and *Acts* all name him. But none tells what he did or said. After Yéshūaʿ has gone, he is in Yəřūshālayim with the others, in the upper room (*Actes* 1:13).
+@@ 70295296
+## Is he “Yaʿăqov the small”?
+@@ d6774e5c
+When Yéshūaʿ dies, some women watch from a distance. One of them is [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], “*mother of Yaʿăqov the small and of Yōsé*” (*Marc* 15:40). “The small” may refer to his height or to his age. The same woman will go to the tomb with spices (*Marc* 16:1).
+@@ e0e7e55d
+It is often thought that this Yaʿăqov the small is the son of Ḥalfay. The text says it nowhere. Yaʿăqov was a very common name, and it may be another man.
+@@ b483b240
+The New Testament is in Greek and writes this name only this way: Ἰάκωβος. The Hebrew given here is the name that stands behind it.
+@@ dd6501f6
+It is the patriarch's name, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Yaʿăqov* / יַעֲקֹב): from *ʿāqév*, the heel, and from the verb that comes from it, to follow on someone's heels, to take his place. The patriarch's entry tells the whole story of the name.
+@@ 8b8de1be
+English has cut this name in two: “Jacob” for Genesis, “James” for the *Bəřīth Ḥădāshāh*. Greek does not cut it, and Hebrew even less. A man of [[Natsrat|Nātsəřath]] with this name bears ==the name of the father of the twelve tribes==.
+@@ e9c83189
+He is one of the brothers of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and the first whom the people of his village name when they are astonished at him: “*is he not the carpenter, the son of [[Miryam-mère-de-Yeshuaʿ|Miřyām]], the brother of Yaʿăqov, of Yose, of Yəhūdāh and of Shimʿōn?*” (Marc 6:3). The Greek says *adelfos*, brother. Traditions do not agree on what this word covers here — brother, half-brother on Yōséf's side, or cousin. The ONT does not decide.
+@@ fabbeda7
+## Before, and after
+@@ bc604d71
+John says it bluntly: his brothers ==did not give him their trust== (Jean 7:5). Then the list that [[Shaʾul-de-Tarsos|Shāʾūl]] hands on, of the men to whom Yéshūaʿ showed himself after his death, has this name: “*then he showed himself to Yaʿăqov*” (1 Corinthiens 15:7). The text does not say which one; most readers recognize this man. Between the two verses, nothing is told. We see only where he was before, and where he is found after.
+@@ ec512e10
+## The one who holds Yəřūshālayim
+@@ 4b70f27e
+We find him in [[Yerushalayim|Yəřūshālayim]], and at the center. When Shāʾūl goes up there for the first time, he sees no one, apart from [[Kéfāʾ]], but him — “*Yaʿăqov, the brother of the master*” (Galates 1:19). Later, he counts him among the three who are held to be ==pillars==, with Kéfāʾ and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (Galates 2:9). And when people arrive in Antioch “*from Yaʿăqov*”, Kéfāʾ withdraws from the table of the **gōyim** (Galates 2:12): his name is enough to carry weight from far away.
+@@ f2c6b32f
+In the assembly of Yəřūshālayim, it is he who speaks last (Actes des apôtres 15:13-21). He calls Kéfāʾ Συμεών, *Sumeōn*, closer to the Hebrew *Shimʿōn* than the usual *Simōn*. And to say what is happening to the **gōyim** who come, he turns to a **nāvīʾ**: “*I will raise up the hut of [[Dāwid]] that has fallen*” (Actes des apôtres 15:16, quoting Amos 9:11). A hut of branches, the kind that is put up for the feast — not a palace.
+@@ 73380828
+## His death, and the name he is given
+@@ 963c8d09
+Josephus, a Jewish historian from the end of the century, tells of his death. Around the year 62, between the death of one Roman governor and the arrival of the next, the **kohén gādōl** Ḥānan son of Ḥānan brings to trial “*the brother of Yéshūaʿ who is called Khristos — Yaʿăqov was his name*”, and has him stoned. Some people of the city, attached to the Torah, are outraged, and the **kohén gādōl** loses his office.
+@@ 1fb8f809
+The memory of the first generations called him ==the Just==; in Greek, *ho dikaios*. It is the word by which the Septuagint almost always renders **tsaddīq**, the one who is fitted to the order: so for [[Noaḥ]] (Genèse 6:9). And Hegesippus reads his death in a verse of [[Yeshaʿyahu|Yəshaʿyāhū]] where the Hebrew has **tsaddīq** (Ésaïe 3:10). This same Hegesippus, in the second century, shows him so often on his knees in the temple, asking forgiveness for the people, that his knees had grown hard “*like those of a camel*”. He also tells of another death: thrown from the top of the temple, then finished off with a club.
+@@ 9c476fde
+One of the *ʾIggəřōth* bears the name of Yaʿăqov, and tradition attributes it to him. It is addressed “*to the twelve tribes that are in the dispersion*” (Jacques 1:1). Its date and its author are debated. The ONT places it before the *Ḥurban*, the ruin of the temple.
+@@ 888d4abe
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], the patriarch whose name he bears. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov, son of Zavday]], the other Yaʿăqov of the Twelve, not to be confused with him.
+@@ 9ff67dff
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], his brother; [[Miryam-mère-de-Yeshuaʿ|Miřyām]], his mother; [[Natsrat|Nātsəřath]], the village.
+@@ 8b25ce82
+[[Kéfāʾ]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] and [[Shaʾul-de-Tarsos|Shāʾūl]], who meet him in [[Yerushalayim|Yəřūshālayim]].
+@@ 1f51c455
+**tsaddīq**, for the name that memory gave him. **gōyim**, for the question he settles.
+@@ 3473c6af
+- [Flavius Josephus, *Jewish Antiquities*](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XX), XX, 200 (XX, 9, 1): the trial before the Sanhedrin, the stoning, the outrage of the people of the city, and Ananus removed after three months.
+@@ fc76af84
+- [Eusebius of Caesarea, *Ecclesiastical History*](https://www.newadvent.org/fathers/250102.htm), II, 23, in the fourth century: he copies out Hegesippus and Josephus. II, 1 for the nickname “the Just”.
+@@ 59c65466
+- ==The Greek text== of the New Testament, edition of the Society of Biblical Literature (SBLGNT, 2010). Marc 6:3; Jean 7:5; 1 Corinthiens 15:7; Galates 1:19, 2:9 and 2:12; Actes 15:13-21; Jacques 1:1.
+@@ bd21e993
+- ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project: of 195 aligned uses of **tsaddīq**, 182 are rendered by *dikaios*. The alignment is automatic: it can be trusted for an overall count. [*Ésaïe* 3:10](https://ebible.org/grcbrent/ISA03.htm), in Brenton's edition: “*let us bind the just*”, where the Hebrew says: “*say of the* **tsaddīq** *that he is* **tōv**”.
+@@ bd2ca8b6
+(*Yaʿăqov* / יַעֲקֹב | *Iakōbos* / Ἰάκωβος). It is a Hebrew name with a Greek ending. *Genesis* links it to the heel: the first Yaʿăqov was born holding his brother's heel (*Genèse* 25:26).
+@@ e8e36eee
+## A name added to avoid a confusion
+@@ 2eab6725
+Among the Twelve whom Yéshūaʿ chooses, two are called Yəhūdāh. One is the man who will hand him over. So that no one confuses them, *Luke* writes for the other: “*[[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]] of Yaʿăqov*” (*Luc* 6:16; *Actes* 1:13).
+@@ 608b1f2c
+This Yaʿăqov serves only for that. The Greek says only “of Yaʿăqov”, which usually means “son of”. It has sometimes been understood as “brother of”, but that is less common. The text says nothing else about this man.
+@@ 5584b492
+(*Yaʿăqovāh* / יַעֲקֹבָה). It is the name of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], with one more syllable at the end. We do not know what this syllable adds.
+@@ 263ca19f
+## Almost the ancestor's name
+@@ df5e4a4c
+Yaʿăqov is the father of the twelve tribes. No other man from the time of the kings bears his name in the Bible. Yaʿăqovāh is the one who comes closest to it.
+@@ a4dc90bf
+He is the leader of a clan of Shimʿōn, one of these twelve tribes. His name is the second in a verse that has seven (*1 Chroniques* 4:36). He sets out with the other leaders to look for grass for the flocks, over toward Gədoř.
+@@ f041e526
+*yah-ʿah-ŘAY ʾoh-řuh-GEEM* — the stress is on the syllables in capitals.
+@@ 907641a4
+(*Yaʿăřé ʾOřəgīm* / יַעֲרֵי אֹרְגִים). The second word, *ʾořəgīm*, means “weavers”. The meaning of the first is not certain.
+@@ 33e8da09
+## The father of a victor
+@@ cbffec76
+He is known through his son [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]], from Béth-Lèḥèm, who struck down a giant from Gath (*2 Samuel* 21:19).
+@@ 8963b688
+The word “weavers” comes back at the end of the same verse: the shaft of the spear was “*like a weavers' roller*”. The other book that tells of this fight gives the father a shorter name, without this word (*1 Chroniques* 20:5). A copyist may have written it twice by mistake.
+@@ f69d61ce
+(*Yaʿăřèshyāh* / יַעֲרֶשְׁיָה). The name ends with *Yāh*, the short form of **YHWH**. We do not know what the beginning means.
+@@ 16d4a8cc
+Yaʿăřèshyāh is a son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], with [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] and [[Zikhri-fils-de-Yeroḥam|Zikhřī]] in the same verse (*1 Chroniques* 8:27). The next sentence concludes this whole part: these men are heads of families, and they live in Yəřūshālayim (*1 Chroniques* 8:28). His name, long and rare, is written nowhere else.
+@@ 540b2ccc
+(*Yaʿăsīʾél* / יַעֲשִׂיאֵל) joins the verb *ʿāsāh*, to make, and **ʾÉl**, God: “God makes”.
+@@ 033c7381
+## The son of the former enemy?
+@@ 55940354
+Yaʿăsīʾél, “*son of ʾAvnéř*”, is the leader of the tribe of Binyāmin (*1 Chroniques* 27:21). One thinks at once of the great [[ʾAvner|ʾAvnéř]]. He was from this tribe, and he commanded Shāʾūl's army against Dāwid. In the end he made peace with him, then Yōʾāv killed him. If this is indeed his father, Dāwid gave an office to the son of his former opponent. The verse does not say.
+@@ d1a3b602
+(*Yaʿăsīʾél* / יַעֲשִׂיאֵל) means “**ʾÉl** makes”, God acts. It comes from the verb *ʿāsāh*, “to make”.
+@@ 112f4d3b
+The list of Dāwid's strong men begins with Yāshovʿām and his spear. It ends with Yaʿăsīʾél (*1 Chroniques* 11:47). He is the only one of the three men in the verse to have a surname, “*ha-Mətsovāyāh*”. The word is obscure. Some have looked in it for the name of Tsovāh, a country in the north. Nothing is certain.
+@@ 45b45f7e
+Later, a [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél]] commands the tribe of Binyāmin (*1 Chroniques* 27:21). That one has a known father, ʾAvnéř.
+@@ 130a33df
+(*Yaʿăsō* / יַעֲשׂוֹ). We recognize in it the verb *ʿāsāh*, to make. The exact meaning of the name is not certain.
+@@ 603bf8de
+## Yaʿăsō or Yaʿăsāy?
+@@ 8ca9029a
+In the Hebrew text, his name ends with the letter ו. A note by the copyists asks for a י to be read instead, which gives Yaʿăsāy. The two letters are small strokes that look alike. The man is mentioned only once, and nothing allows us to decide. He is the twelfth of the twenty-seven men of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] married to foreign women, after [[Mattenay-de-la-seconde-famille-de-Bani|Mattənay]] (*Esdras* 10:37).
+@@ 0fe35e40
+(*Yaʿăziyyāhū* / יַעֲזִיָּהוּ): we do not really know what this name means. The end, Yāhū, is a short form of **YHWH**.
+@@ b3041c27
+## An unexpected third son
+@@ 27d944e1
+[[Merari|Məřāřī]] has two sons, Maḥlī and Mūshī. That is what *Exode* 6:19 and *Nombres* 3:33 say. Yet when [[Dawid|Dāwid]] has lots drawn for the service of the Ləwiyyim, a third branch appears, that of Yaʿăziyyāhū (*1 Chroniques* 24:26). It even has several representatives: [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] and [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]] (*1 Chroniques* 24:27). Yaʿăziyyāhū may be a more distant descendant of Məřāřī. The book explains nothing.
+@@ 88576994
+(*Yaʿăzīʾél* / יַעֲזִיאֵל): we do not know what this name means. It ends with **ʾÉl**, a name of God.
+@@ d767d780
+## Three verses, three spellings
+@@ 64ec49f1
+This Léwī is one of [[Dawid|Dāwid]]'s musicians. We can follow him from verse to verse thanks to his neighbors, for his name changes each time.
+@@ 3491746e
+When the musicians are chosen, he is called Yaʿăzīʾél (*1 Chroniques* 15:18). Two verses later, he is ʿĂzīʾél, between the same two men, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] and [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chroniques* 15:20). In the next chapter, we read Yəʿīʾél in this place (*1 Chroniques* 16:5). A copyist may have made a mistake. The real name was perhaps ʿUzzīʾél, which is common among the Ləwiyyim.
+@@ 57e190b7
+## His work
+@@ e0749be6
+He plays the harp while the ark of **YHWH** goes up to Yəřūshālayim. Afterward, Dāwid keeps him among the musicians who serve before the ark, in its tent. If he is indeed the Yəʿīʾél of verse 5, he holds the third place there, after [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and Zəkhařyāhū.
+@@ 51462b85
+(*Yaʿbéts* / יַעְבֵּץ). It is his mother who chooses this name: “*for I gave birth in pain*” (*1 Chroniques* 4:9). Pain is called *ʿotsèv*. The letters are the same, in another order.
+@@ 19fce836
+## He asks for the opposite of his name
+@@ 635c77b3
+In the middle of a long list of names, the text stops at one single man. Yaʿbéts is “*more honored than his brothers*”. We are not told why.
+@@ 6c649b7d
+He calls on the **ʾĔlohīm** of [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]: bless me, enlarge my territory, may your hand be with me, keep me from harm, “*so that I may have no pain*”. It is the word of his birth that comes back. ==“*And **ʾĔlohīm** brought about what he had asked*”== (*1 Chroniques* 4:10).
+@@ ee51eb41
+A town of scribes, in Yəhūdāh, is also called Yaʿbéts (*1 Chroniques* 2:55).
+@@ b5ccef2a
+(*Yāʿél* / יָעֵל). The name means “ibex”, the wild goat of the rocks.
+@@ 04fb27a0
+## The man on the run
+@@ 4593d1c0
+A battle has just been lost at the torrent of Qīshōn. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], the commander of the defeated army, arrives on foot in front of Yāʿél's tent. He thinks he is safe there: his **mèlèkh** is in **shālōm**, at peace, with the house of [[Ḥever-le-Qeni|Ḥèvèř]], Yāʿél's husband.
+@@ fb89c0d4
+She comes out to meet him: “*Turn aside to me, my lord, turn aside to me, do not be afraid*” (*Juges* 4:18). He goes in, and she covers him. He asks for a little water. She opens the milk skin and gives him a drink. He asks her to stand at the entrance and to say that there is no one there.
+@@ 1595dedb
+## The peg and the hammer
+@@ 1911d56f
+He falls asleep, exhausted. ==Yāʿél takes a peg from the tent, grasps the hammer, comes to him without a sound and drives the peg into his temple.== He dies (*Juges* 4:21). [[Baraq|Bāřāq]] arrives in pursuit of him; she goes out again, and shows him the man.
+@@ f2040c21
+The story does not say why she did this, when her house was at peace with the enemy.
+@@ 4d1c66c5
+## In the song
+@@ 71537ba4
+Dəvōřāh sings of her: “*More than women, may Yāʿél be blessed*” (*Juges* 5:24). The song goes over the actions one by one: the water asked for, the milk given in a fine bowl, the hand toward the peg. One verse also speaks of the “*days of Yāʿél*”, when the roads were deserted and travelers took winding paths (*Juges* 5:6).
+@@ 09095c31
+(*Yaʿkān* / יַעְכָּן). We do not know what this name means. It appears only once in the Bible.
+@@ b8a08c53
+## One of the seven
+@@ 775037fb
+The leaders of the tribe of Gād have just been named. Then the text adds “*their brothers, according to the house of their fathers*”, that is, their relatives (*1 Chroniques* 5:13). There are seven of them, and Yaʿkān is the fifth.
+@@ 2be9b7da
+Their father, [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], is given a whole line of ancestors in the next verse. The family lives in Gilʿād and Bāshān, lands of pasture east of the Yařdén (*1 Chroniques* 5:16).
+@@ d17358cd
+(*Yaʿlāh* / יַעְלָה) resembles *yaʿălāh*, the female ibex, a mountain goat (*Proverbes* 5:19).
+@@ e7555c85
+The sons of Yaʿlāh descend from a servant of King Shəlomoh. They come back from Bāvèl with the first convoy. *Ezra* writes their name with a ה at the end (*Esdras* 2:56), *Nehemiah* with an א (*Néhémie* 7:58). To the ear, there is no difference. Their family is named before that of [[Darqon|Dařqōn]].
+@@ 844a04bf
+(*Yaʿlām* / יַעְלָם). We do not know what this name means. It resembles a verb that means to hide, but the link is not certain.
+@@ a9d7c035
+## The middle son
+@@ 164db47c
+[[ʾOholivamah|ʾOhŏlīvāmāh]] gives [[ʾEdom|ʿÉsāw]] three sons. Yaʿlām is the second (*Genèse* 36:5). He is born in the land of Kənaʿan, where his uncle Yaʿăqov is still living.
+@@ d50056a0
+At that time the two brothers have too many animals. The land “*could not carry them, because of their flocks*” (*Genèse* 36:7). So ʿÉsāw goes away with his whole house. Yaʿlām leaves the place where he was born and probably grows up in the mountain of Séʿīř.
+@@ b9513588
+## A leader in his turn
+@@ 43599f3b
+There, he becomes one of the leaders of ʾÈdōm, like [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] and [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]] (*Genèse* 36:18). *1 Chroniques* 1:35 repeats his name. We know of no child and no adventure of his.
+@@ b4e6fbfa
+(*Yaʿnay* / יַעְנַי). We do not know what this name means. No one else bears it in the Bible.
+@@ 7818279a
+## The third of the leaders of Gād
+@@ 056e8d6f
+The tribe of Gād lives opposite that of Řəʾūvén, in the land of Bāshān, east of the Yařdén. Four men are at its head. The first is “*the leader*”, the second “*the second*” (*1 Chroniques* 5:12).
+@@ 19ab808c
+Yaʿnay comes next, with no title at all, beside [[Shafat-de-la-tribu-de-Gad|Shāfāt]]. We do not know his family. Bāshān is a highland known for its pastures and its bulls.
+@@ 3e82e8db
+(*Yaḥath* / יַחַת). We do not know what this name means.
+@@ e52949f1
+## An ancestor of the people of Tsořʿāh
+@@ 8241c49e
+The first chapters of *1 Chronicles* arrange each tribe by families, and often each family by villages. Yaḥath is from the tribe of Yəhūdāh. His father [[ha-Roʾeh|Řəʾāyāh]] is the son of Shōvāl. He himself has two sons, [[ʾAḥumay|ʾĂḥūmay]] and [[Lahad|Lāhad]]. From them come “*the families of the Tsāřəʿāthī*”, the people of Tsořʿāh (*1 Chroniques* 4:2). The other Yaḥaths of the Bible are from the tribe of Léwī.
+@@ beee06de
+## One line for two men
+@@ b1d62ec4
+The verse is very short. It names the family, that of [[Yitshar|Yitshāř]], then Shəlomōth, then Yaḥath (*1 Chroniques* 24:22). This Shəlomōth is called [[Shelomit-fils-de-Yitshar|Shəlomīth]] in the previous chapter. Yaḥath is his son, or one of his descendants. He represents his house when the Ləwiyyim draw lots for their service, “*like their brothers, the sons of ʾAhăřon*” (*1 Chroniques* 24:31). [[Yaḥat-fils-de-Shimʿi|Another Yaḥath]] is the head of a house among the descendants of Géřəshōn.
+@@ 96c91653
+[[Shimʿi-fils-de-Gereshon|Shimʿī]], grandson of Léwī, has four sons. Yaḥath is “*the leader*” (*1 Chroniques* 23:11). So he has his own house, counted separately when [[Dawid|Dāwid]] organizes the service of the Ləwiyyim. [[Zizah|Zīzāh]] comes second. The two youngest have to share a single place, for lack of descendants. The name Yaḥath comes back several times among the Ləwiyyim.
+@@ 93087f1e
+## A well-kept work site
+@@ b380884c
+Under Yoʾshiyyāhū, the Temple is in poor condition and workers are repairing it. “*These men did the work faithfully*”, says the book. Four Ləwiyyim direct them. Yaḥath is the first. He is of the branch of [[Merari|Məřāřī]], like [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū]] (*2 Chroniques* 34:12). In the time of the desert, the sons of Məřāřī carried the boards and the pillars of the sanctuary (*Nombres* 3:36). Here again, they take care of the building.
+@@ 970724b0
+(*Yaḥăzīʾél* / יַחֲזִיאֵל) means “**ʾÉl** sees”.
+@@ f2b611d8
+## A shooter with both hands
+@@ 3b1a5aab
+Yaḥăzīʾél is part of the troop from Binyāmin that arrived at Tsīqəlag (*1 Chroniques* 12:5 (12:4)). These men have the bow, the sling and arrows. They use “*the right hand and the left*” (*1 Chroniques* 12:2).
+@@ 7bf0c379
+It is a specialty of their tribe. In the past, seven hundred men of Binyāmin could sling a stone at a hair without missing it (*Juges* 20:16). His name is listed between that of [[Yirmeyahu-archer-de-Binyamin|Yiřməyāh]] and that of [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]].
+@@ 8ff9c7fe
+## The ark no longer travels
+@@ 4733449a
+Yaḥăzīʾél is the third of the four sons of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chroniques* 23:19 and 24:23). His family belongs to the group of Qəhāth, which used to carry the objects of the sanctuary on the shoulder. But Dāwid announces a change: the Ləwiyyim will no longer have to carry the dwelling of **YHWH** (*1 Chroniques* 23:26). It will stay in Yəřūshālayim. They will take care of the courtyards, the rooms, the loaves, and the singing in the morning and the evening.
+@@ 7a830b20
+## Sounding without ceasing
+@@ 621f5e79
+The ark of the **bəřīth**, the commitment of **ʾĔlohīm**, is at last in its tent in Yəřūshālayim. The feast is over, but [[Dawid|Dāwid]] does not want silence to return. He places a group of musicians before the ark. Two **kohănīm** join them with trumpets: [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] and Yaḥăzīʾél. Their task is to sound them “*without ceasing*” (*1 Chroniques* 16:6). Yaḥăzīʾél was not among the seven trumpets of the procession (*1 Chroniques* 15:24). We discover him here.
+@@ 0467eca8
+## A leader's father, but which leader?
+@@ 1dd08cf1
+Three hundred men leave Bāvèl with ʿÈzřāʾ, “*of the sons of Shəkhanyāh, the son of Yaḥăzīʾél*” (*Esdras* 8:5). The sentence can be understood in two ways.
+@@ 3f68b55b
+Yaḥăzīʾél may be the father of [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], who gave his name to the family. He may also be the father of the leader of this group, whose name would then be missing. Everywhere else, or nearly, the list gives first the family, then the leader, then his father.
+@@ c2637421
+(*Yaḥăzīʾél* / יַחֲזִיאֵל) — *ḥāzāh* (חָזָה), ==to see, to contemplate==, and **ʾÉl**: ==**ʾÉl** sees==, or ==may **ʾÉl** see==. The verb is that of the **ḥozèh**, the one who contemplates what remains veiled.
+@@ cf09e583
+The Hebrew text writes it six times, for five men: a warrior who came to join [[Dāwid]], a **kohén** who sounds the trumpet before the ark, a Levite in the lists, an ancestor in the list of *Ezra*. The one spoken of here is named ==only once== (*2 Chroniques* 20:14).
+@@ ff20db7f
+A coalition is marching on [[Yehudah|Yəhūdāh]]. King [[Yehoshafat|Yəhōshāfāt]] is afraid; he proclaims a fast, and all Yəhūdāh gathers in the house of **YHWH**, ==with the little children, the women and the sons==. The king prays aloud, in the middle of everyone. Then the whole people stands before **YHWH**.
+@@ b2820f4a
+Then the text stops to give ==five generations==: Yaḥăzīʾél son of Zəkhařyāhū, son of Bənāyāh, son of Yəʿīʾél, son of Mattanyāh, ==the Levite, of the sons of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]==. Then: ==the **řūaḥ** of **YHWH** was on him, in the middle of the **qāhāl**==.
+@@ f0878582
+The sons of ʾĀsāf are ==a family of singers==. *1 Chroniques* 25:1-2 says of them that they are set apart to speak as **nəvīʾīm**, with lyres, harps and cymbals. Here the word comes through ==a man whose trade was singing==.
+@@ 68aa7700
+He speaks to the people, to those who live in [[Yerushalayim|Yəřūshālayim]], and to the king last: “*Do not be afraid. The battle is not yours, it belongs to* the **ʾĔlohīm**”. He gives the enemy's route, the ascent, the valley, the desert. Then: “*It is not for you to fight. Take your position, stand there, and see the deliverance of* **YHWH** *with you*” (20:17).
+@@ 10d7dc3e
+These are, almost word for word, the words of [[Moshèh]] at the edge of the sea, with the army of [[Mitsřayim]] at his back: *hithyattsəvū ū-řəʾū ʾèth-yəshūʿath YHWH*, “*take your position, and see the deliverance of* **YHWH**” (*Exode* 14:13). Yaḥăzīʾél says this sentence again, and he adds two words to it: *ʿimdū*, “*stand there*”, and *ʿimmākhèm*, “*with you*”. The text does not point out the borrowing.
+@@ cd5c84be
+The king bows down, his face to the ground, and all the people with him. The Levites stand up to sing ==at the top of their voices==. The next day, it is singers who march at the head of the army.
+@@ ec8bd74a
+Then Yaḥăzīʾél does not appear again. ==He was there for the time of one word.==
+@@ 8c1ef2aa
+The king for whom he speaks: [[Yehoshafat|Yəhōshāfāt]]. His house of singers: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. The one whose words he takes up: [[Moshèh]]. The verb of his name: **ḥozèh**.
+@@ 08718da1
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *2 Chroniques* 20:14-21, compared with *Exode* 14:13; *1 Chroniques* 25:1-2 for the sons of ʾĀsāf. The name is written in it six times, for five men.
+@@ 2ed24fae
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יחזיאל, listed with חזה, to see, to contemplate.
+@@ 1ae75088
+(*Yaḥdīʾél* / יַחְדִּיאֵל). The name means “**ʾÉl** gives joy”. **ʾÉl** is the name of God in the singular.
+@@ a77eb729
+## The last of the seven leaders
+@@ 3e95401b
+Yaḥdīʾél closes the list of the leaders of the half-tribe of Mənashshèh that lives east of the Yařdén (*1 Chroniques* 5:24). Right after his name come the compliments, for all seven: strong and well-known men.
+@@ a3954d80
+What follows is less joyful than his name. The half-tribe is taken into exile by ʾAshshūř, as far as the river of Gōzān (*1 Chroniques* 5:26). No one else is called Yaḥdīʾél in the Bible.
+@@ 5826a7b0
+(*Yaḥdō* / יַחְדּוֹ). The name resembles the word *yaḥad*, “together”. Its exact meaning is not certain.
+@@ 09f406f4
+## At the end of the list
+@@ 7facd706
+In the line of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], a man of the tribe of Gād, Yaḥdō is the last name but one. After him, only his father remains, [[Buz-de-la-tribu-de-Gad|Būz]] (*1 Chroniques* 5:14).
+@@ fd614d92
+Six generations separate Yaḥdō from ʾĂvīḥayil. That makes more than a century. So a family of shepherds, east of the Yařdén, still knew the name of an ancestor who had died long before. We know nothing more about him.
+@@ b594d40c
+(*Yaḥləʾél* / יַחְלְאֵל). The name means “Wait for **ʾÉl**!”, like advice given to the child: count on God, be patient.
+@@ e35d5fc8
+## The last son of Zəvūlun
+@@ f5bce544
+[[Zevulun|Zəvūlun]] has only three sons in the list of those who go down to Mitsřayim. Yaḥləʾél is the third (*Genèse* 46:14).
+@@ 573d6cc5
+The Bible names him a second time, to introduce his family: “*of Yaḥləʾél, the clan of the Yaḥləʾélī*” (*Nombres* 26:26). With the clans of his two brothers, that makes sixty thousand five hundred men of fighting age (*Nombres* 26:27). We know nothing else about him.
+@@ 75da6329
+(*Yaḥmay* / יַחְמַי). We do not know what this name means.
+@@ 1cc6bace
+## A leader of whom only the name is left
+@@ 119f0c4f
+The lists of *1 Chronicles* go through the tribes and often give the number of men able to fight. For Yissākhāř, they begin with the sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Yaḥmay is the fourth, between [[Yeriʾel|Yəřīʾél]] and Yivsām (*1 Chroniques* 7:2). He is at the head of a house in this family. No one else has this name in the Bible.
+@@ dadb0b53
+(*Yaḥtsəʾél* / יַחְצְאֵל). The name means “**ʾÉl** gives a share”. The verb is used of someone who divides a property among several people.
+@@ ffa0c2ce
+## The eldest of Naftālī
+@@ 3e840786
+Yaḥtsəʾél is named first of the four sons of [[Naftali|Naftālī]]. He goes down to Mitsřayim with his brother [[Guni-fils-de-Naftali|Gūnī]] and the two others (*Genèse* 46:24).
+@@ dd22c7cf
+*1 Chroniques* 7:13 writes it a little differently, Yaḥătsīʾél. The man and the place are the same: he still opens the list.
+@@ 2c05ff76
+## When the land is divided
+@@ 6b64b4f1
+On the bank of the Yařdén, his family becomes “*the clan of the Yaḥtsəʾélī*” (*Nombres* 26:48). The tribe of Naftālī has forty-five thousand four hundred men (*Nombres* 26:50).
+@@ f1d7f7dd
+Right after this count, **YHWH** explains to Moshèh how to divide the country: a large share for a large tribe, a small one for a small tribe, and the drawing of lots for the places (*Nombres* 26:52-56). The ancestor's name already spoke of a share given. The text does not make the connection.
+@@ 3b33f01c
+(*Yaḥzéřāh* / יַחְזֵרָה). We do not know what this name means. No one else bears it in the Bible.
+@@ a3aae7c1
+## Read only once
+@@ a685f9d1
+Yaḥzéřāh is in the middle of a line of **kohănīm**: son of [[Meshullam-fils-de-Meshillemit|Məshullām]], father of [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] (*1 Chroniques* 9:12). The line belongs to Maʿsay, who lives in Yəřūshālayim after the return from Bāvèl.
+@@ 0b0d54be
+*Néhémie* 11:13 copies more or less the same sequence. Where Yaḥzéřāh is expected, we read ʾAḥzay. The two names have letters in common. One is perhaps another form of the other.
+@@ c496cd06
+(*Yaḥzəyāh* / יַחְזְיָה) means “Yāh sees”. Yāh is a short form of **YHWH**.
+@@ 8291088f
+## For or against?
+@@ 9fbe9e0a
+It is raining on Yəřūshālayim. The crowd, sitting outside, agrees to send the foreign wives away, but asks for time. Then Yaḥzəyāh, son of [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]], and [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] “*stood over this*” (*Esdras* 10:15).
+@@ 0cda5173
+==The Hebrew can be understood in two ways==: they stood up against the decision, or they took charge of the matter. The little word that opens the sentence, “but”, rather suggests a refusal. The text does not decide.
+@@ b13901ad
+(*Yədāyāh* / יְדָיָה). The name may mean “Yāh is praised”. *Yāh* is a short form of **YHWH**.
+@@ c9547616
+## Zīzāʾ's great-grandfather
+@@ 44eb3a63
+When the book of *Chronicles* introduces [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], leader of a clan of Shimʿōn, it does not stop at his father. It goes back from son to father. Yədāyāh is the third ancestor in the series (*1 Chroniques* 4:37).
+@@ cdfe12fa
+Another [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] lives after the return from Bāvèl. That one repairs a piece of the wall of Yəřūshālayim, right in front of his house (*Néhémie* 3:10).
+@@ 94d48b0b
+(*Yədāyāh* / יְדָיָה). The name may mean “Yāh is praised”. Yāh is a short form of **YHWH**.
+@@ f4655496
+## The wall in front of his door
+@@ 5b372090
+Yədāyāh repairs the wall “*in front of his house*” (*Néhémie* 3:10). He is the first on the work site of whom this is said. Others will do the same farther on, on the east side (*Néhémie* 3:23 and 3:28-30). The man who builds in front of his own home protects his family first: if the enemy comes through there, he enters his house. Yədāyāh works between Řəfāyāh, a leader of the city, and [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
+@@ d5d4fd38
+(*Yədaʿyāh* / יְדַעְיָה) comes from *yādaʿ*, to know. It means “Yāh has known”. *Yāh* is a short form of **YHWH**.
+@@ be251e0f
+## The second Yədaʿyāh
+@@ d0acbfc2
+Twenty-two leaders of **kohănīm** came home from Bāvèl with Zəřubbāvèl. The list contains two Yədaʿyāhs. The [[Yedaʿyah-fils-de-Yoyariv|first]] follows Yōyāřīv (*Néhémie* 12:6). This one closes the list, one verse further down (*Néhémie* 12:7).
+@@ 26e5e6fc
+It is not a copying mistake, for the list of the next generation also has two. The first is replaced by ʿUzzī, and the second by [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]] (*Néhémie* 12:19 and 21).
+@@ f0fc93fd
+(*Yədaʿyāh* / יְדַעְיָה). The name comes from *yādaʿ*, to know. It means “Yāh has known”. *Yāh* is a short form of **YHWH**.
+@@ 7ec37c7d
+## A kohén who lives in Yəřūshālayim
+@@ 5bc088de
+After the return from Bāvèl, the city has few inhabitants. Two lists keep the names of those who settle there. In both, Yədaʿyāh opens the part about the **kohănīm**, those who serve in the sanctuary (*1 Chroniques* 9:10 and *Néhémie* 11:10).
+@@ 69db4fd9
+The two lists do not say quite the same thing. *Nehemiah* calls him “*Yədaʿyāh, son of Yōyāřīv*”. *1 Chronicles* writes “*Yədaʿyāh and Yəhōyāřīv*”, like two men placed side by side. Yəhōyāřīv is the long form of [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]. The text does not say which of the two lists is right.
+@@ 87914c1b
+## A name that became a family
+@@ abcb124e
+The two names follow each other again in the list of the **kohănīm** who came up from Bāvèl with Zəřubbāvèl and Yéshūaʿ: “*Yōyāřīv, Yədaʿyāh*” (*Néhémie* 12:6). One generation later, in the time of Yōyāqīm, Yədaʿyāh is the name of a house. Its leader is called [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] (*Néhémie* 12:19).
+@@ 31092575
+Another [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh]] is named one verse after him, in the same list (*Néhémie* 12:7). So there were two families with this name.
+@@ 003dc50e
+(*Yədaʿyāh* / יְדַעְיָה) means “Yāh has known”. Yāh is a short form of **YHWH**.
+@@ 1f264b1f
+## The second lot
+@@ e2a1479d
+[[Dawid|Dāwid]] divides the **kohănīm**, those who serve at the altar, into twenty-four groups. Each will come in its turn. To settle the order, lots are drawn. The first name to come out is [[Yehoyariv|Yəhōyāřīv]]. Yədaʿyāh is the second (*1 Chroniques* 24:7).
+@@ 6aa4c020
+## Nine hundred and seventy-three
+@@ d6fd5a69
+Centuries pass. The house of **YHWH** is burned, and the people is taken away to Bāvèl. When a part of it comes back, the families are counted. The name of Yədaʿyāh is still there, at the head of the **kohănīm**: “*the sons of Yədaʿyāh, of the house of Yéshūaʿ: nine hundred and seventy-three*” (*Esdras* 2:36).
+@@ 06ac1251
+The same number is written in a second book (*Néhémie* 7:39). Four families of **kohănīm** are counted that day. Yədaʿyāh's is the smallest of the four.
+@@ 94197818
+## Crowns kept in the temple
+@@ 86ee8849
+Yədaʿyāh comes back from Bāvèl. With [[Ḥelday|Ḥèlday]] and Tōviyyāh, he brings a share of the silver and gold from which the crowns of Yəhōshuaʿ will be made (*Zacharie* 6:10-11).
+@@ 8f3d6f2b
+These crowns will not stay on his head. They will be placed in the temple of **YHWH**, so that those who gave may be remembered: four names, including that of Yədaʿyāh (*Zacharie* 6:14). A group of **kohănīm** bears the same name. The text does not say whether he belonged to it.
+@@ 9f0b60b7
+(*Yədīdāh* / יְדִידָה). The name means “beloved”. The same word is found in *Yədīdəyāh*, the name that the **nāvīʾ** Nāthān brings to the newborn Shəlomoh (*2 Samuel* 12:25).
+@@ ba5285f7
+## The mother of an eight-year-old king
+@@ e57d0960
+Yədīdāh, daughter of [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh]], comes from Botsqath. Her husband [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] is killed in his house by his own servants. Their son [[Yoʾshiyyahu|Yoʾshiyyāhū]] is only eight years old, and the people makes him **mèlèkh**.
+@@ 6942ca1e
+He will reign thirty-one years (*2 Rois* 22:1). The text does not say who governed while he was growing up. Nor does it say whether Yədīdāh had a part in it.
+@@ 78d6602f
+(*Yədīʿăʾél* / יְדִיעֲאֵל). We recognize in it the verb *yādaʿ*, “to know”, and **ʾÉl**, “God”. The name probably means “known by God”.
+@@ f5fa88e4
+## Every day, more men
+@@ 85c4a94e
+Yədīʿăʾél is the commander of a thousand men in the tribe of [[Menashsheh-fils-de-Yosef|Mənashshèh]]. He goes over to Dāwid's side with [[ʿAdnaḥ]] and five others (*1 Chroniques* 12:21 (12:20)). Shortly after, Shāʾūl dies in battle.
+@@ 5f509a7c
+The story shows the troop growing: “*day after day, people came to Dāwid to help him*”, until they formed a huge camp (*1 Chroniques* 12:23 (12:22)). One of Dāwid's strong men is also called [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. It may be he.
+@@ 471459af
+(*Yədīʿăʾél* / יְדִיעֲאֵל). We recognize in it the verb *yādaʿ*, to know, and **ʾÉl**, God. The name probably speaks of someone whom God knows, or who knows God.
+@@ a923af6d
+## A son the other lists do not have
+@@ 2c197637
+How many sons did [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] have? *Genèse* 46:21 names ten. *Nombres* 26:38-39 gives five. *1 Chroniques* 8:1-2 also gives five, but not all the same ones.
+@@ b2cc28b8
+Here, there are three: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], Bèkhèř and Yədīʿăʾél (*1 Chroniques* 7:6). ==Yədīʿăʾél appears only in this list.== The three others name a son called [[ʾAshbel|ʾAshbél]], who is absent from this one. Is he the same man under two names? The text does not say.
+@@ 0efb1335
+## 17,200 men
+@@ 9b748fe3
+Yədīʿăʾél has one son, [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], and seven grandsons (*1 Chroniques* 7:10). Their descendants form a large family of **gibbōřīm**, of fighters. They number 17,200, “*going out in the army, for war*” (*1 Chroniques* 7:11).
+@@ 6919510a
+Two other families of Binyāmin are counted in the same way, those of his brothers: 22,034 men for Bèlaʿ, 20,200 for Bèkhèř. Yədīʿăʾél's is the smallest of the three.
+@@ f8c6d6fb
+(*Yədīʿăʾél* / יְדִיעֲאֵל) joins the verb *yādaʿ*, to know, and **ʾÉl**, God. It can be understood as “the one who knows God” or “the one whom God knows”.
+@@ 260d0e10
+## The counselor's brother
+@@ 64b198d7
+Yədīʿăʾél is the second son of [[Meshelemyahu|Məshèlèmyāhū]], a gatekeeper of the family of Qořaḥ (*1 Chroniques* 26:2). The eldest, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], is known for his good advice, and he receives a gate of his own, on the north (*1 Chroniques* 26:14). Of the second, only his rank is told. He is counted among the eighteen sons and brothers of this house, “*men of worth*” (*1 Chroniques* 26:9).
+@@ 25dbfb35
+## Two brothers, a single surname
+@@ f86ee155
+“*Yədīʿăʾél, son of Shimřī, and Yoḥāʾ, his brother, the Tītsī*” (*1 Chroniques* 11:45). Here are two of Dāwid's strong men. The surname comes at the end, after [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Does it hold for both brothers or only for the second? The sentence does not allow us to choose.
+@@ 273cdc09
+A [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél]] of the tribe of Mənashshèh also joins Dāwid, at Tsīqəlag (*1 Chroniques* 12:21 (12:20)). Nothing says that it is he.
+@@ 21b0cebe
+(*Yədūthūn* / יְדוּתוּן). We do not know what this name means.
+@@ 399ad7db
+## A musician's name
+@@ d9702aca
+A line of Ləwiyyim in Yəřūshālayim goes back to him, through his son [[Galal-fils-de-Yedutun|Gālāl]] (*1 Chroniques* 9:16 and *Néhémie* 11:17). There is nothing else about him in these two verses.
+@@ 9a794ad3
+In Dāwid's time, a [[Yedutun|Yədūthūn]] played and sang before **YHWH** (*1 Chroniques* 16:41). His name can also be read at the head of a few psalms. Gālāl's father is perhaps this musician, placed there as the ancestor of the family. He may also be a descendant with the same name.
+@@ 39fd2bc6
+(*Yədūthūn* / יְדוּתוּן) — a name usually connected with *yādāh* (*yādāh* / יָדָה), ==to give thanks, to celebrate, to acknowledge==: the root of *hōdū*, *celebrate*, and of *tōdāh*, thanksgiving. Exactly how the name was formed remains uncertain, and the text does not explain it. But twice, when the text says what Yədūthūn does, it puts the root very close to the name: he is there ==to celebrate== **YHWH**, *lə-hodōth* (1 Chroniques 16:41; likewise 25:3).
+@@ 939e6754
+==The scribes and the readers did not write it the same way.== Three times, the written consonants have *Yədīthūn* (ידיתון), and the reading noted in the margin says *Yədūthūn* (Psaumes 39:1; 77:1; Néhémie 11:17). Once, *Yədīthūn* is written and pointed just so (1 Chroniques 16:38).
+@@ 1bc071df
+He is one of the ==three leaders of the singing== whom [[Dāwid]] sets before **YHWH**, with [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and Hémān. When the ark is in Yəřūshālayim, Hémān and Yədūthūn are with the trumpets and the cymbals, ==to celebrate **YHWH**, for his **ḥèsèd** is for the **ʿōlām**== (1 Chroniques 16:41-42).
+@@ 23aa2068
+His six sons play under his direction, and the text says of him that he ==prophesies with the lyre, to celebrate and praise **YHWH**== (1 Chroniques 25:3). As for ʾĀsāf, singing is placed among the ways of prophesying.
+@@ da13f3ae
+When the ark goes up to the city, another list gives another name for the third leader, ʾÉthān (1 Chroniques 15:17 and 15:19). Many readers think it is the same man under two names; the text does not say so.
+@@ dc7c5d46
+### The house filled
+@@ a6aabf89
+On the day when [[Shelomoh|Shəlomoh]] consecrates the house, the Ləwiyyīm who sing are there, those of ʾĀsāf, of Hémān and of Yədūthūn, dressed in linen, with the cymbals, the harps and the lyres, standing to the east of the altar; with them, a hundred and twenty **kohănīm** sounding trumpets (2 Chroniques 5:12).
+@@ dc1cde7a
+==And they were as one, to make a single voice heard==, to praise and celebrate **YHWH**: for he is **tōv**, for his **ḥèsèd** is for the **ʿōlām** (5:13). Then the house was filled with a cloud, ==and the **kohănīm** could no longer stand to serve==, for the **kāvōd** of **YHWH** filled the house (5:14).
+@@ 08d0a5e2
+### The king's ḥozèh
+@@ be11a5e6
+At the great Pèsaḥ of [[Yoʾshiyyāhū]], the singers are at their post ==according to the order of Dāwid, of ʾĀsāf, of Hémān and of Yədūthūn, the king's **ḥozèh**== (2 Chroniques 35:15). The title follows his name; the Hebrew allows it to be applied to him alone, or to all three. Elsewhere Hémān is called ==the king's **ḥozèh**== (1 Chroniques 25:5), and ʾĀsāf ==the **ḥozèh**== (2 Chroniques 29:30).
+@@ 0256a84d
+### The psalms
+@@ 8520e27a
+Three psalms bear his name in their title (Psaumes 39, 62 and 77). The first says *for Yədūthūn*; the two others say *ʿal-Yədūthūn* — ==according to Yədūthūn==, perhaps a way of singing that bore his name, or a group of singers. The title does not decide.
+@@ e3137c43
+Psalm 39 also bears the name of [[Dāwid]], and it begins with a silence: ==I said: I will keep watch over my ways, so as not to miss the mark with my tongue== — the verb is **ḥātāʾ**. Then the fire burns within him, and he speaks (Psaumes 39:2-4 (39:1-3)).
+@@ e142c22b
+With him: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], [[Dāwid]], [[Shelomoh|Shəlomoh]]. At the Pèsaḥ: [[Yoʾshiyyāhū]].
+@@ 393d3aff
+What he is: **ḥozèh**. What he sings: **ḥèsèd**.
+@@ b70f7038
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it seventeen times: ten in 1 Chronicles, three in 2 Chronicles, three in the titles of psalms 39, 62 and 77, once in Nehemiah. The four *Yədīthūn* were checked there one by one.
+@@ 6b52567f
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יְדוּתוּן. One of the three choirs of the temple; in the titles of the psalms, “in the manner of Yədūthūn”.
+@@ 89ac567c
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under יְדוּתוּן: the name is said to come “perhaps” from *yādāh*. Klein, following others, sees in it a musical instrument.
+@@ 3f196e2a
+(*Yəfunnèh* / יְפֻנֶּה). The name resembles the verb *pānāh*, “to turn”. Its exact meaning is not certain.
+@@ 3a056881
+## A name known through another man
+@@ a24bb2c7
+Yəfunnèh is the first son of [[Yitran-fils-de-Tsofaḥ|Yithřān]], in the tribe of ʾĀshéř (*1 Chroniques* 7:38).
+@@ 1f081009
+The reader of the Bible knows mostly the [[Yefunneh-pere-de-Kalev|other Yəfunnèh]]. He is the father of Kālév, one of the twelve men sent to explore the country (*Nombres* 13:6). Kālév is from the tribe of Yəhūdāh. So the two Yəfunnèhs have no known family tie.
+@@ bce9d743
+(*Yəfunnèh* / יְפֻנֶּה). The name resembles a form of the verb *pānāh*, to turn. Its exact meaning is not known.
+@@ 9b484a64
+The Bible writes this man's name sixteen times, and sixteen times behind that of his son: “*[[Kalev|Kālév]], son of Yəfunnèh*”. We have no word of his, no action. We do not know whether he left Mitsřayim with the others, nor when he died.
+@@ af5abbaa
+But his name is present at each great moment of Kālév's life.
+@@ c172e23e
+## When the son holds firm
+@@ a98c7aaa
+The first time, Moshèh sends twelve men to explore Kənaʿan. For the tribe of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], he chooses Kālév (*Nombres* 13:6). On their return, ten of them discourage the people. Kālév, son of Yəfunnèh, and [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], son of [[Nun|Nūn]], tear their clothes and beg them to trust (*Nombres* 14:6).
+@@ 1aca8354
+**YHWH** then swears that no one of this generation will enter the country, except these two. After forty years, the men are counted again. Of the old ones there remain only “*Kālév, son of Yəfunnèh, and Yəhōshuaʿ, son of Nūn*” (*Nombres* 26:65).
+@@ 669823ad
+## The Qənizzī
+@@ 40e3dbd8
+Three times, a word is added after his name: Yəfunnèh “*the Qənizzī*” (*Nombres* 32:12; *Josué* 14:6; 14:14). It is the name of a family or of a people. In *Genesis*, the Qənizzī are among the people who live in the country promised to ʾAvřām (*Genèse* 15:19). ʾĔdōm also had a descendant named Qənaz (*Genèse* 36:11).
+@@ 0d967256
+Did Yəfunnèh's family come from one of these groups, before it entered the tribe of Yəhūdāh? It is possible. The text does not say so clearly.
+@@ 8b33c9a9
+## A city for the family
+@@ 6e335e69
+Kālév is eighty-five years old when he claims the mountain he was promised. Yəhōshuaʿ gives Ḥèvřōn “*to Kālév, son of Yəfunnèh, as an inheritance*” (*Josué* 14:13). The city itself will later go to the **kohănīm**, those who serve in the sanctuary. The fields and the villages around it stay with the family (*Josué* 21:12).
+@@ 608b3935
+==So a man of whom we know nothing has his name tied to one of the oldest cities of the country.==
+@@ aeb2705c
+(*Yəhallèlʾél* / יְהַלֶּלְאֵל). The name means “he will praise **ʾÉl**”, he will sing to God. The verb is that of *halləlū Yāh*, “praise Yāh” (*Psaumes* 113:1).
+@@ 98002c7f
+## Four sons, and no father named
+@@ 24556054
+The line begins with him: “*and the sons of Yəhallèlʾél: Zīf and Zīfāh, Tīřəyāʾ and ʾĂsařʾél*” (*1 Chroniques* 4:16). The previous verse speaks of [[ʾElah-fils-de-Kalev|ʾÉlāh]], son of Kālév. Yəhallèlʾél is perhaps of this house, but the link is not written. The other [[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél]] of the Bible is from the tribe of Léwī (*2 Chroniques* 29:12).
+@@ 4d05ccab
+(*Yəhallèlʾél* / יְהַלֶּלְאֵל) means “he will praise God”. We hear in it *hallél*, to praise, the verb of *haləlū-Yāh*.
+@@ b2f62ab0
+## A name that sings
+@@ 13d52283
+Yəhallèlʾél is of the branch of Məřāřī. His son [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]] helps to purify the house of **YHWH** (*2 Chroniques* 29:12). When the work is finished, the king asks the Ləwiyyim to “*praise **YHWH***” with the words of Dāwid. The text then uses the verb *hallél* twice (*2 Chroniques* 29:30). We do not know whether Yəhallèlʾél was still alive to hear it.
+@@ a0d5e8fb
+(*Yəhōnādāv* / יְהוֹנָדָב). The name means “**YHWH** is generous”, or else “**YHWH** has moved to act”. It is also written *Yōnādāv*, shorter.
+@@ 1565611d
+## A hand held out on the road
+@@ a1219c84
+[[Yehuʾ|Yéhūʾ]] has just overthrown the family of ʾAḥʾāv. On his way to Shoməřōn, he meets Yəhōnādāv, son of [[Rekhav-pere-de-Yehonadav|Řékhāv]], who is coming toward him. He greets him and asks him whether his **lév** is right with him. The **lév** is the place where one thinks and where one decides.
+@@ e659634e
+Yəhōnādāv answers yes. “*Give your hand*”, says Yéhūʾ, and he has him climb up beside him in his chariot (*2 Rois* 10:15).
+@@ 2edc633a
+Together they enter the house of the Baʿal, which is full of people. Yéhūʾ has it checked that no servant of **YHWH** is in there (*2 Rois* 10:23). Then his soldiers kill everyone who is there. The text does not say what Yəhōnādāv does at that moment.
+@@ 28b6911f
+## No wine, no house
+@@ 29e09955
+Only much later do we learn what he had asked of his children. Not to drink wine. Not to build a house, not to sow, not to plant a vineyard. Always to live in tents (*Jérémie* 35:6-7).
+@@ de8dea1d
+In the time of Yəhōyāqīm, **mèlèkh** of Yəhūdāh, [[Yirmeyahu|Yiřməyāhū]] invites the whole family and sets cups of wine in front of it. ==It refuses, because Yōnādāv forbade it.== **YHWH** holds it up as an example to Yəhūdāh, which does not listen. He promises that there will always be a descendant of Yōnādāv to stand before him (*Jérémie* 35:19).
+@@ 29fca152
+(*Yəhōnāthān* / יְהוֹנָתָן) means “**YHWH** has given”. *Yəhō* is a short form of **YHWH**.
+@@ fa2afca4
+## The long name and the short name
+@@ 0530a98d
+Four verses earlier, the same list mentions a [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] (*Néhémie* 12:14). It is the same name, a little shortened. The long form lets us see that this is another man. Yəhōnāthān is the leader of the family of [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], which has served in the sanctuary since the return from Bāvèl (*Néhémie* 12:18). He is named between [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]] and Mattənay.
+@@ ad428efa
+## The book in the baggage
+@@ 53d4e3a7
+Yəhōnāthān is a man of [[Lewi-fils-de-Yaʿaqov|Léwī]]. He sets out with eight others of his tribe, on the order of the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2 Chroniques* 17:8). The next verse describes their work: “*they taught in Yəhūdāh, and they had with them the book of the tōřāh of **YHWH***” (*2 Chroniques* 17:9). The *tōřāh* is the teaching given by God. At that time, a book is a scroll written by hand. Few people own one.
+@@ af03c97b
+(*Yəhōnāthān* / יְהוֹנָתָן). The name means “**YHWH** has given”. *Yəhō* is a short form of **YHWH**.
+@@ aeeb4207
+## The kohén of the statue
+@@ 5917371a
+The tribe of Dān has stolen a statue and set it up in its new city. Yəhōnāthān and his sons serve there as **kohănīm**, until the day when the country is taken into exile (*Juges* 18:30). He is probably the young Léwī whom Dān took from Mīkhāh, but the story gives his name only here.
+@@ 31df09fc
+He is the son of [[Gereshom-fils-de-Mosheh|Géřəshom]], “*son of Mənashshèh*”. But the Géřəshom we know is the son of [[Mosheh|Moshèh]] (*Exode* 2:22). In Hebrew, a single letter separates the two names, a *nūn*, and some Hebrew manuscripts write it a little above the line. It is thought that it was added to spare the name of Moshèh.
+@@ e4d29520
+## The storerooms outside the capital
+@@ 6b26b5f6
+The **mèlèkh** Dāwid has storerooms in many places. [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] guards the king's treasures. Yəhōnāthān, son of [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]], takes care of the others: those that are “*in the countryside, in the towns, in the villages and in the towers*” (*1 Chroniques* 27:25). Grain, wine and oil are probably kept there. The towers are used to watch over the fields and the flocks. To do this work well, one has to travel around the whole country.
+@@ 5d64fe3f
+## A house turned into a prison
+@@ 6638fc02
+Yəhōnāthān is a scribe: he writes for the kingdom. During the siege, his house has been made into a prison. That is where the **sāřīm**, the high officials, lock up [[Yirmeyahu|Yiřməyāhū]] after beating him (*Jérémie* 37:15).
+@@ 1063a058
+He is put into a hole dug under the house, in vaulted cellars. He stays there a long time.
+@@ 64c71aa2
+## Do not send me back there
+@@ 818f7938
+The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] has him brought in secret to question him. Yiřməyāhū takes the opportunity: “*Do not send me back to the house of Yəhōnāthān the scribe, so that I do not die there*” (*Jérémie* 37:20). He succeeds in being kept in a courtyard, with one loaf of bread a day.
+@@ 624c3532
+Later, the **mèlèkh** speaks to him again in hiding. If anyone questions you, he tells him, answer that you were begging me not to send you back to Yəhōnāthān's (*Jérémie* 38:26). Everyone believes him. What the scribe himself did, the text does not tell.
+@@ 310b131e
+(*Yəhōnāthān* / יְהוֹנָתָן) — Jonathan in our Bibles. *Yeho-*, the **shém** of **YHWH** at the head of a name, and *nāthān*, to give: ==**YHWH** has given==.
+@@ c2374eac
+The text also writes it in its short form, *Yōnāthān*, and for this same man: almost always *Yōnāthān* in *1 Samuel* 13-14, almost always *Yəhōnāthān* from chapter 18 on. From one verse to the next, the spelling can change (*1 Samuel* 19:1-2). ==Two spellings, a single man.== The short form is also used to name another: [[Yonatan|Yōnāthān]].
+@@ 76cf8287
+He is the son of [[Shaʾul-fils-de-Qish|Shāʾūl]] whom the story follows the longest, and it follows him ==by his bow==.
+@@ 3e24a910
+At Mikhmās, he sets out without telling his father, with only the boy who carries his weapons. He climbs between two teeth of rock, toward the post of the [[Pelishtim|Pəlishtīm]]: “*Perhaps **YHWH** will act for us, for nothing prevents **YHWH** from saving, with many or with few*” (*1 Samuel* 14:6).
+@@ 71606938
+That same day, his father has made the people swear to eat nothing. Yəhōnāthān has not heard it. He dips the end of his staff in a honeycomb, brings his hand to his mouth, ==and his eyes light up== (*1 Samuel* 14:27). Shāʾūl wants to put him to death for this oath; it is the people that redeems him (*1 Samuel* 14:45).
+@@ a4a9396e
+When [[Dāwid]] comes back from the valley, “*the **nèfèsh** of Yəhōnāthān bound itself to the **nèfèsh** of Dāwid*”. They make a **bəřīth**. Yəhōnāthān takes off his cloak and gives it to him, with his clothes, his sword, ==his bow== and his belt (*1 Samuel* 18:1-4). The son of the **mèlèkh** hands over to the shepherd what makes a son of a **mèlèkh**.
+@@ b945d162
+When Shāʾūl wants Dāwid dead, Yəhōnāthān asks him for one thing only: “*do not cut off your **ḥèsèd** from my house, **ʿad-ʿōlām***” (*1 Samuel* 20:15). The signal agreed between them is given with the bow: arrows shot beyond the boy who picks them up, and Dāwid knows that he must flee (*1 Samuel* 20:35-42).
+@@ 2d7b7dd7
+One last time, he joins him in the desert. “*He strengthened his hand in **ʾĔlohīm***”, and he says to him: “*You will reign over [[Yisřāʾél]], and I will be your second*” (*1 Samuel* 23:16-17). He will not be. He dies with his father and two of his brothers, on Gilboaʿ (*1 Samuel* 31:2).
+@@ c6e730a6
+Dāwid's lament is called ==the Bow==: it is to be taught to the sons of [[Yehudah|Yəhūdāh]] (*2 Samuel* 1:18). “*The bow of Yəhōnāthān did not turn back*”; “*Shāʾūl and Yəhōnāthān, loved and lovable in their life, were not separated in their death*”; “*Your love was wonderful to me*” (*2 Samuel* 1:22-26).
+@@ c419e0d5
+The request for **ḥèsèd** will be kept: Dāwid will seat at his table Yəhōnāthān's lame son, [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 9:1). And his bones will be brought back, with those of his father, to the tomb of [[Qīsh]], in [[Binyāmīn]] (*2 Samuel* 21:12-14).
+@@ 30dc14f7
+His father: [[Shaʾul-fils-de-Qish|Shāʾūl]]. His sister: [[Mīkhal]]. His friend: [[Dāwid]]. His son: [[Mefivoshet|Məfīvoshèth]]. The family tomb: [[Qīsh]]. The short form, and the other man who bears it: [[Yonatan|Yōnāthān]].
+@@ 46c1c3e8
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The long form appears in it eighty times, the short one forty-four, for several men. In *1 Samuel* 13-14, the short form twenty-eight times and the long one twice (14:6, 8); from 18 to 31, the long form forty-one times and the short one twice (19:1).
+@@ e33da9fd
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יְהוֹנָתָן: “**YHWH** has given”, and the list of all those who bear the name.
+@@ 80e19a65
+(*Yəhōřām* / יְהוֹרָם) means “**YHWH** is exalted”.
+@@ 512526e4
+## The same name as the prince
+@@ 1ae659a9
+Yəhōřām is a **kohén**, a man who serves at the altar. He is the last of the sixteen men sent out by [[Yehoshafat|Yəhōshāfāt]] (*2 Chroniques* 17:8). Now the king's eldest son is also called [[Yoram-fils-de-Yehoshafat|Yəhōřām]]. The two men lived at the same time, in the same kingdom. One goes from town to town to teach. The other, once he is **mèlèkh**, will kill all his brothers (*2 Chroniques* 21:4).
+@@ a12ca86a
+(*Yəhōshāfāt* / יְהוֹשָׁפָט). The name means “**YHWH** has judged”. *Yəhō* is a short form of **YHWH**, and *shāfat* means to judge, to give a decision.
+@@ c86e305a
+## The one who makes others remember
+@@ d3c51b67
+When [[Dawid|Dāwid]] reigns over all Yisřāʾél, the text draws up the list of the men around him. [[Yoʾav|Yōʾāv]] commands the army. Yəhōshāfāt is *mazkīř* (*2 Samuel* 8:16).
+@@ 73200501
+This word comes from the verb “to remember”. The *mazkīř* is the one who reminds. The Bible does not describe his work. It is thought that he kept the **mèlèkh** informed of affairs, or that he kept the written record of what was done.
+@@ d80712f2
+## From one reign to the next
+@@ fa160b45
+A second list, toward the end of the reign, shows him in the same position (*2 Samuel* 20:24). Then Dāwid dies and his son Shəlomoh takes his place. Several heads fall at the court. The commander of the army is killed, a **kohén** is sent away.
+@@ 60ccf138
+Yəhōshāfāt stays. ==He is still *mazkīř* under Shəlomoh== (*1 Rois* 4:3). The text reports no word and no act of his.
+@@ 150b5fc5
+(*Yəhōshāfāt* / יְהוֹשָׁפָט). The name means “**YHWH** has judged”. A **mèlèkh** of Yəhūdāh also bears it, in the same period.
+@@ 620e3354
+## So as not to mistake the man
+@@ f30af1f6
+A young **nāvīʾ** sets out in secret for Řāmoth Gilʿād, a flask of oil in his hand. He is to pour it on the head of a commander of the army and make him **mèlèkh** of Yisřāʾél. ʾĔlīshāʿ tells him exactly whom to look for: “*[[Yehuʾ|Yéhūʾ]], son of Yəhōshāfāt, son of Nimshī*” (*2 Rois* 9:2).
+@@ f0f421aa
+The father's name comes back when Yéhūʾ takes up arms against his **mèlèkh**, [[Yoram-fils-de-ʾAḥʾav|Yōřām]] (*2 Rois* 9:14). Elsewhere, the book skips a generation and says only “Yéhūʾ, son of Nimshī”, as in *2 Rois* 9:20. Yəhōshāfāt appears only in these two verses.

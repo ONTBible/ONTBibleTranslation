@@ -1,0 +1,1142 @@
+@@@ fiche : Shemuʾel-fils-de-Tolaʿ
+@@ b166e310
+(*Shəmūʾél* / שְׁמוּאֵל). Le nom veut dire sans doute « nom de **ʾÉl** », nom de Dieu.
+@@ 25fa3968
+Ce Shəmūʾél est le dernier nommé des six fils de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], dans la tribu de Yissākhāř (*1 Chroniques* 7:2). Il est à la tête d'une maison de combattants.
+@@ ddfe4845
+Il ne faut pas le prendre pour le grand [[Shemuʾel|Shəmūʾél]], le **nāvīʾ**, celui qui porte la parole de **YHWH** et qui verse l'huile sur la tête de Dāwid. Celui-là est le fils d'ʾÈlqānāh.
+@@@ fiche : Shemuʾel-fils-de-ʿAmmihud
+@@ 336f5b03
+(*Shəmūʾél* / שְׁמוּאֵל). Le nom veut dire sans doute « nom de **ʾÉl** », nom de Dieu. C'est aussi celui du **nāvīʾ** qui versera l'huile sur Dāwid, bien plus tard.
+@@ b9841b2c
+## Pour la tribu de Shimʿōn
+@@ a3b7b556
+Shəmūʾél est le deuxième des dix hommes chargés de partager Kənaʿan, au nom de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Nombres* 34:20). Sa tribu est alors la plus petite : vingt-deux mille deux cents hommes (*Nombres* 26:14).
+@@ 26f5cb69
+Sa part sera particulière. Shimʿōn ne reçoit pas un territoire séparé, mais des villes prises au milieu de Yəhūdāh, qui avait trop de terre pour lui seul (*Josué* 19:9).
+@@@ fiche : Shemʾever
+@@ 0df9cfed
+(*Shèmʾévèř* / שֶׁמְאֵבֶר), roi de [[Tsevoyim|Tsəvoyīm]]. On ne sait pas ce que ce nom veut dire.
+@@ 6a416eeb
+On y entend **shém**, le nom, au début, et *ʾévèř*, l'aile, à la fin. *Bereshit Rabbah* en a fait un homme qui prend son vol pour aller chercher la richesse. D'autres textes anciens n'écrivent même pas ce nom-là : un rouleau de Qumrân porte *Shemiabad*, où l'on peut entendre « mon nom est perdu ». ==Le nom hésitait déjà il y a deux mille ans.==
+@@ 32c382ee
+## Le quatrième, et le dernier nommé
+@@ b71869bd
+Dans la liste des cinq révoltés, il est le quatrième, et ==le dernier dont on donne le nom== (*Genèse* 14:2). Le cinquième est seulement « *le roi de [[Bèlaʿ]]* ». Il se bat dans la vallée de [[Siddīm]], il est battu, et le récit ne revient pas à lui.
+@@ 4c5b6e88
+Sa ville tombera plus tard. *Deutéronome* 29:22 (29:23) la met avec [[Sedom|Sədom]], [[ʿĂmořāh]] et [[ʾAdmāh]] parmi les villes que **YHWH** a renversées. Il ne faut pas mélanger les deux histoires. Au chapitre 14, c'est une guerre entre rois, pour un tribut. ==Le chapitre 19 raconte autre chose.==
+@@ 9fd6234a
+- [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonne 21 : la forme *Shemiabad*.
+@@ 7c81a1e3
+- [*Bereshit Rabbah*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), au paragraphe 5 : le jeu sur l'aile et le vol.
+@@ f6e95129
+- [Flavius Josèphe, *Antiquités judaïques*, I, 9](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : le même roi, appelé *Sumobor*.
+@@@ fiche : Shenʾatstsar
+@@ cca5fcf1
+(*Shènʾatstsař* / שֶׁנְאַצַּר). Ce n'est pas un nom hébreu. Il vient sans doute de la langue de Bāvèl, et son sens n'est pas sûr.
+@@ 0e88c763
+## Un nom du pays des vainqueurs
+@@ 2249843f
+Dans le même verset, quatre noms sur six portent une forme courte de **YHWH** : [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], Yəqamyāh, Yəhōshāmāʿ et Nədavyāh. Shènʾatstsař, au milieu d'eux, a un nom de Bāvèl (*1 Chroniques* 3:18). Cette famille de la maison de Dāwid y vit alors en captivité.
+@@ 6f241d4a
+Au retour, les objets de la maison de **YHWH** sont remis à un chef de Yəhūdāh nommé Shéshbatstsař (*Esdras* 1:8). Les deux noms se ressemblent. Est-ce le même homme ? Aucun verset ne le dit.
+@@@ fiche : Shereveyah-Lewi-qui-scelle-l-engagement
+@@ c7c62d62
+(*Shéřévəyāh* / שֵׁרֵבְיָה) veut peut-être dire « Yāh a envoyé une chaleur brûlante ». Yāh est une forme courte de **YHWH**.
+@@ 4903c23d
+## Un sceau
+@@ 15d797b5
+Shéřévəyāh est un Léwī, de la tribu qui sert au temple. Au temps de Nəḥèmyāh, le peuple de Yəřūshālayim met par écrit ses promesses à Dieu. Dix-sept Ləwiyyim y posent leur sceau, qui vaut signature. Shéřévəyāh est le treizième, entre [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] et [[Shevanyah-Lewi-nomme-apres-Shereveyah|Shəvanyāh]] (*Néhémie* 10:13 (10:12)).
+@@ 9c84ceb8
+## Chanter face à face
+@@ 0c281975
+Son nom est aussi sur la liste des Ləwiyyim du premier retour de Bāvèl (*Néhémie* 12:8), et sur celle de leurs chefs, plus tard. Là, on apprend ce qu'ils font. Avec [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] et [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ]], il se tient devant ses frères, un groupe en face de l'autre, pour louer et remercier **YHWH**. C'est ainsi que Dāwid l'avait demandé (*Néhémie* 12:24).
+@@ c3910edb
+## Un ou plusieurs ?
+@@ 6a8fd9c1
+Un [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] est arrivé de Bāvèl avec ʿÈzřāʾ, bien après le premier retour. Il garde l'argent du temple, puis il explique la *tōřāh* au peuple. C'est peut-être lui qui scelle et qui chante. Celui de *Néhémie* 12:8 serait alors un ancêtre du même nom. Le texte ne fait pas le tri.
+@@@ fiche : Shereveyah-de-la-famille-de-Maḥli
+@@ 5aa6e0ac
+(*Shéřévəyāh* / שֵׁרֵבְיָה). Le nom veut peut-être dire « Yāh a envoyé la chaleur brûlante ». Yāh est une forme courte de **YHWH**.
+@@ 01b76a21
+## « Un homme avisé »
+@@ 10462400
+ʿÈzřāʾ est en route pour Yəřūshālayim, et il lui manque des Ləwiyyim, les hommes de Léwī qui servent au sanctuaire. Il en fait chercher. On lui ramène d'abord Shéřévəyāh, « *un homme avisé* » de la famille de [[Maḥli-fils-de-Merari|Maḥlī]], avec dix-huit fils et frères (*Esdras* 8:18).
+@@ 5cbe88fd
+## L'or confié
+@@ 30263eae
+ʿÈzřāʾ lui remet aussitôt une lourde charge. Avec [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], dix autres et des chefs des **kohănīm**, il doit garder l'argent, l'or et les objets destinés à la maison de Dieu. ==Tout est pesé au départ, et sera pesé de nouveau à l'arrivée== (*Esdras* 8:24-30).
+@@ e8de295f
+## Debout sur les marches
+@@ d0320e95
+À Yəřūshālayim, un Shéřévəyāh aide le peuple à comprendre la *tōřāh*, les instructions de Moshèh, pendant que ʿÈzřāʾ la lit (*Néhémie* 8:7). Quelques semaines plus tard, le peuple jeûne. Shéřévəyāh est sur l'estrade des Ləwiyyim. Avec eux, il crie vers **YHWH**, puis il appelle la foule : « *Levez-vous, bénissez **YHWH** votre **ʾĔlohīm**.* » (*Néhémie* 9:5).
+@@ f73d3d02
+C'est sans doute l'homme venu avec ʿÈzřāʾ. Un [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]] signe aussi l'engagement du peuple ; ce peut être lui encore.
+@@@ fiche : Sheshan
+@@ 598be4e8
+(*Shéshān* / שֵׁשָׁן). On ne sait pas ce que ce nom veut dire.
+@@ a6b41c75
+## « Pas de fils, mais des filles »
+@@ 6c59a4bd
+Shéshān descend de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], dans la tribu de Yəhūdāh. Une première phrase lui donne un enfant, [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] (*1 Chroniques* 2:31). Une autre précise : « *Shéshān n'eut pas de fils, mais des filles* » (*1 Chroniques* 2:34). ʾAḥlāy est donc sans doute une fille.
+@@ 0a4ce5dc
+Dans ce monde, la terre et le nom passent par les fils. Sans garçon, la famille risque de disparaître.
+@@ ae27cc82
+## Un serviteur devient son gendre
+@@ 29163671
+Shéshān a chez lui un serviteur venu de Mitsřayim, [[Yarḥaʿ|Yařḥāʿ]]. Il lui donne sa fille pour **ʾishshāh**, pour femme (*1 Chroniques* 2:35). Un fils naît, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]].
+@@ d57e5963
+L'enfant ne se perd pas dans la famille du serviteur étranger. Il est compté dans celle de Shéshān. ==À partir de lui, la liste donne treize générations sans une seule interruption== (*1 Chroniques* 2:36-41). C'est l'une des plus longues du chapitre.
+@@@ fiche : Sheshay
+@@ ac2a1144
+(*Shéshay* / שֵׁשַׁי). On ne sait pas ce que ce nom veut dire.
+@@ d031c00b
+## Un des trois de Ḥèvřōn
+@@ 880406a4
+Shéshay habite Ḥèvřōn avec ses frères [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] et [[Talmay-fils-de-ʿAnaq|Talmay]]. La ville s'appelle alors Qiřyath ʾAřbaʿ, du nom d'ʾAřbaʿ, le père de [[ʿAnaq|ʿĂnāq]] (*Josué* 15:13).
+@@ 62b8a90e
+Les explorateurs envoyés par Moshèh les voient en passant (*Nombres* 13:22). Ils n'osent pas les affronter. De retour au camp, ils parlent d'eux comme d'une raison de ne pas entrer dans le pays.
+@@ 8e4dfd45
+## La fin des trois frères
+@@ 9038e759
+Quand la liste est refaite, bien des années après, Shéshay est nommé le premier. C'est le jour de la défaite.
+@@ 81689622
+Le livre de *Josué* dit que [[Kalev|Kālév]] les chasse de la ville (*Josué* 15:14). Celui des *Juges* dit que les hommes de Yəhūdāh les battent (*Juges* 1:10). Dans les deux récits, Ḥèvřōn change de mains, et on n'entend plus parler des trois frères.
+@@@ fiche : Sheshbatstsar-chef-de-Yehudah
+@@ fc36efdd
+(*Shéshbatstsař* / שֵׁשְׁבַּצַּר). C'est un nom de Bāvèl. Il contient sans doute celui d'un dieu de là-bas, *Shamash*, le soleil.
+@@ 44c929cd
+## Celui à qui on rend tout
+@@ f57fee7e
+Une cinquantaine d'années plus tôt, l'armée de Bāvèl a vidé la maison de **YHWH**. [[Koresh|Kōřèsh]], le nouveau maître, fait ressortir les objets. Son trésorier [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]] les compte un par un devant Shéshbatstsař, « *le chef de Yəhūdāh* » (*Esdras* 1:8). Il y en a cinq mille quatre cents, en or et en argent. Il les remonte à Yəřūshālayim avec les captifs qui rentrent (*Esdras* 1:11).
+@@ 3a8b798d
+## Les fondations
+@@ 3e6da034
+Des années après, on demande aux bâtisseurs qui leur a permis de construire. Ils racontent : Kōřèsh avait nommé Shéshbatstsař gouverneur, « *alors ce Shéshbatstsař est venu, il a posé les fondations de la maison de Dieu* » (*Esdras* 5:14-16).
+@@ 14cf64df
+## Est-ce Zəřubbāvèl ?
+@@ 0931e06d
+Un autre homme est aussi gouverneur, et on dit aussi que ses mains ont fondé la maison : [[Zerubbavel|Zəřubbāvèl]] (*Zacharie* 4:9). Certains pensent qu'un seul homme portait deux noms. D'autres y voient deux gouverneurs, l'un après l'autre. ==Le texte ne les relie jamais, l'ONT les laisse séparés.==
+@@ 6f5912f1
+- [« Sheshbazzar », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/sheshbazzar.html) : le nom de Bāvèl, et les deux avis sur Zəřubbāvèl.
+@@@ fiche : Shet
+@@ d45aef27
+*SHÉTH* — une seule syllabe.
+@@ 9a70b2ae
+*Shéth* (*Shéth* / שֵׁת) fait entendre le verbe *shīth* (*shīth* / שִׁית), ==poser==. On pose une pierre dans un mur, à l'endroit où il en manque une. C'est ainsi que sa mère explique son nom :
+@@ 40fedfd8
+> « *Elle l'appela Shéth, car **ʾĔlohīm** m'a posé une autre semence à la place de [[Hèvèl]], puisque [[Qayin]] l'a tué.* » (*Genèse* 4:25)
+@@ 3fdda46e
+Il y avait un vide, et ==quelqu'un y est posé==. Shéth ne remplace pas son frère, dont le nom est dit dans la même phrase. Il vient à la place laissée.
+@@ 9146086d
+L'explication joue sur les sons, comme souvent pour ces noms anciens. La véritable origine du nom est inconnue.
+@@ cfc91d09
+## Nommé deux fois
+@@ f7cd374b
+Le chapitre suivant raconte sa naissance une seconde fois, et autrement :
+@@ 7ea465e5
+> « *L'**ʾĀdām** vécut cent trente ans. Il engendra à sa ressemblance, selon son* tsèlèm*, et il l'appela Shéth.* » (*Genèse* 5:3)
+@@ 3e20834b
+Au chapitre 4, c'est la mère qui nomme. Au chapitre 5, c'est le père, et ni [[Qayin]] ni [[Hèvèl]] ne sont rappelés. ==Le texte garde les deux récits, sans choisir.== L'un regarde le deuil, l'autre la ressemblance qui passe du père au fils.
+@@ 3768e2a4
+## La lignée qui traverse les eaux
+@@ 2d64a545
+La lignée de [[Qayin]] s'arrête à la fin du chapitre 4. Celle de Shéth continue : [[ʾĔnōsh]] son fils, puis [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], [[Metoushelaḥ|Məthūshèlaḥ]], et [[Noaḥ]]. C'est par elle que l'on passe de l'autre côté du **mabbūl**.
+@@ da3dc74c
+Shéth vit neuf cent douze ans (*Genèse* 5:8). Et quand naît son fils, dit le texte, « *on commença d'appeler le **Shém** de* **YHWH** » (*Genèse* 4:26).
+@@ 1c34bab0
+## Celui qui garde la mémoire
+@@ 28d94b14
+Des récits plus tardifs lui ont donné un rôle. Dans la Vie d'Adam et Ève, que l'ONT traduit sous le nom de *Tōlədōth ʾĀdām wə-Ḥawwāh*, son père est mourant. Shéth part avec [[Ḥawwāh]] jusqu'au jardin, demander l'huile qui le soulagerait. Une bête l'attaque et le blesse. ==Il revient sans l'huile, mais il a fait le chemin.==
+@@ 514d211b
+Josèphe raconte autre chose. Les enfants de Shéth auraient gravé leur savoir sur deux colonnes, une de brique et une de pierre, pour que ni l'eau ni le feu ne l'effacent.
+@@ a174100f
+Sa maison : [[Ḥawwāh]] sa mère, [[Qayin]] et [[Hèvèl]] ses frères, [[ʾĔnōsh]] son fils.
+@@ 7a86e1c0
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Genèse* 4:25-26 et 5:3-8.
+@@ d38a6adb
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 125 à 126, pour l'explication par les sons et l'origine inconnue du nom.
+@@ 1217c8b6
+- [*Encyclopaedia Judaica*, « Seth »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/seth), qui distingue les deux traditions, celle du chapitre 4 et celle du chapitre 5.
+@@ 8bb5c1ce
+- [*La Vie d'Adam et Ève*, version grecque](https://web.archive.org/web/20210211012857/http://www2.iath.virginia.edu/anderson/vita/english/vita.gre.html), chapitres 9 à 14.
+@@ a286a4f8
+- [Josèphe, *Antiquités juives* 1, 70](https://lexundria.com/j_aj/1.70/wst), pour les deux colonnes.
+@@@ fiche : Shetar-Bozenay
+@@ a606753d
+*she-THAŘ bo-ze-NAÏ* — on appuie sur les syllabes en majuscules.
+@@ 72095651
+(*Shəthař Bōzənay* / שְׁתַר בּוֹזְנַי). Ce nom vient d'une langue étrangère. La Bible n'en donne pas le sens.
+@@ d05f514c
+## Une visite sur le chantier
+@@ 221ff4a2
+À Yəřūshālayim, on s'est remis à bâtir la maison de Dieu. Des hommes du roi de Pāřās arrivent. [[Tattenay|Tattənay]], le gouverneur, marche en tête. Shəthař Bōzənay est nommé juste après lui, avec leurs compagnons.
+@@ 02da0d7f
+Ils posent deux questions : qui vous a donné l'ordre de bâtir, et quels sont les noms de ceux qui dirigent (*Esdras* 5:3-4) ? Ils voient de grandes pierres, et du bois qu'on pose dans les murs. Ils n'arrêtent rien. Ils écrivent au **mèlèkh** [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] pour savoir si les bâtisseurs disent vrai.
+@@ b29c3bd5
+## « Tenez-vous loin de là »
+@@ 4029fe63
+Dāřəyāwèsh retrouve l'ordre donné autrefois par le **mèlèkh** Kōřèsh : cette maison doit être rebâtie. Sa réponse nomme Shəthař Bōzənay. Lui et les autres doivent se tenir à distance et laisser faire (*Esdras* 6:6). Ils doivent même payer les travaux avec l'impôt de la région.
+@@ 9ddc679a
+Celui qui changerait cet ordre serait attaché à une poutre arrachée à sa propre maison (*Esdras* 6:11). Shəthař Bōzənay et ses compagnons obéissent avec soin (*Esdras* 6:13).
+@@@ fiche : Shetar
+@@ e293a304
+(*Shéthāř* / שֵׁתָר). C'est un nom étranger, sans doute perse. On ne sait pas ce qu'il veut dire.
+@@ f5f09957
+## À côté du roi
+@@ 14d669c2
+Dans la liste des sept grands de Pāřas et de Māday, Shéthāř suit [[Karshenaʾ|Kařshənāʾ]] (*Esther* 1:14). Pāřas et Māday sont deux peuples voisins, les Perses et les Mèdes, unis sous un seul roi. Le verset ne précise pas duquel des deux vient Shéthāř.
+@@ 7ec5a2c7
+Il assiste au conseil où l'on décide que Washtī ne sera plus reine. Une loi des deux peuples, dit-on là, ne se retire pas (*Esther* 1:19). Shéthāř est de ceux qui l'approuvent.
+@@@ fiche : Shevanyah-Lewi-nomme-apres-Shereveyah
+@@ 3342fe2a
+## Le troisième du même nom
+@@ e7e373e2
+Sur l'engagement du peuple, Shəvanyāh est écrit trois fois. [[Shevanyah-kohen-chef-de-famille|Le premier]] est un **kohén** (*Néhémie* 10:5 (10:4)). [[Shevanyah-Lewi-sur-les-marches|Le deuxième]] est un Léwī, déjà vu sur les marches le jour du jeûne (*Néhémie* 10:11 (10:10)).
+@@ 08befda2
+Celui-ci vient deux versets plus loin, après [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] et [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. C'est aussi un Léwī, le quatorzième des dix-sept (*Néhémie* 10:13 (10:12)). Aucun père n'est donné pour distinguer les deux Ləwiyyim. On ne connaît le dernier que par cette ligne.
+@@@ fiche : Shevanyah-Lewi-sur-les-marches
+@@ 3e31d79f
+## Crier, puis bénir
+@@ 1c1d6c19
+Shəvanyāh est un Léwī, de la tribu qui sert au temple. Il vit à Yəřūshālayim au temps de Nəḥèmyāh. Le vingt-quatrième jour du septième mois, le peuple jeûne, en toile de sac. Huit Ləwiyyim montent sur les marches et crient vers **YHWH**. Shəvanyāh est le quatrième (*Néhémie* 9:4).
+@@ 3425c51f
+Aussitôt après, huit Ləwiyyim disent à la foule de se lever pour bénir **YHWH**. Tous ne sont pas les mêmes. Shəvanyāh, lui, est dans les deux groupes, avant-dernier cette fois, devant [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]] (*Néhémie* 9:5).
+@@ 2c316abf
+## Une promesse par écrit
+@@ 28f5c4d1
+À la fin de la prière, on écrit un engagement. Des chefs, des Ləwiyyim et des **kohănīm** y mettent leur sceau, qui vaut signature. Le nom de Shəvanyāh vient juste après les trois Ləwiyyim du début, devant [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Néhémie* 10:11 (10:10)).
+@@ 0e4dead9
+Trois hommes appelés Shəvanyāh scellent ce document : celui-ci, [[Shevanyah-Lewi-nomme-apres-Shereveyah|un autre Léwī]] et [[Shevanyah-kohen-chef-de-famille|un **kohén**]].
+@@@ fiche : Shevanyah-kohen-chef-de-famille
+@@ 1969d9df
+## Une petite barre d'encre
+@@ fbaedc96
+En hébreu, deux lettres se ressemblent beaucoup : ב et כ. Une petite barre en bas, un peu plus longue, fait la différence.
+@@ 985a1034
+Sur la liste des **kohănīm** remontés de Bāvèl au premier retour, on lit Shəkhanyāh, avec un כ (*Néhémie* 12:3). À la génération suivante, la même place sur la liste porte Shəvanyāh, avec un ב. La famille est alors dirigée par [[Yosef-de-la-famille-de-Shevanyah|Yōséf]] (*Néhémie* 12:14). C'est sans doute un seul nom, qu'un copiste a mal lu. On ne sait pas laquelle des deux formes est la première.
+@@ c1dd5197
+## Le kohén qui scelle
+@@ f94055da
+Au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], c'est Shəvanyāh qu'on lit sur l'engagement écrit du peuple. Il est le huitième des **kohănīm**, entre [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] et [[Mallukh-kohen-chef-de-famille|Mallūkh]] (*Néhémie* 10:5 (10:4)). Est-ce l'homme revenu de Bāvèl, un descendant, ou toute la famille sous un seul nom ? Le texte laisse la question ouverte. Deux Ləwiyyim appelés Shəvanyāh scellent aussi, plus bas.
+@@@ fiche : Shevanyahu
+@@ dd7eea86
+(*Shəvanyāhū* / שְׁבַנְיָהוּ) : on ne sait pas bien ce que ce nom veut dire. La fin, Yāhū, est une forme courte de **YHWH**.
+@@ af3dfd67
+## Le premier des sept
+@@ d54d518e
+Shəvanyāhū est **kohén** : il sert au sanctuaire. Quand [[Dawid|Dāwid]] fait venir le coffre de **ʾĔlohīm**, sept **kohănīm** sonnent de la trompette devant lui. Shəvanyāhū est nommé le premier (*1 Chroniques* 15:24). La plupart des autres noms de la journée sont ceux de Ləwiyyim : porteurs, chanteurs, portiers. Ce verset donne la part des **kohănīm**. Leurs trompettes annoncent que le coffre arrive.
+@@@ fiche : Shevaʾ-fils-de-Yoqshan
+@@ 951daaa9
+(*Shəvāʾ* / שְׁבָא). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'un peuple d'Arabie.
+@@ e737d860
+## Le Shəvāʾ de la famille d'ʾAvřāhām
+@@ faebb25d
+Trois hommes s'appellent Shəvāʾ dans la *Genèse*. Celui-ci est le seul qui descende d'[[ʾAvraham|ʾAvřāhām]] : il est le fils de [[Yoqshan|Yoqshān]], donc son petit-fils (*Genèse* 25:3).
+@@ b59e5590
+Il a un frère, [[Dedan-fils-de-Yoqshan|Dədān]]. La liste donne des enfants à Dədān, et aucun à Shəvāʾ. *1 Chroniques* 1:32 répète leurs deux noms, puis passe à la famille de Midyān.
+@@@ fiche : Shevaʾ-fils-de-Yoqtan
+@@ 03b5ba62
+(*Shəvāʾ* / שְׁבָא). On ne sait pas ce que ce nom veut dire. C'est aussi celui d'un peuple et de son pays, au midi de l'Arabie, du côté de l'occident.
+@@ 41707d48
+## Un nom qui voyage
+@@ d82ec443
+Shəvāʾ est le dixième des treize fils de [[Yoqtan|Yoqtān]] (*Genèse* 10:28). La Bible ne raconte rien de lui.
+@@ 2b741c9e
+Le pays du même nom, lui, est célèbre. Sa **malkāh**, sa reine, arrive un jour à Yəřūshālayim avec des chameaux chargés d'aromates, d'or et de pierres précieuses (*1 Rois* 10:2). Mais trois hommes s'appellent Shəvāʾ dans la *Genèse*, et le texte ne dit pas duquel ce pays tient son nom.
+@@@ fiche : Shevaʾ
+@@ 51027bef
+(*Shəvāʾ* / שְׁבָא), c'est ==Saba==, un royaume du midi de l'Arabie, dans le Yémen d'aujourd'hui. Il s'est enrichi par le commerce de l'encens et des parfums. Deux rois assyriens disent en avoir reçu de l'or, de l'encens et des chameaux, en 733 et en 715 avant notre ère.
+@@ d4b06e53
+Ne le confonds pas avec [[Sevaʾ|Səvāʾ]], qui s'écrit avec un *s*.
+@@ 602e779f
+## Trois fois dans les familles
+@@ 872868bb
+Cherche-le dans la *Genèse*. Tu le trouves trois fois, avec trois pères différents :
+@@ f68cf474
+- fils de [[Raʿamah|Řaʿmāh]], dans la maison de [[Ḥam|Ḥām]] (10:7) ;
+@@ 9afe5c98
+- fils de [[Yoqtan|Yoqtān]], dans la maison de [[Shem-fils-de-Noaḥ|Shém]] (10:28) ;
+@@ aae44403
+- petit-fils d'[[ʾAvraham|ʾAvřāhām]] (25:3).
+@@ 557d0b28
+Est-ce un seul peuple, ou plusieurs ? Le texte ne le dit pas. Une explication est possible : des marchands s'installent partout, en Afrique, au septentrion de l'Arabie, et chaque région les compte parmi les siens.
+@@ 8e959c6e
+## La reine
+@@ debd9dd3
+Un jour, la reine de Shəvāʾ entend parler de Shəlomoh. Elle vient avec ses chameaux, de l'or, des aromates et des pierres précieuses. Elle n'est pas venue vendre. ==Elle est venue lui poser des énigmes== (*1 Rois* 10:1-2).
+@@ 5d74b28c
+Il répond à tout. Elle regarde la maison, la table, les serviteurs, et « *il n'y eut plus en elle de* **řūaḥ** » (10:5). Elle en a le souffle coupé, dirait-on en français. L'hébreu dit presque la même chose.
+@@ 2dbba076
+Puis elle parle, et c'est **YHWH** qu'elle bénit : il a fait de Shəlomoh un roi « *pour accomplir* **mishpāt** *et* **tsədāqāh** » (10:9). ==L'étrangère dit au roi à quoi sert un roi.==
+@@ fc11b59e
+## L'encens ne suffit pas
+@@ 07bf900a
+*Ésaïe* 60:6 voit revenir les chameaux de Shəvāʾ, avec l'or et l'encens. Mais *Jérémie* 6:20 pose une question plus dure, de la part de **YHWH** : « *à quoi bon l'encens qui vient de Shəvāʾ ?* » Le verset d'avant dit pourquoi : le peuple a rejeté sa *tōřāh*. ==Le plus bel encens ne couvre pas cela.==
+@@ c59465a9
+Sa maison : [[Raʿamah|Řaʿmāh]] son père, [[Koush|Kūsh]] son grand-père ; son frère [[Dedan|Dədān]].
+@@ 5b79c421
+Le nom qui lui ressemble : [[Sevaʾ|Səvāʾ]].
+@@ 5fd3c71c
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît vingt-trois fois, et le peuple, *Shəvāʾīm*, une fois, en *Joël* 4:8 (3:8).
+@@ e089f313
+- [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sabaeans), 1911, volume 23, page 955, à l'article « Sabaeans » : le royaume, les tributs reçus par les rois d'Assyrie, et l'explication des généalogies par les colonies de marchands.
+@@ f9ffde65
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sheba), éditions Zondervan, à l'article « Sheba » : le Yémen, les caravanes, et la question d'un ou de plusieurs peuples.
+@@@ fiche : Shevaʿ-fils-d-ʾAviḥayil
+@@ ec4bc384
+(*Shèvaʿ* / שֶׁבַע). En hébreu, *shèvaʿ* veut dire « sept ».
+@@ ec2a4324
+## Un frère sur sept
+@@ 9bbecf96
+ʾĂvīḥayil, de la tribu de Gād, a sept fils. L'un d'eux s'appelle justement « Sept » (*1 Chroniques* 5:13). Ce n'est pourtant pas le septième : dans la liste, il vient en troisième, après [[Meshullam-fils-d-ʾAviḥayil|Məshullām]].
+@@ ca789192
+Un autre [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] est resté dans les récits. Celui-là sonne du cor et soulève une partie du peuple contre Dāwid (*2 Samuel* 20:1). Celui de Gād n'a laissé que son nom.
+@@@ fiche : Shevaʿ-fils-de-Bikhri
+@@ 6a316dc4
+## Un coup de cor
+@@ d68f637d
+[[ʾAvshalom|ʾAvshālōm]] est mort et [[Dawid|Dāwid]] revient. Les tribus se disputent déjà autour de lui. Shèvaʿ, un homme de Binyāmin que le texte traite de vaurien, sonne du cor : « *Nous n'avons pas de part avec Dāwid* ». Et il appelle chacun à rentrer chez soi, « *à ses tentes* » (*2 Samuel* 20:1).
+@@ 54e83484
+Les hommes de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] le suivent. Seuls ceux de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] restent attachés à leur roi.
+@@ b1e5283d
+## La poursuite
+@@ 09db48a0
+Dāwid s'inquiète. Shèvaʿ peut faire plus de mal qu'ʾAvshālōm, s'il trouve des villes fortifiées (*2 Samuel* 20:6). Il lance ses meilleurs soldats derrière lui.
+@@ dd11d305
+Shèvaʿ traverse tout le pays vers le septentrion et s'enferme dans la ville d'ʾĀvél Béth Maʿăkhāh. [[Yoʾav|Yōʾāv]] l'assiège et fait attaquer la muraille.
+@@ 83dbdfaf
+## La femme sur le mur
+@@ 1d173d10
+Une femme sage appelle Yōʾāv depuis la ville. Pourquoi détruire une ville entière ? Yōʾāv ne veut qu'un seul homme, celui qui « *a levé la main contre le **mèlèkh*** ». Elle répond : « *Sa tête va t'être jetée par-dessus le mur* » (*2 Samuel* 20:21).
+@@ 228711b2
+==Elle parle aux habitants, et ils coupent la tête de Shèvaʿ.== Yōʾāv sonne du cor à son tour. Chacun rentre à ses tentes (*2 Samuel* 20:22).
+@@@ fiche : Shever
+@@ e5d73ba9
+(*Shèvèř* / שֶׁבֶר). Le même mot a deux sens en hébreu : « brisure », et « grain » à acheter pour manger. On ne sait pas lequel est dans le nom.
+@@ 7121f200
+## Un mot de temps de faim
+@@ 008265d2
+Shèvèř est le premier fils que [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]] donne à [[Kalev-fils-de-Ḥetsron|Kālév]] (*1 Chroniques* 2:48).
+@@ 75d2a89a
+Le mot se lit dans l'histoire de Yōséf. La famine frappe, et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] apprend « *qu'il y a du shèvèř à Mitsřayim* » (*Genèse* 42:1), c'est-à-dire du grain à vendre. Il y envoie ses fils. Comme nom d'homme, Shèvèř ne paraît qu'une fois.
+@@@ fiche : Shevnaʾ
+@@ 0d50572f
+(*Shèvnāʾ* / שֶׁבְנָא) — ==un nom dont le sens n'est pas sûr==. On y voit souvent une forme courte de *Shəvanyāhū*, un nom bâti sur *-yahu*, **YHWH** ; d'autres le croient araméen. Le texte ne l'explique pas. Il l'écrit de deux façons : avec un alef final, *Shèvnāʾ*, et avec un he, *Shèvnāh* (שֶׁבְנָה), en *2 Rois* 18.
+@@ 4f6657cf
+Il est ==celui qui est sur la maison== (*ʾăshèř ʿal ha-bayith*) au temps de [[Ḥizqiyyāhū]] : l'intendant du palais, le premier des serviteurs du roi. [[Yeshaʿyahu|Yəshaʿyāhū]] reçoit l'ordre d'aller le trouver. ==Va, entre chez ce *sokhén*, chez Shèvnāʾ, qui est sur la maison== (*Ésaïe* 22:15). Le mot *sokhén*, l'intendant, n'est employé qu'ici ; la Bible ne le reprend qu'au féminin, pour ʾĂvīshag, qui prenait soin du vieux [[Dāwid]] (*1 Rois* 1:2, 4).
+@@ 120a5eec
+Et le **nāvīʾ** le surprend à un travail précis : ==qu'as-tu ici, et qui as-tu ici, pour t'être taillé ici un tombeau ?== Il se taille sa tombe en haut, il se creuse dans le roc une demeure (22:16). Trois fois *ici*, dans le même souffle. Et *demeure* traduit *mishkān* — le mot de la tente où **YHWH** habite au milieu du peuple.
+@@ e08074c0
+### La chute
+@@ 3bb33914
+**YHWH** le roulera ==comme une boule== vers une **ʾèřèts** large ; ==là tu mourras, et là seront les chars de ton **kāvōd**, ô honte de la maison de ton maître== (22:18). *Honte* traduit *qālōn*, d'un verbe qui veut dire ==être tenu pour peu==. C'est le contraire du **kāvōd**, ce qui pèse. Le verset met les deux mots côte à côte : les chars de son poids, et le peu qu'il est.
+@@ f60883a3
+==Je te chasserai de ton poste, et l'on t'arrachera de ta place== (22:19). Puis vient l'autre nom : [[ʾÈlyāqīm]], fils de Ḥilqiyyāhū, qui recevra sa tunique, sa ceinture et sa charge (22:20-21).
+@@ f8f9a53b
+### Ce que les récits en gardent
+@@ 695eb78a
+Quand l'armée d'[[ʾAssur|ʾAshshūř]] campe sous le mur, trois hommes sortent parler à l'officier du roi : ==ʾÈlyāqīm, qui est sur la maison, Shèvnāʾ le scribe==, et Yōʾāḥ fils d'[[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]], le chancelier (*2 Rois* 18:18 ; *Ésaïe* 36:3). Shèvnāʾ n'est plus *sur la maison* : il est *le scribe*, et c'est ʾÈlyāqīm qui tient la charge. ==Le texte ne dit pas que c'est la même chute== ; il range les titres, et laisse le lecteur les comparer.
+@@ 1b068fac
+Une tombe taillée dans le roc à Silwan, en face de la ville de [[Dāwid]], porte l'inscription d'un homme ==« qui est sur la maison »==. Le début du nom est brisé, et seule sa fin, *-yahu*, se lit. L'écriture est du temps de Ḥizqiyyāhū, et certains ont proposé de lire Shəvanyāhū. Celui qui l'a publiée le dit lui-même : ==c'est une conjecture==.
+@@ 6922e832
+Celui qui le remplace : [[ʾÈlyāqīm]]. Son roi : [[Ḥizqiyyāhū]]. Celui qui l'interpelle : [[Yeshaʿyahu|Yəshaʿyāhū]].
+@@ fdc63237
+Ce qu'il a voulu peser : **kāvōd**.
+@@ 77e4f35b
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît neuf fois, quatre en *2 Rois* 18-19 et cinq en *Ésaïe* 22, 36 et 37.
+@@ a2f0698a
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées שֶׁבְנָא et קָלוֹן : le secrétaire et intendant de Ḥizqiyyāhū ; *qālōn*, de *qālāh*, « être tenu pour peu, être déshonoré ».
+@@ 9260f27e
+- [« Shebna », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/shebna.html), 1939 : le titre de *sokhén*, l'hypothèse d'un nom araméen, et la question du scribe et de l'intendant.
+@@ 62162886
+- [« Royal Steward inscription », *Wikipedia*](https://en.wikipedia.org/wiki/Shebna_inscription) : l'inscription de Silwan, trouvée en 1870, aujourd'hui au British Museum, avec les réserves de Nahman Avigad (*Israel Exploration Journal*, 3, 1953, p. 137-152).
+@@@ fiche : Shevuʾel-fils-de-Gereshom
+@@ 849a6624
+(*Shəvūʾél* / שְׁבוּאֵל) : on ne sait pas bien ce que ce nom veut dire. Il se termine par **ʾÉl**, un nom de Dieu. On l'écrit aussi Shūvāʾél (*1 Chroniques* 24:20).
+@@ edeb2c94
+## La famille de Moshèh
+@@ 2c2d5f86
+[[Mosheh|Moshèh]] a deux fils, [[Gereshom-fils-de-Mosheh|Géřəshom]] et ʾĔlīʿèzèř. Les fils de son frère ʾAhăřon sont **kohănīm** : ils servent à l'autel. Ceux de Moshèh, non. Ils sont comptés avec les autres Ləwiyyim (*1 Chroniques* 23:14). Shəvūʾél est « *le chef* » des fils de Géřəshom (*1 Chroniques* 23:16).
+@@ 1d6e1e32
+## Responsable des trésors
+@@ 076013f7
+[[Dawid|Dāwid]] fait garder les trésors de la maison de **YHWH** et tout ce qu'on lui a donné. Shəvūʾél est placé au-dessus des gardiens (*1 Chroniques* 26:24). Le verset rappelle d'où il vient : « *fils de Géřəshom, fils de Moshèh* ».
+@@ 8374163a
+Des siècles séparent pourtant Moshèh de Dāwid. « Fils » peut vouloir dire ici « descendant ». Il se peut aussi que le nom soit celui de toute la famille. Le texte ne le précise pas.
+@@@ fiche : Shevuʾel-fils-de-Heman
+@@ 18f1432b
+(*Shəvūʾél* / שְׁבוּאֵל) : on ne sait pas ce que ce nom veut dire. On y reconnaît seulement **ʾÉl**, Dieu.
+@@ f3b7cf08
+## Deux hommes, deux écritures
+@@ 3c21a1f0
+Le quatrième fils de [[Heman-le-chanteur|Hémān]] s'appelle Shəvūʾél dans la liste des frères (*1 Chroniques* 25:4). Il devient Shūvāʾél au treizième tour de chant (*1 Chroniques* 25:20). La même chose arrive à un autre homme de Léwī, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], un descendant de Moshèh. Il est écrit d'une façon en *1 Chroniques* 23:16, et de l'autre en 24:20. C'étaient donc deux formes d'un seul nom.
+@@@ fiche : Shewaʾ
+@@ 41521622
+(*Shəwāʾ* / שְׁוָא). On ne sait pas ce que ce nom veut dire.
+@@ 29375ea2
+## Père de deux lieux
+@@ de2edf04
+Shəwāʾ est le dernier fils de [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]] et de [[Kalev-fils-de-Ḥetsron|Kālév]]. Il est « *père de [[Makhbenah|Makhbénāh]] et père de [[Givʿaʾ|Givʿāʾ]]* » (*1 Chroniques* 2:49). Ce sont probablement deux villages du pays de Yəhūdāh.
+@@ 5f10025d
+Un scribe du roi Dāwid porte un nom très semblable (*2 Samuel* 20:25). Il a vécu bien plus tard, et rien ne le relie à cette famille.
+@@ 4ac26093
+Ses filles : [[Makhbenah|Makhbénāh]] et [[Givʿaʾ|Givʿāʾ]].
+@@@ fiche : Sheʾal
+@@ 8bd5c461
+(*Shəʾāl* / שְׁאָל) veut dire « demande », du verbe *shāʾal*, demander.
+@@ 07e69361
+## Une seule fois dans la Bible
+@@ 3ca6c1fe
+Shəʾāl est de la famille de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]. Il est le cinquième des six hommes de sa ligne, après [[Yashuv-de-la-famille-de-Bani|Yāshūv]] (*Esdras* 10:29). Comme les autres, il a épousé une femme d'un autre peuple. À la fin de la liste, une phrase ajoute que certaines de ces femmes avaient déjà des enfants (*Esdras* 10:44). On ne sait pas si c'était le cas chez lui. Aucun autre homme ne s'appelle Shəʾāl dans la Bible.
+@@@ fiche : Sheʾaltiʾel
+@@ 50d57243
+(*Shəʾaltīʾél* / שְׁאַלְתִּיאֵל). Le nom veut dire « je l'ai demandé à **ʾÉl** », à Dieu. Ḥannāh emploie le même verbe quand naît Shəmūʾél : « *je l'ai demandé à **YHWH*** » (*1 Samuel* 1:20). Le livre d'*Aggée* écrit parfois le nom plus court, *Shaltīʾél* (*Aggée* 1:12).
+@@ f7e1e6f1
+## Le fils d'un roi captif
+@@ ba734edc
+[[Yehoyakhin|Yəhōyākhīn]] devient **mèlèkh**, roi de Yəhūdāh, à dix-huit ans. Trois mois plus tard, l'armée de Bāvèl entoure Yəřūshālayim. Il sort de la ville et se rend, avec sa mère et ses serviteurs. On l'emmène à Bāvèl (*2 Rois* 24:8-15).
+@@ 9f5c3cd2
+Le récit nomme sa mère et parle de ses femmes. Il ne parle d'aucun enfant. Shəʾaltīʾél est donc peut-être né là-bas, chez le vainqueur.
+@@ 842d9666
+*1 Chroniques* 3:17 donne au roi un autre nom, Yəkhonyāh, et ajoute aussitôt le mot *ʾassiř*. Ce mot peut vouloir dire « le captif ». Il peut aussi être le nom d'un premier fils. Le texte ne tranche pas. Vient ensuite « *Shəʾaltīʾél, son fils* ».
+@@ 4a1b5a45
+## Qui est le père de Zəřubbāvèl ?
+@@ 67f4d2d7
+On ne raconte rien que Shəʾaltīʾél ait fait. Son nom sert surtout à en présenter un autre : « *[[Zerubbavel|Zəřubbāvèl]], fils de Shəʾaltīʾél* ». C'est le chef qui ramène des captifs de Bāvèl et rebâtit la maison de **YHWH**. *Esdras*, *Néhémie* et *Aggée* le disent tous fils de Shəʾaltīʾél.
+@@ e652cb97
+Une seule liste dit autre chose. Dans *1 Chroniques* 3:19, le père de Zəřubbāvèl est [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], cité juste après Shəʾaltīʾél. Le texte n'explique pas cet écart.
+@@ a5f5265b
+On peut penser à une coutume. Quand un homme mourait sans fils, son frère prenait la veuve pour **ʾishshāh**, et le premier enfant portait le **shém** du mort (*Deutéronome* 25:5-6). Zəřubbāvèl aurait alors deux pères : l'un par la naissance, l'autre par le nom. Ce n'est qu'une hypothèse.
+@@ fd51a50f
+## Son nom sur le chantier
+@@ 351166fb
+Au retour de Bāvèl, on commence par l'autel, pour y faire monter des offrandes. Les bâtisseurs sont [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] et Zəřubbāvèl, « *fils de Shəʾaltīʾél* » (*Esdras* 3:2).
+@@ c81f4503
+Bien plus tard, la maison de **YHWH** n'est toujours pas debout. Le **nāvīʾ** [[Ḥaggai|Ḥaggay]] vient parler à Zəřubbāvèl. Là encore, le nom du père est dit (*Aggée* 1:1). **YHWH** réveille la **řūaḥ**, le souffle, du chef et de tout le peuple. Ils viennent et se mettent au travail (*Aggée* 1:14).
+@@ f0273aaa
+## L'anneau arraché, l'anneau repris
+@@ 06dcd223
+Un sceau était souvent un anneau. On l'appuyait dans l'argile pour signer. **YHWH** avait dit du roi captif : même s'il était un sceau à ma main droite, je l'en arracherais (*Jérémie* 22:24).
+@@ 7321119e
+À Zəřubbāvèl, il dit l'inverse : « *je te prendrai, Zəřubbāvèl, fils de Shəʾaltīʾél, mon serviteur* », et « *je te mettrai comme un sceau* » (*Aggée* 2:23). ==Ce qui avait été ôté au roi captif est promis à son petit-fils.==
+@@ 752f48c9
+*Matthieu* 1:12 cite les trois hommes à la suite, le roi, Shəʾaltīʾél et Zəřubbāvèl, parmi les ancêtres de Yéshūaʿ.
+@@@ fiche : Sheʾar-Yashuv
+@@ 0457877a
+*she-ʾAŘ ya-SHOUV* — on appuie sur les syllabes en majuscules.
+@@ 7990c6b5
+(*Shəʾāř Yāshūv* / שְׁאָר יָשׁוּב) est une petite phrase : « un reste reviendra ».
+@@ 8cf9bd42
+## L'enfant au bord du canal
+@@ 53346594
+Deux rois marchent contre Yəřūshālayim. Le **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] et son peuple tremblent « *comme les arbres de la forêt devant le vent* » (*Ésaïe* 7:2).
+@@ 5a28918e
+**YHWH** envoie [[Yeshaʿyahu|Yəshaʿyāhū]] à sa rencontre, au bout du canal du réservoir d'en haut, sur la route du champ où l'on lave les étoffes. Il précise : « *toi, et Shəʾāř Yāshūv ton fils* ». L'enfant ne dit rien, et le texte n'explique pas pourquoi il doit venir.
+@@ 079e8482
+Son nom revient plus loin comme une annonce : « *Un reste reviendra, un reste de Yaʿăqov* » (*Ésaïe* 10:21).
+@@@ fiche : Sheʾerah
+@@ da7dbcf5
+(*Shèʾĕřāh* / שֶׁאֱרָה). Le même mot désigne une parente, une femme du même sang.
+@@ 668eeb53
+## Une femme qui bâtit des villes
+@@ 1002f192
+Le livre vient de parler de Bəřīʿāh. Il continue : « *et sa fille, Shèʾĕřāh* » (*1 Chroniques* 7:24). C'est la fille de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], ou bien celle d'ʾÈfřayim ; la phrase permet les deux.
+@@ 89ca2944
+==Elle bâtit trois villes== : Béth Ḥōřōn la basse, Béth Ḥōřōn la haute, et ʾUzzén Shèʾĕřāh, qui porte son nom. Les deux Béth Ḥōřōn tiennent une route en pente, entre la montagne et la plaine. Des armées y passeront souvent. Bien plus tard, Shəlomoh les entoure de murs, avec des portes et des verrous (*2 Chroniques* 8:5).
+@@@ fiche : Sheʾol
+@@ 44efb301
+## On y descend
+@@ f5dfe0be
+C'est le premier mot à retenir. Chez les morts, dans cette langue, on ne « va » pas : on ==descend==. Le lieu où l'on descend s'appelle ==Shəʾōl== (*Shəʾōl* / שְׁאוֹל).
+@@ 8a373475
+Il est en bas, sous les pieds des vivants. La terre peut s'ouvrir et l'on y tombe tout droit, comme Qořaḥ et les siens (Nombres 16:30-33). Il est ce qu'il y a de plus loin des **shāmayim** (Psaumes 139:8, Amos 9:2).
+@@ ed2e0af2
+Le mot ne prend jamais l'article. On ne dit pas « le ==Shəʾōl== », mais ==Shəʾōl==, comme un nom de pays.
+@@ e5ab524f
+## Ce qu'on n'y fait plus
+@@ 7694b7ee
+Le texte le décrit surtout par ce qui manque. On n'y loue plus **YHWH** (Psaumes 6:6 (6:5)). Il n'y a là « *ni œuvre, ni calcul, ni* **daʿath**, *ni* **ḥokhmāh** » (Ecclésiaste 9:10). C'est « *le pays de l'oubli* » (Psaumes 88:13 (88:12)). Ce n'est pas un lieu de tourments, c'est ==un lieu d'arrêt==.
+@@ 39dd735a
+Il arrive pourtant qu'on y parle. Le roi de [[Bavel|Bāvèl]] arrive, et les ombres des rois se lèvent de leurs trônes : « *toi aussi, te voilà sans force comme nous* » (Ésaïe 14:9-10). C'est un chant de moquerie. Yəḥèzqéʾl en a un semblable (Ézéchiel 32:21). Là, les morts ne se taisent pas.
+@@ 708212de
+## Pourquoi « l'enfer » égare
+@@ dd0b4856
+Notre enfer est un ==tri== : un lieu de peine pour certains, en face d'un autre pour le reste. ==Shəʾōl== ne trie pas. « *Quel homme vivra sans voir la mort ?* », demande un chant (Psaumes 89:49 (89:48)). Petit et grand y sont ensemble, et l'esclave y est libre de son maître (Job 3:17-19).
+@@ f61f581b
+Yaʿăqov, qui croit Yōséf mort, dit : « *je descendrai en deuil vers mon fils, à Shəʾōl* » (Genèse 37:35). Il ne pense pas y être puni, ni que son fils le soit. Il dit seulement qu'il le rejoindra.
+@@ 7f648ef5
+Quelques chants y envoient les **řəshāʿīm** en particulier (Psaumes 9:18 (9:17)). Et quelqu'un espère en être racheté : « **ʾĔlohīm** *rachètera ma* **nèfèsh** *de la main de Shəʾōl* » (Psaumes 49:16 (49:15)).
+@@ bdaa1a20
+## Y attend-on quelque chose ?
+@@ d5872555
+==Shəʾōl== a une bouche, et elle n'est jamais rassasiée (Ésaïe 5:14, Proverbes 30:16). « *Celui qui descend ne remonte pas* », dit ʾIyyōv (Job 7:9).
+@@ be26aab5
+Le même ʾIyyōv rêve pourtant de l'inverse : que **YHWH** l'y cache, lui fixe un terme, puis se souvienne de lui (Job 14:13). Et Ḥannāh chante : « **YHWH** *fait descendre à Shəʾōl, et il en fait remonter* » (1 Samuel 2:6). C'est par là que l'attente entre dans le texte.
+@@ a6714cb4
+Tu comprends alors le poids de ce qui se joue ==ici== : un fils, une terre, un **shém** qu'on laisse. Quand [[ʾAvram|ʾAvřām]] dit qu'il s'en va sans enfant (Genèse 15:2), ce n'est pas un regret. C'est tout ce qui s'arrête avec lui.
+@@ 725df7de
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 65 fois, et jamais avec l'article.
+@@ 8b499883
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שְׁאוֹל. L'origine du mot est douteuse. On a pensé à *shāʾal*, « interroger », parce qu'on interrogeait les morts, ou à une racine « creux ». Ils ne tranchent pas.
+@@ e57e1ceb
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée שְׁאוֹל. Le mot est propre à l'hébreu, d'où l'araméen l'a pris ; l'akkadien qu'on en rapprochait a été écarté.
+@@ 9192cfc7
+shəʾōl
+@@@ fiche : Sheʿaryah
+@@ 335c151e
+(*Shəʿařyāh* / שְׁעַרְיָה). La fin du nom est *Yāh*, une forme courte de **YHWH**. Le sens du début n'est pas sûr.
+@@ fd61efe1
+## Le quatrième de six frères
+@@ 15efa21e
+Shəʿařyāh est un des fils d'[[ʾAtsel|ʾĀtsél]], dans la descendance de Shāʾūl. Il vient après [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]] (*1 Chroniques* 8:38). La liste est recopiée au chapitre suivant, et son nom y est écrit de la même façon (*1 Chroniques* 9:44). D'autres noms de la famille ont changé d'une copie à l'autre ; ceux des six frères sont restés identiques.
+@@@ fiche : Sheḥaryah
+@@ e2f4ce1a
+(*Shəḥařyāh* / שְׁחַרְיָה). Le nom finit par *Yāh*, la forme courte de **YHWH**. Le début vient d'un verbe, *shāḥař*, chercher dès le matin. Le sens serait : « Yāh a cherché ».
+@@ 413b29a4
+## Chercher à l'aube
+@@ 14448554
+Ce verbe vient du mot « aurore ». Il dit l'ardeur de celui qui se lève tôt pour trouver. Shəḥařyāh est le deuxième fils de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], dans la tribu de Binyāmin (*1 Chroniques* 8:26). Un homme de la même liste, [[Shaḥarayim|Shaḥăřayim]], a lui aussi un nom proche de l'aurore. On ne lit rien d'autre sur ce fils.
+@@@ fiche : Shifrah
+@@ b0cc3b93
+(*Shifřāh* / שִׁפְרָה). Le nom veut peut-être dire « clarté », « beauté ». On retrouve le mot dans *Job* 26:13, à propos du ciel.
+@@ cb2df8e0
+## Celle qui n'obéit pas
+@@ 7835a85b
+Shifřāh est accoucheuse, comme [[Puʿah-l-accoucheuse|Pūʿāh]]. Un jour, le **mèlèkh** de Mitsřayim leur parle à toutes les deux. Quand une femme des ʿIvřīm accouche, qu'elles regardent l'enfant : « *Si c'est un fils, vous le ferez mourir* » (*Exode* 1:16). Une fille pourra vivre.
+@@ f395dcb5
+Les deux femmes craignent **ʾĔlohīm** plus que lui. Elles laissent vivre les garçons.
+@@ a05bdfb3
+==Le livre de l'*Exode* donne le nom de ces deux femmes. Celui du **mèlèkh**, il ne le donne pas.==
+@@@ fiche : Shiftan
+@@ e10b6576
+(*Shiftān* / שִׁפְטָן). Le nom vient du verbe *shāfat*, juger, qui a aussi donné **mishpāt**, le jugement.
+@@ 0c4b0a40
+## Un père dans la tribu d'ʾÈfřayim
+@@ 2a645479
+Avant l'entrée en Kənaʿan, **YHWH** nomme à Moshèh les hommes qui répartiront la terre. La liste avance tribu par tribu. Pour [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], elle donne « *un chef : [[Qemuʾel-fils-de-Shiftan|Qəmūʾél]], fils de Shiftān* » (*Nombres* 34:24).
+@@ 10c12c7a
+C'est la seule fois que Shiftān est nommé. On ne connaît ni son âge, ni sa famille, ni ce qu'il a fait. Le texte ne dit pas non plus s'il était encore en vie.
+@@@ fiche : Shifʿi
+@@ 7ad369b9
+(*Shifʿī* / שִׁפְעִי). Le nom vient peut-être de *shèfaʿ*, un mot rare qui veut dire « abondance ».
+@@ 0ecd9790
+Treize chefs de Shimʿōn sont nommés l'un après l'autre. Le dernier est [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], « *fils de Shifʿī* » (*1 Chroniques* 4:37). Shifʿī lui-même est fils de [[ʾAllon|ʾAllōn]], « le chêne ».
+@@ 15d75e6f
+Personne d'autre ne s'appelle Shifʿī dans la Bible. On ne sait de lui que cela : un père, un fils, et une tribu qui vit dans le midi avec ses troupeaux.
+@@@ fiche : Shillem
+@@ fddcaabd
+(*Shillém* / שִׁלֵּם). En hébreu, le même mot veut dire « ce qu'on rend à quelqu'un », le paiement de ce qui lui est dû.
+@@ f8ef2977
+Shillém ferme la liste des fils de [[Naftali|Naftālī]] (*Genèse* 46:24). Cette liste nomme la famille qui descend à Mitsřayim avec Yaʿăqov. Les fils de Naftālī y sont rangés avec leur cousin, le fils de Dān, sous le nom de leur grand-mère [[Bilhah|Bilhāh]] : sept personnes en tout.
+@@ e5ba946f
+## Deux façons d'écrire son nom
+@@ 2b3aa313
+Au désert, quand on compte les tribus, ses descendants s'appellent les Shillémī (*Nombres* 26:49).
+@@ 97cd131e
+Dans *1 Chroniques* 7:13, la même liste revient, mais le quatrième fils s'y nomme Shallūm. La place est la même et les consonnes sont presque les mêmes. Il s'agit donc sans doute du même homme. La Bible ne raconte rien d'autre sur lui.
+@@@ fiche : Shiloaḥ
+@@ 696ba603
+(*Shiloaḥ* / שִׁלֹחַ), que le français appelle Siloé. De *shālaḥ* (שָׁלַח) — ==envoyer==. C'est la racine du **shālīaḥ**, l'envoyé. Le Shiloaḥ est ==l'eau qu'on envoie== : l'eau qu'un canal conduit d'un endroit à un autre. *Jean* le dit lui-même, en traduisant le nom pour ses lecteurs : « Shiloaḥ — ==ce qui veut dire : envoyé== » (*Jean* 9:7).
+@@ 190f0fb2
+## Un bassin au pied de la ville
+@@ 57d93344
+Un bassin ==au pied de la ville==, au bout de la colline de [[Dāwid]] qui descend vers le midi, au point le plus bas. Il ne naît pas là : ==son eau vient d'ailleurs==.
+@@ 8349cc1c
+Elle vient de la source *Gīḥōn*, la grande eau vive de la ville, qui jaillit sur l'autre flanc de la colline, dans le ravin du Qidron, à l'orient. [[Ḥizqiyyāhū]], quand le **mèlèkh** d'[[ʾAssur|ʾAshshūř]] s'avance contre la ville, ==bouche la source et fait descendre ses eaux à l'occident de la ville de [[Dāwid]]== (*2 Chroniques* 32:30). On connaît ce tunnel : plus de cinq cents mètres, taillés dans le roc à partir des deux bouts.
+@@ 93da31c1
+En 1880, on y a retrouvé, gravé dans la paroi, un récit en hébreu. Il restait trois coudées à percer quand on entendit ==la voix d'un homme qui appelait l'autre== à travers la pierre. Puis les deux équipes se rejoignirent, pic contre pic, et les eaux coulèrent de la source au bassin.
+@@ dacc1921
+### L'eau qui coule doucement
+@@ a6d5ab28
+[[Yeshaʿyahu|Yəshaʿyāhū]] en fait une image, au temps d'[[ʾAḥaz|ʾĀḥāz]], le père de [[Ḥizqiyyāhū]]. Ces eaux coulaient donc déjà avant le grand tunnel. Le peuple ==a rejeté « les eaux du Shiloaḥ, qui vont doucement »==, et il met sa joie dans les rois d'à côté, celui de [[ʾĂřām]] et celui du septentrion. Alors **YHWH** fera monter sur lui ==les eaux du fleuve, puissantes et nombreuses== — le roi d'[[ʾAssur|ʾAshshūř]] (*Ésaïe* 8:6-7).
+@@ 740045c3
+D'un côté, un filet d'eau qui ne fait pas de bruit, au pied de la ville. De l'autre, le [[Prat|Pəřāth]] en crue. Le **nāvīʾ** ne cache pas lequel est le plus fort. ==Il dit lequel on a refusé.==
+@@ c81d7c8c
+### L'aveugle envoyé
+@@ 2877a515
+Dans les Bəsōřōth, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] croise un homme ==aveugle de naissance==. Il crache à terre, fait de la boue avec sa salive, en enduit les yeux de l'homme, et lui dit : « *va te laver au bassin du Shiloaḥ* ».
+@@ f6cbe529
+L'homme y va, se lave, ==et revient voyant== (*Jean* 9:1-7). Tout le reste du chapitre est l'enquête qu'on mène ensuite sur lui. *Jean* a pris soin de traduire le nom ; ==il ne dit pas pourquoi==.
+@@ 27cd1451
+Une autre fois, *Luc* 13:4 rappelle ==une tour tombée au Shiloaḥ==, qui a tué dix-huit personnes, et demande si elles ==devaient plus== que tous les autres habitants de [[Yerushalayim|Yəřūshālayim]].
+@@ a7b2952a
+Et aux jours de Sukkoth, selon la Mishnah, on puisait l'eau au Shiloaḥ ==dans une cruche d'or== pour la verser sur l'autel.
+@@ 402fac70
+Avec [[Shiloh]], le sanctuaire d'[[ʾÈfřayim]] où se tenait le Mishkān : ==une lettre finale les sépare==, un he pour l'un, un het pour l'autre.
+@@ 014dffed
+*Néhémie* 3:15 nomme un « bassin du *Shèlaḥ* », près du jardin du roi. C'est très probablement le même lieu, mais les voyelles sont autres, et les dictionnaires le comptent à part. Et ce *Shèlaḥ* n'est pas [[Shèlaḥ]], le fils d'[[ʾAřpakhshad]], qui s'écrit pourtant avec les mêmes lettres et les mêmes voyelles.
+@@ 5542ab4c
+La ville : [[Yerushalayim|Yəřūshālayim]]. Le roi qui creusa : [[Ḥizqiyyāhū]]. Le fleuve du Jardin dont la source porte le **shém** : [[Gīḥōn]].
+@@ c11e78d9
+L'autre eau de la ville où l'on attend une guérison : [[Beit-Ḥesda|Béth-Ḥèsdāʾ]].
+@@ 0f28fb95
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom n'y est écrit qu'une fois, en *Ésaïe* 8:6. Le tunnel est raconté en *2 Rois* 20:20 et *2 Chroniques* 32:30.
+@@ f324c76a
+- [Christopher Rollston, « The Siloam Inscription and Hezekiah's Tunnel »](https://www.bibleodyssey.org/articles/the-siloam-inscription-and-hezekiahs-tunnel/), *Bible Odyssey*, 2017. Il traduit les six lignes gravées, donne la longueur du tunnel, et dit que la plupart des savants le datent de Ḥizqiyyāhū, mais pas tous. La pierre est au musée d'Istanbul.
+@@ 4212c49e
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans [l'édition de la SBL](https://sblgnt.com/), 2010. *Jean* 9:1-41 et *Luc* 13:4.
+@@ efe72dd9
+- [*Mishnah*, *Soukkah* 4:9](https://www.sefaria.org/Mishnah_Sukkah.4.9), mise par écrit vers l'an 200 : la cruche d'or remplie au Shiloaḥ, et la montée jusqu'à l'autel.
+@@@ fiche : Shiloh-un-mot-des-paroles-à-Yehudah
+@@ c8d000fd
+(*Shīloh* / שִׁילֹה). Le mot n'est peut-être pas un nom de personne. On peut le comprendre comme « celui à qui cela appartient ».
+@@ 7b2a8eaf
+## Un mot dans la bouche d'un mourant
+@@ 5070feef
+Yaʿăqov va mourir. Il réunit ses douze fils et parle à chacun. À [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], il promet le pouvoir : le bâton de celui qui commande ne le quittera pas, « *jusqu'à ce que vienne Shīloh* » (*Genèse* 49:10). Les peuples lui obéiront.
+@@ 065d41f0
+Qui est Shīloh ? Le texte ne l'explique pas. Ce peut être un homme à venir, ou bien « celui à qui appartient » ce bâton. Une ville porte aussi un nom presque pareil : on pourrait alors lire « jusqu'à ce qu'il vienne à Shiloh ». Le verset ne tranche pas.
+@@@ fiche : Shiloh
+@@ 6be49657
+(*Shiloh* / שִׁלֹה) — ==l'étymologie n'est pas assurée==. On pense au verbe *shālāh* (*shālāh* / שָׁלָה), ==être tranquille== ; aucun verset ne l'explique ainsi. Le texte l'écrit ==de trois façons== : שִׁלֹה, שִׁלוֹ et שִׁילוֹ.
+@@ f4fbc5ef
+==Ne pas le confondre== avec le mot énigmatique de *Genèse* 49:10, *ʿad kī-yāvoʾ Shiloh* : il s'écrit autrement, שִׁילֹה, et son sens — un lieu, un titre, *celui à qui elle appartient* — est l'un des plus débattus du corpus. L'ONT ne tranche pas.
+@@ ea960a67
+Une ville sur les hauteurs d'[[ʾÈfřayim]], au septentrion de [[Bet-ʾEl|Béth-ʾÉl]]. Elle devient ==le premier lieu fixe de la tente==. Quand le pays est pris en charge, toute l'assemblée des fils de [[Yisřāʾél]] ==est convoquée à Shiloh== — *wa-yiqqāhălū*, le verbe de **qāhāl** : on y vient parce qu'on est appelé. On y dresse la tente du rendez-vous, l'*ʾohèl mōʿéd*, et l'on y tire au sort les parts des tribus, devant **YHWH** (*Josué* 18:1, 10). *Juges* 18:31 mesure le temps à elle : ==tous les jours où la maison d'**ʾĔlohīm** fut à Shiloh==.
+@@ 520fca4a
+### La maison de ʿÉlī
+@@ 8b323d4c
+On y monte chaque année. ʾÈlqānāh y monte pour se prosterner devant ==**YHWH** Tsəvāʾōth== — le premier verset de la Bible hébraïque à porter ce **shém** (*1 Samuel* 1:3). [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], sa **ʾishshāh**, n'a pas d'enfant ; elle prie à Shiloh, et le **kohén** ʿÉlī la croit ivre. L'enfant qu'elle obtient, [[Shemuʾel|Shəmūʾél]], grandit à Shiloh. ==C'est là que **YHWH** l'appelle==, la nuit, par son **shém**, trois fois, avant que l'enfant sache qui parle (*1 Samuel* 3).
+@@ 972a0f8e
+### L'arche qui part
+@@ a7a57229
+Puis la maison de ʿÉlī se corrompt, et l'on emporte l'arche de Shiloh au combat comme on porte une arme. Elle est prise par les [[Pelishtim|Pəlishtīm]]. ʿÉlī tombe à la renverse et meurt. Sa belle-fille accouche ce jour-là, et nomme l'enfant ʾĪkhāvōd : ==où est le **kāvōd** ?==, ou « point de **kāvōd** ». Et elle dit : « *le* **kāvōd** *s'en est allé en exil loin d'*[[Yisřāʾél]] » (*1 Samuel* 4:21).
+@@ 2316ec10
+Le corpus ne raconte pas la chute de la ville. Il la ==rappelle== : *il abandonna la demeure de Shiloh, la tente qu'il avait fait habiter parmi les hommes* (*Psaumes* 78:60). Et [[Yirmeyahu|Yiřməyāhū]] s'en servira à la porte de la maison de **YHWH**, à [[Yerushalayim|Yəřūshālayim]] : *allez donc à mon **māqōm** qui était à Shiloh, où j'avais fait habiter mon **shém** au commencement, et voyez ce que je lui ai fait* (*Jérémie* 7:12).
+@@ 1fd79e47
+==Un lieu peut porter le **shém** de **YHWH**, et le perdre.== C'est la leçon que [[Yirmeyahu|Yiřməyāhū]] tire de Shiloh : « *je ferai à cette maison comme j'ai fait à Shiloh* » (7:14).
+@@ 97f45b81
+La terre a gardé la trace d'un feu. Sur la colline, les fouilles ont dégagé des bâtiments à piliers, des dizaines de jarres et des silos, ==brûlés au milieu du XIᵉ siècle== avant notre ère. Beaucoup y voient les guerres contre les Pəlishtīm. La place de la tente, elle, n'a pas été retrouvée.
+@@ de742ca9
+### Le nāvīʾ de Shiloh
+@@ ae702c45
+Le **shém** survit à la tente. [[ʾĂḥiyyāh]] le Shiloni, **nāvīʾ**, déchire un manteau neuf en douze pièces et en donne dix à [[Yarovʿam|Yāřovʿām]] : le royaume sera partagé (*1 Rois* 11:29-31).
+@@ 9ba2814c
+Ceux qui y montent : [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], [[Shemuʾel|Shəmūʾél]]. Celui qui en vient : [[ʾĂḥiyyāh]]. Celui qui la rappelle : [[Yirmeyahu|Yiřməyāhū]].
+@@ cc44e071
+Ce que la tente y porte : **qāhāl**, **kāvōd**, **māqōm**.
+@@ e4a0686f
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 32 fois : dix dans *1 Samuel*, huit dans *Josué*, cinq dans *Juges* et cinq dans *Jérémie*.
+@@ 9204e913
+- [« Shiloh », Biblical Archaeology](https://biblical-archaeology.org/en/locations/shiloh/), pour les fouilles de Khirbet Seilūn : les bâtiments, les jarres et l'incendie du milieu du XIᵉ siècle.
+@@ 4b12ad56
+- [« Shiloh », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/shiloh-%282%29.html), 1915 : *Juges* 21:19 décrit si bien la route que le site n'est pas douteux ; c'est Seilūn, au septentrion de Béth-ʾÉl.
+@@ 2a906d7e
+Shilo
+@@ c98caa91
+Le mot de *Genèse* 49:10, écrit שילה, est un autre mot, et les dictionnaires les séparent.
+@@@ fiche : Shilshah
+@@ 9885f8a3
+(*Shilshāh* / שִׁלְשָׁה). Le nom se rattache à *shālosh*, le nombre trois.
+@@ 06603f84
+## Le nom de l'oncle, un peu changé
+@@ 5451a767
+Shilshāh est le neuvième des onze fils de [[Tsofaḥ|Tsōfaḥ]] (*1 Chroniques* 7:37). Son père a un frère qui s'appelle Shélèsh (*1 Chroniques* 7:35). Les deux noms viennent du même mot, trois. On a peut-être voulu rappeler l'oncle en nommant le neveu. Tous sont de la tribu d'ʾĀshéř.
+@@@ fiche : Shilḥi
+@@ 066353d5
+(*Shilḥī* / שִׁלְחִי). On ne sait pas ce que ce nom veut dire.
+@@ f68e1e49
+## Le grand-père de Yəhōshāfāt
+@@ 1238f627
+Shilḥī a une fille, [[ʿAzuvah-fille-de-Shilḥi|ʿĂzūvāh]]. Elle met au monde [[Yehoshafat|Yəhōshāfāt]], qui devient **mèlèkh** à Yəřūshālayim. Quand le règne commence, le livre présente le nouveau **mèlèkh** avec sa mère, et sa mère avec son père à elle (*1 Rois* 22:42).
+@@ 36d1b541
+Shilḥī entre ainsi dans la Bible par sa fille. *2 Chroniques* 20:31 le nomme de la même manière. Aucun des deux versets ne dit d'où il venait.
+@@@ fiche : Shimon
+@@ ef1b0fef
+(*Shīmōn* / שִׁימוֹן). On ne sait pas ce que ce nom veut dire. Il ne faut pas le confondre avec Shimʿōn, le fils de Yaʿăqov : il lui manque une lettre, le *ʿayin*.
+@@ 635323f2
+## Une famille sans adresse
+@@ 7bce9c64
+Shīmōn a trois ou quatre fils, selon la façon de lire la ligne : [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], [[Rinnah|Řinnāh]], Bèn-Ḥānān et [[Tilon|Tīlōn]] (*1 Chroniques* 4:20). Autour de lui, presque tous les hommes de la liste sont « pères » d'une ville. Pas lui. On le range avec la tribu de Yəhūdāh à cause de la place du verset. Son propre père n'est pas nommé.
+@@@ fiche : Shimrat
+@@ 2bbda1cd
+(*Shimřāth* / שִׁמְרָת). Le nom vient du verbe *shāmař*, « garder ».
+@@ fabd9064
+## Le dernier fils
+@@ 27766afd
+Shimřāth termine la liste des neuf fils de [[Shimʿi-pere-de-Yaqim|Shimʿī]]. Le nom du père est écrit juste après le sien (*1 Chroniques* 8:21). Trois versets plus haut, un fils d'ʾÈlpaʿal, [[Yishmeray|Yishməřay]], tirait son nom du même verbe. Les deux familles sont de la tribu de Binyāmin et vivent à Yəřūshālayim. De Shimřāth, on ne connaît aucun acte.
+@@@ fiche : Shimri-descendant-d-ʾElitsafan
+@@ 2a6b788d
+(*Shimřī* / שִׁמְרִי) se rattache à *shāmař*, garder, veiller sur.
+@@ ebc87ad1
+## Le septième des quatorze
+@@ d1cee22c
+Les Ləwiyyim qui répondent à [[Ḥizqiyyahu|Ḥizqiyyāhū]] viennent par deux, famille par famille. Shimřī et [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél]] représentent les fils d'[[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*2 Chroniques* 29:13). Shimřī est le septième nom de la liste. Avec les autres, il réunit ses frères, se prépare, puis entre pour purifier la maison de **YHWH** (*2 Chroniques* 29:15).
+@@@ fiche : Shimri-fils-de-Shemaʿyah
+@@ d2dd8772
+(*Shimřī* / שִׁמְרִי). Le nom vient peut-être du verbe *shāmař*, garder, veiller sur quelque chose.
+@@ 96593718
+## Une famille de bergers
+@@ ee27137a
+Shimřī est de la tribu de Shimʿōn. Il est le quatrième ancêtre de [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], un des chefs qui partent chercher des pâturages près de Gədoř (*1 Chroniques* 4:37-39).
+@@ a10841f1
+De tous ces chefs, Zīzāʾ est celui dont la famille est donnée le plus loin. C'est ainsi que Shimřī, mort depuis longtemps, a son nom dans la liste. Le texte ne raconte rien de lui.
+@@@ fiche : Shimri-fils-de-Ḥosah
+@@ d561522b
+(*Shimřī* / שִׁמְרִי) vient de *shāmař*, garder, veiller sur quelque chose.
+@@ eec8452b
+## Placé en tête par son père
+@@ d49c8288
+[[Ḥosah|Ḥosāh]] est un portier de la famille de Məřāřī. Il a quatre fils. D'habitude, le premier-né passe devant. Ici, non : « *il n'était pas premier-né, et son père le mit en tête* » (*1 Chroniques* 26:10). ==Shimřī devient chef par le choix de son père, et non par sa naissance.== Le texte ne dit pas pourquoi Ḥosāh l'a préféré. Il ne dit pas non plus qui était l'aîné, ni ce qu'il était devenu.
+@@@ fiche : Shimri-pere-de-Yediʿaʾel
+@@ 7c58a3cb
+(*Shimřī* / שִׁמְרִי) vient du verbe *shāmař*, « garder », veiller sur quelque chose.
+@@ 471fc480
+## Deux fils à la guerre
+@@ 7dbfe2cd
+Shimřī a vu partir deux fils, [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] et [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Tous les deux sont comptés parmi les hommes forts de Dāwid (*1 Chroniques* 11:45).
+@@ abf41880
+De lui-même, on n'apprend que son nom et peut-être son origine : la famille est « Tītsī », un mot que personne ne sait plus expliquer. Un portier du sanctuaire s'appelle aussi Shimřī (*1 Chroniques* 26:10). Un gardien nommé d'après le verbe « garder » : le nom lui va bien.
+@@@ fiche : Shimron
+@@ 2d88bb38
+(*Shimřōn* / שִׁמְרוֹן). On ne sait pas ce que ce nom veut dire. Une ville de Kənaʿan le porte aussi. Son **mèlèkh** s'est battu contre Yəhōshuaʿ (*Josué* 11:1).
+@@ b114b757
+[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] a quatre fils, et Shimřōn vient toujours en dernier (*Genèse* 46:13 ; *1 Chroniques* 7:1). La Bible ne rapporte de lui ni une parole ni un geste. Il est de ceux qui quittent Kənaʿan pour Mitsřayim avec leur grand-père Yaʿăqov.
+@@ a3092948
+## Son clan, au bord du Yařdén
+@@ a31dff53
+Ses descendants forment « *le clan du Shimřonī* » (*Nombres* 26:24). On les compte pour deux raisons : savoir qui peut se battre, et partager bientôt le pays selon la taille des familles. La tribu de Yissākhāř a soixante-quatre mille trois cents hommes (*Nombres* 26:25).
+@@ db8183b3
+La ville de Shimřōn, elle, revient à la tribu voisine, Zəvūlun (*Josué* 19:15). Rien n'indique qu'elle tienne son nom de cet homme.
+@@@ fiche : Shimshay
+@@ d95eb070
+(*Shimshay* / שִׁמְשַׁי). Le nom est tiré du mot « soleil ».
+@@ d0d145ca
+## L'homme qui écrit
+@@ c9f92f71
+Shimshay est *sāfəřāʾ*, scribe : celui qui met par écrit. Chaque fois que le livre d'*Esdras* le nomme, c'est avec ce titre, et juste après son supérieur, [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]].
+@@ 479659e2
+Leur lettre au **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] est recopiée dans le livre. Ils y expliquent pourquoi ils écrivent : ils ont mangé « *le sel du palais* », et ne supportent pas de voir le roi perdre son honneur (*Esdras* 4:14). Manger le sel de quelqu'un, c'est vivre de ce qu'il donne et lui devoir fidélité.
+@@ 278d70c2
+## « Cherche dans le livre »
+@@ 0698ea53
+Le scribe sait ce que gardent les archives. La lettre propose au **mèlèkh** d'y faire chercher ce que ses pères ont noté sur Yəřūshālayim. Il y verra que cette ville s'est souvent révoltée, et que c'est pour cela qu'on l'a détruite (*Esdras* 4:15).
+@@ 3c35524a
+Le **mèlèkh** fait chercher, et on trouve. Sa réponse est lue devant Řəḥūm et Shimshay. Ils vont aussitôt à Yəřūshālayim faire arrêter le chantier (*Esdras* 4:23).
+@@@ fiche : Shimshon
+@@ 655d90f9
+(*Shimshōn* / שִׁמְשׁוֹן) — bâti sur *shèmèsh* (*shèmèsh* / שֶׁמֶשׁ), ==le soleil==, avec une terminaison qui peut faire un diminutif ou un adjectif : ==petit soleil==, ou ==celui du soleil==. Le pays de sa naissance porte le même mot. Tsořʿāh, son village, regarde la vallée de Sōřéq, et Béth-Shèmèsh — ==la maison du soleil== — se tient de l'autre côté. Le texte n'explique pas le **shém**, et ne le relie à rien. Un nom voisin, *Shamshānu*, se lit sur des tablettes de Babylonie : c'était donc un nom qu'on portait.
+@@ 93dcf22c
+Il est annoncé avant d'être conçu. Un **malʾākh** de **YHWH** vient à l'**ʾishshāh** de [[Mānōaḥ]], qui n'enfantait pas, et lui dit que l'enfant sera *nāzīř* d'**ʾĔlohīm** ==dès le ventre== : mis à part, et le rasoir ne montera pas sur sa tête. Puis une phrase étrange : il ==commencera== à délivrer [[Yisřāʾél]] de la main des [[Pelishtim|Pəlishtīm]]. Commencer, pas achever.
+@@ e600681c
+La **řūaḥ** de **YHWH** commence à le pousser entre Tsořʿāh et ʾÈshtāʾol. Plus tard elle ==fond sur lui== — le verbe est *tsālaḥ*, ce qui s'élance et passe, celui qu'*Amos* 5:6 emploie pour un feu —, et un lion se déchire entre ses mains comme un chevreau. La force n'est jamais dite sienne : ==elle arrive sur lui==.
+@@ 936796d9
+Le reste est une suite de gestes seuls. Une énigme sur du miel trouvé dans une carcasse, trois cents renards lâchés dans les blés avec des torches, une mâchoire d'âne, les portes de [[ʿAzzāh]] arrachées et portées sur ses épaules, jusqu'au sommet de la montagne qui fait face à [[Ḥevron|Ḥèvřōn]] (*Juges* 16:3). Il juge [[Yisřāʾél]] vingt ans, et il ne mène jamais personne.
+@@ 2bde0581
+### La dernière scène
+@@ 2287536c
+[[Delilah|Dəlīlāh]] obtient enfin qu'il lui dise ==tout son **lév**== : sa force tient à ce que le rasoir n'a jamais touché sa tête, car il est *nāzīř* d'**ʾĔlohīm** (*Juges* 16:17). On le rase pendant son sommeil. Il se lève en pensant sortir comme les autres fois, ==et il ne savait pas que **YHWH** s'était écarté de lui==.
+@@ f8cf95a3
+On lui crève les yeux. L'homme qui porte le soleil dans son **shém** tourne la meule, sans yeux, dans une prison de [[ʿAzzāh]]. Le texte ne fait pas lui-même ce rapprochement.
+@@ 74b86d0c
+Ses cheveux repoussent. Dans la maison de Dagon, entre deux colonnes, il appelle **ʾĂdonāy YHWH** : *souviens-toi de moi*. Et son dernier mot porte **nèfèsh** — *tāmōth nafshī ʿim-Pəlishtīm* (*tāmōth nafshī ʿim-Pəlishtīm* / תָּמוֹת נַפְשִׁי עִם־פְּלִשְׁתִּים), ==que ma **nèfèsh** meure avec les [[Pelishtim|Pəlishtīm]]==. Le texte compte : il en fit mourir plus par sa mort que par sa vie (*Juges* 16:30).
+@@ 7b2f14f8
+Sa maison : [[Mānōaḥ]] son père. Celle qui le livre : [[Delilah|Dəlīlāh]]. Ceux qu'il combat : les [[Pelishtim|Pəlishtīm]], et [[ʿAzzāh]] où il meurt.
+@@ 29545412
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Juges* 13 à 16. Le nom y est écrit 38 fois, et nulle part ailleurs dans la Bible hébraïque.
+@@ 0fa840cd
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שׁמשׁון, avec le nom babylonien *Šamšânu*, et l'entrée שׁמשׁ, le soleil.
+@@ 80e84567
+- [« Samson », *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/samson) : « petit soleil », et l'histoire d'un homme plutôt qu'un mythe du soleil.
+@@ d4b98849
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010. *Hébreux* 11:32, qui le nomme avec [[Gidʿōn]] parmi ceux dont le temps manquerait pour tout dire.
+@@@ fiche : Shimʾah-fils-de-Miqlot
+@@ f9ddd2d5
+(*Shimʾāh* / שִׁמְאָה). On ne sait pas ce que ce nom veut dire. La seconde liste l'écrit Shimʾām (*1 Chroniques* 9:38).
+@@ 9394cd4b
+## Une famille installée en ville
+@@ 16652ae9
+Shimʾāh est le fils de [[Miqlot-pere-de-Shimʾah|Miqlōth]], d'une famille de Givʿōn (*1 Chroniques* 8:32). Le texte ajoute : « *eux aussi, en face de leurs frères, habitèrent à Yəřūshālayim* ». Avec lui, une branche de la famille vit donc dans la grande ville, à côté d'autres parents de la tribu de Binyāmin. On ne sait pas à quelle époque ils s'y sont installés.
+@@@ fiche : Shimʿah-fils-de-Yishay
+@@ 86db0148
+(*Shimʿāh* / שִׁמְעָה). Le nom vient du verbe *shāmaʿ*, « entendre ». Il désigne sans doute quelque chose qui a été entendu.
+@@ 50dfd163
+[[Shemuʾel|Shəmūʾél]] est venu à Béth-Lèḥèm chercher un futur **mèlèkh** parmi les fils de [[Yishai|Yishay]]. Ils passent devant lui l'un après l'autre. Le troisième s'avance. « *Celui-ci non plus, **YHWH** ne l'a pas choisi* » (*1 Samuel* 16:9). Le choix tombera sur le dernier, [[Dawid|Dāwid]].
+@@ f43cd713
+Peu après, ses deux aînés et lui partent à la guerre avec Shāʾūl, contre les Pəlishtīm (*1 Samuel* 17:13). C'est à eux que Dāwid apporte du pain, le jour où il affronte Golyāth.
+@@ c281885d
+## Plusieurs façons d'écrire son nom
+@@ 36679c92
+Ces deux récits l'appellent Shammāh. Plus loin, il devient Shimʿāh (*2 Samuel* 13:3), et *1 Chroniques* 2:13 écrit Shimʿāʾ. Sa place de troisième fils montre qu'il s'agit du même homme.
+@@ 5bc79ad9
+## Ses fils
+@@ 0e932ce8
+Lui-même ne fait plus parler de lui, mais on retrouve ses fils auprès de Dāwid. [[Yonadav|Yōnādāv]] est l'ami rusé d'ʾAmnōn, celui qui lui souffle comment attirer sa sœur. Yəhōnāthān tue à Gath un géant aux vingt-quatre doigts (*2 Samuel* 21:20-21).
+@@@ fiche : Shimʿat
+@@ dc39892e
+(*Shimʿāth* / שִׁמְעָת). Le nom vient du verbe qui veut dire « entendre ». On peut le comprendre comme « ce qu'on entend », une nouvelle.
+@@ 325e36e6
+## La mère d'un meurtrier
+@@ 4331fb8a
+Shimʿāth a un fils, [[Yozavad-fils-de-Shimʿat|Yōzāvād]], serviteur à la cour de Yəřūshālayim. C'est l'un des deux hommes qui tuent le **mèlèkh** [[Yoʾash|Yōʾāsh]].
+@@ 753ccec6
+*2 Rois* 12:22 (12:21) dit seulement « fils de Shimʿāth », sans préciser s'il s'agit du père ou de la mère. *2 Chroniques* 24:26 l'indique : Shimʿāth est une ʿAmmōnīth, une femme du peuple de ʿAmmōn, à l'orient du Yařdén. L'autre meurtrier a lui aussi une mère étrangère, selon le même verset. Le texte le signale sans l'expliquer.
+@@@ fiche : Shimʿaʾ-fils-de-Mikhaʾel
+@@ 6f96c913
+(*Shimʿāʾ* / שִׁמְעָא). On ne sait pas ce que ce nom veut dire.
+@@ 2c637e11
+## Le grand-père d'ʾĀsāf
+@@ ec46991f
+Shimʿāʾ est le père de [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]] et le grand-père d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], l'un des trois grands chanteurs du temps de Dāwid (*1 Chroniques* 6:24 (6:39)).
+@@ ccbc27c4
+Quand le livre présente ʾĀsāf, il écrit son père et son grand-père dans la même phrase que lui. Les autres ancêtres viennent aux versets suivants. Rien d'autre n'est raconté de Shimʿāʾ.
+@@@ fiche : Shimʿaʾ-fils-de-ʿUzzah
+@@ 1fc5c831
+(*Shimʿāʾ* / שִׁמְעָא). On rapproche ce nom du verbe *shāmaʿ*, entendre. Son sens exact n'est pas sûr.
+@@ baa7d544
+## Un nom de la tribu de Léwī
+@@ b5d3ff01
+Shimʿāʾ est fils de [[ʿUzzah|ʿUzzāh]], dans la famille de Məřāřī (*1 Chroniques* 6:15 (6:30)). Son grand-père s'appelait Shimʿī : presque le même nom, tiré du même verbe.
+@@ a79fb436
+Un autre [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] est de la même tribu. C'est le grand-père du chanteur ʾĀsāf (*1 Chroniques* 6:24 (6:39)). Les deux sont dans le même chapitre, à neuf versets l'un de l'autre, mais dans deux familles différentes.
+@@@ fiche : Shimʿi-Lewi-marie-à-une-etrangere
+@@ a6bc7d91
+(*Shimʿī* / שִׁמְעִי). Le nom se rattache au verbe *shāmaʿ*, entendre.
+@@ e3e19caf
+## Un vieux nom de Léwī
+@@ b2b1ad84
+Dans la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]], ce nom vient de loin. Un petit-fils de Léwī s'appelait déjà [[Shimʿi-fils-de-Gereshon|Shimʿī]], et une famille entière en descendait (*Nombres* 3:18).
+@@ dfdd3f15
+Celui-ci vit au temps de ʿÈzřāʾ. Il a épousé une étrangère. Il est le deuxième des six Ləwiyyim de la liste, après [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] (*Esdras* 10:23). Deux autres Shimʿī y figurent plus bas, dans des familles qui ne sont pas de Léwī.
+@@@ fiche : Shimʿi-ancêtre-d-ʾAsaf
+@@ d1f17e26
+## Onze générations avant le chanteur
+@@ 30ab8abc
+En remontant la famille d'ʾĀsāf, le chanteur de Dāwid, on arrive à Shimʿī, père de [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Chroniques* 6:27 (6:42)). Son père est [[Yeḥiʾel-le-gardien-du-tresor|Yaḥath]], et l'on touche déjà à Géřəshom, l'un des fils de Léwī (*1 Chroniques* 6:28 (6:43)).
+@@ 3df8f9fe
+Un Shimʿī paraît aussi quand Dāwid répartit le travail des Ləwiyyim, les hommes de Léwī. Il a trois fils, comptés parmi les chefs de la maison de Laʿdān (*1 Chroniques* 23:9). Le texte ne dit pas si c'est le même homme. Au verset suivant, un Shimʿī a d'autres fils encore : le nom était fréquent dans cette famille.
+@@@ fiche : Shimʿi-chef-du-dixieme-tour-des-chanteurs
+@@ c965e8e0
+(*Shimʿī* / שִׁמְעִי). Le nom vient de *shāmaʿ*, écouter.
+@@ 1a411a0e
+## Le dixième sort
+@@ 3fa25ff7
+Pour chanter dans la maison de **YHWH**, on tire au sort l'ordre des équipes. Petits et grands, maîtres et élèves, tous passent par le même tirage (*1 Chroniques* 25:8). Le dixième sort tombe sur Shimʿī, « *ses fils et ses frères, douze* » (*1 Chroniques* 25:17).
+@@ 6f1b2e5e
+## Un nom qui manque plus haut
+@@ d1c33ff8
+Juste avant, le texte annonce « *six* » fils de [[Yedutun|Yədūthūn]], mais n'en nomme que cinq (*1 Chroniques* 25:3). Or les cinq autres reviennent tous dans le tirage. Shimʿī est donc sans doute le sixième, tombé de la liste. L'hébreu ne le dit pas.
+@@@ fiche : Shimʿi-de-la-famille-de-Ḥashum
+@@ 7189cab2
+Trois Shimʿī sont relevés dans l'enquête de ʿÈzřāʾ. [[Shimʿi-Lewi-marie-à-une-etrangere|Le premier]] est un Léwī, de ceux qui aident au sanctuaire (*Esdras* 10:23). [[Shimʿi-de-la-seconde-famille-de-Bani|Le dernier]] est de la famille de Bānī (*Esdras* 10:38). Celui-ci est entre les deux : son nom ferme la ligne de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] (*Esdras* 10:33). Le jour où ʿÈzřāʾ lit la Tōřāh au peuple, un Ḥāshum est debout à sa gauche (*Néhémie* 8:4). C'est peut-être le chef de cette famille.
+@@@ fiche : Shimʿi-de-la-seconde-famille-de-Bani
+@@ 669c4537
+## Un nom porté par seize hommes
+@@ c7ad8eab
+On trouve des Shimʿī à toutes les époques de la Bible. [[Shimʿi-fils-de-Geraʾ|L'un d'eux]] sort insulter Dāwid quand celui-ci fuit Yəřūshālayim (*2 Samuel* 16:5). Le Shimʿī de cette fiche est venu bien après, au temps de ʿÈzřāʾ. Il est de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], quinzième sur vingt-sept. Il est cité parce que sa femme était d'un autre peuple (*Esdras* 10:38).
+@@@ fiche : Shimʿi-descendant-de-Heman
+@@ 8bb5960b
+(*Shimʿī* / שִׁמְעִי) se rattache à *shāmaʿ*, entendre. Le sens exact n'est pas sûr.
+@@ 0e59ea53
+## Des mains de musicien
+@@ 7a9b8e4c
+Hémān et ses fils jouaient des cymbales et de la harpe dans la maison de **YHWH** (*1 Chroniques* 25:6). Shimʿī est de cette famille. Avec [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]], il vient cette fois pour porter et nettoyer (*2 Chroniques* 29:14). Un [[Shimʿi-frere-de-Konanyahu|Shimʿī]] s'occupe des réserves du Temple un peu plus tard (*2 Chroniques* 31:12). Le texte ne dit pas s'il s'agit du même.
+@@@ fiche : Shimʿi-fils-d-ʾElaʾ
+@@ ccea880c
+(*Shimʿī* / שִׁמְעִי). On y reconnaît le verbe *shāmaʿ*, « entendre ». Le sens exact du nom n'est pas sûr.
+@@ 7c5c62d9
+## Du bon côté
+@@ f13f3883
+Quand [[ʾAdoniyyah|ʾĂdoniyyāhū]] se proclame roi avant la mort de Dāwid, un Shimʿī est parmi ceux qui ne le suivent pas (*1 Rois* 1:8).
+@@ a1d52c78
+Sous Shəlomoh, douze intendants nourrissent la maison du roi, chacun un mois par an. Celui de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] est « *Shimʿī, fils d'ʾÉlāʾ* » (*1 Rois* 4:18). C'est peut-être le même homme, récompensé de sa fidélité. Le premier verset ne donne pas le nom de son père.
+@@ 2a9bde1d
+Il ne faut pas le confondre avec [[Shimʿi-fils-de-Geraʾ|l'autre Shimʿī]], qui avait maudit Dāwid.
+@@@ fiche : Shimʿi-fils-de-Geraʾ
+@@ f1341c15
+## Des pierres et de la poussière
+@@ 2470af99
+[[Dawid|Dāwid]] fuit Yəřūshālayim, chassé par son propre fils. À Baḥūřīm, un homme sort du village. C'est Shimʿī, du clan de [[Shaʾul-fils-de-Qish|Shāʾūl]], le roi d'avant. Il maudit Dāwid et lui jette des pierres, alors que des soldats marchent à sa droite et à sa gauche.
+@@ 3866b66b
+« *Va-t'en, va-t'en, homme de sang, vaurien !* » (*2 Samuel* 16:7). Pour lui, **YHWH** fait payer à Dāwid le sang de la maison de Shāʾūl.
+@@ 13e190a8
+[[ʾAvishay|ʾĂvīshay]] veut lui couper la tête. Dāwid l'arrête. Son propre fils cherche à le tuer ; que cet homme maudisse donc, si **YHWH** le lui a dit. Et la troupe avance, avec Shimʿī qui la suit à flanc de montagne, en jetant des pierres et de la terre (*2 Samuel* 16:13).
+@@ c6c90c2a
+## Le premier à descendre
+@@ 0122341d
+Dāwid a gagné et revient. Shimʿī se dépêche d'aller à sa rencontre au Yařdén, avec mille hommes de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Il tombe devant lui. Il reconnaît sa faute : « *Ton serviteur sait que j'ai manqué* » (*2 Samuel* 19:21 (19:20)). Il fait remarquer qu'il est venu le premier.
+@@ da527497
+ʾĂvīshay demande encore sa mort : il a maudit celui que **YHWH** a fait oindre. Dāwid ne veut tuer personne ce jour-là. « *Tu ne mourras pas* », dit-il, et il en fait le serment (*2 Samuel* 19:24 (19:23)).
+@@ 1bf42800
+## Ce que Dāwid n'a pas oublié
+@@ 5a9a41a8
+Avant de mourir, Dāwid parle à son fils [[Shelomoh|Shəlomoh]] de cette malédiction. Lui a juré de ne pas tuer Shimʿī. Mais il ajoute : « *Ne le laisse pas impuni* » (*1 Rois* 2:9).
+@@ 2703400d
+Shəlomoh fait bâtir à Shimʿī une maison à Yəřūshālayim, avec interdiction d'en sortir. Le jour où il passera le ravin du Qidřōn, il mourra. « *La chose est **tōv*** », c'est bien, répond Shimʿī (*1 Rois* 2:38). Il y vit longtemps.
+@@ 85955e1f
+## Deux esclaves en fuite
+@@ 246bd934
+Au bout de trois ans, deux de ses esclaves se sauvent à Gath, chez [[ʾAkhish|ʾĀkhīsh]], le roi de la ville. On lui dit où ils sont. Shimʿī selle son âne, va les chercher et les ramène (*1 Rois* 2:40).
+@@ 435f85a9
+Shəlomoh l'apprend. Il le fait venir et lui rappelle le serment prêté par **YHWH**, puis tout le **řaʿ**, le mal, qu'il a fait à son père. ==Il donne l'ordre, et Shimʿī est frappé à mort.== Le récit conclut que la royauté est alors solide dans la main de Shəlomoh (*1 Rois* 2:46).
+@@@ fiche : Shimʿi-fils-de-Gereshon
+@@ 509b6986
+(*Shimʿī* / שִׁמְעִי). Le nom se rattache au verbe *shāmaʿ*, entendre. Seize hommes le portent dans la Bible ; celui-ci est le plus ancien.
+@@ ea06e51f
+[[Gereshon|Géřəshōn]], fils de [[Lewi-fils-de-Yaʿaqov|Léwī]], a deux fils : [[Livni-fils-de-Gereshon|Livnī]] et Shimʿī (*Exode* 6:17). Au désert, leurs familles portent les toiles de la tente où **YHWH** demeure.
+@@ 1601d357
+## Deux frères comptés pour un
+@@ 96ad4685
+Quand Dāwid organise le service, on inscrit quatre fils de Shimʿī. Les deux derniers, [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] et Bəřīʿāh, ont eu peu d'enfants. On les réunit donc en une seule maison, avec un seul tour de service (*1 Chroniques* 23:11).
+@@ f8b193de
+## Le jour des pleurs
+@@ b3565ee9
+Le livre de *Zacharie* annonce un jour où tout le pays pleurera, chaque famille de son côté, et les femmes à part. Il en nomme quatre : celles de Dāwid, de Nāthān, de Léwī, puis « *la famille du Shimʿī* » (*Zacharie* 12:13). Comme elle vient juste après Léwī, il s'agit sans doute des descendants de ce Shimʿī.
+@@@ fiche : Shimʿi-fils-de-Gog
+@@ e98f8efb
+## Au milieu d'une lignée de chefs
+@@ 883981e7
+Shimʿī est de la tribu de Řəʾūvén. Son arrière-grand-père [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]] ouvre une liste de huit hommes, chacun fils du précédent. Il y est le quatrième (*1 Chroniques* 5:4).
+@@ 80d9a4d6
+Son grand-père s'appelait Shəmaʿyāh, « Yāh a entendu ». Le même verbe se retrouve donc dans les deux noms, à deux générations d'écart. Une quinzaine d'autres Shimʿī paraissent dans la Bible.
+@@@ fiche : Shimʿi-fils-de-Iosekh
+@@ 24ca3fed
+(*Shimʿī* / שִׁמְעִי | *Semei* / Σεμεΐ). Sous la forme grecque, on retrouve un nom hébreu fait avec le verbe *shāmaʿ*, entendre. Le sens exact n'est pas sûr.
+@@ 7129f9ff
+## Un nom porté partout, sauf ici
+@@ 27874b22
+Seize autres hommes de la Bible s'appellent Shimʿī. Il y a parmi eux des hommes du sanctuaire, un gardien de vignes, et celui qui jetait des pierres à Dāwid en l'insultant (*2 Samuel* 16:5-6).
+@@ 9d416ce1
+Celui-ci descend de Dāwid, d'après *Luc*. Son père est [[Iosekh|Iōsēkh]] et son fils [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Luc* 3:26).
+@@ 848d944c
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Σεμεΐ. L'hébreu donné ici est le nom qui se tient derrière.
+@@@ fiche : Shimʿi-fils-de-Livni
+@@ e27499a1
+## Des porteurs de planches
+@@ a5c49a4c
+Shimʿī est de la tribu de Léwī, dans la famille de [[Merari|Məřāřī]] (*1 Chroniques* 6:14 (6:29)). Au désert, cette famille avait le travail le plus lourd. Elle transportait les planches du sanctuaire, ses barres, ses colonnes et leurs socles (*Nombres* 3:36).
+@@ 911fd6b2
+On ne sait pas à quelle époque Shimʿī a vécu. La liste ne donne que son père et son fils, [[ʿUzzah|ʿUzzāh]].
+@@@ fiche : Shimʿi-fils-de-Pedayah
+@@ 1e0bd74a
+## Le frère de Zəřubbāvèl
+@@ 1197b9f8
+Deux frères sont nés de [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], dans la maison de Dāwid. [[Zerubbavel|Zəřubbāvèl]] ramène un groupe de captifs à Yəřūshālayim, et quatre livres au moins parlent de lui. Shimʿī n'a qu'un mot dans un verset (*1 Chroniques* 3:19). Est-il parti avec son frère, ou resté à Bāvèl ? Personne ne le dit. La liste donne ensuite les enfants de Zəřubbāvèl, et aucun pour lui.
+@@@ fiche : Shimʿi-fils-de-Zakkur
+@@ 0bf2a147
+(*Shimʿī* / שִׁמְעִי). Le nom vient du verbe *shāmaʿ*, entendre.
+@@ b8fc2cec
+## Vingt-deux enfants
+@@ 0b8c4ecf
+« *Et Shimʿī eut seize fils et six filles* » (*1 Chroniques* 4:27). C'est le seul détail que cette liste donne sur un homme de Shimʿōn. S'il est noté, c'est qu'il étonnait. La phrase continue : « *mais ses frères n'eurent pas beaucoup de fils* ».
+@@ dbca0c46
+La tribu entière est restée petite. Elle ne s'est pas multipliée « *autant que les fils de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]* », ses voisins. Elle habitait des villes du midi, autour de Bəʾéř Shèvaʿ (*1 Chroniques* 4:28).
+@@ a6db880c
+Le père de Shimʿī est [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]].
+@@@ fiche : Shimʿi-frere-de-Konanyahu
+@@ 83935cc5
+## Le second de son frère
+@@ 6bfd67e5
+Deux frères ont la charge des réserves du Temple. [[Konanyahu|Kōnanyāhū]] commande. Shimʿī est « *second* » (*2 Chroniques* 31:12). On leur confie ce que le peuple a apporté : les dons, la dixième part des récoltes, les choses mises à part pour **YHWH**. Dix surveillants sont « *sous la main de Kōnanyāhū et de Shimʿī son frère* » (*2 Chroniques* 31:13). Le verset nomme donc toujours les deux ensemble.
+@@@ fiche : Shimʿi-gardien-des-vignes-de-Dawid
+@@ 83b324bf
+## L'homme de Řāmāh
+@@ 60c3b109
+Les vignes du **mèlèkh** Dāwid sont confiées à Shimʿī, un homme de Řāmāh (*1 Chroniques* 27:27). Plusieurs villes s'appellent ainsi, car le mot veut dire « hauteur ». On ne sait pas laquelle est la sienne. Son travail s'arrête à la récolte. Le vin, une fois en réserve, passe sous la garde d'un autre, [[Zavdi-gardien-du-vin-de-Dawid|Zavdī]]. Seize hommes portent le nom de Shimʿī dans la Bible.
+@@@ fiche : Shimʿi-grand-pere-de-Mordokhay
+@@ ff4ff9cc
+(*Shimʿī* / שִׁמְעִי). On entend dans ce nom le verbe *shāmaʿ*, écouter. Son sens exact n'est pas sûr.
+@@ 0707ceaf
+## Un nom courant en Binyāmin
+@@ 6f312503
+Shimʿī est le grand-père de [[Mordekhai|Mořdŏkhay]], qui vit à Shūshan, à la cour de Perse. Le texte le place entre [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], son fils, et Qīsh, son père (*Esther* 2:5).
+@@ c10314b2
+Un autre [[Shimʿi-fils-de-Geraʾ|Shimʿī]] de la même tribu est resté célèbre : parent de Shāʾūl, il avait lancé des pierres à Dāwid en le maudissant (*2 Samuel* 16:5-6). Certains pensent que la liste remonte jusqu'à lui en sautant des générations. Le verset ne le dit pas.
+@@@ fiche : Shimʿi-pere-de-Yaqim
+@@ 8b21730e
+## Un père de neuf fils
+@@ e9f09ac4
+La liste de Binyāmin donne neuf fils à Shimʿī, de [[Yaqim-fils-de-Shimʿi|Yāqīm]] à [[Shimrat|Shimřāth]] (*1 Chroniques* 8:19-21). Elle ne dit pas de qui il est lui-même le fils.
+@@ 835d2241
+Un peu plus haut, elle nommait [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], un chef de la ville d'ʾAyyālōn (*1 Chroniques* 8:13). Les deux noms viennent du même verbe et se ressemblent beaucoup. C'est peut-être un seul homme, écrit de deux façons. Le texte ne le dit pas.
+@@@ fiche : Shimʿon-appelé-Niger
+@@ 96662e45
+Le grec l'écrit Συμεών, ==la forme la plus proche de l'hébreu== — celle que la Septante donne au fils de [[Léʾāh]], et celle par laquelle [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] appelle [[Kéfāʾ]] dans l'assemblée de [[Yerushalayim|Yəřūshālayim]] (*Actes des apôtres* 15:14). C'est ==le même **shém**== (*Shimʿōn* / שִׁמְעוֹן), de *shāmaʿ*, ==entendre==. Quand Léʾāh le donne à son fils, elle l'explique : « **YHWH** *a entendu* que j'étais mal aimée » (*Genèse* 29:33). Le nom de **YHWH** n'est pas dans le mot ; il est dans la phrase de la mère. La scène est racontée à [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]].
+@@ 3306dd2c
+Le nom ne suffisant pas à dire qui, le texte ajoute un surnom : ==« qu'on appelle Niger »==, un mot latin qui veut dire « le noir ». Il n'en donne pas la raison.
+@@ b6b7ecad
+Dans le **qāhāl** d'*Antiokheia* (Antioche), il y a des **nəvīʾīm** et des maîtres, et les *Gəvūřōth* en donnent les noms : Barnabas, ==Shimʿōn qu'on appelle Niger==, *Loukios* le *Kurēnaios* (Lucius de Cyrène), [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], nourri avec *Hērōdēs* (Hérode) le tétrarque, et [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes des apôtres* 13:1).
+@@ dc2f105c
+Pendant qu'ils assurent le service et qu'ils jeûnent, la **Řūaḥ ha-Qodèsh** dit : « *mettez-moi à part Barnabas et Shāʾūl pour l'œuvre à laquelle je les ai appelés* » (13:2). Alors, après avoir jeûné et prié, on leur pose les mains, et on les laisse partir (13:3). Le texte ne dit pas qui pose les mains : ceux qu'il vient de nommer, ou le **qāhāl** entier. Ce verset est le seul qui nomme Shimʿōn Niger. Mais c'est de son assemblée que Barnabas et Shāʾūl partent sur les routes.
+@@ 39bc51b8
+Le même **shém**, porté par d'autres : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]], le premier ; [[Kéfāʾ]] ; [[Shimʿon-le-magicien|Shimʿōn, le magicien]] ; [[Shimʿon-le-tsaddiq|Shimʿōn, le tsaddīq]].
+@@ b9acf7eb
+Ceux qui sont nommés avec lui : [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], [[Shaʾul-de-Tarsos|Shāʾūl]].
+@@ 53b34eb3
+**qāhāl** et **nəvīʾīm**, pour l'assemblée où il se tient.
+@@ 26eea713
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010. *Actes des apôtres* 13:1-3, le seul passage où il paraît, et 15:14 pour la même forme du nom, Συμεών.
+@@ 45a6b065
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Genèse* 29:33, pour la phrase de Léʾāh.
+@@ 459af57a
+- [Lewis et Short, *A Latin Dictionary*](https://alatius.com/ls/index.php?met=up&show=searchlemma&ord=niger), 1879, à l'entrée *niger* : noir, sombre.
+@@ 80e2d19d
+Cet homme ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Συμεών. Le nom a le numéro 8095, qui va au fils de Yaʿăqov et à sa tribu.
+@@@ fiche : Shimʿon-de-Kurene
+@@ 7a84fbaf
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Le grec transcrit un nom hébreu, qui vient de *shāmaʿ*, entendre.
+@@ 4b4e27d1
+## Il rentrait des champs
+@@ 0537be9f
+Shimʿōn vient de Kurēnē, une ville d'Afrique, à l'occident de Mitsřayim. Des Yəhūdīm y vivaient. Ce jour-là, il arrive de la campagne et passe sur la route, à Yəřūshālayim. Des soldats emmènent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour le crucifier.
+@@ df239e47
+Ils arrêtent Shimʿōn et l'obligent à porter la croix (*Marc* 15:21). Il n'a rien demandé. L'armée de Rōmē pouvait réquisitionner un passant pour une corvée. *Luc* précise qu'il marche « *derrière Yéshūaʿ* » (*Luc* 23:26).
+@@ 6006deed
+## Le père d'Alexandros et de Roufos
+@@ 5531ed7e
+*Marc* ajoute un détail que les autres n'ont pas : Shimʿōn est « *le père d'Alexandros et de Roufos* ». Il ne dit pas qui ils sont. Ses premiers lecteurs devaient donc les connaître.
+@@ 7d61ace4
+Dans une lettre envoyée à Rōmē, Shāʾūl salue un [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] (*Romains* 16:13). Est-ce le fils de Shimʿōn ? On ne peut pas le savoir, car le nom était courant.
+@@@ fiche : Shimʿon-de-la-famille-de-Ḥarim
+@@ d9508b72
+(*Shimʿōn* / שִׁמְעוֹן) vient du verbe *shāmaʿ*, entendre. La mère du [[Shimʿon-fils-de-Yaʿaqov|premier Shimʿōn]] lui donne ce nom en disant que **YHWH** l'a entendue (*Genèse* 29:33).
+@@ b0c6a770
+Le premier Shimʿōn est le deuxième fils de Yaʿăqov, et une tribu de Yisřāʾél porte son nom. Celui-ci vit bien plus tard, dans la famille de Ḥāřim. Il a épousé une étrangère après le retour de Bāvèl. Il vient après [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]], cinquième des huit hommes de sa famille (*Esdras* 10:31). Dans les livres hébreux de la Bible, seuls lui et l'ancêtre s'appellent ainsi.
+@@@ fiche : Shimʿon-fils-de-Yaʿaqov
+@@ a2ae34ee
+[[Léʾāh]] vient d'accoucher de son deuxième fils, dans une maison où elle sait qu'elle n'est pas aimée. Elle dit : « *parce que* **YHWH** *a entendu que j'étais haïe, il m'a donné celui-ci aussi* » — et elle l'appelle *Shimʿōn* (*Genèse* 29:33). (*Shimʿōn* / שִׁמְעוֹן) vient de *shāmaʿ* (שָׁמַע), ==entendre==. Le nom garde la phrase de sa mère : ==**YHWH** a entendu==. C'est l'explication du texte lui-même ; les savants, eux, hésitent sur l'origine du nom.
+@@ fdf96a33
+La Septante le transcrit au plus près : Συμεών. Des siècles plus tard, au temps du Second Temple, ce sera ==le nom d'homme le plus porté== du pays, et les textes devront dire lequel — par un surnom, un métier, une ville, un père, comme pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Les *Bəsōřōth* et les *Gəvūřōth ha-Nəvīʾīm* en nomment beaucoup sans les faire paraître ailleurs : un frère de Yéshūaʿ (*Marc* 6:3), un homme de [[Yerushalayim|Yəřūshālayim]] qui prend l'enfant dans ses bras au Temple (*Luc* 2:25-28), un homme de *Kurēnē* (Cyrène) qu'on force à porter la croix (*Marc* 15:21), un des Douze qu'on appelle le zélote (*Luc* 6:15), un lépreux de [[Beit-Anyah|Béth-ʿAnyāh]] (*Marc* 14:3), un tanneur de [[Yāfō]] (*Actes des apôtres* 9:43). Tous portent ==le **shém** du fils de Léʾāh==.
+@@ 4ac6b348
+## Les deux gestes durs
+@@ cc472941
+Il paraît dans la *Genèse* par deux gestes durs.
+@@ df97ec22
+Avec son frère [[Lewi-fils-de-Yaʿaqov|Léwī]], il venge leur sœur Dinah. Le troisième jour, chacun son épée, ils tombent sur la ville de [[Shekhem|Shəkhèm]], qui se croyait en sûreté, et tuent tous les mâles (*Genèse* 34:25). À leur père, qui leur reproche de l'avoir rendu odieux aux habitants du pays, ils répondent d'une seule question : « *devait-on traiter notre sœur comme une prostituée ?* » (34:30-31). Le chapitre s'arrête sur cette question ; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] n'y répondra qu'à la fin de sa vie.
+@@ 1df87753
+## Celui qu'on lie
+@@ e02cfff5
+Des années plus tard, en [[Mitsřayim]], les frères se tiennent devant un homme qu'ils ne reconnaissent pas, et se parlent entre eux : « *nous sommes coupables envers notre frère : nous avons vu sa détresse quand il nous suppliait, et nous n'avons pas entendu* » (*Genèse* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] répond : « *ne vous l'avais-je pas dit ? … et vous n'avez pas entendu* » (42:22). Et le texte ajoute qu'ils ne savaient pas que Yōséf ==entendait==, car il y avait un interprète entre eux (42:23).
+@@ 336d3625
+Alors Yōséf prend Shimʿōn, et le fait lier sous leurs yeux (42:24).
+@@ 875e30cb
+Trois fois en trois versets, le verbe du nom — *shāmaʿ* — vient de passer : ==nous n'avons pas entendu, vous n'avez pas entendu, il entendait==. Puis c'est celui qui s'appelle « il a entendu » qu'on lie. Le texte ne relie pas les deux. L'oreille peut les entendre ensemble.
+@@ ddd9ffcf
+Rentré en [[Kenaʿan|Kənaʿan]], le père le compte parmi ses pertes, avec les mots mêmes qui disaient la disparition de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] : « *Yōséf n'est plus là, et Shimʿōn n'est plus là* » — *ʾénènnū*, il n'est pas là (42:36). On ne le fait sortir que lorsque ses frères reviennent avec [[Binyamin-fils-de-Yaʿaqov|Binyāmīn]] (43:23).
+@@ f9f11b67
+## La parole du père
+@@ 045d6899
+À la fin, Yaʿăqov les met ensemble, lui et Léwī : « *Shimʿōn et Léwī, des frères* » — et ce qu'ils tiennent en main, il l'appelle des **kélīm** de violence (*Genèse* 49:5). Il refuse que sa **kāvōd** se joigne à leur **qāhāl**, et il conclut : « *je les partagerai en Yaʿăqov, je les disperserai en Yisřāʾél* » (49:6-7).
+@@ fac0779d
+## La tribu dispersée
+@@ f02e41c7
+Regarde ce que devient la tribu qui sort de lui. Elle reçoit sa part ==à l'intérieur de celle de [[Yehudah|Yəhūdāh]]==, parce que le lot de Yəhūdāh était trop grand pour lui (*Josué* 19:1, 9) ; et quand Yəhūdāh monte combattre, il dit à Shimʿōn ==son frère== : « *monte avec moi dans mon lot* » (*Juges* 1:3).
+@@ 7c7825a7
+Les nombres vont dans le même sens. Au premier dénombrement du désert, la tribu compte cinquante-neuf mille trois cents hommes (*Nombres* 1:23) ; au second, vingt-deux mille deux cents (26:14). Entre les deux il y a Pəʿōř, et l'homme qui fait entrer une Midyanite dans le camp est un chef de maison de Shimʿōn (25:14). Le texte ne relie pas ce chiffre à cet homme.
+@@ dbf0f747
+Quand [[Moshèh]] dote les tribus avant de mourir, ==il ne nomme pas Shimʿōn== (*Deutéronome* 33) — lui qui, quelques chapitres plus tôt, l'avait placé parmi ceux qui se tiendraient sur le mont Gerizim pour doter le peuple (27:12). Et le **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]], dans la terre qu'il voit partagée de nouveau entre les tribus, lui rend ==une bande entière==, d'orient en occident, et une porte qui porte son nom, au midi de la ville (*Ézéchiel* 48:24-25, 33).
+@@ 872d521a
+Le même **shém**, porté par d'autres : [[Kéfāʾ]], qui s'appelait Shimʿōn ; [[Shimʿon-le-magicien|Shimʿōn, le magicien]] ; [[Shimʿon-appelé-Niger]] ; [[Shimʿon-le-tsaddiq|Shimʿōn, le tsaddīq]].
+@@ d47d5614
+[[Léʾāh]], qui donne le nom ; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le père ; [[Lewi-fils-de-Yaʿaqov|Léwī]], le frère d'armes ; [[Shekhem|Shəkhèm]] ; [[Yehudah|Yəhūdāh]], dont le lot enveloppe le sien.
+@@ b7ad7ad6
+**kélīm**, pour ce que son père dit de ses armes.
+@@ 6246dd5b
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y est écrit quarante-quatre fois. Quarante-trois sont pour lui ou pour sa tribu ; la dernière est pour un homme du temps d'ʿÈzřāʾ (*Esdras* 10:31).
+@@ 5732480d
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN29.htm), *Genèse* 29:33, pour la forme Συμεών.
+@@ 5e97f2cf
+- [Luuk van de Weghe, « Name Recall in the Synoptic Gospels », *New Testament Studies* 69](https://www.cambridge.org/core/product/9507AEED21DACD1E1AC096B5321699C5/core-reader), 2023. Il reprend le compte des noms juifs du pays entre 330 avant notre ère et 200 après, fait d'après le répertoire de Tal Ilan : Shimʿōn vient en tête, avec 243 hommes, devant Yōséf.
+@@ 7a37651f
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שמעון. Il rattache le nom à « entendre », comme le texte, et tient son sens premier pour incertain.
+@@@ fiche : Shimʿon-fils-de-Yehudah
+@@ 2f839807
+(*Shimʿōn* / שִׁמְעוֹן | *Sumeōn* / Συμεών). Ce nom hébreu, écrit en grec, vient du verbe *shāmaʿ*, entendre. Léʾāh l'avait donné à son deuxième fils, parce que **YHWH** l'avait entendue (*Genèse* 29:33).
+@@ f8f1fad0
+## Deux façons de l'écrire en grec
+@@ 1f3ac4d5
+Le grec connaît deux formes de ce nom. *Sumeōn* reste proche de l'hébreu. *Simōn* est plus courte et existait déjà comme nom grec. *Luc* emploie ici la première, celle des anciens.
+@@ 468ed517
+Ce Shimʿōn est le fils de [[Yehudah-fils-de-Yosef|Yəhūdāh]] et le père de [[Lewi-fils-de-Shimʿon|Léwī]] (*Luc* 3:29-30). Il aurait vécu au temps des rois de Yəhūdāh.
+@@ 962f9b4a
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Συμεών. L'hébreu donné ici est le nom qui se tient derrière.
+@@@ fiche : Shimʿon-frere-de-Yeshuaʿ
+@@ 6340bf8d
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Le grec transcrit un nom hébreu, tiré du verbe *shāmaʿ*, entendre.
+@@ 56098ae5
+## Cité par des voisins étonnés
+@@ 50f16fd0
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] revient dans la ville où il a grandi et parle à la synagogue. Les gens n'en reviennent pas. D'où lui vient cette sagesse ? Ils connaissent sa famille : sa mère [[Miryam-mère-de-Yeshuaʿ|Miřyām]], « *et ses frères, Yaʿăqov, Yōséf, Shimʿōn et Yəhūdāh* » (*Matthieu* 13:55).
+@@ 79b4726b
+*Marc* donne les quatre mêmes frères, et met Shimʿōn en dernier (*Marc* 6:3). Des sœurs sont mentionnées aussi, sans leurs noms. C'est tout ce qu'on sait de ce Shimʿōn. Aucun autre passage ne parle de lui par son nom.
+@@@ fiche : Shimʿon-le-Zele
+@@ 7f32590d
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). C'est un nom hébreu écrit à la grecque. Il vient de *shāmaʿ*, entendre. Dans la *Genèse*, Léʾāh nomme ainsi son fils parce que **YHWH** l'a entendue (*Genèse* 29:33).
+@@ f1b89382
+## Deux surnoms pour un seul mot
+@@ b620ba89
+Deux des Douze s'appellent Shimʿōn. L'un reçoit de Yéshūaʿ le nom de [[Kefaʾ|Kéfāʾ]]. L'autre est désigné par un surnom.
+@@ 11acb2bc
+*Matthieu* et *Marc* l'appellent *Kananaios*. Ce mot ne parle pas du pays de Kənaʿan. Il vient de l'araméen et veut dire « le zélé ». *Luc* le traduit en grec : « *celui qu'on appelait le Zélé* », *zēlōtēs* (*Luc* 6:15).
+@@ d2a5c957
+## Zélé pour quoi ?
+@@ 67f9d8eb
+On a plus tard appelé « zélotes » des hommes qui combattaient le pouvoir de Rōmē. Shimʿōn a-t-il été proche de gens comme eux ? Ou était-il simplement ardent à garder la loi de Moshèh ? Le texte ne l'explique pas.
+@@ bed8bd90
+Il est nommé vers la fin des listes. Chez *Matthieu*, il vient juste avant [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], celui qui livrera Yéshūaʿ (*Matthieu* 10:4). Dans la chambre haute de Yəřūshālayim, il est encore là, parmi les onze qui restent (*Actes* 1:13).
+@@@ fiche : Shimʿon-le-lepreux
+@@ de62725e
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). C'est un nom hébreu en lettres grecques. Il vient de *shāmaʿ*, entendre.
+@@ 7faa4d4c
+## Du parfum dans sa maison
+@@ ded1253c
+Quelques jours avant sa mort, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mange à Béth-ʿAnyāh, « *dans la maison de Shimʿōn le lépreux* » (*Marc* 14:3). Shimʿōn avait sans doute été guéri : un lépreux vivait à l'écart et ne recevait personne. Le récit ne l'explique pas.
+@@ b8332d83
+Une femme entre, brise un flacon de parfum très cher et le verse sur la tête de Yéshūaʿ. Certains s'indignent de ce gaspillage. Yéshūaʿ la défend. De Shimʿōn, on n'entend pas un mot.
+@@ 838b793c
+## L'autre repas
+@@ e8369521
+*Luc* raconte un repas qui ressemble à celui-là, chez un Shimʿōn qui est un *Farisaios*, membre d'un groupe très attaché à la loi. Une femme mal vue de la ville pleure sur les pieds de Yéshūaʿ et y met du parfum. Shimʿōn se dit qu'un **nāvīʾ** saurait qui elle est.
+@@ f8ad7f40
+Yéshūaʿ lui parle de deux hommes à qui l'on remet leur dette, une grande et une petite. Lequel aimera le plus ? « *Celui à qui il a remis le plus, je suppose* », dit Shimʿōn (*Luc* 7:43). Alors Yéshūaʿ compare : « *Tu ne m'as pas donné d'eau pour les pieds* », elle les a mouillés de ses larmes (*Luc* 7:44).
+@@ a6dab7de
+Est-ce le même Shimʿōn ? *Luc* ne parle ni de lèpre ni de Béth-ʿAnyāh, et place la scène bien plus tôt. Le texte ne permet pas de l'affirmer.
+@@@ fiche : Shimʿon-le-magicien
+@@ d8485a67
+Le grec l'appelle Σίμων, la forme qu'il donne à [[Kéfāʾ]] et à la plupart des Shimʿōn de la *Bəřīth Ḥădāshāh*. C'est ==le même **shém**== que celui du fils de [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), de *shāmaʿ*, entendre : ==**YHWH** a entendu==. La scène où il est donné pour la première fois est celle de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn fils de Yaʿăqov]].
+@@ 597f4b84
+Une réserve, parce que le texte la laisse ouverte : Σίμων est aussi un nom grec, et rien ne dit lequel des deux sa famille lui avait donné. L'ONT le range sous le nom hébreu, comme les autres Σίμων.
+@@ 411d6c6f
+Le texte le distingue par ce qu'il fait : il est *mageuōn*, ==celui qui pratique la magie==.
+@@ 578cefe8
+## Le magicien de Shoməřōn
+@@ 1d2f3f20
+Avant que *Filippos* (Philippe) vienne annoncer dans la ville de [[Shomron|Shoməřōn]], un homme y pratique la magie depuis longtemps, et tient le peuple dans la stupeur. Tous, du plus petit au plus grand, disent de lui : ==c'est la puissance d'**ʾĔlohīm**, celle qu'on appelle la Grande== (*Actes des apôtres* 8:9-11). Quand les gens de la ville se font immerger, ==il croit lui aussi==, se fait immerger, et ne quitte plus *Filippos*, stupéfait à son tour des signes qu'il voit (8:13).
+@@ 7ee500a5
+Puis [[Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] descendent de [[Yerushalayim|Yəřūshālayim]]. Ils posent les mains sur ceux qui ont été immergés, et la **Řūaḥ ha-Qodèsh** leur est donnée. Il le voit, et il leur offre de l'argent : « *donnez-moi aussi ce pouvoir* » (8:14-19).
+@@ 153fe9d4
+Kéfāʾ lui répond : « *que ton argent périsse avec toi* » — car ==le don d'**ʾĔlohīm** ne s'acquiert pas avec de l'argent== (8:20). Son **lév**, lui dit-il, n'est pas droit devant **ʾĔlohīm**, et il l'appelle à la **təshūvāh** (8:21-22).
+@@ 5469c22b
+Il ne se défend pas. Il demande seulement : « *priez vous-mêmes pour moi* », afin que rien de ce qu'on vient de dire ne lui arrive (8:24). ==Et le texte s'arrête là.== Il ne dit pas ce qu'il devient.
+@@ 5321c103
+## Ce qu'on a raconté après
+@@ 374bd60d
+Un siècle plus tard, Justin, né lui aussi dans la région de [[Shomron|Shoməřōn]], écrit à l'empereur. Il dit que Shimʿōn venait d'un village appelé *Gitto*, qu'il était allé à Rome sous l'empereur Claude, et qu'on l'y avait honoré comme un dieu. C'est ==une tradition==, et les *Actes* n'en disent rien.
+@@ b642bb02
+Le même **shém**, porté par d'autres : [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, fils de Yaʿăqov]], le premier ; [[Kéfāʾ]], qui lui répond ; [[Shimʿon-appelé-Niger]] ; [[Shimʿon-le-tsaddiq|Shimʿōn, le tsaddīq]].
+@@ b90c7723
+[[Shomron|Shoməřōn]], où il pratique la magie. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], qui descend avec Kéfāʾ.
+@@ 2f5c810e
+**Řūaḥ ha-Qodèsh**, ce qu'il voulait acheter le pouvoir de donner. **lév** et **təshūvāh**, pour ce que Kéfāʾ lui dit.
+@@ 3bc7c152
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition de la Society of Biblical Literature (SBLGNT, 2010), *Actes des apôtres* 8:9-24. Le nom, Σίμων, y paraît quatre fois : aux versets 9, 13, 18 et 24.
+@@ a7d04683
+- [Justin, *Première Apologie*, chapitre 26](https://www.earlychristianwritings.com/text/justinmartyr-firstapology.html), vers le milieu du deuxième siècle : le village de *Gitto*, la venue à Rome sous Claude, les honneurs divins.
+@@ de836c32
+Cet homme ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Σίμων. Les dictionnaires rangent le nom sous le numéro 8095, celui du fils de Yaʿăqov : c'est lui, et la tribu qui sort de lui, que le témoin nomme sous ce numéro.
+@@@ fiche : Shimʿon-le-tanneur
+@@ 15fa7dd9
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Le texte grec écrit ce nom hébreu à la grecque. Il vient du verbe *shāmaʿ*, entendre. Léʾāh appelle ainsi un de ses fils parce que **YHWH** l'a entendue (*Genèse* 29:33).
+@@ d1a62c8c
+## Une maison au bord de la mer
+@@ 072b95f4
+Shimʿōn vit à Yāfō, un port. Il est tanneur : il travaille les peaux des bêtes pour en faire du cuir. Sa maison est tout près de l'eau (*Actes* 10:6).
+@@ b1155fe7
+[[Kefaʾ|Kéfāʾ]] loge chez lui « *de nombreux jours* », après avoir relevé une disciple de la ville qui venait de mourir (*Actes* 9:43). Kéfāʾ s'appelle aussi Shimʿōn. Le texte précise donc à chaque fois : chez Shimʿōn le tanneur.
+@@ 696f2942
+## Ce qui se passe sur son toit
+@@ cabfdd76
+Vers midi, Kéfāʾ monte sur le toit de la maison pour prier. Il a faim, et on lui prépare à manger. Il voit alors descendre du ciel une grande toile pleine d'animaux de toutes sortes, et une voix lui dit d'en manger (*Actes* 10:9-13).
+@@ c7d34e43
+Pendant qu'il se demande ce que cela veut dire, des hommes appellent à la porte. Ils ont cherché dans la ville la maison de Shimʿōn (*Actes* 10:17). C'est [[Kornelios|Kornēlios]], un centurion romain, qui les envoie. Ils passent la nuit là, et Kéfāʾ part avec eux le lendemain. De l'hôte lui-même, on n'entend pas une parole.

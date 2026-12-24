@@ -1,0 +1,1292 @@
+@@@ fiche : Reʿu
+@@ 00158322
+(*Řəʿū* / רְעוּ). On y entend *řéaʿ* (רֵעַ), ==le compagnon==, celui qui marche à côté. Ce serait peut-être la moitié d'un nom plus long, Řəʿūʾél, « compagnon d'**ʾÉl** ».
+@@ 1b34cbd8
+Ce n'est qu'une possibilité. D'autres ont pensé à un nom de dieu, ou à un peuple araméen, les *Ruʾua*, installés le long de l'Euphrate et du Tigre. ==Le texte ne l'explique pas.==
+@@ 64f389a4
+Il est fils de [[Pèlèg]] et père de [[Serug|Səřūg]]. Le texte lui donne trente-deux ans, puis deux cent sept (*Genèse* 11:20-21). Il vit, il a des fils et des filles, et la ligne continue vers [[ʾAvřām]].
+@@ 205562b6
+## L'escalier des années
+@@ b943e9bf
+Mets les âges bout à bout, et tu vois la vie raccourcir. ==Elle descend par marches== :
+@@ b12fed91
+- [[Shem-fils-de-Noaḥ|Shém]] vit 600 ans ;
+@@ b1900599
+- [[ʾAřpakhshad]], [[Shelaḥ|Shèlaḥ]] et [[ʿÉvèř]], entre 433 et 464 ans ;
+@@ 6ee68e85
+- [[Pèlèg]] et Řəʿū, 239 ans chacun ;
+@@ 63f4bedb
+- [[Serug|Səřūg]], 230 ans ;
+@@ 460fe3e8
+- [[Naḥor-fils-de-Serug|Nāḥōř]], 148 ans.
+@@ b7213952
+La marche la plus haute est juste avant lui, entre [[ʿÉvèř]] et [[Pèlèg]]. D'un coup, la vie perd la moitié de sa longueur. Le texte donne les nombres et ne dit pas pourquoi.
+@@ 0a0f8486
+Sa ligne : [[Pèlèg]] son père, [[Serug|Səřūg]] son fils, puis [[Naḥor-fils-de-Serug|Nāḥōř]], [[Tèřaḥ]] et [[ʾAvřām]].
+@@ f9ef098e
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cinq fois. Les totaux sont des additions faites sur *Genèse* 11:10-25.
+@@ c48e1cb4
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 232 : le nom abrégé, le nom de dieu et le peuple des *Ruʾua*, trois hypothèses.
+@@ 9b47ed3d
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רְעוּ : un nom propre, peut-être celui d'un dieu.
+@@@ fiche : Reʿuʾel-fils-d-ʿEsaw
+@@ b0cbf4c7
+(*Řəʿūʾél* / רְעוּאֵל). « Ami de **ʾÉl** ». **ʾÉl** est un nom de Dieu.
+@@ 2f025192
+## Petit-fils de deux frères
+@@ fcca54bb
+Řəʿūʾél est le fils de [[ʾEdom|ʿÉsāw]] et de la fille de Yishmāʿéʾl. Le livre appelle cette femme [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] dans un passage, Bāsəmath dans un autre (*Genèse* 28:9 ; 36:4).
+@@ 43cc1941
+Ses deux grands-pères sont donc Yitsḥāq et Yishmāʿéʾl, les fils d'ʾAvřāhām. Enfants, ils avaient été séparés. Leurs familles se retrouvent en lui.
+@@ feebba3d
+## Quatre fils, quatre chefs
+@@ 84b1f058
+Il a quatre garçons : [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] et [[Mizzah|Mizzāh]] (*Genèse* 36:13). Aucun ne reste sans rang : tous les quatre sont chefs au pays d'ʾÈdōm (*Genèse* 36:17). De lui-même, le texte ne raconte rien.
+@@ c7a34bbf
+Son nom reparaît au temps de Moshèh. À Midyān, le père des sept filles que Moshèh aide près du puits s'appelle aussi Řəʿūʾél (*Exode* 2:18). C'est un autre homme.
+@@@ fiche : Reʿuʾel-fils-de-Yivniyyah
+@@ 7f7bfaa0
+## Un nom connu avant lui
+@@ 005a4054
+Řəʿūʾél est de la tribu de Binyāmin. Il est le fils de [[Yivniyyah|Yivniyyāh]] et le père de [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]]. Son petit-fils habite Yəřūshālayim (*1 Chroniques* 9:8).
+@@ 74e9c791
+D'autres peuples employaient ce nom. [[Reʿuʾel-fils-d-ʿEsaw|Un fils de ʿÉsāw]] s'appelait ainsi (*Genèse* 36:4). Au pays de Midyān, c'est aussi le nom de l'homme qui accueillit Moshèh, après sa fuite de Mitsřayim (*Exode* 2:18).
+@@@ fiche : Reḥavyah
+@@ a74a0b6e
+(*Řəḥavyāh* / רְחַבְיָה) veut dire « Yāh a mis au large », il a donné de l'espace. Yāh est une forme courte de **YHWH**.
+@@ 0122eb1d
+## Fils unique
+@@ 5d3d6a37
+[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], le second fils de Moshèh, n'a qu'un fils : Řəḥavyāh. Le livre insiste : « *ʾĔlīʿèzèř n'eut pas d'autres fils, mais les fils de Řəḥavyāh furent très nombreux* » (*1 Chroniques* 23:17). ==Toute une branche de la famille de Moshèh passe par un seul enfant.==
+@@ 70e8ca43
+## Ceux qui viennent après lui
+@@ bb93427e
+Quand on répartit le service entre les Ləwiyyim, le chef des fils de Řəḥavyāh s'appelle Yishshiyyāh (*1 Chroniques* 24:21).
+@@ b0d85fea
+Une autre liste suit sa descendance jusqu'au temps de [[Dawid|Dāwid]] : Yəshaʿyāhū, [[Yoram-fils-de-Yeshaʿyahu|Yořām]], [[Zikhri-fils-de-Yoram|Zikhřī]], puis [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Chroniques* 26:25). Ce dernier garde les objets de valeur pris à la guerre et donnés à **YHWH** par Dāwid et ses chefs (*1 Chroniques* 26:26-27).
+@@@ fiche : Reḥavʿam
+@@ 5ec38b0e
+(*Řəḥavʿām* / רְחַבְעָם). Le nom veut dire « le peuple s'est élargi ». Son règne commence pourtant par la perte de presque tout le peuple.
+@@ 3e23a3a1
+## « Allège notre charge »
+@@ a21df693
+[[Shelomoh|Shəlomoh]] est mort. Son fils Řəḥavʿām a quarante et un ans. Il se rend à Shəkhèm, où tout Yisřāʾél est venu le faire **mèlèkh**.
+@@ 0e9e1f8d
+Le peuple pose une condition. Shəlomoh leur a imposé de durs travaux : « *Ton père a rendu notre joug pénible* ». Qu'il l'allège, et ils le serviront (*1 Rois* 12:4). Un joug est la pièce de bois qu'on met sur le cou des bœufs. Řəḥavʿām demande trois jours.
+@@ dac45bfc
+Il interroge d'abord les anciens, qui conseillaient son père. Réponds-leur avec de **tōv** paroles, disent-ils, avec bonté, et ils seront à toi pour toujours. Puis il interroge les jeunes gens avec qui il a grandi. Ceux-là lui soufflent de répondre plus fort.
+@@ 6b8ae7e2
+## « Moi, avec des scorpions »
+@@ e0339af0
+Le troisième jour, [[Yarovʿam|Yāřovʿām]] et le peuple reviennent. Řəḥavʿām parle comme les jeunes gens : « *Mon père vous a corrigés avec des fouets, moi, je vous corrigerai avec des scorpions* » (*1 Rois* 12:14).
+@@ 1050ce0c
+La réponse est immédiate : « *Quelle part avons-nous en Dāwid ? À tes tentes, Yisřāʾél !* » (*1 Rois* 12:16). Et chacun rentre chez soi.
+@@ 333245fe
+Řəḥavʿām leur envoie [[ʾAdoram|ʾĂdořām]], le chef des travaux forcés. On le tue à coups de pierres. ==Le **mèlèkh** saute sur son char et s'enfuit à Yəřūshālayim.== Il ne lui reste que Yəhūdāh, avec Binyāmin. Le récit ajoute que cela venait de **YHWH**, qui l'avait annoncé à Yāřovʿām.
+@@ 2f3b9cf2
+## Une guerre arrêtée d'un mot
+@@ 38173a32
+Il rassemble cent quatre-vingt mille hommes pour reprendre ce qu'il a perdu. Un homme de **ʾĔlohīm**, [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh]], vient lui dire de ne pas se battre contre ses frères. Řəḥavʿām écoute, et tous rentrent chez eux (*1 Rois* 12:24).
+@@ ad987966
+Il fortifie alors quinze villes, dont Béth Lèḥèm et Ḥèvřōn. Il y met des chefs, des vivres et des armes (*2 Chroniques* 11:5-12). Il a dix-huit femmes et soixante concubines. Celle qu'il aime le plus est [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. Il prépare son fils [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] à régner après lui.
+@@ d431d7fd
+## Des boucliers de bronze
+@@ 766c3a17
+La cinquième année, [[Shishaq|Shīshaq]], roi de Mitsřayim, monte contre Yəřūshālayim. Il emporte les trésors et les boucliers d'or de Shəlomoh.
+@@ 01ceaab2
+Řəḥavʿām en fait faire d'autres, en bronze. Quand il va à la maison de **YHWH**, les gardes les portent devant lui, puis ils les rangent dans leur salle (*1 Rois* 14:27-28).
+@@ 348c28a7
+Il règne dix-sept ans. *2 Chroniques* le juge en une phrase : il fit le **řaʿ**, « *car il n'avait pas affermi son **lév** pour chercher **YHWH*** » (*2 Chroniques* 12:14). Son nom est aussi dans la liste des ancêtres de Yéshūaʿ (*Matthieu* 1:7).
+@@ 20f6c987
+Ses femmes : [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] et [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]].
+@@@ fiche : Reḥov-Lewi-qui-scelle-l-engagement
+@@ add40867
+(*Řəḥōv* / רְחוֹב) est un mot hébreu courant : la place, l'endroit large d'une ville. C'est sur une *řəḥōv* de Yəřūshālayim que ʿÈzřāʾ lit la *tōřāh* à tout le peuple (*Néhémie* 8:1).
+@@ aec096ad
+## Un nom, un sceau
+@@ 8bf50bc7
+Řəḥōv n'est connu que par son sceau. Il est le dixième des Ləwiyyim engagés par écrit, entre [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] et [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] (*Néhémie* 10:12 (10:11)).
+@@ 662001a4
+Longtemps avant, un autre [[Reḥov-pere-de-Hadadʿezer|Řəḥōv]] avait pour fils Hădadʿèzèř, un **mèlèkh** que Dāwid a battu (*2 Samuel* 8:3). Le Léwī et cet homme du pays d'ʾĂřām n'ont que le nom en commun.
+@@@ fiche : Reḥov-pere-de-Hadadʿezer
+@@ 0bbf635d
+(*Řəḥov* / רְחֹב). Le même mot désigne en hébreu un endroit large : une place, une grande rue.
+@@ d86d2e67
+## Le père d'un ennemi
+@@ 88e91b34
+Řəḥov n'est cité que pour présenter son fils, [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** de Tsōvāh en pays d'ʾĂřām. [[Dawid|Dāwid]] bat ce fils et garde son butin pour **YHWH** (*2 Samuel* 8:3 ; *2 Samuel* 8:12).
+@@ 8abe3ea2
+Le texte ne dit pas si Řəḥov a régné avant lui. Son nom est aussi celui d'un pays voisin : deux chapitres plus loin, on parle des ʾĂřām de Béth Řəḥōv, « la maison de Řəḥōv » (*2 Samuel* 10:6). Rien n'indique s'il y a un lien.
+@@@ fiche : Reḥovot-ʿIr
+@@ 40084684
+*ře-ḥo-VOTH ʿIŘ* — on appuie sur les syllabes en majuscules.
+@@ fb2f1b28
+(*Řəḥovoth ʿĪř* / רְחֹבֹת עִיר) veut dire, mot à mot, ==« les places de la ville »==. Une *řəḥōv* est un grand espace ouvert, souvent près de la porte. On s'y réunit, on y discute, les enfants y jouent (*Zacharie* 8:5).
+@@ 1d4b6301
+Est-ce vraiment le nom d'une ville ? On en discute. Aucun texte assyrien ne connaît une ville qui s'appelle ainsi. Mais les Assyriens avaient le même mot, *rebītu*, « la place, la grande rue ». Et ils parlent de la *rebīt Ninua*, « les places de Ninive ».
+@@ 4d74517c
+## La rue du triomphe
+@@ acb41eac
+L'une de ces inscriptions fait frissonner. Le roi Assarhaddon raconte qu'il a traversé la grande rue de Ninive avec des chanteurs et des harpes. Au cou des nobles vaincus, il avait pendu les têtes de leurs rois.
+@@ 4ca05bc9
+Des savants pensent donc que *Genèse* 10:11 parle d'un quartier de [[Ninweh|Nīnəwéh]]. D'autres hésitent : pourquoi compter un quartier parmi les grandes fondations ? ==Le texte pose le nom entre [[Ninweh|Nīnəwéh]] et [[Kelaḥ|Kèlaḥ]], et ne dit rien de plus.==
+@@ 5846b3a8
+## D'autres places
+@@ 6d74aacc
+Le même mot nomme aussi un puits. Les bergers se disputaient chaque trou d'eau, et [[Yitsḥaq|Yitsḥāq]] en creusait un nouveau plus loin. Au troisième, plus de dispute. Il l'appelle *Řəḥovōth* : « *car maintenant **YHWH** nous a mis au large* » (*Genèse* 26:22).
+@@ 3f5d25aa
+Les villes nommées avec elle : [[Ninweh|Nīnəwéh]], [[Kelaḥ|Kèlaḥ]] et [[Resen|Řèsèn]], en [[ʾAssur|ʾAshshūř]].
+@@ 506a8590
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Ce nom double n'y paraît qu'une fois, en *Genèse* 10:11.
+@@ a7fb5bae
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée רְחוֹב : la place, près de la porte, et ce qu'on y faisait.
+@@ d5347bdf
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume R, 1999, page 320, à l'entrée *rebītu* : *rebīt Ninua* chez Sargon et chez Assarhaddon, avec le récit du défilé.
+@@ dd1b4efd
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/R/rehoboth-ir.html), éd. James Orr, 1939, à l'article « Rehoboth-Ir » : le rapprochement avec Ninive, et ses difficultés.
+@@ 845b048d
+==Deux mots, deux numéros== — un composé, comme **YHWH ʾĔlohīm** et
+@@ 21a1f550
+**bāsāř ʾèḥād**. Le témoin ne les unit pas : chacun porte le sien, sans
+@@ cf686b4f
+la marque `+` qui dirait qu'un nom se continue. *Bə-řéʾshīth 10:11* :
+@@ 49d57ace
+    רְחֹבֹת[7344] עִיר[5892 b]
+@@@ fiche : Reḥum-chef-du-peuple-sous-Neḥemyah
+@@ 2a4338ed
+## Quatre Řəḥūm
+@@ 1be42f8a
+Řəḥūm est le trente-sixième des chefs du peuple, devant [[Ḥashavnah|Ḥăshavnāh]] (*Néhémie* 10:26 (10:25)).
+@@ 17741370
+Les trois autres sont de la même grande période, celle des rois de Perse. [[Reḥum-revenu-avec-Zerubbavel|L'un]] revient de Bāvèl avec Zəřubbāvèl (*Esdras* 2:2). [[Reḥum-fils-de-Bani|Un autre]], un Léwī, répare la muraille (*Néhémie* 3:17). [[Reḥum-qui-ecrit-contre-Yerushalayim|Le dernier]] est un officier du **mèlèkh** : il écrit une lettre contre Yəřūshālayim (*Esdras* 4:8). Le chef de l'engagement n'est relié à aucun d'eux.
+@@@ fiche : Reḥum-fils-de-Bani
+@@ 81fcceba
+## Un Léwī au mur
+@@ f561f89d
+Řəḥūm est de la tribu de Léwī. Ses frères et lui servent d'habitude au Temple. Ici, ils réparent un morceau de la muraille, après la part qui longe les tombeaux de Dāwid (*Néhémie* 3:17). Leur voisin est [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]], un chef venu de Qəʿīlāh. Un [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] signe plus tard l'engagement à suivre la Tōřāh, mais parmi les chefs du peuple, et non parmi les Ləwiyyim (*Néhémie* 10:26 (10:25)). C'est donc sans doute un autre.
+@@@ fiche : Reḥum-qui-ecrit-contre-Yerushalayim
+@@ 6d560cde
+(*Řəḥūm* / רְחוּם). Le nom veut peut-être dire « compassion ». D'autres Řəḥūm sont des hommes de Yisřāʾél. Celui-ci sert le roi de Pāřās.
+@@ 985e48f0
+## Celui qui donne les ordres
+@@ 1b5dcf87
+Řəḥūm porte un titre araméen, *bəʿél təʿém* : le maître du décret. C'est lui qui fait appliquer les ordres du **mèlèkh** à Shoməřōn. Autour de lui vivent des gens venus de partout, de Bāvèl, de Shūshan, de ʿÉlām, qu'un roi a installés là autrefois.
+@@ 1336c321
+Avec [[Shimshay]], le scribe, il envoie une lettre à [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. Il y appelle Yəřūshālayim « *la ville rebelle et mauvaise* » (*Esdras* 4:12). Il prévient : si ses murs sont finis, le roi n'aura bientôt plus rien de ce côté du fleuve.
+@@ c573d5e1
+## Ils partent en hâte
+@@ e8d25307
+La réponse arrive. Elle est adressée à Řəḥūm le premier, et elle lui donne raison : que ces hommes cessent de bâtir.
+@@ 56ea0d60
+On la lit devant lui. ==Alors lui et ses compagnons vont « *en hâte* » à Yəřūshālayim== et arrêtent les travaux « *par la force et la puissance* » (*Esdras* 4:23). Après cela, la Bible ne parle plus de lui.
+@@@ fiche : Reḥum-revenu-avec-Zerubbavel
+@@ 77052bd5
+## En tête du convoi
+@@ 2f8f2974
+Řəḥūm est l'avant-dernier des onze hommes nommés en tête du premier retour de Bāvèl, avec [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2). Dans la copie de *Néhémie*, son nom a perdu sa première lettre pour une autre : on lit Nəḥūm (*Néhémie* 7:7).
+@@ 59f59c2e
+## Un kohén du même nom
+@@ cc2e7bdc
+Une autre liste donne les chefs des **kohănīm**, ceux qui servent au sanctuaire, montés eux aussi avec Zəřubbāvèl. On y trouve un Řəḥūm, entre Shəkhanyāh et Məřémōth (*Néhémie* 12:3). Est-ce le même homme ? C'est possible. Le texte ne le dit pas.
+@@ a3bcbab5
+La génération suivante ouvre une autre question. Quand le livre reprend ces familles une par une, on attend Řəḥūm. On lit Ḥāřim, avec [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] pour chef (*Néhémie* 12:15). En hébreu, les deux noms ont les mêmes lettres, רחם et חרם. ==Les deux premières ont changé de place.== Ḥāřim est aussi le nom qu'on lit parmi les **kohănīm** qui signent un engagement au temps de Nəḥèmyāh (*Néhémie* 10:6 (10:5)). La famille s'appelait donc peut-être Ḥāřim, et Řəḥūm serait une erreur de copie.
+@@@ fiche : Rifat
+@@ 99d5a7d5
+(*Řīfath* / רִיפַת) est le deuxième fils de [[Gomer|Gomèř]]. Flavius Josèphe y voyait les Paphlagons, un peuple du bord de la mer Noire, au septentrion de la Turquie d'aujourd'hui. D'autres ont pensé à une rivière du même bord de mer, ou à des montagnes lointaines. ==Rien n'est sûr.==
+@@ 583a5325
+## Une lettre qui glisse
+@@ ce220138
+Ouvre maintenant *1 Chroniques* 1:6. La même famille, le même ordre, mais le deuxième frère s'appelle *Dīfath*.
+@@ 57d0ad60
+Regarde les deux premières lettres : ר et ד. La première, *řésh*, est arrondie. La seconde, *dālèt*, a un petit coin. ==Un trait de plume les sépare.== À force de recopier, une main a pris l'une pour l'autre.
+@@ 735c9374
+Une trentaine de manuscrits hébreux et la traduction grecque lisent *Řīfath* dans les deux livres. C'est donc sans doute la bonne lecture. La même confusion est arrivée à un autre nom de cette liste, [[Dodanim|Dodānīm]].
+@@ 6596ba84
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Il écrit *Řīfath* en *Genèse* 10:3 et *Dīfath* en *1 Chroniques* 1:6.
+@@ 10e899e9
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les descendants de Riphath « *sont maintenant appelés Paphlagoniens* ».
+@@ 013cf2b2
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Riphath), éditions Zondervan, à l'article « Riphath » : la trentaine de manuscrits qui portent *Řīfath* dans les *Chroniques*, et les autres identifications proposées.
+@@@ fiche : Rimmon
+@@ 5e5e4610
+(*Řimmōn* / רִמּוֹן). Le nom veut dire « grenade », le fruit. Des villages le portent aussi, et c'est encore le nom d'un dieu d'ʾĂřām.
+@@ 1ea2f738
+## Un homme de Bəʾéřōth
+@@ 54a2c248
+Řimmōn habite Bəʾéřōth, ou en est originaire. La ville est comptée dans la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], mais ses premiers habitants étaient d'un autre peuple : ils avaient conclu un accord avec Yəhōshuaʿ, avec ceux de Givʿōn (*Josué* 9:17). Le récit précise qu'ils se sont enfuis à Gittāyim et qu'ils y vivent en étrangers (*2 Samuel* 4:3).
+@@ 590641fb
+## Le père de deux meurtriers
+@@ 599747f3
+Ses fils, [[Baʿanah-fils-de-Rimmon|Baʿănāh]] et [[Rekhav-fils-de-Rimmon|Řékhāv]], tuent ʾĪsh-Boshèth, le fils de Shāʾūl, pendant son sommeil. Dāwid les fait mettre à mort. En leur parlant, il les appelle « *fils de Řimmōn, de Bəʾéřōth* » (*2 Samuel* 4:9). Le nom du père reste ainsi lié à leur crime. On ne sait pas ce que lui-même en a su.
+@@@ fiche : Rinnah
+@@ 5bc2a040
+(*Řinnāh* / רִנָּה). Le mot désigne un cri, le plus souvent un cri de joie : « *le soir, les pleurs s'installent, et au matin, la řinnāh* » (*Psaumes* 30:6 (30:5)).
+@@ 4489060a
+## Le deuxième fils de Shīmōn
+@@ 6afd261a
+Řinnāh est nommé après [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], parmi les fils de [[Shimon|Shīmōn]] (*1 Chroniques* 4:20). Les deux mots qui suivent, *bèn Ḥānān*, posent une question. On en fait souvent un troisième frère. On peut aussi les lire « fils de Ḥānān » et les rattacher à Řinnāh. Son père serait alors Ḥānān, et Shīmōn un ancêtre.
+@@@ fiche : Ritspah
+@@ 3fc9135c
+(*Řitspāh* / רִצְפָּה). Le même mot désigne une pierre brûlante, comme celle qu'on prend sur l'autel dans *Ésaïe* 6:6. Il désigne aussi un sol pavé. On ne sait pas lequel des deux sens a donné ce nom.
+@@ 61cc7607
+## Une femme dont on se dispute
+@@ 37bd4d77
+Řitspāh est la concubine de [[Shaʾul-fils-de-Qish|Shāʾūl]], une compagne de rang inférieur à celui d'une épouse. Après la mort du **mèlèkh**, son fils ʾĪsh-Boshèth accuse ʾAvnéř, le chef de l'armée, d'être allé vers elle (*2 Samuel* 3:7). ʾAvnéř se fâche et change de camp. Personne ne demande à Řitspāh ce qui s'est passé.
+@@ 226e6c81
+## Sept hommes livrés
+@@ 6ce14805
+Sous Dāwid, la famine dure trois ans. **YHWH** en donne la cause : Shāʾūl a fait mourir des gens de Givʿōn. Les survivants réclament sept hommes de sa famille. Dāwid leur livre les deux fils de Řitspāh, [[ʾArmoni|ʾAřmonī]] et [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]], avec cinq petits-fils de Shāʾūl. On les exécute sur la montagne, au début de la moisson de l'orge.
+@@ dbd42b20
+## La veille sur le rocher
+@@ 98aaf988
+Řitspāh prend une toile de sac, l'étend sur le rocher et reste là. ==Le jour, elle chasse les oiseaux ; la nuit, les bêtes sauvages.== Elle tient jusqu'à ce que la pluie tombe enfin sur les corps (*2 Samuel* 21:10).
+@@ fabfcba4
+On le rapporte à [[Dawid|Dāwid]]. Il fait alors chercher les os de Shāʾūl et de Yəhōnāthān, et l'on recueille ceux des sept hommes. Les os du **mèlèkh** et de son fils sont enterrés dans la tombe de leur famille.
+@@@ fiche : Ritsyaʾ
+@@ 0574fbd9
+(*Řitsyāʾ* / רִצְיָא). Le nom se rattache au verbe *řātsāh*, « prendre plaisir à ».
+@@ 8c3a012f
+## Le dernier nom d'ʾĀshéř
+@@ d0fbfbe1
+Řitsyāʾ est le dernier homme que la liste d'ʾĀshéř nomme (*1 Chroniques* 7:39). Son père y est appelé ʿUllāʾ ; c'est peut-être [[Shuʿal|Shūʿāl]]. Juste après, le livre fait le total de la tribu : des chefs, des combattants, 26 000 hommes (*1 Chroniques* 7:40). Puis il revient à Binyāmin.
+@@@ fiche : Rivay
+@@ 185b26b3
+(*Řīvay* / רִיבַי). Le nom ressemble au verbe *řīv*, « disputer, plaider une cause ». Son sens exact n'est pas sûr.
+@@ b5a7ab22
+## Père d'un des Trente
+@@ 3c2a8f9b
+Řīvay habite Givʿāh, sur la terre de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Son fils [[ʾIttay-fils-de-Rivay|ʾIttay]] entre dans la troupe d'élite de Dāwid (*2 Samuel* 23:29 ; *1 Chroniques* 11:31).
+@@ 39c6b621
+Givʿāh était la ville du roi Shāʾūl. Řīvay a donc pu le connaître, et voir ensuite son propre fils servir celui qui a pris sa place. Le texte n'en dit rien : il donne seulement le nom et la ville.
+@@@ fiche : Rode
+@@ b6fe1cb0
+(*Rodē* / Ῥόδη). C'est un nom grec : « rose », la fleur.
+@@ ca0b1fdf
+## Elle oublie d'ouvrir
+@@ a7bd60b1
+Rodē est une jeune servante, à Yəřūshālayim. La maison est pleine de disciples qui prient pour Kéfāʾ, en prison. On frappe à la porte. Elle va écouter qui est là (*Actes* 12:13).
+@@ ec47daab
+Elle reconnaît la voix de [[Kefaʾ|Kéfāʾ]]. ==De joie, elle n'ouvre pas : elle court annoncer qu'il est dehors.== « *Tu es folle* », lui dit-on. Elle insiste. Ils pensent alors à un **malʾākh**, un envoyé (*Actes* 12:15). Pendant ce temps, Kéfāʾ continue de frapper. On ouvre enfin : Rodē avait raison.
+@@ bb799083
+Ce nom ne nous vient que du grec du Nouveau Testament : Ῥόδη.
+@@@ fiche : Rohgah
+@@ 1d0ca7a0
+(*Řohgāh* / רָהְגָּה). On ne sait pas ce que ce nom veut dire.
+@@ 78943f50
+## Un nom qui a gêné les copistes
+@@ ed2af05a
+Řohgāh est le deuxième fils de [[Shomer-fils-de-Ḥever|Shōméř]], dans la tribu d'ʾĀshéř (*1 Chroniques* 7:34). Son nom ne ressemble à aucun autre. Les lettres écrites donnent une forme, et la tradition en fait lire une autre, un peu différente. La même chose arrive au nom de son frère [[Ḥubbah|Ḥubbāh]], juste après. Ce verset a été difficile à transmettre.
+@@@ fiche : Romamti-ʿEzer
+@@ 17da2b3f
+*řo-mam-TI ʿÈ-zèř* — on appuie sur les syllabes en majuscules.
+@@ 4db979ea
+(*Řomamtī ʿÈzèř* / רֹמַמְתִּי עֶזֶר) veut dire « j'ai élevé bien haut l'aide ».
+@@ 4dc3c368
+## Le tout dernier tour
+@@ 048dc430
+Son nom est fait de deux mots. C'est le seul dans ce cas parmi les fils de [[Heman-le-chanteur|Hémān]], où il est le dixième (*1 Chroniques* 25:4). Vingt-quatre groupes de chanteurs attendent de connaître leur place. Les noms sortent un à un. Le sien sort en dernier : « *le vingt-quatrième, pour Řōmamtī ʿĀzèř, ses fils et ses frères, douze* » (*1 Chroniques* 25:31). La liste des chanteurs s'arrête là.
+@@@ fiche : Roufos-fils-de-Shimʿon-de-Kurene
+@@ 6e65eb31
+(*Roufos* / Ῥοῦφος). C'est un nom latin, *Rufus*, écrit en lettres grecques : « le roux ».
+@@ ed8ac05a
+## Le Roufos de Rōmē ?
+@@ 5a338ef2
+Roufos est nommé une fois, avec son frère [[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]. Leur père est l'homme que les soldats ont obligé à porter la croix de Yéshūaʿ (*Marc* 15:21).
+@@ 77aa65da
+Un [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] paraît aussi dans la lettre que Shāʾūl envoie à Rōmē. Il le salue, avec « *sa mère et la mienne* » (*Romains* 16:13). Est-ce le même homme ? Rien ne le prouve. Le nom était très répandu chez les gens de langue latine.
+@@ d251222f
+Ce nom ne nous vient que du grec du Nouveau Testament : Ῥοῦφος.
+@@@ fiche : Roufos-que-Shaʾul-salue-à-Rome
+@@ aca3f15b
+(*Roufos* / Ῥοῦφος). C'est un nom latin écrit à la grecque. Il veut dire « le roux ».
+@@ 7eb298c4
+## Sa mère, « et la mienne »
+@@ 00a50c55
+« *Saluez Roufos, celui qui est choisi dans le Seigneur, et sa mère, qui est aussi la mienne* » (*Romains* 16:13). ==Une femme de Rōmē, dont on ne sait pas le nom, a donc été comme une mère pour Shāʾūl.== Il ne raconte ni où, ni comment.
+@@ 609d789d
+*Marc* 15:21 nomme un autre [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]], fils de Shimʿōn, l'homme qu'on force à porter la croix de Yéshūaʿ. Est-ce le même ? C'est possible, mais aucun des deux textes ne le dit, et le nom était courant.
+@@@ fiche : Roʾsh-fils-de-Binyamin
+@@ a31dabd1
+*ŘOSH* — une seule syllabe.
+@@ 78a5aac2
+(*Řoʾsh* / רֹאשׁ). Le nom veut dire « tête ». Le même mot désigne aussi un chef.
+@@ 2a21d91a
+## Dans la liste du départ
+@@ b79f80e9
+Řoʾsh est le septième des dix fils de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] qui descendent à Mitsřayim (*Genèse* 46:21). Ensuite, on ne trouve plus ce nom dans la tribu. Aucun clan ne le porte au bord du Yařdén (*Nombres* 26:38-41).
+@@ 2d26367a
+*1 Chroniques* 8:2 donne à Binyāmin un cinquième fils nommé Řāfāʾ. Certains y voient Řoʾsh sous un autre nom. Les deux commencent par la même lettre, et rien de plus ne permet de l'affirmer.
+@@@ fiche : Saf
+@@ c545ee8d
+*SAF* — une seule syllabe.
+@@ de46dacd
+(*Saf* / סַף). En hébreu, le mot *saf* désigne un seuil, ou un bassin. On ne sait pas si le nom vient de là.
+@@ 6cc8fbb7
+## Tué au combat
+@@ f33f36f6
+Saf est un guerrier des Pəlishtīm, de la descendance de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]]. Il meurt dans une bataille contre les hommes de Dāwid, frappé par [[Sibbekhay|Sibbəkhay]] (*2 Samuel* 21:18).
+@@ 15466818
+L'autre récit de ce combat change deux détails. L'homme s'y appelle *Sippay*, et l'on se bat à Gèzèř, non à Gōv (*1 Chroniques* 20:4). Il ajoute que les Pəlishtīm furent soumis.
+@@@ fiche : Sakhar
+@@ cf7b5ce7
+(*Sākhāř* / שָׂכָר) veut dire « salaire », ce qu'on donne à celui qui a travaillé.
+@@ 495a9ede
+## Le quatrième sur huit
+@@ d8722740
+Sākhāř est un des huit fils de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] (*1 Chroniques* 26:4). Un de ses frères plus jeunes s'appelle [[Yissakhar-fils-de-ʿOved-ʾEdom|Yissākhāř]], et l'on entend le même mot dans les deux noms. Ces hommes gardent les portes et les réserves de la maison de **YHWH**. Avec leurs fils et leurs frères, ils sont soixante-deux, des hommes solides, « *avec la force pour le service* » (*1 Chroniques* 26:8).
+@@@ fiche : Sakheyah
+@@ 13da86c8
+- *khe* : un *e* très bref, presque avalé.
+@@ b5cbf607
+(*Sākhəyāh* / שָׂכְיָה). On ne sait pas ce que ce nom veut dire. Il n'est écrit qu'une fois dans la Bible.
+@@ 6322f2c9
+Sākhəyāh est nommé entre [[Yeʿuts|Yəʿūts]] et [[Mirmah|Miřmāh]] (*1 Chroniques* 8:10). Leur père, de la tribu de Binyāmin, est installé dans la campagne de Mōʾāv. C'est là que ses fils grandissent, loin des villes de leur tribu. La liste les compte pourtant avec Binyāmin : la famille suit le père, où qu'il habite.
+@@@ fiche : Sallay
+@@ a255eddd
+(*Sallāy* / סַלָּי). On ne sait pas ce que ce nom veut dire.
+@@ 2a445b76
+## Neuf cent vingt-huit
+@@ 52454ca9
+Sallāy vient juste avant un nombre : 928. C'est le total des hommes de Binyāmin qui vivent à Yəřūshālayim au temps de Nəḥèmyāh (*Néhémie* 11:8). Ils sont presque deux fois plus nombreux que ceux de Pèřèts, de la tribu de Yəhūdāh, qui sont 468 (*Néhémie* 11:6).
+@@ 576c7345
+Le nom de Sallāy ressemble à celui de [[Salluʾ-descendant-de-Yoʿed|Salluʾ]], au verset d'avant. Il est collé à celui de [[Gabbay]], sans « et ». Le texte ne permet pas de savoir s'il s'agit de deux hommes ou d'un seul.
+@@@ fiche : Sallu
+@@ 38c76a08
+(*Sallū* / סַלּוּ). On ne sait pas ce que ce nom veut dire.
+@@ c0855702
+## Sallū ou Sallay
+@@ 52b0b376
+Sallū rentre de Bāvèl avec les premiers exilés. Il est chef d'une famille de **kohănīm**, les hommes qui servent au sanctuaire (*Néhémie* 12:7). Une génération passe, et la même famille est appelée *Sallay*. Son chef est alors [[Qallay]] (*Néhémie* 12:20). En hébreu, les deux formes ne diffèrent que par la fin. Il est probable qu'on parle bien de la même maison, puisqu'elle est à la même place dans les deux listes, juste avant [[ʿAmoq|ʿĀmōq]].
+@@@ fiche : Salluʾ-descendant-de-Yoʿed
+@@ 39615118
+(*Salluʾ* / סַלֻּא). On ne sait pas ce que ce nom veut dire.
+@@ 0d171ad5
+## Le premier de sa tribu dans la ville
+@@ dea1a404
+Yəřūshālayim a retrouvé ses murs, et il faut des gens pour y vivre. Salluʾ est de ceux qui l'habitent. ==Pour la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], c'est lui que la liste nomme d'abord==, avec sept ancêtres (*Néhémie* 11:7).
+@@ ea98921c
+Le livre des *Chroniques* donne une liste très proche. Elle cite un [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], fils de Məshullām lui aussi, mais avec d'autres ancêtres (*1 Chroniques* 9:7). C'est peut-être le même homme.
+@@@ fiche : Salluʾ-petit-fils-de-Hodawyah
+@@ 9a09a29c
+(*Sallūʾ* / סַלּוּא). On ne sait pas avec certitude ce que ce nom veut dire.
+@@ 6f8bce5d
+## Le premier de Binyāmin
+@@ 96ed0c5e
+Quand Yəřūshālayim se repeuple, après le retour de Bāvèl, la liste cite d'abord des gens de Yəhūdāh, puis ceux de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Sallūʾ ouvre ce second groupe, avec les noms de son père [[Meshullam-fils-de-Hodawyah|Məshullām]] et de son grand-père [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1 Chroniques* 9:7).
+@@ 363f1b9a
+Au total, ceux de sa tribu sont 956 dans la ville (*1 Chroniques* 9:9). *Néhémie* 11:7 commence aussi le groupe de Binyāmin par [[Salluʾ-descendant-de-Yoʿed|un Salluʾ]], sans doute le même.
+@@@ fiche : Salmaʾ-pere-de-Bet-Leḥem
+@@ d6328a9c
+(*Salmāʾ* / שַׂלְמָא). On ne sait pas avec certitude ce que ce nom veut dire. Il ressemble au mot *salmāh*, le manteau.
+@@ 3ae9d0d3
+## Deux Salmāʾ autour d'une même ville
+@@ bd5f897d
+Ce Salmāʾ est un fils de [[Ḥur-de-Yehudah|Ḥūř]]. Il est « *père de Béth Lèḥèm* », c'est-à-dire l'ancêtre ou le fondateur de la ville (*1 Chroniques* 2:51).
+@@ f885e490
+Or un autre [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]], dans le même chapitre, est le père de Boʿaz, un riche habitant de Béth Lèḥèm. Il ne faut pas les confondre : l'autre est fils de Naḥshōn. Plusieurs villages se disent issus de celui-ci, dont Nətofāh (*1 Chroniques* 2:54).
+@@@ fiche : Salmaʾ-pere-de-Boʿaz
+@@ 8e9c4214
+## Un nom, trois écritures
+@@ 0c06c6e9
+*1 Chroniques* 2:11 l'appelle Salmāʾ. Le livre de *Ruth* écrit Salmāh dans un verset, et Salmōn dans le suivant (*Ruth* 4:20-21). C'est bien le même homme : chaque fois, il est le fils de [[Naḥshon|Naḥshōn]] et le père de [[Boʿaz]].
+@@ dfd9cfdd
+Ces versets forment la liste qui mène à Dāwid. Elle clôt le livre de *Ruth*. Boʿaz a épousé Řūth, une étrangère, et leur fils [[ʿOved|ʿŌvéd]] sera le grand-père du roi. Salmāʾ est donc le père de Boʿaz, et l'arrière-arrière-grand-père de Dāwid.
+@@ 5336dfce
+## Une femme nommée bien plus tard
+@@ 6061d23f
+Les listes en hébreu ne disent pas avec qui Salmāʾ a eu ce fils. Un texte écrit en grec, des siècles après, donne un nom : [[Raḥav|Řāḥāv]] (*Matthieu* 1:5).
+@@ 01d0f69b
+On pense aussitôt à la femme de Yəřīḥō qui cacha les deux hommes envoyés par Yəhōshuaʿ. *Matthieu* ne donne aucune précision. ==Si c'est elle, Boʿaz aurait eu une mère étrangère avant d'épouser une étrangère.==
+@@@ fiche : Salome-fille-de-Herodias
+@@ 3ab05c89
+(*Salōmē* / Σαλώμη). On rapproche souvent ce nom de **shālōm**, mais son sens exact n'est pas sûr. Les récits de *Matthieu* et de *Marc* disent seulement « la fille de Hērōdias ». Son nom vient de Josèphe, un historien du premier siècle.
+@@ 8bcf32fe
+## Une danse et un serment
+@@ 7af5fac0
+[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] fête son anniversaire. Elle danse au milieu des invités et lui plaît (*Matthieu* 14:6). Il jure de lui donner ce qu'elle voudra.
+@@ c8564723
+Elle ne choisit pas elle-même : elle va demander à [[Herodias|Hērōdias]], sa mère. Puis elle revient réclamer la tête de Yōḥānān, celui qui immerge. *Marc* l'appelle « *korasion* », un mot qui désigne une jeune fille. On lui remet la tête sur un plat, et elle la porte à sa mère (*Marc* 6:28).
+@@ 940110d5
+- Josèphe, [*Antiquités juives*, livre 18](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XVIII), dans la traduction anglaise de Whiston : il nomme la fille de Hērōdias.
+@@ bca97101
+Ce nom ne nous vient que du grec du Nouveau Testament : Σαλώμη.
+@@@ fiche : Salome-qui-suit-Yeshuaʿ-depuis-le-Galil
+@@ 923d54d4
+(*Salōmē* / Σαλώμη). Le nom vient sans doute de l'hébreu. On y entend **shālōm**, l'état de ce à quoi rien ne manque. Mais ce lien n'est pas certain.
+@@ 82671319
+## De loin, près de la croix
+@@ c352cfc1
+Yéshūaʿ vient de mourir. Des femmes regardent « *de loin* ». *Marc* en nomme trois : [[Miryam-de-Migdal|Miřyām de Magdala]], une autre Miřyām, et Salōmē (*Marc* 15:40). Elles le suivaient déjà dans le Gālīl, et elles le servaient.
+@@ de7ab500
+## Qui roulera la pierre ?
+@@ 9924de88
+Le shabbat fini, les trois femmes achètent des aromates pour en enduire le corps (*Marc* 16:1). Elles partent très tôt, au lever du soleil. En chemin, elles se demandent qui roulera la pierre de l'entrée, qui est très grande.
+@@ 7e2623ee
+La pierre est déjà roulée. Un jeune homme en robe blanche leur dit que Yéshūaʿ n'est plus là. ==Elles s'enfuient en tremblant, et ne disent rien à personne== (*Marc* 16:8).
+@@ f589ac29
+## La mère des fils de Zavday ?
+@@ 14a17712
+À la même place, *Matthieu* cite une troisième femme sans donner son nom : la mère des fils de [[Zavday]] (*Matthieu* 27:56). C'est elle qui avait demandé pour ses deux fils les places à droite et à gauche de Yéshūaʿ (*Matthieu* 20:20-21). Beaucoup pensent que c'est Salōmē. Aucun verset ne le dit.
+@@@ fiche : Saluʾ
+@@ cf7ef7fc
+(*Salūʾ* / סַלוּא). On ne sait pas ce que ce nom veut dire.
+@@ f47e07a0
+## Une grande maison de Shimʿōn
+@@ adfe99b0
+Salūʾ est de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Son fils [[Zimri-fils-de-Saluʾ|Zimřī]] y est chef d'une maison, c'est-à-dire de tout un groupe de familles parentes.
+@@ 2605e889
+Ce fils est tué au camp de Shittīm, avec une femme de Midyān, pendant qu'un fléau frappe le peuple. Le récit cache d'abord son nom : il dit seulement « *un homme* ». Quand tout est fini, il le donne enfin, et celui de son père avec (*Nombres* 25:14). Salūʾ n'est cité que là.
+@@@ fiche : Samgar-Nevo
+@@ 234cb99e
+*sam-GAŘ ne-VO* — on appuie sur les syllabes en majuscules.
+@@ f64e130e
+(*Samgař Nəvō* / סַמְגַּר נְבוֹ) est un nom étranger. On ne sait pas ce qu'il veut dire. On y reconnaît Nəvō, un dieu de Bāvèl.
+@@ 5138c926
+## Un nom, ou un morceau de nom
+@@ 8f54f9f2
+Samgař Nəvō figure parmi les chefs de Bāvèl qui s'assoient à la porte du Milieu, dans Yəřūshālayim vaincue (*Jérémie* 39:3).
+@@ 60e16f4b
+Ce n'est peut-être pas une personne. Les noms de cette liste se suivent sans séparation nette. *Samgař* pourrait être le lieu ou le titre de [[Nergal-Sharʾetser-le-premier-nomme-à-la-porte|Néřgal Shařʾètsèř]], nommé juste avant, et *Nəvō* le début du nom suivant, [[Sar-Sekhim|Sař-Səkhīm]].
+@@@ fiche : Samlah
+@@ 35a6bec5
+(*Samlāh* / שַׂמְלָה). On ne sait pas ce que ce nom veut dire.
+@@ 2a7b2873
+## Le cinquième mèlèkh
+@@ c1a1a407
+Samlāh devient **mèlèkh**, roi d'ʾĔdōm, à la mort de [[Hadad-fils-de-Bedad|Hădad]], le vainqueur de Midyān (*Genèse* 36:36). Il vient de Masřéqāh. C'est tout ce qu'on sait de son origine : ni père, ni clan. La ville n'est nommée que dans cette liste, ici et dans *1 Chroniques* 1:47.
+@@ bea00d9b
+## Des rois venus de partout
+@@ 62d82a49
+Le premier roi était à Dinhāvāh, le deuxième de Botsřāh, le troisième du pays de Témān, le quatrième à ʿĂwīth. Avec Samlāh, le trône change encore de ville. ʾĔdōm ne semble pas avoir eu, en ce temps-là, une capitale où tous les rois habitaient.
+@@ a1a8d0d6
+À sa mort, c'est [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]] qui règne (*Genèse* 36:37 ; *1 Chroniques* 1:48).
+@@@ fiche : Sanvallat
+@@ 9ec554bf
+(*Sanvallat* / סַנְבַלַּט). On ne sait pas ce que ce nom veut dire. Il n'est pas hébreu.
+@@ 7ca4c6cd
+## Un homme que le chantier dérange
+@@ f3c42add
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] arrive à Yəřūshālayim avec des lettres du **mèlèkh** de Pāřas, le roi, pour relever la muraille. Sanvallat l'apprend. Cela lui déplaît beaucoup : « *un homme était venu chercher le bien des fils de Yisřāʾél* » (*Néhémie* 2:10).
+@@ 881306c9
+Le livre l'appelle « le Ḥořonī », du nom d'un lieu qu'on ne situe pas avec certitude. Il ne dit pas quelle charge il a. On le voit seulement parler devant l'armée de Shoməřōn, la grande ville au septentrion de Yəřūshālayim (*Néhémie* 3:34 (4:2)).
+@@ 8f4e5682
+Quand les habitants décident de bâtir, il se moque d'eux avec [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] et [[Geshem|Gèshèm]]. Il les accuse aussi : « *Vous révoltez-vous contre le **mèlèkh** ?* » (*Néhémie* 2:19). Nəḥèmyāh répond que ces trois hommes n'ont aucune part dans la ville.
+@@ d3e9bafd
+## Rire, puis se préparer à attaquer
+@@ 7ee21b8b
+La muraille monte. Sanvallat se met en colère, et il rit devant les siens : « *Vont-ils faire revivre les pierres, tirées des tas de poussière ?* » (*Néhémie* 3:34 (4:2)). Ces pierres avaient brûlé avec la ville.
+@@ 153e74d7
+Les brèches se ferment quand même. Sanvallat et ses alliés décident alors de venir se battre contre Yəřūshālayim (*Néhémie* 4:1-2 (4:7-8)). Nəḥèmyāh fait garder la ville jour et nuit. Les porteurs travaillent d'une main et tiennent une arme de l'autre (*Néhémie* 4:11 (4:17)). L'attaque n'a pas lieu.
+@@ 8f9aa314
+## Cinq messages
+@@ 7ed7b681
+Il ne manque plus que les portes. Sanvallat et Gèshèm invitent Nəḥèmyāh à les rencontrer dans la plaine d'ʾŌnō. Il comprend qu'ils lui veulent du mal, et il répond : « *Je fais un grand travail, je ne peux pas descendre* » (*Néhémie* 6:3). Quatre fois ils envoient le même message, quatre fois il répond la même chose.
+@@ a6cf152a
+La cinquième fois, Sanvallat envoie une lettre ouverte, que tout le monde peut lire en chemin. Elle dit que Nəḥèmyāh veut se révolter et devenir **mèlèkh**. Nəḥèmyāh répond que tout cela est inventé (*Néhémie* 6:5-8).
+@@ e4d75a17
+## L'homme payé
+@@ e9937355
+Il reste la peur. Un certain Shəmaʿyāh conseille à Nəḥèmyāh de s'enfermer dans le Temple, parce qu'on viendrait le tuer la nuit. Nəḥèmyāh refuse, et il comprend : ==Tōviyyāh et Sanvallat ont payé cet homme pour lui faire peur== (*Néhémie* 6:12). La muraille est finie en cinquante-deux jours (*Néhémie* 6:15).
+@@ eb17cf87
+## Son gendre à Yəřūshālayim
+@@ 5de4b521
+Des années plus tard, on apprend que Sanvallat avait un gendre dans la ville. C'était un petit-fils d'[[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], le **kohén gādōl**, chef de tous les **kohănīm**. Nəḥèmyāh ne le supporte pas : « *je l'ai chassé loin de moi* » (*Néhémie* 13:28).
+@@@ fiche : Sanḥeriv
+@@ 7c5afb39
+(*Sanḥéřīv* / סַנְחֵרִיב). Le nom vient de la langue d'ʾAshshūř : « Sīn a multiplié les frères ». Sīn est un dieu de son pays.
+@@ bc2b5ceb
+## Il prend les villes
+@@ bd1441eb
+Sanḥéřīv est **mèlèkh** d'ʾAshshūř, la grande puissance du temps. Sa ville est Nīnəwéh. La quatorzième année de [[Ḥizqiyyahu|Ḥizqiyyāhū]], il monte contre les villes fortes de Yəhūdāh et s'en empare (*2 Rois* 18:13).
+@@ 36bba2aa
+Ḥizqiyyāhū lui fait dire : « *Ce que tu m'imposeras, je le porterai* » (*2 Rois* 18:14). Sanḥéřīv réclame trois cents kikkař d'argent et trente d'or. Le kikkař est la plus grosse unité de poids. Pour payer, Ḥizqiyyāhū vide les trésors et arrache le métal des portes du temple.
+@@ 55de3649
+## Il écrit une lettre
+@@ d2a56daf
+L'argent est versé. Sanḥéřīv envoie quand même une armée devant Yəřūshālayim. Lui reste devant une autre ville, Lākhīsh, avec le gros de ses forces (*2 Chroniques* 32:9). Ses hommes crient au peuple de ne pas compter sur **YHWH** : aucun dieu des autres pays n'a su arrêter ʾAshshūř.
+@@ cc6b2856
+Puis il apprend que [[Tirhaqah|Tiřhāqāh]], **mèlèkh** de Kūsh, marche contre lui. Il fait porter une lettre à Ḥizqiyyāhū : « *Que ton **ʾĔlohīm**, en qui tu te confies, ne te trompe pas* » (*2 Rois* 19:10).
+@@ 873f64ca
+Ḥizqiyyāhū monte au temple et déplie la lettre devant **YHWH**. « *Écoute les paroles de Sanḥéřīv* », lui demande-t-il (*2 Rois* 19:16).
+@@ 7178d765
+## Il rentre chez lui
+@@ 15d00b0a
+La réponse arrive par [[Yeshaʿyahu|Yəshaʿyāhū]]. **YHWH** parle à Sanḥéřīv comme à une bête qu'on mène : « *Je mettrai mon crochet à ton nez* », et tu repartiras par le chemin d'où tu es venu (*2 Rois* 19:28). Il n'entrera pas dans la ville. Il n'y tirera pas une flèche.
+@@ 1281ef03
+La même nuit, le **malʾākh** de **YHWH**, son envoyé, frappe le camp d'ʾAshshūř. ==Au matin, cent quatre-vingt-cinq mille hommes sont morts== (*2 Rois* 19:35). Sanḥéřīv lève le camp et retourne habiter à Nīnəwéh.
+@@ 7fbd0669
+## Il meurt dans le temple de son dieu
+@@ d8ee9572
+Un jour, il se prosterne dans la maison de Nisřokh, son dieu. Deux de ses fils, [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]] et [[Sarʾetser|Sařʾètsèř]], le tuent à l'épée (*Ésaïe* 37:38). Le texte ne dit pas pourquoi.
+@@ 41924274
+Ils s'enfuient au pays d'ʾĂřāřāt. Un autre fils, [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]], devient **mèlèkh** à sa place.
+@@@ fiche : Sar-Sekhim
+@@ a2ef8ce0
+*SAŘ se-KHIM* — on appuie sur les syllabes en majuscules.
+@@ ae356bcf
+(*Sař-Səkhīm* / שַׂרְ־סְכִים) est un nom de Bāvèl. On ne sait pas ce qu'il veut dire.
+@@ ee867c70
+## Assis à la porte du Milieu
+@@ 8fff5fdf
+La muraille de Yəřūshālayim est ouverte. Les chefs du **mèlèkh** de Bāvèl entrent et s'assoient à la porte du Milieu (*Jérémie* 39:3). S'asseoir à la porte d'une ville, c'est y commander.
+@@ b59e9316
+Sař-Səkhīm est dans la liste, suivi du titre *řav-sāřīs*, « chef des gens du palais ». Les noms étrangers se suivent sans coupure claire. Certains rattachent au sien le mot d'avant, *Nəvō*, un dieu de Bāvèl : il s'appellerait alors Nəvū-Sař-Səkhīm.
+@@@ fiche : Sar-ʾEtser
+@@ 83528f0c
+*SAŘ ʾÈ-tsèř* — on appuie sur les syllabes en majuscules.
+@@ f4cbe4d0
+(*Sař-ʾÈtsèř* / שַׂר־אֶצֶר). C'est un nom d'ʾAshshūř ou de Bāvèl. On ne sait pas ce qu'il veut dire. Un fils du **mèlèkh** Sanḥéřīv porte presque le même (*2 Rois* 19:37).
+@@ 9c4e8361
+## Un verset, deux lectures
+@@ 9c8a7f0d
+Sař-ʾÈtsèř a un nom de là-bas et une question d'ici. Avec [[Regem-Melekh|Řègèm Mèlèkh]], il vient demander à Yəřūshālayim s'il faut continuer à jeûner (*Zacharie* 7:2-3).
+@@ 1f90a818
+La phrase hébraïque commence par « *Et envoya Béth ʾÉl Sař-ʾÈtsèř* ». On peut comprendre que la ville de Béth ʾÉl a envoyé Sař-ʾÈtsèř. On peut aussi lire tout d'un bloc : l'envoyeur serait un homme appelé Béth-ʾÉl-Sař-ʾÈtsèř. Le texte permet les deux.
+@@@ fiche : Saraf-fils-de-Shelah
+@@ d422fe38
+(*Sāřāf* / שָׂרָף). Le nom veut dire « brûlant ». Le même mot désigne le serpent que Moshèh façonne au désert (*Nombres* 21:8), et les êtres à six ailes que voit Yəshaʿyāhū (*Ésaïe* 6:2).
+@@ cd8dce0d
+## Avec Yōʾāsh, en Mōʾāv
+@@ f984a6e7
+Sāřāf descend de [[Shelah|Shélāh]], le fils de Yəhūdāh. Une ligne le lie à [[Yoʾash-fils-de-Shelah|Yōʾāsh]] et au pays de Mōʾāv. Les deux y ont été les maîtres, ou bien ils y ont trouvé leurs femmes : l'hébreu permet les deux lectures (*1 Chroniques* 4:22). Le reste de l'histoire est perdu.
+@@@ fiche : Sarai
+@@ cc4ee9ab
+*Sāřay* (שָׂרַי) vient de *sař* (שַׂר), ==celui qui tient une charge, le chef==. C'est un nom de rang. Mais que dit sa fin, *-ay* ? Il y a deux réponses, et le texte n'en donne aucune.
+@@ 74e0d5b1
+La première est celle des anciens maîtres. Ils y entendaient « ma » : ==ma souveraine==. Elle l'était d'abord pour les siens, disaient-ils, et [[Sarah|Sāřāh]], sans possessif, le fut pour le monde entier.
+@@ 5c6d222a
+La seconde est celle de beaucoup de grammairiens. Pour eux, *-ay* est une ==vieille terminaison de féminin==. Sāřay et [[Sarah|Sāřāh]] seraient alors le même mot, l'un ancien, l'autre courant : la souveraine. Quelques-uns ont proposé une tout autre racine, celle qui dit « lutter ».
+@@ 24976b5a
+## Celle qui est ʿăqāřāh
+@@ f0d12ee4
+Le texte la présente par un manque, avant de la faire agir. Dans la liste des naissances de *Genèse* 11, une phrase s'arrête : « *et Sāřay était ʿăqāřāh ; elle n'avait pas d'enfant* » (*wa-təhī Sāřay ʿăqāřāh, ʾén lāh wālād* / וַתְּהִי שָׂרַי עֲקָרָה אֵין לָהּ וָלָד), *Genèse* 11:30.
+@@ 36caf8a8
+Mesurez ce que cela fait dans le récit. Son **ʾīsh** va recevoir une promesse de ==descendance==. Et celle qui partage sa vie n'enfante pas. Entre le départ de [[Ḥaran|Ḥāřān]] et la naissance de [[Yitsḥāq]], il se passera vingt-cinq ans.
+@@ b71d6e79
+Ce n'est pas seulement une peine privée. Sans enfant, dit [[ʾAvřām]] lui-même, c'est quelqu'un d'autre qui prendra la suite de la maison, *Genèse* 15:3.
+@@ 8bcafaf8
+## Ce qu'elle fait
+@@ 57b0e7c9
+Elle donne sa **shifḥāh** [[Hāgāř]] à son **ʾīsh**, et elle dit pourquoi : « *peut-être serai-je bâtie à partir d'elle* » (*ʾūlay ʾibbānèh mimmènnāh* / אוּלַי אִבָּנֶה מִמֶּנָּה), *Genèse* 16:2. Le verbe est *bānāh*, bâtir, celui par lequel l'**ʾishshāh** est formée en *Genèse* 2:22. L'oreille y entend aussi *bén*, « fils ».
+@@ b2d59569
+==Le geste nous étonne. Il était connu de son monde.== À Nuzi, au nord de la Mésopotamie, un contrat de mariage prévoit que l'épouse sans enfant procurera elle-même une autre femme à son mari. Et les lois de [[Bāvèl]], au temps de Hammourabi, parlent d'une épouse qui a donné sa servante à son mari.
+@@ 051fd1ea
+Ces lois prévoient même la suite : la servante qui a enfanté, et qui se met au rang de sa maîtresse. C'est ce qui arrive. [[Hāgāř]] conçoit, et sa maîtresse « *devint légère à ses yeux* », *Genèse* 16:4.
+@@ 451d1bb1
+Sāřay porte alors l'affaire devant son **ʾīsh** : « *le tort qui m'est fait est sur toi* » (*ḥămāsī ʿālèkhā* / חֲמָסִי עָלֶיךָ), et elle appelle un juge : « *que **YHWH** juge entre moi et toi* », *Genèse* 16:5. Ce n'est pas une plainte de tente. ==C'est la langue d'un procès.== Et ce n'est pas [[Hāgāř]] qu'elle accuse, c'est lui.
+@@ 5de86215
+Le texte ne la peint pas douce pour autant. L'affaire remise entre ses mains, elle fait ployer [[Hāgāř]], qui s'enfuit, *Genèse* 16:6.
+@@ 774875db
+## Où ce nom s'arrête
+@@ a3f0d11a
+En *Genèse* 17:15, dans la scène où [[ʾAvřām]] vient de devenir [[ʾAvřāhām]], **ʾĔlohīm** dit : « *Sāřay, ta **ʾishshāh** : tu n'appelleras pas son **shém** Sāřay, car [[Sarah|Sāřāh]] est son **shém*** ».
+@@ 14a32712
+Une seule lettre change. Le *yōd* final s'en va, un *hé* prend sa place. ==La même lettre, le *hé*, vient d'entrer dans le nom de son **ʾīsh**.==
+@@ 2b1fb0b0
+Ce qu'elle devient : [[Sarah|Sāřāh]].
+@@ 997ea90c
+Sa maison : [[ʾAvřām]] son **ʾīsh**, [[Hāgāř]] sa **shifḥāh**, [[Yishmaʿeʾl|Yishmāʿéʾl]] qu'elle n'a pas porté.
+@@ 619a5ada
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 17 fois, toutes dans la Genèse, de 11:29 à 17:15. Les vingt-cinq ans sont entre *Genèse* 12:4 et 21:5.
+@@ 4bcc986b
+- [Talmud de Babylone, *Berakhot* 13a](https://www.sefaria.org/Berakhot.13a). C'est la lecture ancienne : d'abord « ma souveraine », pour les siens, puis Sāřāh, pour le monde entier.
+@@ eb62402d
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées שָׂרַי et שָׂרָה. Il rapporte les avis des savants sur la fin du nom, et le même sens pour les deux formes.
+@@ 82779fee
+- [*Lexham Bible Dictionary*, « Adoption »](https://biblia.com/books/lbd/offset/450431), 2016, qui cite en entier la tablette de Nuzi dans la traduction de Speiser. La page avertit que la tablette est abîmée et que sa lecture reste en partie une hypothèse.
+@@ 9c048fa7
+- [*The Code of Hammurabi*, traduction de Robert Francis Harper](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, lois 144 à 147, pour la servante donnée par l'épouse.
+@@ 380b3c63
+Sāřay
+@@@ fiche : Sargon-melekh-d-ʾAshshur
+@@ 09d1f3c7
+(*Sařgōn* / סַרְגוֹן). Dans sa propre langue, son nom se disait *Sharru-kin*. L'hébreu l'écrit comme il l'entend.
+@@ e45add12
+Il règne sur ʾAshshūř, l'empire du nord. Le livre d'*Ésaïe* ne le nomme qu'une fois, pour donner une date : « *l'année où le tařtān vint à ʾAshdōd, quand Sařgōn, **mèlèkh** d'ʾAshshūř, l'envoya* » (*Ésaïe* 20:1). Le *tařtān* est le chef de son armée. ʾAshdōd, une ville au bord de la mer, est attaquée et prise.
+@@ 8f89ea58
+C'est alors que [[Yeshaʿyahu|Yəshaʿyāhū]] marche nu et pieds nus, pendant trois ans. Il montre ainsi comment d'autres peuples seront emmenés à leur tour (*Ésaïe* 20:2-4).
+@@ 911bb078
+## Ce que disent ses propres textes
+@@ 728d50be
+Ses récits gravés ont été retrouvés. Il règne de 722 à 705 avant notre ère et se vante d'avoir pris Shoməřōn et emmené ses habitants. [[Sanḥeriv|Sanḥéřīv]] est son fils.
+@@ 30b9430e
+Le livre des *Rois* raconte aussi la fin de Shoməřōn, mais il dit seulement « *le **mèlèkh** d'ʾAshshūř* », sans donner de nom (*2 Rois* 17:6).
+@@ afef4970
+- [« Sargon », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/sargon.html) : ses dates, son nom et la prise de Shoməřōn.
+@@@ fiche : Sarʾetser
+@@ f9c0ce9e
+(*Sařʾètsèř* / שַׂרְאֶצֶר). On ne sait pas ce que ce nom veut dire. Il vient de la langue d'ʾAshshūř.
+@@ b8bc2279
+## L'autre meurtrier
+@@ 04ec5a96
+Sařʾètsèř est nommé en second, après son frère [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]]. Ensemble, ils tuent leur père [[Sanḥeriv|Sanḥéřīv]] pendant qu'il est prosterné devant son dieu (*2 Rois* 19:37).
+@@ bfca8c87
+Puis ils se sauvent au pays d'ʾĂřāřāt, au septentrion. *2 Rois* dit seulement leurs deux noms. *Ésaïe* 37:38 précise ce qu'ils sont pour lui : « *ses fils* ». Le texte ne dit ni la raison du meurtre, ni ce qu'ils sont devenus.
+@@@ fiche : Savtaʾ
+@@ a90e8c1e
+(*Savtāʾ* / סַבְתָּא) est le troisième fils de [[Koush|Kūsh]]. ==On ne sait pas avec certitude où vivait ce peuple.==
+@@ a44bc16f
+Une idée mène dans le midi de l'Arabie. Le royaume du Ḥaḍramaout avait pour capitale une ville que les Romains appelaient *Sabota*. C'est là qu'on rassemblait l'encens avant de l'envoyer au loin. Le son est proche. Mais les gens du pays écrivaient ce nom avec un *sh* au début, pas avec un *s*. Le rapprochement reste donc fragile.
+@@ 0006ae47
+Flavius Josèphe, lui, cherchait de l'autre côté de la mer Rouge, en Afrique.
+@@ 7b3fc656
+Il l'écrit deux fois, et de deux façons : סַבְתָּה dans la *Genèse*, סַבְתָּא dans les *Chroniques*. Seule la dernière lettre change, et on ne l'entend pas.
+@@ ffc48226
+Aucun récit ne parle de lui. Mais regarde ses voisins de liste : [[Shevaʾ|Shəvāʾ]], le pays de l'encens, et [[Dedan|Dədān]], où passaient les caravanes. ==S'il vivait bien en Arabie, il était sur la même route qu'eux.==
+@@ 4751cd76
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://biblehub.com/hebrew/5454.htm), 1906, à l'entrée סַבְתָּה : Sabota, écrite avec une autre première lettre dans les inscriptions, puis un lieu près du golfe Persique. Il conclut que tout cela est incertain.
+@@ af7c1ce5
+- [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sabaeans), 1911, volume 23, à l'article « Sabaeans » : Sabota, capitale du Ḥaḍramaout, où l'encens était rassemblé.
+@@ 09145a23
+- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les descendants de Sabathes, que les Grecs appellent Astabores.
+@@@ fiche : Savtekhaʾ
+@@ 92f50706
+(*Savtəkhāʾ* / סַבְתְּכָא) est le cinquième et dernier fils de [[Koush|Kūsh]]. ==Où vivait-il ? Personne ne le sait.==
+@@ dcd13401
+On a proposé des lieux d'Arabie. On a même proposé un port de Perse, de l'autre côté du golfe, à cause d'un nom un peu semblable. Un savant qui a fait le tour de la question conclut que nous n'avons pas de quoi décider. D'autres se demandent si ce nom n'est pas [[Savtaʾ|Savtāʾ]] écrit une deuxième fois par erreur.
+@@ 850ff179
+## Un nom gardé quand même
+@@ b5711360
+Le texte l'écrit deux fois, dans la *Genèse* et dans la copie des *Chroniques*. Il ne raconte rien sur lui.
+@@ 7e1a2954
+Pourtant quelqu'un a pris la peine de le recopier, siècle après siècle, une lettre après l'autre. ==Un **shém** dont on ne savait plus rien n'a pas été effacé.== Nous le lisons encore.
+@@ 3d00ef8e
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/sabteca.html), éd. James Orr, 1939, à l'article « Sabteca » : les propositions, dont celle du port de Perse, et pourquoi on ne peut pas trancher.
+@@ 7093a966
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sabteca), éditions Zondervan, à l'article « Sabteca » : l'idée d'une erreur de copie.
+@@@ fiche : Sedom
+@@ 331e9831
+(*Sədom* / סְדֹם) est l'une des villes de la plaine du [[Yarden|Yařdén]]. On ne sait pas ce que veut dire son nom. ==On ne sait pas non plus où elle était.==
+@@ c360530b
+La plupart des chercheurs regardent vers le midi de la mer Morte. Une colline de sel y porte un nom qui ressemble, *Jebel Usdum*. Mais ce n'est qu'une crête de sel, où aucune ville n'a pu tenir. Peut-être garde-t-elle seulement un souvenir.
+@@ c59af462
+## Avant
+@@ 1dac7af6
+La première fois qu'on la voit de loin, elle est belle. [[Lot|Lōt]] lève les yeux sur la plaine, arrosée « *comme le jardin de* **YHWH** » (*Genèse* 13:10). Il choisit d'y aller, et plante sa tente jusqu'à Sədom. Le texte ajoute tout de suite que ses habitants sont « **řāʿīm** *et* **ḥattāʾīm** *envers* **YHWH**, *énormément* » (13:13).
+@@ b9cdf245
+Puis il y a la guerre, et la ville est pillée. [[ʾAvraham|ʾAvřāhām]] la délivre, et ne veut rien garder pour lui, « *pas un fil, pas une courroie de sandale* » (14:23).
+@@ b9e8d9e7
+## Le cri
+@@ 245cb874
+Un cri monte de la ville (*Genèse* 18:20). **YHWH** descend voir.
+@@ da4fbdc4
+[[ʾAvraham|ʾAvřāhām]] se tient devant lui et compte. S'il y a cinquante **tsaddīqīm** ? Quarante-cinq ? Quarante ? Il descend jusqu'à dix, et à chaque fois la réponse est la même : pour eux, je ne détruirai pas (18:32). ==Il ne s'en trouve pas dix.==
+@@ a2123bc8
+Au matin, [[ʾAvraham|ʾAvřāhām]] regarde de loin. La fumée monte de la terre comme d'un four (19:28).
+@@ f7e6c71c
+## De quoi était faite sa faute
+@@ 76d35247
+*Genèse* 19 montre la violence contre des voyageurs. *Ézéchiel* 16:49 remonte plus haut : « *voici quelle fut la torsion de Sədom : orgueil, pain à satiété, tranquillité insouciante ; et elle ne soutenait pas la main du pauvre* ».
+@@ c5aa8dd1
+==Elle avait tout, et elle n'a rien tendu.==
+@@ e16e33af
+Celui qui s'y installe : [[Lot|Lōt]]. Celui qui plaide : [[ʾAvraham|ʾAvřāhām]].
+@@ 19f0fe20
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trente-neuf fois.
+@@ 19a041cc
+- [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sodom_and_Gomorrah), 1911, volume 25, pages 342 et 343, à l'article « Sodom and Gomorrah » : l'emplacement inconnu, et ce que vaut le nom de Jebel Usdum.
+@@ db83629a
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Sodom), éditions Zondervan, à l'article « Sodom » : le sens incertain du nom.
+@@ 9ce157ee
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סְדֹם : l'emplacement probable au midi de la mer Morte, et la liste des passages.
+@@@ fiche : Sefar
+@@ 0c81693f
+(*Səfāř* / סְפָר) — un lieu d'Arabie du Sud. ==On ne sait pas ce que son nom voulait dire==, et l'on ne sait pas non plus où il était exactement.
+@@ d87d21d5
+Il n'est nommé qu'une seule fois, et c'est pour dire jusqu'où va une famille.
+@@ bf20a85b
+[[Yoqtān]] a treize fils, et le texte donne la limite de leur pays : « *leur habitation allait de Méshāʾ, en allant vers Səfāř, la montagne de l'orient* » (*Genèse* 10:30). ==D'un nom à l'autre, tout ce qui est entre les deux est à eux.==
+@@ af953ff1
+Quelques lignes plus haut, le même chapitre a fait pareil pour [[Kenaʿan|Kənaʿan]]. Son pays va de Tsīdon jusqu'à ʿAzzāh, et de [[Sedom|Sədom]] jusqu'à [[Leshaʿ|Lāshaʿ]] (*Genèse* 10:19). C'est ainsi qu'on dessinait un pays sans carte : ==on nommait ses bouts==.
+@@ db897ef3
+## Où le chercher
+@@ a8239378
+Plusieurs fils de [[Yoqtān]] portent des noms que l'on retrouve en Arabie du Sud. C'est donc là qu'on cherche Səfāř.
+@@ 13f7e478
+Deux villes du nom de *Ẓafār* se le disputent. L'une est au Yémen, dans les montagnes, au midi de Ṣanʿāʾ ; des rois y ont habité. L'autre est sur la côte, plus à l'orient, au bord de l'océan.
+@@ f7cf6018
+==Aucune n'est prouvée.== Le premier son des deux noms n'est même pas tout à fait le même.
+@@ e3cf1dd1
+Ceux dont il marque le pays : les fils de [[Yoqtān]]. L'autre bout : [[Meshaʾ|Méshāʾ]]. Une autre limite du même chapitre : [[Leshaʿ|Lāshaʿ]].
+@@ ea927ff2
+- [*International Standard Bible Encyclopedia*, article « Sephar »](https://www.internationalstandardbible.com/S/sephar.html), 1915. Pour les deux villes, et pour la difficulté du premier son. L'auteur préfère celle de la côte.
+@@ 13be2a40
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סְפָר : un lieu « *en Arabie du Sud* », sans plus.
+@@@ fiche : Seguv-fils-de-Ḥetsron
+@@ 99d1e2f7
+(*Səgūv* / שְׂגוּב). Le nom veut dire « élevé », placé haut, hors d'atteinte.
+@@ 50f64e66
+## L'enfant d'un homme de soixante ans
+@@ 06b39b67
+[[Ḥetsron-fils-de-Perets|Ḥètsřōn]] a déjà de grands fils quand il se remarie. Il épouse une fille de [[Makhir-fils-de-Menashsheh|Mākhīř]], d'une autre tribu, celle de Mənashshèh. Le texte donne son âge : soixante ans. Səgūv naît de cette union (*1 Chroniques* 2:21).
+@@ 31166068
+Par sa mère, il est lié au Gilʿād, à l'orient du Yařdén. C'est là que son fils [[Yaʾir-fils-de-Seguv|Yāʾīř]] possédera vingt-trois villes (*1 Chroniques* 2:22). Une branche de Yəhūdāh prend ainsi racine loin des siens.
+@@@ fiche : Seguv-fils-de-Ḥiʾel
+@@ f7a10e42
+## Le jour des portes
+@@ 7dfef25b
+Səgūv est le plus jeune fils de [[Ḥiʾel|Ḥīʾél]], l'homme qui rebâtit Yəřīḥoh. Son frère aîné est mort quand on a posé les fondations. Lui meurt à la fin, quand le père dresse les portes de la ville (*1 Rois* 16:34).
+@@ 9a5ff765
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] l'avait annoncé bien longtemps avant (*Josué* 6:26). Entre les deux morts, le chantier a continué. Le récit ne donne aucune explication.
+@@@ fiche : Sekoundos
+@@ e6eee9c8
+(*Sekoundos* / Σεκοῦνδος) est un nom latin écrit à la grecque : *secundus*, « le second ». On pouvait appeler ainsi le deuxième enfant d'une maison.
+@@ 47f4c47b
+## Le deuxième de Thessalonikē
+@@ 96c4aa46
+Sekoundos est de Thessalonikē, un grand port de Makedonia. Il part avec Shāʾūl vers Yəřūshālayim. La liste range les compagnons par pays : pour Thessalonikē, il y en a deux, [[Aristarkhos]] d'abord, puis lui (*Actes* 20:4).
+@@ 068c0bff
+Aristarkhos reparaît plusieurs fois dans la suite. Sekoundos, jamais. On sait qu'il a attendu Shāʾūl à Trōas avec les autres (*Actes* 20:5), et c'est tout.
+@@ a8b6e9c5
+Ce nom ne nous vient que du grec du Nouveau Testament : Σεκοῦνδος.
+@@@ fiche : Seled
+@@ 24354623
+(*Sèlèd* / סֶלֶד). On ne sait pas avec certitude ce que ce nom veut dire.
+@@ e1237f1f
+## « Il mourut sans fils »
+@@ 80c0e326
+On sait deux choses de Sèlèd. Il est le fils aîné de [[Nadav-fils-de-Shammay|Nādāv]]. Et « *Sèlèd mourut sans fils* » (*1 Chroniques* 2:30).
+@@ 66371a6d
+Dans une liste de ce genre, un tel détail compte. Sans fils, il n'y a personne pour recevoir la terre du père et garder son nom. On continue donc avec son frère, ʾAppāyim. Deux versets plus loin, un cousin de son père, Yèthèř, meurt de la même façon.
+@@ acb8f03f
+Son frère : ʾAppāyim.
+@@@ fiche : Semakhyahu
+@@ 22e630a2
+(*Səmakhyāhū* / סְמַכְיָהוּ) veut dire « **YHWH** a soutenu », comme on soutient quelqu'un pour qu'il ne tombe pas.
+@@ 8939c44e
+## Le dernier du verset
+@@ 6583da6d
+Səmakhyāhū est nommé avec [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]], à la fin du verset. Le texte les appelle « *hommes de valeur* » (*1 Chroniques* 26:7). On le compte parmi les fils de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], mais l'hébreu dit « ses frères ». Le mot peut désigner des frères ou des parents plus éloignés. Il vit au temps de Dāwid et garde les portes avec le reste de la maison de ʿOvéd ʾĔdōm. Il est le seul à porter ce nom.
+@@@ fiche : Senaʾah
+@@ be516518
+(*Sənāʾāh* / סְנָאָה) : le sens n'est pas sûr. On y a entendu « la mal-aimée », celle qu'on rejette.
+@@ 10293b3a
+## Une famille, une ville, ou autre chose ?
+@@ 22815abc
+La liste du retour de Bāvèl compte « *les fils de Sənāʾāh* » en dernier, juste avant les **kohănīm**. ==C'est le plus grand nombre de toute la liste : 3 630 hommes== (*Esdras* 2:35). *Néhémie* en donne même 3 930 (*Néhémie* 7:38). Le nom arrive après plusieurs noms de villes, comme Yəřéḥō. Sənāʾāh est donc peut-être une ville, et non un homme. On a aussi pensé aux familles pauvres de Yəřūshālayim, les « mal-aimées ». Le texte ne tranche pas.
+@@ eff73927
+## La porte des Poissons
+@@ 8da75627
+Au temps de Nəḥèmyāh, les fils de Sənāʾāh travaillent à la muraille de Yəřūshālayim. Ils bâtissent la porte des Poissons. Ils posent les poutres, puis les battants, les verrous et les barres (*Néhémie* 3:3).
+@@ 344f979c
+## Un nom chez les fils de Binyāmin
+@@ 0b1ad0fd
+Deux hommes de la tribu de Binyāmin sont liés à un nom presque pareil, Sənūʾāh. [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] est l'un d'eux (*1 Chroniques* 9:7). L'autre, [[Yehudah-second-sur-la-ville|Yəhūdāh]], est le second responsable de la ville (*Néhémie* 11:9). On ne sait pas si Sənāʾāh et Sənūʾāh sont le même nom.
+@@@ fiche : Serayah-fils-d-ʿAzaryah
+@@ 392db6ce
+(*Səřāyāh* / שְׂרָיָה). Le nom veut dire « Yāh tient bon ». *Yāh* est une forme courte de **YHWH**.
+@@ 06448cbe
+## Le dernier avant l'incendie
+@@ bb2194e2
+Səřāyāh est « ***kohén** de tête* » : le premier de ceux qui servent au temple de Yəřūshālayim. Quand Bāvèl prend la ville, le temple brûle. [[Nevuzarʾadan|Nəvūzařʾădān]], le chef de la garde, arrête Səřāyāh, le **kohén** en second et trois gardiens de l'entrée (*2 Rois* 25:18).
+@@ 4c7d4608
+On les conduit à Řivlāh, devant le **mèlèkh** de Bāvèl. ==Il les fait mettre à mort== (*2 Rois* 25:21).
+@@ ebf4a3b4
+## La famille continue
+@@ 267e1a21
+Son fils [[Yehotsadaq|Yəhōtsādāq]] part en exil (*1 Chroniques* 5:40-41 (6:14-15)). Son petit-fils Yəhōshuaʿ sera le grand **kohén** du retour, quand on rebâtira le temple (*Aggée* 1:1).
+@@ b3349944
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se présente aussi comme « *fils de Səřāyāh* » (*Esdras* 7:1). Il vit bien plus tard : « fils » veut sans doute dire ici « descendant ».
+@@ 739222f1
+Un Səřāyāh habite Yəřūshālayim dans une liste du retour (*Néhémie* 11:11). Ses ancêtres portent presque les mêmes noms que ceux de celui-ci. Le texte ne précise pas si c'est lui qu'on rappelle, ou un autre de la famille.
+@@@ fiche : Serayah-fils-de-Neriyyah
+@@ 568bd33c
+(*Səřāyāh* / שְׂרָיָה). Le nom veut dire « YHWH persiste ». *Yāh* est une forme courte de **YHWH**. [[Barukh|Bāřūkh]], qui écrit sous la dictée de Yiřməyāhū, est son frère.
+@@ 7f1ec8ee
+## Une pierre dans le Pəřāth
+@@ 3eb579de
+Səřāyāh est le **sař** des haltes : il a la charge des étapes du voyage. Il accompagne [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] à Bāvèl, la quatrième année de son règne (*Jérémie* 51:59).
+@@ 718c6617
+[[Yirmeyahu|Yiřməyāhū]] lui confie un rouleau où il a écrit tout le malheur qui viendra sur Bāvèl. Arrivé là-bas, Səřāyāh devra le lire, y attacher une pierre, le jeter au milieu du fleuve Pəřāth et dire : « *Ainsi s'enfoncera Bāvèl, et elle ne se relèvera pas* » (*Jérémie* 51:64). Le récit s'arrête sur cet ordre. Il ne raconte pas comment Səřāyāh l'a accompli.
+@@@ fiche : Serayah-fils-de-Qenaz
+@@ aa03e232
+(*Səřāyāh* / שְׂרָיָה). Le nom veut dire « **YHWH** tient bon ». Il finit par *Yāh*, une forme courte de **YHWH**.
+@@ 1bb10301
+## Le frère de ʿOthnīʾél
+@@ 4a0ef317
+[[Qenaz-pere-de-ʿOtniʾel|Qənaz]] a deux fils (*1 Chroniques* 4:13). [[ʿOtniʾel|ʿOthnīʾél]] prend une ville et délivre son peuple. Səřāyāh n'a pas de récit de guerre. Mais il est le père de Yōʾāv, l'ancêtre de la vallée des Artisans, « *car ils étaient artisans* » (*1 Chroniques* 4:14). Dans la même famille, un frère a laissé un nom de combattant, et l'autre des gens de métier.
+@@@ fiche : Serayah-fils-de-Tanḥumet
+@@ fc3d27fa
+(*Səřāyāh* / שְׂרָיָה) veut dire « Yāh tient bon ». *Yāh* est une forme courte de **YHWH**.
+@@ 2f6e57d2
+## Un chef de troupe à Mitspāh
+@@ 00e44da1
+Yəřūshālayim est prise, mais des hommes armés sont encore dans la campagne. Ils apprennent que Bāvèl a nommé un gouverneur, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Leurs chefs viennent le voir à Mitspāh, et Səřāyāh est l'un d'eux (*2 Rois* 25:23).
+@@ 661d2dae
+Gədalyāhū leur jure qu'ils peuvent vivre en paix dans le pays. Il leur dit de rentrer le vin, les fruits d'été et l'huile (*Jérémie* 40:10). Le texte ne dit pas ce que Səřāyāh devient après le meurtre du gouverneur.
+@@@ fiche : Serayah-fils-de-ʿAsiʾel
+@@ 13eb1aab
+## Le grand-père de Yéhūʾ
+@@ 1ccac8b4
+Ce Səřāyāh est de la tribu de Shimʿōn. Son nom sert à présenter son petit-fils : « *Yéhūʾ, fils de Yōshivyāh, fils de Səřāyāh, fils de ʿĂsīʾél* » (*1 Chroniques* 4:35). [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] est un des chefs de la tribu au temps du **mèlèkh** Ḥizqiyyāhū.
+@@ f2be90f3
+Səřāyāh a donc vécu deux générations plus tôt, dans le midi du pays, où sont les villes de Shimʿōn. Le texte ne dit pas laquelle il habitait.
+@@@ fiche : Serayah-le-secretaire-de-Dawid
+@@ b976e615
+(*Səřāyāh* / שְׂרָיָה). Le nom veut dire « **YHWH** persiste », « **YHWH** tient bon ». Il finit par *Yāh*, une forme courte de **YHWH**.
+@@ ad4e1e4c
+## Celui qui écrit
+@@ 26c94c18
+[[Dawid|Dāwid]] règne sur tout Yisřāʾél. Le texte énumère ses hommes : un chef d'armée, un homme chargé de rappeler les affaires, deux **kohănīm**, et « *Səřāyāh, secrétaire* » (*2 Samuel* 8:17).
+@@ f43926bc
+Le mot hébreu, *sōféř*, désigne celui qui écrit et qui compte. À la cour, les lettres et les listes passent par ses mains. La Bible ne rapporte pourtant aucun texte écrit par lui.
+@@ 76873def
+## Quatre noms pour un secrétaire
+@@ 79fd1b26
+Les autres listes placent au même poste un nom chaque fois différent. *1 Chroniques* 18:16 écrit Shawshāʾ. *2 Samuel* 20:25 en donne une troisième forme, que les copistes eux-mêmes ont corrigée. Il s'agit sans doute du même homme, peut-être un étranger dont le nom était difficile à écrire en hébreu.
+@@ f5cf7aca
+Sous Shəlomoh, deux frères sont secrétaires à leur tour : [[ʾEliḥoref|ʾĔlīḥořèf]] et [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]], « *fils de Shīshāʾ* » (*1 Rois* 4:3). Si Shīshāʾ est encore une forme de ce nom, ==les fils ont repris le métier de leur père==.
+@@@ fiche : Serayah-revenu-avec-Zerubbavel
+@@ f0134664
+(*Səřāyāh* / שְׂרָיָה) veut dire « Yāh tient bon ». Yāh est une forme courte de **YHWH**.
+@@ 6658310e
+## Parmi les premiers
+@@ 35dcd3ba
+Səřāyāh est le quatrième des onze hommes qui conduisent le premier retour de Bāvèl (*Esdras* 2:2). Dans la copie de *Néhémie*, un autre nom tient cette place : [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]] (*Néhémie* 7:7). On ne sait pas si c'est un second nom du même homme ou une erreur.
+@@ f83c488d
+## Une famille de kohănīm
+@@ c252f757
+Un Səřāyāh ouvre aussi la liste des **kohănīm**, ceux qui servent au sanctuaire, montés avec [[Zerubbavel|Zəřubbāvèl]] (*Néhémie* 12:1). C'est peut-être le même homme. À la génération suivante, sa famille porte son nom, et [[Merayah|Məřāyāh]] en est le chef (*Néhémie* 12:12).
+@@ 40d90b5e
+Plus tard encore, au temps de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] le gouverneur, le peuple s'engage par écrit. Les chefs y mettent leur sceau. Parmi les **kohănīm**, le premier nom est Səřāyāh (*Néhémie* 10:3 (10:2)). Il s'est passé beaucoup d'années depuis le retour. Le sceau est sans doute celui de la famille, et non celui de l'homme revenu de Bāvèl.
+@@@ fiche : Serayahu
+@@ b42a39c6
+(*Səřāyāhū* / שְׂרָיָהוּ) veut dire « Yāhū tient bon ». *Yāhū* est une forme courte de **YHWH**.
+@@ 013dd976
+## Un ordre qui échoue
+@@ 20a2a725
+Səřāyāhū est « *fils de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]]* ». Le **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] le charge, avec deux autres hommes, d'aller prendre Bāřūkh et Yiřməyāhū (*Jérémie* 36:26).
+@@ a17bfe6d
+Les deux hommes s'étaient déjà mis à l'abri : des responsables du palais leur avaient conseillé de se cacher sans dire où. Le texte ajoute que **YHWH** lui-même les cachait.
+@@@ fiche : Seraḥ
+@@ 4630cc90
+(*Sèřaḥ* / שֶׂרַח). On ne sait pas ce que ce nom veut dire. Il ne faut pas le confondre avec Zèřaḥ, qui s'écrit avec une autre première lettre.
+@@ a955d265
+## La sœur, au milieu des frères
+@@ de194553
+La liste de ceux qui descendent à Mitsřayim est faite presque uniquement d'hommes. Elle dit que Yaʿăqov emmenait aussi « *ses filles et les filles de ses fils* » (*Genèse* 46:7). ==De toutes ces petites-filles, une seule est nommée : Sèřaḥ.== Elle est la fille d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], « *leur sœur* », à la suite de quatre frères (*Genèse* 46:17).
+@@ 60e3ab2d
+## Un nom dans un compte de soldats
+@@ 57c02ff6
+Bien plus tard, au bord du Yařdén, on compte les hommes de vingt ans et plus, ceux qui peuvent partir à la guerre. Les clans d'ʾĀshéř défilent, et soudain ce verset : « *Le **shém** de la fille d'ʾĀshéř : Sāřaḥ* » (*Nombres* 26:46).
+@@ d43395fd
+Pourquoi elle, et pourquoi là ? Aucun clan ne porte son nom, et le texte n'explique rien. Elle devait compter dans la tribu pour qu'on garde ainsi son nom. *1 Chroniques* 7:30 le donne encore, avec ceux de ses frères.
+@@@ fiche : Sered
+@@ 99a38d12
+(*Sèřèd* / סֶרֶד). On ne sait pas ce que ce nom veut dire.
+@@ 49a75657
+## L'aîné de Zəvūlun
+@@ 7eb7f8e2
+Sèřèd est nommé en tête des trois fils de [[Zevulun|Zəvūlun]], parmi ceux qui descendent à Mitsřayim (*Genèse* 46:14). Son grand-père Yaʿăqov fait le voyage dans un des chariots envoyés par Pařʿoh (*Genèse* 46:5).
+@@ 9f8f40b2
+Ses descendants reviendront de Mitsřayim à pied, à travers le désert. Au bord du Yařdén, ils sont comptés sous le nom de « *clan du Sařdī* » (*Nombres* 26:26). En hébreu, le nom de Sèřèd se transforme un peu quand il devient celui d'une famille.
+@@@ fiche : Sergios-Paulos
+@@ 2447d943
+*SÉR-gi-os PAOU-los* — on appuie sur les syllabes en majuscules.
+@@ c1873478
+(*Sergios Paulos* / Σέργιος Παῦλος). Ce sont deux noms romains. *Sergius* est un nom de famille, dont on ne connaît pas le sens. *Paulus* veut dire « petit », en latin.
+@@ 0831b6d2
+## Le gouverneur de Kupros
+@@ 0aad372f
+Sergios Paulos gouverne l'île de Kupros au nom de Rōmē. C'est « *un homme intelligent* » (*Actes* 13:7). Il fait venir [[Barnabas]] et Shāʾūl, car il veut entendre la parole d'**ʾĔlohīm**.
+@@ c0227c61
+Un magicien de son entourage essaie de l'en empêcher. Shāʾūl lui répond, et l'homme devient aveugle. Le gouverneur voit la scène et donne sa confiance au Seigneur, très frappé par cet enseignement (*Actes* 13:12).
+@@ 9bd7c39c
+C'est à ce moment du récit que Shāʾūl est appelé pour la première fois Paulos, le même nom que le gouverneur (*Actes* 13:9). Le texte ne dit pas s'il y a un lien.
+@@ d94ca4df
+Ce nom ne nous vient que du grec du Nouveau Testament : Σέργιος Παῦλος.
+@@@ fiche : Serug
+@@ b3e33392
+(*Səřūg* / שְׂרוּג). La racine dit ==ce qui s'entrelace==. Un mot de la même famille, *sāřīg*, est le sarment de la vigne : en *Genèse* 40:10, l'échanson de [[Pařʿoh]] rêve d'un cep à « *trois sāřīgim* ». En *Job* 40:17, les nerfs du grand animal « *s'entrelacent* ».
+@@ c9b563ff
+Certains comprennent donc le nom comme ==« le jeune rameau »==. Le texte ne l'explique pas.
+@@ c600e735
+## Un homme, et une ville
+@@ d23d725d
+C'est aussi un nom de lieu. Une ville nommée *Sarugi* se trouvait à l'occident de [[Ḥāřān]], à deux jours de marche environ. Un recensement assyrien la cite au septième siècle avant notre ère. Son nom a survécu : c'est Suruç, ou Seruj, en Turquie.
+@@ 389e69df
+Or les noms de cette famille ressemblent souvent à des lieux de la même région : Səřūg, [[Naḥor-fils-de-Serug|Nāḥōř]], peut-être [[Tèřaḥ]]. ==La maison d'[[ʾAvřām]] garde dans ses noms la carte du pays d'où elle vient.==
+@@ 2ae2a4a2
+## La liste sans morts
+@@ 00e55190
+Səřūg vit trente ans, a pour fils [[Naḥor-fils-de-Serug|Nāḥōř]], et vit encore deux cents ans (*Genèse* 11:22-23).
+@@ c9a4ef41
+Relis maintenant la liste de *Genèse* 5. Après presque chaque homme tombe la même phrase : « *et il mourut* ». Dans celle-ci, de [[Shem-fils-de-Noaḥ|Shém]] à [[Naḥor-fils-de-Serug|Nāḥōř]], ==la phrase a disparu==. Elle ne revient que pour [[Tèřaḥ]], à la fin du chapitre (*Genèse* 11:32). Le texte ne dit pas pourquoi. On avance, simplement, vers quelqu'un.
+@@ 95c9fd7a
+Sa ligne : [[Reʿu|Řəʿū]] son père, [[Naḥor-fils-de-Serug|Nāḥōř]] son fils, puis [[Tèřaḥ]] et [[ʾAvřām]].
+@@ 0e1e97fb
+La ville voisine : [[Ḥāřān]].
+@@ 47fb2d5c
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cinq fois. Le refrain « et il mourut » manque de *Genèse* 11:10 à 11:26.
+@@ 279852bf
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שׂרג : entrelacer, le sarment, le nom compris comme un jeune rameau.
+@@ 803e4d2e
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 232 : la ville de Sarug, entre Karkémish et [[Ḥāřān]], et *Sarugi* dans un recensement assyrien.
+@@ 4875d87d
+- [« Haran », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haran) : *Sarugi*, à une cinquantaine de kilomètres à l'occident de [[Ḥāřān]], et les noms de la famille comparés aux lieux.
+@@@ fiche : Setur
+@@ fc4aa03e
+(*Səthūř* / סְתוּר). Le nom veut dire « caché ». Il vient du verbe *sāthař*, cacher.
+@@ 1786428f
+## « Caché » part en exploration
+@@ 765a0b72
+Le nom convient bien à un homme qu'on envoie regarder un pays sans se faire prendre. C'est pourtant un hasard : il le portait avant de partir.
+@@ 4a0b51b1
+Səthūř est l'envoyé de la tribu d'[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Nombres* 13:13). Avec les autres, il montre les fruits du pays à Moshèh et à tout le peuple. Puis ils ajoutent un « seulement » : les habitants sont forts, et les villes ont des murs très hauts (*Nombres* 13:26-28).
+@@@ fiche : Sevaʾ
+@@ 11dcace5
+(*Səvāʾ* / סְבָא) est le premier fils de [[Koush|Kūsh]]. C'est un peuple du midi, sans doute sur ==la rive africaine de la mer Rouge==. Le géographe grec Strabon y connaît un port appelé *Saba*. Flavius Josèphe, lui, pensait à Méroé, plus haut sur le Nil.
+@@ fb462dfa
+Ne le confonds pas avec [[Shevaʾ|Shəvāʾ]]. En hébreu, la première lettre change : ס, un *s*, pour l'un ; שׁ, un *sh*, pour l'autre. Un même verset les nomme tous les deux.
+@@ da1e9860
+## Des gens de haute taille
+@@ 99bd5184
+Ce verset est *Psaumes* 72:10. Il parle d'un roi juste, qui sauve le pauvre : « *les rois de* [[Shevaʾ|Shəvāʾ]] *et de Səvāʾ présenteront un don* ». Ils viennent les mains pleines.
+@@ f3029376
+*Ésaïe* les nomme deux fois. En 43:3, **YHWH** dit à Yisřāʾél : « *j'ai donné Mitsřayim pour ta rançon, Kūsh et Səvāʾ à ta place* ». En 45:14, on les voit enfin : « *les Səvāʾīm, hommes de haute taille* ».
+@@ e5a16548
+==Chez *Ésaïe*, les deux fois, l'Égypte et [[Koush|Kūsh]] sont nommés avec lui.== C'est une bonne raison de chercher ce peuple en Afrique.
+@@ 42fd65d5
+Le nom qui lui ressemble : [[Shevaʾ|Shəvāʾ]].
+@@ c717605a
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatre fois, et les *Səvāʾīm* une fois, en *Ésaïe* 45:14.
+@@ 67c62076
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סְבָא : probablement le port de Saba, sur la côte africaine de la mer Rouge, d'après Strabon XVI, 4 ; et l'avis de Josèphe pour Méroé.
+@@ 2272a044
+- [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seba.html), éd. James Orr, 1939, à l'article « Seba » : les mêmes indices.
+@@@ fiche : Seʿir
+@@ 9056596e
+(*Séʿīř* / שֵׂעִיר) — un pays de montagnes, au midi de la mer du Sel.
+@@ b077840c
+Son nom ressemble beaucoup à *sāʿīř*, le bouc, ==« le velu »==. Peut-être une montagne couverte de broussailles, comme une bête de son poil. ==Les savants n'en sont pas sûrs.==
+@@ 0aa759cd
+## Des montagnes déjà habitées
+@@ bc47712b
+Quand le corpus y entre pour la première fois, des gens y vivent : les [[Ḥořīm]]. Quatre rois traversent leur pays et les frappent, « *dans leur montagne de Séʿīř* » (*Genèse* 14:6).
+@@ de8fc264
+Plus loin, le nom du pays devient celui d'un homme. Le texte donne la liste des « *fils de Séʿīř le Ḥořī, les habitants du pays* » (*Genèse* 36:20).
+@@ 00aabc9e
+## Le pays d'un homme velu
+@@ 00f46478
+Puis naît ʿÉsāw, le frère de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Il sort le premier, « *tout entier comme un manteau de poil* » (*Genèse* 25:25). Le poil se dit *séʿāř*. Et le jour où son frère a peur d'être reconnu, il dit de lui : c'est un homme *sāʿiř*, un homme velu (27:11).
+@@ 94fb045c
+Où ira-t-il habiter ? « *ʿÉsāw habita dans la montagne de Séʿīř* » (36:8). *Séʿāř*, *sāʿiř*, *Séʿīř* : ==l'homme et sa montagne sonnent pareil==. Le texte ne le souligne pas. Il suffit de l'entendre à voix haute.
+@@ d1eb6dd1
+Le pays s'appellera aussi ʾĔdōm. *Deutéronome* raconte que les fils de ʿÉsāw en ont chassé les Ḥořīm et s'y sont installés à leur place (2:12). Et il interdit à Yisřāʾél d'y toucher : ==c'est à ʿÉsāw qu'il a été donné== (2:5).
+@@ 8ff20bc6
+## La montagne d'où l'on voit venir
+@@ 4f7cc512
+Dans les vieux chants, le nom revient autrement. « *YHWH, quand tu sortis de Séʿīř* », chante Dəvōřāh, et la terre tremble (*Juges* 5:4). ==C'est de ce côté-là qu'on le voit arriver.==
+@@ 83535470
+Ceux qui l'habitaient : les [[Ḥořīm]]. Celui dont le frère y habite : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. L'autre montagne des chants : [[Sinai|Sīnay]].
+@@ df9d2f65
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le nom y paraît trente-six fois.
+@@ 63eec7cd
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שֵׂעִיר. Ils proposent « bouc » ou « velu, boisé », avec un point d'interrogation.
+@@@ fiche : Seʿorim
+@@ 396bf14b
+(*Səʿořīm* / שְׂעֹרִים) veut dire « orges ». L'orge est la première céréale que l'on moissonne au printemps.
+@@ 8c464744
+## Le quatrième tour
+@@ 4bf8bdf9
+Səʿořīm est à la tête d'une famille de **kohănīm**, ceux qui servent à l'autel. Quand on tire au sort l'ordre des vingt-quatre groupes, le sien sort en quatrième, juste après celui de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*1 Chroniques* 24:8). Son nom ne revient jamais. Dans les listes du retour de Bāvèl, plusieurs des vingt-quatre familles sont encore nommées. La sienne ne l'est pas. On ne sait pas ce qu'elle est devenue.
+@@@ fiche : Shabbetay-charge-des-travaux-du-dehors
+@@ 413d4b4a
+(*Shabbəthay* / שַׁבְּתַי) vient de *shabbāth*, le jour où l'on cesse de travailler.
+@@ 7967a7e4
+## Celui qui s'occupe des travaux
+@@ 7db160c4
+L'homme qui porte le nom du jour d'arrêt a la charge d'un travail : tout ce qui se fait à l'extérieur, pour la maison de Dieu (*Néhémie* 11:16). Il la partage avec [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād]]. Tous deux sont chefs chez les Ləwiyyim, les hommes de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]].
+@@ b87abf33
+Un [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]], Léwī lui aussi, était intervenu quand ʿÈzřāʾ enquêtait sur les mariages avec des étrangères (*Esdras* 10:15). C'est peut-être le même homme.
+@@@ fiche : Shabbetay-mêle-à-l-affaire-des-mariages
+@@ af25f298
+(*Shabbəthay* / שַׁבְּתַי) vient de *shabbāth*, le septième jour, celui où l'on cesse de travailler.
+@@ 3a5401df
+## « Le Léwī »
+@@ 5ad0233e
+Des quatre hommes nommés dans ce verset, Shabbəthay est le seul dont on donne la tribu : il est « *le Léwī* ». Avec [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]], il soutient [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] et [[Yaḥzeyah|Yaḥzəyāh]] dans l'affaire des mariages avec des étrangères (*Esdras* 10:15). On ne sait pas si c'était pour s'y opposer ou pour la conduire.
+@@ a1909301
+Un [[Shabbetay-qui-explique-la-torah|Shabbəthay]] explique plus tard les instructions de Moshèh au peuple (*Néhémie* 8:7). Le nom est rare. C'est peut-être lui.
+@@@ fiche : Shabbetay-qui-explique-la-torah
+@@ e54e908c
+(*Shabbəthay* / שַׁבְּתַי) vient du mot *shabbāth*, le septième jour, celui où l'on cesse de travailler.
+@@ 69b0eeae
+## Parmi ceux qui expliquent
+@@ 4b6fdb39
+Shabbəthay est le sixième des treize hommes qui font comprendre la *tōřāh* au peuple, entre [[ʿAqquv-qui-explique-la-torah|ʿAqqūv]] et [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Néhémie* 8:7).
+@@ fff1f4b8
+Un [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]], « *le Léwī* », était déjà mêlé à l'affaire des mariages avec des étrangères (*Esdras* 10:15). [[Shabbetay-charge-des-travaux-du-dehors|Un autre]], chef de Ləwiyyim, dirige les travaux extérieurs du temple (*Néhémie* 11:16). Le nom est rare, et les trois vivent à la même époque. Il peut s'agir d'un seul homme, mais le texte ne le dit pas.
+@@@ fiche : Shafam
+@@ 3181c389
+(*Shāfām* / שָׁפָם). On ne sait pas ce que ce nom veut dire.
+@@ 53feb125
+## Numéro deux de la tribu
+@@ 383f2e29
+La tribu de Gād a un chef, [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél]]. Shāfām est juste après lui. L'hébreu l'appelle « *le second* », *ha-mishnèh* (*1 Chroniques* 5:12). Ailleurs, le même mot désigne celui qui remplace un grand personnage ou qui l'aide dans sa charge.
+@@ 676d6d92
+Il vit au pays de Bāshān, au septentrion des terres de Řəʾūvén. Aucun autre homme de la Bible ne s'appelle Shāfām.
+@@@ fiche : Shafan-fils-d-ʾAtsalyahu
+@@ 66560e94
+(*Shāfān* / שָׁפָן). C'est le nom d'un animal, le daman. Il est petit, et il vit dans les rochers (*Proverbes* 30:26).
+@@ f4f9a178
+## Envoyé pour une question d'argent
+@@ 61abaaf6
+Shāfān est le scribe du **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] : il lit, il écrit, il porte ses messages. La dix-huitième année du règne, le temple a besoin de réparations. Shāfān doit aller voir [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], le **kohén** le plus élevé, et faire compter l'argent donné par le peuple (*2 Rois* 22:3-4).
+@@ fdc4c0c9
+Mais Ḥilqiyyāhū lui dit autre chose : « *J'ai trouvé le livre de la* tōřāh *dans la maison de **YHWH*** » (*2 Rois* 22:8). La *tōřāh*, c'est l'enseignement de **YHWH**. Il lui tend le livre. Shāfān le lit.
+@@ 68b91dad
+## Il lit devant le mèlèkh
+@@ 144a4e19
+Shāfān retourne au palais. Il commence par l'argent : tout a été remis aux ouvriers. Ensuite seulement, il parle du livre : « *Ḥilqiyyāhū le **kohén** m'a donné un livre* » (*2 Rois* 22:10).
+@@ e8281c53
+Il le lit à voix haute. ==En l'entendant, le **mèlèkh** déchire ses vêtements.== Ses pères n'ont pas fait ce qui est écrit là.
+@@ 069b5509
+## Chez Ḥuldāh
+@@ b4fd176d
+Yoʾshiyyāhū veut savoir ce que **YHWH** en dit. Il envoie cinq hommes, et Shāfān est du nombre. Ils vont chez [[Ḥuldah|Ḥuldāh]], une femme qui porte la parole de **YHWH**. Elle habite le second quartier de Yəřūshālayim (*2 Rois* 22:14).
+@@ a00ecdfb
+Sa réponse est dure : le malheur écrit dans le livre viendra sur la ville. Mais le **mèlèkh** ne le verra pas, car il a écouté (*2 Rois* 22:20). Les envoyés lui rapportent ces mots.
+@@ 62784eab
+## Une famille autour de Yiřməyāhū
+@@ 9833df40
+Plus tard, plusieurs hommes sont appelés « fils de Shāfān ». Plusieurs aident [[Yirmeyahu|Yiřməyāhū]], le **nāvīʾ**. [[ʾAḥiqam|ʾĂḥīqām]] empêche qu'on le tue (*Jérémie* 26:24). [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] porte sa lettre à Bāvèl (*Jérémie* 29:3).
+@@ abf067cc
+On lit les paroles du **nāvīʾ** au peuple dans la salle de [[Gemaryahu|Gəmařyāhū]], et Gəmařyāhū supplie ensuite le **mèlèkh** de ne pas brûler le rouleau (*Jérémie* 36:25). Un petit-fils, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], gouvernera ceux qui restent dans le pays (*2 Rois* 25:22).
+@@ b565b7e7
+S'agit-il toujours du même Shāfān ? C'est probable, mais le texte ne le dit pas à chaque fois.
+@@@ fiche : Shafan-pere-de-Yaʾazanyahu
+@@ dba43954
+(*Shāfān* / שָׁפָן). Le nom est celui d'un animal, le daman : une bête de la taille d'un lapin, qui vit en groupe dans les rochers.
+@@ 94621b0f
+## Le nom d'un père dans une vision
+@@ 3d2a33f5
+Shāfān ne paraît ici que pour dire de qui [[Yaʾazanyahu|Yaʾăzanyāhū]] est le fils. Ce fils brûle de l'encens devant des images gravées, dans une pièce obscure du temple (*Ézéchiel* 8:11).
+@@ 01cca924
+Un [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] bien connu avait vécu une génération plus tôt : le secrétaire du **mèlèkh** Yoʾshiyyāhū, celui qui lui avait lu le livre de la *tōřāh* retrouvé dans le temple (*2 Rois* 22:8-10). Yaʾăzanyāhū est peut-être son fils. Le texte ne le précise pas.
+@@@ fiche : Shafat-de-la-tribu-de-Gad
+@@ 1ea05f9c
+## Au pays de Bāshān
+@@ 390523f6
+Shāfāt est le dernier des quatre hommes placés à la tête de Gād. Son nom est suivi de deux mots : « *en Bāshān* » (*1 Chroniques* 5:12). Ces mots disent où vivait Shāfāt, ou bien les quatre chefs ensemble. L'hébreu permet les deux.
+@@ 88c2b42e
+La tribu occupait ce pays jusqu'à Salkhāh, une ville au bord du désert (*1 Chroniques* 5:11). Un autre [[Shafat-pere-d-ʾElishaʿ|Shāfāt]] est bien plus connu : c'est le père du **nāvīʾ** ʾĔlīshāʿ.
+@@@ fiche : Shafat-fils-de-Shemaʿyah
+@@ f492b811
+(*Shāfāt* / שָׁפָט). Le nom veut dire « il a jugé », il a rendu une décision.
+@@ 3cf599b3
+## Cinq noms pour six
+@@ bc1b959b
+Shāfāt ferme la liste des fils de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], dans la maison de Dāwid. Juste après lui, le verset fait le compte : « *six* » (*1 Chroniques* 3:22). Mais si l'on recompte, on trouve cinq noms : Ḥattūsh, Yigʾāl, Bāřīaḥ, Nəʿařyāh et Shāfāt. Un nom a peut-être été perdu en recopiant. Ou bien le nombre compte aussi leur père, Shəmaʿyāh. Le plus connu des Shāfāt est [[Shafat-pere-d-ʾElishaʿ|le père]] du **nāvīʾ** ʾĔlīshāʿ (*1 Rois* 19:16).
+@@@ fiche : Shafat-fils-de-ʿAdlay
+@@ f98f3027
+(*Shāfāt* / שָׁפָט) veut dire « il a jugé ».
+@@ 46d18a88
+## Les bœufs des vallées
+@@ 63b00caf
+Dāwid a trop de bœufs pour un seul gardien. Il les a donc partagés. Ceux de la plaine du Shāřōn, près de la mer, sont à [[Shitray|Shitřay]]. Ceux des vallées sont à Shāfāt, fils de [[ʿAdlay|ʿAdlāy]] (*1 Chroniques* 27:29). Une vallée garde l'eau et l'herbe plus longtemps que les collines. Un autre Shāfāt est plus connu, à cause de son fils : c'est le père du **nāvīʾ** ʾĔlīshāʿ, qui labourait avec des bœufs lui aussi (*1 Rois* 19:19).
+@@@ fiche : Shafat-fils-de-Ḥori
+@@ f436c56b
+## Des questions à rapporter
+@@ 6dfb9f9a
+Shāfāt part explorer Kənaʿan pour la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Nombres* 13:5). Moshèh donne aux douze envoyés une liste de questions précises.
+@@ fb3e305e
+Le peuple du pays est-il fort ou faible ? Nombreux ou non ? Ses villes sont-elles ouvertes ou entourées de murs ? La terre est-elle grasse ou maigre ? Y a-t-il des arbres ? Il leur demande aussi de rapporter des fruits (*Nombres* 13:18-20). Ils reviennent avec toutes les réponses, et avec la peur.
+@@@ fiche : Shafat-pere-d-ʾElishaʿ
+@@ 54fed0e8
+## Une ferme à ʾĀvél Məḥōlāh
+@@ 77d5f4b6
+Shāfāt est le père d'[[ʾElishaʿ|ʾĔlīshāʿ]]. La famille vit à ʾĀvél Məḥōlāh. Elle a de la terre et des bêtes : quand [[ʾEliyyahu|ʾÉliyyāhū]] arrive, douze paires de bœufs labourent, et le fils mène la dernière (*1 Rois* 19:19).
+@@ e1b6b03e
+ʾÉliyyāhū jette son manteau sur le jeune homme. C'est un appel à le suivre. ʾĔlīshāʿ demande une seule chose : « *Que j'embrasse mon père et ma mère, et j'irai derrière toi* » (*1 Rois* 19:20). Puis il tue sa paire de bœufs, fait un repas pour les gens, et part.
+@@ 84ecbb01
+## « Fils de Shāfāt »
+@@ 75b11e2a
+Le nom du père suit ensuite le fils jusque chez les **məlākhīm**. En pleine guerre, on cherche un **nāvīʾ**. Un serviteur répond : « *Il y a ici ʾĔlīshāʿ, fils de Shāfāt* » (*2 Rois* 3:11).
+@@ 32ed4361
+Plus tard, Shoməřōn est assiégée et meurt de faim. Le **mèlèkh**, hors de lui, jure de faire tomber « *la tête d'ʾĔlīshāʿ, fils de Shāfāt* » le jour même (*2 Rois* 6:31). Il n'y arrivera pas.
+@@@ fiche : Shalem
+@@ 4b5dc688
+(*Shālém* / שָׁלֵם). Les lettres sont celles de **shālōm**. L'adjectif *shālém* dit ==ce qui est entier, à quoi rien ne manque==. On y entend donc la ville entière, la ville où tout y est. Savoir si le nom vient vraiment de là, c'est une autre question, et on ne peut pas l'assurer.
+@@ 6c92cb16
+## Est-ce Yəřūshālayim ?
+@@ dcadaf02
+C'est la ville de [[Malkī-Tsèdèq]], qui vient avec du pain et du vin au-devant d'[[ʾAvřām]] (*Genèse* 14:18). Le verset ne dit pas où elle se trouve.
+@@ cd4a10cc
+Beaucoup de lecteurs répondent : à Yəřūshālayim. Ils ont une bonne raison, un verset de psaume : « *sa hutte est à Shālém, et sa demeure à Tsiyyōn* » (*Psaumes* 76:3 (76:2)). Les deux moitiés disent la même chose, et Tsiyyōn, c'est Yəřūshālayim. Josèphe le comprenait ainsi, et un rouleau de Qumrân l'écrit en toutes lettres.
+@@ 02503911
+D'autres ont regardé plus au septentrion. En *Genèse* 33:18, Yaʿăqov arrive *shālém* à la ville de [[Shekhem|Shəkhèm]]. On traduit en général « sain et sauf ». La vieille traduction grecque, elle, a lu un nom de lieu : « *à Salem, ville de Sichem* ».
+@@ 15df6ab1
+==La première réponse est la plus suivie. Le récit de la *Genèse* ne l'écrit pas, et l'ONT le laisse dans son silence.==
+@@ 141f46e8
+## Si c'est elle
+@@ 7ae18582
+Alors la scène prend une couleur particulière. Bien avant Dāwid, bien avant le Temple, il y avait là un roi, et ce roi était **kohén** de **ʾÉl ʿÈlyōn**. ==La ville avait déjà son service avant que le peuple n'existe.==
+@@ e45c3102
+Où la rencontre a lieu : la vallée de [[Shāwéh]].
+@@ 0598d12f
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît deux fois, en *Genèse* 14:18 et en *Psaumes* 76:3 (76:2).
+@@ b7fe9e08
+- [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), un rouleau araméen de Qumrân, traduction anglaise de John C. Reeves, colonne 22 : « *Salem, c'est-à-dire Jérusalem* ».
+@@ 89521dd2
+- [Flavius Josèphe, *Antiquités judaïques*, I, 10](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *plus tard, on appela Salem Jérusalem* ».
+@@ cc5ac472
+- [La Septante, *Genèse*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), la vieille traduction grecque, au verset 33:18 : « *à Salem, ville de Sichem* ».
+@@ 7f899b28
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 268 : *Uru-salim*, le nom de Jérusalem dans les tablettes d'Amarna, et la forme courte, qu'on n'y trouve pas.
+@@@ fiche : Shallum-de-la-seconde-famille-de-Bani
+@@ 3331d3f8
+(*Shallūm* / שַׁלּוּם) veut peut-être dire « rétribution », ce qu'on rend à quelqu'un pour ce qu'il a fait.
+@@ de6a3e91
+## Un portier et lui
+@@ 8d764948
+Deux Shallūm sont relevés pour avoir épousé des étrangères. [[Shallum-portier-marie-à-une-etrangere|L'un]] garde les portes du Temple (*Esdras* 10:24). L'autre est celui-ci, vingt-cinquième de la famille de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). Le nom est un des plus courants de la Bible : treize hommes le portent, dont [[Shallum-fils-de-Yavesh|Shallūm]], un **mèlèkh** de Yisřāʾél, un roi qui n'a régné qu'un mois (*2 Rois* 15:13).
+@@@ fiche : Shallum-fils-de-Halloḥesh
+@@ 795383d8
+(*Shallūm* / שַׁלּוּם) veut peut-être dire « rétribution », ce qu'on rend à quelqu'un.
+@@ c93d3c8e
+## « Lui et ses filles »
+@@ 0d0cb30d
+Shallūm est le **sař**, le chef, de la moitié du district de Yəřūshālayim. Il répare sa part de muraille, et le verset ajoute : « *lui et ses filles* » (*Néhémie* 3:12). ==Dans toute la liste des bâtisseurs, ce sont les seules femmes dont on parle.== Leurs noms ne sont pas donnés. Le chef de l'autre moitié du district, [[Refayah-fils-de-Ḥur|Řəfāyāh]], travaille un peu plus haut. Ailleurs, « filles » désigne parfois les villages autour d'une ville, et certains le comprennent ainsi. Mais ici, le mot suit le nom d'un homme.
+@@@ fiche : Shallum-fils-de-Qoreʾ
+@@ 571db1d0
+## « Shallūm est le chef »
+@@ e58c6175
+Quatre portiers sont nommés à Yəřūshālayim, après le retour de Bāvèl. Shallūm est le premier, et le texte répète son nom pour dire son rang : « *Shallūm est le chef* » (*1 Chroniques* 9:17). Son poste est à l'orient, à la porte du **mèlèkh**, du roi (*1 Chroniques* 9:18).
+@@ 335c3f55
+## Un métier de famille
+@@ 62a57a27
+Shallūm descend de [[Qoraḥ|Qořaḥ]]. Lui et ses frères gardent les seuils de la tente. Leurs pères déjà gardaient l'entrée du camp de **YHWH** (*1 Chroniques* 9:19). ==Garder la porte est leur héritage.== Son fils aîné, [[Mattityah-fils-de-Shallum|Mattithyāh]], a un autre travail : il s'occupe des galettes cuites à la plaque (*1 Chroniques* 9:31).
+@@ 4ef12a25
+## Une famille qui rentre
+@@ 9d15e835
+« *Les fils de Shallūm* » ouvrent la liste des portiers revenus de Bāvèl (*Esdras* 2:42 et *Néhémie* 7:45). Est-ce la famille de ce Shallūm, ou celle d'un ancêtre du même nom ? Le texte ne le dit pas.
+@@@ fiche : Shallum-fils-de-Shaʾul
+@@ 20dd0797
+(*Shallum* / שַׁלֻּם). Le nom vient d'un verbe qui veut dire « rendre ce qui est dû ».
+@@ 595761f6
+## Le petit-fils d'une femme de Kənaʿan
+@@ f2bf7dd6
+Son père est [[Shaʾul-fils-de-Shimʿon|Shāʾūl]], un fils de Shimʿōn. La *Genèse* précise que la mère de ce Shāʾūl était une femme de Kənaʿan (*Genèse* 46:10). Shallum a donc du sang des deux peuples.
+@@ 58b020e4
+« *Shallum son fils, [[Mivsam-fils-de-Shallum|Mivsām]] son fils, Mishmāʿ son fils* » : en six mots hébreux, on descend trois générations (*1 Chroniques* 4:25). Beaucoup d'autres hommes, et un roi, ont porté le nom de Shallum.
+@@@ fiche : Shallum-fils-de-Sismay
+@@ 83d9ddb7
+## Un nom très courant
+@@ 6d98aedb
+Treize hommes au moins s'appellent Shallūm dans la Bible : des rois, des portiers, des **kohănīm**. Pour savoir duquel on parle, il faut le nom du père.
+@@ dbb3ee6a
+Celui-ci est fils de [[Sismay]] et père de [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] (*1 Chroniques* 2:40-41). Il est l'avant-avant-dernier de la longue lignée qui part de Shéshān et de son serviteur. Le livre ne dit pas à quelle époque il a vécu.
+@@@ fiche : Shallum-fils-de-Tiqwah
+@@ 4a63f95f
+(*Shallum* / שַׁלֻּם). On ne sait pas au juste ce que ce nom veut dire. Il ressemble à un verbe hébreu qui signifie « rendre, payer ce qu'on doit ».
+@@ 1b1ea250
+## Le gardien des vêtements
+@@ aadbb939
+Shallum a une charge : il est « *gardien des vêtements* » (*2 Rois* 22:14). Sont-ce les habits du **mèlèkh**, ou ceux des **kohănīm** qui servent au temple ? Le texte ne le dit pas.
+@@ fdac291f
+Il habite Yəřūshālayim, dans le second quartier, avec son **ʾishshāh** [[Ḥuldah|Ḥuldāh]]. Le jour où cinq hauts personnages viennent chez eux de la part du roi, c'est elle qu'ils veulent entendre. Le récit ne montre pas Shallum. *2 Chroniques* 34:22 répète sa charge et sa famille.
+@@@ fiche : Shallum-fils-de-Tsadoq
+@@ 3ba5eb7a
+## Le père de celui qui trouve le livre
+@@ a28886fd
+Shallūm est de la famille des **kohănīm**, au temps des derniers rois de Yəhūdāh. Son père est [[Tsadoq-pere-de-Shallum|Tsādōq]], son fils [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] (*1 Chroniques* 5:38-39 (6:12-13)).
+@@ bbc0e61e
+==Ce fils est le grand **kohén** qui trouve un livre oublié dans le temple== : la *tōřāh* de **YHWH**, son enseignement (*2 Chroniques* 34:14). De Shallūm lui-même, le texte ne rapporte aucun geste.
+@@ 375f8d2f
+## Shallūm ou Məshullām ?
+@@ aa2a8465
+Deux autres listes nomment le père de Ḥilqiyyāhū. Elles l'appellent Məshullām : « *Ḥilqiyyāh, fils de Məshullām, fils de Tsādōq* » (*1 Chroniques* 9:11 ; *Néhémie* 11:11). En hébreu, les deux noms ont trois lettres en commun, *sh-l-m*. Il s'agit sans doute du même homme.
+@@ de7ca405
+## Jusqu'à ʿÈzřāʾ
+@@ 067c47a7
+La famille traverse l'exil. Quand [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] arrive de Bāvèl, on présente ses ancêtres. Shallūm est le quatrième, en remontant (*Esdras* 7:2).
+@@@ fiche : Shallum-fils-de-Yavesh
+@@ 9d7a6c19
+## Un meurtre devant tout le monde
+@@ 677381fb
+À Shoməřōn règne depuis six mois [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]], dernier héritier d'une famille au pouvoir depuis quatre générations. Shallūm complote contre lui. Il ne le tue pas en secret : il le frappe devant le peuple, puis il règne à sa place (*2 Rois* 15:10). Le livre n'explique pas ce qu'il voulait.
+@@ 37821a17
+## Un mois de règne
+@@ 3016834e
+==Il tient un mois.== [[Menaḥem-fils-de-Gadi|Mənaḥém]], fils de [[Gadi|Gādī]], monte de Tiřtsāh, l'ancienne capitale. Il entre dans Shoməřōn, tue Shallūm et devient **mèlèkh** (*2 Rois* 15:13-14).
+@@ 38f5651a
+Le livre des *Rois* juge chaque **mèlèkh** de Yisřāʾél, presque toujours en mal. Sur Shallūm, il ne donne aucun avis. Il renvoie seulement à un autre livre, aujourd'hui perdu, pour « *le complot qu'il a formé* » (*2 Rois* 15:15).
+@@@ fiche : Shallum-fils-de-Yoʾshiyyahu
+@@ 65a8ba7e
+(*Shallūm* / שַׁלּוּם). Le nom veut peut-être dire « rétribution », ce qu'on rend à quelqu'un.
+@@ aa0eabd7
+## Le roi qui ne reviendra pas
+@@ d84ebd92
+Le roi [[Yoʾshiyyahu|Yoʾshiyyāhū]] a quatre fils. Shallūm est le dernier de la liste (*1 Chroniques* 3:15).
+@@ 309c339e
+Yiřməyāhū parle de lui : Shallūm a régné après son père, puis on l'a emmené loin du pays. « *Pleurez celui qui s'en va, car il ne reviendra plus* » (*Jérémie* 22:10).
+@@ 3aaac227
+Le livre des *Rois* raconte la même chose d'un fils appelé [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]. Il règne trois mois, le roi de Mitsřayim l'emmène, et il meurt là-bas (*2 Rois* 23:31-34). C'est sans doute le même homme, sous deux noms. Aucun texte ne le dit en toutes lettres.
+@@@ fiche : Shallum-oncle-de-Yirmeyahu
+@@ 156f709d
+(*Shallum* / שַׁלֻּם) ressemble à un mot hébreu qui veut dire « ce qu'on rend à quelqu'un, ce qu'on lui doit ». On n'en est pas certain.
+@@ ddb4e6b3
+## La famille d'ʿĂnāthōth
+@@ 70678098
+« *Voici que Ḥănamʾél, fils de Shallum ton oncle, vient vers toi* » (*Jérémie* 32:7). C'est ainsi que **YHWH** annonce une visite à [[Yirmeyahu|Yiřməyāhū]]. Shallum est donc le frère de son père Ḥilqiyyāhū.
+@@ baacf625
+Son fils [[Ḥanamʾel|Ḥănamʾél]] vient vendre un champ à ʿĂnāthōth. On ne parle pas d'un partage avec Shallum. Peut-être était-il déjà mort.
+@@@ fiche : Shallum-pere-de-Maʿaseyahu
+@@ 634a664d
+(*Shallum* / שַׁלֻּם) se rapproche d'un mot qui veut dire « ce qu'on rend à quelqu'un ». Le sens n'est pas certain.
+@@ 762033db
+## À l'entrée de la maison
+@@ 8e07324d
+Son fils [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū]] a une salle dans la maison de **YHWH**, juste sous celle où l'on propose du vin aux Řékhāvīm. Les mots « *gardien du seuil* » suivent le nom de Shallum (*Jérémie* 35:4). Ils peuvent parler de lui, ou de son fils.
+@@ 3a30dfb6
+Une famille de gardiens de l'entrée portait justement ce nom : *1 Chroniques* 9:19 cite un Shallum qui garde les seuils de la tente. Le texte ne relie pas les deux hommes.
+@@@ fiche : Shallum-pere-de-Yeḥizqiyyahu
+@@ ad9154ed
+(*Shallum* / שַׁלֻּם) : on ne sait pas au juste ce que ce nom veut dire. Il ressemble au verbe *shillém*, rendre ce qu'on doit.
+@@ 750d912e
+## Un nom porté en ʾÈfřayim
+@@ 9f1b6d9a
+Shallum est le père de [[Yeḥizqiyyahu|Yəḥizqiyyāhū]], un des chefs d'ʾÈfřayim qui font libérer les captifs de Yəhūdāh (*2 Chroniques* 28:12). Avant cette guerre, dans le même royaume, un [[Shallum-fils-de-Yavesh|autre Shallum]] a tué le **mèlèkh** pour prendre sa place. Il n'a tenu qu'un mois (*2 Rois* 15:10-13). Rien ne permet de relier les deux hommes. Du père de Yəḥizqiyyāhū, on n'a que le nom.
+@@@ fiche : Shallum-portier-marie-à-une-etrangere
+@@ 650f30e4
+(*Shallum* / שַׁלֻּם). Le nom a la même racine que **shālōm**, l'état de celui à qui rien ne manque. Son sens exact n'est pas sûr.
+@@ d28bcc24
+## Un nom de portier
+@@ b629ba0f
+Les portiers gardent les entrées du sanctuaire. Shallum est le premier des trois que l'enquête de ʿÈzřāʾ trouve mariés à des étrangères, avec [[Telem|Tèlèm]] et [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]] (*Esdras* 10:24).
+@@ 69b1c06b
+Le nom revient souvent dans ce métier. Une famille de portiers s'appelle ainsi au premier retour de Bāvèl (*Esdras* 2:42), et le chef des portiers de Yəřūshālayim est aussi un [[Shallum-fils-de-Qoreʾ|Shallum]] (*1 Chroniques* 9:17). C'est peut-être le même homme.
+@@@ fiche : Shallun
+@@ c039dc77
+(*Shallūn* / שַׁלּוּן). Le sens n'est pas sûr. C'est sans doute une autre forme de Shallūm, un nom courant.
+@@ a336cb08
+## La porte de la Source
+@@ 8671f6f8
+Shallūn est le **sař**, le chef, du district de Mitspāh. À Yəřūshālayim, il prend une part difficile, dans le bas de la ville. Il bâtit la porte de la Source et lui met un toit. Il pose les battants, les verrous et les barres. Il refait aussi le mur d'un bassin, celui de Shèlaḥ, près du jardin du roi, jusqu'aux marches qui descendent de la ville de [[Dawid|Dāwid]] (*Néhémie* 3:15). La nuit de sa visite, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] n'avait pas pu y passer avec sa monture : il y avait trop de décombres (*Néhémie* 2:14).
+@@@ fiche : Shalman-qui-detruit-Bet-ʾArveʾl
+@@ feaba2ae
+(*Shalman* / שַׁלְמָן). On ne sait pas ce que ce nom veut dire.
+@@ f748f7d8
+## Un souvenir de guerre
+@@ c0ff9347
+[[Hosheaʿ|Hōshéaʿ]] annonce la ruine à Yisřāʾél. Pour qu'on comprenne, il rappelle une horreur que ses auditeurs connaissent : toutes les forteresses tomberont, « *comme Shalman a détruit Béth ʾAřvéʾl, au jour de la guerre, quand la mère fut écrasée sur ses enfants* » (*Osée* 10:14).
+@@ d6d9d5aa
+## Qui était-ce ?
+@@ 63ffc490
+Il suffisait alors de dire son nom. Aujourd'hui, plus personne ne sait. On a pensé à [[Shalmanʾeser|Shalmanʾèsèř]], un **mèlèkh** d'ʾAshshūř, sous un nom raccourci. On a pensé aussi à un **mèlèkh** de Mōʾāv appelé Salamanu. On ne sait pas non plus où était la ville. ==Il ne reste que la peur que ce nom faisait.==
+@@ 07593459
+- [« Shalman », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/shalman.html) : les hommes auxquels on a pensé.
+@@@ fiche : Shalmanʾeser
+@@ 84e935f2
+(*Shalmanʾèsèř* / שַׁלְמַנְאֶסֶר). C'est un nom d'ʾAshshūř. L'hébreu ne permet pas d'en donner le sens.
+@@ a5cd4140
+## Un tribut qui s'arrête
+@@ c0e72103
+Shalmanʾèsèř est **mèlèkh** d'ʾAshshūř. Il marche contre [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], **mèlèkh** de Yisřāʾél, qui devient son serviteur et lui apporte un tribut (*2 Rois* 17:3). Une année, le tribut ne vient pas. Il apprend que Hōshéaʿ a demandé l'aide de Mitsřayim. Il le fait enfermer.
+@@ 80350954
+## Trois ans devant Shoməřōn
+@@ ec1f2738
+Il encercle ensuite Shoməřōn (*2 Rois* 18:9). La ville tombe au bout de trois ans, et ses habitants sont déportés. Le verset qui raconte la prise dit seulement « le **mèlèkh** d'ʾAshshūř », sans nom (*2 Rois* 17:6). On ne sait donc pas si Shalmanʾèsèř a vu la fin du siège, ou si un autre l'a terminé.
+@@ e393ea6b
+*Osée* 10:14 parle d'un Shalman qui a détruit Béth ʾAřvéʾl un jour de guerre. C'est peut-être lui, sous un nom raccourci.

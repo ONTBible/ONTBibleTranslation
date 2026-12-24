@@ -1,0 +1,1558 @@
+@@ 033d9310
+## A word about the body
+@@ 8721a066
+*Nəqévāh* (נְקֵבָה) means ==the female==, in animals as in humans. The word comes from *nāqav*, “to pierce”. When a **kohén** wants a collection box for the money of the House, he takes a box and “*he pierced a hole in its lid*” (*2 Rois* 12:10 (12:9)): it is that very verb.
+@@ bcd6b537
+In Jerusalem, in the eighth century BCE, workers dug a tunnel through the rock to bring in water. They carved on the wall how they had met. The breakthrough is called *nqbh* there, ==with the very letters of our word==. So Hebrew names the *nəqévāh* by the shape of her body, and by nothing else.
+@@ 077209b3
+## Who it is used for
+@@ 986525b1
+The word is rare: ==twenty-two occurrences==, almost all of them in the Torah.
+@@ 6f756649
+- Into the *tévāh*, the animals go up in pairs: “*a* zākhāř *and a nəqévāh*” (*Genèse* 6:19).
+@@ efa1b316
+- For an offering, it is specified: “*whether it is a* zākhāř *or a nəqévāh, without defect*” (*Lévitique* 3:1).
+@@ 5d27e121
+- At the birth of a child, it is the word of the law, and a girl is called *nəqévāh* (*Lévitique* 12:5).
+@@ 24155954
+The same language serves for a goat and for a girl. This is not contempt: it is ==a word that looks only at the body==. When the text wants to speak of the companion, the person bound to someone, it takes another word, **ʾishshāh**.
+@@ c68bd8ef
+## In the sentence of the *tsèlèm*
+@@ 99cfd4b3
+And yet it is this word of births and stables that the first chapter chooses: “*in the* tsèlèm *of **ʾĔlohīm** he orchestrated him,* zākhāř *and nəqévāh he orchestrated them*” (*zākhāř ū-nəqévāh bāřāʾ ʾothām* / זָכָר וּנְקֵבָה בָּרָא אֹתָם, *Genèse* 1:27).
+@@ e6dbf7c5
+Look at the two little words that close each part. The sentence first says “*him*”, then “*them*”. The **ʾĀdām** is one, and he is two. ==The *tsèlèm* is not given to only one of the two==: the sentence says it of both together, and the next verse entrusts the Earth to them both.
+@@ cbd57446
+## A strange sentence of Yiřməyāhū
+@@ 4b143e28
+Outside the Torah, the word appears only once, and no one is sure of understanding it well. Yiřməyāhū announces to the people their return, and he adds: “**YHWH** *has orchestrated something new on the **ʾèřèts**: a nəqévāh will surround a **gèvèř***” (*Jérémie* 31:22).
+@@ a6478998
+The verb is *bāřāʾ*, the one of the first chapter. Facing her, the text does not put *zākhāř*, the male, but **gèvèř**, the strong man. ==She is the one who surrounds, and he is the one who is surrounded.== The text says no more about it.
+@@ 1b494b33
+*zākhāř*, the male. **ʾishshāh** and **ʾīsh**, the words of relationship. *tsèlèm*, the representative.
+@@ 19c26441
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008: 22 occurrences, 21 of them in the Torah.
+@@ c1e79d59
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under נְקֵבָה and נָקַב. They take the word to mean “the pierced one”, and cite the breakthrough of the Siloam tunnel, *hnqbh*.
+@@ e31b39bf
+- [The Siloam inscription](https://en.wikipedia.org/wiki/Siloam_inscription), found in the tunnel and dated to the eighth century BCE from the shape of its letters.
+@@ 7d468430
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under נְקֵבָה: the same origin, and the same word in Aramaic and in Syriac.
+@@ 0a93d6aa
+neqevah · neqevot · ha-neqevah · u-neqevah · nəqévāh
+@@ 94df7e25
+The first chapter never shows **ʾĔlohīm** touching anything at all. He formulates, and it is. The living beings appear by families, the Earth brings them out, everything is ordered from a distance.
+@@ 049954c4
+Then, in the next chapter, he shapes with earth, like a potter. And he ==blows into nostrils==: “*he blew into his nostrils a **nəshāmāh** of life, and the **ʾĀdām** became a living **nèfèsh***” (*Genèse* 2:7). To blow into someone's nostrils, you have to bring your face close. The word for what passes at that moment is **Nəshāmāh** (*nəshāmāh* / נְשָׁמָה).
+@@ b3cb03bb
+We must measure what the text is doing here. The animals, the birds, the fish are living **nèfèsh** in the same terms as the **ʾĀdām** — *Genesis* says so in 1:20, 1:24 and 2:19. Life does not set him apart. Neither does the word: when the waters of the **mabbūl** have covered everything, there dies “*everything that had the **nəshāmāh** of the **řūaḥ** of life in its nostrils*” (*Genèse* 7:22), animals included.
+@@ a6cfcdcd
+What the story tells only of the **ʾĀdām** is ==the gesture==. The animals too are shaped from the **ʾădāmāh**; for him alone, the text shows the breath given ==mouth against nostrils==, with nothing in between.
+@@ 3fcb0cf7
+And we must not hurry to see a soul in it. The **nəshāmāh** is not an immaterial part lodged in a body, which would leave it at death to go somewhere else: the text tells nothing of the kind. The **nəshāmāh** is ==breath itself==, the breath going in and out of you now. When the son of the widow of Tsāřəfath is at his worst, the story says that “*there was no **nəshāmāh** left in him*” (*1 Rois* 17:17). And *Ésaïe* 2:22 makes it the measure of a man: “*the **ʾĀdām**, who has a **nəshāmāh** in his nostrils*”. The most precious thing he has hangs on a breath.
+@@ 5dc7aef0
+This gives its weight to a sentence we usually read without thinking. After the fracture, the sanction falls: “*by the sweat of your* ʾappayim, *you will eat bread*” (*Genèse* 3:19). Translations write “of your face” or “of your brow”. The Hebrew word (*ʾappayim* / אַפַּיִם) says ==the nostrils==, and through them the whole face. It is the word of *Genèse* 2:7, there where the breath had been placed. What came out of there was the life received; what comes out of it now is effort. The text makes no comment. It uses the same word twice and leaves it at that.
+@@ 4b18ebff
+So the corpus holds three words that translations melt into one: the **nèfèsh**, concrete life that is thirsty; the **řūaḥ**, what moves, in a human being as in the world; and the **nəshāmāh**, the breath that comes in through the nostrils. They often touch: “*as long as my **nəshāmāh** is in me, and the **řūaḥ** of ʾĔlōah in my nostrils*” (*Job* 27:3). None of the three is “the soul”.
+@@ d6bac46c
+The book of *Psalms* closes on this word. After the horns, the harps and the cymbals, all that remains is what every living being possesses: “*let all the **nəshāmāh** praise Yāh*” (*Psaumes* 150:6).
+@@ 43c3e097
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under נְשָׁמָה and אַף. It gives “breath”, that of **ʾĔlohīm** and that of man, then “every being that breathes”; and, for *ʾappayim*, the nostrils and then the face.
+@@ a8107402
+- ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project, on only 9 occurrences: *pnoē*, “breath”, 7 times, and *pneuma* twice.
+@@ 7a5415df
+neshamah · nishmato · nəshāmāh
+@@ 41b7aef6
+## The sentence that closes again
+@@ f434ce41
+The end of the Torah. [[Mosheh|Moshèh]] is one hundred and twenty years old and is speaking before the whole people gathered. He has just laid out before them, sparing nothing, what awaits the one who lets go: the sky of bronze, the earth of iron, the name wiped out from under the **shāmayim**.
+@@ e666433d
+Then he stops, and says a sentence that ==closes again what he has just opened==: *ha-nistāřoth la-YHWH ʾĔlohénū* (הַנִּסְתָּרֹת לַיהוָה אֱלֹהֵינוּ), “*what is veiled belongs to **YHWH** our **ʾĔlohīm***”; *wə-ha-nigloth lānū ū-lə-vānénū* (וְהַנִּגְלֹת לָׄנׄוּׄ וּׄלְׄבָׄנֵׄיׄנׄוּׄ), “*and what is uncovered belongs to us and to our sons*” (Deutéronome 29:28 (29:29)).
+@@ 312feb97
+Now look at what the scribes did with this line. Above “*to us and to our sons*”, they placed ==ten dots==, one for each letter. They are in the Hebrew above. The Hebrew Bible carries such dots in only fifteen places.
+@@ a5ecb9cb
+No one knows for certain what they say. The rabbis already gave several readings of them, and did not all count the same letters. Some modern scholars see in them the mark of a copyist who had doubts about these words.
+@@ f1ba9755
+==The verse that names what is veiled carries on itself a mark whose key has been lost.==
+@@ 6db5897d
+**Nistāř** (*nistāř* / נִסְתָּר) comes from the root ס־ת־ר (*sāthař*), the same as **séthèř**, cover. The verb is in the ==niphal== here, a Hebrew form that first says what you do to yourself: to hide *yourself*, to guard *yourself*. The passive, “to be hidden”, came later.
+@@ 7e97f1c6
+The difference matters. In English, “hidden” makes us ask at once: by whom? ==The niphal does not raise the question.== It says that the thing is out of sight, and it can stop there.
+@@ 19d39eb0
+Deuteronomy uses the same form for men: “*ha-nishʾāřīm wə-ha-nistāřīm mippānèkhā*” (הַנִּשְׁאָרִים וְהַנִּסְתָּרִים מִפָּנֶיךָ), “*those who remain and those who keep out of your sight*” (Deutéronome 7:20). They are fleeing before a people on the march. ==No one hid them; they took cover themselves.==
+@@ 62b14f07
+## What the count shows
+@@ 76f2456a
+The Hebrew text uses this root ==eighty-one times==. Forty-four times in the ==hiphil==, the form that makes something happen: to take something out of sight. Thirty times in the ==niphal==: to slip away, to be out of sight. The seven other occurrences are divided among three rare forms.
+@@ 9be314ca
+The simple form of the verb never appears. To say that you hide a thing, Hebrew goes through the hiphil, and most often it is speaking ==of a face==. “*How long will you hide your face from me?*” asks a man who is praying (Psaumes 13:2 (13:1)).
+@@ e77e1a64
+The Greek translators heard it this way. In forty-four occurrences that we compared, they wrote *apostrefō*, ==to turn away==, twenty-five times, and *kruptō*, “to hide”, eleven times. They saw a face turning, more than a hand burying.
+@@ 96f52155
+## What the translation must refuse
+@@ 52084740
+==“The mysteries”.== In Greek, *mustēria* is first the name of secret rites, like those of Eleusis: you are initiated into them, and the initiate receives what others do not know. ==The knowledge changes hands there.== The **nistāř** does not change hands: the verse says that it ==belongs== to **YHWH**, and says nowhere that it can be acquired.
+@@ 04f17231
+==“The secret things”.== Better, and wrong all the same: it suggests a content ==that could be disclosed==, so something withheld, so someone who withholds it. **Séthèř** shows it: this root does not say what is being kept, it says what is not in the field of view.
+@@ 6c2c5a43
+## What this changes for the fourth mode
+@@ 2c1477af
+The **Nistāřōth** are one of the four modes of the Kənèsèth — that of the crossing through the architecture: the divine council, the heavenly hierarchies, the powers behind the empires. So you might think that this mode ==lifts== the veil, and that its name means what has ceased to be veiled. ==It is the opposite.==
+@@ 7af9c353
+The verse does not say that what is veiled will stay so. It says ==to whom it belongs==, and that ==remains true after it has been seen==. The one who sees crosses over and comes back: what he saw is not ==handed over== to him. He keeps the charge of it, not the ownership. Dāniyyéʾl says so after a vision: “*I was sick for whole days* […] *and no one understood*” (Daniel 8:27).
+@@ 39221924
+This is also why the mode bears this name, and not “apocalypse”, which comes from Greek and means ==unveiling==: a state that has changed. **Nistāřōth** names what ==does not change state when it is looked at==.
+@@ 77972ff8
+## And there is a nistāř within
+@@ 81ca1db6
+The word is not only about what is above. A man prays: “*mi-nistāřōth naqqénī*” (מִנִּסְתָּרוֹת נַקֵּנִי), “*==of what is veiled from me==, purify me*” (*Psaumes* 19:13 (19:12)). He has just asked, right before: “*errors, who can discern them?*”
+@@ 5e1fb5cb
+He is not speaking of faults that he would be concealing — those he would know. He is speaking of ==what slips away from his own gaze on himself==. The same root, the same structure, the same absence of anyone doing it: ==it is not concealed, it is out of the field of view==.
+@@ 5cb869fd
+And six verses earlier, in the same song, the word appears a second time: “*wə-ʾén nistāř mé-ḥammāthō*” (וְאֵין נִסְתָּר מֵחַמָּתוֹ), “*and nothing slips away from its heat*”, said of the sun that comes out from one end of the **shāmayim** and runs to the other. ==Nothing can take that position before it.==
+@@ 38911561
+One song, two occurrences: what escapes a man's gaze on himself, and what does not escape the path of the light. ==The **nistāř** is always relative to a gaze.== The thing itself has not moved.
+@@ 20c73e73
+- ==The Hebrew text== of the Leningrad Codex: the 81 occurrences of the root, counted form by form. Only three give the word as a noun: Deutéronome 7:20 and 29:28 (29:29), Psaumes 19:13 (19:12). The manuscript carries the ten dots, on the words “to us and to our sons”.
+@@ e4328c5c
+- [Gesenius, Kautzsch and Cowley, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/51), 1910. The niphal is first reflexive, then passive (paragraph 51); *nistař*, “to hide oneself”, serves as an example there. The fifteen places with dots are [in paragraph 5](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/5), with the opinion of the scholars who read in them a copyist's doubt.
+@@ fd467b70
+- [Babylonian Talmud, *Sanhedrin* 43b](https://www.sefaria.org/Sanhedrin.43b). Two masters explain the dots there in two ways. They also count one letter more than our manuscript.
+@@ 5f77a021
+- [Liddell, Scott and Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%BC%CF%85%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%BF%CE%BD), under μυστήριον: the secret rite, then the secret in general.
+@@ 6464e441
+nistar · nistarot · Nistarot · ha-nistarot · ha-nistarim · mi-nistarot · nistāřōth
+@@ 9f8c19f7
+## A face turned toward someone
+@@ d8dd6bae
+Two friends meet again. They face each other, and they talk. Hebrew says: *pānīm ʾèl pānīm*, face to face.
+@@ 58c5e32c
+*Pānīm* (פָּנִים) is first of all ==the face==, the one you wash, the one that turns pale or shines. The word has the form of a plural, and ==it is never found in the singular== in the Bible. It belongs to the family of the verb *pānāh*, to turn. So for the dictionaries, the face is ==the side you turn toward the other==.
+@@ 18e5f1a0
+From there come some very ordinary words. *Lifné*, “at the face of”, means ==before==. *Mippəné*, “from the face of”, means ==because of==, or away from. Even the waters and the ground have *pānīm*: their surface, the side they present.
+@@ ea6d0786
+## The face you flee
+@@ 3f62d69f
+In the Garden, the man and his **ʾishshāh** hear **YHWH** **ʾĔlohīm** coming. They hide “*from the* pānīm *of* **YHWH** **ʾĔlohīm**, *among the trees*” (*Genèse* 3:8). ==They can no longer bear to be face to face.==
+@@ 695b4bb0
+One chapter later, the face of [[Qayin]] falls, because his offering was not looked at (*Genèse* 4:5). Then he is driven out, and he complains: “*I will be hidden from your* pānīm” (*Genèse* 4:14). The same loss, for the son after the parents.
+@@ 65fafeb8
+## The face you wait for
+@@ 55708ce7
+The **kohănīm** have a blessing. It asks twice for a face: “*May **YHWH** make his* pānīm *shine toward you*”, then “*May **YHWH** lift his* pānīm *toward you*” (*Nombres* 6:25-26).
+@@ 510a3620
+Imagine a king on his seat. You wait, you hope. He raises his head, and his face lights up. ==Even before he speaks, you know.==
+@@ 6b704e64
+## Face to face, and yet
+@@ af38e798
+“**YHWH** *spoke to* [[Mosheh|Moshèh]] pānīm ʾèl pānīm, *as a man speaks to his companion*” (*Exode* 33:11).
+@@ 2872f45c
+Nine verses later, the same man asks to see, and he hears: “*You will not be able to see my* pānīm, *for the **ʾādām** cannot see me and live*” (33:20). He will see the back, not the face (33:23).
+@@ 26f55df1
+So the same chapter says both things. ==The text does not reconcile them.== Perhaps speaking face to face and seeing face to face are not the same thing. It leaves the reader before the question.
+@@ 5e7d1813
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had already thought he had crossed that limit. After a night of struggle, he names the place Pənīʾél, face of God: “*I have seen **ʾĔlohīm*** pānīm ʾèl pānīm, *and my life is safe*” (*Genèse* 32:31 (32:30)).
+@@ a0580506
+**kohén**, the one who pronounces the blessing. *řāʾāh*, to see. **kāvōd**, what [[Mosheh|Moshèh]] was asking to see.
+@@ 801c9cb1
+- ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The word appears in it 2,127 times, always in the plural.
+@@ 50873400
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under פָּנֶה: face; probably “what turns toward someone”.
+@@ 7eeef892
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under פנים: the side turned toward someone, from the verb פנה, to turn.
+@@ 52bae3bb
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume P, 2005, pages 84-85, under *pānu*: the front, the surface, the appearance; in the plural, the face. Akkadian takes the same path as Hebrew.
+@@ 5be33d41
+panim · panaw · pnei · penei · ʿal-pnei · mippnei · lifnei · pəné · ʿal-pəné · lifné · mippəné
+@@ 340a8889
+## The scribe's gesture
+@@ f76f4e80
+A scribe is sitting before a scroll. He has just written the end of something: a story has been completed, an instruction has been given in full. He does not write a number. He ==leaves a blank==, and starts again further on.
+@@ ed374d13
+This empty space is the division. Nothing else.
+@@ b95a92a8
+When the blank runs to the edge and what follows starts on a new line, the **pāřāshāh** is ==open==, *pəthūḥāh*. When the break is less strong, the scribe leaves the space of nine letters in the middle of the line and goes on from there. It is ==closed==, *səthūmāh*.
+@@ a0cff44b
+The division is not ==placed on== the text. It is ==in== the text, made of its very material: the ink that is not there.
+@@ 6599d0f3
+## One blank for each life
+@@ 73ad10a7
+Open chapter 5 of Genesis, the list of the fathers from before the waters. After each “*and he died*”, the manuscript leaves a blank. After [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], who does not die, it leaves one too. ==One life, one blank.==
+@@ 6acd6196
+So the scribe is not looking for a regular rhythm. The sentence on [[Ḥawwah|Ḥawwāh]] fits in a single verse, between two blanks (Genèse 3:16). At the other extreme, the stay of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] with Lāvān runs from Genèse 28:10 to 32:3 without a single break. ==You close when something is finished==, not when the page is full.
+@@ 926c16a6
+*Pāřāshāh* (*pāřāshāh* / פָּרָשָׁה) comes from the verb *pāřash*, ==to make distinct==. It is the word used when an obscure case is waiting to be decided: the man is kept under guard “*until it is made plain to them*” what **YHWH** wants (Lévitique 24:12).
+@@ 2775c79d
+In the Bible, the noun appears only twice, in Esther, and there it means ==the exact account== of a matter. It is the tradition of the scribes that gave it to the piece of text. Ben-Yehuda even sees two distinct words in it, born of two roots that resemble each other.
+@@ e7370939
+## Old blanks
+@@ 5c0b5700
+These blanks are ancient. The great scroll of Isaiah found at Qumran, more than a thousand years before our complete manuscripts, already marks its paragraphs this way.
+@@ b9c42a76
+The rabbis made it a strict rule. A scribe must not close an open **pāřāshāh**, nor open a closed one. ==A scroll in which he has made a mistake can no longer be used for reading.== And yet the copies did not all agree: Maimonides, in the twelfth century, says he saw great confusion among the scrolls.
+@@ e5872fa1
+## The chapters came later
+@@ d333291a
+The ==chapters== of our Bibles do not come from there. They are from the thirteenth century, and we owe them to ==Stephen Langton==, an English master who taught in Paris. People needed to be able to cite a passage and find it again.
+@@ b621783f
+The ==verses== are ancient: the Mishnah already counts them. It is their ==number== that is recent. It spreads with the Bibles printed by Robert Estienne, in the sixteenth century.
+@@ c8dd32b0
+These markers are useful, but they are laid on top of the blanks, and they sometimes cut through the middle of something. Chapter 8 of Genesis begins when **ʾĔlohīm** remembers [[Noaḥ]]: ==the manuscript has no blank at that place==. The waters rise, then go down, and it is one single story.
+@@ dca147ff
+## What the ONT does with it
+@@ ba36f436
+The ONT counts its units the way the scribe did. A **pāřāshāh** closes when something is accomplished. That is why the seventh of Genesis brings together chapters 7 and 8.
+@@ e59b0360
+The usual reference stays displayed beside it, so that you can find “Genèse 9” when you look for it.
+@@ df420002
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. Its blanks have been recorded one by one: 1,181 open and 1,981 closed.
+@@ 325714b8
+- [Maimonides, *Mishneh Torah*, laws of the Tōřāh scroll, chapter 8](https://www.sefaria.org/Mishneh_Torah%2C_Tefillin%2C_Mezuzah_and_the_Torah_Scroll.8), for the space of nine letters, the scroll to be set aside and the confusion of the copies. The rule is already in the [Talmud, *Shabbat* 103b](https://www.sefaria.org/Shabbat.103b).
+@@ ee75aa68
+- [*Encyclopaedia Judaica*, “Masorah”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/masorah), for the age of this division and the differences between the traditions.
+@@ 1c22b2b4
+- [F. P. Miller, *The Great Isaiah Scroll*](http://www.documentacatholicaomnia.eu/03d/sine-data,_Miller._Fred,_Great_Isaiah_Scroll_%28Photos_And_Translations%29,_EN.pdf), for the ends of paragraphs left blank at Qumran.
+@@ 430e879b
+- [*Mishnah*, *Megillah* 4:4](https://www.sefaria.org/Mishnah_Megillah.4.4), for the verses already counted. For Langton, the [*Catholic Encyclopedia*, 1913](https://en.wikisource.org/wiki/Catholic_Encyclopedia_%281913%29/Stephen_Langton); for Estienne and his New Testament of 1551, the [*Encyclopædia Britannica*, 1911](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Estienne).
+@@ 3a3b7ad5
+- ==Ben-Yehuda==, *Thesaurus* of the Hebrew language, under פָּרָשָׁה, for the two distinct words. ==Klein==, *Etymological Dictionary*, on the contrary brings the two roots together.
+@@ e5170a00
+parashiyyot · pāřāshiyyōth
+@@ 5cadd959
+Only two occurrences, both in *Esther*, where the word means
+@@ ff82c3b9
+==the exact account== of a sum or of a greatness. The ONT uses it for the
+@@ ae7a0bd0
+native division of the text — ==same dictionary word, another use==, and the number
+@@ efb9ccdf
+identifies the word without deciding its meaning.
+@@ 58350cfe
+This page starts from zero. By the end, you will be able to say out loud any
+@@ f5e5d8f4
+Hebrew word of the ONT, even without knowing a single Hebrew letter.
+@@ ecae7f65
+It is long. Read it in several sittings, ==out loud==. A sound is learned with
+@@ 5a54a50c
+the mouth, not with the eyes.
+@@ 8d4bc2dd
+## Reading a word in three steps
+@@ 050e78ad
+1. ==Cut== the word into pieces. A piece is a vowel and what
+@@ 2bdf0c2a
+   surrounds it: *shā-lōm*.
+@@ fa7ef9fd
+2. ==Find the piece where the voice presses==: *shah-LOHM*. It is almost always the
+@@ 07ddbc0e
+   last or the one before it.
+@@ a7eff856
+3. ==Say== the stressed piece alone, then the whole word: *LOHM*, *shah-LOHM*.
+@@ 80a9cbc9
+All the rest of this page serves to do these three steps without a mistake.
+@@ ad54a7bc
+When we show how to say a word, we write it the English way, with the
+@@ f002a300
+stressed piece in capitals. *oo* is read as in “moon”, and in *ah*, *eh*, *oh*, *uh* the *h* is silent. Only the letters
+@@ c75eb17c
+whose sound needs a sign of its own keep it: *ř*, *ḥ*, *ʿ*, *kh*, *q*, *th*.
+@@ 40be89d3
+## A first word, step by step
+@@ f23e7087
+Take [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], חֲנוֹךְ. An English speaker is quick to
+@@ 240ef0be
+read it “ha-nock”. Here is what the mouth has to do:
+@@ 8c06d87a
+- *ḥ*: a warm breath from the bottom of the throat, as when you fog up a
+@@ cee5b524
+  window;
+@@ aba22493
+- *ă*: a very short *ah*;
+@@ f9256e28
+- *n*: the one you know;
+@@ df10a498
+- *ō*: an *oh* that you hold;
+@@ 2932d2c7
+- *kh*: the *ch* of German *Bach* or Scottish *loch*, against the back of the palate.
+@@ dc7e8d4c
+You say *ḥah-NOHKH*, and the stress is on *NOHKH*.
+@@ cf8cb45b
+## The sounds to learn one by one
+@@ 3fa4362d
+There are seven of them. Take them one at a time. Each has its gesture, an exercise and a word to
+@@ c853a959
+practice with.
+@@ 09607390
+### ř — ר
+@@ 8e7d5496
+The rolled *r*, as in Spanish, Italian or Arabic. The tip of the tongue taps
+@@ be1bf6ea
+behind the upper teeth. ==It is never the English *r*==, where the tongue touches
+@@ 7d00cb06
+nothing.
+@@ 830c0b1a
+*The exercise.* Say “butter” fast, the American way. In the middle, your tongue does not
+@@ 8107eac1
+strike a *t*: it taps a *ř*. Keep that tap, and place it between two
+@@ 678591f2
+*ah*: *ahřah*.
+@@ 4e95724a
+*A word.* *ʾèřèts*, the earth: *ʾEH-řehts*.
+@@ 871e5f83
+==It is the *r* of the ancient Hebrews.== Arabic, Ethiopic and ancient Aramaic
+@@ 5a52351b
+also say it with the tip of the tongue. The first Greek translators, three centuries
+@@ cd6a8318
+BCE, even make it last: they write *Sarra*, *Gomorra*.
+@@ 65545b56
+### ḥ — ח
+@@ 39060b3e
+A strong, warm *h*. It is the ح of Arabic.
+@@ 756f6186
+*The exercise.* Breathe on a window to fog it up. Do it again while tightening
+@@ 1139536b
+the bottom of your throat a little, where you feel what you swallow going down. The breath becomes
+@@ c5b34d4b
+stronger and warmer. That is the *ḥ*.
+@@ 20e7a559
+*The check.* ==Nothing scrapes and nothing vibrates.== It is neither the Spanish *jota*,
+@@ 1c7ccf3f
+nor the *ch* of Scottish *loch*, nor the “ch” of “chat”. And it is stronger than the *h* of “house”.
+@@ 78344ab6
+*A word.* **ḥèsèd**: *ḤEH-sehd*.
+@@ 56f5c7b5
+### ʿ — ע
+@@ 255ab4f7
+The throat tightens in the same place as for the *ḥ*, but ==the voice comes through==. The sound is
+@@ 26d5f1f8
+full, a little strangled. It is the ع of Arabic.
+@@ 59e3f113
+*The exercise.* Say “aaah” as you do at the doctor's. Without stopping, tighten the bottom
+@@ 5907d040
+of your throat, as if you were about to swallow. The sound changes and is pinched. Let go: the
+@@ a67a3f53
+passage between the two is the *ʿ*.
+@@ 4f77a251
+*A word.* **ʿōlām**: *ʿoh-LAHM*.
+@@ f034b705
+==If you cannot do it yet==, make a small break in the voice in its place.
+@@ 5c79046c
+Do not skip it: it is part of the word like the other letters.
+@@ 8456ebc9
+### kh — כ without a dot
+@@ 90c0157e
+The *ch* of German *Bach*, or the *jota* of Spanish. The air rubs against the back
+@@ c45b93d6
+of the palate.
+@@ 02bad6f6
+*The exercise.* Say *k* and hold the air back. Then let it through without quite
+@@ 38e68577
+lifting the tongue away: the *k* turns into a rubbing sound.
+@@ e308052d
+*A word.* **mèlèkh**: *MEH-lehkh*. The sound is there at the end of a word too, and it is heard.
+@@ b5eb6796
+### q — ק
+@@ f62c47d3
+A *k* made at the very back of the mouth, against the uvula. It is the ق of Arabic.
+@@ cf2c2048
+*The exercise.* Say “coo”, and feel where the tongue touches. Do it again, touching as
+@@ d039de68
+far back as you can. The sound becomes duller and more hollow.
+@@ f04da64f
+*A word.* **qodèsh**: *QOH-dehsh*. It is not the “qu” of “queen”.
+@@ 91c46724
+### th — ת without a dot
+@@ 9d3eabd4
+The *th* of “think”. The tip of the tongue touches the teeth, and the air passes.
+@@ 077a976e
+*The exercise.* You already have this sound. Say “think”, and hold the beginning.
+@@ 6bb02ae6
+*A word.* **bəřīth**: *buh-ŘEETH*. With a dot, the same letter is said *t*: *tōřāh*.
+@@ 7e719b5d
+### ʾ — א
+@@ 66a97015
+A small stop of the voice, like the one in the middle of “uh-oh”.
+@@ b308202c
+- *At the beginning of a word*, it is hardly heard: the voice starts cleanly, all at once. **ʾādām**:
+@@ 996935a2
+  *ʾah-DAHM*.
+@@ 2dc6d739
+- *Between two vowels*, it separates them. You do not slide from one to the other: **Shəʾōl**
+@@ 1488174c
+  is said *shuh-ʾOHL*.
+@@ 250b0f22
+- *When no vowel follows it*, it is written and not heard: *řoʾsh*, the head,
+@@ 08f6d5c0
+  is said *řohsh*, in one go.
+@@ c00c55b9
+## Four pairs not to be confused
+@@ 7c10001f
+These pairs are real words. One wrong sound changes the word.
+@@ c7bc88f0
+- *ʾéd*, vapor, and *ʿéd*, the witness.
+@@ 9f701295
+- *hāřāh*, pregnant, and *ḥāřāh*, “it flared up”, said of anger.
+@@ 0a968abe
+- *kol*, all, and *qōl*, the voice.
+@@ 90b71b26
+- *shām*, there, and *sām*, “he placed”.
+@@ 27020faf
+And **ḥokhmāh** carries both breaths at once: *ḥohkh-MAH*. The *ḥ* is made in the
+@@ 6acf6a7e
+throat, the *kh* against the palate. ==If they sound the same, one of the two is wrong.==
+@@ 16e31d9f
+## The letters that trick the eye
+@@ 6be64126
+These are said without effort. It is their spelling that can mislead.
+@@ 3bf25fa1
+- *sh*: as in “ship”. *Shabbāth* begins like “shut”.
+@@ 28a1763f
+- *w*: the *w* of “week”, with rounded lips. *Dāwid*: *dah-WEED*.
+@@ b3f6f0e0
+- *y*: as in “yes”. *Yisřāʾél*.
+@@ 9e94b764
+- *h*: a real breath, as in “house”. It is heard in the middle of a word
+@@ a36f713b
+  too: *ʾĔlohīm* is said *ʾeh-loh-HEEM*, and not “elo-eem”. At the end of a word,
+@@ 056c283b
+  it is almost never heard.
+@@ 40700ac2
+- *g*: always hard, as in “garden”, even before *i* and *é*: **gibbōř**.
+@@ 63ca84de
+- *s*: always the one in “sun”, even between two vowels: **ḥèsèd** is not
+@@ d482c4fe
+  “hezed”.
+@@ fb437371
+- *z*: as in “zero”.
+@@ 764c50d9
+- *b*, *d*, *f*, *k*, *l*, *m*, *n*, *p*, *t*, *v*: as in English.
+@@ bb4e34e8
+==Every letter is said, even the last one.== English often lets the ends of its words
+@@ e2f5e62a
+fade; Hebrew never does. **ḥèsèd** ends in a *d* that you hear, **bəřīth** in a
+@@ b7720e21
+*th* that you hear.
+@@ 79b67b59
+## The letters with two sounds
+@@ 1c17514d
+Four letters change their sound depending on whether they have a dot in the middle or not. You
+@@ dd1b202b
+have nothing to guess: the ONT already writes the right sound.
+@@ 0f11d248
+- בּ is said *b*, and ב is said *v*.
+@@ 368be797
+- כּ is said *k*, and כ is said *kh*.
+@@ 92c80896
+- פּ is said *p*, and פ is said *f*.
+@@ 2b0cfaf7
+- תּ is said *t*, and ת is said *th*.
+@@ 97263bf8
+This is why the same word sometimes changes from one sentence to another. *bohū*, emptiness,
+@@ f55234df
+becomes *vohū* in *wā-vohū*, “and empty” (*Genèse* 1:2), because a vowel
+@@ 6806f60b
+comes before it. ==The word is the same; its first letter has softened.==
+@@ c331e814
+One other letter splits in two by the place of a dot above it: שׁ is said *sh*,
+@@ 0a644371
+and שׂ is said *s*.
+@@ fbaa92fa
+## The vowels
+@@ 730399e8
+In Hebrew, the consonant is a letter, and the vowel a small sign placed below it,
+@@ a2c56cde
+above it or inside it. Here is each sign under the letter א.
+@@ 8ed458fb
+### a — אַ pataḥ
+@@ 71f89dba
+The *a* of “father”, said short. *ʿam*, the people.
+@@ 916570b8
+### ā — אָ qamets
+@@ 05992f4e
+The same *a*, full, one that you can hold. **ʾādām**: *ʾah-DAHM*.
+@@ 1de5469b
+### é — אֵ tséré
+@@ b468b42a
+The *ay* of “day”, without letting the mouth move at the end. *shém*, the name.
+@@ f78f8a1c
+### è — אֶ segol
+@@ da62a31b
+The *e* of “bed”. **nèfèsh**: *NEH-fehsh*.
+@@ 101fd24c
+### i — אִ ḥiriq
+@@ 38f108d2
+The *ee* of “see”, said short. With the letter י after it, it is written *ī* and is held: *Dāwid*, but
+@@ a4593a85
+### o — אֹ ḥolem
+@@ 28f1b786
+The *o* of “go”, without letting the lips close at the end. With the letter ו, it is written *ō* and is held: **shālōm**.
+@@ b5069d05
+### u — אֻ qibbuts
+@@ 48dcc195
+==The “oo” of “moon”, never the “u” of “cut” or of “music”.== With the letter ו, it is written *ū*:
+@@ fa79f0da
+**řūaḥ** is said *ŘOO-ahḥ*.
+@@ 921c5615
+### ə — אְ shva
+@@ d3da29d3
+A very short vowel, almost swallowed, like the *a* at the start of “about”.
+@@ 55248a51
+**bəřīth**: *buh-ŘEETH*. It is never stressed. When this sign is not pronounced,
+@@ 687e9596
+the ONT writes nothing: *Yitsḥāq*.
+@@ 573fa121
+### ă — אֲ and its two sisters
+@@ 5c22d898
+The letters of the throat, ʾ, *h*, *ḥ* and *ʿ*, are hard to say with a swallowed vowel. So they
+@@ 0ca0386a
+take a short vowel: *ă*, *ĕ* or *ŏ*. It is an *ah*, an *eh* or an *oh* that is
+@@ f75577eb
+barely touched. *ʾĔlohīm*: the first piece goes by very fast.
+@@ 9a0e3ce6
+## The nose never speaks
+@@ 07248174
+In English, a vowel before an *m* or an *n* easily slips a little into the nose. In Hebrew, keep it in the mouth. An *a*
+@@ 95c71782
+followed by an *m* is said *ah*, then *m*:
+@@ 63bdd379
+- **ʾādām** ends like “calm”;
+@@ c8699780
+- **shālōm** ends like “home”;
+@@ 1836fa4a
+- *ʾāmén* ends like “rain”.
+@@ 3c558902
+==English already closes these two consonants==, so this one is easy for you: close
+@@ 37e9b052
+your lips on the *m*, touch your teeth on the *n*.
+@@ 78ef6fa5
+## Holding a vowel, or passing over it quickly
+@@ d4d832d0
+Two cases are enough.
+@@ 746697cd
+- ==You hold it== if the voice presses on it, or if its piece ends with it:
+@@ cecf815e
+  *shā-LŌM*, both are held.
+@@ c4f1850d
+- ==You pass over it quickly== if its piece ends with a consonant and is not stressed:
+@@ 220b7230
+  the *o* of *ḥohkh-MAH*, the *ee* of *meets-ŘAH-yeem*.
+@@ 0c559a47
+The bar of *ī*, *ō*, *ū* says something else: that a letter, in the Hebrew text,
+@@ 599e8245
+goes with the vowel. The one of *ā* says that the sign is a qamets.
+@@ d61522f1
+## Double letters
+@@ 4a98aa84
+A letter written twice is held for a moment, as in Italian, or as the *k* sound in “bookcase”. **mabbūl**: close
+@@ f5393398
+your lips on the first *b*, wait, open on the second. *Shabbāth*: *shahb-BAHTH*.
+@@ 79d75653
+==There is one double that is not written.== After *ha-*, which means
+@@ 1c1788da
+“the”, the next consonant is held too. *ha-shāmayim*, the heavens, is said
+@@ ed017ec0
+*hahsh-shah-MAH-yeem*. The same goes after *wa-* before a verb: *wa-yoʾmèř*, “and he
+@@ 9a5c472e
+says”, is said *wahy-YOH-mehř*. The letters of the throat and the *ř* are not doubled:
+@@ f31e846e
+*hā-ʾāřèts*, *hah-ʾAH-řehts*.
+@@ 697d9502
+## The little *ah* at the end
+@@ 3c576828
+**Řūaḥ** is said *ŘOO-ahḥ*. The *ah* does not belong to the word. The mouth is rounded on
+@@ 5bc0c1c7
+the “oo”, and it has to open to breathe out the *ḥ*: as it opens, it lets
+@@ f2c9af1f
+a little *ah* through. It is called the *furtive pataḥ*.
+@@ 58afd680
+==It is never stressed==: *Noaḥ* is said *NOH-ahḥ*, and *Yéshūaʿ* is said *yay-SHOO-ahʿ*.
+@@ 58c1f97c
+## Cutting a word into pieces
+@@ 9bc542ae
+- Each piece begins with a consonant and carries ==one single vowel==.
+@@ 31fbd58f
+- A consonant between two vowels goes with the second: *shā-lōm*.
+@@ cc558b08
+- Two consonants in a row are shared out: *mal-ʾākh*, *yits-ḥāq*.
+@@ 61a2c295
+- *sh*, *ts*, *kh* and *th* count as a single consonant: *nè-fèsh*.
+@@ 613f052c
+- A short vowel, *ə* or *ă*, makes a very short little piece: *bə-řīth*.
+@@ 03dd4d13
+## Where to stress
+@@ 9fd29ce7
+The scribes noted, on each word, the syllable where the voice presses. It is ==the
+@@ 6b3f957f
+last one three times out of four, and the one before it one time out of four==. Four
+@@ da787c3a
+questions are enough to find it almost every time.
+@@ 934d9e45
+1. ==Does the word end in *-ayim*?== Stress the *a*: *MAH-yeem*, *meets-ŘAH-yeem*,
+@@ 97b11e17
+   *shah-MAH-yeem*.
+@@ 20b2c859
+2. ==Are its last two vowels *è-è*, *é-è* or *o-è*, with a consonant at
+@@ a248c814
+   the end?== Stress the first of the two: *MEH-lehkh*, *SAY-fehř*, *QOH-dehsh*. This is
+@@ f8a6e300
+   not true for *-èh*, nor for *-hèm*, *-khèm* and *-tèm*: there, the stress is on the end,
+@@ 56b07558
+   as in *moh-SHEH*.
+@@ df22aadb
+3. ==Does it end in *-èkhā*, *-èhā*, *-énū* or *-āhū*?== Stress the vowel that opens
+@@ 83dc93df
+   the ending: *ʾeh-loh-HAY-noo*, *yeeř-muh-YAH-hoo*.
+@@ 04205ecf
+4. ==If not, stress the last one==: *shah-LOHM*, *ʾahv-řah-HAHM*, *toh-ŘAH*. The little *ah* at
+@@ 26cf66ad
+   the end does not count.
+@@ c322ad26
+We tried these four rules on the whole Hebrew text, more than two hundred thousand
+@@ ad16fef8
+words. ==They are right 88 times out of 100.== For the others, you have to look: each
+@@ 8c53bf12
+entry of the lexicon writes in capitals the syllable that is stressed, as the text
+@@ bf86eebe
+carries it.
+@@ 47316f1c
+## Nine words taken apart
+@@ 37f16ed1
+Say each line out loud before going on to the next.
+@@ d39671fc
+### shālōm — שָׁלוֹם
+@@ 617b6adf
+Two pieces: *shā*, *lōm*. The end is stressed.
+@@ f32d691d
+*sh* of “ship”, *ah* held. *l*, *oh* held, and the lips close on the *m*.
+@@ 6b975be6
+*LOHM*. *shah-LOHM*.
+@@ 58c83fb0
+### ʾĔlohīm — אֱלֹהִים
+@@ 4f2154f4
+Three pieces: *ʾĕ*, *lo*, *hīm*. The end is stressed.
+@@ fc6fe4da
+The first goes by very fast. The *h* of the third is breathed out: it is the one people forget.
+@@ e8806a5e
+*HEEM*. *loh-HEEM*. *ʾeh-loh-HEEM*.
+@@ 4c0a0104
+### bəřīth — בְּרִית
+@@ fff76adc
+Two pieces: *bə*, *řīth*. The end is stressed.
+@@ 4d9ee1ef
+The first vowel is almost swallowed. The *ř* taps with the tip of the tongue. The tongue ends against the
+@@ d701b98c
+teeth, and the air passes.
+@@ b58647ed
+*ŘEETH*. *buh-ŘEETH*.
+@@ 0a136daa
+### ḥèsèd — חֶסֶד
+@@ 7b1a8c5c
+Two pieces: *ḥè*, *sèd*. This is rule 2: the first is stressed.
+@@ 8821103a
+Fog on the window, then *eh*. An *s* as in “sun”. The final *d* is heard.
+@@ b314a5fe
+*ḤEH*. *ḤEH-sehd*.
+@@ 135ca973
+### ḥokhmāh — חָכְמָה
+@@ 6336a056
+Two pieces: *ḥokh*, *māh*. The end is stressed.
+@@ 57b9b296
+A breath in the throat, a short *oh*, a rubbing against the palate, then *mah* held.
+@@ d1344135
+The final *h* is not heard.
+@@ fc8c4e6f
+*MAH*. *ḥohkh-MAH*.
+@@ 392410c3
+### Mitsřayim — מִצְרַיִם
+@@ 0d3796b3
+Three pieces: *mits*, *řa*, *yim*. This is rule 1: the middle is stressed.
+@@ 8cd22b3f
+*mits* ends in a single movement, then the tongue taps the *ř*. *yim* ends with the lips closed.
+@@ 4e6588e6
+*ŘAH*. *ŘAH-yeem*. *meets-ŘAH-yeem*.
+@@ 7de93da9
+### Yaʿăqov — יַעֲקֹב
+@@ 28376182
+Three pieces: *ya*, *ʿă*, *qov*. The end is stressed.
+@@ 7e83894d
+In the middle, the throat tightens and the voice comes through, very fast. Then a *q* from the back, and a *v*
+@@ d05fb74e
+that is heard.
+@@ 5c9cee32
+*QOHV*. *ʿah-QOHV*. *yah-ʿah-QOHV*.
+@@ a1a78880
+### řūaḥ — רוּחַ
+@@ cccd4d02
+One full piece, *řū*, and the little *ah* at the end.
+@@ 80ff6f38
+The tongue taps, the lips round on “oo”. They open, a little *ah*
+@@ 9cb10673
+passes, and you breathe out.
+@@ 5363d60e
+*ŘOO*. *ŘOO-ahḥ*.
+@@ e9304f44
+### bə-řéʾshīth — בְּרֵאשִׁית
+@@ e73c373d
+Three pieces: *bə*, *řéʾ*, *shīth*. The end is stressed.
+@@ 7fecc4c6
+The *ʾ* is written and not heard. *sh* of “ship”, *ee* held, and the tongue against the
+@@ 2917b81f
+teeth.
+@@ 61ad4a8d
+*SHEETH*. *řay-SHEETH*. *buh-řay-SHEETH*. ==You have just said the first word of the Bible.==
+@@ 2ee3f6d2
+## Reading a whole sentence
+@@ 1a76d644
+==The first sentence.== *Genèse* 1:1.
+@@ dcf1fe14
+*bə-řéʾshīth bāřāʾ ʾĔlohīm ʾéth ha-shāmayim wə-ʾéth hā-ʾāřèts*
+@@ 826fbbbf
+*buh-řay-SHEETH bah-ŘAH ʾeh-loh-HEEM, ʾAYTH hahsh-shah-MAH-yeem wuh-ʾAYTH hah-ʾAH-řehts*
+@@ ce6cc10e
+Breathe after *ʾĔlohīm*: the scribes marked the great pause of the verse there.
+@@ e53a917f
+==A short sentence.== *Genèse* 1:3.
+@@ b84ba0fc
+*wa-yoʾmèř ʾĔlohīm yəhī ʾōř wa-yəhī ʾōř*
+@@ b6228283
+*wahy-YOH-mehř ʾeh-loh-HEEM: yuh-HEE ʾOHŘ. wah-yuh-HEE ʾOHŘ*
+@@ 65486f9e
+==A sung sentence.== *Psaumes* 133:1.
+@@ 1e91d8cd
+*hinnéh mah tōv ū-mah nāʿīm shèvèth ʾaḥīm gam yāḥad*
+@@ bf9b4d9c
+*heen-NAY mah TOHV oo-mah nah-ʿEEM, SHEH-vehth ʾah-ḤEEM gahm YAH-ḥahd*
+@@ 238580b8
+“*See how good it is and how sweet it is, brothers living together.*”
+@@ 9257234d
+## The name with four letters
+@@ 7d38b437
+**YHWH** is written with four consonants, and we write only what we know. The
+@@ eade3ef9
+dots that the scribes gave it are usually those of another word, **ʾĂdonāy**,
+@@ 874262e7
+“my Lord”: they reminded the reader to say that word instead. If you read
+@@ d180f2df
+out loud, you can do as they did: *ʾah-doh-NAHY*. The entry for **YHWH** says what
+@@ b8703cef
+is known of its pronunciation, and what is not.
+@@ cb29cb6f
+## The seven mistakes to avoid
+@@ 43636453
+- Saying the English *r*, where the tongue touches nothing. The *ř* taps with the tip of the tongue.
+@@ e39cbf40
+- Letting a vowel slip into the nose before an *m* or an *n*.
+@@ cb0eb633
+- Saying *u* as in “cut”. It is always “oo”.
+@@ 8c706ce6
+- Forgetting the *h* of *ʾĔlohīm* and of *ʾAvřāhām*.
+@@ b350ab6a
+- Swallowing the last consonant.
+@@ aa8bf3fa
+- Saying *z* for an *s* between two vowels.
+@@ f87cc0b6
+- Turning the unstressed vowels into “uh”, as English does. In Hebrew, one piece of the word stands above the others, but it is *shah-LOHM*, not “shuh-LOHM”.
+@@ cd9763c8
+## Practicing
+@@ 86d85fa1
+1. Take a single word. First say the stressed piece, then add what comes before it,
+@@ 0ff0fefa
+   piece by piece. That is how the nine words above are written.
+@@ 99b2ae66
+2. Say it slowly five times, then at normal speed.
+@@ 5ffedcbd
+3. Record yourself with your phone, and listen again while following the entry.
+@@ df254058
+4. ==One new sound a day is enough.== Begin with the *m*, the *n* and the last consonant: they
+@@ 6cadd047
+   ask for no new gesture, and you will already be better understood.
+@@ 8ef05ed4
+To hear a Hebrew that is very close, listen to
+@@ 903475f8
+[*Genèse* 1, verses 1 to 13, read by Alex Foreman](https://doi.org/10.11647/OBP.0163.06).
+@@ 6a2b8d2a
+It is the reading of Tiberias: the next section says how it differs from ours.
+@@ 7334be90
+## Where Tiberias said it differently
+@@ e5ef5b8f
+The dots and accents of the text come from scribes who lived in Tiberias, at the
+@@ e3bf96af
+beginning of the Middle Ages. Their way of reading is the best known. Ours departs from it on a few sounds.
+@@ 9496157a
+- *w*: in Tiberias, people already said *v*. The names written in Greek and in Latin before then
+@@ 89ecb130
+  imply a *w*, and the Jews of Iraq and Yemen kept it (Khan, pages 188 to 190).
+@@ 9eec8be0
+- *ř*: in Tiberias, it was often said in the throat (Khan, page 223). It was rolled
+@@ a550977f
+  before that.
+@@ 08142400
+- *ā*: in Tiberias, it was a very open *o*, as in “fort” (page 244). The
+@@ 64de12e4
+  Greeks, long before, write this sound with an *a* (page 253).
+@@ 92e54b9d
+- *ə*: in Tiberias, it was most often a short *a* (page 305). The Greeks and the
+@@ 37fb8747
+  Romans often write it with an *e* (pages 306 and 307).
+@@ 2b1bbd08
+- *d* and *g* without a dot softened: *d* became the *th* of “this”, *g* a
+@@ 8dcf1e4c
+  rubbing in the throat (pages 154 to 156). The ONT does not note this difference.
+@@ 4f5602d0
+- *ts*: in Tiberias, it was a thick *s*, the ص of Arabic (page 220). The ONT keeps the *ts*
+@@ 8bcfcdd8
+  that is heard in the Hebrew of today.
+@@ 56599376
+- *t* is written in two ways in Hebrew, ט and תּ. The first was thicker, like the ط
+@@ d6e1868a
+  of Arabic (page 199). The ONT writes *t* for both.
+@@ 928c086b
+No one recorded the voice of an ancient Hebrew. It is recovered by four
+@@ c9d8178d
+paths: the sister languages, the Hebrew names written in Greek and in Latin, the
+@@ 271fdd80
+treatises of the grammarians of the Middle Ages, and the Jewish readings that have stayed alive.
+@@ 5c0c1f87
+- [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163),
+@@ 1578a09e
+  volume I, 2020. It is the reference study on the reading of Tiberias, from which
+@@ 33d7f999
+  the dots of the text come. For each letter: *v* page 150, *w* page 171,
+@@ e4513066
+  *ḥ* page 193, *kh* page 204, *ʿ* page 209, *q* page 221, *ř* page 223, *th*
+@@ 5bca44a2
+  page 237. The vowels are described on page 244, their length on page 268, the swallowed
+@@ 7c46e0b1
+  vowel on page 305, the little *ah* at the end on page 289. *Genèse* 1 is transcribed there
+@@ 1ac42667
+  sound by sound from page 614 on; there you can see the consonant doubled after *ha-* and *wa-*.
+@@ d0a56a17
+- [Carlo Meloni, *The Resh Riddle*](https://en-humanities.tau.ac.il/sites/humanities_en.tau.ac.il/files/media_server/humanities/linguistics/Dissertations%20and%20Theses/%D7%A7%D7%A8%D7%9C%D7%95%20%D7%9E%D7%9C%D7%95%D7%A0%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%AA%20%D7%AA%D7%96%D7%94.pdf),
+@@ 6f777cfa
+  Tel Aviv University, 2021. The rolled *r* of the origins, pages 61 to 67; its
+@@ e2d14579
+  move toward the throat, pages 67 to 72. A contrary opinion is reported there on page 36:
+@@ 6a39fe14
+  Gumpertz thought that the *r* of the throat was the first.
+@@ 7289a8da
+- ==The Hebrew text== of the Leningrad Codex, about 1008. The accents have been counted
+@@ 4ce7ab2f
+  word by word: 75% on the last syllable, 25% on the one before it. The four rules above
+@@ d167f7ff
+  were tried on these same accents.
+@@ 5d4e2a3c
+## A day taken out from the others
+@@ ac03f06e
+Everything is made. The sky, the earth, the animals, man. One day remains, and **ʾĔlohīm** makes nothing in it. “*He blessed the seventh day and he* qādash *it*” (*Genèse* 2:3).
+@@ 5dd8ae6f
+It is the first time the Bible uses this verb, and ==the only time in all of *Genesis*==. The first thing set apart is not a temple, nor an object, nor a man. ==It is a day.==
+@@ c7d38485
+*Qādash* (קָדַשׁ) means ==to be or to become **qodèsh**==, reserved. In the intensive form, the one in this verse, the verb means ==to make it so==: to set apart.
+@@ d666fc0e
+## How do you set something apart?
+@@ 2e739ea2
+The verb is frequent, and each time there is something to do.
+@@ 9b3a88bc
+- The people come near [[Sinai|Sīnāy]]. They must wash their clothes (*Exode* 19:10). And the mountain is given a limit, which no one crosses (19:12, 23).
+@@ e32bb585
+- The Dwelling is set up in the desert. The anointing oil is poured on it, on it and on its utensils, and everything becomes **qodèsh** (*Exode* 40:9).
+@@ b0b5396a
+- Towns are chosen where someone who has killed without meaning to can take refuge. The text says that they are *qādash* (*Josué* 20:7).
+@@ af90a193
+- Before a child is born, **YHWH** sets him apart: “*Before you came out of the womb, I set you apart, I gave you as a **nāvīʾ** to the **gōyim***” (*Jérémie* 1:5).
+@@ fa464f2d
+Water, a limit, oil, a word. ==What changes is to whom the thing belongs from now on.==
+@@ 8e586a8e
+## To wash, to reserve
+@@ d873487f
+Akkadian has the same verb. There it means ==to clean, to purify for a rite==, and also ==to consecrate to a god==. The Babylonians purified a temple this way, a golden axe, and even the potter's clay.
+@@ a6a5b5c4
+Hebrew keeps a little of both: at [[Sinai|Sīnāy]], people wash and they keep their distance. What was the very first meaning, to be clean or to be separate? The dictionaries say “to separate”, with a “perhaps”.
+@@ 6ced029a
+## Keeping a day
+@@ f12f3239
+In the ten words, the verb comes back, and this time it is for man: “*Remember the day of the* shabbāth, *to* qaddésh *it*” (*Exode* 20:8).
+@@ ee0b8924
+**ʾĔlohīm** had set this day apart at the beginning. ==Of man, he asks that he not put it back with the others.==
+@@ 95923a8f
+**qodèsh**, what is set apart. *qādōsh*, the word that describes it. *bādal*, to separate. **kohén**, the one who takes care of it.
+@@ d781df3e
+- ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The verb appears in it 173 times. In *Genesis*, only once, in 2:3.
+@@ 4b3db400
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under the root קדשׁ: perhaps, originally, the idea of separating; then the verb: to be set apart, to consecrate.
+@@ 50e3f98b
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Q, 1982, page 46, under *qadāšu*: to clean, to purify for a rite, to consecrate.
+@@ 8f648ab9
+A woman of Shūném has noticed a man who often passes by her house. It is ʾĔlīshāʿ, and she says to her husband: “*I know that he is a man of **ʾĔlohīm**,* qādōsh” (*2 Rois* 4:9).
+@@ f820f0b1
+What does she do with this discovery? She does not pay him compliments. She has a small room built on the roof, with a bed, a table, a seat and a lamp (4:10). ==For a man who is not like the others, there must be a place apart.==
+@@ 4df96f7d
+That is what the word *qādōsh* (קָדוֹשׁ) says: ==set apart, reserved==. This is the most common explanation, and the texts show it well. The distant origin of the root, however, is not certain.
+@@ 7563d134
+## Who is qādōsh?
+@@ 79dfe57c
+The word is used for people, places, days. A whole people (*Exode* 19:6). A feast day when no one should weep (*Néhémie* 8:9). Water, in a clay vessel (*Nombres* 5:17).
+@@ 13160dd5
+Water has no virtue. ==It is reserved.== Our word “saint” makes us think of an admirable person. The Hebrew word begins more simply: this is no longer for ordinary use.
+@@ bc6956be
+## Qādōsh, three times
+@@ fede6054
+But the word goes higher, and that is where it is most frequent. In the temple, Yəshaʿyāhū hears *səřāfīm* crying to one another: “Qādōsh, qādōsh, qādōsh, **YHWH** *of the armies*” (*Ésaïe* 6:3).
+@@ 45c73e26
+No one set him apart. ==He is other, of himself.== A verse of *Hosea* says it in a few words: “*I am God and not a man, in your midst I am* qādōsh” (*Osée* 11:9). The book of Isaiah made it a name, “*the* qādōsh *of Yisřāʾél*”, which it repeats twenty-five times.
+@@ 3783c70a
+What does Yəshaʿyāhū feel before him? “*Woe to me! I am a man of impure lips*” (*Ésaïe* 6:5).
+@@ 201dd757
+## “Be qədoshīm”
+@@ 3e606c31
+“*Be* qədoshīm, *for I am* qādōsh, *I, **YHWH** your* **ʾĔlohīm**” (*Lévitique* 19:2).
+@@ fd7c6394
+You expect prayers. What follows speaks of the neighbor: leaving the edge of the field to the poor, paying the worker before morning, not insulting a deaf person, having honest scales. ==Being apart shows in the way you treat others.==
+@@ 5890d760
+One chapter later, the text explains itself: “*I have separated you from the peoples so that you may be mine*” (*Lévitique* 20:26). Separated, and belonging to someone: ==the word holds both==.
+@@ 0e04b9d3
+**qodèsh**, what is reserved. *qādash*, the verb: to set apart. **tāhōř**, the state that allows you to come near. **Řūaḥ ha-Qodèsh**.
+@@ bf2db901
+- ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The word appears in it 118 times, 38 of them in *Isaiah*, where “*the* qādōsh *of Yisřāʾél*” comes back 25 times.
+@@ 28272bbe
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under קָדוֹשׁ: sacred, holy; God, as separate and exalted; then places, persons, days. Under the root: perhaps, originally, the idea of separating.
+@@ 8f8a2f94
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under the root קדשׁ: the first meaning is “probably” to separate.
+@@ 6a3d8590
+## You do not go to it, you are called to it
+@@ 9b60e1ab
+One English word almost always translates ==qāhāl== (*qāhāl* / קָהָל):
+@@ 119ded4f
+“assembly”. It is not wrong, and something is missing. For us, an
+@@ 6370ad95
+assembly is a group of people gathered together, and we suppose that they decided to
+@@ e7476662
+come.
+@@ c301f098
+The ==qāhāl== is first of all a gathering ==that someone has convened==. The verb
+@@ 19291976
+that goes with it says this call. In fact the root is compared with *qōl*, ==the
+@@ 303cdb0e
+voice==: a ==qāhāl== would then be people whom a voice has brought together. This is
+@@ 39b3a2fa
+probable; it is not proven.
+@@ ab6dd213
+## The day of the qāhāl
+@@ aa937a6c
+Deuteronomy has an expression for one particular day: *yōm ha-qāhāl*, “*the day*
+@@ 85bfc4f1
+*of the ==qāhāl==*” (Deutéronome 9:10). It is the day when a people come out of slavery
+@@ a7db64dd
+stands before a mountain, in the desert.
+@@ 168416ae
+And here is how that day began. **YHWH** says to [[Mosheh|Moshèh]]: “*haqhèl*
+@@ 88777f39
+*lī ʾèth hā-ʿām*” (הַקְהֶל לִי אֶת הָעָם), “*==convene for me== the people, and I will make*
+@@ 162fa1fe
+*them hear my words*” (Deutéronome 4:10). No one suggested the
+@@ 16c82e56
+meeting. A limit is drawn at the foot of [[Sinai|Sīnay]], and to cross it is
+@@ aeda7c05
+to die (Exode 19:12).
+@@ f66498b4
+## The verb is written with the same letters
+@@ 23685ab7
+The Hebrew text uses the noun one hundred and twenty-three times, and the verb thirty-eight
+@@ 82c6f77b
+times. Without their dots, nothing tells them apart: ==the call and those who come
+@@ f2219e08
+bear the same letters==.
+@@ 92eb2723
+The verb has two forms, almost equal in number. The hiphil, *wa-yaqhél*, “and he
+@@ 9cf0e758
+convened”, has as its subject ==the one who calls==: Moshèh, or the kings Dāwid and
+@@ de98fc75
+Shəlomoh. The niphal, *wa-yiqqāhălū*, “and they assembled”, has as its subject
+@@ 106032ae
+==those who come==.
+@@ fa1b74d2
+Sometimes no one has called. At the very foot of Sīnay, the people assemble
+@@ 7ccd77af
+against ʾAhăřon and demand from him gods who will walk ahead of them (Exode 32:1).
+@@ 58aa5bdc
+Later, people assemble against Moshèh and ʾAhăřon together (Nombres 16:3 and
+@@ 85a49daa
+20:2). ==The verb is the same; what is missing is the voice that convenes.==
+@@ b0860c90
+## It does not say whether people assemble for good
+@@ a52e04cb
+The word is wider than worship. It is also a crowd moving forward:
+@@ 154b770c
+“*now this ==qāhāl== is going to graze away everything around us, as the ox*
+@@ 90abdb32
+*grazes the grass of the field*”, says [[Moʾav|Mōʾāv]] on seeing Yisřāʾél arrive
+@@ 22e944d6
+(Nombres 22:4). It is the “*==qāhāl== of evildoers*” (Psaumes 26:5), and even
+@@ f9a26819
+that of the **řəfāʾīm**, the dead (Proverbes 21:16).
+@@ 56f6586e
+==What gives the gathering its worth is the one to whom it belongs.== Hence
+@@ d9e13595
+the expression *qəhal YHWH*, the ==qāhāl== of **YHWH** (Nombres 16:3).
+@@ 3fa105cc
+The Greek translators mostly took two words. In one hundred and five occurrences that we
+@@ 67a0b880
+compared, they wrote *ekklēsia* sixty-eight times and *sunagōgē* thirty-one
+@@ 0fcfc70e
+times. The first is behind the French word for “church”, *église*; the second gave “synagogue”.
+@@ 2aa7334c
+*Ekklēsia* was not a bad choice. In a Greek city, it is
+@@ 58f4c8e2
+the assembly of the citizens ==duly convened==: the word comes from *ekklētos*,
+@@ eff8ef53
+“called”. The loss came later, when “church” began to name an
+@@ 76179e55
+institution, then a building. ==The call is no longer heard in it.==
+@@ c05e6ac1
+## The same word, from one mountain to the other
+@@ 05ac91db
+At Sīnay, the presence comes down ==on the mountain==, and the ==qāhāl== stands
+@@ 456ae483
+==at its foot==. A limit runs between the two.
+@@ bd6ca6f5
+Acts calls that people “*the* ekklēsia *in the desert*” (Actes 7:38). And
+@@ 631d999e
+Shāʾūl writes to the *ekklēsia* of Corinth that the breath of
+@@ 3156deb6
+God ==lives in it== (1 Corinthiens 1:2 and 3:16). The presence is no longer
+@@ dead0e10
+above those it calls: it is ==within==.
+@@ 71346cd3
+Translate it as “assembly” on one side and as “church” on the other, and you think
+@@ 177294af
+you are reading about two things. Keep the word, and you see what has moved. ==The people have become
+@@ 29f83bb7
+the mountain.==
+@@ 529203f4
+## A neighboring word, hardly used
+@@ 95efb3a1
+*Qəhillāh* (קְהִלָּה) appears only ==twice== (Deutéronome 33:4; Néhémie 5:7).
+@@ 797245d6
+It comes from the same root and also names an assembly. You do not build a
+@@ de9a3080
+distinction on two occurrences: you point it out, you do not explain it.
+@@ 401090b9
+[[Sinai|Sīnay]], where the word is set down. **kāvōd** and **Řūaḥ ha-Qodèsh**, for what
+@@ 69fde579
+comes down and for what remains. **ʿōlām**, for what the cloud hides. And the
+@@ 04d1b51b
+ḥuqqāh of the four modes of presence, whose fourth layer this word carries.
+@@ 30193371
+- ==The Hebrew text== of the Leningrad Codex: 123 occurrences of the noun and 38 of the verb (20 in the hiphil, 18 in the niphal), counted one by one.
+@@ 86e7e00a
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under קָהָל: the council, the army, the exiles coming home, the assembly for worship, the crowd of the dead.
+@@ dd09f6b2
+- ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, under קהל: the link with *qōl*, “the voice”, given as probable. He mentions another opinion, which starts from an Arabic verb, “to rebuke”.
+@@ 0551cbe5
+- [Liddell, Scott and Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%90%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B1), under ἐκκλησία: the assembly duly convened, then the Church, then the building.
+@@ 1716ecb0
+qahal · Qahal · ha-qahal · qehal · bi-qhal · qehalim · yom ha-qahal · kol ha-qahal ·
+@@ 87a30e0e
+wa-yaqhel · wa-yiqqahel · wa-yiqqahalu · niqhalu · yaqhel · hiqhil · nuqhal ·
+@@ 1943c779
+qehillah · qehillat
+@@ aee6524d
+## Stones and words
+@@ 0c169a97
+King Dāwid is leaving his city, defeated. On the hill across from him, a man follows him. His name is Shimʿī, and he is shouting: “*Go away, go away, man of blood!*” He throws stones, he throws dust. The text sums it up: he *qillél* (*2 Samuel* 16:5-13).
+@@ e30b1012
+It is translated “to curse” or “to insult”. That is right. But ==the root says something else: to be light==.
+@@ c615628d
+Under this root, we find plain lightness. The dove goes out of the ark to see “*whether the waters had* qallū”, whether they had become lighter, whether they had gone down (*Genèse* 8:8). And *qillél* (קִלֵּל), the intensive form, is ==to treat someone as a thing without weight==.
+@@ 484fd027
+## Heavy and light
+@@ 455765fa
+The opposite is *kāvéd*, to be heavy. It is the root of **kāvōd**, a person's weight, their honor.
+@@ 2cc00005
+One verse puts both on the same scales. **YHWH** speaks: “*Those who give me weight, I will give them weight; those who despise me will be light*” (*1 Samuel* 2:30).
+@@ 3f7318f3
+Two laws answer each other too. “*Give weight to your father and to your mother*” (*Exode* 20:12). And in reverse, the one who *qillél* his father or his mother is punished with death (*Exode* 21:17). ==To honor is to give weight. To curse is to take it away.==
+@@ 1cc0a6f9
+## The deaf do not hear
+@@ 0e43d1d4
+“*You shall not* qallél *a deaf person*” (*Lévitique* 19:14).
+@@ 8d9f09fa
+Why this law? He will hear nothing. He will not even be hurt. But ==he will have been treated as nothing==, and someone else heard: “*You shall fear your* **ʾĔlohīm**”, adds the verse.
+@@ db66d5d4
+## After the waters
+@@ ffa92bfb
+[[Noaḥ]] has come out of the ark. **YHWH** breathes in the smell of the offering and says to himself: “*I will not begin again to* qallél *the **ʾădāmāh** because of the* **ʾādām**” (*Genèse* 8:21).
+@@ 29c76f80
+In the Garden, the ground had been struck, but with another word: it was *ʾāřūř* (*Genèse* 3:17). So the text does not say that the **ʾădāmāh** was “made light” that day. We do not know whether it is looking back to the Garden or to the waters that have just covered everything. The end of the verse speaks of the waters: “*I will no longer strike every living thing*”.
+@@ aa288820
+Listen to the root all the same. A little earlier, it was used twice for the waters: they *qallū*, they became light (8:8 and 8:11). It comes back here in the intensive form, that of Shimʿī and his stones. ==The waters have lost their weight, and **YHWH** says that he will no longer treat the ground as a thing that has none.==
+@@ b61f441b
+## Two words for cursing
+@@ d0809b97
+*Qillél* and *ʾāřūř* are not the same gesture. *Genèse* 12:3 puts them together: the one who *qillél* [[ʾAvram|ʾAvřām]], **YHWH** will make him *ʾāřūř*. Man despises. **YHWH** answers with another word, the one that struck the serpent and the ground (*Genèse* 3:14, 17).
+@@ 82f4dabf
+**kāvōd**, weight. *ʾāřūř*, the other word. *bāřakh*, to bless. **ʾădāmāh**, the ground.
+@@ 5ab674c3
+- ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The root appears in it 82 times. *Genèse* 8:21 is the only verse where this verb has the **ʾădāmāh** as its object.
+@@ 7ef88470
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under קָלַל: to be light, swift, of little worth; in the intensive form, to curse, properly “to make contemptible”.
+@@ 5902dc10
+qillél
+@@ e8b064de
+## Seventeen pieces of silver
+@@ 2b13c114
+Yəřūshālayim is under siege. The king has had Yiřməyāhū locked up. A cousin comes to see him, and offers to sell him a field. Yiřməyāhū buys it: he weighs the silver, seventeen pieces, he signs, he calls in witnesses (*Jérémie* 32:9-10).
+@@ 375814a5
+The verb is *qānāh* (קָנָה): ==to acquire, to buy==. It is a market word. You *qānāh* a field, an ox, a clay pot. And even wisdom: “*Acquire* **ḥokhmāh**” (*Proverbes* 4:7).
+@@ 19cf42d1
+## A woman's son
+@@ 668b190b
+The first occurrence is in the mouth of a mother. [[Ḥawwah|Ḥawwāh]] has just given birth, and she says: “Qānīthī *an **ʾīsh** with **YHWH***” (*Genèse* 4:1). She names the child [[Qayin]], and the two words sound almost alike.
+@@ e16be719
+What exactly is she saying? I have acquired a man. Or else: I have made a man. ==We do not know.== She has just given life, and she says that it was not all by herself.
+@@ b9dba8a8
+## The *qonéh* of heaven and earth
+@@ ecbe935e
+[[Malki-tsedeq|Malkī-Tsèdèq]] blesses [[ʾAvram|ʾAvřām]] “*by **ʾÉl ʿÈlyōn**,* qonéh *of the **shāmayim** and of the* **ʾèřèts**” (*Genèse* 14:19).
+@@ fe649dae
+Should we read “the one who possesses”, or “the one who made”? Scholars have been discussing it for a long time.
+@@ e15b9062
+- Almost everywhere, *qānāh* means to acquire, to possess.
+@@ 656a99fb
+- But in a few lines of poetry, with God as the subject, it seems to mean ==to create==. “*It is you who* qānāh *my kidneys, you wove me in my mother's womb*” (*Psaumes* 139:13). And *Deutéronome* 32:6 — “*Is he not your father, your* qonéh? *It is he who made you.*”
+@@ 59addaba
+- At Ugarit, an old city on the Syrian coast, the neighboring verb *qny* means to create, to produce.
+@@ 6afdf1a2
+The title itself was known to the neighbors. At Karatepe, in the south of Turkey, a leader had a curse carved in Phoenician against anyone who would tear out his gate. It calls on *ʾl qn ʾrṣ*, “==El, who made the earth==”. These are almost the words of [[Malki-tsedeq|Malkī-Tsèdèq]].
+@@ 7abbf39a
+The ONT keeps both meanings. ==The one who made a thing, and to whom it belongs.==
+@@ fc72fd20
+## The ox knows its own
+@@ f68772fc
+The book of Isaiah opens almost on this word: “*The ox knows its* qonéh, *and the donkey its master's manger. Yisřāʾél does not know*” (*Ésaïe* 1:3).
+@@ a4f8e95f
+The ox has not read the scholars. ==It knows to whom it belongs, and who feeds it.==
+@@ 82664041
+[[Qayin]], whose name answers to this verb. **ʾÉl ʿÈlyōn**, to whom the title is given. *bāřāʾ*, the verb reserved for God.
+@@ 96924c83
+- ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The verb appears in it 85 times.
+@@ b26f0eeb
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under קָנָה: to acquire, to buy; and, in poetry, God who gives birth, who creates (*Genèse* 14:19, 22; *Deutéronome* 32:6; *Psaumes* 139:13; *Proverbes* 8:22).
+@@ 5e44249e
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under the root קנה: Ugaritic *qny*, to create, to produce; Phoenician and Arabic, to acquire.
+@@ 86afa2c0
+- [*DEAPS*, digital editions of Aramaic and Phoenician texts, Ohio State University](https://deaps.osu.edu/text_objects/11466), inscription of Karatepe, Phoenician text, line 58 of the edition: *ʾl qn ʾrṣ*, translated “El the creator of the earth”.
+@@ f05a4093
+Two men are at the two ends of a field, and one ==calls== the other. That is the starting gesture: ==qāřāʾ== (*qāřāʾ* / קָרָא) is to make your voice carry to someone.
+@@ 6455ec37
+From there come meanings that English keeps apart. You cry out, you call, you summon. You proclaim before a city. You name. And ==you read==, because reading, in that world, is done out loud: Moshèh takes the book of the **bəřīth** and he *qāřāʾ* “*in the ears of the people*” (Exode 24:7).
+@@ 2a9109b8
+## To name is to install
+@@ 7a2ba398
+**ʾĔlohīm** separates the light from the darkness, then he ==qāřāʾ== the one day and the other night (Genèse 1:4-5). We think of it as a secondary gesture, a label put on afterwards.
+@@ 11d20980
+In that world, the name counts differently. *Enūma eliš*, the great Babylonian poem of creation, opens with these words: “*When, on high, the heavens had not yet been named, and below the earth had not received a name…*”. As long as nothing is named, nothing is in its place yet. To separate draws the border; ==qāřāʾ== ==installs in its office== what the border marks out.
+@@ 07b93e71
+It is also an act of authority. Even before he has a companion, the **ʾĀdām** receives this work: **YHWH** **ʾĔlohīm** brings the living beings before him “*to see how he would* qāřāʾ *them*” (Genèse 2:19). What he says becomes their **shém**. He is entrusted with a share of the government, and it is exercised by the voice.
+@@ fcc064d2
+## The name you receive, the name you make for yourself
+@@ 147c70c8
+This is what gives their weight to the changes of name. “*They will no longer* qāřāʾ *your* **shém** *ʾAvřām*”, says **YHWH**, “*your* **shém** *will be ʾAvřāhām, for I make you father of a multitude of* **gōyim**” (Genèse 17:5). The charge changes, and the name with it.
+@@ d632b730
+The builders of the tower want to *make themselves* a **shém** (11:4). No one called them. And the story closes on the verb: “*that is why they* qāřāʾ *its* **shém** Bāvèl” (11:9). ==The city receives a name, but it is not the one they wanted.==
+@@ 043e61a4
+## Calling YHWH
+@@ 6b5708ae
+When a man turns to **YHWH**, Hebrew again uses this verb: *qāřāʾ bə-shém YHWH*, to call by the **Shém** of **YHWH**. We read it as early as Genèse 4:26, then with ʾAvřām before the altar of Béth-ʾÉl (12:8).
+@@ 3f9aa24b
+- ==The Hebrew text== of the Leningrad Codex: 735 occurrences of the verb.
+@@ 8691183f
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under *qāřāʾ*: to call, to proclaim, to read, to summon, to name.
+@@ 66df97b0
+- [*The Assyrian Dictionary of the Oriental Institute of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume N, part one, page 34. The first two lines of *Enūma eliš* are cited and translated there, under the verb *nabû*, “to name”.
+@@ 347b50b0
+wa-yiqraʾ · wa-tiqraʾ · qaraʾ · wa-yiqraʾu · wa-yiqraʾ be-shem YHWH · qoreʾ
+@@ b80a0145
+## The bread that is not eaten
+@@ 5eab47c4
+Dāwid is fleeing from Shāʾūl. He is hungry, and he enters a sanctuary: “Give me five loaves of bread.” The **kohén** is embarrassed. “*I have no* ḥol *bread at hand, there is only* **qodèsh** *bread*” (*1 Samuel* 21:5 (21:4)).
+@@ 62d94320
+Two kinds of bread. The first is *ḥol*, ordinary: you eat it. The second has been placed before **YHWH**, and it is taken away on the day when hot bread is put in its place (21:7 (21:6)). It is bread, like the other. ==But it no longer belongs to everyone.==
+@@ b157e088
+**Qodèsh** (קֹדֶשׁ) means this: ==what is reserved for God, and the state of what is reserved==. And that day, the **kohén** gave the bread to the man who was hungry.
+@@ be8dbb8e
+## Separating the two
+@@ 043c9d67
+Learning to tell the two apart is a trade. It is that of the sons of ʾAhăřon: “*to separate between the **qodèsh** and the* ḥol, *between the impure and the* **tāhōř**” (*Lévitique* 10:10).
+@@ 16f8244a
+Our word “holiness” makes us think of a great moral quality. In the Bible, the **qodèsh** can be a piece of ground, an oil, a garment, a portion of meat. ==You do not ask whether the thing is good. You ask to whom it belongs.==
+@@ 0635bbc9
+## “Take off your sandals”
+@@ fb0763a9
+The first time this word appears, a shepherd is walking behind his sheep. A bush is burning. A voice stops him: “*Take your sandals off your feet, for the **māqōm** where you are standing is an **ʾădāmāh** of* **qodèsh**” (*Exode* 3:5).
+@@ 5458435e
+It is desert earth, like the earth next to it. No one has consecrated it. ==Someone is there, and the ground is no longer the same.==
+@@ e5033a4d
+*Genesis* never uses this noun. It has only the verb, once, for the seventh day (*Genèse* 2:3).
+@@ f0bf14f6
+## What does not go back
+@@ d44344e6
+The **qodèsh** is not a label that you stick on and peel off. “*Everything that touches the altar becomes* **qodèsh**” (*Exode* 29:37): ==it passes by contact==.
+@@ b6ea66e5
+One day, two hundred and fifty men present incense without having the right to, and they die. Their incense burners remain. What should be done with these objects? They can no longer be used, they cannot be thrown away, “*for they presented them before **YHWH**, and they have become* **qodèsh**”. They are hammered into plates, and the altar is covered with them (*Nombres* 17:2-4 (16:37-39)).
+@@ 893ee7ed
+*qādōsh*, the word that describes. *qādash*, the verb. **tāhōř**, the state that allows you to come near. **Řūaḥ ha-Qodèsh**, which carries this word in its name.
+@@ 6bce67f0
+- ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The word appears in it 466 times. The first is in *Exode* 3:5; none is in *Genesis*.
+@@ 3072f1d4
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under קֹדֶשׁ: what is apart, sacred; its opposite is חֹל, the common, in *Lévitique* 10:10 and *1 Samuel* 21:5 (21:4).
+@@ 70250f04
+## Three numbers, in the same order
+@@ 7fbc6765
+The craftsman has an acacia box in front of him. He is given the figures: two and a half cubits ==its length==, one and a half cubits ==its width==, one and a half cubits ==its **qōmāh**== (*Exode* 25:10). First the ground, in both directions. Then what the thing reaches when it stands up.
+@@ 77dc5bd3
+The table, the altar, the courtyard are given this way. And later, the House that Shəlomoh builds, with its columns and its bases. ==Thirty-two of the forty-five occurrences of the word== are a height counted in cubits.
+@@ 7a1adcdc
+The very first time, it is a box that is going to float. “*Three hundred cubits the length of the* tévāh, *fifty cubits its width, and thirty cubits its **qōmāh***” (*Genèse* 6:15). [[Noaḥ]] receives his measurements in the order in which [[Mosheh|Moshèh]] will receive those of the ark.
+@@ 1097ab88
+## What you reach when you stand
+@@ c840534a
+**Qōmāh** (*qōmāh* / קוֹמָה) comes from **qūm**, to rise, to stand up. **Māqōm**, the place, comes from it too. The **qōmāh** is taken from the ground, upward: ==it is the height of what is standing==.
+@@ 4399cc92
+So it is also said of living beings. A man looks at the woman he loves: “*your **qōmāh** is like the palm tree*” (*Cantique* 7:8 (7:7)).
+@@ 2fbedd15
+## The tallest of the family
+@@ f0833fd8
+Shəmūʾél arrives at Yishay's house. He is to find a king there. The eldest son comes in, and Shəmūʾél thinks: this is the one. **YHWH** stops him.
+@@ 1fa79b1e
+> “*Do not look at his appearance, nor at the height of his **qōmāh**, for I have rejected him. […] The **ʾādām** sees what appears to the eyes, and **YHWH** sees all the way to the **lévāv**.*”
+@@ 80077921
+This is *1 Samuel* 16:7. The king before him already stood a head taller than all the people (*1 Samuel* 10:23). We know how he ended.
+@@ 6f274d95
+The book uses the word a second time, and it is precisely for him. Shāʾūl has eaten nothing all day. He has just heard that he will die tomorrow. He falls to the ground “*with all the fullness of his **qōmāh***” (*1 Samuel* 28:20). ==All that height, all at once, stretched out on the ground.==
+@@ 780ef35b
+## **qōmāh** and **govah**
+@@ 1d69b614
+Hebrew has another word for height, **govah**. The two often meet, and sometimes serve for the same thing. Golyāth has a **govah** of six cubits and a span (*1 Samuel* 17:4). The verse about Shəmūʾél even says, word for word, “*the high of his **qōmāh***”.
+@@ 5339a718
+The difference is seen within. ==**Govah** can rise all the way to the **lév**==: “*Yəḥizqiyyāhū lowered himself, from the **govah** of his **lév***” (*2 Chroniques* 32:26). It then means pride. The **qōmāh** remains a size. Even for the great cedar that is about to be cut down, the reproach is in the other verb: “*you raised yourself up in **qōmāh***” (*Ézéchiel* 31:10).
+@@ 412aeff5
+You can be tall without being haughty. ==**Qōmāh** is what you measure; **govah** is what can go to your head.==
+@@ 52de007e
+**qūm**, to rise. **māqōm**, the place where a thing stands. **govah** and **gāvah**, the other height.
+@@ 05401415
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The 45 occurrences have been read one by one, and compared with those of **govah**, **gāvoah** and **gāvah**.
+@@ a9f66719
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under קוֹמָה: “height”, and a man's stature. The word is placed there under **qūm**, “to rise”.
+@@ 1ba55048
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under קוֹמָה, for the same origin.
+@@ 87a102b4
+qomah · qomato · qomatah · qomatam · qomatekh · qomat · be-qomah · ha-qomah
+@@ 6fe1b089
+*QOOM* — a single syllable.
+@@ 52ad508d
+## Getting to your feet
+@@ be743f18
+You were sitting. Now you are standing. ==That is the whole verb.==
+@@ 3ad1deee
+[[Lot|Lōt]] is sitting at the gate of [[Sedom|Sədom]] when two travelers arrive, in the evening. He sees them, *wa-yāqom*, “*and he rises*” to welcome them (*Genèse* 19:1). *Qūm* (קוּם) is nothing more than that. And the Bible is going to make it one of its most used verbs.
+@@ bef9730d
+## To rise for, to rise against
+@@ 2ae3dc0e
+A man who rises is going to do something. The verb does not say what, and the next sentence reveals it.
+@@ 0cc0ac04
+- [[Lot|Lōt]] rises to open his house.
+@@ 71dbb68b
+- [[Qayin]] rises in a field: “*He rose against* [[Hevel|Hèvèl]] *his brother, and he killed him*” (*Genèse* 4:8).
+@@ 44fc30fa
+- [[ʾAvram|ʾAvřām]] receives an order: “*Rise, walk through the **ʾèřèts***” (*Genèse* 13:17).
+@@ ca376df0
+==Welcome, murder, departure begin with the same gesture.==
+@@ 58c3b944
+## To set upright
+@@ acb58da3
+One form of the verb means ==to make rise==. The Dwelling is set upright, with its planks and its columns (*Exode* 40:18). Twelve stones are set up in the [[Yarden|Yařdén]] (*Josué* 4:9). And **YHWH** sets a word upright: he fulfills it (*Jérémie* 29:10).
+@@ b07afe64
+In *Genesis*, it is above all the **bəřīth** that is set upright. Of the sixteen occurrences of the verb in the first nineteen chapters, ==seven have **ʾĔlohīm** as their subject and the **bəřīth** as their object==: four times with [[Noaḥ]], three times in the chapter where [[ʾAvraham|ʾAvřāhām]] receives his name.
+@@ 47591e11
+## To cut, to set up
+@@ bf788eca
+And yet a **bəřīth** is usually ==cut==. Hebrew says *kāřath bəřīth*, and it is by far the most frequent expression. *Genèse* 15:18 uses it: that day, **YHWH** “*cut a* **bəřīth**” with [[ʾAvram|ʾAvřām]], after the fire had passed between the divided animals.
+@@ 063ea69f
+Two chapters later, the verb changes: “*I will make my* **bəřīth** *stand upright*” (*Genèse* 17:7). Some read: I will establish it. Others: I will keep it, since it already exists. The text does not explain the difference.
+@@ b269c459
+The ONT keeps the image. ==A thing set upright stands through the one who set it up.==
+@@ 93e4e1df
+## The place, and those who rise no more
+@@ b772e86b
+From this verb comes **māqōm**, the place: ==the spot where you stand==.
+@@ 50bbae5d
+And when you fall? “*I have fallen, I have risen again*” (*Michée* 7:8). The verb says that too. But *Amos* weeps for the one who “*has fallen and will not rise again*” (*Amos* 5:2), and *Ésaïe* 26:19 answers one day for the dead: “*They will rise.*”
+@@ ef7d3c1f
+**māqōm**, the place. **bəřīth**, what is set upright. **qōmāh**, the height of what is standing.
+@@ 2889b8c7
+- ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The verb appears in it 628 times. The form “to make rise” has the **bəřīth** as its object in *Genèse* 6:18, 9:9, 9:11, 9:17, 17:7, 17:19 and 17:21.
+@@ 047e0c41
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under קוּם: to rise, to be standing, to hold; and in the causative form, to set up, to establish, to fulfill. The word מָקוֹם is placed there under this root: the place where you stand.
+@@ 23af6e29
+qum · qumu · qumi · wa-yaqom · wa-tiqom · wa-yaqumu · meqim · haqimoti · wa-haqimoti · ʾaqim · qum hithallekh ba-ʾarets · qūm hithhallékh bā-ʾāřèts
+@@ 1547c55a
+## The verse, and what has been made of it
+@@ 5657435b
+Man is made *tsèlèm*, and the verse goes on at once: “*let them* ==řādāh==” over the fish, the birds, the animals and all the **ʾèřèts** (*Genèse* 1:26). It is translated “let them have dominion”. With this word, many have believed they had the right to take everything.
+@@ b9f451ae
+The best way to know what ==řādāh== (*řādāh* / רָדָה) says is to look at ==who does it, in the rest of the Bible, and over whom==.
+@@ 2daa6101
+## A verb for masters and kings
+@@ e009840c
+It is a strong word. It must not be softened. Shəlomoh *řādāh* over all the kings on one side of the River (*1 Rois* 5:4 (4:24)). Three thousand three hundred foremen *řādāh* the people who cut the stones of the Temple (*1 Rois* 5:30 (5:16)). When Yisřāʾél goes astray, it is their enemies who *řādāh* them (*Lévitique* 26:17).
+@@ b9426b69
+So the word says ==a real authority, one that makes itself obeyed==. It does not yet say whether it is good.
+@@ 4c35649b
+## What the Torah forbids it
+@@ 1a202db6
+It is the sentence around the verb that judges it. A brother who has fallen into poverty sells himself to you. He will work under your orders. But: “*you shall not ==řādāh== him with brutality, you shall fear your* **ʾĔlohīm**” (*Lévitique* 25:43). The same prohibition comes back three times in the chapter.
+@@ bf52f163
+Yəḥèzqéʾl takes up these words against the shepherds of Yisřāʾél, that is, its leaders. The weak animal, you did not strengthen it; the sick one, you did not care for it; the lost one, you did not look for it. “*You have ==řādāh== them by force and with brutality*” (*Ézéchiel* 34:4).
+@@ 8aaac717
+Psaume 72 shows the other face. It wishes for the king to *řādāh* “*from one sea to the other*”, and it says why: ==“*for he delivers the poor man who cries out*”== (*Psaumes* 72:8, 12).
+@@ 5672d337
+## The statue in the province
+@@ be44be5d
+Shalmaneser III, king of Assyria, takes an enemy's capital. He tells what he does next: a great statue of himself as king, which he sets up in the temple of the city. The word he uses, *ṣalmu*, is the brother of the Hebrew *tsèlèm*. ==Where the king is not, his statue says who reigns.==
+@@ 181b31a5
+Now *Genèse* 1:26 says both in a single breath: let the **ʾādām** be *tsèlèm*, and let him ==řādāh==. Man is there like a living statue, placed in the domain of another. He governs, but ==he does not govern for himself==.
+@@ 0daf7750
+The ancient Jewish commentators heard the warning in the verb itself. Without its vowels, “*they will have dominion*” can also be read “*they will go down*”. If man is worthy of it, writes Rashi, he has dominion over the animals; if not, he falls lower than they are.
+@@ 7c41acc5
+## The verb next to it
+@@ 7d28a554
+Two verses later comes *kāvash*: “*fill the **ʾèřèts** and kāvash it*” (*Genèse* 1:28). That one too is harsh. Elsewhere, it is said of a conquered country (*Josué* 18:1), and even of people reduced to slavery (*Néhémie* 5:5). Ground that has to be cleared resists, and the verb knows it.
+@@ 228f20d9
+But right after, man receives only plants and fruits as food (*Genèse* 1:29). ==He governs animals that he is not given to eat.==
+@@ 5661adbd
+And in the next chapter, the charge changes words. He is placed in the Garden to *ʿāvad* it and *shāmař* it, to serve it and to guard it (*Genèse* 2:15). These are the two verbs that the Torah brings together for the men of Léwī, who guard the tent and serve in it (*Nombres* 3:7). ==The palace and the sanctuary say the same office.==
+@@ ecbd08cd
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The verb appears in it 24 times in this sense, counted one by one; a verb with the same form means to scrape (*Juges* 14:9).
+@@ 390b8e0b
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under רדה, “to have authority, to reign, to have dominion”, and כבשׁ, “to subdue, to bring into bondage”.
+@@ 1c3498f9
+- [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Ṣ, 1962, under *ṣalmu*, p. 78-81: the statues of kings, including that of Shalmaneser III in the capital of a defeated enemy.
+@@ 090f1b19
+- [Rashi on *Genèse* 1:26](https://www.sefaria.org/Rashi_on_Genesis.1.26), and before him [*Bereshit Rabbah* 8:12](https://www.sefaria.org/Bereishit_Rabbah.8.12), an ancient Jewish commentary: to have dominion, or to go down.
+@@ 7227ed40
+## The gold that is beaten
+@@ 32f6af39
+A craftsman places a piece of gold on the stone. He strikes. The gold spreads out, becomes a sheet, so thin that it can be cut into threads and woven into a garment (*Exode* 39:3).
+@@ e3642b73
+This action is called *řāqaʿ*: ==to beat a metal in order to spread it out==. And from this verb comes *řāqīaʿ* (רָקִיעַ), ==what is spread out above us==.
+@@ 055937a0
+Raise your eyes. The blue looks smooth and stretched from one edge to the other. The book of *Job* keeps the image of the workshop: did you spread out the clouds with him, “*solid as a mirror of cast metal*”? (*Job* 37:18)
+@@ 4a844c4f
+## A wall between two waters
+@@ 12396347
+On the second day, there is only water. **ʾĔlohīm** says: “*Let there be a* řāqīaʿ *in the midst of the waters, and let it separate the waters from the waters*” (*Genèse* 1:6).
+@@ d4b36feb
+That is its work. It holds some of the waters above, others below, and ==it leaves in the middle a space where it is possible to live==. **ʾĔlohīm** calls it **shāmayim** (1:8). Two days later, he places the lights in it, like lamps on a ceiling (1:14-17).
+@@ b5144743
+Did the ancients picture a real vault, a hard one? Probably. The translators understood it that way: the Greek says *stereōma*, the Latin *firmamentum*, something firm. But the text does not stop at the material. ==It says what it is for.==
+@@ 676334b4
+## A story from Babylon
+@@ 156c67c6
+The Babylonians also told of waters cut in two. In their poem, the god Marduk kills Tiamat, the sea. He splits her “*like a shellfish*”. With one half he makes a roof for the sky, he sets a bolt and guards, and he orders them ==not to let her waters out==.
+@@ fff20902
+In *Genesis*, there are waters above and a separation. ==There is no combat, no corpse, no guards.== A word is enough.
+@@ 2cde0b44
+## The day when everything opens again
+@@ 8c855bbc
+Later come the great waters. “*All the springs of the great* təhōm *split open, and the skylights of the **shāmayim** opened*” (*Genèse* 7:11). The water comes from below and from above.
+@@ 05abefe9
+The word *řāqīaʿ* is not in this verse. But we recognize the two stores of water of the second day, the one below and the one above (1:7). What had been separated comes together again: ==the separation comes undone==. And when everything stops, the text closes the same two doors again, in the same order: the springs of the *təhōm*, then the skylights of the **shāmayim** (8:2).
+@@ af3b3d79
+## Above
+@@ 4699259a
+Yəḥèzqéʾl saw a *řāqīaʿ* up close. It was stretched above four living beings, “*like the gleam of a fearsome ice*” (*Ézéchiel* 1:22). And on that ice, there was a throne (1:26).
+@@ c35d5b21
+==What is a ceiling for us is a floor for another.==
+@@ 845f8cbf
+**shāmayim**, the name that the *řāqīaʿ* receives. *təhōm*, the waters below. *bādal*, to separate. **mabbūl**, the great waters.
+@@ 4f9513d7
+- ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The word appears in it 17 times: nine in *Genèse* 1, five in *Ezekiel*, two in the *Psalms*, one in *Daniel*.
+@@ df1ed962
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under רָקִיעַ: a solid expanse, as if beaten with a hammer, which holds up the waters above; the Greek *stereōma*, the Latin *firmamentum*. Under רָקַע: to beat, to spread out.
+@@ 4d88c49a
+- [*Enūma eliš*, the Babylonian poem of creation](https://crivoice.org/enumaelish.html), tablet IV, lines 137 to 140, in an English translation based on that of E. A. Speiser (1969): Marduk splits Tiamat and holds back her waters.
+@@ b6d214d1
+raqiaʿ · raqiaʿ ha-shamayim · řəqīaʿ ha-shāmayim · řəqīaʿ ha-shāmāyim
+@@ 531fbe55
+## Two men are fighting
+@@ a2ad366a
+[[Mosheh|Moshèh]] goes out, and he sees two Hebrews fighting. He speaks to the one who is in the wrong, and the text calls him by one word: “*He said to the **řāshāʿ**: why are you striking your companion?*” (*Exode* 2:13)
+@@ b971eeec
+That is the basic meaning. **Řāshāʿ** (רָשָׁע) ==is the one who is in the wrong==. Not a monster. A man who has raised his hand against another.
+@@ 2d9a5a45
+## The word of the court
+@@ 7654c855
+Two men have a quarrel, and they come before the judges. “*The **tsaddīq** will be declared **tsaddīq**, and the **řāshāʿ** declared* **řāshāʿ**” (*Deutéronome* 25:1).
+@@ cc348390
+The two words go together, like innocent and guilty. The judge does not make people good or bad. ==He says who is right and who is wrong.== And he does not have the right to be wrong on purpose: “*To declare a **řāshāʿ** **tsaddīq**, to declare a **tsaddīq** **řāshāʿ**, both are an abomination to* **YHWH**” (*Proverbes* 17:15).
+@@ 3441935c
+Our word “wicked” makes us look for a bad heart. The Hebrew word looks first at ==what the man has done, and to whom==.
+@@ bdd1726b
+## How you recognize him
+@@ 46036345
+The *Psalms* and *Proverbs* use the word more than any other book. They draw portraits.
+@@ fbcf8705
+- “*The **řāshāʿ** borrows and does not give back*” (*Psaumes* 37:21).
+@@ 1df1c2d3
+- The **tsaddīq** knows what his animal feels; the tenderness of the **řəshāʿīm** is cruel (*Proverbes* 12:10).
+@@ 96766f8f
+- “*The **řāshāʿ** flees though no one is pursuing him*” (*Proverbes* 28:1).
+@@ fe8b0d13
+A debt, an animal, a fear. ==You see him in the small things.==
+@@ 376a3a06
+[[Sedom|Sədom]] is about to be destroyed. [[ʾAvraham|ʾAvřāhām]] comes near and asks: “*Are you going to make the **tsaddīq** perish with the* **řāshāʿ**?” (*Genèse* 18:23)
+@@ 24d3f124
+It is the first time the word appears in the Bible. And it is not an accusation, it is a plea for the defense. [[ʾAvraham|ʾAvřāhām]] speaks to **YHWH** as to a judge: “*Will the judge of all the earth not do* **mishpāt**?” (18:25)
+@@ 5cb40da3
+A court that condemns everyone together no longer judges. ==Someone has to tell them apart.==
+@@ 3823cf86
+## He can come back
+@@ 42ba2dbc
+The word is not a nature that someone would carry forever. **YHWH** says so to Yəḥèzqéʾl: “*I take no pleasure in the death of the **řāshāʿ**, but in the **řāshāʿ** coming back from his path, and living*” (*Ézéchiel* 33:11).
+@@ 987c3b75
+The ONT keeps this image of the path. ==The **řāshāʿ** is a man who walks crookedly, and who can turn around.==
+@@ eb367c12
+**tsaddīq**, his counterpart. **mishpāt**, the decision that settles between them. **shofét**, the one who gives it. *shūv*, to come back.
+@@ 0eebad4b
+- ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The word appears in it 262 times, 82 of them in the *Psalms* and 78 in *Proverbs*. The first occurrence is in *Genèse* 18:23.
+@@ 807095fd
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under רָשָׁע: most often, the one who is guilty of a crime and deserves a penalty; the opposite of צַדִּיק; and also the wicked man, the enemy of God.
+@@ 7a541cd1
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under רשׁע: wicked; guilty.
+@@ dcee5501
+řəshāʿīm · reshaʿim
+@@ c975abfa
+## The word of large families
+@@ 8b226821
+“*Bear fruit and become many!*” (*Genèse* 1:22) It is the first word in the Bible addressed to living beings. It is addressed to the animals of the sea.
+@@ 8c01de17
+*Řāvāh* (רָבָה) means ==to become many, to become great==. Another form of the verb means ==to make many==. There is nothing hidden underneath: it is a matter of number.
+@@ a4a0a6f2
+## Before and after the waters
+@@ e00da3d2
+The formula *pəřū ū-řəvū*, “*bear fruit, become many*”, comes back five times at the beginning of *Genesis*.
+@@ c2e63f72
+- *Genèse* 1:22 — to the animals of the waters and to the birds.
+@@ ed23f381
+- *Genèse* 1:28 — to humans.
+@@ ae0f528c
+- *Genèse* 8:17 — to the animals that come out of the ark.
+@@ 8e299978
+- *Genèse* 9:1 — to [[Noaḥ]] and to his sons.
+@@ a1354eb2
+- *Genèse* 9:7 — to them again.
+@@ 981cdcaf
+Twice at the beginning, three times after the **mabbūl**. ==The world begins again with the words of the first day when there were living beings.==
+@@ ab1e3748
+## When it is the waters that become many
+@@ b54d002c
+Between the two, there are the great waters. And the text writes: *wa-yiřbū ha-mayim*, “*the waters became many*”, twice in a row (*Genèse* 7:17-18).
+@@ 80fff100
+It is the same verb. ==It is no longer life that fills the earth, it is water.== The text makes no remark, but follow the verb. Between the pain of [[Ḥawwah|Ḥawwāh]] (3:16) and the coming out of the ark (8:17), it serves only for the waters. Then it is given back to the animals, then to [[Noaḥ]]. ==The word that had peopled the world served to empty it, then to people it again.==
+@@ a5d7ef4a
+## “To multiply, I will multiply”
+@@ 139b5bdd
+Hebrew can double a verb to add force: *hařbāh ʾařbèh*, “to multiply, I will multiply”. This expression is found three times in *Genesis*, and each time it is a word that comes from above.
+@@ f3aee4a4
+- To [[Ḥawwah|Ḥawwāh]]: her pain and her pregnancies (3:16).
+@@ f90256a1
+- To [[Hagar|Hāgāř]], in the desert: “*I will multiply your descendants, they will be too many to count*” (16:10).
+@@ 51f5fbaf
+- To [[ʾAvraham|ʾAvřāhām]], on the mountain: his descendants will be “*like the stars of the* **shāmayim**” (22:17).
+@@ 4eb0e741
+The first announces a pain, the other two a promise. ==The servant who was driven out receives the same words as the father of the people.==
+@@ 70d0a4e8
+## A king is afraid
+@@ ed3fea52
+At the beginning of *Exodus*, the formula is fulfilled: the sons of Yisřāʾél “*bore fruit, swarmed, became many*” (*Exode* 1:7). [[Parʿoh|Pařʿoh]] looks at them and is worried: they must be stopped, “*for fear that they become many*” (1:10). He crushes them with work.
+@@ da3cb801
+“*The more they were bent down, the more they became many*” (1:12). ==The king is fighting against a verb.==
+@@ 66631ff2
+*bāřakh*, to bless, the verb that comes before the formula. **mabbūl**, the great waters. *zèřaʿ*, descendants.
+@@ 29db2fe5
+- ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The verb appears in it 229 times. *Hařbāh ʾařbèh* is in *Genèse* 3:16, 16:10 and 22:17.
+@@ 60372f32
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under רָבָה: to be or become many, great; in the causative form, to make many.
+@@ 8226a9d8
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under the root רבה: Akkadian *rabû* and Arabic *rabā*, to grow, to be great.
+@@ be11cb93
+revu · u-faru we-ravu · wa-yirbu · harbeh ʾarbeh · ʾarbeh · we-hirbeiti · yirev · hařbāh ʾařbèh
+@@ 279b3ea4
+## The gaze that checks
+@@ 18237c19
+A craftsman puts down his tool. He takes a step back and looks at what he has just made. Does it hold?
+@@ b545f45b
+Seven times, in the first chapter, **ʾĔlohīm** makes this gesture: *wa-yařʾ*, “*and **ʾĔlohīm** saw that it was* **tōv**” (*Genèse* 1:10). The verb is *řāʾāh* (רָאָה), ==to see==. It is the simplest verb for the eyes, and it appears more than one thousand three hundred times.
+@@ 31a0e40a
+The ONT renders it here as ==to examine==. The Hebrew verb does not require it. But the sentence calls for it, because ==this gaze ends each time in a judgment==.
+@@ 84adb592
+Then comes an unexpected sentence. “Loʾ **tōv** *that the **ʾādām** should be alone*” (*Genèse* 2:18). After seven “good”, the first “not good”.
+@@ eedabe45
+## The woman no one saw
+@@ feddc749
+[[Hagar|Hāgāř]] is a servant, a foreigner, pregnant. She has fled into the desert. Someone finds her near a spring and calls her by her name.
+@@ 71e0b093
+Then she gives a name to **YHWH**: “*You are* **ʾÉl Řŏʾī**” (*Genèse* 16:13). It can be understood as: the God who sees me. ==Before her, no story in the Bible shows someone giving a name to God.== And she names him after a gaze.
+@@ c8c8b3c1
+## To see, and to see to it
+@@ b8e55034
+In Hebrew, the one who sees often acts. [[ʾAvraham|ʾAvřāhām]] goes up with his son and the wood. “*Where is the lamb?*” He answers: “**ʾĔlohīm** *will see for himself to the lamb, my son*” (*Genèse* 22:8). He will provide it. And the place keeps the name of it: “**YHWH** *will see*” (22:14).
+@@ 05b9b310
+At the bush, [[Mosheh|Moshèh]] hears the same thing: “*To see, I have seen the **ʿŏnī** of my people*” (*Exode* 3:7). The next sentence is: I am coming down.
+@@ 1db30c7d
+## Letting yourself be seen
+@@ cd354408
+The verb has a form that means ==to be seen, to show oneself==. It is the one that says how **YHWH** comes to [[ʾAvram|ʾAvřām]]: “**YHWH** *let himself be seen by* [[ʾAvram|ʾAvřām]]” (*Genèse* 12:7).
+@@ 24111a3b
+==The man did not pierce a secret. Someone showed himself to him.==
+@@ 65056998
+## What man sees
+@@ 7f3ebaed
+Shəmūʾél is looking for a king. He sees a tall and handsome boy, and he thinks he has found him. “*It is not what the **ʾādām** sees. The **ʾādām** sees what is before the eyes, and **YHWH** sees the* **lévāv**” (*1 Samuel* 16:7).
+@@ f972bd2e
+**tōv**, what the gaze observes. **ʾÉl Řŏʾī**, the name given by [[Hagar|Hāgāř]]. **řoʾèh**, the seer, who has his title from this verb. **ḥozèh**, the other word for vision.
+@@ e9245950
+- ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The verb appears in it 1,305 times. The seven examinations are in *Genèse* 1:4, 10, 12, 18, 21, 25 and 31.
+@@ a81663b5
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under רָאָה: to see, to look at, to examine; to provide, in *Genèse* 22:8; and in the passive form, to appear, to show oneself.
+@@ 39d5480b
+wa-yarʾ · wa-yirʾu · raʾah · marʾeh · wa-yeraʾ · raʾiti · u-reʾitiha · li-rʾot · nirʾu · wa-yeraʾ ʾelaw YHWH
+@@ 6cddebdf
+*ŘAHʿ* — a single syllable.
+@@ af58d141
+The people of [[Yeriḥo|Yəřīḥō]] come to ʾĔlīshāʿ. Their city is well placed, they say: the site is **tōv**. But “*the waters are* řāʿīm”, and the land causes miscarriages (2 Rois 2:19). The water meant nothing by it. It does not give the life expected of it, and the word for that is ==**řaʿ**== (*řaʿ* / רַע).
+@@ 655b43b5
+Jeremiah sees two baskets of figs: in one they are very good, in the other so *řāʿōth* that they cannot be eaten (Jérémie 24:2). At the market, the buyer turns the goods over and repeats: “**Řaʿ**, **řaʿ**!” (Proverbes 20:14). And Pařʿoh dreams of cows *řāʿōth* to look at, thin and in poor condition (Genèse 41:3).
+@@ b17c8119
+The word covers everything that goes badly: what tastes bad, what causes suffering, what is worth nothing, what does harm. It also covers ==the harm that a man does to another==. Hebrew does not separate these uses, where English needs several words.
+@@ 5f2b8703
+## The reverse of tōv
+@@ 79082b35
+It is the exact reverse of **tōv**, and the two must be held together. **Tōv** observes that a thing is fitted to what it is made for. ==**Řaʿ**== observes that it is not. The people of [[Yeriḥo|Yəřīḥō]] use both in the same sentence: the site is **tōv**, the waters are *řāʿīm*. No one is at fault. It is ==a verdict on a fit==, as you say of a wall that it is plumb or crooked.
+@@ da715e62
+“Evil”, with its capital letter, makes us think of a power that would exist by itself, facing God. The Hebrew word says nothing of the kind. It describes a water, a fruit, a word, an act.
+@@ 5b102dda
+## Before the waters
+@@ f7fb36bd
+Now read again what comes before the **mabbūl**. **YHWH** sees that “*every shape that the thoughts of his* **lév** *took was only* **řaʿ**, *all day long*” (Genèse 6:5). The acts are serious, and the text will speak of violence. But the verse goes deeper than a list of faults: ==there where man decides, nothing is fitted any more==.
+@@ 64b6cab9
+What follows is in the same vein. The earth is ruined (6:12), and the waters that had been separated come together again (7:11).
+@@ a201b367
+## The tree
+@@ 82070553
+The tree of the garden is that of the **daʿath** of **tōv** and **řaʿ** (Genèse 2:9). Who gives this verdict? In Genèse 1, it is **ʾĔlohīm**: he looks, and he “*saw that it was* **tōv**”. Before the tree, the same words change mouths: “*the* **ʾishshāh** *saw that the tree was* **tōv**” (Genèse 3:6). ==She says herself what is fitted==, and she takes.
+@@ 6437917a
+Later, King Shəlomoh will ask **YHWH** to know how to “*tell* **tōv** *from* **řaʿ**”, in order to judge his people (1 Rois 3:9). He asks for it.
+@@ 1b1a95a0
+- ==The Hebrew text== of the Leningrad Codex. The word and the feminine *řāʿāh*, “misfortune, misdeed”, together make 664 occurrences there.
+@@ 5e42a3c0
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under *řaʿ*. The lexicon places the water, the figs and the cows there under “bad of its kind”, the goods under “of little value”, then moral evil.

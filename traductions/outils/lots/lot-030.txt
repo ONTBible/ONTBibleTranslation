@@ -1,0 +1,1109 @@
+@@@ fiche : davar
+@@ 4da020f6
+Un homme dit à un autre : *j'ai un* **dāvāř** *à te dire*. L'autre comprend qu'il va entendre une parole. Un peu plus loin, le même mot désigne l'affaire elle-même, ce qui est arrivé. « *Après ces **dəvāřīm*** », dit le récit, *Genèse* 22:1 : après ces paroles, ou après ces événements ? L'hébreu ne choisit pas.
+@@ 88eda58e
+==La parole et la chose portent le même nom== (*dāvāř* / דָּבָר). Un mot à deux sens ne prouve pas, à lui seul, qu'on confondait les deux. Mais des versets entiers s'appuient dessus, et c'est eux qu'il faut écouter.
+@@ 4ecddeeb
+### Une parole qui fait
+@@ 7b4cba0d
+Trois visiteurs annoncent un fils à deux vieillards. [[Sarah|Sāřāh]] rit. La réponse tient en une question : « *y a-t-il un **dāvāř** trop étonnant pour **YHWH** ?* » (*hă-yippāléʾ mé-YHWH dāvāř* / הֲיִפָּלֵא מֵיְהוָה דָּבָר), *Genèse* 18:14. Est-ce la parole qu'on vient d'entendre, ou la chose qu'elle annonce ? ==Les deux, et c'est la même.==
+@@ 121b079d
+Un psaume relit ainsi la première page : « *par le **dāvāř** de **YHWH**, les **shāmayim** ont été faits* », *Psaumes* 33:6. Et quelques lignes plus bas : « *car lui a formulé, et cela fut* », *Psaumes* 33:9.
+@@ 90d0584e
+C'est pourquoi l'ONT ne traduit pas *wa-yoʾmèř*, au premier chapitre, par « il dit », mais par ==**ʾĔlohīm** formula==. Là, parler n'est pas raconter ce qui est. C'est le faire être.
+@@ aaab8fa9
+### Le dāvāř de YHWH
+@@ 0841c157
+« La parole de **YHWH** » fait penser à un message qu'on pourrait noter. Or le texte emploie d'autres verbes. Le **dāvāř** de **YHWH** ==arrive== à quelqu'un : « *le **dāvāř** de **YHWH** fut vers [[ʾAvřām]]* » (*hāyāh dəvař YHWH ʾèl ʾAvřām* / הָיָה דְבַר יְהוָה אֶל אַבְרָם), *Genèse* 15:1. Les **nəvīʾīm** parleront de même.
+@@ 7db5106e
+Il est envoyé, et il fait son travail : « *ainsi sera mon **dāvāř** qui sort de ma bouche : il ne reviendra pas vers moi à vide* », *Ésaïe* 55:11.
+@@ 3fb9ef75
+Et quand il manque son but, l'hébreu dit qu'il ==tombe== à terre. D'où cette phrase, une fois le pays donné : « *il n'est pas tombé un seul **dāvāř** de tout le bon **dāvāř** que **YHWH** avait dit* », *Josué* 21:45. Essayez de choisir ici entre la parole et la chose. On ne peut pas.
+@@ cbc456c9
+### Le livre des dəvāřīm
+@@ f5bb4697
+Le cinquième livre s'ouvre par « *voici les **dəvāřīm*** », *Deutéronome* 1:1, et c'est de là que vient son nom hébreu : ==les paroles==.
+@@ 0ad75583
+Le nom français a une autre histoire. Le livre demande au roi de se faire écrire « *une copie de cette tōřāh* », *Deutéronome* 17:18. La Bible grecque a traduit « copie » par *deuteronomion*, « seconde loi ». Le mot est passé au titre. L'hébreu, lui, ne parlait que d'un double.
+@@ d368fcad
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît plus de 1 400 fois. Les versets cités ici y ont été relus un par un.
+@@ 50d701d6
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דָּבָר, qui range les emplois entre « parole » et « affaire, chose ».
+@@ 59543c57
+- ==La Bible grecque des Septante==, par l'alignement hébreu-grec du projet MACULA, sur 1 031 emplois : λόγος 668 fois, ῥῆμα 257 fois, deux mots pour la parole ; πρᾶγμα, « l'affaire », 26 fois. L'alignement est automatique : il vaut pour un compte d'ensemble, pas pour un verset seul.
+@@ 94a5bcaf
+- [La Septante, *Deutéronome* 17](https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=5&page=17), où le verset 18 porte τὸ δευτερονόμιον τοῦτο.
+@@ d37138ff
+dəvāřīm
+@@@ fiche : daʿat
+@@ 73df6874
+Un berger entre dans son enclos au petit jour. Il hésiterait peut-être si on lui demandait combien il a de bêtes. Mais il sait laquelle boitera avant qu'elle boite, et laquelle s'écarte quand l'orage monte. Il ne les a pas étudiées : il a passé ses nuits avec elles.
+@@ cd7d6593
+C'est cela, *yādaʿ*, le verbe d'où vient la **daʿath** (*daʿath* / דַּעַת). Quand Genèse 4:1 dit que l'**ʾĀdām** ==connut== [[Ḥawwah|Ḥawwāh]], sa **ʾishshāh**, et qu'elle conçut, le lecteur français croit lire une pudeur. L'hébreu prend simplement son mot pour connaître, et ==il va jusque-là==.
+@@ c287d963
+## Un savoir qui touche
+@@ 27107676
+La **daʿath** n'est pas toujours si intime. On peut tuer quelqu'un « *sans* **daʿath** », sans l'avoir voulu, et la loi ouvre alors une ville où s'enfuir (Deutéronome 4:42). Elle est aussi ==un savoir des mains==. Bətsalʾél en est rempli pour travailler l'or, le bois et la pierre du sanctuaire (Exode 31:3).
+@@ 660cdb76
+Mais elle change toujours celui qui l'a. Le mot dit rarement une information qu'on garde pour soi. Il dit ==ce qu'on a rencontré, éprouvé, appris à faire==.
+@@ 6fc12a6f
+C'est le livre des Proverbes qui l'emploie le plus, quarante fois sur quatre-vingt-treize. Il s'adresse à un fils qui doit apprendre à vivre.
+@@ 271719b5
+## L'arbre du Jardin
+@@ dbd2fc52
+L'arbre défendu est celui de la **daʿath** du **tōv** et du **řaʿ** (Genèse 2:9). Le texte ne dit pas ce que c'est au juste, et il faut le reconnaître.
+@@ ef4e3199
+La Bible donne deux repères. Ailleurs, « *connaître* **tōv** *et* **řaʿ** », c'est ce que les petits enfants ne savent pas encore (Deutéronome 1:39). Et quand le roi Shəlomoh demande de quoi bien juger, c'est de « *distinguer* **tōv** *de* **řaʿ** » (1 Rois 3:9). Dans le Jardin même, le serpent promet : « *vous serez comme* **ʾĔlohīm**, *connaissant* **tōv** *et* **řaʿ** » (Genèse 3:5). **YHWH** **ʾĔlohīm** le confirme : l'homme est devenu « *comme l'un de nous* » (Genèse 3:22).
+@@ 83337361
+Regarde maintenant le geste. Sur toute la première page, c'est **ʾĔlohīm** qui regarde, et il « *vit que c'était* **tōv** ». Devant l'arbre, le récit reprend ces mots pour quelqu'un d'autre : « *la* **ʾishshāh** *vit que l'arbre était* **tōv** », et elle prend (Genèse 3:6). ==Elle est à la place du juge.== C'est la place que Shəlomoh, lui, demande.
+@@ 642a4fda
+D'autres ont lu autrement. Pour Ibn Ezra, cette **daʿath** est l'éveil du désir entre l'homme et la femme. Pour Ramban, c'est la volonté de choisir une chose ou son contraire.
+@@ 01c0b74e
+## Avec la crainte
+@@ 1ea674f6
+Dans Ésaïe 11:2, la **daʿath** vient en paire avec **yiřʾath YHWH**, la conscience de sa place devant lui. ==Connaître de près, et se tenir à son rang== : le roi promis a les deux ensemble.
+@@ 43df0eff
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 93 emplois y sont comptés, dont 40 dans les Proverbes, 11 dans Job et 10 dans Ésaïe.
+@@ c3810dcc
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דַּעַת, pour les sens du mot, dont l'habileté de l'artisan et l'arbre du Jardin.
+@@ 42ed3896
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 63 emplois. Elle dit *gnōsis*, la connaissance, 23 fois, et *aisthēsis*, la perception, 16 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
+@@ faf1b82e
+- [Ibn Ezra, *Commentaire de la Genèse*, 3:6](https://www.sefaria.org/Ibn_Ezra_on_Genesis.3.6), douzième siècle, et [Ramban, 2:9](https://www.sefaria.org/Ramban_on_Genesis.2.9), treizième siècle, pour les deux autres lectures de l'arbre.
+@@ b01e0faa
+daʿath
+@@@ fiche : demut
+@@ beb99405
+Le roi ʾĀḥāz est à Damas. Il y voit un autel qui lui plaît, et il veut le même. Il envoie au **kohén** de Yəřūshālayim « *la* dəmūth *de l'autel et son plan* » (*ʾèth dəmūth ha-mizbéaḥ* / אֶת דְּמוּת הַמִּזְבֵּחַ), 2 Rois 16:10. Quand il rentre, la copie est prête.
+@@ 59336528
+==*Dəmūth*, c'est la ressemblance.== Le mot vient de *dāmāh*, être semblable. Il peut nommer un modèle, une figure sculptée, ou simplement « quelque chose qui ressemble à ».
+@@ 0a8d6fa3
+## Le mot d'Ézéchiel
+@@ 88fab9f9
+Sur vingt-cinq emplois, seize sont dans Ézéchiel. Le **nāvīʾ** voit ce que personne n'a de mots pour dire, et *dəmūth* l'aide à rester prudent. Il voit « *la* dəmūth *de quatre vivants* » (Ézéchiel 1:5). Puis, au-dessus de la voûte, « *la* dəmūth *d'un trône, et sur la* dəmūth *du trône, une* dəmūth *comme l'aspect d'un homme* » (Ézéchiel 1:26).
+@@ 1afbc1c3
+Il ne dit pas : j'ai vu un trône. Il dit : cela ressemblait à un trône.
+@@ 06140a99
+## « Selon notre dəmūth »
+@@ fb175510
+Le mot paraît trois fois dans la Genèse, et toujours pour l'**ʾādām**.
+@@ 0799385c
+La première fois, **ʾĔlohīm** dit : « *Faisons l'**ʾādām** en notre* tsèlèm, *selon notre* dəmūth » (*bə-tsalménū ki-dmūthénū* / בְּצַלְמֵנוּ כִּדְמוּתֵנוּ), Genèse 1:26.
+@@ 818eeac1
+*Tsèlèm* est la statue, l'image dressée. À quoi sert alors le second mot ? Une vraie statue donne un indice. Au IXᵉ siècle avant notre ère environ, un roi nommé Hadad-yisʿi fait graver un texte araméen sur la sienne, à Tell Fekheriye, en Syrie. L'inscription la désigne avec deux mots : *dmwtʾ* et *ṣlm*. ==Ce sont les deux mots de la Genèse, pour une seule statue.== On pouvait donc les employer l'un pour l'autre.
+@@ 40282930
+Le verset, lui, les met ensemble, et les commentateurs ont cherché la nuance. Pour Ramban, *tsèlèm* est l'allure, ce que l'on voit d'un visage ; *dəmūth* est la ressemblance « *dans la forme et dans l'acte* ». Rashi va dans le même sens : *dəmūth*, c'est « *comprendre et discerner* ». Aussitôt après, le verset donne une charge : « *et qu'ils gouvernent* ». ==Un gouverneur qui agirait à l'opposé de son roi en porterait encore l'image ; il ne lui ressemblerait plus.== Le verset ne détaille pas en quoi consiste la ressemblance, et tous n'admettent pas cette nuance.
+@@ b6258dee
+## Du père au fils
+@@ 9250cff3
+Quelques pages plus loin, le mot revient deux fois de suite. **ʾĔlohīm** fait l'**ʾādām** « *en* dəmūth *d'**ʾĔlohīm*** » (Genèse 5:1). Puis l'**ʾādām** a un fils, « *en sa* dəmūth, *selon son* tsèlèm » (*bi-dmūthō kə-tsalmō* / בִּדְמוּתוֹ כְּצַלְמוֹ), Genèse 5:3.
+@@ b358a946
+Les deux mots ont échangé leur place. ==Ce qui a été donné au premier passe au suivant==, et l'on comprend tout de suite de quelle ressemblance il s'agit : celle d'un enfant et de son père.
+@@ 21218b9f
+## Une question sans réponse
+@@ f85c8762
+Ésaïe pose la question dans l'autre sens : « *À qui comparerez-vous* **ʾÉl**, *et quelle* dəmūth *mettrez-vous à côté de lui ?* » (Ésaïe 40:18). Il n'attend pas de réponse.
+@@ efb7dce8
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דְּמוּת : la ressemblance, surtout d'aspect extérieur, surtout chez Ézéchiel ; le modèle d'un autel ; des figures de bœufs (2 Chroniques 4:3).
+@@ bb92a3d6
+- [L'inscription de Tell Fekheriye](https://deaps.osu.edu/text_objects/11749), texte araméen et traduction de James D. Moore, université d'État de l'Ohio. *Dmwtʾ* paraît aux lignes 1 et 15, *ṣlm* aux lignes 12 et 16. La statue est datée le plus souvent du IXᵉ siècle avant notre ère ; une date plus haute a été proposée.
+@@ db00b97b
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic01skin), 1910, page 32 : l'hébreu ne permet pas de bâtir une doctrine sur la différence des deux mots, et Genèse 5:1 et 5:3 le montrent.
+@@ efb2a070
+- [Rashi](https://www.sefaria.org/Rashi_on_Genesis.1.26), onzième siècle, et [Ramban](https://www.sefaria.org/Ramban_on_Genesis.1.26), treizième siècle, sur *Genèse* 1:26 : la nuance entre les deux mots.
+@@ 6075392d
+dəmūth
+@@@ fiche : deveq
+@@ f27ff9bd
+**Dèvèq** (דֶּבֶק) est tiré du verbe **dāvaq**, coller, tenir contre. Le verbe dit que deux choses tiennent. ==Le nom dit l'endroit où elles tiennent : la jointure.==
+@@ f312ae1e
+La Bible hébraïque ne l'emploie que trois fois, et deux fois pour raconter la même scène.
+@@ 2c9b0b7f
+## La flèche
+@@ 128d137e
+Un roi de Yisřāʾél part à la guerre. On lui a annoncé qu'il n'en reviendrait pas, alors il se déguise en simple soldat. « *Un homme tira de l'arc sans viser, et il frappa le roi de Yisřāʾél entre les* dəvāqīm *et la cuirasse* » (*bén ha-dəvāqīm ū-vén ha-shiřyān* / בֵּין הַדְּבָקִים וּבֵין הַשִּׁרְיָן), 1 Rois 22:34. Le même récit revient en 2 Chroniques 18:33.
+@@ d4e0c85f
+Que sont ces *dəvāqīm* ? On ne le sait pas exactement. Ce sont sans doute les endroits où les pièces de l'armure se rejoignent, ou une pièce qui s'y attache.
+@@ c4eb0afc
+L'archéologie aide à se représenter la chose. Au Proche-Orient, quelques siècles plus tôt, les guerriers sur char portaient une armure d'écailles : de petites plaques de bronze ou de cuir, lacées en rangées et fixées sur un vêtement. L'homme peut bouger, et c'est le but. Mais une flèche venue de biais peut se glisser sous une plaque, et la jonction de la manche est fragile.
+@@ fbad2f34
+==Le roi était caché, protégé, et la flèche n'était pour personne.== Elle a trouvé la jointure.
+@@ 963ccf1e
+## L'atelier
+@@ 81c86211
+L'autre emploi est dans Ésaïe. Des artisans travaillent ensemble et s'encouragent. On y voit d'ordinaire la fabrication de la statue d'un dieu. L'un lisse au marteau, l'autre frappe l'enclume. L'un d'eux « *dit du* **dèvèq** : *il est* **tōv** » (*ʾoméř la-dèvèq tōv hūʾ* / אֹמֵר לַדֶּבֶק טוֹב הוּא), Ésaïe 41:7.
+@@ 785b4345
+On traduit d'ordinaire par « la soudure ». L'artisan regarde la jointure et la trouve bonne.
+@@ 1eb976dc
+Puis il ajoute des clous, « *pour qu'il ne branle pas* ». Si c'est bien d'une statue qu'il s'agit, la phrase est moqueuse : voilà un dieu qu'il faut clouer pour qu'il tienne debout.
+@@ 3ee0412a
+## Plus tard, la colle
+@@ 10394102
+Dans l'hébreu des rabbins, le mot a glissé de l'endroit vers le produit : **dèvèq** y désigne aussi la colle, celle qu'on met par exemple sur un piège à oiseaux. La Bible hébraïque n'a pas ce sens.
+@@ e8593928
+**Dāvaq**, le verbe dont il sort : une langue collée au palais, un couple, un peuple et **YHWH**.
+@@ 0dda1949
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour les trois emplois.
+@@ b9ab7bd2
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée דֶּבֶק : la soudure en Ésaïe 41:7 ; pour 1 Rois 22:34, il écrit que le sens précis n'est pas établi, et pense à l'endroit où les parties de la cuirasse se joignent.
+@@ 3b0ce100
+- ==Jastrow==, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, à l'entrée דֶּבֶק, pour le sens de colle (Mishna, Shabbat 8:4).
+@@ 42c17a80
+- [Thomas Hulit, *Late Bronze Age scale armour in the Near East*](https://etheses.durham.ac.uk/id/eprint/1006/), thèse de l'université de Durham, 2002 : la construction des armures d'écailles (résumé et pages 8 et 9), celles de Nuzi, vers 1475-1450 avant notre ère, et le verset de 1 Rois 22:34 (page 59 : la jonction des manches, les coups de biais).
+@@ 9271b42d
+deveq · devaqim · ha-devaqim
+@@@ fiche : dibber
+@@ 9e4a6346
+L'hébreu a deux verbes pour parler, et il les met souvent l'un derrière l'autre : « *et* **YHWH** *parla à* [[Mosheh|Moshèh]] *pour dire* ». Le premier est ==dibbèř== (*dibbèř* / דִּבֶּר). Le second est *ʾāmař*.
+@@ 72df2fd8
+*ʾĀmař* attend des mots : ce qui est dit vient juste après. « *Que la lumière soit* » : c'est lui que l'ONT rend par ==formuler==. *Dibbèř* peut s'en passer. Il montre ==quelqu'un qui parle==, et le plus souvent à qui il parle. L'ONT le rend par ==parler==, pour que tu voies lequel des deux tu lis.
+@@ 02bfa21b
+La frontière n'est pas un mur. *ʾĀmař* s'adresse aussi à des gens : **ʾĔlohīm** formule devant les humains (Genèse 1:28), et **YHWH** formule devant [[Qayin]] (Genèse 4:6). Mais *dibbèř* porte plus volontiers ==le face-à-face==.
+@@ 57f15b24
+La Genèse attend longtemps avant de l'employer. Ni la création, ni le Jardin, ni [[Qayin]] ne le connaissent. Il paraît après les eaux, quand [[Noaḥ]] est encore enfermé dans l'arche : « *et* **ʾĔlohīm** *parla à* [[Noaḥ]] » (Genèse 8:15). La parole suivante est : sors.
+@@ 19e0b4f5
+Il revient avec [[ʾAvraham|ʾAvřām]], qui s'en va « *comme* **YHWH** *lui avait parlé* » (Genèse 12:4). Et il est là au plus près, dans la tente : « **YHWH** *parlait à* [[Mosheh|Moshèh]] pānīm *contre* pānīm, *comme un homme parle à son compagnon* » (Exode 33:11).
+@@ 4b728054
+## Le mot et le livre
+@@ 86873c91
+*Dibbèř* a les lettres de **dāvāř**, la parole et la chose. D'où viennent ces lettres, on ne le sait pas bien. On a pensé à un bruit de voix, un bourdonnement, le même que dans le nom de l'abeille, *dəvōřāh*.
+@@ 098ea969
+Le cinquième livre s'ouvre sur les deux : « *voici les* **dəvāřīm** *que* [[Mosheh|Moshèh]] *parla à tout Yisřāʾél* » (Deutéronome 1:1). De là son nom hébreu, *Dəvāřīm*. ==Un homme parle à un peuple, avant de mourir.==
+@@ 71e827aa
+Le nom français vient d'ailleurs. Le texte demande au roi de se faire « *une copie de cette* tōřāh » (Deutéronome 17:18). Les traducteurs grecs ont compris « cette seconde loi », *deuteronomion*, et le mot est resté.
+@@ b81c459a
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe y est compté 1 142 fois, dont 1 090 sous la forme *dibbèř*. Son premier emploi est en Genèse 8:15.
+@@ 8819ce65
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דָּבַר : le sens premier est donné comme douteux.
+@@ 4f98a3a0
+- ==Klein==, dictionnaire étymologique de l'hébreu, à l'entrée דבר, pour le bourdonnement et l'abeille.
+@@ 0cd7bf3b
+- [J. A. Paterson, *Deuteronomy*, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Deuteronomy), 1911, volume 8, page 117, pour l'origine du titre grec.
+@@ 265dee18
+wa-yedabber · dibber
+@@@ fiche : gam
+@@ 77c7978a
+*GAM* — une seule syllabe.
+@@ 883f9089
+## Un petit mot qui élargit
+@@ e95f86e0
+*Gam* veut dire « aussi », « même ». Il paraît 769 fois, et il se place juste devant ce qu'il ajoute. ==C'est lui qui dit : celui-là aussi est concerné.==
+@@ 38cd4b1b
+## Au Jardin
+@@ 35f54f78
+L'**ʾishshāh** prend du fruit et en mange. Puis le texte continue : « *elle en donna aussi à son* **ʾīsh** *avec elle, et il mangea* » (*wa-tittén gam lə-ʾīshāh ʿimmāh wa-yoʾkhal* / וַתִּתֵּן גַּם לְאִישָׁהּ עִמָּהּ וַיֹּאכַל), Genèse 3:6.
+@@ ff9fb757
+*Gam* est posé devant « son **ʾīsh** ». Sans lui, on lirait la suite d'une histoire : elle mange, puis elle donne. Avec lui, l'**ʾīsh** entre dans ce qui vient d'arriver. Et le mot suivant, *ʿimmāh*, « avec elle », le place à côté d'elle.
+@@ e33aac85
+## Des frères
+@@ 7178a428
+Ce mot revient souvent entre frères, et il y porte beaucoup.
+@@ 059b1c87
+Hèvèl apporte son offrande après [[Qayin|Qāyin]] : « *Hèvèl apporta, lui aussi* » (*hévīʾ gam hūʾ* / הֵבִיא גַם הוּא), Genèse 4:4.
+@@ eb0f6a47
+ʿÉsāw rentre de la chasse et découvre que son frère a reçu la parole qui lui était destinée. Il pousse un grand cri : « *Dote-moi, moi aussi, mon père !* » (*bāřăkhénī gam ʾānī ʾāvī* / בָּרֲכֵנִי גַם אָנִי אָבִי), Genèse 27:34. ==Toute sa détresse tient dans ce « moi aussi ».==
+@@ 66affd44
+## Quand il se répète
+@@ 981eae19
+Deux *gam* de suite font « et… et… ». Un serviteur fatigué demande s'il y a de la place pour la nuit, et Řivqāh offre plus qu'il n'a demandé : « *et de la paille, et du fourrage en abondance chez nous, et de la place pour la nuit* » (*gam tèvèn gam mispōʾ… gam māqōm* / גַּם תֶּבֶן גַּם מִסְפּוֹא… גַּם מָקוֹם), Genèse 24:25.
+@@ a1c2e380
+Le plus souvent, *gam* éclaire le mot qui le suit. Parfois il porte sur toute la phrase, et c'est le contexte qui le dit.
+@@ 4badb300
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 769 emplois y sont comptés un par un, dont 94 dans la Genèse.
+@@ 4dd70493
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גַּם : le mot ajoute, et insiste d'ordinaire sur ce qui le suit aussitôt, avec Genèse 3:6 pour premier exemple. L'entrée le rapproche d'une racine arabe qui dit l'abondance ; ce n'est qu'une probabilité.
+@@ 63eac787
+- [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/153), éditée par Kautzsch et traduite par Cowley, paragraphe 153, qui rappelle que la force de *gam* s'étend très souvent à la phrase entière.
+@@ a218d69d
+gam · we-gam
+@@@ fiche : gan
+@@ ddb12e0e
+*GAN* — une seule syllabe.
+@@ c0a932b4
+*Gan* (*gan* / גַּן) vient de *gānan*, ==couvrir, entourer, protéger==. Ésaïe emploie ce verbe pour **YHWH** au-dessus de Yəřūshālayim : il la couvrira « *comme des oiseaux qui volent* » (Ésaïe 31:5).
+@@ 0eb8bf9a
+Un *gan* n'est donc pas « la nature ». C'est ==un morceau de terre enclos et gardé==. Il y en a de toutes tailles : un potager qu'on arrose au pied (Deutéronome 11:10), le jardin du roi près du rempart (2 Rois 25:4). Le Cantique le dit d'un mot : la bien-aimée est « *un* gan *fermé* » (Cantique 4:12).
+@@ 35415a2e
+## Le Jardin de ʿÉdèn
+@@ 2a227374
+Trois choses s'y voient.
+@@ 9f72e24f
+==Il est planté.== **YHWH** **ʾĔlohīm** « *planta un* gan *en* ʿÉdèn, *du côté de l'orient* » (Genèse 2:8). Ce n'est pas un lieu trouvé, c'est un lieu disposé.
+@@ d625b5ea
+==Il est confié.== L'**ʾĀdām** y est placé pour le *servir* et le *garder* (Genèse 2:15). Ces deux verbes, *ʿāvad* et *shāmař*, reviendront ensemble pour les lévites autour du sanctuaire (Nombres 3:7-8). L'homme n'y est pas en vacances : ==il y tient un office==.
+@@ 911c8353
+==Il a une limite.== On peut en être chassé. Après la faute, des **kəřuvīm** sont postés à l'orient du *gan* pour ==garder== le chemin de l'arbre de vie (Genèse 3:24). C'est le même verbe : ce que l'homme n'a pas gardé, d'autres le gardent.
+@@ 236e62f9
+## Pourquoi « paradis » trompe
+@@ 50a37f65
+Pour ce Jardin, les traducteurs grecs ont dit *paradeisos*. C'est un mot venu de Perse : ==le parc clos des rois et des nobles==, plein d'arbres et de bêtes à chasser. Ce n'était pas un mauvais choix, car l'enclos y est.
+@@ 0d76444b
+Mais le mot a voyagé. Dans la *Bəřīth Ḥădāshāh* il nomme déjà ==le séjour des bienheureux==, et c'est ce que « paradis » nous fait entendre. Le *gan* de la Genèse est ==un lieu de ce monde==, avec des fleuves qui ont un nom et un sol qu'on travaille.
+@@ 07b018c9
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 42 emplois, dont 14 dans la Genèse et 8 dans le Cantique.
+@@ 370fe9fd
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées גַּן, « enclos, jardin », et גנן, « couvrir, entourer, défendre ».
+@@ a5f1761a
+- [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CF%80%CE%B1%CF%81%CE%AC%CE%B4%CE%B5%CE%B9%CF%83%CE%BF%CF%82), à l'entrée παράδεισος : mot perse, employé d'abord par Xénophon pour les parcs des rois, puis par la Septante en Genèse 2:8, puis pour le séjour des bienheureux.
+@@ 63ecf724
+gan · ha-gan · be-gan · gan-ʿeden · mi-gan
+@@@ fiche : gavah
+@@ 657128b6
+## Trois choses qui montent, et personne ne les accuse
+@@ f778eef8
+Un roi rebâtit la muraille de sa ville. Elle passe par la vallée, contourne la colline, et le texte ajoute : « *il la fit monter beaucoup* » (*wa-yagbīhèhā məʾod* / וַיַּגְבִּיהֶהָ מְאֹד), *2 Chroniques* 33:14. C'est ce verbe-là, **gāvah** (*gāvah* / גָּבַהּ) : ==être haut, monter==.
+@@ 1fb17094
+**YHWH** interroge ʾIyyōv : est-ce sur ton ordre que « *l'aigle monte* » (*yagbīah nāshèř* / יַגְבִּיהַּ נָשֶׁר), *Job* 39:27 ? Encore ce verbe, et il est dit avec admiration.
+@@ bad0d8e8
+« *Autant les **shāmayim** sont hauts au-dessus de l'**ʾèřèts**, autant mes chemins sont hauts au-dessus de vos chemins* » (*Ésaïe* 55:9). Deux fois le même verbe, pour dire l'écart entre **YHWH** et nous.
+@@ 7ac3f6a1
+Un mur, un aigle, les **shāmayim**. ==Rien de tout cela n'est coupable d'être haut.==
+@@ 373bd9d2
+## Haut, et hautain
+@@ 53f8aadb
+Le français a gardé la trace de la même pente : de *haut*, il a fait *hautain*. L'hébreu, lui, garde un seul verbe pour les deux.
+@@ eb9da399
+Le plus souvent, il précise ce qui monte : ==le **lév**==, le lieu où l'on décide. Un roi puissant entre au sanctuaire brûler l'encens qui ne lui revient pas : « *son **lév** monta jusqu'à détruire* » (*gāvah libbō* / גָּבַהּ לִבּוֹ), *2 Chroniques* 26:16. Le prince de Tsoř s'entend dire : « *ton **lév** est monté, et tu as dit : je suis **ʾÉl*** » (*Ézéchiel* 28:2).
+@@ 7dbda361
+Quelquefois le verbe suffit tout seul. « *Les filles de Tsiyyōn sont hautes* », dit *Ésaïe* 3:16, « *elles marchent le cou tendu* ». Personne ne pense à leur taille.
+@@ 77385955
+Le verbe paraît 34 fois. Dans une douzaine d'emplois, il parle de cet orgueil. Dans les autres, ce sont des arbres, un nid, une porte, une muraille, le ciel, un homme de grande taille.
+@@ 15052ea7
+## Un lév peut monter et bien faire
+@@ 68df6ffa
+On voudrait alors une règle simple : un **lév** qui monte est toujours en faute. Un verset l'empêche. Le roi Yəhōshāfāt ôte les hauts lieux de son pays, et le texte dit, pour le louer : « *son **lév** monta dans les chemins de **YHWH*** » (*wa-yigbah libbō bə-dařkhé YHWH* / וַיִּגְבַּהּ לִבּוֹ בְּדַרְכֵי יְהוָה), *2 Chroniques* 17:6.
+@@ f6a4649e
+Le même verbe, le même **lév**, et c'est un éloge. Son **lév** a pris de la hauteur ==sur un chemin qui n'était pas le sien==, mais celui de **YHWH**.
+@@ dac27d2a
+## YHWH monte, et son serviteur aussi
+@@ 893c7559
+« ***YHWH** Tsəvāʾōth monta par le **mishpāt*** » (*wa-yigbah YHWH tsəvāʾōth ba-mishpāt* / וַיִּגְבַּה יְהוָה צְבָאוֹת בַּמִּשְׁפָּט), *Ésaïe* 5:16. Sa hauteur à lui se voit à ceci : ==il juge droit==. Juste avant, au verset 15, ce sont les yeux des hautains qui s'abaissent.
+@@ 8a0a3e0f
+Le verbe est dit aussi de son serviteur : « *il s'élèvera, il sera porté, il sera très haut* » (*Ésaïe* 52:13). Et la suite du chant montre cet homme méprisé, devant qui l'on cache son visage (*Ésaïe* 53:3).
+@@ d00a6f3b
+## Celui qui ne monte pas
+@@ 2a12e807
+Un chant très court répond à tout cela. « ***YHWH**, mon **lév** n'est pas monté, et mes yeux ne se sont pas élevés* » (*Psaumes* 131:1). Le verset suivant compare celui qui parle à un enfant sevré, tranquille contre sa mère. Il ne réclame plus rien, et il reste là.
+@@ 73eaa2d9
+C'est là que ce verbe rencontre le **ʿānāw**, celui qui est courbé. Un proverbe met les deux face à face :
+@@ 18a67fd3
+> « *Avant la brisure, le **lév** d'un homme monte ; avant la **kāvōd**, il y a la **ʿănāwāh**.* »
+@@ b6a8fa81
+C'est *Proverbes* 18:12. L'ordre surprend, et il est voulu. ==Celui qui monte de lui-même va vers la brisure ; celui qui se tient bas va vers le poids véritable.== « *J'ai abaissé l'arbre haut, j'ai fait monter l'arbre bas* », dit **YHWH** (*Ézéchiel* 17:24).
+@@ d7150336
+**gāvoah**, ce qui est haut. **govah**, la hauteur qu'on mesure. **qōmāh**, la taille de ce qui se tient debout. **ʿānāw**, celui qui est courbé.
+@@ 6cf71a0f
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 34 emplois du verbe y sont lus un par un. Aucun n'est dans la Torah, et dix sont dans *Ézéchiel*.
+@@ 11f12661
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גָּבַהּ. Ils séparent la hauteur des arbres et du ciel, l'honneur, puis l'orgueil, avec ou sans le mot **lév**. Ils rangent *2 Chroniques* 17:6 à part, « en bonne part ».
+@@ 97c923e2
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 17 emplois. Elle dit *hupsoō*, « élever », 14 fois : le grec aussi garde un seul mot pour la muraille et pour l'orgueil. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
+@@ a203936c
+gavah · we-gavah · wa-yigbah · wa-tigbah · yigbah · gavhu · yigbehu · wa-yigbahu · tigbahu · gavahta · higbahti · hagbeah · yagbiah · tagbiah · magbiah · wa-yagbiheha · ha-magbihi · khi-gvoah
+@@@ fiche : gavar
+@@ 02f0e2cd
+## Le verbe des eaux
+@@ 88fc75e6
+« *Et les eaux l'emportèrent* » (*wa-yigbəřū ha-mayim* / וַיִּגְבְּרוּ הַמַּיִם), *Genèse* 7:18. Puis « *elles l'emportèrent beaucoup, beaucoup* », au verset 19. Encore au verset 20, quand elles passent quinze coudées au-dessus des montagnes. Encore au verset 24, pendant cent cinquante jours.
+@@ 0a807c12
+C'est ainsi que **gāvař** (*gāvař* / גָּבַר) entre dans la Bible. ==L'emporter, avoir le dessus.== Quatre fois en sept versets, comme des vagues.
+@@ 95c9c931
+C'est aussi la racine du **gibbōř**, le puissant. Or les **gibbořīm** viennent de paraître, au chapitre d'avant (*Genèse* 6:4). Jusque-là, la racine n'a servi que pour eux. ==Le mot de leur force devient celui des eaux.==
+@@ 27b8c5d4
+Le texte ne le souligne pas. Mais les rabbins du Talmud l'écoutaient de cette oreille. Le **řaʿ** des hommes était « grand », *řabbāh* (6:5) ; et c'est le « grand » *təhōm*, *təhōm řabbāh*, qui s'ouvre (7:11). « *Par le grand ils ont gâté, par le grand ils furent jugés.* »
+@@ f8cb32e3
+## Une balance
+@@ 25cdc43a
+Une bataille dans le désert. [[Moshèh]] est sur la colline, le bâton à la main.
+@@ fcd5a979
+> « *Quand [[Moshèh]] levait sa main, Yisřāʾél l'emportait ; et quand il reposait sa main, ʿĂmāléq l'emportait.* »
+@@ dac5e0dd
+C'est *Exode* 17:11, et le verbe est le même pour les deux camps (*wə-gāvař Yisřāʾél … wə-gāvař ʿĂmāléq*). ==Il dit qui a le dessus à cet instant==, comme on regarde un plateau descendre et l'autre monter.
+@@ 5c23065e
+Alors les mains de [[Moshèh]] deviennent lourdes. On glisse une pierre sous lui, deux hommes lui soutiennent les bras, un de chaque côté, jusqu'au coucher du soleil. Ce jour-là, l'emporter a tenu à des bras fatigués que d'autres ont portés.
+@@ 81fb5789
+## Pas par la vigueur
+@@ ee6c158f
+Ḥannāh a reçu l'enfant qu'on ne lui croyait plus possible, et elle chante : « *ce n'est pas par la vigueur qu'un **ʾīsh** l'emporte* » (*kī loʾ və-khoaḥ yigbař ʾīsh* / כִּי לֹא בְכֹחַ יִגְבַּר אִישׁ), *1 Samuel* 2:9.
+@@ 479e27a3
+Elle sait de quoi elle parle : elle n'avait pas de vigueur à opposer à personne. ==On peut être fort et perdre, être faible et l'emporter.== Son chant l'a déjà montré plus haut : l'arc des **gibbořīm** est brisé, et ceux qui trébuchaient ont une ceinture de force (2:4).
+@@ d4fd155e
+Le verbe ne dit d'ailleurs pas si le vainqueur est bon. Dans la ville détruite, une femme pleure : « *mes fils sont anéantis, car l'ennemi l'a emporté* » (*Lamentations* 1:16). Et un homme avoue : « *les fautes l'emportent sur moi* » (*Psaumes* 65:4 (65:3)).
+@@ 3b19ca88
+## Ce qui l'emporte pour de bon
+@@ a15de0c3
+Le même verbe sert à dire ce qui gagne à la fin.
+@@ bfbc093d
+> « *Autant les **shāmayim** sont hauts au-dessus de l'**ʾèřèts**, autant son **ḥèsèd** l'emporte sur ceux qui le craignent.* »
+@@ ccefafe3
+C'est *Psaumes* 103:11 (*gāvař ḥasdō* / גָּבַר חַסְדּוֹ). Le plus court des psaumes n'a que deux versets, et il le redit : « *son **ḥèsèd** l'a emporté sur nous* » (*Psaumes* 117:2).
+@@ f246388a
+Relis alors la page du **mabbūl**. Les eaux passaient par-dessus les plus hautes montagnes. Ici, c'est une fidélité qui monte plus haut que tout, et qui recouvre. ==Le verbe n'a pas changé. Ce qui a le dessus a changé.==
+@@ f4ecd85e
+**gibbōř**, celui qui l'emporte. **gəvūřāh**, la force elle-même. **gèvèř**, l'homme. **gāvah**, être haut : une autre racine, qui paraît à côté de celle-ci dans *Psaumes* 103:11.
+@@ 078b4e3d
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 25 emplois du verbe y sont lus un par un. Cinq sont dans la *Genèse*, dont quatre dans le récit des eaux.
+@@ fadb0ac8
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גָּבַר : être fort, prévaloir, dit des ennemis, des eaux, des bénédictions et du **ḥèsèd**. Ils rapprochent l'arabe *jabara*, contraindre.
+@@ 9fba24ee
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée גבר. La racine est aussi araméenne, arabe et éthiopienne ; l'akkadien *gapāru* veut dire « l'emporter ».
+@@ b170d75d
+- [Talmud de Babylone, *Sanhédrin* 108a](https://www.sefaria.org/Sanhedrin.108a.10), pour le mot « grand » dit des hommes, puis des eaux.
+@@ 8812299d
+gavar · gavru · gaveru · wa-yigberu · we-gavar · yigbar · yitgabbar · yitgabbaru · yegabber · higbir · we-higbir · nagbir · we-gibbarti · we-gibbartim
+@@@ fiche : gavoah
+@@ 3bcc55a4
+## Jusqu'au-dessus des montagnes
+@@ 4e90cc00
+Les eaux du **mabbūl** montent. Elles portent l'arche, elles couvrent le sol, elles montent encore. Pour dire jusqu'où, le texte nomme ce qu'il y a de plus haut : « *toutes les montagnes hautes qui sont sous tous les **shāmayim*** » (*Genèse* 7:19).
+@@ b997dc60
+*Hè-hāřīm ha-gəvohīm* (הֶהָרִים הַגְּבֹהִים), les montagnes hautes. **Gāvoah** (*gāvoah* / גָּבֹהַּ), c'est ==haut==. Le mot ne revient pas ailleurs dans la Genèse. Il est là pour que tu lèves les yeux, et que tu comprennes que l'eau est passée par-dessus.
+@@ b32e8f62
+## Ce qui est haut
+@@ 2daacdf5
+Regarde ce que le mot accompagne d'ordinaire. Des murailles, celles des villes du Bāshān (*Deutéronome* 3:5). Des portes, des tours, des collines. Un poteau de cinquante coudées dressé pour pendre un homme (*Esther* 5:14). L'autel de bois vu par Yəḥèzqéʾl, « *trois coudées de haut* » (*Ézéchiel* 41:22).
+@@ 43903304
+Et ce verset, dans un chant qui fait le tour du monde et donne à chacun sa place :
+@@ c73a9484
+> « *Les montagnes hautes sont pour les bouquetins, les rochers sont l'abri des damans.* »
+@@ fbff0b42
+C'est *Psaumes* 104:18. La hauteur n'y est pas un trône. ==C'est la maison d'une bête qui grimpe.==
+@@ d94c74fe
+## Ceux qui se tiennent haut
+@@ 213cd9f7
+Le mot sert aussi pour les gens, et là il change de ton. « *Ne multipliez pas les paroles hautes, hautes* », chante Ḥannāh, qu'on a longtemps humiliée (*1 Samuel* 2:3). Elle redouble le mot, comme on imite quelqu'un qui parle de haut.
+@@ 82513c8d
+*Ecclésiaste* 5:7 (5:8) regarde un pauvre qu'on écrase dans une province, et explique comment cela tient : « *au-dessus d'un haut veille un plus haut, et de plus hauts encore au-dessus d'eux* ». Nous disons « les hauts fonctionnaires ».
+@@ 867ba95a
+Quand l'orgueil est au-dedans, l'hébreu ajoute l'endroit : « *haut de **lév*** » (*gəvah lév* / גְּבַהּ לֵב), *Proverbes* 16:5. Ou les yeux, ou la **řūaḥ** : « *mieux vaut une **řūaḥ** patiente qu'une **řūaḥ** haute* » (*Ecclésiaste* 7:8).
+@@ bd9efe52
+## L'erreur de Shəmūʾél
+@@ 2a860cf7
+Shəmūʾél vient chez Yishay désigner un roi. Il voit entrer le fils aîné, grand, solide, et il se dit que c'est lui. **YHWH** l'arrête :
+@@ 3916688e
+> « *Ne regarde pas son apparence, ni sa haute **qōmāh**, car je l'ai écarté. L'**ʾādām** voit ce qui est devant les yeux, et **YHWH** voit le **lévāv**.* »
+@@ 972ee47e
+C'est *1 Samuel* 16:7. Le lecteur sait pourquoi l'avertissement tombe là. Le roi qu'il faut remplacer, Shāʾūl, était entré dans le récit par ce même mot : « *plus haut que tout le peuple, depuis l'épaule* » (*1 Samuel* 9:2).
+@@ 802567ec
+On avait choisi une fois à la taille. ==La hauteur disait vrai : Shāʾūl était grand. Elle ne disait rien de son lév.==
+@@ 11145a3d
+## Vu de plus haut
+@@ 0fd680b3
+Un dernier verset retourne le regard. « *Oui, **YHWH** est élevé, et il voit celui qui est bas ; et le haut, il le connaît de loin* » (*Psaumes* 138:6). On croit qu'en montant on se rapproche de lui. ==C'est l'homme d'en bas qu'il voit de près.==
+@@ aeac01fb
+**gāvah**, le verbe : monter. **govah**, la hauteur qu'on mesure. **qōmāh**, la taille de ce qui se tient debout.
+@@ bda6bbb5
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 37 fois, dont trois dans la Torah : *Genèse* 7:19, *Deutéronome* 3:5 et 28:52. Il faut y ajouter quatre emplois de la forme courte *gəvah*, que l'on compte à part ; trois disent l'orgueil, celui du **lév**, de la **řūaḥ** ou des yeux, et le quatrième un cèdre.
+@@ 84ed520a
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גָּבֹהַּ : haut, haut placé, hautain.
+@@ 8f8d7936
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *hupsēlos*, « élevé », 25 fois sur 27. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
+@@ c2710d1e
+gavoah · gevoah · gevohah · gevohim · gevohot · ha-gevohim · ha-gevohot · ha-gevohah · mi-gavoah
+@@@ fiche : gazaz
+@@ 42204237
+L'homme prend une brebis, la couche, la tient entre ses genoux. Les lames passent au ras de la peau, et la laine d'une année se détache. Puis il lâche la bête. Elle se relève, maigre et nue, et rejoint les autres.
+@@ c75e5bff
+**Gāzaz** (גָּזַז), c'est ==tondre==. Le verbe paraît quinze fois. La plupart du temps il s'agit de moutons.
+@@ 14fb470f
+## Les cheveux, et les armées
+@@ a0e4075c
+On tond aussi une tête, en signe de deuil. Quand Job a tout perdu, il « *se leva, déchira son manteau et* **gāzaz** *sa tête* » (*wa-yāgoz ʾèth řoʾshō* / וַיָּגָז אֶת רֹאשׁוֹ), Job 1:20. Mīkhāh le demande à une ville dont les enfants partent en exil : « *Rase-toi,* **gāzaz**, *pour les fils que tu chérissais* » (Michée 1:16).
+@@ f2733c8d
+Et une fois, ce sont des ennemis nombreux qui seront « *tondus* » : fauchés d'un coup, et disparus (Nahoum 1:12).
+@@ 342ab88e
+## La tonte est une fête
+@@ 530182c2
+Les récits parlent de la tonte comme on parlerait d'une moisson. On vient de loin, on mange, on boit. Nāvāl a trois mille moutons, et le soir de la tonte il y a chez lui « *un festin comme le festin du roi* » (1 Samuel 25:36). ʾAvshālōm profite de la sienne pour inviter tous les fils du roi (2 Samuel 13:23).
+@@ 914bec0a
+La Bible hébraïque raconte quatre tontes, et chaque fois quelqu'un en profite.
+@@ 0765b648
+- Lāvān est parti tondre : Řāḥél vole les *təřāfīm* de son père, et toute la famille s'enfuit (Genèse 31:19-20).
+@@ 1ffec26c
+- Yəhūdāh monte vers ses tondeurs : Tāmāř l'attend au bord de la route (Genèse 38:12-14).
+@@ 8004a5b7
+- Nāvāl fête sa tonte et renvoie les hommes de Dāwid les mains vides. Il en mourra (1 Samuel 25).
+@@ ab258004
+- ʾAvshālōm fait tuer son frère ʾAmnōn au milieu du festin (2 Samuel 13:28).
+@@ ce966507
+==Le jour où tout le monde est occupé et où le vin coule est aussi le jour où l'on ne surveille plus rien.== Les récits ne le disent pas, mais ils y reviennent quatre fois.
+@@ 177d793e
+## La bête qu'on ne tond pas
+@@ 8cf3d655
+Le premier-né mâle du troupeau est mis à part pour **YHWH**. La règle est concrète : « *Tu ne feras pas travailler le premier-né de ton bœuf, et tu ne* **gāzaz** *pas le premier-né de ton petit bétail* » (*wə-loʾ thāgoz* / וְלֹא תָגֹז), Deutéronome 15:19.
+@@ 4e8f4ea2
+On ne prend ni sa force ni sa laine. ==Ce qui est **qodèsh** ne sert plus à celui qui le possédait.==
+@@ 7268249e
+## Devant ceux qui la tondent
+@@ b16a2343
+Ésaïe 53 décrit un homme maltraité qui n'ouvre pas la bouche. Le verset met deux images côte à côte : « *comme l'agneau qu'on mène à l'abattage, et comme une brebis muette devant ceux qui la tondent* » (*ū-khə-řāḥél lifné gozəzèhā nèʾĕlāmāh* / וּכְרָחֵל לִפְנֵי גֹזְזֶיהָ נֶאֱלָמָה), Ésaïe 53:7.
+@@ 32f776fa
+La tonte laisse vivre, l'abattage non. Le verset ne choisit pas entre les deux. Ce qu'elles ont de commun est le silence.
+@@ 502e2eb6
+## Le même mot chez les voisins
+@@ 359bec55
+L'akkadien dit *gazāzu*, et l'arabe *jazza*. Les tablettes de Babylonie montrent une vraie saison de travail : on y achète de l'huile et du fer pour la tonte, on compte les ciseaux, et l'on part « à la tonte des moutons du roi ».
+@@ 2fc8e6f3
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour les quinze emplois et les quatre récits.
+@@ b30cba73
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary) de l'université de Chicago, volume G, 1956, pages 59 et 60 (*gazāzu*, tondre moutons et chèvres) et 116-117 (*gizzu*, la tonte, avec les textes babyloniens sur l'huile, le fer et les moutons du roi).
+@@ 87a5cd2b
+- ==Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, à l'entrée גזז, pour l'arabe *jazza* et l'araméen.
+@@ e845f3fe
+- [H. B. Tristram, *The Natural History of the Bible*](https://archive.org/details/naturalhistoryof00trisuoft), à propos du mouton : la tonte était au berger ce que la moisson était au cultivateur, avec la même fête.
+@@ a9c6bca3
+gazaz · gozez · gozezim · gozezei · li-gzoz · bi-gzoz · la-goz · tagoz · wa-yagoz · gozzi · nagozzu
+@@@ fiche : gever
+@@ 9d9fecd4
+## Ceux qu'on laisse partir
+@@ 821b09ac
+Moshèh demande à [[Parʿoh|Pařʿoh]] de laisser sortir le peuple entier : les jeunes et les vieux, les fils et les filles, les troupeaux. [[Parʿoh|Pařʿoh]] a compris. S'il garde les enfants, les autres reviendront. Il répond donc : « *Non ! Allez, vous, les* gəvāřīm, *et servez* **YHWH** » (*ləkhū nāʾ ha-gəvāřīm* / לְכוּ נָא הַגְּבָרִים), Exode 10:11.
+@@ 13410644
+Le mot trace une ligne au milieu d'un peuple. D'un côté, ceux qui portent et qui se battent. De l'autre, ceux qu'ils ont à protéger. ==Le **gèvèř** est l'homme fait, dans sa force.==
+@@ f745a817
+Deux chapitres plus loin, le peuple sort quand même, et le texte garde la même ligne pour le compter : « *environ six cent mille à pied, les* gəvāřīm, *sans les petits enfants* » (*ha-gəvāřīm lə-vad mi-tāf* / הַגְּבָרִים לְבַד מִטָּף), Exode 12:37. Cette fois, les enfants sont là.
+@@ f65336d5
+## Trois mots pour l'homme
+@@ b15f4ac5
+L'hébreu dit l'homme de plusieurs façons. Trois mots reviennent souvent.
+@@ 267832cc
+- **ʾādām** dit l'espèce, et il ressemble à **ʾădāmāh**, le sol dont elle est tirée.
+@@ 4b432a35
+- **ʾīsh** dit le plus souvent un homme en face de quelqu'un : une **ʾishshāh**, un frère, un voisin.
+@@ 78c91d51
+- **gèvèř** vient de **gāvař**, l'emporter. Il est de la famille de **gibbōř** et de **gəvūřāh**.
+@@ 46f23941
+Les frontières ne sont pas des murs. **Gèvèř** peut aussi vouloir dire simplement « chacun » : on approche les familles « *par* gəvāřīm », homme par homme, en Josué 7:14, et Joël 2:8 le dit même d'une armée de sauterelles. Mais quand un poète choisit ce mot plutôt qu'un autre, ==la force n'est jamais loin==.
+@@ f969ba9d
+## Le fort dans sa faiblesse
+@@ f00bdcf5
+Les poètes s'en sont servis pour montrer l'inverse. Un peuple voit venir sa ruine, et le **nāvīʾ** demande : « *Un mâle enfante-t-il ? Pourquoi ai-je vu tout* **gèvèř** *les mains sur les reins, comme une femme qui accouche ?* » (*khol gèvèř yādāw ʿal ḥălātsāw ka-yōlédāh* / כָל גֶּבֶר יָדָיו עַל חֲלָצָיו כַּיּוֹלֵדָה), Jérémie 30:6. L'image frappe parce que le mot dit la force, et que la force a disparu.
+@@ 02279fe5
+Le livre de Job est celui qui l'emploie le plus : 15 fois sur 65. Il y entre dès la première plainte. Job maudit la nuit où l'on a dit : « *un* **gèvèř** *est conçu* » (*hořāh gāvèř* / הֹרָה גָבֶר), Job 3:3. Plus tard il demande : « *Si un* **gèvèř** *meurt, revivra-t-il ?* » (*ʾim yāmūth gèvèř hă-yiḥyèh* / אִם יָמוּת גֶּבֶר הֲיִחְיֶה), Job 14:14.
+@@ 7287de20
+Puis **YHWH** lui répond du milieu de la tempête, et reprend le mot : « *Ceins donc tes reins comme un* **gèvèř** : *je t'interrogerai, et tu m'instruiras* » (Job 38:3). L'homme assis dans la cendre est appelé à se tenir debout pour répondre.
+@@ 5292683b
+## La force ne dit pas la valeur
+@@ 14034dd8
+Deux phrases de Jérémie sont bâties sur le même modèle, à deux versets d'écart.
+@@ ece26c93
+« *Maudit le* **gèvèř** *qui met sa confiance en l'**ʾādām*** » (*ʾāřūř ha-gèvèř* / אָרוּר הַגֶּבֶר), Jérémie 17:5.
+@@ d90d2586
+« *Doté le* **gèvèř** *qui met sa confiance en* **YHWH** » (*bāřūkh ha-gèvèř* / בָּרוּךְ הַגֶּבֶר), Jérémie 17:7.
+@@ 0b5b972e
+L'homme est aussi fort dans les deux phrases. ==Ce qui change est l'endroit où il s'appuie.==
+@@ 2efc4b48
+## « Moi, le gèvèř »
+@@ 287c591c
+Au milieu des Lamentations, un homme prend la parole : « *Moi, le* **gèvèř** *qui a vu le* **ʿŏnī** » (*ʾănī ha-gèvèř řāʾāh ʿŏnī* / אֲנִי הַגֶּבֶר רָאָה עֳנִי), Lamentations 3:1. **ʿŎnī** est la courbure, le poids sous lequel on ploie.
+@@ c8376f28
+Le fort et la courbure tiennent dans la même phrase. Le poème qu'ils ouvrent compte soixante-six versets, trois fois plus que chacun des quatre autres du livre.
+@@ 36629e19
+## Un nom de port qui se dit pareil
+@@ 18afa9e0
+Au bord du golfe d'Aqaba se trouvait *ʿÈtsyōn Gèvèř* (עֶצְיוֹן גֶּבֶר), une étape du désert (Nombres 33:35) et plus tard un port de Shəlomoh (1 Rois 9:26). Le second mot a les mêmes lettres et les mêmes voyelles que le nôtre. C'est un nom de lieu, et le texte hébreu l'écrit sept fois. Un des intendants de Shəlomoh s'appelle aussi Gèvèř (1 Rois 4:19).
+@@ 55d0cf76
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 65 emplois y sont comptés un par un, dont 15 dans Job et 6 dans la Torah ; le port est compté à part.
+@@ a5594a39
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גֶּבֶר : l'homme en tant que fort, distinct des femmes, des enfants et de ceux qu'il doit défendre, surtout en poésie. L'entrée donne aussi le sens « chacun » et le pluriel *gbrn*, « hommes », sur la stèle du roi Mésha de Moab.
+@@ 3b82e8fe
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée גֶּבֶר, pour Exode 10:11 et 12:37, où le mot exclut les femmes et les enfants.
+@@ 92083748
+gever · ha-gever · gaver · gevarim · ha-gevarim · la-gevarim · li-gvarim · le-gever · ke-gever · mi-gever · we-gever
+@@@ fiche : geveret
+@@ a8fdba35
+Dans la maison d'[[ʾAvram|ʾAvřām]], une femme commande et une autre sert. [[Sarai|Sāřay]] est la maîtresse, [[Hagar|Hāgāř]] est sa **shifḥāh**. Puis [[Hagar|Hāgāř]] attend un enfant, et [[Sarai|Sāřay]] n'en a pas. Le texte écrit alors une seule ligne : « *sa* **gəvèřèth** *devint légère à ses yeux* » (*wa-téqal gəviřtāh bə-ʿénèhā* / וַתֵּקַל גְּבִרְתָּהּ בְּעֵינֶיהָ), Genèse 16:4.
+@@ 40b9d7d6
+==La **gəvèřèth** est la maîtresse de maison.== Le mot vient de **gāvař**, l'emporter, comme **gibbōř** et **gəvūřāh**. Il dit au féminin celle qui a le dessus chez elle.
+@@ f379091c
+Le verbe qui l'atteint est bien choisi. *Qālal*, c'est être léger, et l'hébreu dit l'honneur par le poids : la **kāvōd** est ce qui pèse. Personne n'a destitué [[Sarai|Sāřay]]. Elle ne pèse plus dans un regard, et toute la maison en est changée.
+@@ 5eafcf90
+## Le mot qui répond à servante
+@@ 6a8988ce
+Sur neuf emplois, six mettent la **gəvèřèth** en face de sa **shifḥāh**. Trois sont dans l'histoire de [[Hagar|Hāgāř]]. Les trois autres montrent combien le couple était familier.
+@@ 20202c95
+Un **nāvīʾ** annonce un jour où plus aucun rang ne protégera personne. Il en donne des exemples par paires : le peuple et le **kohén**, le serviteur et son maître, l'acheteur et le vendeur, et « *la* **shifḥāh** *comme sa* **gəvèřèth** » (*ka-shifḥāh ka-gəviřtāh* / כַּשִּׁפְחָה כַּגְּבִרְתָּהּ), Ésaïe 24:2.
+@@ 2cfa0548
+Un proverbe énumère ce qui fait trembler l'**ʾèřèts**. À la fin de la liste vient « *une* **shifḥāh** *qui hérite de sa* **gəvèřèth** » (*wə-shifḥāh kī thīřash gəviřtāh* / וְשִׁפְחָה כִּי תִירַשׁ גְּבִרְתָּהּ), Proverbes 30:23.
+@@ 9c2d224f
+Et un psaume en fait une prière : « *Comme les yeux d'une* **shifḥāh** *vers la main de sa* **gəvèřèth**, *ainsi nos yeux vers* **YHWH** » (*kə-ʿéné shifḥāh ʾèl yad gəviřtāh* / כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ), Psaumes 123:2. Celle qui sert guette un geste de la main. C'est cette attention que le psaume demande.
+@@ 13d22aae
+Le septième emploi est plus tendre. Une fillette enlevée en Yisřāʾél sert la femme de Naʿămān, un général malade. Elle dit à sa **gəvèřèth** : ah, si mon maître allait voir le **nāvīʾ** de Shoməřōn ! (2 Rois 5:3). Le plus petit personnage de la maison ouvre le chemin de la guérison.
+@@ bc22babd
+## Quand une ville porte ce nom
+@@ 8182b98c
+Les deux derniers emplois quittent la maison. [[Bavel|Bāvèl]] règne sur d'autres peuples, et le **nāvīʾ** lui parle comme à une femme : « *on ne t'appellera plus* **gəvèřèth** *des royaumes* » (*gəvèřèth mamlākhōth* / גְּבֶרֶת מַמְלָכוֹת), Ésaïe 47:5.
+@@ 9e2e068c
+Il cite ensuite ce qu'elle se disait : « **Lə-ʿōlām** *je serai* **gəvèřèth** » (*lə-ʿōlām ʾèhyèh gəvāřèth* / לְעוֹלָם אֶהְיֶה גְבָרֶת), et il ajoute qu'elle n'a pas pensé à ce qui vient après (Ésaïe 47:7). ==Avoir le dessus aujourd'hui ne promet rien pour demain.==
+@@ 38c8c6fd
+## Deux mots voisins
+@@ 42b0ffba
+L'hébreu a deux autres mots tout proches, et il vaut mieux ne pas les confondre.
+@@ 37791fb7
+- *Gəvīř* (גְּבִיר), le masculin, ne paraît que deux fois, dans la même scène. [[Yitsḥaq|Yitsḥāq]] dit à celui qu'il croit être son aîné : « *sois* gəvīř *pour tes frères* » (Genèse 27:29). Quand le véritable aîné arrive, il est trop tard : « *je l'ai établi* gəvīř *sur toi* » (Genèse 27:37).
+@@ aba78186
+- *Gəvīřāh* (גְּבִירָה) est une dame de la cour. Il paraît six fois. À [[Mitsrayim|Mitsřayim]], c'est l'épouse de Pařʿoh (1 Rois 11:19). En Yəhūdāh, c'est d'ordinaire la mère du roi, et c'est un rang qu'on peut perdre : le roi ʾĀsāʾ le retire à Maʿăkhāh (1 Rois 15:13).
+@@ 32e80c7b
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 9 emplois de *gəvèřèth*, les 6 de *gəvīřāh* et les 2 de *gəvīř* y sont comptés un par un.
+@@ a531627b
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גְּבֶרֶת : la maîtresse de serviteurs, puis la dame ou la reine. L'entrée signale *gbrt*, « femmes », sur la stèle du roi Mésha de Moab.
+@@ 88dcc85a
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, aux entrées גְּבֶרֶת et גְּבִירָה.
+@@ 22b4795a
+geveret · gevaret · gevirtah · gevirti · gevirtekh · ka-gevirtah · gəvèřèth
+@@@ fiche : gevurah
+@@ 6b710976
+## « Comme l'homme, sa force »
+@@ ad16bab6
+Deux rois sont pris. Ils ont tué les frères de Gidʿōn, et Gidʿōn dit à son fils aîné, un garçon, de les frapper. Le garçon ne tire pas l'épée : il a peur. Alors les deux rois disent au père : lève-toi, toi, frappe-nous, « *car tel est l'homme, telle est sa **gəvūřāh*** » (*kī khā-ʾīsh gəvūřāthō* / כִּי כָאִישׁ גְּבוּרָתוֹ), *Juges* 8:21.
+@@ 789ba56d
+La **gəvūřāh** (*gəvūřāh* / גְּבוּרָה), c'est d'abord cela : ==la force qu'il faut pour faire une chose jusqu'au bout==. L'enfant ne l'a pas encore. Le cheval de guerre l'a (*Job* 39:19), et le soleil aussi, quand il se lève (*Juges* 5:31).
+@@ 1a659ac1
+Le mot vient de **gāvař**, l'emporter. Le **gibbōř** est l'homme qui l'emporte ; la **gəvūřāh** est ce qu'il a en lui.
+@@ db6b6d69
+## Un mot qu'on inscrit dans les annales
+@@ 9da70d0c
+Quand un règne se termine, le livre des Rois renvoie à des archives. Pour dix rois, il nomme leur **gəvūřāh**, leurs exploits, et il précise parfois : « *comment il fit la guerre* » (*2 Rois* 14:28). Pour Ḥizqiyyāhū, il raconte autre chose : « *toute sa **gəvūřāh**, et comment il fit le bassin et le canal, et amena les eaux dans la ville* » (*2 Rois* 20:20).
+@@ 48a46882
+Un sage a vu la limite de cette force. Une petite ville, peu d'hommes dedans ; un grand roi l'assiège. Un pauvre la sauve par sa **ḥokhmāh**, et personne ne se souvient de lui. « *Mieux vaut la **ḥokhmāh** que la **gəvūřāh*** », conclut-il, et il ajoute que la **ḥokhmāh** du pauvre est méprisée (*Ecclésiaste* 9:14-16).
+@@ a47a5ae7
+## Le dessein, et la force de le tenir
+@@ 0abd0e9b
+Sur le roi promis d'*Ésaïe* 11:2 repose une **Řūaḥ** « *d'**ʿétsāh** et de **gəvūřāh*** ». Le dessein, et la force de le mener à terme : l'un sans l'autre ne fait rien.
+@@ 6d41e12f
+Les deux mots forment un couple connu, et c'est un couple de guerre. Un envoyé du roi d'[[ʾAssur|ʾAshshūř]] se tient sous les murs de Yəřūshālayim et se moque : « *tu as dit : une simple parole des lèvres est **ʿétsāh** et **gəvūřāh** pour la guerre* » (*2 Rois* 18:20). À ses yeux, le petit roi n'a que des mots.
+@@ 31b4917f
+Lis maintenant ce que fait le roi d'*Ésaïe* 11. Il juge les pauvres avec droiture, et il frappe « *par le bâton de sa bouche* » (11:4). ==Une parole des lèvres, justement. Et chez lui elle suffit.==
+@@ 23836217
+## Où elle se trouve
+@@ 70538545
+Un **nāvīʾ** dit d'où lui vient la sienne : « *moi, je suis rempli de vigueur, de la **Řūaḥ** de **YHWH**, de **mishpāt** et de **gəvūřāh*** » (*Michée* 3:8). Il en a besoin pour parler, et pour dire à un peuple ce qu'il ne veut pas entendre.
+@@ 125ab593
+Et quand ce peuple cherche des chevaux et des alliances, **YHWH** lui répond :
+@@ 646de154
+> « *Dans le calme et dans la confiance sera votre **gəvūřāh**. Et vous n'avez pas voulu.* »
+@@ 5a580e9e
+C'est *Ésaïe* 30:15. ==La force est là où personne n'irait la chercher : dans des gens qui ne courent plus.== La réponse vient au verset suivant : non, nous fuirons à cheval.
+@@ ff8fb72c
+« *Que le **gibbōř** ne se loue pas de sa **gəvūřāh*** », dit Yiřməyāhū (*Jérémie* 9:22 (9:23)). Qu'il se loue plutôt de connaître celui qui fait le **ḥèsèd**, le **mishpāt** et la **tsədāqāh**.
+@@ 040a4c87
+## Au pluriel : ce qu'elle a fait
+@@ cae2d69c
+Au pluriel, **gəvūřōth**, le mot nomme ==les actes où cette force s'est vue== : « *qui dira les **gəvūřōth** de **YHWH** ?* » (*Psaumes* 106:2). Ce sont ses hauts faits, ceux qu'une génération raconte à la suivante (*Psaumes* 145:4).
+@@ 96b723bb
+De là vient le nom que l'ONT donne au livre des Actes : *Gəvūřōth ha-Nəvīʾīm*, les **gəvūřōth** de **YHWH** à travers ses **nəvīʾīm**. Le titre dit de qui vient la force dans ce récit. ==Les hommes y marchent, et c'est lui qui agit.==
+@@ 03ae43d7
+**gibbōř**, l'homme qui l'emporte. **gāvař**, le verbe. **ʿétsāh**, le dessein qui va avec elle. **ḥokhmāh**, que le sage lui préfère.
+@@ 1034c8f3
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 61 fois, dont 17 dans les *Psaumes*.
+@@ 54247620
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גְּבוּרָה. Ils y rangent la force du cheval, du soleil et du corps, la vaillance des guerriers, la puissance de Dieu, puis, au pluriel, ses hauts faits. Ils rapprochent *Ésaïe* 11:2 de *2 Rois* 18:20 pour le couple **ʿétsāh** et **gəvūřāh**.
+@@ 8898d46d
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 19 emplois. Elle hésite entre *dunamis*, la puissance, 11 fois, et *iskhus*, la vigueur, 7 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
+@@ 2d14341c
+gəvūřāh · gəvūřōth
+@@@ fiche : gez
+@@ a1d1d644
+*GÉZ* — une seule syllabe.
+@@ d5b3a71d
+Le tondeur a lâché la bête, et elle est partie. Il reste par terre un gros paquet de laine.
+@@ dbd84480
+Voilà **géz** (גֵּז). L'acte de tondre se dit **gāzaz**. ==Le **géz** est ce qu'on a tondu : la laine coupée, ou l'herbe fauchée.== Le mot paraît quatre fois, deux fois pour la laine et deux fois pour l'herbe.
+@@ aa93a8ae
+## La laine : une part et un manteau
+@@ 3076821c
+La première laine revient au **kohén**, comme le premier grain : « *les prémices de ton grain, de ton vin nouveau et de ton huile, et les prémices du* **géz** *de ton petit bétail, tu les lui donneras* » (*wə-řéʾshīth géz tsoʾnəkhā* / וְרֵאשִׁית גֵּז צֹאנְךָ), Deutéronome 18:4. Le **kohén** n'a pas reçu de terre en héritage (Deutéronome 18:1). Il vit de ce que les autres ont fait pousser.
+@@ e56a23a0
+La seconde laine est un souvenir de Job. Il se défend : a-t-il laissé un pauvre sans vêtement ? Non, dit-il, les reins de cet homme l'ont béni, « *réchauffé par le* **géz** *de mes agneaux* » (*ū-mi-géz kəvāsay yithḥammām* / וּמִגֵּז כְּבָשַׂי יִתְחַמָּם), Job 31:20. ==Le corps du pauvre dit merci parce qu'il a chaud.==
+@@ 28bec857
+## L'herbe : la pluie et les sauterelles
+@@ ed51be6c
+Un psaume souhaite au roi de « *descendre comme la pluie sur le* **géz** » (*yéřéd kə-mātāř ʿal géz* / יֵרֵד כְּמָטָר עַל גֵּז), Psaumes 72:6. On comprend le plus souvent le pré qu'on vient de faucher. L'herbe est rase, la terre à nu, et la pluie arrive au bon moment. Un bon roi serait cela pour les pauvres dont parle tout le psaume.
+@@ 4f751bd0
+Le mot reste discuté ici. Certains y entendent la tonte, comme dans les deux versets sur la laine.
+@@ f2ecbf94
+ʿĀmōs, lui, voit des sauterelles se former au moment où l'herbe repousse, « *après les fauches du roi* » (*ʾaḥař gizzé ha-mèlèkh* / אַחַר גִּזֵּי הַמֶּלֶךְ), Amos 7:1. Il semble que le roi prélevait la première coupe, peut-être pour nourrir ses chevaux. Le peuple attendait la seconde. Si les sauterelles la mangent, il ne lui reste rien, et ʿĀmōs supplie : « *pardonne donc !* » (Amos 7:2).
+@@ da826073
+## Un seul mot pour deux récoltes
+@@ 411d7871
+La laine et l'herbe ont ceci de commun qu'on les coupe et qu'elles repoussent. L'hébreu les range sous le même mot. Une même famille de mots se retrouve en akkadien, la langue de la Mésopotamie : *gizzu* y est la tonte des moutons, et la laine qu'on en tire.
+@@ 21fe69b1
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour les quatre emplois.
+@@ befec978
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גֵּז : la laine tondue, la fauche, et en Psaumes 72:6 le pré à faucher ; l'entrée signale aussi l'avis contraire de Hoffmann, qui lit « tonte » dans les deux versets sur l'herbe.
+@@ 614b3f92
+- [W. Robertson Smith, *Lectures on the Religion of the Semites*](https://archive.org/details/b2488635x), 1889, page 228, en note : il voit dans les « fauches du roi » un impôt sur l'herbe de printemps, pour les chevaux du roi, et le compare à une taxe romaine en Syrie.
+@@ be0f5f43
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary) de l'université de Chicago, volume G, 1956, pages 116 et 117, à l'entrée *gizzu*.
+@@ 0980b42b
+gez · gizzei · mi-gez
+@@@ fiche : gibbarayaʾ
+@@ a301e5a6
+*gib-ba-ra-ya* — le texte ne dit pas sur quelle syllabe on appuie.
+@@ ba7f090b
+Le mot n'est pas hébreu, il est ==araméen==. C'est la langue des lettres qu'on envoie au roi de Perse dans le livre d'Esdras (4:7). C'est dans cette langue qu'un livre entier a été écrit sur ces êtres, et on en a retrouvé des morceaux dans les grottes de ==Qumrân==.
+@@ 12577ce4
+==Gibbarayaʾ== (*gibbarayaʾ* / גבריא) est le pluriel araméen de ce que l'hébreu appelle **gibbořīm** : les puissants, ceux qui l'emportent. Le nom du livre, *Sefar Gibbarayaʾ*, vient de là.
+@@ 12fa75e1
+On le traduit « Livre des Géants », et ce n'est qu'un pont. Le mot vient d'une racine qui dit la force, non la taille. Le livre de *Ḥănōkh* leur donne bien une taille immense, mais il raconte surtout ==ce que leur force fait aux autres== : ils mangent tout ce que les hommes produisent, et quand les hommes n'arrivent plus à les nourrir, ils se tournent contre eux (7:2-4).
+@@ dec6c05e
+## Une énigme devenue une scène
+@@ 1ea5b10f
+La Torah avait tenu tout cela en quatre versets. Genèse 6:1-4 nomme les **nəfīlīm**, puis les **gibbořīm**, et passe à autre chose.
+@@ 33907d92
+Le livre araméen ouvre la porte. Il leur donne des noms : [[ʾOhyah]], [[Hahyah]], [[Mahaway]]. Il leur donne une faim que rien ne rassasie, et des songes : un jardin plein d'arbres, que l'eau et le feu détruisent. Ils tiennent conseil, ils ont peur, et ils envoient Mahaway chez [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], le scribe, pour qu'il explique. La réponse revient sur une tablette, et c'est une sentence.
+@@ 4e88237d
+## Gilgamesh parmi eux
+@@ 67d0050d
+Deux des manuscrits de Qumrân portent un nom qu'on n'attend pas : [[Gilgamesh]], le héros de l'épopée babylonienne. Son éditeur y voyait la seule mention connue de ce nom hors des textes cunéiformes. Des rois se réclamaient de lui : une hymne sumérienne fait de Shulgi, roi d'Ur, son frère et son ami.
+@@ 42700326
+Le livre le range parmi les **gibbarayaʾ**, avec ceux qui seront jugés. ==Le héros des uns est ici l'accusé.== La *Genèse* avait déjà ce regard. Elle appelle les **gibbořīm** « *les hommes du* **shém** » (6:4), et le verset suivant ne parle que du mal qui grandit. Les anciens maîtres l'ont dit par un jeu sur les lettres, *shém*, le nom, et *shāmam*, dévaster : ces hommes de renom sont « *ceux qui ont dévasté le monde* ».
+@@ 74d6fb09
+## Un livre qui a voyagé
+@@ 9b0554bb
+Des copies de Qumrân datent du premier siècle avant notre ère. Au troisième siècle de notre ère, ==Mani== en a fait l'un de ses propres livres. On en a retrouvé des morceaux en moyen-perse, en sogdien et en vieux turc, jusqu'en Asie centrale.
+@@ a8408bf1
+- [J. T. Milik, *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4*](https://archive.org/details/MILIKEnochInAramaicQumranCave4), 1976, pages 298 à 317. C'est l'édition des fragments : les noms, les songes, la tablette, Gilgamesh (page 313) et les dates des copies (pages 300 et 304).
+@@ 52f2443a
+- [Werner Sundermann, *Giants, the Book of*, dans l'*Encyclopædia Iranica*](https://web.archive.org/web/2018/https://iranicaonline.org/articles/giants-the-book-of), 2001. L'article donne le livre de Mani et les langues où il survit.
+@@ d34d3ea2
+- [*Shulgi et Gilgamesh* (hymne *Shulgi O*), dans le corpus de littérature sumérienne d'Oxford](https://etcsl.orinst.ox.ac.uk/section2/tr24215.htm). Le roi y appelle Gilgamesh « son frère et ami ».
+@@ 025ee0f6
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées *gāvař* et *gibbōř* : la racine dit être fort, l'emporter.
+@@ 9ae52c6f
+- [*The Book of Enoch*, traduction de R. H. Charles, chapitre 7](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_07), pour la faim des géants.
+@@ 9c43d7ad
+- [*Bereshit Rabbah*, 26, 7](https://www.sefaria.org/Bereshit_Rabbah.26.7), le grand recueil des anciens maîtres sur la Genèse, pour « les hommes du **shém** ». [Rashi](https://www.sefaria.org/Rashi_on_Genesis.6.4) le reprend au onzième siècle.
+@@@ fiche : gibbor
+@@ a2b92d62
+On l'entend arriver avant de le voir. Les voix baissent, quelqu'un calcule déjà ce qu'il faudra donner pour qu'il passe son chemin. Il ne prendra peut-être rien. Mais il ==pèse==, et le village s'organise autour de ce poids.
+@@ ec37efad
+Voilà le **gibbōř** (*gibbōř* / גִּבּוֹר). La racine est *gāvař* : ==l'emporter==. Le mot paraît cent cinquante-neuf fois, souvent à la guerre. C'est le nom des combattants d'élite, ceux de Dāwid par exemple (2 Samuel 23:8).
+@@ 2e777d00
+« Héros » promet un homme admirable, et « vaillant » un homme de vertu. Le **gibbōř** est d'abord ==celui qui a le dessus==. Le mot dit la force. Il ne dit pas ce qu'on en fait.
+@@ 9acf92e2
+## Les puissants d'avant les eaux
+@@ 712c9c73
+C'est pourquoi le mot peut inquiéter. Les **gibbořīm** de Genèse 6:4 sont appelés *ʾanshé ha-shém*, « les hommes du **shém** ». Leur nom porte loin, et le texte ne leur attribue aucune œuvre.
+@@ f2471dcb
+Après les eaux, [[Nimřod]] « *commença à être un* **gibbōř** *sur la terre* » (Genèse 10:8), et avec lui viennent les premières villes et le premier royaume. Le *Sefar Gibbaraya*, dont le titre porte le même mot en araméen, met en scène toute une assemblée de ces puissants, qui rêvent de leur propre fin.
+@@ cc58eb68
+## Mais aussi le roi promis, et YHWH lui-même
+@@ 7f66e1c9
+Il ne faut pas en conclure que le mot est mauvais. Boʿaz, l'homme droit qui relèvera Ruth, est un « *ʾīsh **gibbōř** ḥayil* », un homme de poids dans sa ville (Ruth 2:1).
+@@ 02a0fd8d
+L'enfant promis d'Ésaïe reçoit parmi ses noms ==*ʾÉl gibbōř*==, « **ʾÉl** puissant » (Ésaïe 9:5 (9:6)). Et **YHWH** est appelé « *le grand, le* **gibbōř** *et le redoutable, qui ne fait pas de faveur et ne prend pas de cadeau* » (Deutéronome 10:17). ==Sa force à lui sert à juger droit.== Le verset suivant nomme l'orphelin, la veuve et l'étranger.
+@@ 4db29332
+Les Proverbes tirent la leçon pour tous les autres :
+@@ d8afe92d
+> « *Mieux vaut un homme lent à la colère qu'un* **gibbōř**, *et qui domine son souffle, que celui qui prend une ville.* »
+@@ 3a8023eb
+C'est Proverbes 16:32. ==Le plus fort est celui qui se tient.==
+@@ 0d215d6f
+## À côté de la gəvūřāh
+@@ 1588fb07
+La **gəvūřāh** vient de la même racine. Le **gibbōř** est ==l'homme== qui l'emporte ; la **gəvūřāh** est ==la force elle-même==, celle qui mène une chose au bout. Ésaïe 11:2 la donne au roi promis, avec l'**ʿétsāh** : le dessein, et la force de le tenir.
+@@ 8f4b50d3
+L'hébreu écrit le mot avec ou sans la lettre *waw*, גבור ou גבר. C'est toujours le même mot.
+@@ ccf49dc4
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 159 emplois y sont comptés.
+@@ cd37f98f
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גִּבּוֹר : « fort, puissant ». Ils rapprochent l'arabe *jabbār*, celui qui se conduit avec orgueil, le tyran.
+@@ 9770394f
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 89 emplois. Elle dit *dunatos*, « puissant », 58 fois, et *iskhuros*, « fort », 23 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
+@@@ fiche : gizzah
+@@ 28196c7e
+## La toison de Gidʿōn
+@@ a7acd7ce
+**Gizzāh** (גִּזָּה), c'est la toison : la laine d'une bête, prise d'un seul tenant. Le mot paraît sept fois dans la Bible hébraïque, et ==les sept fois sont dans la même histoire==, sur quatre versets : Juges 6:37-40.
+@@ f7eac657
+Gidʿōn a peur. Quand on le rencontre, il bat son blé caché dans un pressoir à vin, pour que les pillards de Midyān ne le voient pas (Juges 6:11). Et c'est lui que **YHWH** envoie délivrer Yisřāʾél. Il demande un signe.
+@@ 5ae53700
+Cette fois, il choisit un endroit découvert : l'aire, là où l'on bat le grain au grand vent. Il y pose une toison pour la nuit. « *S'il y a de la rosée sur la* **gizzāh** *seule, et que toute la terre reste sèche, je saurai* » (Juges 6:37).
+@@ 1783398d
+Il se lève tôt. Il presse la toison, et il en sort « *une pleine coupe d'eau* » (*məloʾ ha-séfèl māyim* / מְלוֹא הַסֵּפֶל מָיִם), Juges 6:38.
+@@ 3f04ab15
+## Pourquoi il redemande
+@@ a6096b74
+On s'attendrait à ce qu'il parte. Il hésite encore : « *Que ta colère ne s'enflamme pas contre moi, que je parle cette fois seulement* » (Juges 6:39). Et il demande l'inverse, la toison sèche et la rosée partout autour.
+@@ b98e8a64
+Le texte ne dit pas pourquoi. On l'explique souvent par la laine elle-même : elle prend l'humidité, et le premier signe aurait pu se produire tout seul. ==Le second, non.== Une toison sèche au milieu d'une terre trempée ne s'explique pas.
+@@ 8bcbd2ad
+La réponse arrive la nuit même : « *le sec fut sur la* **gizzāh** *seule, et sur toute la terre il y eut de la rosée* » (Juges 6:40). Le récit ne le blâme pas d'avoir demandé deux fois.
+@@ 4e03ad7c
+## Trois mots de la tonte
+@@ a2dd88f7
+- **gāzaz** est le geste de tondre ;
+@@ 40cf6358
+- **géz** est ce qu'on a coupé, laine ou herbe ;
+@@ 275daddc
+- **gizzāh** est la toison, qu'on peut porter et poser.
+@@ beceaa91
+L'arabe a le même mot, *jizza*, pour la même chose.
+@@ 6ddd50ec
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour les sept emplois et les versets cités.
+@@ 1737ea2f
+- [George F. Moore, *A Critical and Exegetical Commentary on Judges*](https://archive.org/details/criticalexegetic00mooruoft), page 198 : l'aire est dure, nue et exposée au vent, et Gidʿōn inverse l'épreuve pour s'assurer que le premier signe n'avait pas une cause naturelle.
+@@ 7f6ef550
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée גִּזָּה, pour le sens et pour l'arabe *jizza*.
+@@ b26518ba
+gizzah · gizzat · ha-gizzah · ba-gizzah
+@@@ fiche : govah
+@@ ca2cf030
+## Un nombre qu'on écrit
+@@ d8e85bdc
+Un homme sort du camp adverse pour défier une armée. Avant de rapporter ses mots, le texte donne son nom, sa ville, puis sa taille : « *sa hauteur : six coudées et un empan* » (*govhō shésh ʾammōth wā-zāřèth* / גָּבְהוֹ שֵׁשׁ אַמּוֹת וָזָרֶת), *1 Samuel* 17:4. C'est Golyāth, et il ferait près de trois mètres.
+@@ 7493be4b
+Le mot est **govah** (*govah* / גֹּבַהּ) : ==la hauteur==. Il ne juge pas l'homme, il donne un chiffre, comme on relève une mesure sur un chantier. Les tables où l'on prépare l'**ʿolāh** ont une coudée de **govah** (*Ézéchiel* 40:42). Le portique du Bayith en a cent vingt (*2 Chroniques* 3:4).
+@@ afffd390
+Le chiffre de Golyāth a d'ailleurs bougé en route. La Bible grecque et Josèphe lui donnent ==quatre coudées et un empan==, autour de deux mètres. C'est encore un homme très grand, et ce n'est plus tout à fait le même récit.
+@@ db91f20f
+## La hauteur du rocher, à Yəřūshālayim
+@@ 1213911a
+Vers 700 avant notre ère, des ouvriers creusent un tunnel pour amener l'eau dans la ville. C'est sans doute l'ouvrage du roi Ḥizqiyyāhū, dont parle *2 Rois* 20:20. Deux équipes partent des deux bouts et se rejoignent. Quelqu'un grave alors le récit dans la paroi.
+@@ 0e1409b3
+La dernière ligne dit : cent coudées était ==la hauteur== du rocher au-dessus de la tête des tailleurs de pierre. Le mot gravé là est le nôtre. ==On peut encore lire, écrit par des mains de ce temps, un **govah** de rocher.==
+@@ 856b8910
+## Ce qu'on lui donne à mesurer
+@@ 39c06910
+Comment ce mot de chantier devient-il, ailleurs, le nom d'une ruine ? ==Par le mot qu'on met derrière lui.==
+@@ e29a17bf
+« *Sa hauteur était comme la hauteur des cèdres* » (*Amos* 2:9) : on parle d'un peuple de grande taille, l'[[ʾEmori|ʾĔmořī]]. Mais voici autre chose :
+@@ 95b47b5d
+> « *Avant la brisure, l'orgueil ; avant la chute, la hauteur de **řūaḥ**.* »
+@@ e97e62f9
+C'est *Proverbes* 16:18 (*govah řūaḥ* / גֹּבַהּ רוּחַ). Le texte parle de même de la hauteur du **lév** de Ḥizqiyyāhū, qu'il finit par abaisser (*2 Chroniques* 32:26), et de la hauteur du nez du **řāshāʿ**, celui qui ne cherche pas **ʾĔlohīm** (*Psaumes* 10:4). Nous disons encore de quelqu'un qu'il prend les autres de haut.
+@@ 352e7729
+==Le mot mesure ce qu'on lui donne à mesurer.== Sur dix-sept emplois, il compte surtout des arbres, des bâtiments et le ciel. Cinq ou six fois, il dit l'orgueil.
+@@ 767b2f51
+## Une hauteur que l'on revêt
+@@ f961144e
+**YHWH** répond à ʾIyyōv, qui réclame un procès : « *pare-toi donc de grandeur et de hauteur, revêts-toi de splendeur et d'éclat* » (*Job* 40:10). Le défi continue aux versets suivants : abaisse donc tous les orgueilleux, si tu le peux.
+@@ 25a5455d
+La hauteur est ici un vêtement de roi. Personne ne la reproche à celui qui la porte vraiment. ==ʾIyyōv apprend seulement qu'elle n'est pas à sa taille.== Et la chose est dite sans détour ailleurs : « *Les hauteurs des **shāmayim**, qu'y feras-tu ?* » (*Job* 11:8).
+@@ 5f9ebfea
+## govah et qōmāh
+@@ 8ad78aa8
+L'hébreu a deux noms pour la hauteur. La **qōmāh** vient de **qūm**, « se lever » : c'est la taille de ce qui se tient debout, un homme, un cèdre, une arche, une colonne. Le **govah** vient de **gāvah**, « être haut ».
+@@ 1baab941
+Sur ce qui se mesure, ==les deux mots se croisent sans cesse==. La vigne d'*Ézéchiel* 19:11 a les deux dans la même phrase, et Golyāth, un homme debout, a un **govah**. La différence se voit au-dedans : on parle du **govah** d'un **lév** ou d'une **řūaḥ**, jamais de leur **qōmāh**.
+@@ cbd2d0e7
+Et les montagnes ? La Bible ne donne ni **qōmāh** ni **govah** à aucune d'elles. Elle dit simplement qu'elles sont hautes, avec l'adjectif **gāvoah**.
+@@ e0a65f96
+**gāvah**, le verbe : monter. **gāvoah**, ce qui est haut. **qōmāh**, la taille de ce qui se tient debout.
+@@ 78464331
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 17 emplois y sont lus un par un, et comparés aux 45 de **qōmāh**. Aucun n'est dans la Torah.
+@@ 8633e4e0
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גֹּבַהּ : hauteur, grandeur, orgueil. Ils y signalent l'emploi du mot pour le rocher, à la ligne 6 de l'inscription de Siloé.
+@@ d3b6ff66
+- [L'inscription de Siloé](http://www.kchanson.com/ANCDOCS/westsem/siloam.html), présentée par K. C. Hanson, avec sa date (vers 701), la traduction de sa ligne 6 et la liste des études.
+@@ 51ee9ff7
+- [La Septante, *1 Samuel* 17:4](https://ebible.org/eng-Brenton/1SA17.htm), dans la traduction anglaise de Brenton, et [Flavius Josèphe, *Antiquités juives*, livre VI](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_VI), chapitre 9 : quatre coudées et un empan.
+@@ 975e30f3
+govah · govho · govham · govhei · be-govho · be-govham · ke-govah · wa-govah · ha-govah
+@@@ fiche : goy
+@@ 4e7f7604
+*GOÏ* — une seule syllabe.
+@@ 0df6c43c
+Au pluriel : *go-YIM*.
+@@ 66c27750
+## Un peuple, avec sa langue et son sol
+@@ 60929e5f
+Un **gōy** (*gōy* / גּוֹי) est ==un peuple== : celui-ci, avec ses familles, sa langue, sa terre. Le chapitre dix de la Genèse les range un par un : les fils de [[Yafet|Yèfèth]], ceux de [[Ḥām]], ceux de Shém. Et il répète le même refrain, « *selon leurs familles, selon leurs langues, dans leurs terres, dans leurs* **gōyim** » (Genèse 10:20).
+@@ 6d905f68
+Le texte ne donne pas de total. La tradition juive en compte soixante-dix, et la Mishna parle de même de « soixante-dix langues ».
+@@ 26266b95
+D'où vient le mot, on ne le sait pas. Certains l'ont rapproché de *géw*, le corps : un peuple serait « un corps ». D'autres n'y croient pas.
+@@ 56a624b2
+## Yisřāʾél aussi est un gōy
+@@ d95e7c93
+La promesse dit à [[ʾAvřām]] : « *je ferai de toi un grand* **gōy** » (Genèse 12:2). Au Sinaï, elle dit à tout un peuple : « *vous serez pour moi un royaume de* **kohănīm** *et un* **gōy** *mis à part* » (Exode 19:6). ==Être un **gōy**, c'est la façon ordinaire d'exister à plusieurs==, avec une descendance, une terre et un nom.
+@@ 814310f6
+[[ʾAvřāhām]] doit devenir « *père d'une multitude de* **gōyim** » (Genèse 17:4). La suite précise : des rois sortiront de lui. Il s'agit de peuples entiers.
+@@ bd1bbd63
+## Mais le mot vise surtout les autres
+@@ a06f80a4
+Il ne faut pas en conclure que le mot serait neutre partout. ==Le plus souvent, les **gōyim** sont les peuples d'autour.== Yisřāʾél se dit plutôt *ʿam*, le peuple de **YHWH**.
+@@ 86ccc90f
+Ces peuples sont parfois des ennemis, et parfois ceux dont il ne faut pas suivre les usages : « *ne vous souillez par rien de tout cela, car c'est par tout cela que se sont souillés les* **gōyim** » (Lévitique 18:24). La frontière qu'on y trace est celle de ce qu'on fait et de qui l'on sert.
+@@ 4163ae53
+Le mot peut même se retourner. Quand Yisřāʾél s'égare, *Yəshaʿyāhū* l'appelle « *malheur,* **gōy** *qui manque sa cible* » (Ésaïe 1:4).
+@@ c20cae30
+## Pourquoi l'ONT garde le mot
+@@ 5f2b939f
+« Les nations » fait une foule sans visage. « Les gentils » vient du latin *gentiles*, « ceux des nations », que les chrétiens ont employé pour les païens. Aucun des deux ne laisse voir que [[ʾAvřām]] et ceux d'en face ==portent le même mot==.
+@@ ff20726a
+Plus tard, dans l'hébreu des rabbins, **gōy** désignera un seul homme : un non-juif. Cet emploi vient après le corpus. Dans la Torah, un **gōy** est d'ordinaire un groupe.
+@@ 0519c8f9
+## Ce que les gōyim élèvent
+@@ b6d9b0b1
+Dans le *Sefar Gibbaraya*, [[Gilgamesh]] est rangé parmi les **gibbarayaʾ** jugés. ==Ce que des **gōyim** ont chanté en héros, le livre le classe dans la démesure.== Il ne juge pas les peuples. Il juge ce qu'ils élèvent.
+@@ d2bc27e4
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גּוֹי. Ils relèvent qu'il vise d'ordinaire des peuples non hébreux, souvent idolâtres ou hostiles, et assez rarement Yisřāʾél.
+@@ d100fbcf
+- ==Klein==, dictionnaire étymologique de l'hébreu, et ==Ben-Yehuda==, *Thesaurus*, à la même entrée. Le premier admet le lien avec *géw*, le corps ; le second en doute.
+@@ b6d5db43
+- [Mishna, *Sota* 7:5](https://www.sefaria.org/Mishnah_Sotah.7.5), pour les soixante-dix langues. ==Jastrow==, dans son dictionnaire de l'hébreu des rabbins, donne **gōy** au sens de « non-juif ».
+@@ c69fd79e
+- [CNRTL, étymologie de *gentil*](https://www.cnrtl.fr/etymologie/gentils), pour l'histoire du mot français.
+@@ f5e721f7
+goy · goyim · goyei · be-goyeihem · goy gadol · ʾiyyei ha-goyim · kol goyei ha-ʾarets · bə-gōyéhèm · kol gōyé hā-ʾāřèts · ʾIyyé ha-gōyim
+@@@ fiche : ha-Gedolim
+@@ 9918a834
+(*ha-Gədōlīm* / הַגְּדוֹלִים) est un mot courant en hébreu : « les grands ». C'est un nom d'homme bien étrange, et peut-être n'en est-ce pas un.
+@@ 9c3595ed
+## Un homme, ou les grands ?
+@@ 43f06ae5
+[[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]] dirige 128 **kohănīm** à Yəřūshālayim. Le verset l'appelle « *fils de ha-Gədōlīm* » (*Néhémie* 11:14). On peut y voir le nom de son père. On peut aussi traduire « fils des grands » : un homme né dans une famille importante. L'hébreu s'écrit de la même façon dans les deux cas, et le texte ne donne aucun autre détail.
+@@@ fiche : ha-Kenaʿanit-mere-de-Shaʾul
+@@ 4ed2bdc8
+(*Kənaʿănī* / כְּנַעֲנִי). Ce mot dit une origine : « de Kənaʿan », le pays où vivait la famille de Yaʿăqov. La Bible ne donne pas le nom de cette femme.
+@@ e0f1c2d9
+## La mère de Shāʾūl
+@@ daa1df87
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] a six fils. Les cinq premiers sont nommés sans leur mère. Le dernier est « *[[Shaʾul-fils-de-Shimʿon|Shāʾūl]], fils de la Kənaʿănīth* », la femme de Kənaʿan (*Genèse* 46:10 ; *Exode* 6:15).
+@@ 781575ec
+Pourquoi le préciser ? Le texte ne le dit pas. On sait seulement que ces mariages étaient mal vus dans la famille : ʾAvřāhām n'en voulait pas pour Yitsḥāq (*Genèse* 24:3), ni Yitsḥāq pour Yaʿăqov (*Genèse* 28:1). Yəhūdāh, le frère de Shimʿōn, a lui aussi épousé une fille de Kənaʿan (*Genèse* 38:2).
+@@@ fiche : ha-Molekhet
+@@ ef1d6b2a
+(*ha-Molèkhèth* / הַמֹּלֶכֶת). Le nom veut dire « celle qui règne ». Il garde l'article *ha-*, « la », ce qui est rare pour un nom de personne.
+@@ 3f465568
+## La sœur de Gilʿād
+@@ 4dc52163
+Elle est « *sa sœur* », la sœur de [[Gilʿad-fils-de-Makhir|Gilʿād]] dont on vient de parler (*1 Chroniques* 7:18). Elle met au monde trois enfants : [[ʾIshehod|ʾĪshəhōd]], ʾĂvīʿèzèř et Maḥlāh.
+@@ eb74b7f9
+Leur père n'est pas nommé. C'est donc par elle que ces enfants entrent dans la tribu de Mənashshèh. A-t-elle vraiment régné quelque part, ou est-ce seulement son nom ? Le texte n'en dit pas plus.
+@@@ fiche : ha-Qots-dont-la-famille-est-ecartee
+@@ e2e5d42a
+(*ha-Qōts* / הַקּוֹץ) veut dire « l'épine ».
+@@ 532dc6d0
+## Écartée, puis revenue ?
+@@ 269a57c9
+Du temps de Dāwid, le septième groupe de **kohănīm**, ceux qui servent au sanctuaire, s'appelait déjà [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]] (*1 Chroniques* 24:10). Mais au retour de Bāvèl, la famille ne retrouve pas son nom dans les registres. On lui retire le service (*Esdras* 2:61-62). Plus tard, un certain Məřémōth, fils d'ʾŪřiyyāh, fils de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]], répare la muraille (*Néhémie* 3:4). Or un **kohén** nommé Məřémōth, fils d'ʾŪřiyyāh, pèse l'or du temple (*Esdras* 8:33). La famille a peut-être été rétablie.
+@@@ fiche : ha-Qots-grand-pere-de-Meremot
+@@ 1d064750
+## La famille de l'épine
+@@ e90d0427
+Un des bâtisseurs de la muraille est [[Meremot-fils-d-ʾUriyyah|Məřémōth]], fils d'[[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], fils de ha-Qōts. Il répare deux morceaux du mur (*Néhémie* 3:4 et 3:21).
+@@ 8fb001a4
+ha-Qōts est aussi le nom d'[[ha-Qots-dont-la-famille-est-ecartee|une famille]] de **kohănīm**, ceux qui servent au sanctuaire. Au retour de Bāvèl, elle n'a pas retrouvé son nom dans les registres, et on l'a écartée du service (*Esdras* 2:61-62). « Fils de ha-Qōts » veut peut-être dire ici que Məřémōth est de cette famille. Le texte ne le précise pas.
+@@@ fiche : ha-Qots-kohen-du-septieme-tour
+@@ 5f33c776
+(*ha-Qōts* / הַקּוֹץ) veut dire « l'épine ». Le début, *ha-*, est l'article : « le », « la ».
+@@ 982092a7
+## Une famille qui cherche ses papiers
+@@ 7ab3e82d
+Le sort donne à ha-Qōts le septième tour de service parmi les **kohănīm** (*1 Chroniques* 24:10). Au retour de Bāvèl, des gens se présentent comme « *les fils de ha-Qōts* ». Ils veulent servir à l'autel, eux aussi. Mais il faut prouver de qui l'on descend. « *Ils cherchèrent leur écrit* », la liste de leurs ancêtres, mais on ne les y trouva pas (*Esdras* 2:61-62). On les écarte donc du service, en attendant. Ce sont sans doute les descendants du **kohén** du septième tour.
+@@@ fiche : ha-Roʾeh
+@@ 0444caf0
+(*hā-Řoʾèh* / הָרֹאֶה) veut dire « celui qui voit », « le voyant ».
+@@ 7a31224e
+## Un nom qui ressemble à un titre
+@@ 29a7da0e
+hā-Řoʾèh est un fils de [[Shoval-fils-de-Ḥur|Shōvāl]], le père de Qiřyath Yəʿāřīm (*1 Chroniques* 2:52). En hébreu, son nom commence par l'article, « le ». C'est rare pour un nom de personne.
+@@ 7a55542e
+Deux chapitres plus loin, Shōvāl a un fils appelé Řəʾāyāh, « Yāh a vu » (*1 Chroniques* 4:2). Les deux noms viennent du même verbe, voir. On pense donc qu'il s'agit du même homme. La fin du verset, « *la moitié des Mənuḥōth* », désigne sans doute une partie d'un clan. Elle reste obscure.
+@@@ fiche : ha-Tslelponi
+@@ 1315b370
+(*ha-Tslèlpōnī* / הַצְלֶלְפּוֹנִי). Le nom ressemble à une petite prière : « fais de l'ombre, toi qui te tournes vers moi ! »
+@@ 44707239
+## La sœur qu'on n'a pas oubliée
+@@ d6dcbedb
+Le verset cite trois frères, liés à la ville de ʿÉtām, en Yəhūdāh : [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], Yishmāʾ et Yidbāsh. Puis il ajoute : « *et le **shém** de leur sœur était ha-Tslèlpōnī* » (*1 Chroniques* 4:3).
+@@ 05e50e36
+Dans ces listes, les femmes sont rares. D'ordinaire, on les nomme comme mères ou comme épouses. Elle, on la nomme sans mari et sans enfant. Le texte n'en donne pas la raison.
+@@@ fiche : ha-satan
+@@ 0afade10
+## Une séance du conseil
+@@ 84020466
+« *Il y eut un jour où les fils d'**ʾĔlohīm** vinrent se présenter devant **YHWH**, et* ha-sātān *vint aussi au milieu d'eux* » (*Job* 1:6). Personne ne le chasse. **YHWH** lui demande d'où il vient. « *De parcourir l'**ʾèřèts*** », répond-il, et d'y circuler.
+@@ 2d20ee6d
+Puis il pose sa question. On lui parle d'un homme droit, qu'on dit sans pareil, et il objecte : « *Est-ce pour rien que ʾIyyōv craint **ʾĔlohīm** ?* » (*Job* 1:9). Autrement dit : il y gagne, enlève-lui ce qu'il a, et tu verras.
+@@ f4ece785
+Voilà ce que fait *ha-sātān* (הַשָּׂטָן). ==Il met en cause.== Et dans tout ce récit il ne fait rien sans qu'on le lui accorde.
+@@ c5e08ec2
+## Un mot commun avant d'être un nom
+@@ 7c2d0420
+*Sātān* veut dire ==adversaire==, celui qui se dresse en face. Le mot peut se dire de n'importe qui :
+@@ 1319cdcf
+- les chefs des Philistins ont peur que Dāwid devienne leur *sātān* au milieu du combat (*1 Samuel* 29:4) ;
+@@ 3e2a3c78
+- **YHWH** suscite à Shəlomoh un *sātān*, un homme d'ʾĔdōm nommé Hădad (*1 Rois* 11:14) ;
+@@ cc35358e
+- et le **malʾākh** de **YHWH** lui-même se poste sur le chemin de Bilʿām « *comme un* sātān », pour lui barrer la route (*Nombres* 22:22).
+@@ 7e9f1ed5
+Dans ce dernier cas, l'adversaire est ==envoyé par **YHWH**==. Être un *sātān*, c'est donc d'abord ==occuper une position== : se tenir en travers.
+@@ d1cc4e44
+## Ce que l'article change
+@@ 8fd2e31c
+Sur 27 emplois, 17 portent l'article : *ha-*, « le ». Ils sont tous dans deux textes, *Job* 1 et 2, et *Zacharie* 3.
+@@ 0235377a
+En hébreu comme en français, un nom propre ne prend pas d'article. *Ha-sātān*, c'est « ==l'==adversaire », comme on dirait le procureur ou le greffier. L'article prend un mot commun et le resserre sur quelqu'un de précis : celui qui tient ce rôle-là.
+@@ acede907
+*Zacharie* montre le rôle à l'œuvre. Le **kohén** Yəhōshuaʿ se tient devant le **malʾākh** de **YHWH**, et *ha-sātān* se tient à sa droite « *pour l'accuser* » (*lə-sitnō*, *Zacharie* 3:1). Un psaume place un *sātān* au même endroit, à la droite d'un homme (*Psaumes* 109:6). ==C'est la scène d'un jugement.==
+@@ 556de017
+## Quand le mot devient un nom
+@@ d1709b93
+Une fois, l'article disparaît. « *Sātān se dressa contre Yisřāʾél, et il poussa Dāwid à dénombrer Yisřāʾél* » (*1 Chroniques* 21:1). Les grammairiens y voient le moment où le titre est devenu un nom.
+@@ b535ab67
+Compare avec le récit plus ancien de la même affaire. Là, c'est « *la colère de **YHWH*** » qui pousse Dāwid à compter le peuple (*2 Samuel* 24:1). ==Les deux textes racontent le même acte, et ne mettent pas la même figure derrière.==
+@@ 387bc994
+## Ce que le texte hébreu ne dit pas
+@@ 6fd2c752
+Il ne raconte nulle part un dieu du mal qui disputerait le monde à **YHWH**. *Ha-sātān* de *Job* parle dans le conseil, et il a besoin d'une permission.
+@@ 5947bcc3
+Il ne dit pas non plus que le serpent du Jardin, c'était lui. *Genèse* 3 ne connaît que le *nāḥāsh*, le serpent. Le rapprochement se lit bien plus tard, en grec, dans l'*Apocalypse* 12:9 : « *le serpent ancien, celui qu'on appelle* Diabolos *et* ho Satanas ». Remarque que le grec garde l'article : ==*ho* Satanas==.
+@@ 3f3425b2
+*Diabolos*, « celui qui accuse », est le mot que la Septante avait choisi pour traduire *ha-sātān*. Il a donné « diable » en français. D'où l'image qui nous vient tout de suite, et qu'il faut mettre de côté pour entendre *Job*.
+@@ 1922e749
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 27 fois, dont 17 avec l'article, et le verbe *sātan* six fois.
+@@ 949a1dcd
+- [Wilhelm Gesenius et Emil Kautzsch, *Gesenius' Hebrew Grammar*, chapitre 126](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/126), paragraphe e : l'article qui resserre un mot commun sur un seul individu, avec *ha-sātān* pour exemple.
+@@ c04e5c79
+- [Wilhelm Gesenius et Emil Kautzsch, *Gesenius' Hebrew Grammar*, chapitre 125](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/125), paragraphe f : sans article, en *1 Chroniques* 21:1, le mot est devenu un nom propre.
+@@ 44f9c094
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שָׂטָן : « adversaire », et le classement des emplois.
+@@ fa81ad8a
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *diabolos* chaque fois que l'alignement donne un mot, treize fois. Il est automatique ; on s'y fie pour un compte d'ensemble.
+@@@ fiche : ha-ʾArammiyyah-mere-de-Makhir
+@@ 5f8a0363
+(*ʾĂřammī* / אֲרַמִּי) veut dire « du peuple d'ʾĂřām ». Pour une femme, on dit *ʾĂřammiyyāh*. La Bible ne donne pas le nom propre de celle-ci.
+@@ c28e8481
+## Une étrangère à l'origine d'une tribu
+@@ 1e89fa0c
+[[Menashsheh-fils-de-Yosef|Mənashshèh]] est le fils aîné de Yōséf. Il a une concubine, une épouse de second rang. Elle vient d'ʾĂřām, au septentrion.
+@@ fe45575a
+Elle met au monde [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]], puis « *Mākhīř, père de Gilʿād* » (*1 Chroniques* 7:14). ==Les gens de Gilʿād descendent donc d'une étrangère dont on ignore le nom.== C'est à Mākhīř que Moshèh donne cette région, de l'autre côté du Yařdén (*Nombres* 32:40).
+@@@ fiche : halakh
+@@ b1cd5a13
+*Hālakh* (הָלַךְ), c'est ==marcher, aller==. Le verbe revient plus de 1500 fois. On y trouve les bergers, les armées, les fuyards, et le départ d'[[ʾAvram|ʾAvřām]] : « *Va vers toi-même, de ta terre* » (*lèkh-ləkhā mé-ʾařtsəkhā* / לֶךְ־לְךָ מֵאַרְצְךָ), Genèse 12:1.
+@@ d0387896
+## Se promener, aller et venir
+@@ 2a88bce7
+L'hébreu peut plier ce verbe d'une autre façon : *hithhallékh* (הִתְהַלֵּךְ). Le sens change un peu. On ne va plus d'un point à un autre, ==on va et vient, on se promène, on vit là==. Cette forme paraît 64 fois.
+@@ bb1706c1
+- **YHWH** **ʾĔlohīm** se promène dans le Jardin, au souffle du jour (*mithhallékh ba-gān* / מִתְהַלֵּךְ בַּגָּן), Genèse 3:8.
+@@ b0d048b4
+- [[ʾAvram|ʾAvřām]] reçoit l'ordre de parcourir le pays en long et en large, parce qu'il sera à lui (Genèse 13:17).
+@@ 59411fbc
+- **Ha-sātān** revient « *de rôder sur l'**ʾèřèts** et de s'y promener* » (Job 1:7).
+@@ 70f476e3
+- **YHWH** va et vient au milieu du camp, et c'est pourquoi le camp doit rester propre (Deutéronome 23:15 (23:14)).
+@@ edcc9257
+## Marcher avec ʾĔlohīm
+@@ ae8ea1d9
+Deux hommes seulement sont dits *hithhallékh* avec **ʾĔlohīm** : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (Genèse 5:22 et 5:24) et [[Noaḥ]] (Genèse 6:9).
+@@ a54f8e52
+La phrase ne dit pas qu'ils sont allés le trouver. Elle dit qu'ils ont vécu à ses côtés, un jour après l'autre, comme on marche avec un ami. Pour Ḥănōkh, le texte compte trois cents ans.
+@@ dc29750c
+Sa vie se termine autrement que celle des autres. Dans cette liste, chaque notice finit par le même mot, *wa-yāmoth*, « et il mourut ». Pour lui on lit : « *et il ne fut plus là, car* **ʾĔlohīm** *l'avait pris* » (*wə-ʾénènnū kī lāqaḥ ʾothō ʾĔlohīm* / וְאֵינֶנּוּ כִּי לָקַח אֹתוֹ אֱלֹהִים), Genèse 5:24. ==Le texte n'explique pas ce qui s'est passé.==
+@@ 007e00d7
+## Marcher devant
+@@ e5a2fb1f
+[[ʾAvram|ʾAvřām]], lui, entend une phrase voisine : « *Marche devant moi, et sois entier* » (*hithhallékh ləfānay wè-hyéh thāmīm* / הִתְהַלֵּךְ לְפָנַי וֶהְיֵה תָמִים), Genèse 17:1. C'est la même marche de tous les jours, et cette fois sous le regard de **YHWH**.
+@@ 8ed3be2b
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les emplois du verbe et les 64 *hithhallékh* y sont comptés un par un.
+@@ 98e26bbb
+- [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/54), éditée par Kautzsch et traduite par Cowley, paragraphe 54, lettre *f* : *hithhallékh* veut dire se promener, aller et venir pour soi (en latin *ambulare*).
+@@ 961a699e
+halakh · wa-yelekh · hithallekh · lekh · lekh-lekha · holekh · wa-yithallekh · halokh · Hithhallékh · wa-yithhallékh
+@@@ fiche : hayah
+@@ 3e9d1976
+**ʾĔlohīm** prend de la poussière du sol, en façonne l'**ʾādām**, et souffle dans ses narines. « *Et l'**ʾādām** devint une* **nèfèsh** *vivante* » (*wa-yəhī hā-ʾādām lə-nèfèsh ḥayyāh* / וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה), Genèse 2:7.
+@@ 5bac5582
+Le verbe est *hāyāh* (הָיָה). On le traduit souvent par « être ». ==Il dit d'abord arriver, advenir, devenir.== C'est l'un des verbes les plus fréquents de la Bible hébraïque : 3560 emplois. Seul « dire » revient plus souvent.
+@@ 5bd4fe58
+## Pourquoi « être » ne suffit pas
+@@ 76bbb50f
+L'hébreu n'a pas besoin de verbe pour dire « est ». Il pose les mots côte à côte : *ʿāfāř ʾattāh* (עָפָר אַתָּה), « poussière, toi » (Genèse 3:19).
+@@ 5d1df236
+Quand *hāyāh* paraît, il apporte donc autre chose. Souvent, c'est ==un changement==. Suivi de la petite préposition *lə-*, il veut dire « devenir ». Au Jardin, l'**ʾīsh** et l'**ʾishshāh** « *deviennent un* **bāsār** **ʾèḥād** » (*wə-hāyū lə-vāsāř ʾèḥād* / וְהָיוּ לְבָשָׂר אֶחָד), Genèse 2:24.
+@@ a81e0fbf
+Parfois, c'est seulement ==un moment du passé==. « *L'**ʾèřèts** était* thohū wā-vohū » (*hāyəthāh* / הָיְתָה), Genèse 1:2 : le verbe dit seulement comment étaient les choses. De même pour le serpent, qui « *était* » plus rusé que les autres bêtes (Genèse 3:1). Ici, « être » est une bonne traduction.
+@@ abeeb99b
+## « Et il advint »
+@@ 8e22a86d
+Une forme de ce verbe revient 782 fois : *wa-yəhī* (וַיְהִי), « et il advint ». Un conteur l'emploie pour ouvrir une scène ou faire avancer le temps. « Et il advint, après ces choses… » On tourne la page.
+@@ e2020acc
+Le premier récit de la Bible hébraïque avance à son rythme.
+@@ a8fe3abc
+- « *Que la lumière advienne !* » (*yəhī ʾōř* / יְהִי אוֹר), et la lumière advint (Genèse 1:3).
+@@ d4dad177
+- « *Et il en fut ainsi* » (*wa-yəhī khén* / וַיְהִי כֵן), Genèse 1:7.
+@@ 9f9a7124
+- « *Il y eut un soir, il y eut un matin* » (*wa-yəhī ʿèřèv wa-yəhī voqèř* / וַיְהִי עֶרֶב וַיְהִי בֹקֶר), Genèse 1:5.
+@@ 5ea6dff8
+Chaque fois, quelque chose n'était pas là, et le voici.
+@@ 028a09e5
+## Au buisson
+@@ 0b955a31
+Moshèh demande quel nom donner à celui qui l'envoie. La réponse est faite de ce verbe, à la première personne : « *ʾÈhyèh ʾăshèř ʾèhyèh* » (אֶהְיֶה אֲשֶׁר אֶהְיֶה), Exode 3:14. On peut traduire « je suis qui je suis », ou « je serai qui je serai ». L'hébreu permet les deux.
+@@ ed595ff1
+Au verset suivant vient le Nom, **YHWH**, dont le son rappelle le verbe. ==Le texte lui-même rapproche les deux.== Sur l'origine du Nom, les savants discutent encore.
+@@ f49f2182
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 3560 emplois et les 782 *wa-yəhī* y sont comptés un par un.
+@@ b02806dd
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée הָיָה : arriver, se produire, devenir, être.
+@@ a8ddd5be
+- [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/141), éditée par Kautzsch et traduite par Cowley, paragraphe 141, lettres *g* et *i* : *hāyāh* garde souvent toute sa force, devenir, advenir, mais en Genèse 1:2 et 3:1 il ne fait que situer un état dans le passé, et il approche parfois du simple « être ».
+@@ 517a9edf
+wa-yehi · wa-yehi-khen · wa-yehi ʾor · yehi · we-ha-ʾaretz haytah · bi-heyotam ba-sadeh · ger yihyeh · hayo yihyeh · we-hyeh berakhah · wa-yehi boneh · we-hayah kha-tsaddiq ka-rashaʿ · wa-yehi ha-shemesh baʾah wa-ʿalatah · ʾaḥarei veloti hayetah-li ʿednah · heḥel li-hyot gibbor · bi-hyōthām ba-sādèh · ʾaḥăřé vəlothī hāyəthāh-lī ʿèdnāh
+@@@ fiche : hinneh
+@@ 128c2a75
+Trois hommes sont assis sous un arbre, devant une tente. Ils ont mangé. Ils demandent : « *Où est* [[Sarah|Sāřāh]], *ta* **ʾishshāh** ? »
+@@ 3f63331c
+[[ʾAvraham|ʾAvřāhām]] répond en deux mots : *hinnéh vā-ʾohèl* (הִנֵּה בָאֹהֶל), Genèse 18:9. « Voici, dans la tente. » Il n'y a ni verbe ni sujet. ==*Hinnéh* est un doigt tendu.== Et derrière la toile, [[Sarah|Sāřāh]] écoute.
+@@ cf255f08
+Le mot paraît 842 fois. On le traduit par « voici » ou « voilà ».
+@@ 580b3b3b
+## Voir par les yeux d'un autre
+@@ ce64a27b
+Les conteurs en tirent un effet très simple et très beau. Quelqu'un lève les yeux, et au lieu de dire ce qu'il voit, le récit nous le montre : *wə-hinnéh* (וְהִנֵּה), « et voici ».
+@@ 12db3e8f
+- La colombe revient le soir vers [[Noaḥ]], « *et voici, une feuille d'olivier arrachée dans son bec* » (Genèse 8:11).
+@@ b76894d4
+- [[Noaḥ]] ôte la couverture de la *tévāh* et regarde, « *et voici, la face du sol avait séché* » (Genèse 8:13).
+@@ 4c6ae289
+- [[ʾAvraham|ʾAvřāhām]] lève les yeux, « *et voici, trois hommes debout près de lui* » (Genèse 18:2).
+@@ c4c7a5ee
+- Un matin, il regarde vers [[Sedom|Sədom]], « *et voici, la fumée du pays montait comme la fumée d'une fournaise* » (Genèse 19:28).
+@@ c93818ee
+==Nous découvrons la chose au même instant que lui.==
+@@ a4966ff8
+La première page de la Bible hébraïque se ferme de cette façon. « **ʾĔlohīm** *vit tout ce qu'il avait fait, et voici : c'était* **tōv məʾod** » (*wə-hinnéh tōv məʾod* / וְהִנֵּה טוֹב מְאֹד), Genèse 1:31. Le lecteur est invité à regarder avec lui.
+@@ 7e9e679e
+## Annoncer ce qu'on va faire
+@@ deb40398
+Celui qui parle peut aussi tendre le doigt vers ce qu'il fait. « *Voici, je vous donne toute herbe qui porte semence* » (Genèse 1:29).
+@@ 832b2138
+Suivi d'un verbe au participe, *hinnéh* annonce ce qui est sur le point d'arriver. « *Et moi, me voici : je fais venir le* **mabbūl** » (*wa-ʾănī hinənī mévīʾ ʾèth ha-mabbūl* / וַאֲנִי הִנְנִי מֵבִיא אֶת הַמַּבּוּל), Genèse 6:17. L'événement n'est pas encore là, et il est déjà certain.
+@@ 9605bf52
+Au bord d'une source du désert, le **malʾakh** montre à [[Hagar|Hāgāř]] ce qu'elle porte : « *Te voici enceinte, et tu enfanteras un fils* » (*hinnākh hāřāh* / הִנָּךְ הָרָה), Genèse 16:11.
+@@ b118be46
+## Me voici
+@@ c6e85dc2
+*Hinnénī* (הִנֵּנִי), « me voici », est la réponse de celui qu'on appelle par son nom. Il ne donne pas sa position. Il dit : je t'écoute.
+@@ 49729320
+- [[ʾAvraham|ʾAvřāhām]] le dit trois fois le jour de la ligature : à **ʾĔlohīm**, à son fils, puis au **malʾakh** (Genèse 22:1, 22:7 et 22:11).
+@@ da56d2fb
+- Moshèh le dit devant le buisson qui brûle (Exode 3:4).
+@@ 3b036427
+- Le petit Shəmūʾél le dit dans la nuit, et court vers la mauvaise personne (1 Samuel 3:4-5).
+@@ 25c89734
+- Yəshaʿyāhū le dit quand on cherche un envoyé : « *Me voici, envoie-moi* » (Ésaïe 6:8).
+@@ 657c83ea
+Et un jour, la réponse vient de l'autre côté. « *Tu appelleras, et* **YHWH** *répondra. Tu crieras, et il dira : me voici* » (Ésaïe 58:9). ==Le mot de l'homme qui écoute devient celui de **YHWH**.==
+@@ 5bbc0754
+## Avec *nāʾ*
+@@ e414b4c1
+*Hinnéh* est suivi 26 fois de la petite particule *nāʾ*, qui adoucit et qui prie. C'est ainsi qu'[[ʾAvraham|ʾAvřāhām]] ose discuter : « *Voici donc, j'ai osé parler à* **ʾĂdonāy**, *moi qui suis poussière et cendre* » (*hinnéh nāʾ hōʾaltī* / הִנֵּה נָא הוֹאַלְתִּי), Genèse 18:27.
+@@ 2a799291
+L'hébreu possède un second mot pour « voici », plus court et plus rare : *hén* (הֵן). [[ʾAvram|ʾAvřām]] emploie les deux dans la même plainte (Genèse 15:3).
+@@ f0ab631c
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 842 emplois et les 26 *hinnéh nāʾ* y sont comptés un par un.
+@@ 1f6c4911
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée הִנֵּה : le mot montre une personne ou une chose, vérité nouvelle ou nouvellement reconnue ; *hinnénī* répond à un appel et dit qu'on est prêt à écouter ou à obéir. L'entrée le compare à l'arabe *ʾinna*.
+@@ 4fd40f8f
+- [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/116), éditée par Kautzsch et traduite par Cowley, paragraphe 116, lettre *p* : *hinnéh* suivi d'un participe annonce un fait tout proche et certain, avec Genèse 6:17 parmi les exemples.
+@@ 057d5163
+hinneh · we-hinneh · hinneh naʾ · hineni · hinnakh

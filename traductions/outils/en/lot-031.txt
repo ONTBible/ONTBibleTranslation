@@ -1,0 +1,1232 @@
+@@ 3021bf78
+*HOO* — a single syllable.
+@@ 0e147361
+## He, she
+@@ 0f5bb366
+*Hūʾ* (הוּא) means “he”, *hīʾ* (הִיא) “she”. They are tiny words, and they come back more than 1800 times. With the article, they point: *ba-laylāh ha-hūʾ*, “that night”.
+@@ 5da85ed0
+Their most surprising use comes from something Hebrew does not say.
+@@ 47500aca
+## A sentence without “is”
+@@ 11e8ccd1
+To say “he is wise”, Hebrew needs no verb at all. It sets the two words side by side, and the sentence is complete. “*You are dust*” is said in two words: *ʿāfāř ʾattāh* (עָפָר אַתָּה), “dust, you” (Genèse 3:19).
+@@ 35af795f
+*Hūʾ* often comes to take its place in these sentences. It picks up the one being spoken of and puts him in the light.
+@@ a989beb2
+On Mount Kařmèl, fire falls from the sky, and all the people shout twice: “**YHWH**, *he is* **ʾĔlohīm**!” (*YHWH hūʾ hā-ʾĔlohīm* / יְהוָה הוּא הָאֱלֹהִים), 1 Rois 18:39. Take away *hūʾ*: the sentence is still correct, but it no longer settles anything. ==With it, we hear: it is he, and no other.==
+@@ 05e86804
+## The old names of a valley
+@@ 15746b51
+Genèse 14 tells of a war between kings, in places that readers already no longer recognized. So the text stops and helps them, each time with this little word.
+@@ a898e83c
+- Bèlaʿ: *hīʾ* Tsoʿař (Genèse 14:2 and 14:8).
+@@ e53f7c27
+- The valley of the Siddīm: *hūʾ* the sea of Salt (14:3).
+@@ 19cd4f1b
+- ʿÉn Mishpāt: *hīʾ* Qādésh (14:7).
+@@ 9518ed49
+- The valley of Shāwéh: *hūʾ* the valley of the King (14:17).
+@@ b4b58845
+“Bèlaʿ, that is Tsoʿař.” The old name is kept, and the reader knows where he is. Some commentators think that these details were added later to an ancient story, for people who had lost the names.
+@@ 573c854a
+## “He is the one who…”
+@@ 7a35b96d
+The word also serves to point to someone through whom a thing began.
+@@ c95afa6e
+[[Yaval|Yāvāl]], “*he is the one who was the father of those who live in tents with a herd*” (*hūʾ hāyāh ʾăvī* / הוּא הָיָה אֲבִי), Genèse 4:20. In the next verse, his brother [[Youval|Yūvāl]] is the father of those who play the lyre and the flute.
+@@ ce0fa35c
+[[Nimrod|Nimřod]], “*he is the one who began to be* **gibbōř** *on the **ʾèřèts***” (*hūʾ héḥél* / הוּא הֵחֵל), Genèse 10:8.
+@@ 5d591113
+At the end of the story of [[Lot|Lōt]], the child born in the cave is [[Moʾav|Mōʾāv]]: “*he is the father of* [[Moʾav|Mōʾāv]], *to this day*” (Genèse 19:37). A whole people fits inside that *hūʾ*.
+@@ 2ea6a1c5
+## One drawing for him and for her
+@@ 7dbcadb2
+Here is a curiosity that can be seen only by opening the Hebrew text. In the Torah, “she” is almost always written with the letters of “he”: הוא. The Leningrad Codex writes it this way 191 times, and only 18 times with the expected letter, היא. Everywhere else in the Hebrew Bible, it is the reverse: 275 times היא, and only once הוא.
+@@ 8ac3119a
+The scholars who added the vowels, centuries later, noted that it had to be read *hīʾ*. In Genèse 14, the same sentence, “Bèlaʿ, that is Tsoʿař”, is written one way in verse 2 and the other way in verse 8.
+@@ 5f815fcd
+Why? We do not really know. It is supposed that people first wrote הא for both, as in the inscriptions of the Phoenician and Moabite neighbors, and that a copyist filled out this word everywhere in the same way.
+@@ 665241ec
+*ʾAttāh*, “you”, which also makes sentences without a verb.
+@@ 7380eb60
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The two spellings of the feminine are counted there one by one, in the Torah and outside it. The count changes a little from one manuscript and one edition to another: Gesenius's grammar gives only eleven היא in the Torah.
+@@ 21525f0f
+- [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/32), edited by Kautzsch and translated by Cowley, section 32, letter *l*, for the spelling הוא and the explanation by an older הא; the idea of a very ancient form common to both genders is rejected there.
+@@ 2d6c4143
+- [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/141), edited by Kautzsch and translated by Cowley, section 141, letters *f* to *h*, for the sentence without a verb and for the pronoun that picks up the subject and strengthens it.
+@@ dbcd0d2b
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under הוּא, for the Phoenician inscriptions and the Mesha stele.
+@@ 02f163b7
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic01skin), 1910, page 256, on the geographical details in Genèse 14.
+@@ c9fd452d
+huʾ · we-huʾ · hiʾ · ha-huʾ · ha-hiʾ
+@@ 8efd9655
+## A finished house
+@@ 11483dc2
+The seventh day opens with this verb: the **shāmayim** and the **ʾèřèts** were **kālāh**, “*with all their army*” (Genèse 2:1). English says “were finished”, and we hear the end of a job. Hebrew looks first at the thing: it is complete, nothing is missing from it any more.
+@@ 8c84b802
+Think of a building site. Work can stop because night is falling; it can also stop because the house is finished. Here, it is the house that is finished. The domains have their inhabitants, and *all their army* speaks of a troop drawn up in order, each one in his place.
+@@ 5b4315a2
+The next verse uses the verb again for **ʾĔlohīm**: he **kālāh** his work, then he ceases, *shāvath* (Genèse 2:2). The text does not speak of tiredness.
+@@ e04d8037
+## The same word in the tent of the desert
+@@ aac762bf
+Long afterward, another work comes to its end: the tent that the sons of Yisřāʾél built in the desert. Put the two sentences one under the other.
+@@ 32c8de6b
+- Genèse 2:2 — *wa-yəkhal ʾĔlohīm … məlaʾkhtō*, “*and* **ʾĔlohīm** **kālāh** *… his work*”.
+@@ 06189e9c
+- Exode 40:33 — *wa-yəkhal Moshèh ʾèth ha-məlāʾkhāh*, “*and* [[Mosheh|Moshèh]] **kālāh** *the work*”.
+@@ abe006cd
+It is the same verb and the same noun. And in the very next verse, the **kāvōd** of **YHWH** fills the dwelling.
+@@ 9b9b3f35
+A little earlier, [[Mosheh|Moshèh]] saw the whole work, “*and behold*”, and he blessed those who had made it (Exode 39:43). To see, then to bless: that is what **ʾĔlohīm** does at the end of the first page (Genèse 1:31 and 2:3). An ancient Jewish commentary, the *Midrash Tanḥuma*, already set these verses side by side. For it, the tent is worth the creation of the world. ==It is finished with the words of the world.==
+@@ 2206c183
+## The other side of the word
+@@ 81211037
+So far, everything is bright. But turn the word over, and here it is in the desert, with a mother and her child: “*the water in the skin was* **kālāh**” (Genèse 21:15). There is no more water. [[Hagar|Hāgāř]] lays the little one under a bush.
+@@ 71e5846b
+The same verb is found with a starving widow, in the time of [[ʾEliyyahu|ʾÉliyyāhū]]: the jar of flour “*will not be* **kālāh**” (1 Rois 17:14). And the same verb again when **YHWH**, in anger, says of his people: I will **kālāh** them (Exode 32:10). There, it has to be translated “wipe out”.
+@@ 82758607
+To complete, to use up, to destroy: English takes three verbs. Hebrew has only one, because it looks at only one thing, ==the end==. What is found at the end, a finished house or an empty waterskin, is for the sentence to say. That is why the word stays in Hebrew.
+@@ 0e45531f
+## The noun, and a neighboring word
+@@ e8242e17
+There is also a noun, *kālāh*, written the same way. It names the end that has been reached, and almost always a complete destruction. Yiřməyāhū denies it for his people: **YHWH** will make *kālāh* of all the **gōyim**, “*but of you, I will not make* kālāh” (Jérémie 30:11).
+@@ 37375a2b
+A word of the same family, *killāyōn*, speaks of wearing out and ruin: eyes that grow dim from waiting (Deutéronome 28:65), the end that has been decided (Ésaïe 10:22).
+@@ 57f3f001
+*shāvath*, the verb that follows on the seventh day. *məlāʾkhāh*, the work brought to its end. **kəlī** and **kālīl**, two words that look like it, and whose kinship is debated.
+@@ 9a8b11f4
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The verb appears in it 204 times and the noun 21 times. The verses set side by side are Genèse 1:31 to 2:3, Exode 39:43 and 40:33.
+@@ 8408bf24
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כָּלָה: for the verb, “to be complete, at an end, finished, accomplished, spent”, then, in the intensive form, “to finish” and “to destroy”; for the noun, “completion, complete destruction”.
+@@ c071eeff
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under כלה: the same family in Ugaritic (“to come to an end”) and in Akkadian (*kalû*, “to cease”).
+@@ 80147f0b
+- [*Midrash Tanḥuma*, *Pəqūdé* 2](https://www.sefaria.org/Midrash_Tanchuma,_Pekudei.2): the tent is compared there to the creation, day after day, verse against verse.
+@@ e332302c
+## The offering no one eats
+@@ d140f263
+You are near the *mizbéaḥ*, the altar, and an offering of flour is brought. Usually, the **kohén** burns a handful of it, and the rest is eaten. That is what the **kohănīm** live on.
+@@ 07bb6cbd
+Today, it is a **kohén** who is offering for himself, and the rule changes: “*it shall be burned* **kālīl**”. The next verse closes the door: “*every offering of a* **kohén** *shall be* **kālīl**; *it shall not be eaten*” (Lévitique 6:15-16 (6:22-23)).
+@@ 8b615734
+There is nothing left over. Nothing comes back to the one who gave. The flour goes up whole, and it does not come down again.
+@@ 2f5a5173
+## Whole, with nothing left over
+@@ e18dc6ae
+That is the word. **Kālīl** (*kālīl* / כָּלִיל) does not say “a lot”; it says ==all==.
+@@ fbd98d6c
+It goes with the **ʿolāh**, the offering that goes up. Shəmūʾél takes a suckling lamb and makes it go up as **ʿolāh** **kālīl** for **YHWH** (1 Samuel 7:9). The blessing of Léwī names it beside the incense (Deutéronome 33:10), and a psalm puts the two words side by side, “**ʿolāh** *and* **kālīl**” (Psaume 51:21 (51:19)).
+@@ 6347ca61
+It is also used for cloth. The robe of the high **kohén** is **kālīl** of violet blue (Exode 28:31): no other color enters into it. So is the cloth that covers the ark on the journey (Nombres 4:6).
+@@ f1fdbd5e
+## Whole beauty
+@@ a322ec2e
+Three texts speak of a **kālīl** beauty, and all three end badly.
+@@ 3682e694
+- Yəřūshālayim had a **shém** among the **gōyim** for her beauty, “*for it was* **kālīl**” (Ézéchiel 16:14). The rest of the chapter tells of her fall.
+@@ f9ddf120
+- Tsoř, the great port, boasts of a beauty without flaw (Ézéchiel 27:3), and a lament is sung over its king with the same word (Ézéchiel 28:12).
+@@ 32dfe762
+- Then Yəřūshālayim is in ruins. Those who pass by whistle and ask: “*is this the city that was called* **kālīl** *in beauty?*” (Lamentations 2:15).
+@@ 7301be6d
+## The city that goes up in smoke
+@@ 3996dfd9
+The word can be frightening. For a town that has gone over to other gods, the law orders that it be burned with all its plunder, “**kālīl** *for* **YHWH**” (Deutéronome 13:17 (13:16)). It is the word of the offering, applied to a town.
+@@ 2ae56a4c
+The book of Judges shows the thing: the men of Binyāmin turn around, “*and behold, the* **kālīl** *of the city was going up toward the* **shāmayim**” (Juges 20:40). It is usually understood this way: the whole city was going up in smoke.
+@@ 41859087
+So the word does not say whether one is offering or destroying. It says only that nothing is left.
+@@ 624f3407
+## Its family
+@@ a2f58d77
+**Kālīl** comes from a root that means “to be complete”, the root of *kol*, “all”. It is very much like the root of **kālāh**, to bring to its end, and the dictionaries say they are close; but they are two roots.
+@@ aae638c0
+The neighbors to the north had the same word. At Marseille and at Carthage, tariffs carved in stone set the price of sacrifices in Phoenician, and one of these sacrifices is called *kll*.
+@@ bbedfdaa
+## What not to read into it
+@@ 2241af82
+**Kālīl** says nothing about the goodness of the one who offers. An offering that people eat from is no less good; it has another purpose, to feed the **kohănīm**. The one that is **kālīl** is simply without return.
+@@ 61267414
+**ʿolāh**, the offering that goes up. **kohén**, the one who presents it. **kālāh**, the neighboring root. *kol*, “all”, of the same family.
+@@ 34f17710
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 15 times, and the places cited here cover most of them.
+@@ e0fcd5b4
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כָּלִיל: “entire, whole; whole offering”, under the root כלל, with the Phoenician tariffs of Marseille and Carthage.
+@@ 9709622d
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under כָּלִיל: the root כלל, “to complete”; he says it is related to that of **kālāh**.
+@@ f1417e3a
+kalil · kelil · kelilat · we-khalil · u-khelil
+@@ 6c802172
+## The edge of the cloak
+@@ 9e4bcf77
+One night, on a threshing floor, a man wakes up: someone is lying at his feet. “*Who are you?*” A woman's voice answers: “*I am Řūth, your servant. Spread your* kānāf *over your servant, for you are a relative who redeems*” (Ruth 3:9).
+@@ fe36023b
+*Kānāf* (כָּנָף) is the wing of a bird. It is also the flap of a garment, the edge that hangs over and can be folded over someone. Řūth is asking for marriage. **YHWH** uses the same image for Yəřūshālayim: “*I spread my* kānāf *over you […] and I entered into* **bəřīth** *with you*” (Ézéchiel 16:8).
+@@ 04665fd2
+Now Boʿaz had said to her, one chapter earlier: may **YHWH** reward you, he “*under whose* kənāfayim *you have come to take shelter*” (Ruth 2:12). She gives him back his word. The wing he wished for her, she asks him for it.
+@@ f2cb048c
+## The wing that carries and covers
+@@ e0c6a27c
+“*I carried you on* kanfé *of eagles*”, says **YHWH** after the departure from Egypt (Exode 19:4). And the psalms seek refuge in the shadow of his *kənāfayim* (Psaume 17:8; 57:2 (57:1)). It is the image of the little one under the bird.
+@@ fe46eadd
+The beings from above have them too, and the number changes from one vision to another.
+@@ b252cda9
+- The **kəřuvīm** of the ark spread their wings and cover the lid (Exode 25:20).
+@@ 3a99cb11
+- The *səřāfīm* have six: two to hide their face, two to hide their feet, two to fly (Ésaïe 6:2).
+@@ bc50f978
+- The living beings that Yəḥèzqéʾl sees have four (Ézéchiel 1:6).
+@@ 7abd865b
+## The edge that is held, the edge that is cut
+@@ d981a362
+The flap of the cloak speaks for the one who wears it. Follow this thread through the story of the first kings.
+@@ 317b4a6b
+Shāʾūl grabs the *kānāf* of Shəmūʾél's cloak, and it tears. “**YHWH** *has torn the kingship of Yisřāʾél from you today*” (1 Samuel 15:27-28). Later, in a cave, Dāwid silently cuts off the *kānāf* of Shāʾūl's cloak, then shows it to him from a distance: I could have killed you (1 Samuel 24:5 (24:4) and 24:12 (24:4 and 24:11)).
+@@ 2459344b
+And ten men of all languages will one day take hold of the *kānāf* of a man of Yəhūdāh: “*we will go with you*” (Zacharie 8:23).
+@@ c7dce8da
+In Babylonia, the edge of the garment even had a role before witnesses. Tying two edges together could express an agreement; cutting a wife's expressed divorce. The Bible does not describe this law, but its gestures resemble it.
+@@ 8f12b311
+## The four edges of the earth
+@@ 8bb3eebe
+The **ʾèřèts** too has its *kanfōth*, and there are four of them: it is from there that **YHWH** gathers those who are scattered (Ésaïe 11:12). One book gives an even more vivid image: the dawn grasps the earth by its *kanfōth*, as you take a tablecloth by the corners, and shakes it (Job 38:13).
+@@ c755f8d8
+The wing, the flap, the corner: each time, ==what stretches to the edge==.
+@@ 5260859e
+*ʿōf*, what flies. **kəřūv**, the guardian with outspread wings. **bəřīth**, the commitment that the gesture of the cloak accompanies in Yəḥèzqéʾl.
+@@ a35b51bd
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כָּנָף: “wing, extremity”, the flap of a garment, the four edges of the earth; and an Aramaic inscription from Zinjirli in which a man takes hold of the edge of his lord's cloak.
+@@ 718804ae
+- [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume S, under *sissiktu*, “fringe, edge of a garment”: the texts in which this edge is tied for an agreement and cut for a divorce, before witnesses.
+@@ 60a71f41
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under כָּנָף: the same word in Ugaritic, in Arabic and in Akkadian.
+@@ 62a2e6ef
+*Kāvash* (*kāvash* / כָּבַשׁ) says first of all ==to set one's foot on something==. From the same root comes *kèvèsh*, the golden footstool of Shəlomoh's throne (2 Chroniques 9:18). In Akkadian, *kabāsu* means to walk on something, to crush it, and from there to defeat an enemy.
+@@ 26839d7a
+==It is a strong word, and it must not be softened.== It appears fourteen times. One *kāvash* a country that is being taken, and peoples that have been beaten (2 Samuel 8:11).
+@@ 32ed787c
+One also *kāvash* people who are being made into slaves, and the prophets condemn it harshly (Jérémie 34:16). The king of Persia uses this verb to accuse Hāmān of forcing the queen (Esther 7:8).
+@@ 7678fb47
+## In the sentence of Genèse 1:28
+@@ e6744fcf
+> “*Be fruitful, become many, fill the **ʾèřèts**, and* kāvash *it.*”
+@@ 1deadb3f
+So the same verb is given to humankind for the **ʾèřèts**. It has sometimes been read as permission to take without counting. ==The verb alone does not forbid it; it is everything around it that does.==
+@@ 0662a71a
+The closest parallel is the entry into the promised land. When the land “*is* kāvash *before* **YHWH**”, the tribes can at last settle in it (Nombres 32:22; Josué 18:1). A land is taken in order to ==live in it==, to sow in it, and to leave it to one's children.
+@@ 6ae5471a
+## What sets a limit to it
+@@ 8e320d04
+The human being has just been made *tsèlèm* of **ʾĔlohīm**, his image set up on the earth (Genèse 1:27). He commands in the name of another. A steward who ruins the estate ==betrays the one who sent him==.
+@@ 11894671
+And the next sentence speaks of food: plants and fruit for humans, grass for the animals (Genèse 1:29-30). Each has a share on this earth, and none is taken from another.
+@@ 162ec682
+The second story describes the task with two other verbs. The man is placed in the Garden to ==serve== it and to ==keep== it, *ʿāvad* and *shāmař* (Genèse 2:15). These are the two verbs for the service of the Levites around the sanctuary (Nombres 3:7-8). ==The hand laid on the earth is the hand that keeps it.==
+@@ 1ab83f17
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. Of 14 uses, five have a country as their object, one has defeated peoples, and five have men or women reduced to slavery.
+@@ ae72b0c0
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כָּבַשׁ: “to subdue, to bring into bondage”.
+@@ 2fd1097d
+- [*The Assyrian Dictionary* of Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume K, from page 5, under *kabāsu*: to walk on, to trample, to crush, to defeat an enemy.
+@@ 68664a56
+- ==Klein==, *Etymological Dictionary*, under כבשׁ, compares the Hebrew word with this Akkadian *kabāsu*.
+@@ 3192861d
+Take a stone in your hand. Before its color, before its shape, you feel that it ==weighs==. In Hebrew, “heavy” is *kāvéd*. That is where ==kāvōd== comes from (*kāvōd* / כָּבוֹד).
+@@ d3530edc
+So the same root says very concrete things and very high things:
+@@ c216dae0
+- ʿÉlī, an old priest, falls from his seat and breaks his neck, “*for the man was old and heavy*” (1 Samuel 4:18).
+@@ 160214a0
+- [[ʾAvram|ʾAvřām]] was “*very heavy in livestock, in silver and in gold*” (Genèse 13:2): he was rich.
+@@ efea9ff1
+- “*You will tell my father of all my kāvōd in* [[Mitsrayim|Mitsřayim]]”, says Yōséf to his brothers (Genèse 45:13): all the weight I have here.
+@@ c829d64a
+==Kāvōd is what makes a person or a thing count.==
+@@ ae7945d6
+## Why “glory” is not enough
+@@ 5059f735
+Our word “glory” makes us think of fame, of what is said about someone. Kāvōd can include that. But it starts from somewhere else: ==from weight==. A man has kāvōd when he has to be taken into account.
+@@ 24253e74
+Its opposite shows this. *Qālal* means to be light, and its strong form, *qillél*, “to make light”, to treat someone as if he weighed nothing. It is one of the verbs we translate by “curse”. After the waters, **YHWH** promises not to “*make light*” the **ʾădāmāh** in this way again because of humankind (Genèse 8:21).
+@@ 124f6181
+## The Kāvōd of YHWH
+@@ 2c0d9ffa
+The same word is used for **YHWH**, and there, it can be ==seen==. At Sinai, it is “*like a devouring fire, at the top of the mountain*” (Exode 24:17). In the vision of Yəḥèzqéʾl, “*the earth was lit up with his **Kāvōd***” (Ézéchiel 43:2). Weight and brightness go together.
+@@ 2a1fec88
+[[Mosheh|Moshèh]] asks: “*let me see your **Kāvōd***”. **YHWH** half agrees. He puts him in a hollow of the rock and covers him with his hand while he passes by (Exode 33:18-22). ==It is too much for a human being.==
+@@ 1170ee4e
+## When there is no more room
+@@ d302fa78
+The Temple is finished. The **kohănīm** set down the ark in it and come out again. Then a cloud fills the house, “*and the **kohănīm** could not stand there to serve, because of the cloud, for the **Kāvōd** of **YHWH** filled the house of **YHWH***” (1 Rois 8:10-11).
+@@ 1a08dd62
+Moshèh had known the same thing in front of the tent: he could no longer go in (Exode 40:35). ==When it comes, it takes up all the room.==
+@@ 776f15b8
+## And human beings?
+@@ 2b12ee45
+“*You have made him a little less than **ʾĔlohīm**, and with kāvōd and splendor you crown him*” (Psaumes 8:6 (8:5)). In the whole universe that the psalm looks at, the human being seems tiny. ==He has been given weight.==
+@@ 4bec1362
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 200 times: 51 in Psalms, 38 in Isaiah, 19 in Ezekiel.
+@@ 1e5b66a4
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כָּבוֹד. They place it under the root “to be heavy”, and distinguish wealth, honor, splendor and the glory of God.
+@@ eceeea29
+- ==The Septuagint==, the ancient Greek translation, through the Hebrew-Greek alignment of the MACULA project. Out of 175 uses compared, it writes *doxa* 168 times. That is the word Latin translated by *gloria*. The alignment is automatic: we rely on it for an overall count, not for a single verse.
+@@ 824b994c
+kavod · kevodi
+@@ 50809bab
+*KAYN* — a single syllable.
+@@ 19c29702
+## “It is not done that way here”
+@@ 45e64f43
+Yaʿăqov has worked seven years to marry Řāḥél. On the morning after the wedding, he discovers that he has been given the older sister. He protests, and the father answers: “*It is not done* kén *in our place, to give the younger before the older*” (Genèse 29:26). So. In that way.
+@@ 55e13324
+*Kén* (כֵּן) says ==the manner==. It points to something already set down, a word, a gesture, a model, and it says: like that.
+@@ b6bcdaff
+## The six times in the first story
+@@ f7795e2c
+Genèse 1 places it six times, in a sentence of two words: *wa-yəhī khén*, “*and it was so*” (verses 7, 9, 11, 15, 24 and 30). **ʾĔlohīm** has just formulated. And the thing is there, in keeping with what was said.
+@@ 6efc1c45
+The ONT renders these two words by a whole sentence: “*and it came to be, and remained in keeping with what had been formulated*”. “It came to be” comes from the verb. “In keeping with” comes from *kén*. “Remained” is added by the ONT, to let us hear that the thing holds.
+@@ 1e373a19
+Take away *kén*, and what is left is “and it was”: something took place. Put it back, and the word and the fact match each other.
+@@ cdab637c
+Here it is written *khén*, with a softer sound, because the word before it ends in a vowel. It is the same word.
+@@ a2094306
+## The phrases it helps to build
+@@ 783c1b16
+- *ʿal kén*, “because of that”: “*that is why an* **ʾīsh** *leaves his father and his mother*” (Genèse 2:24).
+@@ a5c97c04
+- *lā-khén*, “that is why”: the **nəvīʾīm** often use it to pass from the reproach to the sentence.
+@@ 343a996a
+- *ʾaḥăřé khén*, “after that” (Genèse 15:14).
+@@ a7f85246
+## Almost “yes”
+@@ 4afa13a4
+Biblical Hebrew has no everyday word for “yes”. *Kén* sometimes comes close to it. A woman of [[Yeriḥo|Yəřīḥō]] is asked where the men are, and she answers “kén, *these men came to me*” (Josué 2:4). The dictionary of Brown, Driver and Briggs sees there another word of the same form, *kén*, “right, upright, exact”. It is the word of Yōséf's brothers when they defend themselves: “*we are* kénīm, *upright men*” (Genèse 42:11).
+@@ a7466800
+Perhaps it is this one too that is heard at the ford of the [[Yarden|Yařdén]]. Soldiers there make every fugitive say *shibbolèth*; one of them answers *sibbolèth*, “*and he could not manage to speak* kén” (Juges 12:6). He did not pronounce it right, and that cost him his life.
+@@ 948abebe
+Later, in Hebrew, *kén* became the everyday “yes”.
+@@ f5324b26
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. “So” appears in it more than seven hundred times, counting *ʿal kén*, *lā-khén* and *ʾaḥăřé khén*. The phrase *wa-yəhī khén* is counted in Genèse 1.
+@@ 6c37d358
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under the entries כֵּן: two distinct words, the adjective “right, upright, true”, with Josué 2:4 and Juges 12:6, and the adverb “so”.
+@@ 32d46aca
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under כֵּן: the adverb, its debated origin, and the meaning “yes” in later Hebrew.
+@@ b99ddb5c
+- [Gesenius, Kautzsch and Cowley, *Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/21), 1910, section 21: the consonant that softens after a vowel.
+@@ b2fd17ed
+ken · khen · ʾaḥarei-khen
+@@ b99325e8
+Forget the chubby children and their little wings. When the **ʾādām** is driven out of the Garden, **YHWH** **ʾĔlohīm** stations in the east ==the kəřuvīm== (*ha-kəřuvīm* / הַכְּרֻבִים), with “*the flame of the whirling sword, to guard the way to the tree of life*” (Genèse 3:24).
+@@ 99e16c54
+==They are guards.== A ==kəřūv== (*kəřūv* / כְּרוּב) stands where no one goes in any more.
+@@ 469a8757
+## Where we meet them
+@@ db777681
+Follow them through the text: they are almost always ==at the boundary== between the place of **YHWH** and ours.
+@@ 5a9db4e8
+- They are pictured on the veil of the Mishkān, the one that is not to be passed (Exode 26:31).
+@@ 83280db2
+- Two golden ==kəřuvīm== face each other above the ark. Their wings cover it. It is “*from between the two* kəřuvīm” that **YHWH** speaks to Moshèh (Exode 25:20-22).
+@@ cbf0d297
+- In the house built by Shəlomoh, two others, ten cubits high, touch the walls with their wings (1 Rois 6:23-27). Others were carved all around, among palm trees and flowers (1 Rois 6:29).
+@@ b5a6058d
+## A seat, and a chariot
+@@ 0adab520
+They do more than guard. It is said of **YHWH** that he “*sits on the* kəřuvīm” (1 Samuel 4:4). And when he comes down to help Dāwid, “*he mounted a* kəřūv *and flew*” (Psaumes 18:11 (18:10)).
+@@ 40ccb3aa
+To guard the threshold, to carry the one who is behind it: it is always ==to stand as close to him as can be==.
+@@ b7f3765a
+## What do they look like?
+@@ 80aa6b8d
+The text does not give the same figure everywhere. They have wings. On the walls of the house that Yəḥèzqéʾl sees, they have ==two faces== (Ézéchiel 41:18). In his great vision, they have ==four== (Ézéchiel 10:14), and it takes him time to understand what he is looking at: “*and I knew that they were* kəřuvīm” (Ézéchiel 10:20).
+@@ 96ac8f2f
+The neighboring peoples knew similar beings, made of several living creatures at once, and posted them at the gates of their temples.
+@@ a62da5f4
+We do not know for certain. The comparison most often accepted is with the Assyrian *kurību*: a statue of a guardian with a composite body. King Esarhaddon tells that he placed some at the entrance of the sanctuary of Assur, face to face.
+@@ 39d4168f
+*Kurību* comes from a verb that means to pray, to bless. So ==kəřūv== has sometimes been translated as “the one who intercedes”. Yet the Hebrew text never shows a ==kəřūv== praying for someone.
+@@ bee12272
+[[ʿEden|ʿÉdèn]] and [[gan|the Garden]], whose way they guard. **Malʾākh**, another category of beings, defined by being sent and not by guarding.
+@@ dcf5b347
+- ==The Hebrew text== of the Leningrad Codex, about 1008. The word appears in it 91 times, 31 of them in Yəḥèzqéʾl.
+@@ 8f952b65
+- [Alice Wood, “כְּרוּב”](https://sahd-online.com/words/krub/), *Semantics of Ancient Hebrew Database*, 2014, revised in 2026. She holds the origin to be uncertain, the link with *kurību* to be possible, and the guarding of consecrated space to be their first function.
+@@ 5269520f
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume K, page 559, under *kurību*: “figure of a protective spirit, with non-human features”. The inscriptions of Esarhaddon are cited there.
+@@ 5aa473a5
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כְּרוּב, for the classification of the uses.
+@@ 740f197a
+keruvim · kəřuvīm · kəřūv
+@@ cc8dc01e
+*KEE* — a single syllable.
+@@ 3379d644
+It sounds like the English “key”, and never means “key”.
+@@ 013e9c4d
+## One word, three main uses, and the text does not say which
+@@ 7883c939
+Here is what has to be understood.
+@@ 47cd2a8e
+*Kī* is neither vague nor many-sided in the way an English word can be. It
+@@ 4a69c455
+does ==only one thing==: it ==ties what follows to what comes before==. What
+@@ d6430c38
+it does not do is say ==in what way==. English, for its part, has to choose between *that*, *for* and *when* — three words, three
+@@ 19e5ee6c
+incompatible relations. Here are those three, the most common ones. There are others: *if*,
+@@ 7d0a2f5c
+*although*, or a simple sign that opens reported speech.
+@@ e8dc0fa3
+It is one of the most frequent words in the language: ==4,329 uses==. It looks like a little
+@@ cb8c4ecc
+word that points, “so”, and Akkadian has almost the same one, *kī*.
+@@ b76b0b73
+### The content — what has been observed
+@@ 9c1d0a31
+This is the use in the opening story, and it is at the heart of the formula that comes back on each day:
+@@ 69671196
+> “***ʾĔlohīm** examined the Light — and saw that it was **tōv**.*”
+@@ 40067e4e
+> “*wa-yařʾ **ʾĔlohīm** ʾèth hā-ʾōř kī tōv*”
+@@ 114b1798
+Look at how it works. The gaze falls first on ==one
+@@ 911b27d2
+thing== — the Light, marked by *ʾèth* —, then comes ==the finding==, in a
+@@ 6aaf7943
+second clause. ==*Kī* is the hinge between the two==, and that is
+@@ 4c34db92
+why the ONT renders the verse with two verbs and not with one.
+@@ d8ebbd51
+Take away *kī*, and what is left is a gaze without a verdict.
+@@ 47c66eb5
+### The cause — because
+@@ 3d5c9b96
+> “*kī ʿāsīthā zoʾth*” — “*because you have done this*”, says **YHWH** **ʾĔlohīm** to the
+@@ 90c84bd4
+> *nāḥāsh*.
+@@ b83b48af
+It is also the form by which the corpus ==ties a **shém** to its meaning==,
+@@ 0fef8db5
+and this deserves a place of its own. The **malʾakh** **YHWH** says to [[Hāgāř]]: you
+@@ 0e8abe0b
+will call him [[Yishmāʿéʾl]], “*kī shāmaʿ **YHWH** ʾèl ʿonyékh*” — “==*for* **YHWH**
+@@ 7755aab3
+*has heard*== *your affliction*” (*Genèse* 16:11). And the **ʾĀdām** names his **ʾishshāh**
+@@ d1ef51e8
+[[Ḥawwāh]], “*kī hīʾ hāyəthāh ʾém kol ḥāy*” — “*for she was the mother of all*
+@@ 4255310b
+*that lives*” (*Genèse* 3:20).
+@@ d7ed66fb
+In these verses, *kī* is not a logical connector: it is ==the seam
+@@ 2a6996a3
+between a name and what it carries==. A **shém** *carries*; *kī*
+@@ c0b8af5e
+is the word by which the text says what.
+@@ 545e63a3
+### Time — when
+@@ e58def7f
+> “*wa-yəhī kī héḥél hā-ʾādām lā-řov*” — “*and it came to be, when humankind began*
+@@ bde891e2
+> *to become many*”.
+@@ 091385be
+>
+@@ 72cecd19
+> “*kī thaʿăvod ʾèth hā-ʾădāmāh*” — “*when you work the ground*”, says **YHWH**
+@@ 7ada66d4
+> to [[Qayin]].
+@@ 05e1d032
+Same word, same spelling, and ==nothing in the Hebrew signals the change==.
+@@ 8493f5a8
+### When two readings hold
+@@ 57eb3eaf
+After the waters, **YHWH** promises not to strike at the **ʾădāmāh** again because of the **ʾādām**,
+@@ 8d2600fa
+“*kī what the **lév** of the **ʾādām** forms is **řaʿ** from his youth*” (*Genèse* 8:21). Is it
+@@ 5e2b4ea3
+==because== humankind is like this, and starting again would be of no use? Is it ==although== it
+@@ 53e02e7b
+is like this? Translations are divided: some say “for”, others “although”. The
+@@ d41f18a0
+little word itself does not choose.
+@@ 7e80be21
+## What this asks of the reader
+@@ 59a542fd
+It has to be said clearly, because it is the kind of thing people take for
+@@ 7a77c7df
+an ancient lack of precision.
+@@ cdbc09f7
+==It is not that *kī* is imprecise.== It is that Hebrew does not regard the
+@@ 9f853667
+relation between two clauses as a piece of information ==that has to be
+@@ ece7097d
+written==. It sets down the two clauses, it ties them, and the relation ==is read
+@@ 670adbb2
+in the situation==. English cannot do that. In translating, we choose — and, as with
+@@ c5ff24aa
+*ʾăshèř*, ==the choice is the translator's, not the text's==. Where two readings
+@@ 4ea5620f
+remain open, the ONT gives them back rather than deciding.
+@@ 0d894d12
+## Ki ʾim — the turnaround
+@@ b3d73234
+A combination worth knowing, for it reverses the meaning.
+@@ 820f2ef0
+*Bə-řéʾshīth* 15, when [[ʾAvřām]] protests that a man of his house is going to inherit,
+@@ f479d9d3
+the **Dāvāř** of **YHWH** answers:
+@@ d83d54d3
+> “*loʾ yīřāshəkhā zèh, kī ʾim ʾăshèř yétséʾ mi-méʿèkhā hūʾ yīřāshèkhā*”
+@@ 11fcdf1b
+> “*this one will not inherit from you — ==but rather== the one who will come out of your*
+@@ 8f739660
+> *own belly, he is the one who will inherit from you.*”
+@@ b2b875cd
+After a negation, *kī ʾim* no longer says “for if”: it says ==“but on the
+@@ 6ce11042
+contrary”==. The pair works as a block, and it is this pair that makes
+@@ ec8c9f02
+the promise swing from a servant to a son.
+@@ 9bd3fed7
+*ʾăshèř*, the other word that ties clauses — and which, for its part, never ties
+@@ a6a59a63
+to anything but a noun. *loʾ*, which *kī ʾim* follows. *hinnéh*, which opens a word spoken when
+@@ 3c3937ad
+*kī* ties it on.
+@@ 98f08240
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word is counted there 4,329 times.
+@@ 5e42e21c
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כִּי. They distinguish *that*, *for*, *when*, *if* and *although*, the sign that opens reported speech, and the pair *kī ʾim*.
+@@ 7efdb0bc
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under כִּי, for the old meaning “so” and for the Akkadian *kī*.
+@@ 11f5fb79
+- ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project. The Greek most often renders it by *hoti*, “that” or “because”, but also by “if”, “when” or “but”. It is automatic: we rely on it for an overall count, not for a single verse.
+@@ 1ea99aa2
+ki · ki ʾim · ki ʿal ken
+@@ a8cc1811
+## The potter and the spoiled object
+@@ 19ddd682
+Go into a potter's workshop. Yiřməyāhū has gone down there, and he is watching the two stones turn.
+@@ fe30bf80
+> “*And the* **kəlī** *he was making with the clay was spoiled in the potter's hand. And he began again, and he made of it another* **kəlī**, *as it was right in the potter's eyes to make it.*” (Jérémie 18:4)
+@@ 86d97566
+It is the same clay, in the same hands. The crushed lump was no longer a **kəlī**; the object that comes off the wheel is one. A **kəlī** (*kəlī* / כְּלִי) is ==a thing made to serve==.
+@@ c3c292f8
+## Much more than a vessel
+@@ 53c1a8b5
+It is often translated “vessel” or “utensil”. The word goes much further. Look at everything it names.
+@@ ab05a90e
+| what the text calls kəlī | where |
+@@ 4149284d
+| a hunter's weapons, his quiver and his bow | Genèse 27:3 |
+@@ 0f054794
+| jewels of silver and gold, given to a bride-to-be | Genèse 24:53 |
+@@ 8ca5c3c9
+| the sacks that are filled with grain | Genèse 42:25 |
+@@ 8074db17
+| a man's garment | Deutéronome 22:5 |
+@@ 7b2f8071
+| the cargo of a boat in the storm | Jonas 1:5 |
+@@ 855e08d9
+A bow contains nothing. Neither does a necklace. So the word does not always ask “what does it contain?”, it asks “==what is it for?==”. Two specialists who have reread all its uses propose, for English, simply the word “thing”.
+@@ 05cac816
+## A kəlī set apart
+@@ e0731783
+In the tent of the desert, the objects of the service are called *kəlé ha-qodèsh*, the **kélīm** of the **qodèsh** (Nombres 3:31). The verse explains at once why: they are the ones “*with which they serve*”. They are not set apart because they shine. They are set apart by their use.
+@@ c4b82aa1
+Yet the material does count, and the law deals with it. A **kəlī** of clay that has become impure is broken; a **kəlī** of wood is rinsed with water (Lévitique 15:12). And a **kəlī** left open, with no lid tied on, in the tent where someone has died, becomes impure (Nombres 19:15): what is open receives, even what was not wanted.
+@@ 70b3799d
+## When the kəlī is someone
+@@ 6704b230
+The word is also used to speak of people, and it is always an image. A rejected king is “*a* **kəlī** *that no one wants*” (Jérémie 22:28). A man forgotten by everyone says: “*I am like a lost* **kəlī**” (Psaume 31:13 (31:12)).
+@@ 3a70a174
+The *Bəřīth Ḥădāshāh* takes up the image in Greek, with the word *skeuos*. Shāʾūl of Tarsos is there “*a chosen* skeuos”, to carry a name before the peoples (Actes 9:15). And he himself writes: “*we have this treasure in* skeuos *of clay*” (2 Corinthiens 4:7).
+@@ bf7662de
+## A kəlī for hearing, a kəlī for seeing
+@@ 1daf3353
+The masters of the Talmud used the image for listening. Among humans, says Rabbi Zeira, “*an empty* **kəlī** *receives, a full* **kəlī** *does not receive*”. With God, it is the reverse: “*the full one receives, the empty one does not receive*” (*Berakhot* 40a). He draws it from the doubled verb of *Exodus*, *ʾim shāmōaʿ tishmaʿ*, “*if to listen, you listen*” (15:26). ==The one who has already listened can listen again.==
+@@ 10127651
+One story shows something close to this for the eyes. The servant of ʾĔlīshāʿ goes out in the morning and sees only the army surrounding the city. ʾĔlīshāʿ prays: “*open his eyes, and let him see*”. And the mountain is full of horses and chariots of fire (2 Rois 6:15-17). The story does not say that they have just arrived. ==What has changed is the eyes that look.== The word **kəlī** is not in this story, but the image is there: one receives according to what one is. It helps to understand the **ʿōlām**, what escapes the gaze.
+@@ c51a0d94
+No verse uses the word **kəlī** to say where the **Řūaḥ** of **YHWH** comes to rest. The image comes from the people compared to **kélīm**, and from the Talmud.
+@@ 160412c5
+==We do not know.== An old explanation draws it from **kālāh**, “to bring to its end”: the **kəlī** would be the finished object. Another draws it from a verb that means “to contain, to measure”. Neither has convinced everyone. The two words look alike; to say that they are related is to go further than what we know.
+@@ 1bd86b53
+**kālāh**, with which it has often been linked. **qodèsh**, the state of what is set apart. **ʿōlām**, what escapes the gaze. **ḥokhmāh**, the skill of the craftsman.
+@@ 96c83fd9
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 325 times. The only verse where it stands near the word **řūaḥ** is Osée 13:15, and that verse is about the east wind.
+@@ f907a36a
+- [Bob Becking and Paul Sanders, “*kelī* – vessel, tool, etc.”](https://sahd-online.com/words/kli/), *Semantics of Ancient Hebrew Database*, 2024: the root remains uncertain, no proposal has won agreement; in conclusion, the equivalents “*thing*”, “*Zeug*” and “*truc*”.
+@@ cbf0069e
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כְּלִי: “article, utensil, vessel”, with weapons, jewels, baggage; the word is placed there under **kālāh**.
+@@ 2535a8d8
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under כְּלִי: he prefers the verb כול, “to contain, to measure”, and cites the other explanation.
+@@ 0456a527
+- ==The Greek text== of the *Bəřīth Ḥădāshāh*, edition of the Society of Biblical Literature: *skeuos* in Actes 9:15 and 2 Corinthiens 4:7. ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project: *skeuos* renders **kəlī** 211 times out of 236.
+@@ 382bbfad
+- [Babylonian Talmud, *Berakhot* 40a](https://www.sefaria.org/Berakhot.40a): the empty **kəlī** and the full **kəlī**. The Talmud hesitates over the author of the saying, Rabbi Zeira or Rabbi Ḥinnena bar Pappa.
+@@ 7d8ff143
+Kəlī
+@@ eb2e877e
+A plague is spreading through the camp. People are falling. [[Mosheh|Moshèh]] tells his brother ʾAhăřon to take fire from the altar, and incense. ʾAhăřon ==runs== into the midst of the people. “*And he stood between the dead and the living, and the plague stopped*” (Nombres 17:11-13 (16:46-48)).
+@@ f12e41a5
+ʾAhăřon is a ==kohén== (*kohén* / כֹּהֵן), and this image says well what that is: ==someone who stands between==. Between the people and **YHWH**, between everyday life and what is set apart.
+@@ a2890551
+We say “priest”, and we see a man in front of an altar. The altar is indeed there. But look at the order of the words, when Moshèh blesses the tribe of Léwī:
+@@ 0ecc0ea4
+“*They teach your judgments to Yaʿăqov and your Tōřāh to Yisřāʾél; they put incense before you and the whole offering on your altar*” (Deutéronome 33:10).
+@@ c82642c6
+==Teaching comes first.== A **nāvīʾ** says it again: “*the lips of the kohén keep **daʿath**, and it is from his mouth that people seek the Tōřāh*” (Malachie 2:7). He teaches the people to separate what is set apart from what is ordinary (Lévitique 10:10-11). It is a work of **bīnāh**.
+@@ c652c493
+## The first one
+@@ 84ae6e4f
+The first kohén in the Bible is not from Yisřāʾél. [[ʾAvram|ʾAvřām]] is coming back from a battle. A king comes to meet him with bread and wine: [[Malki-tsedeq|Malkī-Tsèdèq]], king of Shālém, “*kohén of **ʾÉl ʿÈlyōn***” (Genèse 14:18). He blesses him, and he leaves the story.
+@@ 97ef93aa
+There is not yet any Temple, or law, or tribe of Léwī. ==The function is there before the institution.== Other peoples have their kohănīm too: Yōséf marries the daughter of the one in the city of ʾŌn (Genèse 41:45), and Moshèh's father-in-law is kohén of Midyān (Exode 3:1).
+@@ 1af164e2
+## To keep and to serve
+@@ bdd0fe82
+The kohănīm must ==keep== their charge and ==serve== (Nombres 18:7); so must the Levites, around the Dwelling (Nombres 3:7-8). Now these two verbs, *shāmař* and *ʿāvad*, are the ones the **ʾĀdām** receives in the Garden: “*to serve it and to keep it*” (Genèse 2:15).
+@@ b0aef61e
+The story does not say that the **ʾĀdām** was a kohén. The ONT notices the two verbs and reads the Garden as ==a first sanctuary==.
+@@ 6ae47229
+And at Sinai, the charge is widened to everyone: “*you shall be for me a kingdom of kohănīm*” (Exode 19:6).
+@@ 7eb75971
+We are not sure. It has been compared with a verb that means “==to stand upright==”: the kohén would be the one who stands in service. In Arabic, the related word, *kāhin*, means a diviner.
+@@ d43151b7
+The English “priest”, for its part, comes from a Greek word that means “elder”, *presbuteros*. It says nothing of what a kohén does.
+@@ 8a2174e3
+In the plural, the word is **kohănīm**. The *kohén gādōl*, “great kohén”, is the one who has the chief charge.
+@@ e691402b
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under כֹּהֵן, for the verb “to stand upright”, which he judges probable, and for the Arabic *kāhin*.
+@@ 5b740884
+- ==The Septuagint==, the ancient Greek translation, through the Hebrew-Greek alignment of the MACULA project. Out of 685 uses compared, it writes *hiereus*, “the one who deals with what is sacred”, 668 times. The alignment is automatic: we rely on it for an overall count, not for a single verse.
+@@ 35f118ab
+- [*Trésor de la langue française*, under “prêtre”](https://www.cnrtl.fr/etymologie/pr%C3%AAtre), for the origin of the French word, which comes from the same Greek word as “priest”.
+@@ d4e05ef7
+*KOHL* — a single syllable.
+@@ c9243c15
+The text often writes it כָּל, with the sign that usually marks an *a*: here this sign is said *o*.
+@@ 1bdeb924
+## A little word that is a noun
+@@ f798b485
+In English, “all” slips in before a noun and no one pays attention to it. In Hebrew, *kol* (כֹּל) is ==a real noun==. It means *the totality*, and it leans on the word that follows, as in “the herd of” or “the house of”:
+@@ 8ca2ee61
+- *kol hā-ʾāřèts*, the totality of the earth;
+@@ 52ea4216
+- *kol bāsāř*, the totality of **bāsāř**;
+@@ 4b15acd1
+- *kol yəmé ḥayyèkhā*, the totality of the days of your life.
+@@ 7eba265b
+It is one of the most frequent words in the Bible: more than 5,400 uses. ==Each time, it gathers.==
+@@ e52f3c03
+## All, or each
+@@ b11592f1
+The same word says “all” and “each”. In general, they can be told apart by what follows:
+@@ 7848ef45
+- if the noun is definite, *kol* means ==all==: *kol hā-ʾāřèts*, “all the earth”;
+@@ cec27350
+- if it is not, *kol* means ==each== or ==any==.
+@@ 27684995
+There remain cases where the two touch. *Kol bāsāř*, “all **bāsāř**”, means all living beings, and also each living being. The expression comes back ==thirteen times== between chapters 6 and 9 of Genesis. All **bāsāř** has become corrupt; all **bāsāř** is going to perish; the **Bəřīth** is set up with all **bāsāř**. ==Humans and animals are caught in the same word, from beginning to end.==
+@@ 0cc42f4b
+## All alone, at the end of a sentence
+@@ 48bf8945
+Most often, *kol* leans on another word. Sometimes, it stands alone. After the waters, **ʾĔlohīm** gives humankind something to eat, and the sentence ends this way: “*like the green grass, I give you all*” (Genèse 9:3).
+@@ ed04dbb8
+And the book of Qohèlèth opens with this word, with the article: *ha-kol hāvèl*, “*the all is vapor*” (Ecclésiaste 1:2).
+@@ 4e41cbc6
+## Saying “none”
+@@ 3f2f138d
+Hebrew often says “none” by negating *kol*. **ʾĔlohīm** promises: *loʾ yikkāřéth kol bāsāř*, word for word “*all **bāsāř** will not be cut off*”, that is, “*no **bāsāř** will be cut off any more by the waters of the **mabbūl***” (Genèse 9:11).
+@@ 3741f6ee
+The serpent plays on this turn of phrase. He asks: “*did **ʾĔlohīm** really say: you shall not eat of kol tree of the garden?*” (Genèse 3:1). Ordinarily, the phrase means “of any tree”. But it can also be heard as “not of all of them”, and then it would be almost true. ==The question is twisted from the start.== That is how the ONT hears it.
+@@ 1ced38c0
+## All that he had made
+@@ 147fd8ae
+*Kol ʾăshèř*, “all that”, gathers a whole work under a single gaze. The first page of the Bible ends there: “*and **ʾĔlohīm** examined all that he had made, and there it was: **tōv məʾod***” (Genèse 1:31).
+@@ 9e04ea41
+Until then, he was looking at one thing after another. ==It took this little word for them to become a world.==
+@@ 7498f081
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 5,412 times. The thirteen *kol bāsāř* of the story of the waters were counted in it.
+@@ bd43c831
+- [Wilhelm Gesenius and Emil Kautzsch, *Hebrew Grammar*, translated by Arthur Cowley, 1910](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/127._The_Noun_determined_by_a_following_Determinate_Genitive), chapter 127: *kol* is a noun, “the whole”; he explains when it means “all” and when it means “each”.
+@@ 2a1683f3
+- [The same grammar, chapter 152](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/152._Negative_Sentences): with a negation, it means “none”, and Genèse 3:1 is its example.
+@@ 3a84796b
+kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz · kol ʾasher
+@@ b9524ee3
+## Behind the flock
+@@ e3da8690
+ʿĀmōs speaks too loudly, and the **kohén** of [[Bet-ʾEl|Béth-ʾÉl]] orders him to go back home. He answers:
+@@ e359fdb4
+> “*I am not a* **nāvīʾ**, *I am not the son of a* **nāvīʾ**. *I am a herdsman and I tend sycamores. And* **YHWH** **lāqaḥ** *me from behind the flock, and* **YHWH** *said to me: go, speak as a* **nāvīʾ** *to my people Yisřāʾél.*” (Amos 7:14-15)
+@@ 50410791
+**Lāqaḥ** (לָקַח) is ==to take==. To reach out the hand, to seize, to lead away.
+@@ 729f77b6
+## An everyday verb
+@@ c486dfd3
+There is nothing solemn about the word. One **lāqaḥ** water, wood, a city. A man **lāqaḥ** an **ʾishshāh**: he gets married. Hebrew uses it nearly a thousand times.
+@@ 06297271
+And it is this verb, with nothing lofty about it, that is used when **YHWH** lays his hand on someone.
+@@ fa12bad3
+- The **ʾādām**, taken and set down in the garden (Genèse 2:15).
+@@ 86faf9d2
+- [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]: “*and he was no more, for* **ʾĔlohīm** *had* **lāqaḥ** *him*” (Genèse 5:24).
+@@ 46527873
+- Dāwid, “*taken from the pasture, from behind the flock*”, almost the words of ʿĀmōs (2 Samuel 7:8).
+@@ 78a31cb5
+- The sons of Léwī, taken from among their brothers for the service of the tent (Nombres 18:6).
+@@ 3fd06514
+- A whole people: “*I will* **lāqaḥ** *you for myself as a people*” (Exode 6:7).
+@@ 4bde51bc
+## Called, chosen, taken
+@@ 63df6338
+Hebrew also has a word for calling, *qāřāʾ*, and a word for choosing, *bāḥař*. It uses them, and sometimes beside ours: “*he chose Dāwid his servant, and he* **lāqaḥ** *him from the folds of the flock*” (Psaume 78:70).
+@@ d622021b
+The three do not say the same thing. One answers a call. One chooses among several. **Lāqaḥ** shows the action: a hand, and someone who is no longer where he was.
+@@ e2273bbe
+## And if one does not want to?
+@@ 8217c441
+Being taken does not prevent one from speaking. [[Mosheh|Moshèh]] argues for a long time, until he says: “*then send whomever you will*” (Exode 4:13). Yiřməyāhū protests that he is too young (Jérémie 1:6). Yəshaʿyāhū, on the contrary, raises his hand: “*here I am, send me*” (Ésaïe 6:8). Yōnāh takes a boat in the other direction (Jonas 1:3).
+@@ 4aa713d9
+But none of them appointed himself. In each of these scenes, ==the **nāvīʾ** is seized before he does anything at all==. What he is comes neither from a school nor from a family; ʿĀmōs says so of himself in plain words.
+@@ 026251c4
+His word, however, can be mistaken. One evening, Nāthān encourages Dāwid to build a house for **YHWH**; that very night, he is corrected, and he has to come back and say the opposite (2 Samuel 7:3-5). He remains a **nāvīʾ**.
+@@ afe2dd07
+**nāvīʾ**, the one who is taken to carry a word. **shālīaḥ**, the one who is sent. *qāřāʾ*, to call and to name. *nāthan*, to give, the opposite action.
+@@ 063e802f
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The verb appears in it 966 times. The scenes cited here were reread in it, each one at its verse.
+@@ b3f40c08
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under לָקַח: “to take”, in the hand, with oneself, in marriage, by force; and the meaning “to take away”, for Ḥănōkh and ʾÉliyyāhū.
+@@ eefb8b58
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under לקח: the same verb in Phoenician, in Ugaritic (*lqḥ*) and in Akkadian (*leqû*).
+@@ 7bb82825
+wa-yiqqaḥ · laqaḥ · wa-tiqqaḥ · yoqqaḥ-naʾ meʿat-mayim · yuqqaḥ-nāʾ məʿat-mayim
+@@ f2484b93
+*LAYV* — a single syllable.
+@@ 9836254c
+## Someone speaks to himself, and no one hears
+@@ 1b7a17b6
+[[ʾAvraham|ʾAvřāhām]] has just learned that he will have a son. He falls face down on the ground, and he laughs. Then he says something, and nothing comes out of his mouth: *wa-yoʾmèř bə-libbō*, “*he said in his* **lév**: *to a man a hundred years old, would a child be born?*” (Genèse 17:17).
+@@ 00f89592
+It is a whole sentence, with an objection. He is reasoning. And Hebrew says where: in his **lév** (לֵב).
+@@ 72ac6eec
+The same turn of phrase comes back for **YHWH**, after the **mabbūl**: he says “*to his* **lév**” that he will never again strike every living being (Genèse 8:21). A decision has just been made.
+@@ 56dbce7f
+## The heart that thinks
+@@ c86d8ab0
+We translate it “heart”, and we hear mostly feelings. The **lév** has them, of course. It rejoices (Proverbes 15:30), it trembles (Deutéronome 28:65), and that of **YHWH** himself is grieved (Genèse 6:6).
+@@ 2988f506
+But it also does what we entrust to the head:
+@@ cf5b57c7
+- it ==understands==: “**YHWH** *has not given you a* **lév** *to know*” (Deutéronome 29:3 (29:4));
+@@ 7ba822f2
+- it ==plans==: “*the* **lév** *of man works out his road*” (Proverbes 16:9);
+@@ 34664da1
+- it ==decides==: [[Mosheh|Moshèh]] declares that his actions do “*not come from my* **lév**”, not from his own idea (Nombres 16:28).
+@@ 4803a380
+When the young king Shəlomoh may ask for anything, he asks for a **lév** *shoméaʿ*, “*a* **lév** *that listens*”, to judge and to discern (1 Rois 3:9). We would have said: intelligence.
+@@ 7296a288
+And pity? It often has another seat. When Yōséf sees his brother again, it is his *řaḥămīm* that grow warm, and he runs to weep in a room (Genèse 43:30). *Řaḥămīm*, compassion, is a word of the family of *řèḥèm*, the mother's womb.
+@@ 3554d593
+## Pařʿoh, or the lév that no longer moves
+@@ 894f624c
+We read everywhere that “Pharaoh's heart was hardened”, and we understand: he becomes cruel. Look at the verbs. The story of the Exodus uses three of them, from chapter 4 to chapter 14.
+@@ ecdfcf2a
+| the verb | what it does to the lév | how many times |
+@@ 242a6343
+| *ḥāzaq* | it stiffens it, makes it firm | twelve |
+@@ b1c975ef
+| *kāvéd* | it weighs it down, makes it heavy | six |
+@@ 7540495c
+| *qāshāh* | it hardens it | one |
+@@ 12855c5a
+None of them speaks of cruelty. A **lév** is there to weigh what happens and to change its mind if need be. That of [[Parʿoh|Pařʿoh]] is stiff and heavy: the plagues follow one another, and nothing moves it. “*He did not set his* **lév** *even on this*” (Exode 7:23), he paid no attention to it.
+@@ fb18c9ee
+Who weighs it down like this? The text gives several answers. Sometimes it is Pařʿoh himself (Exode 8:11 (8:15)), sometimes it is **YHWH** (Exode 9:12), sometimes the **lév** stiffens and we are not told by whom (Exode 7:13). The story keeps all three.
+@@ a5fdd1d7
+The third word of the table is of the family of **kāvōd**, the weight that gives someone importance. It is the same root, *kāvéd*, to be heavy: the weight that honors elsewhere, here, paralyzes.
+@@ b14e21a3
+## Lév or lévāv
+@@ ea657c06
+The word has two forms, a short one, **lév**, and a long one, **lévāv** (לֵבָב). They alternate without any change of meaning, sometimes on the same page:
+@@ 3e4b54e1
+- Exode 14:4, “*I will stiffen the* **lév** *of Pařʿoh*”;
+@@ 19fcfc48
+- Exode 14:5, “*the* **lévāv** *of Pařʿoh turned around*”;
+@@ f1dd4371
+- Exode 14:8, “**YHWH** *stiffened the* **lév** *of Pařʿoh*”.
+@@ 8ae9b89e
+It is the long form that is recited in the *Shəmaʿ*: to love **YHWH** “*with all your* **lévāv**” (Deutéronome 6:5). And it is the long form when **YHWH** turns down a tall, strapping man whom Shəmūʾél took for the future king: “*man looks at the eyes, and* **YHWH** *looks at the* **lévāv**” (1 Samuel 16:7).
+@@ 763bfacd
+## Two false friends
+@@ 38e576cb
+- *lə-vaddō*, לְבַדּוֹ, “he alone”, comes from *bad*, the part that is separate; the *lə-* at the beginning is the preposition “to”.
+@@ c8c14bda
+- *ləvénāh*, לְבֵנָה, “the brick”, that of the builders of [[Bavel|Bāvèl]] (Genèse 11:3), belongs to another root.
+@@ 53e69daf
+The likeness is only for the eye.
+@@ bd6a86e8
+**bīnāh**, the discernment that this word shelters. **daʿath**, knowing from within. **nèfèsh** and **bāsāř**, two other ways of speaking of the whole of someone. **kāvōd**, weight.
+@@ 000ed95c
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The short form appears in it 594 times and the long one 252. The three verbs were counted in Exode 4 to 14, each time they bear on the **lév**; the count of the first includes that of the soldiers (Exode 14:17), and the count of the second includes the adjective “heavy” (Exode 7:14).
+@@ 5612da25
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under לֵב and לֵבָב: “the inner man, mind, will, heart”, with knowledge, decision, conscience, emotions and courage; under רחם, compassion and the mother's womb.
+@@ 8017f6b3
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under לֵב: the same word in Ugaritic, in Akkadian (*libbu*) and in Arabic (*lubb*).
+@@ 1b58ab0c
+lev · levav · libbo · ʾel-libbo · bi-libbo · wa-yoʾmer bi-libbo · maḥshevot libbo · libbekhem · levavkha · yetser lev · wa-yoʾmèř bə-libbō
+@@ 85153c97
+*LOH tah-HOHŘ* — the stress is on the syllables in capitals.
+@@ 4d5299dd
+## A roundabout way
+@@ bd315bbc
+“*Animals that are not **tāhōř***”, says **YHWH** to [[Noaḥ]] (*ʾăshèř loʾ təhořāh hīʾ*, *Genèse* 7:2). The sentence is odd, because Hebrew has a word for this, a single one, and a very common one: *tāméʾ*. It appears 88 times. Here, the text takes the long way: ==**loʾ tāhōř**== (לֹא טָהוֹר), ==not **tāhōř**==.
+@@ 824d8ef1
+The rabbis noticed it long ago. The Talmud counts the letters: in *Genèse* 7:8, the verse writes eight more than were needed. And it draws from this a lesson in courtesy: ==never let an ugly word come out of your mouth==, if you can avoid it.
+@@ 5dc4ee35
+This roundabout way is rare. We find it again for a man to whom something has happened during the night (*Deutéronome* 23:11 (23:10)). Shāʾūl says it of Dāwid, whose place has stayed empty at table: “*something has happened to him, he is not **tāhōř***” (*1 Samuel* 20:26). And in *Chronicles*, it describes those who came to the feast without being ready (*2 Chroniques* 30:17).
+@@ 390e117d
+## Neither a fault nor dirt
+@@ a0a8f263
+First, take away morality. Whoever touches a dead person is *tāméʾ* for seven days (*Nombres* 19:11). Yet the dead do have to be buried, and even a **kohén** does it for his father or his mother (*Lévitique* 21:1-2). The woman who has just given birth is *tāméʾ* too (*Lévitique* 12:2). ==No one has done anything wrong.==
+@@ 3f6556b9
+It is a matter of what one may approach, and when. In this state, one does not come into contact with what is set apart. “Unclean” makes us think of a stain. The text describes rather ==an incompatibility==: two states that are not brought into contact.
+@@ af169363
+*Leviticus* also knows of serious faults that make a person *tāméʾ* (*Lévitique* 18:24-25). That is another matter: no bath wipes them away.
+@@ f12dbb1a
+## For people, it passes
+@@ 0a548e44
+You wait for the fixed time, you wash, and on the last evening you are **tāhōř** again (*Nombres* 19:19). For a simple case, it is enough to wait until that same evening (*Lévitique* 15:16). Someone who has a sore on the skin waits longer: as long as he has it (*Lévitique* 13:46).
+@@ b9a85868
+So it is ==a state, and not an identity==. Ordinary life makes a person pass from one side to the other. For animals, it is different: the camel is *tāméʾ*, and it remains so (*Lévitique* 11:4).
+@@ 23fe4779
+## Before any law
+@@ 9a0df9c9
+[[Noaḥ]] must take the **tāhōř** animals “*seven and seven*”, and the others two by two (*Genèse* 7:2). Seven animals, or seven pairs? Readers debate it, the text does not decide.
+@@ 4043d876
+Notice above all the moment. Moshèh is not born, *Leviticus* is far off, and no one has explained to [[Noaḥ]] how to sort them. ==The story assumes that he already knows.==
+@@ 2ce84769
+Later, this will be the charge of the **kohén**: to separate, “*between the* tāméʾ *and the **tāhōř***”, and to teach it to the people (*Lévitique* 10:10-11).
+@@ c3f10f2d
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Tāhōř* appears in it 93 times, *tāméʾ* 88. The roundabout phrase was looked for in it verse by verse: five verses.
+@@ 60b273e3
+- [Babylonian Talmud, *Pesaḥim* 3a](https://www.sefaria.org/Pesachim.3a): the eight letters of *Genèse* 7:8, and the remark on *Deutéronome* 23:11 (23:10) and *1 Samuel* 20:26.
+@@ 8b0075d3
+*LOH* — a single syllable.
+@@ c8c20ff7
+## Saying no to what is
+@@ a774e278
+*Loʾ* (לֹא) denies ==a fact==. This is not so. This did not take place. This will not take place. The word is short, and Hebrew uses it more than five thousand times.
+@@ 902047e3
+The interesting part begins when it is set beside its neighbor.
+@@ 57e5aa7e
+## Two ways of saying “not”
+@@ f1ff4f81
+Hebrew has several negations. Two are placed before a verb, and English renders them in the same way: *loʾ* and *ʾal* (אַל).
+@@ 22a686f5
+| the word | what it denies | how it is heard |
+@@ 8a408e67
+| *loʾ* | what is | a fact, a rule that holds |
+@@ 4aa41ef8
+| *ʾal* | what is not wanted | a request, an order of the moment |
+@@ 81b1e110
+Listen to the first one in the garden: “loʾ thoʾkhal, *you shall not eat of it*” (Genèse 2:17). It is a rule, laid down before anyone has reached out a hand. The Ten Words speak in the same way: loʾ tiřtsāḥ, “*you shall not kill*” (Exode 20:13).
+@@ d64472c5
+Now listen to the second. A city is about to burn, and [[Lot|Lōt]] is made to run: “ʾal tabbīt, *do not look behind you*” (Genèse 19:17). That is said to one man, at this very minute. And to a frightened [[ʾAvram|ʾAvřām]]: “ʾal tīřāʾ, *do not be afraid*” (Genèse 15:1).
+@@ 41a71edf
+## A little test
+@@ fb01615c
+There is a word that makes a request more pressing, *nāʾ*, “please”. It readily takes its place after *ʾal*: “ʾal nāʾ, *please, let there be no quarrel between me and you*” (Genèse 13:8). *ʾal nāʾ* is found twenty times in the Hebrew Bible.
+@@ a998e279
+After *loʾ*, it is found ==not even once==. You can press someone; you do not press a fact.
+@@ 07986a2f
+## The serpent's answer
+@@ 78fbf54e
+In the garden, the word had been raised a notch, by doubling the verb: *mōth tāmūth*, “*die, you will die*” (Genèse 2:17). One chapter later, the *nāḥāsh* answers:
+@@ f93adc67
+> “loʾ mōth təmuthūn, *die, you will not die*” (Genèse 3:4)
+@@ 5dba5531
+He does not argue. He takes up the same form, the verb twice, and he puts *loʾ* in front. His whole denial is held in that first word.
+@@ 05c16188
+## How to say “none”
+@@ 585fbe5b
+To say “none”, Hebrew denies the whole. After the **mabbūl**: “*and no more shall be cut off* kol bāsāř” (Genèse 9:11), word for word “*all flesh shall no more be cut off*”. English says: no flesh shall be cut off any more.
+@@ 4096e6fa
+## Two words that sound the same
+@@ 92c84a8f
+- *loʾ*, לֹא, with an *ʾālèf* at the end: the negation.
+@@ 46e36293
+- *lō*, לוֹ, with a *wāw*: “to him, for him”.
+@@ 1e3bccf1
+To the ear, it is the same syllable. The second is in the scene where the **ʾādām** receives the living beings, “*to see what he would call it*”, *mah yiqřāʾ lō* (Genèse 2:19): there is no negation in it.
+@@ d196d148
+The copyists themselves were caught by it. Their tradition counts fifteen places where the text writes “not” and where “to him” has to be read. The best known is in a psalm: “*it is he who made us, and not we ourselves*”, says the letter; “*and we are his*”, says the reading (Psaume 100:3). A single letter makes the difference.
+@@ 90e702e1
+*nāʾ*, which presses the request. *kol*, the whole, which *loʾ* denies in order to say “none”.
+@@ 29254e6e
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Loʾ* appears in it 5,186 times and *ʾal* 724 times. *ʾal nāʾ*: twenty times; *loʾ nāʾ*: zero.
+@@ 43151b88
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under לֹא and אַל: the first negation states a fact, the second expresses what one wishes to keep away; the comparison with the two negations of Greek, *ou* and *mē*.
+@@ d9280ed0
+- [Gesenius, Kautzsch and Cowley, *Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/103), 1910, section 103: the fifteen *loʾ* that the copyists' tradition reads *lō*, with Psaume 100:3 and Ésaïe 9:2 (9:3), and the reverse cases.
+@@ 0bc20d69
+loʾ · lloʾ
+@@ 4ab880af
+## The waters that had been separated
+@@ 7f3b50b0
+Remember the beginning. Everything was water. Then **ʾĔlohīm** put a vault, *řāqīaʿ*, between the waters above and the waters below, and he gathered those below so that the dry ground would appear (Genèse 1:6-9). We live in the space he cleared.
+@@ c433c7a6
+Now look at what happens in the days of [[Noaḥ]]:
+@@ 18f38666
+> “*On that day all the springs of the great* təhōm *split open, and the openings of the* **shāmayim** *were opened.*” (Genèse 7:11)
+@@ 582a2a65
+The water comes from below. The water comes from above. It is not just heavy rain: what had been separated comes together again. For this, Hebrew has a word apart, **mabbūl** (מַבּוּל).
+@@ 49ba26ef
+## A reserved word
+@@ f497bba1
+It appears thirteen times in the Hebrew Bible. Twelve are in the story of Noaḥ and his sons. Other floods, rivers that overflow, have other names.
+@@ a0baa5ef
+The thirteenth is in a psalm of storm: “**YHWH** *sat at the* **mabbūl**, *and* **YHWH** *sits,* **mèlèkh**, **lə-ʿōlām**” (Psaume 29:10). The waters roar, and he is seated.
+@@ 1a6a80e8
+As for the origin of the word, ==we do not know it==. It has been compared with a Hebrew verb that means “to flow”, with an Akkadian verb that means “to destroy”, and with a Babylonian word for the flood, *bubbulu*. Nothing is proved.
+@@ 73e2c6a5
+## The world turned upside down, then set right
+@@ e69f99b9
+Reread these chapters with the first page before your eyes. ==The creation comes undone in them, then it is made again==, and the words are the same.
+@@ 761c586a
+- The *təhōm* of the second verse of Genesis comes back (7:11).
+@@ 731fbd17
+- **ʾĔlohīm** makes a **řūaḥ** pass over the **ʾèřèts**, and the waters go down (8:1). The two words were already together above the first waters (1:2).
+@@ f1bd9538
+- The springs and the openings close again (8:2), and the ground dries (8:14).
+@@ 9a545588
+- The word of the beginning is said again: “*be fruitful, become many*”, and fill the **ʾèřèts** (9:1; compare 1:28).
+@@ 4d92996c
+Radaq, a commentator of the Middle Ages, already said it: covered by the waters, the earth had become *thohū wā-vohū* again, and after them “*the world was renewed*”.
+@@ ed9056bf
+## The promise
+@@ f1cfa1bd
+Then comes the **bəřīth**: “*there will be no more* **mabbūl**” to destroy the **ʾèřèts** (Genèse 9:11). Much later, to a people that believes itself abandoned, **YHWH** recalls this oath: “*as I swore that the waters of Noaḥ would never pass again* […]” (Ésaïe 54:9).
+@@ 74e76556
+*təhōm*, the deep whose springs split open. *mayim*, the waters. *tévāh*, the ark. **bəřīth**, the promise that follows.
+@@ eef66447
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 13 times: twelve in Genesis, from 6:17 to 11:10, and once in Psaume 29:10.
+@@ 3f5fd662
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מַבּוּל: “flood”, origin doubtful, with the comparisons that have been proposed.
+@@ 59008cb0
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under מַבּוּל: origin uncertain.
+@@ b0c049db
+- [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume B, under *bubbulu*: “flood”, the word the Code of Hammurabi uses when water carries off a field.
+@@ 53ce803a
+- ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project: the Greek renders **mabbūl** by *kataklusmos*, “what submerges”. Our “cataclysm” comes from there.
+@@ c7c6ab29
+- [Radaq on *Genèse* 9:1](https://www.sefaria.org/Radak_on_Genesis.9.1), for the world renewed after the waters.
+@@ b33e5fb0
+## A woman arrives with camels
+@@ b6c1cf7f
+She has heard of Shəlomoh, and she does not believe everything people tell. So she comes to see. She arrives in Yəřūshālayim with camels loaded with spices, gold and stones, “*to test him with riddles*” (1 Rois 10:1-2).
+@@ 4bf4a4ff
+He answers everything. She looks at the house, the table, the servants, “*and there was no more* **řūaḥ** *in her*” (1 Rois 10:5). We would say: it took her breath away. Then she gives a hundred and twenty talents of gold, receives what she desires, and goes back home.
+@@ 692a730c
+The text does not give her name. It calls her *malkath Shəvāʾ*, the **malkāh** of [[Shevaʾ|Shəvāʾ]].
+@@ 2ea8e603
+## The one of a country
+@@ 2b372bb0
+**Malkāh** (מַלְכָּה) is ==the feminine of **mèlèkh**==, and it is translated “queen”. But look at what one is queen of.
+@@ 185476a5
+The visitor is queen of a country. All eight times she appears, the name of the country follows. No one speaks of a husband, or of a king above her. She travels, asks questions, gives, sets off again.
+@@ 75728434
+## The one of a palace
+@@ 7e443802
+Now open the book of Esther, at the court of Persia. The word comes back in it twenty-five times, and always with the article: “*the* **malkāh**”. No country follows it. She is the king's wife.
+@@ 3d54b011
+One day of feasting, the king is drinking with the men, and Washtī, “*the* **malkāh**”, is receiving the women in the royal house. He sends for her, “*with the royal crown, to show her beauty to the peoples*”. She refuses to come (Esther 1:9-12). She loses her place, and ʾÈstéř receives it.
+@@ 3673a3e3
+This place has power, and the whole book shows it. But this power passes through the king.
+@@ dda0a229
+The Song of Songs, for its part, puts the word in the plural: “*sixty are the* **məlākhōth**, *and eighty the concubines*” (Cantique 6:8). It is the women of a court that are being counted there.
+@@ b258da3f
+## The one who reigned without the word
+@@ d4867ecc
+One woman held the throne of Yəhūdāh alone. Her name is ʿĂthalyāhū. Her son is dead; she has the royal family killed, and for six years she is “molèkhèth, *reigning, over the land*” (2 Rois 11:1-3).
+@@ 940f249a
+The stories name her fifteen times. ==Not once do they call her **malkāh**.== The verb, yes; the noun, no. The text does not say why. Perhaps it did not hold her to be legitimate.
+@@ dc9ecde8
+## Three women, a single English word
+@@ d6d155fc
+“Queen” covers three Hebrew words.
+@@ 36156eac
+| the word | who she is | uses |
+@@ debe2157
+| malkāh | the queen of a country, or the king's wife at court | 35 |
+@@ 6f68763d
+| gəvèřèth | the mistress of a house, facing her servant | 9 |
+@@ 486a39eb
+| gəvīřāh | the great lady of the palace, most often the king's mother | 6 |
+@@ a164c69e
+The **gəvèřèth** is [[Sarai|Sāřay]] facing [[Hagar|Hāgāř]] (Genèse 16:4). Once only, the word rises higher: Babylon believed itself to be “**gəvèřèth** *of kingdoms*” (Ésaïe 47:5).
+@@ dba82c93
+The *gəvīřāh* has a real rank. King ʾĀsāʾ takes it away from Maʿăkhāh because of an idol (1 Rois 15:13), and a *gəvīřāh* is led into exile with the king (Jérémie 29:2). Once, it is the wife of [[Parʿoh|Pařʿoh]] who bears this title (1 Rois 11:19).
+@@ 7338bcee
+**mèlèkh**, of which this word is the feminine. **gəvèřèth**, the one who commands in a house. **malkhūth**, kingship. **shifḥāh**, the servant.
+@@ 0b290393
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 35 times: eight for Shəvāʾ, twenty-five in Esther, two in the Song of Songs, none in the *Tōřāh*. The name of ʿĂthalyāhū was followed through 2 Kings and 2 Chronicles.
+@@ d981432b
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מַלְכָּה, גְּבֶרֶת and גְּבִירָה: the reigning queen and the royal wife; the mistress; the great lady and the king's mother.
+@@ fcc5b07c
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under מַלְכָּה: the feminine of *mèlèkh*.
+@@ 30e1765c
+malkah · ha-malkah · malkat · melakhot · məlākhōth
+@@ d15a39d4
+## A charge is counted in years
+@@ 53818884
+Open the book of Daniel and look at its first two dates. “*In the year three of the **malkhūth** of Yəhōyāqīm.*” “*In the year two of the **malkhūth** of Nəvūkhadnètstsař*” (*Daniel* 1:1 and 2:1). This is how a siege, a letter, a deportation is dated: ==people count from the day a man took up his charge==.
+@@ de669218
+That is what the word names first. Not a country, but ==the reign==: what a man holds, and the time during which he holds it. Of the ninety-one uses of the word, twelve are dates of this kind, and only one is in the plural.
+@@ 0603c7ec
+The border is not watertight. An edict may run “*through all his **malkhūth***” (*Esther* 1:20), and the word then means the expanse where the king commands. But it starts from the charge, and the expanse comes afterward.
+@@ 419c121f
+## The word almost always belongs to someone
+@@ d8c32569
+Look at the end of the word. ==Forty-four times out of ninety-one, it carries a possessive==: *his* **malkhūth**, *your* **malkhūth**, *their* **malkhūth**. And twenty-five more times, a proper name follows it: the **malkhūth** of so-and-so. So three uses out of four tie the thing to a person.
+@@ dd1c14b1
+The seat says so too. The king of Persia is sitting “*on the throne of his **malkhūth***” (*kisséʾ malkhūthō* / כִּסֵּא מַלְכוּתוֹ, *Esther* 1:2). The throne is not the **malkhūth**: it is ==the piece of furniture from which it is exercised==.
+@@ 46999f07
+## A diadem, and half of a kingdom
+@@ c54d2f69
+The book of *Esther* shows what can be done with a charge. They want to bring Queen Washtī before the assembly “*with the diadem of the **malkhūth***” (*kèthèř malkhūth* / כֶּתֶר מַלְכוּת, 1:11), to show the peoples that she is beautiful. She refuses to come. Later, the king sets the same diadem on the head of ʾÈstéř (2:17). It is a sign that is put on and taken off, and the charge with it.
+@@ 4232c984
+Then the king says three times to ʾÈstéř: “*up to half of the **malkhūth***”, and it shall be given to you (5:3, 5:6, 7:2). The phrase means “ask for something great”. ==She does not ask for half of anything==: she asks for her life, and for that of her people (7:3).
+@@ da1ef743
+## A charge may not hold
+@@ e07125e0
+The harshest use is that of a father speaking to his son. Shāʾūl tells Yəhōnāthān that as long as Dāwid is alive on the **ʾădāmāh**, “*you will not hold firm, neither you nor your **malkhūth***” (*loʾ thikkōn ʾattāh ū-malkhūthèkhā* / לֹא תִכּוֹן אַתָּה וּמַלְכוּתֶךָ, *1 Samuel* 20:31).
+@@ a1536fcf
+==So a charge is a thing that stands, or that does not stand.== Being the son is not enough to have it: the father knows this, and that is why he is afraid. The son, for his part, will not defend it. Three chapters later, he says to Dāwid: “*you are the one who will reign, and I will be your second*” (23:17).
+@@ 9b1b1239
+## The **malkhūth** of **YHWH**
+@@ e3cc2d4f
+The word finally rises to where it is no longer counted. A song says that **YHWH** has set up his throne in the **shāmayim**, “*and his **malkhūth** governs over all*” (*ū-malkhūthō ba-kol māshālāh* / וּמַלְכוּתוֹ בַּכֹּל מָשָׁלָה, *Psaumes* 103:19). The verb is that of the lights that govern the day and the night (*Genèse* 1:18).
+@@ e31b95fb
+Another song takes the word at its weak point. The **malkhūth** of a man has a first year and a last one. So the song says: “*your **malkhūth** is a **malkhūth** of all the **ʿōlām***” (*malkhūthəkhā malkhūth kol ʿolāmīm* / מַלְכוּתְךָ מַלְכוּת כָּל עֹלָמִים, *Psaumes* 145:13). ==Its years can no longer be counted==: the **ʿōlām** is the horizon the gaze does not reach.
+@@ d9dab013
+## A word of the Persian period
+@@ 974bfe24
+Hebrew has three words from the same root where English says “kingship” or “kingdom”. The **malkhūth** is above all the charge that is held. The **mamlākhāh** is often the kingdom, with its cities. The **məlūkhāh** is the kingship that passes from one hand to another.
+@@ 6889ef4d
+But it is also a matter of period. ==Nearly nine uses of **malkhūth** out of ten come from late books==: *Chronicles*, *Ezra*, *Nehemiah*, *Esther*, *Daniel*, *Ecclesiastes*. And we can see the word replace another. **YHWH** promises Dāwid to make his son's reign firm: the book of *Samuel* writes *mamlakhtō* (*2 Samuel* 7:12), and *Chronicles*, which tells of the same promise, writes *malkhūthō* (*1 Chroniques* 17:11). The thing has not changed; ==the language has grown older==.
+@@ 30394ee3
+**mèlèkh**, the one who holds the charge. **mamlākhāh**, the kingdom and its cities. **məlūkhāh**, the kingship that is handed on. *māshal*, to govern. **ʿōlām**, the horizon where the count of years stops.
+@@ 3d9cf0ed
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008: 91 uses, 16 of them in *Daniel*, 26 in *Esther* and 28 in *Chronicles*. The Torah has only one, *Nombres* 24:7.
+@@ 2a4b39d8
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מַלְכוּת: “royalty, royal power, reign, kingdom”, a word that is “chiefly late”.
+@@ 29c66fb6
+- ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project: *basileia*, 60 times out of 75. The alignment is automatic: it holds for the whole, not for a single verse.
+@@ 3bb2890b
+malkhut · ha-malkhut · malkhuto · malkhutekha · malkhuti · malkhutam · malkhutah · malkhuyot · malkhūth
+@@ a7ceead7
+A man is sitting at the entrance of his tent, in the heat of the day. Three travelers appear. He runs, bows down, has a calf cooked, stands while they eat — and at no moment does the text say that they are anything other than men. Then, imperceptibly, one of them speaks as **YHWH**, and the story does not point that out either.
+@@ 134fd360
+The text calls them **ʾănāshīm** (*Genèse* 18:2). The word ==malʾākh== comes only in the evening, when two of them enter [[Sedom|Sədom]] (*Genèse* 19:1).
+@@ abdffd11
+This blur is not a flaw in the text. It comes from what the word means.
+@@ ee7a784d
+==Malʾākh== comes from a root that means to send, to delegate. It does not name ==any kind of being==. It names a ==function==: the one who is sent to carry out an act or to bear a word. A ==malʾākh== (*malʾakh* / מַלְאַךְ) is not defined by what he is, but by what he was sent for — and that is enough to name him, because in this language a thing is what it does.
+@@ bd7c2bdd
+The same word serves for both worlds, and *Genèse* 32 shows it in three verses. Yaʿăqov is on his way, and ==malʾākhīm== of **ʾĔlohīm** come to meet him (32:2 (32:1)). Immediately afterward, he himself sends ==malʾākhīm== ahead of him, to his brother (32:4 (32:3)). ==Hebrew does not change words.== A **nāvīʾ** can bear this title (*Aggée* 1:13), and a **kohén** too (*Malachie* 2:7).
+@@ 6ae5b2c4
+This is what the word “angel” no longer lets us see. In Greek, *angelos* still meant “messenger”, and the Septuagint uses it almost everywhere, for the one sent from heaven as for the one sent by a king. It is Latin that separated them. Those whom Yaʿăqov meets are *angeli* there, and those he sends, *nuntii*. English has inherited this division. Our angel has become a creature, with a nature, a rank and wings. Hebrew says nothing of all that.
+@@ a1a58d16
+And the ambiguity is ==deliberate==. The ==malʾākh== of **YHWH** speaks sometimes in his own name, sometimes as **YHWH** himself, and the text never decides. This is not careless writing: one who is sent carries the authority of the one who sends him, to the point that we no longer know who is speaking — and that is precisely the point.
+@@ 5c5ed812
+Most often, the one who is sent has no name. One of them even refuses to tell his: “*why do you ask for my **shém**? It is beyond you*” (*Juges* 13:18). In the Hebrew corpus, the only ones who receive one are in *Daniel*: Gavřīʾél (8:16) and [[Mikhaʾel|Mīkhāʾél]] (10:13). A master of the Talmud, Shimʿōn ben Lāqīsh, said that these names had come up from Bāvèl with the deportees. And when one who is sent bears a name, he does not stop being a ==malʾākh==. The function remains, the name is added.
+@@ 35f8b3ce
+This is also what gives its weight to the barest scene in the corpus. A servant from Mitsřayim, without rights, pregnant, fleeing through a desert (*Genèse* 16). The ==malʾākh== of **YHWH** finds her near a spring — and it is she, ==Hāgāř==, who will give **YHWH** a name that no one else gives him in the whole Bible: **ʾÉl Řŏʾī**, the **ʾÉl** who sees me.
+@@ 5fed82e9
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word is counted there 213 times.
+@@ 7e5c9350
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מַלְאָךְ. They begin with the human messenger, then the prophet and the priest, and end with the one sent from heaven.
+@@ a1622210
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under מַלְאָךְ, for the root that means “to send” and the same word in Phoenician and in Ugaritic.
+@@ 0db880c6
+- ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project: *angelos* for 191 of the 197 aligned uses. It is automatic: we rely on it for an overall count, not for a single verse. For the Latin, the [Vulgate of *Genèse* 32](https://biblehub.com/vul/genesis/32.htm).
+@@ 1f349909
+- [Jerusalem Talmud, *Rosh Hashanah* 1:2](https://www.sefaria.org/Jerusalem_Talmud_Rosh_Hashanah.1.2), for the names that came from Babylonia.
+@@ 6e7f4851
+## Sixty cities
+@@ 8adb9192
+A people tells what it took from a king, on the other side of the Yařdén. It does not say that the land was large. It counts: “*sixty cities, the whole district of ʾAřgov, the **mamlākhāh** of ʿŌg, in Bāshān*” (*mamlèkhèth ʿŌg ba-Bāshān* / מַמְלֶכֶת עוֹג בַּבָּשָׁן, *Deutéronome* 3:4).
+@@ 6956bc57
+Stay with that figure. ==The cities were counted==, and the number gives the measure. A little further on, the same story speaks of the “*cities of the **mamlākhāh***” (3:10), as you would speak of the rooms of a house.
+@@ d8a1ae79
+*Genesis* does the same with [[Nimřod]]: “*the beginning of his **mamlākhāh** was [[Bāvèl]], and [[ʾErekh|ʾÈřèkh]], and [[ʾAkkad]]*”, and the list goes on (*Genèse* 10:10). When the word is concrete, ==a **mamlākhāh** is told by naming cities==.
+@@ f5a838d2
+## A word that goes into the plural
+@@ 505ae961
+Out of a hundred and seventeen uses, ==forty-nine are in the plural==, more than two out of five. Its neighbor **malkhūth**, the charge of a king, goes into the plural only once out of ninety-one.
+@@ 01e7e8a2
+That is because kingdoms can be counted. The text often says “*all the **mamlākhāh** of the Earth*” (*kol mamləkhōth hā-ʾāřèts* / כָּל מַמְלְכוֹת הָאָרֶץ), and it is then thinking of other people's countries, seen from afar, one beside the other.
+@@ 4f31f3ed
+## It goes with the **gōy**
+@@ 969508a5
+Twenty-two verses put the **mamlākhāh** beside the **gōy**, the constituted people. Yiřməyāhū is set “*over the **gōyim** and over the **mamlākhāh**, to uproot and to tear down, to build and to plant*” (*Jérémie* 1:10). A song says: “*the **gōyim** roared, the **mamlākhāh** tottered*” (*Psaumes* 46:7 (46:6)).
+@@ 31ad31f5
+The two words look at the same reality from two sides. The **gōy** is the people; the **mamlākhāh** is what their king holds. ==Together, they draw the map of the world==, the one where countries rise and fall.
+@@ 8fb8b95a
+## It also names the reign that is torn away
+@@ 1cc80701
+Yet do not make it a mere surface. The word also names kingship itself, especially in the books of *Samuel* and *Kings*. Shəmūʾél announces to Shāʾūl: “*your **mamlākhāh** will not stand*” (*1 Samuel* 13:14). The territory does not move; it is the reign that goes away.
+@@ a7b9ba63
+And **YHWH** says to Shəlomoh: “*to tear away, I will tear away the **mamlākhāh** from upon you, and I will give it to your servant*” (*1 Rois* 11:11). ==One does not tear a country from a man's shoulders==: one tears the power from him. Hebrew holds the two in one word, as English says “to lose one's kingdom”.
+@@ 45c0db55
+## What strikes the king strikes the kingdom
+@@ eb6493a6
+ʾĂvīmèlèkh, the king of Gəřāř, discovers that the woman he has taken is the wife of [[ʾAvřāhām]]. He complains to him: “*you have brought upon me and upon my **mamlākhāh** a great **ḥătāʾāh***” (*wə-ʿal mamlakhtī ḥătāʾāh gədolāh* / וְעַל מַמְלַכְתִּי חֲטָאָה גְדֹלָה, *Genèse* 20:9).
+@@ 4e393651
+The failing does not fall on one man alone. It comes ==upon him and upon his kingdom==, in the same movement, and the king knows it well enough to say it in one sentence.
+@@ 1eb10ef8
+## A **mamlākhāh** of **kohănīm**
+@@ 6b4310ab
+At the foot of [[Sinai|Sīnay]], one sentence takes the word and makes it say what it says nowhere else: “*you shall be for me a **mamlākhāh** of **kohănīm** and a consecrated **gōy***” (*mamlèkhèth kohănīm* / מַמְלֶכֶת כֹּהֲנִים, *Exode* 19:6).
+@@ dfca1368
+A **kohén** holds open the passage between human beings and **YHWH**. Usually, a few do it for all. Here, the office is spoken of a whole people. The kingdom of ʿŌg was made of sixty cities; ==this one will be made of **kohănīm**==.
+@@ 69be1b05
+**mèlèkh**, the one who reigns. **malkhūth**, the charge that is held, which takes the place of this word in the late books. **məlūkhāh**, the kingship that passes from one hand to another. **gōy**, the constituted people. **kohén**, the office that [[Sinai|Sīnay]] gives to a whole people.
+@@ b1294c11
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008: 117 uses, 49 in the plural, 13 with a possessive. The same episode says *mamlākhāh* in *2 Samuel* 7:12 and *malkhūth* in *1 Chroniques* 17:11.
+@@ d860d7e2
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מַמְלָכָה. They give two meanings: the kingdom, especially that of other peoples, and sovereignty, reign.
+@@ 6655e4d6
+- ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project: *basileia*, 76 times out of 90, the same word as for **malkhūth**. The alignment is automatic: it holds for the whole, not for a single verse.
+@@ 056530a6
+mamlakhah · ha-mamlakhah · mamlekhet · mamlakhto · mamlakhti · mamlakhtekha · mamlakhot · mamlekhot · ha-mamlakhot
+@@ e6ba963f
+Set a stone on a table. It holds. Now ask yourself ==what makes it hold==. Not “where it is”: that, you can see.
+@@ 3a11370c
+**Māqōm** (*māqōm* / מָקוֹם) comes from *qūm* (*qūm* / קוּם), ==to get up, to stand==. It is the verb for someone who gets up again after falling. So the word means, literally, ==the place where one stands==.
+@@ 871119ed
+Most of the time, it is an everyday word: a spot, a town, a place at table. But the root can still be heard in it, and some verses make it ring.
+@@ ef92b271
+## A peg in a wall
+@@ 54b1d860
+**YHWH** speaks of a steward he is going to appoint: “*I will drive him in like a peg in a firm **māqōm***” (*Ésaïe* 22:23). The whole weight of the house will come to hang on this peg. If it is well driven in, it holds, and what is hung on it holds with it.
+@@ 684b0e6a
+The reverse exists too. Of the one who goes down to **Shəʾōl**, ʾIyyōv says: “*he no longer comes back to his house, and his **māqōm** no longer recognizes him*” (*Job* 7:10). The place is still there. There is no longer anyone to stand in it. ==A **māqōm** knows the one it carries.==
+@@ 93688ce9
+## “There is a māqōm near me”
+@@ 82f89c05
+[[Moshèh]] asks to see the **kāvōd** of **YHWH**. The answer begins with a place: “*here is a **māqōm** near me, you shall stand on the rock*” (*Exode* 33:21).
+@@ b98fd938
+Before seeing anything at all, he needs a place to stand. And this place, ==he does not find it himself: it is given to him==.
+@@ 838b78e0
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] experiences it differently. He falls asleep on a stone, at a chance spot on the road, and wakes up saying: “*truly, **YHWH** is in this **māqōm**, and I did not know it*” (*Genèse* 28:16).
+@@ 5f50706a
+## The Place, a name that came later
+@@ 560c473b
+Long after the Hebrew Bible, the rabbis made the word a title of **YHWH**: *ha-Māqōm*, ==the Place==. They started from the verse of the rock, and one of them drew this sentence from it:
+@@ c441f883
+> “*He is the place of his world, and his world is not his place.*”
+@@ b0b3e819
+The Bible itself never calls him that. It even seems to say the opposite: “*behold, **YHWH** is coming out of his* **māqōm**” (*Ésaïe* 26:21). So the title is ==a reading==, made by men who had listened to the word for a long time.
+@@ 786344b1
+But it rests on something true. Through the mouth of Yiřməyāhū, **YHWH** asks: “*am I an **ʾĔlohīm** from near, and not an **ʾĔlohīm** from far away?*” (*Jérémie* 23:23). And he answers in the next verse: the **shāmayim** and the **ʾèřèts**, ==he fills them==.
+@@ c4faa18f
+## The Greek word
+@@ d75b1e14
+Greek says *topos*. It is sometimes said that this is an empty box, indifferent to what is put into it. That is not what Aristotle writes: for him too, place exerts a certain force, since fire rises and a stone goes down.
+@@ 6ff1f81b
+The difference is in the image at the start. Aristotle compares place to a vessel, ==what surrounds==. Hebrew starts from a man on his feet: ==what carries==.
+@@ 9b297737
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 401 times, counted one by one. Not one is a title of **YHWH**.
+@@ d1850b9f
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מָקוֹם: “standing-place, place”, from *qūm*.
+@@ b087bf4d
+- [*Bereshit Rabbah*, 68, 9](https://www.sefaria.org/Bereshit_Rabbah.68.9), a rabbinic collection. It is there that Rav Huna, in the name of Rabbi Ammi, explains the title “the Place” from *Exode* 33:21.
+@@ 44868b3e
+- [Aristotle, *Physics*, book IV](http://classics.mit.edu/Aristotle/physics.4.iv.html), on place: the force it exerts, and the comparison with the vessel.
+@@ 85b532a7
+## Two lamps at work
+@@ bf819a68
+On the fourth day, **ʾĔlohīm** installs the lights, and the text says why: “*to govern the day and the night, and to separate the light and the darkness*” (*li-mshol ba-yōm ū-va-laylāh* / לִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה, *Genèse* 1:18). ==*Māshal* is to govern==: to have a domain in hand.
+@@ ef4a7fb3
+Weigh what this sentence does, in the world where it is written. The neighboring peoples bow down before the sun and the moon, and the Torah warns against it (*Deutéronome* 4:19). Here, the text does not even name them. It says *the great light* and *the small light*, as you would say the big lamp and the small one.
+@@ b9aec352
+And it gives them a job: to give light, to separate, to mark the *mōʿădīm*, the fixed times. ==They govern, but over a domain that has been handed to them.== Humankind receives its own too, with another verb, *řādāh* (*Genèse* 1:28).
+@@ cf799141
+## The servant, the viceroy
+@@ 99e4904a
+The verb is then used of human beings. The old servant of [[ʾAvřāhām]] is “*the one who governs over all that is his*” (*Genèse* 24:2). He owns nothing, and everything passes through him. Yōséf tells his brothers that **ʾĔlohīm** has made him “*governor of all the land of [[Mitsřayim]]*” (45:8), while Pařʿoh is still on his throne.
+@@ 445de89d
+When Gidʿōn is offered the founding of a dynasty, he refuses with this verb, three times in a single sentence: “*I will not govern over you, and my son will not govern over you: **YHWH** will govern over you*” (*Juges* 8:23).
+@@ b2c558a0
+## What is lying at the door
+@@ 456eb997
+The same verb enters into two dark sentences. **YHWH** tells [[Qayin]] that the **ḥattāʾth** is lying at the entrance, like an animal, and that it desires him: “*and you, you shall govern over it*” (*wə-ʾattāh timshol bō* / וְאַתָּה תִּמְשָׁל־בּוֹ, *Genèse* 4:7). Not ignore it, nor flee from it: ==have it in hand==.
+@@ 95da332b
+One chapter earlier, **YHWH** **ʾĔlohīm** says to the **ʾishshāh**: “*toward your **ʾīsh** your desire will go, and he will govern over you*” (3:16). The two sentences are built with the same words, desire and then governing. This verse comes after the fracture. Before it, the **ʾishshāh** was *kə-nègdō*, face to face with him; ==now one is above the other==.
+@@ e0d86185
+## Governing one's breath
+@@ b4cd2229
+A master of wisdom turns the verb inward: “*better the one who is slow to anger than a **gibbōř**, and the one who governs his **řūaḥ** than the one who takes a city*” (*Proverbes* 16:32).
+@@ 5603cdf9
+==To take a city requires an army.== To hold one's own breath when anger rises requires something else, and the proverb sets it higher.
+@@ 7b2f0c3c
+## A twin: the proverb
+@@ 34118ef0
+*Māshāl* also means “proverb”, and the verb “to utter a proverb” is written like this one. One would like to unite them: the proverb would be the word that governs. The dictionaries do not allow it. The proverb comes from another root, “==to be like==”, which Arabic keeps in *mathal*: a proverb is a comparison. They are two words that look alike.
+@@ 0c665c25
+*řādāh*, the other verb for governing. **mèlèkh** and **malkhūth**, the king and his charge. **ḥattāʾth**, what is lying at the door.
+@@ 41e69662
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008: 81 uses of this verb. The first is *Genèse* 1:18.
+@@ 726de92c
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under the entries מָשַׁל. They separate three words: “to be like”, “to use a proverb”, “to rule”.
+@@ ec65d2a5
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under the entries משל. He too separates the two roots, and compares the Phoenician *mšl*, “the one who governs”.
+@@ e06a177c
+- ==The Septuagint==, through the Hebrew-Greek alignment of the MACULA project: *arkhō* and *arkhōn*, “to govern” and “ruler”, 23 times out of 38. The alignment is automatic: it holds for the whole, not for a single verse.
+@@ 1c1e94d8
+## An ordinary verb
+@@ e4e625e8
+*Mātsāʾ* means “to find”. One finds a stray ox, and the law forbids turning one's eyes away: “*so shall you do with everything lost by your brother, that you have found*” (*Deutéronome* 22:3). One finds donkeys that had been looked for over three days (*1 Samuel* 9:20). One finds “*the one I love*”, at the end of a night in the streets (*Cantique* 3:4).
+@@ 62a4f24c
+It does in Hebrew what it does in English. What deserves to be seen is ==where it falls== in *Genesis*.
+@@ f81f869e
+## It begins with an absence
+@@ 05fed336
+The first time we read this verb, nothing is found. The **ʾĀdām** names the animals, one by one. And the verse ends this way: “*but for the **ʾĀdām**, he did not find a help who would be his counterpart*” (*loʾ mātsāʾ ʿézèř kə-nègdō* / לֹא מָצָא עֵזֶר כְּנֶגְדּוֹ, *Genèse* 2:20).
+@@ 3d583e6d
+Further on, the waters still cover everything. [[Noaḥ]] lets go a dove, and she comes back: “*the dove did not find rest for the sole of her foot*” (*Genèse* 8:9). ==In both scenes, what is missing is something to lean on==: a counterpart for the one, a little dry land for the other.
+@@ 1ec526c9
+## To find favor
+@@ a8d453f2
+Hebrew has a set phrase, “==to find favor in the eyes of==” someone (*mātsāʾ ḥén bə-ʿéné* / מָצָא חֵן בְּעֵינֵי). It comes back in more than forty verses. The first nineteen chapters of *Genesis* have it three times:
+@@ 5674a689
+- [[Noaḥ]], before the waters: “*but [[Noaḥ]] found favor in the eyes of **YHWH***” (6:8).
+@@ ffef1846
+- [[ʾAvřāhām]], when three visitors stop in front of his tent: “*if I have found favor in your eyes, do not pass far from your servant*” (18:3).
+@@ ff9b05cf
+- [[Lōt]], pulled out of [[Sedom|Sədom]] just before the fire: “*your servant has found favor in your eyes*” (19:19).
+@@ 51b630c2
+It is also a polite phrase, the one people say to someone greater than themselves. But listen to the image. The favor is ==in the eyes of the other==, and all one can do is find it there.
+@@ 6ed96e10
+## Seven times in seven verses
+@@ 9ea53a19
+Then the verb gathers in a single place. [[ʾAvřāhām]] is standing before **YHWH** and speaking for [[Sedom|Sədom]]. ==In seven verses, *mātsāʾ* comes back seven times== (*Genèse* 18:26-32), and it passes from one mouth to the other.
+@@ f1311450
+**YHWH** says: “*if I find in [[Sedom|Sədom]] fifty **tsaddīqim**…*” (*ʾim ʾèmtsāʾ* / אִם אֶמְצָא). [[ʾAvřāhām]] answers with another form: “*perhaps forty will be found there*” (*ʾūlay yimmātsəʾūn* / אוּלַי יִמָּצְאוּן). One searches, the other puts forward a number, and the number comes down to ten.
+@@ 56bb645b
+[[ʾAvřāhām]] does not ask that the **mishpāt** be given up. He asks ==that the search be done well==, and how many are needed for the city to stand.
+@@ 2752526b
+What follows answers with the same verb. The men of [[Sedom|Sədom]], struck with blindness, are left looking for [[Lōt]]'s door, and “*they wearied themselves to find the entrance*” (19:11). And when dawn rises, the **malʾākhīm** bring out “*your two daughters, those who are found here*” (*ha-nimtsāʾoth* / הַנִּמְצָאֹת, 19:15). Ten were asked for; ==these are the ones who were found==. The text does not underline the echo: it is the ONT that hears it.
+@@ 08cb5867
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008: 455 uses, 56 of them in *Genesis*. “To find favor” is read in 42 verses.
+@@ 4cf8c77f
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מָצָא: “to attain to, to find”.
+@@ 8d9a8241
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under מצא. He starts from the meaning “to reach, to come upon”, and compares the Latin *invenire*, “to come upon” and then “to find”.
+@@ 2fdcfbf4
+matsaʾ · wa-yimtsaʾ · wa-yimtsaʾah · ʾemtsaʾ · matsaʾti · yimmatseʾun · wa-yilʾu li-mtsoʾ ha-pataḥ

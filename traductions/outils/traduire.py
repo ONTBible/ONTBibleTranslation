@@ -32,6 +32,7 @@ def lire(p):
     if os.path.exists(p):
         for l in open(p):
             l=l.rstrip('\n')
+            if l.startswith('@@@'): continue
             if l.startswith('@@ '): k=l[3:].strip(); r[k]=''
             elif k and l.strip(): r[k]+=l
     return r
@@ -122,6 +123,17 @@ def verifier(lang,p):
     for k in t:
         if k not in src: e.append((k,'clé inconnue'))
     return e
+LIVRE_SEUL=re.compile(r'\*((?:[1-3] )?(?:'+'|'.join(LIVRES)+r'))\*')
+def finir_en(l):
+    """Ponctuation anglaise, et titres de livres cités sans numéro."""
+    if '](http' not in l or True:
+        l=re.sub('[ \u00a0\u202f]+([;?!])',r'\1',l); l=re.sub('[ \u00a0\u202f]+:(?=[ \n*]|$)',':',l)
+        l=re.sub('«[ \u00a0\u202f]*','“',l); l=re.sub('[ \u00a0\u202f]*»','”',l)
+    def t(m):
+        try: return '*'+livre(m[1],'en')+'*'
+        except KeyError: return m[0]
+    l=LIVRE_SEUL.sub(t,l); l=re.sub(r'\*Exode Rabbah\*','*Exodus Rabbah*',l)
+    return l.replace('1 Maccabées','1 Maccabees').replace('2 Maccabées','2 Maccabees')
 def batir(lang,out,cles):
     G=gabarits(); TG=lire(TR+lang+'/gabarits.txt'); TS={}; TD=lire(TR+lang+'/descripteurs.txt')
     for f in os.listdir(TR+lang):
@@ -150,7 +162,8 @@ def batir(lang,out,cles):
                 if k not in TS: ok=False; break
                 x=TS[k]
             x=re.sub(r'(\[\[[^\]|]+\|)([^\]]+)(\]\])',lambda m:m[1]+traduit_nom(m[2],TD,m[1][2:-1])+m[3],x)
-            r.append(x if g=='syll' else REF.sub(lambda m:ref(m[0],lang),x))
+            x=x if g=='syll' else REF.sub(lambda m:ref(m[0],lang),x)
+            r.append(finir_en(x) if lang=='en' else x)
         if ok: open(out+'/'+f+'.md','w').write('\n'.join(r)); n+=1
         else: manque+=1
     print(lang,n,'fiches bâties,',manque,'incomplètes')

@@ -1,0 +1,1082 @@
+@@ e74ad691
+(*Addi* / Ἀδδί). We do not know what this name means. It probably comes from a Hebrew name.
+@@ a6013dd8
+## Before the exile to Bāvèl
+@@ b35c6dd7
+Addi is placed three generations before [[Sheʾaltiʾel|Shəʾaltīʾél]]. He would therefore have lived at the end of the kingdom of Yəhūdāh, before the people were taken away to Bāvèl.
+@@ 59751478
+His father is [[Kosam|Kōsam]] and his son is [[Malki-fils-d-Addi|Malkī]] (*Luc* 3:28). At that time, the Bible mostly tells about the lives of kings. It says nothing of this other branch of Dāwid's family.
+@@ 0fd786bf
+This name comes to us only from the Greek of the New Testament: Ἀδδί.
+@@ 7bcb113e
+(*Agabos* / Ἄγαβος). We do not know what this name means.
+@@ 0ff5d524
+## The belt
+@@ cbe0f965
+Agabos is a **nāvīʾ**, a man who carries the word received from **ʾĔlohīm**. He comes from Yəřūshālayim. At Antiokheia, he announces a great famine over the whole inhabited earth. It comes under the emperor [[Klaudios]], and the disciples send help to Yəhūdāh (*Actes* 11:28-29).
+@@ e96de60f
+Years later, at Kaisareia, he takes Shāʾūl's belt. ==He ties his own feet and hands with it.== The man to whom it belongs, he says, will be bound like this in Yəřūshālayim (*Actes* 21:11). Everyone begs Shāʾūl not to go up there. He goes anyway, and he is arrested.
+@@ eed95d70
+This name comes to us only from the Greek of the New Testament: Ἄγαβος.
+@@ 3e36e31b
+(*Agrippas* / Ἀγρίππας) is a Roman name written in the Greek way. We do not know well what it means. The man who bears it belongs to the family of the Hērōdēs, kings placed under the authority of Rōmē.
+@@ e330ea88
+## A courtesy visit
+@@ 6a18af8b
+A new governor, [[Festos|Fēstos]], has just settled in at Kaisareia. King Agrippas arrives to greet him, with [[Bernike|Bernikē]]. The text does not say who she is to him. The historian Josephus, who lived at the same time, says that she is his sister.
+@@ 2c7d1f82
+The stay goes on. Fēstos tells him about an awkward prisoner, [[Shaʾul-de-Tarsos|Shāʾūl]]. Agrippas is curious: “*I would like to hear this man too*” (*Actes* 25:22). He will hear him the very next day.
+@@ 90a77cff
+## The prisoner speaks to the king
+@@ 1fc4e9a1
+Agrippas and Bernikē enter the hall in full splendor, among the officers and the leading men. Shāʾūl is brought in, wearing chains. The governor presents the case, but it is the king who gives him leave to speak: “*You are permitted to speak for yourself*” (*Actes* 26:1).
+@@ 863ca095
+Shāʾūl stretches out his hand and begins. He says he is glad to explain himself before Agrippas, because Agrippas knows the customs of the Yəhūdīm and their debates well (*Actes* 26:3). He tells him his life. He persecuted the disciples of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Then, on the road to Dammāsèq, at high noon, a light brighter than the sun threw him to the ground. Several times, he stops to speak directly to him: “*King Agrippas*”.
+@@ c92c98d5
+## A question the king does not answer
+@@ 751706e0
+Fēstos cries out that Shāʾūl is mad. Shāʾūl turns to Agrippas. The king knows all this, he says, because “*this was not done in a corner*” (*Actes* 26:26). And he asks him to his face: “*Do you rely on the **nəvīʾīm**, King Agrippas? I know that you rely on them*” (*Actes* 26:27). The **nəvīʾīm** are those who carried the word of **YHWH** to Yisřāʾél.
+@@ 4f5a3194
+==Agrippas says neither yes nor no.== He answers: “*A little more, and you would persuade me to play the* khristianos” (*Actes* 26:28). This Greek word means those who follow the Anointed One. It can be heard as a mockery, or as a man who has been touched. The text does not decide. Shāʾūl answers that he wishes that all who are listening would become like him, “*except for these chains*” (*Actes* 26:29).
+@@ d5af4491
+## His opinion
+@@ cfe5f03f
+The king rises, and everyone with him. Off to the side, they tell one another that this man has done nothing that deserves death or prison. Agrippas concludes before Fēstos: “*This man could have been set free, if he had not appealed to the emperor*” (*Actes* 26:32). But the appeal has been made. Shāʾūl will leave for Rōmē.
+@@ 2a8ca897
+- Josephus, [*Antiquités juives*, book 19](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XIX), in Whiston's English translation: he is Bernikē's brother.
+@@ 30ad2fa5
+This name comes to us only from the Greek of the New Testament: Ἀγρίππας.
+@@ faf77076
+*ah-yah* — the text does not say which syllable takes the stress.
+@@ d7157747
+(*Ahyah* / ההיה) — ==the other form== of the **shém** of [[Hahyah]].
+@@ 65dd7211
+The Aramaic fragments from Qumrân write the name with an *h* at the beginning. They do not carry the vowels, and *Hahyah* is the reading closest to the letters. ==*Ahyah*, without the first *h*, comes from elsewhere==: it is the form kept by the Manichaeans of Central Asia, who were still reading the book centuries later.
+@@ 44b5f4c3
+The Talmud has almost the same one. It names Sīḥōn and ʿŌg, two kings whom Moshèh defeated, “*sons of ʾĂḥiyyāh, son of Shamḥazaʾy*”. We recognize in it Shemiḥazah, the father of our two brothers. ==So the name had survived in two worlds that did not read each other.== The ONT keeps both forms.
+@@ 0f279920
+## Two ways of reading, one character
+@@ 56e253df
+He is the same *gibbāř*, the brother of [[ʾOhyah]]: the one who dreams of a garden, and whom his dream wakes up. His story is read under the other form of his name, [[Hahyah]]. ==Four letters without vowels are pronounced in two ways, and neither can be set aside.==
+@@ 9ece8145
+The other form: [[Hahyah]].
+@@ b65ccf55
+- [James R. Davila, introduction to the *Book of the Giants*, in *Old Testament Pseudepigrapha: More Noncanonical Scriptures*, volume 2](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf), 2025. He writes the name both ways, and connects the passage with the Talmud.
+@@ 3da84cf8
+- [Werner Sundermann, « Giants, The Book of », *Encyclopædia Iranica*](https://web.archive.org/web/20250118065741/https://www.iranicaonline.org/articles/giants-the-book-of), volume X, 2001, p. 592-594. He reports that the Sogdian version gives the form without *h*.
+@@ f98986e4
+- [W. B. Henning, « The Book of the Giants », *BSOAS*, 11](https://neonvagabond.xyz/mirrors/sacred-texts/chr/giants/giants.htm), 1943. He publishes the Manichaean fragments in which the two brothers are called “Ohya and Ahya”.
+@@ 2b40fd05
+- [Talmud de Babylone, *Niddah* 61a](https://www.sefaria.org/Niddah.61a), for Sīḥōn and ʿŌg.
+@@ 725b5c2d
+This is the spelling of Qumrân, which the entry for Hahyah also carries: *Ahyah* is the Manichaean form, in another script. The name appears in no book of the Hebrew text: it has no number.
+@@ 0b07f963
+(*Aineas* / Αἰνέας). It is a Greek name. We do not know what it means.
+@@ e01b526f
+## Eight years on a bed
+@@ 805f529f
+Aineas lives in Lod, a town between Yəřūshālayim and the sea. He is paralyzed. For eight years, he has not left his bed (*Actes* 9:33).
+@@ 01a53032
+[[Kefaʾ|Kéfāʾ]] visits the disciples of the region and finds him there. He says to him: “*Aineas, Yéshūaʿ the Anointed One heals you. Get up, and make your own bed*” (*Actes* 9:34). ==Aineas gets up at once.== The people of Lod and of the plain of Shāřōn see him, and they turn to the Lord. The text does not say whether Aineas was already a disciple.
+@@ 767f3b2e
+This name comes to us only from the Greek of the New Testament: Αἰνέας.
+@@ b08fb93a
+(*Akhaikos* / Ἀχαϊκός). The name is Greek: “the one from Akhaia”, the country of Korinthos.
+@@ d3e91dba
+## Three visitors from Korinthos
+@@ c9c205cd
+Shāʾūl is at Efesos, on the other side of the sea, when three men arrive from Korinthos: [[Stefanas]], [[Fortounatos]] and Akhaikos. “*What was lacking in me from you, they have filled up*,” he writes (*1 Corinthiens* 16:17).
+@@ 4d244716
+Akhaikos is named last. He perhaps belonged to the household of Stefanas, but it is not written. Shāʾūl asks the people of Korinthos to know how to recognize such men (*1 Corinthiens* 16:18).
+@@ ddf09a6d
+This name comes to us only from the Greek of the New Testament: Ἀχαϊκός.
+@@ 1b7b953a
+(*Akheim* / Ἀχείμ). We do not know what this name means. It is probably a Hebrew name, but we do not know which one.
+@@ daabeef4
+## Between Tsādōq and ʾĔlīhūd
+@@ 3a24fe5e
+No one else is called this in the Bible. Akheim appears in only one verse, twice in a row: as son of [[Tsadoq-fils-d-Azor|Tsādōq]], then as father of [[ʾElihud|ʾĔlīhūd]] (*Matthieu* 1:14).
+@@ c26fe9ba
+The whole list moves forward this way. The name that closes one sentence opens the next, and so we go down, from father to son, as far as [[Yosef-epoux-de-Miryam|Yōséf]], the husband of Miřyām.
+@@ b5e9aad2
+This name comes to us only from the Greek of the New Testament: Ἀχείμ.
+@@ 1035fd34
+(*Akulas* / Ἀκύλας). It is a Latin name, *Aquila*, written in the Greek way: “the eagle”.
+@@ b974bdc8
+## Driven out of Rōmē
+@@ 2d57beba
+Akulas is a Yəhūdī born in Pontos, on the shore of the Black Sea. He lives in Rōmē with [[Priskilla]], his **ʾishshāh**. The emperor [[Klaudios]] orders all the Yəhūdīm to leave the city. They leave and arrive at Korinthos (*Actes* 18:2).
+@@ 52d1a4a9
+## The same trade as Shāʾūl
+@@ eda269bd
+[[Shaʾul-de-Tarsos|Shāʾūl]] arrives in the city shortly after them and goes to find them. ==They are of the same trade: they make tents.== He settles in with them and they work together. On the day of the shabbath, Shāʾūl speaks at the synagogue (*Actes* 18:3-4).
+@@ d923946d
+When he leaves, much later, Akulas and Priskilla sail with him. They stop at Efesos and stay there, while Shāʾūl continues on his way.
+@@ 54331987
+## Their neck for his
+@@ 54925ef1
+At Efesos, then at Rōmē, an assembly of disciples meets in their house (*1 Corinthiens* 16:19 ; *Romains* 16:5). So they had come back to the city from which they had been driven out.
+@@ 402be437
+Shāʾūl writes of them: “*for my life, they risked their own necks*” (*Romains* 16:4). He does not tell what happened. He adds that all the assemblies of the **gōyim**, the other peoples, thank them. His last greeting to them is in *2 Timothée* 4:19.
+@@ 19d67106
+This name comes to us only from the Greek of the New Testament: Ἀκύλας.
+@@ 8edb0bfa
+(*Alexandros* / Ἀλέξανδρος). A Greek name: “the one who defends men”. So even very near the **kohén gādōl**, the first of those who serve at the Temple, people bore Greek names.
+@@ 8ebfe666
+## On the side of the judges
+@@ 1c3784c9
+Kéfāʾ and Yōḥānān have healed a man who could not walk. They were held for a night. The next day, the leaders meet at Yəřūshālayim: [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān]], [[Qayafa|Qayyāfāʾ]], a Yōḥānān, Alexandros, and the whole family of the **kohén gādōl** (*Actes* 4:6).
+@@ e3e387b9
+The two disciples are placed in the middle: “*By what power, or by what name, did you do this?*” (*Actes* 4:7). The text cites Alexandros as if he were known. It does not say what his office was, or whether he spoke.
+@@ 689032a6
+(*Alexandros* / Ἀλέξανδρος). It is a Greek name: “the one who defends men”. The great king of Macedonia had made it common all over the east.
+@@ d97d8957
+## A name that readers perhaps knew
+@@ 98547a79
+Soldiers lead Yéshūaʿ away to nail him to a cross. A passerby is coming back from the fields: they force him to carry the wood. He is [[Shimʿon-de-Kurene|Shimʿōn]], from Kurēnē, a city of Africa.
+@@ 6ceecc19
+*Mark* adds that he is “*the father of Alexandros and of Roufos*” (*Marc* 15:21). It does not explain who these two sons are. This is how a man is introduced to people who already know his children, and that was perhaps the case for the first readers. *Matthew* and *Luke* tell the same scene without naming the sons.
+@@ b75d231a
+(*Alexandros* / Ἀλέξανδρος). The name is Greek: *alexein*, to defend, and *anēr*, man. It means “the one who defends men”.
+@@ 5f7080a8
+## The one to beware of
+@@ 1d5bcc7a
+“*Alexandros, the smith, did me much harm*,” writes Shāʾūl to Timotheos. He does not say how. He only warns: “*Beware of him yourself*,” because he opposed their words (*2 Timothée* 4:14-15). The Greek word means a man who works copper and bronze.
+@@ 21774849
+In another letter to the same Timotheos, an Alexandros is put out with [[Humenaios]], because he blasphemed (*1 Timothée* 1:20). Is he the smith? It is likely, but the name was very common. [[Alexandros-que-la-foule-d-Efesos-fait-taire|Another one]] is pushed forward before the crowd at Efesos.
+@@ fd58a2af
+(*Alexandros* / Ἀλέξανδρος) is a Greek name: “the one who defends men”. A great conqueror had made it famous.
+@@ cd417f63
+## He raises his hand, and no one listens
+@@ 1007d27e
+The theater of Efesos is full of people angry at Shāʾūl. The Yəhūdīm of the city, those of the people of Yisřāʾél, push Alexandros forward. He motions with his hand: he wants to present a defense before the people (*Actes* 19:33).
+@@ c9686630
+The crowd then recognizes that he is a Yəhūdī. A single voice rises, for nearly two hours: “*Great is the Artemis of the Ephesians!*” (*Actes* 19:34). Alexandros could say nothing. We do not know what he wanted to explain.
+@@ 87d47a2d
+(*Amplias* / Ἀμπλίας) is a Latin name written in the Greek way. It is the short form of Ampliatos, “enlarged”. Depending on the editions of the Greek text, one reads one or the other.
+@@ cfa3446d
+## A line for him alone
+@@ f0368a7e
+In the long series of greetings that closes the letter to Rōmē, Amplias gets a whole verse, a very short one: “*Greet Ampliatos, my beloved in the Lord*” (*Romains* 16:8). Shāʾūl does not say where he knows him from, or what he does. He comes after [[Andronikos]] and [[Iounia|Iounias]]. No other passage speaks of him.
+@@ ed153454
+This name comes to us only from the Greek of the New Testament: Ἀμπλίας.
+@@ 2943f657
+(*Andreas* / Ἀνδρέας). It is a Greek name, taken from *anēr*, man: “manly”. His brother, by contrast, has a Hebrew name, Shimʿōn.
+@@ e7c94686
+## “Come and see”
+@@ e7354aea
+Andreas is first a disciple of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who immerses people in water. One day, Yōḥānān sees [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passing by and says: “*Behold the lamb of God*” (*Jean* 1:36). Andreas and another disciple start following Yéshūaʿ.
+@@ ebdd1870
+He turns around: “*What are you looking for?*” They ask where he lives. “*Come and you will see.*” They stay with him that day. It was about the tenth hour, in the middle of the afternoon.
+@@ 35e49b8a
+Andreas then goes to find his brother: “*We have found the Anointed One*” (*Jean* 1:41). ==He is the one who brings to Yéshūaʿ his brother Shimʿōn, to whom Yéshūaʿ gives the name [[Kefaʾ|Kéfāʾ]].==
+@@ 1a47010d
+## The nets
+@@ 0e4c9f52
+*Matthew* and *Mark* tell of another call, beside the sea of Gālīl. The two brothers are fishermen. Yéshūaʿ sees them casting their net and says to them: “*Come behind me, I will make you fishers of men*” (*Marc* 1:17). They leave their nets at once.
+@@ e64fc190
+They share a house at Kəfař-Naḥūm. Shimʿōn's mother-in-law is lying there with a fever. Yéshūaʿ takes her by the hand and raises her up (*Marc* 1:29-31). *John*, however, says that their town is Bēthsaida (*Jean* 1:44).
+@@ 5ef316a4
+## Five loaves
+@@ b5041bfc
+A great crowd has come to listen, and it has to be fed. Andreas has noticed something: “*There is a boy here who has five barley loaves and two fish. But what is that for so many people?*” (*Jean* 6:9).
+@@ 238c5e80
+Yéshūaʿ has everyone sit down, about five thousand men. He takes the loaves, gives thanks and distributes them. With the leftovers, twelve baskets are filled.
+@@ b740b09c
+## The one who is asked
+@@ e7b3531e
+Some Greeks, who have gone up to Yəřūshālayim for the feast, would like to see Yéshūaʿ. They go to [[Filippos-l-un-des-Douze|Filippos]]. Filippos goes to tell Andreas, and the two of them go together (*Jean* 12:22).
+@@ c6581b27
+Andreas is one of the Twelve, the **shəlīḥīm**, the envoys of Yéshūaʿ. On the Mount of Olives, facing the Temple, four of them ask him privately when all this will be destroyed: Kéfāʾ, Yaʿăqov, Yōḥānān and Andreas (*Marc* 13:3-4).
+@@ 188accfa
+We see him for the last time in Yəřūshālayim, in the upper room, with the others, after Yéshūaʿ has been taken up into heaven (*Actes* 1:13).
+@@ e0a88246
+This name comes to us only from the Greek of the New Testament: Ἀνδρέας.
+@@ d85be9f2
+(*Andronikos* / Ἀνδρόνικος) is a Greek name: *anēr*, man, and *nikē*, victory. “The man of victory.”
+@@ 30f5dfd5
+## Before Shāʾūl
+@@ 01fd8991
+Shāʾūl greets Andronikos and [[Iounia|Iounias]] together. They may be a couple, but the text does not say so. He calls them “*my relatives*”: people of his family, or of his people. They were in prison with him.
+@@ 7c2f8e98
+He adds: “*they were in the Anointed One before me*” (*Romains* 16:7). So Andronikos was following [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] when Shāʾūl was still persecuting the disciples. The verse also calls him “*remarkable*” among the **shəlīḥīm**, the envoys, or else in their eyes. The Greek allows both.
+@@ 3eb99e59
+This name comes to us only from the Greek of the New Testament: Ἀνδρόνικος.
+@@ 57ac2e96
+(*Antipas* / Ἀντίπας). It is probably the short form of a Greek name, *Antipatros*, in which we recognize *patēr*, the father.
+@@ 68e7b8d5
+## Killed at Pergamos
+@@ ee329da6
+In a vision, Yéshūaʿ dictates to Yōḥānān a message for the assembly of Pergamos, a great city of Asia. He knows where it lives: there “*where the throne of ha-sātān is*”, the accuser.
+@@ 3e8e3a32
+Someone died there: “*Antipas, my witness, my faithful one, who was killed among you*” (*Apocalypse* 2:13). ==Yet in those days, the others held firm.== They did not deny their **ʾĕmūnāh**, that on which they leaned. Who killed him, and how? The text does not tell.
+@@ 5234ae91
+This name comes to us only from the Greek of the New Testament: Ἀντίπας.
+@@ 16c77f70
+(*Apellēs* / Ἀπελλῆς). We do not know what this name means.
+@@ afa65483
+## A man put to the test
+@@ 929c05a6
+Four Greek words are enough for Shāʾūl to introduce him: “*Apellēs, the tested one in the Anointed One*” (*Romains* 16:10). The Anointed One is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+@@ 6c072c75
+“Tested” is said of what has been put to the test and has held, like a coin that is checked. So Apellēs went through something difficult. What, and when? The letter does not say. Those in Rōmē, who received it, perhaps knew.
+@@ 93baa03d
+This name comes to us only from the Greek of the New Testament: Ἀπελλῆς.
+@@ e63a8637
+(*Apfia* / Ἀπφία). This name probably does not come from Greek. We do not know what it means.
+@@ f6a2b817
+## “The sister”
+@@ a5a89125
+The letter to Filēmōn is not addressed to him alone. Shāʾūl also greets “*Apfia, the sister, and Arkhippos, our fellow soldier*” (*Philémon* 1:2). “Sister” here means that she is attached to Yéshūaʿ, like them.
+@@ 29c36c9b
+Her name comes right after that of Filēmōn. She was perhaps his **ʾishshāh**, and [[Arkhippos]] their son. The text does not say. In any case she heard what Shāʾūl was asking for Onēsimos, the slave of the house.
+@@ f9b13dba
+This name comes to us only from the Greek of the New Testament: Ἀπφία.
+@@ 1db8f6c7
+(*Apollōs* / Ἀπολλῶς) is a Greek name. It probably comes from Apollōn, the name of a god of the Greeks. Yet the man who bears it is a Yəhūdī, a man of the people of Yisřāʾél.
+@@ fbb4ad66
+## A man from Alexandreia arrives at Efesos
+@@ e1a9021f
+Apollōs was born at Alexandreia, the great port of Mitsřayim. He speaks well, and he knows the texts of his people thoroughly. One day, he arrives at Efesos.
+@@ ed0e4635
+He has learned the Way, which is what the disciples call their road. He speaks with fire, and what he teaches about [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is exact. But something is missing: “*he knew only the **təvīlāh** of Yōḥānān*” (*Actes* 18:25). The **təvīlāh** is immersion in water, as Yōḥānān gave it at the Yařdén before Yéshūaʿ taught.
+@@ 24e4b3cf
+## The learned man agrees to learn
+@@ b8de3fce
+He speaks with confidence in the synagogue. A couple listens to him: Priskilla and Akulas, who make tents. ==They take him in with them and explain the Way to him more exactly== (*Actes* 18:26). The **ʾishshāh** is named first.
+@@ a71484de
+Apollōs then wants to cross over into Akhaia, the province of Korinthos. The brothers encourage him and give him a letter so that he will be received. There, he is of great help. He debates in public, and shows from the texts that the Anointed One is Yéshūaʿ (*Actes* 18:27-28).
+@@ bc6e23c2
+## “I am of Apollōs”
+@@ 2676b7be
+[[Shaʾul-de-Tarsos|Shāʾūl]] had taught at Korinthos before him. Soon the **qāhāl** of the city, its assembly, is divided. Each one chooses his man: “*I am of Shāʾūl*”, “*and I of Apollōs*”, “*and I of Kéfāʾ*” (*1 Corinthiens* 1:12).
+@@ 96a62912
+Shāʾūl answers with the image of a field: “*I planted, Apollōs watered, but **ʾĔlohīm** made it grow*” (*1 Corinthiens* 3:6). The two men are servants. The field is not theirs. He takes the case of both as an example, so that no one puffs himself up in favor of one against the other (*1 Corinthiens* 4:6).
+@@ ef543931
+## He does not come right away
+@@ ae605771
+Shāʾūl does not distrust him. He even asked him several times to go back to Korinthos. But it was not the will that he come now: “*he will come when he finds the right moment*” (*1 Corinthiens* 16:12). The Greek does not say whose will this is, that of Apollōs or that of **ʾĔlohīm**.
+@@ a745c1f7
+His name comes back one last time in the letter to Titus. He is on a journey with [[Zenas|Zēnas]], a man of law. Titus must equip them with care, “*so that nothing is lacking for them*” (*Tite* 3:13).
+@@ 81f7d333
+This name comes to us only from the Greek of the New Testament: Ἀπολλῶς.
+@@ aeb41b1a
+(*Aretas* / Ἀρέτας). It is a name of the peoples of Arabia, written in the Greek way. We do not know what it means.
+@@ af7dd4df
+## The basket and the wall
+@@ 0fe6d804
+Aretas is a **mèlèkh**: he reigns over the Nabateans, a people of Arabia. At Dammāsèq, his governor has the city guarded in order to seize Shāʾūl (*2 Corinthiens* 11:32).
+@@ 302b8c99
+Shāʾūl escapes in an odd way: “*Through a window, in a basket, I was let down along the wall*” (*2 Corinthiens* 11:33). He tells this to show his weakness, not his courage. *Actes* 9:23-25 tells the same flight, without naming Aretas.
+@@ 07cb9684
+This name comes to us only from the Greek of the New Testament: Ἀρέτας.
+@@ f591918c
+(*Aristarkhos* / Ἀρίσταρχος) is a Greek name: *aristos*, the best, and *arkhō*, to rule. “The one who rules best.”
+@@ 625ba686
+## Dragged to the theater
+@@ 0973e059
+Aristarkhos is from Thessalonikē, in Makedonia. He travels with [[Shaʾul-de-Tarsos|Shāʾūl]]. At Efesos, the goldsmiths stir up the city against their group. The crowd seizes Aristarkhos and [[Gaios-de-Makedonia|Gaios]], and drags them to the theater (*Actes* 19:29). The city secretary finally calms everyone and acknowledges that these men have neither robbed nor insulted the goddess (*Actes* 19:37).
+@@ c9047d48
+## On the prisoner's ship
+@@ 97806af5
+He sets out again with Shāʾūl toward Yəřūshālayim, among seven companions (*Actes* 20:4). At least two years later, Shāʾūl, a prisoner, is put on board for Rōmē. ==Aristarkhos boards the same ship==: “*there was with us Aristarkhos, a Macedonian of Thessalonikē*” (*Actes* 27:2). The text does not say whether he is a prisoner too, or whether he goes all the way.
+@@ ad1fe53e
+## Named in two letters
+@@ bd759557
+From his prison, Shāʾūl writes to the city of Kolossai. He passes on the greeting of Aristarkhos, “*my fellow prisoner*” (*Colossiens* 4:10). He counts among the few men of the **mīlāh**, circumcision, who are then working with him and comforting him (*Colossiens* 4:11). In the letter to Philemon, he greets again, among Shāʾūl's fellow workers, between [[Markos]] and [[Demas|Dēmas]] (*Philémon* 1:24).
+@@ 4c295d5c
+This name comes to us only from the Greek of the New Testament: Ἀρίσταρχος.
+@@ c7f39e79
+(*Aristoboulos* / Ἀριστόβουλος). The name is Greek: *aristos*, the best, and *boulē*, counsel. It means “the best counsel”.
+@@ b15d5d5d
+## His household is greeted, not he
+@@ fc7ce0d9
+“*Greet those of the household of Aristoboulos*” (*Romains* 16:10). The greeting goes to the people of his house: a house then included the family, and often servants and slaves.
+@@ f8056981
+==Aristoboulos himself is not greeted.== Was he dead, absent, or a stranger to what his own people believed? The text does not say. His name only serves to say which house is meant. It comes right after that of [[Apelles|Apellēs]], in the list that Shāʾūl sends to Rōmē.
+@@ baa543bf
+This name comes to us only from the Greek of the New Testament: Ἀριστόβουλος.
+@@ ff5b5bc6
+(*Arkhelaos* / Ἀρχέλαος). It is a Greek name: *arkhō*, to command, and *laos*, the people. It means “the one who commands the people”.
+@@ 4d75433e
+## The son who frightens
+@@ 23d72fe7
+[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], who had wanted to kill the child Yéshūaʿ, is dead. So [[Yosef-epoux-de-Miryam|Yōséf]] comes back from Mitsřayim with the child and his mother. On the way, he learns that Arkhelaos “*reigns over Yəhūdāh in place of his father*” (*Matthieu* 2:22).
+@@ 9d2e6ffc
+Yōséf is afraid to go there. A dream also warns him, and he goes up to Gālīl, to Nātsəřath. Arkhelaos does nothing in this story: it is enough that he reigns for the family to change its route.
+@@ ab34ab01
+This name comes to us only from the Greek of the New Testament: Ἀρχέλαος.
+@@ 81146141
+(*Arkhippos* / Ἄρχιππος). The name is Greek: *arkhē*, command, and *hippos*, horse. It means “master of horses”.
+@@ 684f9a66
+## A message in front of everyone
+@@ c19767ff
+The letter to those of Kolossai ends almost on an order, which the assembly must pass on to him: “*Tell Arkhippos: Look to the service you have received in the Lord, so that you fulfill it*” (*Colossiens* 4:17). What service? They knew. We do not.
+@@ ffc57f1f
+Elsewhere Shāʾūl calls him “*our fellow soldier*”. He is named with Filēmōn and [[Apfia]] (*Philémon* 1:2). He was perhaps of their family, but it is not written.
+@@ 45f20b49
+This name comes to us only from the Greek of the New Testament: Ἄρχιππος.
+@@ 320da8c3
+(*Artemas* / Ἀρτεμάς). It is the short form of a longer Greek name, probably *Artemidōros*: “gift of Artemis”, a goddess of the Greeks.
+@@ fc05e476
+## The one who will take over
+@@ cc524338
+Titos is on the island of Krētē, where he has much to do. Shāʾūl wants to see him, but he does not leave the place empty: “*When I send Artemas to you, or Tukhikos, hurry to join me at Nikopolis*” (*Tite* 3:12).
+@@ 433d3834
+So he is hesitating between two men, Artemas and [[Tukhikos]]. He trusted Artemas enough to give him Titos's charge. Which one left? The letter could not yet say.
+@@ fc3b8977
+This name comes to us only from the Greek of the New Testament: Ἀρτεμάς.
+@@ 1a53ec9d
+(*Asunkritos* / Ἀσύγκριτος). The name is Greek and means “incomparable”: the one who cannot be compared with anyone.
+@@ cb89ba73
+## Five men and their brothers
+@@ 7f067df2
+Asunkritos opens a group of five men whom Shāʾūl greets in a single breath: him, [[Flegon|Flegōn]], [[Hermes|Hermēs]], [[Patrobas]] and [[Hermas]], “*and the brothers who are with them*” (*Romains* 16:14).
+@@ ef09820c
+These last words suggest a small group that met, somewhere in Rōmē, around them. Unlike others in the list, none of the five receives a personal word.
+@@ fca55030
+This name comes to us only from the Greek of the New Testament: Ἀσύγκριτος.
+@@ 21bf020e
+(*Augoustos* / Αὔγουστος). It is a Latin word, *Augustus*: “the venerable”. This title was given to the first emperor of Rōmē, and it became his name. He reigned until the year 14.
+@@ 0a54d1f8
+## The order to count everyone
+@@ b8f39b79
+“*A decree went out from Kaisar Augoustos*”: the whole inhabited earth must be registered (*Luc* 2:1). Kaisar is the name the emperors bore. Everyone sets out to be registered in his own town.
+@@ 75c59ee0
+[[Yosef-epoux-de-Miryam|Yōséf]] therefore leaves Nātsəřath, in Gālīl, and goes up to Béth-Lèḥèm, the city of Dāwid, with Miřyām, who is expecting a child. ==That is where Yéshūaʿ is born, because of a decision made at Rōmē.== *Luke* says nothing else about the emperor.
+@@ be8639f6
+## The same title, another man
+@@ ef3e6f99
+The following emperors kept this title. *Acts* uses it in Greek: *Sebastos*, “the venerable”. [[Shaʾul-de-Tarsos|Shāʾūl]], a prisoner, asks to be judged by him. The governor agrees to send him to the “*Sebastos*” (*Actes* 25:21 and 25:25).
+@@ 23c34165
+Augoustos has been dead for a long time. The emperor at that time is Nero. When Shāʾūl at last sails for Italy, the centurion who guards him belongs to a troop that still bears this name, “*the Sebastē cohort*” (*Actes* 27:1).
+@@ e92efce3
+This name comes to us only from the Greek of the New Testament: Αὔγουστος.
+@@ ee8ccdff
+(*Azōr* / Ἀζώρ). We do not know what this name means. It probably comes from Hebrew, but we do not know its original form for certain.
+@@ 158a6abc
+## A name from the time without stories
+@@ 2f121066
+Azōr is the son of [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]] and the father of [[Tsadoq-fils-d-Azor|Tsādōq]] (*Matthieu* 1:13-14).
+@@ c7691e83
+He would have lived between the return from Bāvèl and the birth of Yéshūaʿ. For those centuries, the Hebrew books of the Bible tell almost nothing. *Matthew* does not indicate where he gets the names of this period. Azōr is cited nowhere else.
+@@ 28fc9bb8
+This name comes to us only from the Greek of the New Testament: Ἀζώρ.
+@@ fbb70770
+(*Bālāq* / בָּלָק) — ==the text does not explain it==. It is linked with a rare verb, *bālaq* (בָּלַק), ==to empty, to devastate==: “**YHWH** *empties the earth and devastates it*” (*Ésaïe* 24:1). *Bālāq* would then be ==the devastator==. The link is proposed by dictionaries, not established, and the ONT does not decide.
+@@ 7ac05a80
+His father is called Tsippōř — ==the bird==.
+@@ 7438742c
+## A king who is afraid
+@@ a4a6ca55
+He is the **mèlèkh** of [[Mōʾāv]] “*at that time*” (*Nombres* 22:4). [[Yisřāʾél]] is camped in the plains, opposite Yəřīḥō. Mōʾāv has seen what happened to the [[ʾĔmořī]], and the text says it with two verbs of fear: Mōʾāv ==is terrified==, Mōʾāv ==is nauseated== before this people (22:3). And the image comes from Mōʾāv himself, who says to the elders of Midyān: “*now this* **qāhāl** *will graze on everything around us, as the ox grazes on the grass of the fields*” (22:4).
+@@ ec64b5c2
+Bālāq does not first raise an army. ==He looks for a word.==
+@@ ce5b64c0
+## Buying a word
+@@ 2dc64e13
+He sends for [[Bilʿām]] far away, and he means to pay him — “*he hired Bilʿām against you*”, says *Deutéronome* 23:5 (23:4). His message is short: “*come, strike this people for me, for it is stronger than I*” (22:6). And when Bilʿām delays, he is astonished: “*can I not honor you, then?*” (22:37). The verb is *kabbéd* — ==to give weight==, from the same root as **kāvōd**.
+@@ 5e511a33
+He leads him to three heights, from which the camp can be seen: Bamot-[[Baʿal]], then the field of the watchers ==at the top of the Pisgah==, then the summit of Pəʿōř. On each, seven altars, a bull and a ram on each altar (*Nombres* 22:41 ; 23:14, 28). *Deutéronome* 34:1 names the same summit: the [[Nevo|Nəvō]], “*at the top of the Pisgah*”. ==It is from there, from where Bālāq wanted Yisřāʾél defeated, that Moshèh will see the land given to Yisřāʾél.==
+@@ f12f982e
+## What he obtains
+@@ b59aa369
+Three times, Bilʿām endows instead of striking. Bālāq flies into a rage: “*what have you done to me? I took you to strike my enemies, and behold: endowing, you have endowed them!*” (*Nombres* 23:11) — the Hebrew doubles the verb. At the third time, he strikes his hands together and drives him away: “*flee to your place! I had said: honoring, I will honor you; and behold,* **YHWH** *has deprived you of* **kāvōd**” (24:11).
+@@ 4468e166
+==He wanted to pay in weight; he sends the man away without weight.== The **kāvōd** he promised is exactly what the text says is withdrawn.
+@@ f157a1b2
+## How the corpus remembers him
+@@ a0705ba2
+*Josué* 24:9 says that he “*rose and made war on Yisřāʾél*” — through Bilʿām. *Juges* 11:25 asks the opposite, through the mouth of Yiftāḥ: “*did he ever fight Yisřāʾél?*” ==The two memories stay side by side==, and the text does not reconcile them.
+@@ 30b39f76
+In *Michée* 6:5, we read: “*my people, remember what Bālāq, the **mèlèkh** of Mōʾāv, had resolved, and what Bilʿām answered him*”. The verb, *yāʿats*, is that of the **ʿétsāh**, the settled plan. And *Apocalypse* 2:14 remembers the teaching of Bilʿām, “*who taught Bālāq to throw a stumbling block before the sons of Yisřāʾél*”.
+@@ 394c3c4e
+The one he pays: [[Bilʿām]]. Those he wants to have defeated: [[Yisřāʾél]]. His country: [[Mōʾāv]].
+@@ 854e3cf3
+The shared summit: [[Nevo|Nəvō]].
+@@ 3c4d58cf
+**kāvōd**, for what he promises and what he loses. **qāhāl**, for the people he sees grazing.
+@@ 2e37a153
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 43 times: forty in *Nombres* 22 to 24, then once each in *Josué* 24:9, *Juges* 11:25 and *Michée* 6:5. The verb *bālaq* appears in it only twice, in *Ésaïe* 24:1 and in *Nahoum* 2:11.
+@@ 513f49f1
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בָּלָק: “the devastator”, after this verb.
+@@ 29457dbe
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/balak), 2nd ed., 2007, in the article “Balak”. He is the first **mèlèkh** of Mōʾāv whose name is known, and no explanation of this name is judged satisfactory there.
+@@ 1b367d2d
+(*Balʾădān* / בַּלְאֲדָן). The name comes from the language of Bāvèl: “he has given a son”. The one who gives would be a god, whom the name does not say.
+@@ 86553ffc
+## The father of the man with the gifts
+@@ 8c499b9e
+Balʾădān is named only to introduce his son, [[Merodakh-Balʾadan|Məřodakh Balʾădān]], the **mèlèkh** of Bāvèl. The father's name is found whole in the son's.
+@@ 6c88cc40
+This son learns that [[Ḥizqiyyahu|Ḥizqiyyāhū]] has been ill. He sends him “*letters and a gift*” (*2 Rois* 20:12). Ḥizqiyyāhū, pleased, shows all his treasures to the visitors. Was Balʾădān also a **mèlèkh**? The text does not say.
+@@ df643bbc
+## Bānī or Binnūy
+@@ df3cf5ba
+*Ezra* counts 642 men among the sons of Bānī, at the return from Bāvèl (*Esdras* 2:10). In the same place, *Nehemiah* writes another name, Binnūy, and another number, 648 (*Néhémie* 7:15). The two names look very much alike in Hebrew: בני and בנוי, one letter more. It is probably the same family.
+@@ 5f998980
+## Those who come after
+@@ 201ca3c0
+On the list of men married to foreign women, six are of Bānī. [[Meshullam-de-la-famille-de-Bani|Məshullām]] is the first (*Esdras* 10:29). Five verses later, the list names yet another family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], a longer one (*Esdras* 10:34). The book does not say what connects them.
+@@ 111cf4a6
+At the second return, with ʿÈzřāʾ, a line speaks of “*the sons of [[Shelomit-fils-de-Yosifyah|Shəlōmīth]], son of Yōsifyāh*”, with 160 men (*Esdras* 8:10). The other lines first give the name of the family. Here it is missing, and some think it was Bānī.
+@@ f7423dc5
+## Twenty-seven names
+@@ 437c6852
+Of this Bānī, we know only his family. ==It is the longest on the list of men married to foreign women: twenty-seven names, from [[Maʿaday|Maʿăday]] to [[Yosef-de-la-seconde-famille-de-Bani|Yōséf]]== (*Esdras* 10:34-42). The other families of the people have four to eight.
+@@ 7c4fcf50
+A family of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] is already cited five verses above, with six names (*Esdras* 10:29). Were there two Bānī, or one family in two branches? The text does not explain.
+@@ ad64c01c
+## The fifth chief
+@@ e574f3cb
+After the **kohănīm** and the Ləwiyyim, forty-four chiefs of the people seal the commitment. Bānī is the fifth (*Néhémie* 10:15 (10:14)).
+@@ f33662b9
+A [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] family had come back from Bāvèl at the first return: 642 men (*Esdras* 2:10). The four chiefs named before him also bear names of families of the return. So it is possible that each one signs for his own. But the text says only “*the chiefs of the people*”.
+@@ 29027cf2
+## He bears the name of his family
+@@ d92563f3
+The list ranks these men under “*of the sons of Bānī*” (*Esdras* 10:34). Four verses later, in thirteenth place, one of them is himself called Bānī (*Esdras* 10:38). Did he receive the name of the [[Bani-ancêtre-de-la-famille-de-Maʿaday|ancestor]]? It is possible, but the text does not say. His neighbor, [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]], has a name taken from the verb to build. Both men married foreign women.
+@@ 3a687779
+Eleven men are called Bānī in the Bible. Many live after the return from Bāvèl. This one is much older: he is of the tribe of Léwī, several generations before Dāwid.
+@@ 03080168
+He is the son of [[Shemer-fils-de-Maḥli|Shèmèř]] and the father of [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1 Chroniques* 6:31 (6:46)). From this family will come ʾÉthān, one of the three singers whom Dāwid puts at the head.
+@@ ff25dda1
+## In a family of singers
+@@ c8faa67b
+Bānī is a descendant of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the singer of Dāwid's time. His son [[ʿUzzi-fils-de-Bani|ʿUzzī]] is in charge of the Ləwiyyim at Yəřūshālayim, after the return from Bāvèl (*Néhémie* 11:22). The name Bānī is very common at this time. Other Bānī stand up to pray before the people (*Néhémie* 9:4) or help repair the wall (*Néhémie* 3:17). This one is known only as the father of ʿUzzī.
+@@ cd1a1d8a
+## On the other side of the Yařdén
+@@ 871031b9
+Bānī is one of the Thirty, Dāwid's elite troop. He is called “*the Gādī*”: he is of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] (*2 Samuel* 23:36). This tribe lived east of the Yařdén.
+@@ d7873abc
+Men of Gād had joined Dāwid very early, when he was hiding in the desert. They are described as swift “*like gazelles on the mountains*” (*1 Chroniques* 12:9 (12:8)). Bānī is not in their list, and nothing says when he came.
+@@ 7d2d5039
+## A name hidden in another
+@@ 16ed46cd
+In this verse, the copied letters first read “Binyāmin”. The scribes noted beside it that they must be cut in two: *Bānī*, then *min*, “from among”. One then reads: “*son of Vānī, from among the sons of Pèřèts*” (*1 Chroniques* 9:4). This is more logical, because the family is not of Binyāmin, but of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
+@@ ad385ec3
+Bānī is thus the oldest named of the direct ancestors of [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], an inhabitant of Yəřūshālayim.
+@@ 444e5cfa
+## A son among the Ləwiyyim
+@@ 6238f602
+The Ləwiyyim, the men of the tribe of Léwī, help the **kohănīm** at the Temple. They too come to repair the wall of Yəřūshālayim. The first named is [[Reḥum-fils-de-Bani|Řəḥūm]], son of Bānī (*Néhémie* 3:17). Many men are called Bānī in those years. [[Bani-qui-explique-la-torah|One of them]] explains the Tōřāh to the people (*Néhémie* 8:7). It may be the same one, but nothing proves it.
+@@ 003733c8
+## In the midst of the crowd
+@@ 88f6c5a2
+Bānī is a Léwī, a man of the tribe that serves at the temple. On the day of the great reading, he is the second of the thirteen men who make the people understand the *tōřāh*. [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] is named just before him (*Néhémie* 8:7). The people stay in their places, and these men are the ones who explain.
+@@ 8d7ba34b
+## The cry on the steps
+@@ 60d8c3ac
+On the twenty-fourth day of the same month, the people come back. They fast, covered in sackcloth and earth. Bānī goes up with seven others onto the steps of the Ləwiyyim. They cry out “*with a loud voice to **YHWH** their God*” (*Néhémie* 9:4). There are two Bānī in this verse; [[Bani-second-du-nom-sur-les-marches|the other]] is named further on.
+@@ 445a1b80
+Then a group calls the crowd to stand up to bless **YHWH**. A Bānī is among them too (*Néhémie* 9:5).
+@@ 28b09710
+## Bānī or Binnūy?
+@@ 4573d425
+Two other lists of Ləwiyyim begin with Yéshūaʿ and [[Qadmiʾel|Qadmīʾél]]. Between the two, one does not read Bānī there, but Binnūy (*Néhémie* 10:10 (10:9) and 12:8). In Hebrew, the two names look very much alike. It may be the same man. The text does not say.
+@@ f6c2064f
+## Twice Bānī
+@@ 7ef4bdd1
+The people fast and confess their faults. Eight Ləwiyyim go up on the steps and cry out to **YHWH**. Bānī is written there twice: [[Bani-qui-explique-la-torah|the first]] in second place, this one in seventh, before [[Kenani|Kənānī]] (*Néhémie* 9:4).
+@@ 3b6436b7
+A Bānī also puts his seal on the people's commitment, at the end of the list of the Ləwiyyim, before [[Beninu|Bənīnū]] (*Néhémie* 10:14 (10:13)). It may be this second Bānī. The text gives no father to make sure.
+@@ 94bd7128
+(*Baqbaqqař* / בַּקְבַּקַּר). We do not know what this name means. Its form is strange, even in Hebrew.
+@@ 4c6d3f43
+## A name without a father
+@@ c9923a65
+Baqbaqqař is a Léwī who lives in Yəřūshālayim after the return from Bāvèl. The verse first lines up three names without adding anything: “*Baqbaqqař, Ḥèřèsh and Gālāl*” (*1 Chroniques* 9:15). Then comes [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], with his father, his grandfather and his ancestor.
+@@ cee59ab6
+The similar list in *Néhémie* 11 does not have Baqbaqqař. Beside Mattanyāh, it names [[Baqbuqyah|Baqbuqyāh]]. The two names begin the same way. Is it the same man? We cannot say.
+@@ 2c52c204
+(*Baqbūq* / בַּקְבּוּק) means “jug”. The word imitates the sound of water coming out of the neck.
+@@ 90808c09
+## A famous jug
+@@ 9bb72a72
+**YHWH** one day sends Yiřməyāhū to buy a *baqbuq* of baked clay from the potter. He is to break it before the elders (*Jérémie* 19:1 and 19:10). Baqbūq, on the other hand, is a man. His family serves at the temple, and it comes back from Bāvèl before that of [[Ḥaqufaʾ|Ḥăqūfāʾ]] (*Esdras* 2:51 ; *Néhémie* 7:53). Why was he called “jug”? The text does not say.
+@@ 89c00205
+(*Baqbuqyāh* / בַּקְבֻּקְיָה). One hears in it *baqbuq*, the jug, and *Yāh*, a short form of **YHWH**. But we do not know what the whole means.
+@@ 326fa759
+## Second in the song
+@@ 874eead2
+Baqbuqyāh is a Léwī. He lives in Yəřūshālayim in the time of Nəḥèmyāh. [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], a descendant of the singer ʾĀsāf, is the one who begins: he strikes up the praise at the time of prayer. Baqbuqyāh comes right after him, “*second among his brothers*” (*Néhémie* 11:17).
+@@ 4e016ca5
+## Face to face
+@@ 91ec0dcb
+Another list speaks of the Ləwiyyim who came back from Bāvèl with Zəřubbāvèl. Mattanyāh leads the songs there. Baqbuqyāh and [[ʿUnni-en-face-des-chanteurs|ʿUnnī]] stand “*opposite them*”, each in his turn of watch (*Néhémie* 12:9). ==One imagines two groups, one facing the other.== The text does not say whether they answered each other in song.
+@@ 2e1ba598
+## Keeper of the storerooms
+@@ e50d6576
+The name comes back a third time, again beside that of Mattanyāh. This time, six of them stand guard as gatekeepers “*over the storerooms of the gates*” (*Néhémie* 12:25).
+@@ 1c2c4665
+Singer or gatekeeper? He may have been both. But a long time separates the first return and Nəḥèmyāh. So it may be that two men bore this name, one after the other.
+@@ 6ffc91cf
+*BAŘ tahl-MAHY* — the stress is on the syllables in capitals.
+@@ 54587a6b
+(*Bař-Talmay* / בַּר־תַּלְמַי | *Bartholomaios* / Βαρθολομαῖος). The Greek writes an Aramaic name as a single word. *Bař* means “son”. The whole means “son of Talmay”.
+@@ 2aed7f79
+## Known by his father's name
+@@ 58edb237
+This name says whose son he is. He perhaps also had a name of his own, which the lists do not give. The name Talmay is old: it was that of a king of Gəshūř, whose daughter had married Dāwid (*2 Samuel* 3:3).
+@@ d8f1f002
+## Four lists, no story
+@@ fe22b10b
+Bař-Talmay is one of the Twelve whom Yéshūaʿ chooses to be with him and to send out to speak in his name. Three lists place him right after [[Filippos-l-un-des-Douze|Filippos]] (*Matthieu* 10:3 ; *Marc* 3:18 ; *Luc* 6:14).
+@@ 22391338
+The fourth list comes after Yéshūaʿ has gone up to heaven. The eleven disciples who remain gather at Yəřūshālayim, in the upper room. There, Bař-Talmay is named with [[Mattityahu|Mattithyāhū]] (*Actes* 1:13). No book reports a word or a deed of his.
+@@ 9eabe7d4
+The New Testament is in Greek and writes this name only this way: Βαρθολομαῖος. The Hebrew given here is the name that stands behind it.
+@@ 8cd21eee
+*BAŘ tee-MAHY* — the stress is on the syllables in capitals.
+@@ fed64e0f
+It is not a first name: it is ==a filiation==. *Bař*, in Aramaic, means “son”. *Bař-Timay*: ==the son of Timai==.
+@@ b79c79b0
+*Mark* says it himself, by doubling the name: “*the son of Timaios, Bartimaios*” (*Marc* 10:46). He translates the Aramaic for his Greek readers, and in doing so he gives the father the form of a Greek name, *Timaios*. The meaning of this name is debated, and the ONT chooses none.
+@@ 0b7cbbeb
+This same *bař* is read in the Aramaic chapters of *Ezra* and *Daniel*. At the return from exile, those who rebuild the house of **ʾĔlohīm** are named this way: “[[Zerubbavel|Zəřubbāvèl]], *son of Shəʾaltīʾél, and* [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], *son of Yōtsādāq*” — *bař Shəʾaltīʾél*, *bař Yōtsādāq* (*Esdras* 5:2). ==A man is named by his father, in the language spoken at home.==
+@@ ced86f63
+So all we know of him is this: whose son he is. His first name, if he had another, was not kept.
+@@ ceded349
+We leave [[Yeriḥo|Yəřīḥō]]. The road climbs toward [[Yerushalayim|Yəřūshālayim]], and a large crowd goes with Yéshūaʿ. At the side of the road, a blind man sits and begs (*Marc* 10:46).
+@@ 3d600a26
+He hears that it is Yéshūaʿ of [[Natsrat|Nātsəřath]], and he begins to cry out: “*son of [[Dāwid]], Yéshūaʿ, have pity on me!*” (*Marc* 10:47). It is the first time, in *Mark*, that anyone calls him this. Many rebuke him to make him be quiet. He cries louder (*Marc* 10:48).
+@@ a2229496
+Yéshūaʿ stops, and says: “*call him*”. They go to get him. He throws off his cloak, leaps up, and comes (*Marc* 10:49-50).
+@@ e35b97fd
+“*What do you want me to do for you?*” — “*Rabbouni, let me see again.*” He sees, and he follows him ==on the road== (*Marc* 10:51-52). The road is the one that goes up to Yəřūshālayim: the next scene in *Mark* is the entry into the city.
+@@ 9276d4a9
+*Matthew* tells of two blind men, on leaving Yəřīḥō; *Luke* of only one, but on entering the city — and neither of them gives him a name (*Matthieu* 20:29-34 ; *Luc* 18:35-43). ==Only *Mark* names him==, and the ONT does not close the gap between the three accounts.
+@@ 0481fb7c
+[[Yeriḥo|Yəřīḥō]], which one leaves. [[Dāwid]], in whose name he calls Yéshūaʿ. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Natsrat|Nātsəřath]].
+@@ 732ace4b
+- ==The Greek text== of the *Bəřīth Ḥădāshāh*, in the edition of the Society of Biblical Literature (SBLGNT, 2010), *Marc* 10:46-52. The name, Βαρτιμαῖος, appears in it only once; *Marc* 10:47 is the first verse of the book in which “*son of Dāwid*” is said. *Matthieu* 20:29-34 and *Luc* 18:35-43 do not name the blind man.
+@@ c35fb4f1
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The Aramaic word *bař*, “son”, appears in it eight times: four in *Ezra*, four in *Daniel*.
+@@ 7ad4c328
+The name comes to us only from the Greek of *Mark*, Βαρτιμαῖος, which *Mark* himself unfolds as “son of Timaios”. ==No Strong number can be assigned to it==, and no pointed Aramaic form can be given without inventing it.
+@@ 8c2133db
+The first element, *bař*, is in the Hebrew Bible: 1247, in the Aramaic chapters of *Ezra* and *Daniel*.
+@@ 4940180d
+*BAŘ yay-SHOO-ahʿ* — the stress is on the syllables in capitals.
+@@ 3ffc4078
+(*Bař-Yéshūaʿ* / בַּר־יֵשׁוּעַ | *Bariēsous* / Βαριησοῦς) means “son of Yéshūaʿ”, in Aramaic. Yéshūaʿ was a common name: this is another man than the one the disciples announce. The text also calls him *Elumas*, the magician.
+@@ ba9c769e
+## He no longer sees the sun
+@@ 264c67ae
+Bař-Yéshūaʿ is a Yəhūdī who lives at Pafos, on the island of Kupros. He practices magic and calls himself a **nāvīʾ**, a bearer of the word of **ʾĔlohīm**. The text says he is false (*Actes* 13:6). He is part of the Roman governor's entourage.
+@@ 5d8bf939
+When the governor wants to hear Barnabas and Shāʾūl, he does everything to turn him away from it. Shāʾūl fixes his eyes on him and announces that he will be blind for a time. ==Darkness falls on him, and he looks for a hand to lead him== (*Actes* 13:11).
+@@ 9569cc82
+The New Testament is in Greek and writes this name only this way: Βαριησοῦς. The Hebrew given here is the name that stands behind it.
+@@ b21e932c
+*BAŘ ʾahb-BAH* — the stress is on the syllables in capitals.
+@@ 9e987ab6
+(*Bař-ʾAbbāʾ* / בַּר־אַבָּא | *Barabbas* / Βαραββᾶς). It is an Aramaic name written in Greek: *bař*, the son, and *ʾabbāʾ*, the father. It means “son of the father”, or “son of a man called ʾAbbāʾ”.
+@@ dd56a068
+## Why he is in prison
+@@ 20905c12
+Bař-ʾAbbāʾ is in chains at Yəřūshālayim. A revolt has broken out in the city, and a man has been killed. *Luke* says he is in prison for these two reasons (*Luc* 23:19). *Mark* places him “*with the rebels*” (*Marc* 15:7). *John* calls him a bandit (*Jean* 18:40). For *Matthew*, he is a well-known prisoner.
+@@ e1df2380
+## Which of the two?
+@@ 7b6f2421
+At each feast, the governor [[Pilatos]] releases one prisoner, the one the crowd chooses. That year, he proposes two.
+@@ 449dbff7
+==In some manuscripts of *Matthew*, the prisoner is also called Yéshūaʿ.== The question then becomes: “*Whom do you want me to release to you, Yéshūaʿ Bař-ʾAbbāʾ, or [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] who is called the Anointed One?*” (*Matthieu* 27:17). Most manuscripts write only Bař-ʾAbbāʾ.
+@@ f3492157
+The chiefs of the **kohănīm** push the crowd to ask for him. Pilatos asks the question once more. The answer is a single name: “*Bař-ʾAbbāʾ!*” (*Matthieu* 27:21).
+@@ 4cfae0fd
+## Free
+@@ ef9857ab
+Pilatos asks what harm Yéshūaʿ has done. No one answers him; they shout louder. So he gives in. He releases the man put in prison for revolt and for murder, and hands the other over to be crucified (*Luc* 23:25).
+@@ 21642604
+Bař-ʾAbbāʾ never speaks in these accounts. We do not even see him leave prison. No book says what became of him.
+@@ ba5f194b
+The New Testament is in Greek and writes this name only this way: Βαραββᾶς. The Hebrew given here is the name that stands behind it.
+@@ 3d5c20c3
+(*Bařakhʾél* / בַּרַכְאֵל). The name means “ʾÉl blesses”.
+@@ 65a09696
+## A well-placed father
+@@ 32375930
+Bařakhʾél is the father of [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], the young man who speaks when the three friends of ʾIyyōv have nothing more to say. For the friends, the book gives only their country. For ʾĔlīhūʾ, it gives the father, the people and the clan: “*son of Bařakhʾél, the Būzī, of the family of Řām*” (*Job* 32:2).
+@@ b9b6d58f
+Būz is a nephew of ʾAvřāhām (*Genèse* 22:21). Bařakhʾél's family was perhaps connected to him. The name comes back once, at the moment his son begins to speak (*Job* 32:6).
+@@ 026e3378
+(*Bāřāq* / בָּרָק). The name means “lightning”.
+@@ d5ec70ba
+## An order from a woman
+@@ 2132f8e2
+For twenty years, Yāvīn, the **mèlèkh** of Kənaʿan, has been crushing the sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. He has nine hundred iron chariots. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] is the **sař** of his army, its chief.
+@@ 66436b1d
+Dəvōřāh carries the word of **YHWH** and settles the affairs of the people, sitting under a palm tree. She sends for Bāřāq of Qèdèsh, a town of the tribe of Naftālī. **YHWH** commands him to take ten thousand men and go up on Mount Tāvōř. Sīsəřāʾ will come to the torrent of Qīshōn with his chariots, and he will be delivered into his hands (*Juges* 4:6-7).
+@@ 893993cd
+## “If you come with me, I will go”
+@@ 68fc95f8
+Bāřāq sets a condition: “*If you come with me, I will go; and if you do not come with me, I will not go*” (*Juges* 4:8). The text does not say why.
+@@ 2415e292
+[[Devorah|Dəvōřāh]] agrees. But she warns him: the honor of this road will not be his, “*for **YHWH** will sell Sīsəřāʾ into the hand of a woman*” (*Juges* 4:9). She does not say which woman. She gets up and leaves with him.
+@@ 9f1705c2
+## The descent from the mountain
+@@ ca36e310
+Bāřāq gathers the tribes of Zəvūlun and Naftālī. Ten thousand men go up behind him, and Dəvōřāh with them. Sīsəřāʾ learns of it. He leads his nine hundred chariots to the edge of the torrent.
+@@ b0cca8ae
+It is Dəvōřāh again who gives the signal: “*Rise, for this is the day when **YHWH** has delivered Sīsəřāʾ into your hands*” (*Juges* 4:14). Bāřāq goes down. **YHWH** throws the chariots and the soldiers into confusion. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] jumps down from his chariot and flees on foot. Bāřāq pursues the army as far as Ḥăřoshèth Haggōyim. Not a man of it escapes (*Juges* 4:16).
+@@ 148f3046
+## Arrived too late
+@@ 1c8c847f
+Bāřāq is still looking for the chief. In front of a tent, a woman comes out to meet him. It is [[Yaʿel|Yāʿél]]: “*Come, I will show you the man you are looking for*” (*Juges* 4:22). He goes in. ==Sīsəřāʾ lies dead, a tent peg through his temple.== Dəvōřāh had spoken truly: a woman killed him, and it is not she.
+@@ 0229a41f
+That day, Dəvōřāh and Bāřāq sing together (*Juges* 5:1). The song addresses him: “*Arise, Bāřāq, lead off your captives, son of ʾĂvīnoʿam!*” (*Juges* 5:12). It also shows him rushing into the valley with the men of Yissākhāř (*Juges* 5:15).
+@@ 6205299c
+The letter to the *Hebrews* names him, much later, in a list of people who trusted God (*Hébreux* 11:32). In *1 Samuel* 12:11, the Hebrew cites a savior named Bədān. The book of *Judges* speaks of no Bədān, and some think that it refers to Bāřāq. The text does not allow us to be sure.
+@@ 488a1389
+*bah-rah-quhl* — the text does not say which syllable takes the stress.
+@@ e0645446
+In this name, we hear two words. *Bāřāq* (*bāřāq* / בָּרָק) is ==lightning==; Arabic and Akkadian say it almost the same. And *ʾèl* is **ʾÉl**. ==Lightning of **ʾÉl**.==
+@@ 16154eea
+## The father of Mahaway
+@@ 5199af23
+At Qumrân, near the Salt Sea, pieces of an Aramaic book about the giants from before the waters have been found. On one of them, one of the **gibbarayaʾ** tells what he lived through, and he says: “*Bařaqel, my father, was with me.*” The one who speaks is [[Mahaway]].
+@@ 9917e761
+So Bařaqel is one of the **ʿīřīn**, the awakened ones, those who came down and had children with women. ==His son is half of heaven, half of earth.==
+@@ 10c3eed0
+Centuries later, the disciples of Mani were still telling this story in the Persian language. They gave the father of Mahaway a name from their own language, *Wirōgdād*.
+@@ e448ea82
+## What he taught
+@@ 8df735d7
+The book of *Ḥănōkh* lists the chiefs who came down with [[Shemiḥazah]], and there we find *Barâqîjâl*. It also says what each one taught men: swords, cosmetics, charms. ==He showed them how to read the stars== (*Ḥănōkh* 6:7 and 8:3).
+@@ 175113b3
+## A name that still says where it comes from
+@@ 306c64ca
+Read the list of those who came down again: almost all their names end in **ʾÉl**. They left their place, and ==their name still speaks of the one they left==.
+@@ 2e72043c
+*Genesis* gives another example, without comment. In the house of [[Qayin]], two men are called [[Meḥouyaʾel|Məḥūyāʾél]] and [[Metoushaʾel|Məthūshāʾél]] (*Genèse* 4:18). Their line ends on a song of vengeance (4:23-24). An ancient master, Rabbi Yehoshua ben Levi, heard in *Məḥūyāʾél* the verb *māḥāh*, to wipe out, and it is God who speaks: “*I wipe them out of the world*”. It is a play on words, not an etymology. But it says what the two stories show: ==carrying **ʾÉl** in one's name protected no one==.
+@@ ba95cb4a
+His son: [[Mahaway]]. His chief: [[Shemiḥazah]]. Another of those who came down: [[ʿĂzāʾzél]].
+@@ 3a146bf0
+What he is: one of the **ʿīřīn**. And those born of them: the **gibbarayaʾ**.
+@@ 98597b5d
+- [“The Book of Giants”, translation by Michael Wise, Martin Abegg and Edward Cook, *The Dead Sea Scrolls: A New Translation*](https://web.archive.org/web/20250327073316/https://www.gnosis.org/library/dss/dss_book_of_giants.htm), 1996, pp. 246-250. The sentence “my father was with me” is in fragment 6Q8.
+@@ 116a8e1f
+- [*The Book of Enoch*, translation by R. H. Charles, chapter 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06) and [chapter 8](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_08), for the list of chiefs and for what they teach.
+@@ 199a9fa0
+- [James R. Davila, introduction to the *Book of the Giants*, in *Old Testament Pseudepigrapha: More Noncanonical Scriptures*, volume 2](https://web.archive.org/web/20250713024034/https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/2025-04/Davila-BauckhamExcerptGiants_0.pdf), 2025. Bařaqel is there the father of Mahaway, under his Aramaic name and under his Persian name.
+@@ 2e6177c6
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בָּרָק, for lightning and the neighboring words.
+@@ 4298ed6a
+- [*Bereshit Rabbah*, 23, 2](https://www.sefaria.org/Bereshit_Rabbah.23.2), the great collection of the ancient masters on Genesis, for the play on words on Məḥūyāʾél.
+@@ 173ba2e3
+The name is Aramaic. It is read on the fragments of Qumrân, without vowels (4Q203, and the list of chiefs in the Aramaic book of Enoch). It appears in no book of the Hebrew text: so it has no number.
+@@ d770b00a
+(*Bāřèd* / בָּרֶד). We do not know what the name means. Its three letters also make the word “hail”, *bāřād*, but with other vowels, and nothing says that the place comes from it.
+@@ 6f774434
+## A point on a lost map
+@@ 34d98b7e
+It is named to say where a well is. [[Hāgāř]] has just been seen there, she who thought she was alone. So the text notes the place, as one would so that a traveler could find it again: “*here it is, between [[Qādésh]] and Bāřèd*” (*Genèse* 16:14).
+@@ 037d6509
+So the reader had to know both. ==We still know the first, we have lost the second.== The Aramaic translators tried other names, *Ḥagra* for one, *Ḥalutsa* for the other. They do not agree with each other.
+@@ 47cb36f3
+In the fourth century, however, the well was shown to travelers. ==The landmark had faded, the water had stayed.==
+@@ b98790f1
+A man is called almost the same, *Bèřèd*, in a list of the tribe of ʾÈfřayim (*1 Chroniques* 7:20). Nothing connects him to the place.
+@@ ded8f616
+What it locates: the well of [[Beʾer-laḥai-roʾi|Bəʾéř Laḥay řoʾī]], with [[Qādésh]].
+@@ 22f7bc1c
+The one who stopped there: [[Hāgāř]].
+@@ 510edc16
+- ==The Hebrew text== of the Leningrad Codex, counted: the place appears in it only once.
+@@ 439334ba
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 288: “*Bered is unknown*”.
+@@ 431631f4
+- [Eusebius of Caesarea and Jerome, *Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), fourth century, English translation, under the name *Barad*: the well of Hagar is still shown there.
+@@ 2bf69ea8
+- The Aramaic translations of *Genèse* 16:14, [*Targum Onkelos*](https://www.sefaria.org/Onkelos_Genesis.16.14) and [*Targum of Pseudo-Jonathan*](https://www.sefaria.org/Targum_Jonathan_on_Genesis.16.14): *Ḥagra* and *Ḥalutsa*.
+@@ 8a1520c9
+(*Bāřīaḥ* / בָּרִיחַ). The name is the same as the Hebrew word for “the one who flees”.
+@@ 39285590
+## A word that also says the serpent
+@@ ccd23fe6
+Elsewhere, *bāřīaḥ* describes a serpent, the “*fleeing serpent*” that the hand of God has pierced (*Job* 26:13). Why give this name to a child? The text does not explain. Bāřīaḥ is the third named son of [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], in the house of Dāwid, several generations after the return from Bāvèl (*1 Chroniques* 3:22). The list gives him no child: it continues with his brother [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]].
+@@ fb56cb36
+*bah-ree-saht* — the text does not say which syllable takes the stress.
+@@ bac4aef1
+## Son of fire
+@@ 187c557a
+[[Tèřaḥ]] carves gods out of wood, and he is hungry. He sends his son to gather the chips from the workshop to cook the meal. Under the shavings, on his left, [[ʾAvřāhām]] finds a small god lying down. His name is written on its forehead.
+@@ ccf59f8c
+The name comes from a language the book has lost along the way. One recognizes in it the Aramaic *bař ʾèshshāthāʾ* (בר אשתא), ==son of fire==. Keep it in mind, because the story will not remind you of it. This god is going to be set in front of the flames to guard them. And the fire is going to eat him.
+@@ 858ca8b8
+## The order given to the god
+@@ 69bdfba1
+[[ʾAvřāhām]] takes the workshop at its word. If it is an **ʾĕlohīm**, one can speak to it and entrust it with a job. So he says to him: “*Barisat, see that the fire does not go out before I return. If it goes out, blow on it so that it catches again.*”
+@@ bac6a89c
+The order is not impossible. ==Blowing on embers, any apprentice can do.==
+@@ f217fa55
+He comes back. Barisat has fallen over backward, his feet in the fire, horribly burned. [[ʾAvřāhām]] laughs: you certainly know how to light a fire and cook a meal! And while he laughs, the god turns to ash.
+@@ 74de764f
+## What the father answers
+@@ 24d00e81
+The meal is ready, [[Tèřaḥ]] eats and blesses another of his gods. His son whispers to him that he should rather bless Barisat, who out of love for him threw himself into the fire. And [[Tèřaḥ]], unruffled: “*Great is the power of Barisat! I will make another one today, and tomorrow he will prepare my food.*”
+@@ 1da962bf
+A god who is replaced within the day, and whose job is to heat a meal. ==The father has just said, to defend him, what the son wanted him to hear.==
+@@ 5081937a
+## The same wood
+@@ 40721879
+Yəshaʿyāhū had told the same scene, without giving the god a name. A man cuts down a tree: “*he takes some of it and warms himself, he kindles it and bakes bread; he also makes an **ʾÉl** of it and bows down*” (*Ésaïe* 44:15). Same tree, same afternoon. ==Half warms the soup, the other half receives the prayer.==
+@@ 801ae0cc
+[[Merumath]], the stone whose name also says what it is. [[Zucheus]] and [[Joavon]], the gold and the silver against which he is weighed. [[Tèřaḥ]] who carves him, [[ʾAvřāhām]] who sets him before the fire.
+@@ 9dac6c52
+- [*Apocalypse of Abraham*, chapter 5, translation by Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html). The book survives only in Slavonic; the name is written there *Varisat*, and Kulik restores it as *Bar-Eshath(a)*.
+@@ e9710228
+- [Louis Ginzberg, “Abraham, Apocalypse of”, *Jewish Encyclopedia*](https://www.jewishencyclopedia.com/articles/361-abraham-apocalypse-of), 1901. He is the first to have read “son of fire”.
+@@ e9742731
+- [Andrei Orlov, “The Gods of My Father Terah”, *Journal for the Study of the Pseudepigrapha*, 18](https://www.marquette.edu/maqom/terah123.pdf), 2008, pp. 41-42, who traces this reading and accepts it.
+@@ b39bb070
+(*Barnabas* / Βαρνάβας). His first name is Yōséf. It is the **shəlīḥīm**, the envoys of Yéshūaʿ, who call him Barnabas. *Acts* translates this nickname: “*son of encouragement*” (*Actes* 4:36). *Bar* means “son” in Aramaic. We do not know for certain what word the rest comes from.
+@@ 27fb46cb
+## A field sold
+@@ 317146ff
+Barnabas is a *Léwī*, born in a family settled on the island of Kupros. He owns a field. He sells it, brings the money and lays it at the feet of the **shəlīḥīm** (*Actes* 4:37). At Yəřūshālayim, the disciples then put their goods in common.
+@@ d8ae0991
+## He vouches for Shāʾūl
+@@ 9585122d
+[[Shaʾul-de-Tarsos|Shāʾūl]] hunted down the disciples. Then he became one of them. When he arrives at Yəřūshālayim, everyone is afraid of him. No one believes that he is a disciple.
+@@ cb4f0fa8
+==Barnabas takes him with him and brings him to the **shəlīḥīm**.== He tells how this man saw the Lord on the road, and how he spoke with confidence at Dammāsèq (*Actes* 9:27).
+@@ 8c9d9895
+Later, the **qāhāl** of Yəřūshālayim, the assembly of disciples, sends Barnabas to Antiokheia, where many people join the disciples. He is glad of it. He then goes as far as Tarsos to find Shāʾūl, and brings him back. They teach together for a whole year (*Actes* 11:25-26).
+@@ f4c6cd35
+## Taken for a god
+@@ d427dfd7
+The **Řūaḥ ha-Qodèsh** has the two of them set apart for a task (*Actes* 13:2). They take ship toward Kupros, then go from city to city.
+@@ 0b184bb2
+At Lustra, Shāʾūl makes a man stand up who had never walked. The crowd cries out that the gods have come down. They call Barnabas “*Zeus*”, and Shāʾūl “*Hermes*”, because he is the one who speaks (*Actes* 14:12). They are already bringing bulls to offer them. The two men tear their clothes and throw themselves into the crowd: “*We too are men, like you*” (*Actes* 14:15).
+@@ 2d97a855
+## The dispute
+@@ 0f9feb5b
+Shāʾūl proposes going back to see the cities already visited. Barnabas wants to take [[Markos]], his cousin. Shāʾūl refuses, because Markos had left them during the first journey.
+@@ 1dda22da
+The tone rises so high that they part. Barnabas sails with Markos for Kupros (*Actes* 15:39). *Acts* does not speak of him afterward.
+@@ 875a290b
+## In the letters of Shāʾūl
+@@ 2e223a69
+Shāʾūl tells that at Yəřūshālayim, Yaʿăqov, Kéfāʾ and Yōḥānān shook hands with him and with Barnabas, as a sign of agreement. The two of them would go to the **gōyim**, the other peoples (*Galates* 2:9).
+@@ ad014b7a
+He also tells of a reproach. At Antiokheia, Kéfāʾ stopped eating with people of the **gōyim**, for fear of certain men. “*Even Barnabas*” let himself be carried along (*Galates* 2:13).
+@@ 7b837712
+He finally recalls that Barnabas and he work with their hands to live (*1 Corinthiens* 9:6).
+@@ 2c83956a
+This name comes to us only from the Greek of the New Testament: Βαρνάβας.
+@@ b9f8e133
+(*Bařqōs* / בַּרְקוֹס): we do not know what this name means, or what language it comes from.
+@@ e88a85d9
+## Written in the book of families
+@@ b734033a
+Bařqōs is the ancestor of temple servants. His family is counted before that of [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] (*Esdras* 2:53). If it is known to us twice, it is thanks to Nəḥèmyāh. Gathering the people at Yəřūshālayim, he finds the book of those who returned first, and he copies it (*Néhémie* 7:5 and 7:55).
+@@ 82932d3d
+## Father of a new inhabitant
+@@ fe64c401
+A lot is cast to choose those who will leave their villages to live at Yəřūshālayim. The chiefs, for their part, settle there of their own accord (*Néhémie* 11:1). [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], the son of Bāřūkh, is one of them (*Néhémie* 11:5).
+@@ 25af3cf9
+Bāřūkh's father bears a rare name, [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]. The father of Shallūn, who repaired the Fountain Gate, is called the same (*Néhémie* 3:15). If it is the same man, Bāřūkh and Shallūn are brothers. The text does not say.
+@@ 173fc270
+## The one who works with fire
+@@ 9ab81e66
+The list of builders is dry: a name, a father, a piece of wall. For Bāřūkh, it adds one word, which comes from a verb meaning “to burn”: he repaired with ardor (*Néhémie* 3:20). ==He is the only one of whom this is said.== Some understand this difficult word otherwise.
+@@ 4ca77bdc
+His share is a second piece. It runs from the corner to the door of the house of [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], the **kohén gādōl**, chief of the **kohănīm**. A [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh]] signs later among the **kohănīm** (*Néhémie* 10:7 (10:6)).
+@@ 09900533
+## Between two lists
+@@ b1a693cb
+Bāřūkh is the fifteenth of the **kohănīm** who seal the people's commitment, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Néhémie* 10:7 (10:6)). His neighbor [[Ginneton|Ginnəthōn]] is known from other lists of **kohănīm**. He is not.
+@@ fc33d3b0
+A [[Barukh-fils-de-Zabbay|Bāřūkh]], son of Zabbay, repaired the wall with ardor, as far as the door of the house of the great **kohén** (*Néhémie* 3:20). It could be him. Nothing proves it. The Bāřūkh who wrote at the dictation of Yiřməyāhū, for his part, lived long before.
+@@ 0f792aff
+(*Bāřūkh* / בָּרוּךְ) — the passive participle of *bāřakh* (בָּרַךְ), which the ONT renders as ==endow==: to transmit a capacity, and not to utter a wish. *Bāřūkh* is ==the one who has been endowed==. The same word opens many sentences — *bāřūkh* **YHWH** —, where it is **YHWH** who is declared so. Here, it is a man who bears it.
+@@ 653c1e99
+He is ==the scribe of [[Yirmeyahu|Yiřməyāhū]]==, *ha-soféř*, son of [[Néřiyyāhū]], son of Maḥséyāh (Jérémie 32:12 ; 36:32). A man of writing, in a city about to fall.
+@@ fb11dc56
+A Səřāyāh, son of Néřiyyāh son of Maḥséyāh — the same ancestry, probably his brother —, goes with king [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] to [[Bāvèl]], and he too carries ==a writing of [[Yirmeyahu|Yiřməyāhū]]== (Jérémie 51:59-64).
+@@ dc3fc5e6
+### The deed in the jar
+@@ 1a8f08e1
+During the siege, [[Yirmeyahu|Yiřməyāhū]] buys a field from [[ʿAnatot|ʿĂnāthōth]], in a land already lost. He hands the deed to Bāřūkh in front of the witnesses, with an order: ==put it in a **kəlī** of clay, so that it will last many days== (Jérémie 32:12-14).
+@@ 5b8fe41b
+Bāřūkh is ==the one to whom what must last is entrusted==.
+@@ 8e1deed9
+### The burned scroll
+@@ df321a28
+In the fourth year of king [[Yehoyaqim|Yəhōyāqīm]], **YHWH** tells [[Yirmeyahu|Yiřməyāhū]] to write in a scroll all the words received over more than twenty years. ==He speaks them, and Bāřūkh writes them== — *mi-pī*, from the mouth (Jérémie 36:4).
+@@ 59859799
+[[Yirmeyahu|Yiřməyāhū]] is prevented from entering the house of **YHWH**. So it is Bāřūkh who goes to read, on a fast day of the following year, ==in a room of the upper court, at the entrance of the New Gate==, before all the people (Jérémie 36:10). A listener runs to repeat it to the princes. Bāřūkh is sent for. He is asked how he wrote this. He answers: ==he dictated to me, and I wrote with ink on the book== (Jérémie 36:18).
+@@ e3404295
+The princes know what will follow. “*Go, hide, you and* [[Yirmeyahu|Yiřməyāhū]], *and let no one know where you are*” (Jérémie 36:19) — the verb of the **séthèř**, ==the position from which one is not seen==.
+@@ e204c748
+Then the king has the scroll read to him, in winter, in front of a brazier. ==Every three or four columns, he slices them off with the scribe's penknife and throws them into the fire==, until everything is burned (Jérémie 36:23). Then [[Yirmeyahu|Yiřməyāhū]] takes another scroll, gives it to Bāřūkh, and Bāřūkh writes everything again. ==And many similar words were added to it== (Jérémie 36:32). The fire erased nothing: it made the book longer.
+@@ 78b5b2b2
+### A word for him alone
+@@ 26c19cd6
+A whole chapter of the book of [[Yirmeyahu|Yiřməyāhū]] is addressed to him alone (Jérémie 45). Bāřūkh complains: woe to me, **YHWH** adds sorrow to my pain. The answer: ==do you seek great things for yourself? Do not seek them==. What is built will be torn down. “*But I will give you your* **nèfèsh** *as plunder, wherever you go*” (Jérémie 45:5).
+@@ 0d819862
+Plunder is what one carries away from a battle when one escapes. ==Only his life is promised to him==, and it is promised to him.
+@@ 8210dd1d
+### Afterward
+@@ 95712307
+After the fall, he is accused of having turned [[Yirmeyahu|Yiřməyāhū]] against the people, and they are taken away together to [[Mitsřayim]] (Jérémie 43:3-6). The text stops there.
+@@ 3d410e2f
+## What bears his name
+@@ 51109105
+The *Ḥăzōn Bāřūkh*, which the ONT places among the **Nistāřōth**. This book puts under his name the lamentation after the fall of the city. It was written much later, in the first century CE or shortly after, when Yəřūshālayim had just fallen a second time. It comes to us in Syriac.
+@@ 512043da
+We also know two bullae, those little balls of clay that sealed a document. The same seal printed on them ==“to Bèřèkhyāhū son of Néřiyyāhū, the scribe”==. No one knows where they come from. In 2014, two researchers judged them modern; others answered them, without claiming to prove that they are genuine. The ONT does not rely on them.
+@@ ca6711a1
+The name comes back after the exile, in Nehemiah: a Bāřūkh repairs a stretch of wall (Néhémie 3:20), a Bāřūkh seals the commitment (Néhémie 10:7 (10:6)), and another is the father of a chief of Yəřūshālayim (Néhémie 11:5).
+@@ 975696d6
+The one he serves: [[Yirmeyahu|Yiřməyāhū]]. His father: [[Néřiyyāhū]].
+@@ 1dd98bf1
+The king who burns: [[Yehoyaqim|Yəhōyāqīm]].
+@@ 08409f52
+The one who hears his reading and reports it: [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] son of Gəmařyāhū — ==a different man from the **nāvīʾ** of that name==, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū son of Yimlah]].
+@@ 64624a41
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Bāřūkh* is a man's name there twenty-six times, twenty-three of them in Jeremiah. Chapters 32, 36, 43 and 45, and Jérémie 51:59 for Səřāyāh.
+@@ bbbb6a5b
+- [Van der Veen, Deutsch and Barkay, *Reconsidering the Authenticity of the Berekhyahu Bullae: A Rejoinder*](https://repositorio.uca.edu.ar/handle/123456789/7509), in *Antiguo Oriente* 14, 2016: the abstract gives the text of the two bullae, the opinion of Goren and Arie (2014), who hold them to be modern, and the authors' reply.
+@@ ddfffa9e
+- [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Apocalyptic_Literature), 1911, in the article “Apocalyptic Literature”: the Apocalypse of Baruch, preserved in Syriac, and ranked among the writings of the first century or a little after.
+@@ 264aa03e
+(*Bařzillay* / בַּרְזִלַּי). The name means “man of iron”. Iron, in Hebrew, is *bařzèl*.
+@@ aeae9654
+## Beds, bread, honey
+@@ 91c7936b
+[[Dawid|Dāwid]] has fled before his son [[ʾAvshalom|ʾAvshālōm]] as far as Maḥănayim, on the other side of the Yařdén. His people are hungry and thirsty. Three men of the region arrive with beds, dishes, wheat, lentils, honey, cheese. Bařzillay is one of them (*2 Samuel* 17:27). He is a very important man, and he feeds the king during his whole stay.
+@@ b9ffc4db
+## Too old for the court
+@@ 75e36e9c
+Dāwid has won and is going home. Bařzillay goes with him as far as the Yařdén. “*Cross over with me*,” the king says to him: at Yəřūshālayim, it is the king who will feed him (*2 Samuel* 19:34 (19:33)).
+@@ d1bf016b
+Bařzillay is eighty years old. He no longer tastes what he eats and no longer hears the singers well. He wants to die in his town, near the tomb of his parents. He proposes a younger man in his place, [[Kimham|Kimhām]]. ==Dāwid kisses him and blesses him==, and Bařzillay goes home (*2 Samuel* 19:40 (19:39)).
+@@ e949f00c
+## His name after him
+@@ 87a3638c
+The dying Dāwid asks his son once more to act with **ḥèsèd**, with faithfulness, toward the sons of Bařzillay: let them eat at his table (*1 Rois* 2:7).
+@@ 528e317b
+Centuries later, a family of **kohănīm** bears his name. [[Barzillay-le-kohen|Their ancestor]] had married one of his daughters and taken the name of that house (*Esdras* 2:61).
+@@ fbf871d8
+(*Bařzillay* / בַּרְזִלַּי) means “man of iron”. Iron, in Hebrew, is *bařzèl*.
+@@ 76008777
+## He took the name of his in-laws
+@@ e792cd43
+This man is a **kohén**: he serves in the sanctuary. We do not know his first name. He married a daughter of [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] the Gilʿādī, and “*he was called by their name*” (*Esdras* 2:61 ; *Néhémie* 7:63). That Bařzillay was a very important man. He had fed Dāwid in flight (*2 Samuel* 17:27-29 and 19:33).
+@@ b7ca7a09
+At the return from Bāvèl, his descendants look for their names in the registers of the **kohănīm**. They do not find them, and they are set aside from the service (*Esdras* 2:62).
+@@ d93c724c
+## The grandfather of five condemned men
+@@ e2cc30d3
+Five of the seven men whom [[Dawid|Dāwid]] hands over to the people of Givʿōn are the sons of [[ʿAdriʾel|ʿAdřīʾél]], “*son of Bařzillay the Məḥolāthī*”, the man of Məḥōlāh (*2 Samuel* 21:8). Bařzillay is their grandfather on the father's side. [[Shaʾul-fils-de-Qish|Shāʾūl]] is the other.
+@@ 89246aea
+The verse gives Mīkhal as their mother. Yet the story said earlier that ʿAdřīʾél had married her sister [[Merav|Méřav]] (*1 Samuel* 18:19). Of Bařzillay himself, we learn nothing else.
+@@ b3c89ca1
+(*Bāsəmath* / בָּשְׂמַת). The name perhaps comes from perfume, from aromatic spices. An **ʾishshāh** of ʿÉsāw already bore it (*Genèse* 36:3).
+@@ 1ead7c57
+## Married in Naftālī
+@@ 41aef562
+Bāsəmath is one of the two daughters of [[Shelomoh|Shəlomoh]] whose name we know. The other is [[Tafat|Tāfath]]. Their father married them to two of his stewards.
+@@ 99102999
+Bāsəmath's husband, [[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]], is in charge of the land of Naftālī, in the north, far from Yəřūshālayim (*1 Rois* 4:15). Neither her mother nor her children are named.
+@@ 7e1fa74c
+(*Bāshān* / בָּשָׁן) — the text treats it ==almost like a common noun==: forty-eight times out of sixty, it says *ha-Bāshān*, “the Bāshān”, with the article. The word must still have been understood. Dictionaries read in it ==a level and fertile land==, from an Arabic word, *bathneh*, soft, rich earth. The link is proposed, not proven, and the ONT does not decide.
+@@ 5b6bdb0a
+It is ==the high plateau that stretches east of the lake of Kinneret== and of the upper [[Yařdén]], between [[Ḥèřmōn]] to the north and [[Gilʿād]] to the south. It has to be seen. A land of extinct volcanoes, with their cones and fields of stone. And on this stone, ==a deep and fertile soil==: pastures, fat herds, forests of oaks. For a shepherd come from the desert, it is abundance itself.
+@@ 23690309
+## The kingdom of ʿŌg
+@@ 446924ad
+When Yisřāʾél arrives, the Bāshān is the kingdom of [[ʿŌg]], ==the last of the **řəfāʾīm**== (*Deutéronome* 3:11), who reigns from [[ʿAshtarot|ʿAshtāřōth]] and [[ʾÈdřèʿī]]. Sixty cities, with high walls, in the region of ʾAřgov (*Deutéronome* 3:4-5). And the text gives the country the name of those who lived in it: “*all that Bāshān was called the land of the* **řəfāʾīm**” (*Deutéronome* 3:13). *Genèse* 14:5 already placed **řəfāʾīm** in the same region, at [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]].
+@@ 9cd446cc
+With the land taken, Moshèh gives it to half of the tribe of [[Menashsheh|Mənashshèh]] (*Nombres* 32:33 ; *Deutéronome* 3:13). Golan, in the Bāshān, becomes one of the cities of refuge (*Deutéronome* 4:43 ; *Josué* 20:8).
+@@ 6a810629
+## What the name becomes in the mouth of the nəvīʾīm
+@@ 3cfdd75f
+The Bāshān becomes ==an image==, and it always says the same thing: ==what is fat, strong and high==.
+@@ e4e1f2cb
+- ==The oaks==: “*against all the oaks of the Bāshān*”, with the cedars of [[Levanon|Ləvānōn]], when **YHWH** brings down everything that rises (*Ésaïe* 2:13). They are made into the oars of the ships of [[Tsoř]] (*Ézéchiel* 27:6).
+@@ 803f6bea
+- ==The bulls==: “*many bulls surround me, the strong ones of the Bāshān close in on me*” (*Psaumes* 22:13 (22:12)).
+@@ 13f9d83c
+- ==The cows==: “*hear this word, cows of the Bāshān, who are on the mountain of Shoməřōn, who oppress the weak*” (*Amos* 4:1). The **nāvīʾ** speaks to the rich women of the capital.
+@@ b305cacd
+And a mountain. “*Mountain* of **ʾĔlohīm**, *mountain of the Bāshān, mountain of many peaks, mountain of the Bāshān!*” Then the question: “*why do you look with envy, mountains of many peaks, at the mountain* that **ʾĔlohīm** *desired to dwell in?*” (*Psaumes* 68:16-17 (68:15-16)).
+@@ 871663a1
+==The highest and richest is not the chosen one.== The text does not disparage it: it calls it mountain of **ʾĔlohīm**. It says only that the choice was not made on height.
+@@ 6cb603c3
+Its **mèlèkh**: [[ʿŌg]]. Its cities: [[ʿAshtarot|ʿAshtāřōth]], [[ʾÈdřèʿī]]. Its neighbors: [[Ḥèřmōn]], [[Gilʿād]], the [[Yařdén]].
+@@ 1d9d9262
+Those who receive it: [[Menashsheh|Mənashshèh]]. Those who lived in it: the **řəfāʾīm**.
+@@ 9d7bfe8f
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it sixty times, forty-eight of them with the article. The verses cited have been reread there.
+@@ a44894ee
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בָּשָׁן: “level and fertile land”, between the lake of Kinnèřèth, the Ḥèřmōn and the mountains of Hauran.
+@@ 5eb6b37f
+- [William Ewing, “Bashan”](https://www.internationalstandardbible.com/B/bashan.html) and [“Hauran”](https://www.internationalstandardbible.com/H/hauran.html), *International Standard Bible Encyclopedia*, 1939: the Arabic word *bathneh*, the volcanoes, the very rich black soil, the pastures, and the oaks that still grow there.
+@@ 7e6fce41
+*BAHTH SHEH-vahʿ* — the stress is on the syllables in capitals.
+@@ df5a7900
+(*Bath-Shèvaʿ* / בַּת־שֶׁבַע) — Bathsheba in our Bibles. *Bath* is the daughter. *Shèvaʿ* is written like ==seven==, and the verb *nishbaʿ*, ==to swear==, has the same root. ==Daughter of the oath== is the reading most often proposed, without certainty. One can also hear ==daughter of seven==: the ONT does not decide.
+@@ be2769c8
+Chronicles calls her *Bath-Shūaʿ*, daughter of ʿAmmīʾél (1 Chroniques 3:5). Samuel says she is the daughter of ʾĔlīʿām (2 Samuel 11:3). The two names of the father are made of the same pieces, set in the other order: *ʾĔlīʿām* and *ʿAmmīʾél*.
+@@ 3f15067c
+It is evening. [[Dāwid]] has stayed at [[Yerushalayim|Yəřūshālayim]] while [[Yōʾāv]] wages the war. From the roof of the house of the **mèlèkh**, he sees a woman washing herself. The text says why she washes: ==she was purifying herself from her impurity== (2 Samuel 11:2-4).
+@@ df949acb
+Dāwid sends messengers, and “*he took her*” — the verb is **lāqaḥ**, ==the seizure that is not negotiated==. In this whole chapter, she has only two words, which she has carried to the **mèlèkh**: *hāřāh ʾānokhī* — “pregnant, I” (2 Samuel 11:5).
+@@ 3b1da028
+Her husband, ʾŪřiyyāh the [[Ḥittī]], refuses to go home as long as the ark and Yisřāʾél are camped in huts (2 Samuel 11:11). He himself carries to Yōʾāv the letter that orders his death. She mourns him, then Dāwid has her brought into his house.
+@@ 19ed2602
+Then [[Natan-le-naviʾ|Nāthān]] tells the **mèlèkh** the story of a poor man who had only one little ewe. She ate of his bread, drank from his cup, slept against him, “*and she was to him like a daughter*” — *kə-vath* (2 Samuel 12:3). The parable does not name her. It says only ==the first half of her name==.
+@@ c049d3b2
+The child dies. The text then writes, for the first time, “*Bath-Shèvaʿ his wife*”: Dāwid comforts her — the verb is **nāḥam** —, and she gives birth to [[Shelomoh|Shəlomoh]]. **YHWH** loves him, and Nāthān gives him a second name, *Yədīdəyāh* (2 Samuel 12:24-25).
+@@ 36e63431
+Many years later, Dāwid is old and [[ʾĂdoniyyāh]] proclaims himself **mèlèkh**. She is the one who goes into the chamber of the **mèlèkh**, with Nāthān, and obtains the oath: Shəlomoh will reign (1 Rois 1:11-31). When she then comes to speak to her son, Shəlomoh rises, bows down before her, and has a throne set for the mother of the **mèlèkh**, ==at his right== (1 Rois 2:19).
+@@ 888e8737
+In the *Bəřīth Ḥădāshāh*, the genealogy that opens the *bəsōřāh* of Mattithyāhū names Tāmāř, [[Řāḥāv]] and [[Rut|Řūth]]. For her, it writes only: “*of the one of ʾŪřiyyāh*” (Matthieu 1:6). ==It names the husband, and not the wife.==
+@@ e154077b
+One detail remains open. An ʾĔlīʿām, son of ʾĂḥīthofèl, is among the heroes of Dāwid (2 Samuel 23:34) — and ʾĂḥīthofèl will be the counselor who goes over to [[ʾAvshālōm]]. If it is the same ʾĔlīʿām, she would be his granddaughter. The text does not say.
+@@ 495ee0b5
+[[Dāwid]]. Her son: [[Shelomoh|Shəlomoh]]. The **nāvīʾ** of the ewe: [[Natan-le-naviʾ|Nāthān]]. Her son's rival: [[ʾĂdoniyyāh]]. The people of her first husband: [[Ḥittī]].
+@@ c044e487
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. 2 Samuel 11-12, 1 Rois 1-2, 1 Chroniques 3:5, and the title of psalm 51, which recalls the day when Nāthān came to find Dāwid.
+@@ f4b70c1b
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בַּת־שֶׁבַע. “Daughter of the oath”, followed by a question mark.
+@@ c34da137
+- ==The Greek text== of the New Testament, edition of the Society of Biblical Literature (SBLGNT, 2010). Matthieu 1:6 — *ek tēs tou Ouriou*, “of the one of ʾŪřiyyāh”.
+@@ 9740fd7e
+Bat-Sheva
+@@ 94e22c10
+*BAHTH SHOO-ahʿ* — the stress is on the syllables in capitals.
+@@ 01c484fb
+(*Bath* / בַּת). This word means “daughter”. The Bible has not kept the name of this woman: it calls her only “*the daughter of Shūaʿ*” (*Genèse* 38:12).
+@@ ee0cf183
+## Yəhūdāh's ʾishshāh
+@@ e2f1a01c
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] has drifted away from his brothers. He sees the daughter of a man of Kənaʿan, [[Shuaʿ-pere-de-Bat-Shuaʿ|Shūaʿ]], and takes her as his **ʾishshāh** (*Genèse* 38:2).
+@@ b6c2ddf4
+She gives him three sons. The father names the eldest; it is she who gives their names to the next two (*Genèse* 38:4-5). She sees her first two boys die, and dies herself many days later. Yəhūdāh goes through his mourning, then goes up to the shearing of his sheep (*Genèse* 38:12). *1 Chroniques* 2:3 recalls that she was of Kənaʿan.
+@@ 2a393bed
+(*Batslūth* / בַּצְלוּת): the meaning is not certain. The name resembles *bātsāl*, the onion.
+@@ 0140c4dc
+*Ezra* writes Batslūth (*Esdras* 2:52), *Nehemiah* Batslīth (*Néhémie* 7:54). In Hebrew writing, the difference comes down to one letter, ו or י. These two little strokes are easily confused. It is the same family, attached to the service of the temple and returned from Bāvèl. It is followed by the sons of [[Meḥidaʾ|Məḥīdāʾ]].
+@@ 4b5fc511
+## The shém, and the quarrel it carries
+@@ a80e7665
+The people of the city read its name *Bāb-ili*, ==the gate of the god==. It was a claim: here passes what comes from above. The name may be older than this reading, and then we do not know what it meant at the start.
+@@ dcd5f15f
+Hebrew hears it otherwise. It makes *bālal* (*bālal* / בָּלַל) sound in it, ==to mix, to scramble==: “*that is why its* **shém** *was called Bāvèl, for there* **YHWH** *scrambled the language of all the earth*” (Genèse 11:9). It is not the origin of the word, it is a retort. ==Where the city says “gate of the god”, the Torah answers “scrambling”.==
+@@ b1b32841
+## Two appearances, and the gap between them
+@@ d8ea6803
+Genesis names it twice, and both times close together.
+@@ c153a567
+In the table of nations, it comes at the head of the kingdom of [[Nimřod]], in [[Shinʿāř]] (10:10). The text names it ==without polemic==: a place, the beginning of a reign, a fact.
+@@ d43c5068
+In the next chapter, a city and a tower are built there to ==make themselves a **shém**== (11:4), and the languages are scrambled. The text first set down the name, then comes back to give it its weight.
+@@ 28fe64da
+## What it becomes
+@@ 77e2e6dd
+It becomes ==the name of the empire that deports==. Its king takes Yəhūdāh away from its land (2 Rois 25:21), and the book of Jeremiah names it 169 times on its own.
+@@ 4ff7666e
+The **nəvīʾīm** then announce what rises against it: [[Madai|Māday]] (Ésaïe 13:17), then [[ʾĂřāřāt]] and [[ʾAshkenaz|ʾAshkənaz]] (Jérémie 51:27). And Jeremiah finds again the old image of the tower: “*even if Bāvèl went up to the* **shāmayim** […], *from me would come devastators to it*” (51:53).
+@@ 8252a275
+Who founds it: [[Nimřod]], in [[Shinʿāř]] — with [[ʾÈřèkh]] and [[ʾAkkad]].
+@@ ec8ace3d
+What rises against it: [[Madai|Māday]], [[ʾAshkenaz|ʾAshkənaz]], [[ʾĂřāřāt]].
+@@ 6b22642f
+What its **shém** touches: the *bālal* and the **shém** that men make for themselves in *Bə-řéʾshīth* 11.
+@@ 937e3e8a
+- ==The Hebrew text== of the Leningrad Codex: 262 occurrences, two of them in Genesis and 169 in Jeremiah.
+@@ 960733fb
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under the entries *Bāvèl* and *bālal*, “to mix, to confuse”.
+@@ eef7e064
+- [*Babel*, in the *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Babel), 11th edition, 1911, volume 3, page 91: “gate of the god” in the singular, and the play with *bālal*.
+@@ feb9b810
+- [*Babylon, City of*, in the *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/babylon-city). The article explains that *Bāb-ili* is probably already a rereading of an older name.
+@@ 48f97836
+(*Bawway* / בַּוַּי). We do not know what this name means. It perhaps comes from the language of Pāřas.
+@@ 408383ce
+## The other half of Qəʿīlāh
+@@ e82896d1
+Bawway is the **sař**, the chief, of half of the district of Qəʿīlāh. [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] commands the other. The two halves repair the wall of Yəřūshālayim side by side (*Néhémie* 3:17-18).
+@@ eb92f3d9
+Six verses further on, [[Binnuy-fils-de-Ḥenadad|Binnūy]], also a son of Ḥénādād, repairs “*a second piece*” (*Néhémie* 3:24). In Hebrew, the two names look alike. It may be the same man, whose name was miscopied, or two brothers.
+@@ db95bcf0
+*BAH-ʿahl zuh-VOOL* — the stress is on the syllables in capitals.
+@@ bd947066
+The name reaches us only in Greek, in the *Bəsōřōth*: *Beelzeboul* (Βεελζεβούλ). Under the Greek, we read *Baʿal*, the master, and a second word that the Greek does not allow us to fix.
+@@ 8a46c658
+The most widely followed reading is *zəvul* (זְבֻל), ==the lofty dwelling==. It is the word of [[Shelomoh|Shəlomoh]] at the dedication of the Temple: *bānoh vānīthī béth zəvul lākh*, “*I have built, yes, built for you a house of dwelling*” (*1 Rois* 8:13). And the tablets of Ugarit give Baʿal the title *zbl*, “prince”. ==The master of the dwelling==, or ==the prince Baʿal==.
+@@ 902479cd
+Others hear in it a word of later Hebrew, *zevel*, dung: an insult rather than a title. Dictionaries hold this reading to be popular. The ONT does not decide.
+@@ 01d1edb3
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] drives out spirits, and scribes come down from [[Yerushalayim|Yəřūshālayim]] explain the matter: “*he has Baʿal-Zəvūl*”, and it is by the chief of the *daimonia* (δαιμόνια) that he drives them out (*Marc* 3:22). *Matthieu* 12:24 puts the sentence in the mouth of the Pharisees; *Luc* 11:15 says only “some of them”. He answers with an image of a house: no one enters the house of the strong man to plunder his goods ==without first binding the strong man== (*Marc* 3:27).
+@@ 1592ef3e
+*Mattithyāhū* makes the same word heard differently: “*if they have called the master of the house Baʿal-Zəvūl, how much more those of his household*” (*Matthieu* 10:25). The Greek says *oikodespotēs* (οἰκοδεσπότης), ==the master of the house== — exactly what *baʿal zəvul* can mean. If the reading *zəvul* is right, the sentence plays on the name; the Greek does not allow us to affirm it.
+@@ f109ab47
+## One name, or two
+@@ 4fce72b7
+The name differs from [[Baʿal-Zevuv|Baʿal Zəvūv]], the god of [[ʿÈqřōn]], only by ==one letter==. Is one the mockery of the other, or are they two distinct titles? ==We do not know.== The ONT keeps them separate, so as not to assert an identity that the text does not set down. Latin merged them: the Vulgate writes *Beelzebub* in the *Bəsōřōth*, and that is where the English *Beelzebub* comes from.
+@@ e047683e
+[[Baʿal-Zevuv|Baʿal Zəvūv]], whose name differs by only one letter.
+@@ 9af1673e
+The title alone: [[Baʿal]].
+@@ 24997e4b
+- ==The Greek text== of the *Bəřīth Ḥădāshāh*, read in [the SBL edition](https://sblgnt.com/), 2010, and in the Byzantine text of Robinson and Pierpont. The name appears in it seven times: *Matthieu* 10:25 ; 12:24, 27 ; *Marc* 3:22 ; *Luc* 11:15, 18, 19.
+@@ 7ae635cc
+- [“Beelzebul”, *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/beelzebul). The article reads “master of the dwelling”, or connects the name with Ugaritic *zbl*, “prince”; it ranks “master of dung” and “master of flies” among the popular etymologies.
+@@ 0859965d
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *Zəvul*, the dwelling, appears in it five times, including *1 Rois* 8:13. The compound name is never written there.
+@@ a7279170
+- The Vulgate, Jerome's Latin translation: [*Matthieu* 12](https://bolls.life/VULG/40/12/) and [*Marc* 3](https://bolls.life/VULG/41/3/), which write *Beelzebub*.
+@@ 02190068
+The name comes to us only from the Greek of the *Bəsōřōth*, Βεελζεβούλ. Hebrew does carry *zəvul*, “dwelling”, but never the compound name: the Hebrew form is the most widely followed reading, not the only one.
+@@ 07723802
+*BAH-ʿahl zuh-VOOV* — the stress is on the syllables in capitals.
+@@ 6f53619a
+(*Baʿal Zəvūv* / בַּעַל זְבוּב) — Beelzebub. *Baʿal*, the master; *zəvūv* (זְבוּב), ==the fly== — the word of the “flies of death” that spoil the perfumer's oil (*Ecclésiaste* 10:1). ==The master of flies.== The Septuagint translates the second word and writes “Baʿal-fly”.
+@@ 2d7dc815
+What the name meant is ==debated==, and the ONT does not decide:
+@@ 7b9c99cf
+- ==a real title==: a god whom his worshipers called this, without mockery. We then do not know what the fly said of him;
+@@ e824b02d
+- ==a mockery==: in the language of Ugarit, *zbl* means “prince”. Changing one letter turns the prince into a fly. The form [[Baʿal-Zevul|Baʿal-Zəvūl]] of the *Bəsōřōth* would then keep the title from before the mockery.
+@@ 19a3cb4d
+The text does not say which it means. At ʿÈqřōn itself, a jar shard of the 7th century BCE has been found, dedicated “to Baʿal and to Padi”, the king of the city. So a Baʿal was indeed served there; the shard says nothing of flies.
+@@ 7c8042dc
+[[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], king of [[Yisřāʾél]], has fallen through the lattice of his upper room, at [[Shomron|Shoməřōn]]. He is ill. He sends messengers: go and consult Baʿal Zəvūv, the **ʾĕlohīm** of [[ʿÈqřōn]], to learn whether I will survive this illness (*2 Rois* 1:2). [[ʿÈqřōn]] is a city of the [[Pelishtim|Pəlishtīm]], toward the southwest, in the coastal plain. The king of a people who have **YHWH** sends to question the god of another people.
+@@ 81776a74
+A **malʾākh** of **YHWH** sends [[ʾÉliyyāhū]] to meet the messengers, with a question that comes back three times in the chapter: ==“Is it because there is no **ʾĔlohīm** in [[Yisřāʾél]] that you are going to consult Baʿal Zəvūv, the **ʾĕlohīm** of [[ʿÈqřōn]]?”== (1:3, 6, 16). The reproach is not about the wish to be healed. It is about ==the address==: to whom one asks. And the verdict falls on this choice — the king will not come down from the bed he climbed into (1:4). He dies (1:17).
+@@ fce8c852
+One more thing, which the text does not underline. The messengers describe the man who stopped them: *ʾīsh baʿal séʿāř* (אִישׁ בַּעַל שֵׂעָר), ==a man master of hair== — a hairy man, or one clothed in a skin with hair: Hebrew allows both —, a leather belt at his loins (1:8). The chapter uses *baʿal* four times for the god, and once for this **nāvīʾ** whom the king recognizes at once. One may hear a play there; the text does not say so.
+@@ 0b2475b8
+The other form of the name, and the question it raises: [[Baʿal-Zevul|Baʿal-Zəvūl]].
+@@ de0bf2fd
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it four times, all in *2 Rois* 1 (verses 2, 3, 6 and 16).
+@@ 1be6d5aa
+- [==The Septuagint==, *2 Rois* 1](https://ebible.org/grcbrent/2KI01.htm), in Brenton's edition. It translates *zəvūv* by *muia*, the fly. The historian Josephus does the same: the king sends to consult “*the Fly, the god of ʿÈqřōn*” ([*Antiquités juives*, book IX](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_IX)).
+@@ 19643b5c
+- [“Beelzebul”, *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/beelzebul). The article gives the *zbl* of Ugarit, “prince”, and holds the explanations by the fly to be popular etymologies, perhaps said out of contempt.
+@@ c30725f1
+- [The shard of ʿÈqřōn](https://www.asor.org/?p=70521), 7th century BCE, found in the temple of Tel Miqne; photo archive of the American Society of Overseas Research.
+@@ 32f643c5
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under the entries זְבוּב and בַּעַל, for the fly and for the man “master of hair”.
+@@ 7419c818
+(*Baʿal* / בַּעַל). It is a common word: “the master”, “the owner”, “the husband”. It is also the name of the great god of the neighboring peoples.
+@@ a7eee8a3
+## A name that became awkward
+@@ d1894d1e
+A man of Givʿōn, son of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], is called simply Baʿal (*1 Chroniques* 8:30 and 9:36). In the same list, king Shāʾūl has a son named ʾÈshbāʿal and a grandson named Məřīv-Baʿal (*1 Chroniques* 8:33-34).
+@@ 17e20b71
+At that time, the word could probably also be said of **YHWH**, the master. Later, God asks that he no longer be called this: “*you will no longer call me: my Baʿal*” (*Osée* 2:18 (2:16)).
+@@ d7f861ee
+(*Baʿal* / בַּעַל). In Hebrew, *baʿal* means “master”, “owner”. It is also the name of a god who was served in Kənaʿan.
+@@ 8462e76a
+## The father of the last chief
+@@ 003880eb
+Baʿal is of the tribe of Řəʾūvén (*1 Chroniques* 5:5). His father is called [[Reʾayah-fils-de-Mikhah|Řəʾāyāh]], “Yāh has seen”: a name turned toward **YHWH**. His own makes one think of the god of the neighbors. But the word can also simply mean “master”, and the text does not say whom his parents had in mind.
+@@ 5ee404ad
+His son [[Beʾerah|Bəʾéřāh]] will be chief of the tribe, and will go into exile.

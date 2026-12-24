@@ -1,0 +1,1026 @@
+@@ 98e04b7f
+(*ʿAkhsāh* / עַכְסָה). The name comes from the word for a ring worn on the ankle. These rings jingled when you walked.
+@@ 7606b611
+## “The daughter of Kālév”
+@@ e732975e
+The list of the children of [[Kalev-fils-de-Ḥetsron|Kālév]], son of Ḥètsřōn, closes with these words: “*The daughter of Kālév is ʿAkhsāh*” (*1 Chroniques* 2:49).
+@@ 8137f1ab
+Now the book of *Joshua* tells the story of an [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], daughter of Kālév the scout. She gets down from her donkey and asks her father for springs of water (*Josué* 15:18-19). Same name, same father's name, same region. Is it the same woman? The two Kālévs do not have the same father, and the text does not bring them together.
+@@ a8c7083a
+(*ʿĀlèmèth* / עָלֶמֶת). We do not know what this name means. It is also the name of a town.
+@@ e32e0418
+## The man and the town
+@@ 00c523a0
+ʿĀlèmèth is the last of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]], in the tribe of Binyāmin (*1 Chroniques* 7:8). Now a town in Binyāmin has the same name. It is one of those that were given to the **kohănīm**, those who serve at the sanctuary. The list names it just before ʿĂnāthōth (*1 Chroniques* 6:45 (6:60)).
+@@ 926ed0a6
+And ʿĂnāthōth is precisely the name of his [[ʿAnatot-fils-de-Bekher|brother]]. So the two towns and the two brothers go together.
+@@ 1b6f2d47
+(*ʿĀlèmèth* / עָלֶמֶת). We do not know for certain what this name means. It is also the name of a town.
+@@ f890a0fa
+## Three brothers, three names from the region
+@@ 67c774fd
+ʿĀlèmèth is the first son of [[Yehoʿaddah|Yəhōʿaddāh]], a descendant of king Shāʾūl (*1 Chroniques* 8:36 and 9:42). In the land of Binyāmin, a town has the same name as he does. It was given to the **kohănīm**, those who serve at the sanctuary (*1 Chroniques* 6:45 (6:60)).
+@@ 0c648e3e
+His brother [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] also has the name of a village near Yəřūshālayim. Perhaps the family lived in these places. The list itself goes on through the third brother, [[Zimri-fils-de-Yehoʿaddah|Zimřī]].
+@@ b856419a
+(*ʿAlwāh* / עַלְוָה). We do not know what this name means.
+@@ 6fbc5fc5
+## Second chief out of eleven
+@@ a28d3021
+*Genèse* 36 ends with eleven names of chiefs, arranged “*by their families, by their places*” (*Genèse* 36:40). ʿAlwāh is the second, after [[Timnaʿ|Timnāʿ]]. He is an *ʾallūf*, a clan chief in the land of ʾĔdōm.
+@@ 8ddd2632
+He is not given a father. In *1 Chroniques* 1:51, his name is written with the letters of ʿAlyāh. A son of Shōvāl, [[ʿAlwan|ʿAlwān]], has a name close to his and goes through the same change.
+@@ 8f9baf4f
+(*ʿAlwān* / עַלְוָן). We do not know what this name means.
+@@ 9fd5db7f
+## The first of five brothers
+@@ ec5d9696
+[[Shoval-fils-de-Seʿir|Shōvāl]], a chief among the Ḥořī, has five sons. ʿAlwān is named at the head (*Genèse* 36:23). He is probably the eldest, but the verse does not say “firstborn”.
+@@ 5382ed49
+In *1 Chroniques* 1:40, he is called ʿAlyān. A chief of ʾĔdōm has a very similar name, [[ʿAlwah|ʿAlwāh]] (*Genèse* 36:40). That one is in the list of the chiefs of ʿÉsāw, and not among the older inhabitants of the land.
+@@ 44ccfca9
+(*ʿĀmāl* / עָמָל). The same word means “toil”, the work that wears you out.
+@@ 6a103f2e
+## A word that Qohèlèth is fond of
+@@ 56e5c9cc
+A strange name for a child. We find it as an ordinary word in *Ecclesiastes*: “*What profit is there for man in all his toil?*” (*Ecclésiaste* 1:3). There, it is *ʿāmāl*.
+@@ 8636ab9b
+The man is the last of the four sons of [[Ḥotam-fils-de-Ḥever|Ḥōthām]], in the tribe of ʾĀshéř (*1 Chroniques* 7:35). In that verse, his father is called Hélèm. No one explains why the child was named this way.
+@@ 7a34aef2
+(*ʿĂmāléq* / עֲמָלֵק) — ==no one knows what this name means==. The text does not explain it, and the dictionaries give no origin for it.
+@@ 3be9ae5e
+The name first means ==a man==, then ==the people that comes from him==: the text says “*ʿĂmāléq came*” as one speaks of a single person, and it is a whole people on the march.
+@@ b1d809c5
+## The man
+@@ 690825e0
+He is the grandson of [[ʿÉsāw]]. His father is [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], the eldest son; his mother is Timnāʿ, a concubine (*Genèse* 36:12). He becomes one of the clan chiefs of [[ʾĔdōm]] (36:16). That is all the text says about him.
+@@ a69ccee6
+## The people, at the first step out of Mitsřayim
+@@ 5eeebf4e
+The sons of [[Yisřāʾél]] have just crossed the sea and are camping at Refidim, in the desert. “*And ʿĂmāléq came, and fought [[Yisřāʾél]]*” (*Exode* 17:8).
+@@ 79869aae
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] goes down to fight; [[Moshèh]] goes up the hill, the staff of **ʾĔlohīm** in his hand. “*When [[Moshèh]] raised his hand, [[Yisřāʾél]] had the upper hand; when he let it rest, ʿĂmāléq had the upper hand*” (17:11). The verb is **gāvař**. His hands grow heavy; [[ʾAhăřon]] and [[Ḥur-de-Yehudah|Ḥūř]] hold them up, one on each side, until sunset.
+@@ a76b4301
+Then **YHWH** says to write in a book, as a memorial: “*to erase, I will erase from under the **shāmayim** the memory of ʿĂmāléq*” (17:14). [[Moshèh]] builds an altar (*mizbéaḥ*).
+@@ 0c05b844
+And he says a difficult sentence: *kī-yād ʿal-kés Yāh* — ==a hand on the *kés* of *Yāh*== (17:16). *Kés* appears only here. It is usually recognized as *kissēʾ*, the throne, without its last letter. Rashi concludes from it that **YHWH** swears, his hand on his throne, and that neither the throne nor the Name will be whole as long as the name of ʿĂmāléq is not erased.
+@@ b78a0e11
+Others read *nés*, the banner: the two first letters, *k* and *n*, look alike in Hebrew, and [[Moshèh]] has just called his altar “**YHWH** *is my banner*” (17:15). The hand would then be that of [[Yisřāʾél]].
+@@ 9a2a8b11
+## Remembering to erase
+@@ fe6d0e1e
+*Deutéronome* 25:17-19 takes up the scene again and says what *Exodus* left unsaid: ʿĂmāléq struck ==at the tail==, “*all the stragglers behind you, when you were weary and exhausted*”; and that one did not stand in the **yiřʾāh** of **ʾĔlohīm** (*wə-loʾ yāřéʾ ʾĔlohīm*). The subject of this last phrase is not marked. It is usually read as speaking of ʿĂmāléq, the subject of the main verb: he struck without fear. The grammar also allows it to be tied to what is nearest, *you*, the exhausted one.
+@@ 3e32027a
+And the commandment closes on two orders that seem to contradict each other: “*you will erase the memory of ʿĂmāléq from under the **shāmayim** — you will not forget*”. ==You have to remember what you must erase.==
+@@ a0fdabcf
+## The first of the gōyim, and the end
+@@ 19f4bd81
+[[Bilʿām]], from the top of a hill, sees ʿĂmāléq and says: “*the first of the **gōyim** is ʿĂmāléq; and his end, all the way to ruin*” (*Nombres* 24:20). *Řéʾshīth* and *ʾaḥăřīth*: the beginning and the end in a single verse.
+@@ eda2b407
+The first king, Shāʾūl, son of [[Qīsh]], is ordered to devote ʿĂmāléq to destruction. He spares king ʾĂgag and the best of the flock (*1 Samuel* 15:9) — and [[Shemuʾel|Shəmūʾél]] announces to him that the kingship is taken away from him.
+@@ 16fb461c
+Centuries later, at the court of Persia, the enemy of the sons of [[Yehudah|Yəhūdāh]] is called [[Hāmān]], “*the ʾAgagi*” (*Esther* 3:1); and the one who stands up to him, [[Mordekhai|Mořdŏkhay]], descends from [[Qīsh]] (*Esther* 2:5). ==The book does not speak the name of ʿĂmāléq.== It only sets, face to face, the name of ʾĂgag and the house of [[Qīsh]]. The ancient readers made the connection: in the first century, Josephus writes that [[Hāmān]] was ==an Amalekite by birth==.
+@@ 02491a4e
+The people in *Genèse* 14 — [[ʿĂmāléqīm]], the name that arrives before the man.
+@@ 116c0ac0
+His house: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] his father, [[ʿÉsāw]] his grandfather, [[ʾĔdōm]] where he is a chief.
+@@ c66e5c2a
+Those who face him: [[Moshèh]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], [[ʾAhăřon]] and [[Ḥur-de-Yehudah|Ḥūř]]; later [[Shemuʾel|Shəmūʾél]], and [[Mordekhai|Mořdŏkhay]] facing [[Hāmān]].
+@@ 95e38a4d
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it thirty-nine times. *Genèse* 36:12-16; *Exode* 17:8-16; *Nombres* 24:20; *Deutéronome* 25:17-19; *1 Samuel* 15.
+@@ 3427b029
+- [Rashi on *Exode* 17:16](https://www.sefaria.org/Rashi_on_Exodus.17.16), and [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under כֵּס: probably a shortened form of *kissēʾ*. [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under כִּסֵּא, mentions those who read *nés*.
+@@ 58e88908
+- [Flavius Josephus, *Jewish Antiquities*, XI, 6, 5](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XI): Hāmān, “*by birth an Amalekite*”; and 6, 12, in the king's letter.
+@@ 1c5b2c56
+- [“Amalekites”, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/amalekites): the name is not attested in any ancient text outside the Bible.
+@@ 47382102
+We do not know what (*ʿĂmāléq* / עֲמָלֵק) means. The word has no certain Hebrew root, and the Bible does not explain this name.
+@@ cc6eb8eb
+Philo of Alexandria, in the first century, understood it as “the people that licks”. So he cut the name in two, with *ʿam*, the people, at the beginning. It is ==an ancient reading, not a certain etymology==.
+@@ 42935f71
+## The people of the dry land
+@@ e8afbf07
+What we do know has to do with the land. The scouts sent by [[Mosheh]] say it in Nombres 13:29, “*ʿĂmāléq lives in the land of the south*”. It is ==the Negev and the desert that follows it==, between [[Kenaʿan|Kənaʿan]] and [[Mitsřayim]].
+@@ 8e08e0ed
+They are above all people of flocks and raids. They come up with their camels and their tents when the harvests of Yisřāʾél are ripe, and leave nothing behind them (Juges 6:3-5). But they also have a town, which king Shāʾūl comes to attack (1 Samuel 15:5).
+@@ f3f21f75
+## A name that comes too early
+@@ 97bae18a
+In Genèse 14:7, [[Kedorlaʿomer|Kədořlāʿomèř]] strikes “*all the open country of the ʿĂmāléqīm*”. But ==at the time of the story, this people does not exist yet==.
+@@ c7979384
+ʿĂmāléq is the grandson of ʿÉsāw (Genèse 36:12), who is himself the grandson of [[ʾAvřām]]. And on that day, [[ʾAvřām]] has no son.
+@@ 74947baa
+The ancient readers had seen it. Rashi, in the eleventh century, writes it in one line: ʿĂmāléq was not born yet, ==he is named after what is to come==. The narrator speaks to his readers with the names they know, as you might say of a Roman traveler that he “crossed Burgundy”.
+@@ d0c91761
+## What they will become
+@@ 176312f3
+In Genesis, they are only a stage. But they live ==on the road by which the people will come out of Mitsřayim==.
+@@ 175b6910
+When Yisřāʾél has just crossed the sea, they are the first to attack it, at Řəfīdīm (Exode 17:8). Deuteronomy says how: they cut off ==the tail of the column==, the stragglers, “*when you were exhausted and at the end of your strength*” (Deutéronome 25:18). The verb is drawn from the word “tail”.
+@@ 8b3928a9
+Their land and its borders: [[Kenaʿan|Kənaʿan]] to the north, [[Mitsřayim]] to the west, and [[Qādésh]], called [[ʿÉn Mishpāt]] in this same verse.
+@@ 4bc2712d
+Another name given too early: [[ʾŪř Kasdīm]]. The [[Kasdīm]] do not appear in the Assyrian texts until the ninth century BCE.
+@@ 26582ec7
+Those who strike them: [[Kedorlaʿomer|Kədořlāʿomèř]], [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Tidʿāl]]. The peoples swept away in the same march south: **řəfāʾīm**, [[Zouzim|Zūzīm]], [[ʾÉmīm]], [[Ḥořīm]].
+@@ 164b10fc
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֲמָלֵק. They see in them warlike Bedouin of the desert, and give no meaning for the name.
+@@ f7b45dbd
+- [Philo of Alexandria, *Allegorical Interpretation*, book III](https://www.earlychristianwritings.com/yonge/book4.html), paragraph 186, in Yonge's translation, for “the people that licks”.
+@@ 7a3d988f
+- [Rashi on Genèse 14:7](https://www.sefaria.org/Rashi_on_Genesis.14.7), eleventh century, for the name given in advance.
+@@ 2eda76b1
+(*ʿĂmāsay* / עֲמָשַׂי). The meaning is not certain. We may recognize in it the verb *ʿāmas*, “to carry a load”.
+@@ 5f7b45a5
+## The answer at the gate of the refuge
+@@ ba4e8c6a
+Some men of Binyāmin and Yəhūdāh come near Dāwid's refuge. He goes out to meet them. He has already been betrayed, and he asks: “*Is it in **shālōm** that you come to me?*” (*1 Chroniques* 12:18 (12:17)). **shālōm** is when nothing is missing between two people.
+@@ d702e06d
+Then a **řūaḥ**, a breath, “*put on ʿĂmāsay*”, as you slip on a garment. And he says: “*To you, [[Dawid|Dāwid]]! And with you, son of Yishay: **shālōm**, **shālōm** to you, and **shālōm** to whoever helps you, for your God helps you*” (*1 Chroniques* 12:19 (12:18)). ==Dāwid receives them, and he makes them commanders of his band.==
+@@ ee226f06
+ʿĂmāsay is called “*chief of the Thirty*”, Dāwid's chosen band. Some think that he is [[ʿAmasaʾ|ʿĂmāsāʾ]], a relative of Dāwid. The text does not say so.
+@@ 8a06b206
+(*ʿĂmāsay* / עֲמָשַׂי). We do not know what this name means. It has been compared with a verb that means “to load a burden”, without certainty.
+@@ 84f44a31
+## An ancestor of Shəmūʾél
+@@ 9c6ddd00
+ʿĂmāsay is from the tribe of Léwī, a son of [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] (*1 Chroniques* 6:10 (6:25)). The rest of his family leads to [[Shemuʾel|Shəmūʾél]], the **nāvīʾ**, then to that man's grandson, Hémān the singer (*1 Chroniques* 6:18-20 (6:33-35)).
+@@ acbaa8b4
+The name comes back under the **mèlèkh** Ḥizqiyyāhū, in the same family. A certain Maḥath, “*son of ʿĂmāsay*”, then helps to purify the temple (*2 Chroniques* 29:12).
+@@ 909696ea
+(*ʿĂmāsay* / עֲמָשַׂי): we do not know what this name means.
+@@ 64d7afe9
+## Seven trumpets
+@@ d2218d91
+Seven **kohănīm** walk in front of the ark of **ʾĔlohīm** and blow the trumpet. ʿĂmāsay is in the middle, the fourth (*1 Chroniques* 15:24). This instrument is kept for the **kohănīm**, those who serve at the sanctuary. The Ləwiyyim have the harps, the lyres and the cymbals. The rule is old: “*The sons of ʾAhăřon, the **kohănīm**, will blow the trumpets*” (*Nombres* 10:8).
+@@ d11b474c
+(*ʿĂmāsay* / עֲמָשַׂי) is linked to *ʿāmas*, to carry a load. The exact meaning is not certain.
+@@ 30c0fdaf
+Fourteen Ləwiyyim stand up to clean the Temple at the beginning of the reign of [[Ḥizqiyyahu|Ḥizqiyyāhū]]. The first is [[Maḥat-fils-de-ʿAmasay|Maḥath]], “*son of ʿĂmāsay*” (*2 Chroniques* 29:12). The genealogy of Hémān, the singer of Dāwid's time, already contains a Maḥath son of an ʿĂmāsay (*1 Chroniques* 6:20 (6:35)). These are much older ancestors, from the same branch of Qəhāth. So the names of earlier times were used again there.
+@@ 5713b1c0
+(*ʿĂmāsāʾ* / עֲמָשָׂא) is linked to *ʿāmas*, to carry a load. It may mean “burden”.
+@@ d6645201
+## The fourth to stand up
+@@ 28fb3773
+Soldiers arrive at Shoməřōn with a crowd of prisoners taken in Yəhūdāh. Four leaders of ʾÈfřayim stand up to bar their way. ʿĂmāsāʾ is named last (*2 Chroniques* 28:12). Their order is clear: “*You will not bring the captives in here*” (*2 Chroniques* 28:13). The soldiers obey. [[ʿAmasaʾ|Another ʿĂmāsāʾ]], much earlier, commanded the army in revolt against Dāwid (*2 Samuel* 17:25).
+@@ 3887102b
+(*ʿĂmāsāʾ* / עֲמָשָׂא) — “Amasa” in our Bibles. It is usually linked to *ʿamas*, ==to load, to carry a burden== — but this verb is written with a *samekh*, and the name with a *sin*: two letters that are both pronounced *s*, and that are not the same. It has also been suggested to read another name, *ʿAmmīshay*, in which one would hear [[Yishai|Yishay]], the name of [[Dāwid]]'s father. ==The etymology remains uncertain.==
+@@ 70c177a9
+He is the son of ʾĂvīgal, the sister of Tsəřūyāh: the cousin of [[Yōʾāv]], the nephew of [[Dāwid]]. His father is called Yithřāʾ, “*the Yisřəʾélī*”, in *2 Samuel* 17:25, and Yèthèř, “*the Yishməʿéʾlī*”, in *1 Chroniques* 2:17. The two texts do not agree, and the ONT does not decide.
+@@ 5b39e310
+When [[ʾAvshālōm]] revolts, he makes ʿĂmāsāʾ the commander of his army, in place of Yōʾāv (*2 Samuel* 17:25). The revolt is crushed.
+@@ 31909b02
+Dāwid, now returned, wants to win back [[Yehudah|Yəhūdāh]]. He has ʿĂmāsāʾ told: “*Are you not my bone and my **bāsāř**?*” — the phrase by which people recognize each other as ==of the same house== —, and he promises him the army in place of Yōʾāv (*2 Samuel* 19:14 (19:13)). The commander of the rebel son becomes the father's commander. He is sent to gather Yəhūdāh within three days. He is late (*2 Samuel* 20:4-5).
+@@ 77f9c0f3
+Near the great stone of [[Givʿōn]], Yōʾāv comes to meet him. His sword, fastened to his belt, slips and falls as he steps forward. He asks: “*Are you in **shālōm**, my brother?*”, and with his right hand he takes ʿĂmāsāʾ's beard to kiss him. ʿĂmāsāʾ ==is not on his guard against the sword== that Yōʾāv is holding. A single blow (*2 Samuel* 20:8-10).
+@@ d46c5112
+He lies rolling in his blood, in the middle of the road, and everyone who passes stops. A man pulls him off the road, into the field, and throws a garment over him; then the people go by (*2 Samuel* 20:12). ==It is the same verb as at the death of [[ʿĂsāhʾél]]==: those who came up would stop (*2 Samuel* 2:23). The story marks the same halt twice around a dead man, and Yōʾāv is at the end of both: he avenges the first, he kills the second.
+@@ 8f995923
+Dāwid remembers it at the end. Yōʾāv killed ʾAvnéř and ʿĂmāsāʾ, “*and he put the blood of war into **shālōm***” (*1 Rois* 2:5).
+@@ e237c055
+Another ʿĂmāsāʾ, one of the leaders of ʾÈfřayim in the time of [[ʾĀḥāz]], stands up with three others so that the captives of Yəhūdāh may go back home (*2 Chroniques* 28:12).
+@@ c1cb0ed1
+The one who kills him: [[Yōʾāv]]. The one he served: [[ʾAvshālōm]]. The place of his death: [[Givʿōn]]. The other dead man who makes the passersby stop: [[ʿĂsāhʾél]].
+@@ 06a240f5
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it sixteen times, eleven of them in *2 Samuel* 17 to 20; only once, it is the other man with this name.
+@@ ec740ff3
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֲמָשָׂא: the link with *ʿamas* is followed by a question mark; the other reading, *ʿAmmīshay*, is given there after Wellhausen.
+@@ 5fda4667
+(*ʿĂmasyāh* / עֲמַסְיָה) means “Yāh has loaded”, from *ʿāmas*, to put a load on someone. Yāh is a short form of **YHWH**.
+@@ 030d4c27
+## The volunteer
+@@ 3c7c6cbe
+Five men command the army of the **mèlèkh** Yəhōshāfāt. For the others, the book gives mostly a name and a number. About ʿĂmasyāh, son of [[Zikhri-pere-de-ʿAmasyah|Zikhřī]], it says one more thing: he is “*the one who offered himself of his own accord to **YHWH***” (*2 Chroniques* 17:16).
+@@ 98f52dd2
+So no one forced him. The text does not tell on what occasion he came forward, nor what he gave. Two hundred thousand fighting men are with him.
+@@ e095f4b6
+(*ʿAmmīhūd* / עַמִּיהוּד). The name means “my kinsman is majesty”. The kinsman, here, is someone from the family; it is probably God.
+@@ 60a8854e
+## Father of a leader
+@@ 392de858
+ʿAmmīhūd is from the tribe of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. In *Numbers*, he appears only behind his son [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]. The son helps Moshèh count the men, then leads the tribe in the desert (*Nombres* 1:10; 10:22).
+@@ b95892af
+Four other men named ʿAmmīhūd are known as someone's father, and nothing more. About this one, we know a little more.
+@@ 6404263d
+## A family that leads to Yəhōshuaʿ
+@@ d698c72b
+A list in *1 Chronicles* gives the line of generations in the house of ʾÈfřayim. We read there: Laʿdān, then ʿAmmīhūd, then ʾĔlīshāmāʿ, then Nūn, then Yəhōshuaʿ (*1 Chroniques* 7:26-27).
+@@ 1a79d63b
+==Yəhōshuaʿ, who will bring the people into Kənaʿan, would then be the great-grandson of ʿAmmīhūd.== *Numbers* says nothing about it, but the names of the father and the son are the same, and so is the tribe.
+@@ b4760d9f
+## The father of a man living in Yəřūshālayim
+@@ 1540eca0
+After the return from Bāvèl, *1 Chroniques* 9 names people settled in Yəřūshālayim. The first is [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], and ʿAmmīhūd is his father (*1 Chroniques* 9:4). The family is from the tribe of Yəhūdāh.
+@@ 77d224e5
+[[ʿAmmihud-fils-de-Laʿdan|Another ʿAmmīhūd]] lived in the time of the desert, in the tribe of ʾÈfřayim. His grandson will be the father of Yəhōshuaʿ.
+@@ 74671082
+(*ʿAmmīhūd* / עַמִּיהוּד). The name means “my kinsman is majesty”.
+@@ 7b0a87dc
+## The last father on the list
+@@ e53b8f08
+The list of the men who will divide up Kənaʿan ends with the tribe of [[Naftali|Naftālī]]: “*a leader: [[Pedahʾel|Pədahʾél]], son of ʿAmmīhūd*” (*Nombres* 34:28).
+@@ 6ebed4c7
+The same name has already come up earlier, for the tribe of Shimʿōn: that other [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]] is the father of Shəmūʾél. A third, in ʾÈfřayim, is the grandfather of Nūn, the father of Yəhōshuaʿ. So the name was common in that period.
+@@ 243c56dc
+## The father of a chosen man
+@@ 694d4958
+Yisřāʾél is about to enter Kənaʿan. Men are needed to divide up the land, one for each tribe, and **YHWH** himself gives Moshèh the list. For [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], it will be “*Shəmūʾél, son of ʿAmmīhūd*” (*Nombres* 34:20).
+@@ 113e33b6
+ʿAmmīhūd is known only from this verse. Eight verses further on, another [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]] is the father of the leader chosen for Naftālī. Nothing connects the two men, except the name.
+@@ 8ed52b77
+(*ʿAmmīhūd* / עַמִּיהוּד). The name means “my kinsman is majesty”. The beginning speaks of family, the end of splendor and greatness.
+@@ b01f366b
+## The father of a host
+@@ de552375
+[[ʾAvshalom|ʾAvshālōm]] has had his brother ʾAmnōn killed. He runs away “*to Talmay, son of ʿAmmīhūd, **mèlèkh** of Gəshūř*” (*2 Samuel* 13:37). He stays there three years. [[Talmay-roi-de-Geshur|Talmay]] is his mother's father (*2 Samuel* 3:3): ʿAmmīhūd would then be one of his great-grandfathers.
+@@ 7adb1bbf
+The letters of the manuscript give a slightly different name, ʿAmmīḥūř. It was the ancient readers who noted, in the margin, to read ʿAmmīhūd. The two names look very much alike in Hebrew.
+@@ 5d444920
+(*ʿAmmīnādāv* / עַמִּינָדָב). The name means “my people is generous”. In this verse, the Hebrew writes it as two words: *ʿammī nādīv*.
+@@ e4dfb3b9
+## Perhaps no one
+@@ 9b20a733
+The woman of the *Song of Songs* goes down to the garden of walnut trees to see if the vine has blossomed. Suddenly she says: “*I did not know; my desire set me… the chariots of ʿammī nādīv*” (*Cantique* 6:12). The sentence is difficult. No one is sure of understanding it.
+@@ d3098242
+Some read a man's name: the chariots of ʿAmmīnādāv, a stranger famous for his teams of horses. Others read two ordinary words: the chariots of my people, a noble people. The text allows both. If it is a man, we know nothing more about him.
+@@ 4b42726f
+(*ʿAmmīnādāv* / עַמִּינָדָב) means “my kinsman is noble”.
+@@ c92dbd7e
+## The last of the six leaders
+@@ 20e8085e
+ʿAmmīnādāv brings one hundred and twelve men, the sons of [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] (*1 Chroniques* 15:10). With him, the count of the bearers is complete: six leaders, and eight hundred and sixty-two men. [[Dawid|Dāwid]] calls them together with the two **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] and [[ʾEvyatar|ʾÈvyāthāř]] (*1 Chroniques* 15:11). An older man has the same name: the [[ʿAmminadav-fils-de-Ram|father-in-law]] of ʾAhăřon, in the time of the departure from Mitsřayim (*Exode* 6:23).
+@@ 6c892e54
+(*ʿAmmīnādāv* / עַמִּינָדָב). The name means “My kinsman is noble”.
+@@ 52c01db7
+## The man behind another name
+@@ 347c245e
+ʿAmmīnādāv is from the tribe of Yəhūdāh. The Bible tells of nothing that he did. It names him because of his children.
+@@ a216814e
+His son [[Naḥshon|Naḥshōn]] is the leader of the tribe in the desert. The book of *Numbers* introduces him five times, and five times in the same way: “*Naḥshōn, son of ʿAmmīnādāv*”. At the census, at the camp, on the day of the offerings, at the departure of the tribes, the father's name follows the son's (*Nombres* 1:7; 2:3; 7:12; 7:17; 10:14).
+@@ c5615e73
+## ʾAhăřon's father-in-law
+@@ 3eb22443
+His daughter is called [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]. [[ʾAharon|ʾAhăřon]] takes her as his **ʾishshāh**, and she gives him four sons (*Exode* 6:23).
+@@ 81ebdd20
+Through her, two tribes are joined. ʾAhăřon is from Léwī, and all the **kohănīm**, those who serve at the sanctuary, come from this marriage. ==So ʿAmmīnādāv, of Yəhūdāh, is their ancestor through their mother.==
+@@ fa8c8f64
+## Six generations before Dāwid
+@@ acfe6b0e
+He is also the ancestor of a **mèlèkh**. The book of *Ruth* ends with a list of ten names, from father to son. [[Ram-fils-de-Ḥetsron|Řām]] fathers ʿAmmīnādāv, ʿAmmīnādāv fathers Naḥshōn, and we come to Dāwid, the last (*Ruth* 4:19-22).
+@@ bc7e4e38
+ʿAmmīnādāv holds fourth place out of ten. The same line comes back in *1 Chroniques* 2:10. It is taken up again much later in the two lists of the ancestors of Yéshūaʿ (*Matthieu* 1:4, *Luc* 3:33).
+@@ b371fdde
+(*ʿAmmīshaddāy* / עַמִּישַׁדָּי). The name means “my kinsman is Shadday”. Shadday is one of the names of God.
+@@ 96bee82d
+## The name the fathers knew
+@@ aa111e40
+Speaking to Moshèh, **YHWH** says that he showed himself to ʾAvřāhām, to Yitsḥāq and to Yaʿăqov under the name of **ʾÉl** Shadday (*Exode* 6:3). ʿAmmīshaddāy was born in the time when the people still lived in Mitsřayim. His family knew this name, since they gave it to a child.
+@@ 7f79bc32
+The beginning, *ʿammī*, speaks of kinship. To call God “my kinsman” is to count him as one of the family. Two other fathers in the same list have a name that begins this way: ʿAmmīnādāv and ʿAmmīhūd.
+@@ a35d3437
+His son [[ʾAḥiʿezer-fils-de-ʿAmmishadday|ʾĂḥīʿèzèř]] leads the tribe of Dān in the desert. The five verses that name ʿAmmīshaddāy do so to introduce this son. No one else in the Bible has his name.
+@@ 66b4bed5
+(*ʿAmmīzāvād* / עַמִּיזָבָד) means “my kinsman has made a gift”. This kinsman is probably God.
+@@ 6957c77d
+## The son of the lion killer
+@@ cef41fc3
+His father [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] is a famous fighter. On a day of snow, he went down into a pit and killed a lion there (*2 Samuel* 23:20). Dāwid entrusts him with the troop of the third month, 24,000 men. But Bənāyāhū has other duties, and the verse adds: “*and in his troop, ʿAmmīzāvād, his son*” (*1 Chroniques* 27:6). He probably leads it with him, or in his place.
+@@ d1c4ffd0
+(*ʿAmmīʾél* / עַמִּיאֵל). The name means “my kinsman is **ʾÉl**”.
+@@ 27ea9dc2
+## Like grasshoppers
+@@ 6b01860a
+ʿAmmīʾél is sent into Kənaʿan by the tribe of Dān (*Nombres* 13:12).
+@@ 6b1f42a0
+When they return, he and his companions tell what frightened them. They saw very tall men, the sons of ʿĂnāq: “*In our own eyes we were like grasshoppers, and so we were in their eyes*” (*Nombres* 13:33). Kālév and Yəhōshuaʿ say that there is no need to be afraid. ʿAmmīʾél and the nine others do not follow them. The people weep all night.
+@@ 19a66f65
+(*ʿAmmīʾél* / עַמִּיאֵל) means “God is of my kin”.
+@@ 8e7472a2
+## A sixth son
+@@ 2c0eb3f7
+The book counts the sons of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] as you count on your fingers: the eldest, the second, the third… The sixth is ʿAmmīʾél (*1 Chroniques* 26:5). Two others still come after him. All of them will serve at the gates of the house of **YHWH**, on the south side and in front of the storerooms. The Bible speaks of this ʿAmmīʾél only in this verse.
+@@ 2ccce4ad
+(*ʿAmmīʾél* / עַמִּיאֵל). The name means “**ʾÉl** is my kinsman”: **ʾÉl** is a name of God, and the beginning speaks of the family, of those who are close.
+@@ b718008e
+## A house at Loʾ Dəvāř
+@@ ac1017a9
+We know ʿAmmīʾél through his son, [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]. Each time this son appears, he is introduced in the same way: “*Mākhīř, son of ʿAmmīʾél*”, from Loʾ Dəvāř (*2 Samuel* 9:4-5).
+@@ fd662ee3
+It is in this house that Shāʾūl's grandson, [[Mefivoshet|Məfīvoshèth]], lives in hiding, when [[Dawid|Dāwid]] has him looked for. The text does not say whether ʿAmmīʾél was still alive when his son opened his door to the young man.
+@@ 98e2492d
+## A name others have
+@@ fa0097ce
+His name comes back one last time when Dāwid, on the run, is given something to eat. Mākhīř is one of the three men who help him (*2 Samuel* 17:27).
+@@ 3f180e92
+Another verse speaks of an ʿAmmīʾél, father of Bath-Shūaʿ, an **ʾishshāh** of Dāwid (*1 Chroniques* 3:5). Nothing shows that he is the one from Loʾ Dəvāř. Besides, *2 Samuel* 11:3 calls this father ʾĔlīʿām.
+@@ 3146b6e0
+(*ʿAmmōn* / עַמּוֹן) — from *ʿam* (*ʿam* / עַם), ==the people==, and first of all ==kinship==, those who are of the same blood. It is the second word of [[Bèn-ʿAmmī]], *son of my kin*: the people bears the **shém** of its ancestor, and the **shém** says ==the house==.
+@@ 7f2d205f
+## The sons of ʿAmmōn
+@@ 13376488
+The text almost never says just “ʿAmmōn”. Out of one hundred and six uses, ==one hundred and four say *bəné ʿAmmōn*, the sons of ʿAmmōn==. It is not a country that is being named: it is ==a line of descendants==, always tied to its father. And this father is [[Bèn-ʿAmmī]], the son that the younger daughter of [[Lōt]] conceived in the cave (*Genèse* 19:38). ʿAmmōn is therefore ==a kinsman of [[Yisřāʾél]]==, through [[Lōt]], the nephew of [[ʾAvřāhām]].
+@@ 174c805f
+To the east of the [[Yařdén]], at the edge of the desert, up the Yabboq stream. Its city is Řabbāh — *Řabbath bəné ʿAmmōn* —, which the corpus also calls ==the city of the **məlūkhāh**==. It keeps its **shém** to this day: it is ʿAmman. People used to point out there the iron bed of [[ʿŌg]], the last of the **řəfāʾīm** (*Deutéronome* 3:11).
+@@ 176857f6
+This people left its own writing. A bronze bottle found at Tell Siran, in ʿAmman, names an “*ʿAmmīnādāv, king of the sons of ʿAmmōn*”: ==they called themselves what the text calls them==. A stone from the citadel, from the 9th century BCE, has the name of their god, [[Milkom]].
+@@ 0abd061f
+First, ==a land that was given==. When [[Yisřāʾél]] goes along its border, **YHWH** says: “*do not attack them, for I will give you nothing of the land of the sons of ʿAmmōn: it is to the sons of* [[Lōt]] *that I have given it*” (*Deutéronome* 2:19). The sons of ʿAmmōn had themselves driven out an older people there, whom they called the [[Zamzummīm]].
+@@ a38978bc
+Then ==a closed door==. “*The ʿAmmōnī and the Mōʾāvī will not enter the* **qāhāl** *of* **YHWH**”, because they did not come out to meet [[Yisřāʾél]] with bread and water, on the road (*Deutéronome* 23:4-5 (23:3-4)).
+@@ bb8d68d6
+Then ==a constant opponent==. Yiftāḥ the Gilʿādī fights them (*Juges* 11). The first thing Shāʾūl does as king is to free Yāvésh of [[Gilʿād]], where Nāḥāsh the ʿAmmōnī is threatening to put out everyone's right eye (*1 Samuel* 11). [[Dāwid]] has Řabbāh besieged, and it is during this siege, having stayed in [[Yerushalayim|Yəřūshālayim]], that he sends for [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*2 Samuel* 11).
+@@ c03a4722
+And right to the end. [[Yehoshafat|Yəhōshāfāt]] sees a coalition coming up against [[Yehudah|Yəhūdāh]], of the sons of [[Mōʾāv]], the sons of ʿAmmōn and the mountain of [[Séʿīř]] (*2 Chroniques* 20). The **nəvīʾīm** name them among the peoples to whom the **mishpāt** is announced.
+@@ 856dab7b
+### What comes in all the same
+@@ a15f8883
+The corpus ==does not close completely==. [[Shelomoh|Shəlomoh]] takes ʿAmmŏniyyōth wives, and with them their god, [[Milkom]] — for which the text reproaches him (*1 Rois* 11:1-7). But one of them, Naʿămāh the ʿAmmonit, ==is the mother of Řəḥavʿām== (*1 Rois* 14:21), and it is through her that the whole line of the kings of [[Yehudah|Yəhūdāh]] passes.
+@@ 93f8f56a
+The same story as [[Mōʾāv]], and the corpus leaves it in the same state: ==a kinship refused, and a kinship that comes back==.
+@@ 0de64c1d
+His ancestor: [[Bèn-ʿAmmī]], son of [[Lōt]]. His half brother: [[Mōʾāv]]. His god: [[Milkom]]. Those he replaced: the [[Zamzummīm]].
+@@ d4fc7869
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 106 times. The two exceptions are *1 Samuel* 11:11 and *Psaumes* 83:8 (83:7).
+@@ fc2b2b92
+- [P. Kyle McCarter, “A Voice of Their Own: Ammonite Inscriptions”, *Biblical Archaeology Review*](https://library.biblicalarchaeology.org/sidebar/a-voice-of-their-own-ammonite-inscriptions/), for the stone from the citadel and the Tell Siran bottle.
+@@ df237361
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ammon-ammonites), 2nd ed., 2007, in the article “Ammon, Ammonites”: the Assyrians call their country *Bīt Ammanaia*, “the house of ʿAmmōn”.
+@@ 3987f4e7
+The inhabitant, the ʿAmmōnī, has his own word, like [[Kenaʿani|Kənaʿănī]] beside [[Kenaʿan|Kənaʿan]].
+@@ 2fcb8231
+(*ʿĀmōq* / עָמוֹק) is a common word in Hebrew: “deep”.
+@@ 14fbd0ab
+## One of the last on the list
+@@ 81bd9a69
+The book of *Nehemiah* keeps the names of the leaders of the **kohănīm** who came back from Bāvèl with Zəřubbāvèl and [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. ʿĀmōq is in the last group, between [[Sallu|Sallū]] and [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Néhémie* 12:7). No one else has this name in the Bible.
+@@ 50bb3f91
+His family is found again in the next generation. Its leader is then called [[ʿEver-de-la-famille-d-ʿAmoq|ʿÉvèř]] (*Néhémie* 12:20). After that, we hear no more of it.
+@@ 074c244d
+(*ʿĂmořāh* / עֲמֹרָה): in English it is known by its Greek form, Gomorrah. Why a *g*? Ancient Hebrew had two sounds for a single letter, ע. One of the two, more hoarse, sounded like a *g* to Greek ears. It is the same with [[ʿAzzah|ʿAzzāh]], which became Gaza.
+@@ 47595340
+We know neither the meaning of the name nor the location of the city.
+@@ 40797712
+## Never alone
+@@ 41afcace
+The text names it nineteen times. ==Nineteen times, [[Sedom|Sədom]] is in the same verse.== No scene takes place there. We know that it has a king, [[Birshaʿ|Biřshaʿ]] (*Genèse* 14:2), and that it burned along with the other.
+@@ c04cb0ba
+## A name for looking at yourself
+@@ 49550c80
+So it becomes a word, the word for complete disaster. *Ésaïe* 13:19 uses it for [[Bavel|Bāvèl]], *Jérémie* 49:18 for ʾĔdōm.
+@@ 893fed4e
+But the hardest thing is not said to foreigners. *Isaiah* speaks to Yəřūshālayim, and gives it these very names: “*hear the word of **YHWH**, chiefs of* [[Sedom|Sədom]]; *listen closely, people of ʿĂmořāh*” (1:10). *Jérémie* 23:14 does the same.
+@@ 620e5dc4
+Yet the verse before had left an opening. If **YHWH** had not kept a small remnant for us, “*we would have been like* [[Sedom|Sədom]]” (1:9). ==What separates the two cities is not that one is better. It is that a remnant was kept.==
+@@ 3e8dc471
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it nineteen times, always with Sədom.
+@@ 649da1c4
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֲמֹרָה: the Greek form, and the sound it lets us hear at the beginning of the word.
+@@ 81cd44aa
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Gomorrah), Zondervan, in the article “Gomorrah”: the meaning and the location unknown.
+@@ 2a634554
+(*ʿĀmōs* / עָמוֹס | *Amōs* / Ἀμώς). The Greek writes out a Hebrew name whose meaning is not certain. It resembles the verb *ʿāmas*, to carry a load.
+@@ 76653475
+## The son of Naḥūm
+@@ c80a5455
+Two small books of the Bible have the names of two **nəvīʾīm**, men who carried the word of **YHWH**: [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], the sheep breeder from Təqōaʿ, and [[Naḥum-le-naviʾ|Naḥūm]], who announced the fall of Nīnəwéh.
+@@ dcf341b6
+Here, the two names follow each other again: ʿĀmōs, son of [[Naḥum-fils-d-Esli|Naḥūm]] (*Luc* 3:25). But they are other men, a father and a son, who lived long after the return from Bāvèl. Their family may have chosen these names with the books in mind. The text says nothing about it.
+@@ 21a4a0d1
+The New Testament is in Greek and writes this name only this way: Ἀμώς. The Hebrew given here is the name that stands behind it.
+@@ e5e3cfe6
+(*ʿĀmōs* / עָמוֹס). We are not sure of the meaning. The name resembles the verb *ʿāmas*, to carry a load.
+@@ bf507bd4
+## The sheep breeder from Təqōaʿ
+@@ 11d2e508
+ʿĀmōs comes from Təqōaʿ, a village south of Yəřūshālayim. He raises sheep there. He also tends sycamore figs, trees whose fruit people eat. He sees what is going to happen to Yisřāʾél in the time of [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], “*two years before the earthquake*” (*Amos* 1:1).
+@@ d72c07e9
+## A basket of fruit
+@@ e3eec36b
+**YHWH** shows him things and asks him: “*What do you see, ʿĀmōs?*” One day, it is a metal object against a wall, often translated as “plumb line” (*Amos* 7:8). Another day, it is a basket of summer fruit, *qayits*. **YHWH** answers with a word that is almost the same, *qéts*, the end: “*The end has come for my people Yisřāʾél*” (*Amos* 8:2).
+@@ f47f69ea
+## “Go away”
+@@ 6607defc
+At Béth ʾÉl, the **kohén** [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]] denounces him to the **mèlèkh** and sends him back to his own land. ʿĀmōs answers: “*I am not a **nāvīʾ**, I am not the son of a **nāvīʾ***” (*Amos* 7:14). The sentence has no verb in Hebrew. It can also be understood as “I was not”.
+@@ 0346f1c1
+Then he explains how it all began. ==**YHWH** took him from behind his animals and told him to go and speak to Yisřāʾél== (*Amos* 7:15).
+@@ eface7a2
+(*ʿAmřām* / עַמְרָם). We do not know for certain what this name means. We may recognize in it *ʿam*, the people, and *řām*, raised high.
+@@ e83efd1c
+## Like the father of Moshèh
+@@ ba0ca8e2
+Only one other man has this name in the Bible: [[ʿAmram-fils-de-Qehat|ʿAmřām]], the father of ʾAhăřon and Moshèh (*Exode* 6:20). Centuries lie between them. This one came back from Bāvèl, or his parents did before him. He took a wife from another people, and he is found in second place in the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:34).
+@@ b34784cb
+## A father without a story
+@@ ae1d5499
+ʿAmřām is the father of [[Mosheh|Moshèh]], ʾAhăřon and Miřyām. You might expect a long story. There is none. The Bible reports not one word of his, nor one action, except his marriage.
+@@ 1f7a6c2d
+When the book of *Exodus* tells of the birth of Moshèh, it does not even name his parents. It says only: “*A man of the house of Léwī went and took the daughter of Léwī*” (*Exode* 2:1). Their names come only four chapters later, in a list of families.
+@@ deb2334d
+## He marries his aunt
+@@ e060971e
+This list adds that ʿAmřām takes as his **ʾishshāh** [[Yokheved|Yōkhèvèd]], “*his aunt*” (*Exode* 6:20). She is the daughter of [[Lewi-fils-de-Yaʿaqov|Léwī]], and so the sister of his father Qəhāth.
+@@ 3de1fb34
+Later, the words received by Moshèh will forbid a man to unite with his father's sister (*Lévitique* 18:12). ==Moshèh himself was born of a marriage of this kind.== The text says so without comment.
+@@ 126ddc97
+ʿAmřām lives one hundred and thirty-seven years, exactly like his grandfather Léwī.
+@@ f5285353
+## Two paths for his sons
+@@ a8e5f038
+His descendants form one of the four families of [[Qehat|Qəhāth]] (*Nombres* 3:27). In the desert, these families carry on their shoulders the most precious things there are: the ark of **YHWH**, the table, the lampstand.
+@@ d054f41d
+[[ʾAharon|ʾAhăřon]] and his sons are set apart to burn the incense before **YHWH** and to bless in his name (*1 Chroniques* 23:13). The sons of Moshèh do not have this role: they are counted with the rest of the tribe of Léwī. One of their descendants, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], keeps the treasures in the time of Dāwid (*1 Chroniques* 26:24).
+@@ 905354ff
+(*ʿĂnāh* / עֲנָה). We do not know what this name means. It resembles the verb “to answer”, but the link is not certain.
+@@ 26cf68ba
+## A find in the desert
+@@ 23c24236
+The list where ʿĂnāh appears lines up dozens of names. For him, it stops a moment and tells something.
+@@ c6eaaf10
+ʿĂnāh looks after the donkeys of his father [[Tsivʿon|Tsivʿōn]]. He takes them to graze in the desert, and there he finds “*the yémim*” (*Genèse* 36:24). What are they? The word appears nowhere else in the Bible. An old Latin translation understood hot springs. Other ancient readers thought of mules. We cannot decide.
+@@ 0f981440
+In any case, the discovery was well known enough to serve to identify him: “*he is the ʿĂnāh who found the yémim*”. People must still have been talking about it.
+@@ 385381af
+## One ʿĂnāh or two?
+@@ 8a4f4fcc
+He lives in the land of [[Seʿir|Séʿīř]], in the mountains, before the family of ʿÉsāw becomes its master. His people are called the Ḥořī.
+@@ 86f61106
+The list first names an ʿĂnāh among the sons of Séʿīř, beside Tsivʿōn (*Genèse* 36:20). Four verses later, ʿĂnāh is the son of this same Tsivʿōn. There may be an uncle and a nephew with the same name. Or else it is one man, counted once as a chief and once as a son. The book of *Chronicles* copies both lines without explaining anything (*1 Chroniques* 1:38-40).
+@@ f72f4b4f
+An ʿĂnāh also appears among the chiefs of the Ḥořī, each at the head of his group (*Genèse* 36:29).
+@@ 67287867
+## The father of a wife of ʿÉsāw
+@@ db9ecc4e
+ʿĂnāh has a son, [[Dishon|Dīshōn]], and a daughter, [[ʾOholivamah|ʾOhŏlīvāmāh]] (*Genèse* 36:25). [[ʾEdom|ʿÉsāw]] marries this daughter. That is why a family of Séʿīř enters the family of Yitsḥāq.
+@@ 81177552
+Three grandsons of ʿĂnāh become chiefs in their turn. The list still ties them to him: “*these are the chiefs of ʾOhŏlīvāmāh, daughter of ʿĂnāh*” (*Genèse* 36:18).
+@@ 1a894a62
+(*ʿĂnāmīm* / עֲנָמִים) is a people that the table places among the sons of [[Mitsrayim|Mitsřayim]]. So it lived in Egypt, or very near. ==That is all we know.==
+@@ 446edfd2
+A large oasis in the desert has been suggested, or the coast of Libya. No evidence supports either one. Even the form of the name is uncertain.
+@@ aab98d82
+## Forgotten very long ago
+@@ 38fba6e6
+Do not think it is our fault. In the first century, Flavius Josephus was already trying to recognize all the peoples of this list. When he comes to these, he gives up: “*we know nothing of them besides their names*”.
+@@ e8b5e0de
+He blames a war for destroying their cities. ==Two thousand years separate us from him, and he knew as little about them as we do.==
+@@ 18cc3ef5
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֲנָמִים: doubtful form, place unknown.
+@@ 08dd6ce3
+- [Flavius Josephus, *Jewish Antiquities*, I, 6](https://www.gutenberg.org/ebooks/2848), English translation by William Whiston: the admission that he does not know, and the war with Ethiopia.
+@@ 1a773771
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Anamim), Zondervan, in the article “Anamim”: the two places suggested.
+@@ 848a79f4
+(*ʿĂnammèlèkh* / עֲנַמֶּלֶךְ). This name comes from the languages of the east. We can probably recognize in it Anu, a great god of those lands, followed by a word close to *mèlèkh*, the one who reigns.
+@@ 21f0f7fb
+## Children in the fire
+@@ cdbeb222
+ʿĂnammèlèkh is a god, honored beside [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]. His worshippers come from Səfařwayim. ʾAshshūř moved them by force into the towns around Shoməřōn, whose inhabitants had been taken far away.
+@@ 6d277c57
+They learn to fear **YHWH**, the god of the land, but go on serving their own (*2 Rois* 17:33). For these two gods, they burn their children (*2 Rois* 17:31). This verse is the only one to name ʿĂnammèlèkh.
+@@ 469afe81
+(*ʿĀnān* / עָנָן) is the Hebrew word for “cloud”.
+@@ 2694dc68
+ʿĀnān is the forty-first of the leaders of the people, almost at the end (*Néhémie* 10:27 (10:26)). His neighbor is called [[Ḥanan-qui-signe-avant-ʿAnan|Ḥānān]]. In Hebrew, the two names differ only by the first letter: חנן and ענן.
+@@ 38be85b1
+Only three names are left after his. Then the document moves on to those who have no seal: the people, the gatekeepers, the singers, with their wives and their children (*Néhémie* 10:29 (10:28)). ʿĀnān is named nowhere else.
+@@ 8d2e2f2f
+(*ʿĂnānī* / עֲנָנִי). The name resembles *ʿānān*, the cloud. We do not know if it really comes from it.
+@@ c357a722
+## The last name of the house of Dāwid
+@@ 2891fd05
+Chapter 3 of *1 Chronicles* opens with the sons born to Dāwid in Ḥèvřōn. It goes down from king to king, passes through the captivity in Bāvèl, then through [[Zerubbavel|Zəřubbāvèl]] and his descendants. ==The very last name is that of ʿĂnānī==, seventh son of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chroniques* 3:24). After him, the verse counts “*seven*”, and the next chapter speaks of other families of Yəhūdāh. So ʿĂnānī may have been living at the time when the list was written.
+@@ 0c68e90e
+(*ʿĂnanyāh* / עֲנַנְיָה) may mean “Yāh covers”, like a cloud: *ʿānān* is the word for the cloud. Yāh is a short form of **YHWH**.
+@@ c59f22f7
+## A grandfather, and a town
+@@ 604c9fdc
+[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] repairs the wall beside his house. The verse names his father, [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]], then his grandfather, ʿĂnanyāh (*Néhémie* 3:23). ʿĂnanyāh is also the name of a town where people of Binyāmin settle, not far from Yəřūshālayim (*Néhémie* 11:32). The man and the town may be connected. The book does not say so.
+@@ c96e2c68
+(*ʿĂnāq* / עֲנָק) — the ordinary word *ʿănāq* means ==the necklace==, what you wear around your neck. The meaning of the name is not certain. A great dictionary hears in it ==the long neck==, and so the man of great height. The Talmud plays on the necklace: these men were so tall that they seemed to wear the sun around their necks. The ONT does not decide.
+@@ b26da7a8
+The text most often writes it ==with the article==, seven times out of nine — *hā-ʿĂnāq*, the ʿĂnāq. It makes of it now ==an ancestor==, now almost ==a title==.
+@@ 09816c8c
+Some men sent to scout the land go up through the [[Nègèv]] as far as [[Ḥèvřōn]]. Three men live there, ʾĂḥīman, Shéshay and Talmay — ==the children of the ʿĂnāq== (*Nombres* 13:22). The text adds, as if to say how old the place is, that [[Ḥèvřōn]] was built seven years before Tsoʿan of [[Mitsřayim]].
+@@ 6564e606
+The ʿĂnāq himself has a father. [[Ḥèvřōn]] used to be called Qiřyath-ʾAřbaʿ, ==the city of ʾAřbaʿ==, and ʾAřbaʿ is ==the father of the ʿĂnāq== — the greatest **ʾĀdām** among the [[ʿĂnāqīm]], says the text (*Josué* 14:15; 15:13).
+@@ 0d691892
+### What the men who were sent say about him
+@@ 0a0b9f38
+On their return, they bring back the fruits of the land, and a word. “There we saw the **nəfīlīm** — the sons of ʿĂnāq, from among the **nəfīlīm** — and in our own eyes we were like grasshoppers, and so we were in their eyes” (*Nombres* 13:33).
+@@ 15218035
+==It is the only other verse of the corpus that has the word **nəfīlīm**==, after *Genèse* 6:4. And it is put in the mouths of men whose report the text calls *dibbāh* — ==a rumor that someone spreads==, bad talk about the land. The Hebrew leaves the two things together: the word, and the suspicion about those who say it. The ONT does not decide.
+@@ 6affd9da
+Later, a sentence is quoted that everyone knows: “*who will stand up before the sons of ʿĂnāq?*” (*Deutéronome* 9:2).
+@@ e63d3bc9
+### What is left of him
+@@ e64d8747
+[[Kālév]] is one of the two men sent who did not give in to fear, with [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Nombres* 14:6-9). He receives [[Ḥèvřōn]] as his share, and ==drives out of it the three sons of the ʿĂnāq== (*Josué* 15:14; *Juges* 1:20). *Juges* 1:10 also says that the tribe of Yəhūdāh struck them. The city of the ʿĂnāq's father becomes the city of [[Kālév]].
+@@ 5e322945
+The people that bears his **shém**: the [[ʿĂnāqīm]]. His city: [[Ḥèvřōn]]. The one who drives him out of it: [[Kālév]].
+@@ 781dbcd8
+What the men who were sent connect him with: the **nəfīlīm**, and the **řəfāʾīm**.
+@@ ab90b01f
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it nine times, two of them without the article (*Nombres* 13:33 and *Deutéronome* 9:2).
+@@ 79852376
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֲנָק. “*Long-necked men*”, that is, of great height. They think that the name of an ancestor was later drawn from that of the people.
+@@ d7521abd
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under עֲנָק. Origin uncertain; some link it to the necklace.
+@@ 7a30342d
+- ==The Babylonian Talmud==, [*Sotāh* 34b](https://www.sefaria.org/Sotah.34b): the sun worn as a necklace.
+@@ c349ef72
+ʿAnoq
+@@ d8149125
+The ancestor has the number 6061, and the people, the ʿĂnāqīm, 6062. *Josué* 21:11 writes it once ʿAnoq (עֲנוֹק).
+@@ 86981bfd
+(*ʿĂnāqīm* / עֲנָקִים) — ==those of the ʿĂnāq==, the people that bears the **shém** of its ancestor, [[ʿĂnāq]]. The word *ʿănāq* also means the necklace, what you wear on your neck. So the dictionaries understand ==“those with the long neck”==, that is, very tall men. The masters of the Talmud explained it differently: they were so tall that they seemed ==to wear the sun as a necklace==. The ONT does not decide between them.
+@@ ed7555ff
+The Hebrew text only ever writes it ==in the plural==: you never meet a single ʿAnaqi, you meet ==a people==.
+@@ 5128c567
+## The measure of height
+@@ bbe2bde6
+They are ==the measure of height==. When *Dəvāřīm* wants to say that a people was tall, it compares it with them: the [[ʾÉmīm]] were “*a people great, numerous and tall like the ʿĂnāqīm*” (*Deutéronome* 2:10); the [[Zamzummīm]] likewise (2:21). And all of these, says the text, ==were counted among the **řəfāʾīm**== (2:11 and 2:20).
+@@ 130d0382
+That is their part in the story: ==the name of what makes people afraid==. When the people refuses to enter the land, it says: “*our brothers have made our* **lév** *melt*”, for they tell that they saw there “*sons of the ʿĂnāqīm*” (*Deutéronome* 1:28). The scouts' story goes further: it makes the sons of [[ʿĂnāq]] into **nəfīlīm**, beside whom they felt “*like grasshoppers*” (*Nombres* 13:33).
+@@ 8e79a512
+On the eve of entering, [[Moshèh]] takes up their name again, and the proverb that went with it: “*who will stand up before the sons of ʿĂnāq?*” Then he answers that it is **YHWH** who goes ahead (*Deutéronome* 9:2-3).
+@@ 3230ef9b
+[[Kālév]] is eighty-five years old when he asks for the mountain of [[Ḥèvřōn]]. “*The ʿĂnāqīm are there, with great fortified cities; perhaps* **YHWH** *will be with me, and I will drive them out*” (*Josué* 14:12). He obtains it.
+@@ 37433e67
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] cuts off the ʿĂnāqīm from the mountains — from [[Ḥèvřōn]], from Dəvīř, from ʿĂnāv, from all the mountains of [[Yehudah|Yəhūdāh]] and of [[Yisřāʾél]]. The text draws up the count of what is left: ==some remained only in [[ʿAzzāh]], in [[Gat|Gath]] and in [[ʾAshdōd]]==, three cities that the [[Pelishtim|Pəlishtīm]] will hold (*Josué* 11:21-22). It is from [[Gat|Gath]] that another man beyond all measure will later come, Golyāth (*1 Samuel* 17:4).
+@@ 54eb22ea
+Their ancestor: [[ʿĂnāq]]. Those they are compared with: [[ʾÉmīm]], [[Zamzummīm]], the **řəfāʾīm**. The one who faces them: [[Kālév]].
+@@ fcb06df1
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The nine uses of the name, all in the plural: *Deutéronome* 1:28, 2:10-11, 2:21 and 9:2, *Josué* 11:21-22 and 14:12-15.
+@@ 025b852e
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under ענק: “those with the long neck”, the men of great height around [[Ḥevron|Ḥèvřōn]].
+@@ 5b84ba85
+- [Rashi, *Commentary on Numbers*, 13:33](https://www.sefaria.org/Rashi_on_Numbers.13.33), eleventh century, following the Talmud, *Sotah* 34b: the sun as a necklace.
+@@ f1b38b4c
+The name of the people (6062) is counted separately from that of its ancestor, [[ʿĂnāq]] (6061).
+@@ 58f826f2
+(*ʿĂnāth* / עֲנָת). We are not sure of the meaning of this name. It is also the name of a warrior goddess who was served in Kənaʿan.
+@@ 796755d6
+## In his son's name
+@@ 5b72ef5e
+We know ʿĂnāth only through [[Shamgar|Shamgař]], “*son of ʿĂnāth*”, who beat six hundred Pəlishtīm (*Juges* 3:31). The song of Dəvōřāh takes up these words again to speak of that time (*Juges* 5:6).
+@@ f7168a0d
+ʿĂnāth may be his father. Some understand it differently: “son of ʿĂnāth” would tell the town he comes from, or would be a warrior's title. The text does not say enough about it to choose.
+@@ 9e06b1f4
+(*ʿĂnāthōth* / עֲנָתוֹת). We do not know what this name means. It is also the name of a town near Yəřūshālayim, to the north: the town of Yiřməyāhū (*Jérémie* 1:1).
+@@ 928387f4
+## A man or a town?
+@@ 870e489a
+ʿĂnāthōth is the nineteenth of the leaders of the people who seal the pledge (*Néhémie* 10:20 (10:19)).
+@@ 896b1373
+Now the list of the first return counts people sometimes by family, sometimes by town. We read there: “*men of ʿĂnāthōth, one hundred and twenty-eight*” (*Néhémie* 7:27). So the name set on the document is perhaps that of the town, and one of its inhabitants would have signed for all. It may also be that a man was called this.
+@@ 03998b04
+(*ʿĂnāthōth* / עֲנָתוֹת). We do not know what this name means. It is also the name of a town, near Yəřūshālayim.
+@@ 7580628c
+## The name of a famous village
+@@ 3141803f
+ʿĂnāthōth is the eighth of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chroniques* 7:8). The town of the same name is in the land of his tribe, Binyāmin. It is there that, centuries later, the **nāvīʾ** Yiřməyāhū will be born, who will carry the word of **YHWH** (*Jérémie* 1:1).
+@@ e7225bfe
+Did the town take this man's name, or his family the name of the town? The text does not explain it.
+@@ 5ddfafb1
+(*ʿĂnāthōth* / עֲנָתוֹת) — ==a plural form==. It is compared with ʿĂnāth, the warrior goddess known from the texts of Ugarit: the name would keep the memory of a place that was devoted to her. The text does not say so.
+@@ 5cfd17d3
+What the corpus does with the place goes the other way: ==it does not say one word about the goddess==. At ʿĂnāthōth live **kohănīm** of **YHWH**.
+@@ 5399a88f
+In the territory of [[Binyāmīn]], three Roman miles, a little more than four kilometers, northeast of [[Yerushalayim|Yəřūshālayim]], at the edge of the desert. It is one of the four towns of Binyāmīn given to the **kohănīm** with their pastures (*Josué* 21:18).
+@@ 2bc690db
+==It is the village to which a **kohén** is sent back when he is pushed aside, and from which comes a **nāvīʾ** no one wants to hear.==
+@@ 1c835e85
+When [[Shelomoh|Shəlomoh]] comes to the throne, he pushes aside the **kohén** ʾÈvyāthāř, who had supported [[ʾĂdoniyyāh]]: ==go to ʿĂnāthōth, to your fields==. You would deserve death, but I will not kill you today, ==because you carried the ark of **ʾĂdonāy YHWH** before [[Dāwid]] my father, and because you suffered in all that he suffered== (*1 Rois* 2:26).
+@@ 2c9d63bc
+Three centuries later, the son of a **kohén** of this village stands up: ==words of [[Yirmeyahu|Yiřməyāhū]], son of Ḥilqiyyāhū, of the **kohănīm** who were at ʿĂnāthōth, in the land of Binyāmīn== (*Jérémie* 1:1). The text does not say whether he descends from ʾÈvyāthāř. It says that he is from the same town. And it is his own people who want to silence him: the men of ʿĂnāthōth seek his **nèfèsh**, and they say: ==do not prophesy in the name of **YHWH**, and you will not die by our hand== (*Jérémie* 11:21).
+@@ cb8f8612
+### The field
+@@ f428d9f0
+[[Yerushalayim|Yəřūshālayim]] is besieged by the army of [[Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] is shut up in the courtyard of the guard (*Jérémie* 32:2). The **dāvāř** announces a visit to him: his cousin Ḥănamʾél is going to come and say to him ==buy my field that is at ʿĂnāthōth, for you have the right to buy it back== (32:7). The cousin comes, and says the sentence. Only then: ==and I knew that it was the **dāvāř** of **YHWH**== (32:8).
+@@ dd3b29f4
+He buys a field in a land that the enemy already occupies. He weighs seventeen shekels of silver on the scales, writes the deed, seals it, calls witnesses (32:9-10). He has the two deeds, the sealed one and the open one, put ==in a **kəlī** of baked clay, so that they may last for long days== (32:14).
+@@ 28f65434
+And he says why: ==houses, fields and vineyards will again be bought in this land== (32:15).
+@@ 8ff33c6b
+### The name in the mouth of Yəshaʿyāhū
+@@ 62d4fc4c
+[[Yeshaʿyahu|Yəshaʿyāhū]] describes the army of [[ʾAssur|ʾAshshūř]] coming closer, village after village, and he makes the names ring. When he gets here, he writes: *ʿăniyyāh ʿĂnāthōth* — ==poor ʿĂnāthōth== (*Ésaïe* 10:30). *ʿĂniyyāh* is the feminine of **ʿānī**, she who has been bent down, and it sounds almost like the name of the village.
+@@ af8e1708
+The one who comes from it: [[Yirmeyahu|Yiřməyāhū]]. The one who sends someone there: [[Shelomoh|Shəlomoh]].
+@@ ee55ce0f
+Its territory: [[Binyāmīn]]. The neighboring city: [[Yerushalayim|Yəřūshālayim]].
+@@ aea58263
+What the name makes us hear: **ʿānī**. What keeps the deed: **kəlī**.
+@@ 159ee762
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008: *Josué* 21:18, *1 Rois* 2:26, *Ésaïe* 10:30, *Jérémie* 1:1, 11:21-23 and 32:2-15. One hundred and twenty-eight men of ʿĂnāthōth come home from exile (*Esdras* 2:23; *Néhémie* 7:27). The name is also that of two men (*1 Chroniques* 7:8; *Néhémie* 10:20 (10:19)).
+@@ c069176a
+- Eusebius of Caesarea, [*Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), beginning of the 4th century: the town of the **kohănīm**, the town of Yiřməyāhū, three miles from Yəřūshālayim.
+@@ 5c0f8845
+- Brown, Driver and Briggs, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906: the comparison with the goddess, and the modern village of ʿAnâtâ. Archaeology, for its part, is still looking for the exact place: [Nelson Glueck School](https://ngsba.org/?p=19).
+@@ c9df0531
+- [Anat](https://en.wikipedia.org/wiki/Anat), *Wikipedia*: the warrior goddess of the texts of Ugarit.
+@@ f88b7b57
+(*ʿĂnāyāh* / עֲנָיָה) means “Yāh has answered”, from *ʿānāh*, to answer. Yāh is a short form of **YHWH**.
+@@ 9945252e
+## Perhaps the man on the platform
+@@ 1a7f147e
+ʿĂnāyāh is the twenty-ninth of the leaders of the people, after [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Néhémie* 10:23 (10:22)).
+@@ c478ca56
+This name appears only twice in the Bible, and only a few weeks apart. On the first day of the seventh month, [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|an ʿĂnāyāh]] stands to the right of ʿÈzřāʾ, who reads the *tōřāh* before the whole people (*Néhémie* 8:4). Then comes the written pledge to follow this *tōřāh*. It is tempting to see the same man there. The text does not say so.
+@@ 68d48160
+## As one man
+@@ 0e95a1cd
+On the first day of the seventh month, the whole people gathers “*as one man*” in the square, in front of the Water Gate, in Yəřūshālayim (*Néhémie* 8:1). It asks [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] to bring the book of the *tōřāh* of Moshèh.
+@@ c466d85e
+ʿÈzřāʾ goes up on a wooden platform. ʿĂnāyāh stands to his right, the third of six men (*Néhémie* 8:4). The text says neither his trade nor his family. An [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]], a leader of the people, then seals the common pledge; perhaps it is he.
+@@ 88d8af68
+(*ʿĀnéř* / עָנֵר), one of the three allies of [[ʾAvřām]]. We do not know what his name means, and the ancient texts do not all write it the same way: a scroll from Qumran calls him *Arnem*.
+@@ da95539e
+## Allies in the land
+@@ 3ecaf87c
+He is the brother of [[Mamřéʾ]] the [[ʾĔmořī]] and of [[ʾÈshkol]]. The text calls them *baʿălé vəřīth ʾAvřām*: ==those who are bound to [[ʾAvřām]] by a **bəřīth**== (*Genèse* 14:13).
+@@ 3d69425a
+Stop for a second over this. [[ʾAvřām]] has received the promise of a land, and this land is inhabited. Yet he does not live there as an enemy. He has neighbors, he has bound himself to them, and when he sets out at night to free [[Lōt]], ==these neighbors march with him==.
+@@ fcf82447
+## Their share
+@@ 91f2ad4d
+On the way back, the king of [[Sedom|Sədom]] offers him all the plunder. He refuses, down to the thread and the sandal strap. Then he adds: “*nothing for me, only what the young men have eaten, and the share of the **ʾănāshīm** who went with me: [[ʿĀnéř]], [[ʾÈshkol]] and [[Mamřéʾ]], let them take their share*” (*Genèse* 14:24).
+@@ 35a576f9
+==He refuses for himself. He does not refuse in their place.==
+@@ 5a7cef51
+The one they are bound to: [[ʾAvřāhām]], who is still called [[ʾAvřām]].
+@@ 9ca998a5
+- ==The Hebrew text== of the Leningrad Codex, counted: the name appears in it three times, twice for the man, and once for a town, in *1 Chroniques* 6:55 (6:70).
+@@ e8e59feb
+- [*The Genesis Apocryphon*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), an Aramaic scroll from Qumran, English translation by John C. Reeves, columns 21 and 22: *Arnem*, one of the three Amorite brothers.
+@@ 60ca60f8
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 265: the idea that these three names were first of all names of places.
+@@ eb23c984
+(*ʿAnthothiyyāh* / עַנְתֹתִיָּה). We do not know exactly what this name means. It resembles the name of a town, ʿĂnāthōth.
+@@ 5d1f1be1
+## The name of a town in Binyāmin?
+@@ 124aac4a
+ʿĂnāthōth is very near Yəřūshālayim, in the land of Binyāmin. It is from there that the **nāvīʾ** Yiřməyāhū will come, sent to carry the word of God (*Jérémie* 1:1). ʿAnthothiyyāh is from the same tribe: he is the ninth son of [[Shashaq|Shāshāq]] (*1 Chroniques* 8:24). His name perhaps keeps that of the town. The text does not say that his family lived there; it places the family in Yəřūshālayim.
+@@ e4efc0fb
+(*ʿĀnūv* / עָנוּב). The name makes us think of *ʿénāv*, the grape. We do not know if it comes from it.
+@@ dad3fd57
+## A thorn and a grape?
+@@ 4516f1a9
+His father is called [[Qots|Qōts]], “thorn”. He, the son, has a name close to that of the grape (*1 Chroniques* 4:8). The text does not dwell on this contrast. It may be due to chance.
+@@ b296e435
+ʿĀnūv is the first child named, before [[Tsovevah|Tsovévāh]]. They are from the tribe of Yəhūdāh. A town in the mountains of this tribe, ʿĂnāv, has almost the same name (*Josué* 15:50).
+@@ 8663f7aa
+(*ʿAqqūv* / עַקּוּב) may come from *ʿāqav*, to grab by the heel, the verb that is also heard in the name of Yaʿăqov.
+@@ f705e022
+The sons of ʿAqqūv are servants of the temple, counted at the return from Bāvèl after those of [[Levanah|Ləvānāh]] and [[Ḥagavah|Ḥăgāvāh]] (*Esdras* 2:45). When *Nehemiah* copies the list, they are no longer there (*Néhémie* 7:48). The copyist's eye may have skipped a line. Three verses earlier, some gatekeepers descend from another [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]] (*Esdras* 2:42). The book counts them separately.
+@@ cce5224d
+(*ʿAqqūv* / עַקּוּב) comes from the same word as Yaʿăqov: *ʿāqév*, the heel. We do not know exactly what the name means.
+@@ 9b09ddf8
+## He is there every time
+@@ 76132f3e
+Five verses name him, and each time among the gatekeepers, after the return from Bāvèl. “*The sons of ʿAqqūv*” are one of the six families of gatekeepers who come home: 139 men for the six, according to *Esdras* 2:42. *Néhémie* 7:45 counts 138.
+@@ 5ee0921e
+In Yəřūshālayim, he is named among the four gatekeepers of *1 Chroniques* 9:17. In *Néhémie* 11:19, he moves to first place: “*ʿAqqūv, Talmōn and their brothers, who keep watch at the gates*”. They are then 172.
+@@ bef824e2
+## What is behind the gate
+@@ 7b7ae590
+The work does not stop at opening and closing. ʿAqqūv, [[Talmon|Talmōn]] and four others watch over the storerooms, near the gates (*Néhémie* 12:25). Some gatekeepers sleep around the house of God, and they open it every morning (*1 Chroniques* 9:27).
+@@ 46ebb67c
+These lists cover several generations. So ʿAqqūv is perhaps a man in one of them, and the name of his family in the other.
+@@ 1a8fb09b
+(*ʿAqqūv* / עַקּוּב). The name resembles the verb *ʿāqav*, to grab by the heel or to deceive. It is also the verb that is heard in the name of Yaʿăqov.
+@@ f57ae539
+## In the middle of seven brothers
+@@ 6ba67b0c
+[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] has seven sons. ʿAqqūv is the fourth, and so the one in the middle: three before him, three after (*1 Chroniques* 3:24). They are of the house of Dāwid, long after the return from Bāvèl. In that period, other men named ʿAqqūv serve in Yəřūshālayim. [[ʿAqquv-chef-d-une-famille-de-portiers|One]] is a gatekeeper (*1 Chroniques* 9:17), [[ʿAqquv-qui-explique-la-torah|another]] explains the law to the people (*Néhémie* 8:7).
+@@ 6409c99e
+(*ʿAqqūv* / עַקּוּב). We do not know exactly what this name means. It is written with the same letters as *ʿāqév*, the heel.
+@@ 0538d0c3
+## Reading is not enough
+@@ 9fcada9f
+ʿÈzřāʾ reads the *tōřāh* from up on the platform. Thirteen men who are named, “*and the Ləwiyyim*”, make it understood by the people, who stay where they are. ʿAqqūv is the fifth (*Néhémie* 8:7).
+@@ 553df0a9
+In the same period, [[ʿAqquv-chef-d-une-famille-de-portiers|another ʿAqqūv]] keeps the gates. He is from the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Néhémie* 11:19). The gatekeeper and the man who explains are perhaps one and the same. The text does not say so.
+@@ 0ed9e3ea
+(*ʿĂřād* / עֲרָד). We do not know what this name means. It is also the name of a city, in the Nègèv, in the far south of the land.
+@@ 77f8461c
+## A man with the name of a city
+@@ a182f518
+When Yisřāʾél was arriving from the desert, the king of the city of ʿĂřād attacked it and took prisoners (*Nombres* 21:1). Centuries later, a son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] has this name. He is the fifth of nine brothers, in the tribe of Binyāmin (*1 Chroniques* 8:15). Nothing says that his family had a connection with that city. He is the only man in the Bible with this name.
+@@ df39ab04
+(*ha-ʿařqī* / הָעַרְקִי): ==the one from ʿArqa==. The word names the people of a city. It still exists: it is ʿArqa, in the north of Lebanon, not far from the sea.
+@@ 4e4d1da5
+## A city that wrote to the king
+@@ 739ce36e
+More than three thousand years ago, a city named ==Irqata== sends a clay tablet to the king of [[Mitsrayim|Mitsřayim]]. It assures him that, in spite of the enemies who are plotting, it wishes him nothing but good. The tablet was found at Amarna, with the archives of the palace.
+@@ 68bdbf36
+It is the same name. So when *Genèse* 10 writes ==ʿAřqī==, it is speaking of a real city, one that exchanged letters with kings.
+@@ 998eba78
+## Its place in the list
+@@ 3b906667
+==ʿAřqī== is one of the eleven that [[Kenaʿan|Kənaʿan]] fathers (Genèse 10:15-18). We read it a second time in *Chronicles*, which copies the list (1 Chroniques 1:15).
+@@ 27ef274a
+The list begins with [[Tsidon|Tsīdon]], the port. It goes through peoples of the interior, then ends with a group of cities in the north: ʿArqa, [[ʾArwadi|ʾArwād]] on its island, [[Ḥamati|Ḥămāth]] inland. These “sons” are ==cities and peoples== as much as persons. The chapter draws a map with the words of a family.
+@@ a053f526
+- ==The Hebrew text== of the Leningrad Codex, about 1008. The name appears in it twice, *Genèse* 10:17 and *1 Chroniques* 1:15.
+@@ f99363a9
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עַרְקִי. They identify the city with ʿArqa, and recognize it in the Amarna letters and the Assyrian texts.
+@@ 27833ee8
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume B, page 363, which quotes and translates the letter from Irqata, number 100 of the Amarna tablets. [The tablet](https://cdli.earth/artifacts/270927) is in the British Museum.
+@@ 289246ce
+- [Josephus, *Jewish Antiquities*](https://www.gutenberg.org/ebooks/2848), book I, chapter 6, paragraph 2: “Arucas possessed Arce, which is in Libanus”.
+@@ 65cad466
+(*ʿĂsāhʾél* / עֲשָׂהאֵל) means “**ʾÉl** has made”. **ʾÉl** is the name of God in the singular.
+@@ 82b66d71
+## The fourth from Léwī
+@@ f289c637
+With the officials of the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], nine men of [[Lewi-fils-de-Yaʿaqov|Léwī]] set out. ʿĂsāhʾél is the fourth (*2 Chroniques* 17:8). Usually, these men sing, keep the gates or help at the sanctuary of Yəřūshālayim. This time, they take to the road and teach the people where they live. A better-known ʿĂsāhʾél, a nephew of Dāwid, ran as fast as a gazelle (*2 Samuel* 2:18). The two have only the name in common.
+@@ 2cb8319d
+(*ʿĂsāhʾél* / עֲשָׂהאֵל) means “**ʾÉl** has made”. **ʾÉl** is a name of God.
+@@ 73c5a31b
+## The name of a runner
+@@ 052f681c
+In the time of Dāwid, a warrior named [[ʿAsahʾel|ʿĂsāhʾél]] ran as fast as a gazelle (*2 Samuel* 2:18). Five hundred years later, his name is still in use in Yəřūshālayim.
+@@ 11720b24
+This one is known only through his son, [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]. When the crowd decides to look into the marriages with foreign women, this son is one of the four men whom the story names separately (*Esdras* 10:15).
+@@ c2a84461
+(*ʿĂsāhʾél* / עֲשָׂהאֵל) means “God has made”.
+@@ 80973386
+## After the runner
+@@ 6618e119
+The [[ʿAsahʾel|first ʿĂsāhʾél]] in the Bible ran “*like a gazelle*” and died in war, in the time of Dāwid (*2 Samuel* 2:18). This one has a calmer task. He watches over the storerooms of the Temple: the grain, the oil and the wine given by the people. He is the fourth of the ten men placed under [[Konanyahu|Kōnanyāhū]] (*2 Chroniques* 31:13).
+@@ a29be575
+(*ʿĂsāhʾél* / עֲשָׂהאֵל) — Asahel in our Bibles. *ʿĀsāh* (עָשָׂה), to make, to accomplish, and **ʾÉl**: ==**ʾÉl** has made==. The text sometimes writes it as two words, *ʿāsāh ʾèl*.
+@@ 1de00693
+Four men have this name in the Hebrew Bible: a *léwī* sent by the **mèlèkh** Yəhōshāfāt to teach the Torah in the towns of [[Yehudah|Yəhūdāh]] (*2 Chroniques* 17:8), a steward of the offerings in the time of [[Ḥizqiyyāhū]] (*2 Chroniques* 31:13), the father of a Yōnāthān in the time of ʿÈzřāʾ (*Esdras* 10:15) — and the best known, the nephew of [[Dāwid]].
+@@ e8c927bc
+He is the last named of the three sons of Tsəřūyāh, with [[Yōʾāv]] and ʾĂvīshay. Tsəřūyāh is their mother, and the sister of Dāwid (*1 Chroniques* 2:16). The text introduces him with a single stroke: “*light on his feet like one of the gazelles that are in the fields*” (*2 Samuel* 2:18).
+@@ 59c4c396
+Near the pool of [[Givʿōn]], the battle turns against ʾAvnéř, the commander of the army of the house of [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʿĂsāhʾél pursues him, ==without turning aside to the right or to the left== (*2 Samuel* 2:19).
+@@ d5ebb258
+ʾAvnéř turns around. “*Is it you, ʿĂsāhʾél?* — *It is I.*” Then he speaks to him twice. “*Turn aside. Take one of the young men, and what he has on him.*” Then: “*Why should I strike you to the ground? How could I lift up my face before Yōʾāv your brother?*” (*2 Samuel* 2:21-22). He does not want to kill him. ʿĂsāhʾél refuses to turn aside.
+@@ 669dc3d1
+ʾAvnéř strikes him with the back end of his spear, in the belly, and the spear comes out through his back. He falls there, and dies on the spot. “*And all who came to the place where ʿĂsāhʾél had fallen and died would stop*” (*2 Samuel* 2:23). The story ==makes everyone stop at this place==, and the reader with them.
+@@ 86810e8f
+He is carried to his father's tomb, in [[Beit-Leḥem|Béth Lèḥèm]] (*2 Samuel* 2:32). His death sets the course for what follows: Yōʾāv will kill ʾAvnéř “*for the blood of ʿĂsāhʾél his brother*” (*2 Samuel* 3:27), and the **mèlèkh** will have to bear it.
+@@ ddb111cc
+The lists keep him after his death. He is named at the head of the Thirty, the heroes of Dāwid (*2 Samuel* 23:24). And *1 Chroniques* 27:7 entrusts him with the army of the fourth month, “*and Zəvadyāh his son after him*”. Yet he had died at the very beginning of the reign: it has been thought that the list keeps his name to honor him.
+@@ 7bd4f32d
+His brothers: [[Yōʾāv]], and ʾĂvīshay. The place of his death: [[Givʿōn]]. The place of his tomb: [[Beit-Leḥem|Béth Lèḥèm]]. His uncle: [[Dāwid]].
+@@ 1b4e6f12
+Not to be confused with him: ʿAsaʾel, one of the **ʿīřīn** of *1 Ḥănōkh*, whose name, written without the *hè*, comes from the same root. Same name, another bearer.
+@@ 1b7b8490
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 18 times in 17 verses, almost always for the nephew of Dāwid.
+@@ 0ca9ceb0
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֲשָׂהאֵל. They translate “*God hath made*” and separate the four men who have the name.
+@@ 5a062406
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/asahel), 2nd ed., 2007, in the article “Asahel”. It points out the difficulty of 1 Chroniques 27:7, and the explanation by the honor given to the dead man.
+@@ fe866a23
+## Who are the Shīlōnī?
+@@ bbe1193e
+Among the inhabitants of Yəřūshālayim, after the return from Bāvèl, we find “*of the Shīlōnī, ʿĂsāyāh, the firstborn, and his sons*” (*1 Chroniques* 9:5).
+@@ 0133a5af
+Usually, a Shīlōnī is a man from the town of Shīloh. But the names around this one are those of families of Yəhūdāh. So these are perhaps the descendants of Shélāh, a son of Yəhūdāh. In Hebrew, the two words look alike. *Néhémie* 11:5 names in the same place a certain Maʿăséyāh, perhaps the same man.
+@@ 22c595ba
+(*ʿĂsāyāh* / עֲשָׂיָה) means “Yāh has made”. Yāh is a short form of **YHWH**.
+@@ b8854124
+## The largest group
+@@ b0e589cd
+Six leaders of the Ləwiyyim come with their men to carry the ark of **YHWH** to Yəřūshālayim. ʿĂsāyāh brings two hundred and twenty men, more than all the others (*1 Chroniques* 15:6). They are the sons of [[Merari|Məřāřī]]. In the desert, their ancestors had the heaviest load: the boards, the columns and the bases of the tent of **YHWH** (*Nombres* 4:31-32). [[Dawid|Dāwid]] calls ʿĂsāyāh by his name, with the five other leaders (*1 Chroniques* 15:11).
+@@ 668e7988
+## A wide open land
+@@ 8478e7a9
+ʿĂsāyāh is the leader of a family in the tribe of Shimʿōn (*1 Chroniques* 4:36). With twelve others, he leads his people out of their lands, which have become too narrow.
+@@ 9b130f79
+They find “*a rich and **tōv** pasture*”, grass that is thick and good. The land is wide, calm, quiet (*1 Chroniques* 4:40). But people already live there. In the time of the **mèlèkh** Ḥizqiyyāhū, the men of Shimʿōn tear down their tents and take their place (*1 Chroniques* 4:41).
+@@ 0714cf28
+## Perhaps a man of Dāwid's time
+@@ 9ca80b22
+ʿĂsāyāh is the last in a list of seven men of the family of Məřāřī, in the tribe of Léwī (*1 Chroniques* 6:15 (6:30)). His father is [[Ḥaggiyyah|Ḥaggiyyāh]].
+@@ f0b9318b
+When Dāwid brings the ark up to Yəřūshālayim, the leader of the family of Məřāřī is called precisely [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Two hundred and twenty kinsmen go with him (*1 Chroniques* 15:6). The list perhaps stops with him because he is the same man. The text does not say so.
+@@ 891c7da6
+## The servant of the mèlèkh
+@@ c3464bfb
+ʿĂsāyāh has no father in the text. He has a title: “*servant of the **mèlèkh***” (*2 Rois* 22:12). He is not necessarily a household servant. This title also names a trusted man, close to the king.
+@@ 425a38fa
+He is the last of the five men whom [[Yoʾshiyyahu|Yoʾshiyyāhū]] sends after the reading of the book that was found. The others are a **kohén**, a scribe, and two men introduced by their father's name.
+@@ cc877b1a
+## In the second quarter
+@@ 7545667f
+The five go to find [[Ḥuldah|Ḥuldāh]] at her home, in the second quarter of Yəřūshālayim, and speak to her (*2 Rois* 22:14). She gives them the answer of **YHWH**, and they carry it to the **mèlèkh**.
+@@ 782c859b
+*2 Chroniques* 34:20 gives the same list, with ʿĂsāyāh in the same place. He is not named after that day.
+@@ bad837d7
+(*ʿAshtāřōth* / עַשְׁתָּרוֹת) — the plural of [[ʿAshtoret|ʿAshtořèth]]: ==the ʿAshtarts==. A city has the name of the goddess, probably because she was served there.
+@@ 86a0f922
+Elsewhere, the same word names the goddesses themselves, or their images: “*they served the Baʿal and the ʿAshtāřōth*” (*Juges* 2:13). ==Same word, two uses==; the context separates them — a city has inhabitants, the ʿAshtāřōth have servants.
+@@ 8bea778c
+A city of [[Bāshān]], the high plateau beyond the [[Yařdén]], to the east. It is the city of [[ʿŌg]], king of [[Bāshān]], ==the last of the **řəfāʾīm**==: “*ʿŌg, king of Bāshān, who lived at ʿAshtāřōth, at* [[ʾÈdřèʿī]]” (*Deutéronome* 1:4; *Josué* 12:4; 13:12).
+@@ c80f02bc
+The two cities go together, and they went together ==long before the Hebrew text==. A tablet from Ugarit names a *Rapaʾu*, and links him to two places that are recognized as ʿAshtāřōth and [[ʾÈdřèʿī]]. His name resembles that of the **řəfāʾīm**. The Hebrew text does not speak of him; it places the last of the **řəfāʾīm** exactly there.
+@@ 194cc419
+Then the city changes hands. It falls to the half-tribe of [[Menashsheh|Mənashshèh]] (*Josué* 13:31), and becomes one of the cities given to the sons of Géřəshōm, of the tribe of [[Léwī]] (*1 Chroniques* 6:56 (6:71)). ==The text does not rename it==: it keeps the name of the goddess while becoming a city of [[Léwī]]. One of its sons is among the **gibbořīm** of [[Dāwid]]: ʿUziyyāʾ *hā-ʿĂshtəřāthī*, the man from ʿAshtāřōth (*1 Chroniques* 11:44).
+@@ 9d83ea35
+## ʿAshtāřōth and ʿAshtəřoth Qařnayim
+@@ 33140b71
+*Genèse* 14:5 names [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==ʿAshtart of the two horns==, in the same region, and it is there that the **řəfāʾīm** are struck. The two names are close. A single city, two neighboring cities, or ʿAshtāřōth named by the emblem of its goddess: the text does not say.
+@@ 00f074d1
+The goddess whose name it has: [[ʿAshtoret|ʿAshtořèth]].
+@@ b7d53b17
+Its king: [[ʿŌg]]; its twin city: [[ʾÈdřèʿī]]; its region: [[Bāshān]].
+@@ a7f19bae
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008: *Deutéronome* 1:4; *Josué* 9:10, 12:4, 13:12 and 13:31; *1 Chroniques* 6:56 (6:71) and 11:44.
+@@ 94842cd8
+- Brown, Driver and Briggs, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906: the name would come from the worship of ʿAshtart; the city is already in a list from Egypt and in the Amarna letters; probably Tel ʿAshtara.
+@@ 9826e748
+- Mark S. Smith, [*Ancient Syria and the Bible*](https://eupt.uni-goettingen.de/assets/images-content/Smith_Ancient-Syria-and-the-Bible_Handout.pdf), page 2: *Rapaʾu*, in the tablet KTU 1.108, and the two cities of ʿŌg.
+@@ ea4a2bf5
+- Eusebius of Caesarea, [*Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), beginning of the 4th century: *Astarōth*, an old city of ʿŌg, six miles from Adraa.
+@@ 864b042d
+The city and the plural of the goddess have the same number (*Juges* 2:13; 10:6; *1 Samuel* 7:3-4; 12:10; 31:10). The man from ʿAshtāřōth, *hā-ʿĂshtəřāthī*, has his own, 6254.
+@@ d50d5e3d
+*ʿahsh-tuh-ŘOHTH qahř-NAH-yeem* — the stress is on the syllables in capitals.
+@@ 4a547862
+(*ʿAshtəřoth Qařnayim* / עַשְׁתְּרֹת קַרְנַיִם). The first word is the name of a goddess of the land, ʿAshtart, in the plural. The second is a dual, the form that Hebrew uses for what comes in twos: ==the two horns==.
+@@ ca12ce81
+A goddess with horns? A Phoenician author, Philo of Byblos, tells precisely that she put on her head ==a bull's head, as a sign of her kingship==. The image goes well with the name. The verse itself explains nothing.
+@@ dde66290
+The name can also be understood another way: ʿAshtəřoth *near* Qařnayim, two neighboring cities. The old Greek translation separates the two, “*in Astaroth and in Karnaïn*”, and *Amos* 6:13 seems to know a city named simply Qařnayim. ==We cannot decide.==
+@@ 85dd3f06
+## The first blow
+@@ af3657f4
+It is here that the war of the kings begins, east of the Sea of Galilee. The coalition strikes the **řəfāʾīm**, a people remembered as giants (*Genèse* 14:5).
+@@ 82da7fe8
+The place will come back. In *Deutéronome* 1:4, a city named ʿAshtāřōth is the one where ʿŌg, king of Bāshān, lives. And ʿŌg is, says *Deutéronome* 3:11, “*the only one left of the rest of the **řəfāʾīm***”. ==The same people, and almost the same place name, from one book to the other.==
+@@ 19f4d30a
+Here, the text writes the name of the goddess without a word of reproach: it is an address, and the text gives it. Elsewhere, it speaks differently. “*Remove the ʿAshtāřōth from among you*”, says Shəmūʾél to the people (*1 Samuel* 7:3).
+@@ 17fbb7a3
+Those who are struck there: the **řəfāʾīm**.
+@@ 1af33b98
+The next stages: [[Hām]], [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], [[Séʿīř]], [[ʾÉl Pāʾřān]].
+@@ 6f818d52
+- ==The Hebrew text== of the Leningrad Codex, counted: the double name appears in it only once, in *Genèse* 14:5.
+@@ 138ac87a
+- [Eusebius of Caesarea, *Preparation for the Gospel*, I, 10](https://www.tertullian.org/fathers/eusebius_pe_01_book1.htm), English translation: the extract from Philo of Byblos about Astarte and the bull's head.
+@@ 9c7be4f6
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 261-262: one city or two, and the sites suggested east of the lake.
+@@ e628cd14
+- [Eusebius of Caesarea and Jerome, *Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm), fourth century, English translation, under the names *Astaroth* and *Karnaïm*: two separate places.
+@@ a9c095e3
+- [The Septuagint, *Genesis*](https://el.wikisource.org/wiki/%CE%93%CE%AD%CE%BD%CE%B5%CF%83%CE%B9%CF%82), the old Greek translation, at verse 14:5.
+@@ a772a4c5
+(*ʿAshtořèth* / עַשְׁתֹּרֶת) — Astarte, whom the whole Levant served: *ʿAshtart* at [[Tsīdon]] and at [[Tsoř]], *ʿAṯtart* at Ugarit, *Ishtar* in Mesopotamia. People asked her for love and fertility; at Ugarit, she was also a warrior and a huntress.
+@@ 419bf2a4
+At Tsīdon, in the time of the Persian kings, a queen still calls herself ==priestess of ʿAshtart, our lady==, on the sarcophagus of her son ʾÈshmūnʿāzāř; and both say that they built her a house.
+@@ 6e1c23ac
+The Hebrew vowels are ==debated==. The name was pronounced *ʿAshtart* among the neighbors, and it is often thought that those who added the vowels gave it the vowels of *boshèth* (בֹּשֶׁת), shame — the same move as for [[Molèkh]]. The ONT does not decide.
+@@ b3950f91
+==The Hebrew of the text has no word for “goddess”.== When the text names ʿAshtořèth, it calls her *ʾĕlohé Tsīdonīm*, the **ʾĕlohīm** of the Tsīdonīm (*1 Rois* 11:5, 33) — the same word, in the masculine, as for any god. The feminine that the neighbors had for her is not found anywhere in the Hebrew text.
+@@ b1e56e3a
+The singular appears only three times, and always with [[Shelomoh|Shəlomoh]]: the aging king goes after her (11:5), and [[Yoʾshiyyāhū]] defiles the high place he had built for her, “*the horror of the Tsīdonīm*” (*2 Rois* 23:13). In the plural, the *ʿAshtāřōth* go with the *Bəʿālīm*: they abandoned **YHWH** and served the Baʿal and the ʿAshtāřōth (*Juges* 2:13). [[Shemuʾel|Shəmūʾél]] asks for the ʿAshtāřōth to be removed from among the people (*1 Samuel* 7:3). And when [[Shaʾul-fils-de-Qish|Shāʾūl]] falls on the Gilboaʿ, the [[Pelishtim|Pəlishtīm]] place his weapons ==in the house of the ʿAshtāřōth== (*1 Samuel* 31:10).
+@@ c913350c
+### The name that became a herder's word
+@@ b664d95b
+Here is the strongest move, and it is a quiet one. In the endowments of *Deuteronomy*, **YHWH** will endow “*the litter of your cows and the young of your ewes*” (*shəgař ʾălāfèkhā wə-ʿashtəřoth tsoʾnèkhā* / שְׁגַר אֲלָפֶיךָ וְעַשְׁתְּרֹת צֹאנֶךָ) (*Deutéronome* 7:13; 28:4).
+@@ 42c944b6
+*ʿAshtəřoth*: these are the consonants of the goddess, in the plural, in ==a word of the sheepfold==: what the ewes give. People debate which of the two comes from the other, the name or the word. But the passage itself does speak of the gods of the land: a few verses earlier, it orders their altars to be torn down (7:5), and here **YHWH** himself gives the grain, the new wine, the oil and the *ʿashtəřoth* (7:13). [[Hōshéaʿ]] takes up the first three gifts and says what is at stake: “*she did not know that I was the one who gave her the grain, the new wine and the oil*” (*Osée* 2:10 (2:8)). She believed she had them from her lovers, and she served the [[Baʿal|Bəʿālīm]]. ==What people asked of the gods of the land, it is **YHWH** who gives it==, down to the young of the ewes, whose name has the consonants of the goddess.
+@@ 1193ea5e
+*Shəgař*, beside it, may have the same history. At Deir ʿAlla, beyond the [[Yařdén]], an ancient inscription tells of a vision of [[Bilʿam|Bilʿām]]. It names together *Shagar* and *ʿAshtar*, as two powers of the sky: ==the two words of the verse, side by side==.
+@@ cda41c38
+Not to be confused with her: [[ʾĂshéřāh]], another goddess, and a wooden object.
+@@ ab3290e6
+The city that has her name in the plural: [[ʿAshtarot|ʿAshtāřōth]], and [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]].
+@@ c1c732ee
+The one who was served along with her: [[Baʿal]].
+@@ 64c54ec9
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The singular appears in it three times; the plural, for the goddess or for the city, twelve times; and the word of the sheepfold four times, all in *Deuteronomy* (7:13; 28:4, 18, 51).
+@@ 5c3f5942
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עַשְׁתֹּרֶת: the Moabite, Phoenician, Assyrian and Greek forms of the name; its Hebrew vowels “probably artificial, to suggest *boshèth*”.
+@@ 120a9207
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under the same word: the Ugaritic form, “goddess of love and fertility”.
+@@ 681faca9
+- [“Sarcophagus of Eshmunazar II”, English *Wikipedia*](https://en.wikipedia.org/wiki/Sarcophagus_of_Eshmunazar_II), which gives the Phoenician inscription line by line: lines 14 to 16, the queen who was a priestess and the house of ʿAshtart at Tsīdon. For [[Tsoř]], [Josephus, *Against Apion*, I, 18](https://www.gutenberg.org/ebooks/2849), quotes a chronicle in which king Ḥīřām consecrates her temple.
+@@ bf269082
+- [“Deir ʿAlla Inscription”, *Livius*](https://www.livius.org/sources/content/deir-alla-inscription/), translation by Baruch Levine: Shagar and *Ištar* named together. Others read *ʿAshtar*, and the discussion is summed up on [*TheTorah.com*](https://www.thetorah.com/article/balaam-the-seer-from-the-bible-to-the-deir-alla-inscription).
+@@ bfcc3e3c
+The plural has another number, 6252, which is also that of the city — see [[ʿAshtarot|ʿAshtāřōth]]. And *ʿashtəřoth*, the ewe lambs, has a third, 6251.
+@@ c3ef9059
+(*ʿAshwāth* / עַשְׁוָת). We do not really know what this name means.
+@@ 0bf7dfcd
+## The third son of Yaflét
+@@ 6891dd3d
+ʿAshwāth closes the short list of the sons of [[Yaflet|Yaflét]], in the tribe of ʾĀshéř (*1 Chroniques* 7:33). With him, we are at the fifth generation after Yaʿăqov: ʾĀshéř, Bəřīʿāh, Ḥèvèř, Yaflét, ʿAshwāth. The list does not go down any further on this side. It goes back and moves on to his father's brother.
+@@ cfb4da42
+(*ʿĂsīʾél* / עֲשִׂיאֵל). The name means “made by **ʾÉl**”, by God.
+@@ fde56e3d
+## Three generations before Yéhūʾ
+@@ c7d95ad5
+For [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], a leader of Shimʿōn, the list is not content with the father. It goes further back: “*son of [[Yoshivyah|Yōshivyāh]], son of [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]], son of ʿĂsīʾél*” (*1 Chroniques* 4:35). ʿĂsīʾél is the great-grandfather, and it is with him that the list stops. This family probably cared about its ancestor. He lived several decades before the leaders set out for the pastures of Gədoř.
+@@ fd98348e
+(*ʿĂthalyāh* / עֲתַלְיָה). The name may mean “Yāh is raised high”. *Yāh* is a short form of **YHWH**.
+@@ f9314a43
+## A man with a queen's name
+@@ fdd581c3
+ʿĂthalyāh is a man of the tribe of Binyāmin, the third son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Chroniques* 8:26).
+@@ 7a81daee
+The name is also used for women. [[ʿAtalyah|The best known]] reigned over Yəhūdāh, after having the children of the king's family killed (*2 Rois* 11:1). The son of Yəřoḥām has nothing to do with her.
+@@ 20fe5c15
+(*ʿĂthalyāh* / עֲתַלְיָה). The name may mean “Yāh is raised high”. Yāh is a short form of **YHWH**.
+@@ 293ea34d
+## The name of a queen
+@@ f33133be
+This name is used for men and for women. The best known is a queen of Yəhūdāh, ʿĂthalyāh, who took power by having the royal family killed (*2 Rois* 11:1).
+@@ 1bef5f9c
+This one is a man of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], in exile in Bāvèl. His son [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]] brings back seventy men of it with ʿÈzřāʾ (*Esdras* 8:7). We know nothing else about him.
+@@ 3b335c84
+(*ʿĂthalyāh* / עֲתַלְיָה) — the end is certain: *-yah*, the short form of **YHWH**. The beginning is not. The Hebrew Bible knows no root *ʿatal*. This beginning is compared with an Akkadian word, *etellu*, ==the prince, the lord==: the name would then say ==**YHWH** is lord==. Others translate “**YHWH** is raised high”. The comparison is not proven, and the ONT does not take it as settled.
+@@ ada4cb0e
+The name is not kept for women: the text also gives it to a man of [[Binyāmīn]] and to the father of a family that came back with ʿÈzřāʾ. The one we know is ==the only woman who ever reigned over [[Yehudah|Yəhūdāh]]==.
+@@ 7479aa62
+She is of the house of [[ʾAḥʾāv]], and the text gives her descent in two ways: ==daughter of ʾAḥʾāv== (*2 Rois* 8:18), ==daughter of ʿOmřī== (*2 Rois* 8:26). The word *bath* can mean the daughter or the granddaughter; the text keeps both. She carries **YHWH** in her name, ==in a house that serves [[Baʿal]]==.
+@@ 81e76f72
+She is given as wife to [[Yoram-fils-de-Yehoshafat|Yōřām]], son of [[Yehoshafat|Yəhōshāfāt]], king of Yəhūdāh. Their son [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] reigns one year, ==and she is his counselor in doing evil==.
+@@ e93b7e05
+Then [[Yéhūʾ]] strikes her son. The verse fits into three verbs: ==she saw that her son was dead, she rose, and she destroyed all the seed of the **mamlākhāh**==. Her own grandsons.
+@@ 21d93fd6
+Only one escapes. Yəhōshèvaʿ, sister of the dead king, ==steals the child [[Yōʾāsh]]== from among the sons who are being put to death, and hides him with his nurse in the room of the beds. For six years, he grows up hidden in the house of **YHWH**, while ʿĂthalyāh ==reigns over the land==.
+@@ 85c49825
+The text does not give her what it gives to every king: neither the age at which she began to reign, nor the announced length, nor the judgment, nor the tomb. ==Her reign has no frame.== It is only what happens while a child is growing up.
+@@ 53bebb60
+In the seventh year, the **kohén** Yəhōyādāʿ sends for the commanders of the guard, makes a **bəřīth** with them in the house of **YHWH**, and shows them ==the king's son==. He hands them the spears and the shields ==of king [[Dāwid]]==, which were kept there. The child is brought out, the crown and the testimony are placed on him, he is anointed. They clap their hands: “==Long live the king!==”
+@@ c2512273
+ʿĂthalyāh hears the noise of the guard and the people. She enters the house of **YHWH**, and she sees: ==the king standing by the column, according to the custom==, the commanders, the trumpets, the whole people of the land rejoicing. She tears her clothes and cries out: “*Qèshèř, qèshèř!*” — ==Conspiracy! Conspiracy!==
+@@ 62e4c4c3
+“Not in the house of **YHWH**”, says the **kohén**. She is taken out by the horses' entrance, and she dies there, in the king's house. The house of Baʿal is torn down the same day. And the text concludes with one sentence: ==the city was quiet==.
+@@ bd090e7e
+*2 Chroniques* 24:7 gives her one last word, which the Hebrew Bible uses for no one else: ==*ha-miřshaʿath*== — the word of the **řāshāʿ**, put in the feminine, only once.
+@@ 7f4a0874
+Her house of origin: [[ʾAḥʾāv]], [[ʾĪzèvèl]]. Her house by marriage: [[Yehoshafat|Yəhōshāfāt]], [[Yoram-fils-de-Yehoshafat|Yōřām]], [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]. The child who escapes her: [[Yōʾāsh]].
+@@ 85d9a7c6
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *2 Rois* 8:18, 26 and 11; *2 Chroniques* 21:6, 22:2-12, 23 and 24:7. The two men with this name are in *1 Chroniques* 8:26 and *Esdras* 8:7.
+@@ 8dc34371
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עתליה. It translates “**YHWH** is raised high”, with a question mark.
+@@ f7eaad47
+- [*Athaliah*, in the *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/athaliah), 2nd edition, 2007: “perhaps ‘**YHWH** is lord’”, through the Akkadian *etellu*; the only queen who reigned over Yəhūdāh; daughter of ʾAḥʾāv, or perhaps of ʿOmřī.
+@@ 6ec29d7e
+ʿAtalyahu
+@@ 48ceb5df
+(*ʿĂtāřāh* / עֲטָרָה). The name means “crown”. A proverb uses this word to say what a woman of worth is for her husband (*Proverbes* 12:4).
+@@ 208f7cea
+## The other wife
+@@ cfc89728
+[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] already had sons when the text adds: “*He had another **ʾishshāh**, by the name of ʿĂtāřāh; she is the mother of ʾŌnām*” (*1 Chroniques* 2:26).
+@@ 63a6a839
+She has only one son who is named, [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]. But the list follows this son's family much further than that of the others. It is through him that the name of ʿĂtāřāh has remained, while the first wife is not clearly named.
+@@ e1dd4a8f
+(*ʿĂthāyāh* / עֲתָיָה). We do not know what this name means. No one else has it in the Bible.
+@@ 5e545ad5
+## One of the first inhabitants of the rebuilt city
+@@ 76d1e110
+Yəřūshālayim is wide, and there are few people inside it: the houses have not been rebuilt (*Néhémie* 7:4). The leaders settle there. For the rest of the people, lots are cast, and one in ten has to leave his village (*Néhémie* 11:1).
+@@ e66b5c73
+==ʿĂthāyāh is the first named of those who live in the city.== He is from the tribe of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], from the branch of [[Perets-fils-de-Yehudah|Pèřèts]] (*Néhémie* 11:4). With him, 468 men of this branch live in Yəřūshālayim (*Néhémie* 11:6).
+@@ b999619b
+(*ʿAthlay* / עַתְלַי) may mean “**YHWH** is raised high”. It resembles the name of ʿĂthalyāh, the woman who reigned six years in Yəřūshālayim (*2 Rois* 11:3).
+@@ 0a22da50
+## The last of Bévay
+@@ ce1ca00f
+In the family of [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], only four men are recorded as having married a foreign woman. It is the shortest line in this part of the list. ʿAthlay is the fourth, after [[Zabbay-de-la-famille-de-Bevay|Zabbay]] (*Esdras* 10:28). The family counted 623 men at the first return from Bāvèl (*Esdras* 2:11). His name, in this form, is found only here.
+@@ ad5f417b
+(*ʿAttay* / עַתַּי): we do not know what this name means.
+@@ 764f0ca6
+## Brother of the next king
+@@ 6b4b4a5f
+ʿAttay has the same mother as [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], the future **mèlèkh** of Yəhūdāh. She is [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], the wife Řəḥavʿām loves most. She has four children: ʾĂviyyāh, ʿAttay, Zīzāʾ and Shəlomīth (*2 Chroniques* 11:20). The king chooses the first to reign. ʿAttay, the second, is never named again. A fighting man of the tribe of Gād, who came to join Dāwid, had had this name before him (*1 Chroniques* 12:12 (12:11)).
+@@ ba672a11
+(*ʿAttay* / עַתַּי). The name may mean “come at the right time”, from *ʿéth*, time.
+@@ dcc07ea9
+## The long-awaited grandson
+@@ c61030e2
+His grandfather [[Sheshan|Shéshān]] had only daughters. His father [[Yarḥaʿ|Yařḥāʿ]] is a servant who came from Mitsřayim. His mother is the master's daughter (*1 Chroniques* 2:35).
+@@ 5dc8d2dd
+With ʿAttay, the house of Shéshān has a boy again. If the name does mean “come at the right time”, it suits him very well. But the text does not explain it. ʿAttay has a son, [[Natan-fils-d-ʿAttay|Nāthān]], and the family sets off again (*1 Chroniques* 2:36).
+@@ 5afbd5bb
+(*ʿAttay* / עַתַּי). We do not know what this name means.
+@@ 33fc59dd
+ʿAttay is “*the sixth*” (*1 Chroniques* 12:12 (12:11)). There are five leaders ahead of him and five behind. [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél]] follows him.
+@@ 9d2f2beb
+On coming from the Yařdén, the band of Gād put to flight the people of the valleys, “*to the east and to the west*” (*1 Chroniques* 12:16 (12:15)). So Dāwid sees them coming with a reputation already made. Another [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], an older one, had as his father a servant from Mitsřayim (*1 Chroniques* 2:34-35).
+@@ 5b5a11a3
+(*ʿAvdāʾ* / עַבְדָּא). The name means “servant of *Yāh*”. *Yāh* is a short form of **YHWH**.
+@@ 393052e3
+## The father of the man over forced labor
+@@ 91bd188a
+ʿAvdāʾ is known through his son ʾĂdonīřām, elsewhere called [[ʾAdoram|ʾĂdořām]]. The list of Shəlomoh's men says that this son is “*over the forced labor*” (*1 Rois* 4:6). He commands those who have to work for the king without having chosen it.
+@@ 2d41123f
+The father has a servant's name, and the son is in charge of men forced to serve. The text does not make the connection itself. Later, the angry people stoned this son to death (*1 Rois* 12:18).
+@@ 5d0b2df5
+(*ʿAvdəʾél* / עַבְדְּאֵל) means “servant of **ʾÉl**”.
+@@ cd1fe218
+## The father of a man sent to make an arrest
+@@ 232d85fb
+The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] has just burned the scroll of Yiřməyāhū. Now he wants the men who wrote it. He gives the order to three men, and the third is [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]], “*son of ʿAvdəʾél*” (*Jérémie* 36:26).
+@@ 5141eb30
+ʿAvdəʾél is named only there. No other man has this name in the Hebrew books.

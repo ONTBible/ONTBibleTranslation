@@ -22,6 +22,35 @@ Voice: a good guide talking to someone who knows nothing about it. Short sentenc
 | la Bəřīth Ḥădāshāh ; Nouveau Testament | kept ; New Testament (as the French has it) |
 | Dieu / il (YHWH) | God / he, no capital |
 | doter ; dotation ; bénir | endow ; endowment ; bless |
+| coffre (de YHWH, d'ʾĔlohīm) ; arche (de Noaḥ) ; caisse (de Moshèh) | ark ; ark ; box. Never "chest" |
+| manquer la cible ; s'appuyer sur ; l'Oint | miss the mark ; lean on ; the Anointed One |
+| échanson ; panetier ; frappé de dysfonctionnement | cupbearer ; baker ; struck with dysfunction |
+| septentrion, midi, orient, occident | north, south, east, west |
+| chef | leader (tribe, family) ; commander (army) |
+| Josèphe, *Antiquités juives*, *Guerre des Juifs* | Josephus, *Jewish Antiquities*, *The Jewish War* ; a work with an English title takes it |
+| porte des Ordures, des Brebis ; tour des Fours | Dung Gate, Sheep Gate ; Tower of the Ovens |
+| second morceau (du mur) ; estrade | second section ; platform |
+| tour (de service) | turn (singers) ; division (**kohănīm**) |
+| collecteur de taxes ; bureau de péage | tax collector ; toll booth |
+| se relever (des morts) ; mourir, nous mourrons | rise again ; die, we will die (infinitive doubled) |
+| l'engagement (Néhémie 10) ; l'ancien (3 Jean) | the pledge ; the elder |
+| un Léwī ; courber (**ʿānāh**) | a man of Léwī ; bend down |
+| des traductions françaises ; nos Bibles ; le français écrit | of English translations ; our Bibles ; adapt to what English Bibles really write |
+| Tobie, 1 Hénoch (not in the script's list) | *Tobit*, *1 Enoch*, even with a number |
+| kilomètres, mètres | kilometers, meters, same figures. Never miles or feet |
+| Germe ; mer du Sel, mer Salée ; Tite | Sprout ; Salt Sea ; Titos |
+| maison de réunion ; péager | house of assembly ; tax collector |
+| reprise au futur : « monter, nous monterons » | "to go up, we will go up" |
+| rivers and regions (Yařdén, Gālīl, Bāshān) | the Yařdén, the Gālīl (article as the French has it) ; Bāshān, Yəhūdāh without |
+| sceller ; toile de sac ; intendant ; réserves | seal ; sackcloth ; steward ; storerooms |
+| l'annonce ; première gerbe ; premier convoi | the announcement ; first sheaf ; first convoy |
+| grand **kohén** ; **kohén** en chef ; portier | high **kohén** ; chief **kohén** ; gatekeeper |
+| réclamer (le sang) ; se porter garant ; rendre hommage | require ; make himself answerable ; pay homage |
+| cadeau ; don ; surnom | present ; gift ; surname |
+| *hinnéh*, voici ; me voici ; *wa-yəhī* | look ("and look, an olive leaf") ; here I am ; and it came to pass |
+| salaire ; corvée ; stèle (de Baʿal) ; surveillants | wages ; forced labor ; stele (pillar) ; overseers |
+| Doté soit… | Endowed be… |
+| formuler ; royauté ; royaume ; luminaires ; *mōʿéd* | formulate ; kingship ; kingdom ; lights ; appointment |
 | Voir aussi ; D'où nous le savons ; Source | See also ; How we know this ; Source |
 | Ce que le corpus / le texte / le récit en fait | What the corpus / the text / the story does with it |
 
@@ -39,7 +68,7 @@ The repeated lines do not know if the person is a man or a woman, so they have n
 
 ## Punctuation
 
-Quotation marks “…”, inside them ‘…’. No space before : ; ? !. The comma or period stays where the French puts it (outside the marks if it is outside in French), so the `*` and `==` do not move. Dashes keep their spaces: — . Numbers: decimal point, comma in thousands (1,482).
+Quotation marks “…”, inside them ‘…’. No space before : ; ? !, also between two references: `(*Matthieu* 10:3; *Marc* 3:18)`. The comma or period stays where the French puts it (outside the marks if it is outside in French), so the `*` and `==` do not move. Dashes keep their spaces: — . Numbers: decimal point, comma in thousands (1,482).
 
 ## Syllables
 
@@ -57,3 +86,7 @@ A script rewrites the line *gid-ʿON*. When a sentence contains such a syllable 
 
 - Never put a colon or a digit right after a reference (`*2 Samuel* 7:`): the script no longer sees the reference and leaves it in French. Use a comma or a dash, or turn the sentence around. After "Genèse 4:1)" or a comma there is no problem.
 - Some fiches cut one sentence into two pieces. « ==Le tiret n'est pas un oubli== : le témoin ne » ends "the Hebrew text does not", because the next piece begins "have this name…".
+
+## Fixed after the last lots
+
+ʾallūf → clan chief · le pays → the land (Hadhramaut, spelled so) · tentures → hangings, rideau → curtain · réserves (rooms) → storerooms · l'engagement (bəřīth) → commitment, (Néhémie 10) → pledge · mille → mile (ancient measure), kilomètre → kilometer · droit d'aînesse → birthright · chantre, chanteur → singer · engendra, fit naître → fathered · piquet → peg · grappe → cluster · explorateurs → explorers.

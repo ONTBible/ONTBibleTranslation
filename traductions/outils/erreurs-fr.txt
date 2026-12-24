@@ -1,0 +1,101 @@
+[013-014]
+fd482ae2 Palti-fils-de-Layish : « on ne sait pas ce que ce nom veut dire » contre d70fb9b7 (même nom, tiré de pālat) et f911347e Paltīʾél « délivrance de ʾÉl » ; point manquant après la parenthèse
+2804d781 Ninweh : « vers l'an 700. En 612 » sans « avant notre ère »
+7dc246c9 Natan-fils-de-Dawid : Yēshūaʿ → Yéshūaʿ ; 5d74be9a ʿAmmonīth → ʿAmmōnīth
+45fb8782 677f4f39 (et 9e98a357) Nəvūkhadnèʾttsař → Nəvūkhadnètstsař ; 1643f7b2 62287668 Shūshān → Shūshan (?)
+2507c049 cd3fcea5 Paras : sar → sař ; 7afb56f6 Neri : Nériyyāh, nér → ř ; fe678d15 Yahu → Yāhū
+[009-010]
+94051b60 Loʾ-Ruḥamah : « Le verset suivant » vise Osée 1:8 alors que la citation d'avant est 1:6
+59fa6bf2 Lewi : répétition « Le texte hébreu range… le texte hébreu y nomme » → les dictionnaires rangent
+Graphies : Tsoř 9b653ec4 / Tsōř 59388eb6 ; Gilboʿa 69fa979d / Gilboaʿ 42dd0957 ; ʾÈdōm d10157f2 / ʾĔdōm 17606334 ; Ləwiyyīm 8f5cfaf1 → Ləwiyyim
+Sans marques : Eduyot 2b7d4312, Shallum b7344823 a39911c6, Salluʾ 1c20842b, Yahu aebd05e3, Mattityah d02c60cd
+[007-008]
+95adee89 məvassér → məvasséř ; 0e9713d5 77d86c88 3319c5b0 ʾĂřam → ʾĂřām
+16ef310a Néhémie 4:1-2 sans double numéro (4:7-8) ; 4ace19ba « Juges 4:4 » sans italique
+8a9a706d e235dc19 : italique qui court sur deux lignes, à fermer et rouvrir
+74fa4f63 « ses filles » ambigu (Lāvān) ; 1a839152 « C'est lui qui dit » ambigu
+Graphies à unifier : Binyāmin/Binyāmīn, Béth Lèḥèm/Béth-Lèḥèm, Dammèsèq/Dammāsèq
+EN à unifier à la fin : « chest » (coffre de YHWH) dans 011 012 013 015 016 → ark
+[003-004]
+3c06c5dd Dan-fils-de-Yaʿaqov : la citation de Řāḥél contient les mots du narrateur ; ʾĔlohīm sans gras ; Dan / Dān
+8671c62e Bilʿam Petor → Pəthōř ; 59ff370d Tsōř / Tsoř ; e3035db5 lāylāh / laylāh ; d791b0e9 d18b879e Pāřas / Pāřās
+565e8271 2f7ac7da ʾÈdōm → ʾĔdōm ; 99fe08c8 Zəvūlun / e076b58d Zəvulūn
+EN à voir : 5194725b « Paris » devenu « New York »
+[011-012]
+92137a9e « les **kohén** » → kohănīm ; e8779c8c « le suivant ou presque » → le suivant ; 3db1d950 « Son père » ambigu (père de Mīkhāyhū)
+f330d5fb Psaumes 108:11 sans (108:10) ; 86c804df 1658d4b5 référence Ésaïe 30:20-21 coupée entre deux lignes
+moreh : phrases coupées par des retours à la ligne, recoller
+[015-016]
+d0ced2b0 Qoraḥ « la mémoire d'un troisième » → quatrième ? ; fcaf3614 Pīnəḥās titre « Deux hommes » alors qu'il y en a trois (ec09458f, 10f4ca4b)
+Datan 14d473c1 → Dāthān ; Mosheh 710bde05 9004cdce → Moshèh ; Yəřīḥō/Yəřéḥō 205e3947 df93fb8f ; Tsiqlag/Tsīqəlag 5e0be373 1c4713bd 0a77849a
+[001-002] (Sonnet)
+bd759557 Aristarkhos : « il salue encore… » sans objet clair ; 9eabe7d4 9569cc82 ba5f194b « L'hébreu donné ici » pour un nom araméen
+9740fd7e ligne seule « Bat-Sheva » ; e2cc30d3 « Shāʾūl est l'autre » ambigu ; 1ede1370 860e2e7f b307f01b 0e7f748c note Source de Ben-ʿAmmi coupée en quatre
+[005-006]
+89dcbde4 « d'Yisřāʾél » → « de » ; ac25889e Səfāř ha-Yāshāř → Séfèř ; 5f10e50c dom → dōm ; a172ce6b ʾAgagi → ʾĂgāgī ; 42f46b83 ʾĂgag / ac694a72 ʾĂgāg ; pur 5f50fa82 45f999a6 → pūř
+2c22ac70 a8a609e7 Mosheh → Moshèh ; f4552f46 kèrèm → kèřèm ; ceebb18f Kaftōřīm → Kaftořīm ; 57560127 Yeho-
+1bdc26ec « 1 Hénoch 26-27 » : le script convertit-il ?
+RELIRE 001 002 (Sonnet, non relus)
+[019-020]
+4ac26093 Shewaʾ « filles » Makhbénāh et Givʿāʾ contre de2edf04 (sans doute deux villages)
+30ab8abc Shimʿi-ancêtre-d-ʾAsaf : lien Yaḥath → fiche Yəḥīʾél (« peut-être » le même)
+Qidron 8349cc1c → Qidřōn ; Shiloh f4fbc5ef / Shīloh 5070feef ; Mosheh 3026b1ab ; Tappuaḥ adf0c315 → Tappūaḥ ; Pāřas/Pāřās 14d669c2 2d5db79a ; Béth Lèḥèm 8553c2fa
+EN : « réserves » storerooms / stores à unifier
+[021-022]
+206a80eb **YHWH** sans gras « mis en réserve » contre 10ba77ca « Yāh a mis à l'abri » ; Nəvūkhadnèʾttsař 6f27e6e3 f02bc910 ea532659 ; Rivlah 6f27e6e3 62b6b1a3 → Řivlāh
+Tsīdon/Tsīdōn a55a239e 2da82d97 255cba0a 13cf90f5 ; Troas/Trōas 656213a7 ; Shallum ff54b661 → Shallūm ; Ramot 827b2fbe ; Mikhāyhū 4251aba9 → Mīkhāyhū
+Tsoʿař/Tsōʿař 44f8d65b 9e122777 abdd847b 2b63af67 ; Tite 7bd3c5f8 6177047b → Titos ; mer du Sel 387546c1 / mer Morte 89cd17e6
+55e19475 « Le témoin » dit au lecteur → le texte hébreu ; 0482824f+1581cece phrase coupée
+Renvois sans italique : c616d984 8d143469 395ae9e8 7e8f1288 0bd76143 3f3aee27 a0127dae 329a858f 17290c43 60fcb875 e749edf3 6c8ed487 02d38abc bcb4778d
+EN : distances en km/m partout (guide changé le 24 déc. après le lot 22) : reprendre « miles » des lots 1-22 et suivants
+[023-024]
+4ab83cff « Des deux fils de Léʾāh » (elle en a six) → De ces deux fils ; Nəvūkhadnèʾttsař 231263ca 32c41ee5 56728bc2 ; Nəkhoh 774c307b → Nəkhō ? ; Rivlah 9c02548c ; Ramot 7ef924dc → Řāmoth
+ʾÈdōm 43599f3b → ʾĔdōm ; Ləwiyyīm a6aabf89 ; Shallum dc129ef0 ; Gədoř a4dc90bf → Gədōř ; « arche » / « coffre » à unifier ; « le témoin » 3d459752
+[027-028]
+1226e56f « de tout sa » → toute ; 7725fc61 « Un verset plus haut » → deux ; 35b2dae8 espace « ==doter== . » ; Shafan 98e3cdbf 8697344c → Shāfān ; Barakhyah a7c89abb ; 43dd52a3 YHWH sans gras
+Tsiqlag d2e2302a 03d107b7 → Tsīqəlag ; Yəřīḥō e08f0044/1689a0ee ; Vəřīʿāh/Bəřiʿāh 965792ca ; ʾÈlpaʿal 43c5b4b8 ; Makhairous 1d00e909 / Machéronte e380ab00 ; Antiquités judaïques/juives
+b5b973ad « a fait grâce » → « a montré sa faveur » ; 77379747 « la Source porte la forme du verset » (vocabulaire interne)
+EN : 028 « more than seventy feet » → twenty meters ; stores
+[025-026]
+Tsiqlag dd920050 ; Hāgār eecd82ba → Hāgāř ; Zevulun fb3a9d77 → Zəvūlun ; Dan 98edca4e → Dān ; ʿOved-ʾEdom b24818f7 c57c1e67 → ʿOvéd ʾĔdōm ; Yeho- 539341c6 → Yəhō-
+Gədōř/Gədoř d1f90806 8d231ebc ; Bəřīʿāh/Bəřiʿāh 278b0a4c d91c1b29 ; Lewites 8f87be21, « un lévite » d2d51433
+8098fc2f « Au IXᵉ siècle » → avant notre ère
+[029-030]
+9605bf52 49729320 hinneh : **malʾakh** → **malʾākh** ; 802567ec gavoah : lév sans gras ; b564d3c9 Kulik *Zoukh* à vérifier
+[017-018]
+0dd64916 Beit-Shan → Béth Shəʾān ; b8b1d0b2 Kenaʿanite → Kənaʿănīth, « un lévite » → un Léwī ; 733b29e0 Nephtali → Naftālī
+03d9a2ad (et Reḥovot-ʿIr) : phrase en deux morceaux, vérifier au montage ; EN Hadhramaut / Hadramaut à unifier
+[031-032]
+a5fdd1d7 lev « le troisième mot du tableau » (kāvéd est à la 2e ligne) ; 317b4a6b kanaf « 24:12 (24:4 et 24:11) » → (24:11) ; 4407cd71 naviʾ « elle appelle » → l'ONT
+b4754b5c nefesh **Sheʾōl** → **Shəʾōl** ; 0740921a Ḥārān → Ḥāřān
+[033-034]
+Sīnāy 9b3a88bc a6a5b5c4 / Sīnay 16c82e56 fa1b74d2 05ac91db 401090b9 cd908835 ; ʾĔlīshāʿ 8f648ab9 af58d141 → ʾÉlīshāʿ ; Yərūshālayim ed991294 → Yəřūshālayim ; Isaïe 5c0b5700 → Ésaïe ; f568717f 88be9910 ancienne graphie
+Italiques : 5dc7aef0 4f4d91c8 85bfc4f1 90abdb32 ; citations sur deux lignes aa937a6c 168416ae/88777f39 154b770c 162fa1fe
+Phrases coupées : qahal, Source de parashah 5cadd959…efb9ccdf, prononciation, fin de shaliaḥ d382429e…50626a7e
+Vocabulaire interne : 827d6cb5 94d28f91 4ddba330 f568717f c9da7d67 5a0cb0cc 587275c3 d382429e
+a5d9fa93 « On n'en est pas sûr » ; e6dbf7c5 « les deux petits mots de la fin » ; Ésaïe 56:11 3fd2d3c1 / 4ca2bc18
+[035-036]
+74a75ddb tevel « la troisième ligne qui décide » (tableau disparu) ; cdb40d72 ʾĂgag → ʾĂgāg ; 1e9c20fc ben → bèn ; 90ea3ece ʾagar → ʾāgař ; d94d638b 2d7a1add 57574849 -yah → -yāh ; 13ae62bc Rogel ; 4f6d2a98 Nevat ; 1826cfc1 Tsiqlāg
+9c7f1edd Psaumes 140:8 sans (140:7) ; 77a97468 « le prophète » → **nāvīʾ** ; f773b13c ambigu ; 5f14f920 aa643a49 « de ʾĂdonīqām » → « d' »
+Vocabulaire interne : 17d4d278 8b25f806 a7126e91 a729108a
+[037-038]
+5d90b6cc..a7bba817 fiche ʾAḥazyahu-fils-d-ʾAḥʾav DOUBLE de ʾAḥazyah-fils-de-ʾAḥʾav (7df3a679), même personne
+1ea97d6f ʾĂvīḥayil ʾishshāh de Řəḥavʿām / 8ffeb432 mère de Maḥălath ; 2b97ae49 « (3:10) » après Néhémie 7:44 vise Esdras 3:10 ; 70e0a878 1 Rois 22:52-54 sans second numéro
+Pāřās/Pāřas 25e6df3c ; Zəvulūn 70096b9d 93f28532 ; mot tāmūth ec3366f4 → mōth ; Dan 5c22c923
+[041-042]
+6cb6af94 ʾÈth-Baʿal → ʾÈthbaʿal ; ʾÈdōm c8016da4 4a919abf ; Nebuchadnetstsar bf12db58 ; ʾĪkhāvōd 8f79efd6 → ʾĪ-Khāvōd ; 698787d0 « sa ʾishshāh » ambigu
+ʾÎsh 9374ec66 → ʾĪsh ; ʿĒsāw e3fadfc3 b8428fd7 → ʿÉsāw ; pantokratōř 26a9aafd → pantokratōr ; shadū a3705da8 / šadû b58153a6
+EN : tentures curtains 147f7e4c / hangings 19456e04 ; ʾallūf clan chief partout ; Salt Sea partout ; Hadhramaut
+[043-044]
+5eeebf4e Refidim → Řəfīdīm ; a15f8883 ʿAmmonit → ʿAmmōnīth ; ed7555ff ʿAnaqi ; d8149125 c349ef72 ʿAnoq ; 1b4e6f12 ʿAsaʾel ; 5b84ba85 Sotah
+bab54412 910962ed YHWH sans gras, Yāh/YHWH ; 85d9a7c6 « 2 Rois 8:18, 26 et 11 »
+0577a271 ʾAhărōn → ʾAhăřon ; fdd807ac sud de l'Arabie → midi ; e0cc4dd8 ʾAkhīsh / 2a503248 ʾĀkhīsh
+[039-040]
+c319c530 fd5fff16 « d'Yisřāʾél » → « de » ; ʾOholīvāmāh 452b49ac / ʾOhŏlīvāmāh 911af486 ; Arche d5a28531 0fe1d224 → arche ; ʾAhărōn 7bb07238 f5400065 ; Martha ac5eaa4d → Marta ; 53768dce étendus → étendues ; 8dd8d904 porte des moutons → Brebis
+57c977fd Ἐλιακίμ / Ἐλιακείμ ; Béth-Lèḥèm / Béth Lèḥèm ; Qiřyath Yəʿāřīm 163a121b
+[045-046]
+c1736390 ʿOmrī → ʿOmřī, Moab → Mōʾāv ; 202c30f6 b4bea2f8 « d'Yisřāʾél » ; ff2c634b égyptienne → de Mitsřayim ; 029f289f Shiloh ; 081e96c4 Lewites ; Shamḥazaï 1b88cd3b f66fbcd4 ; Yəřīḥō 1f770735 / Yəřéḥō bcf9fd4d ; və- 082b7486 → wə-
+2314d47d Dāwīd → Dāwid, Philistin ; Shūshān 163a9be2 ; Boaz feb6018c ; 2ccb4930 ʿOd ; 439558a1 We-hen la ; 7d38293f malʾakh ; e1a0c587 lien Jubilés 8.30 / texte 8:19
+[047-049]
+d'Yisřāʾél 493e614f 91ce75a5 2845e950 e69fd937 → de ; ḥātsér e15d1871 → ḥātséř ; ʾAřnon 62bcc39e → ʾAřnōn ; ḥéleq 27548fc3 → ḥélèq ; ʾĂshèř dba092ad / ʾĀshéř ; Qayin 8e8dce25
+44e880f2 ambigu ; 21135b41 ambigu ; afca9230 italique avant ʿōlām ; b3fcaecf Néhémie 328 (compte) ; 51e66c88 1 Maccabées dans un lien

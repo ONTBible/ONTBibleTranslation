@@ -1,0 +1,1162 @@
+@@@ fiche : mayim
+@@ d5eca353
+## Lever les yeux, puis creuser
+@@ 3cab4802
+Mets-toi à la place de quelqu'un qui n'a que ses yeux. Il lève la tête : c'est bleu, et il en tombe de l'eau. Il creuse un puits : il en trouve aussi. ==Il y a donc de l'eau au-dessus, et de l'eau en dessous.==
+@@ f1703724
+C'est le monde que décrit Genèse 1. Entre les deux, **ʾĔlohīm** pose une surface, le *řāqīaʿ*, « *et qu'elle sépare les eaux des eaux* » (Genèse 1:6). Un psaume salue encore « *les eaux qui sont au-dessus des* **shāmayim** » (Psaume 148:4).
+@@ 688c6a64
+## Un mot toujours au pluriel
+@@ a16bbb23
+*Mayim* (מַיִם), l'eau, n'a pas de singulier. On ne peut pas dire « une eau ». Le mot désigne aussi bien la gorgée qu'on boit que l'océan.
+@@ 738e1c09
+## Une place, et une limite
+@@ 85deea38
+Au troisième jour, aucune terre n'est fabriquée. Les eaux du dessous reçoivent un ordre : « *qu'elles se rassemblent vers un seul* **māqōm**, *et que paraisse le sol sec* » (Genèse 1:9). Il était dessous. On le voit, parce que l'eau a pris sa place.
+@@ 3c54860b
+Et cette place a un bord. Trois livres y reviennent :
+@@ 51293ffd
+- « *tu as posé une limite, qu'elles ne passeront pas* » (Psaume 104:9) ;
+@@ c9ea93db
+- « *jusqu'ici tu viendras, et pas plus loin* » (Job 38:11) ;
+@@ 9daccf73
+- « *j'ai mis le sable pour limite à la mer* » (Jérémie 5:22).
+@@ 71af35f6
+## Quand les ouvertures s'ouvrent
+@@ 023bdf30
+Aux jours de [[Noaḥ]], la limite est levée. Les sources du *təhōm* se fendent, et « *les* ʾăřubbōth *des* **shāmayim** *s'ouvrirent* » (Genèse 7:11). Après cent cinquante jours, elles se referment (Genèse 7:24 et 8:2).
+@@ 6aae602e
+Une *ʾăřubbāh* est une ouverture. Le mot se dit du trou par où sort la fumée (Osée 13:3) et de l'entrée d'un pigeonnier (Ésaïe 60:8). On traduit souvent « écluses », parce que l'eau passe par là. Le mot évoque plutôt des lucarnes, dans un plafond qui retient de l'eau.
+@@ a1c07421
+Elles ne servent pas qu'au malheur. **YHWH** promet de les ouvrir encore, pour verser la bénédiction (Malachie 3:10).
+@@ 10a2006b
+## Et chez les voisins ?
+@@ e02b3273
+À Babylone, un long poème raconte aussi des eaux coupées en deux. Le dieu Marduk affronte Tiāmat, la mer, la tue et fend son corps « *comme un poisson plat* ». D'une moitié, il couvre le ciel ; puis il pose un verrou et un gardien, pour que les eaux ne sortent pas.
+@@ 57497cc2
+Le verrou se ressemble. La scène, non. Dans Genèse 1, il n'y a pas de combat, et l'eau n'est l'ennemie de personne. **ʾĔlohīm** parle, et elle prend sa place.
+@@ dc6dbc2e
+*təhōm*, l'abîme d'en bas. *řāqīaʿ*, la voûte qui sépare. **mabbūl**, le jour où la limite est levée. **māqōm**, la place reçue.
+@@ 4fbe484f
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 579 fois, toujours au pluriel.
+@@ 5ea911fa
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מַיִם : un nom sans singulier ; à l'entrée אֲרֻבָּה : « treillis, fenêtre, vanne ».
+@@ a0c6c7d4
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée אֲרֻבָּה : l'ouverture, la cheminée, le pigeonnier, et le mot ougaritique pour « fenêtre ».
+@@ febf884d
+- [L. W. King, *The Seven Tablets of Creation*](https://archive.org/details/the-seven-tablets-of-creation.-vol.-1), 1902, tablette IV, lignes 137 à 140 : le corps fendu, le verrou et le gardien.
+@@ 65748434
+mayim · ha-mayim
+@@@ fiche : melaʾkhah
+@@ fb5d8d3e
+## Ce dont ʾĔlohīm s'arrête
+@@ ebe4ce08
+« *Et* **ʾĔlohīm** **kālāh**, *au septième jour, sa* məlāʾkhāh *qu'il avait faite* » (Genèse 2:2). Le mot revient trois fois en deux versets. On le traduit par « œuvre », « ouvrage ».
+@@ 942922e8
+*Məlāʾkhāh* (מְלָאכָה), c'est ==l'ouvrage qu'on a à faire==. Il est de la même racine que *malʾākh*, l'envoyé. La racine veut dire « envoyer », et le mot aurait d'abord voulu dire « mission » : ==une tâche confiée==. Le verset ajoute qu'on la mène au bout.
+@@ abc2f065
+## Le chantier de la tente
+@@ 1a352a17
+Le mot revient en foule dans l'Exode, quand on fabrique la tente du désert. L'artisan principal, Bətsalʾél, est rempli de **ḥokhmāh**, de *təvūnāh*, de **daʿath** « *et de toute* məlāʾkhāh » (Exode 31:3). Il taille, il coule l'or, et l'on tisse des **kəřuvīm** dans les tentures (Exode 36:8).
+@@ 688d34db
+Et à la fin, la phrase de la Genèse est redite : « *et* [[Mosheh|Moshèh]] **kālāh** *la* məlāʾkhāh » (Exode 40:33). Et ce n'est pas le seul mot qui revient.
+@@ f625357b
+- **ʾĔlohīm** « *vit tout ce qu'il avait fait, et voici* » (Genèse 1:31). Moshèh « *vit tout l'ouvrage, et voici* » (Exode 39:43).
+@@ ded62c3f
+- **ʾĔlohīm** dote le septième jour (Genèse 2:3). Moshèh dote les ouvriers (Exode 39:43).
+@@ 8fdc1ec5
+Les rabbins ont posé les deux récits côte à côte, jour par jour, et ils disaient que la Demeure ==pèse autant que les cieux et la terre==. Le septième jour ressemble alors à celui d'un bâtisseur dont la maison est prête. Dans l'Exode, dès que l'ouvrage est fini, la **Kāvōd** de **YHWH** la remplit (40:34).
+@@ c398bc20
+## Le métier de tout le monde
+@@ 9a07dfab
+Ne crois pas pour autant que le mot soit réservé aux artistes. Il couvre toute occupation.
+@@ 1970e29e
+- Dans la tempête, les marins demandent à Yōnāh : « *quelle est ta* məlāʾkhāh ? » Quel est ton métier (Jonas 1:8) ?
+@@ 15199498
+- Sur le chantier des murs de Yəřūshālayim, les porteurs font la *məlāʾkhāh* d'une main et tiennent une arme de l'autre (Néhémie 4:11 (4:17)).
+@@ 7f594f45
+- Le mot désigne même les biens de quelqu'un : la *məlāʾkhāh* de Yaʿăqov, ce sont ses troupeaux (Genèse 33:14).
+@@ 90915318
+## Ce qu'on pose le septième jour
+@@ 5af158e9
+« *Six jours tu serviras, et tu feras toute ta* məlāʾkhāh. *Et le septième jour est* shabbāth *pour* **YHWH** : *tu ne feras aucune* məlāʾkhāh » (Exode 20:9-10). C'est le mot du septième jour du monde, et le texte le rappelle aussitôt.
+@@ 6e64b793
+Que faut-il poser, au juste ? La loi ne donne pas de liste complète. Yiřməyāhū en donne un exemple : porter un fardeau par les portes de la ville (Jérémie 17:22). Il s'agit moins de ne pas se fatiguer que de laisser l'ouvrage en repos, pour soi, ses enfants, ses serviteurs, ses bêtes et l'étranger de passage.
+@@ bcee7ce8
+**kālāh**, mener à son terme. *shāvath*, cesser. **malʾākh**, l'envoyé, de la même racine. **ḥokhmāh**, le savoir-faire de l'artisan. *ʿāvad*, servir.
+@@ 3c67d48a
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מְלָאכָה : « occupation, travail, ouvrage », et aussi « biens » ; le mot est rangé sous la racine לאך, avec *malʾākh*.
+@@ ed094712
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מְלָאכָה : pour *malʾākhāh*, au sens premier de « mission », de la racine « envoyer ».
+@@ 7afd7b3e
+- [*Midrash Tanḥūmāʾ*, Pəqūdé 2](https://www.sefaria.org/Midrash_Tanchuma%2C_Pekudei.2), un recueil rabbinique, pour la comparaison du monde et de la Demeure.
+@@ a882e0b8
+məlāʾkhāh
+@@@ fiche : melekh
+@@ efabe8ce
+## Ce que le mot fait
+@@ b7a54d72
+*Mèlèkh* (*mèlèkh* / מֶלֶךְ) nomme celui qui tient un lieu : sa décision y fait loi, sa protection l'abrite. C'est l'un des mots les plus fréquents de la Bible hébraïque, avec plus de deux mille cinq cents emplois.
+@@ e27883cd
+On le traduit « roi », et le mot français arrive chargé de mille ans d'Europe : une dynastie, une couronne, un sacre, un grand territoire. ==Rien de tout cela n'est nécessaire au mot hébreu.== Sa première scène le montre.
+@@ 7dde4dc7
+## Neuf rois dans une vallée
+@@ d7afadbb
+Genèse 14. Quatre rois marchent contre cinq, et le texte les nomme tous : le roi de ʿÉlām, le roi de [[Sedom|Sədom]], le roi de ʿĂmořāh, et les autres. Ils se battent dans une vallée criblée de puits de bitume, et les vaincus y tombent.
+@@ 5998c9a7
+Neuf rois dans une seule vallée. ==Comptez ce que cela suppose.== Beaucoup ne tiennent qu'une ville et les champs qui l'entourent. Le livre de Josué, plus tard, comptera trente et un *məlākhīm* battus dans le seul pays de [[Kenaʿan|Kənaʿan]] (Josué 12:24).
+@@ 9156e1ea
+Les vainqueurs emportent les biens et les gens. [[ʾAvřām]] les poursuit avec ==trois cent dix-huit hommes de sa maison== et quelques alliés, et il reprend tout. Un *mèlèkh* de ce temps-là peut perdre une guerre contre un chef de troupeaux.
+@@ eedee639
+## Ce que l'on attend de lui
+@@ 6530c802
+Le *mèlèkh* n'est pas là pour lui-même. Quand le peuple en réclame un, il dit pourquoi : pour nous juger, sortir devant nous et mener nos guerres (1 Samuel 8:20). Et de Dāwid, le texte dit en une phrase qu'il régnait et qu'il faisait « **mishpāt** *et* **tsədāqāh** *pour tout son peuple* » (2 Samuel 8:15).
+@@ 54f2e2cf
+Les voisins disaient la même attente. Un texte de Cyrus raconte que le dieu de Babylone chercha dans tous les pays « *un roi droit* ». L'akkadien emploie là *malku*, le même mot.
+@@ e01d797e
+Un nom porte cette charge. Le roi de [[Shālém]] s'appelle [[Malkī-Tsèdèq]] : « mon roi est **tsèdèq** ». Il est *mèlèkh* ==et== **kohén** dans la même personne. Plus tard, quand le roi ʿUzziyyāhū entre au Temple pour brûler l'encens, les prêtres le font sortir : ce n'est pas son office (2 Chroniques 26:18). Un psaume dira pourtant au roi : « *tu es* **kohén**, *à la manière de* Malkī-Tsèdèq » (Psaumes 110:4).
+@@ 128e0887
+## Un royaume se dit comme une liste de villes
+@@ cb796425
+Le domaine du *mèlèkh* est sa **mamlākhāh**. La première de la Bible est celle de [[Nimřod]], et le texte l'énonce ==en nommant des villes== : [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] (Genèse 10:10). Puis viennent [[Ninweh|Nīnəwéh]] et [[Kèlaḥ]]. Le pouvoir n'y est pas une idée : c'est ==une addition de murs et de portes==.
+@@ c59d56b1
+## Ce qu'on promet à un homme qui ne possède rien
+@@ 9fd6fdee
+**YHWH** dit à [[ʾAvřāhām]] que des *məlākhīm* sortiront de lui, puis redit la même chose de [[Sāřāh]] (Genèse 17:6 et 17:16). Au moment où la phrase est prononcée, cet homme ==ne possède pas la terre où il campe==, et il n'a aucun fils d'elle.
+@@ de1a4328
+La promesse ne décrit donc pas ce qui est. ==Elle institue ce qui sera.==
+@@ bdd9bec5
+## Le jour où le peuple en veut un
+@@ 3b329ab8
+Les anciens viennent trouver Shəmūʾél : « *Établis-nous un roi pour nous juger, comme tous les* **gōyim** » (1 Samuel 8:5). Il les prévient de ce que cela coûtera : leurs fils pour ses chars, leurs filles pour ses cuisines, la dîme de leurs grains.
+@@ 22a5103a
+Le Deutéronome avait posé la limite d'avance. Le *mèlèkh* sera ==un frère parmi ses frères==, sans trop de chevaux, de femmes ni d'argent, et il lira la *Tōřāh* tous les jours de sa vie (Deutéronome 17:14-20).
+@@ c103c9b6
+**tsèdèq**, l'ordre juste. **kohén**, l'autre office, que [[Malkī-Tsèdèq]] tient avec celui-ci. *māshal* et *řādāh*, les deux verbes qui disent « gouverner ».
+@@ e1d57b81
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 2 522 emplois, araméen de Daniel et d'Esdras compris.
+@@ 5bbe1883
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées מֶלֶךְ et מַלְכִּי־צֶדֶק. Ils traduisent le nom « mon roi est Tsèdèq ».
+@@ 9e791521
+- [*The Assyrian Dictionary* de Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume M, 1re partie, page 166, à l'entrée *malku* : « roi, souverain (étranger) ». La phrase de Cyrus y est citée.
+@@ d6317339
+- [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-1), 1926, volume I, n° 611. Au neuvième siècle, le roi d'Assyrie compte « douze rois » contre lui, et l'un d'eux n'amène que deux cents soldats.
+@@ 6faacc1f
+melekh · melakhim · məlākhīm · malkhei · melakhim ʿammim · malakh · wa-yimlokh · yimlokh
+@@@ fiche : melukhah
+@@ 994ed1be
+## Une chose qui tourne
+@@ 844a74bc
+ʾĂdoniyyāhū vient de perdre. Son jeune frère Shəlomoh est sur le trône, et il va voir la mère du vainqueur pour demander une faveur. Il commence ainsi :
+@@ 3b0c63f5
+> « *Tu sais que la* **məlūkhāh** *était à moi* […] *et la* **məlūkhāh** *a tourné, et elle est devenue à mon frère.* » (1 Rois 2:15)
+@@ a6e11948
+Il ne dit pas qu'on la lui a volée. Elle a ==tourné==, comme une chose qui change de face et se retrouve devant quelqu'un d'autre. **Məlūkhāh** (מְלוּכָה), c'est ==la royauté qui passe de l'un à l'autre==.
+@@ f3f2f817
+## Personne ne dit « ma məlūkhāh »
+@@ 3b1dc2f5
+L'hébreu a trois mots pour la royauté, et la grammaire les sépare.
+@@ 172cb463
+| le mot | se met au pluriel | porte « ma, ta, sa » |
+@@ 6a583577
+| malkhūth | une seule fois | presque une fois sur deux |
+@@ 958628cd
+| mamlākhāh | plus de deux fois sur cinq | parfois |
+@@ 68d22432
+| məlūkhāh | jamais | jamais |
+@@ b8e490c2
+La **məlūkhāh** paraît vingt-quatre fois. Vingt fois, c'est « *la* **məlūkhāh** », avec l'article. Aucun roi ne l'appelle sienne. C'est la chose elle-même, vue au moment où elle change de main.
+@@ f125897a
+## Ce qu'on lui fait
+@@ 95f928f6
+Suis-la de verset en verset, dans l'histoire des rois.
+@@ 25d8f7f2
+- Shāʾūl la « *conquiert* » (1 Samuel 14:47).
+@@ d6c59986
+- À sa mort, **YHWH** la « *fait tourner* » vers Dāwid (1 Chroniques 10:14).
+@@ e885d1c7
+- Pendant la révolte, on crie à Dāwid qu'elle est « *donnée dans la main* » de son fils ʾAvshālōm (2 Samuel 16:8).
+@@ d05a50e2
+- Elle est « *prise de la main* » du fils de Shəlomoh, et donnée à Yāřovʿām (1 Rois 11:35).
+@@ cb68c32c
+- Řəḥavʿām lève une armée pour la « *faire revenir* », et doit y renoncer (1 Rois 12:21).
+@@ 1569d2ee
+Prendre, donner, tourner, ramener. Une fois pourtant, quelqu'un la « fait », au sens de l'exercer. C'est ʾĪzèvèl, qui se moque de son mari : « *c'est toi, maintenant, qui fais la* **məlūkhāh** *sur Yisřāʾél ?* » (1 Rois 21:7). Et c'est elle qui va agir à sa place.
+@@ 5810ddcf
+## La semence de la məlūkhāh
+@@ f45084db
+Quatre fois, on parle de « *la semence de la* **məlūkhāh** », *zèřaʿ ha-məlūkhāh* : les gens de sang royal. Et les quatre fois, le royaume s'est écroulé.
+@@ c346f58f
+Le roi de Babylone en prend un, et coupe une **bəřīth** avec lui (Ézéchiel 17:13). On en choisit d'autres pour servir à la cour du vainqueur (Daniel 1:3). Un homme de cette semence assassine le gouverneur laissé dans le pays (2 Rois 25:25 ; Jérémie 41:1).
+@@ 12d65ee9
+*Zèřaʿ* dit la graine et la descendance. Tant qu'il reste une graine, la chose peut repousser, et le vainqueur le sait.
+@@ a8d39e2a
+## Où elle s'arrête
+@@ 5ec86c2e
+Le petit livre de ʿOvadyāh finit sur trois mots hébreux : « *et la* **məlūkhāh** *sera à* **YHWH** » (Abdias 21). Un psaume commencé dans la détresse le dit au présent : « *car à* **YHWH** *est la* **məlūkhāh** » (Psaume 22:29 (22:28)).
+@@ 7a39bfa6
+Réécoute ʾĂdoniyyāhū : « *elle était à moi* », « *elle est devenue à mon frère* ». C'est la même tournure, *la-* et un nom. Elle a beaucoup tourné. Ici, elle a trouvé où se poser.
+@@ c0754a32
+**mèlèkh**, celui qui la reçoit. **malkhūth**, la royauté comme règne de quelqu'un. **mamlākhāh**, le royaume. *zèřaʿ*, la semence.
+@@ 0eced6d4
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les vingt-quatre emplois ont été relus un par un : aucun pluriel, aucun possessif, aucun dans la *Tōřāh*. Pour comparer : *malkhūth*, 91 emplois ; *mamlākhāh*, 117.
+@@ c586bb45
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מְלוּכָה : « royauté, fonction royale », avec le sens d'exercer la royauté en 1 Rois 21:7.
+@@ 0f7201b4
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מְלוּכָה : le mot est formé sur *mālakh*, « régner ».
+@@ 24fda153
+melukhah · ha-melukhah · məlūkhāh
+@@@ fiche : merkavah
+@@ a44ba6bf
+## Un char qu'on attelle
+@@ d2ec3145
+En [[Mitsřayim]], Pařʿoh fait monter Yōséf « *sur sa seconde **mèřkāvāh*** », et l'on crie devant lui (*Genèse* 41:43). Plus tard, le chant de la mer dit : « *les **mèřkāvāh** de Pařʿoh et son armée, il les a jetées à la mer* » (*Exode* 15:4).
+@@ 3294ec45
+Voilà ce que le mot nomme : ==un char==, attelé à des chevaux, celui du roi et celui de la guerre. Il vient de *řākhav*, « monter, chevaucher ». Sur quarante-quatre emplois, presque tous sont des chars qu'on pourrait toucher.
+@@ 49afd92b
+## Les chars de **YHWH**
+@@ e35a6faa
+Les **nəvīʾīm** lui en donnent aussi. « *Voici, **YHWH** vient dans le feu, et ses **mèřkāvāh** sont comme l'ouragan* » (*Ésaïe* 66:15). Zəkhařyāh voit quatre **mèřkāvāh** sortir d'entre deux montagnes, avec leurs chevaux de quatre couleurs (*Zacharie* 6:1-3).
+@@ 7c13acc9
+Et il y en a une dans la Maison de **YHWH**. Quand Dāwid remet à Shəlomoh les plans de la Maison, il y a l'or « *pour le modèle de la **mèřkāvāh**, les **kəřuvīm*** » qui étendent leurs ailes sur l'arche (*1 Chroniques* 28:18). ==Les **kəřuvīm** d'or sont un char== : ce qui porte **YHWH**.
+@@ f53a2127
+## Ce que Yəḥèzqéʾl a vu
+@@ c3015654
+Un homme se tient au bord d'un fleuve, le Kəvāř, parmi les déportés de Babylone. Les **shāmayim** s'ouvrent. Il voit des vivants, puis des roues, « *comme si la roue était au milieu de la roue* », et leurs jantes pleines d'yeux. Au-dessus, une étendue brillante comme la glace. Au-dessus encore, « *la ressemblance d'un trône* », et sur le trône « *une ressemblance, comme l'aspect d'un **ʾādām*** » (*Ézéchiel* 1).
+@@ 2018f813
+Il n'affirme presque rien. Il écrit *comme*, *la ressemblance de*, *l'aspect de*. Et surtout, ==il n'écrit jamais le mot *mèřkāvāh*==. Il dit seulement à la fin ce que c'était : « *l'aspect de la ressemblance de la **kāvōd** de **YHWH*** » (1:28).
+@@ 5b14e745
+Ce que la vision lui apprend tient dans les roues. ==Ce trône se déplace.== Le livre le suivra : la **kāvōd** quitte la Maison (10:18), quitte la ville (11:23), et revient un jour par l'orient (43:2-4). Un déporté pouvait croire **YHWH** resté là-bas, dans sa Maison. Il le voit au bord d'un fleuve étranger.
+@@ 8092e169
+## Comment la vision a reçu ce nom
+@@ 0a515637
+Le nom est venu après, et l'on peut le suivre. Au début du deuxième siècle avant notre ère, Ben Sira fait la liste des grands hommes de son peuple. Il écrit : « *Yəḥèzqéʾl vit une vision, et il raconta les sortes de **mèřkāvāh*** » (*Siracide* 49:8). Un mot du char de guerre est devenu ==le nom d'une vision==.
+@@ 940c03e2
+Trois ou quatre siècles plus tard, les maîtres d'Israël la protègent. La Mishnah défend d'expliquer « *la **mèřkāvāh*** » même à un seul élève, « *à moins qu'il ne soit sage et qu'il ne comprenne de lui-même* » (*Ḥagigah* 2:1). On ne s'en approche pas par curiosité.
+@@ 91cbd818
+C'est ce sens-là que l'ONT garde dans *Tōlədōth ʾĀdām wə-Ḥawwāh*, où la **mèřkāvāh** vient chercher **ʾĀdām**. Elle range ces textes parmi les *Nistāřōth*, les choses voilées. « Char » serait trop petit ; ==« trône qui se déplace » serait une explication, non un mot==.
+@@ 0f7e4384
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 44 emplois, et aucun dans le livre d'*Ézéchiel*.
+@@ bef21364
+- [Ben Sira 49:8](https://www.sefaria.org/Ben_Sira.49.8), dans son texte hébreu : *zené mèřkāvāh*, « les sortes de char ».
+@@ 9c9d939d
+- [Mishnah, *Ḥagigah* 2:1](https://www.sefaria.org/Mishnah_Chagigah.2.1), vers l'an 200 : la liste de ce qu'on n'enseigne pas en public.
+@@ 0967d39c
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מֶרְכָּבָה. Il rapproche l'ougaritique *mrkbt* et l'akkadien *narkabtu*, « char » : le mot est commun à toute la région.
+@@@ fiche : mevasser
+@@ 2d80c7ea
+## Un homme court
+@@ 5dd2ec53
+Dāwid est assis entre les deux portes de la ville. La bataille se livre loin, dans une forêt, et son fils est de l'autre côté. Sur le toit de la porte, le guetteur lève les yeux : « *voici un homme qui court, seul* » (*2 Samuel* 18:24).
+@@ f8871742
+Un homme seul. S'il y avait une déroute, ils seraient beaucoup. Le roi dit : « *une nouvelle est dans sa bouche* ».
+@@ 9ee595f7
+Un second coureur paraît. « *Celui-là aussi est un **məvasséř*** », dit le roi (18:26). Puis le guetteur reconnaît le premier ==à sa façon de courir== (18:27).
+@@ d3c48e9f
+Voilà le **məvasséř** (*məvasséř* / מְבַשֵּׂר) : ==celui qui apporte la nouvelle==. Quand on le voit, tout est déjà joué là-bas. Il ne vient pas demander. Il vient dire.
+@@ a6acb6c0
+## Ce que le roi voulait savoir
+@@ a20e4ccd
+Le premier crie : **shālōm** ! Le second annonce la victoire. Le roi leur pose à tous les deux la même question, et ce n'est pas celle qu'ils attendaient : « *est-ce **shālōm** pour le garçon, pour ʾAvshālōm ?* » (18:29, 32).
+@@ a38f88ce
+Le garçon est mort. ==La même course portait la victoire et le deuil.== Un chef avait prévenu le coureur : ce jour-ci, tu n'es pas un homme de bonne nouvelle, « *car le fils du roi est mort* » (18:20).
+@@ de81fe4f
+Le verbe, *bissař*, veut presque toujours dire ==annoncer du bon==. Presque. Un jour, le **məvasséř** arrive au sanctuaire de Shiloh, et il dit : Yisřāʾél a fui, tes deux fils sont morts, et l'arche est prise (*1 Samuel* 4:17). C'est bien le même mot.
+@@ b82b82c9
+## Des pieds sur les montagnes
+@@ cb9deff1
+Une ville en ruine attend. Elle n'attend plus grand-chose. Et voici ce qu'un **nāvīʾ** voit venir.
+@@ f22f0510
+> « *Qu'ils sont beaux, sur les montagnes, les pieds du **məvasséř**, qui fait entendre **shālōm**, **məvasséř** de **tōv**, qui fait entendre le salut, qui dit à Tsiyyōn : ton **ʾĔlohīm** règne !* »
+@@ 66d2e732
+C'est *Ésaïe* 52:7. Des pieds, ce n'est pas beau. Ils sont pleins de poussière. Mais ce sont eux qu'on aperçoit de loin, et ==ils viennent dans notre direction==.
+@@ acf0bbb2
+Les guetteurs, au verset suivant, crient de joie ensemble. Ils ont vu, « *les yeux dans les yeux* », **YHWH** revenir.
+@@ 0aad7ef4
+Ailleurs, c'est la ville elle-même qui doit porter la nouvelle, et le mot se met au féminin, *məvassèřèth* : « *sur une haute montagne, monte* […] *dis aux villes de Yəhūdāh : voici votre **ʾĔlohīm*** » (*Ésaïe* 40:9). Et un psaume voit une foule de femmes l'annoncer : « *les* məvassəřōth *sont une grande armée* » (*Psaumes* 68:12 (68:11)).
+@@ 11b9a4e1
+## Aux courbés
+@@ 057889c9
+« *La **Řūaḥ** de **ʾĂdonāy** **YHWH** est sur moi* », dit une voix, « *car **YHWH** m'a oint pour annoncer aux **ʿănāwīm*** » (*Ésaïe* 61:1). Le verbe est *lə-vasséř*. La nouvelle est pour ceux qui sont courbés : ouvrir la prison, bander les cœurs brisés.
+@@ 244af987
+Quand on a mis ces livres en grec, *bissař* est devenu *euangelizō*, « apporter une bonne nouvelle ». De là vient notre mot « évangile ». Il a pris depuis bien d'autres sens. ==Au départ, il y a quelqu'un d'essoufflé, à la porte d'une ville.==
+@@ 15d1e2b9
+L'ONT tient le **məvasséř** pour une des façons d'être **nāvīʾ**. Le **řoʿèh** reste avec son troupeau ; le **məvasséř**, lui, part vers ceux qui ne savent pas encore.
+@@ 18ece61f
+## Et la chair ?
+@@ d01f1cc9
+**Bāsāř**, la chair, s'écrit avec les mêmes lettres. On aimerait que ce soit le même mot : une nouvelle a besoin d'un corps pour courir. Les dictionnaires ne disent pas que l'un vienne de l'autre. En akkadien, *bussuru*, « annoncer », a sa vie à lui. ==Gardons l'image, sans en faire une preuve.==
+@@ b79e9141
+**nāvīʾ**. **shālīaḥ**, l'envoyé. **malʾākh**, le messager. **ḥozèh**, **řoʿèh**, **mōřèh**. **shālōm**, ce qu'il crie en arrivant.
+@@ 4c93ae06
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 24 emplois du verbe y sont lus un par un : sept sont dans *2 Samuel*, sept dans *Ésaïe*.
+@@ 5b4278d8
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בשר : porter une nouvelle, et surtout une bonne.
+@@ a6d2d601
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux deux entrées בשׂר : le verbe a ses parents en arabe, en éthiopien, en ougaritique et en akkadien ; la chair a les siens.
+@@ 6ad32788
+- [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), Chicago, volume B, p. 346-347 : *bussurtu*, une nouvelle inattendue, « d'ordinaire bonne » ; *bussuru*, apporter une nouvelle qui plaît.
+@@ b74c9d25
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 14 emplois : *euangelizō* 12 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
+@@ 0d7555d5
+məvasséř
+@@@ fiche : meʾah
+@@ 7eacb4f5
+## Le compte d'une vie
+@@ 946f448c
+[[Sarah|Sāřāh]] vient de mourir. Le français écrit : elle vécut cent vingt-sept ans. L'hébreu, lui, déplie les pièces une par une :
+@@ 39f2a584
+> « *Cent ans, et vingt ans, et sept ans* » (Genèse 23:1)
+@@ 5dda73fb
+Le mot « an » revient trois fois, et le total n'est écrit nulle part. *Méʾāh* (מֵאָה), c'est ==cent==.
+@@ fc17b7c8
+## Un mot qui ne s'accorde pas
+@@ e699313d
+En hébreu, les petits nombres changent d'habit selon que le nom compté est masculin ou féminin. Cinq et sept ont deux formes, et il faut choisir. *Méʾāh* n'en a qu'une. Elle va avec tous les noms.
+@@ b77c2c59
+En revanche, elle change selon la quantité :
+@@ 0af3852b
+- *méʾāh*, cent ;
+@@ 479a8759
+- *māʾthayim*, deux cents, avec la terminaison que l'hébreu réserve aux paires ;
+@@ 3f7e4784
+- *méʾōth*, des centaines.
+@@ 584d71fe
+On rencontre surtout la dernière dans la liste des pères d'avant les eaux : « *huit cents ans* », « *neuf cents ans* » (Genèse 5:4-5).
+@@ 1a4d16f1
+## Cent, quand on n'y croit pas
+@@ 1e59460b
+Un nombre peut aussi dire l'étonnement. [[ʾAvraham|ʾAvřāhām]] rit, et pense : « *à un homme de cent ans, un enfant naîtrait-il ?* » (Genèse 17:17). Cent est ici le chiffre de l'impossible. Quatre chapitres plus loin, l'enfant est né, et le texte répète le nombre : son père avait bien cent ans (Genèse 21:5).
+@@ 2d000222
+Il peut dire enfin la récolte inespérée. [[Yitsḥaq|Yitsḥāq]] sème une année de famine, et il trouve « méʾāh shəʿāřīm », cent mesures pour une (Genèse 26:12).
+@@ 8cc3b236
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nombre y paraît 578 fois.
+@@ c4e2112c
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מֵאָה : un nom féminin, employé sous la même forme devant les noms des deux genres ; le duel et le pluriel ; le mot se lit déjà sur la stèle de Mésha, roi de [[Moʾav|Mōʾāv]], et dans l'inscription du tunnel de Siloé, à Yəřūshālayim.
+@@ ceb94f0b
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מֵאָה : le même nombre en phénicien, en ougaritique, en arabe et en akkadien.
+@@ 484658ca
+meʾah · meʾot · meʾat · maʾtayim
+@@@ fiche : meʾod
+@@ 2ba155e6
+## Comment dire « le plus »
+@@ 1731d38c
+Shəmūʾél cherche un roi parmi huit frères. Il en manque un : « *il reste* ha-qātān », dit le père, « *le petit* » (1 Samuel 16:11). Nous dirions : le plus jeune.
+@@ b3190104
+L'hébreu biblique n'a pas de forme spéciale pour « plus » ni pour « le plus ». Il s'en sort autrement :
+@@ 13776987
+- il met l'article : *le petit*, c'est-à-dire le plus petit ;
+@@ 8ec5e459
+- il redouble le nom : *ʿèvèd ʿăvādīm*, « *serviteur de serviteurs* », le dernier des serviteurs (Genèse 9:25) ;
+@@ 70cc7f2f
+- il répète le mot : *qādōsh*, *qādōsh*, *qādōsh* (Ésaïe 6:3).
+@@ 1b03af1e
+Et il a *məʾod* (מְאֹד), qu'on pose après une chose pour dire qu'elle est là en grande quantité.
+@@ 55a2cf93
+## « De tout ton məʾod »
+@@ b2339fac
+*Məʾod* se traduit presque toujours par « très ». Mais deux versets montrent ce qu'il était au départ.
+@@ 105e5f10
+Le *Shəmaʿ* demande d'aimer **YHWH** de tout son **lévāv**, de toute sa **nèfèsh**, et *bə-khol məʾodèkhā*, « *de tout ton* məʾod » (Deutéronome 6:5). Et l'on dira d'un seul roi, Yoʾshiyyāhū, qu'il l'a fait, avec les mêmes trois mots (2 Rois 23:25).
+@@ 410cf9c9
+On ne peut pas dire « de tout ton très ». Ici, *məʾod* est un nom : ==l'abondance, la force==, ce dont quelqu'un dispose. Les langues voisines ont gardé ce sens : en akkadien, *maʾādu* veut dire « être nombreux ».
+@@ 2fed84fa
+## La septième fois
+@@ 12aa5de8
+Dans Genèse 1, **ʾĔlohīm** regarde six fois une partie de son ouvrage, et constate que c'est **tōv**. La septième fois, il regarde « *tout ce qu'il avait fait, et voici :* **tōv məʾod** » (Genèse 1:31).
+@@ bb1eebcb
+On peut y voir un degré de plus : bon, puis très bon. Mais regarde ce qui a changé aussi dans la phrase : ce qui est regardé. Les autres fois, c'était la lumière, la terre, les bêtes ; ici, c'est « *tout* ». Ramban, au treizième siècle, l'explique par là : *məʾod* est ajouté ce jour-là « *parce qu'il parle de l'ensemble* ». Sforno dit que l'ensemble est **tōv** plus que chacune de ses parties. Dans ce récit, l'expression ne sert que cette fois-là.
+@@ 0fdcf051
+## Məʾod məʾod
+@@ e9373605
+Quand *məʾod* ne suffit pas, on le dit deux fois. Cela arrive douze fois dans la Bible hébraïque, dont cinq dans la Genèse.
+@@ 8bc01c44
+- Les eaux du **mabbūl** montent *məʾod məʾod*, et les hautes montagnes disparaissent (Genèse 7:19).
+@@ 22b7f5c0
+- **ʾÉl Shadday** promet à [[ʾAvram|ʾAvřām]] de le multiplier *bi-mʾod məʾod* (Genèse 17:2).
+@@ 70a2e447
+- En Égypte, les fils de Yisřāʾél deviennent si nombreux que le pays en est rempli (Exode 1:7).
+@@ 773f7097
+Le mot n'est donc ni bon ni mauvais. Il mesure.
+@@ 6d6579ed
+## Quand cela pèse
+@@ 7def0114
+*Məʾod* va souvent avec *kāvéd*, « lourd ». ʾAvřām remonte de [[Mitsrayim|Mitsřayim]] « kāvéd məʾod, *en troupeaux, en argent et en or* » (Genèse 13:2). Il est riche ; l'hébreu dit qu'il est lourd.
+@@ 267527a5
+Quelques chapitres plus loin, le même couple parle de [[Sedom|Sədom]] : leur **ḥattāʾth** est « *lourd,* məʾod » (Genèse 18:20). Les biens d'un homme et le tort d'une ville se pèsent avec les mêmes mots.
+@@ d1b67fa6
+**tōv məʾod**, l'expression du sixième jour. **kāvōd**, le poids. **lév** et **nèfèsh**, ses deux compagnons dans le *Shəmaʿ*.
+@@ 57f573f5
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 300 fois, dont deux comme nom, et douze fois redoublé.
+@@ 3af2c0f9
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מְאֹד : « abondance, force », puis « très » ; les mots akkadiens de la même famille.
+@@ f26c6234
+- [Gesenius, Kautzsch et Cowley, *Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/133), 1910, paragraphe 133 : ni comparatif ni superlatif en hébreu, et les tours qui les remplacent, avec 1 Samuel 16:11, Genèse 9:25 et Ésaïe 6:3.
+@@ 719a1399
+- [Ramban](https://www.sefaria.org/Ramban_on_Genesis.1.31), treizième siècle, et [Sforno](https://www.sefaria.org/Sforno_on_Genesis.1.31), seizième siècle, sur *Genèse* 1:31.
+@@ a441c961
+meʾod · meʾod meʾod
+@@@ fiche : meʾorot
+@@ 984c1b3b
+## Le quatrième jour, sans leurs noms
+@@ c71dd56c
+« *Et* **ʾĔlohīm** *fit les deux grands* məʾořoth *: le grand* māʾōř *pour gouverner le jour, et le petit* māʾōř *pour gouverner la nuit, et les étoiles* » (Genèse 1:16).
+@@ 1a1929fe
+Cherche le mot « soleil » dans ce verset, puis le mot « lune ». Ils n'y sont pas. L'hébreu les connaît pourtant, *shèmèsh* et *yāřéaḥ*, et les emploie ailleurs. Ici, il dit deux fois : *māʾōř* (מָאוֹר).
+@@ a19ca6b9
+Le mot vient de *ʾōř*, la lumière. On peut traduire ==« ce qui éclaire »==.
+@@ 37607f74
+## La lampe de la tente
+@@ a4130bba
+Entre maintenant dans la tente du désert. Il fait sombre, et une chose brille. L'huile qu'on y brûle est l'huile du *māʾōř*, « *de l'huile d'olive pure, pilée* » (Exode 27:20), et le chandelier s'appelle *mənořath ha-māʾōř* (Nombres 4:9).
+@@ d1c24de0
+Dix des dix-neuf emplois du mot sont là, dans la tente. Cinq sont dans le récit du quatrième jour. ==Ce qui éclaire le ciel et ce qui éclaire le sanctuaire portent le même nom.==
+@@ 5c6e9917
+Le *Midrash Tanḥuma*, un commentaire juif ancien, met les deux face à face : au quatrième jour les *məʾořoth*, dans la tente le chandelier d'or. Et un psaume dit que **YHWH** étend les **shāmayim** « *comme une toile* » (Psaumes 104:2). C'est *yəřīʿāh*, le mot des toiles de la tente (Exode 26:7). ==Le monde y est décrit comme une demeure.==
+@@ 14282334
+Et les deux ont un service à faire. Ceux du ciel séparent le jour de la nuit, marquent les temps fixés, les jours et les années, et éclairent l'**ʾèřèts** (Genèse 1:14-17).
+@@ eeb63637
+## Pourquoi taire leurs noms ?
+@@ 7c52b618
+Chez les voisins, le soleil et la lune étaient des dieux. En Babylonie, Shamash, le soleil, avait ses temples à Sippar et à Larsa ; Sîn, la lune, avait les siens surtout à [[ʾUr Kasdim|ʾŪř]] et à [[Ḥaran|Ḥāřān]], les deux villes d'où vient la famille d'[[ʾAvram|ʾAvřām]].
+@@ 03396f7d
+Yisřāʾél connaissait la tentation. La loi prévient : « *de peur que tu lèves les yeux vers les* **shāmayim**, *que tu voies le soleil, la lune et les étoiles, […] et que tu te prosternes devant eux* » (Deutéronome 4:19). Et sous les derniers rois de Yəhūdāh, on brûlait bel et bien des parfums pour eux (2 Rois 23:5).
+@@ 6a0c0e67
+Beaucoup de lecteurs pensent donc que le silence de Genèse 1 est voulu : pas de noms qui soient aussi des noms de dieux, seulement une tâche. Le texte, lui, ne l'explique pas. Et il ne faut pas forcer cette lecture : « lampe » n'est pas une moquerie. En Égypte, on appelait le dieu-soleil « la lampe vivante », et un chant de Dāwid dit à **YHWH** : « *c'est toi ma lampe* » (2 Samuel 22:29).
+@@ 3030380d
+## La lumière était là avant
+@@ 1fda3a5e
+Encore une chose. La lumière paraît le premier jour (Genèse 1:3), et ces porteurs de lumière le quatrième. Ils n'en sont pas la source. Ils la reçoivent en charge.
+@@ 7402a7f8
+## La lumière des yeux
+@@ 19cff002
+Le mot passe aussi sur les visages. « *La lumière des yeux réjouit le* **lév** » (Proverbes 15:30) : c'est le regard de quelqu'un qui arrive avec une bonne nouvelle.
+@@ 88f41974
+*ʾōř*, la lumière du premier jour. *řāqīaʿ*, la voûte où ils sont placés. *mōʿéd*, le temps fixé qu'ils servent à marquer.
+@@ 9a5f1d37
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 19 fois : cinq dans Genèse 1, dix pour la lumière de la tente (Exode, Lévitique, Nombres), et une fois en Ézéchiel 32:8, Psaumes 74:16 et 90:8, Proverbes 15:30.
+@@ 7ff7a9c1
+- [Raymond de Hoop et Cornelis Houtman, « *māʾōr* – light (source) »](https://sahd-online.com/words/ma2or/), *Semantics of Ancient Hebrew Database* : le mot dit la lumière plutôt qu'un objet ; les noms tus parce qu'ils sont des noms de dieux ; l'objection tirée de l'Égypte, et « la lampe vivante ».
+@@ 6ad08422
+- [« Shamash »](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Shamash) et [« Sin (moon-god) »](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sin_%28moon-god%29), *Encyclopædia Britannica*, 1911 : leurs villes et leurs temples.
+@@ 25954ff3
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מָאוֹר : « lumière, ce qui porte la lumière, lampe », de la racine אור.
+@@ 8b5baa16
+- [*Midrash Tanḥuma*, *Pəqūdé* 2](https://www.sefaria.org/Midrash_Tanchuma,_Pekudei.2), pour les *məʾořoth* du quatrième jour mis en face du chandelier d'or.
+@@ c42516bd
+meʾorot · maʾor · ha-meʾorot · li-mʾorot · məʾořoth · məʾōřoth
+@@@ fiche : milah
+@@ 684e0c7d
+Un homme de quatre-vingt-dix-neuf ans (*Genèse* 17). Une promesse qui ne s'est pas réalisée depuis vingt-quatre ans qu'elle a été faite. Et un signe qui lui est demandé — non pas un serment, non pas un autel, non pas un monument : une incision, dans sa propre chair, à l'endroit par où la descendance passe. C'est cela, la ==mīlāh== (*mīlāh* / מִילָה). Le verbe *mūl* veut dire « circoncire », et le mot désigne ==l'acte== — le geste d'incision par lequel le signe de la **Bəřīth** entre dans le corps.
+@@ aa87e85b
+Le choix de l'endroit n'est pas une pudeur du texte : c'est tout le sens. Ce qui est promis à ==ʾAvřāhām==, c'est une descendance. Le signe est donc posé ==là où la descendance passe== — sur l'organe de la transmission, et non sur le front, la main ou l'oreille. L'alliance ne se range pas dans un coffre ; elle est marquée sur ce qui va la porter plus loin que celui qui la reçoit.
+@@ 7ad58ec5
+Voilà pourquoi « circoncision » ne suffit pas. Le mot latin décrit une opération — *circum-cidere*, couper autour — et un lecteur français y entend une pratique, éventuellement médicale, éventuellement ethnique. Toute la dimension d'alliance disparaît. Il reste un geste sur un corps, sans ce qui le rend nécessaire.
+@@ 79640f0e
+Le corpus, lui, ne s'arrête pas à la chair. Ce qui est retiré s'appelle l'**ʿořlāh**, ce qui est encore couvert — et le mot vaut aussi bien pour un cœur, des lèvres ou un fruit. Une oreille *ʿăřélāh*, dit Yiřməyāhū, ne peut pas écouter (*Jérémie* 6:10). Rashi, au onzième siècle, en tire le sens du mot partout : ==ce qui est bouché==. La ==mīlāh== est donc une ouverture autant qu'une coupe.
+@@ aea4a269
+Le texte y mène lui-même. Moshèh demande au peuple de circoncire l'**ʿořlāh** de son **lév** (*Deutéronome* 10:16). Des siècles plus tard, *Yiřməyāhū* le demande encore aux hommes de Yəhūdāh, qui portent pourtant déjà le signe dans leur chair (*Jérémie* 4:4). Puis la *Tōřāh* dit que **YHWH** le fera de sa main (*Deutéronome* 30:6).
+@@ 26e7c73b
+## Yisřāʾél n'était pas seul
+@@ 4223806a
+Le geste existait chez les voisins. *Yiřməyāhū* en donne la liste : Mitsřayim, ʾĔdōm, les fils de ʿAmmōn, Mōʾāv, et ceux du désert (*Jérémie* 9:24-25 (9:25-26)). Le Grec Hérodote le dit aussi des Égyptiens, au Vᵉ siècle avant notre ère, et il ajoute que les Phéniciens et les Syriens de Palestine reconnaissent l'avoir appris d'eux.
+@@ 67ce784c
+==Ce qui est neuf dans *Genèse* 17 n'est donc pas le geste. C'est ce qu'il signifie== : « *il sera le signe de la **bəřīth** entre moi et vous* » (17:11). Et l'âge aussi étonne : huit jours (17:12). L'enfant reçoit le signe avant d'avoir rien pu promettre.
+@@ 5b9ec8e2
+On le faisait avec une lame de pierre. Tsippořāh prend un silex pour son fils (*Exode* 4:25), et Yəhōshuaʿ reçoit l'ordre de tailler des couteaux de silex (*Josué* 5:2).
+@@ 932aafd5
+Un détail qu'on ne remarque plus : ==ʾAvřāhām== l'accomplit sur lui-même, sur ==Yishmāʿéʾl== et sur tous les hommes de sa maison le jour même (*Genèse* 17:23). Il n'y a ni **kohén**, ni sanctuaire, ni loi donnée. La **Bəřīth** précède l'institution qui l'encadrera.
+@@ a311ebc3
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le verbe s'y lit dans *Genèse* 17 et *Josué* 5 ; le nom *mīlāh* n'y paraît jamais.
+@@ dabea5ed
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מול, pour le sens du verbe.
+@@ 60639f44
+- [Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*](https://www.sefaria.org/Jastrow), 1903, à l'entrée מִילָה. C'est là qu'on trouve le nom, dans l'hébreu des rabbins.
+@@ 500d8df9
+- [Hérodote, *Histoires*, II, 104](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D2%3Achapter%3D104), dans la traduction anglaise de Godley.
+@@ 5e645f34
+- [Rashi, *Commentaire de l'Exode*, 6:12](https://www.sefaria.org/Rashi_on_Exodus.6.12), onzième siècle : les lèvres, l'oreille, le **lév**, la chair et le fruit, chaque fois « bouchés ».
+@@ 8c3737be
+Le témoin porte la racine — *mūl* (4135 a), trente-quatre emplois, dont
+@@ 0fc2bde6
+*himmōl* en *Genèse* 17:10 — et un nom, מוּלָה (4139), ==une seule fois==,
+@@ 987065e3
+en *Exode* 4:26. Mais מִילָה, la forme que l'ONT emploie, ==n'y est pas== :
+@@ 1ca82f2d
+c'est le nom rabbinique de l'acte.
+@@ 60c64d30
+Racine : 4135 a · *mūl*. ==Le tiret n'est pas un oubli== : le témoin ne
+@@@ fiche : min-preposition
+@@ 78dc0893
+*MIN* — une seule syllabe.
+@@ d7034107
+## À ne pas confondre avec l'autre min
+@@ 5ed801ed
+Deux mots hébreux différents s'écrivent `min` en lettres latines.
+@@ 43688b82
+- מִן — *mem, noun* : la préposition, celle dont on parle ici. ==Le point d'où l'on part.==
+@@ 6543cf73
+- מִין — *mem, yod, noun* : l'espèce, celle de *lə-mīnō*, « selon son espèce ». Elle a sa propre fiche.
+@@ a9ffc54c
+L'hébreu ne les confond pas : l'un porte un *yod*, l'autre non. ==C'est notre alphabet qui les rapproche.== L'espèce ne se dit d'ailleurs jamais seule dans la Bible : elle vient avec *lə-* devant et son possesseur derrière.
+@@ 7b35c26f
+Une seule chose, et tout le reste en découle : ==le point de départ==. Hors de, à partir de, loin de. Une chose était là, elle n'y est plus, et *min* nomme le *là*.
+@@ 9b7f9133
+## Le verset qui porte tout
+@@ 73906f57
+C'est Genèse 2:7.
+@@ 0bfd997d
+> « ***YHWH** **ʾĔlohīm** façonna l'**ʾĀdām**, poussière* min *l'**ʾădāmāh** — ==hors du sol==.* »
+@@ ec45f819
+L'hébreu fait sonner ensemble *ʾādām*, l'homme, et *ʾădāmāh*, le sol. Entre les deux, il y a *min*. Le verset ne dit pas seulement une matière, comme « fait de terre ». Il dit ==un endroit d'où l'on a été tiré==.
+@@ 4e097c84
+Et la boucle se referme avec le même mot, quand la sentence tombe en Genèse 3:19 :
+@@ 51312675
+> « *Jusqu'à ce que tu retournes vers l'**ʾădāmāh**, car* mimmènnāh *— ==hors d'elle== — tu as été pris.* »
+@@ fda0048d
+==Ce qui est sorti y rentre==, et c'est la préposition du départ qui le rappelle.
+@@ aab7903d
+## Il se cache dans le mot suivant
+@@ b9e24848
+Seul sur la ligne, מִן paraît plus de six cents fois dans la Bible hébraïque. Il se soude aussi à un petit mot : *mimmènnū*, « de lui » ; *mimməkhā*, « de toi ».
+@@ ec109d07
+Mais le plus souvent ==il fond dans le mot qui suit==, plus de six mille fois. Le *noun* disparaît, et la consonne d'après est redoublée pour garder sa place.
+@@ 72de8bab
+- *min* et *kol* donnent *mi-kol* : hors de tout.
+@@ d7552e82
+- *min* et *mé* donnent *mi-mé* : hors des eaux de.
+@@ dd36042e
+- *min* et *nəsoʾ* donnent *mi-nəsoʾ* : hors de porter.
+@@ befb3043
+Si tu cherches מן sur la ligne, tu ne le trouveras donc pas toujours. Il est ==à l'intérieur du mot suivant==, réduit à un `m` et à un point.
+@@ a1460675
+## Deux emplois qui surprennent
+@@ 32562e3b
+### Empêcher de
+@@ fe789e83
+[[Sarai|Sāřay]] parle à [[ʾAvřām]], en Genèse 16:2 :
+@@ 841474e7
+> « *hinnéh nāʾ ʿătsāřanī **YHWH** mi-lèdèth* »
+@@ 2f1531e3
+« *Voici, **YHWH** m'a retenue ==d'enfanter==* ». Mot à mot : ==retenue loin d'enfanter==. On est tenu à distance de ce qui nous est refusé.
+@@ 18a89f2a
+### Comparer
+@@ ce046210
+L'hébreu n'a pas de mot pour « plus que ». Pour dire que Shāʾūl dépasse tout le peuple, il dit : *haut, ==hors de== tout le peuple* (1 Samuel 9:2). ==Une comparaison est un écart==, et l'on mesure un écart depuis un point.
+@@ 15932d8e
+De là vient aussi « trop ». C'est le mot de [[Qayin]] en Genèse 4:13 :
+@@ f17da75f
+> « *gādōl ʿăwonī mi-nəsoʾ* »
+@@ 90eee515
+L'ONT traduit « *mon iniquité est trop grande à porter* ». Mot à mot : ==grande, mon iniquité, hors de porter==. Elle a dépassé ce qu'on peut soulever.
+@@ 974b22d9
+## Quand il laisse plusieurs lectures
+@@ 766cdc49
+La même préposition sépare, choisit dans un groupe et compare. Elle laisse parfois ==trois lectures ouvertes==. C'est le cas de la sentence sur le *nāḥāsh*, le serpent, en Genèse 3:14 :
+@@ 8271a8d6
+> « *ʾāřūř ʾattāh mi-kol ha-bəhémāh* »
+@@ c1809146
+- Séparer : frappé, ==à l'écart de== toutes les bêtes.
+@@ 70ea68d4
+- Choisir : frappé, ==parmi== toutes les bêtes.
+@@ 2745382f
+- Comparer : frappé, ==plus que== toutes les bêtes.
+@@ 6b459e81
+L'ONT traduit par « parmi », et ==c'est un choix==. La grammaire de Gesenius range ce verset du même côté : pris d'entre les autres. Et le récit ne dit nulle part que les autres bêtes soient frappées, elles aussi ; or « plus que » le laisse entendre. Rashi lit pourtant « plus que », et il en tire tout un raisonnement. La préposition, elle, ne tranche pas.
+@@ adae5331
+*min*, l'espèce, qui s'écrit avec un *yod*. **ʾădāmāh** et l'**ʾĀdām**, que ce mot relie.
+@@ 9db8f508
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, pour les versets cités et pour les comptes : 621 fois seul sur la ligne, 6 291 fois fondu dans le mot suivant.
+@@ 911a8b2c
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִן. Ils partent de la séparation, puis en tirent le départ, la part prise dans un tout, la comparaison et l'empêchement.
+@@ d15b0e05
+- [*Gesenius' Hebrew Grammar*, chapitre 119](https://en.wikisource.org/wiki/Gesenius'_Hebrew_Grammar/119), 1910 : *min* dit d'abord la séparation, et de là « retenir de ». Genèse 16:2 y est cité, et Genèse 3:14 y est rangé avec « pris d'entre ».
+@@ 75ec664b
+- [*Gesenius' Hebrew Grammar*, chapitre 133](https://en.wikisource.org/wiki/Gesenius'_Hebrew_Grammar/133), 1910 : l'hébreu n'a pas de forme pour le comparatif et se sert de *min*. L'exemple de 1 Samuel 9:2 en vient.
+@@ 20683c7e
+- [Rashi sur *Genèse* 3:14](https://www.sefaria.org/Rashi_on_Genesis.3.14), onzième siècle, pour « plus que ».
+@@ add6965f
+min · mimmennu · mimmennah · mimmekha
+@@@ fiche : min
+@@ f2d17307
+## Ce que sait celui qui sème
+@@ 1afcdb1c
+Tu sèmes du blé. Tu sais qu'il sortira du blé. Le figuier donnera des figues, la brebis fera un agneau. Personne ne te l'a promis par écrit, mais tu comptes dessus chaque année, et c'est pour cela que tu oses jeter du bon grain dans la terre.
+@@ 5d90fcd7
+L'hébreu a un mot pour cela, *mīn* (מִין), ==la sorte, l'espèce==. Et il ne l'emploie que d'une seule manière : *lə-mīnō*, « *selon sa sorte* ».
+@@ 2c6ceb7d
+## Le refrain de Genèse 1
+@@ 53d535f8
+Le mot revient dix fois dans le premier chapitre. L'herbe et les arbres le troisième jour, ce qui grouille et ce qui vole le cinquième, les bêtes de la terre le sixième : chacun paraît « *selon sa sorte* ».
+@@ 34e2e4a0
+Ainsi pour l'**ʾèřèts**, à qui il est demandé de « *faire sortir du vivant selon sa sorte* » (Genèse 1:24).
+@@ defde3f4
+Ce n'est pas un mot de savant. Le texte ne classe pas, il ne se demande pas qui descend de qui. Il dit que le vivant arrive en ordre, chacun reconnaissable.
+@@ 9221e5aa
+On pense aux jours d'avant, quand **ʾĔlohīm** sépare la lumière de l'obscurité et les eaux des eaux. Le verbe *bādal*, séparer, n'est pas dans ces versets-là. Mais la Torah le joint plus tard au même refrain. Après une longue liste d'animaux « *selon leur sorte* », elle conclut que cette loi est faite « *pour séparer* » (*lə-havdīl*) ce qui est **tāhōř** de ce qui ne l'est pas (Lévitique 11:46-47).
+@@ e6758a2a
+## Dans l'arche aussi
+@@ 84b44f87
+Les eaux vont tout recouvrir. Or, dans les consignes données à [[Noaḥ]], le refrain revient trois fois en un seul verset : les oiseaux, les bêtes, les rampants, *selon leur sorte* (Genèse 6:20). Il revient quatre fois au moment où ils entrent (Genèse 7:14).
+@@ e2c6d859
+Tout va se mélanger, l'eau d'en haut et l'eau d'en bas. Les vivants, eux, embarquent sans se confondre.
+@@ 3b708132
+## À table, et dans les champs
+@@ fa0bad39
+Les listes d'animaux permis et défendus reprennent le mot pour les oiseaux et les criquets : tel faucon « *et sa sorte* », telle sauterelle « *et sa sorte* » (Lévitique 11:14 et 11:22). Yəḥèzqéʾl s'en sert pour les poissons d'une mer Morte guérie, aussi variés que ceux de la Grande Mer (Ézéchiel 47:10).
+@@ 930f62d4
+Une loi voisine demande de ne pas croiser deux espèces de bétail, ni de semer deux graines dans le même champ (Lévitique 19:19). Elle emploie un autre mot, *kilʾayim*, « deux ensemble ». Ramban, au treizième siècle, l'explique par notre refrain : chaque vivant a été fait *selon sa sorte*, et celui qui les croise change l'œuvre du commencement.
+@@ b5862722
+## Deux mots à ne pas confondre
+@@ 7146817e
+- *mīn*, מִין, avec un *yōd* : la sorte.
+@@ 32b6c8c3
+- *min*, מִן, sans *yōd* : la préposition « de, hors de », bien plus fréquente.
+@@ 10d66132
+*bādal*, séparer. **bīnāh**, le discernement. *zèřaʿ*, la semence.
+@@ fe9ba0d5
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 31 fois : dix-sept dans la Genèse, neuf dans le Lévitique, quatre dans le Deutéronome, une chez Ézéchiel. Toujours avec *lə-*, « selon », et un possessif.
+@@ 1c046d1c
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִין : « sorte, espèce ».
+@@ 35e7a23b
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מִין : origine seulement probable, une racine de même forme ; en hébreu plus tardif, un mot de même forme désigne l'hérétique.
+@@ 0fc52d8b
+- [Ramban sur *Lévitique* 19:19](https://www.sefaria.org/Ramban_on_Leviticus.19.19), qui relie cette loi au « *selon sa sorte* » de Genèse 1.
+@@ ae2b6229
+le-mino · le-minah · le-minehem · le-minehu · le-mi-Noʾ
+@@@ fiche : minḥah
+@@ 40f8134d
+Yisřāʾél est soumis au roi de [[Moʾav|Mōʾāv]]. Des hommes arrivent devant lui, chargés, avec ʾÉhūd à leur tête. Ils déposent ce qu'ils portent, puis on les renvoie (Juges 3:15-18). Le mot pour ce qu'ils portent est ==minḥāh== (*minḥāh* / מִנְחָה).
+@@ adc7abeb
+==Une minḥāh, c'est ce que le petit apporte au grand.== Elle dit : je reconnais ton rang. Yaʿăqov en envoie une à son frère, qu'il a trompé et dont il a peur (Genèse 32:14 (32:13)). Des vaincus en portent une à Dāwid (2 Samuel 8:2).
+@@ bad550e0
+Ne pas l'apporter parle aussi. Des hommes méprisent Shāʾūl, le nouveau roi : « *ils ne lui apportèrent pas de* minḥāh » (1 Samuel 10:27). *Hōshéaʿ*, roi à Shomřōn, cesse d'envoyer la sienne au roi d'ʾAshshūř. L'autre comprend tout de suite, et le jette en prison (2 Rois 17:4).
+@@ 5c1386b1
+Le mot paraît d'abord dans un champ. Il n'y a encore ni sanctuaire, ni **kohén**, ni prescription. Deux frères apportent chacun une *minḥāh* à **YHWH** : [[Qayin]], des fruits du sol ; [[Hevel|Hèvèl]], des premiers-nés de son troupeau (Genèse 4:3-4).
+@@ 34e53c92
+« *Et* **YHWH** *tourna son regard vers* [[Hevel|Hèvèl]] *et vers sa* minḥāh ; *et vers* [[Qayin]] *et vers sa* minḥāh, *il ne tourna pas son regard* » (Genèse 4:4-5). Le verbe est *shāʿāh*, ==regarder avec attention==. Chaque fois, l'homme est nommé d'abord, et ce qu'il apporte ensuite.
+@@ ebb28079
+Pourquoi ce regard-là ? ==Le texte ne le dit pas.== On a cherché la raison dans les dons, puisque Hèvèl donne des premiers-nés et leur graisse. On l'a cherchée dans les hommes. Le récit laisse la question ouverte et passe à la suite : ce que Qayin fera de sa colère.
+@@ cd4d2b19
+## Plus tard, la farine et l'huile
+@@ 358eb789
+Au Mishkān, le mot prend un sens précis. La minḥāh devient ==l'offrande végétale== : de la fleur de farine, de l'huile, de l'encens (Lévitique 2:1). C'est dans le *Lévitique* et les *Nombres* qu'on le lit le plus.
+@@ 8e77434e
+L'ancien geste n'est pas loin. On vient devant plus grand que soi, et on ne vient pas les mains vides.
+@@ e3d8076d
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y est compté 211 fois, dont 62 dans les *Nombres* et 36 dans le *Lévitique*.
+@@ 8ac02973
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées מִנְחָה et שָׁעָה. Pour les trois emplois : le présent, le tribut, l'offrande.
+@@ d65dfc97
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, à l'entrée מִנְחָה : un don qu'un serviteur apporte à son maître, ou un petit à plus grand que lui.
+@@ d89056cb
+- ==Klein==, dictionnaire étymologique de l'hébreu, à la même entrée. Il rapproche le mot de l'arabe *manaḥa*, « faire un don ».
+@@@ fiche : mishpat
+@@ 3f8a8da2
+## Dix hommes à la porte
+@@ cd6c4c11
+Le matin, dans la ville de Béth-Lèḥèm. Boʿaz monte à la porte et s'assoit. Un parent passe : « *détourne-toi, assieds-toi ici* ». Puis il prend dix hommes parmi les anciens : « *asseyez-vous ici* » (*Ruth* 4:1-2). Il s'agit d'un champ et d'une veuve. ==L'affaire se règle là, devant tout le monde==, dans le passage par où l'on entre et sort.
+@@ 202a06d2
+C'est à la porte que se rend le **mishpāt** (*mishpāt* / מִשְׁפָּט) : la décision qui tranche une affaire et remet chacun à sa place. La Torah veut des **shofətīm** « *dans toutes tes portes* » (*Deutéronome* 16:18). Et ʿĀmōs crie : « *établissez le **mishpāt** à la porte* » (*Amos* 5:15).
+@@ d57490c4
+## Une décision, non une idée
+@@ c68188eb
+Notre mot « justice » est une idée qu'on discute. Le **mishpāt**, lui, ==se rend==, dans une affaire précise, par quelqu'un qui a regardé.
+@@ b9456295
+Deux femmes se disputent un enfant devant le roi Shəlomoh. Il écoute, il éprouve, il dit : « *donnez-lui l'enfant vivant, c'est elle sa mère* ». Et le récit conclut : « *tout Yisřāʾél entendit le **mishpāt** que le roi avait rendu* » (*1 Rois* 3:27-28). Le **mishpāt**, c'est cette phrase-là.
+@@ 27aca125
+De là, le mot s'étend, et il faut le savoir en lisant :
+@@ f22362ce
+- ==la règle== : « *voici les **mishpātīm** que tu placeras devant eux* » (*Exode* 21:1), une suite de cas, le bœuf qui frappe, le puits laissé ouvert ;
+@@ dbd3c9e9
+- ==la coutume== : Pařʿoh reprendra sa coupe de la main de son échanson « *selon le premier **mishpāt*** », comme avant (*Genèse* 40:13) ;
+@@ b9bd2f04
+- ==le plan== : la Demeure se dresse « *selon son **mishpāt*** », celui qui fut montré sur la montagne (*Exode* 26:30).
+@@ fc1af89a
+Dans tous les cas, c'est ==la manière dont une chose doit être faite==.
+@@ 654bd966
+## Avec la **tsədāqāh**
+@@ 417ca8f0
+La première fois que le mot paraît, il n'est pas seul. **YHWH** dit d'[[ʾAvřāhām]] qu'il commandera à ses fils de garder la voie de **YHWH**, « *pour faire **tsədāqāh** et **mishpāt*** » (*Genèse* 18:19). Le couple revient dans quarante-six versets. Un autre mot de la même famille, **tsèdèq**, l'accompagne dans trente.
+@@ 63871bbf
+Que fait chacun des deux ? Les juges, dit la *Tōřāh*, doivent rendre « *un **mishpāt** de **tsèdèq*** » (*Deutéronome* 16:18) : le premier est l'acte, le second est la mesure. Et Ésaïe en fait deux outils de maçon : « *je ferai du **mishpāt** le cordeau, et de la **tsədāqāh** le niveau* » (*Ésaïe* 28:17). ==La **tsədāqāh** est ce qui est droit ; le **mishpāt** est l'acte qui y remet les choses.== ʿĀmōs les met dans une seule image : « *que le **mishpāt** roule comme les eaux, et la **tsədāqāh** comme un torrent qui ne tarit pas* » (*Amos* 5:24).
+@@ 8bd9ad08
+## La question d'ʾAvřāhām
+@@ aadd0e57
+Six versets plus loin, le mot revient, et c'est [[ʾAvřāhām]] qui parle. **YHWH** va regarder [[Sedom|Sədom]]. L'homme s'approche : « *le **shofét** de toute la Terre ne rendra-t-il pas le **mishpāt** ?* » (*hă-shofét kol hā-ʾāřèts loʾ yaʿăsèh mishpāt* / הֲשֹׁפֵט כָּל־הָאָרֶץ לֹא יַעֲשֶׂה מִשְׁפָּט, *Genèse* 18:25).
+@@ 3fdf14d9
+==Shofét et mishpāt viennent de la même racine==, *shāfat*, juger. La phrase dit donc : celui qui juge ne jugera-t-il pas ? [[ʾAvřāhām]] ne discute pas de ce que **YHWH** est. Il demande ==ce qu'il va décider==, pour cette ville-là, où un **tsaddīq** pourrait mourir avec un **řāshāʿ**.
+@@ f909127a
+## Celui qui le dit tout haut
+@@ b0788ba2
+Quand la porte ne rend plus le **mishpāt**, quelqu'un doit le dire. C'est l'œuvre du **nāvīʾ**. Mīkhāh dit de lui-même qu'il est plein « *de force, avec la **řūaḥ** de **YHWH**, et de **mishpāt** et de **gəvūřāh**, pour annoncer à Yaʿăqov sa faute* » (*Michée* 3:8).
+@@ 1fa9cd63
+Et c'est lui qui dit ce que **YHWH** cherche, en une ligne : « *faire le **mishpāt**, aimer le **ḥèsèd**, et marcher humblement avec ton **ʾĔlohīm*** » (6:8). ==Le premier verbe est « faire ».==
+@@ 67dabcd0
+**shofét**, celui qui rend le **mishpāt**. **tsədāqāh** et **tsèdèq**, l'ordre juste. **řāshāʿ**, celui qui est de travers. **nāvīʾ**, celui qui rappelle le **mishpāt**.
+@@ d5b1761c
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 421 emplois. Le mot est avec **tsədāqāh** dans 46 versets, avec **tsèdèq** dans 30.
+@@ eae84ad9
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִשְׁפָּט : l'acte de juger, la sentence, l'ordonnance, le droit, la coutume, le plan.
+@@ e3de9a11
+- [*The Assyrian Dictionary* de Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Š, 1re partie, page 450, à l'entrée *šapāṭu* : « donner des ordres, exercer l'autorité ». C'est le verbe parent, et il dit gouverner autant que juger.
+@@ 526c31ac
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 333 emplois : *krima* 138 fois et *krisis* 131 fois, « décision » et « jugement ». L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
+@@@ fiche : mizbeaḥ
+@@ ac9e317d
+## Le premier geste en sortant de l'arche
+@@ 33c3b7bf
+[[Noaḥ]] descend sur une terre vide. Il pourrait bâtir une maison ou semer. Il ramasse de quoi faire autre chose :
+@@ d09242de
+> « *Et Noaḥ bâtit un* mizbéaḥ *pour* **YHWH** […] *et il fit monter des* **ʿolōth** *sur le* mizbéaḥ. » (Genèse 8:20)
+@@ 15431b24
+C'est le premier du récit biblique. La **bəřīth** vient juste après.
+@@ 10c613e5
+## Le lieu de l'égorgement
+@@ d9e90c9c
+On traduit par « autel », et l'on voit une table calme, avec une nappe. *Mizbéaḥ* (מִזְבֵּחַ) vient de *zāvaḥ*, ==égorger une bête pour un sacrifice==. Le mot dit « le lieu où l'on fait cela ».
+@@ 52b6e9e2
+Regarde comment cela se passe à la tente du désert. L'homme égorge la bête devant **YHWH**, à côté du *mizbéaḥ*. Les **kohănīm** jettent le sang sur ses quatre côtés. Puis ils posent les morceaux dessus, et le feu fait le reste (Lévitique 1:5-11). Il y a du sang, de la fumée, une forte odeur de graisse.
+@@ 168d0426
+## De quoi est-il fait ?
+@@ d6e5096d
+La règle donnée au [[Sinai|Sīnay]] étonne par sa simplicité : de la terre. Ou alors des pierres, mais brutes, « *car si tu as levé ton ciseau dessus, tu l'as profanée* » (Exode 20:24-25).
+@@ 130e5c2f
+La tente, qui voyage, a le sien : un coffre de bois d'acacia recouvert de bronze, avec une corne à chaque coin (Exode 27:1-2). Ces cornes ont sauvé des vies, au moins pour un temps. Quand ʾĂdoniyyāhū a peur de son frère Shəlomoh, il court les saisir (1 Rois 1:50).
+@@ ede48848
+## Est-ce qu'on y nourrit un dieu ?
+@@ 9976c55d
+La question se posait déjà. Le vocabulaire y prête : ce qui brûle est appelé « *le pain* » de **YHWH** (Lévitique 3:11), et le livre de Malʾākhī parle de l'autel comme de « *la table de* **YHWH** » (Malachie 1:7).
+@@ 135318e9
+Un psaume répond pour lui, avec un peu d'humour :
+@@ bc97b211
+> « *Si j'avais faim, je ne te le dirais pas* […] *Est-ce que je mange la chair des taureaux ? Est-ce que je bois le sang des boucs ?* » (Psaume 50:12-13)
+@@ c685ad54
+La table est dressée, et personne n'a faim. À quoi sert-elle, alors ? L'offrande s'appelle **ʿolāh**, « ce qui monte ». Et la loi de l'autel, en quelques mots, dit ce qui vient dans l'autre sens : « *je viendrai vers toi, et je te bénirai* » (Exode 20:24). Mānōaḥ l'a vu de ses yeux : la flamme monte du *mizbéaḥ* vers les **shāmayim**, et le **malʾākh** de **YHWH** monte dans la flamme (Juges 13:20). ==D'ici, quelque chose monte, et quelqu'un vient.==
+@@ 56e8f918
+**ʿolāh**, l'offrande qui monte. **kohén**, celui qui sert à l'autel. **kālīl**, ce qui brûle en entier. **bəřīth**, qui suit le premier autel.
+@@ f2a8be08
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מִזְבֵּחַ, sous זבח, « égorger pour le sacrifice » : l'autel, ses matériaux, ses cornes ; et le mot arabe parent, *maḏbaḥ*, « lieu où l'on égorge ».
+@@ c9572cf0
+- [Gesenius, Kautzsch et Cowley, *Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/85), 1910, paragraphe 85 : le *m* du début, qui sert souvent à former un nom de lieu ; l'autel est dans ses exemples.
+@@@ fiche : moʿed
+@@ b296cebb
+## Le rendez-vous dans le champ
+@@ e2fdc40b
+Deux amis se sont mis d'accord en secret. Yəhōnāthān sortira un matin tirer à l'arc, et Dāwid, caché, saura par les flèches s'il doit s'enfuir.
+@@ 8bc696ee
+> « *Et au matin, Yəhōnāthān sortit dans le champ, au* mōʿéd *de Dāwid.* » (1 Samuel 20:35)
+@@ c61a37b8
+Au rendez-vous. *Mōʿéd* (מוֹעֵד) vient d'un verbe, *yāʿad*, « fixer, convenir ». C'est ==le moment ou le lieu dont on est convenu==.
+@@ 5d508d62
+## La tente du rendez-vous
+@@ c89ab172
+Dans le désert, une tente porte ce nom : *ʾohèl mōʿéd*. C'est presque toujours là qu'on rencontre le mot, 146 fois sur 223.
+@@ 80c6e3a5
+Le texte dit lui-même pourquoi elle s'appelle ainsi, en reprenant le verbe : « *là où je vous donnerai rendez-vous, pour te parler là* » (Exode 29:42). Il ne s'agit donc pas d'abord d'une assemblée de gens. ==C'est l'endroit où **YHWH** a promis de venir.==
+@@ 73de91cc
+## Les rendez-vous de l'année
+@@ df761a0b
+« *Les* mōʿădīm *de* **YHWH**, *que vous appellerez convocations de* **qodèsh** » (Lévitique 23:2). Suit la liste : le septième jour d'abord, puis la Pèsaḥ, les pains sans levain, les jours du septième mois.
+@@ 732b2c7b
+Nous disons « fêtes ». On s'y réjouit, et l'on s'y souvient aussi, de la sortie d'Égypte par exemple (Exode 13:3). Mais le mot regarde autre chose : la date est prise, et quelqu'un attend.
+@@ ec56de57
+## Qui tient le calendrier ?
+@@ a768b8a7
+Les luminaires. Au quatrième jour, ils sont placés pour éclairer l'**ʾèřèts**, et pour servir « *de signes, et pour les* mōʿădīm, *et pour les jours et les années* » (Genèse 1:14-15). Un psaume le dit de la lune seule : « *il a fait la lune pour les* mōʿădīm » (Psaume 104:19). C'est elle, en effet, qui ouvre les mois.
+@@ 8d028842
+Et les bêtes ont les leurs.
+@@ 8f1a4a86
+> « *Même la cigogne, dans les* **shāmayim**, *connaît ses* mōʿădīm […] *et mon peuple ne connaît pas le* **mishpāt** *de* **YHWH**. » (Jérémie 8:7)
+@@ 6b6ad856
+L'oiseau migrateur est à l'heure. Le peuple a oublié la sienne.
+@@ 9c448e47
+## « Au rendez-vous, je reviendrai »
+@@ d413fb8c
+[[Sarah|Sāřāh]] a ri derrière la toile de la tente. La réponse tient en une phrase : « *Y a-t-il une chose trop étonnante pour* **YHWH** *? Au* mōʿéd, *je reviendrai vers toi, au temps de la vie, et Sāřāh aura un fils* » (Genèse 18:14). Et l'enfant naît « *au* mōʿéd *dont* **ʾĔlohīm** *lui avait parlé* » (Genèse 21:2).
+@@ 10fefb75
+*məʾořoth*, les luminaires qui marquent les temps. **qodèsh**, l'état de ce qui est mis à part. *shāvath*, cesser, le geste du septième jour. **kohén**, celui qui sert dans la tente.
+@@ 88b63fdb
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot y paraît 223 fois, dont 146 dans le nom de la tente.
+@@ b6b21250
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מוֹעֵד : « temps fixé, lieu fixé, rencontre », du verbe יעד ; la tente expliquée par Exode 25:22 et 29:42-43.
+@@ f622de96
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée מוֹעֵד : le même verbe, « fixer ».
+@@ d91d4d11
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : le grec prend plusieurs mots, *kairos*, « le moment juste », ou *heortē*, « la fête ».
+@@@ fiche : mut
+@@ f5d2b150
+*MOUTH* — une seule syllabe.
+@@ d3b3c344
+*Mūth* (מוּת) est le verbe ==mourir==. Il est très ancien, et les langues sœurs l'ont aussi : l'akkadien dit *mâtu*, l'arabe *māta*.
+@@ 64fa2843
+L'hébreu sait pourtant parler de la mort avec douceur. ʾAvřāhām « *est réuni aux siens* » (Genèse 25:8), et Dāwid « *se couche avec ses pères* » (1 Rois 2:10). Le verbe *mūth*, lui, dit la chose sans détour. En Genèse 5, il ferme les vies l'une après l'autre : *wa-yāmoth*, « ==et il mourut== ». Il revient huit fois, et il manque une seule fois, pour [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]].
+@@ ab1a26d1
+## Le verbe doublé
+@@ 717557bc
+Genèse 2:17 porte une tournure que le français n'a pas : ==*mōth tāmūth*==, mot à mot *mourir, tu mourras*. L'hébreu pose d'abord le verbe nu, à l'infinitif, puis le même verbe conjugué. La grammaire l'appelle ==infinitif absolu==. Placé devant, il renforce le verbe : la chose est certaine, surtout quand c'est une menace.
+@@ fdad23e5
+Un roi parle exactement ainsi. Shəlomoh interdit à Shimʿī de quitter Yəřūshālayim : « *le jour où tu sortiras et passeras le torrent du Qidřōn, sache-le bien,* mōth tāmūth » (1 Rois 2:37). Shimʿī sort, il revient, et le roi le fait mourir (2:46). C'est la parole de celui qui a autorité, ==et elle s'accomplit==.
+@@ 43a42074
+Les lois emploient la même tournure pour dire la peine : *mōth yūmāth*, « on le fera mourir » (Exode 21:12). La formule de Genèse 2:17, elle, est *tāmūth*, « tu mourras ». Certaines traductions écrivent « tu deviendras mortel ». Le verbe ne dit pas cela, et le texte ne dit pas non plus comment ni quand.
+@@ c0b35270
+Le serpent reprend la tournure, et il pose « non » devant : *loʾ mōth təmuthūn* (Genèse 3:4). Il répond ==avec la même force que l'interdit==.
+@@ b6799480
+## Ce que mourir veut dire ici
+@@ 87a66c4c
+Le mort ne monte pas, il ==descend==. Yaʿăqov le dit de lui-même en pleurant son fils : « *je descendrai vers mon fils, en deuil, au* **Shəʾōl** » (Genèse 37:35).
+@@ 147f3aad
+En bas, on se tait. « *Ce ne sont pas les morts qui louent Yāh, ni ceux qui descendent au silence* » (Psaumes 115:17). « *Il n'y a ni œuvre, ni calcul, ni* **daʿath**, *ni* **ḥokhmāh** *au* **Shəʾōl** » (Ecclésiaste 9:10). Le mort n'est pas décrit comme rien. ==Il n'a plus rien à faire.==
+@@ 7ce0ec6f
+Il n'a plus de place non plus. Job le dit : « *il ne reviendra plus à sa maison, et son **māqōm** ne le reconnaîtra plus* » (Job 7:10). Et l'*Ecclésiaste* : les morts n'ont plus de « *part* » à « *tout ce qui se fait sous le soleil* » (9:6). ==Mourir, dans ces versets, c'est perdre sa place et sa part.==
+@@ ff00b23f
+- ==Le texte hébreu== du codex de Leningrad : 836 emplois du verbe. L'infinitif absolu y paraît 49 fois devant une autre forme du verbe : 29 fois devant « être mis à mort », comme dans les lois, et 20 fois devant « mourir ».
+@@ f58f2d7d
+- [Gesenius, Kautzsch et Cowley, *Gesenius' Hebrew Grammar*, chapitre 113](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/113), 1910. La grammaire donne Genèse 2:17 en exemple de certitude, et relève que Genèse 3:4 nie la menace dans les mêmes mots.
+@@ def17973
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée *mūth*, pour l'akkadien et l'arabe.
+@@ 97a96277
+mut · mot · wa-yamot · tamut · temutun · mot tamut · loʾ mot temutun · met · wa-yamut · le-hamit
+@@@ fiche : nakhar
+@@ ecc821d6
+On tend un objet à quelqu'un et on lui dit : ==*hakkèř*==, « reconnais ». Cet ordre ne se lit que ==trois fois==, et les trois sont dans la Genèse. À chaque fois, quelque chose se referme.
+@@ 149a3c44
+La première, c'est [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] qui parle. Lāvān le poursuit et réclame ses dieux volés. Yaʿăqov répond que celui chez qui on les trouvera ne vivra pas, puis il dit : « *reconnais ce qui est à toi chez moi, et prends-le* » (Genèse 31:32). Il ignore que Řāḥél les a pris. Elle est assise dessus.
+@@ 8755840a
+La deuxième, c'est à lui qu'on le dit. Les frères de Yōséf ont trempé la tunique dans le sang d'un bouc. Ils la font porter à leur père : « *reconnais donc si c'est la tunique de ton fils, ou non* » (Genèse 37:32). ==Il la reconnaît==, et il déchire ses vêtements.
+@@ b70459a9
+La troisième, c'est Yəhūdāh, l'un de ces frères. On lui annonce que sa belle-fille est enceinte, et il ordonne qu'on la brûle. Elle lui fait porter un sceau, un cordon et un bâton : « *reconnais donc à qui ils sont* » (Genèse 38:25). Ce sont les siens. ==Il les reconnaît==, et il dit : « *elle est plus juste que moi* ».
+@@ e62b9ad8
+## Ce que le mot fait vraiment
+@@ bffc4121
+Yōséf, devenu puissant en [[Mitsřayim]], voit arriver ses frères. Lis le verset : le mot y est ==deux fois==, et dans les deux sens (Genèse 42:7).
+@@ dd55d9df
+> וַיַּרְא יוֹסֵף אֶת אֶחָיו וַיַּכִּרֵם וַיִּתְנַכֵּר אֲלֵיהֶם
+@@ 9e38b9bd
+*Wa-yakkiřém* : ==il les reconnut==. *Wa-yithnakkéř* : ==il fit l'étranger avec eux==. Les mêmes trois lettres, נ־כ־ר, dans deux directions.
+@@ 847de8b7
+Ces lettres donnent aussi le nom de ==l'étranger==. Le texte hébreu écrit *nokhřī* 45 fois et *nékhāř* 36 fois. Řūth s'en sert devant Boʿaz : « *pourquoi me* reconnaître, *moi, une* étrangère *?* » (Ruth 2:10). En hébreu, les deux mots se répondent : *lə-hakkīřénī*, *nokhřiyyāh*.
+@@ 6e8fea29
+Est-ce un seul verbe, ou deux qui se ressemblent ? Les dictionnaires les séparent volontiers : d'un côté reconnaître, de l'autre traiter en étranger. ==Le récit, lui, les met côte à côte== et joue de leur ressemblance.
+@@ c78aef30
+## Reconnaître n'est pas comprendre
+@@ 898c79bd
+« *Yōséf reconnut ses frères, et eux ne le reconnurent pas* » (Genèse 42:8). Ils ont pourtant devant eux un visage, une voix, un homme de leur sang. Rien ne leur est caché. Ils ne trouvent pas en eux ce qui répondrait à ce visage.
+@@ 3bed9547
+C'est ici que **nākhař** se sépare de la **bīnāh**.
+@@ 93adfc7f
+- Comprendre : on distingue une chose d'une autre.
+@@ d8c574f1
+- **nākhař** : on dit « c'est lui, c'est cela ».
+@@ 8556e61a
+==On ne reconnaît que ce qu'on portait déjà.== Yaʿăqov connaît la tunique, Yəhūdāh connaît son sceau. L'objet n'apprend rien à personne ; il oblige à dire ce qu'on savait.
+@@ 12e7e185
+Le verbe va parfois plus loin que les yeux. On y reconnaît un fils premier-né devant tous (Deutéronome 21:17), et un juge ne doit pas « reconnaître les visages », c'est-à-dire favoriser quelqu'un (Deutéronome 1:17).
+@@ ce3ffca2
+La **bīnāh**, qui cartographie du dehors et ne peut pas faire ce que celui-ci fait. La **daʿath**, qui est ce qu'on porte au-dedans et dont **nākhař** est la sortie. Yōséf, Yəhūdāh et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], les trois hommes de ces scènes.
+@@ 227bb8ff
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Les 49 emplois du verbe y sont comptés un par un, avec les trois *hakkèř* de la Genèse.
+@@ d0d8ff01
+- ==Ben-Yehuda==, *Thesaurus* de la langue hébraïque, aux deux entrées נָכַר. Il range *hikkīř*, reconnaître, d'un côté, et *hithnakkéř*, se montrer étranger, de l'autre.
+@@ fb835d9c
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées נכר et נָכְרִי. Ils séparent aussi deux verbes.
+@@ 0e898e87
+nakhar · hikkir · hakker · hakker naʾ · wa-yakkirem · wa-yitnakker · nokhri · nekhar
+@@ 7eb5d642
+==Deux numéros pour un mot==, et la lettre augmentée compte : le témoin écrit `5234 a` quarante-deux fois et `5234 b` sept fois, jamais `5234` nu. Une fiche qui déclarerait le numéro sans lettre ==ne joindrait rien==.
+@@@ fiche : natan
+@@ 5845ae7c
+## Donner, poser, établir
+@@ 44b22f12
+C'est l'un des verbes les plus courants de l'hébreu : plus de deux mille emplois. *Nāthan* (נָתַן) veut dire ==donner==. On donne du pain, un salaire, une fille en mariage. Mais il va plus loin que notre « donner », et il faut deux autres verbes français pour le suivre : ==poser== et ==établir==.
+@@ bfca0322
+## Poser
+@@ 8c8e7794
+Au quatrième jour, **ʾĔlohīm** fait les luminaires, « *et il les ==posa== dans le* řāqīaʿ *des **shāmayim*** » (*wa-yittén ʾothām* / וַיִּתֵּן אֹתָם, *Genèse* 1:17). Il ne les donne à personne. ==Il les met à leur place==, pour qu'ils éclairent.
+@@ c2e95655
+Douze versets plus loin, le même verbe sert pour la nourriture : « *voici, je vous ==donne== toute herbe qui porte semence… elle sera votre nourriture* » (1:29). Cette fois, quelqu'un reçoit. Mais écoute les deux ensemble. Chaque chose est mise ==là où elle doit être, et pour ce qu'elle doit faire== : la lumière au ciel, le grain dans la main.
+@@ a18f6e2b
+## Établir
+@@ b1f77f35
+Avec ce verbe, on fait aussi de quelqu'un ce qu'il n'était pas.
+@@ 54c37bf6
+- À [[ʾAvřāhām]] : « *je t'ai ==établi== père d'une multitude de **gōyim*** » (*Genèse* 17:5).
+@@ 8171cc9a
+- À [[Mosheh|Moshèh]] : « *vois, je t'ai ==établi== **ʾĕlohīm** pour Pařʿoh* » (*Exode* 7:1).
+@@ 425c8504
+- À Yiřməyāhū : « *je t'ai ==établi== **nāvīʾ** pour les **gōyim*** » (*Jérémie* 1:5).
+@@ b153eb54
+L'homme est le même, et ==sa place a changé==.
+@@ 63004503
+## Une excuse en deux « donner »
+@@ 28f05059
+Après le fruit, **YHWH** **ʾĔlohīm** interroge l'**ʾĀdām**. Il répond : « *la **ʾishshāh** que tu as ==donnée== avec moi, c'est elle qui m'a ==donné== de l'arbre, et j'ai mangé* » (*Genèse* 3:12).
+@@ 21c30223
+==Le verbe revient deux fois dans la phrase==, et ce n'est pas le même donneur. Tu me l'as donnée ; elle m'a donné. La faute remonte de main en main, et la première main est celle de **YHWH**. L'**ʾĀdām** ne parle de lui-même qu'au dernier mot : *wā-ʾokhél*, « *et j'ai mangé* ».
+@@ c297847b
+## La terre et la **bəřīth**
+@@ fb0c3c48
+À [[ʾAvřām]], arrivé dans un pays déjà habité, **YHWH** dit : « *à ta semence, je ==donnerai== cette terre-ci* » (*Genèse* 12:7). La phrase reviendra tout au long de la Torah.
+@@ cdaa3ae7
+Et la **bəřīth** elle-même se « donne ». D'ordinaire, l'hébreu dit qu'on la *coupe*. Mais **YHWH** dit : « *je ==donnerai== ma **bəřīth** entre moi et toi* » (17:2). Et après les eaux : « *mon arc, je l'ai ==posé== dans la nuée* » (9:13), le même verbe que pour les luminaires. ==L'arc est posé là-haut, à sa place, et il a un emploi== : il sert de signe.
+@@ 6688935c
+## Des noms qui remercient
+@@ c35172bf
+Beaucoup de noms gardent ce verbe. Nāthān, le **nāvīʾ** de Dāwid, veut dire « il a donné ». Yəhōnāthān, « **YHWH** a donné ». ==Un enfant qu'on nomme ainsi est un merci.==
+@@ c07959e6
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 2 011 emplois, dont 150 dans la *Genèse*.
+@@ af02d39a
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נָתַן. Ils rangent ses sens en trois groupes : donner ; poser, mettre ; faire de quelqu'un quelque chose.
+@@ 15a44f98
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA, sur 1 714 emplois : *didōmi*, « donner », 1 380 fois, et *tithēmi*, « poser », 68 fois. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
+@@ 4d7307f0
+natan · natatti · natattah · wa-yitten · we-ʾettnah · nāthattī · wə-ʾèttənāh
+@@@ fiche : naviʾ
+@@ f42b9131
+Un homme se tient à la porte d'une ville et annonce ce qui va arriver. C'est l'image que nous avons du prophète, et elle est incomplète.
+@@ e1409ffb
+Regarde ce que font les **nəvīʾīm**, page après page. Ils regardent ==ce qui est==. ʿĀmōs voit les marchands qui faussent leurs balances (Amos 8:5). Yiřməyāhū voit un roi bâtir son palais avec un travail qu'il ne paie pas (Jérémie 22:13). Yəshaʿyāhū voit la veuve dépouillée, pendant que le culte suit son cours sans une faute (Ésaïe 1:13-17 et 10:2).
+@@ 5f6a2ed8
+Puis ils prononcent le **mishpāt** sur ce qu'ils voient : ils disent où la **bəřīth** est tenue, et où elle est trahie.
+@@ 6247a889
+## Et l'avenir ?
+@@ c57f8322
+Ils l'annoncent aussi, et souvent. Mais il vient ==comme une conséquence==. **YHWH** le dit à Yiřməyāhū : s'il a parlé de détruire un **gōy** et que ce **gōy** revient de son mal, alors il revient, lui aussi, sur ce qu'il avait dit (Jérémie 18:7-8). C'est ce qui arrive à Nīnəwéh (Jonas 3:10).
+@@ 9918aa04
+Le ==nāvīʾ== (*nāvīʾ* / נָבִיא) dit donc où mène le chemin sur lequel on marche. Il le dit ==pour qu'on en change==.
+@@ c0b2af72
+## Il porte la parole d'un autre
+@@ 5b00f20c
+Une scène montre l'office mieux qu'une définition. [[Mosheh|Moshèh]] doit parler à [[Parʿoh|Pařʿoh]], et il dit que ses lèvres ne savent pas s'ouvrir (Exode 6:30). **YHWH** lui répond : « *je t'ai établi* **ʾĕlohīm** *pour Pařʿoh, et ʾAhăřon ton frère sera ton* **nāvīʾ** » (Exode 7:1). L'un reçoit et ne parle pas. L'autre parle, et rien n'est de lui.
+@@ 95514660
+C'est la place du ==nāvīʾ== devant **YHWH** : « *je mettrai mes paroles dans sa bouche* » (Deutéronome 18:18). Il n'est pas l'auteur de ce qu'il dit. Et il ne s'est pas choisi. ʿĀmōs gardait ses bêtes : « **YHWH** *m'a pris de derrière le troupeau* » (Amos 7:15).
+@@ efecb249
+Des femmes tiennent aussi cet office : Miřyām (Exode 15:20), Dəvōřāh (Juges 4:4), Ḥuldāh (2 Rois 22:14). On dit alors *nəvīʾāh*.
+@@ 0f10f3af
+Il est de la même famille que l'akkadien *nabû*, ==appeler==, qui se dit aussi d'un homme qu'on nomme à une charge. Le roi Ḥammurapi se présente ainsi : « *l'appelé d'Anu* ».
+@@ 3a2ff8c0
+Mais les savants ne s'accordent pas sur le sens du mot. Est-ce ==celui qu'on appelle==, ou ==celui qui appelle==, qui proclame ? La forme du mot va plutôt vers le premier sens. On ne peut pas trancher, et les deux disent vrai de lui.
+@@ dc244419
+## Tous ne sont pas vrais
+@@ 4f9cda67
+Le titre ne garantit rien. Baʿal a ses **nəvīʾīm**, quatre cent cinquante contre un seul (1 Rois 18:22). Et Mīkhāh en connaît qui parlent pour de l'argent (Michée 3:11). Le mot nomme ==l'office== ; c'est la parole qui montre si l'homme le tient.
+@@ 2cef0431
+## Un seul office
+@@ e4a0f78d
+Qu'est-ce qui fait un **nāvīʾ** ? Il est ==envoyé==. « *Va, je t'envoie vers Pařʿoh* » (Exode 3:10). « *Partout où je t'enverrai, tu iras* » (Jérémie 1:7). Et voici le reproche fait aux faux : « *je n'ai pas envoyé les* **nəvīʾīm**, *et eux, ils ont couru* » (Jérémie 23:21).
+@@ 442fdc8b
+C'est pourquoi l'ONT tient le **nāvīʾ** pour la même réalité que le **shālīaḥ**, l'envoyé : le mot vient de ce verbe. Rashi disait déjà que les **nəvīʾīm** sont appelés **malʾākhīm**, un autre mot pour les envoyés.
+@@ 520b22af
+La lettre aux Éphésiens, écrite en grec, distribue les offices : les uns envoyés, d'autres prophètes, annonceurs, bergers, enseignants (Éphésiens 4:11). Mais regarde [[Mosheh|Moshèh]]. Il garde un troupeau (Exode 3:1), il est envoyé (3:10), il enseigne (Deutéronome 4:5), et on l'appelle **nāvīʾ** (34:10). ==Tout tient dans un seul homme.==
+@@ 4407cd71
+C'est aussi pourquoi elle appelle *Gəvūřōth ha-Nəvīʾīm* le livre qu'on nomme d'ordinaire « Actes des apôtres ». Les **gəvūřōth** sont celles de **YHWH**, accomplies ==à travers== ses envoyés.
+@@ c6028878
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Le mot y paraît 316 fois, dont 95 chez Yiřməyāhū ; *nəvīʾāh*, 6 fois.
+@@ e5254843
+- [T. Jonathan Stökl, « נָבִיא/נְבִיאָה »](https://sahd-online.com/words/nabi2/), *Semantics of Ancient Hebrew Database*, 2010, revu en 2024. Il expose le débat entre « celui qui appelle » (Fleming) et « celui qu'on appelle » (Huehnergard). Il ajoute que le mot n'a pas gardé un sens unique d'un livre à l'autre.
+@@ e6b51cb0
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נָבִיא. Ils traduisent d'abord par ==porte-parole==.
+@@ 9137467d
+- [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume N/1, pages 31 et 32, aux entrées *nabû* : appeler, nommer à une charge, proclamer. L'inscription de Ḥammurapi y est citée.
+@@ 72d52eae
+- [Rashi, *Commentaire des Nombres*, 20:16](https://www.sefaria.org/Rashi_on_Numbers.20.16), onzième siècle, pour les **nəvīʾīm** appelés **malʾākhīm**. Il le tire de ce verset et de 2 Chroniques 36:16.
+@@ 02ffb3a0
+naviʾ · neviʾim · Neviʾim · nəvīʾīm
+@@@ fiche : naʾ
+@@ c83c845e
+*NA* — une seule syllabe.
+@@ f0c80a91
+## Un petit mot qu'on ne traduit pas bien
+@@ 3f8fcaa0
+*Nāʾ* n'a que deux lettres, et il revient quatre cent trois fois. Il se pose toujours ==juste après== un autre mot, le plus souvent un verbe : *lèkh nāʾ*, va donc ; *řəʾéh nāʾ*, regarde donc.
+@@ 33b0c927
+Les traductions disent « je te prie », ou rien du tout. « Je te prie » est souvent juste. [[ʾAvřām]] dit à [[Lōt]] : « *qu'il n'y ait pas, je te prie, de querelle entre moi et toi* » (*ʾal nāʾ thəhī məřīvāh* / אַל־נָא תְהִי מְרִיבָה, *Genèse* 13:8). Un maître du Talmud le dit même en règle : « *nāʾ n'est qu'un mot de demande* ». Mais certains versets ne se laissent pas prier.
+@@ fbb1f9e6
+## Quand il n'y a personne à prier
+@@ b5de1847
+**YHWH** parle de [[Sedom|Sədom]], dont le cri est monté jusqu'à lui : « *que je descende donc, et que je voie* » (*ʾéřədāh nāʾ wə-ʾèřʾèh* / אֵרֲדָה־נָּא וְאֶרְאֶה, *Genèse* 18:21). ==Il ne demande la permission de personne.== Il parle de ce qu'il va faire, lui.
+@@ 0fd4a28e
+[[Mosheh|Moshèh]] est seul au désert, devant un buisson qui brûle sans se consumer. Il se dit : « *que je me détourne donc, et que je voie cette grande vision* » (*ʾāsuřāh nāʾ wə-ʾèřʾèh* / אָסֻרָה־נָּא וְאֶרְאֶה, *Exode* 3:3). C'est la même tournure, presque les mêmes mots. ==Ni l'un ni l'autre ne prie quelqu'un== : chacun se décide.
+@@ 6f2633dc
+Les grammaires disent que *nāʾ* ==donne du poids== à ce qu'on vient de dire : une demande, un avertissement, une supplication, une résolution. Il ne change pas le contenu de la phrase. Il fait entendre ==que celui qui parle y tient==, ici et maintenant.
+@@ 280168ae
+C'est pourquoi il suit presque toujours une volonté : un ordre, un souhait, un « que je fasse ». Pour défendre, l'hébreu a deux négations. *Nāʾ* va avec *ʾal*, « que cela n'arrive pas » ; ==il ne suit jamais *loʾ*==, qui dit simplement que cela n'est pas. On presse une demande ; on ne presse pas un fait.
+@@ aadedbd8
+## ʾAvřāhām devant YHWH
+@@ a4082c43
+C'est là qu'on l'entend le mieux. [[ʾAvřāhām]] plaide pour la ville, et le nombre descend : cinquante, quarante-cinq, quarante, trente, vingt, dix. Aux premières marches, il parle simplement. ==Quand le nombre devient petit, le petit mot arrive==, et il ne le lâche plus :
+@@ 07198fa4
+- à trente : « *que **ʾĂdonāy**, je te prie, ne s'enflamme pas, et que je parle* » (*ʾal nāʾ yiḥař* / אַל־נָא יִחַר, *Genèse* 18:30) ;
+@@ 25141b72
+- à vingt : « *voici donc, j'ai osé parler à **ʾĂdonāy*** » (*hinnéh nāʾ hōʾaltī* / הִנֵּה־נָא הוֹאַלְתִּי, 18:31) ;
+@@ 11188e54
+- à dix : « *que **ʾĂdonāy**, je te prie, ne s'enflamme pas* », encore une fois (18:32).
+@@ dfdfd398
+Il l'avait déjà dit une fois, au moment de se nommer lui-même « *poussière et cendre* » (18:27). Sans ces *nāʾ*, on lirait un marchandage. Avec eux, on entend ==un homme qui sait à qui il parle, et qui continue==.
+@@ b8795cc0
+## Deux compagnons
+@@ 5c814ef0
+==*Hinnéh nāʾ*==, « voici donc » : on montre, et l'on tient à être suivi. [[Sarai|Sāřay]] dit à [[ʾAvřām]] : « *voici donc, **YHWH** m'a retenue d'enfanter ; va donc vers ma **shifḥāh*** » (*Genèse* 16:2). Deux *nāʾ* dans un seul verset : l'un pour montrer, l'autre pour demander.
+@@ 60e64094
+==*ʾAl nāʾ*==, « que cela n'arrive pas, je te prie ». [[Lōt]] le dit à la foule qui assiège sa porte (19:7). Et au verset suivant, il emploie deux fois le petit mot pour offrir ses propres filles : « *voici donc, j'ai deux filles… que je les fasse donc sortir vers vous* » (*ʾōtsīʾāh nāʾ ʾèthhèn ʾălékhèm* / אוֹצִיאָה־נָּא אֶתְהֶן אֲלֵיכֶם, 19:8). La politesse du mot est toujours là. ==Elle ne rend pas la phrase meilleure.==
+@@ 00dfdb45
+## Le cri le plus court
+@@ 76f90f59
+La peau de Miřyām est devenue blanche comme la neige. Son frère crie vers **YHWH**, cinq mots seulement, et deux sont *nāʾ* : « ==*ʾÉl nāʾ řəfāʾ nāʾ lāh*== » (אֵל נָא רְפָא נָא לָהּ, *Nombres* 12:13). « **ʾÉl**, *de grâce, guéris-la, de grâce.* »
+@@ e0d049b0
+## Une nuance d'écriture
+@@ b90973d9
+Tu verras tantôt *nāʾ*, tantôt *nnāʾ*, avec un point dans le noun : נָּא. La lettre se redouble quand le mot d'avant s'y prête. ==Le sens ne change pas.==
+@@ 6ea89ba1
+*hinnéh*, son compagnon fréquent. *loʾ*, la négation qui ne le reçoit jamais.
+@@ 78f968e5
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 403 emplois, et pas une fois juste après *loʾ*.
+@@ 79657f34
+- [Gesenius, Kautzsch et Cowley, *Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/105._Interjections), 1910, paragraphe 105 b : *nāʾ* « sert à appuyer une demande, un avertissement ou une supplication ». Le [paragraphe 108 b](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/108._Use_of_the_Cohortative) range *Genèse* 18:21 et *Exode* 3:3 parmi les paroles qu'on se dit à soi-même.
+@@ 1497f277
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נָא : une particule de demande ou d'exhortation.
+@@ 1b5b095d
+- [Talmud de Babylone, *Berakhot* 9a](https://www.sefaria.org/Berakhot.9a), pour la phrase « *nāʾ n'est qu'un mot de demande* ».
+@@ 2269c7be
+naʾ · nnaʾ · hinneh naʾ · ʾal naʾ · ʾim naʾ · ʾeradah naʾ · saʾ naʾ · boʾ naʾ ·
+@@ e024ce9a
+ʾimri naʾ · habbet naʾ · yuqqaḥ naʾ · suru naʾ · ʾotsiʾah naʾ · hippared naʾ ·
+@@ 7c433964
+ʾimmaletah naʾ · ʾéřədāh-nāʾ
+@@@ fiche : naḥam
+@@ 53696f65
+## Se retourner au-dedans
+@@ 813cc451
+Yitsḥāq a perdu sa mère. On lui amène Řivqāh, il la prend, il l'aime, « *et Yitsḥāq se **nāḥam**a après sa mère* » (*Genèse* 24:67). Le deuil ne s'efface pas. Mais quelque chose bouge en lui, et la vie repart.
+@@ 8d44d74c
+*Nāḥam* (נָחַם) dit ce mouvement : ==au-dedans de quelqu'un, quelque chose change de côté==. De la peine vers l'apaisement, et l'on traduit « consoler ». D'un projet vers un autre, et l'on traduit « regretter » ou « revenir sur ». Le français a besoin de plusieurs verbes. L'hébreu n'en a qu'un.
+@@ 9bdc7da2
+## Consoler quelqu'un
+@@ 6bb7c57a
+Quand on le fait à un autre, le verbe veut toujours dire consoler. Les frères de Yōséf tremblent devant lui après la mort de leur père. Il leur promet de les nourrir, « *et il les **nāḥam**a, et il parla sur leur cœur* » (*Genèse* 50:21).
+@@ 0b5c6382
+Mais on ne console pas quelqu'un de force. Devant la tunique tachée de sang, tous les fils et toutes les filles de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se lèvent pour le **nāḥam**er, « *et il refusa de se laisser **nāḥam**er* » (37:35). ==Le mouvement ne se fait pas.==
+@@ 3c139058
+## Le nom de Noaḥ, et son contraire
+@@ 7ce2d901
+Quand [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] nomme son fils [[Noaḥ]], il espère : « *celui-ci nous **nāḥam**era de notre ouvrage et de la peine de nos mains, venue de l'**ʾădāmāh** que **YHWH** a frappée* » (*Genèse* 5:29).
+@@ 6de383c3
+Neuf versets plus loin, avant les eaux, le texte dit de **YHWH** : « *et **YHWH** se **nāḥam**a d'avoir fait l'**ʾĀdām** sur l'**ʾèřèts**, et il fut en peine jusque dans son **Lév*** » (6:6).
+@@ a94cb744
+Lis les deux phrases l'une après l'autre. ==Les trois mêmes racines y reviennent, dans le même ordre== :
+@@ e6eb22cb
+- *nāḥam* : *yənaḥăménū*, puis *wa-yinnāḥèm* ;
+@@ e72169e1
+- *ʿāsāh*, faire : *maʿăsénū*, notre ouvrage, puis *ʿāsāh*, il a fait ;
+@@ 2c00644b
+- *ʿātsav*, peiner : *ʿitstsəvōn*, la peine, puis *wa-yithʿatstsév*, il fut en peine.
+@@ 42c0d86f
+Un homme attendait d'être relevé de sa peine. ==La peine est maintenant chez **YHWH**.== Deux versets plus loin, le texte revient au fils : « *mais [[Noaḥ]] trouva faveur* » (6:8).
+@@ 4cc5fa39
+## YHWH peut-il se **nāḥam**er ?
+@@ 388f87b6
+Les traductions écrivent ici « se repentit », et le lecteur s'étonne. Le mot français parle de faute. L'hébreu parle d'==un mouvement==, et le texte le dit de **YHWH** sans l'adoucir.
+@@ 7566f828
+Un seul chapitre pose la question en face. **YHWH** dit : « *je me **nāḥam**e d'avoir fait régner Shāʾūl* » (*1 Samuel* 15:11). Shəmūʾél déclare alors au roi : la Gloire de Yisřāʾél « *ne se **nāḥam**e pas, car il n'est pas un **ʾādām** pour se **nāḥam**er* » (15:29). Et le chapitre finit : « *et **YHWH** se **nāḥam**a d'avoir fait régner Shāʾūl* » (15:35). ==Le texte pose les deux, et ne tranche pas.==
+@@ c8be227f
+D'autres récits montrent à quoi le mot sert. À Nīnəwéh, les gens reviennent de leur mauvaise voie, « *et l'**ʾĔlohīm** se **nāḥam**a du **řaʿ** qu'il avait dit qu'il leur ferait, et il ne le fit pas* » (*Jonas* 3:10). ==Quand ils se tournent, il se tourne.==
+@@ 6b0df839
+## Naḥămū, naḥămū
+@@ 4af885f8
+Des siècles après [[Noaḥ]], une parole s'ouvre sur ce verbe, deux fois : « ==*naḥămū, naḥămū ʿammī*== », « *consolez, consolez mon peuple, dit votre **ʾĔlohīm*** » (*Ésaïe* 40:1). C'est un ordre, et il est donné à plusieurs.
+@@ efbbd860
+Le peuple est en exil. On ne lui demande pas d'être moins triste. ==On lui annonce que sa situation se retourne== : la suite dit que son service est accompli et que la route du retour va s'aplanir.
+@@ c90b2aae
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 108 emplois.
+@@ d2563118
+- [Benjamin M. Bogerd, « נחם – to comfort, to change one's action, feeling or mind »](https://sahd-online.com/words/n-ch-m/), *Semantics of Ancient Hebrew Database*, 2025, article en cours. Il montre que la forme piel veut toujours dire « consoler », et que la forme niphal dit un changement d'action, de sentiment ou de pensée.
+@@ f62f1cfc
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נחם. Ils citent un verbe arabe voisin, qui dit le souffle court d'un cheval : le mot hébreu est peut-être parti d'un soupir.
+@@ afa7ab15
+- ==La Septante== n'écrit pas « se repentit » en *Genèse* 6:6, mais un verbe qui veut dire « prendre à cœur ». L'article de Bogerd le relève : la phrase gênait déjà les traducteurs grecs.
+@@@ fiche : nefesh
+@@ fd3e03fc
+## Ce qui a soif
+@@ 41d2fcfa
+« *De l'eau fraîche sur une **nèfèsh** épuisée, et une bonne nouvelle d'un pays lointain* » (*Proverbes* 25:25). Tu as marché toute la journée, tu bois, et quelque chose en toi revient. C'est la **nèfèsh** (*nèfèsh* / נֶפֶשׁ).
+@@ b4754b5c
+Le mot touche même le corps. Un homme se noie et crie : « *les eaux sont venues jusqu'à la **nèfèsh*** » (*Psaumes* 69:2 (69:1)). Elles lui arrivent ==à la gorge==. Le **Sheʾōl**, lui, « *a élargi sa **nèfèsh**, et ouvert sa bouche sans mesure* » (*Ésaïe* 5:14) : un gosier qui avale. En akkadien, la langue de Babylone, *napištu* est le mot frère, et il veut dire « vie » et aussi « gorge ».
+@@ a4d9400d
+La gorge est l'endroit où passent l'air, l'eau et le pain. De là, on comprend le reste : ce qui respire, ce qui a faim, ce qui désire. ==La vie, sous sa forme qui a besoin.==
+@@ bf12f320
+## Un vivant, tout entier
+@@ 2ad0f402
+Quand **YHWH** **ʾĔlohīm** souffle dans les narines de l'**ʾĀdām**, le texte ne dit pas qu'il *reçoit* une **nèfèsh**. Il dit qu'il en devient une : « *et l'**ʾĀdām** devint une **nèfèsh** vivante* » (*wa-yəhī hā-ʾādām lə-nèfèsh ḥayyāh* / וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה, *Genèse* 2:7).
+@@ 9ffb8920
+==Et il n'est pas le premier.== Les vivants des eaux, puis les bêtes de la Terre, sont déjà des **nèfèsh** vivantes au chapitre d'avant, dans les mêmes mots (1:20, 21, 24, 30). Ce qui distingue l'**ʾādām** est ailleurs : lui seul est fait dans le *tsèlèm* d'**ʾĔlohīm** (1:27).
+@@ 0740921a
+Voilà pourquoi l'hébreu compte les gens en **nèfèsh**. [[ʾAvřām]] part de [[Ḥaran|Ḥārān]] avec « *la **nèfèsh** qu'ils avaient faite* », les gens de sa maison (12:5). Et la **nèfèsh** de quelqu'un, c'est souvent simplement lui : « *que ma **nèfèsh** te bénisse* », dit Yitsḥāq (27:4), c'est-à-dire « moi, avec tout ce que je suis ».
+@@ 29f564ee
+## Dans le sang
+@@ 57268777
+Si la **nèfèsh** est la vie concrète, où est-elle ? La Torah répond : « *la **nèfèsh** de la chair est dans le sang* » (*Lévitique* 17:11). Elle l'avait déjà dit à [[Noaḥ]], en lui donnant la viande : « *mais la chair avec sa **nèfèsh**, son sang, vous ne la mangerez pas* » (*Genèse* 9:4).
+@@ 2a086497
+L'interdit devient clair. ==On peut manger la chair d'une bête ; on ne mange pas sa vie.== Le sang va sur l'autel, ou sur la terre.
+@@ f78128eb
+## Faut-il dire « âme » ?
+@@ a97eb50e
+Le mot français trompe. Il fait penser à une part sans corps, opposée au corps, et la **nèfèsh** a soif, faim, sommeil. Le texte parle même d'une « *nèfèsh morte* » pour un cadavre dont il ne faut pas s'approcher (*Nombres* 6:6).
+@@ e3205ffb
+Mais n'en fais pas non plus un simple mot pour le corps. Quand Řāḥél meurt en couches, « *sa **nèfèsh** sortait* » (*Genèse* 35:18). Et ʾÉliyyāhū, couché sur un enfant mort, crie : « *que la **nèfèsh** de cet enfant revienne au-dedans de lui* » (*1 Rois* 17:21). Beaucoup de savants comprennent là « la vie ». D'autres pensent que les anciens Hébreux, comme leurs voisins, imaginaient ==une **nèfèsh** capable de s'en aller==. La question reste ouverte.
+@@ b0ebe187
+## De toute ta **nèfèsh**
+@@ 6dd34b40
+« *Tu aimeras **YHWH** ton **ʾĔlohīm** de tout ton **lév**, de toute ta **nèfèsh** et de toute ta force* » (*Deutéronome* 6:5). Relis-le avec la gorge et la soif. Un chant le dit exactement ainsi : « *ma **nèfèsh** a soif de toi, dans une terre sèche, épuisée, sans eau* » (*Psaumes* 63:2 (63:1)).
+@@ d82d80e2
+Ce n'est pas un élan de la part la plus haute de soi. ==C'est tout ce qui, en toi, a besoin pour vivre.==
+@@ 4eae77ee
+**nəshāmāh**, le souffle reçu dans les narines. **řūaḥ**, le vent et le souffle. *tsèlèm*, ce qui distingue l'**ʾādām**. **bāsāř**, la chair.
+@@ f7c36ad3
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : 754 emplois, dont 144 dans les *Psaumes*.
+@@ dc00e60d
+- [*The Assyrian Dictionary* de Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume N, 1re partie, pages 296 à 303, à l'entrée *napištu* : la vie, une personne, le souffle, la gorge.
+@@ 4d52f09b
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נֶפֶשׁ : l'être vivant, la vie, la personne, le désir.
+@@ 7a8495d0
+- [Richard C. Steiner, *Disembodied Souls: The* Nefesh *in Israel and Kindred Spirits in the Ancient Near East*](https://repositorio.uca.edu.ar/bitstream/123456789/8010/1/disembodied-souls-nefesh.pdf), 2015, pages 69 et 124-125. Il défend l'idée d'une **nèfèsh** qui peut quitter le corps, contre l'avis de la plupart des savants, qu'il rapporte.
+@@ bb79eb52
+- ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *psukhē*, 644 fois sur 669. L'alignement est automatique : il vaut pour l'ensemble, pas pour un verset seul.
+@@ 6e81e5ba
+nefesh · ha-nefesh · nafshi · nafshekha · nafsho · ve-nafsho · nefesh ḥayyah · nefesh ha-ḥayyah · himmalet ʿal-nafshekha · we-nikhretah ha-nefesh ha-hiʾ me-ʿammeha
+@@@ fiche : nefilim
+@@ d9298656
+Il y a, dans un village, une place pour chacun. Le forgeron a la sienne, le berger la sienne, l'ancien assis à la porte la sienne. Un homme arrive, sans métier ni parenté. On ne sait ni quoi lui demander, ni où l'asseoir.
+@@ 3cd66e31
+Élargis cela à la taille du monde. En haut, un domaine avec ses habitants ; en bas, un autre ; entre les deux, une frontière. Tout le premier chapitre de la *Genèse* n'a fait que cela : séparer, donner à chacun son lieu.
+@@ 2ac79323
+Quatre versets, juste avant le **mabbūl**, racontent cette frontière franchie. Des fils d'**ʾĔlohīm** prennent des filles humaines et en ont des enfants. Et le texte dit : « *les ==**nəfīlīm**== étaient sur l'**ʾèřèts** en ces jours-là, et aussi après* » (*Genèse* 6:4). ==Il ne dit pas clairement s'ils sont ces enfants, ou s'ils étaient déjà là.== Puis il passe à autre chose.
+@@ 44110789
+## Tomber
+@@ cbb40e94
+Le mot (*nəfīlīm* / נְפִילִים) ressemble au verbe *nāfal*, tomber. On en tire plusieurs lectures : ==ceux qui sont tombés== de leur domaine ; ==ceux qui font tomber== les autres ; ==ceux qui sont nés d'une chute==.
+@@ 8f5d08c5
+Rien n'est sûr. Les dictionnaires disent l'origine douteuse, et citent aussi un mot araméen, *nəfīlāʾ*, qui est le nom d'une constellation, Orion. L'ONT garde le mot hébreu pour ne pas choisir à ta place.
+@@ 9e98bb8b
+## Pourquoi on les a crus géants
+@@ 0ce3713e
+Le mot ne dit pas la taille. Mais le corpus, lui, en parle, et il faut le lire.
+@@ 304cec35
+Des siècles plus tard, douze hommes reviennent d'explorer le pays de [[Kenaʿan|Kənaʿan]]. Dix d'entre eux ont peur. Ils disent n'avoir vu là-bas que des hommes de haute taille, et ils ajoutent : « *nous y avons vu les ==**nəfīlīm**==, des fils de ʿĂnāq ; nous étions à nos yeux comme des sauterelles, et nous l'étions à leurs yeux* » (*Nombres* 13:33).
+@@ 1a41091d
+==Voilà où l'on a pu voir des géants.== Les traducteurs grecs ont écrit *gigantes*, et l'image n'est plus repartie. Remarque seulement qui parle : des hommes effrayés, dont le récit appelle le rapport une calomnie du pays (*Nombres* 13:32).
+@@ 588a1c6c
+## Le renom et la démesure
+@@ 1875e503
+Le verset de la *Genèse* finit par les **gibbořīm**, les puissants, « *ceux d'autrefois, les hommes du* **shém** », ceux dont on répète le nom. Là encore, l'hébreu laisse ouvert si ces puissants sont les ==**nəfīlīm**== eux-mêmes ou les enfants nés de l'union.
+@@ 7737e035
+Un livre araméen retrouvé à Qumrân, le *Sefar Gibbaraya*, a pris la remarque au sérieux. Parmi les **gibbarayaʾ** qui attendent le jugement, il place ==Gilgamesh==, le héros que Babylone chantait.
+@@ 7383f5ed
+Et leur ombre continue. *Genèse* 10:8 dit de [[Nimřod]] qu'il « *commença d'être un* **gibbōř** ». *Genèse* 14:5 nomme les **řəfāʾīm**, un peuple d'avant. La brèche ne s'est pas refermée avec les eaux : ==« et aussi après »==, disait le texte.
+@@ ab9c7954
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le mot n'y paraît que trois fois, en deux versets : *Genèse* 6:4 et, deux fois, *Nombres* 13:33.
+@@ ad3c042a
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée נְפִלִים. Il rend le mot par « géants » d'après la Septante, *gigantes*, et dit son étymologie douteuse, en citant l'araméen « Orion ».
+@@ b357f181
+- [A. L. A. Hogeterp, « The End of the World of Giants », *ARYS*, 10](https://e-revistas.uc3m.es/index.php/ARYS/article/download/4849/3332), 2012, p. 147-162. Il donne les fragments du *Livre des Géants* où Gilgamesh est nommé, dans les rouleaux 4Q530 et 4Q531.
+@@ 5f982386
+nəfīlīm

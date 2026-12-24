@@ -1,0 +1,640 @@
+@@ bcca663a
+De sa prison, Shāʾūl écrit à la ville de Kolossai. Il transmet le salut d'Aristarkhos, « *mon compagnon de captivité* » (*Colossiens* 4:10). Aristarkhos compte parmi les rares hommes de la **mīlāh**, la circoncision, qui travaillent alors avec lui et le consolent (*Colossiens* 4:11). Dans la lettre à Philémon, il envoie encore son salut. Shāʾūl le nomme parmi ses compagnons de travail, entre [[Markos]] et [[Demas|Dēmas]] (*Philémon* 1:24).
+@@ a398050c
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Βαρθολομαῖος. Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.
+@@ 63289cb8
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Βαριησοῦς. Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.
+@@ ed0bc35a
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Βαραββᾶς. Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.
+@@ 3f755d30
+Cinq des sept hommes que [[Dawid|Dāwid]] livre aux gens de Givʿōn sont les fils de [[ʿAdriʾel|ʿAdřīʾél]], « *fils de Bařzillay le Məḥolāthī* », l'homme de Məḥōlāh (*2 Samuel* 21:8). Bařzillay est leur grand-père du côté du père. Leur autre grand-père est [[Shaʾul-fils-de-Qish|Shāʾūl]].
+@@ abb40726
+Les dictionnaires comptent ce nom comme un seul, sous le numéro 1151, même s'il s'écrit en deux mots : בֶּן, « fils de », puis עַמִּי, « mon peuple » (*Genèse* 19:38).
+@@ f8aed97e
+Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
+@@ 16417f8b
+Le nom s'écrit en deux mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 12:8).
+@@ d6463d55
+Le nom s'écrit en trois mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 16:14).
+@@ 04d13e16
+Alors elle lui donne Bilhāh, sa **shifḥāh** : « *qu'elle enfante sur mes genoux, et que je sois bâtie, moi aussi, par elle* » (30:3). Bilhāh conçoit, un fils naît, et c'est Řāḥél qui parle : « **ʾĔlohīm** *m'a rendu le droit, et il a aussi entendu ma voix, et il m'a donné un fils* ». Et le récit ajoute : « *c'est pourquoi elle l'appela Dān* » (*dānannī ʾĔlohīm* / דָּנַנִּי אֱלֹהִים), *Genèse* 30:6.
+@@ b1012c51
+Et l'oreille hébraïque entend autre chose, qui ==n'est pas une étymologie== : *lilah* sonne comme *laylāh* (לַיְלָה), la nuit — face à un homme dont le **shém** porte le soleil. Le texte ne le souligne pas, et l'ONT ne le fait pas à sa place.
+@@ eaa7a339
+On lit ce nom en *Genèse* 10:4.
+@@ 3ff3ec83
+Son fils est [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]], un homme qui reproche au **mèlèkh** Yəhōshāfāt de s'être lié avec [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de Yisřāʾél. Le texte présente ce fils par son père et par sa ville : « *fils de Dodāwāhū, de Māřéshāh* » (*2 Chroniques* 20:37).
+@@ a97840c2
+On lit ce nom en *Genèse* 10:23.
+@@ 1e49f579
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַגִּרְגָּשִׁי, en *Genèse* 10:16 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@ f58e5513
+On lit ce nom en *Genèse* 14:5.
+@@ 48c3e8d1
+Elle est mariée à [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] (*Néhémie* 6:18). Or le père de son mari est [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], un des hommes qui veulent arrêter les travaux. Il a même projeté d'attaquer la ville avec d'autres (*Néhémie* 4:1-2 (4:7-8)).
+@@ 074be04a
+> « *J'ai tué un **ʾīsh** pour ma blessure, un enfant pour ma meurtrissure.* »
+@@ 681d9789
+> « *Si [[Qayin]] est vengé sept fois, ==Lèmèkh== le sera soixante-dix-sept fois.* »
+@@ 38ee136e
+Les dictionnaires donnent un seul numéro à ce nom, 3929, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.
+@@ fe85d3a3
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom n'y paraît qu'en *Juges* 4:4. La torche, *lappīd*, y paraît 14 fois, et son pluriel est toujours en *-īm*.
+@@ d0fa23ca
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] s'enfuit avec les filles de Lāvān et ses propres troupeaux. Lāvān le poursuit sept jours. La nuit, **ʾĔlohīm** vient à Lāvān « *l'ʾĂřammī* » en songe : « *garde-toi de parler avec [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » — *mi-tōv ʿad-řaʿ*, de **tōv** jusqu'à **řaʿ** (*Genèse* 31:24). Les deux bouts pour dire ==rien du tout==.
+@@ 78c3015a
+Plus tard, des disciples pêchent sur le lac. Un homme leur parle depuis le bord, et personne ne le reconnaît. C'est le disciple que Yéshūaʿ aimait qui dit à Kéfāʾ : « *C'est le Seigneur !* » (*Jean* 21:7).
+@@ 66960565
+Ce numéro vaut aussi pour l'homme, une vingtaine de fois. Le texte hébreu nomme plus souvent la tribu, une quarantaine de fois. Le *léwī*, « celui de Léwī », est un autre mot pour lui, 3881.
+@@ 50565e8d
+On lit ce nom en *Genèse* 10:22.
+@@ a9317e34
+Elle est le deuxième enfant de [[Gomer-fille-de-Divlayim|Gomèř]] et la seule fille. **YHWH** donne la raison de son nom : « *Je n'aurai plus pitié de la maison de Yisřāʾél* » (*Osée* 1:6). La suite nous apprend qu'elle a été allaitée jusqu'au bout, avant la naissance de son petit frère (*Osée* 1:8).
+@@ 8f15f980
+On lit ce nom en *Genèse* 10:2.
+@@ 913c79b1
+Le nom s'écrit en deux mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 14:18).
+@@ 4a7170e4
+L'ONT la range parmi les *ʿÉdūyōth*, les trois témoins — au sens de *Deutéronome* 19:15, où une affaire se tient sur la parole de deux ou trois. Son nom y marque la provenance et l'autorité d'un témoignage, sans décider de la main qui a tenu le calame.
+@@ 39251c56
+Un siècle plus tard, [[Yirmeyahu|Yiřməyāhū]] dit la même chose dans la cour de la maison de **YHWH**, et les **kohănīm** et les **nəvīʾīm** veulent sa mort. Alors des anciens se lèvent et rappellent Mīkhāh : ==il avait dit cela sous [[Ḥizqiyyāhū]], et le roi ne l'avait pas tué== : il avait imploré la face de **YHWH** (*Jérémie* 26:17-19).
+@@ 099dced3
+Le rouleau arrive devant le roi, qui se chauffe devant un brasier : c'est l'hiver. À mesure qu'on lit, trois ou quatre colonnes à la fois, il les ==déchire== au canif du scribe et les jette au feu, jusqu'à la fin du rouleau. Gəmařyāhū, le père de Mīkhāyhū, a supplié le roi de ne pas le brûler ; il n'a pas écouté (36:22-25).
+@@ 69d26f37
+[[Mivsam-fils-de-Yishmaʿeʾl|Un fils]] de Yishmāʿéʾl s'appelle Mivsām, et le suivant s'appelle Mishmāʿ (*Genèse* 25:13-14). Or, dans la tribu de Shimʿōn, on retrouve ces deux noms ensemble : Mivsām, fils de [[Shallum-fils-de-Shaʾul|Shallum]], puis son fils [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chroniques* 4:25).
+@@ 5c0a685c
+[[Qenaz-fils-d-ʾElifaz|Qənaz]] et [[Teman|Témān]] sont connus comme petits-fils de ʿÉsāw. Mivtsāř ne paraît dans aucune liste de fils. Un psaume emploie ce mot pour une ville d'ʾĔdōm : « *Qui me mènera à la ville du mivtsāř ? Qui me conduira jusqu'en ʾĔdōm ?* » (*Psaumes* 108:11 (108:10)). Le chef tenait peut-être cette place.
+@@ 947d57ef
+Tu peux décrire la route — les tournants, les repères, la distance. Ou tu peux ==lever le bras et pointer==.
+@@ 89a6d83e
+**Mōřèh** (מוֹרֶה) vient de *yāřāh* (*yāřāh* / יָרָה) — et le premier sens de ce verbe n'est pas d'enseigner. C'est ==jeter, lancer, décocher==. Le chant de la mer l'emploie pour ce qu'on fait d'une armée : *yāřāh va-yām* (*yāřāh va-yām* / יָרָה בַיָּם) — il l'a ==jetée== dans la mer (*Exode* 15:4). Rien d'un professeur.
+@@ 6db27303
+Et le mot **mōřèh** lui-même, exactement sous cette forme, désigne ==l'archer en train de tirer==. Yəhōnāthān envoie son garçon chercher les flèches *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — celles que je décoche —, et la fin du verset redit le verbe nu : il tira la flèche (*1 Samuel* 20:36). Le participe et le verbe se répondent dans le même souffle, et ils ne parlent que de trajectoire.
+@@ 662c4b14
+La même forme sert ailleurs pour un homme méprisable qui ==fait des signes des doigts== : *mōřèh bə-ʾètsbəʿothāw* (*mōřèh bə-ʾètsbəʿothāw* / מֹרֶה בְּאֶצְבְּעֹתָיו), au livre des *Proverbes* (6:13). ==Il pointe==, et cela suffit à désigner.
+@@ b56ed2e8
+Et voici le geste du début, celui du chemin. Yaʿăqov descend vers son fils Yōséf, et il envoie Yəhūdāh devant lui *lə-hōřoth* (*lə-hōřoth* / לְהוֹרֹת), ==pour montrer la route== jusqu'à Goshèn (*Genèse* 46:28). C'est le même verbe. Il ne s'agit pas d'une leçon : il s'agit d'arriver.
+@@ 2a18bc85
+Voilà le mot entier. Une main qui lance, une main qui montre : ==un seul geste, et il part toujours d'ici vers là-bas==. Enseigner, dans cette langue, c'est ==diriger l'attention de quelqu'un vers un endroit précis==. Ce n'est pas remplir — c'est viser.
+@@ 5f9bcc88
+**Mōřèh**, c'est aussi ==la pluie précoce== : celle qui tombe à l'automne, qui ramollit une terre devenue pierre et qui ==ouvre la saison des labours==. Sans elle on ne peut pas même entamer le sol. Tout le reste de l'année en dépend.
+@@ 59137499
+*Yōʾél* la nomme dans un verset qui porte le mot deux fois (*Joël* 2:23). La seconde fois, il n'y a aucune ambiguïté — l'hébreu écrit *gèshèm mōřèh ū-malqōsh* (*gèshèm mōřèh ū-malqōsh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ) : la pluie, celle du début et celle de la fin, les deux bornes de l'année agricole.
+@@ fd5ede46
+Regarde maintenant ce que la pluie fait. ==Elle est lancée d'en haut vers en bas.== C'est le geste de l'archer, tourné vers la terre. Le nom courant de cette pluie, *yōřèh* (*yōřèh* / יוֹרֶה), en *Deutéronome* 11:14, se forme sur le même verbe.
+@@ a5cedf51
+Les savants en discutent. Les uns voient un seul verbe derrière la flèche, la pluie et l'enseignement ; d'autres comptent trois racines qui se sont mises à sonner pareil.
+@@ a7093b81
+Le rapprochement, en tout cas, est ancien. Le Talmud explique le nom de la pluie par celui de l'enseignement : *yōřèh*, parce qu'elle *mōřèh*, parce qu'elle apprend aux gens à réparer leurs toits et à rentrer leurs récoltes. Et *Hōshéaʿ* emploie le verbe au milieu d'un vers de semailles et de moisson : **YHWH** viendra, « *et il* yořèh *la **tsèdèq** pour vous* » (*Osée* 10:12). La fera-t-il pleuvoir ? L'enseignera-t-il ? Le verset laisse entendre les deux.
+@@ a345900e
+La même phrase de *Yōʾél* commence par *nāthān lākhèm ʾèth-ha-mōřèh li-tsdāqāh* (*ha-mōřèh li-tsdāqāh* / הַמּוֹרֶה לִצְדָקָה), et là ==l'hébreu laisse les deux lectures disponibles== :
+@@ bd7f0d79
+- ==il vous a donné la pluie précoce pour la **tsədāqāh**== — la pluie comme acte d'ajustement, ce qui remet le cycle des saisons à sa place ;
+@@ 32e12370
+- ==il vous a donné le **mōřèh** de la **tsədāqāh**== — celui qui montre où l'ordre juste passe.
+@@ 404a7727
+Le texte ne choisit pas, et l'ONT ne choisit pas davantage. Que la seconde moitié du verset parle sans conteste de pluie ==incline sans fermer== : un même mot peut porter ses deux sens à deux pas d'intervalle, et l'hébreu poétique aime cela.
+@@ 121e5ae0
+La seconde lecture a été tenue très tôt. La Vulgate traduit *doctorem justitiae*, « un docteur de justice ». Et les rouleaux de Qumrân parlent d'un *mōřèh ha-tsèdèq*, celui qui montre l'ordre juste. Beaucoup de savants pensent que ce titre vient de ce verset, ou d'*Osée* 10:12, ou des deux ; quelques-uns pensent que la communauté l'a forgé sans eux.
+@@ dd49f332
+Et voici ce qui change tout, une fois qu'on l'a vu : ==*Tōřāh* vient de la même racine==.
+@@ f2a9b292
+Nous l'entendons comme « la Loi » — un corps de règles, un code. Les dictionnaires mettent pourtant un autre sens en tête : ==direction, instruction==. Si le mot vient de *yāřāh*, la *Tōřāh* n'est pas d'abord un code.
+@@ 2901cfa9
+Non pas « voici ce qui est interdit », mais ==« voici où regarder, voici par où cela passe »==. Le mot lui-même le dit, et nous ne l'entendions plus.
+@@ b68d2fac
+Le mot désigne aussi une personne. Quand des colons étrangers peuplent la Samarie, on leur envoie un **kohén** déporté, et il est chez eux ==*mōřèh*== : il leur montre comment se tenir devant **YHWH** (*2 Rois* 17:28).
+@@ a0eb0fc3
+Le plus beau passage est chez *Yəshaʿyāhū*. « *Tes yeux verront ton **mōřèh**, et tes oreilles entendront une parole derrière toi : voici le chemin, marchez-y* » (*Ésaïe* 30:20-21). Celui qui enseigne se tient d'abord devant, là où on le voit. Puis il passe derrière, et il ne reste que sa voix, qui dit ==par où==. L'enseignement est encore un chemin qu'on montre.
+@@ ddfcf2d0
+Le mot français dit quelqu'un qui ==possède un savoir== et le transmet. On mesure sa compétence à ce qu'il sait, et l'on peut savoir beaucoup sans avoir rien vécu.
+@@ 148f2038
+L'hébreu met le **mōřèh** à côté de la **daʿath**. « *À qui enseignera-t-il* (yōřèh) *la* déʿāh *?* », demande *Yəshaʿyāhū* (*Ésaïe* 28:9), avec un mot de la même famille. Et les lèvres du **kohén** « *gardent la **daʿath*** » quand on cherche la *tōřāh* à sa bouche (*Malachie* 2:7). Or ce connaître-là se dit aussi de l'**ʾādām** et de Ḥawwāh, son **ʾishshāh** (*Genèse* 4:1). C'est connaître ==pour s'être approché==, non pour avoir lu.
+@@ bb7b0a04
+Ce qu'il transmet n'est pas de l'information. C'est ==une capacité à tenir== ce qu'il a lui-même reçu — il forme des **kélīm**, des vases aptes à recevoir.
+@@ 9ca45e60
+Le même mot nomme ==un lieu==, et le lecteur qui touche l'un arrive donc ici. Ce n'est pas une collision de graphies : ==le lieu porte le nom du concept==.
+@@ f43f8a23
+Imagine l'arrivée. Un homme a quitté sa maison, sa parenté, la ville de son père. Il avance dans un pays qu'il n'a jamais vu et où il ne possède ==rien== — pas un champ, pas un puits, pas une tombe. Il n'a aucun droit sur ce sol. Le corpus prend la peine de le préciser dans la même phrase : ==le [[Kenaʿani|Kənaʿănī]] était alors dans le pays==.
+@@ 85116722
+Il traverse jusqu'au ==lieu== de [[Shekhem|Shəkhèm]] — et le verset dit littéralement *məqōm Shəkhèm* (*məqōm Shəkhèm* / מְקוֹם שְׁכֶם), le **māqōm**, ce qui fait tenir debout ce qui s'y trouve. Puis il s'arrête sous un arbre : *ʾélōn Mōřèh* (*ʾélōn Mōřèh* / אֵלוֹן מוֹרֶה).
+@@ f79b5ef4
+On ne sait pas au juste quel arbre c'était. La traduction grecque dit « le grand chêne », et bien des savants penchent pour un térébinthe.
+@@ 4c71eaed
+Un grand arbre isolé, dans ce monde, n'est pas un décor. C'est ==ce qu'on voit de loin== quand tout le reste est plat et sec, le seul endroit d'ombre à des heures de marche, le repère qu'on donne à qui doit vous retrouver. On s'assied là parce que c'est là qu'on s'assied. ==Ce qui suit est une lecture, non le verset== : on a vu dans *ʾélōn Mōřèh* un arbre où l'on venait chercher une direction. Le nom s'y prête, et le corpus connaît d'autres arbres où l'on vient chercher une parole : le palmier où l'on monte vers Dəvōřāh pour le **mishpāt** (*Juges* 4:5), et, près de Shəkhèm justement, l'*ʾélōn məʿōnənīm*, « l'arbre des devins » (*Juges* 9:37). ==Le verset, lui, ne nomme que le lieu et l'arbre.==
+@@ 17dcb64f
+Donc [[ʾAvřām]] n'est pas dans un désert. Il est ==au point le plus visible du pays d'un autre==, sans rien pour l'y tenir.
+@@ 8bb99400
+Et c'est là, sous cet arbre-là, que **YHWH** ==se laisse voir de lui== et lui dit : « *à ta semence je donnerai cette terre* ». C'est la première fois que le texte dit qu'il se laisse voir, et la première fois qu'il promet ==cette terre-là== — les deux au même endroit. Et [[ʾAvřām]] y bâtit un autel (*mizbéaḥ* / מִזְבֵּחַ) à **YHWH**, qui s'était laissé voir de lui (*Bə-řéʾshīth* 12:7).
+@@ e6d944d0
+[[ʾAvřām]] reçoit sa direction ==à l'endroit qui s'appelle « celui qui montre la direction »==.
+@@ ad47666f
+*Dəvāřīm* le rappelle ==au pluriel== — *ʾélōné Mořèh* (*ʾélōné Mořèh* / אֵלוֹנֵי מֹרֶה), les arbres de Mořèh — pour situer deux montagnes, Gəřizīm et ʿÉvāl, en face de Gilgal (*Deutéronome* 11:29-30).
+@@ bc864254
+*Shofətīm* nomme une ==colline== (*Juges* 7:1) : *Givʿath ha-Mōřèh* (*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). Gidʿōn campe en face, à la source de Ḥăřod ; le camp de Midyān s'étend au septentrion, dans la vallée, ==depuis cette colline-là==. Le lieu qui montre la direction est cette fois du côté de ce qu'il faut affronter.
+@@ f799c2be
+Shəmūʾél, au moment de céder la conduite du peuple à un roi, lui promet encore une chose : « *je vous enseignerai le chemin qui est **tōv** et droit* » (*1 Samuel* 12:23). C'est le verbe du **mōřèh**, dans la bouche d'un **nāvīʾ**.
+@@ b290fbfa
+L'ONT range donc l'enseignement parmi les cinq tâches qu'elle compte au **nāvīʾ**, et celle-ci est ==celle qui reste après lui==. Le **məvasséř** porte au dehors, le **ḥozèh** pénètre ce qui est voilé, le **řoʿèh** conduit. Le **mōřèh** ==construit ce qui durera== : des gens capables de recevoir, et donc de transmettre à leur tour.
+@@ d768f7e6
+Les dictionnaires donnent deux numéros à ce mot. 4176 : le lieu (*Genèse* 12:6 ; *Deutéronome* 11:30 ; *Juges* 7:1). 4175 : le nom commun (*Joël* 2:23, deux fois ; *Psaumes* 84:7 (84:6)). Cette page réunit les deux, parce que ==le lieu porte le nom de la chose==.
+@@ a4722cc4
+Le nom ne nous vient que du grec de *Jean*, Νικόδημος. Le Talmud l'écrit en lettres hébraïques, נקדימון, mais sans voyelles, et la Bible hébraïque ne le porte pas : ==il n'a donc pas de numéro==.
+@@ b9002a44
+Les dictionnaires donnent un seul numéro à ce nom, 5152, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.
+@@ 12cf0ece
+(*Néřī* / נֵרִי | *Nēri* / Νηρί). Le texte grec rend un nom hébreu fait avec *néř*, la lampe. Il veut dire « ma lampe », ou bien c'est une forme courte de *Néřiyyāh*, « lampe de Yāh ». Yāh est une forme courte de **YHWH**.
+@@ b77ec1a7
+La ville est très ancienne. Le roi Sennachérib en a fait la capitale de l'Assyrie, vers l'an 700 avant notre ère. En 612, les Mèdes et les Babyloniens l'ont prise et détruite.
+@@ 50c14360
+(*Paltī* / פַּלְטִי). Le nom vient du verbe *pālat*, s'échapper, être mis hors de danger. *2 Samuel* 3:15 l'appelle Paltīʾél, une forme plus longue : « délivrance de **ʾÉl** ».
+@@ 664a99d2
+*Daniel* 10 regarde le même empire d'un autre endroit. Un envoyé que le texte ne nomme pas vient vers [[Dāniyyéʾl]], et lui explique son retard : « *le **sař** du royaume de Pāřas s'est tenu contre moi vingt et un jours ; et voici que [[Mīkhāʾél]], l'un des premiers **sāřīm**, est venu à mon aide* » (*Daniel* 10:13).
+@@ 14350923
+Et la suite élargit la scène : « *je retourne combattre le **sař** de Pāřas ; et quand je sortirai, voici que viendra le **sař** de [[Yāwān]]* » (*Daniel* 10:20). La succession des empires, Pāřas puis Yāwān, est racontée aussi ==de ce côté-là==.
+@@ 35ff4edb
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַפְּרִזִּי, en *Genèse* 13:7 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@ eaf06e18
+## Trois hommes portent ce nom
+@@ d14e45a5
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַקַּדְמֹנִי, en *Genèse* 15:19 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@ 12d421fc
+Un fils d'[[ʿÉsāw]] et chef en [[ʾĔdōm]] (*Genèse* 36:5, 14, 18), et un chef du même nom dans la maison d'ʾĔlīfaz (36:16) ; un descendant de Kālév dans une généalogie de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 2:43). Le récit du désert garde la mémoire d'un quatrième.
+@@ 9e49845c
+On lit ce nom en *1 Chroniques* 26:7.
+@@ f8889464
+Le nom est fait de deux mots, et chacun a son numéro dans les dictionnaires : רְחֹבֹת (7344), puis עִיר (5892 b), « ville » (*Genèse* 10:11).
+@@ 1a320ce0
+On lit ce nom en *Genèse* 10:3.
+@@ 3f9db082
+On lit ce nom en *Genèse* 10:7.
+@@ 3a28d404
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom double y paraît une seule fois. Qiřyāthayim seule revient cinq fois pour cette ville, et une fois pour une autre, en Naftālī.
+@@ 394197cc
+Le nom est fait de deux mots, et chacun a son numéro dans les dictionnaires : שָׁוֵה (7740), puis קִרְיָתַיִם (7156) (*Genèse* 14:5).
+@@ b734c99a
+Le même nom est porté par trois hommes que le corpus ne fait pas reparaître : un **mèlèkh** d'[[ʾĔdōm]], « *Shāʾūl de Řəḥovōth-ha-Nāhāř* » (*Genèse* 36:37) ; un fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], « *fils de la Kənaʿănīth* » (*Genèse* 46:10) ; un Léwī des listes de familles (*1 Chroniques* 6:9 (6:24)).
+@@ 2ec859d3
+On lit ce nom en *Genèse* 14:2.
+@@ 14aed003
+Le texte le dit « père » de [[Makhbenah|Makhbénāh]] et de [[Givʿaʾ|Givʿāʾ]], deux noms qui sont peut-être ceux de villages.
+@@ e5a767e4
+Cet homme ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Σίμων. Les dictionnaires rangent le nom sous le numéro 8095, celui du fils de Yaʿăqov : c'est lui, et la tribu qui sort de lui, que le texte hébreu nomme sous ce numéro.
+@@ d296e133
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַסִּינִי, en *Genèse* 10:17 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@ 3f311a1f
+On lit ce nom en *Genèse* 14:1.
+@@ b68664a4
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַצְּמָרִי, en *Genèse* 10:18 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@ ed456f2c
+Le nom n'est écrit avec ses voyelles qu'une fois dans la *Genèse*, en 10:19 : וּצְבֹיִם. En 14:2 et 14:8, on n'en a que les consonnes, צביים. *Osée* 11:8 l'écrit avec un *ʾālèf* de plus : כִּצְבֹאיִם.
+@@ b56e6e28
+Ce sont deux mots, et chacun a son numéro. *Genèse* 2 et 3 les disent ensemble.
+@@ 412bfaae
+Pourtant, sous son règne, le pays retrouve ses anciennes limites, depuis Ləvōʾ Ḥămāth, au septentrion, jusqu'à la mer du Sel, la mer Morte. Un **nāvīʾ** l'avait annoncé : Yōnāh, fils d'[[ʾAmittay|ʾĂmittay]] (*2 Rois* 14:25).
+@@ dfd9e1c0
+Le texte hébreu l'écrit sous trois formes, qui ont chacune leur numéro, et c'est un seul homme. La forme brève de l'hébreu, celle d'*Esdras* et de *Néhémie*, est 3442 : il en est le porteur que le texte hébreu nomme le plus, dix emplois sur vingt-neuf. La forme araméenne d'*Esdras* 5:2 est 3443, le même nom dans l'autre langue du livre. La forme longue, celle d'*Aggée* et de *Zacharie*, est 3091 : c'est aussi le numéro du fils de Nūn, que le texte hébreu nomme ainsi plus de deux cents fois.
+@@ 047c9bc8
+*Hébreux* 7:14 en tire une conséquence : notre maître ==est sorti de Yəhūdāh==, « *une tribu dont Moshèh n'a rien dit au sujet des* **kohănīm** ». De ces deux fils de Léʾāh, l'un donne les **kohănīm**, [[Lewi-fils-de-Yaʿaqov|Léwī]] ; l'autre donne les rois.
+@@ 4f38b9af
+Avant d'être à Yisřāʾél, elle est à d'autres. *Juges* 19:10 l'appelle encore Yəvūs, la ville du [[Yevousi|Yəvūsī]] ; un Léwī passe devant le soir et refuse d'y dormir, ==parce qu'elle est étrangère==.
+@@ 3df56a14
+Le nom paraît sur une stèle de [[Mitsřayim]], celle du [[Pařʿoh]] Merneptah, vers 1208 avant notre ère. Il y est écrit avec le signe qui marque ==un peuple, et non un pays==. Au IXᵉ siècle avant notre ère, la stèle de Méshāʿ, **mèlèkh** de [[Mōʾāv]], nomme ʿOmřī, **mèlèkh** de Yisřāʾél.
+@@ 7ceab488
+Le verset l'appelle seulement « *fils du **mèlèkh*** », sans nommer le père. Yōʾāsh ne règne pas. Après ʾAḥʾāv, c'est un autre fils, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], qui prend sa place. *2 Chroniques* 18:25 recopie cette scène, et le nom ne revient plus.
+@@ 0b95dcb1
+Il réunit tout le peuple, lit le livre de la **bəřīth**, et se tient debout près de la colonne. Il s'engage à marcher derrière **YHWH** de tout son **lév** et de toute sa **nèfèsh**, ==à faire tenir debout== les paroles de cette **bəřīth** — le verbe est **qūm**. ==Et tout le peuple se tint dans la **bəřīth**== (23:3).
+@@ f0782647
+(*Yōḥānān* / יוֹחָנָן). Le nom veut dire « **YHWH** a montré sa faveur », il s'est penché vers nous.
+@@ fc5087b2
+Le père, Zavday, Ζεβεδαῖος en grec, porte un nom de la famille de *zāvad* (זָבַד), ==doter==. C'est aussi le père de [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]].
+@@ b951717d
+Yōḥāʾ est le dernier des neuf fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Après lui, le texte donne enfin le nom du père : « *fils de Bəřīʿāh* » (*1 Chroniques* 8:16). Il faut donc arriver jusqu'à Yōḥāʾ pour savoir de qui les huit premiers sont les fils.
+@@ 68a1453c
+Le nom ne paraît qu'une fois dans tout le texte hébreu, en *Deutéronome* 2:20, et au pluriel.
+@@ df3722a4
+Après les fils de Bəřiʿāh, la liste passe à ceux d'[[ʾElpaʿal|ʾÈlpaʿal]]. Zəvadyāh est nommé le premier, et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] le dernier (*1 Chroniques* 8:17-18). Deux versets plus haut, [[Zevadyah-fils-de-Beriʿah|un fils de Bəřiʿāh]] s'appelait déjà ainsi (*1 Chroniques* 8:15).
+@@ 57b5c9f3
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַזּוּזִים, en *Genèse* 14:5 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@ f8711103
+Le nom ne nous vient que du slavon d'église, une vieille langue de Russie et des Balkans, qui le tient d'un texte grec perdu. Aucun texte hébreu ne le porte : il n'a donc pas de numéro, et l'écrire en hébreu serait l'inventer.
+@@ 24637035
+bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti · kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
+@@ d9febf5f
+bein · beini · beinkha · u-veinekha · u-veineikhem · u-veineikha · bein ha-gezarim
+@@ ba22ff2c
+Vous entrez sous une tente. Il y a là un vieil homme, deux femmes, des enfants, un intendant qui tient les comptes, des bergers qui rentrent avec les bêtes, des serviteurs nés ici et qui n'en sont jamais sortis. Demandez à l'un d'eux qui il est. Il ne vous répondra pas par un métier ni par un âge.
+@@ f4efd803
+*Bén* (*bén* / בֵּן) est le mot de cette réponse-là. Il nomme le fils, oui — mais ce qu'il nomme d'abord, et partout, c'est ==l'appartenance à un ensemble qui vous tient et dont vous répondez==.
+@@ 91266752
+Le corpus le démontre sans jamais l'expliquer, et il faut aligner les emplois pour le voir.
+@@ 06ff47a1
+Regardez ce que chaque mot désigne. ==Un veau n'est pas le fils d'un troupeau.== Un centenaire n'est pas le fils de ses années. La plante qui donne de l'ombre à Yōnāh n'a pas de père : « *fils d'une nuit elle fut, fils d'une nuit elle périt* » (*Jonas* 4:10).
+@@ 6053bb47
+La construction dit chaque fois la même chose : ==celui-ci relève de cet ensemble-là==. *Bén* pose une appartenance, et le contexte dit laquelle — une maison, une espèce, une classe d'âge, un ordre céleste. La filiation est ==le cas le plus fréquent==, pas le sens du mot.
+@@ de25fcce
+[[ʾAvřām]] n'a pas d'enfant. Il le dit à **YHWH** de la façon la plus nue qui soit — « *je m'en vais sans enfant* » — et il nomme celui qui héritera à sa place : *bèn-mèshèq béthī* (*Genèse* 15:2), qui est [[ʾĔlīʿèzèř]]. Le mot *mèshèq* ne paraît qu'ici, et son sens se devine : on comprend « l'héritier de ma maison ».
+@@ 655d97e5
+Le verset suivant le redit sans énigme : « *et voici, un fils de ma maison hérite de moi* » (*vèn béthī yōřésh ʾothī* / בֶּן בֵּיתִי יוֹרֵשׁ אֹתִי). Le mot qu'il emploie pour ce non-fils est *bén*. Il dit ==fils de ma maison== pour parler de l'homme qui héritera ==faute de fils==.
+@@ 838a2cd9
+C'est là qu'on touche la chose. [[ʾAvřām]] ne fait pas un jeu de mots malheureux : il emploie ==le mot exact==. [[ʾĔlīʿèzèř]] est bien un *bén* — il appartient à cette maison, il en répond, elle lui reviendra. Ce qui lui manque n'est pas l'appartenance, ==c'est le sang==. Et la plainte d'[[ʾAvřām]] tient tout entière dans cet écart que le mot ne marque pas.
+@@ c17302c7
+Le français doit choisir entre « fils » et « serviteur », et en choisissant il ==supprime la plainte==.
+@@ aa30b361
+Ouvrez une généalogie. Elle ne compte pas des enfants, elle compte ==des bəné==. C'est autre chose.
+@@ 7ba6e65d
+Entrer dans une lignée n'est pas un fait de naissance — c'est ==être dit le *bén* de quelqu'un==. On y est inscrit, et l'inscription est un acte. C'est pourquoi le corpus peut nommer *bəné* d'un ancêtre des peuples entiers qui ne descendent de personne en particulier : la table des nations est une carte politique écrite avec ce mot-là.
+@@ f9b47351
+Et c'est aussi pourquoi la formule fonctionne dans l'autre sens. Quand deux filles de [[Lōt]] enfantent, l'un des nouveau-nés reçoit pour nom [[Bèn-ʿAmmī]] — ==fils de mon parent== —, et le texte ajoute qu'il est l'ancêtre des *bəné ʿAmmōn*. ==Un peuple entier tient dans le mot qui a servi à nommer un nourrisson.==
+@@ 86be149b
+L'hébreu a un autre mot pour ça, et le corpus les distingue à quelques versets d'intervalle : *yèlèd*, l'enfanté, qui dit qu'on est venu au monde et rien de plus. Sa fiche est voisine, et elle montre la scène où les deux se relaient.
+@@ 34ed7529
+Tenez les deux ensemble : *yèlèd* regarde ==vers l'arrière==, vers le fait d'être né. *Bén* regarde ==vers le haut et autour==, vers ce dont on relève.
+@@ 21a04708
+Les langues voisines l'ont presque toutes : *bn* en phénicien et à Ougarit, *binu* en akkadien, *ibn* en arabe. L'araméen dit *bař*, avec un *ř* que personne n'explique tout à fait.
+@@ bfc59096
+On l'a rapproché du verbe *bānāh*, bâtir : le fils serait ce qui bâtit la maison. L'idée est belle, et la langue ne la prouve pas. Les deux mots peuvent être nés chacun de leur côté.
+@@ 295032af
+*bath*, son exact pendant féminin. *ʾāv*, qui fait le même travail par l'autre bout. *yèlèd*, l'enfanté. *bayith*, la maison dont on est le *bén*. *tōlədoth*, la formule qui structure les listes. **shém**, qui fait exister ce que la liste nomme.
+@@ 372f11b6
+ben · benei · beno · ben-bayit · ben-baqar · ben-nekhar · ben-meshiq · ben-meʾah shanah · ben-shemonim shanah · ben-shemonat yamim · benei ha-ʾelohim · benei ha-ʾadam · bəné · bəné hā-ʾĕlohīm
+@@ 2e5405c7
+davaq · daveq · davequ · davqah · davaqti · we-davaq · wa-yidbaq · yidbaq · yidbequ · tidbaq · tidbaqin · tidbaqani · wa-tidbaq · yedubbaqu · wa-yadbeq · hidbaqti · hidbiqathu
+@@ 936fb5a4
+On avait choisi une fois à la taille. ==La hauteur disait vrai : Shāʾūl était grand. Elle ne disait rien de son **lév**.==
+@@ 8b2714f3
+Shāʾūl attrape la *kānāf* du manteau de Shəmūʾél, et elle se déchire. « **YHWH** *a déchiré aujourd'hui de toi la royauté de Yisřāʾél* » (1 Samuel 15:27-28). Plus tard, dans une grotte, Dāwid coupe en silence la *kānāf* du manteau de Shāʾūl, puis la lui montre de loin : j'aurais pu te tuer (1 Samuel 24:5 (24:4) et 24:12 (24:11)).
+@@ ec49738c
+*Kī* n'est ni vague ni polyvalent au sens où un mot français peut l'être. Il fait ==une seule chose== : il ==rattache ce qui suit à ce qui précède==. Ce qu'il ne fait pas, c'est dire ==de quelle façon==. Le français, lui, doit choisir entre *que*, *car* et *quand* — trois mots, trois rapports incompatibles. Voici ces trois-là, les plus courants. Il y en a d'autres : *si*, *bien que*, ou un simple signe qui ouvre une parole rapportée.
+@@ f39fdd42
+C'est l'un des mots les plus fréquents de la langue : ==4 329 emplois==. Il ressemble à un petit mot qui montre, « ainsi », et l'akkadien a presque le même, *kī*.
+@@ 2eb291a1
+Regardez la mécanique. Le regard porte d'abord sur ==une chose== — la Lumière, marquée par *ʾèth* —, puis vient ==le constat==, dans une seconde proposition. ==*Kī* est la charnière entre les deux==, et c'est pourquoi l'ONT rend le verset par deux verbes et non par un.
+@@ d2708587
+C'est aussi la forme par laquelle le corpus ==attache un **shém** à son sens==, et cela vaut d'être isolé. Le **malʾākh** **YHWH** dit à [[Hāgāř]] : tu l'appelleras [[Yishmāʿéʾl]], « *kī shāmaʿ **YHWH** ʾèl ʿonyékh* » — « *==car **YHWH** a entendu== ton affliction* » (*Genèse* 16:11). Et l'**ʾĀdām** nomme son **ʾishshāh** [[Ḥawwāh]], « *kī hīʾ hāyəthāh ʾém kol ḥāy* » — « *car elle a été la mère de tout vivant* » (*Genèse* 3:20).
+@@ 012f4739
+Dans ces versets, *kī* n'est pas un connecteur logique : c'est ==la couture entre un nom et ce qu'il porte==. Un **shém** *porte* ; *kī* est le mot par lequel le texte dit quoi.
+@@ 601725da
+Après les eaux, **YHWH** promet de ne plus s'en prendre à l'**ʾădāmāh** à cause de l'**ʾādām**, « *kī ce que forme le **lév** de l'**ʾādām** est **řaʿ** depuis sa jeunesse* » (*Genèse* 8:21). Est-ce ==parce que== l'homme est ainsi, et que recommencer ne servirait à rien ? Est-ce ==bien qu'==il soit ainsi ? Les traductions se partagent : les unes disent « car », les autres « bien que ». Le petit mot, lui, ne choisit pas.
+@@ 58740523
+Il faut le dire nettement, parce que c'est le genre de chose qu'on croit être une imprécision ancienne.
+@@ 910b82bc
+==Ce n'est pas que *kī* soit imprécis.== C'est que l'hébreu ne tient pas le rapport entre deux propositions pour une information ==qu'il faudrait écrire==. Il pose les deux propositions, il les noue, et le rapport ==se lit dans la situation==. Le français ne peut pas faire cela. En traduisant, on choisit — et, comme pour *ʾăshèř*, ==le choix est du traducteur, pas du texte==. Là où deux lectures restent ouvertes, l'ONT les restitue plutôt que de trancher.
+@@ 28349d0d
+*Bə-řéʾshīth* 15, quand [[ʾAvřām]] proteste qu'un homme de sa maison va hériter, le **Dāvāř** de **YHWH** répond :
+@@ 0175f258
+Après une négation, *kī ʾim* ne dit plus « car si » : il dit ==« mais au contraire »==. La paire fonctionne comme un bloc, et c'est elle qui fait basculer la promesse d'un serviteur vers un fils.
+@@ 0698b12a
+*ʾăshèř*, l'autre mot qui noue des propositions — et qui, lui, ne noue jamais qu'à un nom. *loʾ*, que *kī ʾim* suit. *hinnéh*, qui ouvre une parole quand *kī* la rattache.
+@@ c2e56252
+Le deuxième verbe du tableau est de la famille de la **kāvōd**, le poids qui donne à quelqu'un son importance. C'est la même racine, *kāvéd*, être lourd : le poids qui honore ailleurs, ici, immobilise.
+@@ 7373e236
+La Bible hébraïque n'emploie pas ce nom sous cette forme : il n'a donc pas de numéro. Elle emploie le verbe dont il vient, *mūl* (4135 a), trente-quatre fois, dont *Genèse* 17:10. Elle a aussi un nom voisin, מוּלָה (4139), une seule fois, en *Exode* 4:26. La forme **mīlāh** vient des rabbins, qui nomment ainsi l'acte.
+@@ e70c2044
+Racine : 4135 a · *mūl*.
+@@ ad389b03
+Les dictionnaires partagent ce verbe en deux : 5234 a, quarante-deux emplois, et 5234 b, sept emplois.
+@@ dc6ac42e
+C'est aussi pourquoi l'ONT appelle *Gəvūřōth ha-Nəvīʾīm* le livre qu'on nomme d'ordinaire « Actes des apôtres ». Les **gəvūřōth** sont celles de **YHWH**, accomplies ==à travers== ses envoyés.
+@@ e14c552a
+naʾ · nnaʾ · hinneh naʾ · ʾal naʾ · ʾim naʾ · ʾeradah naʾ · saʾ naʾ · boʾ naʾ · ʾimri naʾ · habbet naʾ · yuqqaḥ naʾ · suru naʾ · ʾotsiʾah naʾ · hippared naʾ · ʾimmaletah naʾ · ʾéřədāh-nāʾ
+@@ 0f054f97
+Regarde les deux petits mots qui désignent l'humain. La phrase dit d'abord « *l'* », puis « *les* ». L'**ʾĀdām** est un, et il est deux. ==Le *tsèlèm* n'est pas donné à l'un des deux seulement== : la phrase le dit des deux ensemble, et le verset suivant leur confie la Terre à tous les deux.
+@@ 48e4dc26
+Cela donne son poids à une phrase qu'on lit d'ordinaire sans y penser. Après la fracture, la sanction tombe : « *à la sueur de tes* ʾappayim, *tu mangeras du pain* » (*Genèse* 3:19). Les traductions écrivent « de ton visage » ou « de ton front ». Le mot hébreu (*ʾappayim* / אַפַּיִם) dit ==les narines==, et par elles le visage entier. C'est celui de *Genèse* 2:7, là où le souffle avait été déposé. Ce qui sortait de là était la vie reçue ; ce qui en sort maintenant, c'est l'effort. Le texte ne commente pas. Il emploie deux fois le même mot et laisse faire.
+@@ bd55133d
+Ces blancs sont anciens. Le grand rouleau d'*Ésaïe* retrouvé à Qumrân, plus de mille ans avant nos manuscrits complets, marque déjà ses paragraphes ainsi.
+@@ e879259c
+Le mot ne paraît que deux fois dans la Bible hébraïque, dans *Esther*, où il veut dire ==l'exposé exact== d'une somme ou d'une grandeur. L'ONT l'emploie dans l'autre sens qu'il a pris ensuite : une division du texte.
+@@ 53389a00
+Cette feuille part de zéro. À la fin, vous saurez dire à voix haute n'importe quel mot hébreu de l'ONT, même sans connaître une seule lettre hébraïque.
+@@ a464af50
+Elle est longue. Lisez-la en plusieurs fois, ==à voix haute==. Un son s'apprend avec la bouche, pas avec les yeux.
+@@ 290ca802
+1. ==Couper== le mot en morceaux. Un morceau, c'est une voyelle et ce qui l'entoure : *shā-lōm*.
+@@ 81f2358a
+2. ==Trouver le morceau où la voix appuie== : *sha-LOM*. C'est presque toujours le dernier ou l'avant-dernier.
+@@ 91d24761
+Quand nous montrons comment dire un mot, nous l'écrivons à la française, avec le morceau appuyé en majuscules. *ou* s'y lit comme dans « loup ». Seules les lettres sans équivalent français gardent leur signe : *ř*, *ḥ*, *ʿ*, *kh*, *q*, *th*.
+@@ 332934ca
+Prenez [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], חֲנוֹךְ. Un francophone le lit volontiers « cha-no-q ». Voici ce que la bouche doit faire :
+@@ 66883d60
+- *ḥ* : un souffle chaud du fond de la gorge, comme pour faire de la buée sur une vitre ;
+@@ 7fa52f58
+Il y en a sept. Prenez-les un par un. Chacun a son geste, un exercice et un mot pour s'entraîner.
+@@ 822e3c97
+Le *r* roulé, comme en espagnol, en italien ou en arabe. Le bout de la langue bat derrière les dents du haut. ==Ce n'est jamais le *r* français==, qui se fait dans la gorge.
+@@ 43de4d78
+*L'exercice.* Dites « pot d'eau » de plus en plus vite. À la fin, votre langue ne tape plus un *d* : elle bat un *ř*. Gardez ce battement, et placez-le entre deux *a* : *ařa*.
+@@ 76a27312
+==C'est le *r* des anciens Hébreux.== L'arabe, l'éthiopien et l'araméen ancien le disent aussi du bout de la langue. Les premiers traducteurs grecs, trois siècles avant notre ère, le font même durer : ils écrivent *Sarra*, *Gomorra*.
+@@ c367d695
+*L'exercice.* Soufflez sur une vitre pour y faire de la buée. Recommencez en serrant un peu le fond de la gorge, là où l'on sent passer ce qu'on avale. Le souffle devient plus fort et plus chaud. C'est le *ḥ*.
+@@ bdfc09c5
+*Le contrôle.* ==Rien ne racle et rien ne vibre.== Ce n'est ni la *jota* espagnole, ni le *r* français, ni le « ch » de « chat ».
+@@ 9ca99557
+La gorge se serre au même endroit que pour le *ḥ*, mais ==la voix passe==. Le son est plein, un peu étranglé. C'est le ع de l'arabe.
+@@ 09f6ebbb
+*L'exercice.* Dites « aaah » comme chez le médecin. Sans vous arrêter, serrez le fond de la gorge, comme si vous alliez avaler. Le son change et se pince. Relâchez : le passage entre les deux est le *ʿ*.
+@@ 0e11ce81
+==Si vous n'y arrivez pas encore==, faites une petite coupure de la voix à sa place. Ne le sautez pas : il fait partie du mot comme les autres lettres.
+@@ 3b6760bc
+Le *ch* de l'allemand *Bach*, ou la *jota* de l'espagnol. L'air frotte contre le fond du palais.
+@@ daa20ab0
+*L'exercice.* Dites *k* et bloquez l'air. Puis laissez-le passer sans décoller tout à fait la langue : le *k* se change en frottement.
+@@ cd4f559e
+*L'exercice.* Dites « cou », et sentez où la langue touche. Refaites-le en touchant le plus loin possible vers l'arrière. Le son devient plus sourd et plus creux.
+@@ fa3aa49c
+- *Au début d'un mot*, il s'entend à peine : la voix part d'un coup net. **ʾādām** : *ʾa-DAM*.
+@@ 9cec5cf7
+- *Entre deux voyelles*, il les sépare. On ne glisse pas de l'une à l'autre : **Shəʾōl** se dit *she-ʾOL*.
+@@ 83be6bad
+- *Quand aucune voyelle ne le suit*, il s'écrit et ne s'entend pas : *řoʾsh*, la tête, se dit « roche », avec le *r* roulé.
+@@ 891861a9
+Et **ḥokhmāh** porte les deux souffles à la fois : *ḥokh-MA*. Le *ḥ* se fait dans la gorge, le *kh* contre le palais. ==S'ils sonnent pareil, l'un des deux est faux.==
+@@ eb6110b1
+- *h* : un vrai souffle, comme dans l'anglais *house*. En français il est muet, ici il s'entend : *ʾĔlohīm* se dit *ʾè-lo-HIM*, et non « élo-im ». À la fin d'un mot, il ne s'entend presque jamais.
+@@ ad659e42
+- *s* : toujours celui de « sac », même entre deux voyelles : **ḥèsèd** n'est pas « hézed ».
+@@ 45008b39
+==Toutes les lettres se disent, même la dernière.== Le français avale ses fins de mots ; l'hébreu, jamais. **ḥèsèd** finit par un *d* qu'on entend, **bəřīth** par un *th* qu'on entend.
+@@ 867e0a4f
+Quatre lettres changent de son selon qu'elles ont un point au milieu ou non. Vous n'avez rien à deviner : l'ONT écrit déjà le bon son.
+@@ 6876fc48
+C'est pourquoi un même mot change parfois d'une phrase à l'autre. *bohū*, le vide, devient *vohū* dans *wā-vohū*, « et vide » (*Genèse* 1:2), parce qu'une voyelle le précède. ==Le mot est le même, sa première lettre s'est adoucie.==
+@@ cc7e26c5
+Une autre lettre se partage en deux par la place d'un point au-dessus : שׁ se dit *sh*, et שׂ se dit *s*.
+@@ 8e6847ce
+En hébreu, la consonne est une lettre, et la voyelle un petit signe posé dessous, dessus ou dedans. Voici chaque signe sous la lettre א.
+@@ dfff5f84
+Le *i* de « lit ». Avec la lettre י derrière, il s'écrit *ī* et se tient : *Dāwid*, mais **nāvīʾ**.
+@@ e0b86bd3
+==Le « ou » de « loup », jamais le « u » de « lune ».== Avec la lettre ו, il s'écrit *ū* : **řūaḥ** se dit *ŘOU-aḥ*.
+@@ 7161b646
+Un *e* très bref, presque avalé, comme le premier *e* de « petit » dit vite. **bəřīth** : *be-ŘITH*. On n'appuie jamais dessus. Quand ce signe ne se prononce pas, l'ONT n'écrit rien : *Yitsḥāq*.
+@@ ced7d2bb
+Les lettres de la gorge, ʾ, *h*, *ḥ* et *ʿ*, se disent mal avec un *e* avalé. Elles prennent alors une voyelle brève : *ă*, *ĕ* ou *ŏ*. C'est un *a*, un *è* ou un *o* à peine posé. *ʾĔlohīm* : le premier morceau passe très vite.
+@@ 0c02339a
+En français, « an », « on », « in » se disent par le nez. En hébreu, jamais. Un *a* suivi d'un *m* se dit *a*, puis *m* :
+@@ 9bb36038
+==C'est l'erreur française la plus fréquente==, et la plus facile à corriger : fermez les lèvres sur le *m*, touchez les dents sur le *n*.
+@@ f841c020
+- ==On la tient== si la voix appuie dessus, ou si son morceau finit par elle : *shā-LŌM*, les deux se tiennent.
+@@ 6f6ab10e
+- ==On la passe vite== si son morceau finit par une consonne et n'est pas appuyé : le *o* de *ḥokh-MA*, le *i* de *mits-ŘA-yim*.
+@@ 1c0372a8
+La barre de *ī*, *ō*, *ū* dit autre chose : qu'une lettre, dans le texte hébreu, accompagne la voyelle. Celle de *ā* dit que le signe est un qamets.
+@@ c66530b9
+Une lettre écrite deux fois se tient un instant, comme en italien. **mabbūl** : fermez les lèvres sur le premier *b*, attendez, ouvrez sur le second. *Shabbāth* : *shab-BATH*.
+@@ e0f0ec8f
+==Il y a un double qu'on n'écrit pas.== Après *ha-*, qui veut dire « le », « la » ou « les », la consonne suivante se tient aussi. *ha-shāmayim*, les cieux, se dit *hash-sha-MA-yim*. Il en va de même après *wa-* devant un verbe : *wa-yoʾmèř*, « et il dit », se dit *way-YO-mèř*. Les lettres de la gorge et le *ř* ne se doublent pas : *hā-ʾāřèts*, *ha-ʾA-řèts*.
+@@ 9eb150a7
+**Řūaḥ** se dit *ŘOU-aḥ*. Le *a* n'appartient pas au mot. La bouche est arrondie sur le « ou », et elle doit s'ouvrir pour souffler le *ḥ* : en s'ouvrant, elle laisse passer un petit *a*. On l'appelle le *pataḥ furtif*.
+@@ 56f95324
+Les scribes ont noté, sur chaque mot, la syllabe où la voix appuie. C'est ==la dernière trois fois sur quatre, et l'avant-dernière une fois sur quatre==. Quatre questions suffisent pour la trouver presque toujours.
+@@ a4c9f759
+1. ==Le mot finit-il par *-ayim* ?== Appuyez sur le *a* : *MA-yim*, *mits-ŘA-yim*, *sha-MA-yim*.
+@@ d869706c
+2. ==Ses deux dernières voyelles sont-elles *è-è*, *é-è* ou *o-è*, avec une consonne à la fin ?== Appuyez sur la première des deux : *MÈ-lèkh*, *SÉ-fèř*, *QO-dèsh*. Cela ne vaut ni pour *-èh*, ni pour *-hèm*, *-khèm* et *-tèm* : là, on appuie sur la fin, comme dans *mo-SHÈ*.
+@@ 8b5acace
+3. ==Finit-il par *-èkhā*, *-èhā*, *-énū* ou *-āhū* ?== Appuyez sur la voyelle qui ouvre la terminaison : *ʾè-lo-HÉ-nou*, *yiř-me-YA-hou*.
+@@ eda5daa4
+4. ==Sinon, appuyez sur la dernière== : *sha-LOM*, *ʾav-řa-HAM*, *to-ŘA*. Le petit *a* de la fin ne compte pas.
+@@ c0c07a9c
+Nous avons essayé ces quatre règles sur tout le texte hébreu, plus de deux cent mille mots. ==Elles tombent juste 88 fois sur 100.== Pour les autres, il faut regarder : chaque fiche du lexique écrit en majuscules la syllabe où l'on appuie, telle que le texte la porte.
+@@ a33287eb
+Le *e* est presque avalé. Le *ř* bat du bout de la langue. La langue finit contre les dents, et l'air passe.
+@@ 0e029b25
+Un souffle dans la gorge, un *o* bref, un frottement contre le palais, puis *ma* tenu. Le *h* final ne s'entend pas.
+@@ 13d07fd5
+Au milieu, la gorge se serre et la voix passe, très vite. Puis un *q* du fond, et un *v* qui s'entend.
+@@ 97252ffe
+La langue bat, les lèvres s'arrondissent sur « ou ». Elles s'ouvrent, un petit *a* passe, et l'on souffle.
+@@ dc2a3be6
+L'*ʾ* s'écrit et ne s'entend pas. *sh* de « chat », *i* tenu, et la langue contre les dents.
+@@ 81cad25f
+**YHWH** s'écrit avec quatre consonnes, et nous n'écrivons que ce que nous savons. Les points que les scribes lui ont donnés sont d'ordinaire ceux d'un autre mot, **ʾĂdonāy**, « mon Seigneur » : ils rappelaient au lecteur de dire ce mot-là à la place. Si vous lisez à voix haute, vous pouvez faire comme eux : *ʾa-do-NAY*. La fiche de **YHWH** dit ce qu'on sait de sa prononciation, et ce qu'on ignore.
+@@ 1dc2894a
+1. Prenez un seul mot. Dites d'abord le morceau appuyé, puis ajoutez ce qui vient avant, morceau par morceau. C'est ainsi que sont écrits les neuf mots plus haut.
+@@ d03fbada
+4. ==Un son nouveau par jour suffit.== Commencez par le nez et la dernière consonne : ils ne demandent aucun geste nouveau, et on vous comprendra déjà mieux.
+@@ 97370311
+Pour entendre un hébreu très proche, écoutez [*Genèse* 1, versets 1 à 13, lu par Alex Foreman](https://doi.org/10.11647/OBP.0163.06). C'est la lecture de Tibériade : la section suivante dit en quoi elle diffère de la nôtre.
+@@ f30d3be4
+Les points et les accents du texte viennent de scribes qui vivaient à Tibériade, au début du Moyen Âge. Leur façon de lire est la mieux connue. La nôtre s'en écarte sur quelques sons.
+@@ d1651441
+- *w* : à Tibériade, on disait déjà *v*. Les noms écrits en grec et en latin avant elle supposent un *w*, et les Juifs d'Irak et du Yémen l'ont gardé (Khan, pages 188 à 190).
+@@ f733cc4f
+- *ř* : à Tibériade, on le disait souvent dans la gorge (Khan, page 223). Il était roulé avant.
+@@ 6d10289f
+- *ā* : à Tibériade, c'était un *o* très ouvert, comme dans « fort » (page 244). Les Grecs, bien avant, écrivent ce son par un *a* (page 253).
+@@ d4b18b7c
+- *ə* : à Tibériade, c'était le plus souvent un *a* bref (page 305). Les Grecs et les Latins l'écrivent souvent par un *e* (pages 306 et 307).
+@@ 0ff1e67b
+- *d* et *g* sans point s'adoucissaient : *d* devenait le *th* de l'anglais *this*, *g* un frottement de la gorge (pages 154 à 156). L'ONT ne note pas cette différence.
+@@ 155d7966
+- *ts* : à Tibériade, c'était un *s* épais, le ص de l'arabe (page 220). L'ONT garde le *ts* qu'on entend dans l'hébreu d'aujourd'hui.
+@@ 89dd55d0
+- *t* s'écrit de deux façons en hébreu, ט et תּ. Le premier était plus épais, comme le ط de l'arabe (page 199). L'ONT écrit *t* pour les deux.
+@@ 2b3376ec
+Personne n'a enregistré la voix d'un ancien Hébreu. On la retrouve par quatre chemins : les langues sœurs, les noms hébreux écrits en grec et en latin, les traités des grammairiens du Moyen Âge, et les lectures juives restées vivantes.
+@@ 07b89e74
+- [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163), volume I, 2020. C'est l'étude de référence sur la lecture de Tibériade, d'où viennent les points du texte. Pour chaque lettre : *v* page 150, *w* page 171, *ḥ* page 193, *kh* page 204, *ʿ* page 209, *q* page 221, *ř* page 223, *th* page 237. Les voyelles sont décrites à la page 244, leur durée à la page 268, le *e* avalé à la page 305, le petit *a* de la fin à la page 289. *Genèse* 1 y est transcrit son par son à partir de la page 614 ; on y voit la consonne doublée après *ha-* et *wa-*.
+@@ 3e59c9b6
+- [Carlo Meloni, *The Resh Riddle*](https://en-humanities.tau.ac.il/sites/humanities_en.tau.ac.il/files/media_server/humanities/linguistics/Dissertations%20and%20Theses/%D7%A7%D7%A8%D7%9C%D7%95%20%D7%9E%D7%9C%D7%95%D7%A0%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%AA%20%D7%AA%D7%96%D7%94.pdf), université de Tel-Aviv, 2021. Le *r* roulé des origines, pages 61 à 67 ; son passage vers la gorge, pages 67 à 72. Un avis contraire y est rapporté page 36 : Gumpertz pensait que le *r* de gorge était le premier.
+@@ 9ac2cc9e
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Les accents y sont comptés mot par mot : 75 % sur la dernière syllabe, 25 % sur l'avant-dernière. Les quatre règles plus haut ont été essayées sur ces mêmes accents.
+@@ 5aad3687
+Un mot français traduit presque toujours ==qāhāl== (*qāhāl* / קָהָל) : « assemblée ». Ce n'est pas faux, et il manque quelque chose. Chez nous, une assemblée est un groupe de gens réunis, et l'on suppose qu'ils ont décidé de venir.
+@@ 6d0bbd62
+Le ==qāhāl== est d'abord un rassemblement ==que quelqu'un a convoqué==. Le verbe qui l'accompagne dit cet appel. On rapproche d'ailleurs la racine de *qōl*, ==la voix== : un ==qāhāl==, ce seraient des gens qu'une voix a fait venir. C'est probable, ce n'est pas prouvé.
+@@ c8785715
+Le Deutéronome a une expression pour un jour précis : *yōm ha-qāhāl*, « *le jour du ==qāhāl==* » (Deutéronome 9:10). C'est le jour où un peuple sorti d'esclavage se tient devant une montagne, dans le désert.
+@@ 91a0847e
+Et voici comment ce jour a commencé. **YHWH** dit à [[Mosheh|Moshèh]] : « *haqhèl lī ʾèth hā-ʿām* » (הַקְהֶל לִי אֶת הָעָם), « *==convoque-moi== le peuple, et je leur ferai entendre mes paroles* » (Deutéronome 4:10). Personne n'a proposé la réunion. Une limite est tracée au pied du [[Sinai|Sīnay]], et la franchir, c'est mourir (Exode 19:12).
+@@ 78e1634e
+Le texte hébreu emploie le nom cent vingt-trois fois, et le verbe trente-huit fois. Sans leurs points, rien ne les distingue : ==l'appel et ceux qui viennent portent les mêmes lettres==.
+@@ dd8a5e2d
+Le verbe a deux formes, presque à égalité. Le hiphil, *wa-yaqhél*, « et il convoqua », a pour sujet ==celui qui appelle== : Moshèh, ou les rois Dāwid et Shəlomoh. Le niphal, *wa-yiqqāhălū*, « et ils s'assemblèrent », a pour sujet ==ceux qui viennent==.
+@@ 52835c23
+Il arrive que personne n'ait appelé. Au pied même du Sīnay, le peuple s'assemble contre ʾAhăřon et lui réclame des dieux qui marchent devant lui (Exode 32:1). Plus tard, on s'assemble contre Moshèh et ʾAhăřon ensemble (Nombres 16:3 et 20:2). ==Le verbe est le même ; ce qui manque, c'est la voix qui convoque.==
+@@ aca195b7
+Le mot est plus large que le culte. C'est aussi une foule qui avance : « *maintenant ce ==qāhāl== va brouter tout ce qui nous entoure, comme le bœuf broute l'herbe du champ* », dit [[Moʾav|Mōʾāv]] en voyant arriver Yisřāʾél (Nombres 22:4). C'est le « *==qāhāl== des malfaisants* » (Psaumes 26:5), et même celui des **řəfāʾīm**, les morts (Proverbes 21:16).
+@@ f3f80431
+==Ce qui fait la valeur du rassemblement, c'est celui à qui il est.== D'où l'expression *qəhal YHWH*, le ==qāhāl== de **YHWH** (Nombres 16:3).
+@@ c9977f3c
+Les traducteurs grecs ont pris surtout deux mots. Sur cent cinq emplois que nous avons comparés, ils ont écrit *ekklēsia* soixante-huit fois et *sunagōgē* trente et une fois. Le premier donnera « église », le second « synagogue ».
+@@ 59b47e5b
+*Ekklēsia* n'était pas un mauvais choix. Dans une cité grecque, c'est l'assemblée des citoyens ==dûment convoquée== : le mot vient de *ekklētos*, « appelé ». La perte est venue après, quand « église » s'est mis à nommer une institution, puis un bâtiment. ==L'appel ne s'y entend plus.==
+@@ 63156ff6
+Au Sīnay, la présence descend ==sur la montagne==, et le ==qāhāl== se tient ==au pied==. Une limite passe entre les deux.
+@@ 46e947f9
+Les Actes nomment ce peuple-là « *l'*ekklēsia *dans le désert* » (Actes 7:38). Et Shāʾūl écrit à l'*ekklēsia* de Corinthe que le souffle de Dieu ==habite en elle== (1 Corinthiens 1:2 et 3:16). La présence n'est plus au-dessus de ceux qu'elle appelle : elle est ==dedans==.
+@@ 424f5516
+Traduis par « assemblée » d'un côté et par « église » de l'autre, et tu crois lire deux choses. Garde le mot, et tu vois ce qui a bougé. ==Le peuple est devenu la montagne.==
+@@ 23eefded
+*Qəhillāh* (קְהִלָּה) ne paraît que ==deux fois== (Deutéronome 33:4 ; Néhémie 5:7). Il sort de la même racine et nomme lui aussi une assemblée. On ne bâtit pas une distinction sur deux emplois : on le signale, on ne l'explique pas.
+@@ d9f752b5
+[[Sinai|Sīnay]], où le mot est posé. **kāvōd** et **Řūaḥ ha-Qodèsh**, pour ce qui descend et pour ce qui demeure. **ʿōlām**, pour ce que la nuée cache. Et la ḥuqqāh des quatre modes de présence, dont ce mot porte la quatrième strate.
+@@ bf8e143d
+qahal · Qahal · ha-qahal · qehal · bi-qhal · qehalim · yom ha-qahal · kol ha-qahal · wa-yaqhel · wa-yiqqahel · wa-yiqqahalu · niqhalu · yaqhel · hiqhil · nuqhal · qehillah · qehillat
+@@ 21da52e1
+Les dictionnaires donnent deux numéros à ce mot, selon ce qu'il désigne. 7496 : les ombres des morts, huit fois (*Psaumes* 88:11 (88:10) ; *Ésaïe* 14:9, 26:14 et 26:19 ; *Proverbes* 2:18, 9:18 et 21:16 ; *Job* 26:5). 7497 b : le peuple ancien, dix-neuf fois (*Genèse* 14:5 et 15:20, puis surtout *Deutéronome*, *Josué*, *Samuel* et *Chroniques*).
+@@ 9519ef63
+Ce numéro est celui du voyant, un titre. Les cinq emplois sont dans *1 Samuel* 9 (9:9 deux fois, 9:11, 9:18 et 9:19), toujours avec l'article : הָרֹאֶה, « le voyant ». Le même mot sans article veut dire « voyant » au sens de « en train de voir ». C'est alors une forme du verbe *řāʾāh* (7200), comme en *Genèse* 13:15.
+@@ d5eb1ede
+Les dictionnaires rangent aussi sous le verbe cinq autres versets où le mot est pourtant un titre : Shəmūʾél le **řoʾèh** (*1 Chroniques* 9:22, 26:28 et 29:29) et Ḥănānī le **řoʾèh** (*2 Chroniques* 16:7 et 16:10).
+@@ 173130a2
+Le berger n'a pas de numéro à lui. Les dictionnaires le rangent sous le verbe *řāʿāh*, « paître », dont il est une forme. Sous ce numéro, ==91 emplois== disent le berger, et 65 le verbe.
+@@ a159da8e
+Trois mots s'écrivent de la même façon, et les dictionnaires les séparent par une lettre. 8163 a : « velu », dit de l'homme de *Genèse* 27:11 et 27:23. 8163 b : le bouc, 53 emplois. 8163 c, celui de cette page : les quatre emplois où le mot désigne des êtres, ceux à qui l'on sacrifiait et ceux qui hantent les ruines.
+@@ a19ed5df
+La Bible hébraïque n'emploie pas ce nom : il n'a donc pas de numéro. Elle emploie le verbe dont il vient, *shālaḥ* (7971), envoyer, huit cent quarante-sept fois. Le numéro 7972, parfois cité, est un verbe araméen. Le nom שָׁלִיחַ est apparu plus tard.
+@@ 90fe8c6b
+Racine : 7971 · *shālaḥ*.
+@@ 61a9f4f3
+Son origine n'est pas sûre. Les dictionnaires rapprochent le mot d'un verbe *shānāh*, « changer » : l'année serait le tour des saisons qui changent. Ce qui est certain, c'est que le mot est très ancien. L'akkadien disait *shattu*, et l'arabe dit encore *sana*.
+@@ 67bb88e7
+shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · ben-meʾah shanah · bat-tishʿim shanah · ben-shemonim shanah we-shesh shanim
+@@ bd17752f
+Il est là aussi, mais il est dit avec d'autres verbes. *Exode* 20:11 emploie *nūaḥ*, se poser : « *et il se posa le septième jour* » (*wa-yānaḥ* / וַיָּנַח). Et *Exode* 31:17 va plus loin : « *le septième jour, il* shāvath, *et il reprit souffle* » (*shāvath wa-yinnāfash* / שָׁבַת וַיִּנָּפַשׁ).
+@@ 532eecb5
+Le texte hébreu n'emploie que le pluriel, deux fois, sous la forme *la-shédīm*. Le singulier שֵׁד est la forme du dictionnaire. Aucun verset ne l'écrit.
+@@ f996b0a5
+Le **tévél** est ==l'étendue habitée==, et on n'en fait ==rien==. C'est le troisième mot qui décide, et il faut s'y arrêter : les deux premiers nomment des choses qu'on manipule, celui-ci nomme ==l'étendue en tant qu'elle porte des vivants==. Ôte les vivants, et le mot devient un reproche : le roi de [[Bāvèl]] est celui qui « *a fait du **tévél** un désert, et rasé ses villes* » (*Ésaïe* 14:17).
+@@ bc45f4e9
+La Bible hébraïque n'emploie pas ce nom : il n'a donc pas de numéro. Elle emploie le verbe dont il vient, *tāval* (2881), tremper, plonger, seize fois. Le nom **təvīlāh** est apparu plus tard, pour parler du *miqwèh*, le bain où l'on s'immerge.
+@@ 1b6058eb
+Racine : 2881 · *tāval*.
+@@ 87b62419
+Le texte hébreu n'emploie que le pluriel : *tsiyyīm* quatre fois, *lə-tsiyyīm* deux fois. Le singulier צִיִּי est la forme du dictionnaire. Aucun verset ne l'écrit. *Tsī*, le navire, est un autre mot (6716).
+@@ 353b4062
+yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
+@@ 7d9e3252
+*Yèlèd* (יֶלֶד) est ==celui qui a été enfanté==. Le mot sort tout droit du verbe *yālad* (יָלַד) — enfanter. D'autres langues de la même famille ont le même mot : l'akkadien *walādu* et l'arabe *walada* disent aussi « enfanter ».
+@@ f78d4f4c
+« Enfant » vient du latin *infans* — *in-*, la négation, et *fari*, parler. ==Celui qui ne parle pas encore.== Le mot latin regarde le petit et nomme ==ce qui lui manque== : la parole, donc la place dans le monde des grands. Il le mesure à ce qu'il n'est pas.
+@@ 929ff069
+*Yèlèd* ne le regarde pas de là. Il ne dit rien de ce qu'il sait faire. Il dit ==d'où il sort== : quelqu'un l'a enfanté, il vient de quelque part.
+@@ aa727eb1
+Il ne dit même pas vraiment son âge. Le roi Řəḥavʿām, qui a quarante et un ans, écoute les *yəlādīm* ==qui ont grandi avec lui== plutôt que les anciens (*1 Rois* 12:8 et 14:21). Ce ne sont plus des petits. En face des anciens, le mot les range encore du côté de ceux qu'on vient de mettre au monde.
+@@ 92e63194
+Deux façons de désigner le même petit corps. L'une le tient debout devant l'adulte qu'il n'est pas encore ; l'autre le rattache à celle dont il est venu.
+@@ 7e364136
+L'hébreu a trois mots que nos traductions mêlent souvent sous « l'enfant ». Il les emploie dans un même chapitre, *Genèse* 21, coup sur coup, sur ==le même enfant==.
+@@ 5d42272a
+Voici ce qui se passe. Sous la tente, une querelle éclate pour savoir de qui il est. Six fois en cinq versets revient le mot *bén* : le fils de Hāgāř la Mitsřīth, le fils de la servante, son fils, et une fois « mon fils », que Sāřāh garde pour Yitsḥāq. ==Le mot dit chaque fois de qui l'on est==, et c'est exactement ce qui se dispute.
+@@ b559916b
+Une seule voix emploie un autre mot au milieu de cette querelle, et c'est celle d'**ʾĔlohīm** : il dit *ha-naʿař*. Le texte ne s'en explique pas.
+@@ ad8ef3e4
+Puis [[Hāgāř]] sort au matin, avec du pain et une outre d'eau. L'eau finit. Elle couche l'enfant sous un arbuste et va s'asseoir à une portée d'arc, parce qu'elle ne veut pas le voir mourir.
+@@ 2767e3e0
+Dans ces trois versets, ==le texte cesse de dire « le fils »==. Il dit *ha-yèlèd*, trois fois de suite. Il n'y a plus personne à qui appartenir, plus personne pour se le disputer. Il reste ==qu'il a été enfanté==, et qu'il est là.
+@@ 11e3ca70
+Puis **ʾĔlohīm** entend une voix. Et de ce moment jusqu'à la fin du chapitre, il est *ha-naʿař* — et le texte dit qu'il ==grandit==.
+@@ 6bb47e1d
+Trois mots, un enfant, trois moments. ==Le texte ne commente pas ce changement de vocabulaire : il change de mot.== Quand le français écrit « l'enfant » aux trois endroits, les trois moments n'en font plus qu'un.
+@@ a7db71a1
+Un dernier appui, qui se vérifie en tournant les pages. *Nombres* et *1 Chroniques* sont les deux livres des grandes listes de familles, et le mot *yèlèd* n'y paraît ==pas une fois==. Ces listes comptent des *bəné*, des fils de. ==On n'entre pas dans une lignée par le fait d'être né, mais par celui dont on est dit le fils.==
+@@ 92af1875
+Le corpus prononce ce mot pour la première fois dans la bouche d'un homme qui se vante.
+@@ b30504c0
+[[Lamekh-fils-de-Metoushael|Lèmèkh]] convoque ses deux **ʾishshāh** — [[ʿĀdāh]] et [[Tsillāh]] — et leur demande d'écouter (*Genèse* 4:23). Son chant est bâti comme les poèmes hébreux : deux fois la même phrase, la seconde ==montant d'un cran== sur la première.
+@@ 8d9f0ec4
+La seconde ligne doit renchérir, et le mot par lequel elle renchérit est celui-ci. La seconde atteinte paraît ==moindre== — une meurtrissure, non une blessure —, et celui qu'il a tué pour elle est ==plus jeune==. ==La disproportion est dans le vocabulaire avant d'être dans le récit==, et c'est lui qui l'y met.
+@@ 03772c3a
+Les deux mots reviendront ensemble dans la *Tōřāh*, et cette fois pour arrêter la vengeance : « *blessure pour blessure, meurtrissure pour meurtrissure* » (*Exode* 21:25). Lèmèkh, lui, a rendu une mort pour chacune.
+@@ 0081750c
+Un homme revient vers un frère qu'il n'a pas vu depuis vingt ans et dont il a peur. On lui propose de faire route ensemble. Il refuse, et il dit pourquoi : ==les *yəlādīm* sont tendres== (רַכִּים), et les bêtes allaitent (*Genèse* 33:13-14). Il avancera donc ==au pas des *yəlādīm*==, doucement, jusqu'à ce qu'il arrive.
+@@ 8d5278c6
+Dans cette phrase il ne les appelle pas ses fils. Il les appelle ==les enfantés, encore tendres==, et il règle sur eux l'allure de tout un peuple en marche.
+@@ 1f022d1f
+- 5 fois derrière : יְהוִה אֲדֹנָי (Habacuc 3:19 ; Psaumes 68:21 (68:20) ; 109:21 ; 140:8 (140:7) ; 141:8).
+@@ 416fde9b
+Plus des deux tiers des emplois sont dans un seul livre : 217 fois dans *Ézéchiel*. Le plus souvent, le **nāvīʾ** ouvre ainsi : *koh ʾāmař **ʾĂdonāy** **YHWH***, « ainsi parle **ʾĂdonāy** **YHWH** ». La formule y revient 122 fois.
+@@ 3c6c7edb
+Ce sont deux mots, et chacun a son numéro.
+@@ 43cb0d03
+Les fils d'ʾĂdonīqām sont l'une des familles rentrées de Bāvèl avec le premier convoi. *Esdras* en compte 666 (*Esdras* 2:13), *Néhémie* 667 (*Néhémie* 7:18). Les deux livres recopient la même liste. Il s'y est donc glissé une petite erreur, dans l'un ou dans l'autre.
+@@ a97f087c
+Bien des années après, ʿÈzřāʾ part à son tour de Bāvèl. Il note les hommes qui le suivent, famille par famille. Pour presque toutes, il donne un seul chef. Pour les fils d'ʾĂdonīqām, il en donne trois : [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]], Yəʿīʾél et Shəmaʿyāh, avec soixante hommes. Il ajoute un mot : ce sont « *les derniers* » (*Esdras* 8:13). On peut comprendre que toute la famille était alors partie, et qu'il ne restait plus personne d'elle à Bāvèl. On peut aussi comprendre qu'ils sont arrivés après les autres. Le texte ne précise pas.
+@@ 7ebccefa
+(*ʾĂdoniyyāh* / אֲדֹנִיָּה) — de *ʾādōn*, ==le seigneur, le maître==, et de *-yāh*, **YHWH** : ==mon seigneur est Yāh==. C'est le mot dont **ʾĂdonāy** est la forme d'adresse. Le texte hébreu écrit plus souvent la forme longue, *ʾĂdoniyyāhū*, et passe de l'une à l'autre dans le même récit.
+@@ 8f36c3ff
+Dāwid est vieux, et on ne parvient plus à le réchauffer. ʾĂdoniyyāh ==s'élève== en disant : *ʾănī ʾèmlokh* — ==c'est moi qui régnerai== (1:5). Il se donne des chars, des cavaliers, cinquante hommes qui courent devant lui. [[Yōʾāv]] le chef de l'armée et ʾÈvyāthāř le **kohén** le suivent. Il sacrifie près de la source de Řogél, et il invite tous ses frères, les fils du roi — tous sauf [[Shelomoh|Shəlomoh]] (1:7-10).
+@@ 76c3549d
+Il a la forme d'un participe passif de *ʾāgař*, ==amasser== — le verbe de la fourmi qui amasse sa nourriture au temps de la moisson (*Proverbes* 6:8). ʾĀgūř serait « celui qui est amassé », ou « recueilli ». D'autres pensent à un mot arabe et araméen qui dit ==l'homme à gages==. Le texte ne l'explique pas.
+@@ 9475f402
+On lit ce nom en *Genèse* 10:10.
+@@ 7935f979
+(*ʾĂmatsyāh* / אֲמַצְיָה) — de *ʾāméts* (*ʾāméts* / אָמֵץ), ==être ferme, tenir bon==, et de *-yāh*, **YHWH** : ==Yāh est ferme==, ou ==Yāh a affermi==. C'est le verbe de *ḥăzaq wè-ʾĕmāts*, ==sois fort et tiens bon==, dit à Yəhōshuaʿ avant le passage du [[Yařdén]] (*Josué* 1:6). Le texte le nomme par son père et par son royaume : *ʾĂmatsyāhū bén Yōʾāsh mèlèkh Yəhūdāh* (*2 Rois* 14:1, 17).
+@@ ba4a8fb3
+(*ʾĂmatsyāh* / אֲמַצְיָה) — de *ʾāméts* (*ʾāméts* / אָמֵץ), ==être ferme, tenir bon==, et de *-yāh*, **YHWH** : ==Yāh est ferme==, ou ==Yāh a affermi==. C'est le verbe de *ḥăzaq wè-ʾĕmāts*, ==sois fort et tiens bon==, dit à Yəhōshuaʿ avant le passage du [[Yařdén]] (*Josué* 1:6). Le texte ne lui donne ni père ni ville. ==Il le nomme par sa fonction et par son lieu== : *ʾĂmatsyāh kohén Béth-ʾÉl* (*Amos* 7:10). Le texte écrit son nom trois fois, toutes dans ce chapitre, et toujours sous la forme courte.
+@@ 8da4eae7
+Le même **shém**, porté par un autre : [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] — le roi de [[Yehudah|Yəhūdāh]], père de [[ʿUzziyyāhū]]. C'est sous le règne d'ʿUzziyyāhū que ʿĀmōs date sa parole (*Amos* 1:1).
+@@ 8e86ab55
+Le lieu : [[Bet-ʾEl|Béth-ʾÉl]]. Celui qui en a fait le sanctuaire du roi : [[Yarovʿam|Yāřovʿām]] fils de Nəvāt, qui y dresse un veau d'or (*1 Rois* 12:29). Le village de celui qu'il chasse : [[Teqoaʿ|Təqōaʿ]].
+@@ c5d7fcc1
+Le nom devient celui d'une maison de chantres. Un fils d'ʾĀsāf, [[Yaḥăzīʾél]], reçoit la **řūaḥ** de **YHWH** ==au milieu du **qāhāl**== et annonce à [[Yehoshafat|Yəhōshāfāt]] la délivrance (*2 Chroniques* 20:14). Cent vingt-huit chantres, fils d'ʾĀsāf, rentrent d'exil selon *Esdras* 2:41 ; *Néhémie* 7:44, qui recopie la même liste, en compte cent quarante-huit. Quand on pose les fondations de la seconde maison, ce sont eux qui frappent les cymbales (*Esdras* 3:10). Et *Néhémie* s'en souvient : ==aux jours de Dāwid et d'ʾĀsāf, autrefois, il y avait un chef des chantres== (*Néhémie* 12:46).
+@@ eb045d65
+Le nom a servi pour des hommes et pour des femmes. Quatre autres personnes le portent dans la Bible. Parmi elles, il y a le père d'ʾÈstéř (*Esther* 2:15) et une femme de la maison de Dāwid, dans le récit des mariages du **mèlèkh** Řəḥavʿām (*2 Chroniques* 11:18).
+@@ d4468a61
+[[Mīkhāʾél]] — ==qui est comme **ʾÉl**== ? Une question, pas une affirmation, et elle attend qu'on réponde « personne ». [[Řāfāʾél]] — ==**ʾÉl** guérit==. [[Yishmāʿéʾl]] — ==**ʾÉl** entend==, et le récit de [[Hāgāř]] au désert le prouve avant même que l'enfant naisse. [[Bařaqel]] — ==éclair d'**ʾÉl**==, et c'est un père de **gibbarayaʾ** qui le porte. [[Bet-ʾEl|Béth-ʾÉl]] — ==maison d'**ʾÉl**==, un lieu et non une personne.
+@@ 4ff41d28
+Yəhōshāfāt, **mèlèkh** de Yəhūdāh, s'associe avec [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de Yisřāʾél. Ils font construire des bateaux au port de ʿÈtsyōn Gāvèř, pour aller jusqu'à Tařshīsh, très loin par la mer.
+@@ edfa9a7c
+Un **kohén** sert à l'autel. Mais ils sont trop nombreux pour y être tous à la fois. Le sort fixe donc l'ordre de vingt-quatre groupes, et celui d'ʾÈlyāshīv est le onzième (*1 Chroniques* 24:12). Un autre ʾÈlyāshīv est bien plus connu. Il est grand **kohén** au temps de Nəḥèmyāh, et il rebâtit avec ses frères la porte des Brebis, à Yəřūshālayim (*Néhémie* 3:1). Des siècles les séparent, et rien ne dit qu'ils soient parents.
+@@ 3b156aff
+Leurs familles « *se sont étendues en grand nombre* » (*1 Chroniques* 4:38). Il faut nourrir plus de bêtes. ʾÈlyōʿénay et les autres chefs partent donc chercher de nouvelles terres, au temps du **mèlèkh** Ḥizqiyyāhū.
+@@ fc0a96b5
+L'armée de [[Dawid|Dāwid]] assiège Řabbāh, la ville des fils de ʿAmmōn. ʾŪřiyyāh est au combat. Dāwid, lui, est resté à Yəřūshālayim. Il a couché avec [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** d'ʾŪřiyyāh, et elle attend un enfant.
+@@ e783181e
+ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw · ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
+@@ 0c243bbe
+- L'akkadien *šadû*, la montagne, ce qui domine et ne bouge pas.
+@@ 842b60dd
+On lit ce nom en *Genèse* 14:7.
+@@ c3c5a06d
+On lit ce nom en *Genèse* 10:17.
+@@ c501aad5
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *2 Rois* 8:18 et 8:26, puis tout le chapitre 11 ; *2 Chroniques* 21:6, 22:2-12, 23 et 24:7. Les deux hommes de ce nom sont en *1 Chroniques* 8:26 et *Esdras* 8:7.
+@@ 150fb5e9
+L'homme dont le nom disait « **YHWH** a aidé » retourne à son travail, avec une charge plus haute (*Daniel* 3:30).
+@@ 2aae36eb
+Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie, retrouvé à *Lévitique* 16:8.
+@@ 1b618b81
+Il a deux fils, et le récit se sépare là. [[Peleg|Pèlèg]] d'abord : « *car dans ses jours la terre fut partagée* » (*Genèse* 10:25). Par lui on arrive à [[Teraḥ|Tèřaḥ]], puis à [[ʾAvřāhām]] (*Genèse* 11:16-26). [[Yoqtān]] ensuite, qui a treize fils. L'un d'eux, [[Ḥatsarmawet|Ḥătsařmāwèth]], porte le nom d'un pays du midi de l'Arabie, le Hadramaout d'aujourd'hui.
+@@ ebb55d53
+Le livre qui porte son **shém** s'ouvre ainsi : *ʾīsh hāyāh bə-ʾèřèts-ʿŪts* — ==un **ʾīsh** était dans le pays d'ʿŪts== (*Job* 1:1). Quatre mots en hébreu, et le livre est ouvert.
+@@ d72fac9a
+Un voisin de Yisřāʾél l'a fait graver dans la pierre. Vers 840 avant notre ère, Méshaʿ, roi de Mōʾāv, dresse une stèle de basalte. Il y raconte que ʿOmřī, roi de Yisřāʾél, avait « *courbé Mōʾāv pendant de longs jours* ». ==C'est notre verbe==, dans une langue sœur de l'hébreu. Cette fois, c'est Yisřāʾél qui courbe.
+@@ 9cd7e62d
+Un seul chapitre après l'annonce du sommeil, le verbe revient, et ce n'est pas [[Mitsřayim]] qui agit. [[Hāgāř]], la **shifḥāh** mitsřīth de [[Sarai|Sāřay]], est enceinte d'[[ʾAvřām]]. Il laisse sa femme libre d'en faire ce qu'elle veut, « *et [[Sarai|Sāřay]] la courba* », et [[Hāgāř]] s'enfuit (*Genèse* 16:6).
+@@ e6ece77b
+- [*Livre des Jubilés* 8:19](https://www.sefaria.org/Book_of_Jubilees.8.19), écrit au deuxième siècle avant notre ère environ, pour le jardin d'ʿÉdèn comme saint des saints.
+@@ 6ac2fad7
+ʿets · ʿetz · ʿetsim · ʿatsei · ʿets gofer · ʿets ha-ḥayyim · ʿets ha-daʿat
+@@ 416b83e7
+> « *ʿŌd tous les jours de l'**ʾèřèts**, semailles et moisson, froid et chaleur, été et hiver, jour et nuit ne cesseront pas* » (*Genèse* 8:22).
+@@ 91823a01
+Le mot peut blesser. Les fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] disent que donner leur sœur à un homme qui a son ==**ʿořlāh**== serait pour eux « *une honte* » (*Genèse* 34:14). Et quand Dāwid parle de Golyāth, il dit : « *ce Pəlishtī, ce* **ʿāřél** » (*1 Samuel* 17:26). ==C'est bien une frontière entre des peuples.==
+@@ 8ce5d396
+*Wə-hén lā* — ==et sinon==. Ils ne disent pas que leur ʾĔlāh les sauvera ; ils disent qu'ils ne se prosterneront pas, ==qu'il les sauve ou non==.
+@@ 22a6c924
+Les dictionnaires donnent un seul numéro à ce nom, 2585, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.
+@@ b8836685
+Le nom s'écrit en deux mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 14:7).
+@@ 806498d9
+Les sages juifs connaissaient déjà cette ressemblance, et ils en ont joué. Dans *Bereshit Rabbah*, l'un d'eux met ces mots dans la bouche de l'homme : le serpent a été ton serpent, et toi, tu as été le mien. ==Le texte biblique, lui, ne donne qu'une explication : la vie.==
+@@ d6709c55
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַחִוִּי, en *Genèse* 10:17 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@ 810de77e
+Il y a voir, et il y a ==tenir son regard sur quelque chose jusqu'à ce que la chose s'ouvre==.
+@@ ccd20750
+Nous connaissons la différence sans la nommer. On peut regarder un visage et n'en rien savoir ; on peut le regarder autrement, et y lire ce qu'il ne dit pas. Ce n'est pas une question d'acuité — c'est ==une autre façon de regarder==.
+@@ 53c6b01f
+Les trois mots y sont, côte à côte, et le texte ne dit pas ce qui les sépare. Un même homme peut en porter deux : Gād est « *le **nāvīʾ**, le **ḥozèh** de Dāwid* » (*2 Samuel* 24:11). Et ʿĀmōs est appelé **ḥozèh** par le prêtre qui veut le chasser (*Amos* 7:12).
+@@ 3cf4dbb3
+La Septante commence le travail sans l'achever. Le **nāvīʾ** y devient presque toujours *profētēs*, ==celui qui parle devant==. Mais pour le **řoʾèh** elle garde souvent un mot de regard, *blepōn*, « celui qui voit », et pour le **ḥozèh** elle hésite entre *profētēs* et *horōn*, qui voit encore. C'est le grec de la *Bəřīth Ḥădāshāh* qui achève : il n'a plus que *profētēs* pour **ḥozèh**, **řoʾèh** et **nāvīʾ**.
+@@ 81003a8d
+Regarde ce que ce mot unique retient : ==une fonction de porte-voix==. Quelqu'un qui transmet un message. Et regarde ce qu'il perd : ==la différence des regards==. Après cette traduction, on ne peut plus dire, en lisant un texte, si l'on parle d'une identité, d'une vision ordinaire, ou d'une contemplation de ce qui est voilé. Les trois portent le même habit.

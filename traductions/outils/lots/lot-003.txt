@@ -1,0 +1,1095 @@
+@@@ fiche : Beʾer-laḥai-roʾi
+@@ 65b57593
+*be-ʾÉŘ la-ḤAÏ řo-ʾI* — on appuie sur les syllabes en majuscules.
+@@ 9dc3a26d
+(*Bəʾéř Laḥay řoʾī* / בְּאֵר לַחַי רֹאִי). Un nom en trois morceaux : *bəʾéř*, ==le puits== ; *laḥay*, ==du Vivant== ; *řoʾī*, ==qui me voit==.
+@@ a7b2b6c5
+==Le puits du Vivant qui me voit.== C'est la lecture la plus simple du texte, tel qu'il est vocalisé. Mais la phrase d'[[Hāgāř]] qui l'explique est obscure, et l'on peut aussi entendre : le puits de « *celui qui me voit vit* ». D'autres pensent que le nom est plus vieux que le récit, et que son premier sens est perdu.
+@@ 216753f9
+Il faut mesurer ce qui se passe là. Une **shifḥāh** venue de [[Mitsřayim]], enceinte, en fuite, ==donne un **Shém** à **YHWH**== : « *elle appela le **Shém** de **YHWH** qui lui parlait : tu es **ʾÉl Řŏʾī*** » (*Genèse* 16:13). Ailleurs, les patriarches nomment d'après lui un lieu (*Genèse* 22:14) ou un *mizbéaḥ* (*Genèse* 33:20). Elle, c'est lui qu'elle nomme.
+@@ 33cdb951
+Le lieu reçoit son nom ensuite : « *c'est pourquoi on appela le puits Bəʾéř Laḥay Řoʾī* » (*Genèse* 16:14). ==On== : le texte ne dit pas que ce soit elle. Ce qu'elle a dit seule, d'autres l'ont répété.
+@@ fa99ea1b
+Le puits garde donc ==la trace d'une rencontre== que personne n'a vue. Le récit n'y montre aucun *mizbéaḥ*. Seul le nom demeure.
+@@ e769cfad
+Et le corpus y revient deux fois. [[Yitsḥāq]] en arrive quand il voit venir Řivqāh (*Genèse* 24:62), et il s'y installe après la mort de son père (*Genèse* 25:11). ==Le fils de la promesse habite là où la servante en fuite avait été vue.==
+@@ 1080e99e
+D'où il tient son nom : de [[Hāgāř]], et du **Shém** qu'elle a donné, **ʾÉl Řŏʾī**.
+@@ 2da4d583
+Où il se trouve : entre [[Qādésh]] et [[Bāřèd]], sur le chemin de [[Shūř]] (*Genèse* 16:7 et 16:14). On ne sait pas où était [[Bāřèd]], donc l'endroit exact du puits est perdu.
+@@ 84a05ded
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le puits y est nommé trois fois : *Genèse* 16:14, 24:62 et 25:11.
+@@ ead00ac0
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 288 et 289. Il donne les deux lectures du nom, dit la phrase de 16:13 obscure et peut-être abîmée, et [[Bāřèd]] inconnu.
+@@ cf8a75a3
+Bəʾéř laḥay řoʾī
+@@ f2308832
+    בְּאֵר[883+] לַחַי[883+] רֹאִי[883]
+@@@ fiche : Beʾerah
+@@ 66655284
+(*Bəʾéřāh* / בְּאֵרָה). On ne sait pas ce que ce nom veut dire.
+@@ 6c400881
+## Un chef emmené en exil
+@@ ff155aa0
+Bəʾéřāh est le chef de la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. Elle habite à l'orient du Yařdén, du côté par où arrivent les armées d'ʾAshshūř. Le **mèlèkh** [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]] envahit le pays et l'emmène (*1 Chroniques* 5:6).
+@@ 243026c8
+==Il ne part pas seul.== Les tribus de Řəʾūvén et de Gād, et la moitié de celle de Mənashshèh, sont déportées loin de chez elles, jusqu'au fleuve de Gōzān. Le livre ajoute qu'elles y sont encore « *jusqu'à ce jour* » (*1 Chroniques* 5:26).
+@@@ fiche : Beʾeraʾ
+@@ 0d65f883
+(*Bəʾéřāʾ* / בְּאֵרָא). Le nom vient de *bəʾéř*, le puits.
+@@ 39901c33
+## Le onzième fils
+@@ e21feeb3
+Bəʾéřāʾ est le dernier nommé des onze fils de [[Tsofaḥ|Tsōfaḥ]] (*1 Chroniques* 7:37). Dans un pays où l'eau manque une partie de l'année, un puits fait vivre une famille et ses bêtes. On comprend qu'un enfant ait pu en recevoir le nom. La Bible connaît aussi une ville appelée Bəʾéř, « Puits ». Lui est de la tribu d'ʾĀshéř.
+@@@ fiche : Beʾeri-le-Ḥitti
+@@ 22fc78ef
+(*Bəʾéřī* / בְּאֵרִי). Le nom veut dire « mon puits ».
+@@ 37bd0c24
+## Beau-père d'ʿÉsāw
+@@ 70ceed05
+Bəʾéřī est un Ḥittī, un homme du peuple de [[Ḥitti|Ḥéth]], en Kənaʿan. Sa fille [[Yehudit|Yəhūdīth]] épouse [[ʾEdom|ʿÉsāw]], qui a quarante ans (*Genèse* 26:34).
+@@ 6dd42d5c
+Un hasard du récit : le verset d'avant raconte un puits. Les serviteurs de Yitsḥāq viennent de trouver de l'eau, et la ville voisine s'appelle depuis Bəʾéř Shèvaʿ (*Genèse* 26:33). Le père du **nāvīʾ** Hōshéaʿ porte le même nom que ce Ḥittī (*Osée* 1:1).
+@@@ fiche : Beʾeri-pere-de-Hosheaʿ
+@@ 5c25260f
+## Un nom avant quatre rois
+@@ 0b46443c
+Bəʾéřī est le père de [[Hosheaʿ|Hōshéaʿ]]. On ne le rencontre qu'à la première ligne du livre de son fils : « *Parole de YHWH qui fut à Hōshéaʿ, fils de Bəʾéřī* » (*Osée* 1:1).
+@@ a94cbc30
+Le verset donne ensuite l'époque. Quatre **məlākhīm**, quatre rois, se suivent en Yəhūdāh, et [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] fils de Yōʾāsh règne en Yisřāʾél. Le texte ne dit ni la ville de Bəʾéřī, ni son métier.
+@@@ fiche : Beʿalyah
+@@ ac7f0422
+(*Bəʿalyāh* / בְּעַלְיָה) veut dire « Yāh est maître ». *Yāh* est une forme courte de **YHWH**.
+@@ 8f6e48c2
+## Un mot dangereux
+@@ 49b4fff9
+« Maître » se dit *baʿal*. C'est aussi le nom d'un dieu du pays, Baʿal, celui qu'on priait pour la pluie. Au temps de Dāwid, on pouvait encore dire de **YHWH** qu'il est *baʿal*, le maître. Plus tard, le livre d'*Osée* n'en voudra plus : « *tu ne m'appelleras plus : mon baʿal* » (*Osée* 2:18 (2:16)).
+@@ 93149361
+Bəʿalyāh est un des hommes de Binyāmin venus à Tsīqəlag (*1 Chroniques* 12:6 (12:5)). Il est cité entre [[Yerimot-archer-de-Binyamin|Yəřīmōth]] et [[Shemaryahu|Shəmařyāhū]].
+@@@ fiche : Beʿor-pere-de-Belaʿ
+@@ 96f17145
+(*Bəʿōř* / בְּעוֹר). Le nom veut dire « feu qui brûle ».
+@@ 0a38dec0
+## Deux pères du même nom
+@@ d8d7f0ad
+Bəʿōř est nommé pour dire de qui est né [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], le premier **mèlèkh** d'ʾĔdōm (*Genèse* 36:32 ; *1 Chroniques* 1:43). Il n'est pas roi lui-même.
+@@ c02138c8
+Un autre [[Beʿor-pere-de-Bilʿam|Bəʿōř]] a pour fils Bilʿām, l'homme que le **mèlèkh** de Mōʾāv fait venir pour maudire Yisřāʾél (*Nombres* 22:5). Bèlaʿ fils de Bəʿōř, Bilʿām fils de Bəʿōř : les noms se ressemblent beaucoup. Mais l'un règne à Dinhāvāh, l'autre habite Pəthōř, près du fleuve. Le texte n'en fait pas une seule famille.
+@@@ fiche : Beʿor-pere-de-Bilʿam
+@@ 87f55ea1
+(*Bəʿōř* / בְּעוֹר). Le nom vient d'un verbe qui veut dire brûler. On peut l'entendre « ce qui brûle ».
+@@ ed01d05b
+## Loin, près du fleuve
+@@ 33c7a797
+Bəʿōř est le père de [[Bilʿam|Bilʿām]], l'homme que [[Balaq|Bālāq]] fait venir pour maudire Yisřāʾél. La famille habite Pəthōř, au bord du grand fleuve, en ʾĂřam Nahăřayim (*Nombres* 22:5 ; *Deutéronome* 23:5 (23:4)). C'est un long voyage jusqu'à Mōʾāv.
+@@ bbec821b
+Le père n'agit jamais dans le récit. On ne sait pas s'il faisait le même métier que son fils.
+@@ 6e7f81dd
+## Au début des poèmes
+@@ 9312c8ce
+Bilʿām prononce deux de ses poèmes en se présentant lui-même. Il commence par son nom et celui de son père : « *Parole de Bilʿām, fils de Bəʿōř* » (*Nombres* 24:3 ; 24:15). C'est dans la bouche de son fils que Bəʿōř est nommé avec le plus d'honneur.
+@@ eeb8757e
+## Un nom qui reste attaché au fils
+@@ 128f701e
+Bilʿām meurt par l'épée, avec cinq **məlākhīm** de Midyān, des hommes qui y régnaient (*Nombres* 31:8). Le livre de *Josué* l'appelle « *Bilʿām, fils de Bəʿōř, le devin* » (*Josué* 13:22).
+@@ 1c309247
+Bien plus tard, le livre de *Michée* demande au peuple de se souvenir de ce qu'il avait répondu à Bālāq (*Michée* 6:5). Dans la *2 Pierre*, on le cite comme un homme qui a aimé l'argent mal gagné (*2 Pierre* 2:15).
+@@@ fiche : Bidqar
+@@ 13c52c82
+(*Bidqař* / בִּדְקַר). On ne sait pas ce que ce nom veut dire.
+@@ bdc835d4
+## Un souvenir de deux soldats
+@@ e4345696
+Bidqař est officier de Yéhūʾ. Celui-ci vient de tuer d'une flèche Yəhōřām, **mèlèkh** de Yisřāʾél, dans son char. Il demande à Bidqař de prendre le corps et de le jeter dans le champ de [[Navot|Nāvōth]], l'homme qu'on avait tué pour lui prendre sa vigne.
+@@ 3a0f2f74
+Puis il lui rappelle leur passé : « *Souviens-toi : moi et toi, nous étions montés côte à côte derrière [[ʾAḥʾav|ʾAḥʾāv]], son père* » (*2 Rois* 9:25). Ce jour-là, **YHWH** avait annoncé que le sang de Nāvōth serait payé dans ce champ même. Le texte ne rapporte aucune réponse de Bidqař.
+@@@ fiche : Bigtan
+@@ 2795d1c6
+(*Bigthān* / בִּגְתָן). C'est un nom de Perse. Il veut peut-être dire « don de Dieu ». On l'écrit aussi *Bigthānāʾ* (*Esther* 6:2).
+@@ 2fb52f2b
+## Le gardien qui veut tuer
+@@ 7b106827
+Bigthān garde le seuil du palais, avec [[Teresh|Tèřèsh]]. Tous deux se mettent en colère contre le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], le texte ne dit pas pourquoi, et cherchent à le tuer. Mořdŏkhay, assis à la porte, l'apprend et prévient ʾÈstéř. On enquête, c'est vrai, et les deux hommes sont pendus (*Esther* 2:21-23).
+@@ e38d9efc
+L'affaire est écrite dans le livre du royaume, puis oubliée. Une nuit où le roi ne dort pas, on lui relit cette page. Il s'aperçoit que Mořdŏkhay n'a jamais été récompensé (*Esther* 6:1-3).
+@@@ fiche : Bigtaʾ
+@@ 75d8ec87
+(*Bigthāʾ* / בִּגְתָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+@@ 62592e52
+## Un message à porter
+@@ f1bcad7a
+Bigthāʾ est le quatrième des sept serviteurs qui se tiennent devant le roi [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] (*Esther* 1:10). Un jour de fête, ils sont chargés de faire venir la reine Washtī avec sa couronne. Elle dit non, et c'est à eux de rapporter ce non à un roi qui a bu.
+@@ 92d63834
+Un autre serviteur du même palais s'appelle Bigthān. Il gardera la porte et voudra tuer le roi (*Esther* 2:21). Les noms se ressemblent. Le texte ne dit pas que ce soit le même homme.
+@@@ fiche : Bigway-ancêtre-d-une-famille-du-premier-retour
+@@ 6301fb35
+(*Bigway* / בִּגְוַי) veut peut-être dire « heureux ». Ce sens n'est pas sûr.
+@@ c0e605cb
+## Plus de deux mille hommes
+@@ 01ce0adc
+Peu de familles rentrées de Bāvèl dépassent deux mille hommes. Celle de Bigway en fait partie : 2 056 selon *Esdras* 2:14, 2 067 selon *Néhémie* 7:19. En tête du même convoi marche un [[Bigway-revenu-avec-Zerubbavel|homme]] qui porte ce nom (*Esdras* 2:2). Il venait peut-être de cette famille, mais le livre ne le dit pas.
+@@ 334b349c
+## Soixante-dix hommes avec ʿÈzřāʾ
+@@ b9cedf04
+Des fils de Bigway sont encore à Bāvèl quand ʿÈzřāʾ prépare le second départ. Soixante-dix se mettent en route. [[ʿUtay-de-la-famille-de-Bigway|ʿŪthay]] est nommé le premier. Pour le second nom, les copistes ont hésité : le texte écrit Zāvūd, et une note demande de lire [[Zakkur-de-la-famille-de-Bigway|Zakkūř]] (*Esdras* 8:14). C'est la dernière famille de cette liste.
+@@@ fiche : Bigway-chef-du-peuple-sous-Neḥemyah
+@@ cbf84cdb
+(*Bigway* / בִּגְוַי) veut peut-être dire « heureux ». Le nom vient sans doute d'une autre langue que l'hébreu.
+@@ d62bf5e0
+## Le dixième chef
+@@ bc932308
+Bigway pose son sceau sur l'engagement du peuple, entre [[ʾAdoniyyah-chef-du-peuple-sous-Neḥemyah|ʾĂdoniyyāh]] et [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] (*Néhémie* 10:17 (10:16)).
+@@ 49a01027
+Le nom est déjà deux fois sur la liste du premier retour. [[Bigway-revenu-avec-Zerubbavel|Un Bigway]] y est l'un des hommes qui conduisent le peuple avec Zəřubbāvèl (*Esdras* 2:2). [[Bigway-ancêtre-d-une-famille-du-premier-retour|Une famille Bigway]] compte 2 056 hommes (*Esdras* 2:14). Le chef du temps de Nəḥèmyāh vient peut-être d'elle.
+@@@ fiche : Bigway-revenu-avec-Zerubbavel
+@@ f609cbec
+## Un chef et une famille du même nom
+@@ 1e230f0d
+Bigway est l'un des hommes qui marchent en tête, avec [[Zerubbavel|Zəřubbāvèl]], quand le peuple rentre de Bāvèl (*Esdras* 2:2 ; *Néhémie* 7:7). Il est l'avant-avant-dernier de la liste. Douze versets plus bas, une grande famille porte le même nom : [[Bigway-ancêtre-d-une-famille-du-premier-retour|les fils de Bigway]], 2 056 hommes (*Esdras* 2:14). Le chef était-il de cette famille ? Le texte ne le dit pas.
+@@@ fiche : Bikhri
+@@ 0d7135fa
+(*Bikhřī* / בִּכְרִי). Le nom veut dire « jeune ».
+@@ e1f9e52e
+## Un nom répété huit fois
+@@ 082d6c5b
+Bikhřī n'a pas d'histoire à lui. On ne le connaît que par son fils [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]], qui pousse les tribus à quitter [[Dawid|Dāwid]]. Tout au long du chapitre, le récit appelle le rebelle « *Shèvaʿ, fils de Bikhřī* » : huit fois, depuis le son du cor jusqu'à sa mort (*2 Samuel* 20:1-22).
+@@ 4645cf89
+Shèvaʿ fait la même chose avec Dāwid. Dans son appel à la révolte, il ne le nomme pas roi. Il l'appelle « *le fils de Yishay* » (*2 Samuel* 20:1).
+@@ b6ec56db
+## De la tribu de Shāʾūl
+@@ 450e4f8f
+La famille est de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], comme Shāʾūl, le roi d'avant Dāwid. Pourtant, [[Yoʾav|Yōʾāv]] présente le fils comme un homme de la montagne d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], la région voisine (*2 Samuel* 20:21).
+@@ 7be7af82
+« Fils de Bikhřī » peut aussi vouloir dire « du clan des Bikhřī ». Dans ce cas, le nom serait celui d'une famille entière. Le texte permet les deux lectures.
+@@@ fiche : Bildad
+@@ 4c8dc3d7
+(*Bildad* / בִּלְדַּד). On ne sait pas ce que ce nom veut dire. On l'appelle le Shūḥī, du nom de sa tribu.
+@@ 84f3825d
+## Sept jours sans parler
+@@ d1093fdb
+[[ʾIyyov|ʾIyyōv]] a tout perdu : ses troupeaux, ses enfants, sa santé. Trois amis se donnent rendez-vous pour venir le consoler, et Bildad en est (*Job* 2:11). De loin, ils ne le reconnaissent pas. Ils pleurent, déchirent leur manteau, et s'assoient par terre avec lui sept jours et sept nuits. Personne ne dit un mot.
+@@ 8817c85f
+## Trois discours
+@@ 40b9f23e
+Quand ʾIyyōv commence à se plaindre, Bildad répond. Pour lui, Dieu ne se trompe jamais : « ***ʾÉl** tord-il le **mishpāt** ?* » (*Job* 8:3). Donc, si les enfants d'ʾIyyōv sont morts, c'est qu'ils avaient mal agi. Il le dit à leur père (*Job* 8:4).
+@@ 5756d1f3
+Il parle une deuxième fois, pour décrire la lampe des méchants qui s'éteint sous leur tente (*Job* 18:6). Son dernier discours est le plus bref du livre : six versets, où l'homme n'est qu'un ver (*Job* 25:6).
+@@ 8edf8d53
+## Sept taureaux
+@@ b706eddb
+À la fin, **YHWH** se fâche contre les trois amis. Ils n'ont pas parlé de lui comme il faut, alors qu'ʾIyyōv, oui. Bildad et les autres apportent sept taureaux et sept béliers pour une **ʿolāh**, une offrande qui monte dans la fumée. ==C'est ʾIyyōv qui prie pour eux== (*Job* 42:7-9).
+@@@ fiche : Bilgah-kohen-du-quinzieme-tour
+@@ b0164a24
+(*Bilgāh* / בִּלְגָּה) veut dire « gaieté », l'air clair de quelqu'un qui retrouve le sourire.
+@@ a69dbde7
+## Le quinzième tour
+@@ 75052899
+Bilgāh est **kohén**. Quand les vingt-quatre groupes sont tirés au sort, le sien sort le quinzième (*1 Chroniques* 24:14). Cela lui donne sa place dans l'année : son groupe entre au service quand le quatorzième en sort. La relève se fait d'un shabbath à l'autre (*2 Chroniques* 23:8). Le nom revient après l'exil. Un [[Bilgah-revenu-avec-Zerubbavel|Bilgāh]] fait partie des chefs des **kohănīm** rentrés de Bāvèl (*Néhémie* 12:5).
+@@@ fiche : Bilgah-revenu-avec-Zerubbavel
+@@ c824e880
+(*Bilgāh* / בִּלְגָּה) veut sans doute dire « gaieté ».
+@@ 7dac538c
+## Un chef parmi vingt-deux
+@@ 86886021
+Les premiers exilés quittent Bāvèl et rentrent au pays. Avec eux voyagent des **kohănīm**, ceux qui servent au sanctuaire. Bilgāh est l'un de leurs vingt-deux chefs (*Néhémie* 12:5). Il est nommé avec [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] et [[Maʿazyah|Maʿazyāh]]. Sous le chef suivant, [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]], la famille garde le nom de Bilgāh (*Néhémie* 12:18).
+@@ ac1ef8d2
+## Un sceau sur l'engagement
+@@ 30cf2f2d
+Au temps de Nəḥèmyāh, le peuple promet par écrit de suivre la *tōřāh* de Dieu. Parmi les **kohănīm** qui y mettent leur sceau, on lit le nom *Bilgay* (*Néhémie* 10:9 (10:8)). C'est presque le même nom, et ses voisins sont encore Miyyāmin et Maʿazyāh. Mais près d'un siècle sépare les deux listes. L'homme du retour n'était sans doute plus en vie : quelqu'un a pu signer au nom de sa famille.
+@@ 8e385656
+## Un nom plus ancien
+@@ a5ece4b0
+Au temps de Dāwid, un [[Bilgah-kohen-du-quinzieme-tour|Bilgāh]] était déjà à la tête d'un groupe de **kohănīm**. Le sort lui avait donné le quinzième tour de service (*1 Chroniques* 24:14).
+@@@ fiche : Bilhah
+@@ c1916b00
+(*Bilhāh* / בִּלְהָה). On ne sait pas ce que ce nom veut dire.
+@@ 2d2fdacf
+## La servante de Řāḥél
+@@ 2bd4ab6f
+[[Lavan|Lāvān]] donne une servante à chacune de ses filles, le jour où il la marie. Bilhāh revient à [[Raḥel|Řāḥél]] (*Genèse* 29:29).
+@@ 6048c1fb
+Řāḥél est celle que Yaʿăqov aime, mais elle n'a pas d'enfant. Sa sœur en a déjà quatre. Elle dit à son mari : « *Donne-moi des fils ; sinon, je meurs* » (*Genèse* 30:1). Yaʿăqov se met en colère. Est-il à la place d'**ʾĔlohīm** (*Genèse* 30:2) ?
+@@ 7a1c546f
+## Un enfant sur les genoux
+@@ f880c4a2
+Řāḥél a une autre idée. « *Voici ma servante Bilhāh. Va vers elle : qu'elle enfante sur mes genoux, et que moi aussi, par elle, je sois bâtie* » (*Genèse* 30:3). Dans ce monde, une femme sans enfant peut donner sa servante à son mari. L'enfant qui naît compte alors pour la maîtresse.
+@@ 7f4464f1
+Bilhāh met au monde un garçon. Řāḥél le nomme [[Dan|Dān]], « il a jugé » : **ʾĔlohīm**, dit-elle, lui a rendu justice (*Genèse* 30:6). Un deuxième naît, et Řāḥél le nomme [[Naftali|Naftālī]] (*Genèse* 30:8). Bilhāh porte les enfants ; elle ne dit pas un mot dans tout le récit.
+@@ 2f1ecf4a
+## La tente de Bilhāh
+@@ 44164bd1
+Řāḥél meurt sur la route, en donnant naissance à Binyāmin. La famille plante ses tentes un peu plus loin. C'est là que [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], le fils aîné de Léʾāh, va coucher avec Bilhāh, la concubine de son père (*Genèse* 35:22).
+@@ af0c8482
+Le texte s'arrête presque aussitôt : « *et Yisřāʾél l'apprit* » (*Genèse* 35:22). Rien sur sa colère, rien sur ce que Bilhāh a vécu.
+@@ 5653eede
+Il ne l'a pas oublié. Des années après, sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] dit à Řəʾūvén qu'il n'aura pas la première place, « *car tu es monté sur la couche de ton père* » (*Genèse* 49:4). Son droit d'aîné passe aux fils de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*1 Chroniques* 5:1).
+@@ c309411a
+## Quatre mots pour une femme
+@@ dcccfefe
+La Bible l'appelle tour à tour servante, **ʾishshāh** et concubine. En hébreu, elle a même deux mots différents pour « servante ». Sa place dans la maison n'est jamais tout à fait nette.
+@@ 8e6c6b98
+Ses fils, eux, comptent parmi les douze. Yōséf, à dix-sept ans, garde le troupeau avec eux (*Genèse* 37:2). Et quand on part pour Mitsřayim, sept personnes de la famille viennent d'elle (*Genèse* 46:25).
+@@@ fiche : Bilhan-fils-de-Yediʿaʾel
+@@ c3e2c26b
+(*Bilhān* / בִּלְהָן). On ne sait pas ce que ce nom veut dire.
+@@ 3892bd58
+## Un fils unique, sept petits-fils
+@@ ff6bb390
+Bilhān est le seul fils nommé de [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]], dans la tribu de Binyāmin. Lui en a sept (*1 Chroniques* 7:10). C'est donc par lui que passe toute la famille : 17 200 hommes capables de sortir à la guerre (*1 Chroniques* 7:11).
+@@ 92523a58
+Un [[Bilhan-fils-de-ʾEtser|autre Bilhān]] est fils d'ʾÉtsèř, dans les montagnes de Séʿīř (*Genèse* 36:27).
+@@@ fiche : Bilhan-fils-de-ʾEtser
+@@ 1d09231f
+## Le premier fils de ʾÉtsèř
+@@ 4ad6017f
+Bilhān ouvre la liste des trois fils de [[ʾEtser|ʾÉtsèř]] (*Genèse* 36:27). Sa famille est du peuple des Ḥořī. *1 Chroniques* 1:42 le nomme aussi en premier.
+@@ 20cb12d6
+Son nom ressemble à celui de Bilhāh, la servante de Řāḥél, dans la maison de Yaʿăqov. En Yisřāʾél, un petit-fils de Binyāmin s'appellera [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Chroniques* 7:10). Rien ne relie ces personnes entre elles.
+@@@ fiche : Bilshan
+@@ f9e282e6
+(*Bilshān* / בִּלְשָׁן) veut peut-être dire « celui qui cherche, qui interroge ». Ce sens n'est pas sûr.
+@@ 6fd3b0a6
+## Derrière Mořdŏkhay
+@@ 04eba8fa
+Bilshān rentre de Bāvèl à Yəřūshālayim, avec les hommes qui conduisent le premier retour. Les deux copies de la liste le placent au même endroit, tout de suite après [[Mordokhay-revenu-avec-Zerubbavel|Mořdŏkhay]] (*Esdras* 2:2 ; *Néhémie* 7:7). La Bible ne dit ni son père, ni sa famille, ni ce qu'il a fait une fois arrivé. Aucun autre homme n'y porte ce nom.
+@@@ fiche : Bilʿam
+@@ 4261c1fb
+(*Bilʿām* / בִּלְעָם) — ==le texte n'explique pas ce nom==. Beaucoup y reconnaissent le verbe *bālaʿ* (בָּלַע), ==avaler, engloutir==, dont il a les trois premières lettres. Avec *ʿam* (עַם), ==le peuple==, le nom dirait *celui qui engloutit un peuple*. C'est justement ce qu'on va lui demander.
+@@ a440b79a
+D'autres coupent le nom autrement : *Bel*, le nom d'un dieu, et *ʿam*, qui veut dire aussi ==le parent==. Des noms akkadiens sont faits ainsi. Le Talmud, lui, joue sur les lettres : *bəloʾ ʿam*, « sans peuple », ou *billāh ʿam*, « il a usé le peuple ».
+@@ f4fb8776
+Le verbe *bālaʿ* est celui qui se dit quand ==la terre ouvre sa bouche== et avale [[Qořaḥ]] (*Nombres* 16:32).
+@@ 2b468a79
+## Celui qu'on fait venir de loin
+@@ 8671c62e
+[[Yisřāʾél]] campe dans les plaines de [[Mōʾāv]]. [[Bālāq]], **mèlèkh** de Mōʾāv, a vu ce qui est arrivé aux [[ʾĔmořī]]. Il envoie des messagers — des **malʾākhīm**, le même mot que pour les envoyés de **YHWH** — chercher Bilʿām, fils de Bəʿōř, à Petor, ==sur le fleuve==, au pays d'[[ʾĂřām]] (*Nombres* 22:5 ; *Deutéronome* 23:5 (23:4)).
+@@ 56a546c8
+Il attend de lui une chose précise : « *je sais que celui que tu dotes est doté, et que celui que tu frappes est frappé* » (*Nombres* 22:6). Ils ont dans la main ==le salaire de la divination== (22:7). La nuit, **ʾĔlohīm** vient à Bilʿām : « *tu n'iras pas avec eux ; tu ne frapperas pas ce peuple, car il est doté* » (22:12).
+@@ 713b9217
+## L'ânesse voit
+@@ f361b901
+Bilʿām finit par partir. Et sur la route se tient le **malʾākh** de **YHWH**, l'épée tirée, ==*lə-sātān lō*, « en adversaire pour lui »== (*Nombres* 22:22). C'est le premier emploi du mot *sātān* dans la Bible hébraïque. Il ne nomme personne : il est dit d'un envoyé de **YHWH**, et il dit ==ce qu'il fait==, se mettre en travers de la route. C'est ce mot que *Job* emploiera, avec l'article, pour **ha-sātān**.
+@@ dc43c621
+L'ânesse voit le **malʾākh**. Bilʿām ne le voit pas. Elle s'écarte trois fois ; trois fois il la frappe. Alors **YHWH** ouvre la bouche de l'ânesse : « *que t'ai-je fait, pour que tu m'aies frappée ces trois fois ?* » (22:28).
+@@ c23fb3fd
+Puis **YHWH** ==découvre les yeux de Bilʿām==, et il voit (22:31). ==L'homme qu'on paie pour voir est le dernier de la route à voir.==
+@@ a7fd09a3
+## Ce qu'il ne peut pas dire
+@@ e6757689
+Trois fois, sur trois hauteurs, Bālāq bâtit sept autels. Trois fois, Bilʿām ouvre la bouche pour frapper et ==dote==.
+@@ 5854354c
+« *Comment vouerais-je au malheur celui qu'**ʾÉl** n'y a pas voué ?* » (*Nombres* 23:8). « *Voici un peuple qui demeure à part, et ne se compte pas parmi les* **gōyim** » (23:9). « *Qu'elles sont* **tōv**, *tes tentes, Yaʿăqov, tes demeures, Yisřāʾél* » (24:5). Et le dernier : « *je le vois, mais pas maintenant ; je le regarde, mais pas de près : une étoile est en marche hors de Yaʿăqov, un sceptre se lève hors de Yisřāʾél* » (24:17).
+@@ 14af92d9
+Il se présente lui-même ainsi : « *parole de l'homme à l'œil* shəthum ; *parole de celui qui entend les paroles d'**ʾÉl**, qui voit la vision de Shadday* » (24:3-4). *Shəthum* ne paraît que dans ces deux poèmes, et les anciens traducteurs se contredisent. La Septante comprend ==« celui qui voit vraiment »==, et Rashi un œil ==percé, ouvert==. La Vulgate comprend l'inverse : un œil ==bouché==. L'homme qui voit la vision n'a pas vu l'épée au milieu de sa route : le récit porte les deux. Et le verbe de la vision est *ḥāzāh* — celui du **ḥozèh**.
+@@ 76c78145
+## Ce qu'il est, et ce qu'il n'est pas
+@@ 903af28c
+Le texte hébreu ==ne l'appelle jamais **nāvīʾ**==. *Josué* 13:22 l'appelle ==*ha-qōsém*, le devin== : celui qui lit les signes contre salaire. Il porte le **dāvāř** qu'on lui met dans la bouche, sans que ce soit sa fonction. Le grec de la Bəřīth Ḥădāshāh, lui, emploie pour lui le mot *profētēs* (προφήτης) (*2 Pierre* 2:16) : le grec n'a qu'un mot là où l'hébreu en tenait deux.
+@@ e45f0688
+Et ce qu'il n'a pas pu faire par la parole, il l'obtient autrement. *Nombres* 31:16 dit que les femmes de Midyān ont fait tomber Yisřāʾél à Pəʿōř « *sur le* **dāvāř** *de Bilʿām* ». Il meurt par l'épée avec les **məlākhīm** de Midyān, dont [[Ḥur-melekh-de-Midyan|Ḥūř]] (*Nombres* 31:8).
+@@ 62923445
+On s'en souvient longtemps : « **YHWH** *ton* **ʾĔlohīm** *a changé pour toi la* qəlālāh *en dotation, parce que* **YHWH** *ton* **ʾĔlohīm** *t'aime* » (*Deutéronome* 23:6 (23:5)). La *qəlālāh* vient de *qālal*, être léger : c'est la parole qui ==allège==, qui retire à quelqu'un de son **kāvōd**. Puis *Michée* 6:5 ; *Néhémie* 13:2 ; et, dans la Bəřīth Ḥădāshāh, *2 Pierre* 2:15-16 et *Jude* 11, qui font de lui ==l'homme qui a aimé le salaire==.
+@@ 7f8e5dc2
+En 1967, à Deir ʿAlla, à l'orient du [[Yařdén]], des fouilles ont rendu les morceaux d'un enduit de plâtre couvert d'écriture. Le texte date d'environ 800 avant notre ère, dans une langue proche de l'hébreu et de l'araméen. Il s'ouvre sur « *le livre de Bilʿām, fils de Bəʿōř* », et l'appelle ==un voyant des dieux== : le mot est de la même racine que **ḥozèh**.
+@@ 3376933d
+Le récit n'est pas celui des *Nombres*. Des dieux viennent à Bilʿām la nuit, il se lève, il jeûne et il pleure, puis il raconte ce qu'ils préparent. ==On racontait donc Bilʿām, fils de Bəʿōř, en dehors d'[[Yisřāʾél]]==, et déjà comme un homme qui voit la nuit.
+@@ 04b76c70
+Celui qui le paie : [[Bālāq]]. Ceux qu'il ne peut pas défaire : [[Yisřāʾél]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
+@@ f81370bf
+Ceux avec qui il meurt : les rois de Midyān, dont [[Ḥur-melekh-de-Midyan|Ḥūř]]. Celui que la terre avale du même verbe : [[Qořaḥ]].
+@@ ec64f788
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît soixante fois : cinquante-trois dans les *Nombres* (22-24 et 31), puis *Deutéronome* 23, *Josué* 13 et 24, *Michée* 6 et *Néhémie* 13.
+@@ 78a9ef70
+- [« Deir ʿAlla Inscription », *Livius*](https://www.livius.org/sources/content/deir-alla-inscription/) : la découverte de 1967, la date, la langue, et la traduction anglaise de Baruch Levine (2003).
+@@ d9a17249
+- [« Balaam », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/balaam) : les deux façons de couper le nom, et le titre de voyant dans l'inscription.
+@@ 9278e220
+- *Shəthum* : [la Septante](https://ebible.org/grcbrent/NUM24.htm), [la Vulgate](https://ebible.org/latVUC/NUM24.htm) (*obturatus*) et [Rashi](https://www.sefaria.org/Rashi_on_Numbers.24.3), sur *Nombres* 24:3.
+@@ 3d30df8c
+- Le [Talmud de Babylone, *Sanhédrin* 105a](https://www.sefaria.org/Sanhedrin.105a), pour les deux jeux de mots sur le nom.
+@@ c5e1b7d6
+Les dictionnaires comptent à part, sous la lettre *b*, une ville lévitique du même nom (*1 Chroniques* 6:55 (6:70)).
+@@@ fiche : Bimhal
+@@ 926a7190
+(*Bimhāl* / בִּמְהָל). On ne sait pas ce que ce nom veut dire.
+@@ 3c9125aa
+## Au milieu de trois frères
+@@ f4b88dd7
+Bimhāl est le deuxième fils de [[Yaflet|Yaflét]] (*1 Chroniques* 7:33). Il est nommé entre [[Pasakh|Pāsakh]] et ʿAshwāth. Leur tribu, ʾĀshéř, a reçu le bord de la mer au septentrion du pays, jusque vers la grande ville de Tsīdōn (*Josué* 19:28). Le texte ne dit pas où habitait Bimhāl lui-même.
+@@@ fiche : Binnuy-de-la-famille-de-Paḥat-Moʾav
+@@ 87111150
+## L'avant-dernier de sa ligne
+@@ 803cedf9
+Huit hommes de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] ont épousé des étrangères. Binnūy est le septième, entre [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél]] et [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]] (*Esdras* 10:30). Un autre [[Binnuy-de-la-seconde-famille-de-Bani|Binnūy]] est cité huit versets plus loin, pour la même raison (*Esdras* 10:38). Pour examiner tous ces mariages, on convoquait les hommes à des dates fixées. Ils venaient avec les anciens et les juges de leur ville (*Esdras* 10:14).
+@@@ fiche : Binnuy-de-la-seconde-famille-de-Bani
+@@ c0d5c795
+## Bānī et Binnūy
+@@ 060057f3
+En hébreu, les deux noms ont les mêmes premières lettres, et ils sont côte à côte : « *et Bānī, et Binnūy, Shimʿī* » (*Esdras* 10:38). Binnūy est le quatorzième des vingt-sept hommes de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] mariés à des étrangères : treize noms avant lui, treize après. Dans *Néhémie*, un [[Binnuy-fils-de-Ḥenadad|Binnūy]] répare la muraille de Yəřūshālayim, mais il est fils de Ḥénādād (*Néhémie* 3:24).
+@@@ fiche : Binnuy-fils-de-Ḥenadad
+@@ 64086c78
+(*Binnūy* / בִּנּוּי) veut dire « bâti ».
+@@ 698caaa7
+## Jusqu'au coin
+@@ 800d7cbe
+Binnūy répare un second morceau de la muraille. Il part de la maison de [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] et va jusqu'au coin, là où le mur tourne (*Néhémie* 3:24).
+@@ d9e0e964
+Un second morceau en suppose un premier, mais la liste n'en donne pas à ce nom. Elle cite seulement [[Bawway]], qui est aussi fils de Ḥénādād (*Néhémie* 3:18). Les deux noms désignent peut-être un seul homme. Plus tard, un Binnūy « *des fils de Ḥénādād* » signe parmi les Ləwiyyim (*Néhémie* 10:10 (10:9)). C'est très probablement lui.
+@@@ fiche : Binnuy-pere-de-Noʿadyah
+@@ fa63898a
+## Le père d'un témoin
+@@ 99046ee2
+ʿÈzřāʾ et les siens sont arrivés à Yəřūshālayim depuis trois jours. Le quatrième, on pèse l'argent et l'or rapportés de Bāvèl, dans la maison de Dieu. Quatre hommes surveillent la pesée. L'un d'eux est [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]], fils de Binnūy, un homme de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Esdras* 8:33).
+@@ ad7b64ec
+Plusieurs hommes de Léwī s'appellent Binnūy à cette époque. Le texte ne dit pas si celui-ci est l'un d'eux.
+@@@ fiche : Binyamin-dans-le-premier-cortege-du-mur
+@@ 5ab31619
+## Un homme, ou une tribu ?
+@@ 211cfc92
+Un cortège avance sur le mur réparé de Yəřūshālayim. Après les chefs, le verset nomme « *Yəhūdāh, et Binyāmin, et Shəmaʿyāh, et Yiřməyāh* » (*Néhémie* 12:34). Shəmaʿyāh et [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] sont des hommes. Mais [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]] et Binyāmin sont aussi les noms des deux tribus qui peuplent la ville. S'agit-il de deux personnes, ou des gens de ces tribus ? Le texte laisse les deux lectures ouvertes. Par chance, le cortège part du côté droit.
+@@@ fiche : Binyamin-de-la-famille-de-Ḥarim
+@@ b8ad6d8e
+## Un homme, une tribu
+@@ daeb5b0f
+Le plus connu des [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] est le dernier fils de Yaʿăqov, dont une tribu porte le nom. Quand ʿÈzřāʾ réunit le peuple au sujet des mariages, ce sont justement les hommes de Yəhūdāh et de cette tribu qui viennent (*Esdras* 10:9). Le Binyāmin de cette fiche est un homme de la famille de Ḥāřim. Il a épousé une étrangère. Il est le sixième des siens, et son nom ouvre un verset de trois mots (*Esdras* 10:32).
+@@@ fiche : Binyamin-fils-de-Bilhan
+@@ e12dd0bd
+## Le nom de l'ancêtre
+@@ 74871b62
+[[Bilhan-fils-de-Yediʿaʾel|Bilhān]] a sept fils. Il appelle le deuxième Binyāmin (*1 Chroniques* 7:10). C'est le nom de son propre grand-père, [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], le fils de Yaʿăqov, dont toute la tribu descend.
+@@ 794a6b6e
+Le premier Binyāmin avait reçu ce nom de son père, le jour où sa mère Řāḥél est morte en le mettant au monde (*Genèse* 35:18). Trois générations plus tard, la famille le redonne à un enfant.
+@@@ fiche : Binyamin-fils-de-Yaʿaqov
+@@ 9858276c
+(*Binyāmīn* / בִּנְיָמִין) — *bén*, le fils, et *yāmīn* (*yāmīn* / יָמִין), ==la droite==. La droite est le côté de la force et de la faveur : c'est la main droite que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] posera sur la tête d'[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Mais *yāmīn* dit aussi ==le midi== : pour qui se tient face à l'orient, la droite est le midi. *Fils de la droite* ou *fils du midi* — ==le texte ne dit pas lequel==, il dit seulement que le père l'appela ainsi. L'ONT laisse les deux.
+@@ 55fa4c4e
+## Deux noms dans un seul verset
+@@ a7e3858a
+La caravane descend de [[Bet-ʾEl|Béth-ʾÉl]]. Il reste un bout de chemin avant ʾÈfřāth, et [[Řāḥél]] accouche, et l'accouchement est dur. La sage-femme lui dit : « *ne crains pas, car celui-ci aussi est pour toi un fils* ». Puis le texte écrit, sans rien entre les deux : « *et comme sa **nèfèsh** sortait — car elle mourait — elle appela son **shém** [[Bèn-ʾŌnī]] ; et son père l'appela Binyāmīn* » (*Genèse* 35:18).
+@@ 8368596e
+==Un nom donné par une mère qui meurt, et remplacé dans la même phrase.== Le texte ne dit pas pourquoi le père change le nom. Il pose les deux côte à côte, et c'est le second qui reste.
+@@ 7b9214e7
+Il est le dernier des douze, et ==le seul né dans le pays de [[Kenaʿan|Kənaʿan]]== : tous ses frères sont nés au loin, chez [[Lāvān]]. La liste des douze, huit versets plus bas, les fait pourtant tous naître à Paddan-ʾĂřām, lui compris (*Genèse* 35:26). ==Le texte garde les deux== et ne les accorde pas.
+@@ efb2ac66
+## Le plus jeune, qu'on ne laisse pas partir
+@@ d85e986b
+Quand la famine pousse les frères vers [[Mitsřayim]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le garde : « *de peur qu'il ne lui arrive malheur* » (*Genèse* 42:4). Il a déjà perdu le premier fils de [[Řāḥél]] ; il ne lâche pas le second.
+@@ 0326c4c5
+Quand Yōséf le voit enfin, le texte écrit que ==ses entrailles se nouèrent pour son frère== (*kī nikhməřū řaḥămāw ʾèl-ʾāḥīw*), et qu'il sortit pleurer dans une chambre (*Genèse* 43:30). À table, la part de Binyāmīn est cinq fois plus grande que celle des autres (*Genèse* 43:34). Puis la coupe d'argent est trouvée dans son sac (44:12) — et c'est pour lui que [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] s'offre en esclave (44:33).
+@@ 52662308
+Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le dit ainsi : « *Binyāmīn est un loup qui déchire ; le matin il mange la proie, le soir il partage le butin* » (*Genèse* 49:27). La parole est adressée au fils ; elle regarde déjà vers la tribu qui sortira de lui, [[Binyāmīn]].
+@@ 58933049
+Le premier nom : [[Bèn-ʾŌnī]], celui que sa mère lui donne en mourant.
+@@ 5aee69ac
+Sa maison : [[Řāḥél]] sa mère, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son père ; [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], qui se porte garant de lui ; [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], dont la garantie n'est pas reçue.
+@@ f3166530
+Ce que son nom deviendra : [[Binyāmīn]], la tribu et son pays.
+@@ 03b03c0f
+Le même **shém**, porté par d'autres que le corpus ne fait que nommer : un fils de Bilhān (*1 Chroniques* 7:10), un des fils de Ḥāřim au retour de l'exil (*Esdras* 10:32), un homme qui répare le mur (*Néhémie* 3:23).
+@@ 8e5ce0ac
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cent soixante-six fois, presque toujours pour la tribu et son pays.
+@@ 58d34c14
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בִּנְיָמִין : « *fils de la droite* ».
+@@ 48cf7f75
+- [« Benjamin », *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin) : le même sens, compris comme « homme du midi ».
+@@ 2ef5f6ad
+Les dictionnaires rangent ce nom sous le numéro 1144, celui de Binyāmīn, la tribu : le texte hébreu y nomme la tribu et son territoire bien plus souvent que l'homme dont ils tiennent leur nom.
+@@@ fiche : Binyamin-voisin-de-Ḥashshuv
+@@ 3801b68a
+## Une maison pour deux
+@@ 15471265
+Binyāmin et [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] réparent la muraille « *en face de leur maison* » (*Néhémie* 3:23). Le mot est au singulier : ils habitaient sans doute ensemble, ou dans deux logements d'un même bâtiment. Le verset ne nomme pas leurs pères et ne dit pas s'ils sont parents. Binyāmin porte le nom du dernier fils de Yaʿăqov, qui est aussi celui d'[[Binyamin-fils-de-Yaʿaqov|une tribu]]. Quand la muraille est finie, un [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin]] marche dans le cortège de la fête (*Néhémie* 12:34).
+@@@ fiche : Binyamin
+@@ d883fd09
+(*Binyāmīn* / בִּנְיָמִין) — *bén*, le fils, et *yāmīn* (*yāmīn* / יָמִין), ==la droite==, qui dit aussi ==le midi==. C'est d'abord le nom d'un homme, le dernier fils de [[Řāḥél]], que son père nomme ainsi le jour où elle meurt : la scène se lit à [[Binyamin-fils-de-Yaʿaqov|Binyāmīn, fils de Yaʿăqov]] (*Genèse* 35:18). Ici, on suit ce que le nom est devenu : ==une tribu, et le pays qu'elle tient==.
+@@ 702268f7
+Le nom a même donné un adjectif. Un homme de cette tribu est un *yəmīnī* — ==un homme de la droite== : *bèn ha-yəmīnī* (*Juges* 3:15), *ʾīsh yəmīnī* (*Esther* 2:5). Le texte l'emploie comme on dirait un nom de pays.
+@@ 39e26b7d
+## Une petite tribu entre deux grandes
+@@ 599befcc
+Quand le sort tombe pour elle, son lot sort ==entre les fils de [[Yehudah|Yəhūdāh]] et les fils de Yōséf== (*Josué* 18:11) : coincée entre Yəhūdāh au midi et [[ʾÈfřayim]] au septentrion. C'est une bande de collines étroite. Et dans la liste de ses villes, le texte range « *le Yəvūsī, c'est* [[Yerushalayim|Yəřūshālayim]] » (*Josué* 18:28). *1 Samuel* 10:2 y place aussi le tombeau de [[Řāḥél]], « *dans le territoire de Binyāmīn* ». La mère morte en chemin est enterrée ==dans le pays de son fils==.
+@@ 5a373ccb
+## Les fils de la droite qui tirent de la gauche
+@@ e0116e58
+Le texte revient trois fois sur un trait de cette tribu : ses hommes se servent de la main gauche.
+@@ 0a617574
+Quand [[Yisřāʾél]] crie sous [[Mōʾāv]], **YHWH** suscite ʾÉhūd fils de Géřāʾ, ==*bèn ha-yəmīnī*==, « *un homme lié de sa main droite* » (*ʾīsh ʾittéř yad-yəmīnō* / אִישׁ אִטֵּר יַד־יְמִינוֹ), *Juges* 3:15. On comprend d'ordinaire : ==un gaucher==. La Septante a traduit autrement, *amfoterodexios*, « adroit des deux mains ». Dans les deux cas, le texte le dit d'un homme de la tribu qui porte la droite dans son nom.
+@@ 2402416e
+Et quand la tribu entière se rassemble pour la guerre, le texte compte ==sept cents hommes d'élite==, dits eux aussi *ʾittéř yad-yəmīnō* : « *chacun lançait la pierre à la fronde sur un cheveu, et ne manquait pas* » — *wə-loʾ yaḥătiʾ* (וְלֹא יַחֲטִא), *Juges* 20:16. Le verbe est **ḥātāʾ**, rater la cible, ==pris ici dans son sens le plus concret== : la pierre qui ne passe pas à côté. *1 Chroniques* 12:2 le dit avec d'autres mots, de ses archers venus à [[Dāwid]] : ils se servaient ==de la droite et de la gauche==.
+@@ ab5cf5e6
+## Une tribu retranchée, puis le premier roi
+@@ 3cd4b92e
+Cette guerre-là, celle des derniers chapitres de *Juges* (20-21), est menée contre elle par toutes les autres tribus. Il en reste six cents hommes, réfugiés quatre mois au rocher de Řimmōn (*Juges* 20:47). Puis le texte écrit que les fils de Yisřāʾél **nāḥam**èrent ==envers Binyāmīn leur frère== (*wa-yinnāḥămū* / וַיִּנָּחֲמוּ), et qu'ils dirent : « *une tribu est retranchée aujourd'hui de Yisřāʾél* » (*Juges* 21:6). Le verbe est celui qui saisit au fond et fait reconsidérer.
+@@ 0c8e00b1
+Elle donne pourtant ==le premier roi== : [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qīsh]], un homme de Binyāmīn (*1 Samuel* 9:1-2). Et il le dit lui-même devant [[Shemuʾel|Shəmūʾél]] : « *ne suis-je pas un* bèn-yəmīnī, *des plus petites tribus de Yisřāʾél ?* » (*1 Samuel* 9:21).
+@@ 4bd50b27
+## Avec Yəhūdāh, jusqu'après l'exil
+@@ 097bf10a
+Quand le pays se coupe en deux, Binyāmīn reste avec [[Yehudah|Yəhūdāh]] : Řəḥavʿām rassemble ==toute la maison de Yəhūdāh et la tribu de Binyāmīn== (*1 Rois* 12:21). C'est sur son territoire que naît [[Yirmeyahu|Yiřməyāhū]], « *des* **kohănīm** *qui étaient à [[ʿAnatot|ʿĂnāthōth]], dans le pays de Binyāmīn* » (*Jérémie* 1:1) — et c'est à la porte qui porte son nom qu'il est arrêté (*Jérémie* 37:13). Et c'est ainsi qu'après l'exil, [[Mordekhai|Mořdŏkhay]] peut être dit à la fois *yəhūdī* et « *un **ʾīsh** yəmīnī* » — un homme de Binyāmīn (*Esther* 2:5).
+@@ da8a017a
+Un autre Shāʾūl portera le nom du roi et se dira de la même tribu : [[Shaʾul-de-Tarsos|Shāʾūl]], « *de la tribu de Binyāmīn* » (*Romains* 11:1 ; *Philippiens* 3:5).
+@@ f0e66726
+L'homme dont la tribu porte le nom : [[Binyamin-fils-de-Yaʿaqov|Binyāmīn]], et sa mère [[Řāḥél]].
+@@ b009a649
+Ses voisines : [[Yehudah|Yəhūdāh]] au midi, [[ʾÈfřayim]] au septentrion. La ville comptée dans son lot : [[Yerushalayim|Yəřūshālayim]].
+@@ 8544214e
+Ceux qui en sortent : [[Shaʾul-fils-de-Qish|Shāʾūl, fils de Qīsh]], le premier roi ; [[Mordekhai|Mořdŏkhay]] ; [[Shaʾul-de-Tarsos|Shāʾūl de Tarsos]].
+@@ c5540b61
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît cent soixante-six fois ; les passages cités y ont été relus.
+@@ 21b87e0e
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בִּנְיָמִין : « fils de la main droite » ; à l'entrée אִטֵּר : « fermé, lié ».
+@@ 7572516c
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/JDG03.htm), Juges 3:15 et 20:16 : *amfoterodexios*, « adroit des deux mains ».
+@@ 0404cce5
+- [*Encyclopaedia Judaica*, « Benjamin »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin) : le lot de la tribu, une étroite bande de collines entre ʾÈfřayim, Dān et Yəhūdāh.
+@@ 0db7068d
+Le texte hébreu range aussi sous ce numéro l'homme, une vingtaine de fois, et la porte de Binyāmīn à Yəřūshālayim ; le texte hébreu y nomme la tribu et son territoire bien plus souvent, plus de cent trente fois.
+@@@ fiche : Binʿaʾ
+@@ 3dc7937a
+(*Binʿāʾ* / בִּנְעָא). On ne sait pas ce que ce nom veut dire. Il n'est porté par personne d'autre.
+@@ 812ff398
+## Une suite de « son fils »
+@@ b75658c1
+Binʿāʾ est le fils de [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]], dans la famille du roi Shāʾūl. Après son nom, le texte change de manière. Il n'écrit plus « engendra », mais « son fils », trois fois : [[Rafah-fils-de-Binʿaʾ|Řāfāh]], [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]], [[ʾAtsel|ʾĀtsél]] (*1 Chroniques* 8:37 et 9:43). Binʿāʾ est donc le père des trois, ou bien le père du premier et l'ancêtre des deux autres. La phrase permet les deux lectures.
+@@@ fiche : Birshaʿ
+@@ f57010be
+(*Biřshaʿ* / בִּרְשַׁע), roi d'[[ʿĂmořāh]]. Le sens et la racine sont inconnus.
+@@ 3d11befc
+L'oreille hébraïque, elle, entend quelque chose. Dans *Biřshaʿ*, il y a les trois lettres de **řāshāʿ**, celui qui est de travers. Son voisin de [[Sedom|Sədom]] s'appelle [[Bèřaʿ]], et l'on y entend **řaʿ**. Les anciens maîtres en ont fait un jeu : le premier était « *fils du mal* », le second « *fils du méchant* ». ==C'est une lecture, pas une étymologie== : le texte donne les deux noms, et n'en tire rien.
+@@ 430e8958
+## Le roi dans le puits
+@@ 2c281a4f
+Il se révolte avec quatre autres rois, et il perd. Le récit garde de lui une seule image. La vallée de [[Siddīm]] est trouée de puits de bitume, une matière noire et collante. « *Le roi de [[Sedom|Sədom]] et celui d'[[ʿĂmořāh]] s'enfuirent, et ils y tombèrent. Ceux qui restaient s'enfuirent vers la montagne* » (*Genèse* 14:10).
+@@ a770fbe7
+Le roi de [[Sedom|Sədom]] reparaît sept versets plus loin, debout, à la rencontre d'[[ʾAvřām]]. ==De Biřshaʿ, on n'entend plus parler.== Sa ville, si. Au chapitre 19, elle disparaît avec [[Sedom|Sədom]] sous le soufre et le feu.
+@@ 2e0cf06a
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît une seule fois, en *Genèse* 14:2. Au verset 10, le roi est désigné par sa ville.
+@@ 81e27710
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בִּרְשַׁע : racine et sens inconnus.
+@@ 28c481f5
+- [*Bereshit Rabbah*, 42](https://www.sefaria.org/Bereshit_Rabbah.42.5), au paragraphe 5 : le jeu sur les deux noms.
+@@ f7061eee
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 259 : le même jeu, et l'idée que ces rois de la plaine seraient des noms composés exprès.
+@@@ fiche : Birzayit
+@@ dbc89a72
+(*Biřzāyith* / בִּרְזָיִת). On ne sait pas ce que ce nom veut dire. On y entend *zayith*, l'olivier.
+@@ 489e37f7
+## Un homme, une femme ou un village ?
+@@ 7952979d
+Une petite phrase, et rien d'autre : [[Malkiʾel|Malkīʾél]], de la tribu d'ʾĀshéř, est « *le père de Biřzāyith* » (*1 Chroniques* 7:31).
+@@ 341de28a
+Dans ces listes, « père » peut aussi vouloir dire fondateur : on dit de quelqu'un qu'il est le père d'une ville. Biřzāyith est donc peut-être un lieu. Les copistes ont d'ailleurs hésité. Les lettres écrites donnent un autre mot, Biřzōth ou presque, et la tradition demande de lire Biřzāyith.
+@@@ fiche : Bishlam
+@@ 5bf48ef7
+(*Bishlām* / בִּשְׁלָם). Le nom veut peut-être dire « fils de **shālōm** ». Le mot **shālōm** dit l'état de celui à qui rien ne manque.
+@@ 6c6a6099
+## Une lettre en araméen
+@@ d18b879e
+Au temps où [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] règne sur Pāřās, trois hommes et leurs compagnons lui envoient une lettre. Bishlām est nommé en premier, avant [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]] et [[Taveʾel|Tāvəʾél]]. Elle est écrite en araméen, la langue des bureaux du royaume (*Esdras* 4:7).
+@@ b1e9b7ad
+Le livre ne recopie pas cette lettre. Il la cite entre deux autres plaintes, toutes deux contre les gens de Yəřūshālayim. La sienne allait sans doute dans le même sens.
+@@@ fiche : Bityah
+@@ 659e53dc
+(*Bithyāh* / בִּתְיָה). Le nom veut peut-être dire « celle qui sert Yāh ». On y entend *bath*, la fille. *Yāh* est une forme courte de **YHWH**.
+@@ 321d3780
+## Une fille de roi chez Yəhūdāh
+@@ b994dbc9
+« *Voici les fils de Bithyāh, fille de Pařʿoh, que [[Mered|Mèřèd]] avait prise* » (*1 Chroniques* 4:18). Pařʿoh est le titre des rois de Mitsřayim. Leur fille porte pourtant ici un nom hébreu, et le nom de **YHWH** s'y trouve. L'a-t-elle reçu en entrant dans la famille de Mèřèd ? Le texte ne l'explique pas.
+@@ 70d0db88
+Ses enfants sont sans doute [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], Shammay et Yishbaḥ, cités juste avant.
+@@ b6a85243
+Une tradition juive ancienne la reconnaît dans la fille de Pařʿoh qui tira Moshèh du fleuve (*Exode* 2:5-10). La Bible ne fait pas ce lien.
+@@@ fiche : Bizzetaʾ
+@@ 10f2d121
+(*Bizzəthāʾ* / בִּזְּתָא). C'est un nom de Perse. On ne sait pas ce qu'il veut dire.
+@@ 07a50b39
+## Deuxième de la liste
+@@ 8226bfe5
+Bizzəthāʾ vient juste après [[Mehuman|Məhūmān]] dans la liste des sept hommes « *qui servent devant le roi* » (*Esther* 1:10). Leur travail est d'être là, à portée de voix.
+@@ bcc50142
+Le roi ʾĂḥashwéřōsh leur commande d'aller chercher la reine Washtī. Il aurait pu envoyer un seul messager. Il en envoie sept, tous nommés, pour une femme qui se trouve dans le même palais. Elle ne les suit pas.
+@@@ fiche : Blastos
+@@ 88eeb7f3
+(*Blastos* / Βλάστος). C'est un nom grec. Il vient peut-être du verbe *blastanō*, pousser, bourgeonner.
+@@ a57eb497
+## L'homme qui a l'oreille du roi
+@@ 765275bd
+Blastos est chargé de la chambre du **mèlèkh** [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]]. Il le voit donc de près, chaque jour.
+@@ 2188705c
+Hērōdēs est furieux contre deux villes de la côte, Tsoř et Tsīdōn. Or elles tirent leur nourriture de son pays. Leurs envoyés gagnent d'abord Blastos à leur cause, puis demandent la paix au roi (*Actes* 12:20). Le texte ne dit pas comment ils l'ont convaincu, ni ce que Blastos a dit à son maître.
+@@ dff3ad51
+Ce nom ne nous vient que du grec du Nouveau Testament : Βλάστος.
+@@@ fiche : Bohan
+@@ 4a1d4436
+(*Bohan* / בֹּהַן). C'est le même mot que « pouce ». On n'est pas sûr que le nom vienne de là.
+@@ 5ca743d3
+## Une pierre sur la frontière
+@@ e974078c
+« *La pierre de Bohan, fils de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]* » : c'est tout ce qu'on sait de lui. Elle marque la limite entre Yəhūdāh et Binyāmin, près de la montée d'ʾĂdummīm. Une première description y monte (*Josué* 15:6), l'autre y descend (*Josué* 18:17).
+@@ 7b0366fe
+La terre de Řəʾūvén se trouve pourtant de l'autre côté du Yařdén. Comment un homme de cette tribu a-t-il donné son nom à une pierre ici ? Le texte ne le raconte pas.
+@@@ fiche : Bokhru
+@@ 125ca524
+(*Bokhřū* / בֹּכְרוּ). Le nom ressemble à *bəkhōř*, « le premier-né ».
+@@ 5d9023c6
+## Un premier-né en deuxième place
+@@ c8233548
+Bokhřū est le deuxième fils d'[[ʾAtsel|ʾĀtsél]], après [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]] (*1 Chroniques* 8:38 et 9:44). C'est étrange, pour un nom qui fait penser à l'aîné.
+@@ eae8ab56
+Avec d'autres voyelles, on pourrait lire « ʿAzřīqām, son premier-né », sans second nom. Mais le texte annonce six fils. Sans Bokhřū, il n'y en aurait plus que cinq. Les scribes qui ont noté les voyelles ont compris un nom d'homme, et le compte est bon.
+@@@ fiche : Boʿaz
+@@ 7a9fc499
+(*Boʿaz* / בֹּעַז) — ==l'étymologie n'est pas assurée==. Les uns y entendent *ʿoz* (*ʿoz* / עֹז), ==la force== : *bō ʿoz*, « en lui, la force », ou *bə-ʿoz*, « avec force ». D'autres pensent à un mot qui dirait la rapidité. Le texte ne l'explique pas, et l'ONT ne tranche pas.
+@@ f99f1e65
+Le texte le présente d'une formule pleine : *ʾīsh gibbōř ḥayil* — un **ʾīsh**, un **gibbōř** de force, ==de la famille d'[[ʾĔlīmèlèkh]]==, à [[Beit-Leḥem|Béth Lèḥèm]]. Il a des champs, des moissonneurs, un intendant.
+@@ a39f0faf
+Il arrive de la ville et salue ses moissonneurs : « **YHWH** soit avec vous ». Ils répondent : « que **YHWH** te bénisse ». Le premier mot qu'on entend de lui ==nomme **YHWH**==.
+@@ 00289d79
+Il voit une glaneuse qu'il ne connaît pas et demande à qui elle est. Il sait déjà tout ce qu'elle a fait pour [[Naʿomi|Noʿŏmī]] : on le lui a raconté. Il lui ouvre son champ, la fait boire à ses cruches, et ordonne qu'on laisse tomber des épis exprès.
+@@ d025723b
+### La nuit sur l'aire
+@@ 4187e232
+À minuit il s'éveille en sursaut : ==une **ʾishshāh** est couchée à ses pieds==. « Qui es-tu ? » — « Je suis Řūth ta servante ; étends ton aile sur ta servante, car tu es *goʾél*. »
+@@ 59eb7d22
+Il répond par une bénédiction, et par un scrupule. Il y a un *goʾél* plus proche que lui. ==Il ne passera pas devant.==
+@@ 48ced062
+### La porte
+@@ f526bf82
+Au matin il monte à la porte et s'assied. L'autre passe. Le texte ==refuse de lui donner un nom== : Boʿaz l'appelle *pəlonī ʾalmonī* (*pəlonī ʾalmonī* / פְּלֹנִי אַלְמֹנִי), ==un tel==.
+@@ cbebc451
+Devant dix anciens, Boʿaz expose : le champ d'[[ʾĔlīmèlèkh]] est à racheter. L'autre veut bien le champ. Mais avec le champ vient [[Rut|Řūth]], et le devoir de ==relever le **shém** du mort sur son héritage==. Alors il se retire, et ôte sa sandale.
+@@ 069ddfaa
+L'homme qui ne veut pas faire vivre le **shém** d'un mort ==n'a pas de **shém** dans le récit==. Le corpus ne le souligne pas ; il le fait.
+@@ 8a7e7ea2
+Boʿaz prend [[Rut|Řūth]] pour **ʾishshāh**, « *pour que le **shém** du mort ne soit pas retranché d'entre ses frères* ». Tout le peuple et les anciens le bénissent : que l'**ʾishshāh** soit comme [[Řāḥél]] et [[Léʾāh]], qui ont bâti la maison d'[[Yisřāʾél]] (*Ruth* 4:11).
+@@ fe05bc76
+### Après lui
+@@ f471784f
+Le livre se ferme sur une liste de pères et de fils. De Boʿaz et de [[Rut|Řūth]] naît [[ʿŌvéd]], puis viennent [[Yishai|Yishay]] et [[Dāwid]] (*Ruth* 4:21-22). *Matthieu* 1:5 et *Luc* 3:32 gardent Boʿaz dans la lignée de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et *Matthieu* lui donne pour mère [[Řāḥāv]].
+@@ e4d44d8b
+## Une colonne qui porte son shém
+@@ 3343af3f
+Le même **shém** se lit sur l'une des deux colonnes que [[Shelomoh|Shəlomoh]] dresse devant le vestibule de la maison de **YHWH** : *Yākhīn* à droite, ==*Boʿaz* à gauche== (*1 Rois* 7:21). C'est le même mot, lettre pour lettre. La Septante des *Chroniques* le traduit par « *Force* » (*2 Chroniques* 3:17). Pourquoi la colonne s'appelle ainsi, le texte ne le dit pas. ==Il ne la relie pas à l'homme==, et l'ONT ne le fait pas à sa place.
+@@ 6767d1de
+Sa maison : [[Rut|Řūth]], sa **ʾishshāh**, [[ʿŌvéd]] son fils, [[Yishai|Yishay]] et [[Dāwid]] après lui. Sa mère selon *Mattithyāhū* : [[Řāḥāv]].
+@@ cf570712
+Celle qui l'a mis en mouvement : [[Naʿomi|Noʿŏmī]].
+@@ a3d5cdbd
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît vingt-quatre fois : vingt dans *Ruth*, deux pour l'homme dans *1 Chroniques* 2, et deux pour la colonne.
+@@ 25fbd2cd
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בֹּעַז. Ils proposent « *rapidité* » pour l'homme, avec un point d'interrogation, et disent obscur le sens de la colonne.
+@@ 7d7c3c2a
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/2CH03.htm), *2 Chroniques* 3:17 : la colonne de gauche s'appelle *Iskhus*, « *Force* ».
+@@@ fiche : Bunah
+@@ c934d6da
+(*Būnāh* / בּוּנָה). Le nom veut dire « intelligence ». Il vient du verbe *bīn*, savoir distinguer une chose d'une autre.
+@@ 97d846a7
+[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] est l'aîné de Ḥètsřōn. Dans sa maison, Būnāh vient juste après [[Ram-fils-de-Yeraḥmeʾel|Řām]], le premier-né (*1 Chroniques* 2:25). Les enfants de Řām sont nommés deux versets plus loin. Pour Būnāh, la liste s'arrête à lui, sans dire s'il a eu des fils. Son nom ne se lit qu'à cet endroit de la Bible.
+@@@ fiche : Bunni-Lewi-sur-les-marches
+@@ 2cf9723a
+(*Bunnī* / בֻּנִּי) vient peut-être du verbe *bānāh*, bâtir.
+@@ 9c7219bd
+## Un jour de deuil
+@@ b78d62e5
+C'est le vingt-quatrième jour du septième mois. Les gens arrivent à jeun, en toile de sac, avec de la terre sur eux : ce sont les signes du deuil (*Néhémie* 9:1). Bunnī est l'un des huit Ləwiyyim qui montent sur les marches et crient vers **YHWH** devant tous. Il est le cinquième, entre [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh]] et [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] (*Néhémie* 9:4).
+@@ 17c6eda7
+Avec les deux [[Bani-qui-explique-la-torah|Bānī]] du même verset, cela fait trois noms presque pareils sur huit.
+@@@ fiche : Bunni-chef-du-peuple-sous-Neḥemyah
+@@ 7808b0dd
+## Le premier qu'on ne connaît pas
+@@ f0686c1e
+Les cinq premiers chefs du peuple portent des noms de familles rentrées de Bāvèl. Bunnī est le sixième (*Néhémie* 10:16 (10:15)). Aucune famille de ce nom n'est comptée dans la liste du retour. Après lui, [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]] et [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay]] y sont de nouveau.
+@@ 977b90f9
+Un Léwī appelé [[Bunni-Lewi-sur-les-marches|Bunnī]] vit au même moment : il crie vers **YHWH** le jour du jeûne (*Néhémie* 9:4). Mais celui-ci est rangé avec le peuple, non avec les Ləwiyyim.
+@@@ fiche : Bunni-pere-de-Ḥashavyah
+@@ 99b4c975
+(*Būnnī* / בּוּנִּי) vient peut-être du verbe *bānāh*, bâtir.
+@@ da481e9f
+## Le dernier nom de la lignée
+@@ 6661de96
+[[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]] est le premier des Ləwiyyim cités à Yəřūshālayim, au temps de Nəḥèmyāh. Ce sont les hommes de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]] qui aident au sanctuaire. Quatre ancêtres sont donnés, et Būnnī est le plus lointain (*Néhémie* 11:15). Le livre des *Chroniques* recopie la même lignée, mais elle finit autrement : au lieu de Būnnī, il écrit « *d'entre les fils de Məřāřī* » (*1 Chroniques* 9:14). Məřāřī est une des trois branches de la tribu.
+@@@ fiche : Buqqi-fils-d-ʾAvishuaʿ
+@@ a1cdacd1
+(*Buqqī* / בֻּקִּי). On n'est pas sûr du sens de ce nom.
+@@ 8d7f891f
+## Le cinquième depuis ʾAhăřon
+@@ 7d0990fd
+Les **kohănīm** se transmettent leur charge de père en fils. Buqqī est le cinquième de la chaîne : ʾAhăřon, ʾÈlʿāzāř, Pīnəḥās, [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ]], puis lui (*1 Chroniques* 5:31 (6:5)). Une seconde liste donne les mêmes noms dans le même ordre (*1 Chroniques* 6:36 (6:51)).
+@@ f023ff1f
+Il a pour fils [[ʿUzzi-fils-de-Buqqi|ʿUzzī]]. Le texte ne raconte rien de sa vie et ne dit pas où il servait.
+@@ 2250c3bf
+## Des siècles plus tard
+@@ 8f2bf2c0
+Le nom de Buqqī revient dans le livre d'*Esdras*. ʿÈzřāʾ arrive de Bāvèl avec une lettre du **mèlèkh** de Perse. Le livre dit d'où il vient : quinze ancêtres, un par un, jusqu'à ʾAhăřon. Buqqī est l'un d'eux (*Esdras* 7:4).
+@@ 0b602d4d
+Un autre [[Buqqi-fils-de-Yogli|Buqqī]], de la tribu de Dān, est chargé de partager le pays au temps de Moshèh (*Nombres* 34:22).
+@@@ fiche : Buqqi-fils-de-Yogli
+@@ 26d54296
+## Le chef de Dān
+@@ fe73e2e9
+Dix hommes sont désignés pour partager Kənaʿan entre les tribus. Les trois premiers sont cités avec leur nom et celui de leur père, sans titre. Buqqī vient en quatrième, pour la tribu de Dān, et c'est avec lui que le mot « chef » apparaît dans la liste (*Nombres* 34:22).
+@@ fbcc4c21
+Dān tirera le dernier lot de tous (*Josué* 19:40). Ses gens n'arriveront pas à le garder et monteront prendre une ville au septentrion (*Josué* 19:47).
+@@@ fiche : Buqqiyyahu
+@@ fb0bae9e
+(*Buqqiyyāhū* / בֻּקִּיָּהוּ) veut dire « éprouvé par Yāhū », mis à l'épreuve par lui. *Yāhū* est une forme courte de **YHWH**.
+@@ 0600fec0
+## L'aîné de la plus grande famille
+@@ 2c8375fb
+Trois familles chantent pour Dāwid. ʾĀsāf y amène quatre fils, Yədūthūn six, et [[Heman-le-chanteur|Hémān]] quatorze. Buqqiyyāhū ouvre la liste des quatorze (*1 Chroniques* 25:4). Au tirage au sort, les cinq premiers tours vont aux deux autres familles. Celle de Hémān attend. Son premier tour est le sixième, et il tombe sur Buqqiyyāhū (*1 Chroniques* 25:13). Aucun autre homme de la Bible ne porte ce nom.
+@@@ fiche : Buz-de-la-tribu-de-Gad
+@@ b204bf14
+*BOUZ* — une seule syllabe.
+@@ 10e77f47
+(*Būz* / בּוּז). Un mot hébreu qui s'écrit pareil veut dire « mépris ». Rien ne prouve que le nom vienne de là.
+@@ 9c731361
+## Le plus ancien de la famille
+@@ cf1e285d
+La lignée d'[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] remonte de père en père et s'arrête à Būz (*1 Chroniques* 5:14). Il a donc vécu sept générations avant lui. Le texte ne dit pas comment Būz descend de Gād, l'ancêtre de la tribu.
+@@ c34e2ce9
+Un autre [[Buz-fils-de-Naḥor|Būz]], bien plus ancien, est un neveu d'ʾAvřāhām (*Genèse* 22:21). Les deux n'ont pas de lien connu.
+@@@ fiche : Buz-fils-de-Naḥor
+@@ 528d9b6d
+(*Būz* / בּוּז). On ne sait pas ce que ce nom veut dire.
+@@ a1030b37
+## Le frère de l'aîné
+@@ 3d527c73
+Būz est le deuxième fils de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et de [[Milkah|Milkāh]]. Le verset le présente par son grand frère : « *ʿŪts, son premier-né, et Būz, son frère* » (*Genèse* 22:21).
+@@ f7683232
+Le nom reparaît dans le livre de *Job*. Le jeune homme qui se met en colère contre ʾIyyōv s'appelle ʾĔlīhūʾ, fils de Bařakhʾél, « *le Būzī* », l'homme de Būz (*Job* 32:2). Descend-il de ce Būz-ci ? Le texte ne le précise pas.
+@@@ fiche : Buzi-pere-de-Yeḥezqeʾl
+@@ eb37301c
+(*Būzī* / בּוּזִי). Tel qu'il est écrit, le nom veut dire « celui de Būz ». Būz est un nom de famille et de peuple. Le texte n'explique pas pourquoi cet homme le porte.
+@@ 87d7b999
+## Un père resté dans l'ombre du fils
+@@ c02c7492
+Būzī n'est nommé qu'une fois, à la première page du livre de [[Yeḥezqeʾl|Yəḥèzqéʾl]]. La parole de **YHWH** arrive au fils loin de chez lui, au pays des Kasdīm, au bord du fleuve Kəvāř (*Ézéchiel* 1:3).
+@@ e9897008
+Le verset dit : « *Yəḥèzqéʾl, fils de Būzī, le **kohén*** ». En hébreu, le dernier mot peut désigner le père aussi bien que le fils. De toute façon, on est **kohén** de père en fils : celui qui sert au sanctuaire tient cette charge de sa famille.
+@@@ fiche : Dalfon
+@@ 756c6c75
+(*Dalfōn* / דַּלְפוֹן). On n'est pas sûr du sens. Le nom ressemble au verbe hébreu *dālaf*, goutter, comme un toit qui fuit. Mais il peut être perse, comme ceux de ses frères.
+@@ d3980785
+## Le deuxième des dix
+@@ 11b3f2a8
+Dalfōn suit l'aîné de la liste, [[Parshandataʾ|Pařshandāthāʾ]] (*Esther* 9:7). Son père [[Haman|Hāmān]] se vantait volontiers « *du grand nombre de ses fils* » (*Esther* 5:11).
+@@ 26d3b17d
+C'était un soir, devant ses amis et sa **ʾishshāh**. Moins d'un an plus tard, à Shūshan, les dix sont tués le même jour. Le texte aligne leurs noms sans un mot sur aucun d'eux.
+@@@ fiche : Damaris
+@@ cae2015b
+(*Damaris* / Δάμαρις). On ne sait pas ce que ce nom veut dire.
+@@ 7977192f
+## La seule femme nommée à Athēnai
+@@ 2ead8f1e
+Shāʾūl parle devant l'Aréopage, le vieux conseil d'Athēnai. Il part d'un autel qu'il a vu dans la ville, dédié « *à un dieu inconnu* » (*Actes* 17:23). Quand il en vient au relèvement des morts, les uns se moquent. D'autres disent : on t'écoutera là-dessus une autre fois.
+@@ 87ca66b8
+Quelques personnes, pourtant, le rejoignent. Le texte en nomme deux : [[Dionusios]] et « *une femme du nom de Damaris* » (*Actes* 17:34). Il ne dit pas comment elle se trouvait là, ni quelle était sa famille.
+@@ 788a7223
+Ce nom ne nous vient que du grec du Nouveau Testament : Δάμαρις.
+@@@ fiche : Dammeseq
+@@ 5cda098f
+(*Dammèsèq* / דַּמֶּשֶׂק), ==Damas==. Quand le mot tombe à un arrêt de la phrase, sa voyelle s'allonge et l'on dit *Dammāsèq*. D'où vient le nom ? On l'ignore : il est plus vieux que les textes qui le portent.
+@@ 94ee919a
+La ville est bâtie dans une oasis, au bord du désert. Deux rivières la font vivre, et un général araméen en est si fier qu'il les préfère à toutes les eaux de Yisřāʾél (*2 Rois* 5:12). Un roi d'Égypte, Thoutmosis III, la nomme déjà au quinzième siècle avant notre ère.
+@@ b51cea1e
+## Deux fois dans la Genèse
+@@ 61aed21b
+Elle ne paraît que deux fois dans ce livre, et toujours de loin.
+@@ 9673afbe
+La première, c'est une distance : [[ʾAvřām]] poursuit les rois jusqu'à [[Ḥōvāh]], au septentrion de Dammāsèq (*Genèse* 14:15). La seconde, c'est un nom dans une plainte : celui qui pourrait hériter de lui est « *Dammèsèq [[ʾĔlīʿèzèř]]* » (15:2).
+@@ 1ffe6767
+Plus tard, elle devient la tête d'un royaume. « *La tête d'[[ʾĂřām]], c'est Dammèsèq* » (*Ésaïe* 7:8). Ses rois font la guerre à Yisřāʾél, puis des traités avec lui, et l'on voit même un marché de Yisřāʾél dans ses rues (*1 Rois* 20:34).
+@@ 4c9f1b12
+Le nom qu'on lui attache : [[ʾĔlīʿèzèř]].
+@@ 39a3cfa1
+Jusqu'où l'on va : [[Ḥōvāh]], à son septentrion.
+@@ 0f58ae8d
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît quarante-cinq fois, dont deux dans la *Genèse*.
+@@ db16b28b
+- [*Encyclopaedia Judaica*, « Damascus »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/damascus) : l'origine obscure du nom, l'oasis, et la liste de Thoutmosis III.
+@@ f45b41e5
+- [UNESCO, « Ancienne ville de Damas »](https://web.archive.org/web/2022/https://whc.unesco.org/en/list/20/) : une ville fondée au troisième millénaire avant notre ère, l'une des plus vieilles du Moyen-Orient.
+@@ cbc70bcb
+Dammāsèq
+@@@ fiche : Dan-fils-de-Yaʿaqov
+@@ ae6fc261
+*DAN* — une seule syllabe.
+@@ 0af3fd92
+(*Dān* / דָּן) — de *dīn* (*dīn* / דִּין), ==juger, rendre le droit== à quelqu'un.
+@@ 99863f22
+[[Řāḥél]] n'a pas d'enfant, et elle le dit à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] avec violence : « *donne-moi des fils, sinon je meurs* ». Il se met en colère : « *suis-je à la place d'**ʾĔlohīm**, qui t'a refusé le fruit du ventre ?* » (*Genèse* 30:1-2).
+@@ 3c06c5dd
+Alors elle lui donne Bilhāh, sa **shifḥāh** : « *qu'elle enfante sur mes genoux, et que je sois bâtie, moi aussi, par elle* » (30:3). Bilhāh conçoit, un fils naît, et c'est Řāḥél qui parle : « *ʾĔlohīm m'a rendu le droit, et il a aussi entendu ma voix, et il m'a donné un fils ; c'est pourquoi elle l'appela Dan* » (*dānannī ʾĔlohīm* / דָּנַנִּי אֱלֹהִים), *Genèse* 30:6.
+@@ eb39ac87
+==Le premier fils de Řāḥél n'est pas né d'elle==, et son nom est un verdict : on lui a rendu son droit. Le verbe est celui du tribunal. Le texte ne dit pas contre qui ; il dit qui a jugé. Le verset suivant, pour le second fils de Bilhāh, parlera d'une lutte ==avec sa sœur== (30:8).
+@@ 62409388
+Sur son lit de mort, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] reprend le verbe du nom : « *Dan jugera son peuple, comme l'une des tribus de Yisřāʾél* » (*Dān yādīn ʿammō* / דָּן יָדִין עַמּוֹ), *Genèse* 49:16. Puis l'image se retourne : « *que Dan soit un serpent sur la route, une vipère sur le sentier, qui mord les talons du cheval, et son cavalier tombe à la renverse* » (49:17). Le mot du serpent est *nāḥāsh* (נָחָשׁ), celui du Jardin.
+@@ f0c88db2
+Et aussitôt après Dan, le vieil homme s'interrompt pour une prière : « *ta délivrance, je l'ai attendue,* **YHWH** » (49:18). C'est la seule fois que **YHWH** est nommé dans tout ce chapitre. Le texte ne dit pas ce qui la provoque.
+@@ dcfe5d15
+## Ce que le corpus garde de lui
+@@ fdf5fc2c
+Il descend en [[Mitsřayim]] avec un seul fils, Ḥushīm (*Genèse* 46:23). Et son nom lui survit dans une ville. Quand ses descendants prennent Layish, tout au septentrion, « *ils appelèrent la ville Dan, du nom de Dan leur père, qui était né à Yisřāʾél* » (*Juges* 18:29). Quand le corpus voudra dire « tout le pays », il dira « de [[Dān]] à Bəʾéř-Shèvaʿ » (*Juges* 20:1). ==Le nom d'un enfant reçu sur des genoux est devenu une borne.==
+@@ afaf2069
+Sa maison : [[Řāḥél]], qui le nomme ; Bilhāh, qui l'enfante ; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son père ; Naftali, son frère de mère, né juste après lui.
+@@ 0be55740
+La même racine, avec le nom de celui qui juge au bout : [[Dāniyyéʾl]].
+@@ 511c0d23
+Ce que son nom deviendra : [[Dān]], la ville du septentrion, et la tribu qui la prend.
+@@ 193b30e3
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît soixante-dix fois, le plus souvent pour la tribu et pour la ville.
+@@ 2bb7a9a2
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דָּן : « *juge* », et le verbe de *Genèse* 30:6, « *plaider la cause de quelqu'un* ».
+@@ 89709ecc
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée דין : le même verbe existe en ougaritique et en akkadien, *dānu*, juger.
+@@ 9402b924
+Les dictionnaires rangent ce nom sous le numéro 1835, celui de Dan : le texte hébreu y nomme la tribu et sa ville bien plus souvent que l'homme dont elles tiennent leur nom.
+@@@ fiche : Dan
+@@ 0c69ed7f
+(*Dān* / דָּן), de *dīn*, ==rendre justice==. C'est Řāḥél qui donne le nom. Elle n'a pas d'enfant, sa servante en met un au monde pour elle, et elle dit : « **ʾĔlohīm** *m'a rendu justice* », *dānannī ʾĔlohīm* (*Genèse* 30:6). Le fils s'appelle Dān, puis la tribu, puis ==une ville==.
+@@ 358661c5
+## La ville avant son nom
+@@ 5e31598f
+C'est elle qu'on rencontre en premier. [[ʾAvřām]] poursuit les rois « *jusqu'à [[Dān]]* » (*Genèse* 14:14).
+@@ 5194725b
+Mais le fils de Řāḥél n'est pas encore né, et la ville s'appelait alors autrement. *Juges* 18:29 le dit : la tribu la prit, « *et ils appelèrent la ville Dān, du nom de Dān leur père ; mais auparavant, le nom de la ville était Layish* ». ==Le récit donne donc à la ville le nom que ses lecteurs connaissaient==, comme on dirait « Paris » en racontant une histoire d'avant ce nom.
+@@ a9168bfd
+## Le bout du pays
+@@ 9621c2fe
+La ville est tout au septentrion, près d'une source du [[Yařdén]]. Elle sert à mesurer le pays : « *de Dān à Bəʾéř Shèvaʿ* », c'est-à-dire d'un bout à l'autre (*Juges* 20:1). C'est là aussi qu'un roi, Yāřovʿām, fera placer un veau d'or (*1 Rois* 12:29).
+@@ a9b641a4
+On sait où elle était. En 1976, les fouilleurs ont trouvé sur la colline une pierre écrite en grec et en araméen : « *au Dieu qui est à Dan* ». Ils ont dégagé plus bas une porte de ville en briques, à trois arches, vieille de près de quatre mille ans. ==Elle était déjà là au temps de Layish.==
+@@ f682b553
+La poursuite : [[ʾAvřām]], jusqu'à [[Dān]], puis jusqu'à [[Ḥōvāh]].
+@@ fbf5f573
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom y paraît soixante-dix fois, pour le fils, la tribu et la ville. « *De Dān à Bəʾéř Shèvaʿ* » revient sept fois.
+@@ 9ecc753d
+- [*Encyclopaedia Judaica*, « Dan »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/dan) : Layish dans les textes égyptiens, la pierre à deux langues, et la porte à trois arches.
+@@ 8960e9e7
+- [Nelson Glueck School of Biblical Archaeology, « Tel Dan »](https://ngsba.org/excavations/tel-dan/) : les fouilles et la porte de l'âge du Bronze.
+@@ acf6f2c4
+- [Université Creighton, « Tel Dan »](https://moses.creighton.edu/vr/Dan/txt/intro.html) : la pierre au « *Dieu qui est à Dan* », trouvée en 1976.
+@@ d569a12a
+- [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 266 : la ville nommée ici d'un nom plus tardif.
+@@@ fiche : Daniyyeʾl-de-la-famille-d-ʾItamar
+@@ a7f38d81
+(*Dāniyyéʾl* / דָּנִיֵּאל) veut dire « **ʾÉl** est mon juge ». **ʾÉl** est un nom de Dieu. Le [[Daniyyeʾl|Dāniyyéʾl]] de la fosse aux lions porte le même nom.
+@@ ac294d6d
+## Un kohén sur la route du retour
+@@ 132f3975
+ʿÈzřāʾ quitte Bāvèl pour Yəřūshālayim et note les chefs de famille qui partent avec lui. Dāniyyéʾl est le deuxième. Il descend d'[[ʾItamar|ʾĪthāmāř]], un fils d'ʾAhăřon : c'est donc une famille de **kohănīm**, ceux qui servent au sanctuaire (*Esdras* 8:2).
+@@ d326f706
+Plus tard, le peuple s'engage par écrit à suivre la *tōřāh*, les instructions de Moshèh. Un Dāniyyéʾl y met son sceau parmi les **kohănīm** (*Néhémie* 10:7 (10:6)). C'est peut-être le même homme. Le texte ne le précise pas.
+@@@ fiche : Daniyyeʾl
+@@ fd1b861d
+(*Dāniyyéʾl* / דָּנִיֵּאל) — *dīn* (דִּין), ==juger, rendre le droit==, et **ʾÉl**. Deux lectures, et l'hébreu ne départage pas. Le *-i-* du milieu peut être un possessif : ==**ʾÉl** est mon juge==. Il peut n'être qu'une voyelle de liaison : ==**ʾÉl** a jugé==.
+@@ 144c7b9d
+C'est la racine de [[Dan-fils-de-Yaʿaqov|Dān]], que [[Řāḥél]] nomme en disant *dānannī ʾĔlohīm* — « **ʾĔlohīm** m'a rendu droit » (*Genèse* 30:6). Le même verbe, ==avec le nom de celui qui juge== au bout.
+@@ bd461c1a
+## Un nom qu'on lui retire
+@@ 50240d3a
+Il est de [[Yehudah|Yəhūdāh]], ==de la semence de la **məlūkhāh**== ou des grandes maisons, emmené à [[Bāvèl]] encore jeune (*Daniel* 1:3-6). Le chef des eunuques lui donne aussitôt un autre nom : *Bélətshaʾttsař* (בֵּלְטְשַׁאצַּר), un nom babylonien (*Daniel* 1:7). On lui a déjà assigné sa part : le pain et le vin de la table du roi (1:5). ==L'empire le nourrit, et il le nomme.==
+@@ d8c0c18c
+Et c'est là qu'il pose sa première décision, dans son **lév** — ==le lieu où l'on décide== : *wa-yāsèm Dāniyyéʾl ʿal-libbō*, « il posa sur son **lév** de ne pas se souiller » (*Daniel* 1:8). On lui a changé le nom. On ne lui changera pas la table.
+@@ 56841975
+## Celui qui comprenait, et celui qui ne comprend plus
+@@ 62a969bf
+Au début du livre, il est dit de lui qu'il ==discernait toute vision et tous les songes== — *hévīn*, le verbe de la **bīnāh** (*Daniel* 1:17). Il lit le songe du roi que personne ne pouvait dire, et l'écriture sur le mur que personne ne savait lire.
+@@ 8297773d
+À la fin, au bord du fleuve, il entend les dernières paroles et dit : *shāmaʿtī wə-loʾ ʾāvīn* — ==« j'ai entendu, et je n'ai pas compris »== (*Daniel* 12:8). Le même verbe, nié. On ne lui explique pas davantage. On lui dit de fermer les paroles et de sceller le livre jusqu'au temps de la fin (*Daniel* 12:4), et de s'en aller : ==il se reposera, et il se lèvera pour son lot, à la fin des jours== (*Daniel* 12:13).
+@@ 06559b37
+## Ce qu'il voit
+@@ c8d51b08
+Il lit dans les livres les ==soixante-dix ans== annoncés par [[Yirmeyahu|Yiřməyāhū]], et il prie (*Daniel* 9:2). Trois fois par jour, ses fenêtres ouvertes vers [[Yerushalayim|Yəřūshālayim]] (*Daniel* 6:11 (6:10)). Il passe une nuit dans la fosse aux lions.
+@@ cd19225b
+Et les envoyés viennent à lui avec leur nom. [[Gavřīʾél]] lui explique la vision (*Daniel* 8:16), puis revient ==à l'heure de la **minḥāh** du soir==, pendant qu'il prie encore (*Daniel* 9:21). Un autre lui parle de ==[[Mīkhāʾél]], l'un des premiers **sāřīm**==, et du **sař** de [[Pāřas]] qui lui a tenu tête vingt et un jours (*Daniel* 10:13).
+@@ c2e68c7e
+*Dāniyyéʾl*, que l'ONT range dans les **Nistāřōth** : ce qui est structurellement voilé. Une porte narrative — les chapitres 1 à 6, la cour, les lions —, puis les visions. Une partie du livre est écrite en araméen. Les Bəsōřōth l'appellent ==le **nāvīʾ**== : « *Dāniyyéʾl le* **nāvīʾ** » (*Matthieu* 24:15). L'historien Josèphe le compte aussi parmi les **nəvīʾīm**. Le Talmud, plus tard, dira qu'il était un sage et non un **nāvīʾ**.
+@@ 43598f92
+## Un autre Danʾel, peut-être
+@@ 3e68cfe4
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] nomme trois justes : [[Noaḥ]], *Danʾel* et [[ʾIyyōv]] (*Ézéchiel* 14:14). Et il dit au roi de [[Tsoř]] qu'il est ==plus sage que Danʾel== (*Ézéchiel* 28:3). Le texte hébreu l'écrit sans le yod : דנאל.
+@@ 2481d0e3
+Deux lectures. ==C'est notre Dāniyyéʾl==, contemporain de [[Yeḥezqeʾl|Yəḥèzqéʾl]], déjà connu en exil. Ou ==c'est un juste plus ancien==, rangé avec deux hommes d'avant [[Yisřāʾél]] : les tablettes d'Ougarit racontent un *Dnil* qui rend le droit à la veuve et à l'orphelin ; et le *Yōvəlīm* fait d'un Danʾel le beau-père de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (*Jubilés* 4:20). ==L'ONT ne tranche pas.== Le texte ne le fait pas non plus.
+@@ b50ffcad
+Un fils de [[Dāwid]], né d'ʾĂvīgayil (*1 Chroniques* 3:1). Un **kohén** de la maison d'ʾĪthāmāř, revenu d'exil avec ʿÈzřāʾ (*Esdras* 8:2) ; un Dāniyyéʾl compte aussi parmi les **kohănīm** qui scellent l'engagement (*Néhémie* 10:7 (10:6)).
+@@ b69ed3d0
+Les envoyés qui lui parlent : [[Gavřīʾél]], [[Mīkhāʾél]].
+@@ 0fd4aea1
+Les empires de son temps : [[Bāvèl]], [[Nevukhadnettsar|Nəvūkhadnèʾttsař]], [[Pāřas]], [[Dareyawesh-le-Madi|Dāřəyāwèsh]], [[Kōřèsh]].
+@@ 58cff534
+Ses compagnons de [[Yehudah|Yəhūdāh]] : [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]] et les deux autres, qu'on renomme avec lui.
+@@ cdf39be2
+La même racine : [[Dan-fils-de-Yaʿaqov|Dān]].
+@@ 0a37a526
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 29 fois en hébreu, dont 23 dans *Daniel* et trois dans *Ézéchiel*, et 52 fois dans les chapitres araméens du livre (*Daniel* 2:4 à 7:28).
+@@ 41193696
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דָּנִיֵּאל : « **ʾÉl** est mon juge ». Ils tiennent que le Danʾel d'*Ézéchiel* est peut-être le même homme.
+@@ 4a276281
+- [« Daniel », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/daniel). L'article traduit le passage du poème d'Aqhat où Dnil « *juge la cause de l'orphelin et le droit de la veuve* », et penche pour un juste plus ancien. Il donne aussi l'avis de Josèphe (*Antiquités juives* X, 266) et celui du Talmud.
+@@ 12c29104
+- [Le *Livre des Jubilés* 4:20](https://www.pseudepigrapha.com/jubilees/4.htm), dans la traduction de R. H. Charles : la femme de Ḥănōkh est ʿÈdnāʾ, fille de Danʾel.
+@@ 2e68f0f4
+Les chapitres araméens écrivent le même nom, et les dictionnaires le rangent sous le numéro de l'araméen, `1841`.
+@@@ fiche : Daraʿ
+@@ 724f1ef2
+(*Dāřaʿ* / דָּרַע). On ne sait pas ce que ce nom veut dire.
+@@ 9f73b138
+## Dāřaʿ ou Dařdaʿ ?
+@@ 9931a0d7
+Dāřaʿ ferme la liste des fils de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Le texte fait ensuite le compte : « *cinq en tout* » (*1 Chroniques* 2:6).
+@@ 7c24d0b5
+Le livre des *Rois* connaît un homme au nom très proche, Dařdaʿ. Il le cite à côté d'ʾÉthān, de Hémān et de Kalkol, parmi les sages que Shəlomoh a dépassés (*1 Rois* 5:11 (4:31)). Les trois compagnons portent les mêmes noms que les frères de Dāřaʿ. On pense donc souvent à un seul homme, écrit de deux façons. Mais le père n'est pas le même dans les deux livres.
+@@@ fiche : Dardaʿ
+@@ 0b03c285
+(*Dařdaʿ* / דַּרְדַּע). On ne sait pas ce que ce nom veut dire.
+@@ a5613d23
+## Le quatrième sage
+@@ 8de73475
+Dařdaʿ est le dernier des quatre sages que [[Shelomoh|Shəlomoh]] a dépassés. Avec [[Kalkol-fils-de-Maḥol|Kalkol]], il est dit fils de [[Maḥol|Māḥōl]] (*1 Rois* 5:11 (4:31)).
+@@ c9e2ca51
+*1 Chroniques* 2:6 donne une liste presque pareille : ʾÉthān, Hémān, Kalkol et Dāřaʿ. Mais là, ils sont fils de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], et le dernier nom est plus court d'une lettre. C'est sans doute le même homme sous deux formes de son nom. Pour le père, les deux livres ne s'accordent pas.
+@@@ fiche : Dareyawesh-le-Madi
+@@ 2ac5b008
+(*Dāřəyāwèsh* / דָּרְיָוֶשׁ) — le Darius des traductions françaises. Un nom de la langue de [[Pāřas]], *Dārayavauš* dans les inscriptions en vieux-perse, que l'on explique d'ordinaire par ==« celui qui tient ferme le bien »==. L'hébreu l'écrit avec ses lettres, et le garde tel quel.
+@@ 8a03da8c
+Le texte le nomme ==par son peuple== : *Dāřəyāwèsh ha-Mādī* (*Dāřəyāwèsh ha-Mādī* / דָּרְיָוֶשׁ הַמָּדִי), l'homme de [[Madai|Māday]] (*Daniel* 11:1 ; en araméen, 6:1 (5:31)). Et une fois par son père : fils d'ʾĂḥashwéřōsh, ==de la semence de Māday==, ==qui fut fait roi== sur le royaume des [[Kasdīm]] (9:1). Le verbe est au passif : quelqu'un l'a installé. Il reçoit la royauté ==à soixante-deux ans== (6:1 (5:31)).
+@@ 0483fabe
+## Le roi pris dans sa propre loi
+@@ 5c2e7857
+La scène de *Daniel* 6 tient tout entière sur une loi.
+@@ e5cf9019
+Le roi a établi sur son royaume cent vingt satrapes, et au-dessus d'eux trois chefs, dont [[Dāniyyéʾl]]. Celui-ci l'emporte sur tous, ==parce qu'une **řūaḥ** supérieure est en lui==, et le roi pense à l'établir sur tout le royaume (*Daniel* 6:2-4 (6:1-3)).
+@@ 0a273e15
+Les grands du royaume viennent ensemble et lui font signer un interdit : trente jours durant, quiconque adressera une prière à un dieu ou à un homme, sinon à toi, ô roi, sera jeté dans la fosse aux lions. ==Une loi de Māday et de Pāřas, de celles qui ne se changent pas== (6:7-10 (6:6-9)).
+@@ 292a5834
+[[Dāniyyéʾl]] le sait. Il rentre chez lui ; dans sa chambre haute, les fenêtres sont ouvertes du côté de [[Yerushalayim|Yəřūshālayim]], et il s'agenouille trois fois par jour, ==comme il le faisait avant== (6:11 (6:10)).
+@@ aebd0a54
+Le roi, lui, est pris. Quand il apprend la chose, il en est très affligé ; jusqu'au coucher du soleil, il cherche comment le délivrer (6:15 (6:14)). Il ne peut pas : ==sa propre signature le lie==. Il dit à Dāniyyéʾl : « *Ton ʾĔlāh, que tu sers sans relâche, c'est lui qui te délivrera* » (6:17 (6:16)).
+@@ 1a18aafb
+Il scelle de son anneau la pierre posée sur la fosse, rentre à son palais, passe la nuit sans manger, et le sommeil le fuit (6:18-19 (6:17-18)). À l'aube, il court à la fosse et appelle Dāniyyéʾl ==d'une voix triste== : « *Dāniyyéʾl, serviteur de l'ʾĔlāh vivant, ton ʾĔlāh a-t-il pu te délivrer des lions ?* » (6:20-21 (6:19-20)). « *Mon ʾĔlāh a envoyé son* **malʾākh**, *et il a fermé la gueule des lions* » (6:23 (6:22)).
+@@ ce639651
+Alors le roi écrit à tous les peuples, à toutes les nations et à toutes les langues : ==que votre **shālōm** grandisse== — et qu'on tremble devant l'ʾĔlāh de Dāniyyéʾl, ==le vivant, qui demeure à jamais== (6:26-27 (6:25-26)).
+@@ a1f0ce90
+Le livre d'[[ʾÈstéř]] connaît la même loi — ==ce qui est écrit au nom du roi et scellé de son anneau ne revient pas== (*Esther* 8:8). Deux livres, deux rois, un même piège.
+@@ 220d8c0f
+## La première année
+@@ 4e0a547e
+C'est la première année de son règne que [[Dāniyyéʾl]] comprend, dans les livres, le nombre des soixante-dix années annoncées par le **Dāvāř** de **YHWH** à [[Yirmeyahu|Yiřməyāhū]] (*Daniel* 9:1-2).
+@@ 4c3ab515
+Et c'est cette même année que date l'**ʾīsh** vêtu de lin qui parle à Dāniyyéʾl (*Daniel* 10:5) : « *Et moi, la première année de Dāřəyāwèsh le Mādī, je me tenais là pour l'affermir et le fortifier* » (11:1). *Lō*, « lui » : le verset d'avant vient de nommer [[Mīkhāʾél]], le seul qui tienne ferme avec l'homme vêtu de lin (10:21), et le verbe est le même, *ḥāzaq*. Ce « lui » peut donc être Mīkhāʾél, ou le roi : ==le texte ne tranche pas==.
+@@ 1bf601c1
+Hors du livre de *Daniel*, on ne connaît aucun roi de ce nom entre les derniers rois de [[Bāvèl]] et [[Kōřèsh]]. Le cylindre de Kōřèsh raconte la prise de la ville, et il n'en nomme pas d'autre que lui. On a proposé un gouverneur, un roi de Māday connu sous un autre nom, ou Kōřèsh lui-même. Le dernier verset de *Daniel* 6 peut se lire « *sous le règne de Dāřəyāwèsh, c'est-à-dire de Kōřèsh le Parsi* » comme « *sous le règne de Dāřəyāwèsh et sous celui de Kōřèsh le Parsi* » (6:29 (6:28)). Le mot *ū-*, « et », permet les deux : ==le texte ne tranche pas==.
+@@ f784d9ce
+Il ne le donne pas non plus pour le roi de Pāřas sous qui la maison de **YHWH** est rebâtie : il les tient séparés.
+@@ 1c10b1d0
+Le même **shém**, porté par un autre : [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] — le roi sous qui parlent [[Ḥaggai|Ḥaggay]] et [[Zekharyah-le-naviʾ|Zəkhařyāh]], et sous qui la maison est achevée. Les deux rois de ce nom posent chacun un écrit que nul ne doit changer, et le texte emploie ==le même verbe araméen==, *shénāʾ*, changer (*Daniel* 6:9 (6:8) ; *Esdras* 6:11-12). L'un s'y prend ; l'autre en protège une maison.
+@@ 047dafd1
+Celui qu'il ne peut pas sauver, et qui est sauvé : [[Dāniyyéʾl]]. Son peuple : [[Madai|Māday]], associé à [[Pāřas]]. Le royaume qu'il reçoit : celui des [[Kasdīm]], après [[Bāvèl]]. Celui que le dernier verset nomme avec lui : [[Kōřèsh]]. La même loi, à une autre cour : [[ʾÈstéř]].
+@@ 6698704b
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : *Daniel* 6 en araméen, 9:1-2 et 11:1 en hébreu ; *Esther* 8:8 et *Esdras* 6:11-12.
+@@ 37970ba7
+- Francis Brown et autres, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, au mot דָּֽרְיָ֫וֶשׁ : la forme en vieux-perse, et trois rois distingués sous ce nom.
+@@ e1a056b9
+- [*Darius the Great*](https://en.wikipedia.org/wiki/Darius_the_Great), Wikipédia, section sur le nom : le sens « celui qui tient ferme le bien », tiré de *dāraya*, tenir, et *vau*, le bien.
+@@ f07e01e9
+- [*Le cylindre de Cyrus*](https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/), vers 539 avant notre ère, traduction en ligne de Livius : le récit de la prise de Babylone.
+@@ fadb1d45
+Le texte hébreu range ce nom sous 1867 en hébreu (*Daniel* 9:1 ; 11:1) et sous 1868 en araméen (*Daniel* 6). Les deux numéros sont donnés à Dāřəyāwèsh mèlèkh de Pāřas, que le texte nomme davantage sous l'un comme sous l'autre : deux emplois contre sept sous 1867, six contre neuf sous 1868.
+@@@ fiche : Dareyawesh-melekh-de-Paras
+@@ d791b0e9
+(*Dāřəyāwèsh* / דָּרְיָוֶשׁ) — le Darius des traductions françaises. Un nom de la langue de [[Pāřas]], *Dārayavauš* dans les inscriptions que ce roi a fait graver. Il se décompose en deux mots vieux-perses, tenir ferme et bon : ==« celui qui tient ferme le bien »==. L'hébreu l'écrit avec ses lettres, et le garde tel quel. Le texte le nomme par son royaume : *Dāřəyāwèsh mèlèkh Pāřas* (*Dāřəyāwèsh mèlèkh Pāřās* / דָּרְיָוֶשׁ מֶלֶךְ פָּרָס), ==le roi de Pāřas== (*Esdras* 4:5, 24).
+@@ 496b2624
+## Le roi d'une date
+@@ 227ab4ed
+Le retour de [[Bāvèl]] a eu lieu, les fondations de la maison de **YHWH** ont été posées, et le chantier s'est arrêté. Il reste arrêté ==jusqu'à la deuxième année du règne de Dāřəyāwèsh, roi de Pāřas== (*Esdras* 4:24).
+@@ f2b390cf
+Ses années servent alors de calendrier aux **nəvīʾīm** du retour : « *la deuxième année du roi Dāřəyāwèsh, le sixième mois, le premier jour* », le **Dāvāř** de **YHWH** vient par [[Ḥaggai|Ḥaggay]] (*Aggée* 1:1), puis, au huitième mois, par [[Zekharyah-le-naviʾ|Zəkhařyāh]] (*Zacharie* 1:1). Vingt-trois jours après la première parole, le travail reprend (*Aggée* 1:15). Le roi n'y dit pas un mot. ==Il est une date== — et c'est sous cette date que [[Zerubbavel|Zəřubbāvèl]] et [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] se lèvent pour bâtir (*Esdras* 5:1-2).
+@@ 0fe8e97d
+## Le rouleau retrouvé
+@@ 12e8986c
+Le gouverneur d'au-delà du Fleuve, Tattənay, vient demander : qui vous a donné l'ordre de bâtir cette maison ? Il ne fait pas arrêter le travail ; il écrit au roi (*Esdras* 5:3-7). Dāřəyāwèsh fait chercher ==dans la maison des archives==, à [[Bāvèl]]. C'est ailleurs qu'on trouve, à ʾAḥməthāʾ, la citadelle de [[Madai|Māday]], ==un rouleau== : le décret de [[Kōřèsh]], qui ordonnait de rebâtir la maison (6:1-3).
+@@ 6598e747
+Alors il écrit le sien. Laissez faire le travail de cette maison ; que les frais soient payés ==sur les revenus du roi==, sur le tribut d'au-delà du Fleuve ; qu'on donne chaque jour aux **kohănīm** de [[Yerushalayim|Yəřūshālayim]] ce qu'il faut pour les **ʿoloth** à l'ʾĔlāh des *shəmayyāʾ*, ==et qu'on prie pour la vie du roi et de ses fils== (6:7-10).
+@@ a8b273ef
+Et il ferme son décret sur une menace : ==quiconque changera cette parole==, qu'on arrache une poutre de sa maison et qu'on l'y suspende ; et que l'ʾĔlāh ==qui a fait demeurer là son **Shém**== renverse tout roi et tout peuple qui étendrait la main pour changer cela. « *Moi, Dāřəyāwèsh, j'ai donné l'ordre : qu'il soit exécuté ponctuellement* » (6:11-12).
+@@ c6ce3f61
+## La maison mise en service
+@@ 0565cabd
+La maison est achevée le troisième jour du mois d'ʾĀdař, ==la sixième année du règne du roi Dāřəyāwèsh== (*Esdras* 6:15). Et l'on fait, dans la joie, ==la *ḥănukkāh*== de la maison (6:16) — de la racine *ḥānakh*, inaugurer. Le même verbe sert pour une simple maison : « *qui a bâti une maison neuve et ne l'a pas* ḥānakh, *qu'il s'en aille et retourne chez lui* », de peur qu'un autre le fasse à sa place (*Deutéronome* 20:5). Et ici, la fête à peine racontée, on installe les **kohănīm** et les *Ləwiyyim* à leur poste, pour le service (*Esdras* 6:18). ==La *ḥănukkāh* est une mise en service== : le jour où une chose bâtie commence à faire ce pour quoi elle a été bâtie.
+@@ bf4ef906
+Le même **shém**, porté par un autre : [[Dareyawesh-le-Madi|Dāřəyāwèsh]] — le roi de *Daniel* 6, pris dans sa propre loi. ==Le texte ne les confond pas== : l'un est dit roi de Pāřas, l'autre le Mādī, fils d'ʾĂḥashwéřōsh.
+@@ dc92437f
+Les deux rois de ce nom posent pourtant chacun un écrit que nul ne doit changer, et le texte emploie ==le même verbe araméen==, *shénāʾ*, changer (*Esdras* 6:11-12 ; *Daniel* 6:9 (6:8)). L'un s'y prend ; l'autre en protège une maison.
+@@ eddc13c8
+Le texte nomme encore un *Dāřəyāwèsh ha-Pāřəsī*, qui sert à dater un registre de chefs de familles et de **kohănīm** (*Néhémie* 12:22). Le texte ne dit pas s'il est celui-ci ; le dictionnaire de Brown, Driver et Briggs y voit un roi plus tardif, le dernier de ce nom.
+@@ 7f28d5cf
+Son royaume : [[Pāřas]], et [[Madai|Māday]] où l'on retrouve le rouleau. Celui dont il retrouve et confirme le décret : [[Kōřèsh]]. Ceux dont il date la parole : [[Ḥaggai|Ḥaggay]], [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Ceux qui bâtissent sous lui : [[Zerubbavel|Zəřubbāvèl]], [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]].
+@@ 1b9958f7
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 25 fois : dix en hébreu, chez Aggée, Zacharie, Daniel, Esdras et Néhémie, et quinze en araméen, dans Esdras et Daniel.
+@@ d5df05ad
+- [Roland G. Kent, *Old Persian: Grammar, Texts, Lexicon*](https://archive.org/details/old-persian-grammar-texts-lexicon), 1953. Il analyse le nom vieux-perse et le traduit « *Holding firm the good* ».
+@@ 8855666d
+- [L'inscription de Behistun](https://www.livius.org/articles/place/behistun/behistun-3/), gravée par ce roi sur un rocher de Perse, dans la traduction de King et Thompson, 1907. Il y raconte lui-même comment il a pris le royaume.
+@@ 59caed44
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דָּרְיָוֶשׁ. Ils séparent trois rois de ce nom : celui-ci, qui règne de 522 à 485 avant notre ère ; celui de Néhémie 12:22, qu'ils datent de 336 à 332 ; et le Mède du livre de Daniel.
+@@ 7277facd
+1867 pour l'hébreu, 1868 pour l'araméen. Sous l'un comme sous l'autre, c'est lui que le texte nomme le plus — sept fois sur dix sous 1867, neuf sur quinze sous 1868 : ==les deux numéros sont à sa fiche==, et Dāřəyāwèsh le Mādī écrit un tiret.
+@@@ fiche : Dareyawesh-roi-de-Perse-au-temps-de-Yadduaʿ
+@@ 969e326a
+(*Dāřəyāwèsh* / דָּרְיָוֶשׁ) est un nom perse. L'hébreu n'en donne pas le sens.
+@@ 629ca613
+## Un roi pour dater des registres
+@@ 17084b92
+On écrit les noms des chefs de famille, chez les Ləwiyyim et chez les **kohănīm**. Le livre dit jusqu'à quand : les Ləwiyyim jusqu'au grand **kohén** [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]], les **kohănīm** jusqu'au « *règne de Dāřəyāwèsh le Perse* » (*Néhémie* 12:22).
+@@ fc98e0ff
+Lequel ? Trois rois de Perse ont porté ce nom. Le [[Dareyawesh-melekh-de-Paras|premier]] régnait quand on a rebâti la maison de Dieu. Celui-ci est plus récent : c'est le deuxième ou le troisième. Le texte ne permet pas de choisir.
+@@@ fiche : Darqon
+@@ a81ab191
+(*Dařqōn* / דַּרְקוֹן) : on ne sait pas ce que ce nom veut dire.
+@@ 85f1335f
+## Entre Yaʿlāh et Giddél
+@@ 13da0372
+Un homme du nom de Dařqōn, ou son père, a servi le roi Shəlomoh. Ses descendants ont gardé ce titre pendant des siècles, même loin de leur pays. À leur retour de Bāvèl, on les compte parmi « *les fils des serviteurs de Shəlomoh* ». Ils viennent après la famille de [[Yaʿlah|Yaʿlāh]] et avant celle de [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél]] (*Esdras* 2:55-56 ; *Néhémie* 7:58).
+@@@ fiche : Datan
+@@ 96a97fe1
+(*Dāthān* / דָּתָן). On ne sait pas ce que ce nom veut dire.
+@@ 1519ef87
+## Refuser de venir
+@@ a669527c
+Au désert, une révolte éclate. Qořaḥ, de la tribu de Léwī, reproche à [[Mosheh|Moshèh]] de se mettre au-dessus des autres. Dāthān et son frère [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] se joignent à lui (*Nombres* 16:1).
+@@ f4d736e3
+Quand Moshèh veut leur parler, ils refusent de se déplacer. Ils lui font dire : « *Crèveras-tu les yeux de ces hommes ?* » (*Nombres* 16:14). Autrement dit : crois-tu que personne ne voit que tu n'as pas tenu ta promesse ? Moshèh se met en colère. Il dit à **YHWH** qu'il ne leur a jamais pris un seul âne (*Nombres* 16:15).
+@@ e175155c
+## Devant sa tente
+@@ 5d8d0e63
+Puisque Dāthān ne vient pas, Moshèh va vers lui, suivi des anciens (*Nombres* 16:25). Les voisins s'écartent. Dāthān se tient à l'entrée de sa tente, avec sa famille.
+@@ f6c9705d
+Alors le sol s'ouvre sous eux. Ils descendent vivants au Shəʾōl, le lieu des morts, et la terre se referme (*Nombres* 16:33).
+@@ 1187fd92
+## Un exemple qu'on rappelle
+@@ 3ac8dedd
+Plus tard, on compte à nouveau la tribu de Řəʾūvén. La liste s'arrête au nom de Dāthān pour redire ce qu'il a fait (*Nombres* 26:9). Avant de mourir, Moshèh en reparle au peuple (*Deutéronome* 11:6). Un psaume le nomme aussi (*Psaumes* 106:17).
+@@@ fiche : Dedan-fils-de-Yoqshan
+@@ f1b22c42
+(*Dədān* / דְּדָן). On ne sait pas ce que ce nom veut dire.
+@@ 05fddd5c
+## Des caravanes à son nom
+@@ 02067520
+Dədān est un petit-fils d'[[ʾAvraham|ʾAvřāhām]] et de [[Qeturah|Qətūřāh]]. Ses trois fils portent des noms au pluriel, comme des noms de peuples : ʾAshshūřim, Lətūshīm et Ləʾummīm (*Genèse* 25:3).
+@@ 59ff370d
+Dədān est aussi un peuple d'Arabie. Ses caravanes passent la nuit dans les broussailles (*Ésaïe* 21:13), et il vend à la ville de Tsōř des couvertures de selle (*Ézéchiel* 27:20). Mais un autre Dədān est fils de Řaʿmāh (*Genèse* 10:7). Le texte ne dit pas duquel vient ce peuple.
+@@ 30698fe5
+Ses enfants : ʾAshshūřim, Lətūshīm et Ləʾummīm.
+@@@ fiche : Dedan
+@@ 9ff0f623
+(*Dədān* / דְּדָן) est ==une oasis d'Arabie==. Elle se trouve près d'al-ʿUla, au nord-occident de l'Arabie saoudite d'aujourd'hui. On y a retrouvé la ville ancienne, avec ses inscriptions et ses tombes taillées dans la roche.
+@@ 9695d376
+La route de l'encens y passait. Les caravanes montaient du pays de [[Shevaʾ|Shəvāʾ]], faisaient halte sous les palmiers, puis repartaient vers Petra. Dədān a eu ses propres rois. Vers 549 avant notre ère, celui de Babylone, Nabonide, est venu l'attaquer.
+@@ c4207163
+## Les marchands
+@@ 59c41e34
+Le texte donne au nom deux familles. Il est fils de [[Raʿamah|Řaʿmāh]] (*Genèse* 10:7), et aussi petit-fils d'[[ʾAvraham|ʾAvřāhām]] (25:3). Les deux fois, son frère est [[Shevaʾ|Shəvāʾ]]. ==Le pays de l'encens et sa grande halte sont donc nommés ensemble, à chaque fois.==
+@@ 6400a97c
+*Ézéchiel* 27:20 le montre à Tsoř, où il vend des étoffes de selle pour monter à cheval. Au verset 15, on lit aussi que les fils de Dədān apportent de l'ivoire et de l'ébène. Mais la traduction grecque a lu là un autre nom, celui des gens de Rhodes.
+@@ 1278bfd0
+## Les fugitifs
+@@ 54688b79
+Puis la guerre arrive. *Ésaïe* 21:13 voit les caravanes de Dədān passer la nuit dans les broussailles, loin de la route. Au verset suivant, on leur porte de l'eau et du pain.
+@@ 534d6675
+*Jérémie* 49:8 leur crie de partir : « *fuyez, tournez le dos, descendez profond pour habiter, gens de Dədān* ». Le malheur est pour ʾĔdōm, leur voisin. ==Qui vit de la route sait aussi quand il faut la quitter.==
+@@ 362f531c
+Sa maison : [[Raʿamah|Řaʿmāh]] son père, [[Koush|Kūsh]] son grand-père ; son frère [[Shevaʾ|Shəvāʾ]].
+@@ 2bfc4263
+Un nom que l'on confond avec le sien : [[Dodanim|Dodānīm]].
+@@ c39b6b75
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît onze fois, et le peuple, *Dədānīm*, une fois, en *Ésaïe* 21:13.
+@@ 3d509ab4
+- [Jona Lendering, « Dedan », *Livius*](https://www.livius.org/articles/place/dedan/) : l'oasis d'al-ʿUla, la route de l'encens, les rois de Dedan et l'attaque de Nabonide.
+@@ c4f3d67a
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée דְּדָן : la lecture grecque « fils des Rhodiens » en *Ézéchiel* 27:15.
+@@@ fiche : Delayah-ancêtre-d-une-famille-d-origine-incertaine
+@@ 2b078822
+(*Dəlāyāh* / דְּלָיָה) veut dire « Yāh a puisé », comme on tire l'eau d'un puits. Yāh est une forme courte de **YHWH**.
+@@ 9f19ed62
+## Venus de la butte du sel
+@@ de02e58c
+Des voyageurs arrivent de cinq endroits du pays de Bāvèl, comme Tél Mèlaḥ, « la butte du sel ». On leur demande de quelle famille ils viennent. Ils ne peuvent pas dire « *s'ils sont de Yisřāʾél* » (*Esdras* 2:59). Les fils de Dəlāyāh sont les premiers nommés, avant ceux de [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] et de Nəqōdāʾ. Les trois familles font 652 personnes (*Esdras* 2:60), ou 642 (*Néhémie* 7:62). Elles rentrent quand même avec les autres.
+@@@ fiche : Delayah-fils-de-ʾElyoʿenay
+@@ 8c27be67
+(*Dəlāyāh* / דְּלָיָה). Le nom veut dire « **YHWH** a puisé », comme on tire un seau hors du puits. On y voit d'habitude l'image de quelqu'un qu'on tire du danger.
+@@ 58d12956
+## Un nom porté chez les derniers rois
+@@ 06e960ff
+Avant la prise de Yəřūshālayim, un chef nommé Dəlāyāhū avait supplié le roi de ne pas brûler le rouleau de Yiřməyāhū. Le roi ne l'écouta pas (*Jérémie* 36:25). Le Dəlāyāh de cette fiche porte le même nom, en plus court. Il vit bien après. Il descend des rois de Yəhūdāh, et il est le sixième des sept fils de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chroniques* 3:24).
+@@@ fiche : Delayah-pere-de-Shemaʿyah
+@@ 3479dcb6
+(*Dəlāyāh* / דְּלָיָה) veut dire « Yāh a puisé », comme on remonte un seau du puits. Yāh est une forme courte de **YHWH**.
+@@ 9ba97bfb
+## Le père de l'homme payé
+@@ ac190508
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] raconte qu'il est entré un jour chez [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], fils de Dəlāyāh. Celui-ci lui conseille de se cacher dans le Temple, parce qu'on viendrait le tuer la nuit (*Néhémie* 6:10). Nəḥèmyāh comprend que ses ennemis l'ont payé pour parler ainsi (*Néhémie* 6:12). Dəlāyāh n'est nommé que pour dire de qui Shəmaʿyāh est le fils. Rien ne montre qu'il ait connu l'affaire.
+@@@ fiche : Delayahu-fils-de-Shemaʿyahu
+@@ 6a5e3d68
+(*Dəlāyāhū* / דְּלָיָהוּ) veut dire « Yāhū a puisé », comme on remonte un seau du puits. *Yāhū* est une forme courte de **YHWH**.
+@@ bee91014
+## Une voix contre le feu
+@@ 4858e5d0
+Dəlāyāhū est l'un des **sāřīm**, les hauts responsables du **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Il est assis dans la salle du scribe quand on vient raconter ce que [[Barukh|Bāřūkh]] lit au peuple (*Jérémie* 36:12).
+@@ 2c4b1911
+Plus tard, le **mèlèkh** jette le rouleau au feu, morceau par morceau. La plupart de ceux qui l'entourent ne montrent aucune peur. Dəlāyāhū, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] et [[Gemaryahu|Gəmařyāhū]] le supplient de ne pas le brûler. Il refuse (*Jérémie* 36:24-25).
+@@@ fiche : Delayahu-kohen-du-vingt-troisieme-tour
+@@ 554d8e50
+(*Dəlāyāhū* / דְּלָיָהוּ) veut dire « Yāhū a puisé », comme on remonte un seau du puits. Yāhū est une forme courte de **YHWH**.
+@@ f13538bf
+Il ne reste que deux noms quand celui de Dəlāyāhū est tiré. Il aura le vingt-troisième tour de service des **kohănīm**, et [[Maʿazyahu|Maʿazyāhū]] le dernier (*1 Chroniques* 24:18). Le verbe caché dans son nom est celui des filles de Midyān. Elles racontent qu'un inconnu a puisé l'eau pour elles et pour leurs bêtes (*Exode* 2:19). L'inconnu était [[Mosheh|Moshèh]].
+@@@ fiche : Delilah
+@@ fc7c0fca
+(*Dəlīlāh* / דְּלִילָה) — ==personne ne sait d'où vient ce nom==. Le récit ne l'explique pas, et trois lectures ont été proposées :
+@@ 87dcc84f
+- *dālal* (*dālal* / דָּלַל), ==être bas, s'amenuiser, faiblir==. C'est ce que les rabbins entendaient : elle affaiblit sa force ;
+@@ dd0d968e
+- un verbe arabe de même son, qui veut dire ==séduire== ;
+@@ 5d37c351
+- un nom de Bāvèl raccourci, *Dalīl-Ishtar*, « ==louange d'Ishtar== », une déesse.
+@@ 8daecec4
+L'hébreu a aussi *dallāh* (*dallāh* / דַּלָּה), ==la chevelure qui pend== : c'est le mot du *Cantique* 7:6 (7:5) pour les cheveux d'une femme. Dans un récit qui se joue sur des cheveux, le rapprochement tente. Rien ne le démontre.
+@@ e3035db5
+Et l'oreille hébraïque entend autre chose, qui ==n'est pas une étymologie== : *lilah* sonne comme *lāylāh* (*laylāh* / לַיְלָה), la nuit — face à un homme dont le **shém** porte le soleil. Le texte ne le souligne pas, et l'ONT ne le fait pas à sa place.
+@@ a007362d
+« *Il aima une **ʾishshāh** dans le torrent de Sořéq, et son **shém** était Dəlīlāh* » (*Juges* 16:4). C'est tout ce qu'on sait d'elle avant l'affaire. ==Le texte ne dit jamais de quel peuple elle est== : on l'a crue des [[Pelishtim|Pəlishtīm]] parce que leurs princes viennent chez elle, mais aucun verset ne le dit.
+@@ 9a62ef28
+Ces princes lui offrent chacun mille cent pièces d'argent pour savoir ==où est sa force==. Elle le demande sans détour, et il ment trois fois : sept cordes fraîches, des cordes neuves, sept tresses tissées dans la trame. Chaque fois elle crie « *les* [[Pelishtim|Pəlishtīm]] *sont sur toi* », et chaque fois il se lève.
+@@ d1d3bf87
+### Tout son lév
+@@ 95d1a11a
+La quatrième fois, elle ne demande plus un secret. Elle lui reproche ==son **lév**== : « *comment dis-tu “je t'aime”, quand ton **lév** n'est pas avec moi ?* » Elle le presse de ses paroles tous les jours, jusqu'à ce que sa **nèfèsh** en soit ==raccourci à en mourir==. Alors ==il lui dit tout son **lév**== — le texte répète l'expression, et elle la redit elle-même aux princes : « *il m'a dit tout son **lév*** ». Elle l'endort sur ses genoux, elle appelle un homme, et le texte écrit au féminin : ==elle rasa== les sept tresses (*Juges* 16:19).
+@@ 6eba1756
+Les princes étaient montés chez elle ==l'argent à la main== (16:18). Ensuite le récit ne la nomme plus. Il ne la juge pas, il ne la punit pas.
+@@ 315bca8e
+Celui qu'elle livre : [[Shimshōn]]. Ceux qui la paient : les [[Pelishtim|Pəlishtīm]].
+@@ 179d2be4
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Elle ne paraît que dans *Juges* 16:4-20, et son nom y est écrit six fois.
+@@ 08717c74
+- [*Encyclopaedia Judaica*, à l'entrée « Delilah »](https://www.jewishvirtuallibrary.org/delilah), par Nahum Sarna : les deux lectures par l'arabe et par Ishtar, et celle des rabbins, dans *Nombres Rabba* 9:24.
+@@ 40419096
+- [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, aux entrées דלל et דַּלָּה : être bas, faible ; et l'autre racine, pendre, d'où la chevelure.
+@@@ fiche : Demas
+@@ 1ba3507c
+(*Dēmas* / Δημᾶς). C'est peut-être la forme courte du nom grec *Dēmētrios*. Ce n'est pas certain.
+@@ 8ff9d966
+## Parmi les compagnons
+@@ 17738474
+Quand Shāʾūl écrit à Filēmōn, quatre hommes joignent leur salut au sien : [[Markos]], [[Aristarkhos]], Dēmas et [[Loukas]]. Il les appelle « *mes compagnons de travail* » (*Philémon* 1:24).
+@@ 47125558
+Dans la lettre à ceux de Kolossai, il salue encore, juste après Loukas (*Colossiens* 4:14). Loukas y est « *le médecin, le bien-aimé* ». Dēmas n'a que son nom : Shāʾūl n'ajoute rien.
+@@ ea217004
+## « Il m'a abandonné »
+@@ dff0a37f
+Dans une autre lettre, Shāʾūl attend la mort en prison. Il appelle Timotheos près de lui, vite, et il explique pourquoi : « *Dēmas m'a abandonné, parce qu'il a aimé le temps présent, et il est parti à Thessalonikē* » (*2 Timothée* 4:10).
+@@ 7282bb73
+==Quelques lignes plus haut, Shāʾūl parlait de ceux qui aiment la venue du Seigneur== (*2 Timothée* 4:8). Dēmas, lui, a aimé le monde comme il est maintenant. C'est le même verbe.
+@@ 1d1b4806
+[[Kreskes|Krēskēs]] et [[Titos]] sont partis eux aussi, mais Shāʾūl ne leur reproche rien. On ne sait pas ce que Dēmas allait faire à Thessalonikē, ni s'il est revenu.
+@@ 2a3e8242
+Ce nom ne nous vient que du grec du Nouveau Testament : Δημᾶς.

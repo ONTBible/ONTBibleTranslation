@@ -1,0 +1,1424 @@
+@@@ fiche : Aristarkhos
+@@ bcca663a
+De sa prison, Shāʾūl écrit à la ville de Kolossai. Il transmet le salut d'Aristarkhos, « *mon compagnon de captivité* » (*Colossiens* 4:10). Aristarkhos compte parmi les rares hommes de la **mīlāh**, la circoncision, qui travaillent alors avec lui et le consolent (*Colossiens* 4:11). Dans la lettre à Philémon, il envoie encore son salut. Shāʾūl le nomme parmi ses compagnons de travail, entre [[Markos]] et [[Demas|Dēmas]] (*Philémon* 1:24).
+    en : From his prison, Shāʾūl writes to the city of Kolossai. He passes on the greeting of Aristarkhos, “*my fellow prisoner*” (*Colossiens* 4:10). He counts among the few men of the **mīlāh**, circumcision, who are then working with him and comforting him (*Colossiens* 4:11). In the letter to Philemon, he greets again, among Shāʾūl's fellow workers, between [[Markos]] and [[Demas|Dēmas]] (*Philémon* 1:24).
+@@@ fiche : Bar-Talmay
+@@ a398050c
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Βαρθολομαῖος. Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.
+    en : The New Testament is in Greek and writes this name only this way: Βαρθολομαῖος. The Hebrew given here is the name that stands behind it.
+@@@ fiche : Bar-Yeshuaʿ
+@@ 63289cb8
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Βαριησοῦς. Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.
+    en : The New Testament is in Greek and writes this name only this way: Βαριησοῦς. The Hebrew given here is the name that stands behind it.
+@@@ fiche : Bar-ʾAbbaʾ
+@@ ed0bc35a
+Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Βαραββᾶς. Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.
+    en : The New Testament is in Greek and writes this name only this way: Βαραββᾶς. The Hebrew given here is the name that stands behind it.
+@@@ fiche : Barzillay-pere-de-ʿAdriʾel
+@@ 3f755d30
+Cinq des sept hommes que [[Dawid|Dāwid]] livre aux gens de Givʿōn sont les fils de [[ʿAdriʾel|ʿAdřīʾél]], « *fils de Bařzillay le Məḥolāthī* », l'homme de Məḥōlāh (*2 Samuel* 21:8). Bařzillay est leur grand-père du côté du père. Leur autre grand-père est [[Shaʾul-fils-de-Qish|Shāʾūl]].
+    en : Five of the seven men whom [[Dawid|Dāwid]] hands over to the people of Givʿōn are the sons of [[ʿAdriʾel|ʿAdřīʾél]], “*son of Bařzillay the Məḥolāthī*”, the man of Məḥōlāh (*2 Samuel* 21:8). Bařzillay is their grandfather on the father's side. [[Shaʾul-fils-de-Qish|Shāʾūl]] is the other.
+@@@ fiche : Ben-ʿAmmi
+@@ abb40726
+Les dictionnaires comptent ce nom comme un seul, sous le numéro 1151, même s'il s'écrit en deux mots : בֶּן, « fils de », puis עַמִּי, « mon peuple » (*Genèse* 19:38).
+@@@ fiche : Beraʿ
+@@ f8aed97e
+Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
+@@@ fiche : Bet-ʾEl
+@@ 16417f8b
+Le nom s'écrit en deux mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 12:8).
+@@@ fiche : Beʾer-laḥai-roʾi
+@@ d6463d55
+Le nom s'écrit en trois mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 16:14).
+@@@ fiche : Dan-fils-de-Yaʿaqov
+@@ 04d13e16
+Alors elle lui donne Bilhāh, sa **shifḥāh** : « *qu'elle enfante sur mes genoux, et que je sois bâtie, moi aussi, par elle* » (30:3). Bilhāh conçoit, un fils naît, et c'est Řāḥél qui parle : « **ʾĔlohīm** *m'a rendu le droit, et il a aussi entendu ma voix, et il m'a donné un fils* ». Et le récit ajoute : « *c'est pourquoi elle l'appela Dān* » (*dānannī ʾĔlohīm* / דָּנַנִּי אֱלֹהִים), *Genèse* 30:6.
+    en : So she gives him Bilhāh, her **shifḥāh**: “*let her give birth on my knees, and let me be built, me too, through her*” (30:3). Bilhāh conceives, a son is born, and it is Řāḥél who speaks: “*ʾĔlohīm has given me justice, and he has also heard my voice, and he has given me a son; that is why she called him Dan*” (*dānannī ʾĔlohīm* / דָּנַנִּי אֱלֹהִים), *Genèse* 30:6.
+@@@ fiche : Delilah
+@@ b1012c51
+Et l'oreille hébraïque entend autre chose, qui ==n'est pas une étymologie== : *lilah* sonne comme *laylāh* (לַיְלָה), la nuit — face à un homme dont le **shém** porte le soleil. Le texte ne le souligne pas, et l'ONT ne le fait pas à sa place.
+    en : And the Hebrew ear hears something else, which ==is not an etymology==: *lilah* sounds like *lāylāh* (*laylāh* / לַיְלָה), the night — facing a man whose **shém** carries the sun. The text does not point it out, and the ONT does not do so in its place.
+@@@ fiche : Dodanim
+@@ eaa7a339
+On lit ce nom en *Genèse* 10:4.
+@@@ fiche : Dodawahu
+@@ 3ff3ec83
+Son fils est [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]], un homme qui reproche au **mèlèkh** Yəhōshāfāt de s'être lié avec [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de Yisřāʾél. Le texte présente ce fils par son père et par sa ville : « *fils de Dodāwāhū, de Māřéshāh* » (*2 Chroniques* 20:37).
+    en : His son is [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]], a man who reproaches the **mèlèkh** Yəhōshāfāt for having allied himself with [[ʾAḥazyahu-fils-d-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** of Yisřāʾél. The text introduces this son by his father and by his town: “*son of Dodāwāhū, from Māřéshāh*” (*2 Chroniques* 20:37).
+@@@ fiche : Geter
+@@ a97840c2
+On lit ce nom en *Genèse* 10:23.
+@@@ fiche : Girgashi
+@@ 1e49f579
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַגִּרְגָּשִׁי, en *Genèse* 10:16 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@@ fiche : Ham
+@@ f58e5513
+On lit ce nom en *Genèse* 14:5.
+@@@ fiche : La-fille-de-Meshullam
+@@ 48c3e8d1
+Elle est mariée à [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] (*Néhémie* 6:18). Or le père de son mari est [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], un des hommes qui veulent arrêter les travaux. Il a même projeté d'attaquer la ville avec d'autres (*Néhémie* 4:1-2 (4:7-8)).
+    en : She is married to [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] (*Néhémie* 6:18). Now her husband's father is [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], one of the men who want to stop the work. He even planned to attack the city with others (*Néhémie* 4:1-2).
+@@@ fiche : Lamekh-fils-de-Metoushael
+@@ 074be04a
+> « *J'ai tué un **ʾīsh** pour ma blessure, un enfant pour ma meurtrissure.* »
+    en : > “*I have killed an **ʾīsh** for my wound, a child for my bruise.*
+@@ 681d9789
+> « *Si [[Qayin]] est vengé sept fois, ==Lèmèkh== le sera soixante-dix-sept fois.* »
+    en : > *If [[Qayin]] is avenged seven times, ==Lèmèkh== will be seventy-seven times.*”
+@@ 38ee136e
+Les dictionnaires donnent un seul numéro à ce nom, 3929, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.
+@@@ fiche : Lappidot
+@@ fe85d3a3
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom n'y paraît qu'en *Juges* 4:4. La torche, *lappīd*, y paraît 14 fois, et son pluriel est toujours en *-īm*.
+    en : - ==The Hebrew text== of the Leningrad codex, around the year 1008. The name appears in it only in Juges 4:4. The torch, *lappīd*, appears in it 14 times, and its plural is always in *-īm*.
+@@@ fiche : Lavan
+@@ d0fa23ca
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] s'enfuit avec les filles de Lāvān et ses propres troupeaux. Lāvān le poursuit sept jours. La nuit, **ʾĔlohīm** vient à Lāvān « *l'ʾĂřammī* » en songe : « *garde-toi de parler avec [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]* » — *mi-tōv ʿad-řaʿ*, de **tōv** jusqu'à **řaʿ** (*Genèse* 31:24). Les deux bouts pour dire ==rien du tout==.
+    en : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] flees with Lāvān's daughters and his own herds. Lāvān pursues him for seven days. At night, **ʾĔlohīm** comes to Lāvān “*the ʾĂřammī*” in a dream: “*be careful not to speak with [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*” — *mi-tōv ʿad-řaʿ*, from **tōv** to **řaʿ** (*Genèse* 31:24). The two ends, to say ==nothing at all==.
+@@@ fiche : Le-disciple-que-Yeshuaʿ-aimait
+@@ 78c3015a
+Plus tard, des disciples pêchent sur le lac. Un homme leur parle depuis le bord, et personne ne le reconnaît. C'est le disciple que Yéshūaʿ aimait qui dit à Kéfāʾ : « *C'est le Seigneur !* » (*Jean* 21:7).
+    en : Later, some disciples are fishing on the lake. A man speaks to them from the shore, and no one recognizes him. It is this disciple who says to Kéfāʾ: “*It is the Lord!*” (*Jean* 21:7).
+@@@ fiche : Lewi
+@@ 66960565
+Ce numéro vaut aussi pour l'homme, une vingtaine de fois. Le texte hébreu nomme plus souvent la tribu, une quarantaine de fois. Le *léwī*, « celui de Léwī », est un autre mot pour lui, 3881.
+    en : The Hebrew text also puts the man under this number, about twenty times; there the Hebrew text names the tribe more often, about forty times. The *léwī*, “the one of Léwī”, is another word for it, 3881.
+@@@ fiche : Loud
+@@ 50565e8d
+On lit ce nom en *Genèse* 10:22.
+@@@ fiche : Loʾ-Ruḥamah
+@@ a9317e34
+Elle est le deuxième enfant de [[Gomer-fille-de-Divlayim|Gomèř]] et la seule fille. **YHWH** donne la raison de son nom : « *Je n'aurai plus pitié de la maison de Yisřāʾél* » (*Osée* 1:6). La suite nous apprend qu'elle a été allaitée jusqu'au bout, avant la naissance de son petit frère (*Osée* 1:8).
+    en : She is the second child of [[Gomer-fille-de-Divlayim|Gomèř]] and the only daughter. **YHWH** gives the reason for her name: “*I will no longer have pity on the house of Yisřāʾél*” (*Osée* 1:6). The next verse tells us that she was nursed until she was weaned, before the birth of her little brother (*Osée* 1:8).
+@@@ fiche : Magog
+@@ 8f15f980
+On lit ce nom en *Genèse* 10:2.
+@@@ fiche : Malki-tsedeq
+@@ 913c79b1
+Le nom s'écrit en deux mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 14:18).
+@@@ fiche : Mattityahu
+@@ 4a7170e4
+L'ONT la range parmi les *ʿÉdūyōth*, les trois témoins — au sens de *Deutéronome* 19:15, où une affaire se tient sur la parole de deux ou trois. Son nom y marque la provenance et l'autorité d'un témoignage, sans décider de la main qui a tenu le calame.
+    en : The ONT puts it among the *Eduyot*, the three witnesses — in the sense of *Deutéronome* 19:15, where a matter stands on the word of two or three. His name marks there where a testimony comes from and what authority it has, without deciding whose hand held the pen.
+@@@ fiche : Mikhah
+@@ 39251c56
+Un siècle plus tard, [[Yirmeyahu|Yiřməyāhū]] dit la même chose dans la cour de la maison de **YHWH**, et les **kohănīm** et les **nəvīʾīm** veulent sa mort. Alors des anciens se lèvent et rappellent Mīkhāh : ==il avait dit cela sous [[Ḥizqiyyāhū]], et le roi ne l'avait pas tué== : il avait imploré la face de **YHWH** (*Jérémie* 26:17-19).
+    en : A century later, [[Yirmeyahu|Yiřməyāhū]] says the same thing in the courtyard of the house of **YHWH**, and every **kohén** and the **nəvīʾīm** want his death. Then some elders stand up and recall Mīkhāh: ==he had said this under [[Ḥizqiyyāhū]], and the king had not killed him==: he had pleaded with the face of **YHWH** (*Jérémie* 26:17-19).
+@@@ fiche : Mikhayehu-fils-de-Gemaryahu
+@@ 099dced3
+Le rouleau arrive devant le roi, qui se chauffe devant un brasier : c'est l'hiver. À mesure qu'on lit, trois ou quatre colonnes à la fois, il les ==déchire== au canif du scribe et les jette au feu, jusqu'à la fin du rouleau. Gəmařyāhū, le père de Mīkhāyhū, a supplié le roi de ne pas le brûler ; il n'a pas écouté (36:22-25).
+    en : The scroll comes before the king, who is warming himself in front of a brazier: it is winter. As it is read, three or four columns at a time, he ==tears== them with the scribe's knife and throws them into the fire, to the end of the scroll. Mīkhāyhū's father, Gəmařyāhū, begged him not to burn it; he did not listen (36:22-25).
+@@@ fiche : Mivsam-fils-de-Shallum
+@@ 69d26f37
+[[Mivsam-fils-de-Yishmaʿeʾl|Un fils]] de Yishmāʿéʾl s'appelle Mivsām, et le suivant s'appelle Mishmāʿ (*Genèse* 25:13-14). Or, dans la tribu de Shimʿōn, on retrouve ces deux noms ensemble : Mivsām, fils de [[Shallum-fils-de-Shaʾul|Shallum]], puis son fils [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chroniques* 4:25).
+    en : [[Mivsam-fils-de-Yishmaʿeʾl|A son]] of Yishmāʿéʾl is called Mivsām, and the next one is called Mishmāʿ (*Genèse* 25:13-14). Now, in the tribe of Shimʿōn, we find these two names together again: Mivsām, son of [[Shallum-fils-de-Shaʾul|Shallum]], then his son [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chroniques* 4:25).
+@@@ fiche : Mivtsar
+@@ 5c0a685c
+[[Qenaz-fils-d-ʾElifaz|Qənaz]] et [[Teman|Témān]] sont connus comme petits-fils de ʿÉsāw. Mivtsāř ne paraît dans aucune liste de fils. Un psaume emploie ce mot pour une ville d'ʾĔdōm : « *Qui me mènera à la ville du mivtsāř ? Qui me conduira jusqu'en ʾĔdōm ?* » (*Psaumes* 108:11 (108:10)). Le chef tenait peut-être cette place.
+    en : [[Qenaz-fils-d-ʾElifaz|Qənaz]] and [[Teman|Témān]] are known as grandsons of ʿÉsāw. Mivtsāř does not appear in any list of sons. A psalm uses this word for a city of ʾĔdōm: “*Who will bring me to the city of the mivtsāř? Who will lead me as far as ʾĔdōm?*” (*Psaumes* 108:11). The chief perhaps held that place.
+@@@ fiche : Moreh
+@@ 947d57ef
+Tu peux décrire la route — les tournants, les repères, la distance. Ou tu peux ==lever le bras et pointer==.
+    en : You can describe the road — the turns, the landmarks, the distance. Or you can
+    en : ==raise your arm and point==.
+@@ 89a6d83e
+**Mōřèh** (מוֹרֶה) vient de *yāřāh* (*yāřāh* / יָרָה) — et le premier sens de ce verbe n'est pas d'enseigner. C'est ==jeter, lancer, décocher==. Le chant de la mer l'emploie pour ce qu'on fait d'une armée : *yāřāh va-yām* (*yāřāh va-yām* / יָרָה בַיָּם) — il l'a ==jetée== dans la mer (*Exode* 15:4). Rien d'un professeur.
+    en : **Mōřèh** (מוֹרֶה) comes from *yāřāh* (*yāřāh* / יָרָה) — and the first meaning of this
+    en : verb is not to teach. It is ==to throw, to cast, to shoot==. The song of the sea uses it for what is done to an army: *yāřāh va-yām*
+    en : (*yāřāh va-yām* / יָרָה בַיָּם) — he ==threw== it into the sea (*Exode* 15:4). Nothing of a
+@@ 6db27303
+Et le mot **mōřèh** lui-même, exactement sous cette forme, désigne ==l'archer en train de tirer==. Yəhōnāthān envoie son garçon chercher les flèches *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — celles que je décoche —, et la fin du verset redit le verbe nu : il tira la flèche (*1 Samuel* 20:36). Le participe et le verbe se répondent dans le même souffle, et ils ne parlent que de trajectoire.
+    en : And the word **mōřèh** itself, in exactly this form, refers to ==the archer in the
+    en : act of shooting==. Yəhōnāthān sends his boy to look for the arrows
+    en : *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — the ones
+    en : that I shoot —, and the end of the verse says the bare verb again: he shot the arrow
+    en : (*1 Samuel* 20:36). The participle and the verb answer each other in the same breath, and
+    en : they speak only of a path through the air.
+@@ 662c4b14
+La même forme sert ailleurs pour un homme méprisable qui ==fait des signes des doigts== : *mōřèh bə-ʾètsbəʿothāw* (*mōřèh bə-ʾètsbəʿothāw* / מֹרֶה בְּאֶצְבְּעֹתָיו), au livre des *Proverbes* (6:13). ==Il pointe==, et cela suffit à désigner.
+    en : The same form serves elsewhere for a contemptible man who ==makes signs with his
+    en : fingers==: *mōřèh bə-ʾètsbəʿothāw* (*mōřèh bə-ʾètsbəʿothāw* / מֹרֶה
+    en : בְּאֶצְבְּעֹתָיו), in the book of *Proverbs* (6:13). ==He points==, and that is enough to show what he means.
+@@ b56ed2e8
+Et voici le geste du début, celui du chemin. Yaʿăqov descend vers son fils Yōséf, et il envoie Yəhūdāh devant lui *lə-hōřoth* (*lə-hōřoth* / לְהוֹרֹת), ==pour montrer la route== jusqu'à Goshèn (*Genèse* 46:28). C'est le même verbe. Il ne s'agit pas d'une leçon : il s'agit d'arriver.
+    en : And here is the gesture from the beginning, the one about the way. Yaʿăqov is going down to his son Yōséf, and he
+    en : sends Yəhūdāh ahead of him *lə-hōřoth* (*lə-hōřoth* / לְהוֹרֹת), ==to show the
+    en : way== to Goshèn (*Genèse* 46:28). It is the same verb. This is not
+    en : about a lesson: it is about arriving.
+@@ 2a18bc85
+Voilà le mot entier. Une main qui lance, une main qui montre : ==un seul geste, et il part toujours d'ici vers là-bas==. Enseigner, dans cette langue, c'est ==diriger l'attention de quelqu'un vers un endroit précis==. Ce n'est pas remplir — c'est viser.
+    en : There is the whole word. A hand that throws, a hand that shows: ==a single gesture,
+    en : and it always goes from here to there==. To teach, in this language, is ==to direct someone's attention toward a
+    en : precise place==. It is not to fill — it is to aim.
+@@ 5f9bcc88
+**Mōřèh**, c'est aussi ==la pluie précoce== : celle qui tombe à l'automne, qui ramollit une terre devenue pierre et qui ==ouvre la saison des labours==. Sans elle on ne peut pas même entamer le sol. Tout le reste de l'année en dépend.
+    en : **Mōřèh** is also ==the early rain==: the one that falls in autumn, that
+    en : softens ground turned to stone and that ==opens the plowing season==. Without
+    en : it, one cannot even break the soil. All the rest of the year depends on it.
+@@ 59137499
+*Yōʾél* la nomme dans un verset qui porte le mot deux fois (*Joël* 2:23). La seconde fois, il n'y a aucune ambiguïté — l'hébreu écrit *gèshèm mōřèh ū-malqōsh* (*gèshèm mōřèh ū-malqōsh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ) : la pluie, celle du début et celle de la fin, les deux bornes de l'année agricole.
+    en : *Yōʾél* names it in a verse that has the word twice (*Joël* 2:23). The second time,
+    en : there is no ambiguity — the Hebrew writes *gèshèm mōřèh ū-malqōsh*
+    en : (*gèshèm mōřèh ū-malqōsh* / גֶּשֶׁם מוֹרֶה וּמַלְקוֹשׁ): the rain, that of the
+    en : beginning and that of the end, the two limits of the farming year.
+@@ fd5ede46
+Regarde maintenant ce que la pluie fait. ==Elle est lancée d'en haut vers en bas.== C'est le geste de l'archer, tourné vers la terre. Le nom courant de cette pluie, *yōřèh* (*yōřèh* / יוֹרֶה), en *Deutéronome* 11:14, se forme sur le même verbe.
+    en : Now look at what the rain does. ==It is thrown from above to
+    en : below.== It is the archer's gesture, turned toward the earth. The common name of this
+    en : rain, *yōřèh* (*yōřèh* / יוֹרֶה), in *Deutéronome* 11:14, is formed from the same
+@@ a5cedf51
+Les savants en discutent. Les uns voient un seul verbe derrière la flèche, la pluie et l'enseignement ; d'autres comptent trois racines qui se sont mises à sonner pareil.
+    en : Scholars discuss it. Some see a single verb behind the arrow, the rain
+    en : and teaching; others count three roots that came to sound
+@@ a7093b81
+Le rapprochement, en tout cas, est ancien. Le Talmud explique le nom de la pluie par celui de l'enseignement : *yōřèh*, parce qu'elle *mōřèh*, parce qu'elle apprend aux gens à réparer leurs toits et à rentrer leurs récoltes. Et *Hōshéaʿ* emploie le verbe au milieu d'un vers de semailles et de moisson : **YHWH** viendra, « *et il* yořèh *la **tsèdèq** pour vous* » (*Osée* 10:12). La fera-t-il pleuvoir ? L'enseignera-t-il ? Le verset laisse entendre les deux.
+    en : The connection, in any case, is ancient. The Talmud explains the name of the rain by
+    en : that of teaching: *yōřèh*, because it *mōřèh*, because it teaches
+    en : people to repair their roofs and to bring in their harvests. And *Hōshéaʿ* uses the verb
+    en : in the middle of a line about sowing and harvest: **YHWH** will come, “*and he* yořèh
+    en : **tsèdèq** *for you*” (*Osée* 10:12). Will he make it rain? Will he teach it?
+    en : The verse lets both be heard.
+@@ a345900e
+La même phrase de *Yōʾél* commence par *nāthān lākhèm ʾèth-ha-mōřèh li-tsdāqāh* (*ha-mōřèh li-tsdāqāh* / הַמּוֹרֶה לִצְדָקָה), et là ==l'hébreu laisse les deux lectures disponibles== :
+    en : The same sentence of *Yōʾél* begins with *nāthān lākhèm ʾèth-ha-mōřèh li-tsdāqāh*
+    en : (*ha-mōřèh li-tsdāqāh* / הַמּוֹרֶה לִצְדָקָה), and there ==the Hebrew leaves both
+    en : readings available==:
+@@ bd7f0d79
+- ==il vous a donné la pluie précoce pour la **tsədāqāh**== — la pluie comme acte d'ajustement, ce qui remet le cycle des saisons à sa place ;
+    en : - ==he has given you the early rain for **tsədāqāh**== — the rain as
+    en :   an act of adjustment, which puts the cycle of the seasons back in its place;
+@@ 32e12370
+- ==il vous a donné le **mōřèh** de la **tsədāqāh**== — celui qui montre où l'ordre juste passe.
+    en : - ==he has given you the **mōřèh** of **tsədāqāh**== — the one who shows where
+    en :   the right order passes.
+@@ 404a7727
+Le texte ne choisit pas, et l'ONT ne choisit pas davantage. Que la seconde moitié du verset parle sans conteste de pluie ==incline sans fermer== : un même mot peut porter ses deux sens à deux pas d'intervalle, et l'hébreu poétique aime cela.
+    en : The text does not choose, and the ONT does not choose either. That the second
+    en : half of the verse speaks without question of rain ==inclines without closing==: the same
+    en : word can carry its two meanings two steps apart, and poetic Hebrew
+@@ 121e5ae0
+La seconde lecture a été tenue très tôt. La Vulgate traduit *doctorem justitiae*, « un docteur de justice ». Et les rouleaux de Qumrân parlent d'un *mōřèh ha-tsèdèq*, celui qui montre l'ordre juste. Beaucoup de savants pensent que ce titre vient de ce verset, ou d'*Osée* 10:12, ou des deux ; quelques-uns pensent que la communauté l'a forgé sans eux.
+    en :   the right order passes.
+    en : The second reading was held very early. The Vulgate translates *doctorem justitiae*, “a
+    en : teacher of justice”. And the Qumran scrolls speak of a *mōřèh ha-tsèdèq*, the one
+    en : who shows the right order. Many scholars think that this title comes from this
+    en : verse, or from *Osée* 10:12, or from both; a few think that the community
+    en : coined it without them.
+@@ dd49f332
+Et voici ce qui change tout, une fois qu'on l'a vu : ==*Tōřāh* vient de la même racine==.
+    en : And here is what changes everything, once you have seen it: ==*Tōřāh* comes from the same
+@@ f2a9b292
+Nous l'entendons comme « la Loi » — un corps de règles, un code. Les dictionnaires mettent pourtant un autre sens en tête : ==direction, instruction==. Si le mot vient de *yāřāh*, la *Tōřāh* n'est pas d'abord un code.
+    en : We hear it as “the Law” — a body of rules, a code. Yet the dictionaries
+    en : put another meaning first: ==direction, instruction==. If the word
+    en : comes from *yāřāh*, the *Tōřāh* is not first of all a code.
+@@ 2901cfa9
+Non pas « voici ce qui est interdit », mais ==« voici où regarder, voici par où cela passe »==. Le mot lui-même le dit, et nous ne l'entendions plus.
+    en : Not “here is what is forbidden”, but ==“here is where to look, here is where
+    en : the way passes”==. The word itself says it, and we no longer heard it.
+@@ b68d2fac
+Le mot désigne aussi une personne. Quand des colons étrangers peuplent la Samarie, on leur envoie un **kohén** déporté, et il est chez eux ==*mōřèh*== : il leur montre comment se tenir devant **YHWH** (*2 Rois* 17:28).
+    en : The word also refers to a person. When foreign settlers populate Samaria,
+    en : they are sent a deported **kohén**, and among them he is ==*mōřèh*==: he shows them how
+    en : to stand before **YHWH** (*2 Rois* 17:28).
+@@ a0eb0fc3
+Le plus beau passage est chez *Yəshaʿyāhū*. « *Tes yeux verront ton **mōřèh**, et tes oreilles entendront une parole derrière toi : voici le chemin, marchez-y* » (*Ésaïe* 30:20-21). Celui qui enseigne se tient d'abord devant, là où on le voit. Puis il passe derrière, et il ne reste que sa voix, qui dit ==par où==. L'enseignement est encore un chemin qu'on montre.
+    en : ## The one who teaches
+    en : The most beautiful passage is in *Yəshaʿyāhū*. “*Your eyes will see your **mōřèh**, and your*
+    en : *ears will hear a word behind you: this is the way, walk in it*” (*Isaiah*
+    en : 30:20-21). The one who teaches first stands in front, where he can be seen. Then he moves
+    en : behind, and only his voice remains, saying ==which way==. Teaching is still
+    en : a way that is shown.
+@@ ddfcf2d0
+Le mot français dit quelqu'un qui ==possède un savoir== et le transmet. On mesure sa compétence à ce qu'il sait, et l'on peut savoir beaucoup sans avoir rien vécu.
+    en : The English word means someone who ==possesses knowledge== and passes it on. We
+    en : measure his skill by what he knows, and one can know a great deal without having
+@@ 148f2038
+L'hébreu met le **mōřèh** à côté de la **daʿath**. « *À qui enseignera-t-il* (yōřèh) *la* déʿāh *?* », demande *Yəshaʿyāhū* (*Ésaïe* 28:9), avec un mot de la même famille. Et les lèvres du **kohén** « *gardent la **daʿath*** » quand on cherche la *tōřāh* à sa bouche (*Malachie* 2:7). Or ce connaître-là se dit aussi de l'**ʾādām** et de Ḥawwāh, son **ʾishshāh** (*Genèse* 4:1). C'est connaître ==pour s'être approché==, non pour avoir lu.
+    en : ## The one who teaches
+    en : Hebrew puts the **mōřèh** beside **daʿath**. “*To whom will he teach* (yōřèh) déʿāh*?*”,
+    en : asks *Yəshaʿyāhū* (*Ésaïe* 28:9), with a word of the same family. And the lips of the
+    en : **kohén** “*keep* **daʿath**” when people seek *tōřāh* from his mouth
+    en : (*Malachie* 2:7). Now this knowing is also said of the **ʾādām** and of Ḥawwāh, his
+    en : **ʾishshāh** (*Genèse* 4:1). It is to know ==from having come near==, not from having read.
+@@ bb7b0a04
+Ce qu'il transmet n'est pas de l'information. C'est ==une capacité à tenir== ce qu'il a lui-même reçu — il forme des **kélīm**, des vases aptes à recevoir.
+    en : What he passes on is not information. It is ==a capacity to hold== what
+    en : he himself has received — he forms **kélīm**, vessels fit to receive.
+@@ 9ca45e60
+Le même mot nomme ==un lieu==, et le lecteur qui touche l'un arrive donc ici. Ce n'est pas une collision de graphies : ==le lieu porte le nom du concept==.
+    en : The same word names ==a place==, and so the reader who touches one arrives here.
+    en : This is not an accident of spelling: ==the place bears the name of the concept==.
+@@ f43f8a23
+Imagine l'arrivée. Un homme a quitté sa maison, sa parenté, la ville de son père. Il avance dans un pays qu'il n'a jamais vu et où il ne possède ==rien== — pas un champ, pas un puits, pas une tombe. Il n'a aucun droit sur ce sol. Le corpus prend la peine de le préciser dans la même phrase : ==le [[Kenaʿani|Kənaʿănī]] était alors dans le pays==.
+    en : Imagine the arrival. A man has left his house, his kindred, the city of his
+    en : father. He moves forward in a land he has never seen and where he owns ==nothing== —
+    en : not a field, not a well, not a tomb. He has no right to this soil. The corpus takes the trouble to
+    en : say so in the same sentence: ==the [[Kenaʿani|Kənaʿănī]] was then in the land==.
+@@ 85116722
+Il traverse jusqu'au ==lieu== de [[Shekhem|Shəkhèm]] — et le verset dit littéralement *məqōm Shəkhèm* (*məqōm Shəkhèm* / מְקוֹם שְׁכֶם), le **māqōm**, ce qui fait tenir debout ce qui s'y trouve. Puis il s'arrête sous un arbre : *ʾélōn Mōřèh* (*ʾélōn Mōřèh* / אֵלוֹן מוֹרֶה).
+    en : He goes through as far as the ==place== of [[Shekhem|Shəkhèm]] — and the verse says literally
+    en : *məqōm Shəkhèm* (*məqōm Shəkhèm* / מְקוֹם שְׁכֶם), the **māqōm**, that which keeps
+    en : standing what is found there. Then he stops under a tree:
+    en : *ʾélōn Mōřèh* (*ʾélōn Mōřèh* / אֵלוֹן מוֹרֶה).
+@@ f79b5ef4
+On ne sait pas au juste quel arbre c'était. La traduction grecque dit « le grand chêne », et bien des savants penchent pour un térébinthe.
+    en : We do not know exactly which tree it was. The Greek translation says “the high oak”,
+    en : and many scholars lean toward a terebinth.
+@@ 4c71eaed
+Un grand arbre isolé, dans ce monde, n'est pas un décor. C'est ==ce qu'on voit de loin== quand tout le reste est plat et sec, le seul endroit d'ombre à des heures de marche, le repère qu'on donne à qui doit vous retrouver. On s'assied là parce que c'est là qu'on s'assied. ==Ce qui suit est une lecture, non le verset== : on a vu dans *ʾélōn Mōřèh* un arbre où l'on venait chercher une direction. Le nom s'y prête, et le corpus connaît d'autres arbres où l'on vient chercher une parole : le palmier où l'on monte vers Dəvōřāh pour le **mishpāt** (*Juges* 4:5), et, près de Shəkhèm justement, l'*ʾélōn məʿōnənīm*, « l'arbre des devins » (*Juges* 9:37). ==Le verset, lui, ne nomme que le lieu et l'arbre.==
+    en : A large tree standing alone, in that world, is not scenery. It is ==what you see
+    en : from far away== when everything else is flat and dry, the only shaded spot for
+    en : hours of walking, the landmark you give to someone who has to find you. People sit down
+    en : there because that is where people sit down. ==What follows is a reading, not the verse==: some have seen
+    en : in *ʾélōn Mōřèh* a tree where people came to seek a direction. The name lends itself to this, and the corpus knows other trees where people come to seek a word: the palm tree where they go up to Dəvōřāh for **mishpāt** (*Juges* 4:5), and, near Shəkhèm in fact, the *ʾélōn məʿōnənīm*, “the diviners' tree” (*Juges* 9:37). ==The verse itself names only the place and the tree.==
+@@ 17dcb64f
+Donc [[ʾAvřām]] n'est pas dans un désert. Il est ==au point le plus visible du pays d'un autre==, sans rien pour l'y tenir.
+    en : So [[ʾAvřām]] is not in a desert. He is ==at the most visible point of
+    en : another man's land==, with nothing to hold him there.
+@@ 8bb99400
+Et c'est là, sous cet arbre-là, que **YHWH** ==se laisse voir de lui== et lui dit : « *à ta semence je donnerai cette terre* ». C'est la première fois que le texte dit qu'il se laisse voir, et la première fois qu'il promet ==cette terre-là== — les deux au même endroit. Et [[ʾAvřām]] y bâtit un autel (*mizbéaḥ* / מִזְבֵּחַ) à **YHWH**, qui s'était laissé voir de lui (*Bə-řéʾshīth* 12:7).
+    en : And it is there, under that very tree, that **YHWH** ==lets himself be seen by him== and
+    en : tells him: “*to your offspring I will give this land*”. It is the first time that the
+    en : text says that he lets himself be seen, and the first time that he promises ==this very land== — both in the
+    en : same spot. And there [[ʾAvřām]] builds an altar (*mizbéaḥ* / מִזְבֵּחַ) to **YHWH**, who had let himself be seen by him (*Bə-řéʾshīth* 12:7).
+@@ e6d944d0
+[[ʾAvřām]] reçoit sa direction ==à l'endroit qui s'appelle « celui qui montre la direction »==.
+    en : > and so does the one who shows the direction.==
+    en : [[ʾAvřām]] receives his direction ==at the spot called “the one who shows the
+    en : direction”==.
+@@ ad47666f
+*Dəvāřīm* le rappelle ==au pluriel== — *ʾélōné Mořèh* (*ʾélōné Mořèh* / אֵלוֹנֵי מֹרֶה), les arbres de Mořèh — pour situer deux montagnes, Gəřizīm et ʿÉvāl, en face de Gilgal (*Deutéronome* 11:29-30).
+    en : *Dəvāřīm* recalls it ==in the plural== — *ʾélōné Mořèh*
+    en : (*ʾélōné Mořèh* / אֵלוֹנֵי מֹרֶה), the trees of Mořèh — to locate two
+    en : mountains, Gəřizīm and ʿÉvāl, opposite Gilgal (*Deutéronome* 11:29-30).
+@@ bc864254
+*Shofətīm* nomme une ==colline== (*Juges* 7:1) : *Givʿath ha-Mōřèh* (*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). Gidʿōn campe en face, à la source de Ḥăřod ; le camp de Midyān s'étend au septentrion, dans la vallée, ==depuis cette colline-là==. Le lieu qui montre la direction est cette fois du côté de ce qu'il faut affronter.
+    en : direction”==.
+    en : *Shofətīm* names a ==hill== (*Juges* 7:1): *Givʿath ha-Mōřèh*
+    en : (*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). Gidʿōn camps facing it, at the spring of
+    en : Ḥăřod; the camp of Midyān stretches to the north, in the valley, ==from
+    en : that very hill==. This time, the place that shows the direction is on the side of
+    en : what has to be faced.
+@@ f799c2be
+Shəmūʾél, au moment de céder la conduite du peuple à un roi, lui promet encore une chose : « *je vous enseignerai le chemin qui est **tōv** et droit* » (*1 Samuel* 12:23). C'est le verbe du **mōřèh**, dans la bouche d'un **nāvīʾ**.
+    en : Shəmūʾél, as he hands over the leading of the people to a king, still promises them one thing:
+    en : “*I will teach you the way that is **tōv** and straight*” (*1 Samuel* 12:23). It is
+    en : the verb of the **mōřèh**, in the mouth of a **nāvīʾ**.
+@@ b290fbfa
+L'ONT range donc l'enseignement parmi les cinq tâches qu'elle compte au **nāvīʾ**, et celle-ci est ==celle qui reste après lui==. Le **məvasséř** porte au dehors, le **ḥozèh** pénètre ce qui est voilé, le **řoʿèh** conduit. Le **mōřèh** ==construit ce qui durera== : des gens capables de recevoir, et donc de transmettre à leur tour.
+    en : So the ONT places teaching among the five tasks it counts for the **nāvīʾ**, and
+    en : this one is ==the one that remains after him==. The **məvasséř** carries outward, the **ḥozèh** enters into what is veiled, the
+    en : **řoʿèh** leads. The **mōřèh** ==builds what will last==: people able
+    en : to receive, and so to pass on in their turn.
+@@ d768f7e6
+Les dictionnaires donnent deux numéros à ce mot. 4176 : le lieu (*Genèse* 12:6 ; *Deutéronome* 11:30 ; *Juges* 7:1). 4175 : le nom commun (*Joël* 2:23, deux fois ; *Psaumes* 84:7 (84:6)). Cette page réunit les deux, parce que ==le lieu porte le nom de la chose==.
+@@@ fiche : Naqdimon
+@@ a4722cc4
+Le nom ne nous vient que du grec de *Jean*, Νικόδημος. Le Talmud l'écrit en lettres hébraïques, נקדימון, mais sans voyelles, et la Bible hébraïque ne le porte pas : ==il n'a donc pas de numéro==.
+    en : The name comes to us only from the Greek of *John*, Νικόδημος. The Talmud writes it in Hebrew letters, נקדימון, but without vowels, and the Talmud is not the Hebrew text of the Bible: ==no Strong's number can be assigned to it==.
+@@@ fiche : Naḥor-fils-de-Serug
+@@ b9002a44
+Les dictionnaires donnent un seul numéro à ce nom, 5152, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.
+@@@ fiche : Neri
+@@ 12cf0ece
+(*Néřī* / נֵרִי | *Nēri* / Νηρί). Le texte grec rend un nom hébreu fait avec *néř*, la lampe. Il veut dire « ma lampe », ou bien c'est une forme courte de *Néřiyyāh*, « lampe de Yāh ». Yāh est une forme courte de **YHWH**.
+    en : (*Néřī* / נֵרִי | *Nēri* / Νηρί). The Greek text renders a Hebrew name made with *nér*, the lamp. It means “my lamp”, or else it is a short form of *Nériyyāh*, “lamp of Yāh”. Yāh is a short form of **YHWH**.
+@@@ fiche : Ninweh
+@@ b77ec1a7
+La ville est très ancienne. Le roi Sennachérib en a fait la capitale de l'Assyrie, vers l'an 700 avant notre ère. En 612, les Mèdes et les Babyloniens l'ont prise et détruite.
+    en : The city is very old. King Sennacherib made it the capital of Assyria, around the year 700. In 612, the Medes and the Babylonians took it and destroyed it.
+@@@ fiche : Palti-fils-de-Layish
+@@ 50c14360
+(*Paltī* / פַּלְטִי). Le nom vient du verbe *pālat*, s'échapper, être mis hors de danger. *2 Samuel* 3:15 l'appelle Paltīʾél, une forme plus longue : « délivrance de **ʾÉl** ».
+    en : (*Paltī* / פַּלְטִי) We do not know what this name means. *2 Samuel* 3:15 calls him Paltīʾél, a longer form.
+@@@ fiche : Paras
+@@ 664a99d2
+*Daniel* 10 regarde le même empire d'un autre endroit. Un envoyé que le texte ne nomme pas vient vers [[Dāniyyéʾl]], et lui explique son retard : « *le **sař** du royaume de Pāřas s'est tenu contre moi vingt et un jours ; et voici que [[Mīkhāʾél]], l'un des premiers **sāřīm**, est venu à mon aide* » (*Daniel* 10:13).
+    en : *Daniel* 10 looks at the same empire from another place. An envoy the text does not name comes to [[Dāniyyéʾl]], and explains to him why he is late: “*the sar of the kingdom of Pāřas stood against me for twenty-one days; and then [[Mīkhāʾél]], one of the first sāřīm, came to my help*” (*Daniel* 10:13).
+@@ 14350923
+Et la suite élargit la scène : « *je retourne combattre le **sař** de Pāřas ; et quand je sortirai, voici que viendra le **sař** de [[Yāwān]]* » (*Daniel* 10:20). La succession des empires, Pāřas puis Yāwān, est racontée aussi ==de ce côté-là==.
+    en : And what follows widens the scene: “*I am going back to fight the sar of Pāřas; and when I go out, see, the sar of [[Yāwān]] will come*” (*Daniel* 10:20). The succession of empires, Pāřas then Yāwān, is told ==from that side== too.
+@@@ fiche : Perizzi
+@@ 35ff4edb
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַפְּרִזִּי, en *Genèse* 13:7 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@@ fiche : Pinḥas
+@@ eaf06e18
+## Trois hommes portent ce nom
+    en : ## Two men bear this name
+@@@ fiche : Qadmoni
+@@ d14e45a5
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַקַּדְמֹנִי, en *Genèse* 15:19 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@@ fiche : Qoraḥ
+@@ 12d421fc
+Un fils d'[[ʿÉsāw]] et chef en [[ʾĔdōm]] (*Genèse* 36:5, 14, 18), et un chef du même nom dans la maison d'ʾĔlīfaz (36:16) ; un descendant de Kālév dans une généalogie de [[Yehudah|Yəhūdāh]] (*1 Chroniques* 2:43). Le récit du désert garde la mémoire d'un quatrième.
+    en : A son of [[ʿÉsāw]] and a chief in [[ʾĔdōm]] (*Genèse* 36:5, 14, 18), and a chief of the same name in the house of ʾĔlīfaz (36:16); a descendant of Kālév in a genealogy of [[Yehudah|Yəhūdāh]] (*1 Chroniques* 2:43). The corpus keeps the memory of a third.
+@@@ fiche : Rafaʾel
+@@ 9e49845c
+On lit ce nom en *1 Chroniques* 26:7.
+    en : found at *1 Chroniques* 26:7.
+@@@ fiche : Reḥovot-ʿIr
+@@ f8889464
+Le nom est fait de deux mots, et chacun a son numéro dans les dictionnaires : רְחֹבֹת (7344), puis עִיר (5892 b), « ville » (*Genèse* 10:11).
+@@@ fiche : Rifat
+@@ 1a320ce0
+On lit ce nom en *Genèse* 10:3.
+@@@ fiche : Savtaʾ
+@@ 3f9db082
+On lit ce nom en *Genèse* 10:7.
+@@@ fiche : Shaweh-Qiryatayim
+@@ 3a28d404
+- ==Le texte hébreu== du codex de Leningrad, compté : le nom double y paraît une seule fois. Qiřyāthayim seule revient cinq fois pour cette ville, et une fois pour une autre, en Naftālī.
+    en : - ==The Hebrew text== of the Leningrad Codex, counted: the double name appears in it only once. Qiřyāthayim alone comes back five times for this city, and once for another, in Naphtali.
+@@ 394197cc
+Le nom est fait de deux mots, et chacun a son numéro dans les dictionnaires : שָׁוֵה (7740), puis קִרְיָתַיִם (7156) (*Genèse* 14:5).
+@@@ fiche : Shaʾul-fils-de-Qish
+@@ b734c99a
+Le même nom est porté par trois hommes que le corpus ne fait pas reparaître : un **mèlèkh** d'[[ʾĔdōm]], « *Shāʾūl de Řəḥovōth-ha-Nāhāř* » (*Genèse* 36:37) ; un fils de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], « *fils de la Kənaʿănīth* » (*Genèse* 46:10) ; un Léwī des listes de familles (*1 Chroniques* 6:9 (6:24)).
+    en : The same name is borne by three men whom the corpus does not bring back: a **mèlèkh** of [[ʾĔdōm]], “*Shāʾūl of Řəḥovōth-ha-Nāhāř*” (*Genèse* 36:37); a son of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], “*son of the Kenaʿanite woman*” (*Genèse* 46:10); a Levite from the lists of families (*1 Chroniques* 6:9 (6:24)).
+@@@ fiche : Shemʾever
+@@ 2ec859d3
+On lit ce nom en *Genèse* 14:2.
+@@@ fiche : Shewaʾ
+@@ 14aed003
+Le texte le dit « père » de [[Makhbenah|Makhbénāh]] et de [[Givʿaʾ|Givʿāʾ]], deux noms qui sont peut-être ceux de villages.
+    en : His daughters: [[Makhbenah|Makhbénāh]] and [[Givʿaʾ|Givʿāʾ]].
+@@@ fiche : Shimʿon-le-magicien
+@@ e5a767e4
+Cet homme ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Σίμων. Les dictionnaires rangent le nom sous le numéro 8095, celui du fils de Yaʿăqov : c'est lui, et la tribu qui sort de lui, que le texte hébreu nomme sous ce numéro.
+    en : This man appears in no Hebrew verse; he comes to us only from the Greek, Σίμων. The dictionaries place the name under the number 8095, that of the son of Yaʿăqov: it is he, and the tribe that comes from him, that the Hebrew text names under this number.
+@@@ fiche : Sini
+@@ d296e133
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַסִּינִי, en *Genèse* 10:17 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@@ fiche : Tidʿal
+@@ 3f311a1f
+On lit ce nom en *Genèse* 14:1.
+@@@ fiche : Tsemari
+@@ b68664a4
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַצְּמָרִי, en *Genèse* 10:18 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@@ fiche : Tsevoyim
+@@ ed456f2c
+Le nom n'est écrit avec ses voyelles qu'une fois dans la *Genèse*, en 10:19 : וּצְבֹיִם. En 14:2 et 14:8, on n'en a que les consonnes, צביים. *Osée* 11:8 l'écrit avec un *ʾālèf* de plus : כִּצְבֹאיִם.
+@@@ fiche : YHWH ʾElohim
+@@ b56e6e28
+Ce sont deux mots, et chacun a son numéro. *Genèse* 2 et 3 les disent ensemble.
+@@@ fiche : Yarovʿam-fils-de-Yoʾash
+@@ 412bfaae
+Pourtant, sous son règne, le pays retrouve ses anciennes limites, depuis Ləvōʾ Ḥămāth, au septentrion, jusqu'à la mer du Sel, la mer Morte. Un **nāvīʾ** l'avait annoncé : Yōnāh, fils d'[[ʾAmittay|ʾĂmittay]] (*2 Rois* 14:25).
+    en : And yet, in his reign, the country recovers its old limits, from Ləvōʾ Ḥămāth, in the north, to the Dead Sea. A **nāvīʾ** had announced it: Yōnāh, son of [[ʾAmittay|ʾĂmittay]] (*2 Rois* 14:25).
+@@@ fiche : Yehoshuaʿ-fils-de-Yehotsadaq
+@@ dfd9e1c0
+Le texte hébreu l'écrit sous trois formes, qui ont chacune leur numéro, et c'est un seul homme. La forme brève de l'hébreu, celle d'*Esdras* et de *Néhémie*, est 3442 : il en est le porteur que le texte hébreu nomme le plus, dix emplois sur vingt-neuf. La forme araméenne d'*Esdras* 5:2 est 3443, le même nom dans l'autre langue du livre. La forme longue, celle d'*Aggée* et de *Zacharie*, est 3091 : c'est aussi le numéro du fils de Nūn, que le texte hébreu nomme ainsi plus de deux cents fois.
+    en : The Hebrew text writes it in three forms, each with its own number, and it is a single man. The short form in Hebrew, that of *Ezra* and *Nehemiah*, is 3442: of those who bear it, he is the one the Hebrew text names most, ten uses out of twenty-nine. The Aramaic form of *Esdras* 5:2 is 3443, the same name in the book's other language. The long form, that of *Haggai* and *Zechariah*, is 3091: it is the number of the son of Nūn, whom the Hebrew text names in this way more than two hundred times, and it is his entry that opens on a יְהוֹשֻׁעַ, even in *Haggai*.
+@@@ fiche : Yehudah
+@@ 047c9bc8
+*Hébreux* 7:14 en tire une conséquence : notre maître ==est sorti de Yəhūdāh==, « *une tribu dont Moshèh n'a rien dit au sujet des* **kohănīm** ». De ces deux fils de Léʾāh, l'un donne les **kohănīm**, [[Lewi-fils-de-Yaʿaqov|Léwī]] ; l'autre donne les rois.
+    en : *Hébreux* 7:14 draws a consequence from this: our master ==came out of Yəhūdāh==, “*a tribe about which Moshèh said nothing concerning the* **kohănīm**”. Of these two sons of Léʾāh, one gives the **kohănīm**, [[Lewi-fils-de-Yaʿaqov|Léwī]]; the other gives the kings.
+@@@ fiche : Yerushalayim
+@@ 4f38b9af
+Avant d'être à Yisřāʾél, elle est à d'autres. *Juges* 19:10 l'appelle encore Yəvūs, la ville du [[Yevousi|Yəvūsī]] ; un Léwī passe devant le soir et refuse d'y dormir, ==parce qu'elle est étrangère==.
+    en : Before it belongs to Yisřāʾél, it belongs to others. Juges 19:10 still calls it Yəvūs, the city of the [[Yevousi|Yəvūsī]]; a Levite passes in front of it in the evening and refuses to sleep there, ==because it is foreign==.
+@@@ fiche : Yisraʾel
+@@ 3df56a14
+Le nom paraît sur une stèle de [[Mitsřayim]], celle du [[Pařʿoh]] Merneptah, vers 1208 avant notre ère. Il y est écrit avec le signe qui marque ==un peuple, et non un pays==. Au IXᵉ siècle avant notre ère, la stèle de Méshāʿ, **mèlèkh** de [[Mōʾāv]], nomme ʿOmřī, **mèlèkh** de Yisřāʾél.
+    en : The name appears on a stele from [[Mitsřayim]], that of the [[Pařʿoh]] Merneptah, about 1208 BCE. It is written there with the sign that marks ==a people, and not a country==. In the 9th century BCE, the stele of Méshāʿ, **mèlèkh** of [[Mōʾāv]], names ʿOmřī, **mèlèkh** of Yisřāʾél.
+@@@ fiche : Yoʾash-fils-d-ʾAḥʾav
+@@ 7ceab488
+Le verset l'appelle seulement « *fils du **mèlèkh*** », sans nommer le père. Yōʾāsh ne règne pas. Après ʾAḥʾāv, c'est un autre fils, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], qui prend sa place. *2 Chroniques* 18:25 recopie cette scène, et le nom ne revient plus.
+    en : The verse calls him only “*son of the **mèlèkh***”, without naming the father. Yōʾāsh does not reign. After ʾAḥʾāv, it is another son, [[ʾAḥazyahu-fils-d-ʾAḥʾav|ʾĂḥazyāhū]], who takes his place. *2 Chroniques* 18:25 copies this scene, and the name does not come back.
+@@@ fiche : Yoʾshiyyahu
+@@ 0b95dcb1
+Il réunit tout le peuple, lit le livre de la **bəřīth**, et se tient debout près de la colonne. Il s'engage à marcher derrière **YHWH** de tout son **lév** et de toute sa **nèfèsh**, ==à faire tenir debout== les paroles de cette **bəřīth** — le verbe est **qūm**. ==Et tout le peuple se tint dans la **bəřīth**== (23:3).
+    en : He gathers all the people, reads the book of the **bəřīth**, and stands near the pillar. He pledges to walk behind **YHWH** with all his **lév** and all his **nèfèsh**, ==to make stand== the words of this **bəřīth** — the verb is **qūm**. ==And all the people stood in the **bəřīth**== (23:3).
+@@@ fiche : Yoḥanan-fils-de-Yoʾshiyyahu
+@@ f0782647
+(*Yōḥānān* / יוֹחָנָן). Le nom veut dire « **YHWH** a montré sa faveur », il s'est penché vers nous.
+    en : (*Yōḥānān* / יוֹחָנָן). The name means “**YHWH** has shown grace”, he has leaned toward us.
+@@@ fiche : Yoḥanan-fils-de-Zavdai
+@@ fc5087b2
+Le père, Zavday, Ζεβεδαῖος en grec, porte un nom de la famille de *zāvad* (זָבַד), ==doter==. C'est aussi le père de [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]].
+    en : The father, Zavday, Ζεβεδαῖος in Greek, bears a name of the family of *zāvad* (זָבַד), ==to endow==. He is also the father of [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]].
+@@@ fiche : Yoḥaʾ-fils-de-Beriʿah
+@@ b951717d
+Yōḥāʾ est le dernier des neuf fils de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Après lui, le texte donne enfin le nom du père : « *fils de Bəřīʿāh* » (*1 Chroniques* 8:16). Il faut donc arriver jusqu'à Yōḥāʾ pour savoir de qui les huit premiers sont les fils.
+    en : Yōḥāʾ is the last of the nine sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. After him, the text at last gives the father's name: “*sons of Vəřīʿāh*” (*1 Chroniques* 8:16). So you have to get as far as Yōḥāʾ to learn whose sons the first eight are.
+@@@ fiche : Zamzummim
+@@ 68a1453c
+Le nom ne paraît qu'une fois dans tout le texte hébreu, en *Deutéronome* 2:20, et au pluriel.
+@@@ fiche : Zevadyah-fils-d-ʾElpaʿal
+@@ df3722a4
+Après les fils de Bəřiʿāh, la liste passe à ceux d'[[ʾElpaʿal|ʾÈlpaʿal]]. Zəvadyāh est nommé le premier, et [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] le dernier (*1 Chroniques* 8:17-18). Deux versets plus haut, [[Zevadyah-fils-de-Beriʿah|un fils de Bəřiʿāh]] s'appelait déjà ainsi (*1 Chroniques* 8:15).
+    en : After the sons of Bəřiʿāh, the list goes on to those of [[ʾElpaʿal|ʾÈlpaʿal]]. Zəvadyāh is named first, and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] last (*1 Chroniques* 8:17-18). A little earlier, [[Zevadyah-fils-de-Beriʿah|a son of Bəřiʿāh]] already had this name (*1 Chroniques* 8:15).
+@@@ fiche : Zouzim
+@@ 57b5c9f3
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַזּוּזִים, en *Genèse* 14:5 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@@ fiche : Zucheus
+@@ f8711103
+Le nom ne nous vient que du slavon d'église, une vieille langue de Russie et des Balkans, qui le tient d'un texte grec perdu. Aucun texte hébreu ne le porte : il n'a donc pas de numéro, et l'écrire en hébreu serait l'inventer.
+@@@ fiche : bayit
+@@ 24637035
+bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti · kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
+    en : bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti ·
+    en : kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
+@@@ fiche : bein
+@@ d9febf5f
+bein · beini · beinkha · u-veinekha · u-veineikhem · u-veineikha · bein ha-gezarim
+    en : bein · beini · beinkha · u-veinekha · u-veineikhem · u-veineikha ·
+    en : bein ha-gezarim
+@@@ fiche : ben
+@@ ba22ff2c
+Vous entrez sous une tente. Il y a là un vieil homme, deux femmes, des enfants, un intendant qui tient les comptes, des bergers qui rentrent avec les bêtes, des serviteurs nés ici et qui n'en sont jamais sortis. Demandez à l'un d'eux qui il est. Il ne vous répondra pas par un métier ni par un âge.
+    en : You go into a tent. There is an old man there, two women, children,
+    en : a steward who keeps the accounts, shepherds coming home with the animals,
+    en : servants who were born here and have never left. Ask one of them who he
+    en : is. He will not answer you with a trade or an age.
+@@ f4efd803
+*Bén* (*bén* / בֵּן) est le mot de cette réponse-là. Il nomme le fils, oui — mais ce qu'il nomme d'abord, et partout, c'est ==l'appartenance à un ensemble qui vous tient et dont vous répondez==.
+    en : *Bén* (*bén* / בֵּן) is the word for that answer. It names the son, yes
+    en : — but what it names first, and everywhere, is ==belonging to a whole
+    en : that holds you and that you answer for==.
+@@ 91266752
+Le corpus le démontre sans jamais l'expliquer, et il faut aligner les emplois pour le voir.
+    en : The corpus shows this without ever explaining it, and the uses have to be lined up
+    en : for you to see it.
+@@ 06ff47a1
+Regardez ce que chaque mot désigne. ==Un veau n'est pas le fils d'un troupeau.== Un centenaire n'est pas le fils de ses années. La plante qui donne de l'ombre à Yōnāh n'a pas de père : « *fils d'une nuit elle fut, fils d'une nuit elle périt* » (*Jonas* 4:10).
+    en : Look at what each word refers to. ==A calf is not the son of a herd.== A
+    en : man a hundred years old is not the son of his years. The plant that gives shade to
+    en : Yōnāh has no father: “*son of a night it was, son of a night it perished*”
+@@ 6053bb47
+La construction dit chaque fois la même chose : ==celui-ci relève de cet ensemble-là==. *Bén* pose une appartenance, et le contexte dit laquelle — une maison, une espèce, une classe d'âge, un ordre céleste. La filiation est ==le cas le plus fréquent==, pas le sens du mot.
+    en : The construction says the same thing each time: ==this one belongs to that
+    en : whole==. *Bén* states a belonging, and the context says which one — a
+    en : house, a species, an age group, a heavenly order. Being someone's child is
+    en : ==the most frequent case==, not the meaning of the word.
+@@ de25fcce
+[[ʾAvřām]] n'a pas d'enfant. Il le dit à **YHWH** de la façon la plus nue qui soit — « *je m'en vais sans enfant* » — et il nomme celui qui héritera à sa place : *bèn-mèshèq béthī* (*Genèse* 15:2), qui est [[ʾĔlīʿèzèř]]. Le mot *mèshèq* ne paraît qu'ici, et son sens se devine : on comprend « l'héritier de ma maison ».
+    en : [[ʾAvřām]] has no child. He says so to **YHWH** in the barest way there
+    en : is — “*I am going away without a child*” — and he names the one who will inherit in his place:
+    en : *bèn-mèshèq béthī* (*Genèse* 15:2), who is [[ʾĔlīʿèzèř]]. The word *mèshèq* appears
+    en : only here, and its meaning is guessed: it is understood as “the heir of my house”.
+@@ 655d97e5
+Le verset suivant le redit sans énigme : « *et voici, un fils de ma maison hérite de moi* » (*vèn béthī yōřésh ʾothī* / בֶּן בֵּיתִי יוֹרֵשׁ אֹתִי). Le mot qu'il emploie pour ce non-fils est *bén*. Il dit ==fils de ma maison== pour parler de l'homme qui héritera ==faute de fils==.
+    en : The next verse says it again without a riddle: “*and look, a son of my house is inheriting*
+    en : *from me*” (*vèn béthī yōřésh ʾothī* / בֶּן בֵּיתִי יוֹרֵשׁ אֹתִי). The word he
+    en : uses for this non-son is *bén*. He says ==son of my house== to speak of
+    en : the man who will inherit ==for lack of a son==.
+@@ 838a2cd9
+C'est là qu'on touche la chose. [[ʾAvřām]] ne fait pas un jeu de mots malheureux : il emploie ==le mot exact==. [[ʾĔlīʿèzèř]] est bien un *bén* — il appartient à cette maison, il en répond, elle lui reviendra. Ce qui lui manque n'est pas l'appartenance, ==c'est le sang==. Et la plainte d'[[ʾAvřām]] tient tout entière dans cet écart que le mot ne marque pas.
+    en : Here we touch the thing itself. [[ʾAvřām]] is not making an unfortunate
+    en : play on words: he is using ==the exact word==. [[ʾĔlīʿèzèř]] really is a *bén* — he
+    en : belongs to this house, he answers for it, it will come to him. What he lacks
+    en : is not belonging, ==it is blood==. And [[ʾAvřām]]'s lament rests
+    en : entirely in this gap that the word does not mark.
+@@ c17302c7
+Le français doit choisir entre « fils » et « serviteur », et en choisissant il ==supprime la plainte==.
+    en : English has to choose between “son” and “servant”, and by choosing it
+    en : ==removes the lament==.
+@@ aa30b361
+Ouvrez une généalogie. Elle ne compte pas des enfants, elle compte ==des bəné==. C'est autre chose.
+    en : Open a genealogy. It does not count children, it counts ==the
+    en : bəné==. That is something else.
+@@ 7ba6e65d
+Entrer dans une lignée n'est pas un fait de naissance — c'est ==être dit le *bén* de quelqu'un==. On y est inscrit, et l'inscription est un acte. C'est pourquoi le corpus peut nommer *bəné* d'un ancêtre des peuples entiers qui ne descendent de personne en particulier : la table des nations est une carte politique écrite avec ce mot-là.
+    en : Entering a line of descent is not a fact of birth — it is ==being called the
+    en : *bén* of someone==. You are written into it, and the writing is an act. That is
+    en : why the corpus can call *bəné* of one ancestor whole peoples who
+    en : descend from no one in particular: the table of nations is a political
+    en : map written with that word.
+@@ f9b47351
+Et c'est aussi pourquoi la formule fonctionne dans l'autre sens. Quand deux filles de [[Lōt]] enfantent, l'un des nouveau-nés reçoit pour nom [[Bèn-ʿAmmī]] — ==fils de mon parent== —, et le texte ajoute qu'il est l'ancêtre des *bəné ʿAmmōn*. ==Un peuple entier tient dans le mot qui a servi à nommer un nourrisson.==
+    en : And that is also why the formula works in the other direction. When two
+    en : daughters of [[Lōt]] give birth, one of the newborns is given the name
+    en : [[Bèn-ʿAmmī]] — ==son of my kinsman== —, and the text adds that he is the ancestor
+    en : of the *bəné ʿAmmōn*. ==A whole people fits into the word that was used to name a
+    en : newborn child.==
+@@ 86be149b
+L'hébreu a un autre mot pour ça, et le corpus les distingue à quelques versets d'intervalle : *yèlèd*, l'enfanté, qui dit qu'on est venu au monde et rien de plus. Sa fiche est voisine, et elle montre la scène où les deux se relaient.
+    en : Hebrew has another word for that, and the corpus tells them apart within a few
+    en : verses: *yèlèd*, the one who was born, which says that you came into the world and nothing
+    en : more. Its entry is close by, and it shows the scene where the two take turns.
+@@ 34ed7529
+Tenez les deux ensemble : *yèlèd* regarde ==vers l'arrière==, vers le fait d'être né. *Bén* regarde ==vers le haut et autour==, vers ce dont on relève.
+    en : Hold the two together: *yèlèd* looks ==backward==, toward the fact
+    en : of having been born. *Bén* looks ==upward and around==, toward what you belong to.
+@@ 21a04708
+Les langues voisines l'ont presque toutes : *bn* en phénicien et à Ougarit, *binu* en akkadien, *ibn* en arabe. L'araméen dit *bař*, avec un *ř* que personne n'explique tout à fait.
+    en : Almost all the neighboring languages have it: *bn* in Phoenician and at Ugarit,
+    en : *binu* in Akkadian, *ibn* in Arabic. Aramaic says *bař*, with a *ř* that no one
+    en : fully explains.
+@@ bfc59096
+On l'a rapproché du verbe *bānāh*, bâtir : le fils serait ce qui bâtit la maison. L'idée est belle, et la langue ne la prouve pas. Les deux mots peuvent être nés chacun de leur côté.
+    en : It has been compared with the verb *bānāh*, to build: the son would be what builds the house.
+    en : The idea is beautiful, and the language does not prove it. The two words may have been born
+    en : each on its own.
+@@ 295032af
+*bath*, son exact pendant féminin. *ʾāv*, qui fait le même travail par l'autre bout. *yèlèd*, l'enfanté. *bayith*, la maison dont on est le *bén*. *tōlədoth*, la formule qui structure les listes. **shém**, qui fait exister ce que la liste nomme.
+    en : *bath*, its exact feminine counterpart. *ʾāv*, which does the same work from the other
+    en : end. *yèlèd*, the one who was born. *bayith*, the house you are the *bén* of. *tōlədoth*,
+    en : the formula that structures the lists. **shém**, which makes what the list names exist.
+@@ 372f11b6
+ben · benei · beno · ben-bayit · ben-baqar · ben-nekhar · ben-meshiq · ben-meʾah shanah · ben-shemonim shanah · ben-shemonat yamim · benei ha-ʾelohim · benei ha-ʾadam · bəné · bəné hā-ʾĕlohīm
+    en : ben · benei · beno · ben-bayit · ben-baqar · ben-nekhar ·
+    en : ben-meshiq · ben-meʾah shanah · ben-shemonim shanah · ben-shemonat yamim ·
+    en : benei ha-ʾelohim · benei ha-ʾadam · bəné · bəné hā-ʾĕlohīm
+@@@ fiche : davaq
+@@ 2e5405c7
+davaq · daveq · davequ · davqah · davaqti · we-davaq · wa-yidbaq · yidbaq · yidbequ · tidbaq · tidbaqin · tidbaqani · wa-tidbaq · yedubbaqu · wa-yadbeq · hidbaqti · hidbiqathu
+    en : davaq · daveq · davequ · davqah · davaqti · we-davaq · wa-yidbaq · yidbaq ·
+    en : yidbequ · tidbaq · tidbaqin · tidbaqani · wa-tidbaq · yedubbaqu · wa-yadbeq ·
+    en : hidbaqti · hidbiqathu
+@@@ fiche : gavoah
+@@ 936fb5a4
+On avait choisi une fois à la taille. ==La hauteur disait vrai : Shāʾūl était grand. Elle ne disait rien de son **lév**.==
+    en : They had chosen by height once before. ==The height told the truth: Shāʾūl was tall. It said nothing about his lév.==
+@@@ fiche : kanaf
+@@ 8b2714f3
+Shāʾūl attrape la *kānāf* du manteau de Shəmūʾél, et elle se déchire. « **YHWH** *a déchiré aujourd'hui de toi la royauté de Yisřāʾél* » (1 Samuel 15:27-28). Plus tard, dans une grotte, Dāwid coupe en silence la *kānāf* du manteau de Shāʾūl, puis la lui montre de loin : j'aurais pu te tuer (1 Samuel 24:5 (24:4) et 24:12 (24:11)).
+    en : Shāʾūl grabs the *kānāf* of Shəmūʾél's cloak, and it tears. “**YHWH** *has torn the kingship of Yisřāʾél from you today*” (1 Samuel 15:27-28). Later, in a cave, Dāwid silently cuts off the *kānāf* of Shāʾūl's cloak, then shows it to him from a distance: I could have killed you (1 Samuel 24:5 (24:4) and 24:12 (24:4 and 24:11)).
+@@@ fiche : ki
+@@ ec49738c
+*Kī* n'est ni vague ni polyvalent au sens où un mot français peut l'être. Il fait ==une seule chose== : il ==rattache ce qui suit à ce qui précède==. Ce qu'il ne fait pas, c'est dire ==de quelle façon==. Le français, lui, doit choisir entre *que*, *car* et *quand* — trois mots, trois rapports incompatibles. Voici ces trois-là, les plus courants. Il y en a d'autres : *si*, *bien que*, ou un simple signe qui ouvre une parole rapportée.
+    en : *Kī* is neither vague nor many-sided in the way an English word can be. It
+    en : does ==only one thing==: it ==ties what follows to what comes before==. What
+    en : it does not do is say ==in what way==. English, for its part, has to choose between *that*, *for* and *when* — three words, three
+    en : incompatible relations. Here are those three, the most common ones. There are others: *if*,
+    en : *although*, or a simple sign that opens reported speech.
+@@ f39fdd42
+C'est l'un des mots les plus fréquents de la langue : ==4 329 emplois==. Il ressemble à un petit mot qui montre, « ainsi », et l'akkadien a presque le même, *kī*.
+    en : It is one of the most frequent words in the language: ==4,329 uses==. It looks like a little
+    en : word that points, “so”, and Akkadian has almost the same one, *kī*.
+@@ 2eb291a1
+Regardez la mécanique. Le regard porte d'abord sur ==une chose== — la Lumière, marquée par *ʾèth* —, puis vient ==le constat==, dans une seconde proposition. ==*Kī* est la charnière entre les deux==, et c'est pourquoi l'ONT rend le verset par deux verbes et non par un.
+    en : Look at how it works. The gaze falls first on ==one
+    en : thing== — the Light, marked by *ʾèth* —, then comes ==the finding==, in a
+    en : second clause. ==*Kī* is the hinge between the two==, and that is
+    en : why the ONT renders the verse with two verbs and not with one.
+@@ d2708587
+C'est aussi la forme par laquelle le corpus ==attache un **shém** à son sens==, et cela vaut d'être isolé. Le **malʾākh** **YHWH** dit à [[Hāgāř]] : tu l'appelleras [[Yishmāʿéʾl]], « *kī shāmaʿ **YHWH** ʾèl ʿonyékh* » — « *==car **YHWH** a entendu== ton affliction* » (*Genèse* 16:11). Et l'**ʾĀdām** nomme son **ʾishshāh** [[Ḥawwāh]], « *kī hīʾ hāyəthāh ʾém kol ḥāy* » — « *car elle a été la mère de tout vivant* » (*Genèse* 3:20).
+    en : It is also the form by which the corpus ==ties a **shém** to its meaning==,
+    en : and this deserves a place of its own. The **malʾakh** **YHWH** says to [[Hāgāř]]: you
+    en : will call him [[Yishmāʿéʾl]], “*kī shāmaʿ **YHWH** ʾèl ʿonyékh*” — “==*for* **YHWH**
+    en : *has heard*== *your affliction*” (*Genèse* 16:11). And the **ʾĀdām** names his **ʾishshāh**
+    en : [[Ḥawwāh]], “*kī hīʾ hāyəthāh ʾém kol ḥāy*” — “*for she was the mother of all*
+    en : *that lives*” (*Genèse* 3:20).
+@@ 012f4739
+Dans ces versets, *kī* n'est pas un connecteur logique : c'est ==la couture entre un nom et ce qu'il porte==. Un **shém** *porte* ; *kī* est le mot par lequel le texte dit quoi.
+    en : In these verses, *kī* is not a logical connector: it is ==the seam
+    en : between a name and what it carries==. A **shém** *carries*; *kī*
+    en : is the word by which the text says what.
+@@ 601725da
+Après les eaux, **YHWH** promet de ne plus s'en prendre à l'**ʾădāmāh** à cause de l'**ʾādām**, « *kī ce que forme le **lév** de l'**ʾādām** est **řaʿ** depuis sa jeunesse* » (*Genèse* 8:21). Est-ce ==parce que== l'homme est ainsi, et que recommencer ne servirait à rien ? Est-ce ==bien qu'==il soit ainsi ? Les traductions se partagent : les unes disent « car », les autres « bien que ». Le petit mot, lui, ne choisit pas.
+    en : After the waters, **YHWH** promises not to strike at the **ʾădāmāh** again because of the **ʾādām**,
+    en : “*kī what the **lév** of the **ʾādām** forms is **řaʿ** from his youth*” (*Genèse* 8:21). Is it
+    en : ==because== humankind is like this, and starting again would be of no use? Is it ==although== it
+    en : is like this? Translations are divided: some say “for”, others “although”. The
+    en : little word itself does not choose.
+@@ 58740523
+Il faut le dire nettement, parce que c'est le genre de chose qu'on croit être une imprécision ancienne.
+    en : It has to be said clearly, because it is the kind of thing people take for
+    en : an ancient lack of precision.
+@@ 910b82bc
+==Ce n'est pas que *kī* soit imprécis.== C'est que l'hébreu ne tient pas le rapport entre deux propositions pour une information ==qu'il faudrait écrire==. Il pose les deux propositions, il les noue, et le rapport ==se lit dans la situation==. Le français ne peut pas faire cela. En traduisant, on choisit — et, comme pour *ʾăshèř*, ==le choix est du traducteur, pas du texte==. Là où deux lectures restent ouvertes, l'ONT les restitue plutôt que de trancher.
+    en : ==It is not that *kī* is imprecise.== It is that Hebrew does not regard the
+    en : relation between two clauses as a piece of information ==that has to be
+    en : written==. It sets down the two clauses, it ties them, and the relation ==is read
+    en : in the situation==. English cannot do that. In translating, we choose — and, as with
+    en : *ʾăshèř*, ==the choice is the translator's, not the text's==. Where two readings
+    en : remain open, the ONT gives them back rather than deciding.
+@@ 28349d0d
+*Bə-řéʾshīth* 15, quand [[ʾAvřām]] proteste qu'un homme de sa maison va hériter, le **Dāvāř** de **YHWH** répond :
+    en : *Bə-řéʾshīth* 15, when [[ʾAvřām]] protests that a man of his house is going to inherit,
+    en : the **Dāvāř** of **YHWH** answers:
+@@ 0175f258
+Après une négation, *kī ʾim* ne dit plus « car si » : il dit ==« mais au contraire »==. La paire fonctionne comme un bloc, et c'est elle qui fait basculer la promesse d'un serviteur vers un fils.
+    en : After a negation, *kī ʾim* no longer says “for if”: it says ==“but on the
+    en : contrary”==. The pair works as a block, and it is this pair that makes
+    en : the promise swing from a servant to a son.
+@@ 0698b12a
+*ʾăshèř*, l'autre mot qui noue des propositions — et qui, lui, ne noue jamais qu'à un nom. *loʾ*, que *kī ʾim* suit. *hinnéh*, qui ouvre une parole quand *kī* la rattache.
+    en : *ʾăshèř*, the other word that ties clauses — and which, for its part, never ties
+    en : to anything but a noun. *loʾ*, which *kī ʾim* follows. *hinnéh*, which opens a word spoken when
+    en : *kī* ties it on.
+@@@ fiche : lev
+@@ c2e56252
+Le deuxième verbe du tableau est de la famille de la **kāvōd**, le poids qui donne à quelqu'un son importance. C'est la même racine, *kāvéd*, être lourd : le poids qui honore ailleurs, ici, immobilise.
+    en : The third word of the table is of the family of **kāvōd**, the weight that gives someone importance. It is the same root, *kāvéd*, to be heavy: the weight that honors elsewhere, here, paralyzes.
+@@@ fiche : milah
+@@ 7373e236
+La Bible hébraïque n'emploie pas ce nom sous cette forme : il n'a donc pas de numéro. Elle emploie le verbe dont il vient, *mūl* (4135 a), trente-quatre fois, dont *Genèse* 17:10. Elle a aussi un nom voisin, מוּלָה (4139), une seule fois, en *Exode* 4:26. La forme **mīlāh** vient des rabbins, qui nomment ainsi l'acte.
+    en : *himmōl* in *Genèse* 17:10 — and a noun, מוּלָה (4139), ==only once==,
+@@ e70c2044
+Racine : 4135 a · *mūl*.
+@@@ fiche : nakhar
+@@ ad389b03
+Les dictionnaires partagent ce verbe en deux : 5234 a, quarante-deux emplois, et 5234 b, sept emplois.
+@@@ fiche : naviʾ
+@@ dc6ac42e
+C'est aussi pourquoi l'ONT appelle *Gəvūřōth ha-Nəvīʾīm* le livre qu'on nomme d'ordinaire « Actes des apôtres ». Les **gəvūřōth** sont celles de **YHWH**, accomplies ==à travers== ses envoyés.
+    en : That is also why the ONT gives the name *Gəvūřōth ha-Nəvīʾīm* to the book ordinarily called “Acts of the Apostles”. The **gəvūřōth** are those of **YHWH**, accomplished ==through== those he sends.
+@@@ fiche : naʾ
+@@ e14c552a
+naʾ · nnaʾ · hinneh naʾ · ʾal naʾ · ʾim naʾ · ʾeradah naʾ · saʾ naʾ · boʾ naʾ · ʾimri naʾ · habbet naʾ · yuqqaḥ naʾ · suru naʾ · ʾotsiʾah naʾ · hippared naʾ · ʾimmaletah naʾ · ʾéřədāh-nāʾ
+    en : naʾ · nnaʾ · hinneh naʾ · ʾal naʾ · ʾim naʾ · ʾeradah naʾ · saʾ naʾ · boʾ naʾ ·
+    en : ʾimri naʾ · habbet naʾ · yuqqaḥ naʾ · suru naʾ · ʾotsiʾah naʾ · hippared naʾ ·
+    en : ʾimmaletah naʾ · ʾéřədāh-nāʾ
+@@@ fiche : neqevah
+@@ 0f054f97
+Regarde les deux petits mots qui désignent l'humain. La phrase dit d'abord « *l'* », puis « *les* ». L'**ʾĀdām** est un, et il est deux. ==Le *tsèlèm* n'est pas donné à l'un des deux seulement== : la phrase le dit des deux ensemble, et le verset suivant leur confie la Terre à tous les deux.
+    en : Look at the two little words that close each part. The sentence first says “*him*”, then “*them*”. The **ʾĀdām** is one, and he is two. ==The *tsèlèm* is not given to only one of the two==: the sentence says it of both together, and the next verse entrusts the Earth to them both.
+@@@ fiche : neshamah
+@@ 48e4dc26
+Cela donne son poids à une phrase qu'on lit d'ordinaire sans y penser. Après la fracture, la sanction tombe : « *à la sueur de tes* ʾappayim, *tu mangeras du pain* » (*Genèse* 3:19). Les traductions écrivent « de ton visage » ou « de ton front ». Le mot hébreu (*ʾappayim* / אַפַּיִם) dit ==les narines==, et par elles le visage entier. C'est celui de *Genèse* 2:7, là où le souffle avait été déposé. Ce qui sortait de là était la vie reçue ; ce qui en sort maintenant, c'est l'effort. Le texte ne commente pas. Il emploie deux fois le même mot et laisse faire.
+    en : This gives its weight to a sentence we usually read without thinking. After the fracture, the sanction falls: “*by the sweat of your* ʾappayim, *you will eat bread*” (*Genèse* 3:19). Translations write “of your face” or “of your brow”. The Hebrew word (*ʾappayim* / אַפַּיִם) says ==the nostrils==, and through them the whole face. It is the word of *Genèse* 2:7, there where the breath had been placed. What came out of there was the life received; what comes out of it now is effort. The text makes no comment. It uses the same word twice and leaves it at that.
+@@@ fiche : parashah
+@@ bd55133d
+Ces blancs sont anciens. Le grand rouleau d'*Ésaïe* retrouvé à Qumrân, plus de mille ans avant nos manuscrits complets, marque déjà ses paragraphes ainsi.
+    en : These blanks are ancient. The great scroll of Isaiah found at Qumran, more than a thousand years before our complete manuscripts, already marks its paragraphs this way.
+@@ e879259c
+Le mot ne paraît que deux fois dans la Bible hébraïque, dans *Esther*, où il veut dire ==l'exposé exact== d'une somme ou d'une grandeur. L'ONT l'emploie dans l'autre sens qu'il a pris ensuite : une division du texte.
+    en : ==the exact account== of a sum or of a greatness. The ONT uses it for the
+@@@ fiche : prononciation
+@@ 53389a00
+Cette feuille part de zéro. À la fin, vous saurez dire à voix haute n'importe quel mot hébreu de l'ONT, même sans connaître une seule lettre hébraïque.
+    en : This page starts from zero. By the end, you will be able to say out loud any
+    en : Hebrew word of the ONT, even without knowing a single Hebrew letter.
+@@ a464af50
+Elle est longue. Lisez-la en plusieurs fois, ==à voix haute==. Un son s'apprend avec la bouche, pas avec les yeux.
+    en : It is long. Read it in several sittings, ==out loud==. A sound is learned with
+    en : the mouth, not with the eyes.
+@@ 290ca802
+1. ==Couper== le mot en morceaux. Un morceau, c'est une voyelle et ce qui l'entoure : *shā-lōm*.
+    en : 1. ==Cut== the word into pieces. A piece is a vowel and what
+    en :    surrounds it: *shā-lōm*.
+@@ 81f2358a
+2. ==Trouver le morceau où la voix appuie== : *sha-LOM*. C'est presque toujours le dernier ou l'avant-dernier.
+    en : 2. ==Find the piece where the voice presses==: *shah-LOHM*. It is almost always the
+    en :    last or the one before it.
+    en : *LOHM*. *shah-LOHM*.
+@@ 91d24761
+Quand nous montrons comment dire un mot, nous l'écrivons à la française, avec le morceau appuyé en majuscules. *ou* s'y lit comme dans « loup ». Seules les lettres sans équivalent français gardent leur signe : *ř*, *ḥ*, *ʿ*, *kh*, *q*, *th*.
+    en : When we show how to say a word, we write it the English way, with the
+    en : stressed piece in capitals. *oo* is read as in “moon”, and in *ah*, *eh*, *oh*, *uh* the *h* is silent. Only the letters
+    en : whose sound needs a sign of its own keep it: *ř*, *ḥ*, *ʿ*, *kh*, *q*, *th*.
+@@ 332934ca
+Prenez [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], חֲנוֹךְ. Un francophone le lit volontiers « cha-no-q ». Voici ce que la bouche doit faire :
+    en : Take [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], חֲנוֹךְ. An English speaker is quick to
+    en : read it “ha-nock”. Here is what the mouth has to do:
+@@ 66883d60
+- *ḥ* : un souffle chaud du fond de la gorge, comme pour faire de la buée sur une vitre ;
+    en : - *ḥ*: a warm breath from the bottom of the throat, as when you fog up a
+@@ 7fa52f58
+Il y en a sept. Prenez-les un par un. Chacun a son geste, un exercice et un mot pour s'entraîner.
+    en : There are seven of them. Take them one at a time. Each has its gesture, an exercise and a word to
+@@ 822e3c97
+Le *r* roulé, comme en espagnol, en italien ou en arabe. Le bout de la langue bat derrière les dents du haut. ==Ce n'est jamais le *r* français==, qui se fait dans la gorge.
+    en : The rolled *r*, as in Spanish, Italian or Arabic. The tip of the tongue taps
+    en : behind the upper teeth. ==It is never the English *r*==, where the tongue touches
+@@ 43de4d78
+*L'exercice.* Dites « pot d'eau » de plus en plus vite. À la fin, votre langue ne tape plus un *d* : elle bat un *ř*. Gardez ce battement, et placez-le entre deux *a* : *ařa*.
+    en : *The exercise.* Say “butter” fast, the American way. In the middle, your tongue does not
+    en : strike a *t*: it taps a *ř*. Keep that tap, and place it between two
+@@ 76a27312
+==C'est le *r* des anciens Hébreux.== L'arabe, l'éthiopien et l'araméen ancien le disent aussi du bout de la langue. Les premiers traducteurs grecs, trois siècles avant notre ère, le font même durer : ils écrivent *Sarra*, *Gomorra*.
+    en : ==It is the *r* of the ancient Hebrews.== Arabic, Ethiopic and ancient Aramaic
+    en : also say it with the tip of the tongue. The first Greek translators, three centuries
+    en : BCE, even make it last: they write *Sarra*, *Gomorra*.
+@@ c367d695
+*L'exercice.* Soufflez sur une vitre pour y faire de la buée. Recommencez en serrant un peu le fond de la gorge, là où l'on sent passer ce qu'on avale. Le souffle devient plus fort et plus chaud. C'est le *ḥ*.
+    en : *The exercise.* Breathe on a window to fog it up. Do it again while tightening
+    en : the bottom of your throat a little, where you feel what you swallow going down. The breath becomes
+    en : stronger and warmer. That is the *ḥ*.
+@@ bdfc09c5
+*Le contrôle.* ==Rien ne racle et rien ne vibre.== Ce n'est ni la *jota* espagnole, ni le *r* français, ni le « ch » de « chat ».
+    en : *The check.* ==Nothing scrapes and nothing vibrates.== It is neither the Spanish *jota*,
+    en : nor the *ch* of Scottish *loch*, nor the “ch” of “chat”. And it is stronger than the *h* of “house”.
+@@ 9ca99557
+La gorge se serre au même endroit que pour le *ḥ*, mais ==la voix passe==. Le son est plein, un peu étranglé. C'est le ع de l'arabe.
+    en : The throat tightens in the same place as for the *ḥ*, but ==the voice comes through==. The sound is
+    en : full, a little strangled. It is the ع of Arabic.
+@@ 09f6ebbb
+*L'exercice.* Dites « aaah » comme chez le médecin. Sans vous arrêter, serrez le fond de la gorge, comme si vous alliez avaler. Le son change et se pince. Relâchez : le passage entre les deux est le *ʿ*.
+    en : *The exercise.* Say “aaah” as you do at the doctor's. Without stopping, tighten the bottom
+    en : of your throat, as if you were about to swallow. The sound changes and is pinched. Let go: the
+    en : passage between the two is the *ʿ*.
+@@ 0e11ce81
+==Si vous n'y arrivez pas encore==, faites une petite coupure de la voix à sa place. Ne le sautez pas : il fait partie du mot comme les autres lettres.
+    en : ==If you cannot do it yet==, make a small break in the voice in its place.
+    en : Do not skip it: it is part of the word like the other letters.
+@@ 3b6760bc
+Le *ch* de l'allemand *Bach*, ou la *jota* de l'espagnol. L'air frotte contre le fond du palais.
+    en : - *kh*: the *ch* of German *Bach* or Scottish *loch*, against the back of the palate.
+    en : The *ch* of German *Bach*, or the *jota* of Spanish. The air rubs against the back
+@@ daa20ab0
+*L'exercice.* Dites *k* et bloquez l'air. Puis laissez-le passer sans décoller tout à fait la langue : le *k* se change en frottement.
+    en : *The exercise.* Say *k* and hold the air back. Then let it through without quite
+    en : lifting the tongue away: the *k* turns into a rubbing sound.
+@@ cd4f559e
+*L'exercice.* Dites « cou », et sentez où la langue touche. Refaites-le en touchant le plus loin possible vers l'arrière. Le son devient plus sourd et plus creux.
+    en : *The exercise.* Say “coo”, and feel where the tongue touches. Do it again, touching as
+    en : far back as you can. The sound becomes duller and more hollow.
+@@ fa3aa49c
+- *Au début d'un mot*, il s'entend à peine : la voix part d'un coup net. **ʾādām** : *ʾa-DAM*.
+    en : - *At the beginning of a word*, it is hardly heard: the voice starts cleanly, all at once. **ʾādām**:
+@@ 9cec5cf7
+- *Entre deux voyelles*, il les sépare. On ne glisse pas de l'une à l'autre : **Shəʾōl** se dit *she-ʾOL*.
+    en : - *Between two vowels*, it separates them. You do not slide from one to the other: **Shəʾōl**
+    en :   is said *shuh-ʾOHL*.
+@@ 83be6bad
+- *Quand aucune voyelle ne le suit*, il s'écrit et ne s'entend pas : *řoʾsh*, la tête, se dit « roche », avec le *r* roulé.
+    en : - *When no vowel follows it*, it is written and not heard: *řoʾsh*, the head,
+    en :   is said *řohsh*, in one go.
+@@ 891861a9
+Et **ḥokhmāh** porte les deux souffles à la fois : *ḥokh-MA*. Le *ḥ* se fait dans la gorge, le *kh* contre le palais. ==S'ils sonnent pareil, l'un des deux est faux.==
+    en : And **ḥokhmāh** carries both breaths at once: *ḥohkh-MAH*. The *ḥ* is made in the
+    en : throat, the *kh* against the palate. ==If they sound the same, one of the two is wrong.==
+    en : *MAH*. *ḥohkh-MAH*.
+@@ eb6110b1
+- *h* : un vrai souffle, comme dans l'anglais *house*. En français il est muet, ici il s'entend : *ʾĔlohīm* se dit *ʾè-lo-HIM*, et non « élo-im ». À la fin d'un mot, il ne s'entend presque jamais.
+    en : - *h*: a real breath, as in “house”. It is heard in the middle of a word
+    en :   too: *ʾĔlohīm* is said *ʾeh-loh-HEEM*, and not “elo-eem”. At the end of a word,
+    en :   it is almost never heard.
+@@ ad659e42
+- *s* : toujours celui de « sac », même entre deux voyelles : **ḥèsèd** n'est pas « hézed ».
+    en : - *s*: always the one in “sun”, even between two vowels: **ḥèsèd** is not
+@@ 45008b39
+==Toutes les lettres se disent, même la dernière.== Le français avale ses fins de mots ; l'hébreu, jamais. **ḥèsèd** finit par un *d* qu'on entend, **bəřīth** par un *th* qu'on entend.
+    en : ==Every letter is said, even the last one.== English often lets the ends of its words
+    en : fade; Hebrew never does. **ḥèsèd** ends in a *d* that you hear, **bəřīth** in a
+    en : *th* that you hear.
+@@ 867e0a4f
+Quatre lettres changent de son selon qu'elles ont un point au milieu ou non. Vous n'avez rien à deviner : l'ONT écrit déjà le bon son.
+    en : Four letters change their sound depending on whether they have a dot in the middle or not. You
+    en : have nothing to guess: the ONT already writes the right sound.
+@@ 6876fc48
+C'est pourquoi un même mot change parfois d'une phrase à l'autre. *bohū*, le vide, devient *vohū* dans *wā-vohū*, « et vide » (*Genèse* 1:2), parce qu'une voyelle le précède. ==Le mot est le même, sa première lettre s'est adoucie.==
+    en : This is why the same word sometimes changes from one sentence to another. *bohū*, emptiness,
+    en : becomes *vohū* in *wā-vohū*, “and empty” (*Genèse* 1:2), because a vowel
+    en : comes before it. ==The word is the same; its first letter has softened.==
+@@ cc7e26c5
+Une autre lettre se partage en deux par la place d'un point au-dessus : שׁ se dit *sh*, et שׂ se dit *s*.
+    en : One other letter splits in two by the place of a dot above it: שׁ is said *sh*,
+    en : and שׂ is said *s*.
+@@ 8e6847ce
+En hébreu, la consonne est une lettre, et la voyelle un petit signe posé dessous, dessus ou dedans. Voici chaque signe sous la lettre א.
+    en : In Hebrew, the consonant is a letter, and the vowel a small sign placed below it,
+    en : above it or inside it. Here is each sign under the letter א.
+@@ dfff5f84
+Le *i* de « lit ». Avec la lettre י derrière, il s'écrit *ī* et se tient : *Dāwid*, mais **nāvīʾ**.
+    en : The *ee* of “see”, said short. With the letter י after it, it is written *ī* and is held: *Dāwid*, but
+    en : The *o* of “go”, without letting the lips close at the end. With the letter ו, it is written *ō* and is held: **shālōm**.
+@@ e0b86bd3
+==Le « ou » de « loup », jamais le « u » de « lune ».== Avec la lettre ו, il s'écrit *ū* : **řūaḥ** se dit *ŘOU-aḥ*.
+    en : ==The “oo” of “moon”, never the “u” of “cut” or of “music”.== With the letter ו, it is written *ū*:
+    en : **řūaḥ** is said *ŘOO-ahḥ*.
+    en : *ŘOO*. *ŘOO-ahḥ*.
+@@ 7161b646
+Un *e* très bref, presque avalé, comme le premier *e* de « petit » dit vite. **bəřīth** : *be-ŘITH*. On n'appuie jamais dessus. Quand ce signe ne se prononce pas, l'ONT n'écrit rien : *Yitsḥāq*.
+    en : A very short vowel, almost swallowed, like the *a* at the start of “about”.
+    en : **bəřīth**: *buh-ŘEETH*. It is never stressed. When this sign is not pronounced,
+    en : the ONT writes nothing: *Yitsḥāq*.
+    en : *ŘEETH*. *buh-ŘEETH*.
+@@ ced7d2bb
+Les lettres de la gorge, ʾ, *h*, *ḥ* et *ʿ*, se disent mal avec un *e* avalé. Elles prennent alors une voyelle brève : *ă*, *ĕ* ou *ŏ*. C'est un *a*, un *è* ou un *o* à peine posé. *ʾĔlohīm* : le premier morceau passe très vite.
+    en : The letters of the throat, ʾ, *h*, *ḥ* and *ʿ*, are hard to say with a swallowed vowel. So they
+    en : take a short vowel: *ă*, *ĕ* or *ŏ*. It is an *ah*, an *eh* or an *oh* that is
+    en : barely touched. *ʾĔlohīm*: the first piece goes by very fast.
+@@ 0c02339a
+En français, « an », « on », « in » se disent par le nez. En hébreu, jamais. Un *a* suivi d'un *m* se dit *a*, puis *m* :
+    en : In English, a vowel before an *m* or an *n* easily slips a little into the nose. In Hebrew, keep it in the mouth. An *a*
+    en : followed by an *m* is said *ah*, then *m*:
+@@ 9bb36038
+==C'est l'erreur française la plus fréquente==, et la plus facile à corriger : fermez les lèvres sur le *m*, touchez les dents sur le *n*.
+    en : ==English already closes these two consonants==, so this one is easy for you: close
+    en : your lips on the *m*, touch your teeth on the *n*.
+@@ f841c020
+- ==On la tient== si la voix appuie dessus, ou si son morceau finit par elle : *shā-LŌM*, les deux se tiennent.
+    en : - ==You hold it== if the voice presses on it, or if its piece ends with it:
+    en :   *shā-LŌM*, both are held.
+@@ 6f6ab10e
+- ==On la passe vite== si son morceau finit par une consonne et n'est pas appuyé : le *o* de *ḥokh-MA*, le *i* de *mits-ŘA-yim*.
+    en : - ==You pass over it quickly== if its piece ends with a consonant and is not stressed:
+    en :   the *o* of *ḥohkh-MAH*, the *ee* of *meets-ŘAH-yeem*.
+    en : *MAH*. *ḥohkh-MAH*.
+@@ 1c0372a8
+La barre de *ī*, *ō*, *ū* dit autre chose : qu'une lettre, dans le texte hébreu, accompagne la voyelle. Celle de *ā* dit que le signe est un qamets.
+    en : The bar of *ī*, *ō*, *ū* says something else: that a letter, in the Hebrew text,
+    en : goes with the vowel. The one of *ā* says that the sign is a qamets.
+@@ c66530b9
+Une lettre écrite deux fois se tient un instant, comme en italien. **mabbūl** : fermez les lèvres sur le premier *b*, attendez, ouvrez sur le second. *Shabbāth* : *shab-BATH*.
+    en : A letter written twice is held for a moment, as in Italian, or as the *k* sound in “bookcase”. **mabbūl**: close
+    en : your lips on the first *b*, wait, open on the second. *Shabbāth*: *shahb-BAHTH*.
+@@ e0f0ec8f
+==Il y a un double qu'on n'écrit pas.== Après *ha-*, qui veut dire « le », « la » ou « les », la consonne suivante se tient aussi. *ha-shāmayim*, les cieux, se dit *hash-sha-MA-yim*. Il en va de même après *wa-* devant un verbe : *wa-yoʾmèř*, « et il dit », se dit *way-YO-mèř*. Les lettres de la gorge et le *ř* ne se doublent pas : *hā-ʾāřèts*, *ha-ʾA-řèts*.
+    en : ## Double letters
+    en : ==There is one double that is not written.== After *ha-*, which means
+    en : “the”, the next consonant is held too. *ha-shāmayim*, the heavens, is said
+    en : *hahsh-shah-MAH-yeem*. The same goes after *wa-* before a verb: *wa-yoʾmèř*, “and he
+    en : says”, is said *wahy-YOH-mehř*. The letters of the throat and the *ř* are not doubled:
+    en : *hā-ʾāřèts*, *hah-ʾAH-řehts*.
+    en :    *shah-MAH-yeem*.
+@@ 9eb150a7
+**Řūaḥ** se dit *ŘOU-aḥ*. Le *a* n'appartient pas au mot. La bouche est arrondie sur le « ou », et elle doit s'ouvrir pour souffler le *ḥ* : en s'ouvrant, elle laisse passer un petit *a*. On l'appelle le *pataḥ furtif*.
+    en : **řūaḥ** is said *ŘOO-ahḥ*.
+    en : **Řūaḥ** is said *ŘOO-ahḥ*. The *ah* does not belong to the word. The mouth is rounded on
+    en : the “oo”, and it has to open to breathe out the *ḥ*: as it opens, it lets
+    en : a little *ah* through. It is called the *furtive pataḥ*.
+    en : *ŘOO*. *ŘOO-ahḥ*.
+@@ 56f95324
+Les scribes ont noté, sur chaque mot, la syllabe où la voix appuie. C'est ==la dernière trois fois sur quatre, et l'avant-dernière une fois sur quatre==. Quatre questions suffisent pour la trouver presque toujours.
+    en : The scribes noted, on each word, the syllable where the voice presses. It is ==the
+    en : last one three times out of four, and the one before it one time out of four==. Four
+    en : questions are enough to find it almost every time.
+@@ a4c9f759
+1. ==Le mot finit-il par *-ayim* ?== Appuyez sur le *a* : *MA-yim*, *mits-ŘA-yim*, *sha-MA-yim*.
+    en : 1. ==Does the word end in *-ayim*?== Stress the *a*: *MAH-yeem*, *meets-ŘAH-yeem*,
+    en :    *shah-MAH-yeem*.
+@@ d869706c
+2. ==Ses deux dernières voyelles sont-elles *è-è*, *é-è* ou *o-è*, avec une consonne à la fin ?== Appuyez sur la première des deux : *MÈ-lèkh*, *SÉ-fèř*, *QO-dèsh*. Cela ne vaut ni pour *-èh*, ni pour *-hèm*, *-khèm* et *-tèm* : là, on appuie sur la fin, comme dans *mo-SHÈ*.
+    en : ## The vowels
+    en : 2. ==Are its last two vowels *è-è*, *é-è* or *o-è*, with a consonant at
+    en :    the end?== Stress the first of the two: *MEH-lehkh*, *SAY-fehř*, *QOH-dehsh*. This is
+    en :    not true for *-èh*, nor for *-hèm*, *-khèm* and *-tèm*: there, the stress is on the end,
+    en :    as in *moh-SHEH*.
+@@ 8b5acace
+3. ==Finit-il par *-èkhā*, *-èhā*, *-énū* ou *-āhū* ?== Appuyez sur la voyelle qui ouvre la terminaison : *ʾè-lo-HÉ-nou*, *yiř-me-YA-hou*.
+    en : 3. ==Does it end in *-èkhā*, *-èhā*, *-énū* or *-āhū*?== Stress the vowel that opens
+    en :    the ending: *ʾeh-loh-HAY-noo*, *yeeř-muh-YAH-hoo*.
+@@ eda5daa4
+4. ==Sinon, appuyez sur la dernière== : *sha-LOM*, *ʾav-řa-HAM*, *to-ŘA*. Le petit *a* de la fin ne compte pas.
+    en : ## The little *ah* at the end
+    en : 4. ==If not, stress the last one==: *shah-LOHM*, *ʾahv-řah-HAHM*, *toh-ŘAH*. The little *ah* at
+    en :    the end does not count.
+@@ c0c07a9c
+Nous avons essayé ces quatre règles sur tout le texte hébreu, plus de deux cent mille mots. ==Elles tombent juste 88 fois sur 100.== Pour les autres, il faut regarder : chaque fiche du lexique écrit en majuscules la syllabe où l'on appuie, telle que le texte la porte.
+    en : We tried these four rules on the whole Hebrew text, more than two hundred thousand
+    en : words. ==They are right 88 times out of 100.== For the others, you have to look: each
+    en : entry of the lexicon writes in capitals the syllable that is stressed, as the text
+@@ a33287eb
+Le *e* est presque avalé. Le *ř* bat du bout de la langue. La langue finit contre les dents, et l'air passe.
+    en : The first vowel is almost swallowed. The *ř* taps with the tip of the tongue. The tongue ends against the
+    en : teeth, and the air passes.
+@@ 0e029b25
+Un souffle dans la gorge, un *o* bref, un frottement contre le palais, puis *ma* tenu. Le *h* final ne s'entend pas.
+    en : A breath in the throat, a short *oh*, a rubbing against the palate, then *mah* held.
+    en : The final *h* is not heard.
+@@ 13d07fd5
+Au milieu, la gorge se serre et la voix passe, très vite. Puis un *q* du fond, et un *v* qui s'entend.
+    en : In the middle, the throat tightens and the voice comes through, very fast. Then a *q* from the back, and a *v*
+    en : that is heard.
+@@ 97252ffe
+La langue bat, les lèvres s'arrondissent sur « ou ». Elles s'ouvrent, un petit *a* passe, et l'on souffle.
+    en : The tongue taps, the lips round on “oo”. They open, a little *ah*
+    en : passes, and you breathe out.
+@@ dc2a3be6
+L'*ʾ* s'écrit et ne s'entend pas. *sh* de « chat », *i* tenu, et la langue contre les dents.
+    en : The *ʾ* is written and not heard. *sh* of “ship”, *ee* held, and the tongue against the
+@@ 81cad25f
+**YHWH** s'écrit avec quatre consonnes, et nous n'écrivons que ce que nous savons. Les points que les scribes lui ont donnés sont d'ordinaire ceux d'un autre mot, **ʾĂdonāy**, « mon Seigneur » : ils rappelaient au lecteur de dire ce mot-là à la place. Si vous lisez à voix haute, vous pouvez faire comme eux : *ʾa-do-NAY*. La fiche de **YHWH** dit ce qu'on sait de sa prononciation, et ce qu'on ignore.
+    en : **YHWH** is written with four consonants, and we write only what we know. The
+    en : dots that the scribes gave it are usually those of another word, **ʾĂdonāy**,
+    en : “my Lord”: they reminded the reader to say that word instead. If you read
+    en : out loud, you can do as they did: *ʾah-doh-NAHY*. The entry for **YHWH** says what
+    en : is known of its pronunciation, and what is not.
+@@ 1dc2894a
+1. Prenez un seul mot. Dites d'abord le morceau appuyé, puis ajoutez ce qui vient avant, morceau par morceau. C'est ainsi que sont écrits les neuf mots plus haut.
+    en : 1. Take a single word. First say the stressed piece, then add what comes before it,
+    en :    piece by piece. That is how the nine words above are written.
+@@ d03fbada
+4. ==Un son nouveau par jour suffit.== Commencez par le nez et la dernière consonne : ils ne demandent aucun geste nouveau, et on vous comprendra déjà mieux.
+    en : - Swallowing the last consonant.
+    en : 4. ==One new sound a day is enough.== Begin with the *m*, the *n* and the last consonant: they
+    en :    ask for no new gesture, and you will already be better understood.
+@@ 97370311
+Pour entendre un hébreu très proche, écoutez [*Genèse* 1, versets 1 à 13, lu par Alex Foreman](https://doi.org/10.11647/OBP.0163.06). C'est la lecture de Tibériade : la section suivante dit en quoi elle diffère de la nôtre.
+    en : To hear a Hebrew that is very close, listen to
+    en : [*Genèse* 1, verses 1 to 13, read by Alex Foreman](https://doi.org/10.11647/OBP.0163.06).
+    en : It is the reading of Tiberias: the next section says how it differs from ours.
+@@ f30d3be4
+Les points et les accents du texte viennent de scribes qui vivaient à Tibériade, au début du Moyen Âge. Leur façon de lire est la mieux connue. La nôtre s'en écarte sur quelques sons.
+    en : The dots and accents of the text come from scribes who lived in Tiberias, at the
+    en : beginning of the Middle Ages. Their way of reading is the best known. Ours departs from it on a few sounds.
+@@ d1651441
+- *w* : à Tibériade, on disait déjà *v*. Les noms écrits en grec et en latin avant elle supposent un *w*, et les Juifs d'Irak et du Yémen l'ont gardé (Khan, pages 188 à 190).
+    en : - *w*: in Tiberias, people already said *v*. The names written in Greek and in Latin before then
+    en :   imply a *w*, and the Jews of Iraq and Yemen kept it (Khan, pages 188 to 190).
+@@ f733cc4f
+- *ř* : à Tibériade, on le disait souvent dans la gorge (Khan, page 223). Il était roulé avant.
+    en : - *ř*: in Tiberias, it was often said in the throat (Khan, page 223). It was rolled
+@@ 6d10289f
+- *ā* : à Tibériade, c'était un *o* très ouvert, comme dans « fort » (page 244). Les Grecs, bien avant, écrivent ce son par un *a* (page 253).
+    en : - *ā*: in Tiberias, it was a very open *o*, as in “fort” (page 244). The
+    en :   Greeks, long before, write this sound with an *a* (page 253).
+@@ d4b18b7c
+- *ə* : à Tibériade, c'était le plus souvent un *a* bref (page 305). Les Grecs et les Latins l'écrivent souvent par un *e* (pages 306 et 307).
+    en : - *ə*: in Tiberias, it was most often a short *a* (page 305). The Greeks and the
+    en :   Romans often write it with an *e* (pages 306 and 307).
+@@ 0ff1e67b
+- *d* et *g* sans point s'adoucissaient : *d* devenait le *th* de l'anglais *this*, *g* un frottement de la gorge (pages 154 à 156). L'ONT ne note pas cette différence.
+    en : - *d* and *g* without a dot softened: *d* became the *th* of “this”, *g* a
+    en :   rubbing in the throat (pages 154 to 156). The ONT does not note this difference.
+@@ 155d7966
+- *ts* : à Tibériade, c'était un *s* épais, le ص de l'arabe (page 220). L'ONT garde le *ts* qu'on entend dans l'hébreu d'aujourd'hui.
+    en : *th* that you hear.
+    en : - *ts*: in Tiberias, it was a thick *s*, the ص of Arabic (page 220). The ONT keeps the *ts*
+    en :   that is heard in the Hebrew of today.
+@@ 89dd55d0
+- *t* s'écrit de deux façons en hébreu, ט et תּ. Le premier était plus épais, comme le ط de l'arabe (page 199). L'ONT écrit *t* pour les deux.
+    en : - *t* is written in two ways in Hebrew, ט and תּ. The first was thicker, like the ط
+    en :   of Arabic (page 199). The ONT writes *t* for both.
+@@ 2b3376ec
+Personne n'a enregistré la voix d'un ancien Hébreu. On la retrouve par quatre chemins : les langues sœurs, les noms hébreux écrits en grec et en latin, les traités des grammairiens du Moyen Âge, et les lectures juives restées vivantes.
+    en : No one recorded the voice of an ancient Hebrew. It is recovered by four
+    en : paths: the sister languages, the Hebrew names written in Greek and in Latin, the
+    en : treatises of the grammarians of the Middle Ages, and the Jewish readings that have stayed alive.
+@@ 07b89e74
+- [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163), volume I, 2020. C'est l'étude de référence sur la lecture de Tibériade, d'où viennent les points du texte. Pour chaque lettre : *v* page 150, *w* page 171, *ḥ* page 193, *kh* page 204, *ʿ* page 209, *q* page 221, *ř* page 223, *th* page 237. Les voyelles sont décrites à la page 244, leur durée à la page 268, le *e* avalé à la page 305, le petit *a* de la fin à la page 289. *Genèse* 1 y est transcrit son par son à partir de la page 614 ; on y voit la consonne doublée après *ha-* et *wa-*.
+    en : ## The vowels
+    en : ## The little *ah* at the end
+    en : - [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163),
+    en :   volume I, 2020. It is the reference study on the reading of Tiberias, from which
+    en :   the dots of the text come. For each letter: *v* page 150, *w* page 171,
+    en :   *ḥ* page 193, *kh* page 204, *ʿ* page 209, *q* page 221, *ř* page 223, *th*
+    en :   page 237. The vowels are described on page 244, their length on page 268, the swallowed
+    en :   vowel on page 305, the little *ah* at the end on page 289. *Genèse* 1 is transcribed there
+    en :   sound by sound from page 614 on; there you can see the consonant doubled after *ha-* and *wa-*.
+@@ 3e59c9b6
+- [Carlo Meloni, *The Resh Riddle*](https://en-humanities.tau.ac.il/sites/humanities_en.tau.ac.il/files/media_server/humanities/linguistics/Dissertations%20and%20Theses/%D7%A7%D7%A8%D7%9C%D7%95%20%D7%9E%D7%9C%D7%95%D7%A0%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%AA%20%D7%AA%D7%96%D7%94.pdf), université de Tel-Aviv, 2021. Le *r* roulé des origines, pages 61 à 67 ; son passage vers la gorge, pages 67 à 72. Un avis contraire y est rapporté page 36 : Gumpertz pensait que le *r* de gorge était le premier.
+    en : - [Carlo Meloni, *The Resh Riddle*](https://en-humanities.tau.ac.il/sites/humanities_en.tau.ac.il/files/media_server/humanities/linguistics/Dissertations%20and%20Theses/%D7%A7%D7%A8%D7%9C%D7%95%20%D7%9E%D7%9C%D7%95%D7%A0%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%AA%20%D7%AA%D7%96%D7%94.pdf),
+    en :   Tel Aviv University, 2021. The rolled *r* of the origins, pages 61 to 67; its
+    en :   move toward the throat, pages 67 to 72. A contrary opinion is reported there on page 36:
+    en :   Gumpertz thought that the *r* of the throat was the first.
+@@ 9ac2cc9e
+- ==Le texte hébreu== du codex de Leningrad, vers 1008. Les accents y sont comptés mot par mot : 75 % sur la dernière syllabe, 25 % sur l'avant-dernière. Les quatre règles plus haut ont été essayées sur ces mêmes accents.
+    en : - ==The Hebrew text== of the Leningrad Codex, about 1008. The accents have been counted
+    en :   word by word: 75% on the last syllable, 25% on the one before it. The four rules above
+    en :   were tried on these same accents.
+@@@ fiche : qahal
+@@ 5aad3687
+Un mot français traduit presque toujours ==qāhāl== (*qāhāl* / קָהָל) : « assemblée ». Ce n'est pas faux, et il manque quelque chose. Chez nous, une assemblée est un groupe de gens réunis, et l'on suppose qu'ils ont décidé de venir.
+    en : One English word almost always translates ==qāhāl== (*qāhāl* / קָהָל):
+    en : “assembly”. It is not wrong, and something is missing. For us, an
+    en : assembly is a group of people gathered together, and we suppose that they decided to
+@@ 6d0bbd62
+Le ==qāhāl== est d'abord un rassemblement ==que quelqu'un a convoqué==. Le verbe qui l'accompagne dit cet appel. On rapproche d'ailleurs la racine de *qōl*, ==la voix== : un ==qāhāl==, ce seraient des gens qu'une voix a fait venir. C'est probable, ce n'est pas prouvé.
+    en : The ==qāhāl== is first of all a gathering ==that someone has convened==. The verb
+    en : that goes with it says this call. In fact the root is compared with *qōl*, ==the
+    en : voice==: a ==qāhāl== would then be people whom a voice has brought together. This is
+    en : probable; it is not proven.
+@@ c8785715
+Le Deutéronome a une expression pour un jour précis : *yōm ha-qāhāl*, « *le jour du ==qāhāl==* » (Deutéronome 9:10). C'est le jour où un peuple sorti d'esclavage se tient devant une montagne, dans le désert.
+    en : Deuteronomy has an expression for one particular day: *yōm ha-qāhāl*, “*the day*
+    en : *of the ==qāhāl==*” (Deutéronome 9:10). It is the day when a people come out of slavery
+    en : stands before a mountain, in the desert.
+@@ 91a0847e
+Et voici comment ce jour a commencé. **YHWH** dit à [[Mosheh|Moshèh]] : « *haqhèl lī ʾèth hā-ʿām* » (הַקְהֶל לִי אֶת הָעָם), « *==convoque-moi== le peuple, et je leur ferai entendre mes paroles* » (Deutéronome 4:10). Personne n'a proposé la réunion. Une limite est tracée au pied du [[Sinai|Sīnay]], et la franchir, c'est mourir (Exode 19:12).
+    en : And here is how that day began. **YHWH** says to [[Mosheh|Moshèh]]: “*haqhèl*
+    en : *lī ʾèth hā-ʿām*” (הַקְהֶל לִי אֶת הָעָם), “*==convene for me== the people, and I will make*
+    en : *them hear my words*” (Deutéronome 4:10). No one suggested the
+    en : meeting. A limit is drawn at the foot of [[Sinai|Sīnay]], and to cross it is
+    en : to die (Exode 19:12).
+@@ 78e1634e
+Le texte hébreu emploie le nom cent vingt-trois fois, et le verbe trente-huit fois. Sans leurs points, rien ne les distingue : ==l'appel et ceux qui viennent portent les mêmes lettres==.
+    en : The Hebrew text uses the noun one hundred and twenty-three times, and the verb thirty-eight
+    en : times. Without their dots, nothing tells them apart: ==the call and those who come
+    en : bear the same letters==.
+    en : ==those who come==.
+@@ dd8a5e2d
+Le verbe a deux formes, presque à égalité. Le hiphil, *wa-yaqhél*, « et il convoqua », a pour sujet ==celui qui appelle== : Moshèh, ou les rois Dāwid et Shəlomoh. Le niphal, *wa-yiqqāhălū*, « et ils s'assemblèrent », a pour sujet ==ceux qui viennent==.
+    en : The verb has two forms, almost equal in number. The hiphil, *wa-yaqhél*, “and he
+    en : convened”, has as its subject ==the one who calls==: Moshèh, or the kings Dāwid and
+    en : Shəlomoh. The niphal, *wa-yiqqāhălū*, “and they assembled”, has as its subject
+    en : ==those who come==.
+@@ 52835c23
+Il arrive que personne n'ait appelé. Au pied même du Sīnay, le peuple s'assemble contre ʾAhăřon et lui réclame des dieux qui marchent devant lui (Exode 32:1). Plus tard, on s'assemble contre Moshèh et ʾAhăřon ensemble (Nombres 16:3 et 20:2). ==Le verbe est le même ; ce qui manque, c'est la voix qui convoque.==
+    en : Sometimes no one has called. At the very foot of Sīnay, the people assemble
+    en : against ʾAhăřon and demand from him gods who will walk ahead of them (Exode 32:1).
+    en : Later, people assemble against Moshèh and ʾAhăřon together (Nombres 16:3 and
+    en : 20:2). ==The verb is the same; what is missing is the voice that convenes.==
+@@ aca195b7
+Le mot est plus large que le culte. C'est aussi une foule qui avance : « *maintenant ce ==qāhāl== va brouter tout ce qui nous entoure, comme le bœuf broute l'herbe du champ* », dit [[Moʾav|Mōʾāv]] en voyant arriver Yisřāʾél (Nombres 22:4). C'est le « *==qāhāl== des malfaisants* » (Psaumes 26:5), et même celui des **řəfāʾīm**, les morts (Proverbes 21:16).
+    en : The word is wider than worship. It is also a crowd moving forward:
+    en : “*now this ==qāhāl== is going to graze away everything around us, as the ox*
+    en : *grazes the grass of the field*”, says [[Moʾav|Mōʾāv]] on seeing Yisřāʾél arrive
+    en : (Nombres 22:4). It is the “*==qāhāl== of evildoers*” (Psaumes 26:5), and even
+    en : that of the **řəfāʾīm**, the dead (Proverbes 21:16).
+@@ f3f80431
+==Ce qui fait la valeur du rassemblement, c'est celui à qui il est.== D'où l'expression *qəhal YHWH*, le ==qāhāl== de **YHWH** (Nombres 16:3).
+    en : ==What gives the gathering its worth is the one to whom it belongs.== Hence
+    en : the expression *qəhal YHWH*, the ==qāhāl== of **YHWH** (Nombres 16:3).
+@@ c9977f3c
+Les traducteurs grecs ont pris surtout deux mots. Sur cent cinq emplois que nous avons comparés, ils ont écrit *ekklēsia* soixante-huit fois et *sunagōgē* trente et une fois. Le premier donnera « église », le second « synagogue ».
+    en : The Greek translators mostly took two words. In one hundred and five occurrences that we
+    en : compared, they wrote *ekklēsia* sixty-eight times and *sunagōgē* thirty-one
+    en : times. The first is behind the French word for “church”, *église*; the second gave “synagogue”.
+@@ 59b47e5b
+*Ekklēsia* n'était pas un mauvais choix. Dans une cité grecque, c'est l'assemblée des citoyens ==dûment convoquée== : le mot vient de *ekklētos*, « appelé ». La perte est venue après, quand « église » s'est mis à nommer une institution, puis un bâtiment. ==L'appel ne s'y entend plus.==
+    en : *Ekklēsia* was not a bad choice. In a Greek city, it is
+    en : the assembly of the citizens ==duly convened==: the word comes from *ekklētos*,
+    en : “called”. The loss came later, when “church” began to name an
+    en : institution, then a building. ==The call is no longer heard in it.==
+@@ 63156ff6
+Au Sīnay, la présence descend ==sur la montagne==, et le ==qāhāl== se tient ==au pied==. Une limite passe entre les deux.
+    en : At Sīnay, the presence comes down ==on the mountain==, and the ==qāhāl== stands
+    en : ==at its foot==. A limit runs between the two.
+    en : the mountain.==
+@@ 46e947f9
+Les Actes nomment ce peuple-là « *l'*ekklēsia *dans le désert* » (Actes 7:38). Et Shāʾūl écrit à l'*ekklēsia* de Corinthe que le souffle de Dieu ==habite en elle== (1 Corinthiens 1:2 et 3:16). La présence n'est plus au-dessus de ceux qu'elle appelle : elle est ==dedans==.
+    en : Acts calls that people “*the* ekklēsia *in the desert*” (Actes 7:38). And
+    en : Shāʾūl writes to the *ekklēsia* of Corinth that the breath of
+    en : God ==lives in it== (1 Corinthiens 1:2 and 3:16). The presence is no longer
+    en : above those it calls: it is ==within==.
+@@ 424f5516
+Traduis par « assemblée » d'un côté et par « église » de l'autre, et tu crois lire deux choses. Garde le mot, et tu vois ce qui a bougé. ==Le peuple est devenu la montagne.==
+    en : Translate it as “assembly” on one side and as “church” on the other, and you think
+    en : you are reading about two things. Keep the word, and you see what has moved. ==The people have become
+    en : the mountain.==
+@@ 23eefded
+*Qəhillāh* (קְהִלָּה) ne paraît que ==deux fois== (Deutéronome 33:4 ; Néhémie 5:7). Il sort de la même racine et nomme lui aussi une assemblée. On ne bâtit pas une distinction sur deux emplois : on le signale, on ne l'explique pas.
+    en : *Qəhillāh* (קְהִלָּה) appears only ==twice== (Deutéronome 33:4; Néhémie 5:7).
+    en : It comes from the same root and also names an assembly. You do not build a
+    en : distinction on two occurrences: you point it out, you do not explain it.
+@@ d9f752b5
+[[Sinai|Sīnay]], où le mot est posé. **kāvōd** et **Řūaḥ ha-Qodèsh**, pour ce qui descend et pour ce qui demeure. **ʿōlām**, pour ce que la nuée cache. Et la ḥuqqāh des quatre modes de présence, dont ce mot porte la quatrième strate.
+    en : [[Sinai|Sīnay]], where the word is set down. **kāvōd** and **Řūaḥ ha-Qodèsh**, for what
+    en : comes down and for what remains. **ʿōlām**, for what the cloud hides. And the
+    en : ḥuqqāh of the four modes of presence, whose fourth layer this word carries.
+@@ bf8e143d
+qahal · Qahal · ha-qahal · qehal · bi-qhal · qehalim · yom ha-qahal · kol ha-qahal · wa-yaqhel · wa-yiqqahel · wa-yiqqahalu · niqhalu · yaqhel · hiqhil · nuqhal · qehillah · qehillat
+    en : qahal · Qahal · ha-qahal · qehal · bi-qhal · qehalim · yom ha-qahal · kol ha-qahal ·
+    en : wa-yaqhel · wa-yiqqahel · wa-yiqqahalu · niqhalu · yaqhel · hiqhil · nuqhal ·
+    en : qehillah · qehillat
+@@@ fiche : refaʾim
+@@ 21da52e1
+Les dictionnaires donnent deux numéros à ce mot, selon ce qu'il désigne. 7496 : les ombres des morts, huit fois (*Psaumes* 88:11 (88:10) ; *Ésaïe* 14:9, 26:14 et 26:19 ; *Proverbes* 2:18, 9:18 et 21:16 ; *Job* 26:5). 7497 b : le peuple ancien, dix-neuf fois (*Genèse* 14:5 et 15:20, puis surtout *Deutéronome*, *Josué*, *Samuel* et *Chroniques*).
+@@@ fiche : roʾeh
+@@ 9519ef63
+Ce numéro est celui du voyant, un titre. Les cinq emplois sont dans *1 Samuel* 9 (9:9 deux fois, 9:11, 9:18 et 9:19), toujours avec l'article : הָרֹאֶה, « le voyant ». Le même mot sans article veut dire « voyant » au sens de « en train de voir ». C'est alors une forme du verbe *řāʾāh* (7200), comme en *Genèse* 13:15.
+@@ d5eb1ede
+Les dictionnaires rangent aussi sous le verbe cinq autres versets où le mot est pourtant un titre : Shəmūʾél le **řoʾèh** (*1 Chroniques* 9:22, 26:28 et 29:29) et Ḥănānī le **řoʾèh** (*2 Chroniques* 16:7 et 16:10).
+@@@ fiche : roʿeh
+@@ 173130a2
+Le berger n'a pas de numéro à lui. Les dictionnaires le rangent sous le verbe *řāʿāh*, « paître », dont il est une forme. Sous ce numéro, ==91 emplois== disent le berger, et 65 le verbe.
+    en : The shepherd has no number of his own: the Hebrew text places him under the verb *to pasture*, of which he is the participle. Under this number, ==91 occurrences== mean the shepherd, 65 the verb.
+@@@ fiche : saʿir
+@@ a159da8e
+Trois mots s'écrivent de la même façon, et les dictionnaires les séparent par une lettre. 8163 a : « velu », dit de l'homme de *Genèse* 27:11 et 27:23. 8163 b : le bouc, 53 emplois. 8163 c, celui de cette page : les quatre emplois où le mot désigne des êtres, ceux à qui l'on sacrifiait et ceux qui hantent les ruines.
+    en : ### Those to whom people sacrificed
+@@@ fiche : shaliaḥ
+@@ a19ed5df
+La Bible hébraïque n'emploie pas ce nom : il n'a donc pas de numéro. Elle emploie le verbe dont il vient, *shālaḥ* (7971), envoyer, huit cent quarante-sept fois. Le numéro 7972, parfois cité, est un verbe araméen. Le nom שָׁלִיחַ est apparu plus tard.
+    en : The Hebrew text has the Hebrew verb — *shālaḥ* (7971), eight hundred forty-
+@@ 90fe8c6b
+Racine : 7971 · *shālaḥ*.
+@@@ fiche : shanah
+@@ 61a9f4f3
+Son origine n'est pas sûre. Les dictionnaires rapprochent le mot d'un verbe *shānāh*, « changer » : l'année serait le tour des saisons qui changent. Ce qui est certain, c'est que le mot est très ancien. L'akkadien disait *shattu*, et l'arabe dit encore *sana*.
+    en : Its origin is not certain. The dictionaries compare it to a verb *shānāh*, “to change”: the year would be the round of the changing seasons. What is certain is that the word is very old. Akkadian said *shattu*, and Arabic still says *sana*.
+@@ 67bb88e7
+shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · ben-meʾah shanah · bat-tishʿim shanah · ben-shemonim shanah we-shesh shanim
+    en : shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · ben-meʾah shanah ·
+    en : bat-tishʿim shanah · ben-shemonim shanah we-shesh shanim
+@@@ fiche : shavat
+@@ bd17752f
+Il est là aussi, mais il est dit avec d'autres verbes. *Exode* 20:11 emploie *nūaḥ*, se poser : « *et il se posa le septième jour* » (*wa-yānaḥ* / וַיָּנַח). Et *Exode* 31:17 va plus loin : « *le septième jour, il* shāvath, *et il reprit souffle* » (*shāvath wa-yinnāfash* / שָׁבַת וַיִּנָּפַשׁ).
+    en : It is there too, but it is said with other verbs. *Exode* 20:11 uses *nūaḥ*, to settle: “*and he settled on the seventh day*” (*wa-yānaḥ* / וַיָּנַח). And *Exode* 31:17 goes further: “*on the seventh day, he* shāvath, *and he caught his breath*” (*shāvath wa-yinnāfash* / שָׁבַת וַיִּנָּפַשׁ).
+@@@ fiche : shed
+@@ 532eecb5
+Le texte hébreu n'emploie que le pluriel, deux fois, sous la forme *la-shédīm*. Le singulier שֵׁד est la forme du dictionnaire. Aucun verset ne l'écrit.
+@@@ fiche : tevel
+@@ f996b0a5
+Le **tévél** est ==l'étendue habitée==, et on n'en fait ==rien==. C'est le troisième mot qui décide, et il faut s'y arrêter : les deux premiers nomment des choses qu'on manipule, celui-ci nomme ==l'étendue en tant qu'elle porte des vivants==. Ôte les vivants, et le mot devient un reproche : le roi de [[Bāvèl]] est celui qui « *a fait du **tévél** un désert, et rasé ses villes* » (*Ésaïe* 14:17).
+    en : The **tévél** is ==the inhabited expanse==, and people do ==nothing== with it. It is the third line that decides, and we must stop there: the first two words name things that are handled, this one names ==the expanse insofar as it carries living beings==. Take away the living, and the word becomes a reproach: the king of [[Bāvèl]] is the one who “*made the **tévél** a desert, and razed its cities*” (*Ésaïe* 14:17).
+@@@ fiche : tevilah
+@@ bc45f4e9
+La Bible hébraïque n'emploie pas ce nom : il n'a donc pas de numéro. Elle emploie le verbe dont il vient, *tāval* (2881), tremper, plonger, seize fois. Le nom **təvīlāh** est apparu plus tard, pour parler du *miqwèh*, le bain où l'on s'immerge.
+@@ 1b6058eb
+Racine : 2881 · *tāval*.
+@@@ fiche : tsiyyi
+@@ 87b62419
+Le texte hébreu n'emploie que le pluriel : *tsiyyīm* quatre fois, *lə-tsiyyīm* deux fois. Le singulier צִיִּי est la forme du dictionnaire. Aucun verset ne l'écrit. *Tsī*, le navire, est un autre mot (6716).
+@@@ fiche : yad
+@@ 353b4062
+yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha · be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
+    en : yad · yadi · yado · yadeha · yadeinu · yadayim · be-yad · be-yadekha ·
+    en : be-yadkhem · mi-yad · taḥat yadeha · haraimoti yadi · yado va-kol · hăřīmothī yādī
+@@@ fiche : yeled
+@@ 7d9e3252
+*Yèlèd* (יֶלֶד) est ==celui qui a été enfanté==. Le mot sort tout droit du verbe *yālad* (יָלַד) — enfanter. D'autres langues de la même famille ont le même mot : l'akkadien *walādu* et l'arabe *walada* disent aussi « enfanter ».
+    en : *Yèlèd* (יֶלֶד) is ==the one who has been born==. The word comes straight from the
+    en : verb *yālad* (יָלַד) — to give birth. Other languages of the same family have the same word:
+    en : the Akkadian *walādu* and the Arabic *walada* also mean “to give birth”.
+@@ f78d4f4c
+« Enfant » vient du latin *infans* — *in-*, la négation, et *fari*, parler. ==Celui qui ne parle pas encore.== Le mot latin regarde le petit et nomme ==ce qui lui manque== : la parole, donc la place dans le monde des grands. Il le mesure à ce qu'il n'est pas.
+    en : “Infant”, like the French *enfant*, comes from the Latin *infans* — *in-*, the negation, and *fari*, to speak.
+    en : ==The one who does not speak yet.== The Latin word looks at the little one and names ==what
+    en : he lacks==: speech, and so a place in the world of grown-ups. It
+    en : measures him by what he is not.
+@@ 929ff069
+*Yèlèd* ne le regarde pas de là. Il ne dit rien de ce qu'il sait faire. Il dit ==d'où il sort== : quelqu'un l'a enfanté, il vient de quelque part.
+    en : *Yèlèd* does not look at him from there. It says nothing of what he can do. It says ==where he
+    en : comes from==: someone gave birth to him, he comes from somewhere.
+@@ aa727eb1
+Il ne dit même pas vraiment son âge. Le roi Řəḥavʿām, qui a quarante et un ans, écoute les *yəlādīm* ==qui ont grandi avec lui== plutôt que les anciens (*1 Rois* 12:8 et 14:21). Ce ne sont plus des petits. En face des anciens, le mot les range encore du côté de ceux qu'on vient de mettre au monde.
+    en : It does not even really tell his age. King Řəḥavʿām, who is forty-one years old, listens to the
+    en : *yəlādīm* ==who grew up with him== rather than to the elders (*1 Rois* 12:8 and 14:21). These are
+    en : no longer little ones. Facing the elders, the word still puts them on the side of those
+    en : who have just been brought into the world.
+@@ 92e63194
+Deux façons de désigner le même petit corps. L'une le tient debout devant l'adulte qu'il n'est pas encore ; l'autre le rattache à celle dont il est venu.
+    en : measures him by what he is not.
+    en : Two ways to name the same small body. One stands him up in front of
+    en : the adult he is not yet; the other ties him to the woman from whom he
+@@ 7e364136
+L'hébreu a trois mots que nos traductions mêlent souvent sous « l'enfant ». Il les emploie dans un même chapitre, *Genèse* 21, coup sur coup, sur ==le même enfant==.
+    en : Hebrew has three words that our translations often mix together as “the child”. It uses them
+    en : in a single chapter, *Genèse* 21, one after another, for ==the same child==.
+@@ 5d42272a
+Voici ce qui se passe. Sous la tente, une querelle éclate pour savoir de qui il est. Six fois en cinq versets revient le mot *bén* : le fils de Hāgāř la Mitsřīth, le fils de la servante, son fils, et une fois « mon fils », que Sāřāh garde pour Yitsḥāq. ==Le mot dit chaque fois de qui l'on est==, et c'est exactement ce qui se dispute.
+    en : Here is what happens. In the tent, a quarrel breaks out over whose son he
+    en : is. Six times in five verses the word *ben* comes back: the son of Hāgāř the Mitsřīth, the son
+    en : of the servant woman, her son, and once “my son”, which Sāřāh keeps for Yitsḥāq. ==The word
+    en : says each time whose he is==, and that is exactly what is in dispute.
+@@ b559916b
+Une seule voix emploie un autre mot au milieu de cette querelle, et c'est celle d'**ʾĔlohīm** : il dit *ha-naʿař*. Le texte ne s'en explique pas.
+    en : A single voice uses another word in the middle of this quarrel, and it is the voice
+    en : of **ʾĔlohīm**: he says *ha-naʿař*. The text does not explain this.
+@@ ad8ef3e4
+Puis [[Hāgāř]] sort au matin, avec du pain et une outre d'eau. L'eau finit. Elle couche l'enfant sous un arbuste et va s'asseoir à une portée d'arc, parce qu'elle ne veut pas le voir mourir.
+    en : Then [[Hāgāř]] goes out in the morning, with bread and a skin of water. The water runs out.
+    en : She lays the child under a bush and goes to sit a bowshot away, because
+    en : she does not want to see him die.
+@@ 2767e3e0
+Dans ces trois versets, ==le texte cesse de dire « le fils »==. Il dit *ha-yèlèd*, trois fois de suite. Il n'y a plus personne à qui appartenir, plus personne pour se le disputer. Il reste ==qu'il a été enfanté==, et qu'il est là.
+    en : In these three verses, ==the text stops saying “the son”==. It says
+    en : *ha-yèlèd*, three times in a row. There is no one left to belong to, no one left
+    en : to fight over him. What remains is ==that he was born==, and that he is
+@@ 11e3ca70
+Puis **ʾĔlohīm** entend une voix. Et de ce moment jusqu'à la fin du chapitre, il est *ha-naʿař* — et le texte dit qu'il ==grandit==.
+    en : Then **ʾĔlohīm** hears a voice. And from that moment to the end of the chapter,
+    en : he is *ha-naʿař* — and the text says that he ==grows==.
+@@ 6bb47e1d
+Trois mots, un enfant, trois moments. ==Le texte ne commente pas ce changement de vocabulaire : il change de mot.== Quand le français écrit « l'enfant » aux trois endroits, les trois moments n'en font plus qu'un.
+    en : Three words, one child, three moments. ==The text does not comment on this change
+    en : of vocabulary: it changes the word.== When English writes “the child” in all three
+    en : places, the three moments become only one.
+@@ a7db71a1
+Un dernier appui, qui se vérifie en tournant les pages. *Nombres* et *1 Chroniques* sont les deux livres des grandes listes de familles, et le mot *yèlèd* n'y paraît ==pas une fois==. Ces listes comptent des *bəné*, des fils de. ==On n'entre pas dans une lignée par le fait d'être né, mais par celui dont on est dit le fils.==
+    en : One last support, which can be checked by turning the pages. *Numbers* and *1 Chronicles* are
+    en : the two books of the great family lists, and the word *yèlèd* does not appear in them ==even
+    en : once==. These lists count *bəné*, sons of. ==You
+    en : do not enter a line by the fact of being born, but by the one whose
+    en : son you are said to be.==
+@@ 92af1875
+Le corpus prononce ce mot pour la première fois dans la bouche d'un homme qui se vante.
+    en : The corpus speaks this word for the first time in the mouth of a man who
+@@ b30504c0
+[[Lamekh-fils-de-Metoushael|Lèmèkh]] convoque ses deux **ʾishshāh** — [[ʿĀdāh]] et [[Tsillāh]] — et leur demande d'écouter (*Genèse* 4:23). Son chant est bâti comme les poèmes hébreux : deux fois la même phrase, la seconde ==montant d'un cran== sur la première.
+    en : [[Lamekh-fils-de-Metoushael|Lèmèkh]] calls his two **ʾishshāh** — [[ʿĀdāh]]
+    en : and [[Tsillāh]] — and asks them to listen (*Genèse* 4:23). His song is built like
+    en : Hebrew poems: the same sentence twice, the second ==going up one step== from the
+@@ 8d9f0ec4
+La seconde ligne doit renchérir, et le mot par lequel elle renchérit est celui-ci. La seconde atteinte paraît ==moindre== — une meurtrissure, non une blessure —, et celui qu'il a tué pour elle est ==plus jeune==. ==La disproportion est dans le vocabulaire avant d'être dans le récit==, et c'est lui qui l'y met.
+    en : The second line has to go further, and the word by which it goes further is
+    en : this one. The second injury seems ==smaller== — a bruise, not a
+    en : wound —, and the one he killed for it is ==younger==. ==The
+    en : disproportion is in the vocabulary before it is in the story==, and it is
+    en : he who puts it there.
+@@ 03772c3a
+Les deux mots reviendront ensemble dans la *Tōřāh*, et cette fois pour arrêter la vengeance : « *blessure pour blessure, meurtrissure pour meurtrissure* » (*Exode* 21:25). Lèmèkh, lui, a rendu une mort pour chacune.
+    en : The two words will come back together in the *Tōřāh*, and this time to stop vengeance:
+    en : “*wound for wound, bruise for bruise*” (*Exode* 21:25). Lèmèkh, for his part,
+    en : gave back a death for each one.
+@@ 0081750c
+Un homme revient vers un frère qu'il n'a pas vu depuis vingt ans et dont il a peur. On lui propose de faire route ensemble. Il refuse, et il dit pourquoi : ==les *yəlādīm* sont tendres== (רַכִּים), et les bêtes allaitent (*Genèse* 33:13-14). Il avancera donc ==au pas des *yəlādīm*==, doucement, jusqu'à ce qu'il arrive.
+    en : A man is coming back to a brother he has not seen for twenty years and of whom he is
+    en : afraid. He is invited to travel together. He refuses, and he says why:
+    en : ==the *yəlādīm* are tender== (רַכִּים), and the animals are nursing (*Genèse* 33:13-14). He will go forward
+    en : then ==at the pace of the *yəlādīm*==, gently, until he arrives.
+@@ 8d5278c6
+Dans cette phrase il ne les appelle pas ses fils. Il les appelle ==les enfantés, encore tendres==, et il règle sur eux l'allure de tout un peuple en marche.
+    en : In this sentence he does not call them his sons. He calls them ==the ones who were born, still
+    en : tender==, and by them he sets the pace of a whole people on the move.
+@@@ fiche : ʾAdonai YHWH
+@@ 1f022d1f
+- 5 fois derrière : יְהוִה אֲדֹנָי (Habacuc 3:19 ; Psaumes 68:21 (68:20) ; 109:21 ; 140:8 (140:7) ; 141:8).
+    en : - 5 times after it: יְהוִה אֲדֹנָי (Habacuc 3:19; Psaumes 68:21 (68:20); 109:21; 140:8; 141:8).
+@@ 416fde9b
+Plus des deux tiers des emplois sont dans un seul livre : 217 fois dans *Ézéchiel*. Le plus souvent, le **nāvīʾ** ouvre ainsi : *koh ʾāmař **ʾĂdonāy** **YHWH***, « ainsi parle **ʾĂdonāy** **YHWH** ». La formule y revient 122 fois.
+    en : More than two thirds of the uses are in a single book: 217 times in *Ezekiel*. Most often, the prophet opens like this: *koh ʾāmař **ʾĂdonāy** **YHWH***, “thus speaks **ʾĂdonāy** **YHWH**”. The formula comes back there 122 times.
+@@ 3c6c7edb
+Ce sont deux mots, et chacun a son numéro.
+@@@ fiche : ʾAdoniqam
+@@ 43cb0d03
+Les fils d'ʾĂdonīqām sont l'une des familles rentrées de Bāvèl avec le premier convoi. *Esdras* en compte 666 (*Esdras* 2:13), *Néhémie* 667 (*Néhémie* 7:18). Les deux livres recopient la même liste. Il s'y est donc glissé une petite erreur, dans l'un ou dans l'autre.
+    en : The sons of ʾĂdonīqām are one of the families that came back from Bāvèl with the first convoy. *Ezra* counts 666 of them (*Esdras* 2:13), *Néhémie* 667 (*Néhémie* 7:18). The two books copy the same list. So a small mistake has slipped in, in one or in the other.
+@@ a97f087c
+Bien des années après, ʿÈzřāʾ part à son tour de Bāvèl. Il note les hommes qui le suivent, famille par famille. Pour presque toutes, il donne un seul chef. Pour les fils d'ʾĂdonīqām, il en donne trois : [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]], Yəʿīʾél et Shəmaʿyāh, avec soixante hommes. Il ajoute un mot : ce sont « *les derniers* » (*Esdras* 8:13). On peut comprendre que toute la famille était alors partie, et qu'il ne restait plus personne d'elle à Bāvèl. On peut aussi comprendre qu'ils sont arrivés après les autres. Le texte ne précise pas.
+    en : Many years later, ʿÈzřāʾ sets out in his turn from Bāvèl. He notes the men who follow him, family by family. For almost all of them, he gives a single leader. For the sons of ʾĂdonīqām, he gives three: [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]], Yəʿīʾél and Shəmaʿyāh, with sixty men. He adds a word: these are “*the last ones*” (*Esdras* 8:13). This can be understood to mean that the whole family had then left, and that no one from it remained in Bāvèl. It can also be understood to mean that they arrived after the others. The text does not specify.
+@@@ fiche : ʾAdoniyyah
+@@ 7ebccefa
+(*ʾĂdoniyyāh* / אֲדֹנִיָּה) — de *ʾādōn*, ==le seigneur, le maître==, et de *-yāh*, **YHWH** : ==mon seigneur est Yāh==. C'est le mot dont **ʾĂdonāy** est la forme d'adresse. Le texte hébreu écrit plus souvent la forme longue, *ʾĂdoniyyāhū*, et passe de l'une à l'autre dans le même récit.
+    en : (*ʾĂdoniyyāh* / אֲדֹנִיָּה) — from *ʾādōn*, ==the lord, the master==, and from *-yah*, **YHWH**: ==my lord is Yāh==. It is the word of which **ʾĂdonāy** is the form of address. The Hebrew text more often writes the long form, *ʾĂdoniyyāhū*, and moves from one to the other in the same story.
+@@ 8f36c3ff
+Dāwid est vieux, et on ne parvient plus à le réchauffer. ʾĂdoniyyāh ==s'élève== en disant : *ʾănī ʾèmlokh* — ==c'est moi qui régnerai== (1:5). Il se donne des chars, des cavaliers, cinquante hommes qui courent devant lui. [[Yōʾāv]] le chef de l'armée et ʾÈvyāthāř le **kohén** le suivent. Il sacrifie près de la source de Řogél, et il invite tous ses frères, les fils du roi — tous sauf [[Shelomoh|Shəlomoh]] (1:7-10).
+    en : Dāwid is old, and no one can warm him anymore. ʾĂdoniyyāh ==raises himself up== and says: *ʾănī ʾèmlokh* — ==I am the one who will reign== (1:5). He gets himself chariots, horsemen, fifty men who run before him. [[Yōʾāv]] the commander of the army and ʾÈvyāthāř the **kohén** follow him. He sacrifices near the spring of Rogel, and he invites all his brothers, the king's sons — all except [[Shelomoh|Shəlomoh]] (1:7-10).
+@@@ fiche : ʾAgur
+@@ 76c3549d
+Il a la forme d'un participe passif de *ʾāgař*, ==amasser== — le verbe de la fourmi qui amasse sa nourriture au temps de la moisson (*Proverbes* 6:8). ʾĀgūř serait « celui qui est amassé », ou « recueilli ». D'autres pensent à un mot arabe et araméen qui dit ==l'homme à gages==. Le texte ne l'explique pas.
+    en : It has the form of a passive participle of *ʾagar*, ==to gather== — the verb of the ant that gathers its food at harvest time (*Proverbes* 6:8). ʾĀgūř would be “the one who is gathered”, or “taken in”. Others think of an Arabic and Aramaic word that means ==the hired man==. The text does not explain it.
+@@@ fiche : ʾAkkad
+@@ 9475f402
+On lit ce nom en *Genèse* 10:10.
+@@@ fiche : ʾAmatsyah-fils-de-Yoʾash
+@@ 7935f979
+(*ʾĂmatsyāh* / אֲמַצְיָה) — de *ʾāméts* (*ʾāméts* / אָמֵץ), ==être ferme, tenir bon==, et de *-yāh*, **YHWH** : ==Yāh est ferme==, ou ==Yāh a affermi==. C'est le verbe de *ḥăzaq wè-ʾĕmāts*, ==sois fort et tiens bon==, dit à Yəhōshuaʿ avant le passage du [[Yařdén]] (*Josué* 1:6). Le texte le nomme par son père et par son royaume : *ʾĂmatsyāhū bén Yōʾāsh mèlèkh Yəhūdāh* (*2 Rois* 14:1, 17).
+    en : (*ʾĂmatsyāh* / אֲמַצְיָה) — from *ʾāméts* (*ʾāméts* / אָמֵץ), ==to be firm, to hold fast==, and from *-yah*, **YHWH**: ==Yāh is firm==, or ==Yāh has made firm==. It is the verb of *ḥăzaq wè-ʾĕmāts*, ==be strong and hold fast==, said to Yəhōshuaʿ before the crossing of the [[Yařdén]] (*Josué* 1:6). The text names him by his father and by his kingdom: *ʾĂmatsyāhū bén Yōʾāsh mèlèkh Yəhūdāh* (*2 Rois* 14:1, 17).
+@@@ fiche : ʾAmatsyah-kohen-de-Bet-ʾEl
+@@ ba4a8fb3
+(*ʾĂmatsyāh* / אֲמַצְיָה) — de *ʾāméts* (*ʾāméts* / אָמֵץ), ==être ferme, tenir bon==, et de *-yāh*, **YHWH** : ==Yāh est ferme==, ou ==Yāh a affermi==. C'est le verbe de *ḥăzaq wè-ʾĕmāts*, ==sois fort et tiens bon==, dit à Yəhōshuaʿ avant le passage du [[Yařdén]] (*Josué* 1:6). Le texte ne lui donne ni père ni ville. ==Il le nomme par sa fonction et par son lieu== : *ʾĂmatsyāh kohén Béth-ʾÉl* (*Amos* 7:10). Le texte écrit son nom trois fois, toutes dans ce chapitre, et toujours sous la forme courte.
+    en : (*ʾĂmatsyāh* / אֲמַצְיָה) — from *ʾāméts* (*ʾāméts* / אָמֵץ), ==to be firm, to hold fast==, and from *-yah*, **YHWH**: ==Yāh is firm==, or ==Yāh has made firm==. It is the verb of *ḥăzaq wè-ʾĕmāts*, ==be strong and hold fast==, said to Yəhōshuaʿ before the crossing of the [[Yařdén]] (*Josué* 1:6). The text gives him neither father nor city. ==It names him by his office and by his place==: *ʾĂmatsyāh kohén Béth-ʾÉl* (*Amos* 7:10). The text writes his name three times, all in this chapter, and always in the short form.
+@@ 8da4eae7
+Le même **shém**, porté par un autre : [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] — le roi de [[Yehudah|Yəhūdāh]], père de [[ʿUzziyyāhū]]. C'est sous le règne d'ʿUzziyyāhū que ʿĀmōs date sa parole (*Amos* 1:1).
+    en : The same **shém**, borne by another: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] — the king of [[Yehudah|Yəhūdāh]], father of [[ʿUzziyyāhū]], the son under whom ʿĀmōs dates his word (*Amos* 1:1).
+@@ 8e86ab55
+Le lieu : [[Bet-ʾEl|Béth-ʾÉl]]. Celui qui en a fait le sanctuaire du roi : [[Yarovʿam|Yāřovʿām]] fils de Nəvāt, qui y dresse un veau d'or (*1 Rois* 12:29). Le village de celui qu'il chasse : [[Teqoaʿ|Təqōaʿ]].
+    en : The place: [[Bet-ʾEl|Béth-ʾÉl]]. The one who made it the king's sanctuary: [[Yarovʿam|Yāřovʿām]] son of Nevat, who sets up a golden calf there (*1 Rois* 12:29). The village of the man he drives out: [[Teqoaʿ|Təqōaʿ]].
+@@@ fiche : ʾAsaf-fils-de-Berekhyahu
+@@ c5d7fcc1
+Le nom devient celui d'une maison de chantres. Un fils d'ʾĀsāf, [[Yaḥăzīʾél]], reçoit la **řūaḥ** de **YHWH** ==au milieu du **qāhāl**== et annonce à [[Yehoshafat|Yəhōshāfāt]] la délivrance (*2 Chroniques* 20:14). Cent vingt-huit chantres, fils d'ʾĀsāf, rentrent d'exil selon *Esdras* 2:41 ; *Néhémie* 7:44, qui recopie la même liste, en compte cent quarante-huit. Quand on pose les fondations de la seconde maison, ce sont eux qui frappent les cymbales (*Esdras* 3:10). Et *Néhémie* s'en souvient : ==aux jours de Dāwid et d'ʾĀsāf, autrefois, il y avait un chef des chantres== (*Néhémie* 12:46).
+    en : ## The sons of ʾĀsāf
+    en : The name becomes that of a house of singers. A son of ʾĀsāf, [[Yaḥăzīʾél]], receives the **řūaḥ** of **YHWH** ==in the midst of the **qāhāl**== and announces deliverance to [[Yehoshafat|Yəhōshāfāt]] (*2 Chroniques* 20:14). A hundred and twenty-eight singers, sons of ʾĀsāf, come back from exile according to *Esdras* 2:41; *Néhémie* 7:44, which copies the same list, counts a hundred and forty-eight. When the foundations of the second house are laid, they are the ones who strike the cymbals (3:10). And *Nehemiah* remembers it: ==in the days of Dāwid and of ʾĀsāf, long ago, there was a leader of the singers== (*Néhémie* 12:46).
+@@@ fiche : ʾAviḥayil-pere-de-Tsuriʾel
+@@ eb045d65
+Le nom a servi pour des hommes et pour des femmes. Quatre autres personnes le portent dans la Bible. Parmi elles, il y a le père d'ʾÈstéř (*Esther* 2:15) et une femme de la maison de Dāwid, dans le récit des mariages du **mèlèkh** Řəḥavʿām (*2 Chroniques* 11:18).
+    en : The name was used for men and for women. Four other people bear it in the Bible. Among them are the father of ʾÈstéř (*Esther* 2:15) and an **ʾishshāh** of the **mèlèkh** Řəḥavʿām (*2 Chroniques* 11:18).
+@@@ fiche : ʾEl
+@@ d4468a61
+[[Mīkhāʾél]] — ==qui est comme **ʾÉl**== ? Une question, pas une affirmation, et elle attend qu'on réponde « personne ». [[Řāfāʾél]] — ==**ʾÉl** guérit==. [[Yishmāʿéʾl]] — ==**ʾÉl** entend==, et le récit de [[Hāgāř]] au désert le prouve avant même que l'enfant naisse. [[Bařaqel]] — ==éclair d'**ʾÉl**==, et c'est un père de **gibbarayaʾ** qui le porte. [[Bet-ʾEl|Béth-ʾÉl]] — ==maison d'**ʾÉl**==, un lieu et non une personne.
+    en : [[Mīkhāʾél]] — ==who is like **ʾÉl**==? A question, not a statement, and it expects the answer “no one”.
+    en : [[Řāfāʾél]] — ==**ʾÉl** heals==.
+    en : [[Yishmāʿéʾl]] — ==**ʾÉl** hears==, and the story of [[Hāgāř]] in the desert proves it even before the child is born.
+    en : [[Bařaqel]] — ==lightning of **ʾÉl**==, and it is a father of **gibbarayaʾ** who bears it.
+    en : [[Bet-ʾEl|Béth-ʾÉl]] — ==house of **ʾÉl**==, a place and not a person.
+@@@ fiche : ʾEliʿezer-fils-de-Dodawahu
+@@ 4ff41d28
+Yəhōshāfāt, **mèlèkh** de Yəhūdāh, s'associe avec [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de Yisřāʾél. Ils font construire des bateaux au port de ʿÈtsyōn Gāvèř, pour aller jusqu'à Tařshīsh, très loin par la mer.
+    en : Yəhōshāfāt, **mèlèkh** of Yəhūdāh, goes into partnership with [[ʾAḥazyahu-fils-d-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** of Yisřāʾél. They have ships built at the port of ʿÈtsyōn Gāvèř, to go as far as Tařshīsh, very far away by sea.
+@@@ fiche : ʾElyashiv-kohen-du-onzieme-tour
+@@ edfa9a7c
+Un **kohén** sert à l'autel. Mais ils sont trop nombreux pour y être tous à la fois. Le sort fixe donc l'ordre de vingt-quatre groupes, et celui d'ʾÈlyāshīv est le onzième (*1 Chroniques* 24:12). Un autre ʾÈlyāshīv est bien plus connu. Il est grand **kohén** au temps de Nəḥèmyāh, et il rebâtit avec ses frères la porte des Brebis, à Yəřūshālayim (*Néhémie* 3:1). Des siècles les séparent, et rien ne dit qu'ils soient parents.
+    en : A **kohén** serves at the altar. But there are too many of them to be there all at once. So the lot fixes the order of twenty-four groups, and that of ʾÈlyāshīv is the eleventh (*1 Chroniques* 24:12). Another ʾÈlyāshīv is much better known. He is high **kohén** in the time of Nəḥèmyāh, and with his brothers he rebuilds the Sheep Gate, in Yəřūshālayim (*Néhémie* 3:1). Centuries separate them, and nothing says that they are related.
+@@@ fiche : ʾElyoʿenay-de-la-tribu-de-Shimʿon
+@@ 3b156aff
+Leurs familles « *se sont étendues en grand nombre* » (*1 Chroniques* 4:38). Il faut nourrir plus de bêtes. ʾÈlyōʿénay et les autres chefs partent donc chercher de nouvelles terres, au temps du **mèlèkh** Ḥizqiyyāhū.
+    en : Their families “*spread out in great number*” (*1 Chroniques* 4:38). There are more animals to feed. So ʾÈlyōʿénay and the other leaders go to look for new lands, in the time of the **mèlèkh** Ḥizqiyyāhū.
+@@@ fiche : ʾUriyyah-le-Ḥitti
+@@ fc0a96b5
+L'armée de [[Dawid|Dāwid]] assiège Řabbāh, la ville des fils de ʿAmmōn. ʾŪřiyyāh est au combat. Dāwid, lui, est resté à Yəřūshālayim. Il a couché avec [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** d'ʾŪřiyyāh, et elle attend un enfant.
+    en : The army of [[Dawid|Dāwid]] is besieging Řabbāh, the city of the sons of ʿAmmōn. ʾŪřiyyāh is at the fighting. Dāwid, for his part, has stayed in Yəřūshālayim. He has slept with [[Bat-Shevaʿ|Bath-Shèvaʿ]], the **ʾishshāh** of ʾŪřiyyāh, and she is expecting a child.
+@@@ fiche : ʾaḥar
+@@ e783181e
+ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw · ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
+    en : ʾaḥar · ʾaḥarei · ʾaḥaraw · ʾaḥarekha · ʾaḥareikhem · meʾaḥaraw ·
+    en : ʾaḥarei khen · ʾaḥar ha-devarim ha-ʾelleh · mé-ʾaḥăřāw · ʾaḥăřé
+@@@ fiche : ʾel-shaddai
+@@ 0c243bbe
+- L'akkadien *šadû*, la montagne, ce qui domine et ne bouge pas.
+    en : - The Akkadian *shadū*, the mountain, what towers above and does not move.
+@@@ fiche : ʿAmaleqim
+@@ 842b60dd
+On lit ce nom en *Genèse* 14:7.
+@@@ fiche : ʿArqi
+@@ c3c5a06d
+On lit ce nom en *Genèse* 10:17.
+@@@ fiche : ʿAtalyah
+@@ c501aad5
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *2 Rois* 8:18 et 8:26, puis tout le chapitre 11 ; *2 Chroniques* 21:6, 22:2-12, 23 et 24:7. Les deux hommes de ce nom sont en *1 Chroniques* 8:26 et *Esdras* 8:7.
+    en : - ==The Hebrew text== of the Leningrad Codex, about the year 1008. *2 Rois* 8:18, 26 and 11; *2 Chroniques* 21:6, 22:2-12, 23 and 24:7. The two men with this name are in *1 Chroniques* 8:26 and *Esdras* 8:7.
+@@@ fiche : ʿAzaryah-compagnon-de-Daniyyeʾl
+@@ 150fb5e9
+L'homme dont le nom disait « **YHWH** a aidé » retourne à son travail, avec une charge plus haute (*Daniel* 3:30).
+    en : The man whose name said “YHWH has helped” goes back to his work, with a higher office (*Daniel* 3:30).
+@@@ fiche : ʿAzaʾzel
+@@ 2aae36eb
+Dérivé du témoin, non tapé : l'hébreu que le corpus lui apparie, retrouvé à *Lévitique* 16:8.
+    en : found again at *Lévitique* 16:8.
+@@@ fiche : ʿEver
+@@ 1b618b81
+Il a deux fils, et le récit se sépare là. [[Peleg|Pèlèg]] d'abord : « *car dans ses jours la terre fut partagée* » (*Genèse* 10:25). Par lui on arrive à [[Teraḥ|Tèřaḥ]], puis à [[ʾAvřāhām]] (*Genèse* 11:16-26). [[Yoqtān]] ensuite, qui a treize fils. L'un d'eux, [[Ḥatsarmawet|Ḥătsařmāwèth]], porte le nom d'un pays du midi de l'Arabie, le Hadramaout d'aujourd'hui.
+    en : He has two sons, and there the story divides. First [[Peleg|Pèlèg]]: “*for in his days the earth was divided*” (*Genèse* 10:25). Through him we come to [[Teraḥ|Tèřaḥ]], then to [[ʾAvřāhām]] (*Genèse* 11:16-26). Then [[Yoqtān]], who has thirteen sons. One of them, [[Ḥatsarmawet|Ḥătsařmāwèth]], has the name of a land in the south of Arabia, today's Hadhramaut.
+@@@ fiche : ʿOuts
+@@ ebb55d53
+Le livre qui porte son **shém** s'ouvre ainsi : *ʾīsh hāyāh bə-ʾèřèts-ʿŪts* — ==un **ʾīsh** était dans le pays d'ʿŪts== (*Job* 1:1). Quatre mots en hébreu, et le livre est ouvert.
+    en : The book that bears his **shém** opens like this: *ʾīsh hāyāh və-ʾèřèts-ʿŪts* — ==there was an **ʾīsh** in the land of ʿŪts== (*Job* 1:1). Four words in Hebrew, and the book is open.
+@@@ fiche : ʿanah
+@@ d72fac9a
+Un voisin de Yisřāʾél l'a fait graver dans la pierre. Vers 840 avant notre ère, Méshaʿ, roi de Mōʾāv, dresse une stèle de basalte. Il y raconte que ʿOmřī, roi de Yisřāʾél, avait « *courbé Mōʾāv pendant de longs jours* ». ==C'est notre verbe==, dans une langue sœur de l'hébreu. Cette fois, c'est Yisřāʾél qui courbe.
+    en : A neighbor of Yisřāʾél had it carved in stone. About 840 BCE, Méshaʿ, king of Moab, sets up a basalt stele. On it he tells that ʿOmrī, king of Yisřāʾél, had “*bent Moab down for long days*”. ==It is our verb==, in a sister language of Hebrew. This time, it is Yisřāʾél that bends someone down.
+@@ 9cd7e62d
+Un seul chapitre après l'annonce du sommeil, le verbe revient, et ce n'est pas [[Mitsřayim]] qui agit. [[Hāgāř]], la **shifḥāh** mitsřīth de [[Sarai|Sāřay]], est enceinte d'[[ʾAvřām]]. Il laisse sa femme libre d'en faire ce qu'elle veut, « *et [[Sarai|Sāřay]] la courba* », et [[Hāgāř]] s'enfuit (*Genèse* 16:6).
+    en : Only one chapter after what was announced in that sleep, the verb comes back, and it is not [[Mitsřayim]] that acts. [[Hāgāř]], the Egyptian **shifḥāh** of [[Sarai|Sāřay]], is pregnant by [[ʾAvřām]]. He leaves his wife free to do what she wants with her, “*and [[Sarai|Sāřay]] bent her down*”, and [[Hāgāř]] runs away (*Genèse* 16:6).
+@@@ fiche : ʿavad
+@@ e6ece77b
+- [*Livre des Jubilés* 8:19](https://www.sefaria.org/Book_of_Jubilees.8.19), écrit au deuxième siècle avant notre ère environ, pour le jardin d'ʿÉdèn comme saint des saints.
+    en : - [*Book of Jubilés* 8:19](https://www.sefaria.org/Book_of_Jubilees.8.30), written in about the 2nd century BCE, for the garden of ʿÉdèn as the holy of holies.
+@@@ fiche : ʿets
+@@ 6ac2fad7
+ʿets · ʿetz · ʿetsim · ʿatsei · ʿets gofer · ʿets ha-ḥayyim · ʿets ha-daʿat
+    en : ʿets · ʿetz · ʿetsim · ʿatsei · ʿets gofer · ʿets ha-ḥayyim ·
+    en : ʿets ha-daʿat
+@@@ fiche : ʿod
+@@ 416b83e7
+> « *ʿŌd tous les jours de l'**ʾèřèts**, semailles et moisson, froid et chaleur, été et hiver, jour et nuit ne cesseront pas* » (*Genèse* 8:22).
+    en : > “*ʿOd all the days of the **ʾèřèts**, sowing and harvest, cold and heat, summer and winter, day and night will not cease*” (*Genèse* 8:22).
+@@@ fiche : ʿorlah
+@@ 91823a01
+Le mot peut blesser. Les fils de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] disent que donner leur sœur à un homme qui a son ==**ʿořlāh**== serait pour eux « *une honte* » (*Genèse* 34:14). Et quand Dāwid parle de Golyāth, il dit : « *ce Pəlishtī, ce* **ʿāřél** » (*1 Samuel* 17:26). ==C'est bien une frontière entre des peuples.==
+    en : The word can wound. The sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] say that to give their sister to a man who has his ==**ʿořlāh**== would be “*a shame*” for them (*Genèse* 34:14). And when Dāwīd speaks of Golyāth, he says: “*this Philistine, this* **ʿāřél**” (*1 Samuel* 17:26). ==It is indeed a border between peoples.==
+@@@ fiche : Ḥananyah-compagnon-de-Daniyyeʾl
+@@ 8ce5d396
+*Wə-hén lā* — ==et sinon==. Ils ne disent pas que leur ʾĔlāh les sauvera ; ils disent qu'ils ne se prosterneront pas, ==qu'il les sauve ou non==.
+    en : *We-hen la* — ==and if not==. They do not say that their ʾĔlāh will save them; they say that they will not bow down, ==whether he saves them or not==.
+@@@ fiche : Ḥanokh-fils-de-Qayin
+@@ 22a6c924
+Les dictionnaires donnent un seul numéro à ce nom, 2585, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.
+@@@ fiche : Ḥatsatson-Tamar
+@@ b8836685
+Le nom s'écrit en deux mots, mais les dictionnaires le comptent comme un seul nom, avec un seul numéro (*Genèse* 14:7).
+@@@ fiche : Ḥawwah
+@@ 806498d9
+Les sages juifs connaissaient déjà cette ressemblance, et ils en ont joué. Dans *Bereshit Rabbah*, l'un d'eux met ces mots dans la bouche de l'homme : le serpent a été ton serpent, et toi, tu as été le mien. ==Le texte biblique, lui, ne donne qu'une explication : la vie.==
+    en : The Jewish sages already knew of this resemblance, and they played on it. In *Bereshit Rabbah*, one of them has the man say to her: the snake was your snake, and you, you were mine. ==The biblical text itself gives only one explanation: life.==
+@@@ fiche : Ḥiwwi
+@@ d6709c55
+Dans le texte hébreu, ce nom porte toujours l'article, « le » : הַחִוִּי, en *Genèse* 10:17 par exemple. La forme sans article, donnée ici, est celle du dictionnaire. Aucun verset ne l'écrit telle quelle.
+@@@ fiche : ḥozeh
+@@ 810de77e
+Il y a voir, et il y a ==tenir son regard sur quelque chose jusqu'à ce que la chose s'ouvre==.
+    en : There is seeing, and there is ==keeping one's gaze on something until the
+    en : thing opens==.
+@@ ccd20750
+Nous connaissons la différence sans la nommer. On peut regarder un visage et n'en rien savoir ; on peut le regarder autrement, et y lire ce qu'il ne dit pas. Ce n'est pas une question d'acuité — c'est ==une autre façon de regarder==.
+    en : We know the difference without naming it. One can look at a face and
+    en : know nothing of it; one can look at it in another way, and read in it what it does not say.
+    en : It is not a question of sharp eyesight — it is ==another way of looking==.
+@@ 53c6b01f
+Les trois mots y sont, côte à côte, et le texte ne dit pas ce qui les sépare. Un même homme peut en porter deux : Gād est « *le **nāvīʾ**, le **ḥozèh** de Dāwid* » (*2 Samuel* 24:11). Et ʿĀmōs est appelé **ḥozèh** par le prêtre qui veut le chasser (*Amos* 7:12).
+    en : The three words are there, side by side, and the text does not say what separates them. One and the same man can bear two of them: Gād is “*the **nāvīʾ**, the **ḥozèh** of Dāwid*” (*2 Samuel* 24:11). And ʿĀmōs, whom a priest wants to drive away, is called **ḥozèh** by him (*Amos* 7:12).
+@@ 3cf4dbb3
+La Septante commence le travail sans l'achever. Le **nāvīʾ** y devient presque toujours *profētēs*, ==celui qui parle devant==. Mais pour le **řoʾèh** elle garde souvent un mot de regard, *blepōn*, « celui qui voit », et pour le **ḥozèh** elle hésite entre *profētēs* et *horōn*, qui voit encore. C'est le grec de la *Bəřīth Ḥădāshāh* qui achève : il n'a plus que *profētēs* pour **ḥozèh**, **řoʾèh** et **nāvīʾ**.
+    en : The Septuagint begins the work without finishing it. In it the **nāvīʾ** becomes almost
+    en : always *profētēs*, ==the one who speaks before others==. But for the **řoʾèh** it
+    en : often keeps a word of sight, *blepōn*, “the one who sees”, and for the
+    en : **ḥozèh** it hesitates between *profētēs* and *horōn*, which still sees.
+    en : It is the Greek of the *Bəřīth Ḥădāshāh* that finishes it: it has only *profētēs* left
+    en : for **ḥozèh**, **řoʾèh** and **nāvīʾ**.
+@@ 81003a8d
+Regarde ce que ce mot unique retient : ==une fonction de porte-voix==. Quelqu'un qui transmet un message. Et regarde ce qu'il perd : ==la différence des regards==. Après cette traduction, on ne peut plus dire, en lisant un texte, si l'on parle d'une identité, d'une vision ordinaire, ou d'une contemplation de ce qui est voilé. Les trois portent le même habit.
+    en : Look at what this single word keeps: ==a role as spokesman==. Someone
+    en : who passes on a message.
+    en : And look at what it loses: ==the difference between the gazes==. After this
+    en : translation, one can no longer say, when reading a text, whether it is speaking of an
+    en : identity, of ordinary sight, or of a contemplation of what is veiled.
+    en : All three wear the same clothes.
