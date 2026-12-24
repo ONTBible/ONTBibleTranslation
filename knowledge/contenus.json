@@ -2869,10 +2869,10 @@
       "sources": [
         {
           "fichier": "sources/README.md",
-          "ancre": "Les six témoins",
-          "empreinte": "a878ba8df1a92c55",
+          "ancre": "Les sept témoins",
+          "empreinte": "6addf7f10e8fd0b8",
           "empreinte_le": "2026-12-24",
-          "commit": "bd57dadcd319"
+          "commit": "fe81f5d3e53f"
         }
       ],
       "relations": []

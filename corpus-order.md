@@ -231,3 +231,11 @@ proposée et marquée, non arrêtée.
 importé (`sources/syr-ocp/`), sur décision de l'auteur. Quand ses **parashiyyot**
 seront écrites, le lecteur recevra le texte, et non plus une phrase sur son
 absence.
+
+*Tōlədōth ʾĀdām wə-Ḥawwāh*, lui, ==reste dans ce tableau et reçoit un texte==,
+sur décision de l'auteur du 24 décembre 2026 (« Oui, avec l'avertissement ») :
+le grec de l'*Apocalypse de Moïse*, édité par Tischendorf
+(`sources/grc-tischendorf/`). La phrase demeure vraie et reste affichée
+au-dessus du grec — ce grec est l'un des témoins médiévaux qu'elle nomme. Le
+grec n'a pas de versets : une table dit quel chapitre fait face à quel verset
+(`sources/vis-a-vis/`), et un verset sans vis-à-vis ne montre rien.

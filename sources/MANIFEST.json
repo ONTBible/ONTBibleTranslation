@@ -798,6 +798,45 @@
           "lacune_comblee": "7:36-105, que le latin a perdu, est ici."
         }
       }
+    },
+    "grc-tischendorf": {
+      "nom": "Apocalypse de Moïse — le grec de Tischendorf",
+      "langue": "grc",
+      "temoin": "médiéval : la Vie d'Adam et Ève ne survit dans aucun manuscrit antique. Le grec, consigné entre le Iᵉʳ et le Vᵉ siècle, ne nous vient que par des copies médiévales ; qu'il y ait eu un original sémitique est discuté.",
+      "texte": {
+        "oeuvre": "Constantin von Tischendorf, Apocalypses apocryphae (Leipzig, 1866)",
+        "licence": "domaine public"
+      },
+      "saisie": {
+        "oeuvre": "Online Critical Pseudepigrapha — AdamEve.xml, version grecque ; texte établi avec apparat",
+        "url": "https://github.com/OnlineCriticalPseudepigrapha/Online-Critical-Pseudepigrapha/blob/95da2588e0bf9caaf3dce924ecd55d187c139f49/static/docs/AdamEve.xml",
+        "commit": "95da2588e0bf9caaf3dce924ecd55d187c139f49",
+        "sha256": "b5e20471d7e1b531df49d81acd19462ee92192c3e20019cb110215611d7b9817",
+        "licence": "CC BY 4.0",
+        "permission": "accordée par Ken Penner le 2 septembre 2026, pour l'app et le site de l'ONT (issue #34 de leur dépôt), en nommant AdamEve.xml"
+      },
+      "analyse": {
+        "champ": null,
+        "oeuvre": null,
+        "licence": "aucune — ce témoin ne porte pas de morphologie",
+        "copyleft": false
+      },
+      "attribution": "Texte grec de l'Apocalypse de Moïse, éd. C. von Tischendorf (1866), saisi par l'Online Critical Pseudepigrapha (dir. Ken Penner), CC BY 4.0.",
+      "lecon": "le texte établi par l'éditeur (option 0 de chaque unité) ; l'apparat n'est pas importé.",
+      "decoupage": "une ligne par chapitre, sans versets (v: 0) ; le prologue est le chapitre 0, et le compte « versets » compte ces lignes. La table sources/vis-a-vis/grc-tischendorf/ dit quel verset ONT fait face à quel chapitre.",
+      "totaux": {
+        "livres": 1,
+        "versets": 44,
+        "mots": 4460
+      },
+      "livres": {
+        "ToledotAdam": {
+          "ont": 36,
+          "slug": "toledot-adam-ve-chavah",
+          "versets": 44,
+          "mots": 4460
+        }
+      }
     }
   }
 }
